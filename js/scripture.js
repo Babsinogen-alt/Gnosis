@@ -86,7 +86,7 @@ const Scripture = (() => {
     return safe.replace(DETECT_RE, (match) => {
       const parsed = normRef(match);
       if (!parsed) return match;
-      return `<a class="scripture-pill" href="#/bible/${encodeURIComponent(parsed.label)}" title="Open ${escHtml(parsed.label)} in Gnosis Study Bible">📖 ${match}</a>`;
+      return `<a class="scripture-pill" href="#/bible/${encodeURIComponent(parsed.label)}" title="Open ${escHtml(parsed.label)} in Gnosis Study Bible">${Icon('book-open')} ${match}</a>`;
     });
   }
 

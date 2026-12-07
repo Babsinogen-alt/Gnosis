@@ -28,20 +28,20 @@ Views.talks = function (view, params) {
         <h1 class="page-title">Talk &amp; Student Assignment Prep</h1>
         <p class="page-sub">Prepare Treasures talks, student talks, Bible readings, CBS comments, and public talks with counsel study points, a rehearsal stage timer, and offline voice practice.</p>
       </div>
-      <a class="btn" href="#/talks/new">🎤 New assignment</a>
+      <a class="btn" href="#/talks/new">${Icon('mic')} New assignment</a>
     </div>
     <div class="card mb" style="background:var(--bg-soft)">
-      <strong>📖 How to use this assistant</strong>
+      <strong>${Icon('book-open')} How to use this assistant</strong>
       <p class="small muted" style="margin:6px 0 0">Pick your meeting week and part type, study the <em>th</em> (Teaching brochure) counsel points, build a timed outline, then rehearse on the stage timer with overtime warnings and voice recording — all offline.</p>
     </div>
     <div class="list">
-      ${talks.length === 0 ? '<div class="empty card"><div class="big">🎤</div><p>No talks or student assignments yet.</p><a class="btn" href="#/talks/new">Prepare your first assignment</a></div>' : talks.map((t) => `
+      ${talks.length === 0 ? '<div class="empty card"><div class="big">' + Icon('mic') + '</div><p>No talks or student assignments yet.</p><a class="btn" href="#/talks/new">Prepare your first assignment</a></div>' : talks.map((t) => `
         <div class="list-item" data-open="${t.id}">
           <div class="row space-between">
             <span class="li-title">${esc(t.title || 'Untitled assignment')}</span>
             <span class="badge ${t.status === 'ready' ? 'green' : t.status === 'in progress' ? 'amber' : ''}">${esc(t.status || 'draft')}</span>
           </div>
-          <div class="li-meta">${esc(t.partType || 'Assignment')}${t.counselPoint ? ' · 📚 ' + esc(t.counselPoint) : ''}${t.theme ? ' · ' + esc(t.theme) : ''}${t.date ? ' · 📅 ' + esc(t.date) : ''}${t.duration ? ' · ⏱ ' + esc(t.duration) + ' min' : ''} · ${(t.outline || []).length} outline sections</div>
+          <div class="li-meta">${esc(t.partType || 'Assignment')}${t.counselPoint ? ' · ' + Icon('library') + ' ' + esc(t.counselPoint) : ''}${t.theme ? ' · ' + esc(t.theme) : ''}${t.date ? ' · ' + Icon('calendar') + ' ' + esc(t.date) : ''}${t.duration ? ' · ' + Icon('timer') + ' ' + esc(t.duration) + ' min' : ''} · ${(t.outline || []).length} outline sections</div>
         </div>`).join('')}
     </div>`;
   view.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => { location.hash = '#/talks/' + el.dataset.open; }));
@@ -92,7 +92,7 @@ Views.talkEditor = function (view, talk) {
         </select>
       </div>
 
-      <div class="grid grid-3 mt" style="gap:10px">
+      <div class="form-row week mt">
         <div>
           <label>Meeting Week</label>
           <select id="t-week">${weekOptions.map((o) => `<option value="${o.wk}" ${t.weekStart === o.wk ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}</select>
@@ -125,7 +125,7 @@ Views.talkEditor = function (view, talk) {
             <div class="row" style="gap:8px">
               <input type="text" data-o-head="${i}" value="${esc(o.heading)}" placeholder="Section heading" style="flex:1;background:var(--card)">
               <input type="number" data-o-min="${i}" value="${esc(o.minutes || '')}" min="0" max="60" placeholder="Min" style="width:84px;background:var(--card)" title="Minutes for this section">
-              <button class="icon-btn-card" data-o-del="${i}" title="Remove section">🗑</button>
+              <button class="icon-btn-card" data-o-del="${i}" title="Remove section">${Icon('trash')}</button>
             </div>
             <textarea data-o-points="${i}" placeholder="Key talking points & transitions (one per line)" style="min-height:76px;margin-top:8px;background:var(--card)">${esc(o.points)}</textarea>
           </div>`).join('')}
@@ -136,7 +136,7 @@ Views.talkEditor = function (view, talk) {
       <textarea id="t-ill" placeholder="Visual comparisons, experiences, or object lessons…">${esc(t.illustrations)}</textarea>
       <div class="row space-between" style="margin-top:12px">
         <label style="margin:0">Delivery &amp; counsel notes</label>
-        <button type="button" class="btn secondary small" id="t-dict">🎙 Dictate</button>
+        <button type="button" class="btn secondary small" id="t-dict">${Icon('mic')} Dictate</button>
       </div>
       <textarea id="t-notes" style="margin-top:6px" placeholder="Warmth, pausing, modulation, eye contact…">${esc(t.notes)}</textarea>
       <div id="t-detected" class="mt"></div>
@@ -144,24 +144,25 @@ Views.talkEditor = function (view, talk) {
       <label>Rehearsal checklist</label>
       <div class="row"><input type="text" id="t-cl" placeholder="e.g. Practice reading scriptures aloud" style="flex:1"><button class="btn secondary" id="t-cl-add">+ Add</button></div>
       <div class="list mt" id="t-cl-list">
-        ${cl.map((c) => `<div class="row" style="gap:8px"><input type="checkbox" data-tcl="${c.id}" ${c.done ? 'checked' : ''} style="width:auto"><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-tcl-del="${c.id}">🗑</button></div>`).join('')}
+        ${cl.map((c) => `<div class="row" style="gap:8px"><input type="checkbox" data-tcl="${c.id}" ${c.done ? 'checked' : ''} style="width:auto"><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-tcl-del="${c.id}">${Icon('trash')}</button></div>`).join('')}
       </div>
 
       <div class="card mt" style="background:var(--bg-soft);box-shadow:none">
         <div class="row space-between">
-          <h3 style="margin:0">⏱ Rehearsal Stage Timer</h3>
+          <h3 style="margin:0">${Icon('timer')} Rehearsal Stage Timer</h3>
           <span class="small muted" id="t-target-lbl">Target: ${esc(t.duration || 5)}:00</span>
         </div>
         <div class="timer-display" id="t-timer">00:00</div>
         <div class="row" style="justify-content:center">
-          <button class="btn" id="t-start">▶ Start</button>
+          <button class="btn" id="t-start">${Icon('play')} Start</button>
           <button class="btn secondary" id="t-reset">Reset</button>
         </div>
         <p class="small muted" style="text-align:center;margin:8px 0 0">The timer turns red when you go over your allotted time — a gentle warning to tighten your conclusion.</p>
       </div>
 
       <div class="row mt">
-        <button class="btn" id="t-save">💾 Save assignment</button>
+        <button class="btn" id="t-save">${Icon('save')} Save assignment</button>
+        <button class="btn secondary" id="t-print">${Icon('printer')} Print outline</button>
         <a class="btn secondary" href="#/talks">All assignments</a>
         ${talk ? '<button class="btn danger" id="t-del">Delete</button>' : ''}
       </div>
@@ -215,7 +216,7 @@ Views.talkEditor = function (view, talk) {
   bindEditorAutosave(view, '#t-dur', persist, () => {
     refreshDetected();
     const st = view.querySelector('#t-status-line');
-    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' ✓';
+    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
   });
 
   view.querySelector('#t-add-section').addEventListener('click', () => { outline.push({ id: Store.uid(), heading: '', minutes: 1, points: '' }); rerender(); });
@@ -258,9 +259,9 @@ Views.talkEditor = function (view, talk) {
     if (lbl) lbl.textContent = 'Target: ' + (parseInt(e.target.value, 10) || 5) + ':00';
   });
   view.querySelector('#t-start').addEventListener('click', (e) => {
-    if (iv) { clearInterval(iv); iv = null; e.target.textContent = '▶ Resume'; return; }
+    if (iv) { clearInterval(iv); iv = null; e.currentTarget.innerHTML = Icon('play') + ' Resume'; return; }
     iv = setInterval(tick, 1000);
-    e.target.textContent = '⏸ Pause';
+    e.currentTarget.innerHTML = Icon('pause') + ' Pause';
   });
   view.querySelector('#t-reset').addEventListener('click', () => {
     clearInterval(iv);
@@ -268,14 +269,18 @@ Views.talkEditor = function (view, talk) {
     secs = 0;
     disp.textContent = '00:00';
     disp.style.color = '';
-    view.querySelector('#t-start').textContent = '▶ Start';
+    view.querySelector('#t-start').innerHTML = Icon('play') + ' Start';
   });
 
   view.querySelector('#t-save').addEventListener('click', () => {
     clearInterval(iv);
     persist();
-    toast('Assignment saved ✓');
+    toast('Assignment saved');
     location.hash = '#/talks';
+  });
+  view.querySelector('#t-print').addEventListener('click', () => {
+    persist();
+    Print.talk(view);
   });
   const del = view.querySelector('#t-del');
   if (del) del.addEventListener('click', () => {
@@ -284,15 +289,15 @@ Views.talkEditor = function (view, talk) {
   });
 };
 
-/* ================= GLOBAL SEARCH ================= */
+/* ================= SEARCH & COMMAND PALETTE (Ctrl/⌘+K) ================= */
 Views.openSearch = function () {
   const root = document.getElementById('modal-root');
   root.innerHTML = `
     <div class="modal-overlay" id="ov">
-      <div class="modal" role="dialog" aria-label="Global search">
+      <div class="modal" role="dialog" aria-label="Search and commands">
         <div class="modal-search-bar">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input type="text" id="search-input" placeholder="Search blessings, Bible notes, meetings, ministry, events, songs, talks…">
+          ${Icon('search')}
+          <input type="text" id="search-input" placeholder="Search your workspace, or type a command or scripture…" autocomplete="off">
           <kbd>ESC</kbd>
         </div>
         <div class="modal-results" id="search-results"></div>
@@ -300,27 +305,69 @@ Views.openSearch = function () {
     </div>`;
   const input = root.querySelector('#search-input');
   const results = root.querySelector('#search-results');
-  const close = () => { root.innerHTML = ''; };
-  const render = () => {
-    const hits = Store.search(input.value);
-    results.innerHTML = input.value.trim() === ''
-      ? '<p class="muted small" style="padding:12px">Type anything to search across your entire offline workspace.</p>'
-      : hits.length === 0
-        ? '<p class="muted small" style="padding:12px">No matching items found.</p>'
-        : hits.map((h) => `<button class="result-item" data-go="${h.route}"><span class="badge soft-amber">${esc(h.label)}</span> <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(h.title)}</span></button>`).join('');
-    results.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => {
-      location.hash = b.dataset.go;
-      close();
-    }));
+  function close() { root.innerHTML = ''; document.removeEventListener('keydown', escH); }
+  function go(hash) { close(); if (location.hash === hash) App.route(); else location.hash = hash; }
+
+  const ACTIONS = [
+    { label: 'Record a blessing', icon: 'heart', run: () => go('#/journal/new') },
+    { label: 'New study note', icon: 'note', run: () => go('#/notes/new') },
+    { label: 'Log field ministry', icon: 'briefcase', run: () => go('#/ministry/overview') },
+    { label: 'Prepare a talk or student assignment', icon: 'mic', run: () => go('#/talks/new') },
+    { label: 'New Midweek Meeting notebook', icon: 'book', run: () => go('#/meetings/midweek/new') },
+    { label: 'New Weekend Meeting notebook', icon: 'book', run: () => go('#/meetings/weekend/new') },
+    { label: 'Plan Family Worship', icon: 'home', run: () => go('#/meetings/family') },
+    { label: 'Add return visit or Bible study', icon: 'users', run: () => go('#/ministry/person/new') },
+    { label: 'Open Bible Study', icon: 'bible', run: () => go('#/bible') },
+    { label: 'View Insights', icon: 'chart', run: () => go('#/insights') },
+    { label: 'Toggle light / dark theme', icon: 'moon', run: () => App.toggleTheme() },
+    { label: 'Print monthly ministry report', icon: 'printer', run: () => { close(); Print.ministryReport(Store.currentMonthKey()); } },
+    { label: 'Open Settings', icon: 'settings', run: () => go('#/settings') }
+  ];
+  const ICON_FOR = {
+    'Blessings': 'heart', 'Habit': 'sprout', 'Study Note': 'note', 'Midweek Meeting': 'book', 'Weekend Meeting': 'book',
+    'Family Worship': 'home', 'Assembly/Convention': 'calendar', 'Ministry': 'users', 'Song Lab': 'music',
+    'Talk Prep': 'mic', 'Bible Study': 'bible', 'Cached Verse': 'book-open'
   };
-  input.addEventListener('input', render);
-  root.querySelector('#ov').addEventListener('click', (e) => { if (e.target.id === 'ov') close(); });
-  document.addEventListener('keydown', function escH(e) {
-    if (e.key === 'Escape') {
-      close();
-      document.removeEventListener('keydown', escH);
+
+  let items = [];
+  let sel = 0;
+  const paintSel = () => {
+    results.querySelectorAll('.result-item').forEach((b, i) => b.classList.toggle('sel', i === sel));
+    const cur = results.querySelector('.sel');
+    if (cur) cur.scrollIntoView({ block: 'nearest' });
+  };
+  const render = () => {
+    const q = input.value.trim();
+    const ql = q.toLowerCase();
+    items = [];
+    const ref = q ? (Scripture.normRef(q) || Scripture.extractRefs(q)[0]) : null;
+    if (ref) {
+      items.push({ group: 'Scripture', icon: 'bible', text: 'Study ' + ref.label + ' in Gnosis', kind: 'Open', run: () => go('#/bible/' + encodeURIComponent(ref.label)) });
+      items.push({ group: 'Scripture', icon: 'external', text: 'Open ' + ref.label + ' in JW Library', kind: 'JW.org', run: () => { close(); window.open(Scripture.jwFinderUrl(ref), '_blank', 'noopener'); } });
     }
+    ACTIONS.filter((a) => !ql || a.label.toLowerCase().includes(ql)).forEach((a) => items.push({ group: 'Quick actions', icon: a.icon, text: a.label, kind: 'Action', run: a.run }));
+    if (q) Store.search(q).forEach((h) => items.push({ group: 'Your workspace', icon: ICON_FOR[h.label] || 'file', text: h.title, kind: h.label, run: () => go(h.route) }));
+
+    let html = '';
+    let group = null;
+    items.forEach((it, i) => {
+      if (it.group !== group) { group = it.group; html += `<div class="result-group-label">${group}</div>`; }
+      html += `<button class="result-item${i === sel ? ' sel' : ''}" data-i="${i}">${Icon(it.icon)}<span class="result-text">${esc(it.text)}</span><span class="result-kind">${esc(it.kind)}</span></button>`;
+    });
+    if (!items.length) html = '<p class="muted small" style="padding:14px">No matches. Try a name, a word, a scripture such as “John 3:16”, or a command like “print”.</p>';
+    results.innerHTML = html;
+    results.querySelectorAll('[data-i]').forEach((b) => b.addEventListener('click', () => items[Number(b.dataset.i)].run()));
+  };
+
+  input.addEventListener('input', () => { sel = 0; render(); });
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); sel = Math.min(sel + 1, items.length - 1); paintSel(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(sel - 1, 0); paintSel(); }
+    else if (e.key === 'Enter') { e.preventDefault(); const it = items[sel] || items[0]; if (it) it.run(); }
   });
+  root.querySelector('#ov').addEventListener('click', (e) => { if (e.target.id === 'ov') close(); });
+  function escH(e) { if (e.key === 'Escape') close(); }
+  document.addEventListener('keydown', escH);
   input.focus();
   render();
 };
@@ -343,9 +390,9 @@ Views.settings = function (view) {
       </div>
     </div>
 
-    <div class="grid grid-2">
+    <div class="grid grid-2 fixed">
       <div class="card form-card">
-        <h3>✨ Personalise</h3>
+        <h3>${Icon('sparkles')} Personalise</h3>
         <label>Workspace / App title</label>
         <input type="text" id="set-appname" value="${esc(m.appName || 'Gnosis')}">
         <label>Your name (for dashboard greetings)</label>
@@ -363,21 +410,24 @@ Views.settings = function (view) {
         <input type="number" id="set-goal" value="${esc(m.monthlyHourGoal || 50)}" min="0" max="200">
         <label>Appearance</label>
         <div class="chips">
-          <button class="chip ${m.theme !== 'dark' ? 'active' : ''}" data-theme-opt="light">☀ Warm Light</button>
-          <button class="chip ${m.theme === 'dark' ? 'active' : ''}" data-theme-opt="dark">🌙 Calm Dark</button>
+          <button class="chip ${m.theme !== 'dark' ? 'active' : ''}" data-theme-opt="light">${Icon('sun')} Light</button>
+          <button class="chip ${m.theme === 'dark' ? 'active' : ''}" data-theme-opt="dark">${Icon('moon')} Dark</button>
         </div>
         <label>Text size</label>
         <div class="chips">
           <button class="chip ${(m.fontScale || 'normal') !== 'large' ? 'active' : ''}" data-font-opt="normal">Normal</button>
           <button class="chip ${m.fontScale === 'large' ? 'active' : ''}" data-font-opt="large">Large (easier reading)</button>
         </div>
-        <div class="row mt"><button class="btn" id="set-save">💾 Save preferences</button></div>
+        <div class="row mt">
+          <button class="btn" id="set-save">${Icon('save')} Save preferences</button>
+          <button class="btn secondary" id="set-wizard">${Icon('sliders')} Guided setup</button>
+        </div>
       </div>
 
       <div class="card form-card">
-        <h3>📅 Congregation &amp; Family Worship Schedule</h3>
+        <h3>${Icon('calendar')} Congregation &amp; Family Worship Schedule</h3>
         <p class="small muted">Your Home dashboard counts down to these meetings automatically.</p>
-        <div class="grid grid-2" style="gap:10px">
+        <div class="form-row two">
           <div><label>Midweek Meeting day</label><select id="set-mw-day">${dayOptions(sched.midweekDay ?? 3)}</select></div>
           <div><label>Midweek Meeting time</label><input type="time" id="set-mw-time" value="${esc(sched.midweekTime || '19:00')}"></div>
           <div><label>Weekend Meeting day</label><select id="set-we-day">${dayOptions(sched.weekendDay ?? 0)}</select></div>
@@ -391,11 +441,11 @@ Views.settings = function (view) {
         <input type="text" id="set-yt-ref" value="${esc(yt.scripture || '')}" placeholder="e.g. Matthew 5:3">
         <label>Yeartext wording</label>
         <input type="text" id="set-yt-text" value="${esc(yt.text || '')}" placeholder="Happy are those conscious of their spiritual need.">
-        <div class="row mt"><button class="btn" id="set-sched-save">💾 Save schedule</button></div>
+        <div class="row mt"><button class="btn" id="set-sched-save">${Icon('save')} Save schedule</button></div>
       </div>
 
       <div class="card form-card">
-        <h3>🔐 Privacy PIN Lock</h3>
+        <h3>${Icon('lock')} Privacy PIN Lock</h3>
         <p class="small muted">Optional 4-digit local PIN to protect sensitive prayers, blessings, and return-visit notes. Stored only on this device (simple hash) — never uploaded.</p>
         ${m.pinHash ? `
           <p class="small"><span class="badge green">PIN enabled</span></p>
@@ -410,31 +460,31 @@ Views.settings = function (view) {
           </div>
         `}
         <div class="row mt">
-          <button class="btn secondary small" id="lock-now">🔒 Lock Gnosis now</button>
+          <button class="btn secondary small" id="lock-now">${Icon('lock')} Lock Gnosis now</button>
         </div>
       </div>
 
       <div class="card">
-        <h3>📲 Offline App &amp; Portable Backups</h3>
+        <h3>${Icon('phone')} Offline App &amp; Portable Backups</h3>
         <p class="small" id="sw-status">Checking offline cache…</p>
         <p class="small muted">Gnosis is an installable Progressive Web App (PWA). After the first visit on GitHub Pages or localhost, every screen works <strong>100% offline</strong> with zero servers or tracking.</p>
-        ${canInstall ? '<div class="row mt"><button class="btn" id="set-install">📲 Install Gnosis on this device</button></div>' : ''}
+        ${canInstall ? '<div class="row mt"><button class="btn" id="set-install">' + Icon('phone') + ' Install Gnosis on this device</button></div>' : ''}
         <div class="row mt">
-          <button class="btn secondary" id="export">⬇ Export JSON backup</button>
-          <label class="btn secondary" for="import" style="margin:0">⬆ Restore JSON<input type="file" id="import" accept="application/json" style="display:none"></label>
+          <button class="btn secondary" id="export">${Icon('download')} Export JSON backup</button>
+          <label class="btn secondary" for="import" style="margin:0">${Icon('upload')} Restore JSON<input type="file" id="import" accept="application/json" style="display:none"></label>
         </div>
-        <p class="small muted mt">💡 <strong>Google Drive backup:</strong> Export the JSON above, then upload the file to your Google Drive (or save it in the Drive app). To restore on another device, download the file and use <em>Restore JSON</em>. Gnosis itself never needs an account — your data stays on your device until you choose to back it up.</p>
+        <p class="small muted mt">${Icon('lightbulb')} <strong>Google Drive backup:</strong> Export the JSON above, then upload the file to your Google Drive (or save it in the Drive app). To restore on another device, download the file and use <em>Restore JSON</em>. Gnosis itself never needs an account — your data stays on your device until you choose to back it up.</p>
         <hr>
-        <h3>🧪 Demo &amp; Reset</h3>
+        <h3>${Icon('refresh')} Demo &amp; Reset</h3>
         <p class="small muted">Testing the app? Load sample data at any time, or wipe local storage cleanly.</p>
         <div class="row mt">
-          <button class="btn secondary small" id="seed-again">✨ Load sample data</button>
-          <button class="btn danger small" id="wipe">🗑 Erase all device data</button>
+          <button class="btn secondary small" id="seed-again">${Icon('sparkles')} Load sample data</button>
+          <button class="btn danger small" id="wipe">${Icon('trash')} Erase all device data</button>
         </div>
       </div>
 
-      <div class="card">
-        <h3>🛡 Privacy &amp; Architecture</h3>
+      <div class="card span-all">
+        <h3>${Icon('shield')} Privacy &amp; Architecture</h3>
         <p class="small muted">Gnosis stores your journal, habits, notebooks, events, Bible study notes, ministry logs, and talk outlines strictly inside your browser's local storage and IndexedDB. There are no accounts, no analytics, and no ads. Export a JSON backup periodically to keep a copy safe across devices.</p>
       </div>
     </div>`;
@@ -447,9 +497,10 @@ Views.settings = function (view) {
       role: view.querySelector('#set-role').value,
       monthlyHourGoal: Math.max(0, parseInt(view.querySelector('#set-goal').value, 10) || 0)
     });
-    toast('Preferences saved ✓');
+    toast('Preferences saved');
     App.refreshChrome();
   });
+  view.querySelector('#set-wizard').addEventListener('click', () => SetupWizard.open(() => Views.settings(view)));
 
   view.querySelector('#set-sched-save').addEventListener('click', () => {
     const cur = (Store.get().meta.schedule || {});
@@ -470,7 +521,7 @@ Views.settings = function (view) {
         text: view.querySelector('#set-yt-text').value.trim() || 'Happy are those conscious of their spiritual need.'
       }
     });
-    toast('Schedule saved ✓ — Home countdowns updated');
+    toast('Schedule saved — Home countdowns updated');
   });
 
   view.querySelectorAll('[data-theme-opt]').forEach((b) => b.addEventListener('click', () => {
@@ -478,7 +529,7 @@ Views.settings = function (view) {
     Store.meta({ theme: th });
     App.applyTheme();
     Views.settings(view);
-    toast('Theme set to ' + th);
+    toast(th === 'dark' ? 'Dark theme on' : 'Light theme on');
   }));
   view.querySelectorAll('[data-font-opt]').forEach((b) => b.addEventListener('click', () => {
     Store.meta({ fontScale: b.dataset.fontOpt });
@@ -494,7 +545,8 @@ Views.settings = function (view) {
     if (!/^\d{4}$/.test(pin)) { toast('Enter a 4-digit PIN'); return; }
     Store.meta({ pinHash: 'h:' + btoa(pin.split('').reverse().join('')) });
     SafeSession.set('gnosis-unlocked', '1');
-    toast('PIN lock enabled 🔐');
+    toast('PIN lock enabled');
+    App.refreshChrome();
     Views.settings(view);
   });
   const pinChange = view.querySelector('#pin-change');
@@ -503,7 +555,8 @@ Views.settings = function (view) {
     if (pin === null) return;
     if (!/^\d{4}$/.test(pin.trim())) { toast('PIN must be exactly 4 digits'); return; }
     Store.meta({ pinHash: 'h:' + btoa(pin.trim().split('').reverse().join('')) });
-    toast('PIN updated 🔐');
+    toast('PIN updated');
+    App.refreshChrome();
     Views.settings(view);
   });
   const pinRemove = view.querySelector('#pin-remove');
@@ -512,6 +565,7 @@ Views.settings = function (view) {
       Store.meta({ pinHash: '' });
       SafeSession.remove('gnosis-unlocked');
       toast('PIN lock removed');
+      App.refreshChrome();
       Views.settings(view);
     }
   });
@@ -531,7 +585,7 @@ Views.settings = function (view) {
     a.download = 'gnosis-backup-' + Store.todayKey() + '.json';
     a.click();
     URL.revokeObjectURL(a.href);
-    toast('Backup downloaded ⬇ — upload it to Google Drive to keep it safe');
+    toast('Backup downloaded — upload it to Google Drive to keep it safe');
   });
 
   view.querySelector('#import').addEventListener('change', (e) => {
@@ -541,7 +595,7 @@ Views.settings = function (view) {
     r.onload = () => {
       try {
         Store.importJSON(r.result);
-        toast('Backup restored ✓');
+        toast('Backup restored');
         App.applyTheme();
         App.applyFontScale();
         App.refreshChrome();
@@ -556,7 +610,7 @@ Views.settings = function (view) {
   view.querySelector('#seed-again').addEventListener('click', () => {
     if (confirm('Load sample entries, habits, Bible notes, events, and talk outline into your workspace?')) {
       Store.seedDemo();
-      toast('Sample workspace loaded ✨');
+      toast('Sample workspace loaded');
       location.hash = '#/home';
     }
   });
@@ -573,12 +627,12 @@ Views.settings = function (view) {
   if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistration) {
     Promise.resolve(navigator.serviceWorker.getRegistration()).then((reg) => {
       el.innerHTML = reg
-        ? '✅ <strong>Offline mode active</strong> — app shell &amp; assets are cached on this device.'
-        : '⏳ Offline cache will activate automatically when served over HTTPS (GitHub Pages) or localhost.';
+        ? Icon('check-circle') + ' <strong>Offline mode active</strong> — app shell &amp; assets are cached on this device.'
+        : Icon('hourglass') + ' Offline cache will activate automatically when served over HTTPS (GitHub Pages) or localhost.';
     }).catch(() => {
-      el.textContent = '⏳ Offline cache will activate automatically when served over HTTPS (GitHub Pages) or localhost.';
+      el.textContent = 'Offline cache will activate automatically when served over HTTPS (GitHub Pages) or localhost.';
     });
   } else {
-    el.textContent = '⚠ Service workers are not supported in this browser.';
+    el.textContent = 'Service workers are not supported in this browser.';
   }
 };

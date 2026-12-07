@@ -3,6 +3,7 @@ const App = (() => {
   const view = () => document.getElementById('view');
   const TITLES = {
     home: 'Home',
+    insights: 'Insights',
     journal: 'Journal',
     habits: 'Habits',
     bible: 'Bible Study',
@@ -17,15 +18,15 @@ const App = (() => {
   let deferredInstallPrompt = null;
 
   function applyTheme() {
-    const t = Store.get().meta.theme || 'light';
+    const t = Store.get().meta.theme === 'dark' ? 'dark' : 'light';
     document.documentElement.dataset.theme = t;
-    const icon = t === 'dark' ? '☀' : '🌙';
+    const icon = t === 'dark' ? Icon('sun') : Icon('moon');
     ['theme-btn', 'theme-btn-desktop'].forEach((id) => {
       const btn = document.getElementById(id);
-      if (btn) btn.textContent = icon;
+      if (btn) btn.innerHTML = icon;
     });
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = t === 'dark' ? '#171613' : '#f6f2e9';
+    if (meta) meta.content = t === 'dark' ? '#0E1317' : '#F3F5F6';
   }
 
   function applyFontScale() {
@@ -39,6 +40,11 @@ const App = (() => {
     const bn = document.getElementById('brand-name');
     if (bn) bn.textContent = appName;
     document.title = appName + ' — Offline Study & Life Lab';
+    const lockBtn = document.getElementById('lock-btn');
+    if (lockBtn) {
+      lockBtn.innerHTML = Icon('lock');
+      lockBtn.hidden = !m.pinHash;
+    }
   }
 
   function closeSidebar() {
@@ -89,7 +95,7 @@ const App = (() => {
     const badge = document.getElementById('offline-badge');
     if (badge) {
       badge.classList.toggle('off', !on);
-      badge.textContent = on ? '● Offline-ready' : '● Offline — all local';
+      badge.textContent = on ? 'Offline-ready' : 'Offline — working locally';
     }
     const dot = document.getElementById('offline-badge-m');
     if (dot) {
@@ -129,7 +135,7 @@ const App = (() => {
     deferredInstallPrompt = null;
     const btn = document.getElementById('install-btn');
     if (btn) btn.hidden = true;
-    if (choice && choice.outcome === 'accepted') toast('Gnosis installed ✓');
+    if (choice && choice.outcome === 'accepted') toast('Gnosis installed');
     return true;
   }
 
@@ -157,7 +163,7 @@ const App = (() => {
     if (pinHashFor(pin) === Store.get().meta.pinHash) {
       SafeSession.set('gnosis-unlocked', '1');
       hideLock();
-      toast('Welcome back ✓');
+      toast('Welcome back');
       route();
     } else {
       toast('Incorrect PIN — try again');
@@ -176,6 +182,8 @@ const App = (() => {
 
     const sBtn = document.getElementById('search-btn');
     if (sBtn) sBtn.addEventListener('click', Views.openSearch);
+    const kbd = document.getElementById('search-kbd');
+    if (kbd && /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent || '')) kbd.textContent = '⌘K';
     const sBtnM = document.getElementById('search-btn-m');
     if (sBtnM) sBtnM.addEventListener('click', Views.openSearch);
 
@@ -188,6 +196,8 @@ const App = (() => {
     if (menuBtn) menuBtn.addEventListener('click', toggleSidebar);
     const backdrop = document.getElementById('sidebar-backdrop');
     if (backdrop) backdrop.addEventListener('click', closeSidebar);
+    const moreBtn = document.getElementById('more-btn');
+    if (moreBtn) moreBtn.addEventListener('click', toggleSidebar);
 
     document.addEventListener('keydown', (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
@@ -218,7 +228,7 @@ const App = (() => {
     /* PIN lock wiring */
     const lockBtn = document.getElementById('lock-btn');
     if (lockBtn) lockBtn.addEventListener('click', () => {
-      if (!Store.get().meta.pinHash) { toast('Set a PIN in Settings first 🔐'); return; }
+      if (!Store.get().meta.pinHash) { toast('Set a PIN in Settings first'); return; }
       SafeSession.remove('gnosis-unlocked');
       showLock();
     });
@@ -228,8 +238,17 @@ const App = (() => {
     if (lockInput) lockInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') tryUnlock(); });
 
     if (isLocked()) showLock();
+
+    /* Guided first-run setup — only for a genuinely new workspace */
+    const d = Store.get();
+    if (!d.meta.onboarded) {
+      const hasContent = d.journal.length || d.habits.length || d.notes.length || d.talks.length || d.events.length ||
+        d.ministry.logs.length || d.ministry.people.length || d.meetings.midweek.length || d.meetings.weekend.length || d.meetings.family.length;
+      if (hasContent) Store.meta({ onboarded: true });
+      else SetupWizard.open(() => route());
+    }
   }
 
   document.addEventListener('DOMContentLoaded', init);
-  return { applyTheme, applyFontScale, refreshChrome, route, canPromptInstall, promptInstall, showLock, isLocked };
+  return { applyTheme, applyFontScale, refreshChrome, route, toggleTheme, canPromptInstall, promptInstall, showLock, isLocked };
 })();

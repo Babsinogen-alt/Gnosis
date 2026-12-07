@@ -1,11 +1,12 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v4';
+const CACHE = 'gnosis-v6';
 const ASSETS = [
   './',
   './index.html',
   './css/styles.css',
   './js/store.js',
   './js/scripture.js',
+  './js/icons.js',
   './js/voice.js',
   './js/sync.js',
   './js/views.js',
@@ -14,7 +15,14 @@ const ASSETS = [
   './js/meetings.js',
   './js/ministry.js',
   './js/bible.js',
+  './js/print.js',
+  './js/insights.js',
+  './js/setup.js',
   './js/app.js',
+  './fonts/tinos-latin-400-normal.woff2',
+  './fonts/tinos-latin-400-italic.woff2',
+  './fonts/tinos-latin-700-normal.woff2',
+  './fonts/tinos-latin-700-italic.woff2',
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png'

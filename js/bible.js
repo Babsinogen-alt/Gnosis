@@ -28,7 +28,7 @@ Views.bible = function (view, params) {
       <div class="row">
         <input type="text" id="b-ref" value="${esc(r ? r.label : (refParam || ''))}" placeholder="e.g. Proverbs 3:5" style="flex:1;max-width:420px" list="b-refs">
         <datalist id="b-refs">${cachedRefs.map((x) => `<option value="${esc(x)}">`).join('')}</datalist>
-        <button class="btn" id="b-go">📜 Open scripture</button>
+        <button class="btn" id="b-go">${Icon('scroll')} Open scripture</button>
       </div>
       <div class="chips mt">
         <span class="small muted" style="align-self:center;margin-right:4px">Quick open:</span>
@@ -40,8 +40,8 @@ Views.bible = function (view, params) {
         <div class="row space-between">
           <h3 style="margin:0;font-size:20px">${esc(r.label)}</h3>
           <div class="row">
-            <a class="btn secondary small" href="${Scripture.jwFinderUrl(r)}" target="_blank" rel="noopener">JW Library ↗</a>
-            <a class="btn secondary small" href="${Scripture.wolUrl(r)}" target="_blank" rel="noopener">↗ Open in JW.org Study Bible</a>
+            <a class="btn secondary small" href="${Scripture.jwFinderUrl(r)}" target="_blank" rel="noopener">JW Library ${Icon('external')}</a>
+            <a class="btn secondary small" href="${Scripture.wolUrl(r)}" target="_blank" rel="noopener">${Icon('external')} Open in JW.org Study Bible</a>
           </div>
         </div>
 
@@ -53,19 +53,19 @@ Views.bible = function (view, params) {
         </div>
 
         <div class="row mt">
-          <button class="btn secondary small" id="b-fetch">🌐 Try fetching from JW.org</button>
-          <button class="btn secondary small" id="b-plan">➕ Reading plan</button>
-          <button class="btn secondary small" id="b-mem">🧠 Memorise</button>
+          <button class="btn secondary small" id="b-fetch">${Icon('globe')} Try fetching from JW.org</button>
+          <button class="btn secondary small" id="b-plan">${Icon('plus')} Reading plan</button>
+          <button class="btn secondary small" id="b-mem">${Icon('lightbulb')} Memorise</button>
         </div>
 
         <details class="mt">
           <summary class="small" style="cursor:pointer;font-weight:600;color:var(--accent-deep)">Paste or edit offline verse text</summary>
           <textarea id="b-paste" placeholder="Paste the verse text from JW.org here so it stays available offline…" style="min-height:76px;margin-top:8px">${esc(cached ? cached.text : '')}</textarea>
-          <button class="btn secondary small mt" id="b-paste-save">💾 Save verse offline</button>
+          <button class="btn secondary small mt" id="b-paste-save">${Icon('save')} Save verse offline</button>
         </details>
 
         <hr>
-        <h3>✎ Personal Study Note — ${esc(r.label)}</h3>
+        <h3>${Icon('edit')} Personal Study Note — ${esc(r.label)}</h3>
         <label>Highlight colour</label>
         <div class="chips" id="b-hl">
           ${['', 'yellow', 'green', 'blue', 'pink'].map((c) => `<button type="button" class="chip hl ${c} ${((study && study.highlight) || '') === c ? 'active' : ''}" data-hl="${c}">${c || 'None'}</button>`).join('')}
@@ -78,7 +78,7 @@ Views.bible = function (view, params) {
         <textarea id="b-note" placeholder="What does this teach about Jehovah? How can I apply it or use it to encourage others?">${esc(study ? study.note || '' : '')}</textarea>
         <div id="b-detected" class="mt"></div>
         <div class="row mt">
-          <button class="btn" id="b-save-study">💾 Save study note</button>
+          <button class="btn" id="b-save-study">${Icon('save')} Save study note</button>
           ${study ? '<button class="btn danger small" id="b-del-study">Delete note</button>' : ''}
         </div>
       </div>` : ''}
@@ -86,7 +86,7 @@ Views.bible = function (view, params) {
 
     <div class="grid grid-2 mt-lg">
       <section class="card">
-        <h3>✎ Saved study notes (${studies.length})</h3>
+        <h3>${Icon('edit')} Saved study notes (${studies.length})</h3>
         <div class="list">
           ${studies.length === 0 ? '<p class="muted small">No study notes yet — open a scripture above and record your insights.</p>' : studies.map((s) => `
             <div class="list-item" data-open="${esc(s.ref)}">
@@ -98,7 +98,7 @@ Views.bible = function (view, params) {
       </section>
 
       <section class="card">
-        <h3>🗓 Reading plan (${plan.filter((p) => p.done).length}/${plan.length} completed)</h3>
+        <h3>${Icon('calendar-days')} Reading plan (${plan.filter((p) => p.done).length}/${plan.length} completed)</h3>
         <div class="row">
           <input type="text" id="b-plan-in" placeholder="e.g. Matthew 5" style="flex:1">
           <button class="btn secondary" id="b-plan-add">+ Add</button>
@@ -108,39 +108,39 @@ Views.bible = function (view, params) {
             <div class="row" style="gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)">
               <input type="checkbox" data-plan="${p.id}" ${p.done ? 'checked' : ''} style="width:auto">
               <a href="#/bible/${encodeURIComponent(p.ref)}" style="flex:1;color:var(--ink);${p.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(p.ref)}</a>
-              <button class="icon-btn-card" data-plan-del="${p.id}" title="Remove">🗑</button>
+              <button class="icon-btn-card" data-plan-del="${p.id}" title="Remove">${Icon('trash')}</button>
             </div>`).join('')}
         </div>
       </section>
 
       <section class="card">
-        <h3>🧠 Scripture memory (${memory.length})</h3>
+        <h3>${Icon('lightbulb')} Scripture memory (${memory.length})</h3>
         <div class="list">
           ${memory.length === 0 ? '<p class="muted small">Add key scriptures to memorise and level up your recall.</p>' : memory.map((m) => `
             <div class="row" style="gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)">
               <a href="#/bible/${encodeURIComponent(m.ref)}" style="flex:1;color:var(--ink);font-weight:600">${esc(m.ref)}</a>
               <span class="badge ${m.level >= 3 ? 'green' : m.level >= 1 ? 'amber' : ''}">${['New', 'Learning', 'Reviewing', 'Mastered'][m.level || 0]}</span>
               <button class="icon-btn-card" data-mem-up="${m.id}" title="Advance mastery level">▲</button>
-              <button class="icon-btn-card" data-mem-del="${m.id}" title="Remove">🗑</button>
+              <button class="icon-btn-card" data-mem-del="${m.id}" title="Remove">${Icon('trash')}</button>
             </div>`).join('')}
         </div>
       </section>
 
       <section class="card">
-        <h3>💾 Cached offline verses (${cachedRefs.length})</h3>
+        <h3>${Icon('save')} Cached offline verses (${cachedRefs.length})</h3>
         <div class="chips">
           ${cachedRefs.length === 0 ? '<p class="muted small">Verses you cache or paste appear here for instant offline reading.</p>' : cachedRefs.map((x) => `<a class="chip" href="#/bible/${encodeURIComponent(x)}">${esc(x)}</a>`).join('')}
         </div>
       </section>
 
       <section class="card" style="grid-column:1/-1">
-        <h3>🔗 Automatic Scripture Index (${index.length} scriptures found across your notes)</h3>
+        <h3>${Icon('link')} Automatic Scripture Index (${index.length} scriptures found across your notes)</h3>
         <p class="small muted">Every scripture you mention in blessings, meeting notes, assemblies, talks, ministry, and Bible study is indexed here — tap to open in the Study Bible or JW Library.</p>
         <div class="chips mt">
           ${index.length === 0 ? '<p class="muted small">Write a note mentioning a scripture (e.g. “Isaiah 41:10”) and it will appear here automatically.</p>' : index.map((entry) => `
             <span class="ref-chip-group">
-              <a class="chip small-chip" href="#/bible/${encodeURIComponent(entry.ref.label)}" title="Study in Gnosis">📖 ${esc(entry.ref.label)}</a>
-              <a class="chip small-chip jwl-chip" href="${Scripture.jwFinderUrl(entry.ref)}" target="_blank" rel="noopener" title="Open in JW Library / JW.org">JW ↗</a>
+              <a class="chip small-chip" href="#/bible/${encodeURIComponent(entry.ref.label)}" title="Study in Gnosis">${Icon('book-open')} ${esc(entry.ref.label)}</a>
+              <a class="chip small-chip jwl-chip" href="${Scripture.jwFinderUrl(entry.ref)}" target="_blank" rel="noopener" title="Open in JW Library / JW.org">JW ${Icon('external')}</a>
               <span class="small muted">(${entry.items.length} use${entry.items.length === 1 ? '' : 's'})</span>
             </span>`).join('')}
         </div>
@@ -166,7 +166,7 @@ Views.bible = function (view, params) {
 
     const fetchBtn = view.querySelector('#b-fetch');
     fetchBtn.addEventListener('click', async () => {
-      fetchBtn.textContent = '⏳ Fetching…';
+      fetchBtn.textContent = ' Fetching…';
       fetchBtn.disabled = true;
       try {
         const ctrl = new AbortController();
@@ -177,16 +177,16 @@ Views.bible = function (view, params) {
         const m = html.match(new RegExp('(?:<p[^>]*class="[^"]*"[^>]*>)?\\s*' + (r.verse || '') + '\\s*[“"]([^<]{20,600})', 'i')) || html.match(/[“"]([^”"]{30,600})[”"]/);
         if (m && m[1]) {
           Store.saveVerse(r.label, m[1].trim());
-          toast('Verse cached offline ✓');
+          toast('Verse cached offline');
           Views.bible(view, [encodeURIComponent(r.label)]);
         } else {
           toast('Could not auto-extract — open on JW.org and paste below');
-          fetchBtn.textContent = '🌐 Try fetching from JW.org';
+          fetchBtn.textContent = ' Try fetching from JW.org';
           fetchBtn.disabled = false;
         }
       } catch (e) {
         toast('Direct browser fetch blocked by CORS/offline — open JW.org link and paste verse below');
-        fetchBtn.textContent = '🌐 Try fetching from JW.org';
+        fetchBtn.textContent = ' Try fetching from JW.org';
         fetchBtn.disabled = false;
       }
     });
@@ -196,7 +196,7 @@ Views.bible = function (view, params) {
       const t = view.querySelector('#b-paste').value.trim();
       if (t.length < 5) { toast('Paste the verse text first'); return; }
       Store.saveVerse(r.label, t);
-      toast('Verse saved offline ✓');
+      toast('Verse saved offline');
       Views.bible(view, [encodeURIComponent(r.label)]);
     });
 
@@ -217,7 +217,7 @@ Views.bible = function (view, params) {
       const existing = Store.list('bible.studies').find((s) => s.ref === r.label);
       if (existing) Store.update('bible.studies', existing.id, data);
       else Store.insert('bible.studies', data);
-      toast('Study note saved ✓');
+      toast('Study note saved');
       Views.bible(view, [encodeURIComponent(r.label)]);
     });
 
@@ -232,7 +232,7 @@ Views.bible = function (view, params) {
     view.querySelector('#b-plan').addEventListener('click', () => {
       if (!Store.list('bible.plan').find((p) => p.ref === r.label)) {
         Store.insert('bible.plan', { ref: r.label, done: false });
-        toast('Added to reading plan 🗓');
+        toast('Added to reading plan');
         Views.bible(view, [encodeURIComponent(r.label)]);
       } else {
         toast('Already in your reading plan');
@@ -242,7 +242,7 @@ Views.bible = function (view, params) {
     view.querySelector('#b-mem').addEventListener('click', () => {
       if (!Store.list('bible.memory').find((m) => m.ref === r.label)) {
         Store.insert('bible.memory', { ref: r.label, level: 0 });
-        toast('Added to memory list 🧠');
+        toast('Added to memory list');
         Views.bible(view, [encodeURIComponent(r.label)]);
       } else {
         toast('Already in your memory list');

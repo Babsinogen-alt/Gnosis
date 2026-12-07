@@ -32,227 +32,179 @@ Views.home = function (view) {
   const today = Store.todayKey();
   const habits = Store.list('habits');
   const habitsDone = habits.filter((x) => (x.checks || {})[today] >= (x.target || 1)).length;
-  const events = Store.list('events').filter((e) => (e.endDate || e.date) >= today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3);
-  const fav = Store.list('journal').find((j) => j.favorite && j.text) || Store.list('journal')[0];
+  const events = Store.list('events').filter((e) => (e.endDate || e.date) >= today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 2);
+  const people = Store.list('ministry.people').slice(0, 3);
+  const fav = Store.list('journal').find((j) => j.favorite && j.text) || Store.list('journal').find((j) => j.text);
   const minSum = Store.ministryMonthSummary();
+  const goal = Number(db.meta.monthlyHourGoal) || 0;
   const sched = db.meta.schedule || {};
   const yt = db.meta.yeartext || { year: '2026–2027', scripture: 'Matthew 5:3', text: 'Happy are those conscious of their spiritual need.' };
 
   const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-  const mwIn = daysUntilWeekday(sched.midweekDay ?? 3);
-  const weIn = daysUntilWeekday(sched.weekendDay ?? 0);
-  const fwIn = daysUntilWeekday(sched.familyWorshipDay ?? 1);
+  const todayItem = (href, icon, label, inDays, day, time) => {
+    const hr = parseInt(time, 10);
+    const value = inDays === 0 ? (hr >= 12 ? 'Tonight' : 'Today') : inDays === 1 ? 'Tomorrow' : DAYS[Number(day)] || '';
+    const note = time + (inDays > 1 ? ' · in ' + inDays + ' days' : '');
+    return `<a class="today-item${inDays === 0 ? ' is-today' : ''}" href="${href}">
+      <span class="today-label">${Icon(icon)} ${label}</span>
+      <span class="today-value">${value}</span>
+      <span class="today-note">${esc(note)}</span>
+    </a>`;
+  };
+  const memDays = sched.memorialDate ? Math.round((new Date(sched.memorialDate + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5) : null;
+  const coDays = sched.coVisitDate ? Math.round((new Date(sched.coVisitDate + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5) : null;
 
-  const memDays = sched.memorialDate
-    ? Math.round((new Date(sched.memorialDate + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5)
-    : null;
-  const coDays = sched.coVisitDate
-    ? Math.round((new Date(sched.coVisitDate + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5)
-    : null;
-
-  const totalItems =
-    db.journal.length +
-    db.habits.length +
-    db.notes.length +
-    db.events.length +
-    db.songs.length +
-    db.talks.length +
-    db.meetings.midweek.length +
-    db.meetings.weekend.length +
-    db.ministry.people.length +
-    db.bible.studies.length;
-
+  const totalItems = db.journal.length + db.habits.length + db.notes.length + db.events.length + db.songs.length + db.talks.length +
+    db.meetings.midweek.length + db.meetings.weekend.length + db.ministry.people.length + db.bible.studies.length;
   const showOnboarding = !db.meta.onboarded && totalItems === 0;
 
   view.innerHTML = `
     <section class="hero-banner">
-      <div class="row space-between">
-        <div class="hero-eyebrow">🔒 100% Personal · Offline · Ad-Free</div>
-        <a class="btn secondary small" href="https://wol.jw.org/en/wol/h/r1/lp-e" target="_blank" rel="noopener">📖 Today’s Daily Text (WOL) ↗</a>
+      <div class="page-header">
+        <div>
+          <div class="hero-eyebrow">${Icon('shield')} Private · Offline · Ad-free</div>
+          <h1 class="page-title">${greet}${name}</h1>
+          <p class="page-sub">${new Date().toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}${db.meta.congregation ? ' · ' + esc(db.meta.congregation) : ''}</p>
+        </div>
+        <a class="btn secondary small" href="https://wol.jw.org/en/wol/h/r1/lp-e" target="_blank" rel="noopener">${Icon('book-open')} Daily Text ${Icon('external')}</a>
       </div>
-      <h1 class="page-title" style="margin-top:8px">${greet}${name}</h1>
-      <p class="page-sub" style="margin-bottom:12px">
-        ${new Date().toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
-        ${db.meta.congregation ? ' · <strong>' + esc(db.meta.congregation) + '</strong>' : ''}
-      </p>
       <div class="yeartext-strip">
-        <span class="badge soft-amber">Yeartext ${esc(yt.year || '')}</span>
-        <span>“${esc(yt.text)}” — <a href="#/bible/${encodeURIComponent(yt.scripture)}"><strong>${esc(yt.scripture)}</strong></a></span>
+        <span>“${esc(yt.text)}”</span>
+        <a href="#/bible/${encodeURIComponent(yt.scripture)}">${esc(yt.scripture)}</a>
       </div>
     </section>
 
     ${showOnboarding ? `
       <section class="welcome-callout">
-        <div style="flex:1;min-width:250px">
-          <h3>👋 Welcome to Gnosis — Your Personal Spiritual Routine Lab</h3>
-          <p>Explore a complete sample workspace (Midweek Spiritual Gems on Ezekiel 3–4, Weekend Watchtower notes, 2026 “Eternal Happiness” Convention notebook, Blessings journal, Return Visits, and Student Talk outline) with one tap — or start with a clean slate.</p>
+        <div style="flex:1;min-width:260px">
+          <h3>${Icon('sparkles')} Welcome to Gnosis</h3>
+          <p>A calm, private place for your spiritual routine — blessings, habits, meeting notes, field ministry, and personal study. Personalise it in a minute, or explore a complete sample workspace first.</p>
         </div>
         <div class="row">
-          <button class="btn" id="seed-demo-btn">✨ Load Sample Workspace</button>
-          <button class="btn secondary" id="dismiss-onboard-btn">Start Empty</button>
+          <button class="btn" id="start-setup-btn">${Icon('sliders')} Personalise</button>
+          <button class="btn secondary" id="seed-demo-btn">Load sample workspace</button>
         </div>
       </section>
     ` : ''}
 
-    <div class="schedule-pills mb">
-      <a class="sched-card" href="#/meetings/midweek">
-        <span class="sched-tag">📘 Midweek Meeting</span>
-        <strong>${mwIn === 0 ? 'Tonight · ' + esc(sched.midweekTime || '19:00') : DAYS[sched.midweekDay ?? 3] + ' (' + (mwIn === 1 ? 'tomorrow' : 'in ' + mwIn + 'd') + ')'}</strong>
-      </a>
-      <a class="sched-card" href="#/meetings/weekend">
-        <span class="sched-tag">📕 Weekend Meeting</span>
-        <strong>${weIn === 0 ? 'Today · ' + esc(sched.weekendTime || '10:00') : DAYS[sched.weekendDay ?? 0] + ' (' + (weIn === 1 ? 'tomorrow' : 'in ' + weIn + 'd') + ')'}</strong>
-      </a>
-      <a class="sched-card" href="#/meetings/family">
-        <span class="sched-tag">🏡 Family Worship</span>
-        <strong>${fwIn === 0 ? 'Tonight · ' + esc(sched.familyWorshipTime || '19:30') : DAYS[sched.familyWorshipDay ?? 1] + ' (' + (fwIn === 1 ? 'tomorrow' : 'in ' + fwIn + 'd') + ')'}</strong>
-      </a>
+    <div class="today-strip">
+      ${todayItem('#/meetings/midweek', 'book', 'Midweek Meeting', daysUntilWeekday(sched.midweekDay ?? 3), sched.midweekDay ?? 3, sched.midweekTime || '19:00')}
+      ${todayItem('#/meetings/weekend', 'book', 'Weekend Meeting', daysUntilWeekday(sched.weekendDay ?? 0), sched.weekendDay ?? 0, sched.weekendTime || '10:00')}
+      ${todayItem('#/meetings/family', 'home', 'Family Worship', daysUntilWeekday(sched.familyWorshipDay ?? 1), sched.familyWorshipDay ?? 1, sched.familyWorshipTime || '19:30')}
       ${memDays !== null && memDays >= 0 ? `
-        <a class="sched-card special" href="#/settings">
-          <span class="sched-tag">🍷 Memorial</span>
-          <strong>${memDays === 0 ? 'Tonight!' : 'in ' + memDays + ' days (' + esc(sched.memorialDate) + ')'}</strong>
+        <a class="today-item special" href="#/settings">
+          <span class="today-label">${Icon('wine')} Memorial</span>
+          <span class="today-value">${memDays === 0 ? 'Tonight' : 'in ' + memDays + ' days'}</span>
+          <span class="today-note">${esc(sched.memorialDate)}</span>
         </a>` : ''}
       ${coDays !== null && coDays >= 0 ? `
-        <a class="sched-card special" href="#/settings">
-          <span class="sched-tag">🤝 CO Visit</span>
-          <strong>${coDays === 0 ? 'This week!' : 'in ' + coDays + ' days'}</strong>
+        <a class="today-item special" href="#/settings">
+          <span class="today-label">${Icon('users')} Circuit Overseer</span>
+          <span class="today-value">${coDays === 0 ? 'This week' : 'in ' + coDays + ' days'}</span>
+          <span class="today-note">${esc(sched.coVisitDate)}</span>
         </a>` : ''}
-    </div>
-
-    <div class="stats-strip">
-      <a class="stat-card" href="#/habits">
-        <div class="stat-val">${habitsDone}/${habits.length}</div>
-        <div class="stat-lbl">Spiritual Habits Today</div>
-      </a>
-      <a class="stat-card" href="#/ministry/overview">
-        <div class="stat-val">${minSum.hours}h ${minSum.remMinutes ? minSum.remMinutes + 'm' : ''}</div>
-        <div class="stat-lbl">Ministry This Month</div>
-      </a>
-      <a class="stat-card" href="#/ministry/people">
-        <div class="stat-val">${minSum.studiesCount} / ${Store.list('ministry.people').filter((p) => p.type !== 'study').length}</div>
-        <div class="stat-lbl">Studies / Return Visits</div>
-      </a>
-      <a class="stat-card" href="#/journal">
-        <div class="stat-val">${db.journal.length}</div>
-        <div class="stat-lbl">Recorded Blessings</div>
-      </a>
-      <a class="stat-card" href="#/notes/index">
-        <div class="stat-val">${Store.scriptureIndex().length}</div>
-        <div class="stat-lbl">Indexed Scriptures</div>
-      </a>
     </div>
 
     <div class="grid grid-quick">
-      <a class="quick-tile" href="#/meetings/midweek">
-        <div class="quick-tile-ico">💎</div>
-        <div><strong class="li-title">Spiritual Gems &amp; Midweek</strong><div class="li-meta">Treasures, Ministry &amp; CBS</div></div>
-      </a>
-      <a class="quick-tile" href="#/meetings/weekend">
-        <div class="quick-tile-ico">🗼</div>
-        <div><strong class="li-title">Public Talk &amp; Watchtower</strong><div class="li-meta">Speaker notes &amp; ¶ comments</div></div>
-      </a>
-      <a class="quick-tile" href="#/events">
-        <div class="quick-tile-ico">🏟</div>
-        <div><strong class="li-title">Convention &amp; Assemblies</strong><div class="li-meta">2026–2027 digital notebooks</div></div>
+      <a class="quick-tile" href="#/journal/new">
+        <div class="quick-tile-ico">${Icon('heart')}</div>
+        <div><span class="li-title">Record a blessing</span><span class="li-meta">Jehovah’s hand &amp; answered prayers</span></div>
       </a>
       <a class="quick-tile" href="#/ministry/overview">
-        <div class="quick-tile-ico">💼</div>
-        <div><strong class="li-title">Field Ministry &amp; Studies</strong><div class="li-meta">Hours, RVs &amp; Teaching Toolbox</div></div>
+        <div class="quick-tile-ico">${Icon('briefcase')}</div>
+        <div><span class="li-title">Log field ministry</span><span class="li-meta">Hours, placements &amp; return visits</span></div>
       </a>
-      <a class="quick-tile" href="#/journal/new">
-        <div class="quick-tile-ico">💚</div>
-        <div><strong class="li-title">Count Your Blessings</strong><div class="li-meta">Jehovah’s hand &amp; prayers</div></div>
+      <a class="quick-tile" href="#/notes/new">
+        <div class="quick-tile-ico">${Icon('note')}</div>
+        <div><span class="li-title">New study note</span><span class="li-meta">Personal study &amp; research</span></div>
       </a>
       <a class="quick-tile" href="#/talks/new">
-        <div class="quick-tile-ico">🎤</div>
-        <div><strong class="li-title">Talk &amp; Assignment Prep</strong><div class="li-meta">Counsel study &amp; rehearsal timer</div></div>
+        <div class="quick-tile-ico">${Icon('mic')}</div>
+        <div><span class="li-title">Prepare a talk</span><span class="li-meta">Outline, counsel &amp; rehearsal</span></div>
       </a>
     </div>
 
-    <div class="grid grid-2 mt-lg">
+    <div class="grid grid-2 fixed mt-lg">
       <section class="card">
         <div class="row space-between" style="margin-bottom:8px">
-          <h3 style="margin:0">🌱 My Spiritual Habits</h3>
-          <a class="small" href="#/habits">All habits →</a>
+          <h3 style="margin:0">${Icon('sprout')} Spiritual habits</h3>
+          <a class="small" href="#/habits">All habits ${Icon('chevron-right')}</a>
         </div>
         ${habits.length === 0 ? '<p class="muted small">Build daily routines that strengthen your friendship with Jehovah — <a href="#/habits">add your first habit</a>.</p>' : habits.map((x) => {
           const n = (x.checks || {})[today] || 0;
           const t = x.target || 1;
           return `<div class="habit-row">
             <div style="flex:1;min-width:0">
-              <strong>${esc(x.name)}</strong> <span class="badge">${esc(x.frequency)}</span>
-              <div class="small muted">${n}/${t} today · <span class="streak">🔥 ${Store.habitStreak(x)}d streak</span></div>
+              <strong>${esc(x.name)}</strong>
+              <div class="small muted">${n}/${t} today · <span class="streak">${Icon('flame')} ${Store.habitStreak(x)}-day streak</span></div>
             </div>
-            <button class="icon-btn-card" data-habit-minus="${x.id}" title="Undo">−</button>
+            <button class="icon-btn-card" data-habit-minus="${x.id}" title="Undo" aria-label="Undo one">${Icon('minus')}</button>
             <strong style="min-width:22px;text-align:center">${n}</strong>
-            <button class="icon-btn-card" data-habit-plus="${x.id}" title="Complete">+</button>
+            <button class="icon-btn-card" data-habit-plus="${x.id}" title="Complete" aria-label="Complete one">${Icon('plus')}</button>
           </div>`;
         }).join('')}
       </section>
 
       <section class="card">
         <div class="row space-between" style="margin-bottom:8px">
-          <h3 style="margin:0">🏟 Conventions &amp; Assemblies</h3>
-          <a class="small" href="#/events">Open notebooks →</a>
+          <h3 style="margin:0">${Icon('calendar')} Coming up</h3>
+          <a class="small" href="#/events">All events ${Icon('chevron-right')}</a>
         </div>
-        ${events.length === 0 ? '<p class="muted small">No upcoming assemblies or conventions — <a href="#/events">unlock a free 2026–2027 digital notebook</a>.</p>' : events.map((e) => {
+        ${events.length === 0 && people.length === 0 ? '<p class="muted small">Add an assembly or convention in <a href="#/events">Events</a>, and keep track of interested ones in <a href="#/ministry/people">Ministry</a>.</p>' : ''}
+        ${events.map((e) => {
           const days = Math.round((new Date(e.date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5);
-          return `<a class="list-item" style="display:block;margin-bottom:8px" href="#/events/${e.id}">
+          return `<a class="list-item flush" style="display:block;margin-bottom:4px" href="#/events/${e.id}">
             <div class="row space-between">
               <span class="li-title">${esc(e.title)}</span>
-              <span class="badge ${days <= 7 ? 'amber' : 'green'} countdown">${days <= 0 ? 'Happening!' : days === 1 ? 'Tomorrow' : 'in ' + days + 'd'}</span>
+              <span class="badge ${days <= 7 ? 'amber' : 'green'} countdown">${days <= 0 ? 'Happening' : days === 1 ? 'Tomorrow' : 'in ' + days + 'd'}</span>
             </div>
-            <div class="li-meta">${esc(e.date)}${e.theme ? ' · ' + esc(e.theme) : ''}</div>
+            <div class="li-meta">${esc(e.date)}${e.location ? ' · ' + esc(e.location) : ''}</div>
           </a>`;
         }).join('')}
-      </section>
-
-      ${fav ? `
-        <section class="card">
-          <div class="row space-between" style="margin-bottom:8px">
-            <h3 style="margin:0">💛 Count Your Blessings</h3>
-            <a class="small" href="#/journal/${fav.id}">Open →</a>
-          </div>
-          <p class="scripture-quote" style="font-size:15px">“${esc(fav.text.length > 220 ? fav.text.slice(0, 220) + '…' : fav.text)}”</p>
-          <div class="small muted">${esc(fav.category || 'Blessing')} · ${esc(fav.title || '')}${fav.scripture ? ' · ' + esc(fav.scripture) : ''}</div>
-        </section>` : ''}
-
-      <section class="card">
-        <div class="row space-between" style="margin-bottom:8px">
-          <h3 style="margin:0">🤝 Upcoming Return Visits &amp; Studies</h3>
-          <a class="small" href="#/ministry/people">Ministry →</a>
-        </div>
-        ${Store.list('ministry.people').length === 0 ? '<p class="muted small">Keep track of interested ones, Bible studies, and follow-up questions in <a href="#/ministry/people">Ministry</a>.</p>' : Store.list('ministry.people').slice(0, 3).map((p) => `
-          <a class="list-item" style="display:block;margin-bottom:8px" href="#/ministry/person/${p.id}">
+        ${people.map((p) => `
+          <a class="list-item flush" style="display:block;margin-bottom:4px" href="#/ministry/person/${p.id}">
             <div class="row space-between">
               <span class="li-title">${esc(p.name)}</span>
               <span class="badge ${p.type === 'study' ? 'green' : 'soft-amber'}">${p.type === 'study' ? 'Bible Study' : 'Return Visit'}</span>
             </div>
-            <div class="li-meta">${p.nextQuestion ? 'Next: ' + esc(p.nextQuestion) : esc(p.publication || '')}</div>
+            <div class="li-meta">${p.nextVisit ? 'Next visit: ' + esc(p.nextVisit) : p.nextQuestion ? 'Ask: ' + esc(p.nextQuestion) : esc(p.publication || '')}</div>
           </a>`).join('')}
       </section>
+
+      ${fav ? `
+        <section class="card span-all">
+          <div class="row space-between" style="margin-bottom:8px">
+            <h3 style="margin:0">${Icon('heart')} A blessing to remember</h3>
+            <a class="small" href="#/journal/${fav.id}">Open ${Icon('chevron-right')}</a>
+          </div>
+          <p class="scripture-quote">“${esc(fav.text.length > 260 ? fav.text.slice(0, 260) + '…' : fav.text)}”</p>
+          <div class="small muted">${esc(fav.category || 'Blessing')}${fav.title ? ' · ' + esc(fav.title) : ''}${fav.scripture ? ' · ' + esc(fav.scripture) : ''}</div>
+        </section>` : ''}
+    </div>
+
+    <div class="metric-line">
+      <a href="#/habits"><b>${habitsDone}/${habits.length}</b>habits today</a>
+      <a href="#/ministry/overview"><b>${minSum.hours}h ${minSum.remMinutes ? minSum.remMinutes + 'm' : ''}</b>ministry this month${goal ? ' of ' + goal + ' h' : ''}</a>
+      <a href="#/journal"><b>${db.journal.length}</b>blessings</a>
+      <a href="#/notes/index"><b>${Store.scriptureIndex().length}</b>scriptures indexed</a>
+      <a href="#/insights">See insights ${Icon('chevron-right')}</a>
     </div>`;
 
   const seedBtn = view.querySelector('#seed-demo-btn');
   if (seedBtn) {
     seedBtn.addEventListener('click', () => {
       Store.seedDemo();
-      toast('Complete spiritual routine sample loaded ✨');
+      toast('Sample workspace loaded');
       Views.home(view);
     });
   }
-  const dismissBtn = view.querySelector('#dismiss-onboard-btn');
-  if (dismissBtn) {
-    dismissBtn.addEventListener('click', () => {
-      Store.meta({ onboarded: true });
-      Views.home(view);
-    });
-  }
+  const setupBtn = view.querySelector('#start-setup-btn');
+  if (setupBtn) setupBtn.addEventListener('click', () => SetupWizard.open(() => Views.home(view)));
 
   view.querySelectorAll('[data-habit-plus]').forEach((b) => b.addEventListener('click', () => {
     Store.checkHabit(b.dataset.habitPlus, today, 1);
     Views.home(view);
-    toast('Habit marked complete ✓');
+    toast('Habit marked complete');
   }));
   view.querySelectorAll('[data-habit-minus]').forEach((b) => b.addEventListener('click', () => {
     Store.checkHabit(b.dataset.habitMinus, today, -1);
@@ -280,27 +232,27 @@ Views.journal = function (view, params) {
         <h1 class="page-title">Count Your Blessings</h1>
         <p class="page-sub">A quiet place to remember Jehovah’s goodness, answered prayers, and encouraging experiences — “A thankful heart finds reasons to praise Jehovah everywhere.”</p>
       </div>
-      <a class="btn" href="#/journal/new">💚 Record a Blessing</a>
+      <a class="btn" href="#/journal/new">${Icon('heart')} Record a Blessing</a>
     </div>
     <div class="row mb">
       <input type="text" id="j-search" placeholder="Filter blessings &amp; prayers…" value="${esc(view.dataset.q || '')}" style="max-width:260px">
       <div class="chips">
         <button class="chip ${cat === '' && !favOnly ? 'active' : ''}" data-cat="">All</button>
         ${JCAT.map((c) => `<button class="chip ${cat === c ? 'active' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('')}
-        <button class="chip fav ${favOnly ? 'active' : ''}" data-fav="1">★ Favourites</button>
+        <button class="chip fav ${favOnly ? 'active' : ''}" data-fav="1">${Icon('star')} Favourites</button>
       </div>
     </div>
     <div class="list">
-      ${items.length === 0 ? `<div class="empty card"><div class="big">${favOnly ? '★' : '🌿'}</div><p>${favOnly ? 'No starred blessings yet.' : 'Begin by recording a blessing, an answered prayer, or a moment when you clearly saw Jehovah’s hand in your life.'}</p>${favOnly ? '' : '<a class="btn" href="#/journal/new">Record Your First Blessing</a>'}</div>` : ''}
+      ${items.length === 0 ? `<div class="empty card"><div class="big">${favOnly ? Icon('star') : Icon('leaf')}</div><p>${favOnly ? 'No starred blessings yet.' : 'Begin by recording a blessing, an answered prayer, or a moment when you clearly saw Jehovah’s hand in your life.'}</p>${favOnly ? '' : '<a class="btn" href="#/journal/new">Record Your First Blessing</a>'}</div>` : ''}
       ${items.map((j) => `
         <div class="list-item" data-open="${j.id}">
           <div class="row space-between">
             <span class="li-title">${esc(j.title || 'Untitled blessing')}</span>
-            <button class="star ${j.favorite ? 'on' : ''}" data-star="${j.id}" title="Favourite">★</button>
+            <button class="star ${j.favorite ? 'on' : ''}" data-star="${j.id}" title="Favourite">${Icon('star')}</button>
           </div>
           <div class="li-meta">
             <span class="badge soft-amber">${esc(j.category || 'Blessing')}</span>
-            ${j.scripture ? ` · 📖 <strong>${esc(j.scripture)}</strong>` : ''}
+            ${j.scripture ? ` · ${Icon('book-open')} <strong>${esc(j.scripture)}</strong>` : ''}
             · ${fmtDate(j.createdAt)}
           </div>
           <div class="small muted" style="margin-top:6px">${esc((j.text || '').slice(0, 175))}${(j.text || '').length > 175 ? '…' : ''}</div>
@@ -341,7 +293,7 @@ Views.journalEditor = function (view, entry) {
     <div class="card form-card">
       <div class="row space-between">
         <h1 class="page-title" style="font-size:22px">${entry ? 'Edit Blessing Reflection' : 'Record a Blessing'}</h1>
-        <button class="star ${j.favorite ? 'on' : ''}" id="j-fav" title="Favourite">★</button>
+        <button class="star ${j.favorite ? 'on' : ''}" id="j-fav" title="Favourite">${Icon('star')}</button>
       </div>
       <label>Title</label>
       <input type="text" id="j-title" value="${esc(j.title)}" placeholder="e.g. Specific prayer answered in the ministry">
@@ -353,12 +305,12 @@ Views.journalEditor = function (view, entry) {
       <input type="text" id="j-ref" value="${esc(j.scripture || '')}" placeholder="e.g. Philippians 4:6, 7 or Psalm 34:8">
       <div class="row space-between" style="margin-top:12px">
         <label style="margin:0">How did you see Jehovah’s hand or goodness?</label>
-        <button type="button" class="btn secondary small" id="j-dict">🎙 Dictate</button>
+        <button type="button" class="btn secondary small" id="j-dict">${Icon('mic')} Dictate</button>
       </div>
       <textarea id="j-text" style="margin-top:6px" placeholder="Write freely — everything stays privately on this device…">${esc(j.text)}</textarea>
       <div id="j-detected" class="mt"></div>
       <div class="row mt">
-        <button class="btn" id="j-save">💾 Save Blessing</button>
+        <button class="btn" id="j-save">${Icon('save')} Save Blessing</button>
         <a class="btn secondary" href="#/journal">Cancel</a>
         ${entry ? '<button class="btn danger" id="j-del">Delete</button>' : ''}
       </div>
@@ -386,7 +338,7 @@ Views.journalEditor = function (view, entry) {
     if (!text && !title) { toast('Write your blessing or title first'); return; }
     if (entry) Store.update('journal', entry.id, { title, text, scripture, category: cat, favorite: fav });
     else Store.insert('journal', { title, text, scripture, category: cat, favorite: fav, date: Store.todayKey() });
-    toast('Blessing saved ✓');
+    toast('Blessing saved');
     location.hash = '#/journal';
   });
   const del = view.querySelector('#j-del');
@@ -444,20 +396,20 @@ Views.habits = function (view) {
     </div>
 
     <div class="card mt">
-      ${habits.length === 0 ? '<div class="empty"><div class="big">🌱</div><p>No spiritual habits in this view yet. Tap a preset above or create your own.</p></div>' : habits.map((x) => {
+      ${habits.length === 0 ? '<div class="empty"><div class="big">' + Icon('sprout') + '</div><p>No spiritual habits in this view yet. Tap a preset above or create your own.</p></div>' : habits.map((x) => {
         const n = (x.checks || {})[today] || 0;
         const t = x.target || 1;
-        const dots = Store.lastNDays(x, 14).map((d) => `<span class="dot ${d.done ? 'done' : ''}" title="${d.key}${d.done ? ' ✓' : ''}"></span>`).join('');
+        const dots = Store.lastNDays(x, 14).map((d) => `<span class="dot ${d.done ? 'done' : ''}" title="${d.key}"></span>`).join('');
         return `<div class="habit-row">
           <div style="flex:1;min-width:0">
             <div class="row" style="gap:8px"><strong>${esc(x.name)}</strong> <span class="badge">${esc(x.frequency)}</span></div>
-            <div class="small muted" style="margin-top:2px">${n}/${t} today · <span class="streak">🔥 ${Store.habitStreak(x)} day streak</span></div>
+            <div class="small muted" style="margin-top:2px">${n}/${t} today · <span class="streak">${Icon('flame')} ${Store.habitStreak(x)} day streak</span></div>
             <div class="dots" style="margin-top:7px" title="Last 14 days">${dots}</div>
           </div>
           <button class="icon-btn-card" data-minus="${x.id}" title="Undo">−</button>
           <strong style="min-width:24px;text-align:center">${n}</strong>
           <button class="icon-btn-card" data-plus="${x.id}" title="Done">+</button>
-          <button class="icon-btn-card" data-del="${x.id}" title="Delete habit">🗑</button>
+          <button class="icon-btn-card" data-del="${x.id}" title="Delete habit">${Icon('trash')}</button>
         </div>`;
       }).join('')}
     </div>`;
@@ -473,7 +425,7 @@ Views.habits = function (view) {
       return;
     }
     Store.insert('habits', { name: b.dataset.preset, frequency: b.dataset.pfreq, target: 1, checks: {} });
-    toast('Spiritual habit added 🌱');
+    toast('Spiritual habit added');
     Views.habits(view);
   }));
 
@@ -487,7 +439,7 @@ Views.habits = function (view) {
       checks: {}
     });
     Views.habits(view);
-    toast('Habit added 🌱');
+    toast('Habit added');
   };
   view.querySelector('#h-add').addEventListener('click', addHabit);
   view.querySelector('#h-name').addEventListener('keydown', (e) => { if (e.key === 'Enter') addHabit(); });
