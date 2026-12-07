@@ -58,7 +58,7 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 ## Design
 
 - **Cool slate and teal** surfaces with a single warm gold accent reserved for scripture, the year text, and favourites.
-- **Times New Roman** for titles, scripture, and everything you write, falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it; **Inter** for buttons, menus, and labels. Both are bundled in `fonts/` so they work offline.
+- **Times New Roman throughout** — titles, writing, buttons, menus and labels — falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it, so it works offline and looks the same everywhere.
 - **One consistent icon family** (inline SVG, `js/icons.js`) instead of platform emoji.
 - Light and dark themes, large-text mode, keyboard focus rings, reduced-motion support, and print stylesheets.
 
@@ -70,13 +70,13 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 Gnosis/
 ├── index.html               # App shell, grouped sidebar, mobile tab bar, PIN overlay & PWA metadata
 ├── manifest.webmanifest     # Standalone PWA manifest & app icons
-├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v5)
+├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v6)
 ├── .nojekyll                # Clean static serving on GitHub Pages
 ├── icon-192.png             # App icon (192×192)
 ├── icon-512.png             # High-res app & Apple Touch icon (512×512)
 ├── css/
 │   └── styles.css           # Design tokens, components, responsive layout, dark theme & print styles
-├── fonts/                   # Bundled Tinos (serif) & Inter (sans) woff2 files + SIL OFL licences
+├── fonts/                   # Bundled Tinos woff2 (Times New Roman fallback) + SIL OFL licence
 └── js/
     ├── store.js             # Local-first data store (gnosis.db.v3), IndexedDB audio, Scripture Index & demo seeder
     ├── scripture.js         # 66-book Bible reference parser, JW Library / WOL deep links & auto-detection

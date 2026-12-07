@@ -1,5 +1,5 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v5';
+const CACHE = 'gnosis-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -19,7 +19,6 @@ const ASSETS = [
   './js/insights.js',
   './js/setup.js',
   './js/app.js',
-  './fonts/inter-latin-wght-normal.woff2',
   './fonts/tinos-latin-400-normal.woff2',
   './fonts/tinos-latin-400-italic.woff2',
   './fonts/tinos-latin-700-normal.woff2',

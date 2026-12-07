@@ -182,6 +182,8 @@ const App = (() => {
 
     const sBtn = document.getElementById('search-btn');
     if (sBtn) sBtn.addEventListener('click', Views.openSearch);
+    const kbd = document.getElementById('search-kbd');
+    if (kbd && /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent || '')) kbd.textContent = '⌘K';
     const sBtnM = document.getElementById('search-btn-m');
     if (sBtnM) sBtnM.addEventListener('click', Views.openSearch);
 
