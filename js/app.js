@@ -1,0 +1,177 @@
+/* Gnosis — router, chrome, PWA install prompt, init */
+const App = (() => {
+  const view = () => document.getElementById('view');
+  const TITLES = {
+    home: 'Home',
+    journal: 'Journal',
+    habits: 'Habits',
+    bible: 'Bible Study',
+    notes: 'Notebooks',
+    events: 'Events',
+    songs: 'Song Lab',
+    talks: 'Talk Prep',
+    settings: 'Settings'
+  };
+  let deferredInstallPrompt = null;
+
+  function applyTheme() {
+    const t = Store.get().meta.theme || 'light';
+    document.documentElement.dataset.theme = t;
+    const icon = t === 'dark' ? '☀' : '🌙';
+    ['theme-btn', 'theme-btn-desktop'].forEach((id) => {
+      const btn = document.getElementById(id);
+      if (btn) btn.textContent = icon;
+    });
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = t === 'dark' ? '#171613' : '#f6f2e9';
+  }
+
+  function refreshChrome() {
+    const m = Store.get().meta;
+    const appName = m.appName || 'Gnosis';
+    const bn = document.getElementById('brand-name');
+    if (bn) bn.textContent = appName;
+    document.title = appName + ' — Offline Study & Life Lab';
+  }
+
+  function closeSidebar() {
+    const sb = document.getElementById('sidebar');
+    const bd = document.getElementById('sidebar-backdrop');
+    if (sb) sb.classList.remove('open');
+    if (bd) bd.classList.remove('open');
+  }
+
+  function toggleSidebar() {
+    const sb = document.getElementById('sidebar');
+    const bd = document.getElementById('sidebar-backdrop');
+    if (!sb) return;
+    const isOpen = sb.classList.toggle('open');
+    if (bd) bd.classList.toggle('open', isOpen);
+  }
+
+  function route() {
+    const hash = location.hash || '#/home';
+    const parts = hash.replace(/^#\//, '').split('/');
+    const name = parts[0] || 'home';
+    const params = parts.slice(1);
+    const v = view();
+    v.dataset.q = '';
+    v.dataset.cat = '';
+    v.dataset.fav = '';
+    v.dataset.nb = '';
+    v.dataset.pl = '';
+
+    if (Views[name]) Views[name](v, params);
+    else Views.home(v, []);
+
+    document.querySelectorAll('[data-route]').forEach((a) => {
+      a.classList.toggle('active', a.dataset.route === name);
+    });
+    const tb = document.getElementById('topbar-title');
+    if (tb) tb.textContent = TITLES[name] || 'Gnosis';
+    closeSidebar();
+    v.scrollTop = 0;
+    window.scrollTo(0, 0);
+  }
+
+  function updateOnlineBadge() {
+    const on = navigator.onLine;
+    const badge = document.getElementById('offline-badge');
+    if (badge) {
+      badge.classList.toggle('off', !on);
+      badge.textContent = on ? '● Offline-ready' : '● Offline — all local';
+    }
+    const dot = document.getElementById('offline-badge-m');
+    if (dot) {
+      dot.classList.toggle('off', !on);
+      dot.title = on ? 'Online · Offline-ready' : 'Offline · Working locally';
+    }
+  }
+
+  function toast(msg) {
+    let t = document.querySelector('.toast');
+    if (!t) {
+      t = document.createElement('div');
+      t.className = 'toast';
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.style.opacity = '1';
+    clearTimeout(t._h);
+    t._h = setTimeout(() => { t.style.opacity = '0'; }, 2100);
+  }
+  window.toast = toast;
+
+  function toggleTheme() {
+    const cur = Store.get().meta.theme === 'dark' ? 'light' : 'dark';
+    Store.meta({ theme: cur });
+    applyTheme();
+  }
+
+  function canPromptInstall() {
+    return !!deferredInstallPrompt;
+  }
+
+  async function promptInstall() {
+    if (!deferredInstallPrompt) return false;
+    deferredInstallPrompt.prompt();
+    const choice = await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    const btn = document.getElementById('install-btn');
+    if (btn) btn.hidden = true;
+    if (choice && choice.outcome === 'accepted') toast('Gnosis installed ✓');
+    return true;
+  }
+
+  function init() {
+    applyTheme();
+    refreshChrome();
+    route();
+
+    window.addEventListener('hashchange', route);
+
+    const sBtn = document.getElementById('search-btn');
+    if (sBtn) sBtn.addEventListener('click', Views.openSearch);
+    const sBtnM = document.getElementById('search-btn-m');
+    if (sBtnM) sBtnM.addEventListener('click', Views.openSearch);
+
+    ['theme-btn', 'theme-btn-desktop'].forEach((id) => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener('click', toggleTheme);
+    });
+
+    const menuBtn = document.getElementById('menu-btn');
+    if (menuBtn) menuBtn.addEventListener('click', toggleSidebar);
+    const backdrop = document.getElementById('sidebar-backdrop');
+    if (backdrop) backdrop.addEventListener('click', closeSidebar);
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        Views.openSearch();
+      }
+      if (e.key === 'Escape') closeSidebar();
+    });
+
+    window.addEventListener('online', updateOnlineBadge);
+    window.addEventListener('offline', updateOnlineBadge);
+    updateOnlineBadge();
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      const btn = document.getElementById('install-btn');
+      if (btn) {
+        btn.hidden = false;
+        btn.onclick = promptInstall;
+      }
+    });
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', init);
+  return { applyTheme, refreshChrome, route, canPromptInstall, promptInstall };
+})();
