@@ -1,19 +1,23 @@
-/* My Joy Lab service worker — offline-first app shell */
-const CACHE = 'gnosis-v2';
+/* Gnosis service worker — offline-first PWA app shell */
+const CACHE = 'gnosis-v4';
 const ASSETS = [
   './',
   './index.html',
   './css/styles.css',
   './js/store.js',
+  './js/scripture.js',
+  './js/voice.js',
+  './js/sync.js',
   './js/views.js',
   './js/views2.js',
   './js/views3.js',
+  './js/meetings.js',
+  './js/ministry.js',
   './js/bible.js',
-  './js/sync.js',
   './js/app.js',
   './manifest.webmanifest',
-  './icon-512.png',
-  './icon-192.png'
+  './icon-192.png',
+  './icon-512.png'
 ];
 
 self.addEventListener('install', (e) => {
@@ -32,16 +36,19 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
+  const reqUrl = new URL(e.request.url);
+  if (reqUrl.origin !== self.location.origin) return;
+
   e.respondWith(
     caches.match(e.request, { ignoreSearch: true }).then((cached) => {
-      if (cached) return cached;
-      return fetch(e.request).then((resp) => {
-        if (resp && resp.ok && new URL(e.request.url).origin === location.origin) {
+      const fetchPromise = fetch(e.request).then((resp) => {
+        if (resp && resp.ok) {
           const copy = resp.clone();
           caches.open(CACHE).then((c) => c.put(e.request, copy));
         }
         return resp;
       }).catch(() => cached);
+      return cached || fetchPromise;
     })
   );
 });
