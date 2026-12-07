@@ -1,10 +1,14 @@
 /* ==========================================================================
    Gnosis — design system v5
-   Cool slate & teal · one gold accent for scripture · Times-style serif for
-   titles and writing · Inter for controls. Calm surfaces, quiet depth.
+   Cool slate & teal · one gold accent for scripture · Times New Roman for
+   titles and writing (bundled Tinos fallback) · Inter for controls.
+   Calm surfaces, quiet depth.
    ========================================================================== */
 
-/* ---------- Fonts (bundled, offline) ---------- */
+/* ---------- Fonts ----------
+   Serif: real Times New Roman whenever the device has it. Tinos (bundled,
+   metric-compatible with Times New Roman) keeps the same look offline on
+   devices that do not ship it (most Android phones, some Linux desktops). */
 @font-face { font-family: "Tinos"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tinos-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Tinos"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/tinos-latin-400-italic.woff2") format("woff2"); }
 @font-face { font-family: "Tinos"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/tinos-latin-700-normal.woff2") format("woff2"); }
@@ -14,7 +18,7 @@
 /* ---------- Tokens ---------- */
 :root {
   --font-sans: "Inter Variable", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-serif: "Tinos", "Times New Roman", Times, "Liberation Serif", "Noto Serif", serif;
+  --font-serif: "Times New Roman", "Tinos", Times, "Liberation Serif", "Noto Serif", serif;
 
   /* neutrals */
   --bg: #F3F5F6;

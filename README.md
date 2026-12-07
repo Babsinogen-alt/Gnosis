@@ -58,7 +58,7 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 ## Design
 
 - **Cool slate and teal** surfaces with a single warm gold accent reserved for scripture, the year text, and favourites.
-- **Times-style serif** (Tinos) for titles, scripture, and everything you write; **Inter** for buttons, menus, and labels. Both are bundled in `fonts/` so they work offline.
+- **Times New Roman** for titles, scripture, and everything you write, falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it; **Inter** for buttons, menus, and labels. Both are bundled in `fonts/` so they work offline.
 - **One consistent icon family** (inline SVG, `js/icons.js`) instead of platform emoji.
 - Light and dark themes, large-text mode, keyboard focus rings, reduced-motion support, and print stylesheets.
 
