@@ -1,57 +1,19 @@
 /* Gnosis — Bible study: JW.org Study Bible (WOL) integration + deep local study tools.
    Verse text can be linked/cached from JW.org when online and stays available 100% offline.
    All study notes, highlights, reading plans, and memory verses live privately on-device. */
-const BibleLib = (() => {
-  const BOOK_LIST = [
-    ['Genesis', 1, ['gen', 'ge']], ['Exodus', 2, ['ex', 'exo']], ['Leviticus', 3, ['lev', 'lv']], ['Numbers', 4, ['num', 'nu']], ['Deuteronomy', 5, ['deut', 'dt']],
-    ['Joshua', 6, ['josh']], ['Judges', 7, ['judg']], ['Ruth', 8, ['ru']], ['1 Samuel', 9, ['1sam', '1sa']], ['2 Samuel', 10, ['2sam', '2sa']],
-    ['1 Kings', 11, ['1kgs', '1ki']], ['2 Kings', 12, ['2kgs', '2ki']], ['1 Chronicles', 13, ['1chr', '1ch']], ['2 Chronicles', 14, ['2chr', '2ch']],
-    ['Ezra', 15, ['ezr']], ['Nehemiah', 16, ['neh']], ['Esther', 17, ['est']], ['Job', 18, ['jb']], ['Psalm', 19, ['ps', 'psa', 'psalms']],
-    ['Proverbs', 20, ['prov', 'pr']], ['Ecclesiastes', 21, ['eccl']], ['Song of Solomon', 22, ['song', 'cant']], ['Isaiah', 23, ['isa']], ['Jeremiah', 24, ['jer']],
-    ['Lamentations', 25, ['lam']], ['Ezekiel', 26, ['ezek']], ['Daniel', 27, ['dan']], ['Hosea', 28, ['hos']], ['Joel', 29, ['joel']],
-    ['Amos', 30, ['amo']], ['Obadiah', 31, ['obad']], ['Jonah', 32, ['jon']], ['Micah', 33, ['mic']], ['Nahum', 34, ['nah']],
-    ['Habakkuk', 35, ['hab']], ['Zephaniah', 36, ['zeph']], ['Haggai', 37, ['hag']], ['Zechariah', 38, ['zech']], ['Malachi', 39, ['mal']],
-    ['Matthew', 40, ['matt', 'mt']], ['Mark', 41, ['mk']], ['Luke', 42, ['luk', 'lk']], ['John', 43, ['joh', 'jn']], ['Acts', 44, ['ac']],
-    ['Romans', 45, ['rom', 'ro']], ['1 Corinthians', 46, ['1cor', '1co']], ['2 Corinthians', 47, ['2cor', '2co']], ['Galatians', 48, ['gal']], ['Ephesians', 49, ['eph']],
-    ['Philippians', 50, ['phil']], ['Colossians', 51, ['col']], ['1 Thessalonians', 52, ['1thess']], ['2 Thessalonians', 53, ['2thess']], ['1 Timothy', 54, ['1tim']],
-    ['2 Timothy', 55, ['2tim']], ['Titus', 56, ['tit']], ['Philemon', 57, ['phlm']], ['Hebrews', 58, ['heb']], ['James', 59, ['jas']],
-    ['1 Peter', 60, ['1pet']], ['2 Peter', 61, ['2pet']], ['1 John', 62, ['1john', '1jn']], ['2 John', 63, ['2john']], ['3 John', 64, ['3john']], ['Jude', 65, ['jude']], ['Revelation', 66, ['rev']]
-  ];
-
-  function normRef(input) {
-    const m = String(input || '').trim().match(/^([1-3]?\s*[A-Za-z. ]+?)\s+(\d+)\s*(?::\s*(\d+)(?:\s*[-–]\s*(\d+))?)?$/);
-    if (!m) return null;
-    const key = m[1].toLowerCase().replace(/[\s.]+/g, '');
-    const book = BOOK_LIST.find((b) => b[0].toLowerCase().replace(/\s+/g, '') === key || b[2].includes(key));
-    if (!book) return null;
-    const vPart = m[3] ? ':' + parseInt(m[3], 10) + (m[4] ? '-' + parseInt(m[4], 10) : '') : '';
-    return {
-      book: book[0],
-      num: book[1],
-      chapter: parseInt(m[2], 10),
-      verse: m[3] ? parseInt(m[3], 10) : null,
-      label: book[0] + ' ' + parseInt(m[2], 10) + vPart
-    };
-  }
-
-  function wolUrl(r) {
-    const base = 'https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/' + r.num + '/' + r.chapter;
-    return r.verse ? base + '#v=' + r.num + ':' + r.chapter + ':' + r.verse : base;
-  }
-
-  return { normRef, wolUrl, BOOK_LIST };
-})();
+const BibleLib = Scripture;
 
 Views.bible = function (view, params) {
   const db = Store.get();
   const refParam = params[0] ? decodeURIComponent(params[0]) : null;
-  const r = refParam ? BibleLib.normRef(refParam) : null;
+  const r = refParam ? Scripture.normRef(refParam) : null;
   const studies = Store.list('bible.studies').sort((a, b) => b.createdAt - a.createdAt);
   const plan = Store.list('bible.plan');
   const memory = Store.list('bible.memory');
   const cachedRefs = Object.keys(db.bible.verses || {}).sort();
   const study = r ? studies.find((s) => s.ref === r.label) : null;
   const cached = r ? Store.bibleVerse(r.label) : null;
+  const index = Store.scriptureIndex();
 
   view.innerHTML = `
     <div class="page-header">
@@ -77,7 +39,10 @@ Views.bible = function (view, params) {
       <div class="card mt" style="background:var(--bg-soft);box-shadow:none" id="verse-panel">
         <div class="row space-between">
           <h3 style="margin:0;font-size:20px">${esc(r.label)}</h3>
-          <a class="btn secondary small" href="${BibleLib.wolUrl(r)}" target="_blank" rel="noopener">↗ Open in JW.org Study Bible</a>
+          <div class="row">
+            <a class="btn secondary small" href="${Scripture.jwFinderUrl(r)}" target="_blank" rel="noopener">JW Library ↗</a>
+            <a class="btn secondary small" href="${Scripture.wolUrl(r)}" target="_blank" rel="noopener">↗ Open in JW.org Study Bible</a>
+          </div>
         </div>
 
         <div class="mt" id="verse-text">
@@ -111,6 +76,7 @@ Views.bible = function (view, params) {
         </div>
         <label>Meditation &amp; practical application</label>
         <textarea id="b-note" placeholder="What does this teach about Jehovah? How can I apply it or use it to encourage others?">${esc(study ? study.note || '' : '')}</textarea>
+        <div id="b-detected" class="mt"></div>
         <div class="row mt">
           <button class="btn" id="b-save-study">💾 Save study note</button>
           ${study ? '<button class="btn danger small" id="b-del-study">Delete note</button>' : ''}
@@ -166,11 +132,24 @@ Views.bible = function (view, params) {
           ${cachedRefs.length === 0 ? '<p class="muted small">Verses you cache or paste appear here for instant offline reading.</p>' : cachedRefs.map((x) => `<a class="chip" href="#/bible/${encodeURIComponent(x)}">${esc(x)}</a>`).join('')}
         </div>
       </section>
+
+      <section class="card" style="grid-column:1/-1">
+        <h3>🔗 Automatic Scripture Index (${index.length} scriptures found across your notes)</h3>
+        <p class="small muted">Every scripture you mention in blessings, meeting notes, assemblies, talks, ministry, and Bible study is indexed here — tap to open in the Study Bible or JW Library.</p>
+        <div class="chips mt">
+          ${index.length === 0 ? '<p class="muted small">Write a note mentioning a scripture (e.g. “Isaiah 41:10”) and it will appear here automatically.</p>' : index.map((entry) => `
+            <span class="ref-chip-group">
+              <a class="chip small-chip" href="#/bible/${encodeURIComponent(entry.ref.label)}" title="Study in Gnosis">📖 ${esc(entry.ref.label)}</a>
+              <a class="chip small-chip jwl-chip" href="${Scripture.jwFinderUrl(entry.ref)}" target="_blank" rel="noopener" title="Open in JW Library / JW.org">JW ↗</a>
+              <span class="small muted">(${entry.items.length} use${entry.items.length === 1 ? '' : 's'})</span>
+            </span>`).join('')}
+        </div>
+      </section>
     </div>`;
 
   const goLookup = () => {
     const v = view.querySelector('#b-ref').value.trim();
-    const parsed = BibleLib.normRef(v);
+    const parsed = Scripture.normRef(v);
     if (!parsed) { toast('Enter a reference like "Proverbs 3:5" or "Psalm 23"'); return; }
     location.hash = '#/bible/' + encodeURIComponent(parsed.label);
   };
@@ -178,6 +157,13 @@ Views.bible = function (view, params) {
   view.querySelector('#b-ref').addEventListener('keydown', (e) => { if (e.key === 'Enter') goLookup(); });
 
   if (r) {
+    const refreshDetected = () => {
+      VoiceTools.renderDetectedScriptures(view.querySelector('#b-detected'), view.querySelector('#b-note').value + ' ' + view.querySelector('#b-xref').value);
+    };
+    refreshDetected();
+    view.querySelector('#b-note').addEventListener('input', refreshDetected);
+    view.querySelector('#b-xref').addEventListener('input', refreshDetected);
+
     const fetchBtn = view.querySelector('#b-fetch');
     fetchBtn.addEventListener('click', async () => {
       fetchBtn.textContent = '⏳ Fetching…';
@@ -185,7 +171,7 @@ Views.bible = function (view, params) {
       try {
         const ctrl = new AbortController();
         const to = setTimeout(() => ctrl.abort(), 8000);
-        const resp = await fetch(BibleLib.wolUrl(r), { signal: ctrl.signal });
+        const resp = await fetch(Scripture.wolUrl(r), { signal: ctrl.signal });
         clearTimeout(to);
         const html = await resp.text();
         const m = html.match(new RegExp('(?:<p[^>]*class="[^"]*"[^>]*>)?\\s*' + (r.verse || '') + '\\s*[“"]([^<]{20,600})', 'i')) || html.match(/[“"]([^”"]{30,600})[”"]/);
@@ -270,7 +256,7 @@ Views.bible = function (view, params) {
 
   const planIn = view.querySelector('#b-plan-in');
   const addPlan = () => {
-    const parsed = BibleLib.normRef(planIn.value.trim());
+    const parsed = Scripture.normRef(planIn.value.trim());
     if (!parsed) { toast('Enter a valid reference like "Matthew 5"'); return; }
     if (!Store.list('bible.plan').find((p) => p.ref === parsed.label)) {
       Store.insert('bible.plan', { ref: parsed.label, done: false });

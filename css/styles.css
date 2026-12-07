@@ -733,3 +733,83 @@ hr { border: none; border-top: 1px solid var(--line); margin: 18px 0; }
   html[data-theme="dark"] #tabbar a.active { color: var(--accent); }
   #view { padding: 20px 16px 104px; }
 }
+
+/* ---------- Gnosis v4 additions: schedule, tabs, ministry, audio, scripture pills, PIN ---------- */
+html[data-font="large"] body { font-size: 17.5px; }
+html[data-font="large"] .page-title { font-size: clamp(26px, 3vw, 33px); }
+
+.yeartext-strip {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  background: var(--accent-tint); border: 1px solid var(--line);
+  border-radius: 12px; padding: 10px 14px; font-size: 14.5px;
+}
+
+.schedule-pills { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.sched-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 12px 14px; box-shadow: var(--shadow-sm); color: var(--ink) !important;
+  text-decoration: none !important; transition: transform 0.14s ease, border-color 0.14s ease;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.sched-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.sched-card.special { background: var(--accent-tint); border-color: var(--accent); }
+.sched-tag { font-size: 11.5px; font-weight: 700; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.05em; }
+
+.tabs-bar { display: flex; gap: 8px; flex-wrap: wrap; }
+.tab-pill {
+  border: 1px solid var(--line); background: var(--card); color: var(--ink-soft);
+  border-radius: 999px; padding: 8px 15px; font-size: 13.5px; font-weight: 600;
+  font-family: inherit; cursor: pointer; text-decoration: none !important;
+  transition: all 0.14s ease;
+}
+.tab-pill:hover { border-color: var(--accent); color: var(--ink); }
+.tab-pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.progress-track { height: 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, var(--green), var(--accent)); border-radius: 999px; transition: width 0.4s ease; }
+.timer-inline {
+  font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 6px 14px;
+}
+
+.section-band {
+  border-radius: 10px; padding: 9px 14px; font-weight: 800; font-size: 13px;
+  letter-spacing: 0.04em; margin: 16px 0 10px;
+}
+.treasures-band { background: var(--accent-tint); color: var(--accent-deep); }
+html[data-theme="dark"] .treasures-band { color: var(--accent); }
+.ministry-band { background: var(--green-tint); color: var(--green-deep); }
+html[data-theme="dark"] .ministry-band { color: var(--green); }
+.living-band { background: rgba(154, 101, 137, 0.16); color: #7a4a68; }
+html[data-theme="dark"] .living-band { color: #d3a6c2; }
+
+.audio-bar {
+  background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+}
+.detected-refs { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+.ref-chip-group { display: inline-flex; gap: 4px; align-items: center; }
+.small-chip { padding: 4px 10px; font-size: 12px; }
+.jwl-chip { border-color: var(--green); color: var(--green-deep); }
+html[data-theme="dark"] .jwl-chip { color: var(--green); }
+.scripture-pill {
+  display: inline-block; background: var(--accent-tint); border: 1px solid var(--accent);
+  border-radius: 999px; padding: 1px 9px; font-weight: 650; font-size: 0.92em;
+  text-decoration: none !important; white-space: nowrap;
+}
+
+.lock-overlay {
+  position: fixed; inset: 0; z-index: 100; display: none;
+  align-items: center; justify-content: center; padding: 20px;
+  background: rgba(18, 16, 12, 0.72); backdrop-filter: blur(6px);
+}
+.lock-overlay.show { display: flex; }
+.lock-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+  box-shadow: var(--shadow-lg); padding: 28px 26px; width: 100%; max-width: 360px;
+  text-align: center;
+}
+.lock-card h2 { margin: 12px 0 6px; font-size: 22px; letter-spacing: -0.02em; }
+.lock-logo { border-radius: 14px; box-shadow: var(--shadow); }
+#lock-pin {
+  text-align: center; font-size: 24px; letter-spacing: 0.5em; margin: 14px 0 12px;
+}

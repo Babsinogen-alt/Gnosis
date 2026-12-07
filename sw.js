@@ -1,14 +1,18 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v3';
+const CACHE = 'gnosis-v4';
 const ASSETS = [
   './',
   './index.html',
   './css/styles.css',
   './js/store.js',
+  './js/scripture.js',
+  './js/voice.js',
   './js/sync.js',
   './js/views.js',
   './js/views2.js',
   './js/views3.js',
+  './js/meetings.js',
+  './js/ministry.js',
   './js/bible.js',
   './js/app.js',
   './manifest.webmanifest',

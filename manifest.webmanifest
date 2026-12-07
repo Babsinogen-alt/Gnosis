@@ -1,7 +1,7 @@
 {
   "name": "Gnosis — Personal Offline Study & Life Lab",
   "short_name": "Gnosis",
-  "description": "Calm, offline-first personal life & Bible study lab: journal, habits, notebooks, JW.org-synced events, scripture study, song lab, and talk prep.",
+  "description": "Calm, offline-first personal life & Bible study lab for Jehovah's Witnesses: blessings journal, habits, meetings & Family Worship, field ministry & pioneer companion, notebooks, JW.org-synced events, scripture study, song lab, and talk prep.",
   "start_url": "./index.html#/home",
   "scope": "./",
   "display": "standalone",

@@ -1,4 +1,4 @@
-/* Gnosis — router, chrome, PWA install prompt, init */
+/* Gnosis — router, chrome, PWA install prompt, PIN lock, init */
 const App = (() => {
   const view = () => document.getElementById('view');
   const TITLES = {
@@ -6,7 +6,9 @@ const App = (() => {
     journal: 'Journal',
     habits: 'Habits',
     bible: 'Bible Study',
-    notes: 'Notebooks',
+    notes: 'Study Library',
+    meetings: 'Meetings & Family Worship',
+    ministry: 'Field Ministry',
     events: 'Events',
     songs: 'Song Lab',
     talks: 'Talk Prep',
@@ -24,6 +26,11 @@ const App = (() => {
     });
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = t === 'dark' ? '#171613' : '#f6f2e9';
+  }
+
+  function applyFontScale() {
+    const fs = Store.get().meta.fontScale || 'normal';
+    document.documentElement.dataset.font = fs === 'large' ? 'large' : 'normal';
   }
 
   function refreshChrome() {
@@ -60,6 +67,9 @@ const App = (() => {
     v.dataset.fav = '';
     v.dataset.nb = '';
     v.dataset.pl = '';
+    v.dataset.libtab = '';
+    v.dataset.ym = '';
+    v.dataset.freq = '';
 
     if (Views[name]) Views[name](v, params);
     else Views.home(v, []);
@@ -123,8 +133,42 @@ const App = (() => {
     return true;
   }
 
+  /* ---------- Optional local PIN lock ---------- */
+  function pinHashFor(pin) {
+    return 'h:' + btoa(pin.split('').reverse().join(''));
+  }
+  function isLocked() {
+    return !!(Store.get().meta.pinHash && SafeSession.get('gnosis-unlocked') !== '1');
+  }
+  function showLock() {
+    const overlay = document.getElementById('lock-overlay');
+    if (!overlay) return;
+    overlay.classList.add('show');
+    const input = document.getElementById('lock-pin');
+    if (input) { input.value = ''; setTimeout(() => input.focus(), 50); }
+  }
+  function hideLock() {
+    const overlay = document.getElementById('lock-overlay');
+    if (overlay) overlay.classList.remove('show');
+  }
+  function tryUnlock() {
+    const input = document.getElementById('lock-pin');
+    const pin = (input.value || '').trim();
+    if (pinHashFor(pin) === Store.get().meta.pinHash) {
+      SafeSession.set('gnosis-unlocked', '1');
+      hideLock();
+      toast('Welcome back ✓');
+      route();
+    } else {
+      toast('Incorrect PIN — try again');
+      input.value = '';
+      input.focus();
+    }
+  }
+
   function init() {
     applyTheme();
+    applyFontScale();
     refreshChrome();
     route();
 
@@ -170,8 +214,22 @@ const App = (() => {
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
+
+    /* PIN lock wiring */
+    const lockBtn = document.getElementById('lock-btn');
+    if (lockBtn) lockBtn.addEventListener('click', () => {
+      if (!Store.get().meta.pinHash) { toast('Set a PIN in Settings first 🔐'); return; }
+      SafeSession.remove('gnosis-unlocked');
+      showLock();
+    });
+    const unlockBtn = document.getElementById('lock-unlock-btn');
+    if (unlockBtn) unlockBtn.addEventListener('click', tryUnlock);
+    const lockInput = document.getElementById('lock-pin');
+    if (lockInput) lockInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') tryUnlock(); });
+
+    if (isLocked()) showLock();
   }
 
   document.addEventListener('DOMContentLoaded', init);
-  return { applyTheme, refreshChrome, route, canPromptInstall, promptInstall };
+  return { applyTheme, applyFontScale, refreshChrome, route, canPromptInstall, promptInstall, showLock, isLocked };
 })();
