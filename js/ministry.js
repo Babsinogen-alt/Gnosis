@@ -44,9 +44,9 @@ Views.ministry = function (view, params) {
     </div>
 
     <div class="tabs-bar mb">
-      <a class="tab-pill ${sub === 'overview' ? 'active' : ''}" href="#/ministry/overview">⏱ Service Log &amp; Goals</a>
-      <a class="tab-pill ${sub === 'people' ? 'active' : ''}" href="#/ministry/people">🤝 Return Visits &amp; Studies (${people.length})</a>
-      <a class="tab-pill ${sub === 'toolbox' ? 'active' : ''}" href="#/ministry/toolbox">🧰 Ministry Scripture Toolbox</a>
+      <a class="tab-pill ${sub === 'overview' ? 'active' : ''}" href="#/ministry/overview">${Icon('timer')} Service Log &amp; Goals</a>
+      <a class="tab-pill ${sub === 'people' ? 'active' : ''}" href="#/ministry/people">${Icon('users')} Return Visits &amp; Studies (${people.length})</a>
+      <a class="tab-pill ${sub === 'toolbox' ? 'active' : ''}" href="#/ministry/toolbox">${Icon('toolbox')} Ministry Scripture Toolbox</a>
     </div>
 
     ${sub === 'overview' ? `
@@ -77,10 +77,10 @@ Views.ministry = function (view, params) {
         <div class="card mb">
           <div class="row space-between">
             <div>
-              <strong>🎯 ${esc(ROLE_LABELS[role] || 'Pioneer Goal')}</strong>
+              <strong>${Icon('target')} ${esc(ROLE_LABELS[role] || 'Pioneer Goal')}</strong>
               <div class="small muted">${sum.decimalHours} of ${goal} hours logged for ${esc(ym)} (${pct}%)</div>
             </div>
-            <span class="badge ${pct >= 100 ? 'green' : 'amber'}">${pct >= 100 ? 'Goal Reached! 🎉' : (Math.max(0, +(goal - sum.decimalHours).toFixed(1)) + ' hrs remaining')}</span>
+            <span class="badge ${pct >= 100 ? 'green' : 'amber'}">${pct >= 100 ? 'Goal Reached! ' + Icon('sparkles') : (Math.max(0, +(goal - sum.decimalHours).toFixed(1)) + ' hrs remaining')}</span>
           </div>
           <div class="progress-track mt"><div class="progress-fill" style="width:${pct}%"></div></div>
         </div>
@@ -88,18 +88,13 @@ Views.ministry = function (view, params) {
 
       <div class="grid grid-2">
         <div class="card">
-          <h3>➕ Log Field Service Session</h3>
-          <div class="grid grid-2" style="gap:10px">
+          <h3>${Icon('plus')} Log Field Service Session</h3>
+          <div class="form-row date">
             <div><label>Date</label><input type="date" id="m-date" value="${Store.todayKey()}"></div>
-            <div>
-              <label>Time Spent (Hours &amp; Mins)</label>
-              <div class="row" style="gap:6px;flex-wrap:nowrap">
-                <input type="number" id="m-hrs" value="2" min="0" max="24" placeholder="Hrs">
-                <input type="number" id="m-mins" value="0" min="0" max="59" step="5" placeholder="Min">
-              </div>
-            </div>
+            <div><label>Hours</label><input type="number" id="m-hrs" value="2" min="0" max="24" placeholder="Hrs"></div>
+            <div><label>Minutes</label><input type="number" id="m-mins" value="0" min="0" max="59" step="5" placeholder="Min"></div>
           </div>
-          <div class="grid grid-3" style="gap:10px">
+          <div class="form-row">
             <div><label>Placements</label><input type="number" id="m-place" value="0" min="0"></div>
             <div><label>Videos</label><input type="number" id="m-vid" value="0" min="0"></div>
             <div><label>Return Visits</label><input type="number" id="m-rv" value="0" min="0"></div>
@@ -107,27 +102,28 @@ Views.ministry = function (view, params) {
           <label>Ministry Notes / Experiences</label>
           <input type="text" id="m-note" placeholder="e.g. Cart witnessing / Informal witnessing / Conducted study">
           <div class="row mt">
-            <button class="btn" id="m-add">💾 Add to Service Report</button>
-            <button class="btn secondary small" id="m-share-report">📋 Copy Monthly Report Summary</button>
+            <button class="btn" id="m-add">${Icon('save')} Add to Service Report</button>
+            <button class="btn secondary small" id="m-share-report">${Icon('clipboard')} Copy Monthly Report Summary</button>
+            <button class="btn secondary small" id="m-print-report">${Icon('printer')} Print Report</button>
           </div>
 
           <hr>
           <div class="row space-between">
             <div>
-              <h3 style="margin:0">⏱ Live Ministry Timer</h3>
+              <h3 style="margin:0">${Icon('timer')} Live Ministry Timer</h3>
               <div class="small muted">Start when beginning field service; adds directly to form</div>
             </div>
             <div class="timer-inline" id="m-live-disp">00:00:00</div>
           </div>
           <div class="row mt">
-            <button class="btn secondary small" id="m-live-toggle">▶ Start Session</button>
-            <button class="btn secondary small" id="m-live-apply">↳ Apply to Hours/Mins</button>
+            <button class="btn secondary small" id="m-live-toggle">${Icon('play')} Start Session</button>
+            <button class="btn secondary small" id="m-live-apply">${Icon('corner-down-right')} Apply to Hours/Mins</button>
           </div>
         </div>
 
         <div class="card">
           <div class="row space-between" style="margin-bottom:10px">
-            <h3 style="margin:0">🗓 Sessions in ${esc(ym)}</h3>
+            <h3 style="margin:0">${Icon('calendar-days')} Sessions in ${esc(ym)}</h3>
             <input type="month" id="m-month-pick" value="${esc(ym)}" style="width:auto;padding:5px 10px">
           </div>
           <div class="list">
@@ -137,10 +133,10 @@ Views.ministry = function (view, params) {
               return `<div class="card" style="padding:12px;background:var(--bg-soft);box-shadow:none">
                 <div class="row space-between">
                   <strong>${esc(l.date)} · ${h}h ${m ? m + 'm' : ''}</strong>
-                  <button class="icon-btn-card" data-log-del="${l.id}" title="Delete session">🗑</button>
+                  <button class="icon-btn-card" data-log-del="${l.id}" title="Delete session">${Icon('trash')}</button>
                 </div>
                 <div class="small muted">
-                  ${l.placements ? `📖 ${l.placements} pl · ` : ''}${l.videos ? `🎬 ${l.videos} vid · ` : ''}${l.returnVisits ? `🤝 ${l.returnVisits} RV` : ''}
+                  ${l.placements ? `${Icon('book-open')} ${l.placements} pl · ` : ''}${l.videos ? `${Icon('video')} ${l.videos} vid · ` : ''}${l.returnVisits ? `${Icon('users')} ${l.returnVisits} RV` : ''}
                 </div>
                 ${l.notes ? `<div class="small" style="margin-top:4px">${esc(l.notes)}</div>` : ''}
               </div>`;
@@ -154,7 +150,7 @@ Views.ministry = function (view, params) {
       <div class="grid grid-2">
         <section class="card">
           <div class="row space-between">
-            <h3>📖 Bible Studies (${studies.length})</h3>
+            <h3>${Icon('book-open')} Bible Studies (${studies.length})</h3>
             <a class="btn small" href="#/ministry/person/new">+ Add Study</a>
           </div>
           <div class="list mt">
@@ -164,7 +160,7 @@ Views.ministry = function (view, params) {
                   <span class="li-title">${esc(p.name)}</span>
                   <span class="badge green">${esc(p.lesson || 'Bible Study')}</span>
                 </div>
-                <div class="li-meta">${p.publication ? esc(p.publication) + ' · ' : ''}${p.nextVisit ? 'Next: ' + esc(p.nextVisit) : ''}${p.location ? ' · 📍 ' + esc(p.location) : ''}</div>
+                <div class="li-meta">${p.publication ? esc(p.publication) + ' · ' : ''}${p.nextVisit ? 'Next: ' + esc(p.nextVisit) : ''}${p.location ? ' · ' + Icon('map-pin') + ' ' + esc(p.location) : ''}</div>
                 ${p.nextQuestion ? `<div class="small muted" style="margin-top:5px"><strong>Next:</strong> ${esc(p.nextQuestion)}</div>` : ''}
               </div>`).join('')}
           </div>
@@ -172,7 +168,7 @@ Views.ministry = function (view, params) {
 
         <section class="card">
           <div class="row space-between">
-            <h3>🌱 Return Visits (${rvs.length})</h3>
+            <h3>${Icon('sprout')} Return Visits (${rvs.length})</h3>
             <a class="btn secondary small" href="#/ministry/person/new">+ Add Return Visit</a>
           </div>
           <div class="list mt">
@@ -182,7 +178,7 @@ Views.ministry = function (view, params) {
                   <span class="li-title">${esc(p.name)}</span>
                   ${p.nextVisit ? `<span class="badge soft-amber">Next: ${esc(p.nextVisit)}</span>` : '<span class="badge">Return Visit</span>'}
                 </div>
-                <div class="li-meta">${p.location ? '📍 ' + esc(p.location) + ' · ' : ''}Last visit: ${esc(p.lastVisit || '—')}</div>
+                <div class="li-meta">${p.location ? Icon('map-pin') + ' ' + esc(p.location) + ' · ' : ''}Last visit: ${esc(p.lastVisit || '—')}</div>
                 ${p.nextQuestion ? `<div class="small muted" style="margin-top:5px"><strong>Question left:</strong> ${esc(p.nextQuestion)}</div>` : ''}
               </div>`).join('')}
           </div>
@@ -194,21 +190,21 @@ Views.ministry = function (view, params) {
       <div class="grid grid-2">
         ${topics.map((t) => `
           <div class="card">
-            <h3>💬 ${esc(t.topic)}</h3>
+            <h3>${Icon('message')} ${esc(t.topic)}</h3>
             <p class="small muted">${esc(t.note || '')}</p>
             <div class="chips mt">
               ${(t.refs || []).map((refStr) => {
                 const parsed = Scripture.normRef(refStr);
                 return `<span class="ref-chip-group">
-                  <a class="chip small-chip" href="#/bible/${encodeURIComponent(parsed ? parsed.label : refStr)}">📖 ${esc(refStr)}</a>
-                  ${parsed ? `<a class="chip small-chip jwl-chip" href="${Scripture.jwFinderUrl(parsed)}" target="_blank" rel="noopener">JW Library ↗</a>` : ''}
+                  <a class="chip small-chip" href="#/bible/${encodeURIComponent(parsed ? parsed.label : refStr)}">${Icon('book-open')} ${esc(refStr)}</a>
+                  ${parsed ? `<a class="chip small-chip jwl-chip" href="${Scripture.jwFinderUrl(parsed)}" target="_blank" rel="noopener">JW Library ${Icon('external')}</a>` : ''}
                 </span>`;
               }).join('')}
             </div>
           </div>`).join('')}
       </div>
       <div class="card mt form-card">
-        <h3>➕ Add Custom Ministry Conversation Topic</h3>
+        <h3>${Icon('plus')} Add Custom Ministry Conversation Topic</h3>
         <label>Question / Topic</label><input type="text" id="mt-title" placeholder="e.g. How to Have a Happy Family Life">
         <label>Key Scriptures (semicolon separated)</label><input type="text" id="mt-refs" placeholder="e.g. Ephesians 5:33; Colossians 3:13, 14">
         <label>Approach / Illustration</label><input type="text" id="mt-note" placeholder="Brief reminder for the doorway or informal witnessing">
@@ -243,9 +239,11 @@ Views.ministry = function (view, params) {
         returnVisits,
         notes
       });
-      toast('Ministry session logged ✓');
+      toast('Ministry session logged');
       Views.ministry(view, ['overview']);
     });
+
+    view.querySelector('#m-print-report').addEventListener('click', () => Print.ministryReport(ym));
 
     view.querySelector('#m-share-report').addEventListener('click', async () => {
       const s = Store.ministryMonthSummary(ym);
@@ -256,7 +254,7 @@ Views.ministry = function (view, params) {
         `• Placements: ${s.placements} · Videos: ${s.videos} · Return Visits: ${s.returnVisits}`;
       try {
         await navigator.clipboard.writeText(text);
-        toast('Monthly report copied to clipboard 📋');
+        toast('Monthly report copied to clipboard');
       } catch (e) {
         prompt('Copy your Field Service Summary:', text);
       }
@@ -281,19 +279,19 @@ Views.ministry = function (view, params) {
     paintLive();
     if (lt.running) {
       liveIv = setInterval(() => { liveSec++; paintLive(); }, 1000);
-      liveToggle.textContent = '⏸ Pause';
+      liveToggle.innerHTML = Icon('pause') + ' Pause';
     }
     liveToggle.addEventListener('click', (e) => {
       if (liveIv) {
         clearInterval(liveIv);
         liveIv = null;
         saveLive(false);
-        e.target.textContent = '▶ Resume';
+        e.currentTarget.innerHTML = Icon('play') + ' Resume';
         return;
       }
       saveLive(true);
       liveIv = setInterval(() => { liveSec++; paintLive(); }, 1000);
-      e.target.textContent = '⏸ Pause';
+      e.currentTarget.innerHTML = Icon('pause') + ' Pause';
     });
     view.querySelector('#m-live-apply').addEventListener('click', () => {
       if (liveIv) { clearInterval(liveIv); liveIv = null; }
@@ -301,7 +299,7 @@ Views.ministry = function (view, params) {
       const totalMins = Math.max(1, Math.round(liveSec / 60));
       view.querySelector('#m-hrs').value = Math.floor(totalMins / 60);
       view.querySelector('#m-mins').value = totalMins % 60;
-      toast('Applied timer to Hours & Minutes ✓');
+      toast('Applied timer to Hours & Minutes');
     });
   }
 
@@ -315,7 +313,7 @@ Views.ministry = function (view, params) {
       const refs = view.querySelector('#mt-refs').value.split(/[;,]/).map((x) => x.trim()).filter(Boolean);
       if (!topic || !refs.length) { toast('Enter a topic and at least one scripture'); return; }
       Store.insert('ministry.topics', { topic, refs, note: view.querySelector('#mt-note').value.trim() });
-      toast('Saved to Teaching Toolbox ✓');
+      toast('Saved to Teaching Toolbox');
       Views.ministry(view, ['toolbox']);
     });
   }
@@ -340,7 +338,7 @@ Views.personEditor = function (view, person) {
     <div class="card form-card">
       <div class="row space-between">
         <h1 class="page-title" style="font-size:22px">${person ? 'Edit Interested Person / Student' : 'New Return Visit / Bible Study'}</h1>
-        <a class="btn secondary small" href="#/ministry/people">← Back</a>
+        <a class="btn secondary small" href="#/ministry/people">${Icon('arrow-left')} Back</a>
       </div>
       <p class="small muted">Stored strictly on your own device — never uploaded anywhere.</p>
 
@@ -349,8 +347,8 @@ Views.personEditor = function (view, person) {
         <div>
           <label>Category</label>
           <select id="mp-type">
-            <option value="rv" ${p.type !== 'study' ? 'selected' : ''}>🌱 Return Visit</option>
-            <option value="study" ${p.type === 'study' ? 'selected' : ''}>📖 Progressive Bible Study</option>
+            <option value="rv" ${p.type !== 'study' ? 'selected' : ''}>${Icon('sprout')} Return Visit</option>
+            <option value="study" ${p.type === 'study' ? 'selected' : ''}>${Icon('book-open')} Progressive Bible Study</option>
           </select>
         </div>
       </div>
@@ -381,7 +379,7 @@ Views.personEditor = function (view, person) {
       <div id="mp-detected" class="mt"></div>
 
       <div class="row mt">
-        <button class="btn" id="mp-save">💾 Save Record</button>
+        <button class="btn" id="mp-save">${Icon('save')} Save Record</button>
         <a class="btn secondary" href="#/ministry/people">Cancel</a>
         ${person ? '<button class="btn danger" id="mp-del">Delete</button>' : ''}
       </div>
@@ -415,7 +413,7 @@ Views.personEditor = function (view, person) {
     };
     if (person) Store.update('ministry.people', person.id, data);
     else Store.insert('ministry.people', data);
-    toast('Saved ✓');
+    toast('Saved');
     location.hash = '#/ministry/people';
   });
 

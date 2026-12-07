@@ -23,9 +23,9 @@ const VoiceTools = (() => {
       rec.lang = navigator.language || 'en-US';
       rec.onstart = () => {
         active = true;
-        btnEl.textContent = '⏹ Stop dictation';
+        btnEl.textContent = ' Stop dictation';
         btnEl.classList.add('danger');
-        if (window.toast) window.toast('🎙 Listening… speak your notes');
+        if (window.toast) window.toast(' Listening… speak your notes');
       };
       rec.onresult = (e) => {
         let chunk = '';
@@ -40,12 +40,12 @@ const VoiceTools = (() => {
       };
       rec.onerror = () => {
         active = false;
-        btnEl.textContent = '🎙 Dictate';
+        btnEl.textContent = ' Dictate';
         btnEl.classList.remove('danger');
       };
       rec.onend = () => {
         active = false;
-        btnEl.textContent = '🎙 Dictate';
+        btnEl.textContent = ' Dictate';
         btnEl.classList.remove('danger');
       };
       try { rec.start(); } catch (err) {}
@@ -64,16 +64,16 @@ const VoiceTools = (() => {
         <div class="audio-bar">
           <div class="row space-between">
             <div class="small">
-              <strong>🎙 Offline Audio Recording</strong>
+              <strong>${Icon('mic')} Offline Audio Recording</strong>
               <span class="muted"> · Record talk/session voice memo or attach audio (saved 100% offline)</span>
             </div>
             <div class="row" style="gap:6px">
-              <button type="button" class="btn secondary small" data-rec-btn>⏺ Record memo</button>
+              <button type="button" class="btn secondary small" data-rec-btn>${Icon('record')} Record memo</button>
               <label class="btn secondary small" style="margin:0;cursor:pointer">
-                📎 Upload audio
+                ${Icon('paperclip')} Upload audio
                 <input type="file" accept="audio/*" data-aud-upload style="display:none">
               </label>
-              ${currentFileId ? '<button type="button" class="btn small" data-aud-play>▶ Play</button>' : ''}
+              ${currentFileId ? '<button type="button" class="btn small" data-aud-play>' + Icon('play') + ' Play</button>' : ''}
             </div>
           </div>
           <audio data-aud-player controls style="width:100%;margin-top:8px;display:none"></audio>
@@ -104,14 +104,14 @@ const VoiceTools = (() => {
             currentFileId = 'voice-' + Store.uid();
             await Store.putFile(currentFileId, blob);
             if (onSaved) onSaved(currentFileId);
-            if (window.toast) window.toast('Voice recording saved offline ✓');
+            if (window.toast) window.toast('Voice recording saved offline');
             render();
           };
           mediaRecorder.start();
-          recBtn.textContent = '⏹ Stop & Save';
+          recBtn.textContent = ' Stop & Save';
           recBtn.classList.remove('secondary');
           recBtn.classList.add('danger');
-          if (window.toast) window.toast('⏺ Recording audio offline…');
+          if (window.toast) window.toast(' Recording audio offline…');
         } catch (err) {
           if (window.toast) window.toast('Microphone permission denied or unavailable');
         }
@@ -123,7 +123,7 @@ const VoiceTools = (() => {
         currentFileId = 'audio-' + Store.uid();
         await Store.putFile(currentFileId, f);
         if (onSaved) onSaved(currentFileId);
-        if (window.toast) window.toast('Audio file saved offline ✓');
+        if (window.toast) window.toast('Audio file saved offline');
         render();
       });
 
@@ -149,16 +149,16 @@ const VoiceTools = (() => {
     if (!container || typeof Scripture === 'undefined') return;
     const refs = Scripture.extractRefs(text);
     if (!refs.length) {
-      container.innerHTML = '<span class="small muted">💡 Tip: Any scripture you type (e.g. <em>Proverbs 3:5</em> or <em>Ezekiel 3:10</em>) is automatically detected and linked to JW Library &amp; Gnosis Study Bible.</span>';
+      container.innerHTML = '<span class="small muted">' + Icon('lightbulb') + ' Tip: Any scripture you type (e.g. <em>Proverbs 3:5</em> or <em>Ezekiel 3:10</em>) is automatically detected and linked to JW Library &amp; Gnosis Study Bible.</span>';
       return;
     }
     container.innerHTML = `
       <div class="detected-refs">
-        <span class="small muted" style="font-weight:600">📖 Detected Scriptures (${refs.length}):</span>
+        <span class="small muted" style="font-weight:600">${Icon('book-open')} Detected Scriptures (${refs.length}):</span>
         ${refs.map((r) => `
           <span class="ref-chip-group">
             <a class="chip small-chip" href="#/bible/${encodeURIComponent(r.label)}" title="Study in Gnosis">${r.label}</a>
-            <a class="chip small-chip jwl-chip" href="${Scripture.jwFinderUrl(r)}" target="_blank" rel="noopener" title="Open in JW Library / JW.org">JW ↗</a>
+            <a class="chip small-chip jwl-chip" href="${Scripture.jwFinderUrl(r)}" target="_blank" rel="noopener" title="Open in JW Library / JW.org">JW ${Icon('external')}</a>
           </span>`).join('')}
       </div>`;
   }

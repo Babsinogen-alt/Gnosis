@@ -35,30 +35,30 @@ Views.meetings = function (view, params) {
     </div>
 
     <div class="tabs-bar mb">
-      <a class="tab-pill ${sub === 'midweek' ? 'active' : ''}" href="#/meetings/midweek">📘 Midweek Meeting (${midweeks.length})</a>
-      <a class="tab-pill ${sub === 'weekend' ? 'active' : ''}" href="#/meetings/weekend">📕 Weekend Meeting (${weekends.length})</a>
-      <a class="tab-pill ${sub === 'family' ? 'active' : ''}" href="#/meetings/family">🏡 Family Worship (${familyLogs.length})</a>
+      <a class="tab-pill ${sub === 'midweek' ? 'active' : ''}" href="#/meetings/midweek">${Icon('book')} Midweek Meeting (${midweeks.length})</a>
+      <a class="tab-pill ${sub === 'weekend' ? 'active' : ''}" href="#/meetings/weekend">${Icon('book')} Weekend Meeting (${weekends.length})</a>
+      <a class="tab-pill ${sub === 'family' ? 'active' : ''}" href="#/meetings/family">${Icon('home')} Family Worship (${familyLogs.length})</a>
     </div>
 
     ${sub === 'midweek' ? `
       <div class="card mb" style="background:var(--bg-soft)">
         <div class="row space-between">
           <div>
-            <strong>📘 Our Christian Life and Ministry</strong>
+            <strong>${Icon('book')} Our Christian Life and Ministry</strong>
             <div class="small muted">Scheduled every <strong>${DAYS[sched.midweekDay ?? 3]}</strong> at <strong>${esc(sched.midweekTime || '19:00')}</strong> · <a href="#/settings">Change in Settings</a></div>
           </div>
-          <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">↗ Open This Week’s Workbook on WOL</a>
+          <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">${Icon('external')} Open This Week’s Workbook on WOL</a>
         </div>
       </div>
 
       <div class="list">
-        ${midweeks.length === 0 ? '<div class="empty card"><div class="big">📘</div><p>No Midweek Meeting notebooks yet.</p><a class="btn" href="#/meetings/midweek/new">Start This Week’s Midweek Notebook</a></div>' : midweeks.map((m) => `
+        ${midweeks.length === 0 ? '<div class="empty card"><div class="big">' + Icon('book') + '</div><p>No Midweek Meeting notebooks yet.</p><a class="btn" href="#/meetings/midweek/new">Start This Week’s Midweek Notebook</a></div>' : midweeks.map((m) => `
           <div class="list-item" data-open-mw="${m.id}">
             <div class="row space-between">
               <span class="li-title">Week of ${esc(Store.weekLabel(m.weekStart || Store.weekKey()))}${m.bibleReading ? ' · ' + esc(m.bibleReading) : ''}</span>
-              <span class="badge soft-amber">💎 ${(m.gems || []).length} Spiritual Gems</span>
+              <span class="badge soft-amber">${Icon('gem')} ${(m.gems || []).length} Spiritual Gems</span>
             </div>
-            <div class="li-meta">${m.audioFileId ? '🎙 Audio memo attached · ' : ''}Updated ${fmtDay(m.updatedAt || m.createdAt)}</div>
+            <div class="li-meta">${m.audioFileId ? Icon('mic') + ' Audio memo attached · ' : ''}Updated ${fmtDay(m.updatedAt || m.createdAt)}</div>
             ${m.treasuresNotes ? `<div class="small muted" style="margin-top:6px">${esc(m.treasuresNotes.slice(0, 150))}${m.treasuresNotes.length > 150 ? '…' : ''}</div>` : ''}
           </div>`).join('')}
       </div>
@@ -68,21 +68,21 @@ Views.meetings = function (view, params) {
       <div class="card mb" style="background:var(--bg-soft)">
         <div class="row space-between">
           <div>
-            <strong>📕 Public Talk &amp; Watchtower Study</strong>
+            <strong>${Icon('book')} Public Talk &amp; Watchtower Study</strong>
             <div class="small muted">Scheduled every <strong>${DAYS[sched.weekendDay ?? 0]}</strong> at <strong>${esc(sched.weekendTime || '10:00')}</strong> · <a href="#/settings">Change in Settings</a></div>
           </div>
-          <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">↗ Open Watchtower Study on WOL</a>
+          <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">${Icon('external')} Open Watchtower Study on WOL</a>
         </div>
       </div>
 
       <div class="list">
-        ${weekends.length === 0 ? '<div class="empty card"><div class="big">📕</div><p>No Weekend Meeting notebooks yet.</p><a class="btn" href="#/meetings/weekend/new">Start This Weekend’s Notebook</a></div>' : weekends.map((w) => `
+        ${weekends.length === 0 ? '<div class="empty card"><div class="big">' + Icon('book') + '</div><p>No Weekend Meeting notebooks yet.</p><a class="btn" href="#/meetings/weekend/new">Start This Weekend’s Notebook</a></div>' : weekends.map((w) => `
           <div class="list-item" data-open-we="${w.id}">
             <div class="row space-between">
               <span class="li-title">${esc(w.talkTitle || 'Weekend Meeting')} — <span class="muted" style="font-weight:500">Week of ${esc(Store.weekLabel(w.weekStart || Store.weekKey()))}</span></span>
               <span class="badge green">¶ ${(w.wtParagraphs || []).length} WT notes</span>
             </div>
-            <div class="li-meta">${w.speaker ? '🎤 ' + esc(w.speaker) + (w.congregation ? ' (' + esc(w.congregation) + ')' : '') + ' · ' : ''}${w.wtTitle ? '📖 WT: ' + esc(w.wtTitle) : ''}</div>
+            <div class="li-meta">${w.speaker ? Icon('mic') + ' ' + esc(w.speaker) + (w.congregation ? ' (' + esc(w.congregation) + ')' : '') + ' · ' : ''}${w.wtTitle ? Icon('book-open') + ' WT: ' + esc(w.wtTitle) : ''}</div>
           </div>`).join('')}
       </div>
     ` : ''}
@@ -90,17 +90,17 @@ Views.meetings = function (view, params) {
     ${sub === 'family' ? `
       <div class="grid grid-2">
         <div class="card">
-          <h3>🏡 Log / Plan Family Worship</h3>
+          <h3>${Icon('home')} Log / Plan Family Worship</h3>
           <div class="small muted mb">Regular evening: <strong>${DAYS[sched.familyWorshipDay ?? 1]} at ${esc(sched.familyWorshipTime || '19:30')}</strong></div>
           <label>Date</label><input type="date" id="fw-date" value="${Store.todayKey()}">
           <label>Theme / Project</label><input type="text" id="fw-topic" placeholder="e.g. Preparing comments for Ezekiel 3–4 & practicing new songs">
           <label>Key Scriptures</label><input type="text" id="fw-refs" placeholder="e.g. Deuteronomy 6:6, 7; Psalm 1:2">
           <label>Highlights &amp; Practical Points</label><textarea id="fw-notes" style="min-height:90px" placeholder="What encouraged everyone?"></textarea>
           <label>Idea for Next Week</label><input type="text" id="fw-next" placeholder="e.g. Watch monthly JW Broadcasting & interview a pioneer">
-          <div class="row mt"><button class="btn" id="fw-save">💾 Save Family Worship</button></div>
+          <div class="row mt"><button class="btn" id="fw-save">${Icon('save')} Save Family Worship</button></div>
 
           <hr>
-          <h3>💡 Inspiring Family Worship Idea Bank</h3>
+          <h3>${Icon('lightbulb')} Inspiring Family Worship Idea Bank</h3>
           <div class="chips">
             ${[
               'Practice new Kingdom & Original Songs aloud',
@@ -114,7 +114,7 @@ Views.meetings = function (view, params) {
         </div>
 
         <div class="card">
-          <h3>📚 Family Worship History (${familyLogs.length})</h3>
+          <h3>${Icon('library')} Family Worship History (${familyLogs.length})</h3>
           <div class="list">
             ${familyLogs.length === 0 ? '<p class="muted small">Your Family Worship sessions and future project ideas will appear here.</p>' : familyLogs.map((f) => `
               <div class="card" style="padding:14px;background:var(--bg-soft);box-shadow:none">
@@ -122,7 +122,7 @@ Views.meetings = function (view, params) {
                   <strong>${esc(f.topic || 'Family Worship')}</strong>
                   <div class="row" style="gap:6px">
                     <span class="badge">${esc(f.date)}</span>
-                    <button class="icon-btn-card" data-fw-del="${f.id}" title="Delete">🗑</button>
+                    <button class="icon-btn-card" data-fw-del="${f.id}" title="Delete">${Icon('trash')}</button>
                   </div>
                 </div>
                 ${f.scriptures ? `<div class="small mt" style="margin-top:6px">${Scripture.linkify(f.scriptures)}</div>` : ''}
@@ -141,7 +141,7 @@ Views.meetings = function (view, params) {
   if (sub === 'family') {
     view.querySelectorAll('.fw-idea').forEach((b) => b.addEventListener('click', () => {
       view.querySelector('#fw-topic').value = b.dataset.idea;
-      toast('Idea added to form ✨');
+      toast('Idea added to form');
     }));
     view.querySelector('#fw-save').addEventListener('click', () => {
       const topic = view.querySelector('#fw-topic').value.trim();
@@ -154,7 +154,7 @@ Views.meetings = function (view, params) {
         nextIdea: view.querySelector('#fw-next').value.trim(),
         done: true
       });
-      toast('Family Worship saved ✓');
+      toast('Family Worship saved');
       Views.meetings(view, ['family']);
     });
     view.querySelectorAll('[data-fw-del]').forEach((b) => b.addEventListener('click', () => {
@@ -202,10 +202,10 @@ Views.midweekEditor = function (view, existing) {
           <span class="badge soft-amber">OUR CHRISTIAN LIFE AND MINISTRY</span>
           <h1 class="page-title" style="font-size:23px;margin-top:6px">${existing ? 'Midweek Meeting Notebook' : 'New Midweek Meeting Notebook'}</h1>
         </div>
-        <a class="btn secondary small" href="#/meetings/midweek">← All Midweek Notes</a>
+        <a class="btn secondary small" href="#/meetings/midweek">${Icon('arrow-left')} All Midweek Notes</a>
       </div>
 
-      <div class="grid grid-3 mt" style="gap:10px">
+      <div class="form-row week mt">
         <div>
           <label>Meeting Week</label>
           <select id="mw-week">${weekOptions.map((o) => `<option value="${o.wk}" ${m.weekStart === o.wk ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}</select>
@@ -223,10 +223,10 @@ Views.midweekEditor = function (view, existing) {
       <div id="mw-audio" class="mt"></div>
 
       <hr>
-      <div class="section-band treasures-band">💎 TREASURES FROM GOD’S WORD</div>
+      <div class="section-band treasures-band">${Icon('gem')} TREASURES FROM GOD’S WORD</div>
       <div class="row space-between">
         <label style="margin:6px 0">10-Min Talk Notes</label>
-        <button type="button" class="btn secondary small" id="mw-dict-1">🎙 Dictate</button>
+        <button type="button" class="btn secondary small" id="mw-dict-1">${Icon('mic')} Dictate</button>
       </div>
       <textarea id="mw-treasures" placeholder="Main points and scriptures from the opening Treasures talk…">${esc(m.treasuresNotes || '')}</textarea>
 
@@ -237,9 +237,9 @@ Views.midweekEditor = function (view, existing) {
           return `<div class="card" style="padding:12px;margin-bottom:10px;background:var(--bg-soft);box-shadow:none">
             <div class="row" style="gap:8px">
               <input type="text" data-gem-ref="${i}" value="${esc(g.ref)}" placeholder="Scripture (e.g. Ezekiel 3:10)" style="max-width:210px;background:var(--card)">
-              ${parsed ? `<a class="btn secondary small" href="${Scripture.jwFinderUrl(parsed)}" target="_blank" rel="noopener">JW Library ↗</a>` : ''}
+              ${parsed ? `<a class="btn secondary small" href="${Scripture.jwFinderUrl(parsed)}" target="_blank" rel="noopener">JW Library ${Icon('external')}</a>` : ''}
               <span style="flex:1"></span>
-              <button type="button" class="icon-btn-card" data-gem-del="${i}" title="Remove gem">🗑</button>
+              <button type="button" class="icon-btn-card" data-gem-del="${i}" title="Remove gem">${Icon('trash')}</button>
             </div>
             <textarea data-gem-txt="${i}" style="min-height:68px;margin-top:8px;background:var(--card)" placeholder="What gem did you find about Jehovah, the ministry, or Christian living?">${esc(g.insight)}</textarea>
           </div>`;
@@ -248,11 +248,11 @@ Views.midweekEditor = function (view, existing) {
       <button type="button" class="btn secondary small" id="mw-add-gem">+ Add Spiritual Gem</button>
 
       <hr>
-      <div class="section-band ministry-band">🌾 APPLY YOURSELF TO THE FIELD MINISTRY</div>
+      <div class="section-band ministry-band">${Icon('sprout')} APPLY YOURSELF TO THE FIELD MINISTRY</div>
       <textarea id="mw-ministry" style="min-height:95px" placeholder="Practical conversational openers, illustrations, and counsel points from student parts…">${esc(m.ministryNotes || '')}</textarea>
 
       <hr>
-      <div class="section-band living-band">❤️ LIVING AS CHRISTIANS &amp; CONGREGATION BIBLE STUDY</div>
+      <div class="section-band living-band">${Icon('heart')} LIVING AS CHRISTIANS &amp; CONGREGATION BIBLE STUDY</div>
       <label>Living as Christians Parts / Local Needs</label>
       <textarea id="mw-living" style="min-height:95px" placeholder="Organizational updates, video lessons, and local needs…">${esc(m.livingNotes || '')}</textarea>
       <label>30-Min Congregation Bible Study (CBS)</label>
@@ -261,7 +261,8 @@ Views.midweekEditor = function (view, existing) {
       <div id="mw-detected" class="mt"></div>
 
       <div class="row mt">
-        <button class="btn" id="mw-save">💾 Save Midweek Notebook</button>
+        <button class="btn" id="mw-save">${Icon('save')} Save Midweek Notebook</button>
+        <button class="btn secondary" id="mw-print">${Icon('printer')} Print notes</button>
         <a class="btn secondary" href="#/meetings/midweek">Done</a>
         ${existing ? '<button class="btn danger" id="mw-del">Delete</button>' : ''}
       </div>
@@ -308,7 +309,7 @@ Views.midweekEditor = function (view, existing) {
   bindEditorAutosave(view, '#mw-week', persist, () => {
     refreshDetected();
     const st = view.querySelector('#mw-status');
-    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' ✓';
+    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
   });
 
   view.querySelector('#mw-add-gem').addEventListener('click', () => {
@@ -324,9 +325,13 @@ Views.midweekEditor = function (view, existing) {
     const saved = persist();
     Views.midweekEditor(view, saved);
   }));
+  view.querySelector('#mw-print').addEventListener('click', () => {
+    persist();
+    Print.midweek(view);
+  });
   view.querySelector('#mw-save').addEventListener('click', () => {
     persist();
-    toast('Midweek Meeting saved ✓');
+    toast('Midweek Meeting saved');
     location.hash = '#/meetings/midweek';
   });
   const del = view.querySelector('#mw-del');
@@ -375,10 +380,10 @@ Views.weekendEditor = function (view, existing) {
           <span class="badge green">PUBLIC TALK &amp; WATCHTOWER STUDY</span>
           <h1 class="page-title" style="font-size:23px;margin-top:6px">${existing ? 'Weekend Meeting Notebook' : 'New Weekend Meeting Notebook'}</h1>
         </div>
-        <a class="btn secondary small" href="#/meetings/weekend">← All Weekend Notes</a>
+        <a class="btn secondary small" href="#/meetings/weekend">${Icon('arrow-left')} All Weekend Notes</a>
       </div>
 
-      <div class="grid grid-2 mt" style="gap:10px">
+      <div class="form-row two mt">
         <div>
           <label>Meeting Week</label>
           <select id="we-week">${weekOptions.map((o) => `<option value="${o.wk}" ${w.weekStart === o.wk ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}</select>
@@ -395,19 +400,19 @@ Views.weekendEditor = function (view, existing) {
       <div id="we-audio" class="mt"></div>
 
       <hr>
-      <div class="section-band treasures-band">🎤 30-MINUTE PUBLIC BIBLE DISCOURSE</div>
+      <div class="section-band treasures-band">${Icon('mic')} 30-MINUTE PUBLIC BIBLE DISCOURSE</div>
       <div class="grid grid-2" style="gap:10px">
         <div><label>Public Talk Title</label><input type="text" id="we-talk-title" value="${esc(w.talkTitle || '')}" placeholder="e.g. How Can You Find Peace in a Troubled World?"></div>
         <div><label>Theme Scripture</label><input type="text" id="we-talk-ref" value="${esc(w.talkThemeScripture || '')}" placeholder="e.g. Philippians 4:6, 7"></div>
       </div>
       <div class="row space-between" style="margin-top:10px">
         <label style="margin:0">Public Talk Notes</label>
-        <button type="button" class="btn secondary small" id="we-dict">🎙 Dictate</button>
+        <button type="button" class="btn secondary small" id="we-dict">${Icon('mic')} Dictate</button>
       </div>
       <textarea id="we-talk-notes" style="min-height:150px;margin-top:6px" placeholder="Capture main points, illustrations, and scriptures read by the speaker…">${esc(w.publicTalkNotes || '')}</textarea>
 
       <hr>
-      <div class="section-band living-band">🗼 WATCHTOWER STUDY</div>
+      <div class="section-band study-band">${Icon('book-open')} WATCHTOWER STUDY</div>
       <div class="grid grid-2" style="gap:10px">
         <div><label>Study Article Title</label><input type="text" id="we-wt-title" value="${esc(w.wtTitle || '')}" placeholder="Article title"></div>
         <div><label>Theme Scripture</label><input type="text" id="we-wt-ref" value="${esc(w.wtThemeScripture || '')}" placeholder="e.g. Proverbs 3:5, 6"></div>
@@ -419,7 +424,7 @@ Views.weekendEditor = function (view, existing) {
           <div class="row" style="gap:8px;align-items:flex-start;margin-bottom:8px">
             <input type="text" data-p-num="${i}" value="${esc(p.para)}" placeholder="¶ 1–3" style="width:84px;text-align:center;font-weight:700">
             <textarea data-p-note="${i}" style="flex:1;min-height:60px" placeholder="Prepared comment in my own words & cited scriptures…">${esc(p.note)}</textarea>
-            <button type="button" class="icon-btn-card" data-p-del="${i}" title="Remove paragraph">🗑</button>
+            <button type="button" class="icon-btn-card" data-p-del="${i}" title="Remove paragraph">${Icon('trash')}</button>
           </div>`).join('')}
       </div>
       <button type="button" class="btn secondary small" id="we-add-para">+ Add Paragraph Note (¶)</button>
@@ -430,7 +435,8 @@ Views.weekendEditor = function (view, existing) {
       <div id="we-detected" class="mt"></div>
 
       <div class="row mt">
-        <button class="btn" id="we-save">💾 Save Weekend Notebook</button>
+        <button class="btn" id="we-save">${Icon('save')} Save Weekend Notebook</button>
+        <button class="btn secondary" id="we-print">${Icon('printer')} Print notes</button>
         <a class="btn secondary" href="#/meetings/weekend">Done</a>
         ${existing ? '<button class="btn danger" id="we-del">Delete</button>' : ''}
       </div>
@@ -479,7 +485,7 @@ Views.weekendEditor = function (view, existing) {
   bindEditorAutosave(view, '#we-week', persist, () => {
     refreshDetected();
     const st = view.querySelector('#we-status');
-    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' ✓';
+    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
   });
 
   view.querySelector('#we-add-para').addEventListener('click', () => {
@@ -495,9 +501,13 @@ Views.weekendEditor = function (view, existing) {
     const saved = persist();
     Views.weekendEditor(view, saved);
   }));
+  view.querySelector('#we-print').addEventListener('click', () => {
+    persist();
+    Print.weekend(view);
+  });
   view.querySelector('#we-save').addEventListener('click', () => {
     persist();
-    toast('Weekend Meeting saved ✓');
+    toast('Weekend Meeting saved');
     location.hash = '#/meetings/weekend';
   });
   const del = view.querySelector('#we-del');

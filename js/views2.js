@@ -8,7 +8,8 @@ Views.notes = function (view, params) {
   if (id === 'new') return Views.noteEditor(view, null);
   if (id && Store.one('notes', id)) return Views.noteEditor(view, Store.one('notes', id));
 
-  const tab = view.dataset.libtab || 'notes'; // notes | notebooks | index | favs | recordings
+  const LIB_TABS = ['notes', 'notebooks', 'index', 'favs', 'recordings'];
+  const tab = view.dataset.libtab || (LIB_TABS.includes(id) ? id : 'notes');
   const nb = view.dataset.nb || (db.notebooks[0] && db.notebooks[0].id) || 'nb-general';
   const q = (view.dataset.q || '').toLowerCase();
 
@@ -19,12 +20,12 @@ Views.notes = function (view, params) {
   /* Collect all offline recordings across the workspace */
   const recordings = [];
   const pushRec = (fileId, label, route) => { if (fileId) recordings.push({ fileId, label, route }); };
-  allNotes.forEach((n) => pushRec(n.audioFileId, '📝 ' + (n.title || 'Untitled note'), '#/notes/' + n.id));
-  Store.list('meetings.midweek').forEach((m) => pushRec(m.audioFileId, '📘 Midweek — ' + Store.weekLabel(m.weekStart), '#/meetings/midweek/' + m.id));
-  Store.list('meetings.weekend').forEach((w) => pushRec(w.audioFileId, '📕 Weekend — ' + (w.talkTitle || Store.weekLabel(w.weekStart)), '#/meetings/weekend/' + w.id));
-  Store.list('events').forEach((e) => pushRec(e.audioFileId, '🏟 ' + e.title, '#/events/' + e.id));
-  Store.list('talks').forEach((t) => pushRec(t.audioFileId, '🎤 ' + (t.title || 'Talk prep'), '#/talks/' + t.id));
-  Store.list('songs').forEach((s) => pushRec(s.fileId, '🎵 ' + (s.title || 'Song'), '#/songs/' + s.id));
+  allNotes.forEach((n) => pushRec(n.audioFileId, Icon('note') + ' ' + (n.title || 'Untitled note'), '#/notes/' + n.id));
+  Store.list('meetings.midweek').forEach((m) => pushRec(m.audioFileId, Icon('book') + ' Midweek — ' + Store.weekLabel(m.weekStart), '#/meetings/midweek/' + m.id));
+  Store.list('meetings.weekend').forEach((w) => pushRec(w.audioFileId, Icon('book') + ' Weekend — ' + (w.talkTitle || Store.weekLabel(w.weekStart)), '#/meetings/weekend/' + w.id));
+  Store.list('events').forEach((e) => pushRec(e.audioFileId, Icon('calendar') + ' ' + e.title, '#/events/' + e.id));
+  Store.list('talks').forEach((t) => pushRec(t.audioFileId, Icon('mic') + ' ' + (t.title || 'Talk prep'), '#/talks/' + t.id));
+  Store.list('songs').forEach((s) => pushRec(s.fileId, Icon('music') + ' ' + (s.title || 'Song'), '#/songs/' + s.id));
 
   const notesInNb = allNotes.filter((n) => nb === 'all' || n.notebook === nb);
   const filtered = q
@@ -33,11 +34,11 @@ Views.notes = function (view, params) {
   const previewNote = filtered[0] || null;
 
   const TABS = [
-    ['notes', '📝 Notes (' + allNotes.length + ')'],
-    ['notebooks', '📚 Notebooks (' + db.notebooks.length + ')'],
-    ['index', '🔗 Scripture Index (' + index.length + ')'],
-    ['favs', '★ Favourites (' + favNotes.length + ')'],
-    ['recordings', '🎙 Recordings (' + recordings.length + ')']
+    ['notes', Icon('note') + ' Notes (' + allNotes.length + ')'],
+    ['notebooks', Icon('library') + ' Notebooks (' + db.notebooks.length + ')'],
+    ['index', Icon('link') + ' Scripture Index (' + index.length + ')'],
+    ['favs', Icon('star') + ' Favourites (' + favNotes.length + ')'],
+    ['recordings', Icon('mic') + ' Recordings (' + recordings.length + ')']
   ];
 
   view.innerHTML = `
@@ -48,7 +49,7 @@ Views.notes = function (view, params) {
       </div>
       <div class="row">
         <button class="btn secondary" id="nb-new">+ Notebook</button>
-        <a class="btn" href="#/notes/new">📖 New note</a>
+        <a class="btn" href="#/notes/new">${Icon('book-open')} New note</a>
       </div>
     </div>
 
@@ -62,11 +63,11 @@ Views.notes = function (view, params) {
           <h3>Notebooks</h3>
           <div class="list">
             <button class="list-item nb-item ${nb === 'all' ? 'active' : ''}" data-nb="all">
-              <span class="li-title">📚 All notes</span>
+              <span class="li-title">${Icon('library')} All notes</span>
               <div class="li-meta">${allNotes.length} total</div>
             </button>
             ${db.notebooks.map((n) => `<button class="list-item nb-item ${nb === n.id ? 'active' : ''}" data-nb="${n.id}">
-              <span class="li-title"><span style="color:${esc(n.color || '#7a9b76')}">●</span> ${esc(n.name)}</span>
+              <span class="li-title"><span class="nb-dot" style="background:${esc(n.color || '#7a9b76')}"></span> ${esc(n.name)}</span>
               <div class="li-meta">${allNotes.filter((x) => x.notebook === n.id).length} notes</div>
             </button>`).join('')}
           </div>
@@ -75,11 +76,11 @@ Views.notes = function (view, params) {
         <div class="card">
           <input type="text" id="n-search" placeholder="Filter notes…" value="${esc(view.dataset.q || '')}" style="margin-bottom:10px">
           <div class="list">
-            ${filtered.length === 0 ? '<div class="empty"><div class="big">📖</div><p>No notes in this notebook yet.</p><a class="btn small" href="#/notes/new">Create note</a></div>' : filtered.map((n) => {
+            ${filtered.length === 0 ? '<div class="empty"><div class="big">' + Icon('book-open') + '</div><p>No notes in this notebook yet.</p><a class="btn small" href="#/notes/new">Create note</a></div>' : filtered.map((n) => {
               const tagsTxt = Array.isArray(n.tags) ? n.tags.join(', ') : (n.tags || '');
               return `<button class="list-item note-item ${previewNote && previewNote.id === n.id ? 'active' : ''}" data-open="${n.id}">
-                <span class="li-title">${n.favorite ? '★ ' : ''}${esc(n.title || 'Untitled note')}</span>
-                <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)}${tagsTxt ? ' · ' + esc(tagsTxt) : ''}${n.audioFileId ? ' · 🎙' : ''}</div>
+                <span class="li-title">${n.favorite ? Icon('star') + ' ' : ''}${esc(n.title || 'Untitled note')}</span>
+                <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)}${tagsTxt ? ' · ' + esc(tagsTxt) : ''}${n.audioFileId ? ' · ' + Icon('mic') : ''}</div>
               </button>`;
             }).join('')}
           </div>
@@ -88,12 +89,12 @@ Views.notes = function (view, params) {
         <div class="card editor" id="n-preview">
           ${previewNote ? `
             <div class="row space-between">
-              <h3 style="margin:0;font-size:18px">${previewNote.favorite ? '★ ' : ''}${esc(previewNote.title || 'Untitled note')}</h3>
-              <a class="btn small" href="#/notes/${previewNote.id}">✎ Edit note</a>
+              <h3 style="margin:0;font-size:18px">${previewNote.favorite ? Icon('star') + ' ' : ''}${esc(previewNote.title || 'Untitled note')}</h3>
+              <a class="btn small" href="#/notes/${previewNote.id}">${Icon('edit')} Edit note</a>
             </div>
             <div class="small muted" style="margin:6px 0 14px">Updated ${fmtDate(previewNote.updatedAt || previewNote.createdAt)}${(previewNote.tags && previewNote.tags.length) ? ' · Tags: ' + esc(Array.isArray(previewNote.tags) ? previewNote.tags.join(', ') : previewNote.tags) : ''}</div>
             <div style="white-space:pre-wrap;line-height:1.65">${Scripture.linkify(previewNote.body || 'No content yet.')}</div>
-          ` : '<div class="empty"><div class="big">✎</div><p>Select a note to read or click <strong>New note</strong> to begin writing.</p></div>'}
+          ` : '<div class="empty"><div class="big">' + Icon('edit') + '</div><p>Select a note to read or click <strong>New note</strong> to begin writing.</p></div>'}
         </div>
       </div>
     ` : ''}
@@ -104,11 +105,11 @@ Views.notes = function (view, params) {
           const count = allNotes.filter((x) => x.notebook === n.id).length;
           return `<div class="card">
             <div class="row space-between">
-              <h3 style="margin:0"><span style="color:${esc(n.color || '#7a9b76')}">●</span> ${esc(n.name)}</h3>
-              <button class="icon-btn-card" data-nb-del="${n.id}" title="Delete notebook">🗑</button>
+              <h3 style="margin:0"><span class="nb-dot" style="background:${esc(n.color || '#7a9b76')}"></span> ${esc(n.name)}</h3>
+              <button class="icon-btn-card" data-nb-del="${n.id}" title="Delete notebook">${Icon('trash')}</button>
             </div>
             <p class="small muted">${count} note${count === 1 ? '' : 's'}</p>
-            <button class="btn secondary small" data-nb-open="${n.id}">Open notes →</button>
+            <button class="btn secondary small" data-nb-open="${n.id}">Open notes ${Icon('chevron-right')}</button>
           </div>`;
         }).join('')}
         <div class="card" style="border-style:dashed">
@@ -121,16 +122,16 @@ Views.notes = function (view, params) {
 
     ${tab === 'index' ? `
       <div class="card">
-        <h3>🔗 Automatic Scripture Index</h3>
+        <h3>${Icon('link')} Automatic Scripture Index</h3>
         <p class="small muted">Every scripture referenced anywhere in Gnosis — blessings, meeting notebooks, assemblies, talks, ministry, and Bible study — is collected here automatically. Tap a reference to study it in Gnosis or open it in JW Library.</p>
         <div class="list mt">
-          ${index.length === 0 ? '<div class="empty"><div class="big">🔗</div><p>No scriptures indexed yet. Write a note mentioning a scripture (e.g. “Isaiah 41:10”) and it will appear here.</p></div>' : index.map((entry) => `
+          ${index.length === 0 ? '<div class="empty"><div class="big">' + Icon('link') + '</div><p>No scriptures indexed yet. Write a note mentioning a scripture (e.g. “Isaiah 41:10”) and it will appear here.</p></div>' : index.map((entry) => `
             <div class="card" style="padding:14px;background:var(--bg-soft);box-shadow:none">
               <div class="row space-between">
-                <strong>📖 ${esc(entry.ref.label)}</strong>
+                <strong>${Icon('book-open')} ${esc(entry.ref.label)}</strong>
                 <span class="row">
                   <a class="btn secondary small" href="#/bible/${encodeURIComponent(entry.ref.label)}">Study in Gnosis</a>
-                  <a class="btn secondary small" href="${Scripture.jwFinderUrl(entry.ref)}" target="_blank" rel="noopener">JW Library ↗</a>
+                  <a class="btn secondary small" href="${Scripture.jwFinderUrl(entry.ref)}" target="_blank" rel="noopener">JW Library ${Icon('external')}</a>
                 </span>
               </div>
               <div class="small muted" style="margin-top:6px">Used in ${entry.items.length} place${entry.items.length === 1 ? '' : 's'}:</div>
@@ -144,9 +145,9 @@ Views.notes = function (view, params) {
 
     ${tab === 'favs' ? `
       <div class="list">
-        ${favNotes.length === 0 ? '<div class="empty card"><div class="big">★</div><p>No favourite notes yet. Star a note in the editor to pin it here.</p></div>' : favNotes.map((n) => `
+        ${favNotes.length === 0 ? '<div class="empty card"><div class="big">' + Icon('star') + '</div><p>No favourite notes yet. Star a note in the editor to pin it here.</p></div>' : favNotes.map((n) => `
           <div class="list-item" data-open="${n.id}">
-            <span class="li-title">★ ${esc(n.title || 'Untitled note')}</span>
+            <span class="li-title">${Icon('star')} ${esc(n.title || 'Untitled note')}</span>
             <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)} · ${esc((db.notebooks.find((b) => b.id === n.notebook) || {}).name || '')}</div>
             <div class="small muted" style="margin-top:5px">${esc((n.body || '').slice(0, 150))}</div>
           </div>`).join('')}
@@ -155,11 +156,11 @@ Views.notes = function (view, params) {
 
     ${tab === 'recordings' ? `
       <div class="list">
-        ${recordings.length === 0 ? '<div class="empty card"><div class="big">🎙</div><p>No offline recordings yet. Record a voice memo from any meeting, event, talk, or song editor — it stays on this device.</p></div>' : recordings.map((r, i) => `
+        ${recordings.length === 0 ? '<div class="empty card"><div class="big">' + Icon('mic') + '</div><p>No offline recordings yet. Record a voice memo from any meeting, event, talk, or song editor — it stays on this device.</p></div>' : recordings.map((r, i) => `
           <div class="list-item" data-rec-route="${r.route}">
             <div class="row space-between">
               <span class="li-title">${esc(r.label)}</span>
-              <button class="btn secondary small" data-rec-play="${i}">▶ Play offline</button>
+              <button class="btn secondary small" data-rec-play="${i}">${Icon('play')} Play offline</button>
             </div>
             <div class="li-meta">Saved in this device’s offline audio store · tap the card to open its notebook</div>
             <audio data-rec-audio="${i}" controls style="width:100%;margin-top:8px;display:none"></audio>
@@ -226,7 +227,7 @@ Views.notes = function (view, params) {
       const created = Store.insert('notebooks', { name: name.trim(), color });
       if (created) view.dataset.nb = created.id;
       Views.notes(view, []);
-      toast('Notebook created ✓');
+      toast('Notebook created');
     }
   }
   const nbNew = view.querySelector('#nb-new');
@@ -242,7 +243,7 @@ Views.noteEditor = function (view, note) {
     <div class="card form-card editor">
       <div class="row space-between">
         <h1 class="page-title" style="font-size:22px">${note ? 'Edit study note' : 'New study note'}</h1>
-        <button class="star ${n.favorite ? 'on' : ''}" id="n-fav" title="Favourite">★</button>
+        <button class="star ${n.favorite ? 'on' : ''}" id="n-fav" title="Favourite">${Icon('star')}</button>
       </div>
       <label>Title</label><input type="text" id="n-title" value="${esc(n.title)}" placeholder="e.g. Gems from Proverbs 3">
       <div class="grid grid-2" style="gap:10px">
@@ -251,14 +252,14 @@ Views.noteEditor = function (view, note) {
       </div>
       <div class="row space-between" style="margin-top:12px">
         <label style="margin:0">Notes</label>
-        <button type="button" class="btn secondary small" id="n-dict">🎙 Dictate</button>
+        <button type="button" class="btn secondary small" id="n-dict">${Icon('mic')} Dictate</button>
       </div>
       <textarea id="n-body" style="margin-top:6px" placeholder="Write your research, points, and cross-references…">${esc(n.body)}</textarea>
       <div id="n-detected" class="mt"></div>
       <div id="n-audio" class="mt"></div>
       <div class="row mt">
-        <button class="btn" id="n-save">💾 Save &amp; close</button>
-        <a class="btn secondary" href="#/notes">← Back to library</a>
+        <button class="btn" id="n-save">${Icon('save')} Save &amp; close</button>
+        <a class="btn secondary" href="#/notes">${Icon('arrow-left')} Back to library</a>
         ${note ? '<button class="btn danger" id="n-del">Delete</button>' : ''}
       </div>
       <p class="small muted" id="n-autosave-status">Autosaves locally as you type.</p>
@@ -290,7 +291,7 @@ Views.noteEditor = function (view, note) {
       if (!view.querySelector('#n-title')) return;
       refreshRefs();
       const st = view.querySelector('#n-autosave-status');
-      if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' ✓';
+      if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
     }, 400);
   }));
   view.querySelector('#n-fav').addEventListener('click', (e) => { fav = !fav; e.target.classList.toggle('on', fav); save(); });
@@ -299,7 +300,7 @@ Views.noteEditor = function (view, note) {
     const body = view.querySelector('#n-body').value.trim();
     if (!title && !body && !audioFileId) { toast('Write a title or note body first'); return; }
     save();
-    toast('Note saved ✓');
+    toast('Note saved');
     location.hash = '#/notes';
   });
   const del = view.querySelector('#n-del');
@@ -319,9 +320,9 @@ Views.events = function (view, params) {
   const syncInfo = (Store.get().meta && Store.get().meta.sync) || {};
 
   const TEMPLATES = [
-    { id: 'conv-2026', icon: '🏟', title: '2026 Regional Convention — “Eternal Happiness”', desc: 'Full 3-day digital notebook with sessions, baptism talk, and checklist.' },
-    { id: 'ca-co-2026', icon: '🤝', title: '2026–2027 Circuit Assembly (With Circuit Overseer)', desc: '“Happy Is the One Trusting in Jehovah” (Proverbs 16:20).' },
-    { id: 'ca-br-2026', icon: '🌟', title: '2026–2027 Circuit Assembly (With Branch Representative)', desc: '“Find Exquisite Delight in Jehovah” (Psalm 37:4).' }
+    { id: 'conv-2026', icon: 'calendar', title: '2026 Regional Convention — “Eternal Happiness”', desc: 'Full 3-day digital notebook with sessions, baptism talk, and checklist.' },
+    { id: 'ca-co-2026', icon: 'users', title: '2026–2027 Circuit Assembly (With Circuit Overseer)', desc: '“Happy Is the One Trusting in Jehovah” (Proverbs 16:20).' },
+    { id: 'ca-br-2026', icon: 'sparkles', title: '2026–2027 Circuit Assembly (With Branch Representative)', desc: '“Find Exquisite Delight in Jehovah” (Psalm 37:4).' }
   ];
 
   view.innerHTML = `
@@ -331,25 +332,25 @@ Views.events = function (view, params) {
         <p class="page-sub">Conventions, circuit assemblies, and special meetings — unlocked free, with countdowns, session-by-session notebooks, voice memos, and checklists. No paywall, ever.</p>
       </div>
       <div class="row">
-        <button class="btn secondary" id="sync-btn">🔄 Sync from JW.org</button>
-        <a class="btn" href="#/events/new">📅 New event</a>
+        <button class="btn secondary" id="sync-btn">${Icon('refresh')} Sync from JW.org</button>
+        <a class="btn" href="#/events/new">${Icon('calendar')} New event</a>
       </div>
     </div>
 
     <div class="card mb" style="background:var(--bg-soft)">
       <div class="row space-between">
         <div>
-          <strong>🎁 Free Digital Notebooks — Unlocked</strong>
+          <strong>${Icon('gift')} Free Digital Notebooks — Unlocked</strong>
           <div class="small muted">Tap to instantly create a complete notebook for each event. Everything works offline after creation.</div>
         </div>
       </div>
       <div class="grid grid-3 mt">
         ${TEMPLATES.map((t) => `
           <div class="card" style="padding:14px;background:var(--card);box-shadow:none">
-            <div style="font-size:22px">${t.icon}</div>
+            <div class="quick-tile-ico" style="margin-bottom:8px">${Icon(t.icon)}</div>
             <strong style="display:block;margin:6px 0">${esc(t.title)}</strong>
             <p class="small muted" style="margin:0 0 10px">${esc(t.desc)}</p>
-            <button class="btn small" data-tpl="${t.id}">Unlock Notebook →</button>
+            <button class="btn small" data-tpl="${t.id}">Unlock Notebook ${Icon('chevron-right')}</button>
           </div>`).join('')}
       </div>
     </div>
@@ -357,7 +358,7 @@ Views.events = function (view, params) {
     <div class="card mb" style="background:var(--bg-soft)">
       <div class="row space-between">
         <div>
-          <strong>🌐 JW.org Convention &amp; Assembly Import</strong>
+          <strong>${Icon('globe')} JW.org Convention &amp; Assembly Import</strong>
           <div class="small muted">
             ${syncInfo.lastSync ? `Last sync: ${new Date(syncInfo.lastSync).toLocaleString()} · ${esc(syncInfo.note || '')}` : 'Sync published convention dates from jw.org or paste event details below to keep them cached offline.'}
           </div>
@@ -366,12 +367,12 @@ Views.events = function (view, params) {
       <details class="mt">
         <summary class="small" style="cursor:pointer;font-weight:600;color:var(--accent-deep)">Paste event text from JW.org (offline / CORS fallback)</summary>
         <textarea id="sync-paste" placeholder="Paste convention or assembly dates from jw.org (e.g. 'Ibadan, Nigeria  Aug 14–16, 2026' or '2026 Regional Convention')…" style="min-height:80px;margin-top:8px"></textarea>
-        <button class="btn secondary small mt" id="sync-paste-btn">📥 Import pasted events</button>
+        <button class="btn secondary small mt" id="sync-paste-btn">${Icon('inbox')} Import pasted events</button>
       </details>
     </div>
 
     <div class="list">
-      ${events.length === 0 ? '<div class="empty card"><div class="big">📅</div><p>No events scheduled yet. Unlock a free notebook above or add your own event.</p><a class="btn" href="#/events/new">Add your first event</a></div>' : events.map((e) => {
+      ${events.length === 0 ? '<div class="empty card"><div class="big">' + Icon('calendar') + '</div><p>No events scheduled yet. Unlock a free notebook above or add your own event.</p><a class="btn" href="#/events/new">Add your first event</a></div>' : events.map((e) => {
         const days = Math.round((new Date(e.date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5);
         const done = (e.checklist || []).filter((c) => c.done).length;
         return `<div class="list-item" data-open="${e.id}">
@@ -379,7 +380,7 @@ Views.events = function (view, params) {
             <span class="li-title">${esc(e.title)} ${e.source === 'jw.org' ? '<span class="badge soft-amber">JW.org</span>' : ''}</span>
             <span class="badge ${days < 0 ? '' : days <= 7 ? 'amber' : 'green'} countdown">${days < 0 ? Math.abs(days) + 'd ago' : days === 0 ? 'Today!' : 'in ' + days + 'd'}</span>
           </div>
-          <div class="li-meta">${esc(e.date)}${e.location ? ' · 📍 ' + esc(e.location) : ''}${e.sessions && e.sessions.length ? ' · 📋 ' + e.sessions.length + ' sessions' : ''}${e.checklist && e.checklist.length ? ' · ☑ ' + done + '/' + e.checklist.length + ' checklist' : ''}</div>
+          <div class="li-meta">${esc(e.date)}${e.location ? ' · ' + Icon('map-pin') + ' ' + esc(e.location) : ''}${e.sessions && e.sessions.length ? ' · ' + Icon('clipboard') + ' ' + e.sessions.length + ' sessions' : ''}${e.checklist && e.checklist.length ? ' · ' + Icon('check-square') + ' ' + done + '/' + e.checklist.length + ' checklist' : ''}</div>
         </div>`;
       }).join('')}
     </div>`;
@@ -388,18 +389,18 @@ Views.events = function (view, params) {
   view.querySelectorAll('[data-tpl]').forEach((b) => b.addEventListener('click', () => {
     const created = Store.createEventFromTemplate(b.dataset.tpl);
     if (created) {
-      toast('Notebook unlocked 🎉');
+      toast('Notebook unlocked');
       location.hash = '#/events/' + created.id;
     }
   }));
   const syncBtn = view.querySelector('#sync-btn');
   if (syncBtn) syncBtn.addEventListener('click', async () => {
-    syncBtn.textContent = '⏳ Syncing…';
+    syncBtn.textContent = ' Syncing…';
     syncBtn.disabled = true;
     const res = await Sync.fromJW();
-    syncBtn.textContent = '🔄 Sync from JW.org';
+    syncBtn.textContent = ' Sync from JW.org';
     syncBtn.disabled = false;
-    if (res.added > 0) toast('Imported ' + res.added + ' event(s) from JW.org ✓');
+    if (res.added > 0) toast('Imported' + res.added + ' event(s) from JW.org');
     else if (res.found > 0) toast('Already up to date with JW.org');
     else toast(res.blocked ? 'Browser blocked cross-origin fetch — open the paste box below' : 'No new events found');
     Views.events(view, []);
@@ -409,7 +410,7 @@ Views.events = function (view, params) {
     const t = view.querySelector('#sync-paste').value.trim();
     if (t.length < 10) { toast('Paste JW.org event text first'); return; }
     const res = Sync.fromText(t);
-    toast(res.added > 0 ? 'Imported ' + res.added + ' event(s) ✓' : 'No new dates recognized in that text');
+    toast(res.added > 0 ? 'Imported ' + res.added + ' event(s) ' : 'No new dates recognized in that text');
     Views.events(view, []);
   });
 };
@@ -429,8 +430,8 @@ Views.eventEditor = function (view, ev) {
           <h1 class="page-title" style="font-size:23px;margin-top:6px">${ev ? 'Edit event notebook' : 'New event notebook'}</h1>
         </div>
         <div class="row">
-          <button class="btn secondary small" id="e-print">🖨 Print / Export</button>
-          <a class="btn secondary small" href="#/events">← All events</a>
+          <button class="btn secondary small" id="e-print">${Icon('printer')} Print / Export</button>
+          <a class="btn secondary small" href="#/events">${Icon('arrow-left')} All events</a>
         </div>
       </div>
 
@@ -448,7 +449,7 @@ Views.eventEditor = function (view, ev) {
 
       <hr>
       <div class="row space-between">
-        <h3 style="margin:0">📋 Session-by-Session Notes</h3>
+        <h3 style="margin:0">${Icon('clipboard')} Session-by-Session Notes</h3>
         <button type="button" class="btn secondary small" id="e-add-session">+ Add session</button>
       </div>
       <div id="e-sessions" class="mt">
@@ -457,7 +458,7 @@ Views.eventEditor = function (view, ev) {
             <div class="row" style="gap:8px">
               <input type="text" data-s-day="${i}" value="${esc(s.day || '')}" placeholder="Day (e.g. Friday Morning)" style="flex:1;background:var(--card)">
               <input type="text" data-s-time="${i}" value="${esc(s.time || '')}" placeholder="Time" style="width:92px;background:var(--card)">
-              <button type="button" class="icon-btn-card" data-s-del="${i}" title="Remove session">🗑</button>
+              <button type="button" class="icon-btn-card" data-s-del="${i}" title="Remove session">${Icon('trash')}</button>
             </div>
             <input type="text" data-s-part="${i}" value="${esc(s.part || '')}" placeholder="Session / talk title & speaker" style="margin-top:8px;background:var(--card)">
             <textarea data-s-notes="${i}" placeholder="Key points, scriptures, and personal takeaways…" style="min-height:70px;margin-top:8px;background:var(--card)">${esc(s.notes || '')}</textarea>
@@ -471,11 +472,11 @@ Views.eventEditor = function (view, ev) {
       <label>Preparation checklist</label>
       <div class="row"><input type="text" id="e-cl" placeholder="Add a checklist item…" style="flex:1"><button class="btn secondary" id="e-cl-add">+ Add</button></div>
       <div class="list mt" id="e-cl-list">
-        ${cl.map((c) => `<div class="row" style="gap:8px"><input type="checkbox" data-cl="${c.id}" ${c.done ? 'checked' : ''} style="width:auto"><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-cl-del="${c.id}">🗑</button></div>`).join('')}
+        ${cl.map((c) => `<div class="row" style="gap:8px"><input type="checkbox" data-cl="${c.id}" ${c.done ? 'checked' : ''} style="width:auto"><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-cl-del="${c.id}">${Icon('trash')}</button></div>`).join('')}
       </div>
 
       <div class="row mt">
-        <button class="btn" id="e-save">💾 Save notebook</button>
+        <button class="btn" id="e-save">${Icon('save')} Save notebook</button>
         <a class="btn secondary" href="#/events">All events</a>
         ${ev ? '<button class="btn danger" id="e-del">Delete</button>' : ''}
       </div>
@@ -523,7 +524,7 @@ Views.eventEditor = function (view, ev) {
   bindEditorAutosave(view, '#e-loc', persist, () => {
     refreshDetected();
     const st = view.querySelector('#e-status');
-    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' ✓';
+    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
   });
 
   view.querySelector('#e-add-session').addEventListener('click', () => {
@@ -565,7 +566,7 @@ Views.eventEditor = function (view, ev) {
   view.querySelector('#e-save').addEventListener('click', () => {
     if (!view.querySelector('#e-title').value.trim()) { toast('Enter an event title first'); return; }
     persist();
-    toast('Event notebook saved ✓');
+    toast('Event notebook saved');
     location.hash = '#/events';
   });
   view.querySelector('#e-print').addEventListener('click', () => {
@@ -591,7 +592,7 @@ Views.eventEditor = function (view, ev) {
     a.download = (d.title || 'event-notebook').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-') + '.txt';
     a.click();
     URL.revokeObjectURL(a.href);
-    toast('Notebook exported as text file 🖨');
+    toast('Notebook exported as text file');
   });
   const del = view.querySelector('#e-del');
   if (del) del.addEventListener('click', () => {
@@ -622,25 +623,25 @@ Views.songs = function (view, params) {
       </div>
       <div class="row">
         <button class="btn secondary" id="pl-new">+ Playlist</button>
-        <a class="btn" href="#/songs/new">🎵 Create a Song</a>
+        <a class="btn" href="#/songs/new">${Icon('music')} Create a Song</a>
       </div>
     </div>
 
     <div class="grid grid-3 mb">
       <div class="card" style="padding:14px">
-        <strong>🎼 Create a Song</strong>
+        <strong>${Icon('music')} Create a Song</strong>
         <p class="small muted" style="margin:6px 0">Lyric, chord, and melody songwriter pad with offline audio demos.</p>
-        <a class="btn small" href="#/songs/new">Open songwriter pad →</a>
+        <a class="btn small" href="#/songs/new">Open songwriter pad ${Icon('chevron-right')}</a>
       </div>
       <div class="card" style="padding:14px">
-        <strong>📎 Upload a Song</strong>
+        <strong>${Icon('paperclip')} Upload a Song</strong>
         <p class="small muted" style="margin:6px 0">Attach audio files that play 100% offline on this device.</p>
-        <a class="btn secondary small" href="#/songs/new">Upload audio →</a>
+        <a class="btn secondary small" href="#/songs/new">Upload audio ${Icon('chevron-right')}</a>
       </div>
       <div class="card" style="padding:14px">
-        <strong>🎧 Explore Music</strong>
+        <strong>${Icon('headphones')} Explore Music</strong>
         <p class="small muted" style="margin:6px 0">Browse <em>Sing Out Joyfully</em>, Original Songs, and your own creations by playlist.</p>
-        <a class="btn secondary small" href="https://www.jw.org/en/library/music-songs/" target="_blank" rel="noopener">JW.org Music Library ↗</a>
+        <a class="btn secondary small" href="https://www.jw.org/en/library/music-songs/" target="_blank" rel="noopener">JW.org Music Library ${Icon('external')}</a>
       </div>
     </div>
 
@@ -648,16 +649,16 @@ Views.songs = function (view, params) {
       <input type="text" id="s-search" placeholder="Search songs…" value="${esc(view.dataset.q || '')}" style="max-width:240px">
       <div class="chips">
         <button class="chip ${pl === 'pl-none' ? 'active' : ''}" data-pl="pl-none">All</button>
-        <button class="chip fav ${pl === 'pl-fav' ? 'active' : ''}" data-pl="pl-fav">★ Favourites</button>
+        <button class="chip fav ${pl === 'pl-fav' ? 'active' : ''}" data-pl="pl-fav">${Icon('star')} Favourites</button>
         ${db.playlists.filter((p) => p.id !== 'pl-none' && p.id !== 'pl-fav').map((p) => `<button class="chip ${pl === p.id ? 'active' : ''}" data-pl="${p.id}">${esc(p.name)}</button>`).join('')}
       </div>
     </div>
     <div class="list">
-      ${songs.length === 0 ? '<div class="empty card"><div class="big">🎵</div><p>No songs in this view yet — create a song, store an arrangement idea, lyric sheet, link, or attach an audio file.</p><a class="btn" href="#/songs/new">Create your first song</a></div>' : songs.map((s) => `
+      ${songs.length === 0 ? '<div class="empty card"><div class="big">' + Icon('music') + '</div><p>No songs in this view yet — create a song, store an arrangement idea, lyric sheet, link, or attach an audio file.</p><a class="btn" href="#/songs/new">Create your first song</a></div>' : songs.map((s) => `
         <div class="list-item" data-open="${s.id}">
           <div class="row space-between">
             <span class="li-title">${esc(s.title || 'Untitled song')}${s.artist ? ' — ' + esc(s.artist) : ''}</span>
-            <span>${s.fileId ? '<span class="badge green">🎧 Offline audio</span> ' : ''}<button class="star ${s.favorite ? 'on' : ''}" data-star="${s.id}">★</button></span>
+            <span>${s.fileId ? '<span class="badge green">' + Icon('headphones') + ' Offline audio</span> ' : ''}<button class="star ${s.favorite ? 'on' : ''}" data-star="${s.id}">${Icon('star')}</button></span>
           </div>
           <div class="li-meta"><span class="badge">${esc(s.kind || 'idea')}</span>${s.songNumber ? ' · Song ' + esc(s.songNumber) : ''}${s.tags ? ' · ' + esc(s.tags) : ''} · ${fmtDay(s.createdAt)}</div>
           ${s.idea ? `<div class="small muted" style="margin-top:6px">${esc((s.idea || '').slice(0, 140))}</div>` : ''}
@@ -686,7 +687,7 @@ Views.songs = function (view, params) {
       const created = Store.insert('playlists', { name: name.trim() });
       if (created) view.dataset.pl = created.id;
       Views.songs(view, []);
-      toast('Playlist created ✓');
+      toast('Playlist created');
     }
   });
 };
@@ -700,7 +701,7 @@ Views.songEditor = function (view, song) {
     <div class="card form-card" style="max-width:820px">
       <div class="row space-between">
         <h1 class="page-title" style="font-size:22px">${song ? 'Edit song' : 'Songwriter Pad — Create a Song'}</h1>
-        <button class="star ${s.favorite ? 'on' : ''}" id="s-fav" title="Favourite">★</button>
+        <button class="star ${s.favorite ? 'on' : ''}" id="s-fav" title="Favourite">${Icon('star')}</button>
       </div>
       <div class="grid grid-2" style="gap:10px">
         <div><label>Title</label><input type="text" id="s-title" value="${esc(s.title)}" placeholder="Song or arrangement title"></div>
@@ -708,10 +709,10 @@ Views.songEditor = function (view, song) {
       </div>
       <div class="grid grid-3" style="gap:10px">
         <div><label>Type</label><select id="s-kind">
-          <option value="idea" ${s.kind === 'idea' ? 'selected' : ''}>💡 Idea / Chords</option>
-          <option value="lyrics" ${s.kind === 'lyrics' ? 'selected' : ''}>📝 Lyrics</option>
-          <option value="link" ${s.kind === 'link' ? 'selected' : ''}>🔗 External link</option>
-          <option value="audio" ${s.kind === 'audio' ? 'selected' : ''}>🎧 Offline audio</option>
+          <option value="idea" ${s.kind === 'idea' ? 'selected' : ''}>${Icon('lightbulb')} Idea / Chords</option>
+          <option value="lyrics" ${s.kind === 'lyrics' ? 'selected' : ''}>${Icon('note')} Lyrics</option>
+          <option value="link" ${s.kind === 'link' ? 'selected' : ''}>${Icon('link')} External link</option>
+          <option value="audio" ${s.kind === 'audio' ? 'selected' : ''}>${Icon('headphones')} Offline audio</option>
         </select></div>
         <div><label>Kingdom Song #</label><input type="text" id="s-num" value="${esc(s.songNumber || '')}" placeholder="e.g. 139"></div>
         <div><label>Playlist</label><select id="s-pl">${playlists.map((p) => `<option value="${p.id}" ${s.playlist === p.id ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select></div>
@@ -722,11 +723,11 @@ Views.songEditor = function (view, song) {
       <label>Reference link (optional)</label>
       <div class="row">
         <input type="url" id="s-link" value="${esc(s.link || '')}" placeholder="https://…" style="flex:1">
-        ${s.link ? `<a class="btn secondary small" href="${esc(s.link)}" target="_blank" rel="noopener">↗ Open</a>` : ''}
+        ${s.link ? `<a class="btn secondary small" href="${esc(s.link)}" target="_blank" rel="noopener">${Icon('external')} Open</a>` : ''}
       </div>
       <div id="s-audio" class="mt"></div>
       <div class="row mt">
-        <button class="btn" id="s-save">💾 Save song</button>
+        <button class="btn" id="s-save">${Icon('save')} Save song</button>
         <a class="btn secondary" href="#/songs">All songs</a>
         ${song ? '<button class="btn danger" id="s-del">Delete</button>' : ''}
       </div>
@@ -755,7 +756,7 @@ Views.songEditor = function (view, song) {
     if (!data.title && !data.idea && !data.link && !fileId) { toast('Add a title, lyric, link, or audio file first'); return; }
     if (song) Store.update('songs', song.id, data);
     else Store.insert('songs', data);
-    toast('Song saved ✓');
+    toast('Song saved');
     location.hash = '#/songs';
   });
   const del = view.querySelector('#s-del');
