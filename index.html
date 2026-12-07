@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Joy Lab</title>
+<meta name="description" content="A personal, offline-first life lab: journal, habits, notes, events, songs and talk prep — all stored on your device.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23f7f3ea'/%3E%3Ccircle cx='50' cy='42' r='18' fill='%23e8a33d'/%3E%3Cpath d='M50 52 C50 68 38 76 26 78 C40 80 50 72 50 60 C50 72 60 80 74 78 C62 76 50 68 50 52 Z' fill='%237a9b76'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <span class="brand-sun">☀</span>
+      <span id="brand-name">Gnosis</span>
+    </div>
+    <nav id="nav">
+      <a href="#/home"    data-route="home"    class="nav-link">⌂<span>Home</span></a>
+      <a href="#/journal" data-route="journal" class="nav-link">✎<span>Journal</span></a>
+      <a href="#/habits"  data-route="habits"  class="nav-link">🌱<span>Habits</span></a>
+      <a href="#/notes"   data-route="notes"   class="nav-link">📖<span>Notes</span></a>
+      <a href="#/events"  data-route="events"  class="nav-link">📅<span>Events</span></a>
+      <a href="#/bible"   data-route="bible"   class="nav-link">📜<span>Bible study</span></a>
+      <a href="#/songs"   data-route="songs"   class="nav-link">🎵<span>Songs</span></a>
+      <a href="#/talks"   data-route="talks"   class="nav-link">🎤<span>Talk prep</span></a>
+      <a href="#/settings" data-route="settings" class="nav-link">⚙<span>Settings</span></a>
+    </nav>
+    <div class="sidebar-foot">
+      <button id="search-btn" class="ghost-btn" title="Search (Ctrl/⌘+K)">🔍 Search <kbd>⌘K</kbd></button>
+      <div id="offline-badge" class="offline-badge online">● offline-ready</div>
+    </div>
+  </aside>
+  <div id="main">
+    <header id="topbar">
+      <button id="menu-btn" aria-label="Menu">☰</button>
+      <div id="topbar-title">Home</div>
+      <div class="topbar-right">
+        <span id="offline-badge-m" class="offline-badge online">●</span>
+        <button id="theme-btn" class="icon-btn" title="Toggle theme">🌙</button>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<nav id="tabbar">
+  <a href="#/home"    data-route="home">⌂<span>Home</span></a>
+  <a href="#/journal" data-route="journal">✎<span>Journal</span></a>
+  <a href="#/habits"  data-route="habits">🌱<span>Habits</span></a>
+  <a href="#/notes"   data-route="notes">📖<span>Notes</span></a>
+  <a href="#/events"  data-route="events">📅<span>Events</span></a>
+  <a href="#/songs"   data-route="songs">🎵<span>Songs</span></a>
+  <a href="#/talks"   data-route="talks">🎤<span>Talks</span></a>
+  <a href="#/settings" data-route="settings">⚙<span>More</span></a>
+</nav>
+<div id="modal-root"></div>
+<script src="js/store.js"></script>
+<script src="js/views.js"></script>
+<script src="js/views2.js"></script>
+<script src="js/views3.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
