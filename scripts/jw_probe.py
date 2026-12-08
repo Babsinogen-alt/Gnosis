@@ -1,126 +1,90 @@
 #!/usr/bin/env python3
-"""Temporary diagnostic: download a few public JW.org pages and write a compact
-"skeleton" of each (tags, key attributes, short text) so the sync parser can be written
-against the real markup.  Not part of the app; deleted once the parser exists."""
-import json
+"""Temporary diagnostic, round 2: find the public data endpoints of the events site and
+show the raw markup around the Bible verse text on WOL.  Deleted once the parser exists."""
 import os
+import re
 import sys
 import time
 import urllib.error
 import urllib.request
-from html.parser import HTMLParser
 
-OUT = "/tmp/jwprobe"
+OUT = "/tmp/jwprobe2"
 UA = "GnosisSync/0.1 (+https://github.com/Babsinogen-alt/Gnosis; personal study app; low-volume)"
 
-TARGETS = [
-    ("01-events-robots", "https://events.jw.org/robots.txt"),
-    ("02-events-landing", "https://events.jw.org/en"),
-    ("03-events-learn-more", "https://events.jw.org/en/learn-more"),
-    ("04-events-abidjan", "https://events.jw.org/en/93aab6ad-09c4-409b-b54c-db66aeec14c2"),
-    ("05-events-accra", "https://events.jw.org/en/245a98d0-f6f0-4a41-975c-9c3c6a9d689b"),
-    ("06-wol-robots", "https://wol.jw.org/robots.txt"),
-    ("07-wol-john3", "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/43/3"),
-    ("08-wol-psalm23", "https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/19/23"),
-    ("09-jw-conventions", "https://www.jw.org/en/jehovahs-witnesses/conventions/"),
-    ("10-jw-terms", "https://www.jw.org/en/legal/terms-of-use/"),
-    ("11-hub-meetings", "https://hub.jw.org/meetings/en"),
-]
 
-KEEP_ATTRS = ("class", "id", "href", "src", "type", "name", "content", "property", "rel", "lang", "hreflang", "title", "alt", "datetime", "data-id", "data-url", "data-href", "data-testid", "itemprop", "itemtype", "role")
-
-
-def attr_str(attrs):
-    parts = []
-    for k, v in attrs:
-        if k in KEEP_ATTRS or k.startswith("data-") or k.startswith("aria-"):
-            v = " ".join((v or "").split())
-            parts.append(f'{k}="{v[:160]}"')
-    return (" " + " ".join(parts)) if parts else ""
-
-
-class Skeleton(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.out = []
-        self.skip_depth = 0
-        self.skip_tag = None
-        self.buf = []
-        self.scripts = []
-
-    def handle_starttag(self, tag, attrs):
-        if self.skip_depth:
-            if tag == self.skip_tag:
-                self.skip_depth += 1
-            return
-        if tag in ("script", "style", "svg", "noscript", "template"):
-            a = dict(attrs)
-            if tag == "script":
-                if a.get("src"):
-                    self.scripts.append(a["src"])
-                self.out.append("<script" + attr_str(attrs) + ">")
-            self.skip_depth = 1
-            self.skip_tag = tag
-            self.buf = []
-            return
-        self.out.append("<" + tag + attr_str(attrs) + ">")
-
-    def handle_endtag(self, tag):
-        if self.skip_depth:
-            if tag == self.skip_tag:
-                self.skip_depth -= 1
-                if self.skip_depth == 0 and tag == "script":
-                    s = "".join(self.buf).strip()
-                    if s and (s.startswith("{") or s.startswith("[") or "window." in s[:200] or "__" in s[:400]):
-                        self.out.append("/*INLINE SCRIPT " + str(len(s)) + " chars*/ " + s[:24000])
-            return
-        self.out.append("</" + tag + ">")
-
-    def handle_data(self, data):
-        if self.skip_depth:
-            if self.skip_tag == "script":
-                self.buf.append(data)
-            return
-        t = " ".join(data.split())
-        if t:
-            self.out.append(t[:400])
-
-
-def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", "Accept-Language": "en"})
+def fetch(url, accept="*/*"):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Language": "en"})
     try:
-        with urllib.request.urlopen(req, timeout=40) as resp:
-            return {"status": resp.status, "final_url": resp.geturl(), "headers": dict(resp.headers.items()), "body": resp.read()}
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return resp.status, resp.geturl(), resp.headers.get("Content-Type", ""), resp.read().decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
-        return {"status": e.code, "final_url": e.geturl(), "headers": dict(e.headers.items()), "body": e.read()}
+        return e.code, e.geturl(), e.headers.get("Content-Type", ""), e.read().decode("utf-8", "replace")
     except Exception as e:  # noqa: BLE001
-        return {"status": 0, "final_url": url, "headers": {}, "body": str(e).encode()}
+        return 0, url, "", str(e)
+
+
+def write(name, text):
+    with open(os.path.join(OUT, name + ".txt"), "w", encoding="utf-8") as f:
+        f.write(text)
+    print(name, len(text), flush=True)
+
+
+def strings_of(js, patterns, limit=50000):
+    out = []
+    seen = set()
+    for m in re.finditer(r"""["'`]([^"'`\\\n]{4,240})["'`]""", js):
+        s = m.group(1)
+        if s in seen:
+            continue
+        if any(re.search(p, s, re.I) for p in patterns):
+            seen.add(s)
+            out.append(s)
+    return out[:limit]
 
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    for name, url in TARGETS:
-        res = fetch(url)
-        ctype = res["headers"].get("Content-Type", "")
-        body = res["body"].decode("utf-8", "replace")
-        head = ["URL: " + url, "FINAL: " + res["final_url"], "STATUS: " + str(res["status"]), "CONTENT-TYPE: " + ctype]
-        for h in ("Content-Security-Policy", "X-Robots-Tag", "Cache-Control", "Access-Control-Allow-Origin", "Server", "Location"):
-            if h in res["headers"]:
-                head.append(h + ": " + res["headers"][h])
-        head.append("BYTES: " + str(len(res["body"])))
-        if "html" in ctype.lower():
-            sk = Skeleton()
-            sk.feed(body)
-            head.append("SCRIPT SRC: " + json.dumps(sk.scripts))
-            text = "\n".join(head) + "\n\n" + "".join(
-                (("\n" + x) if x.startswith("<") else (" " + x)) for x in sk.out
-            )
-        else:
-            text = "\n".join(head) + "\n\n" + body[:60000]
-        with open(os.path.join(OUT, name + ".txt"), "w", encoding="utf-8") as f:
-            f.write(text)
-        print(name, res["status"], res["final_url"], len(text), flush=True)
-        time.sleep(1.5)
+
+    # --- A. events site: where does the browser get the convention list from? ---
+    for name, url in [
+        ("a-main", "https://events.jw.org/main-V4SWB4JI.js"),
+        ("a-chunk-L37IFK2X", "https://events.jw.org/chunk-L37IFK2X.js"),
+        ("a-chunk-5YT2YRMY", "https://events.jw.org/chunk-5YT2YRMY.js"),
+        ("a-chunk-QFAMMMSK", "https://events.jw.org/chunk-QFAMMMSK.js"),
+        ("a-chunk-KMGPVU4O", "https://events.jw.org/chunk-KMGPVU4O.js"),
+        ("a-chunk-R2WMRDAU", "https://events.jw.org/chunk-R2WMRDAU.js"),
+        ("a-chunk-EXXYYQ3I", "https://events.jw.org/chunk-EXXYYQ3I.js"),
+        ("a-chunk-W7SGVL2K", "https://events.jw.org/chunk-W7SGVL2K.js"),
+    ]:
+        st, final, ct, body = fetch(url)
+        hits = strings_of(body, [r"/api", r"https?://", r"graphql", r"\.json", r"convention", r"event(s)?/", r"jw-api", r"hub\.jw", r"locale", r"accept-language", r"x-", r"token", r"client", r"version"])
+        write(name, "URL %s\nSTATUS %s\nTYPE %s\nBYTES %d\n\n" % (final, st, ct, len(body)) + "\n".join(hits))
+        time.sleep(1.0)
+
+    # --- B. WOL: raw markup around the verse text ---
+    st, final, ct, html = fetch("https://wol.jw.org/en/wol/b/r1/lp-e/nwtsty/43/3")
+    rep = ["URL %s STATUS %s BYTES %d" % (final, st, len(html))]
+    for needle in ["For God loved", "There was a man", 'id="v43-3-16"', 'data-key="43-3-16"', "verseNum", 'class="pGroup"', 'class="document"', "nwtsty"]:
+        idxs = [m.start() for m in re.finditer(re.escape(needle), html)]
+        rep.append("NEEDLE %r -> %s" % (needle, idxs[:6]))
+    pos = html.find("There was a man")
+    if pos < 0:
+        pos = html.find("For God loved")
+    if pos >= 0:
+        rep.append("\n--- RAW around first verse text ---\n" + html[max(0, pos - 3500): pos + 9000])
+    pos2 = html.find("For God loved")
+    if pos2 >= 0:
+        rep.append("\n--- RAW around John 3:16 ---\n" + html[max(0, pos2 - 1500): pos2 + 6000])
+    classes = sorted(set(re.findall(r'class="([^"]{1,120})"', html)))
+    rep.append("\n--- ALL CLASS VALUES ---\n" + "\n".join(classes))
+    write("b-wol-john3", "\n".join(rep))
+
+    # --- C. legal notices endpoint used by jw.org ---
+    st, final, ct, js = fetch("https://www.jw.org/assets/ct/4db3d172c6/legal-notices-client.umd.js")
+    hits = strings_of(js, [r"https?://", r"/api", r"legal", r"terms", r"privacy", r"cookie", r"\.json", r"lang", r"docid", r"notice"])
+    write("c-legal-client", "URL %s\nSTATUS %s\nBYTES %d\n\n" % (final, st, len(js)) + "\n".join(hits))
+
+    return 0
 
 
 if __name__ == "__main__":

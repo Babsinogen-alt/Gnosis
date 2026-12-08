@@ -25,7 +25,7 @@ jobs:
         with:
           script: |
             const fs = require('fs');
-            const dir = '/tmp/jwprobe';
+            const dir = '/tmp/jwprobe2';
             const files = fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort();
             for (const f of files) {
               const text = fs.readFileSync(dir + '/' + f, 'utf8');
@@ -33,7 +33,7 @@ jobs:
                 await github.rest.checks.create({
                   owner: context.repo.owner,
                   repo: context.repo.repo,
-                  name: 'probe ' + f.replace('.txt', '') + (i ? ' (part 2)' : ''),
+                  name: 'probe2 ' + f.replace('.txt', '') + (i ? ' (part 2)' : ''),
                   head_sha: context.payload.pull_request ? context.payload.pull_request.head.sha : context.sha,
                   status: 'completed',
                   conclusion: 'success',
