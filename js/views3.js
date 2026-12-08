@@ -3,10 +3,10 @@
 /* Main colours offered in Settings, under Appearance (the CSS lives in the colour system at the end of styles.css).
    The app uses only cream, warm gold, yellow, terracotta and light green; this picks which of them leads. */
 const PALETTES = [
-  { id: 'terra', name: 'Terracotta', note: 'Warm clay', swatch: '#B8542E' },
+  { id: 'terra', name: 'Terracotta', note: 'Warm clay', swatch: '#8B3B1A' },
   { id: 'gold', name: 'Warm gold', note: 'Soft honey', swatch: '#C8962E' },
   { id: 'yellow', name: 'Yellow', note: 'Sunflower', swatch: '#F2C230' },
-  { id: 'green', name: 'Light green', note: 'Fresh leaf', swatch: '#A8D59B' }
+  { id: 'green', name: 'Green', note: 'Fresh leaf', swatch: '#5C7A48' }
 ];
 
 /* ================= TALK PREP ================= */
@@ -45,7 +45,7 @@ Views.talks = function (view, params) {
     </div>
     <div class="list">
       ${talks.length === 0 ? '<div class="empty card"><div class="big">' + Icon('mic') + '</div><p>No talks or student assignments yet.</p><a class="btn" href="#/talks/new">Prepare your first assignment</a></div>' : talks.map((t) => `
-        <div class="list-item" data-open="${t.id}">
+        <div class="list-item" data-open="${t.id}" data-ico="mic" data-tile="lav">
           <div class="row space-between">
             <span class="li-title">${esc(t.title || 'Untitled assignment')}</span>
             <span class="badge ${t.status === 'ready' ? 'green' : t.status === 'in progress' ? 'amber' : ''}">${esc(t.status || 'draft')}</span>
@@ -93,10 +93,20 @@ Views.talkEditor = function (view, talk) {
   }
 
   view.innerHTML = `
-    <div class="card form-card" style="max-width:860px">
-      <div class="row space-between">
-        <h1 class="page-title" style="font-size:22px">${talk ? 'Edit assignment prep' : 'New talk / student assignment'}</h1>
-        <select id="t-status" style="width:auto">
+    <a class="back-link" href="#/talks">${Icon('arrow-left')} Talk Prep</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${talk ? 'Edit assignment prep' : 'New assignment'}</h1>
+        <p class="page-sub">Details, a timed outline, then rehearsal on the stage timer.</p>
+      </div>
+    </div>
+    <div class="card form-card" data-editor style="max-width:860px">
+      <div class="wizard-steps" id="t-steps" aria-label="Assignment steps">
+        <div class="wizard-step"></div><div class="wizard-step"></div><div class="wizard-step"></div>
+      </div>
+      <div class="row space-between" style="margin-top:12px">
+        <span class="small muted" id="t-step-label">Step 1 of 3 — Details</span>
+        <select id="t-status" style="width:auto" aria-label="Status">
           ${['draft', 'in progress', 'ready'].map((s) => `<option value="${s}" ${t.status === s ? 'selected' : ''}>${s}</option>`).join('')}
         </select>
       </div>
@@ -250,6 +260,21 @@ Views.talkEditor = function (view, talk) {
     if (i >= 0) cl.splice(i, 1);
     rerender();
   }));
+
+  /* the three dots show how far the assignment has come: details, outline, rehearsal */
+  const paintSteps = () => {
+    const steps = Array.from(view.querySelectorAll('#t-steps .wizard-step'));
+    if (!steps.length) return;
+    const hasTitle = !!view.querySelector('#t-title').value.trim();
+    const hasOutline = Array.from(view.querySelectorAll('[data-o-points]')).some((x) => x.value.trim());
+    const step = !hasTitle ? 0 : !hasOutline ? 1 : 2;
+    steps.forEach((el, i) => { el.classList.toggle('on', i <= step); el.classList.toggle('cur', i === step); });
+    const lbl = view.querySelector('#t-step-label');
+    if (lbl) lbl.textContent = 'Step ' + (step + 1) + ' of 3 — ' + ['Details', 'Outline', 'Rehearsal'][step];
+  };
+  const editorCard = view.querySelector('[data-editor]');
+  if (editorCard) editorCard.addEventListener('input', paintSteps);
+  paintSteps();
 
   /* rehearsal stage timer with overtime warning */
   let secs = 0;

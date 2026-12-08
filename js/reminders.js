@@ -556,8 +556,14 @@ function reminderEditor(view, r, draft) {
   const date = when.slice(0, 10);
   const time = when.slice(11, 16);
   view.innerHTML = `
+    <a class="back-link" href="#/reminders">${Icon('arrow-left')} Reminders</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${r ? 'Edit reminder' : 'New reminder'}</h1>
+        <p class="page-sub">Gnosis alerts you while it is open — add important ones to your calendar for alerts when it is closed.</p>
+      </div>
+    </div>
     <div class="card form-card">
-      <h1 class="page-title" style="font-size:22px">${r ? 'Edit reminder' : 'New reminder'}</h1>
       <label>What should Gnosis remind you about?</label>
       <input type="text" id="r-title" value="${esc(base.title || '')}" placeholder="e.g. Prepare Midweek Meeting notes">
       <div class="form-row">

@@ -1,6 +1,6 @@
 /* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
-  const VERSION = '2.5';
+  const VERSION = '2.6';
   const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
@@ -34,7 +34,7 @@ const App = (() => {
   };
   /* the main colour: terracotta (default), warm gold, yellow or light green */
   const PALETTES = ['terra', 'gold', 'yellow', 'green'];
-  const THEME_COLORS = { light: '#FBF4E3', dark: '#2A170E' };
+  const THEME_COLORS = { light: '#FDFAF5', dark: '#17120E' };
   let deferredInstallPrompt = null;
   let hiddenAt = 0;
   let reloadOnUpdate = false;
@@ -67,6 +67,8 @@ const App = (() => {
     const appName = m.appName || 'Gnosis';
     const bn = document.getElementById('brand-name');
     if (bn) bn.textContent = appName;
+    const tn = document.getElementById('topbar-name');
+    if (tn) tn.textContent = appName;
     document.title = appName + ' — Offline Study & Life Lab';
     const lockBtn = document.getElementById('lock-btn');
     if (lockBtn) {
@@ -137,7 +139,7 @@ const App = (() => {
     const name = raw === 'notes' ? 'notebook' : raw; // #/notes/… is the older address for the Notebook
     const params = parts.slice(1);
     const v = view();
-    ['q', 'cat', 'fav', 'sel', 'pl', 'ym', 'freq', 'rdone'].forEach((k) => { v.dataset[k] = ''; });
+    ['q', 'cat', 'fav', 'sel', 'pl', 'ym', 'freq', 'rdone', 'mwtab'].forEach((k) => { v.dataset[k] = ''; });
     v.dataset.libtab = '';
 
     if (Views[name]) Views[name](v, params);
@@ -300,10 +302,11 @@ const App = (() => {
             <button class="icon-btn" id="wn-close" aria-label="Close">${Icon('x')}</button>
           </div>
           <div class="modal-results whatsnew">
-            <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman throughout</strong><span>Every page, button, form, menu and print-out is now set in Times New Roman, with a matching bundled font on devices that do not have it.</span></div></div>
-            <div class="wn-item">${Icon('sliders')}<div><strong>Clearer and easier to tap</strong><span>Small labels are darker and no text is below 12px, the sidebar scrolls on short windows, and every button, chip and link is a comfortable size to tap.</span></div></div>
-            <div class="wn-item">${Icon('moon')}<div><strong>Dark mode polish</strong><span>Drop-down lists, date pickers and scrollbars now follow the dark theme.</span></div></div>
-            <div class="wn-item">${Icon('check')}<div><strong>Still your five colours</strong><span>Cream, warm gold, yellow, terracotta and light green — nothing else.</span></div></div>
+            <div class="wn-item">${Icon('sparkles')}<div><strong>A calmer, more refined design</strong><span>Cream pages, white cards with warm hairlines, one terracotta accent, soft pastel icon tiles and photographs.</span></div></div>
+            <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman for writing, Inter for controls</strong><span>Titles and anything you write stay in Times New Roman. Buttons, labels, tabs and menus now use Inter, bundled so it works offline.</span></div></div>
+            <div class="wn-item">${Icon('play')}<div><strong>Continue where you left off</strong><span>Home opens with a photo carousel of your current study, quick actions, and this week’s meetings counted down.</span></div></div>
+            <div class="wn-item">${Icon('gem')}<div><strong>Spiritual Gems, reorganised</strong><span>The Midweek notebook is now tabbed, with week arrows, bookmarkable gems and a reflection question for each one.</span></div></div>
+            <div class="wn-item">${Icon('moon')}<div><strong>Dark mode polish</strong><span>Drop-down lists, date pickers and scrollbars follow the dark theme.</span></div></div>
           </div>
           <div class="modal-foot">
             <span class="spacer"></span>

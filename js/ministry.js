@@ -155,7 +155,7 @@ Views.ministry = function (view, params) {
           </div>
           <div class="list mt">
             ${studies.length === 0 ? '<p class="muted small">No Bible studies added yet. Praying with you as you plant and water seeds! (1 Cor. 3:6)</p>' : studies.map((p) => `
-              <div class="list-item" data-open-p="${p.id}">
+              <div class="list-item" data-open-p="${p.id}" data-ico="user">
                 <div class="row space-between">
                   <span class="li-title">${esc(p.name)}</span>
                   <span class="badge green">${esc(p.lesson || 'Bible Study')}</span>
@@ -173,7 +173,7 @@ Views.ministry = function (view, params) {
           </div>
           <div class="list mt">
             ${rvs.length === 0 ? '<p class="muted small">Record interested ones here so you never forget a promised return visit or follow-up question.</p>' : rvs.map((p) => `
-              <div class="list-item" data-open-p="${p.id}">
+              <div class="list-item" data-open-p="${p.id}" data-ico="user">
                 <div class="row space-between">
                   <span class="li-title">${esc(p.name)}</span>
                   ${p.nextVisit ? `<span class="badge soft-amber">Next: ${esc(p.nextVisit)}</span>` : '<span class="badge">Return Visit</span>'}
@@ -332,12 +332,14 @@ Views.personEditor = function (view, person) {
   };
 
   view.innerHTML = `
-    <div class="card form-card">
-      <div class="row space-between">
-        <h1 class="page-title" style="font-size:22px">${person ? 'Edit Interested Person / Student' : 'New Return Visit / Bible Study'}</h1>
-        <a class="btn secondary small" href="#/ministry/people">${Icon('arrow-left')} Back</a>
+    <a class="back-link" href="#/ministry/people">${Icon('arrow-left')} Return Visits &amp; Studies</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${person ? 'Edit Interested Person' : 'New Return Visit / Bible Study'}</h1>
+        <p class="page-sub">Stored strictly on your own device — never uploaded anywhere.</p>
       </div>
-      <p class="small muted">Stored strictly on your own device — never uploaded anywhere.</p>
+    </div>
+    <div class="card form-card">
 
       <div class="grid grid-2" style="gap:10px">
         <div><label>Name / Initials</label><input type="text" id="mp-name" value="${esc(p.name)}" placeholder="e.g. Mr. Tunde O."></div>

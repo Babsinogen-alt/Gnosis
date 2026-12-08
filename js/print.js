@@ -44,10 +44,12 @@ const Print = (() => {
   function midweek(view) {
     const gems = Array.from(view.querySelectorAll('[data-gem-ref]')).map((r, i) => {
       const t = view.querySelector(`[data-gem-txt="${i}"]`);
-      return { ref: r.value.trim(), insight: t ? t.value.trim() : '' };
-    }).filter((g) => g.ref || g.insight);
+      const ti = view.querySelector(`[data-gem-title="${i}"]`);
+      const q = view.querySelector(`[data-gem-q="${i}"]`);
+      return { ref: r.value.trim(), title: ti ? ti.value.trim() : '', insight: t ? t.value.trim() : '', question: q ? q.value.trim() : '' };
+    }).filter((g) => g.ref || g.insight || g.title);
     const gemsHtml = gems.length
-      ? `<section class="print-section"><div class="print-label">Spiritual Gems</div><table><tr><th>Scripture</th><th>Insight</th></tr>${gems.map((g) => `<tr><td style="white-space:nowrap">${escHtml(g.ref)}</td><td>${escHtml(g.insight)}</td></tr>`).join('')}</table></section>`
+      ? `<section class="print-section"><div class="print-label">Spiritual Gems</div><table><tr><th>Scripture</th><th>Insight</th></tr>${gems.map((g) => `<tr><td style="white-space:nowrap">${escHtml(g.ref)}</td><td>${g.title ? `<strong>${escHtml(g.title)}</strong><br>` : ''}${escHtml(g.insight)}${g.question ? `<br><em>Reflection:</em> ${escHtml(g.question)}` : ''}</td></tr>`).join('')}</table></section>`
       : '';
     page('Midweek Meeting Notes',
       join([selectedText(view, '#mw-week'), val(view, '#mw-reading') ? 'Bible reading: ' + val(view, '#mw-reading') : '', val(view, '#mw-songs') ? 'Songs: ' + val(view, '#mw-songs') : '', 'Printed ' + dateLine()]),

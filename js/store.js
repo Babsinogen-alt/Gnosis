@@ -15,7 +15,7 @@ const SafeSession = (() => {
    Listeners live on the editor card — not on #view — so they are discarded when the view re-renders,
    and the follow-up is skipped when the editor is no longer on screen. */
 function bindEditorAutosave(view, markerSelector, saveNow, afterSave) {
-  const card = view.firstElementChild;
+  const card = view.querySelector('[data-editor]') || view.firstElementChild;
   if (!card) return;
   let timer;
   card.addEventListener('input', () => {
@@ -104,7 +104,7 @@ const Store = (() => {
       reviews: [],   // {id, createdAt, weekStart, wins, lessons, next}
       trash: [],     // {id, col, item, deletedAt} — deleted items stay recoverable for 30 days
       meetings: {
-        midweek: [], // {id, weekStart, bibleReading, songOpen, treasuresNotes, gems:[{id,ref,insight}], ministryNotes, livingNotes, cbsNotes, audioFileId, updatedAt}
+        midweek: [], // {id, weekStart, bibleReading, songOpen, treasuresNotes, gems:[{id,ref,title,insight,question,source,fav}], ministryNotes, livingNotes, cbsNotes, audioFileId, updatedAt}
         weekend: [], // {id, weekStart, speaker, congregation, talkTitle, talkThemeScripture, publicTalkNotes, wtTitle, wtThemeScripture, wtParagraphs:[{id,para,note}], wtReviewNotes, audioFileId, updatedAt}
         family: []   // {id, createdAt, date, topic, scriptures, notes, nextIdea, done}
       },
@@ -602,9 +602,9 @@ const Store = (() => {
         songOpen: 'Song 64',
         treasuresNotes: '“Take All My Words Into Your Heart” (Ezekiel 3:10): Before we can touch the hearts of others in the ministry or from the platform, Jehovah’s Word must first shape our own inner thoughts and affections.',
         gems: [
-          { id: uid(), ref: 'Ezekiel 3:3', insight: 'Even weighty messages from Jehovah taste sweet like honey when we treasure our privilege of representing Him.' },
-          { id: uid(), ref: 'Ezekiel 3:8, 9', insight: 'Jehovah makes our determination harder than flint so apathy or opposition never steals our peace.' },
-          { id: uid(), ref: 'Ezekiel 3:17-19', insight: 'Faithfulness — not how people choose to respond — measures our success as watchmen.' }
+          { id: uid(), ref: 'Ezekiel 3:3', title: 'Jehovah’s words taste sweet', insight: 'Even weighty messages from Jehovah taste sweet like honey when we treasure our privilege of representing Him. The scroll was “sweet as honey” in Ezekiel’s mouth because it came from the One who loves him.', question: 'How can I treasure the privilege of representing Jehovah this week?', source: 'Treasures from God’s Word', fav: true },
+          { id: uid(), ref: 'Ezekiel 3:8, 9', title: 'Determination harder than flint', insight: 'Jehovah makes our determination harder than flint so apathy or opposition never steals our peace.', question: 'What could dull my determination, and how will I guard against it?', source: 'Treasures from God’s Word' },
+          { id: uid(), ref: 'Ezekiel 3:17-19', title: 'Faithfulness measures our success', insight: 'Faithfulness — not how people choose to respond — measures our success as watchmen. Ezekiel was accountable for warning, not for the outcome.', question: 'How can I be a faithful watchman in my family and congregation?', source: 'Treasures from God’s Word' }
         ],
         ministryNotes: 'Start Conversations: Pause warmly after asking a viewpoint question; let the householder express what weighs on their family.',
         livingNotes: 'Local Needs: Checking in on infirm ones in our field service group with a quick call or scripture card.',

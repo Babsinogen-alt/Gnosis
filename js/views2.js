@@ -97,7 +97,7 @@ Views.notebook = function (view, params) {
           </div>
           <div class="list">
             ${items.length ? items.map((n) => `
-              <button class="list-item note-item ${n.id === selId ? 'active' : ''}" data-open="${n.id}">
+              <button class="list-item note-item ${n.id === selId ? 'active' : ''}" data-open="${n.id}" data-ico="${esc(section.icon)}" data-tile="sand">
                 <span class="li-title">${n.pinned ? Icon('pin') + ' ' : ''}${n.favorite ? Icon('star') + ' ' : ''}${esc(n.title || 'Untitled')}</span>
                 <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)}${n.source ? ' · ' + esc(n.source) : ''}${n.status ? ' · ' + esc((FINDING_STATUS.find((x) => x[0] === n.status) || ['', ''])[1]) : ''}${nbTags(n) ? ' · ' + esc(nbTags(n)) : ''}${n.audioFileId ? ' · ' + Icon('mic') : ''}</div>
               </button>`).join('') : `<div class="empty"><div class="big">${Icon(section.icon)}</div><p>${q || favOnly ? 'Nothing matches this filter.' : 'Nothing here yet.'}</p>${q || favOnly ? '' : `<a class="btn small" href="#/notebook/${section.id}/new">Add your first ${nbSingular(section.id)}</a>`}</div>`}
@@ -111,7 +111,7 @@ Views.notebook = function (view, params) {
               <a class="btn small" href="#/notebook/entry/${preview.id}">${Icon('edit')} Edit</a>
             </div>
             <div class="small muted" style="margin:6px 0 14px">Updated ${fmtDate(preview.updatedAt || preview.createdAt)}${preview.scripture ? ' · ' + esc(preview.scripture) : ''}${preview.source ? ' · From: ' + esc(preview.source) : ''}</div>
-            <div style="white-space:pre-wrap;line-height:1.65">${Scripture.linkify(preview.body || 'No content yet.')}</div>
+            <div class="nb-body">${Scripture.linkify(preview.body || 'No content yet.')}</div>
             ${preview.evidence ? `<div class="nb-extra"><span class="nb-extra-label">Evidence</span><div>${Scripture.linkify(preview.evidence)}</div></div>` : ''}
             ${preview.application ? `<div class="nb-extra"><span class="nb-extra-label">How I will use it</span><div>${Scripture.linkify(preview.application)}</div></div>` : ''}
           ` : `<div class="empty"><div class="big">${Icon('edit')}</div><p>Select an entry to read it, or start a new one.</p></div>`}
@@ -143,8 +143,8 @@ Views.notebook = function (view, params) {
     ${util === 'favs' ? `
       <div class="list">
         ${favNotes.length === 0 ? '<div class="empty card"><div class="big">' + Icon('star') + '</div><p>No favourites yet. Star an entry in the editor to pin it here.</p></div>' : favNotes.map((n) => `
-          <div class="list-item" data-open="${n.id}">
-            <span class="li-title">${Icon('star')} ${esc(n.title || 'Untitled')}</span>
+          <div class="list-item" data-open="${n.id}" data-ico="star" data-tile="peach">
+            <span class="li-title">${esc(n.title || 'Untitled')}</span>
             <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)} · ${esc((Store.section(n.section) || {}).name || '')}</div>
             <div class="small muted" style="margin-top:5px">${esc((n.body || '').slice(0, 150))}</div>
           </div>`).join('')}
@@ -271,9 +271,16 @@ Views.entryEditor = function (view, sectionId, note) {
   };
 
   view.innerHTML = `
-    <div class="card form-card editor">
+    <a class="back-link" id="n-back-top" href="#/notebook/${sec}">${Icon('arrow-left')} ${esc((Store.section(sec) || {}).name || 'Notebook')}</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${note ? 'Edit' : 'New'} ${nbSingular(sec)}</h1>
+        <p class="page-sub">Everything you write stays on this device and autosaves as you type.</p>
+      </div>
+    </div>
+    <div class="card form-card editor" data-editor>
       <div class="row space-between">
-        <h1 class="page-title" style="font-size:22px">${note ? 'Edit' : 'New'} ${nbSingular(sec)}</h1>
+        <span class="small muted">${note ? 'Updated ' + fmtDate(note.updatedAt || note.createdAt) : 'New entry'}</span>
         <div class="row" style="gap:2px">
           <button class="star ${pinned ? 'on' : ''}" id="n-pin" title="Pin to the top of its section" aria-label="Pin to top">${Icon('pin')}</button>
           <button class="star ${fav ? 'on' : ''}" id="n-fav" title="Favourite" aria-label="Favourite">${Icon('star')}</button>
@@ -354,6 +361,11 @@ Views.entryEditor = function (view, sectionId, note) {
     view.querySelector('#n-title').placeholder = placeholders[sec] || 'Title';
     view.querySelector('#n-back').href = '#/notebook/' + sec;
     view.querySelector('#n-back').innerHTML = Icon('arrow-left') + ' Back to ' + esc((Store.section(sec) || {}).name || 'Notebook');
+    const topBack = view.querySelector('#n-back-top');
+    if (topBack) {
+      topBack.href = '#/notebook/' + sec;
+      topBack.innerHTML = Icon('arrow-left') + ' ' + esc((Store.section(sec) || {}).name || 'Notebook');
+    }
   };
   view.querySelectorAll('#n-sections .chip').forEach((b) => b.addEventListener('click', () => {
     sec = b.dataset.s;
@@ -394,16 +406,16 @@ Views.events = function (view, params) {
   const syncInfo = (Store.get().meta && Store.get().meta.sync) || {};
 
   const TEMPLATES = [
-    { id: 'conv-2026', icon: 'calendar', title: '2026 Regional Convention — “Eternal Happiness”', desc: 'Full 3-day digital notebook with sessions, baptism talk, and checklist.' },
-    { id: 'ca-co-2026', icon: 'users', title: '2026–2027 Circuit Assembly (With Circuit Overseer)', desc: '“Happy Is the One Trusting in Jehovah” (Proverbs 16:20).' },
-    { id: 'ca-br-2026', icon: 'sparkles', title: '2026–2027 Circuit Assembly (With Branch Representative)', desc: '“Find Exquisite Delight in Jehovah” (Psalm 37:4).' }
+    { id: 'conv-2026', skin: 'eh-photo', img: 'assets/img/hero-event.jpg', eyebrow: 'Regional convention · 2026', title: '“Eternal Happiness”', desc: 'Full 3-day digital notebook with sessions, baptism talk, and checklist.' },
+    { id: 'ca-co-2026', skin: 'eh-navy', eyebrow: 'Circuit assembly · 2026–2027', title: 'With the Circuit Overseer', desc: '“Happy Is the One Trusting in Jehovah” (Proverbs 16:20).' },
+    { id: 'ca-br-2026', skin: 'eh-olive', eyebrow: 'Circuit assembly · 2026–2027', title: 'With the Branch Representative', desc: '“Find Exquisite Delight in Jehovah” (Psalm 37:4).' }
   ];
 
   view.innerHTML = `
     <div class="page-header">
       <div>
         <h1 class="page-title">Events &amp; Assemblies</h1>
-        <p class="page-sub">Conventions, circuit assemblies, and special meetings — unlocked free, with countdowns, session-by-session notebooks, voice memos, and checklists. No paywall, ever.</p>
+        <p class="page-sub">Conventions, circuit assemblies, and special meetings — free digital notebooks with session-by-session notes, voice memos, and checklists. No paywall, ever.</p>
       </div>
       <div class="row">
         <button class="btn secondary" id="sync-btn">${Icon('refresh')} Sync from JW.org</button>
@@ -411,55 +423,45 @@ Views.events = function (view, params) {
       </div>
     </div>
 
-    <div class="card mb" style="background:var(--bg-soft)">
-      <div class="row space-between">
-        <div>
-          <strong>${Icon('gift')} Free Digital Notebooks — Unlocked</strong>
-          <div class="small muted">Tap to instantly create a complete notebook for each event. Everything works offline after creation.</div>
-        </div>
-      </div>
-      <div class="grid grid-3 mt">
-        ${TEMPLATES.map((t) => `
-          <div class="card" style="padding:14px;background:var(--card);box-shadow:none">
-            <div class="quick-tile-ico" style="margin-bottom:8px">${Icon(t.icon)}</div>
-            <strong style="display:block;margin:6px 0">${esc(t.title)}</strong>
-            <p class="small muted" style="margin:0 0 10px">${esc(t.desc)}</p>
-            <button class="btn small" data-tpl="${t.id}">Unlock Notebook ${Icon('chevron-right')}</button>
-          </div>`).join('')}
-      </div>
+    <div class="sec-label">${Icon('gift')} Free digital notebooks — unlocked</div>
+    <div class="eh-list">
+      ${TEMPLATES.map((t) => `
+        <button type="button" class="eh ${t.skin}" data-tpl="${t.id}">
+          <span class="eh-body">
+            ${t.img ? `<img class="eh-img" src="${t.img}" alt="">` : ''}
+            <span class="eh-eyebrow">${esc(t.eyebrow)}</span>
+            <span class="eh-title">${esc(t.title)}</span>
+            <span class="eh-sub">${esc(t.desc)}</span>
+          </span>
+          <span class="eh-foot">${Icon('lock')}<span>Open Notebook</span><span class="lr-chev">${Icon('chevron-right')}</span></span>
+        </button>`).join('')}
     </div>
 
-    <div class="card mb" style="background:var(--bg-soft)">
-      <div class="row space-between">
-        <div>
-          <strong>${Icon('globe')} JW.org Convention &amp; Assembly Import</strong>
-          <div class="small muted">
-            ${syncInfo.lastSync ? `Last sync: ${new Date(syncInfo.lastSync).toLocaleString()} · ${esc(syncInfo.note || '')}` : 'Sync published convention dates from jw.org or paste event details below to keep them cached offline.'}
-          </div>
-        </div>
-      </div>
-      <details class="mt">
-        <summary class="small" style="cursor:pointer;font-weight:600;color:var(--accent-deep)">Paste event text from JW.org (offline / CORS fallback)</summary>
-        <textarea id="sync-paste" placeholder="Paste convention or assembly dates from jw.org (e.g. 'Ibadan, Nigeria  Aug 14–16, 2026' or '2026 Regional Convention')…" style="min-height:80px;margin-top:8px"></textarea>
-        <button class="btn secondary small mt" id="sync-paste-btn">${Icon('inbox')} Import pasted events</button>
-      </details>
-    </div>
-
-    <div class="list">
-      ${events.length === 0 ? '<div class="empty card"><div class="big">' + Icon('calendar') + '</div><p>No events scheduled yet. Unlock a free notebook above or add your own event.</p><a class="btn" href="#/events/new">Add your first event</a></div>' : events.map((e) => {
+    <div class="sec-label">Your events</div>
+    <div class="rows">
+      ${events.length === 0 ? '<div class="empty card"><div class="big">' + Icon('calendar') + '</div><p>No events scheduled yet. Open a free notebook above or add your own event.</p><a class="btn" href="#/events/new">Add your first event</a></div>' : events.map((e) => {
         const days = Math.round((new Date(e.date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5);
         const done = (e.checklist || []).filter((c) => c.done).length;
-        return `<div class="list-item" data-open="${e.id}">
-          <div class="row space-between">
-            <span class="li-title">${esc(e.title)} ${e.source === 'jw.org' ? '<span class="badge soft-amber">JW.org</span>' : ''}</span>
-            <span class="badge ${days < 0 ? '' : days <= 7 ? 'amber' : 'green'} countdown">${days < 0 ? Math.abs(days) + 'd ago' : days === 0 ? 'Today!' : 'in ' + days + 'd'}</span>
-          </div>
-          <div class="li-meta">${esc(e.date)}${e.location ? ' · ' + Icon('map-pin') + ' ' + esc(e.location) : ''}${e.sessions && e.sessions.length ? ' · ' + Icon('clipboard') + ' ' + e.sessions.length + ' sessions' : ''}${e.checklist && e.checklist.length ? ' · ' + Icon('check-square') + ' ' + done + '/' + e.checklist.length + ' checklist' : ''}</div>
-        </div>`;
+        const sub = [esc(e.date), e.location ? esc(e.location) : '', e.sessions && e.sessions.length ? e.sessions.length + ' sessions' : '', e.checklist && e.checklist.length ? done + '/' + e.checklist.length + ' checklist' : ''].filter(Boolean).join(' · ');
+        return `<a class="link-row" href="#/events/${e.id}">
+          <span class="tile tile-mint">${Icon('calendar')}</span>
+          <span class="lr-main"><span class="lr-title">${esc(e.title)}${e.source === 'jw.org' ? ' <span class="pill pill-pink">JW.org</span>' : ''}</span><span class="lr-sub">${sub}</span></span>
+          <span class="pill ${days < 0 ? 'pill-lav' : days <= 7 ? 'pill-pink' : 'pill-mint'}">${days < 0 ? Math.abs(days) + 'd ago' : days === 0 ? 'Today' : 'in ' + days + 'd'}</span>
+          <span class="lr-chev">${Icon('chevron-right')}</span>
+        </a>`;
       }).join('')}
-    </div>`;
+    </div>
 
-  view.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => { location.hash = '#/events/' + el.dataset.open; }));
+    <details class="card mt-lg">
+      <summary>${Icon('globe')} Import events from JW.org</summary>
+      <p class="small muted">
+        ${syncInfo.lastSync ? `Last sync: ${new Date(syncInfo.lastSync).toLocaleString()} · ${esc(syncInfo.note || '')}` : 'Sync published convention dates from jw.org, or paste event details below to keep them cached offline.'}
+      </p>
+      <label for="sync-paste">Paste event text from JW.org</label>
+      <textarea id="sync-paste" placeholder="Paste convention or assembly dates from jw.org (e.g. 'Ibadan, Nigeria  Aug 14–16, 2026' or '2026 Regional Convention')…" style="min-height:80px"></textarea>
+      <button class="btn secondary small mt" id="sync-paste-btn">${Icon('inbox')} Import pasted events</button>
+    </details>`;
+
   view.querySelectorAll('[data-tpl]').forEach((b) => b.addEventListener('click', () => {
     const created = Store.createEventFromTemplate(b.dataset.tpl);
     if (created) {
@@ -497,17 +499,17 @@ Views.eventEditor = function (view, ev) {
   let audioFileId = e.audioFileId || null;
 
   view.innerHTML = `
-    <div class="card form-card" style="max-width:860px">
-      <div class="row space-between">
-        <div>
-          <span class="badge soft-amber">CONVENTION / ASSEMBLY NOTEBOOK</span>
-          <h1 class="page-title" style="font-size:23px;margin-top:6px">${ev ? 'Edit event notebook' : 'New event notebook'}</h1>
-        </div>
-        <div class="row">
-          <button class="btn secondary small" id="e-print">${Icon('printer')} Print / Export</button>
-          <a class="btn secondary small" href="#/events">${Icon('arrow-left')} All events</a>
-        </div>
+    <a class="back-link" href="#/events">${Icon('arrow-left')} Events</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${ev ? 'Event notebook' : 'New event notebook'}</h1>
+        <p class="page-sub">Convention / assembly notebook — sessions, key takeaways, voice memos and a checklist.</p>
       </div>
+      <div class="row">
+        <button class="btn secondary small" id="e-print">${Icon('printer')} Print / Export</button>
+      </div>
+    </div>
+    <div class="card form-card" data-editor style="max-width:860px">
 
       <div class="grid grid-2 mt" style="gap:10px">
         <div><label>Event title</label><input type="text" id="e-title" value="${esc(e.title)}" placeholder="e.g. 2026 Regional Convention"></div>
@@ -729,7 +731,7 @@ Views.songs = function (view, params) {
     </div>
     <div class="list">
       ${songs.length === 0 ? '<div class="empty card"><div class="big">' + Icon('music') + '</div><p>No songs in this view yet — create a song, store an arrangement idea, lyric sheet, link, or attach an audio file.</p><a class="btn" href="#/songs/new">Create your first song</a></div>' : songs.map((s) => `
-        <div class="list-item has-action">
+        <div class="list-item has-action" data-ico="music" data-tile="lav">
           <div class="list-item-main" data-open="${s.id}" role="button" tabindex="0">
             <span class="li-title">${esc(s.title || 'Untitled song')}${s.artist ? ' — ' + esc(s.artist) : ''}</span>
             <div class="li-meta">${s.fileId ? '<span class="badge green">' + Icon('headphones') + ' Offline audio</span> ' : ''}<span class="badge">${esc(s.kind || 'idea')}</span>${s.songNumber ? ' · Song ' + esc(s.songNumber) : ''}${s.tags ? ' · ' + esc(s.tags) : ''}</div>
@@ -772,9 +774,16 @@ Views.songEditor = function (view, song) {
   const s = song || { title: '', songNumber: '', artist: '', kind: 'idea', idea: '', link: '', tags: '', playlist: (playlists[0] && playlists[0].id) || 'pl-fav', favorite: false, fileId: null };
   let fileId = s.fileId;
   view.innerHTML = `
-    <div class="card form-card" style="max-width:820px">
+    <a class="back-link" href="#/songs">${Icon('arrow-left')} Song Lab</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${song ? 'Edit song' : 'Songwriter Pad'}</h1>
+        <p class="page-sub">Lyrics, chords, practice notes and offline audio — kept on this device.</p>
+      </div>
+    </div>
+    <div class="card form-card" data-editor style="max-width:820px">
       <div class="row space-between">
-        <h1 class="page-title" style="font-size:22px">${song ? 'Edit song' : 'Songwriter Pad — Create a Song'}</h1>
+        <span class="small muted">${song ? 'Saved in your Song Lab' : 'New song'}</span>
         <button class="star ${s.favorite ? 'on' : ''}" id="s-fav" title="Favourite">${Icon('star')}</button>
       </div>
       <div class="grid grid-2" style="gap:10px">

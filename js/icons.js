@@ -42,6 +42,7 @@ const Icon = (() => {
     external: '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/>',
     'arrow-left': '<path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/>',
     'arrow-right': '<path d="M5 12h14"/><path d="M12 5l7 7-7 7"/>',
+    'chevron-left': '<path d="M15 18l-6-6 6-6"/>',
     'chevron-right': '<path d="M9 18l6-6-6-6"/>',
     'chevron-down': '<path d="M6 9l6 6 6-6"/>',
     'chevron-up': '<path d="M18 15l-6-6-6 6"/>',

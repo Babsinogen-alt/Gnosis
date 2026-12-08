@@ -88,7 +88,45 @@ const UI = (() => {
       el.setAttribute('role', 'button');
       el.setAttribute('tabindex', '0');
     });
+    tileRows(root);
+    watch(root);
   }
 
-  return { confirm, prompt, deleteWithUndo, enhance, esc: h };
+  /* A list row can carry a pastel icon tile: put data-ico="heart" (and, if you like, data-tile="pink")
+     on the row and the tile is put in place here, so every list in the app looks the same. */
+  const TILE_CYCLE = ['pink', 'mint', 'lav', 'peach'];
+  function tileRows(root) {
+    if (!root || !root.querySelectorAll) return;
+    root.querySelectorAll('.list-item[data-ico]').forEach((row) => {
+      if (row.dataset.tiled) return;
+      row.dataset.tiled = '1';
+      const kids = Array.prototype.slice.call(row.children);
+      const main = kids.filter((c) => c.classList.contains('list-item-main'))[0];
+      const idx = row.parentElement ? Array.prototype.indexOf.call(row.parentElement.children, row) : 0;
+      const tile = document.createElement('span');
+      tile.className = 'tile tile-' + (row.dataset.tile || TILE_CYCLE[idx % TILE_CYCLE.length]);
+      tile.setAttribute('aria-hidden', 'true');
+      tile.innerHTML = Icon(row.dataset.ico);
+      row.classList.add('has-tile');
+      if (main) {
+        row.insertBefore(tile, main);
+      } else {
+        const body = document.createElement('span');
+        body.className = 'li-body';
+        while (row.firstChild) body.appendChild(row.firstChild);
+        row.appendChild(tile);
+        row.appendChild(body);
+      }
+    });
+  }
+
+  /* Views re-render themselves (filters, tabs, saves); keep the tiles in place without every view asking. */
+  let observer = null;
+  function watch(root) {
+    if (observer || typeof MutationObserver === 'undefined' || !root) return;
+    observer = new MutationObserver(() => { observer.takeRecords(); tileRows(root); });
+    observer.observe(root, { childList: true, subtree: true });
+  }
+
+  return { confirm, prompt, deleteWithUndo, enhance, tileRows, esc: h };
 })();

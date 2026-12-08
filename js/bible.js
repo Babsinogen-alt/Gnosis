@@ -89,7 +89,7 @@ Views.bible = function (view, params) {
         <h3>${Icon('edit')} Saved study notes (${studies.length})</h3>
         <div class="list">
           ${studies.length === 0 ? '<p class="muted small">No study notes yet — open a scripture above and record your insights.</p>' : studies.map((s) => `
-            <div class="list-item" data-open="${esc(s.ref)}">
+            <div class="list-item" data-open="${esc(s.ref)}" data-ico="bible" data-tile="sand">
               <span class="li-title">${s.highlight ? `<span class="hl-dot" style="background:var(--hl-${esc(s.highlight)})"></span>` : ''}${esc(s.ref)}</span>
               <div class="li-meta">${esc(s.xrefs || 'No cross-refs')}${s.tags ? ' · ' + esc(s.tags) : ''}</div>
               <div class="small muted" style="margin-top:5px">${esc((s.note || '').slice(0, 130))}${(s.note || '').length > 130 ? '…' : ''}</div>
