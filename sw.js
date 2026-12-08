@@ -1,5 +1,5 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v9';
+const CACHE = 'gnosis-v10';
 const ASSETS = [
   './',
   './index.html',
@@ -27,6 +27,8 @@ const ASSETS = [
   './fonts/tinos-latin-400-italic.woff2',
   './fonts/tinos-latin-700-normal.woff2',
   './fonts/tinos-latin-700-italic.woff2',
+  './fonts/tinos-ext-400-normal.woff2',
+  './fonts/tinos-ext-700-normal.woff2',
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png'

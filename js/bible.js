@@ -105,9 +105,9 @@ Views.bible = function (view, params) {
         </div>
         <div class="list mt">
           ${plan.length === 0 ? '<p class="muted small">Add chapters or passages to build a personal reading schedule.</p>' : plan.map((p) => `
-            <div class="row" style="gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)">
-              <input type="checkbox" data-plan="${p.id}" ${p.done ? 'checked' : ''} style="width:auto">
-              <a href="#/bible/${encodeURIComponent(p.ref)}" style="flex:1;color:var(--ink);${p.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(p.ref)}</a>
+            <div class="plan-row">
+              <input type="checkbox" data-plan="${p.id}" ${p.done ? 'checked' : ''} aria-label="Mark ${esc(p.ref)} as read">
+              <a href="#/bible/${encodeURIComponent(p.ref)}" class="${p.done ? 'done' : ''}">${esc(p.ref)}</a>
               <button class="icon-btn-card" data-plan-del="${p.id}" title="Remove">${Icon('trash')}</button>
             </div>`).join('')}
         </div>
@@ -117,8 +117,8 @@ Views.bible = function (view, params) {
         <h3>${Icon('lightbulb')} Scripture memory (${memory.length})</h3>
         <div class="list">
           ${memory.length === 0 ? '<p class="muted small">Add key scriptures to memorise and level up your recall.</p>' : memory.map((m) => `
-            <div class="row" style="gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)">
-              <a href="#/bible/${encodeURIComponent(m.ref)}" style="flex:1;color:var(--ink);font-weight:600">${esc(m.ref)}</a>
+            <div class="plan-row">
+              <a href="#/bible/${encodeURIComponent(m.ref)}" style="font-weight:600">${esc(m.ref)}</a>
               <span class="badge ${m.level >= 3 ? 'green' : m.level >= 1 ? 'amber' : ''}">${['New', 'Learning', 'Reviewing', 'Mastered'][m.level || 0]}</span>
               <button class="icon-btn-card" data-mem-up="${m.id}" title="Advance mastery level" aria-label="Advance mastery level">${Icon('chevron-up')}</button>
               <button class="icon-btn-card" data-mem-del="${m.id}" title="Remove">${Icon('trash')}</button>

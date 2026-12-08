@@ -408,7 +408,7 @@ const Reminders = (() => {
     });
     Store.list('events').forEach((e) => {
       if (!e.date || e.date < today || e.date > later) return;
-      const title = 'Tomorrow: ' + e.title;
+      const title = 'Day before: ' + e.title;
       if (have.has(title.toLowerCase())) return;
       const d = new Date(e.date + 'T00:00:00');
       d.setDate(d.getDate() - 1);
@@ -501,7 +501,7 @@ Views.reminders = function (view, params) {
       ${sug.length ? `
         <p class="small muted mt">${Icon('lightbulb')} From your own records:</p>
         <div class="chips">
-          ${sug.map((x, i) => `<button class="chip" data-sug="${i}">${Icon(x.icon)} ${esc(x.title)} <span class="muted">· ${esc(x.label)}</span></button>`).join('')}
+          ${sug.map((x, i) => `<button class="chip" data-sug="${i}">${Icon(x.icon)} <span>${esc(x.title)}</span> <span class="muted nb">· ${esc(x.label)}</span></button>`).join('')}
         </div>` : ''}
     </div>
 

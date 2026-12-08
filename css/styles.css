@@ -10,10 +10,15 @@
    Everything is set in real Times New Roman whenever the device has it.
    Tinos (bundled, metric-compatible with Times New Roman) keeps the same look
    offline on devices that do not ship it (most Android phones, some Linux
-   desktops). Sizes are tuned for Times New Roman's smaller x-height. */
-@font-face { font-family: "Tinos"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tinos-latin-400-normal.woff2") format("woff2"); }
+   desktops). Sizes are tuned for Times New Roman's smaller x-height.
+   The extended files add accented Latin letters (Yoruba, Igbo, Hausa, and
+   most European languages) and the Naira sign, so names you type stay in
+   the same face. */
+@font-face { font-family: "Tinos"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tinos-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Tinos"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/tinos-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02FF, U+0300-036F, U+1E00-1EFF, U+2020, U+20A0-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "Tinos"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/tinos-latin-400-italic.woff2") format("woff2"); }
-@font-face { font-family: "Tinos"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/tinos-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Tinos"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/tinos-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Tinos"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/tinos-ext-700-normal.woff2") format("woff2"); unicode-range: U+0100-02FF, U+0300-036F, U+1E00-1EFF, U+2020, U+20A0-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "Tinos"; font-style: italic; font-weight: 700; font-display: swap; src: url("../fonts/tinos-latin-700-italic.woff2") format("woff2"); }
 
 /* ---------- Tokens ----------
@@ -23,6 +28,7 @@
    sits on the fill. */
 :root {
   --font-serif: "Times New Roman", "Tinos", Times, "Liberation Serif", "Noto Serif", serif;
+  color-scheme: light;
 
   /* cream — every surface */
   --cream-0: #FFFDF6;
@@ -33,7 +39,7 @@
 
   /* warm gold */
   --gold: #C8962E;
-  --gold-ink: #8A6210;
+  --gold-ink: #78550C;
   --gold-2: #DDB04A;
   --gold-on: #3B2314;
   --gold-tint: rgba(200, 150, 46, 0.15);
@@ -41,7 +47,7 @@
 
   /* yellow */
   --yellow: #F2C230;
-  --yellow-ink: #7A5C00;
+  --yellow-ink: #745700;
   --yellow-2: #F7D566;
   --yellow-on: #3B2314;
   --yellow-tint: rgba(242, 194, 48, 0.24);
@@ -49,7 +55,7 @@
 
   /* terracotta */
   --terra: #B8542E;
-  --terra-ink: #9A4320;
+  --terra-ink: #8F3D1C;
   --terra-deep: #7E3417;
   --terra-2: #C96A3C;
   --terra-on: #FFFDF6;
@@ -58,7 +64,7 @@
 
   /* light green */
   --green: #A8D59B;
-  --green-ink: #446E36;
+  --green-ink: #3F6632;
   --green-2: #C2E2B0;
   --green-on: #3B2314;
   --green-tint: rgba(168, 213, 155, 0.32);
@@ -71,7 +77,7 @@
   --card-hover: #FFF8E4;
   --ink: #3B2314;
   --ink-soft: #6A4A33;
-  --ink-faint: #7E5E44;
+  --ink-faint: #775740;
   --line: var(--cream-3);
   --line-strong: var(--cream-4);
 
@@ -116,6 +122,7 @@
 /* Dark mode keeps the same five colours: deep terracotta-brown surfaces,
    cream text, and the same warm gold, yellow, terracotta and light green. */
 html[data-theme="dark"] {
+  color-scheme: dark;
   --bg: #2A170E;
   --bg-soft: #301B10;
   --card: #3B2214;
@@ -187,6 +194,11 @@ html[data-theme="dark"] {
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; height: 100%; }
+/* Times New Roman everywhere. Browsers give buttons, inputs, selects and code
+   elements a system font of their own, so every element — and every pseudo
+   element — is made to inherit from the page instead. */
+html { font-family: var(--font-serif); }
+*, *::before, *::after { font-family: inherit; -webkit-tap-highlight-color: rgba(200, 150, 46, 0.18); }
 body {
   font-family: var(--font-serif);
   background: var(--bg);
@@ -198,7 +210,8 @@ body {
   text-rendering: optimizeLegibility;
 }
 ::selection { background: var(--yellow-tint); }
-h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 700; color: var(--ink); }
+h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 700; color: var(--ink); text-wrap: balance; }
+p, .page-sub, .li-meta, .rem-notes { text-wrap: pretty; }
 a { color: var(--accent-ink); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 2px; }
 :focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; border-radius: 4px; }
@@ -234,7 +247,8 @@ hr { border: none; border-top: 1px solid var(--line); margin: 20px 0; }
 #brand-name { font-family: var(--font-serif); font-weight: 700; font-size: 21px; letter-spacing: 0.005em; line-height: 1.1; }
 .brand-tag { font-size: 11px; color: var(--ink-faint); font-weight: 650; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 3px; }
 
-#nav { display: flex; flex-direction: column; gap: 16px; overflow-y: auto; flex: 1; padding-right: 2px; scrollbar-width: thin; }
+#nav { display: flex; flex-direction: column; gap: 16px; overflow-y: auto; flex: 1; min-height: 0; padding-right: 2px; scrollbar-width: thin; }
+#nav.has-more { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 22px), transparent); }
 .nav-group { display: flex; flex-direction: column; gap: 1px; }
 .nav-label {
   font-size: 11px;
@@ -540,7 +554,7 @@ kbd {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.09em;
-  color: var(--ink-faint);
+  color: var(--ink-soft);
 }
 .today-label .ico { width: 13px; height: 13px; color: var(--accent-ink); }
 .today-value { font-family: var(--font-serif); font-size: 17.5px; font-weight: 700; line-height: 1.25; }
@@ -701,9 +715,16 @@ input[type="text"], input[type="date"], input[type="time"], input[type="number"]
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 select { cursor: pointer; }
+option, optgroup { background: var(--card); color: var(--ink); }
 textarea { min-height: 124px; resize: vertical; line-height: 1.65; font-family: var(--font-serif); font-size: 18px; }
 input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent-ink); box-shadow: var(--focus); }
 input::placeholder, textarea::placeholder { color: var(--ink-faint); opacity: 1; }
+/* the browser's own autofill tint would be the one colour outside the palette */
+input:-webkit-autofill, input:-webkit-autofill:hover, input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--ink);
+  -webkit-box-shadow: 0 0 0 1000px var(--card) inset;
+  caret-color: var(--ink);
+}
 input[type="checkbox"] { accent-color: var(--accent-ink); width: 16px; height: 16px; }
 label {
   display: block;
@@ -738,6 +759,7 @@ label {
 .chip .ico { width: 13px; height: 13px; }
 .small-chip { padding: 4px 10px; font-size: 13px; }
 .jwl-chip { border-color: var(--green-line); color: var(--green-ink); }
+.nb { white-space: nowrap; }
 .chip.hl.active { outline: 2px solid var(--accent-ink); outline-offset: 1px; color: var(--ink) !important; }
 .chip.hl.yellow { background: var(--hl-yellow); color: var(--ink) !important; }
 .chip.hl.green { background: var(--hl-green); color: var(--ink) !important; }
@@ -1026,7 +1048,7 @@ label {
 .insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 22px; }
 .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
 .kpi-val { font-family: var(--font-serif); font-size: 31px; font-weight: 700; line-height: 1.05; font-variant-numeric: tabular-nums; }
-.kpi-lbl { font-size: 12px; color: var(--ink-faint); font-weight: 700; margin-top: 7px; text-transform: uppercase; letter-spacing: 0.08em; }
+.kpi-lbl { font-size: 12px; color: var(--ink-soft); font-weight: 700; margin-top: 7px; text-transform: uppercase; letter-spacing: 0.08em; text-wrap: balance; }
 .kpi-note { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; }
 .chart-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
 .chart-card h3 { margin: 0 0 4px; font-family: var(--font-serif); font-size: 18px; display: flex; align-items: center; gap: 8px; }
@@ -1114,6 +1136,7 @@ label {
 /* ---------- Large text mode ---------- */
 html[data-font="large"] body { font-size: 18px; }
 html[data-font="large"] textarea { font-size: 20px; }
+html[data-font="large"] input:not([type="checkbox"]), html[data-font="large"] select { font-size: 17px; }
 html[data-font="large"] .page-title { font-size: clamp(31px, 3.4vw, 38px); }
 html[data-font="large"] .nav-link { font-size: 16.5px; }
 
@@ -1658,7 +1681,7 @@ body {
   background:
     radial-gradient(560px 320px at 100% 128%, var(--hero-orb-1), transparent 70%),
     radial-gradient(460px 260px at -6% -40%, var(--hero-orb-2), transparent 70%),
-    linear-gradient(125deg, var(--hero-from) 0%, var(--hero-via) 52%, var(--hero-to) 100%);
+    linear-gradient(125deg, var(--hero-from) 0%, var(--hero-via) 58%, var(--hero-to) 100%);
   box-shadow: inset 0 1px 0 rgba(255, 253, 246, 0.18), 0 28px 56px -28px var(--hero-shadow);
   color: var(--cream-0);
 }
@@ -1666,8 +1689,9 @@ body {
 .hero-banner .page-header::after { content: none; }
 .hero-banner .page-title { color: var(--cream-0); font-size: clamp(32px, 3.7vw, 44px); }
 html[data-font="large"] .hero-banner .page-title { font-size: clamp(36px, 4.2vw, 50px); }
-.hero-banner .page-sub { color: rgba(255, 253, 246, 0.90); font-size: 16px; }
-.hero-banner .hero-eyebrow { color: rgba(255, 253, 246, 0.88); }
+.hero-banner .page-sub { color: var(--cream-0); font-size: 16px; }
+.hero-banner .hero-eyebrow { color: var(--cream-0); }
+.hero-banner .page-title, .hero-banner .page-sub, .hero-banner .hero-eyebrow { text-shadow: 0 1px 2px rgba(92, 52, 24, 0.38); }
 .hero-banner .hero-eyebrow .ico { color: var(--yellow-2); }
 .hero-banner .btn.secondary {
   background: var(--cream-0);
@@ -1840,4 +1864,64 @@ html[data-theme] .study-band .ico { color: var(--yellow-ink); }
 @media print {
   body::before { display: none !important; }
   body { background: #FFFFFF !important; }
+}
+
+/* ==========================================================================
+   Finishing touches v9
+   Comfortable touch targets, no zoom when typing on a phone, tidy reading
+   plan rows, and a little more room for the page title on small screens.
+   ========================================================================== */
+
+/* Reading plan and scripture memory rows (Bible Study) */
+.plan-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--line);
+  min-height: 42px;
+}
+.plan-row:last-child { border-bottom: none; }
+.plan-row > a { flex: 1; min-width: 0; color: var(--ink); padding: 6px 0; }
+.plan-row > a.done { text-decoration: line-through; opacity: 0.6; }
+.plan-row input[type="checkbox"] { flex: none; width: 20px; height: 20px; }
+.plan-row .badge { flex: none; }
+
+/* Phones and tablets: fingers need more room than a mouse pointer */
+@media (pointer: coarse), (max-width: 860px) {
+  .chip, .tab-pill, .btn.small, .small-chip, .scripture-pill { min-height: 36px; }
+  .scripture-pill { padding: 0 11px 0 9px; }
+  .btn.small { padding: 8px 13px; }
+  .star { min-width: 36px; min-height: 36px; }
+  .rem-check { min-width: 34px; min-height: 34px; padding: 6px; margin: -4px 0 -4px -6px; }
+  .rem-snooze { min-height: 36px; padding: 7px 10px; font-size: 14.5px; }
+  .icon-btn-card { width: 38px; height: 38px; }
+  .icon-btn { width: 40px; height: 40px; }
+  .icon-pill { width: 38px; height: 38px; }
+  input[type="checkbox"], input[type="radio"] { width: 20px; height: 20px; }
+  /* text links in card headers get a larger tap area without moving anything */
+  .card h3 a.small, .chart-card h3 a.small { position: relative; }
+  .card h3 a.small::after, .chart-card h3 a.small::after { content: ""; position: absolute; inset: -9px -8px; }
+}
+
+/* Small phones */
+@media (max-width: 560px) {
+  /* 16px or larger stops iOS Safari zooming the page when a field is focused */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select { font-size: 16px; }
+  .kpi { padding: 14px 15px; }
+  .kpi-lbl { font-size: 11px; letter-spacing: 0.05em; }
+  .topbar-logo { display: none; }
+  .topbar-brand { gap: 0; }
+  #topbar { gap: 6px; padding: 8px 10px; }
+  .topbar-right { gap: 0; }
+  .offline-dot { margin: 0 4px; }
+  .page-title { font-size: clamp(26px, 7.4vw, 31px); }
+  .yeartext-strip a { padding: 6px 0; }
+}
+
+/* The page title in the phone bar uses the short name */
+.tb-short { display: none; }
+@media (max-width: 860px) {
+  .tb-full { display: none; }
+  .tb-short { display: inline; }
 }
