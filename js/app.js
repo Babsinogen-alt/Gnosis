@@ -1,6 +1,6 @@
 /* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
-  const VERSION = '2.2';
+  const VERSION = '2.3';
   const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
@@ -19,20 +19,43 @@ const App = (() => {
     talks: 'Talk Prep',
     settings: 'Settings'
   };
+  /* each part of the app has its own colour (see the colour system in css/styles.css) */
+  const HUES = {
+    home: 'blue', insights: 'cyan', review: 'purple', journal: 'rose', habits: 'green', notebook: 'indigo',
+    reminders: 'amber', meetings: 'violet', ministry: 'teal', bible: 'sky', talks: 'orange', events: 'pink',
+    songs: 'fuchsia', settings: 'brand'
+  };
+  const GROUPS = {
+    insights: 'Overview', review: 'Overview', journal: 'Personal', habits: 'Personal', notebook: 'Personal',
+    reminders: 'Personal', meetings: 'Congregation', ministry: 'Congregation', bible: 'Study', talks: 'Study',
+    events: 'Library', songs: 'Library', settings: 'Library'
+  };
+  const PALETTES = ['vibrant', 'ocean', 'sunset', 'forest', 'classic'];
+  const THEME_COLORS = {
+    vibrant: ['#F3F4FA', '#0D0F1A'], ocean: ['#F1F6FA', '#0B1218'], sunset: ['#FAF4F1', '#140D0C'],
+    forest: ['#F1F7F4', '#0A120E'], classic: ['#F3F5F6', '#0E1317']
+  };
   let deferredInstallPrompt = null;
   let hiddenAt = 0;
   let reloadOnUpdate = false;
 
+  function applyPalette() {
+    const p = Store.get().meta.palette;
+    document.documentElement.dataset.palette = PALETTES.includes(p) ? p : 'vibrant';
+  }
+
   function applyTheme() {
     const t = Store.get().meta.theme === 'dark' ? 'dark' : 'light';
     document.documentElement.dataset.theme = t;
+    applyPalette();
     const icon = t === 'dark' ? Icon('sun') : Icon('moon');
     ['theme-btn', 'theme-btn-desktop'].forEach((id) => {
       const btn = document.getElementById(id);
       if (btn) btn.innerHTML = icon;
     });
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = t === 'dark' ? '#0E1317' : '#F3F5F6';
+    const pal = document.documentElement.dataset.palette || 'vibrant';
+    if (meta) meta.content = (THEME_COLORS[pal] || THEME_COLORS.vibrant)[t === 'dark' ? 1 : 0];
   }
 
   function applyFontScale() {
@@ -98,6 +121,10 @@ const App = (() => {
 
     if (Views[name]) Views[name](v, params);
     else Views.home(v, []);
+
+    v.dataset.hue = HUES[name] || 'brand';
+    if (GROUPS[name]) v.dataset.group = GROUPS[name];
+    else delete v.dataset.group;
 
     document.querySelectorAll('[data-route]').forEach((a) => {
       const on = a.dataset.route === name;
@@ -243,6 +270,8 @@ const App = (() => {
             <button class="icon-btn" id="wn-close" aria-label="Close">${Icon('x')}</button>
           </div>
           <div class="modal-results whatsnew">
+            <div class="wn-item">${Icon('sparkles')}<div><strong>A more colourful, professional design</strong><span>Every part of Gnosis now has its own colour, with a warm welcome banner, softer light and bolder buttons.</span></div></div>
+            <div class="wn-item">${Icon('sliders')}<div><strong>Five colour themes</strong><span>Vibrant, Ocean, Sunset, Forest or the calm Classic — choose yours in Settings under Appearance. Light and dark both work.</span></div></div>
             <div class="wn-item">${Icon('note')}<div><strong>Notebook</strong><span>Separate sections for Inbox, Notes, Discoveries and Findings — plus any sections you add yourself.</span></div></div>
             <div class="wn-item">${Icon('bell')}<div><strong>Reminders with notifications</strong><span>Alerts while Gnosis is open, a bell for what is due, snooze and repeat, and one-tap export to your calendar.</span></div></div>
             <div class="wn-item">${Icon('plus')}<div><strong>Quick capture</strong><span>Press <kbd>N</kbd> anywhere to jot a thought, discovery, finding, reminder or blessing without losing your place.</span></div></div>
@@ -402,5 +431,5 @@ const App = (() => {
   }
 
   document.addEventListener('DOMContentLoaded', init);
-  return { applyTheme, applyFontScale, refreshChrome, refreshBell, route, toggleTheme, canPromptInstall, promptInstall, showLock, isLocked };
+  return { applyTheme, applyPalette, applyFontScale, refreshChrome, refreshBell, route, toggleTheme, canPromptInstall, promptInstall, showLock, isLocked, PALETTES };
 })();

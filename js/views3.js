@@ -1,5 +1,14 @@
 /* Gnosis — views: Talk & Student Assignment Prep Assistant, Global Search, Settings (PIN, Schedule, Backup) */
 
+/* Colour themes offered in Settings, under Appearance (the CSS lives in the colour system at the end of styles.css) */
+const PALETTES = [
+  { id: 'vibrant', name: 'Vibrant', note: 'Indigo, violet & rose', swatch: 'linear-gradient(135deg, #4338CA, #6D28D9 45%, #BE185D 80%, #F59E0B)' },
+  { id: 'ocean', name: 'Ocean', note: 'Blue, cyan & green', swatch: 'linear-gradient(135deg, #075985, #0369A1 45%, #0F766E 80%, #22C55E)' },
+  { id: 'sunset', name: 'Sunset', note: 'Rose, orange & gold', swatch: 'linear-gradient(135deg, #BE123C, #C2410C 50%, #B45309 80%, #FACC15)' },
+  { id: 'forest', name: 'Forest', note: 'Green, teal & lime', swatch: 'linear-gradient(135deg, #065F46, #047857 45%, #0F766E 80%, #84CC16)' },
+  { id: 'classic', name: 'Classic', note: 'Calm slate & teal', swatch: 'linear-gradient(135deg, #0A5256, #0F6E73 55%, #B8862B)' }
+];
+
 /* ================= TALK PREP ================= */
 const PART_TYPES = [
   'Treasures Talk (10-Min)',
@@ -420,6 +429,14 @@ Views.settings = function (view) {
           <button class="chip ${m.theme !== 'dark' ? 'active' : ''}" data-theme-opt="light">${Icon('sun')} Light</button>
           <button class="chip ${m.theme === 'dark' ? 'active' : ''}" data-theme-opt="dark">${Icon('moon')} Dark</button>
         </div>
+        <label>Colour theme</label>
+        <div class="palette-grid">
+          ${PALETTES.map((p) => `
+            <button class="palette-option ${(m.palette || 'vibrant') === p.id ? 'active' : ''}" data-palette-opt="${p.id}" aria-pressed="${(m.palette || 'vibrant') === p.id}">
+              <span class="palette-swatch" style="background:${p.swatch}"></span>
+              <span><span class="palette-name">${p.name}</span><span class="palette-note">${p.note}</span></span>
+            </button>`).join('')}
+        </div>
         <label>Text size</label>
         <div class="chips">
           <button class="chip ${(m.fontScale || 'normal') !== 'large' ? 'active' : ''}" data-font-opt="normal">Normal</button>
@@ -563,6 +580,13 @@ Views.settings = function (view) {
     App.applyTheme();
     Views.settings(view);
     toast(th === 'dark' ? 'Dark theme on' : 'Light theme on');
+  }));
+  view.querySelectorAll('[data-palette-opt]').forEach((b) => b.addEventListener('click', () => {
+    const id = b.dataset.paletteOpt;
+    Store.meta({ palette: id });
+    App.applyTheme();
+    Views.settings(view);
+    toast('Colour theme: ' + ((PALETTES.find((p) => p.id === id) || {}).name || id));
   }));
   view.querySelectorAll('[data-font-opt]').forEach((b) => b.addEventListener('click', () => {
     Store.meta({ fontScale: b.dataset.fontOpt });
