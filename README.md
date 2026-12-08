@@ -21,7 +21,7 @@ Gnosis is served directly through **GitHub Pages** as an installable Progressive
 
 **Live app:** <https://babsinogen-alt.github.io/Gnosis/>
 
-- **Guided first-run setup:** A one-minute wizard sets your name, ministry role, congregation schedule, theme, and text size. You can skip it or run it again from **Settings → Guided setup**.
+- **Guided first-run setup:** A one-minute wizard sets your name, ministry role, congregation schedule, colour theme, and text size. You can skip it or run it again from **Settings → Guided setup**.
 - **Instant sample workspace:** Click **Load sample workspace** on the Home dashboard (or in **Settings → Load sample data**) to explore realistic blessings, habits, meeting notebooks, ministry logs, Bible notes, convention checklists, and a talk outline.
 - **Installable on phone and desktop:** Open the link in Safari (iOS: *Share → Add to Home Screen*) or Chrome/Edge (Android/Desktop: *Install Gnosis App*) to run it full-screen, **100% offline**.
 - **Zero accounts, zero cloud lock-in:** Every note, reflection, habit check-in, ministry record, and audio file stays in your browser (`localStorage` + `IndexedDB`). Export, share, or restore a portable `.json` backup anytime.
@@ -49,7 +49,7 @@ Gnosis is served directly through **GitHub Pages** as an installable Progressive
 | **Joyful Song Lab** | Lyrics, chord/arrangement ideas, external links, custom playlists, and **on-device offline audio playback** via IndexedDB. |
 | **Talk & Student Assignment Prep** | Timed outlines, *th* brochure counsel point, illustrations, rehearsal checklists, status badges, offline voice practice, a **rehearsal stopwatch** with an overtime warning, and a print-ready outline. |
 | **Search & commands (`⌘K` / `Ctrl+K`)** | Instant cross-workspace search (including notebook entries, reminders and reviews) plus quick actions (quick capture, new blessing, note, reminder, talk, meeting notebook; log ministry; toggle theme; print the monthly report), arrow-key navigation, and scripture shortcuts: type `John 3:16` to open it in Gnosis or JW Library. |
-| **Settings** | App name, congregation schedule (meeting days & times), pioneer role & monthly goal, light/dark theme, large-text mode, notification permission and test, guided setup, JSON backup (export, share, restore), the safety net (Trash and device snapshots), sample data, and the optional PIN lock. |
+| **Settings** | App name, congregation schedule (meeting days & times), pioneer role & monthly goal, light/dark theme, five colour themes, large-text mode, notification permission and test, guided setup, JSON backup (export, share, restore), the safety net (Trash and device snapshots), sample data, and the optional PIN lock. |
 
 ---
 
@@ -64,7 +64,8 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 - **Cool slate and teal** surfaces with a single warm gold accent reserved for scripture, the year text, and favourites.
 - **Times New Roman throughout** — titles, writing, buttons, menus and labels — falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it, so it works offline and looks the same everywhere.
 - **One consistent icon family** (inline SVG, `js/icons.js`) instead of platform emoji.
-- Light and dark themes, large-text mode, keyboard focus rings, reduced-motion support, and print stylesheets.
+- Five colour themes (Vibrant, Ocean, Sunset, Forest, Classic), each in light and dark, with a colour-coded section for every part of the app.
+- Large-text mode, keyboard focus rings, reduced-motion support, and print stylesheets.
 - Custom dialogs instead of browser alerts, one-tap Undo after deleting, and a "What's new" note after updates.
 
 ---

@@ -64,6 +64,7 @@ const Store = (() => {
         role: 'publisher', // publisher | auxiliary | regular | special
         monthlyHourGoal: 50,
         theme: 'light',
+        palette: 'vibrant', // vibrant | ocean | sunset | forest | classic
         fontScale: 'normal', // normal | large
         pinHash: '', // optional 4-digit local privacy lock
         createdAt: Date.now(),
@@ -91,10 +92,10 @@ const Store = (() => {
       habits: [],  // {id, createdAt, name, frequency, target, checks:{'YYYY-MM-DD':n}}
       notes: [],   // {id, createdAt, updatedAt, section, title, body, tags, favorite, pinned, scripture, source, evidence, application, status, audioFileId}
       sections: [  // Notebook sections — built-ins first, then your own
-        { id: 'inbox', name: 'Inbox', icon: 'inbox', color: '#4d7ea8', builtin: true, hint: 'Quick captures waiting to be filed into a section.' },
-        { id: 'note', name: 'Notes', icon: 'note', color: '#5f865b', builtin: true, hint: 'Personal notes — thoughts, lists, meeting points, things to remember.' },
-        { id: 'discovery', name: 'Discoveries', icon: 'lightbulb', color: '#d98e2b', builtin: true, hint: 'Something new you noticed or learned — and where it came from.' },
-        { id: 'finding', name: 'Findings', icon: 'flask', color: '#9a6589', builtin: true, hint: 'A conclusion from your research — the evidence, and how you will use it.' }
+        { id: 'inbox', name: 'Inbox', icon: 'inbox', color: '#0284C7', builtin: true, hint: 'Quick captures waiting to be filed into a section.' },
+        { id: 'note', name: 'Notes', icon: 'note', color: '#4F46E5', builtin: true, hint: 'Personal notes — thoughts, lists, meeting points, things to remember.' },
+        { id: 'discovery', name: 'Discoveries', icon: 'lightbulb', color: '#D97706', builtin: true, hint: 'Something new you noticed or learned — and where it came from.' },
+        { id: 'finding', name: 'Findings', icon: 'flask', color: '#7C3AED', builtin: true, hint: 'A conclusion from your research — the evidence, and how you will use it.' }
       ],
       reminders: [], // {id, createdAt, title, notes, when:'YYYY-MM-DDTHH:mm', repeat:'none'|'daily'|'weekly'|'monthly', route, done, doneAt, notifiedAt, snoozedUntil}
       reviews: [],   // {id, createdAt, weekStart, wins, lessons, next}
@@ -152,6 +153,7 @@ const Store = (() => {
     Object.assign(d, parsed);
     d.meta = Object.assign(defaults().meta, parsed.meta || {});
     if (d.meta.appName === 'My Joy Lab') d.meta.appName = 'Gnosis';
+    if (!['vibrant', 'ocean', 'sunset', 'forest', 'classic'].includes(d.meta.palette)) d.meta.palette = 'vibrant';
     d.meta.schedule = Object.assign(defaults().meta.schedule, (parsed.meta && parsed.meta.schedule) || {});
     d.meta.yeartext = Object.assign(defaults().meta.yeartext, (parsed.meta && parsed.meta.yeartext) || {});
     d.meta.sync = Object.assign(defaults().meta.sync, (parsed.meta && parsed.meta.sync) || {});
@@ -181,7 +183,7 @@ const Store = (() => {
     const addCustom = (x) => {
       if (!x || !x.id || seen.has(x.id) || x.builtin) return;
       seen.add(x.id);
-      custom.push({ id: x.id, name: x.name || 'Section', icon: x.icon || 'folder', color: x.color || '#7a9b76', builtin: false, hint: x.hint || '' });
+      custom.push({ id: x.id, name: x.name || 'Section', icon: x.icon || 'folder', color: x.color || '#64748B', builtin: false, hint: x.hint || '' });
     };
     (Array.isArray(parsed.sections) ? parsed.sections : []).forEach(addCustom);
     (Array.isArray(parsed.notebooks) ? parsed.notebooks : []).forEach(addCustom);

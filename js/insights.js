@@ -79,22 +79,26 @@ Views.insights = function (view) {
     </div>
 
     <div class="insight-grid">
-      <div class="kpi">
+      <div class="kpi" data-hue="rose">
+        <div class="kpi-ico">${Icon('heart')}</div>
         <div class="kpi-val">${blessings30}</div>
         <div class="kpi-lbl">Blessings · 30 days</div>
         <div class="kpi-note">${journal.length} recorded in total</div>
       </div>
-      <div class="kpi">
+      <div class="kpi" data-hue="green">
+        <div class="kpi-ico">${Icon('sprout')}</div>
         <div class="kpi-val">${consistency}%</div>
         <div class="kpi-lbl">Habit consistency</div>
         <div class="kpi-note">${completed} of ${possible} check-ins</div>
       </div>
-      <div class="kpi">
+      <div class="kpi" data-hue="teal">
+        <div class="kpi-ico">${Icon('briefcase')}</div>
         <div class="kpi-val">${thisMonth.hours}h ${thisMonth.remMinutes}m</div>
         <div class="kpi-lbl">Ministry this month</div>
         <div class="kpi-note">${goal ? 'Goal ' + goal + ' h' : thisMonth.studiesCount + ' Bible ' + (thisMonth.studiesCount === 1 ? 'study' : 'studies')}</div>
       </div>
-      <div class="kpi">
+      <div class="kpi" data-hue="violet">
+        <div class="kpi-ico">${Icon('book-open')}</div>
         <div class="kpi-val">${indexCount}</div>
         <div class="kpi-lbl">Scriptures indexed</div>
         <div class="kpi-note">Across notes &amp; meetings</div>
@@ -102,7 +106,7 @@ Views.insights = function (view) {
     </div>
 
     <div class="grid grid-2 fixed">
-      <section class="chart-card">
+      <section class="chart-card" data-hue="teal">
         <h3>${Icon('briefcase')} Ministry hours</h3>
         <p class="chart-sub">Last six months${goal ? ' · monthly goal ' + goal + ' h' : ''}</p>
         <div class="bars">
@@ -115,7 +119,7 @@ Views.insights = function (view) {
         </div>
       </section>
 
-      <section class="chart-card">
+      <section class="chart-card" data-hue="green">
         <h3>${Icon('sprout')} Daily habits</h3>
         <p class="chart-sub">Last 14 days — darker means more habits completed</p>
         ${daily.length ? `
@@ -126,7 +130,7 @@ Views.insights = function (view) {
         ` : '<p class="muted small">Add a daily habit to see your consistency here.</p>'}
       </section>
 
-      <section class="chart-card">
+      <section class="chart-card" data-hue="rose">
         <h3>${Icon('heart')} Blessings by category</h3>
         <p class="chart-sub">What you have been recording most</p>
         ${cats.length ? `
@@ -141,7 +145,7 @@ Views.insights = function (view) {
         ` : '<p class="muted small">Record your first blessing to see this chart.</p>'}
       </section>
 
-      <section class="chart-card">
+      <section class="chart-card" data-hue="sky">
         <h3>${Icon('book-open')} Bible reading plan</h3>
         <p class="chart-sub">${plan.length ? planDone + ' of ' + plan.length + ' chapters completed' : 'No reading plan yet'}</p>
         ${plan.length ? `
@@ -150,7 +154,7 @@ Views.insights = function (view) {
         ` : '<p class="muted small"><a href="#/bible">Add a reading plan</a> in Bible Study to track your progress here.</p>'}
       </section>
 
-      <section class="chart-card span-all">
+      <section class="chart-card span-all" data-hue="indigo">
         <h3>${Icon('notebook')} Notebook &amp; reminders</h3>
         <p class="chart-sub">Where your personal entries live</p>
         <div class="hbar-list">

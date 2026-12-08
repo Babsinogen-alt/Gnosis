@@ -20,6 +20,7 @@ const SetupWizard = (() => {
       familyWorshipDay: s.familyWorshipDay ?? 1,
       familyWorshipTime: s.familyWorshipTime || '19:30',
       theme: m.theme || 'light',
+      palette: m.palette || 'vibrant',
       fontScale: m.fontScale || 'normal'
     };
     let step = 0;
@@ -72,12 +73,20 @@ const SetupWizard = (() => {
           <button type="button" class="chip ${state.theme !== 'dark' ? 'active' : ''}" data-theme="light">${Icon('sun')} Light</button>
           <button type="button" class="chip ${state.theme === 'dark' ? 'active' : ''}" data-theme="dark">${Icon('moon')} Dark</button>
         </div>
+        <label>Colour theme</label>
+        <div class="palette-grid">
+          ${PALETTES.map((p) => `
+            <button type="button" class="palette-option ${state.palette === p.id ? 'active' : ''}" data-palette="${p.id}" aria-pressed="${state.palette === p.id}">
+              <span class="palette-swatch" style="background:${p.swatch}"></span>
+              <span><span class="palette-name">${p.name}</span><span class="palette-note">${p.note}</span></span>
+            </button>`).join('')}
+        </div>
         <label>Text size</label>
         <div class="chips">
           <button type="button" class="chip ${state.fontScale !== 'large' ? 'active' : ''}" data-font="normal">Normal</button>
           <button type="button" class="chip ${state.fontScale === 'large' ? 'active' : ''}" data-font="large">Large (easier reading)</button>
         </div>
-        <p class="small muted mt">You can also set a 4-digit PIN in Settings to lock Gnosis on this device.</p>`;
+        <p class="small muted mt">You can change any of this later in Settings, and set a 4-digit PIN to lock Gnosis on this device.</p>`;
     }
 
     function finish() {
@@ -97,6 +106,7 @@ const SetupWizard = (() => {
           familyWorshipTime: state.familyWorshipTime || '19:30'
         },
         theme: state.theme,
+        palette: state.palette,
         fontScale: state.fontScale,
         onboarded: true
       });
@@ -152,6 +162,13 @@ const SetupWizard = (() => {
         capture();
         state.theme = b.dataset.theme;
         Store.meta({ theme: state.theme });
+        App.applyTheme();
+        render();
+      }));
+      root.querySelectorAll('[data-palette]').forEach((b) => b.addEventListener('click', () => {
+        capture();
+        state.palette = b.dataset.palette;
+        Store.meta({ palette: state.palette });
         App.applyTheme();
         render();
       }));
