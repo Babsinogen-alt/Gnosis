@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  checks: write
 
 jobs:
   probe:
@@ -19,8 +20,24 @@ jobs:
           python-version: '3.12'
       - name: Download sample pages
         run: python scripts/jw_probe.py
-      - uses: actions/upload-artifact@v4
+      - name: Publish skeletons as check-run output
+        uses: actions/github-script@v7
         with:
-          name: jw-probe
-          path: /tmp/jwprobe
-          retention-days: 3
+          script: |
+            const fs = require('fs');
+            const dir = '/tmp/jwprobe';
+            const files = fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort();
+            for (const f of files) {
+              const text = fs.readFileSync(dir + '/' + f, 'utf8');
+              for (let i = 0; i * 60000 < text.length && i < 2; i++) {
+                await github.rest.checks.create({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  name: 'probe ' + f.replace('.txt', '') + (i ? ' (part 2)' : ''),
+                  head_sha: context.payload.pull_request ? context.payload.pull_request.head.sha : context.sha,
+                  status: 'completed',
+                  conclusion: 'success',
+                  output: { title: f + ' part ' + (i + 1), summary: text.slice(i * 60000, (i + 1) * 60000) }
+                });
+              }
+            }
