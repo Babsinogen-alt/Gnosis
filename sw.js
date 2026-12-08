@@ -1,5 +1,5 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v12';
+const CACHE = 'gnosis-v13';
 const ASSETS = [
   './',
   './index.html',
@@ -44,11 +44,13 @@ const ASSETS = [
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(ASSETS))
+    caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())
   );
 });
 
-/* The page asks for the new version when the reader taps “Reload” on the update banner. */
+/* A new version takes over as soon as it is installed, so a reader is never left on a stale copy.
+   The page refreshes itself when that happens (or shows “Reload” if the reader is busy).
+   The message below is kept for older pages that still ask. */
 self.addEventListener('message', (e) => {
   if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
 });

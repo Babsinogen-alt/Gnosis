@@ -400,6 +400,13 @@ const App = (() => {
     });
 
     if ('serviceWorker' in navigator) {
+      /* true when this page was opened under an earlier version, so a controller change means “updated” */
+      const hadController = !!navigator.serviceWorker.controller;
+      const busy = () => {
+        const a = document.activeElement;
+        const typing = !!a && (a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && !/^(checkbox|radio|button|submit|file|range|color)$/.test(a.type)) || a.isContentEditable);
+        return typing || !!document.querySelector('.modal-overlay, .lock-overlay.show, #t-timer, #m-live-disp');
+      };
       navigator.serviceWorker.register('./sw.js').then((reg) => {
         if (!reg) return;
         if (reg.waiting) showUpdate(reg);
@@ -414,7 +421,12 @@ const App = (() => {
         }
       }).catch(() => {});
       if (navigator.serviceWorker.addEventListener) {
-        navigator.serviceWorker.addEventListener('controllerchange', () => { if (reloadOnUpdate) location.reload(); });
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (reloadOnUpdate) { location.reload(); return; }
+          /* a new version has taken over: refresh by itself, unless the reader is typing or a timer is running */
+          if (hadController && !busy()) location.reload();
+          else if (hadController) showUpdate(null);
+        });
         navigator.serviceWorker.addEventListener('message', (e) => {
           if (e.data && e.data.type === 'OPEN_ROUTE') location.hash = e.data.route || '#/reminders';
         });
