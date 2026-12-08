@@ -45,7 +45,7 @@ Views.meetings = function (view, params) {
         <div class="row space-between">
           <div>
             <strong>${Icon('book')} Our Christian Life and Ministry</strong>
-            <div class="small muted">Scheduled every <strong>${DAYS[sched.midweekDay ?? 3]}</strong> at <strong>${esc(sched.midweekTime || '19:00')}</strong> · <a href="#/settings">Change in Settings</a></div>
+            <div class="small muted">Scheduled every <strong>${DAYS[sched.midweekDay ?? 3]}</strong> at <strong>${esc(sched.midweekTime || '19:00')}</strong> · <a class="txt-link" href="#/settings">Change in Settings</a></div>
           </div>
           <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">${Icon('external')} Open This Week’s Workbook on WOL</a>
         </div>
@@ -53,7 +53,7 @@ Views.meetings = function (view, params) {
 
       <div class="list">
         ${midweeks.length === 0 ? '<div class="empty card"><div class="big">' + Icon('book') + '</div><p>No Midweek Meeting notebooks yet.</p><a class="btn" href="#/meetings/midweek/new">Start This Week’s Midweek Notebook</a></div>' : midweeks.map((m) => `
-          <div class="list-item" data-open-mw="${m.id}">
+          <div class="list-item" data-open-mw="${m.id}" data-ico="book" data-tile="pink">
             <div class="row space-between">
               <span class="li-title">Week of ${esc(Store.weekLabel(m.weekStart || Store.weekKey()))}${m.bibleReading ? ' · ' + esc(m.bibleReading) : ''}</span>
               <span class="badge soft-amber">${Icon('gem')} ${(m.gems || []).length} Spiritual Gems</span>
@@ -69,7 +69,7 @@ Views.meetings = function (view, params) {
         <div class="row space-between">
           <div>
             <strong>${Icon('book')} Public Talk &amp; Watchtower Study</strong>
-            <div class="small muted">Scheduled every <strong>${DAYS[sched.weekendDay ?? 0]}</strong> at <strong>${esc(sched.weekendTime || '10:00')}</strong> · <a href="#/settings">Change in Settings</a></div>
+            <div class="small muted">Scheduled every <strong>${DAYS[sched.weekendDay ?? 0]}</strong> at <strong>${esc(sched.weekendTime || '10:00')}</strong> · <a class="txt-link" href="#/settings">Change in Settings</a></div>
           </div>
           <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">${Icon('external')} Open Watchtower Study on WOL</a>
         </div>
@@ -77,7 +77,7 @@ Views.meetings = function (view, params) {
 
       <div class="list">
         ${weekends.length === 0 ? '<div class="empty card"><div class="big">' + Icon('book') + '</div><p>No Weekend Meeting notebooks yet.</p><a class="btn" href="#/meetings/weekend/new">Start This Weekend’s Notebook</a></div>' : weekends.map((w) => `
-          <div class="list-item" data-open-we="${w.id}">
+          <div class="list-item" data-open-we="${w.id}" data-ico="book-open" data-tile="mint">
             <div class="row space-between">
               <span class="li-title">${esc(w.talkTitle || 'Weekend Meeting')} — <span class="muted" style="font-weight:500">Week of ${esc(Store.weekLabel(w.weekStart || Store.weekKey()))}</span></span>
               <span class="badge green">¶ ${(w.wtParagraphs || []).length} WT notes</span>
@@ -171,7 +171,7 @@ Views.midweekEditor = function (view, existing) {
     bibleReading: '',
     songOpen: '',
     treasuresNotes: '',
-    gems: [{ id: Store.uid(), ref: '', insight: '' }],
+    gems: [],
     ministryNotes: '',
     livingNotes: '',
     cbsNotes: '',
@@ -179,82 +179,129 @@ Views.midweekEditor = function (view, existing) {
   };
   const gems = (m.gems || []).map((g) => Object.assign({}, g));
   let audioFileId = m.audioFileId || null;
+  const nowWeek = Store.weekKey();
+  const TABS = ['treasures', 'gems', 'living'];
+  let tab = TABS.includes(view.dataset.mwtab) ? view.dataset.mwtab : 'treasures';
+  view.dataset.mwtab = tab;
+  const shiftWeek = (iso, n) => { const d = new Date(iso + 'T00:00:00'); d.setDate(d.getDate() + n * 7); return Store.weekKey(d); };
+  const relativeWeek = (iso) => {
+    const n = Math.round((new Date(iso + 'T00:00:00') - new Date(nowWeek + 'T00:00:00')) / (7 * 864e5));
+    if (n === 0) return 'This week';
+    if (n === 1) return 'Next week';
+    if (n === -1) return 'Last week';
+    return n > 0 ? 'In ' + n + ' weeks' : Math.abs(n) + ' weeks ago';
+  };
+  const GEM_SOURCES = ['Treasures from God’s Word', 'Apply Yourself to the Field Ministry', 'Living as Christians', 'Congregation Bible Study', 'Personal reading'];
 
-  /* Build quick week selector options (-2 weeks to +6 weeks) */
+  /* The week list stays in a hidden select (printing and autosave read it); the arrows above move through it. */
   const weekOptions = [];
-  for (let w = -2; w <= 6; w++) {
-    const dt = new Date();
-    dt.setDate(dt.getDate() + w * 7);
-    const wk = Store.weekKey(dt);
-    weekOptions.push({ wk, label: Store.weekLabel(wk) + (w === 0 ? ' (This Week)' : '') });
-  }
-  if (m.weekStart && !weekOptions.some((o) => o.wk === m.weekStart)) {
-    weekOptions.unshift({ wk: m.weekStart, label: Store.weekLabel(m.weekStart) });
-  }
+  for (let w = -2; w <= 6; w++) weekOptions.push(shiftWeek(nowWeek, w));
+  if (m.weekStart && !weekOptions.includes(m.weekStart)) weekOptions.unshift(m.weekStart);
+
+  const gemCard = (g, i) => {
+    const parsed = Scripture.normRef(g.ref);
+    return `<article class="gem">
+      <div class="gem-head">
+        <span class="gem-ref-wrap">
+          <input type="text" class="gem-ref" data-gem-ref="${i}" value="${esc(g.ref)}" placeholder="Scripture (e.g. Ezekiel 3:10)" aria-label="Scripture reference">
+          ${parsed ? `<a class="gem-ext" href="${Scripture.jwFinderUrl(parsed)}" target="_blank" rel="noopener" title="Open in JW Library" aria-label="Open ${esc(g.ref)} in JW Library">${Icon('external')}</a>` : ''}
+        </span>
+        <button type="button" class="gem-bookmark${g.fav ? ' on' : ''}" data-gem-fav="${i}" aria-pressed="${g.fav ? 'true' : 'false'}" aria-label="Bookmark this gem" title="Bookmark">${Icon('bookmark')}</button>
+      </div>
+      <input type="text" class="gem-title" data-gem-title="${i}" value="${esc(g.title || '')}" placeholder="Give this gem a short title" aria-label="Gem title">
+      <textarea class="gem-body is-clamped" data-gem-txt="${i}" rows="4" placeholder="What gem did you find about Jehovah, the ministry, or Christian living?">${esc(g.insight || '')}</textarea>
+      <button type="button" class="gem-more" data-gem-more="${i}" hidden>Show more</button>
+      <div class="gem-q">
+        <label class="gem-q-label" for="mw-gem-q-${i}">Reflection question</label>
+        <input type="text" id="mw-gem-q-${i}" data-gem-q="${i}" value="${esc(g.question || '')}" placeholder="How can I use this gem in the ministry or in my life?">
+      </div>
+      <div class="gem-foot">
+        <span class="gem-source">${g.source ? esc(g.source) : ''}</span>
+        <button type="button" class="gem-del" data-gem-del="${i}" title="Remove this gem">${Icon('trash')} Remove</button>
+      </div>
+    </article>`;
+  };
 
   view.innerHTML = `
-    <div class="card form-card" style="max-width:860px">
-      <div class="row space-between">
-        <div>
-          <span class="badge soft-amber">OUR CHRISTIAN LIFE AND MINISTRY</span>
-          <h1 class="page-title" style="font-size:23px;margin-top:6px">${existing ? 'Midweek Meeting Notebook' : 'New Midweek Meeting Notebook'}</h1>
-        </div>
-        <a class="btn secondary small" href="#/meetings/midweek">${Icon('arrow-left')} All Midweek Notes</a>
-      </div>
+    <a class="back-link" href="#/meetings/midweek">${Icon('arrow-left')} Midweek Meeting</a>
 
-      <div class="form-row week mt">
-        <div>
-          <label>Meeting Week</label>
-          <select id="mw-week">${weekOptions.map((o) => `<option value="${o.wk}" ${m.weekStart === o.wk ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}</select>
-        </div>
-        <div>
-          <label>Weekly Bible Reading</label>
-          <input type="text" id="mw-reading" value="${esc(m.bibleReading || '')}" placeholder="e.g. Ezekiel 3–4">
-        </div>
-        <div>
-          <label>Songs</label>
-          <input type="text" id="mw-songs" value="${esc(m.songOpen || '')}" placeholder="e.g. Songs 64, 89, 139">
-        </div>
+    <div class="gem-top">
+      <span class="tile tile-pink">${Icon('gem')}</span>
+      <div class="gem-top-text">
+        <h1 class="page-title">Midweek Notebook</h1>
+        <p class="page-sub">Our Christian Life and Ministry</p>
       </div>
+      <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener" title="Open this week’s workbook on WOL">${Icon('globe')} EN</a>
+    </div>
+
+    <div class="week-nav">
+      <button type="button" class="week-btn" id="mw-prev" aria-label="Previous week">${Icon('chevron-left')}</button>
+      <div class="week-label">
+        <strong id="mw-week-label">${esc(Store.weekLabel(m.weekStart))}</strong>
+        <span id="mw-week-now" class="week-now">${relativeWeek(m.weekStart)}</span>
+      </div>
+      <button type="button" class="week-btn" id="mw-next" aria-label="Next week">${Icon('chevron-right')}</button>
+    </div>
+
+    <div class="tabs-bar" role="tablist" aria-label="Midweek notebook sections">
+      <button type="button" role="tab" id="mw-tab-treasures" class="tab-pill${tab === 'treasures' ? ' active' : ''}" data-mw-tab="treasures" aria-controls="mw-panel-treasures" aria-selected="${tab === 'treasures'}">Treasures</button>
+      <button type="button" role="tab" id="mw-tab-gems" class="tab-pill${tab === 'gems' ? ' active' : ''}" data-mw-tab="gems" aria-controls="mw-panel-gems" aria-selected="${tab === 'gems'}">Spiritual Gems <span class="tab-count" id="mw-gem-count">${gems.length}</span></button>
+      <button type="button" role="tab" id="mw-tab-living" class="tab-pill${tab === 'living' ? ' active' : ''}" data-mw-tab="living" aria-controls="mw-panel-living" aria-selected="${tab === 'living'}"><span class="tab-long">Ministry &amp; </span>Living</button>
+    </div>
+
+    <div class="card form-card" data-editor style="max-width:860px">
+      <select id="mw-week" hidden aria-label="Meeting week">
+        ${weekOptions.map((wk) => `<option value="${wk}" ${m.weekStart === wk ? 'selected' : ''}>${esc(Store.weekLabel(wk))}</option>`).join('')}
+      </select>
+
+      <section class="mw-panel" role="tabpanel" id="mw-panel-treasures" aria-labelledby="mw-tab-treasures" data-mw-panel="treasures" ${tab === 'treasures' ? '' : 'hidden'}>
+        <div class="form-row two">
+          <div><label for="mw-reading">Weekly Bible Reading</label><input type="text" id="mw-reading" value="${esc(m.bibleReading || '')}" placeholder="e.g. Ezekiel 3–4"></div>
+          <div><label for="mw-songs">Songs</label><input type="text" id="mw-songs" value="${esc(m.songOpen || '')}" placeholder="e.g. Songs 64, 89, 139"></div>
+        </div>
+        <div class="row space-between" style="margin-top:14px">
+          <label for="mw-treasures" style="margin:0">10-Minute Talk Notes</label>
+          <button type="button" class="btn secondary small" id="mw-dict-1">${Icon('mic')} Dictate</button>
+        </div>
+        <textarea id="mw-treasures" placeholder="Main points and scriptures from the opening Treasures talk…">${esc(m.treasuresNotes || '')}</textarea>
+      </section>
+
+      <section class="mw-panel" role="tabpanel" id="mw-panel-gems" aria-labelledby="mw-tab-gems" data-mw-panel="gems" ${tab === 'gems' ? '' : 'hidden'}>
+        <div id="mw-gems-list">
+          ${gems.length ? gems.map(gemCard).join('') : `<div class="empty"><div class="big">${Icon('gem')}</div><p>No spiritual gems yet. Add your first one below — a scripture, and what you found in it.</p></div>`}
+        </div>
+
+        <div class="card gem-form">
+          <h3>${Icon('plus')} Add a spiritual gem</h3>
+          <div class="form-row two">
+            <div><label for="mw-new-ref">Scripture</label><input type="text" id="mw-new-ref" placeholder="e.g. Ezekiel 3:10"></div>
+            <div><label for="mw-new-source">Where did you find it?</label><select id="mw-new-source">${GEM_SOURCES.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('')}</select></div>
+          </div>
+          <label for="mw-new-title">Short title</label>
+          <input type="text" id="mw-new-title" placeholder="e.g. Jehovah’s words are sweet">
+          <div class="row space-between" style="margin-top:12px">
+            <label for="mw-new-txt" style="margin:0">Your insight</label>
+            <button type="button" class="btn secondary small" id="mw-new-dict">${Icon('mic')} Dictate</button>
+          </div>
+          <textarea id="mw-new-txt" style="margin-top:6px" placeholder="What gem did you find about Jehovah, the ministry, or Christian living?"></textarea>
+          <label for="mw-new-q">Reflection question (optional)</label>
+          <input type="text" id="mw-new-q" placeholder="How can I use this gem in the ministry or in my life?">
+          <button type="button" class="btn block mt" id="mw-add-gem">${Icon('save')} Save Gem</button>
+        </div>
+      </section>
+
+      <section class="mw-panel" role="tabpanel" id="mw-panel-living" aria-labelledby="mw-tab-living" data-mw-panel="living" ${tab === 'living' ? '' : 'hidden'}>
+        <div class="section-band ministry-band">${Icon('sprout')} APPLY YOURSELF TO THE FIELD MINISTRY</div>
+        <textarea id="mw-ministry" style="min-height:95px" placeholder="Practical conversational openers, illustrations, and counsel points from student parts…">${esc(m.ministryNotes || '')}</textarea>
+
+        <div class="section-band living-band">${Icon('heart')} LIVING AS CHRISTIANS</div>
+        <textarea id="mw-living" style="min-height:95px" placeholder="Organizational updates, video lessons, and local needs…">${esc(m.livingNotes || '')}</textarea>
+
+        <div class="section-band study-band">${Icon('book-open')} CONGREGATION BIBLE STUDY</div>
+        <textarea id="mw-cbs" style="min-height:105px" placeholder="Paragraph comments, key scriptures, and review points…">${esc(m.cbsNotes || '')}</textarea>
+      </section>
 
       <div id="mw-audio" class="mt"></div>
-
-      <hr>
-      <div class="section-band treasures-band">${Icon('gem')} TREASURES FROM GOD’S WORD</div>
-      <div class="row space-between">
-        <label style="margin:6px 0">10-Min Talk Notes</label>
-        <button type="button" class="btn secondary small" id="mw-dict-1">${Icon('mic')} Dictate</button>
-      </div>
-      <textarea id="mw-treasures" placeholder="Main points and scriptures from the opening Treasures talk…">${esc(m.treasuresNotes || '')}</textarea>
-
-      <label style="margin-top:16px">Spiritual Gems (Verse + Personal Insight / Comment to Share)</label>
-      <div id="mw-gems-list">
-        ${gems.map((g, i) => {
-          const parsed = Scripture.normRef(g.ref);
-          return `<div class="card" style="padding:12px;margin-bottom:10px;background:var(--bg-soft);box-shadow:none">
-            <div class="row" style="gap:8px">
-              <input type="text" data-gem-ref="${i}" value="${esc(g.ref)}" placeholder="Scripture (e.g. Ezekiel 3:10)" style="max-width:210px;background:var(--card)">
-              ${parsed ? `<a class="btn secondary small" href="${Scripture.jwFinderUrl(parsed)}" target="_blank" rel="noopener">JW Library ${Icon('external')}</a>` : ''}
-              <span style="flex:1"></span>
-              <button type="button" class="icon-btn-card" data-gem-del="${i}" title="Remove gem">${Icon('trash')}</button>
-            </div>
-            <textarea data-gem-txt="${i}" style="min-height:68px;margin-top:8px;background:var(--card)" placeholder="What gem did you find about Jehovah, the ministry, or Christian living?">${esc(g.insight)}</textarea>
-          </div>`;
-        }).join('')}
-      </div>
-      <button type="button" class="btn secondary small" id="mw-add-gem">+ Add Spiritual Gem</button>
-
-      <hr>
-      <div class="section-band ministry-band">${Icon('sprout')} APPLY YOURSELF TO THE FIELD MINISTRY</div>
-      <textarea id="mw-ministry" style="min-height:95px" placeholder="Practical conversational openers, illustrations, and counsel points from student parts…">${esc(m.ministryNotes || '')}</textarea>
-
-      <hr>
-      <div class="section-band living-band">${Icon('heart')} LIVING AS CHRISTIANS &amp; CONGREGATION BIBLE STUDY</div>
-      <label>Living as Christians Parts / Local Needs</label>
-      <textarea id="mw-living" style="min-height:95px" placeholder="Organizational updates, video lessons, and local needs…">${esc(m.livingNotes || '')}</textarea>
-      <label>30-Min Congregation Bible Study (CBS)</label>
-      <textarea id="mw-cbs" style="min-height:105px" placeholder="Paragraph comments, key scriptures, and review points…">${esc(m.cbsNotes || '')}</textarea>
-
       <div id="mw-detected" class="mt"></div>
 
       <div class="row mt">
@@ -269,16 +316,20 @@ Views.midweekEditor = function (view, existing) {
   function collect() {
     gems.forEach((g, i) => {
       const rIn = view.querySelector(`[data-gem-ref="${i}"]`);
-      const tIn = view.querySelector(`[data-gem-txt="${i}"]`);
+      const tIn = view.querySelector(`[data-gem-title="${i}"]`);
+      const xIn = view.querySelector(`[data-gem-txt="${i}"]`);
+      const qIn = view.querySelector(`[data-gem-q="${i}"]`);
       if (rIn) g.ref = rIn.value.trim();
-      if (tIn) g.insight = tIn.value;
+      if (tIn) g.title = tIn.value.trim();
+      if (xIn) g.insight = xIn.value;
+      if (qIn) g.question = qIn.value.trim();
     });
     return {
       weekStart: view.querySelector('#mw-week').value,
       bibleReading: view.querySelector('#mw-reading').value.trim(),
       songOpen: view.querySelector('#mw-songs').value.trim(),
       treasuresNotes: view.querySelector('#mw-treasures').value,
-      gems: gems.filter((g) => g.ref || g.insight),
+      gems: gems.filter((g) => g.ref || g.insight || g.title),
       ministryNotes: view.querySelector('#mw-ministry').value,
       livingNotes: view.querySelector('#mw-living').value,
       cbsNotes: view.querySelector('#mw-cbs').value,
@@ -295,13 +346,14 @@ Views.midweekEditor = function (view, existing) {
 
   function refreshDetected() {
     const d = collect();
-    const combined = [d.bibleReading, d.treasuresNotes, ...gems.map((g) => g.ref + ' ' + g.insight), d.ministryNotes, d.livingNotes, d.cbsNotes].join(' ');
+    const combined = [d.bibleReading, d.treasuresNotes, ...gems.map((g) => [g.ref, g.title, g.insight, g.question].join(' ')), d.ministryNotes, d.livingNotes, d.cbsNotes].join(' ');
     VoiceTools.renderDetectedScriptures(view.querySelector('#mw-detected'), combined);
   }
   refreshDetected();
 
   VoiceTools.wireAudioWidget(view.querySelector('#mw-audio'), audioFileId, (fid) => { audioFileId = fid; persist(); });
   VoiceTools.attachDictation(view.querySelector('#mw-dict-1'), view.querySelector('#mw-treasures'), () => { persist(); refreshDetected(); });
+  VoiceTools.attachDictation(view.querySelector('#mw-new-dict'), view.querySelector('#mw-new-txt'), null);
 
   bindEditorAutosave(view, '#mw-week', persist, () => {
     refreshDetected();
@@ -309,19 +361,135 @@ Views.midweekEditor = function (view, existing) {
     if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
   });
 
+  /* tabs */
+  const paintTabs = () => {
+    view.querySelectorAll('[data-mw-tab]').forEach((b) => {
+      const on = b.dataset.mwTab === tab;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    view.querySelectorAll('[data-mw-panel]').forEach((p) => { p.hidden = p.dataset.mwPanel !== tab; });
+  };
+  view.querySelectorAll('[data-mw-tab]').forEach((b) => b.addEventListener('click', () => {
+    collect();
+    tab = b.dataset.mwTab;
+    view.dataset.mwtab = tab;
+    paintTabs();
+    sizeGems();
+  }));
+
+  /* week arrows */
+  const weekSel = view.querySelector('#mw-week');
+  const paintWeek = () => {
+    const wk = weekSel.value;
+    view.querySelector('#mw-week-label').textContent = Store.weekLabel(wk);
+    const now = view.querySelector('#mw-week-now');
+    now.textContent = relativeWeek(wk);
+    now.classList.toggle('is-now', wk === nowWeek);
+  };
+  const stepWeek = (n) => {
+    const wk = shiftWeek(weekSel.value || nowWeek, n);
+    if (!Array.from(weekSel.options).some((o) => o.value === wk)) {
+      const o = document.createElement('option');
+      o.value = wk;
+      o.textContent = Store.weekLabel(wk);
+      weekSel.appendChild(o);
+    }
+    weekSel.value = wk;
+    paintWeek();
+    persist();
+    refreshDetected();
+  };
+  view.querySelector('#mw-prev').addEventListener('click', () => stepWeek(-1));
+  view.querySelector('#mw-next').addEventListener('click', () => stepWeek(1));
+  paintWeek();
+
+  /* gem cards: long insights collapse behind “Show more” */
+  function sizeGems() {
+    view.querySelectorAll('[data-gem-txt]').forEach((ta) => {
+      const btn = view.querySelector(`[data-gem-more="${ta.dataset.gemTxt}"]`);
+      if (!btn) return;
+      const open = ta.classList.contains('is-open');
+      if (open) {
+        ta.style.height = 'auto';
+        ta.style.height = (ta.scrollHeight + 2) + 'px';
+      } else {
+        ta.style.height = '';
+      }
+      const over = open || ta.scrollHeight > ta.clientHeight + 2;
+      btn.hidden = !over;
+      btn.textContent = open ? 'Show less' : 'Show more';
+    });
+  }
+  view.querySelectorAll('[data-gem-more]').forEach((b) => b.addEventListener('click', () => {
+    const ta = view.querySelector(`[data-gem-txt="${b.dataset.gemMore}"]`);
+    if (!ta) return;
+    ta.classList.toggle('is-open');
+    sizeGems();
+  }));
+  view.querySelectorAll('[data-gem-txt]').forEach((ta) => ta.addEventListener('input', sizeGems));
+  sizeGems();
+
+  /* the JW Library link follows the scripture as it is typed */
+  view.querySelectorAll('[data-gem-ref]').forEach((el) => el.addEventListener('input', () => {
+    const wrap = el.parentElement;
+    let a = wrap.querySelector('.gem-ext');
+    const parsed = Scripture.normRef(el.value);
+    if (parsed) {
+      if (!a) {
+        a = document.createElement('a');
+        a.className = 'gem-ext';
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.title = 'Open in JW Library';
+        a.innerHTML = Icon('external');
+        wrap.appendChild(a);
+      }
+      a.href = Scripture.jwFinderUrl(parsed);
+    } else if (a) {
+      a.remove();
+    }
+  }));
+
+  view.querySelectorAll('[data-gem-fav]').forEach((b) => b.addEventListener('click', () => {
+    collect();
+    const g = gems[Number(b.dataset.gemFav)];
+    if (!g) return;
+    g.fav = !g.fav;
+    b.classList.toggle('on', g.fav);
+    b.setAttribute('aria-pressed', g.fav ? 'true' : 'false');
+    persist();
+  }));
+
   view.querySelector('#mw-add-gem').addEventListener('click', () => {
     collect();
-    gems.push({ id: Store.uid(), ref: '', insight: '' });
+    const ref = view.querySelector('#mw-new-ref').value.trim();
+    const insight = view.querySelector('#mw-new-txt').value.trim();
+    if (!ref && !insight) { toast('Add a scripture or your insight first'); return; }
+    gems.push({
+      id: Store.uid(),
+      ref,
+      title: view.querySelector('#mw-new-title').value.trim(),
+      insight,
+      question: view.querySelector('#mw-new-q').value.trim(),
+      source: view.querySelector('#mw-new-source').value,
+      fav: false
+    });
     const saved = persist();
     saved.gems = gems;
+    tab = 'gems';
+    view.dataset.mwtab = 'gems';
     Views.midweekEditor(view, saved);
+    toast('Spiritual gem saved');
   });
   view.querySelectorAll('[data-gem-del]').forEach((b) => b.addEventListener('click', () => {
     collect();
     gems.splice(parseInt(b.dataset.gemDel, 10), 1);
     const saved = persist();
+    saved.gems = gems;
     Views.midweekEditor(view, saved);
   }));
+
   view.querySelector('#mw-print').addEventListener('click', () => {
     persist();
     Print.midweek(view);
@@ -368,14 +536,14 @@ Views.weekendEditor = function (view, existing) {
   }
 
   view.innerHTML = `
-    <div class="card form-card" style="max-width:860px">
-      <div class="row space-between">
-        <div>
-          <span class="badge green">PUBLIC TALK &amp; WATCHTOWER STUDY</span>
-          <h1 class="page-title" style="font-size:23px;margin-top:6px">${existing ? 'Weekend Meeting Notebook' : 'New Weekend Meeting Notebook'}</h1>
-        </div>
-        <a class="btn secondary small" href="#/meetings/weekend">${Icon('arrow-left')} All Weekend Notes</a>
+    <a class="back-link" href="#/meetings/weekend">${Icon('arrow-left')} Weekend Meeting</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${existing ? 'Weekend Meeting' : 'New Weekend Notebook'}</h1>
+        <p class="page-sub">Public talk and Watchtower Study — paragraph-by-paragraph notes and review questions.</p>
       </div>
+    </div>
+    <div class="card form-card" data-editor style="max-width:860px">
 
       <div class="form-row two mt">
         <div>

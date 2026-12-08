@@ -61,8 +61,8 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 
 ## Design
 
-- **Cool slate and teal** surfaces with a single warm gold accent reserved for scripture, the year text, and favourites.
-- **Times New Roman throughout** — titles, writing, buttons, menus and labels — falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it, so it works offline and looks the same everywhere.
+- **Warm, calm surfaces** — cream cards on a soft background, with a colour from the palette for every part of the app.
+- **Times New Roman throughout** — titles, writing, buttons, forms, drop-downs and labels — falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it, so it works offline and looks the same everywhere. Extended letters (Yoruba, Igbo, Hausa and most European languages) and the Naira sign are bundled too.
 - **One consistent icon family** (inline SVG, `js/icons.js`) instead of platform emoji.
 - One warm palette — cream, warm gold, yellow, terracotta and light green — with a colour from the family for every part of the app, in light and dark.
 - Large-text mode, keyboard focus rings, reduced-motion support, and print stylesheets.
@@ -76,13 +76,13 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 Gnosis/
 ├── index.html               # App shell, grouped sidebar, mobile tab bar, PIN overlay & PWA metadata
 ├── manifest.webmanifest     # Standalone PWA manifest & app icons
-├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v7) & notification clicks
+├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v11) & notification clicks
 ├── .nojekyll                # Clean static serving on GitHub Pages
 ├── icon-192.png             # App icon (192×192)
 ├── icon-512.png             # High-res app & Apple Touch icon (512×512)
 ├── css/
 │   └── styles.css           # Design tokens, components, responsive layout, dark theme & print styles
-├── fonts/                   # Bundled Tinos woff2 (Times New Roman fallback) + SIL OFL licence
+├── fonts/                   # Bundled Tinos woff2 (Times New Roman fallback, Latin + extended) + SIL OFL licence
 └── js/
     ├── store.js             # Local-first data store (gnosis.db.v3), sections, trash & snapshots, IndexedDB audio, Scripture Index & demo seeder
     ├── scripture.js         # 66-book Bible reference parser, JW Library / WOL deep links & auto-detection

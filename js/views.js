@@ -32,25 +32,62 @@ Views.home = function (view) {
   const today = Store.todayKey();
   const habits = Store.list('habits');
   const habitsDone = habits.filter((x) => (x.checks || {})[today] >= (x.target || 1)).length;
-  const events = Store.list('events').filter((e) => (e.endDate || e.date) >= today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 2);
+  const events = Store.list('events').filter((e) => (e.endDate || e.date) >= today).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3);
   const people = Store.list('ministry.people').slice(0, 3);
   const fav = Store.list('journal').find((j) => j.favorite && j.text) || Store.list('journal').find((j) => j.text);
   const minSum = Store.ministryMonthSummary();
   const goal = Number(db.meta.monthlyHourGoal) || 0;
   const sched = db.meta.schedule || {};
   const yt = db.meta.yeartext || { year: '2026–2027', scripture: 'Matthew 5:3', text: 'Happy are those conscious of their spiritual need.' };
+  const dateLong = new Date().toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 
   const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-  const todayItem = (href, icon, label, inDays, day, time, hue) => {
+
+  /* ---- Continue: the things you were last working on ---- */
+  const mw = Store.list('meetings.midweek').sort((a, b) => (b.weekStart || '').localeCompare(a.weekStart || ''))[0];
+  const latestNote = Store.list('notes').sort((a, b) => (b.updatedAt || b.createdAt) - (a.updatedAt || a.createdAt))[0];
+  const slides = [
+    {
+      img: 'assets/img/hero-bible.jpg',
+      kicker: 'This week',
+      display: 'Midweek Meeting',
+      foot: mw ? (mw.bibleReading ? mw.bibleReading + ' · ' : '') + Store.weekLabel(mw.weekStart).replace(/ – [A-Z][a-z]{2} /, '–') : 'Start this week’s notebook',
+      href: mw ? '#/meetings/midweek/' + mw.id : '#/meetings/midweek/new'
+    },
+    {
+      img: 'assets/img/hero-notes.jpg',
+      kicker: 'Notebook',
+      display: 'Personal Study',
+      foot: latestNote ? (latestNote.title || 'Untitled entry') : 'Open your notebook',
+      href: latestNote ? '#/notebook/entry/' + latestNote.id : '#/notebook'
+    },
+    {
+      img: 'assets/img/hero-reading.jpg',
+      kicker: 'Today',
+      display: 'Daily Text',
+      foot: 'Read today’s text on WOL',
+      href: 'https://wol.jw.org/en/wol/h/r1/lp-e',
+      external: true
+    }
+  ];
+
+  /* ---- This week: your meetings, counted down ---- */
+  const fmtDay = (iso) => new Date(iso + 'T00:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+  const meetingRow = (href, icon, tile, hue, label, inDays, day, time) => {
     const hr = parseInt(time, 10);
-    const value = inDays === 0 ? (hr >= 12 ? 'Tonight' : 'Today') : inDays === 1 ? 'Tomorrow' : DAYS[Number(day)] || '';
-    const note = time + (inDays > 1 ? ' · in ' + inDays + ' days' : '');
-    return `<a class="today-item${inDays === 0 ? ' is-today' : ''}" data-hue="${hue}" href="${href}">
-      <span class="today-label">${Icon(icon)} ${label}</span>
-      <span class="today-value">${value}</span>
-      <span class="today-note">${esc(note)}</span>
+    const when = inDays === 0 ? (hr >= 12 ? 'Tonight' : 'Today') : inDays === 1 ? 'Tomorrow' : DAYS[Number(day)] || '';
+    const sub = when + ' · ' + time + (inDays > 1 ? ' · in ' + inDays + ' days' : '');
+    return `<a class="link-row${inDays === 0 ? ' is-today' : ''}" data-hue="${hue}" href="${href}">
+      <span class="tile ${tile}">${Icon(icon)}</span>
+      <span class="lr-main"><span class="lr-title">${label}</span><span class="lr-sub">${esc(sub)}</span></span>
+      <span class="lr-chev">${Icon('chevron-right')}</span>
     </a>`;
   };
+  const specialRow = (href, icon, tile, label, days, date) => `<a class="link-row" href="${href}">
+      <span class="tile ${tile}">${Icon(icon)}</span>
+      <span class="lr-main"><span class="lr-title">${label}</span><span class="lr-sub">${days === 0 ? 'Tonight' : 'in ' + days + ' days'} · ${esc(fmtDay(date))}</span></span>
+      ${days <= 30 ? '<span class="pill pill-lav">Soon</span>' : ''}<span class="lr-chev">${Icon('chevron-right')}</span>
+    </a>`;
   const memDays = sched.memorialDate ? Math.round((new Date(sched.memorialDate + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5) : null;
   const coDays = sched.coVisitDate ? Math.round((new Date(sched.coVisitDate + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5) : null;
 
@@ -58,9 +95,9 @@ Views.home = function (view) {
     db.meetings.midweek.length + db.meetings.weekend.length + db.ministry.people.length + db.bible.studies.length;
   const showOnboarding = !db.meta.onboarded && totalItems === 0;
 
-  /* reminders due now or later today */
+  /* the next few reminders: anything due, then what is coming up */
   const rg = Reminders.groups();
-  const rem = rg.due.concat(rg.today.filter((r) => Reminders.effMs(r) > Date.now()))
+  const rem = rg.due.concat(rg.today.filter((r) => Reminders.effMs(r) > Date.now()), rg.upcoming)
     .sort((a, b) => Reminders.effMs(a) - Reminders.effMs(b)).slice(0, 4);
   const openReminders = rg.overdue.length + rg.today.length + rg.upcoming.length;
 
@@ -70,20 +107,12 @@ Views.home = function (view) {
   const showBackupNudge = totalItems > 0 && (daysSinceBackup === null || daysSinceBackup >= 30) && Date.now() - (bk.nudgeDismissedAt || 0) > 30 * 864e5;
 
   view.innerHTML = `
-    <section class="hero-banner">
-      <div class="page-header">
-        <div>
-          <div class="hero-eyebrow">${Icon('shield')} Private · Offline · Ad-free</div>
-          <h1 class="page-title">${greet}${name}</h1>
-          <p class="page-sub">${new Date().toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}${db.meta.congregation ? ' · ' + esc(db.meta.congregation) : ''}</p>
-        </div>
-        <a class="btn secondary small" href="https://wol.jw.org/en/wol/h/r1/lp-e" target="_blank" rel="noopener">${Icon('book-open')} Daily Text ${Icon('external')}</a>
+    <div class="home-head page-header">
+      <div>
+        <h1 class="page-title">${greet}${name}</h1>
+        <p class="page-sub">${dateLong}${db.meta.congregation ? ' · ' + esc(db.meta.congregation) : ''}</p>
       </div>
-      <div class="yeartext-strip">
-        <span>“${esc(yt.text)}”</span>
-        <a href="#/bible/${encodeURIComponent(yt.scripture)}">${esc(yt.scripture)}</a>
-      </div>
-    </section>
+    </div>
 
     ${showOnboarding ? `
       <section class="welcome-callout welcome-hero">
@@ -98,126 +127,141 @@ Views.home = function (view) {
       </section>
     ` : ''}
 
-    <div class="today-strip">
-      ${todayItem('#/meetings/midweek', 'book', 'Midweek Meeting', daysUntilWeekday(sched.midweekDay ?? 3), sched.midweekDay ?? 3, sched.midweekTime || '19:00', 'terra')}
-      ${todayItem('#/meetings/weekend', 'book', 'Weekend Meeting', daysUntilWeekday(sched.weekendDay ?? 0), sched.weekendDay ?? 0, sched.weekendTime || '10:00', 'gold')}
-      ${todayItem('#/meetings/family', 'home', 'Family Worship', daysUntilWeekday(sched.familyWorshipDay ?? 1), sched.familyWorshipDay ?? 1, sched.familyWorshipTime || '19:30', 'green')}
-      ${memDays !== null && memDays >= 0 ? `
-        <a class="today-item special" data-hue="yellow" href="#/settings">
-          <span class="today-label">${Icon('wine')} Memorial</span>
-          <span class="today-value">${memDays === 0 ? 'Tonight' : 'in ' + memDays + ' days'}</span>
-          <span class="today-note">${esc(sched.memorialDate)}</span>
-        </a>` : ''}
-      ${coDays !== null && coDays >= 0 ? `
-        <a class="today-item special" data-hue="yellow" href="#/settings">
-          <span class="today-label">${Icon('users')} Circuit Overseer</span>
-          <span class="today-value">${coDays === 0 ? 'This week' : 'in ' + coDays + ' days'}</span>
-          <span class="today-note">${esc(sched.coVisitDate)}</span>
-        </a>` : ''}
-    </div>
-
-    ${showBackupNudge ? `
-      <section class="welcome-callout" id="backup-nudge">
-        <div style="flex:1;min-width:260px">
-          <h3>${Icon('shield')} Keep a backup</h3>
-          <p>${daysSinceBackup === null ? 'Your data lives only on this device.' : 'It has been ' + daysSinceBackup + ' days since your last backup.'} Export a copy and keep it in Google Drive or another safe place — it is the only way to recover if this device is lost or cleared.</p>
-        </div>
-        <div class="row">
-          <a class="btn" href="#/settings">${Icon('download')} Back up now</a>
-          <button class="btn secondary" id="backup-later">Later</button>
-        </div>
-      </section>` : ''}
-
-    <div class="grid grid-quick">
-      <button class="quick-tile" id="quick-capture-btn" type="button" data-hue="gold">
-        <div class="quick-tile-ico">${Icon('plus')}</div>
-        <div><span class="li-title">Quick capture</span><span class="li-meta">Note, discovery, finding or reminder</span></div>
-      </button>
-      <a class="quick-tile" data-hue="terra" href="#/journal/new">
-        <div class="quick-tile-ico">${Icon('heart')}</div>
-        <div><span class="li-title">Record a blessing</span><span class="li-meta">Jehovah’s hand &amp; answered prayers</span></div>
-      </a>
-      <a class="quick-tile" data-hue="green" href="#/ministry/overview">
-        <div class="quick-tile-ico">${Icon('briefcase')}</div>
-        <div><span class="li-title">Log field ministry</span><span class="li-meta">Hours, placements &amp; return visits</span></div>
-      </a>
-      <a class="quick-tile" data-hue="yellow" href="#/talks/new">
-        <div class="quick-tile-ico">${Icon('mic')}</div>
-        <div><span class="li-title">Prepare a talk</span><span class="li-meta">Outline, counsel &amp; rehearsal</span></div>
-      </a>
-    </div>
-
-    <div class="grid grid-2 fixed mt-lg">
-      <section class="card" data-hue="green">
-        <div class="row space-between" style="margin-bottom:8px">
-          <h3 style="margin:0">${Icon('sprout')} Spiritual habits</h3>
-          <a class="small" href="#/habits">All habits ${Icon('chevron-right')}</a>
-        </div>
-        ${habits.length === 0 ? '<p class="muted small">Build daily routines that strengthen your friendship with Jehovah — <a href="#/habits">add your first habit</a>.</p>' : habits.map((x) => {
-          const n = (x.checks || {})[today] || 0;
-          const t = x.target || 1;
-          return `<div class="habit-row">
-            <div style="flex:1;min-width:0">
-              <strong>${esc(x.name)}</strong>
-              <div class="small muted">${n}/${t} today · <span class="streak">${Icon('flame')} ${Store.habitStreak(x)}-day streak</span></div>
-            </div>
-            <button class="icon-btn-card" data-habit-minus="${x.id}" title="Undo" aria-label="Undo one">${Icon('minus')}</button>
-            <strong style="min-width:22px;text-align:center">${n}</strong>
-            <button class="icon-btn-card" data-habit-plus="${x.id}" title="Complete" aria-label="Complete one">${Icon('plus')}</button>
-          </div>`;
-        }).join('')}
-      </section>
-
-      <section class="card" data-hue="yellow">
-        <div class="row space-between" style="margin-bottom:8px">
-          <h3 style="margin:0">${Icon('bell')} Reminders</h3>
-          <a class="small" href="#/reminders">All reminders ${Icon('chevron-right')}</a>
-        </div>
-        ${rem.length === 0 ? '<p class="muted small">Nothing due today. <a href="#/reminders/new">Set a reminder</a> for meeting preparation, a return visit, or your reading.</p>' : rem.map((r) => `
-          <div class="rem-mini">
-            <button class="rem-check" data-rem-done="${r.id}" aria-label="Mark as done" title="Mark as done">${Icon('square')}</button>
-            <div class="rem-main" data-rem-go="${r.id}" role="button" tabindex="0">
-              <div class="rem-title">${esc(r.title)}</div>
-              <div class="rem-meta">${Icon('clock')} ${esc(Reminders.fmtWhen(r.when))}${r.repeat && r.repeat !== 'none' ? ' · ' + Icon('repeat') : ''}</div>
-            </div>
-          </div>`).join('')}
-      </section>
-
-      <section class="card" data-hue="terra">
-        <div class="row space-between" style="margin-bottom:8px">
-          <h3 style="margin:0">${Icon('calendar')} Coming up</h3>
-          <a class="small" href="#/events">All events ${Icon('chevron-right')}</a>
-        </div>
-        ${events.length === 0 && people.length === 0 ? '<p class="muted small">Add an assembly or convention in <a href="#/events">Events</a>, and keep track of interested ones in <a href="#/ministry/people">Ministry</a>.</p>' : ''}
-        ${events.map((e) => {
-          const days = Math.round((new Date(e.date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5);
-          return `<a class="list-item flush" style="display:block;margin-bottom:4px" href="#/events/${e.id}">
-            <div class="row space-between">
-              <span class="li-title">${esc(e.title)}</span>
-              <span class="badge ${days <= 7 ? 'amber' : 'green'} countdown">${days <= 0 ? 'Happening' : days === 1 ? 'Tomorrow' : 'in ' + days + 'd'}</span>
-            </div>
-            <div class="li-meta">${esc(e.date)}${e.location ? ' · ' + esc(e.location) : ''}</div>
-          </a>`;
-        }).join('')}
-        ${people.map((p) => `
-          <a class="list-item flush" style="display:block;margin-bottom:4px" href="#/ministry/person/${p.id}">
-            <div class="row space-between">
-              <span class="li-title">${esc(p.name)}</span>
-              <span class="badge ${p.type === 'study' ? 'green' : 'soft-amber'}">${p.type === 'study' ? 'Bible Study' : 'Return Visit'}</span>
-            </div>
-            <div class="li-meta">${p.nextVisit ? 'Next visit: ' + esc(p.nextVisit) : p.nextQuestion ? 'Ask: ' + esc(p.nextQuestion) : esc(p.publication || '')}</div>
-          </a>`).join('')}
-      </section>
-
-      ${fav ? `
-        <section class="card" data-hue="terra">
-          <div class="row space-between" style="margin-bottom:8px">
-            <h3 style="margin:0">${Icon('heart')} A blessing to remember</h3>
-            <a class="small" href="#/journal/${fav.id}">Open ${Icon('chevron-right')}</a>
+    <div class="home-grid">
+      <div class="home-main">
+        <div class="sec-label">Continue</div>
+        <div class="hero">
+          <div class="hero-track" id="hero-track" data-carousel aria-label="Continue where you left off">
+            ${slides.map((s) => `
+              <a class="hero-slide" href="${s.href}"${s.external ? ' target="_blank" rel="noopener"' : ''}>
+                <span class="hero-media">
+                  <img class="hero-img" src="${s.img}" alt="">
+                  <span class="hero-play" aria-hidden="true">${Icon('play')}</span>
+                  <span class="hero-caption"><span class="hero-kicker">${esc(s.kicker)}</span><span class="hero-display">${esc(s.display)}</span></span>
+                </span>
+                <span class="hero-foot"><span class="hero-foot-title">${esc(s.foot)}</span><span class="lr-chev">${Icon('chevron-right')}</span></span>
+              </a>`).join('')}
           </div>
-          <p class="scripture-quote">“${esc(fav.text.length > 260 ? fav.text.slice(0, 260) + '…' : fav.text)}”</p>
-          <div class="small muted">${esc(fav.category || 'Blessing')}${fav.title ? ' · ' + esc(fav.title) : ''}${fav.scripture ? ' · ' + esc(fav.scripture) : ''}</div>
-        </section>` : ''}
+          <div class="hero-dots" aria-label="Choose what to continue">
+            ${slides.map((s, i) => `<button type="button" class="hero-dot${i === 0 ? ' on' : ''}" data-hero-dot="${i}" aria-label="${esc(s.display)}" aria-current="${i === 0 ? 'true' : 'false'}"></button>`).join('')}
+          </div>
+        </div>
+
+        <div class="sec-label">Quick actions</div>
+        <div class="qa-grid">
+          <a class="qa qa-photo" href="#/journal/new">
+            <img class="qa-bg" src="assets/img/hero-blessing.jpg" alt="">
+            <span class="qa-top"><span class="tile tile-glass">${Icon('heart')}</span><span class="pill pill-light">New</span></span>
+            <span class="qa-eyebrow">Blessings</span>
+            <span class="qa-title">New blessing</span>
+          </a>
+          <a class="qa qa-photo" href="#/ministry/overview">
+            <img class="qa-bg" src="assets/img/quick-hills.jpg" alt="">
+            <span class="qa-top"><span class="tile tile-glass">${Icon('briefcase')}</span><span class="pill pill-light">Log</span></span>
+            <span class="qa-eyebrow">Field ministry</span>
+            <span class="qa-title">Log hours</span>
+          </a>
+          <button class="qa" type="button" id="quick-capture-btn">
+            <span class="qa-top"><span class="tile tile-peach">${Icon('plus')}</span><span class="pill pill-lav">New</span></span>
+            <span class="qa-title">Quick capture</span>
+            <span class="qa-sub">Note, finding or reminder</span>
+          </button>
+          <a class="qa" href="#/talks/new">
+            <span class="qa-top"><span class="tile tile-lav">${Icon('mic')}</span><span class="pill pill-mint">Beta</span></span>
+            <span class="qa-title">Prepare talk</span>
+            <span class="qa-sub">Outline, counsel &amp; rehearsal</span>
+          </a>
+        </div>
+
+        <div class="sec-label">This week</div>
+        <div class="rows">
+          ${meetingRow('#/meetings/midweek', 'book', 'tile-pink', 'terra', 'Midweek Meeting', daysUntilWeekday(sched.midweekDay ?? 3), sched.midweekDay ?? 3, sched.midweekTime || '19:00')}
+          ${meetingRow('#/meetings/weekend', 'calendar', 'tile-mint', 'green', 'Weekend Meeting', daysUntilWeekday(sched.weekendDay ?? 0), sched.weekendDay ?? 0, sched.weekendTime || '10:00')}
+          ${meetingRow('#/meetings/family', 'home', 'tile-lav', 'gold', 'Family Worship', daysUntilWeekday(sched.familyWorshipDay ?? 1), sched.familyWorshipDay ?? 1, sched.familyWorshipTime || '19:30')}
+          ${memDays !== null && memDays >= 0 ? specialRow('#/settings', 'wine', 'tile-peach', 'Memorial', memDays, sched.memorialDate) : ''}
+          ${coDays !== null && coDays >= 0 ? specialRow('#/settings', 'users', 'tile-sky', 'Circuit Overseer visit', coDays, sched.coVisitDate) : ''}
+        </div>
+
+        ${showBackupNudge ? `
+          <section class="welcome-callout" id="backup-nudge">
+            <div style="flex:1;min-width:260px">
+              <h3>${Icon('shield')} Keep a backup</h3>
+              <p>${daysSinceBackup === null ? 'Your data lives only on this device.' : 'It has been ' + daysSinceBackup + ' days since your last backup.'} Export a copy and keep it in Google Drive or another safe place — it is the only way to recover if this device is lost or cleared.</p>
+            </div>
+            <div class="row">
+              <a class="btn" href="#/settings">${Icon('download')} Back up now</a>
+              <button class="btn secondary" id="backup-later">Later</button>
+            </div>
+          </section>` : ''}
+      </div>
+
+      <aside class="home-side">
+        <div class="quote-panel yeartext-panel">
+          <span class="qp-label">${Icon('sparkles')} Year text${yt.year ? ' · ' + esc(yt.year) : ''}</span>
+          <p class="qp-text">“${esc(yt.text)}”</p>
+          <a class="qp-link" href="#/bible/${encodeURIComponent(yt.scripture)}">${esc(yt.scripture)} ${Icon('chevron-right')}</a>
+        </div>
+
+        <div class="sec-label">Reminders <a class="sec-more" href="#/reminders">All ${Icon('chevron-right')}</a></div>
+        ${rem.length === 0 ? `<p class="muted small">Nothing due today. <a class="txt-link" href="#/reminders/new">Set a reminder</a> for meeting preparation, a return visit, or your reading.</p>` : `
+          <div class="rows">
+            ${rem.map((r) => `
+              <div class="link-row rem-home-row">
+                <button class="rem-check" data-rem-done="${r.id}" aria-label="Mark as done" title="Mark as done">${Icon('square')}</button>
+                <span class="lr-main" data-rem-go="${r.id}" role="button" tabindex="0">
+                  <span class="lr-title">${esc(r.title)}</span>
+                  <span class="lr-sub">${Icon('clock')} ${esc(Reminders.fmtWhen(r.when))}${r.repeat && r.repeat !== 'none' ? ' · ' + Icon('repeat') : ''}</span>
+                </span>
+                <span class="lr-chev">${Icon('chevron-right')}</span>
+              </div>`).join('')}
+          </div>`}
+
+        <div class="sec-label">Spiritual habits <a class="sec-more" href="#/habits">All ${Icon('chevron-right')}</a></div>
+        ${habits.length === 0 ? '<p class="muted small">Build daily routines that strengthen your friendship with Jehovah — <a class="txt-link" href="#/habits">add your first habit</a>.</p>' : `
+          <div class="rows">
+            ${habits.map((x) => {
+              const n = (x.checks || {})[today] || 0;
+              const t = x.target || 1;
+              const done = n >= t;
+              return `<div class="link-row habit-line">
+                <span class="habit-main">
+                  <span class="lr-title">${esc(x.name)}</span>
+                  <span class="lr-sub">${n}/${t} today · <span class="streak">${Icon('flame')} ${Store.habitStreak(x)}-day streak</span></span>
+                </span>
+                <button type="button" class="habit-check${done ? ' on' : ''}" data-habit-plus="${x.id}" title="${done ? 'Done for today' : 'Mark complete'}" aria-label="${done ? esc(x.name) + ' is complete for today' : 'Mark ' + esc(x.name) + ' complete for today'}">${Icon(done ? 'check' : 'plus')}</button>
+              </div>`;
+            }).join('')}
+          </div>`}
+
+        <div class="sec-label">Coming up <a class="sec-more" href="#/events">All ${Icon('chevron-right')}</a></div>
+        ${events.length === 0 && people.length === 0 ? `<p class="muted small">Add an assembly or convention in <a class="txt-link" href="#/events">Events</a>, and keep track of interested ones in <a class="txt-link" href="#/ministry/people">Ministry</a>.</p>` : `
+          <div class="rows">
+            ${events.map((e) => {
+              const days = Math.round((new Date(e.date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5);
+              const when = days <= 0 ? 'Now' : days === 1 ? 'Tomorrow' : 'in ' + days + ' days';
+              return `<a class="link-row" href="#/events/${e.id}">
+                <span class="tile tile-mint">${Icon('calendar')}</span>
+                <span class="lr-main"><span class="lr-title">${esc(e.title)}</span><span class="lr-sub">${esc(fmtDay(e.date))} · ${when}${e.location ? ' · ' + esc(e.location) : ''}</span></span>
+                <span class="lr-chev">${Icon('chevron-right')}</span>
+              </a>`;
+            }).join('')}
+            ${people.map((p) => `
+              <a class="link-row" href="#/ministry/person/${p.id}">
+                <span class="tile ${p.type === 'study' ? 'tile-mint' : 'tile-lav'}">${Icon(p.type === 'study' ? 'book-open' : 'user')}</span>
+                <span class="lr-main"><span class="lr-title">${esc(p.name)}</span><span class="lr-sub">${p.type === 'study' ? 'Bible study' : 'Return visit'}${p.nextVisit ? ' · Next visit ' + esc(fmtDay(p.nextVisit)) : p.nextQuestion ? ' · ' + esc(p.nextQuestion) : ''}</span></span>
+                <span class="lr-chev">${Icon('chevron-right')}</span>
+              </a>`).join('')}
+          </div>`}
+
+        ${fav ? `
+          <a class="blessing-card" href="#/journal/${fav.id}">
+            <span class="blessing-img"><img src="assets/img/quick-rays.jpg" alt=""><span class="blessing-eyebrow">A blessing to remember</span></span>
+            <span class="blessing-body">
+              <span class="blessing-text">“${esc(fav.text.length > 220 ? fav.text.slice(0, 220) + '…' : fav.text)}”</span>
+              <span class="blessing-meta">${esc(fav.category || 'Blessing')}${fav.title ? ' · ' + esc(fav.title) : ''}${fav.scripture ? ' · ' + esc(fav.scripture) : ''}</span>
+            </span>
+          </a>` : ''}
+      </aside>
     </div>
 
     <div class="metric-line">
@@ -228,6 +272,26 @@ Views.home = function (view) {
       <a href="#/reminders"><b>${openReminders}</b>reminders open</a>
       <a href="#/insights">See insights ${Icon('chevron-right')}</a>
     </div>`;
+
+  /* the carousel dots follow the slide that is in view */
+  const track = view.querySelector('#hero-track');
+  const dots = Array.from(view.querySelectorAll('[data-hero-dot]'));
+  const setDot = (i) => dots.forEach((d, k) => {
+    d.classList.toggle('on', k === i);
+    d.setAttribute('aria-current', k === i ? 'true' : 'false');
+  });
+  if (track && dots.length) {
+    track.addEventListener('scroll', () => {
+      const w = track.clientWidth || 1;
+      setDot(Math.max(0, Math.min(dots.length - 1, Math.round(track.scrollLeft / w))));
+    }, { passive: true });
+    dots.forEach((d, i) => d.addEventListener('click', () => {
+      const left = i * track.clientWidth;
+      if (track.scrollTo) track.scrollTo({ left, behavior: 'smooth' });
+      else track.scrollLeft = left;
+      setDot(i);
+    }));
+  }
 
   const seedBtn = view.querySelector('#seed-demo-btn');
   if (seedBtn) {
@@ -241,13 +305,12 @@ Views.home = function (view) {
   if (setupBtn) setupBtn.addEventListener('click', () => SetupWizard.open(() => Views.home(view)));
 
   view.querySelectorAll('[data-habit-plus]').forEach((b) => b.addEventListener('click', () => {
-    Store.checkHabit(b.dataset.habitPlus, today, 1);
+    const x = Store.one('habits', b.dataset.habitPlus);
+    if (!x) return;
+    if (((x.checks || {})[today] || 0) >= (x.target || 1)) { toast('Already complete for today'); return; }
+    Store.checkHabit(x.id, today, 1);
     Views.home(view);
     toast('Habit marked complete');
-  }));
-  view.querySelectorAll('[data-habit-minus]').forEach((b) => b.addEventListener('click', () => {
-    Store.checkHabit(b.dataset.habitMinus, today, -1);
-    Views.home(view);
   }));
 
   const capBtn = view.querySelector('#quick-capture-btn');
@@ -298,7 +361,7 @@ Views.journal = function (view, params) {
     <div class="list">
       ${items.length === 0 ? `<div class="empty card"><div class="big">${favOnly ? Icon('star') : Icon('leaf')}</div><p>${favOnly ? 'No starred blessings yet.' : 'Begin by recording a blessing, an answered prayer, or a moment when you clearly saw Jehovah’s hand in your life.'}</p>${favOnly ? '' : '<a class="btn" href="#/journal/new">Record Your First Blessing</a>'}</div>` : ''}
       ${items.map((j) => `
-        <div class="list-item has-action">
+        <div class="list-item has-action" data-ico="heart" data-tile="pink">
           <div class="list-item-main" data-open="${j.id}" role="button" tabindex="0">
             <span class="li-title">${esc(j.title || 'Untitled blessing')}</span>
             <div class="li-meta">
@@ -343,9 +406,16 @@ Views.journal = function (view, params) {
 Views.journalEditor = function (view, entry) {
   const j = entry || { title: '', text: '', category: 'Answered Prayer', scripture: '', favorite: false };
   view.innerHTML = `
+    <a class="back-link" href="#/journal">${Icon('arrow-left')} Blessings</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${entry ? 'Edit Blessing Reflection' : 'Record a Blessing'}</h1>
+        <p class="page-sub">${entry ? 'Update what you wrote — everything stays private on this device.' : 'A quiet place to remember Jehovah’s goodness and answered prayers.'}</p>
+      </div>
+    </div>
     <div class="card form-card">
       <div class="row space-between">
-        <h1 class="page-title" style="font-size:22px">${entry ? 'Edit Blessing Reflection' : 'Record a Blessing'}</h1>
+        <span class="small muted">${entry ? 'Recorded ' + fmtDate(entry.createdAt) : 'Nothing leaves this device.'}</span>
         <button class="star ${j.favorite ? 'on' : ''}" id="j-fav" title="Favourite">${Icon('star')}</button>
       </div>
       <label>Title</label>

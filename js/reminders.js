@@ -408,7 +408,7 @@ const Reminders = (() => {
     });
     Store.list('events').forEach((e) => {
       if (!e.date || e.date < today || e.date > later) return;
-      const title = 'Tomorrow: ' + e.title;
+      const title = 'Day before: ' + e.title;
       if (have.has(title.toLowerCase())) return;
       const d = new Date(e.date + 'T00:00:00');
       d.setDate(d.getDate() - 1);
@@ -501,7 +501,7 @@ Views.reminders = function (view, params) {
       ${sug.length ? `
         <p class="small muted mt">${Icon('lightbulb')} From your own records:</p>
         <div class="chips">
-          ${sug.map((x, i) => `<button class="chip" data-sug="${i}">${Icon(x.icon)} ${esc(x.title)} <span class="muted">· ${esc(x.label)}</span></button>`).join('')}
+          ${sug.map((x, i) => `<button class="chip" data-sug="${i}">${Icon(x.icon)} <span>${esc(x.title)}</span> <span class="muted nb">· ${esc(x.label)}</span></button>`).join('')}
         </div>` : ''}
     </div>
 
@@ -556,8 +556,14 @@ function reminderEditor(view, r, draft) {
   const date = when.slice(0, 10);
   const time = when.slice(11, 16);
   view.innerHTML = `
+    <a class="back-link" href="#/reminders">${Icon('arrow-left')} Reminders</a>
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">${r ? 'Edit reminder' : 'New reminder'}</h1>
+        <p class="page-sub">Gnosis alerts you while it is open — add important ones to your calendar for alerts when it is closed.</p>
+      </div>
+    </div>
     <div class="card form-card">
-      <h1 class="page-title" style="font-size:22px">${r ? 'Edit reminder' : 'New reminder'}</h1>
       <label>What should Gnosis remind you about?</label>
       <input type="text" id="r-title" value="${esc(base.title || '')}" placeholder="e.g. Prepare Midweek Meeting notes">
       <div class="form-row">

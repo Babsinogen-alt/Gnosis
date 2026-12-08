@@ -91,3 +91,14 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+---
+Files in this folder
+  tinos-latin-*.woff2  Tinos, Latin subset (as published by the Tinos project).
+  tinos-ext-*.woff2    Subsets of Tinos Regular and Bold made for Gnosis with
+                       fontTools. They hold the accented Latin letters that the
+                       Latin subset leaves out (Latin Extended-A and B, IPA
+                       Extensions, Latin Extended Additional) plus the Naira
+                       sign, so that names such as Adéyẹmí, Ọkọ́ and ƙàlà stay
+                       in the same typeface. No outlines were changed.
+                       Distributed under the same SIL Open Font License 1.1.

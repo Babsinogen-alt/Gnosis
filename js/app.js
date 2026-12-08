@@ -1,13 +1,13 @@
 /* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
-  const VERSION = '2.4';
+  const VERSION = '2.6';
   const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
     home: 'Home',
     insights: 'Insights',
     review: 'Weekly Review',
-    journal: 'Journal',
+    journal: 'Blessings',
     habits: 'Habits',
     notebook: 'Notebook',
     reminders: 'Reminders',
@@ -19,6 +19,8 @@ const App = (() => {
     talks: 'Talk Prep',
     settings: 'Settings'
   };
+  /* the phone bar has room for a shorter name */
+  const SHORT_TITLES = { meetings: 'Meetings', ministry: 'Field Ministry' };
   /* each part of the app has its own colour (see the colour system in css/styles.css) */
   const HUES = {
     home: 'gold', insights: 'terra', review: 'green', journal: 'terra', habits: 'green', notebook: 'gold',
@@ -32,7 +34,7 @@ const App = (() => {
   };
   /* the main colour: terracotta (default), warm gold, yellow or light green */
   const PALETTES = ['terra', 'gold', 'yellow', 'green'];
-  const THEME_COLORS = { light: '#FBF4E3', dark: '#2A170E' };
+  const THEME_COLORS = { light: '#FDFAF5', dark: '#17120E' };
   let deferredInstallPrompt = null;
   let hiddenAt = 0;
   let reloadOnUpdate = false;
@@ -65,6 +67,8 @@ const App = (() => {
     const appName = m.appName || 'Gnosis';
     const bn = document.getElementById('brand-name');
     if (bn) bn.textContent = appName;
+    const tn = document.getElementById('topbar-name');
+    if (tn) tn.textContent = appName;
     document.title = appName + ' — Offline Study & Life Lab';
     const lockBtn = document.getElementById('lock-btn');
     if (lockBtn) {
@@ -91,6 +95,27 @@ const App = (() => {
     }
   }
 
+  /* The sidebar list can be taller than the window: fade its bottom edge while more links wait below. */
+  function updateNavFade() {
+    const nav = document.getElementById('nav');
+    if (!nav) return;
+    nav.classList.toggle('has-more', nav.scrollHeight - nav.scrollTop - nav.clientHeight > 6);
+  }
+
+  /* Keep the open page's link in view when the sidebar list is taller than the window. */
+  function revealActiveNav() {
+    const nav = document.getElementById('nav');
+    if (!nav) return;
+    const act = nav.querySelector('.nav-link.active');
+    const n = nav.getBoundingClientRect();
+    if (act && n.height > 0) {
+      const r = act.getBoundingClientRect();
+      if (r.top < n.top + 10) nav.scrollTop -= n.top + 10 - r.top;
+      else if (r.bottom > n.bottom - 10) nav.scrollTop += r.bottom - (n.bottom - 10);
+    }
+    updateNavFade();
+  }
+
   function closeSidebar() {
     const sb = document.getElementById('sidebar');
     const bd = document.getElementById('sidebar-backdrop');
@@ -104,6 +129,7 @@ const App = (() => {
     if (!sb) return;
     const isOpen = sb.classList.toggle('open');
     if (bd) bd.classList.toggle('open', isOpen);
+    if (isOpen) revealActiveNav();
   }
 
   function route() {
@@ -113,7 +139,7 @@ const App = (() => {
     const name = raw === 'notes' ? 'notebook' : raw; // #/notes/… is the older address for the Notebook
     const params = parts.slice(1);
     const v = view();
-    ['q', 'cat', 'fav', 'sel', 'pl', 'ym', 'freq', 'rdone'].forEach((k) => { v.dataset[k] = ''; });
+    ['q', 'cat', 'fav', 'sel', 'pl', 'ym', 'freq', 'rdone', 'mwtab'].forEach((k) => { v.dataset[k] = ''; });
     v.dataset.libtab = '';
 
     if (Views[name]) Views[name](v, params);
@@ -128,9 +154,18 @@ const App = (() => {
       a.classList.toggle('active', on);
       if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
+    /* the browser tab and history show where you are */
+    const appName = Store.get().meta.appName || 'Gnosis';
+    document.title = name === 'home' || !TITLES[name] ? appName + ' — Offline Study & Life Lab' : TITLES[name] + ' — ' + appName;
     const tb = document.getElementById('topbar-title');
-    if (tb) tb.textContent = TITLES[name] || 'Gnosis';
+    if (tb) {
+      const full = TITLES[name] || 'Gnosis';
+      const f = tb.querySelector('.tb-full'), s = tb.querySelector('.tb-short');
+      if (f && s) { f.textContent = full; s.textContent = SHORT_TITLES[name] || full; }
+      else tb.textContent = full;
+    }
     closeSidebar();
+    revealActiveNav();
     v.scrollTop = 0;
     window.scrollTo(0, 0);
     if (typeof UI !== 'undefined') UI.enhance(v);
@@ -267,13 +302,11 @@ const App = (() => {
             <button class="icon-btn" id="wn-close" aria-label="Close">${Icon('x')}</button>
           </div>
           <div class="modal-results whatsnew">
-            <div class="wn-item">${Icon('sparkles')}<div><strong>A warm new palette</strong><span>Gnosis now uses only cream, warm gold, yellow, terracotta and light green — calm on the eyes and easy to read.</span></div></div>
-            <div class="wn-item">${Icon('sliders')}<div><strong>Choose the main colour</strong><span>Terracotta, warm gold, yellow or light green for buttons and links — pick yours in Settings under Appearance. Light and dark both work.</span></div></div>
-            <div class="wn-item">${Icon('note')}<div><strong>Notebook</strong><span>Separate sections for Inbox, Notes, Discoveries and Findings — plus any sections you add yourself.</span></div></div>
-            <div class="wn-item">${Icon('bell')}<div><strong>Reminders with notifications</strong><span>Alerts while Gnosis is open, a bell for what is due, snooze and repeat, and one-tap export to your calendar.</span></div></div>
-            <div class="wn-item">${Icon('plus')}<div><strong>Quick capture</strong><span>Press <kbd>N</kbd> anywhere to jot a thought, discovery, finding, reminder or blessing without losing your place.</span></div></div>
-            <div class="wn-item">${Icon('undo')}<div><strong>Nothing lost by accident</strong><span>Deletes can be undone and stay in Trash for 30 days. Gnosis also keeps automatic daily snapshots.</span></div></div>
-            <div class="wn-item">${Icon('clipboard')}<div><strong>Weekly review</strong><span>A short look back over the week, with three questions worth answering.</span></div></div>
+            <div class="wn-item">${Icon('sparkles')}<div><strong>A calmer, more refined design</strong><span>Cream pages, white cards with warm hairlines, one terracotta accent, soft pastel icon tiles and photographs.</span></div></div>
+            <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman for writing, Inter for controls</strong><span>Titles and anything you write stay in Times New Roman. Buttons, labels, tabs and menus now use Inter, bundled so it works offline.</span></div></div>
+            <div class="wn-item">${Icon('play')}<div><strong>Continue where you left off</strong><span>Home opens with a photo carousel of your current study, quick actions, and this week’s meetings counted down.</span></div></div>
+            <div class="wn-item">${Icon('gem')}<div><strong>Spiritual Gems, reorganised</strong><span>The Midweek notebook is now tabbed, with week arrows, bookmarkable gems and a reflection question for each one.</span></div></div>
+            <div class="wn-item">${Icon('moon')}<div><strong>Dark mode polish</strong><span>Drop-down lists, date pickers and scrollbars follow the dark theme.</span></div></div>
           </div>
           <div class="modal-foot">
             <span class="spacer"></span>
@@ -296,6 +329,11 @@ const App = (() => {
     route();
 
     window.addEventListener('hashchange', route);
+    const nav = document.getElementById('nav');
+    if (nav) {
+      nav.addEventListener('scroll', updateNavFade, { passive: true });
+      window.addEventListener('resize', revealActiveNav, { passive: true });
+    }
 
     const sBtn = document.getElementById('search-btn');
     if (sBtn) sBtn.addEventListener('click', Views.openSearch);
