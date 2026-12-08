@@ -60,6 +60,16 @@ Views.insights = function (view) {
   const planDone = plan.filter((p) => p.done).length;
   const indexCount = Store.scriptureIndex().length;
 
+  /* notebook + reminders */
+  const notes = Store.list('notes');
+  const secCounts = Store.sections().map((s) => ({ name: s.name, n: notes.filter((n) => (n.section || 'note') === s.id).length }));
+  const maxSec = Math.max(1, ...secCounts.map((s) => s.n));
+  const reminders = Store.list('reminders');
+  const remOpen = reminders.filter((r) => !r.done);
+  const remDone = reminders.length - remOpen.length;
+  const dueToday = remOpen.filter((r) => String(r.when || '').slice(0, 10) === Store.todayKey()).length;
+  const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
+
   view.innerHTML = `
     <div class="page-header">
       <div>
@@ -138,6 +148,20 @@ Views.insights = function (view) {
           <div class="progress-track"><div class="progress-fill${planDone === plan.length ? ' done' : ''}" style="width:${Math.round((planDone / plan.length) * 100)}%"></div></div>
           <p class="small muted mt"><a href="#/bible">Open Bible Study</a> to update your plan.</p>
         ` : '<p class="muted small"><a href="#/bible">Add a reading plan</a> in Bible Study to track your progress here.</p>'}
+      </section>
+
+      <section class="chart-card span-all">
+        <h3>${Icon('notebook')} Notebook &amp; reminders</h3>
+        <p class="chart-sub">Where your personal entries live</p>
+        <div class="hbar-list">
+          ${secCounts.map((s) => `
+            <div class="hbar">
+              <span class="hbar-name">${esc(s.name)}</span>
+              <div class="hbar-track"><div class="hbar-fill" style="width:${Math.round((s.n / maxSec) * 100)}%"></div></div>
+              <span class="hbar-val">${s.n}</span>
+            </div>`).join('')}
+        </div>
+        <p class="small muted mt">${Icon('bell')} ${plural(remOpen.length, 'open reminder')}${dueToday ? ' · ' + dueToday + ' due today' : ''}${remDone ? ' · ' + remDone + ' completed' : ''}. <a href="#/notebook">Open Notebook</a> · <a href="#/reminders">Open Reminders</a></p>
       </section>
     </div>`;
 };

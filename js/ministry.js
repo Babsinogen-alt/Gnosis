@@ -256,15 +256,12 @@ Views.ministry = function (view, params) {
         await navigator.clipboard.writeText(text);
         toast('Monthly report copied to clipboard');
       } catch (e) {
-        prompt('Copy your Field Service Summary:', text);
+        UI.prompt({ title: 'Field Service Summary', label: 'Copy this text', input: text, select: false });
       }
     });
 
     view.querySelectorAll('[data-log-del]').forEach((b) => b.addEventListener('click', () => {
-      if (confirm('Remove this ministry session?')) {
-        Store.remove('ministry.logs', b.dataset.logDel);
-        Views.ministry(view, ['overview']);
-      }
+      if (UI.deleteWithUndo('ministry.logs', b.dataset.logDel, 'Ministry session')) Views.ministry(view, ['overview']);
     }));
 
     /* Live ministry timer — persisted so it keeps running while you browse other views or reload */
@@ -419,9 +416,6 @@ Views.personEditor = function (view, person) {
 
   const del = view.querySelector('#mp-del');
   if (del) del.addEventListener('click', () => {
-    if (confirm('Remove this record?')) {
-      Store.remove('ministry.people', person.id);
-      location.hash = '#/ministry/people';
-    }
+    if (UI.deleteWithUndo('ministry.people', person.id, 'Record')) location.hash = '#/ministry/people';
   });
 };

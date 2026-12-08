@@ -19,6 +19,7 @@
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<a class="skip-link" href="#view">Skip to content</a>
 <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
 <div id="app">
   <aside id="sidebar" aria-label="Primary navigation">
@@ -41,6 +42,10 @@
           <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
           <span>Insights</span>
         </a>
+        <a href="#/review" data-route="review" class="nav-link">
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg>
+          <span>Weekly Review</span>
+        </a>
       </div>
 
       <div class="nav-group">
@@ -52,6 +57,15 @@
         <a href="#/habits" data-route="habits" class="nav-link">
           <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-9"/><path d="M12 13C7.5 13 4 9.5 4 5c4.5 0 8 3.5 8 8Z"/><path d="M12 13c4.5 0 8-3.5 8-8-4.5 0-8 3.5-8 8Z"/></svg>
           <span>Habits</span>
+        </a>
+        <a href="#/notebook" data-route="notebook" class="nav-link">
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 2v20"/><path d="M12 7h4"/><path d="M12 11h4"/></svg>
+          <span>Notebook</span>
+        </a>
+        <a href="#/reminders" data-route="reminders" class="nav-link">
+          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+          <span>Reminders</span>
+          <span id="rem-nav-badge" class="nav-badge" hidden></span>
         </a>
       </div>
 
@@ -72,10 +86,6 @@
         <a href="#/bible" data-route="bible" class="nav-link">
           <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M12 6v7"/><path d="M9 9h6"/></svg>
           <span>Bible Study</span>
-        </a>
-        <a href="#/notes" data-route="notes" class="nav-link">
-          <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3v16H5z"/><path d="M10 4h3v16h-3z"/><path d="M15.6 4.6l2.8-.7 3.6 15.3-2.8.7z"/></svg>
-          <span>Study Library</span>
         </a>
         <a href="#/talks" data-route="talks" class="nav-link">
           <svg class="nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
@@ -104,6 +114,13 @@
       <button id="install-btn" class="install-banner-btn" hidden>
         <span>Install Gnosis App</span>
       </button>
+      <button id="capture-btn" class="ghost-btn" title="Quick capture (N)">
+        <span class="search-btn-label">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Quick capture
+        </span>
+        <kbd>N</kbd>
+      </button>
       <button id="search-btn" class="ghost-btn" title="Search and commands (Ctrl+K, or ⌘K on Mac)">
         <span class="search-btn-label">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -114,6 +131,7 @@
       <div class="sidebar-meta-row">
         <div id="offline-badge" class="offline-badge online">Offline-ready</div>
         <div class="row" style="gap:6px">
+          <button id="bell-btn" class="icon-pill" title="Reminders" aria-label="Reminders"></button>
           <button id="lock-btn" class="icon-pill" title="Lock Gnosis with PIN" aria-label="Lock Gnosis"></button>
           <button id="theme-btn-desktop" class="icon-pill" title="Switch light / dark theme" aria-label="Toggle theme"></button>
         </div>
@@ -131,9 +149,13 @@
         <div id="topbar-title">Home</div>
       </div>
       <div class="topbar-right">
+        <button id="capture-btn-m" class="icon-btn" title="Quick capture" aria-label="Quick capture">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+        </button>
         <button id="search-btn-m" class="icon-btn" title="Search" aria-label="Search">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
         </button>
+        <button id="bell-btn-m" class="icon-btn" title="Reminders" aria-label="Reminders"></button>
         <span id="offline-badge-m" class="offline-dot online" title="Device status"></span>
         <button id="theme-btn" class="icon-btn" title="Toggle theme" aria-label="Toggle theme"></button>
       </div>
@@ -165,6 +187,7 @@
   </button>
 </nav>
 
+<div id="update-banner" class="update-banner" role="status" hidden></div>
 <div id="modal-root"></div>
 <div id="print-root" aria-hidden="true"></div>
 
@@ -182,11 +205,15 @@
 <script src="js/store.js"></script>
 <script src="js/scripture.js"></script>
 <script src="js/icons.js"></script>
+<script src="js/ui.js"></script>
 <script src="js/voice.js"></script>
 <script src="js/sync.js"></script>
 <script src="js/views.js"></script>
 <script src="js/views2.js"></script>
 <script src="js/views3.js"></script>
+<script src="js/reminders.js"></script>
+<script src="js/capture.js"></script>
+<script src="js/review.js"></script>
 <script src="js/meetings.js"></script>
 <script src="js/ministry.js"></script>
 <script src="js/bible.js"></script>
