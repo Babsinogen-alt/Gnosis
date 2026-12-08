@@ -33,7 +33,7 @@ const Print = (() => {
       const time = mins && mins.value ? ' · ' + mins.value + ' min' : '';
       outline += `<section class="print-section"><div class="print-label">${escHtml(heading || 'Section ' + (i + 1))}${escHtml(time)}</div>${body ? `<p>${escHtml(body)}</p>` : ''}</section>`;
     });
-    const checks = Array.from(view.querySelectorAll('[data-tcl]')).map((c) => ({ done: c.checked, text: c.nextElementSibling ? c.nextElementSibling.textContent.trim() : '' }));
+    const checks = Array.from(view.querySelectorAll('[data-tcl]')).map((c) => ({ done: c.checked, text: c.parentElement && c.parentElement.nextElementSibling ? c.parentElement.nextElementSibling.textContent.trim() : '' }));
     const checklist = checks.length
       ? `<section class="print-section"><div class="print-label">Rehearsal checklist</div><table>${checks.map((c) => `<tr><td style="width:46pt">${c.done ? 'Done' : ''}</td><td>${escHtml(c.text)}</td></tr>`).join('')}</table></section>`
       : '';

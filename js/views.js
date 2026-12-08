@@ -153,7 +153,7 @@ Views.home = function (view) {
           <h3 style="margin:0">${Icon('sprout')} Spiritual habits</h3>
           <a class="small" href="#/habits">All habits ${Icon('chevron-right')}</a>
         </div>
-        ${habits.length === 0 ? '<p class="muted small">Build daily routines that strengthen your friendship with Jehovah — <a href="#/habits">add your first habit</a>.</p>' : habits.map((x) => {
+        ${habits.length === 0 ? '<p class="muted small">Build daily routines that strengthen your friendship with Jehovah — <a class="txt-link" href="#/habits">add your first habit</a>.</p>' : habits.map((x) => {
           const n = (x.checks || {})[today] || 0;
           const t = x.target || 1;
           return `<div class="habit-row">
@@ -173,7 +173,7 @@ Views.home = function (view) {
           <h3 style="margin:0">${Icon('bell')} Reminders</h3>
           <a class="small" href="#/reminders">All reminders ${Icon('chevron-right')}</a>
         </div>
-        ${rem.length === 0 ? '<p class="muted small">Nothing due today. <a href="#/reminders/new">Set a reminder</a> for meeting preparation, a return visit, or your reading.</p>' : rem.map((r) => `
+        ${rem.length === 0 ? '<p class="muted small">Nothing due today. <a class="txt-link" href="#/reminders/new">Set a reminder</a> for meeting preparation, a return visit, or your reading.</p>' : rem.map((r) => `
           <div class="rem-mini">
             <button class="rem-check" data-rem-done="${r.id}" aria-label="Mark as done" title="Mark as done">${Icon('square')}</button>
             <div class="rem-main" data-rem-go="${r.id}" role="button" tabindex="0">
@@ -188,7 +188,7 @@ Views.home = function (view) {
           <h3 style="margin:0">${Icon('calendar')} Coming up</h3>
           <a class="small" href="#/events">All events ${Icon('chevron-right')}</a>
         </div>
-        ${events.length === 0 && people.length === 0 ? '<p class="muted small">Add an assembly or convention in <a href="#/events">Events</a>, and keep track of interested ones in <a href="#/ministry/people">Ministry</a>.</p>' : ''}
+        ${events.length === 0 && people.length === 0 ? '<p class="muted small">Add an assembly or convention in <a class="txt-link" href="#/events">Events</a>, and keep track of interested ones in <a class="txt-link" href="#/ministry/people">Ministry</a>.</p>' : ''}
         ${events.map((e) => {
           const days = Math.round((new Date(e.date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5);
           return `<a class="list-item flush" style="display:block;margin-bottom:4px" href="#/events/${e.id}">

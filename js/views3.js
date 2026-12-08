@@ -153,7 +153,7 @@ Views.talkEditor = function (view, talk) {
       <label>Rehearsal checklist</label>
       <div class="row"><input type="text" id="t-cl" placeholder="e.g. Practice reading scriptures aloud" style="flex:1"><button class="btn secondary" id="t-cl-add">+ Add</button></div>
       <div class="list mt" id="t-cl-list">
-        ${cl.map((c) => `<div class="row" style="gap:8px"><input type="checkbox" data-tcl="${c.id}" ${c.done ? 'checked' : ''} style="width:auto"><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-tcl-del="${c.id}">${Icon('trash')}</button></div>`).join('')}
+        ${cl.map((c) => `<div class="row" style="gap:8px"><label class="check-hit"><input type="checkbox" data-tcl="${c.id}" ${c.done ? 'checked' : ''} aria-label="Done: ${esc(c.text)}"></label><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-tcl-del="${c.id}" title="Remove item" aria-label="Remove checklist item">${Icon('trash')}</button></div>`).join('')}
       </div>
 
       <div class="card mt" style="background:var(--bg-soft);box-shadow:none">

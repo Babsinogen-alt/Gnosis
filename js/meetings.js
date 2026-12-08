@@ -45,7 +45,7 @@ Views.meetings = function (view, params) {
         <div class="row space-between">
           <div>
             <strong>${Icon('book')} Our Christian Life and Ministry</strong>
-            <div class="small muted">Scheduled every <strong>${DAYS[sched.midweekDay ?? 3]}</strong> at <strong>${esc(sched.midweekTime || '19:00')}</strong> · <a href="#/settings">Change in Settings</a></div>
+            <div class="small muted">Scheduled every <strong>${DAYS[sched.midweekDay ?? 3]}</strong> at <strong>${esc(sched.midweekTime || '19:00')}</strong> · <a class="txt-link" href="#/settings">Change in Settings</a></div>
           </div>
           <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">${Icon('external')} Open This Week’s Workbook on WOL</a>
         </div>
@@ -69,7 +69,7 @@ Views.meetings = function (view, params) {
         <div class="row space-between">
           <div>
             <strong>${Icon('book')} Public Talk &amp; Watchtower Study</strong>
-            <div class="small muted">Scheduled every <strong>${DAYS[sched.weekendDay ?? 0]}</strong> at <strong>${esc(sched.weekendTime || '10:00')}</strong> · <a href="#/settings">Change in Settings</a></div>
+            <div class="small muted">Scheduled every <strong>${DAYS[sched.weekendDay ?? 0]}</strong> at <strong>${esc(sched.weekendTime || '10:00')}</strong> · <a class="txt-link" href="#/settings">Change in Settings</a></div>
           </div>
           <a class="btn secondary small" href="https://wol.jw.org/en/wol/meetings/r1/lp-e" target="_blank" rel="noopener">${Icon('external')} Open Watchtower Study on WOL</a>
         </div>

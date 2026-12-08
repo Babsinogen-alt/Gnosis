@@ -166,23 +166,6 @@ Views.notebook = function (view, params) {
     ` : ''}
   `;
 
-  /* section tabs: on narrow screens the row scrolls sideways — fade the edges and keep the open tab in view */
-  const tabsBar = view.querySelector('.nb-tabs');
-  if (tabsBar) {
-    const fade = () => {
-      const over = tabsBar.scrollWidth - tabsBar.clientWidth;
-      tabsBar.classList.toggle('fade-right', over > 4 && tabsBar.scrollLeft < over - 4);
-      tabsBar.classList.toggle('fade-left', tabsBar.scrollLeft > 4);
-    };
-    tabsBar.addEventListener('scroll', fade, { passive: true });
-    const act = tabsBar.querySelector('.tab-pill.active');
-    if (act && tabsBar.scrollWidth > tabsBar.clientWidth + 4) {
-      const off = act.getBoundingClientRect().left - tabsBar.getBoundingClientRect().left + tabsBar.scrollLeft;
-      tabsBar.scrollLeft = Math.max(0, off - (tabsBar.clientWidth - act.offsetWidth) / 2);
-    }
-    fade();
-  }
-
   /* section tabs + utility chips */
   view.querySelectorAll('[data-sec]').forEach((b) => b.addEventListener('click', () => {
     view.dataset.nb = b.dataset.sec;
@@ -563,7 +546,7 @@ Views.eventEditor = function (view, ev) {
       <label>Preparation checklist</label>
       <div class="row"><input type="text" id="e-cl" placeholder="Add a checklist item…" style="flex:1"><button class="btn secondary" id="e-cl-add">+ Add</button></div>
       <div class="list mt" id="e-cl-list">
-        ${cl.map((c) => `<div class="row" style="gap:8px"><input type="checkbox" data-cl="${c.id}" ${c.done ? 'checked' : ''} style="width:auto"><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-cl-del="${c.id}">${Icon('trash')}</button></div>`).join('')}
+        ${cl.map((c) => `<div class="row" style="gap:8px"><label class="check-hit"><input type="checkbox" data-cl="${c.id}" ${c.done ? 'checked' : ''} aria-label="Done: ${esc(c.text)}"></label><span style="flex:1;${c.done ? 'text-decoration:line-through;opacity:.6' : ''}">${esc(c.text)}</span><button class="icon-btn-card" data-cl-del="${c.id}" title="Remove item" aria-label="Remove checklist item">${Icon('trash')}</button></div>`).join('')}
       </div>
 
       <div class="row mt">

@@ -150,8 +150,8 @@ Views.insights = function (view) {
         <p class="chart-sub">${plan.length ? planDone + ' of ' + plan.length + ' chapters completed' : 'No reading plan yet'}</p>
         ${plan.length ? `
           <div class="progress-track"><div class="progress-fill${planDone === plan.length ? ' done' : ''}" style="width:${Math.round((planDone / plan.length) * 100)}%"></div></div>
-          <p class="small muted mt"><a href="#/bible">Open Bible Study</a> to update your plan.</p>
-        ` : '<p class="muted small"><a href="#/bible">Add a reading plan</a> in Bible Study to track your progress here.</p>'}
+          <p class="small muted mt"><a class="txt-link" href="#/bible">Open Bible Study</a> to update your plan.</p>
+        ` : '<p class="muted small"><a class="txt-link" href="#/bible">Add a reading plan</a> in Bible Study to track your progress here.</p>'}
       </section>
 
       <section class="chart-card span-all" data-hue="yellow">
@@ -165,7 +165,7 @@ Views.insights = function (view) {
               <span class="hbar-val">${s.n}</span>
             </div>`).join('')}
         </div>
-        <p class="small muted mt">${Icon('bell')} ${plural(remOpen.length, 'open reminder')}${dueToday ? ' · ' + dueToday + ' due today' : ''}${remDone ? ' · ' + remDone + ' completed' : ''}. <a href="#/notebook">Open Notebook</a> · <a href="#/reminders">Open Reminders</a></p>
+        <p class="small muted mt">${Icon('bell')} ${plural(remOpen.length, 'open reminder')}${dueToday ? ' · ' + dueToday + ' due today' : ''}${remDone ? ' · ' + remDone + ' completed' : ''}. <a class="txt-link" href="#/notebook">Open Notebook</a> · <a class="txt-link" href="#/reminders">Open Reminders</a></p>
       </section>
     </div>`;
 };

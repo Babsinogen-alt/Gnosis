@@ -301,7 +301,7 @@ const App = (() => {
           </div>
           <div class="modal-results whatsnew">
             <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman throughout</strong><span>Every page, button, form, menu and print-out is now set in Times New Roman, with a matching bundled font on devices that do not have it.</span></div></div>
-            <div class="wn-item">${Icon('sliders')}<div><strong>Clearer and easier to tap</strong><span>Small labels are darker and easier to read, the sidebar scrolls on short windows, and buttons and chips are larger on phones.</span></div></div>
+            <div class="wn-item">${Icon('sliders')}<div><strong>Clearer and easier to tap</strong><span>Small labels are darker and no text is below 12px, the sidebar scrolls on short windows, and every button, chip and link is a comfortable size to tap.</span></div></div>
             <div class="wn-item">${Icon('moon')}<div><strong>Dark mode polish</strong><span>Drop-down lists, date pickers and scrollbars now follow the dark theme.</span></div></div>
             <div class="wn-item">${Icon('check')}<div><strong>Still your five colours</strong><span>Cream, warm gold, yellow, terracotta and light green — nothing else.</span></div></div>
           </div>

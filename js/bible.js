@@ -106,7 +106,7 @@ Views.bible = function (view, params) {
         <div class="list mt">
           ${plan.length === 0 ? '<p class="muted small">Add chapters or passages to build a personal reading schedule.</p>' : plan.map((p) => `
             <div class="plan-row">
-              <input type="checkbox" data-plan="${p.id}" ${p.done ? 'checked' : ''} aria-label="Mark ${esc(p.ref)} as read">
+              <label class="check-hit"><input type="checkbox" data-plan="${p.id}" ${p.done ? 'checked' : ''} aria-label="Mark ${esc(p.ref)} as read"></label>
               <a href="#/bible/${encodeURIComponent(p.ref)}" class="${p.done ? 'done' : ''}">${esc(p.ref)}</a>
               <button class="icon-btn-card" data-plan-del="${p.id}" title="Remove">${Icon('trash')}</button>
             </div>`).join('')}
