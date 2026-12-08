@@ -1,6 +1,6 @@
 /* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
-  const VERSION = '2.3';
+  const VERSION = '2.4';
   const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
@@ -21,27 +21,25 @@ const App = (() => {
   };
   /* each part of the app has its own colour (see the colour system in css/styles.css) */
   const HUES = {
-    home: 'blue', insights: 'cyan', review: 'purple', journal: 'rose', habits: 'green', notebook: 'indigo',
-    reminders: 'amber', meetings: 'violet', ministry: 'teal', bible: 'sky', talks: 'orange', events: 'pink',
-    songs: 'fuchsia', settings: 'brand'
+    home: 'gold', insights: 'terra', review: 'green', journal: 'terra', habits: 'green', notebook: 'gold',
+    reminders: 'yellow', meetings: 'terra', ministry: 'green', bible: 'gold', talks: 'yellow', events: 'green',
+    songs: 'gold', settings: 'brand'
   };
   const GROUPS = {
     insights: 'Overview', review: 'Overview', journal: 'Personal', habits: 'Personal', notebook: 'Personal',
     reminders: 'Personal', meetings: 'Congregation', ministry: 'Congregation', bible: 'Study', talks: 'Study',
     events: 'Library', songs: 'Library', settings: 'Library'
   };
-  const PALETTES = ['vibrant', 'ocean', 'sunset', 'forest', 'classic'];
-  const THEME_COLORS = {
-    vibrant: ['#F3F4FA', '#0D0F1A'], ocean: ['#F1F6FA', '#0B1218'], sunset: ['#FAF4F1', '#140D0C'],
-    forest: ['#F1F7F4', '#0A120E'], classic: ['#F3F5F6', '#0E1317']
-  };
+  /* the main colour: terracotta (default), warm gold, yellow or light green */
+  const PALETTES = ['terra', 'gold', 'yellow', 'green'];
+  const THEME_COLORS = { light: '#FBF4E3', dark: '#2A170E' };
   let deferredInstallPrompt = null;
   let hiddenAt = 0;
   let reloadOnUpdate = false;
 
   function applyPalette() {
     const p = Store.get().meta.palette;
-    document.documentElement.dataset.palette = PALETTES.includes(p) ? p : 'vibrant';
+    document.documentElement.dataset.palette = PALETTES.includes(p) ? p : 'terra';
   }
 
   function applyTheme() {
@@ -54,8 +52,7 @@ const App = (() => {
       if (btn) btn.innerHTML = icon;
     });
     const meta = document.querySelector('meta[name="theme-color"]');
-    const pal = document.documentElement.dataset.palette || 'vibrant';
-    if (meta) meta.content = (THEME_COLORS[pal] || THEME_COLORS.vibrant)[t === 'dark' ? 1 : 0];
+    if (meta) meta.content = THEME_COLORS[t];
   }
 
   function applyFontScale() {
@@ -270,8 +267,8 @@ const App = (() => {
             <button class="icon-btn" id="wn-close" aria-label="Close">${Icon('x')}</button>
           </div>
           <div class="modal-results whatsnew">
-            <div class="wn-item">${Icon('sparkles')}<div><strong>A more colourful, professional design</strong><span>Every part of Gnosis now has its own colour, with a warm welcome banner, softer light and bolder buttons.</span></div></div>
-            <div class="wn-item">${Icon('sliders')}<div><strong>Five colour themes</strong><span>Vibrant, Ocean, Sunset, Forest or the calm Classic — choose yours in Settings under Appearance. Light and dark both work.</span></div></div>
+            <div class="wn-item">${Icon('sparkles')}<div><strong>A warm new palette</strong><span>Gnosis now uses only cream, warm gold, yellow, terracotta and light green — calm on the eyes and easy to read.</span></div></div>
+            <div class="wn-item">${Icon('sliders')}<div><strong>Choose the main colour</strong><span>Terracotta, warm gold, yellow or light green for buttons and links — pick yours in Settings under Appearance. Light and dark both work.</span></div></div>
             <div class="wn-item">${Icon('note')}<div><strong>Notebook</strong><span>Separate sections for Inbox, Notes, Discoveries and Findings — plus any sections you add yourself.</span></div></div>
             <div class="wn-item">${Icon('bell')}<div><strong>Reminders with notifications</strong><span>Alerts while Gnosis is open, a bell for what is due, snooze and repeat, and one-tap export to your calendar.</span></div></div>
             <div class="wn-item">${Icon('plus')}<div><strong>Quick capture</strong><span>Press <kbd>N</kbd> anywhere to jot a thought, discovery, finding, reminder or blessing without losing your place.</span></div></div>

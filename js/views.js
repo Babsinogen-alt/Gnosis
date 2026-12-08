@@ -99,17 +99,17 @@ Views.home = function (view) {
     ` : ''}
 
     <div class="today-strip">
-      ${todayItem('#/meetings/midweek', 'book', 'Midweek Meeting', daysUntilWeekday(sched.midweekDay ?? 3), sched.midweekDay ?? 3, sched.midweekTime || '19:00', 'violet')}
-      ${todayItem('#/meetings/weekend', 'book', 'Weekend Meeting', daysUntilWeekday(sched.weekendDay ?? 0), sched.weekendDay ?? 0, sched.weekendTime || '10:00', 'blue')}
+      ${todayItem('#/meetings/midweek', 'book', 'Midweek Meeting', daysUntilWeekday(sched.midweekDay ?? 3), sched.midweekDay ?? 3, sched.midweekTime || '19:00', 'terra')}
+      ${todayItem('#/meetings/weekend', 'book', 'Weekend Meeting', daysUntilWeekday(sched.weekendDay ?? 0), sched.weekendDay ?? 0, sched.weekendTime || '10:00', 'gold')}
       ${todayItem('#/meetings/family', 'home', 'Family Worship', daysUntilWeekday(sched.familyWorshipDay ?? 1), sched.familyWorshipDay ?? 1, sched.familyWorshipTime || '19:30', 'green')}
       ${memDays !== null && memDays >= 0 ? `
-        <a class="today-item special" data-hue="amber" href="#/settings">
+        <a class="today-item special" data-hue="yellow" href="#/settings">
           <span class="today-label">${Icon('wine')} Memorial</span>
           <span class="today-value">${memDays === 0 ? 'Tonight' : 'in ' + memDays + ' days'}</span>
           <span class="today-note">${esc(sched.memorialDate)}</span>
         </a>` : ''}
       ${coDays !== null && coDays >= 0 ? `
-        <a class="today-item special" data-hue="orange" href="#/settings">
+        <a class="today-item special" data-hue="yellow" href="#/settings">
           <span class="today-label">${Icon('users')} Circuit Overseer</span>
           <span class="today-value">${coDays === 0 ? 'This week' : 'in ' + coDays + ' days'}</span>
           <span class="today-note">${esc(sched.coVisitDate)}</span>
@@ -129,19 +129,19 @@ Views.home = function (view) {
       </section>` : ''}
 
     <div class="grid grid-quick">
-      <button class="quick-tile" id="quick-capture-btn" type="button" data-hue="indigo">
+      <button class="quick-tile" id="quick-capture-btn" type="button" data-hue="gold">
         <div class="quick-tile-ico">${Icon('plus')}</div>
         <div><span class="li-title">Quick capture</span><span class="li-meta">Note, discovery, finding or reminder</span></div>
       </button>
-      <a class="quick-tile" data-hue="rose" href="#/journal/new">
+      <a class="quick-tile" data-hue="terra" href="#/journal/new">
         <div class="quick-tile-ico">${Icon('heart')}</div>
         <div><span class="li-title">Record a blessing</span><span class="li-meta">Jehovah’s hand &amp; answered prayers</span></div>
       </a>
-      <a class="quick-tile" data-hue="teal" href="#/ministry/overview">
+      <a class="quick-tile" data-hue="green" href="#/ministry/overview">
         <div class="quick-tile-ico">${Icon('briefcase')}</div>
         <div><span class="li-title">Log field ministry</span><span class="li-meta">Hours, placements &amp; return visits</span></div>
       </a>
-      <a class="quick-tile" data-hue="orange" href="#/talks/new">
+      <a class="quick-tile" data-hue="yellow" href="#/talks/new">
         <div class="quick-tile-ico">${Icon('mic')}</div>
         <div><span class="li-title">Prepare a talk</span><span class="li-meta">Outline, counsel &amp; rehearsal</span></div>
       </a>
@@ -168,7 +168,7 @@ Views.home = function (view) {
         }).join('')}
       </section>
 
-      <section class="card" data-hue="amber">
+      <section class="card" data-hue="yellow">
         <div class="row space-between" style="margin-bottom:8px">
           <h3 style="margin:0">${Icon('bell')} Reminders</h3>
           <a class="small" href="#/reminders">All reminders ${Icon('chevron-right')}</a>
@@ -183,7 +183,7 @@ Views.home = function (view) {
           </div>`).join('')}
       </section>
 
-      <section class="card" data-hue="pink">
+      <section class="card" data-hue="terra">
         <div class="row space-between" style="margin-bottom:8px">
           <h3 style="margin:0">${Icon('calendar')} Coming up</h3>
           <a class="small" href="#/events">All events ${Icon('chevron-right')}</a>
@@ -210,7 +210,7 @@ Views.home = function (view) {
       </section>
 
       ${fav ? `
-        <section class="card" data-hue="rose">
+        <section class="card" data-hue="terra">
           <div class="row space-between" style="margin-bottom:8px">
             <h3 style="margin:0">${Icon('heart')} A blessing to remember</h3>
             <a class="small" href="#/journal/${fav.id}">Open ${Icon('chevron-right')}</a>
