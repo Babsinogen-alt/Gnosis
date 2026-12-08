@@ -20,7 +20,7 @@ const SetupWizard = (() => {
       familyWorshipDay: s.familyWorshipDay ?? 1,
       familyWorshipTime: s.familyWorshipTime || '19:30',
       theme: m.theme || 'light',
-      palette: m.palette || 'vibrant',
+      palette: m.palette || 'terra',
       fontScale: m.fontScale || 'normal'
     };
     let step = 0;
@@ -73,7 +73,7 @@ const SetupWizard = (() => {
           <button type="button" class="chip ${state.theme !== 'dark' ? 'active' : ''}" data-theme="light">${Icon('sun')} Light</button>
           <button type="button" class="chip ${state.theme === 'dark' ? 'active' : ''}" data-theme="dark">${Icon('moon')} Dark</button>
         </div>
-        <label>Colour theme</label>
+        <label>Main colour</label>
         <div class="palette-grid">
           ${PALETTES.map((p) => `
             <button type="button" class="palette-option ${state.palette === p.id ? 'active' : ''}" data-palette="${p.id}" aria-pressed="${state.palette === p.id}">

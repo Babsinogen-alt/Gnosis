@@ -68,7 +68,7 @@ Views.bible = function (view, params) {
         <h3>${Icon('edit')} Personal Study Note — ${esc(r.label)}</h3>
         <label>Highlight colour</label>
         <div class="chips" id="b-hl">
-          ${['', 'yellow', 'green', 'blue', 'pink'].map((c) => `<button type="button" class="chip hl ${c} ${((study && study.highlight) || '') === c ? 'active' : ''}" data-hl="${c}">${c || 'None'}</button>`).join('')}
+          ${[['', 'None'], ['yellow', 'Yellow'], ['green', 'Green'], ['gold', 'Gold'], ['terra', 'Terracotta']].map(([c, label]) => `<button type="button" class="chip hl ${c} ${((study && study.highlight) || '') === c ? 'active' : ''}" data-hl="${c}">${label}</button>`).join('')}
         </div>
         <div class="grid grid-2" style="gap:10px">
           <div><label>Cross-references</label><input type="text" id="b-xref" value="${esc(study ? study.xrefs || '' : '')}" placeholder="e.g. Psalm 37:5; Romans 8:28"></div>

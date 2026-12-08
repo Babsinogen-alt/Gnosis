@@ -42,7 +42,7 @@ Views.review = function (view) {
     </div>
 
     <div class="insight-grid">
-      <div class="kpi" data-hue="teal">
+      <div class="kpi" data-hue="yellow">
         <div class="kpi-ico">${Icon('briefcase')}</div>
         <div class="kpi-val">${hrs}h ${rem}m</div>
         <div class="kpi-lbl">Ministry</div>
@@ -54,13 +54,13 @@ Views.review = function (view) {
         <div class="kpi-lbl">Habits</div>
         <div class="kpi-note">${possible ? done + ' of ' + possible + ' check-ins' : 'No habits yet'}</div>
       </div>
-      <div class="kpi" data-hue="rose">
+      <div class="kpi" data-hue="terra">
         <div class="kpi-ico">${Icon('heart')}</div>
         <div class="kpi-val">${blessings}</div>
         <div class="kpi-lbl">Blessings</div>
         <div class="kpi-note">Recorded this week</div>
       </div>
-      <div class="kpi" data-hue="indigo">
+      <div class="kpi" data-hue="gold">
         <div class="kpi-ico">${Icon('notebook')}</div>
         <div class="kpi-val">${entries}</div>
         <div class="kpi-lbl">Notebook entries</div>

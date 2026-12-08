@@ -1,12 +1,12 @@
 /* Gnosis — views: Talk & Student Assignment Prep Assistant, Global Search, Settings (PIN, Schedule, Backup) */
 
-/* Colour themes offered in Settings, under Appearance (the CSS lives in the colour system at the end of styles.css) */
+/* Main colours offered in Settings, under Appearance (the CSS lives in the colour system at the end of styles.css).
+   The app uses only cream, warm gold, yellow, terracotta and light green; this picks which of them leads. */
 const PALETTES = [
-  { id: 'vibrant', name: 'Vibrant', note: 'Indigo, violet & rose', swatch: 'linear-gradient(135deg, #4338CA, #6D28D9 45%, #BE185D 80%, #F59E0B)' },
-  { id: 'ocean', name: 'Ocean', note: 'Blue, cyan & green', swatch: 'linear-gradient(135deg, #075985, #0369A1 45%, #0F766E 80%, #22C55E)' },
-  { id: 'sunset', name: 'Sunset', note: 'Rose, orange & gold', swatch: 'linear-gradient(135deg, #BE123C, #C2410C 50%, #B45309 80%, #FACC15)' },
-  { id: 'forest', name: 'Forest', note: 'Green, teal & lime', swatch: 'linear-gradient(135deg, #065F46, #047857 45%, #0F766E 80%, #84CC16)' },
-  { id: 'classic', name: 'Classic', note: 'Calm slate & teal', swatch: 'linear-gradient(135deg, #0A5256, #0F6E73 55%, #B8862B)' }
+  { id: 'terra', name: 'Terracotta', note: 'Warm clay', swatch: '#B8542E' },
+  { id: 'gold', name: 'Warm gold', note: 'Soft honey', swatch: '#C8962E' },
+  { id: 'yellow', name: 'Yellow', note: 'Sunflower', swatch: '#F2C230' },
+  { id: 'green', name: 'Light green', note: 'Fresh leaf', swatch: '#A8D59B' }
 ];
 
 /* ================= TALK PREP ================= */
@@ -429,10 +429,10 @@ Views.settings = function (view) {
           <button class="chip ${m.theme !== 'dark' ? 'active' : ''}" data-theme-opt="light">${Icon('sun')} Light</button>
           <button class="chip ${m.theme === 'dark' ? 'active' : ''}" data-theme-opt="dark">${Icon('moon')} Dark</button>
         </div>
-        <label>Colour theme</label>
+        <label>Main colour</label>
         <div class="palette-grid">
           ${PALETTES.map((p) => `
-            <button class="palette-option ${(m.palette || 'vibrant') === p.id ? 'active' : ''}" data-palette-opt="${p.id}" aria-pressed="${(m.palette || 'vibrant') === p.id}">
+            <button class="palette-option ${(m.palette || 'terra') === p.id ? 'active' : ''}" data-palette-opt="${p.id}" aria-pressed="${(m.palette || 'terra') === p.id}">
               <span class="palette-swatch" style="background:${p.swatch}"></span>
               <span><span class="palette-name">${p.name}</span><span class="palette-note">${p.note}</span></span>
             </button>`).join('')}
@@ -586,7 +586,7 @@ Views.settings = function (view) {
     Store.meta({ palette: id });
     App.applyTheme();
     Views.settings(view);
-    toast('Colour theme: ' + ((PALETTES.find((p) => p.id === id) || {}).name || id));
+    toast('Main colour: ' + ((PALETTES.find((p) => p.id === id) || {}).name || id));
   }));
   view.querySelectorAll('[data-font-opt]').forEach((b) => b.addEventListener('click', () => {
     Store.meta({ fontScale: b.dataset.fontOpt });

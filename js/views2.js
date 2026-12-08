@@ -71,7 +71,7 @@ Views.notebook = function (view, params) {
     </div>
 
     <div class="tabs-bar nb-tabs mb">
-      ${sections.map((s) => `<button class="tab-pill ${!util && s.id === section.id ? 'active' : ''}" data-sec="${s.id}"><span class="nb-tab-ico" style="--sec-color:${esc(s.color || '#64748B')}">${Icon(s.icon)}</span> ${esc(s.name)} <span class="tab-count">${countOf(s.id)}</span></button>`).join('')}
+      ${sections.map((s) => `<button class="tab-pill ${!util && s.id === section.id ? 'active' : ''}" data-sec="${s.id}"><span class="nb-tab-ico" style="--sec-color:${esc(s.color || '#C8962E')}">${Icon(s.icon)}</span> ${esc(s.name)} <span class="tab-count">${countOf(s.id)}</span></button>`).join('')}
       <button class="tab-pill" id="nb-add-sec">${Icon('plus')} Section</button>
     </div>
 
@@ -79,7 +79,7 @@ Views.notebook = function (view, params) {
       <div class="nb-hint-text">
         ${util
           ? `<span><strong>${NB_UTIL_LABELS[util]}</strong> — ${NB_UTIL_HINTS[util]}</span>`
-          : `<span class="nb-hint-line"><span class="nb-dot" style="background:${esc(section.color || '#64748B')}"></span>
+          : `<span class="nb-hint-line"><span class="nb-dot" style="background:${esc(section.color || '#C8962E')}"></span>
              <span><strong>${esc(section.name)}</strong> — ${esc(section.hint || 'Your own section.')}</span></span>
              ${section.builtin ? '' : '<button class="btn ghost small" id="nb-rename">Rename</button><button class="btn ghost small" id="nb-del-sec">Delete</button>'}`}
       </div>
@@ -202,7 +202,7 @@ Views.notebook = function (view, params) {
   if (addSec) addSec.addEventListener('click', async () => {
     const name = await UI.prompt({ title: 'New section', label: 'Section name', placeholder: 'e.g. Prayer requests, Ministry ideas, Questions' });
     if (!name || !name.trim()) return;
-    const colors = ['#D97706', '#16A34A', '#0284C7', '#9333EA', '#EA580C', '#DB2777'];
+    const colors = Store.SECTION_COLORS;
     const created = Store.insert('sections', { name: name.trim(), icon: 'folder', color: colors[sections.length % colors.length], builtin: false, hint: '' });
     view.dataset.nb = created.id;
     view.dataset.libtab = '';
