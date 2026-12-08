@@ -1,5 +1,5 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v6';
+const CACHE = 'gnosis-v7';
 const ASSETS = [
   './',
   './index.html',
@@ -7,11 +7,15 @@ const ASSETS = [
   './js/store.js',
   './js/scripture.js',
   './js/icons.js',
+  './js/ui.js',
   './js/voice.js',
   './js/sync.js',
   './js/views.js',
   './js/views2.js',
   './js/views3.js',
+  './js/reminders.js',
+  './js/capture.js',
+  './js/review.js',
   './js/meetings.js',
   './js/ministry.js',
   './js/bible.js',
@@ -30,7 +34,31 @@ const ASSETS = [
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())
+    caches.open(CACHE).then((c) => c.addAll(ASSETS))
+  );
+});
+
+/* The page asks for the new version when the reader taps “Reload” on the update banner. */
+self.addEventListener('message', (e) => {
+  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
+});
+
+/* Tapping a reminder notification opens (or focuses) Gnosis on that reminder. */
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const route = (e.notification.data && e.notification.data.route) || '#/reminders';
+  const target = new URL('./' + route, self.location.href).href;
+  e.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+      for (const c of list) {
+        if ('focus' in c) {
+          c.focus();
+          c.postMessage({ type: 'OPEN_ROUTE', route });
+          return undefined;
+        }
+      }
+      return self.clients.openWindow ? self.clients.openWindow(target) : undefined;
+    })
   );
 });
 

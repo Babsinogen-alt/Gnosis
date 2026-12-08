@@ -120,7 +120,7 @@ Views.bible = function (view, params) {
             <div class="row" style="gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)">
               <a href="#/bible/${encodeURIComponent(m.ref)}" style="flex:1;color:var(--ink);font-weight:600">${esc(m.ref)}</a>
               <span class="badge ${m.level >= 3 ? 'green' : m.level >= 1 ? 'amber' : ''}">${['New', 'Learning', 'Reviewing', 'Mastered'][m.level || 0]}</span>
-              <button class="icon-btn-card" data-mem-up="${m.id}" title="Advance mastery level">▲</button>
+              <button class="icon-btn-card" data-mem-up="${m.id}" title="Advance mastery level" aria-label="Advance mastery level">${Icon('chevron-up')}</button>
               <button class="icon-btn-card" data-mem-del="${m.id}" title="Remove">${Icon('trash')}</button>
             </div>`).join('')}
         </div>
@@ -223,10 +223,7 @@ Views.bible = function (view, params) {
 
     const delStudy = view.querySelector('#b-del-study');
     if (delStudy && study) delStudy.addEventListener('click', () => {
-      if (confirm('Delete your study note for ' + r.label + '?')) {
-        Store.remove('bible.studies', study.id);
-        Views.bible(view, [encodeURIComponent(r.label)]);
-      }
+      if (UI.deleteWithUndo('bible.studies', study.id, 'Study note')) Views.bible(view, [encodeURIComponent(r.label)]);
     });
 
     view.querySelector('#b-plan').addEventListener('click', () => {

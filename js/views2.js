@@ -1,131 +1,128 @@
 /* Gnosis — views: Personal Study Library (Notes/Notebooks/Scripture Index/Favourites/Recordings),
    Events & Convention/Assembly Notebooks, Joyful Song Lab */
 
-/* ================= PERSONAL STUDY LIBRARY ================= */
-Views.notes = function (view, params) {
-  const id = params[0];
-  const db = Store.get();
-  if (id === 'new') return Views.noteEditor(view, null);
-  if (id && Store.one('notes', id)) return Views.noteEditor(view, Store.one('notes', id));
+/* ================= NOTEBOOK: Inbox · Notes · Discoveries · Findings (+ your own sections) ================= */
+const NB_UTIL = ['index', 'favs', 'recordings'];
+const NB_UTIL_LABELS = { index: 'Scripture index', favs: 'Favourites', recordings: 'Recordings' };
+const NB_UTIL_HINTS = {
+  index: 'Every scripture you have mentioned anywhere in Gnosis, collected automatically.',
+  favs: 'Entries you have starred, from every section.',
+  recordings: 'Voice memos and audio you attached to entries, meetings, events, talks and songs.'
+};
+const NB_SINGULAR = { inbox: 'entry', note: 'note', discovery: 'discovery', finding: 'finding' };
+const FINDING_STATUS = [['exploring', 'Exploring'], ['confirmed', 'Confirmed'], ['applied', 'Applied']];
+const nbTags = (n) => (Array.isArray(n.tags) ? n.tags.join(', ') : (n.tags || ''));
+const nbSingular = (id) => NB_SINGULAR[id] || 'entry';
 
-  const LIB_TABS = ['notes', 'notebooks', 'index', 'favs', 'recordings'];
-  const tab = view.dataset.libtab || (LIB_TABS.includes(id) ? id : 'notes');
-  const nb = view.dataset.nb || (db.notebooks[0] && db.notebooks[0].id) || 'nb-general';
+Views.notebook = function (view, params) {
+  const sections = Store.sections();
+  const isSection = (x) => sections.some((s) => s.id === x);
+  const a = params[0] || '';
+  const b = params[1] || '';
+
+  /* editor routes: #/notebook/entry/<id>, #/notebook/<section>/new, and the older #/notes/<id> */
+  if (a === 'entry' && b) return Views.entryEditor(view, null, Store.one('notes', b));
+  if (b === 'new' && isSection(a)) return Views.entryEditor(view, a, null);
+  if (a === 'new') return Views.entryEditor(view, 'note', null);
+  if (a && !b && !isSection(a) && NB_UTIL.indexOf(a) < 0) {
+    const found = Store.one('notes', a);
+    if (found) return Views.entryEditor(view, found.section, found);
+  }
+
+  const util = NB_UTIL.indexOf(a) >= 0 ? a : (view.dataset.libtab || '');
+  const secId = isSection(a) ? a : (isSection(view.dataset.nb) ? view.dataset.nb : 'note');
+  const section = Store.section(secId);
+  const narrow = window.innerWidth > 0 && window.innerWidth <= 960;
+
+  const allNotes = Store.list('notes').sort((x, y) => (y.updatedAt || y.createdAt) - (x.updatedAt || x.createdAt));
+  const countOf = (id) => allNotes.filter((n) => (n.section || 'note') === id).length;
   const q = (view.dataset.q || '').toLowerCase();
+  const favOnly = view.dataset.fav === '1';
+  const hay = (n) => [n.title, n.body, n.source, n.evidence, n.application, n.scripture, nbTags(n)].join(' ').toLowerCase();
+  let items = allNotes.filter((n) => (n.section || 'note') === section.id);
+  if (favOnly) items = items.filter((n) => n.favorite);
+  if (q) items = items.filter((n) => hay(n).includes(q));
+  items.sort((x, y) => ((y.pinned ? 1 : 0) - (x.pinned ? 1 : 0)) || ((y.updatedAt || y.createdAt) - (x.updatedAt || x.createdAt)));
+  const selId = view.dataset.sel && items.some((n) => n.id === view.dataset.sel) ? view.dataset.sel : (items[0] ? items[0].id : '');
+  const preview = items.find((n) => n.id === selId) || null;
 
-  const allNotes = Store.list('notes').sort((a, b) => (b.updatedAt || b.createdAt) - (a.updatedAt || a.createdAt));
-  const favNotes = allNotes.filter((n) => n.favorite);
-  const index = Store.scriptureIndex();
-
-  /* Collect all offline recordings across the workspace */
+  /* all offline recordings across the workspace */
   const recordings = [];
   const pushRec = (fileId, label, route) => { if (fileId) recordings.push({ fileId, label, route }); };
-  allNotes.forEach((n) => pushRec(n.audioFileId, Icon('note') + ' ' + (n.title || 'Untitled note'), '#/notes/' + n.id));
+  allNotes.forEach((n) => pushRec(n.audioFileId, Icon('note') + ' ' + (n.title || 'Untitled entry'), '#/notebook/entry/' + n.id));
   Store.list('meetings.midweek').forEach((m) => pushRec(m.audioFileId, Icon('book') + ' Midweek — ' + Store.weekLabel(m.weekStart), '#/meetings/midweek/' + m.id));
   Store.list('meetings.weekend').forEach((w) => pushRec(w.audioFileId, Icon('book') + ' Weekend — ' + (w.talkTitle || Store.weekLabel(w.weekStart)), '#/meetings/weekend/' + w.id));
   Store.list('events').forEach((e) => pushRec(e.audioFileId, Icon('calendar') + ' ' + e.title, '#/events/' + e.id));
   Store.list('talks').forEach((t) => pushRec(t.audioFileId, Icon('mic') + ' ' + (t.title || 'Talk prep'), '#/talks/' + t.id));
   Store.list('songs').forEach((s) => pushRec(s.fileId, Icon('music') + ' ' + (s.title || 'Song'), '#/songs/' + s.id));
-
-  const notesInNb = allNotes.filter((n) => nb === 'all' || n.notebook === nb);
-  const filtered = q
-    ? notesInNb.filter((n) => (n.title + ' ' + n.body + ' ' + (Array.isArray(n.tags) ? n.tags.join(' ') : (n.tags || ''))).toLowerCase().includes(q))
-    : notesInNb;
-  const previewNote = filtered[0] || null;
-
-  const TABS = [
-    ['notes', Icon('note') + ' Notes (' + allNotes.length + ')'],
-    ['notebooks', Icon('library') + ' Notebooks (' + db.notebooks.length + ')'],
-    ['index', Icon('link') + ' Scripture Index (' + index.length + ')'],
-    ['favs', Icon('star') + ' Favourites (' + favNotes.length + ')'],
-    ['recordings', Icon('mic') + ' Recordings (' + recordings.length + ')']
-  ];
+  const index = util === 'index' ? Store.scriptureIndex() : [];
+  const favNotes = util === 'favs' ? allNotes.filter((n) => n.favorite) : [];
 
   view.innerHTML = `
     <div class="page-header">
       <div>
-        <h1 class="page-title">Personal Study Library</h1>
-        <p class="page-sub">Your private offline hub for study notes, notebooks, an automatic Scripture Index, favourites, and voice recordings — everything in one place.</p>
+        <h1 class="page-title">Notebook</h1>
+        <p class="page-sub">Your personal notes, discoveries and findings — written for yourself and kept on this device. Every scripture you mention is indexed automatically.</p>
       </div>
       <div class="row">
-        <button class="btn secondary" id="nb-new">+ Notebook</button>
-        <a class="btn" href="#/notes/new">${Icon('book-open')} New note</a>
+        <button class="btn secondary" id="nb-capture">${Icon('plus')} Quick capture</button>
+        ${util ? '' : `<a class="btn" href="#/notebook/${section.id}/new">${Icon('edit')} New ${nbSingular(section.id)}</a>`}
       </div>
     </div>
 
-    <div class="tabs-bar mb">
-      ${TABS.map(([k, lbl]) => `<button class="tab-pill ${tab === k ? 'active' : ''}" data-tab="${k}">${lbl}</button>`).join('')}
+    <div class="tabs-bar nb-tabs mb">
+      ${sections.map((s) => `<button class="tab-pill ${!util && s.id === section.id ? 'active' : ''}" data-sec="${s.id}">${Icon(s.icon)} ${esc(s.name)} <span class="tab-count">${countOf(s.id)}</span></button>`).join('')}
+      <button class="tab-pill" id="nb-add-sec">${Icon('plus')} Section</button>
     </div>
 
-    ${tab === 'notes' ? `
-      <div class="notes-layout">
-        <div class="card">
-          <h3>Notebooks</h3>
-          <div class="list">
-            <button class="list-item nb-item ${nb === 'all' ? 'active' : ''}" data-nb="all">
-              <span class="li-title">${Icon('library')} All notes</span>
-              <div class="li-meta">${allNotes.length} total</div>
-            </button>
-            ${db.notebooks.map((n) => `<button class="list-item nb-item ${nb === n.id ? 'active' : ''}" data-nb="${n.id}">
-              <span class="li-title"><span class="nb-dot" style="background:${esc(n.color || '#7a9b76')}"></span> ${esc(n.name)}</span>
-              <div class="li-meta">${allNotes.filter((x) => x.notebook === n.id).length} notes</div>
-            </button>`).join('')}
-          </div>
-        </div>
+    <div class="nb-hint">
+      <div class="nb-hint-text">
+        ${util
+          ? `<span><strong>${NB_UTIL_LABELS[util]}</strong> — ${NB_UTIL_HINTS[util]}</span>`
+          : `<span class="nb-hint-line"><span class="nb-dot" style="background:${esc(section.color || '#7a9b76')}"></span>
+             <span><strong>${esc(section.name)}</strong> — ${esc(section.hint || 'Your own section.')}</span></span>
+             ${section.builtin ? '' : '<button class="btn ghost small" id="nb-rename">Rename</button><button class="btn ghost small" id="nb-del-sec">Delete</button>'}`}
+      </div>
+      <div class="chips">
+        ${NB_UTIL.map((u) => `<button class="chip small-chip ${util === u ? 'active' : ''}" data-util="${u}">${NB_UTIL_LABELS[u]}</button>`).join('')}
+      </div>
+    </div>
 
+    ${util ? '' : `
+      <div class="nb-layout">
         <div class="card">
-          <input type="text" id="n-search" placeholder="Filter notes…" value="${esc(view.dataset.q || '')}" style="margin-bottom:10px">
+          <div class="row" style="margin-bottom:10px">
+            <input type="text" id="n-search" placeholder="Filter ${esc(section.name.toLowerCase())}…" value="${esc(view.dataset.q || '')}" style="flex:1;min-width:0">
+            <button class="chip fav ${favOnly ? 'active' : ''}" id="n-fav-only">${Icon('star')} Favourites</button>
+          </div>
           <div class="list">
-            ${filtered.length === 0 ? '<div class="empty"><div class="big">' + Icon('book-open') + '</div><p>No notes in this notebook yet.</p><a class="btn small" href="#/notes/new">Create note</a></div>' : filtered.map((n) => {
-              const tagsTxt = Array.isArray(n.tags) ? n.tags.join(', ') : (n.tags || '');
-              return `<button class="list-item note-item ${previewNote && previewNote.id === n.id ? 'active' : ''}" data-open="${n.id}">
-                <span class="li-title">${n.favorite ? Icon('star') + ' ' : ''}${esc(n.title || 'Untitled note')}</span>
-                <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)}${tagsTxt ? ' · ' + esc(tagsTxt) : ''}${n.audioFileId ? ' · ' + Icon('mic') : ''}</div>
-              </button>`;
-            }).join('')}
+            ${items.length ? items.map((n) => `
+              <button class="list-item note-item ${n.id === selId ? 'active' : ''}" data-open="${n.id}">
+                <span class="li-title">${n.pinned ? Icon('pin') + ' ' : ''}${n.favorite ? Icon('star') + ' ' : ''}${esc(n.title || 'Untitled')}</span>
+                <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)}${n.source ? ' · ' + esc(n.source) : ''}${n.status ? ' · ' + esc((FINDING_STATUS.find((x) => x[0] === n.status) || ['', ''])[1]) : ''}${nbTags(n) ? ' · ' + esc(nbTags(n)) : ''}${n.audioFileId ? ' · ' + Icon('mic') : ''}</div>
+              </button>`).join('') : `<div class="empty"><div class="big">${Icon(section.icon)}</div><p>${q || favOnly ? 'Nothing matches this filter.' : 'Nothing here yet.'}</p>${q || favOnly ? '' : `<a class="btn small" href="#/notebook/${section.id}/new">Add your first ${nbSingular(section.id)}</a>`}</div>`}
           </div>
         </div>
 
         <div class="card editor" id="n-preview">
-          ${previewNote ? `
+          ${preview ? `
             <div class="row space-between">
-              <h3 style="margin:0;font-size:18px">${previewNote.favorite ? Icon('star') + ' ' : ''}${esc(previewNote.title || 'Untitled note')}</h3>
-              <a class="btn small" href="#/notes/${previewNote.id}">${Icon('edit')} Edit note</a>
+              <h3 style="margin:0;font-size:18px">${preview.pinned ? Icon('pin') + ' ' : ''}${preview.favorite ? Icon('star') + ' ' : ''}${esc(preview.title || 'Untitled')}</h3>
+              <a class="btn small" href="#/notebook/entry/${preview.id}">${Icon('edit')} Edit</a>
             </div>
-            <div class="small muted" style="margin:6px 0 14px">Updated ${fmtDate(previewNote.updatedAt || previewNote.createdAt)}${(previewNote.tags && previewNote.tags.length) ? ' · Tags: ' + esc(Array.isArray(previewNote.tags) ? previewNote.tags.join(', ') : previewNote.tags) : ''}</div>
-            <div style="white-space:pre-wrap;line-height:1.65">${Scripture.linkify(previewNote.body || 'No content yet.')}</div>
-          ` : '<div class="empty"><div class="big">' + Icon('edit') + '</div><p>Select a note to read or click <strong>New note</strong> to begin writing.</p></div>'}
+            <div class="small muted" style="margin:6px 0 14px">Updated ${fmtDate(preview.updatedAt || preview.createdAt)}${preview.scripture ? ' · ' + esc(preview.scripture) : ''}${preview.source ? ' · From: ' + esc(preview.source) : ''}</div>
+            <div style="white-space:pre-wrap;line-height:1.65">${Scripture.linkify(preview.body || 'No content yet.')}</div>
+            ${preview.evidence ? `<div class="nb-extra"><span class="nb-extra-label">Evidence</span><div>${Scripture.linkify(preview.evidence)}</div></div>` : ''}
+            ${preview.application ? `<div class="nb-extra"><span class="nb-extra-label">How I will use it</span><div>${Scripture.linkify(preview.application)}</div></div>` : ''}
+          ` : `<div class="empty"><div class="big">${Icon('edit')}</div><p>Select an entry to read it, or start a new one.</p></div>`}
         </div>
       </div>
-    ` : ''}
+    `}
 
-    ${tab === 'notebooks' ? `
-      <div class="grid grid-3">
-        ${db.notebooks.map((n) => {
-          const count = allNotes.filter((x) => x.notebook === n.id).length;
-          return `<div class="card">
-            <div class="row space-between">
-              <h3 style="margin:0"><span class="nb-dot" style="background:${esc(n.color || '#7a9b76')}"></span> ${esc(n.name)}</h3>
-              <button class="icon-btn-card" data-nb-del="${n.id}" title="Delete notebook">${Icon('trash')}</button>
-            </div>
-            <p class="small muted">${count} note${count === 1 ? '' : 's'}</p>
-            <button class="btn secondary small" data-nb-open="${n.id}">Open notes ${Icon('chevron-right')}</button>
-          </div>`;
-        }).join('')}
-        <div class="card" style="border-style:dashed">
-          <h3>＋ New Notebook</h3>
-          <p class="small muted">Organise gems, meeting highlights, and research by theme.</p>
-          <button class="btn small" id="nb-new-2">Create notebook</button>
-        </div>
-      </div>
-    ` : ''}
-
-    ${tab === 'index' ? `
+    ${util === 'index' ? `
       <div class="card">
-        <h3>${Icon('link')} Automatic Scripture Index</h3>
-        <p class="small muted">Every scripture referenced anywhere in Gnosis — blessings, meeting notebooks, assemblies, talks, ministry, and Bible study — is collected here automatically. Tap a reference to study it in Gnosis or open it in JW Library.</p>
         <div class="list mt">
-          ${index.length === 0 ? '<div class="empty"><div class="big">' + Icon('link') + '</div><p>No scriptures indexed yet. Write a note mentioning a scripture (e.g. “Isaiah 41:10”) and it will appear here.</p></div>' : index.map((entry) => `
+          ${index.length === 0 ? '<div class="empty"><div class="big">' + Icon('link') + '</div><p>No scriptures indexed yet. Write an entry mentioning a scripture (e.g. “Isaiah 41:10”) and it will appear here.</p></div>' : index.map((entry) => `
             <div class="card" style="padding:14px;background:var(--bg-soft);box-shadow:none">
               <div class="row space-between">
                 <strong>${Icon('book-open')} ${esc(entry.ref.label)}</strong>
@@ -143,69 +140,119 @@ Views.notes = function (view, params) {
       </div>
     ` : ''}
 
-    ${tab === 'favs' ? `
+    ${util === 'favs' ? `
       <div class="list">
-        ${favNotes.length === 0 ? '<div class="empty card"><div class="big">' + Icon('star') + '</div><p>No favourite notes yet. Star a note in the editor to pin it here.</p></div>' : favNotes.map((n) => `
+        ${favNotes.length === 0 ? '<div class="empty card"><div class="big">' + Icon('star') + '</div><p>No favourites yet. Star an entry in the editor to pin it here.</p></div>' : favNotes.map((n) => `
           <div class="list-item" data-open="${n.id}">
-            <span class="li-title">${Icon('star')} ${esc(n.title || 'Untitled note')}</span>
-            <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)} · ${esc((db.notebooks.find((b) => b.id === n.notebook) || {}).name || '')}</div>
+            <span class="li-title">${Icon('star')} ${esc(n.title || 'Untitled')}</span>
+            <div class="li-meta">${fmtDay(n.updatedAt || n.createdAt)} · ${esc((Store.section(n.section) || {}).name || '')}</div>
             <div class="small muted" style="margin-top:5px">${esc((n.body || '').slice(0, 150))}</div>
           </div>`).join('')}
       </div>
     ` : ''}
 
-    ${tab === 'recordings' ? `
+    ${util === 'recordings' ? `
       <div class="list">
-        ${recordings.length === 0 ? '<div class="empty card"><div class="big">' + Icon('mic') + '</div><p>No offline recordings yet. Record a voice memo from any meeting, event, talk, or song editor — it stays on this device.</p></div>' : recordings.map((r, i) => `
-          <div class="list-item" data-rec-route="${r.route}">
-            <div class="row space-between">
+        ${recordings.length === 0 ? '<div class="empty card"><div class="big">' + Icon('mic') + '</div><p>No offline recordings yet. Record a voice memo from any entry, meeting, event, talk or song editor — it stays on this device.</p></div>' : recordings.map((r, i) => `
+          <div class="list-item has-action">
+            <div class="list-item-main" data-rec-route="${r.route}" role="button" tabindex="0">
               <span class="li-title">${esc(r.label)}</span>
-              <button class="btn secondary small" data-rec-play="${i}">${Icon('play')} Play offline</button>
+              <div class="li-meta">Saved in this device’s offline audio store · tap to open it</div>
             </div>
-            <div class="li-meta">Saved in this device’s offline audio store · tap the card to open its notebook</div>
-            <audio data-rec-audio="${i}" controls style="width:100%;margin-top:8px;display:none"></audio>
+            <button class="btn secondary small" data-rec-play="${i}">${Icon('play')} Play offline</button>
+            <audio data-rec-audio="${i}" controls style="width:100%;margin-top:8px;display:none;flex-basis:100%"></audio>
           </div>`).join('')}
       </div>
     ` : ''}
   `;
 
-  view.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => {
-    view.dataset.libtab = b.dataset.tab;
-    Views.notes(view, []);
-  }));
+  /* section tabs: on narrow screens the row scrolls sideways — fade the edges and keep the open tab in view */
+  const tabsBar = view.querySelector('.nb-tabs');
+  if (tabsBar) {
+    const fade = () => {
+      const over = tabsBar.scrollWidth - tabsBar.clientWidth;
+      tabsBar.classList.toggle('fade-right', over > 4 && tabsBar.scrollLeft < over - 4);
+      tabsBar.classList.toggle('fade-left', tabsBar.scrollLeft > 4);
+    };
+    tabsBar.addEventListener('scroll', fade, { passive: true });
+    const act = tabsBar.querySelector('.tab-pill.active');
+    if (act && tabsBar.scrollWidth > tabsBar.clientWidth + 4) {
+      const off = act.getBoundingClientRect().left - tabsBar.getBoundingClientRect().left + tabsBar.scrollLeft;
+      tabsBar.scrollLeft = Math.max(0, off - (tabsBar.clientWidth - act.offsetWidth) / 2);
+    }
+    fade();
+  }
 
-  if (tab === 'notes') {
+  /* section tabs + utility chips */
+  view.querySelectorAll('[data-sec]').forEach((b) => b.addEventListener('click', () => {
+    view.dataset.nb = b.dataset.sec;
+    view.dataset.libtab = '';
+    view.dataset.sel = '';
+    Views.notebook(view, []);
+  }));
+  view.querySelectorAll('[data-util]').forEach((b) => b.addEventListener('click', () => {
+    view.dataset.libtab = util === b.dataset.util ? '' : b.dataset.util;
+    Views.notebook(view, []);
+  }));
+  const capBtn = view.querySelector('#nb-capture');
+  if (capBtn) capBtn.addEventListener('click', () => Capture.open());
+
+  /* section management */
+  const addSec = view.querySelector('#nb-add-sec');
+  if (addSec) addSec.addEventListener('click', async () => {
+    const name = await UI.prompt({ title: 'New section', label: 'Section name', placeholder: 'e.g. Prayer requests, Ministry ideas, Questions' });
+    if (!name || !name.trim()) return;
+    const colors = ['#d98e2b', '#5f865b', '#5c8ab8', '#9b6b9e', '#c26d53', '#3e6fa8'];
+    const created = Store.insert('sections', { name: name.trim(), icon: 'folder', color: colors[sections.length % colors.length], builtin: false, hint: '' });
+    view.dataset.nb = created.id;
+    view.dataset.libtab = '';
+    Views.notebook(view, []);
+    toast('Section created');
+  });
+  const renameBtn = view.querySelector('#nb-rename');
+  if (renameBtn) renameBtn.addEventListener('click', async () => {
+    const name = await UI.prompt({ title: 'Rename section', label: 'Section name', input: section.name });
+    if (!name || !name.trim()) return;
+    Store.update('sections', section.id, { name: name.trim() });
+    Views.notebook(view, []);
+    toast('Section renamed');
+  });
+  const delSec = view.querySelector('#nb-del-sec');
+  if (delSec) delSec.addEventListener('click', async () => {
+    const ok = await UI.confirm({ title: 'Delete “' + section.name + '”?', message: 'Entries in this section move to Notes. You can undo this straight after.', confirmLabel: 'Delete section', danger: true });
+    if (!ok) return;
+    Store.list('notes').filter((n) => (n.section || 'note') === section.id).forEach((n) => Store.update('notes', n.id, { section: 'note' }));
+    UI.deleteWithUndo('sections', section.id, 'Section');
+    view.dataset.nb = 'note';
+    Views.notebook(view, []);
+  });
+
+  if (!util) {
     const searchIn = view.querySelector('#n-search');
     searchIn.addEventListener('input', (e) => {
       const pos = e.target.selectionStart;
       view.dataset.q = e.target.value;
-      Views.notes(view, []);
+      Views.notebook(view, []);
       const next = view.querySelector('#n-search');
       if (next) { next.focus(); next.setSelectionRange(pos, pos); }
     });
-    view.querySelectorAll('[data-nb]').forEach((b) => b.addEventListener('click', () => { view.dataset.nb = b.dataset.nb; Views.notes(view, []); }));
-    view.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => { location.hash = '#/notes/' + el.dataset.open; }));
-  }
-  if (tab === 'favs') {
-    view.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => { location.hash = '#/notes/' + el.dataset.open; }));
-  }
-  if (tab === 'notebooks') {
-    view.querySelectorAll('[data-nb-open]').forEach((b) => b.addEventListener('click', () => {
-      view.dataset.nb = b.dataset.nbOpen;
-      view.dataset.libtab = 'notes';
-      Views.notes(view, []);
+    view.querySelector('#n-fav-only').addEventListener('click', () => {
+      view.dataset.fav = view.dataset.fav === '1' ? '' : '1';
+      Views.notebook(view, []);
+    });
+    view.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => {
+      if (narrow) { location.hash = '#/notebook/entry/' + el.dataset.open; return; }
+      const id = el.dataset.open;
+      view.dataset.sel = id;
+      Views.notebook(view, []);
+      const again = view.querySelector('[data-open="' + id + '"]');
+      if (again) again.focus();
     }));
-    view.querySelectorAll('[data-nb-del]').forEach((b) => b.addEventListener('click', () => {
-      if (confirm('Delete this notebook? Notes inside it will move to All notes.')) {
-        Store.list('notes').filter((n) => n.notebook === b.dataset.nbDel).forEach((n) => Store.update('notes', n.id, { notebook: 'nb-general' }));
-        Store.remove('notebooks', b.dataset.nbDel);
-        Views.notes(view, []);
-      }
-    }));
-    const nb2 = view.querySelector('#nb-new-2');
-    if (nb2) nb2.addEventListener('click', () => createNotebook());
   }
-  if (tab === 'recordings') {
+  if (util === 'favs') {
+    view.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => { location.hash = '#/notebook/entry/' + el.dataset.open; }));
+  }
+  if (util === 'recordings') {
     view.querySelectorAll('[data-rec-play]').forEach((b) => b.addEventListener('click', async (e) => {
       e.stopPropagation();
       const rec = recordings[parseInt(b.dataset.recPlay, 10)];
@@ -218,94 +265,138 @@ Views.notes = function (view, params) {
     }));
     view.querySelectorAll('[data-rec-route]').forEach((el) => el.addEventListener('click', () => { location.hash = el.dataset.recRoute; }));
   }
-
-  function createNotebook() {
-    const name = prompt('New notebook name:');
-    if (name && name.trim()) {
-      const colors = ['#d98e2b', '#5f865b', '#5c8ab8', '#9b6b9e', '#c26d53'];
-      const color = colors[db.notebooks.length % colors.length];
-      const created = Store.insert('notebooks', { name: name.trim(), color });
-      if (created) view.dataset.nb = created.id;
-      Views.notes(view, []);
-      toast('Notebook created');
-    }
-  }
-  const nbNew = view.querySelector('#nb-new');
-  if (nbNew) nbNew.addEventListener('click', createNotebook);
 };
 
-Views.noteEditor = function (view, note) {
-  const db = Store.get();
-  let currentNote = note;
-  const n = note || { title: '', body: '', notebook: (db.notebooks[0] && db.notebooks[0].id) || 'nb-general', tags: '', favorite: false, audioFileId: null };
+/* Older links (#/notes, #/notes/<id>, #/notes/new) keep working. */
+Views.notes = Views.notebook;
+
+Views.entryEditor = function (view, sectionId, note) {
+  const sections = Store.sections();
+  let sec = note ? (note.section || 'note') : (sectionId || 'note');
+  if (!sections.some((s) => s.id === sec)) sec = 'note';
+  const n = note || { title: '', body: '', section: sec, tags: '', favorite: false, pinned: false, scripture: '', source: '', evidence: '', application: '', status: 'exploring', audioFileId: null };
+  let current = note;
   let audioFileId = n.audioFileId || null;
+  let fav = !!n.favorite;
+  let pinned = !!n.pinned;
+  let status = n.status || 'exploring';
+  const placeholders = {
+    inbox: 'e.g. Something to look up later',
+    note: 'e.g. Points for the Midweek Meeting',
+    discovery: 'e.g. Why Ezekiel 3:10 says “take all my words into your heart”',
+    finding: 'e.g. Jehovah’s patience is purposeful, not passive'
+  };
+
   view.innerHTML = `
     <div class="card form-card editor">
       <div class="row space-between">
-        <h1 class="page-title" style="font-size:22px">${note ? 'Edit study note' : 'New study note'}</h1>
-        <button class="star ${n.favorite ? 'on' : ''}" id="n-fav" title="Favourite">${Icon('star')}</button>
+        <h1 class="page-title" style="font-size:22px">${note ? 'Edit' : 'New'} ${nbSingular(sec)}</h1>
+        <div class="row" style="gap:2px">
+          <button class="star ${pinned ? 'on' : ''}" id="n-pin" title="Pin to the top of its section" aria-label="Pin to top">${Icon('pin')}</button>
+          <button class="star ${fav ? 'on' : ''}" id="n-fav" title="Favourite" aria-label="Favourite">${Icon('star')}</button>
+        </div>
       </div>
-      <label>Title</label><input type="text" id="n-title" value="${esc(n.title)}" placeholder="e.g. Gems from Proverbs 3">
-      <div class="grid grid-2" style="gap:10px">
-        <div><label>Notebook</label><select id="n-nb">${db.notebooks.map((b) => `<option value="${b.id}" ${n.notebook === b.id ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}</select></div>
-        <div><label>Tags (comma separated)</label><input type="text" id="n-tags" value="${esc(Array.isArray(n.tags) ? n.tags.join(', ') : n.tags || '')}" placeholder="study, watchtower, gems"></div>
+      <label>Section</label>
+      <div class="chips" id="n-sections">
+        ${sections.map((s) => `<button type="button" class="chip ${s.id === sec ? 'active' : ''}" data-s="${s.id}">${Icon(s.icon)} ${esc(s.name)}</button>`).join('')}
       </div>
+      <label>Title</label>
+      <input type="text" id="n-title" value="${esc(n.title)}" placeholder="${esc(placeholders[sec] || 'Title')}">
+      <div id="n-extra" ${sec === 'discovery' || sec === 'finding' ? '' : 'hidden'}>
+        <div class="form-row two">
+          <div><label>Key scripture (optional)</label><input type="text" id="n-scripture" value="${esc(n.scripture || '')}" placeholder="e.g. 2 Peter 3:9"></div>
+          <div id="n-source-wrap" ${sec === 'discovery' ? '' : 'hidden'}><label>Where did it come from?</label><input type="text" id="n-source" value="${esc(n.source || '')}" placeholder="e.g. Watchtower study, personal reading, a conversation"></div>
+          <div id="n-evidence-wrap" ${sec === 'finding' ? '' : 'hidden'}><label>Evidence — what did you check?</label><input type="text" id="n-evidence" value="${esc(n.evidence || '')}" placeholder="Scriptures, references, publications"></div>
+        </div>
+        <div id="n-finding-wrap" ${sec === 'finding' ? '' : 'hidden'}>
+          <label>Status</label>
+          <div class="chips" id="n-status">
+            ${FINDING_STATUS.map(([v, l]) => `<button type="button" class="chip ${status === v ? 'active' : ''}" data-st="${v}">${l}</button>`).join('')}
+          </div>
+          <label>How will you use it?</label>
+          <input type="text" id="n-application" value="${esc(n.application || '')}" placeholder="One sentence you can act on">
+        </div>
+      </div>
+      <label>Tags (comma separated)</label>
+      <input type="text" id="n-tags" value="${esc(nbTags(n))}" placeholder="study, watchtower, gems">
       <div class="row space-between" style="margin-top:12px">
-        <label style="margin:0">Notes</label>
+        <label style="margin:0" id="n-body-label">${sec === 'discovery' ? 'What did you discover?' : sec === 'finding' ? 'The finding, in your own words' : 'Notes'}</label>
         <button type="button" class="btn secondary small" id="n-dict">${Icon('mic')} Dictate</button>
       </div>
-      <textarea id="n-body" style="margin-top:6px" placeholder="Write your research, points, and cross-references…">${esc(n.body)}</textarea>
+      <textarea id="n-body" style="margin-top:6px" placeholder="Write freely — everything stays on this device…">${esc(n.body)}</textarea>
       <div id="n-detected" class="mt"></div>
       <div id="n-audio" class="mt"></div>
       <div class="row mt">
         <button class="btn" id="n-save">${Icon('save')} Save &amp; close</button>
-        <a class="btn secondary" href="#/notes">${Icon('arrow-left')} Back to library</a>
+        <a class="btn secondary" id="n-back" href="#/notebook/${sec}">${Icon('arrow-left')} Back to ${esc((Store.section(sec) || {}).name || 'Notebook')}</a>
         ${note ? '<button class="btn danger" id="n-del">Delete</button>' : ''}
       </div>
       <p class="small muted" id="n-autosave-status">Autosaves locally as you type.</p>
     </div>`;
 
-  let fav = !!n.favorite;
-  const refreshRefs = () => VoiceTools.renderDetectedScriptures(view.querySelector('#n-detected'), view.querySelector('#n-body').value);
+  const val = (id) => { const el = view.querySelector('#' + id); return el ? el.value : ''; };
+  const save = () => {
+    const title = val('n-title').trim();
+    const body = val('n-body');
+    const tags = val('n-tags').split(',').map((t) => t.trim()).filter(Boolean);
+    const data = {
+      title, body, section: sec, tags, favorite: fav, pinned, audioFileId,
+      scripture: val('n-scripture').trim(),
+      source: val('n-source').trim(),
+      evidence: val('n-evidence').trim(),
+      application: val('n-application').trim(),
+      status: sec === 'finding' ? status : ''
+    };
+    if (!title && !body && !audioFileId) return;
+    if (current) Store.update('notes', current.id, data);
+    else current = Store.insert('notes', data);
+  };
+
+  const refreshRefs = () => VoiceTools.renderDetectedScriptures(view.querySelector('#n-detected'), [val('n-title'), val('n-scripture'), val('n-source'), val('n-evidence'), val('n-body')].join(' '));
   refreshRefs();
   VoiceTools.attachDictation(view.querySelector('#n-dict'), view.querySelector('#n-body'), refreshRefs);
   VoiceTools.wireAudioWidget(view.querySelector('#n-audio'), audioFileId, (fid) => { audioFileId = fid; save(); });
+  bindEditorAutosave(view, '#n-title', save, () => {
+    refreshRefs();
+    const st = view.querySelector('#n-autosave-status');
+    if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  });
 
-  const save = () => {
-    const title = view.querySelector('#n-title').value.trim();
-    const body = view.querySelector('#n-body').value;
-    const tags = view.querySelector('#n-tags').value.split(',').map((t) => t.trim()).filter(Boolean);
-    const data = { title, body, notebook: view.querySelector('#n-nb').value, tags, favorite: fav, audioFileId };
-    if (!title && !body && !audioFileId) return;
-    if (currentNote) {
-      Store.update('notes', currentNote.id, data);
-    } else {
-      currentNote = Store.insert('notes', data);
-    }
+  const syncFields = () => {
+    view.querySelector('#n-extra').hidden = !(sec === 'discovery' || sec === 'finding');
+    view.querySelector('#n-source-wrap').hidden = sec !== 'discovery';
+    view.querySelector('#n-evidence-wrap').hidden = sec !== 'finding';
+    view.querySelector('#n-finding-wrap').hidden = sec !== 'finding';
+    view.querySelector('#n-body-label').textContent = sec === 'discovery' ? 'What did you discover?' : sec === 'finding' ? 'The finding, in your own words' : 'Notes';
+    view.querySelector('#n-title').placeholder = placeholders[sec] || 'Title';
+    view.querySelector('#n-back').href = '#/notebook/' + sec;
+    view.querySelector('#n-back').innerHTML = Icon('arrow-left') + ' Back to ' + esc((Store.section(sec) || {}).name || 'Notebook');
   };
-  let timer;
-  ['n-title', 'n-body', 'n-tags', 'n-nb'].forEach((id2) => view.querySelector('#' + id2).addEventListener('input', () => {
+  view.querySelectorAll('#n-sections .chip').forEach((b) => b.addEventListener('click', () => {
+    sec = b.dataset.s;
+    view.querySelectorAll('#n-sections .chip').forEach((x) => x.classList.toggle('active', x === b));
+    syncFields();
     save();
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      if (!view.querySelector('#n-title')) return;
-      refreshRefs();
-      const st = view.querySelector('#n-autosave-status');
-      if (st) st.textContent = 'Autosaved locally at ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-    }, 400);
   }));
-  view.querySelector('#n-fav').addEventListener('click', (e) => { fav = !fav; e.target.classList.toggle('on', fav); save(); });
-  view.querySelector('#n-save').addEventListener('click', () => {
-    const title = view.querySelector('#n-title').value.trim();
-    const body = view.querySelector('#n-body').value.trim();
-    if (!title && !body && !audioFileId) { toast('Write a title or note body first'); return; }
+  view.querySelectorAll('#n-status .chip').forEach((b) => b.addEventListener('click', () => {
+    status = b.dataset.st;
+    view.querySelectorAll('#n-status .chip').forEach((x) => x.classList.toggle('active', x === b));
     save();
-    toast('Note saved');
-    location.hash = '#/notes';
+  }));
+  view.querySelector('#n-fav').addEventListener('click', (e) => { fav = !fav; e.currentTarget.classList.toggle('on', fav); save(); });
+  view.querySelector('#n-pin').addEventListener('click', (e) => { pinned = !pinned; e.currentTarget.classList.toggle('on', pinned); save(); });
+
+  view.querySelector('#n-save').addEventListener('click', () => {
+    const title = val('n-title').trim();
+    const body = val('n-body').trim();
+    if (!title && !body && !audioFileId) { toast('Write a title or some notes first'); return; }
+    save();
+    toast('Saved to ' + ((Store.section(sec) || {}).name || 'Notebook'));
+    location.hash = '#/notebook/' + sec;
   });
   const del = view.querySelector('#n-del');
   if (del) del.addEventListener('click', () => {
-    if (confirm('Delete this note?')) { Store.remove('notes', currentNote.id); location.hash = '#/notes'; }
+    if (UI.deleteWithUndo('notes', current.id, 'Entry')) location.hash = '#/notebook';
   });
 };
 
@@ -596,7 +687,7 @@ Views.eventEditor = function (view, ev) {
   });
   const del = view.querySelector('#e-del');
   if (del) del.addEventListener('click', () => {
-    if (confirm('Delete this event notebook?')) { Store.remove('events', currentEv.id); location.hash = '#/events'; }
+    if (UI.deleteWithUndo('events', currentEv.id, 'Event notebook')) location.hash = '#/events';
   });
 };
 
@@ -655,13 +746,13 @@ Views.songs = function (view, params) {
     </div>
     <div class="list">
       ${songs.length === 0 ? '<div class="empty card"><div class="big">' + Icon('music') + '</div><p>No songs in this view yet — create a song, store an arrangement idea, lyric sheet, link, or attach an audio file.</p><a class="btn" href="#/songs/new">Create your first song</a></div>' : songs.map((s) => `
-        <div class="list-item" data-open="${s.id}">
-          <div class="row space-between">
+        <div class="list-item has-action">
+          <div class="list-item-main" data-open="${s.id}" role="button" tabindex="0">
             <span class="li-title">${esc(s.title || 'Untitled song')}${s.artist ? ' — ' + esc(s.artist) : ''}</span>
-            <span>${s.fileId ? '<span class="badge green">' + Icon('headphones') + ' Offline audio</span> ' : ''}<button class="star ${s.favorite ? 'on' : ''}" data-star="${s.id}">${Icon('star')}</button></span>
+            <div class="li-meta">${s.fileId ? '<span class="badge green">' + Icon('headphones') + ' Offline audio</span> ' : ''}<span class="badge">${esc(s.kind || 'idea')}</span>${s.songNumber ? ' · Song ' + esc(s.songNumber) : ''}${s.tags ? ' · ' + esc(s.tags) : ''}</div>
+            ${s.idea ? `<div class="small muted" style="margin-top:6px">${esc((s.idea || '').slice(0, 140))}</div>` : ''}
           </div>
-          <div class="li-meta"><span class="badge">${esc(s.kind || 'idea')}</span>${s.songNumber ? ' · Song ' + esc(s.songNumber) : ''}${s.tags ? ' · ' + esc(s.tags) : ''} · ${fmtDay(s.createdAt)}</div>
-          ${s.idea ? `<div class="small muted" style="margin-top:6px">${esc((s.idea || '').slice(0, 140))}</div>` : ''}
+          <button class="star ${s.favorite ? 'on' : ''}" data-star="${s.id}" title="Favourite" aria-label="Favourite">${Icon('star')}</button>
         </div>`).join('')}
     </div>`;
 
@@ -681,8 +772,8 @@ Views.songs = function (view, params) {
     Views.songs(view, []);
   }));
   view.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => { location.hash = '#/songs/' + el.dataset.open; }));
-  view.querySelector('#pl-new').addEventListener('click', () => {
-    const name = prompt('New playlist name:');
+  view.querySelector('#pl-new').addEventListener('click', async () => {
+    const name = await UI.prompt({ title: 'New playlist', label: 'Playlist name', placeholder: 'e.g. Songs for Family Worship' });
     if (name && name.trim()) {
       const created = Store.insert('playlists', { name: name.trim() });
       if (created) view.dataset.pl = created.id;
@@ -761,6 +852,6 @@ Views.songEditor = function (view, song) {
   });
   const del = view.querySelector('#s-del');
   if (del) del.addEventListener('click', () => {
-    if (confirm('Delete this song?')) { Store.remove('songs', song.id); location.hash = '#/songs'; }
+    if (UI.deleteWithUndo('songs', song.id, 'Song')) location.hash = '#/songs';
   });
 };

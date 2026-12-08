@@ -58,6 +58,17 @@ Views.home = function (view) {
     db.meetings.midweek.length + db.meetings.weekend.length + db.ministry.people.length + db.bible.studies.length;
   const showOnboarding = !db.meta.onboarded && totalItems === 0;
 
+  /* reminders due now or later today */
+  const rg = Reminders.groups();
+  const rem = rg.due.concat(rg.today.filter((r) => Reminders.effMs(r) > Date.now()))
+    .sort((a, b) => Reminders.effMs(a) - Reminders.effMs(b)).slice(0, 4);
+  const openReminders = rg.overdue.length + rg.today.length + rg.upcoming.length;
+
+  /* backup nudge: nothing is uploaded, so an exported copy is the only safety net */
+  const bk = db.meta.backup || {};
+  const daysSinceBackup = bk.lastExportAt ? Math.floor((Date.now() - bk.lastExportAt) / 864e5) : null;
+  const showBackupNudge = totalItems > 0 && (daysSinceBackup === null || daysSinceBackup >= 30) && Date.now() - (bk.nudgeDismissedAt || 0) > 30 * 864e5;
+
   view.innerHTML = `
     <section class="hero-banner">
       <div class="page-header">
@@ -105,7 +116,23 @@ Views.home = function (view) {
         </a>` : ''}
     </div>
 
+    ${showBackupNudge ? `
+      <section class="welcome-callout" id="backup-nudge">
+        <div style="flex:1;min-width:260px">
+          <h3>${Icon('shield')} Keep a backup</h3>
+          <p>${daysSinceBackup === null ? 'Your data lives only on this device.' : 'It has been ' + daysSinceBackup + ' days since your last backup.'} Export a copy and keep it in Google Drive or another safe place — it is the only way to recover if this device is lost or cleared.</p>
+        </div>
+        <div class="row">
+          <a class="btn" href="#/settings">${Icon('download')} Back up now</a>
+          <button class="btn secondary" id="backup-later">Later</button>
+        </div>
+      </section>` : ''}
+
     <div class="grid grid-quick">
+      <button class="quick-tile" id="quick-capture-btn" type="button">
+        <div class="quick-tile-ico">${Icon('plus')}</div>
+        <div><span class="li-title">Quick capture</span><span class="li-meta">Note, discovery, finding or reminder</span></div>
+      </button>
       <a class="quick-tile" href="#/journal/new">
         <div class="quick-tile-ico">${Icon('heart')}</div>
         <div><span class="li-title">Record a blessing</span><span class="li-meta">Jehovah’s hand &amp; answered prayers</span></div>
@@ -113,10 +140,6 @@ Views.home = function (view) {
       <a class="quick-tile" href="#/ministry/overview">
         <div class="quick-tile-ico">${Icon('briefcase')}</div>
         <div><span class="li-title">Log field ministry</span><span class="li-meta">Hours, placements &amp; return visits</span></div>
-      </a>
-      <a class="quick-tile" href="#/notes/new">
-        <div class="quick-tile-ico">${Icon('note')}</div>
-        <div><span class="li-title">New study note</span><span class="li-meta">Personal study &amp; research</span></div>
       </a>
       <a class="quick-tile" href="#/talks/new">
         <div class="quick-tile-ico">${Icon('mic')}</div>
@@ -147,6 +170,21 @@ Views.home = function (view) {
 
       <section class="card">
         <div class="row space-between" style="margin-bottom:8px">
+          <h3 style="margin:0">${Icon('bell')} Reminders</h3>
+          <a class="small" href="#/reminders">All reminders ${Icon('chevron-right')}</a>
+        </div>
+        ${rem.length === 0 ? '<p class="muted small">Nothing due today. <a href="#/reminders/new">Set a reminder</a> for meeting preparation, a return visit, or your reading.</p>' : rem.map((r) => `
+          <div class="rem-mini">
+            <button class="rem-check" data-rem-done="${r.id}" aria-label="Mark as done" title="Mark as done">${Icon('square')}</button>
+            <div class="rem-main" data-rem-go="${r.id}" role="button" tabindex="0">
+              <div class="rem-title">${esc(r.title)}</div>
+              <div class="rem-meta">${Icon('clock')} ${esc(Reminders.fmtWhen(r.when))}${r.repeat && r.repeat !== 'none' ? ' · ' + Icon('repeat') : ''}</div>
+            </div>
+          </div>`).join('')}
+      </section>
+
+      <section class="card">
+        <div class="row space-between" style="margin-bottom:8px">
           <h3 style="margin:0">${Icon('calendar')} Coming up</h3>
           <a class="small" href="#/events">All events ${Icon('chevron-right')}</a>
         </div>
@@ -172,7 +210,7 @@ Views.home = function (view) {
       </section>
 
       ${fav ? `
-        <section class="card span-all">
+        <section class="card">
           <div class="row space-between" style="margin-bottom:8px">
             <h3 style="margin:0">${Icon('heart')} A blessing to remember</h3>
             <a class="small" href="#/journal/${fav.id}">Open ${Icon('chevron-right')}</a>
@@ -186,7 +224,8 @@ Views.home = function (view) {
       <a href="#/habits"><b>${habitsDone}/${habits.length}</b>habits today</a>
       <a href="#/ministry/overview"><b>${minSum.hours}h ${minSum.remMinutes ? minSum.remMinutes + 'm' : ''}</b>ministry this month${goal ? ' of ' + goal + ' h' : ''}</a>
       <a href="#/journal"><b>${db.journal.length}</b>blessings</a>
-      <a href="#/notes/index"><b>${Store.scriptureIndex().length}</b>scriptures indexed</a>
+      <a href="#/notebook/index"><b>${Store.scriptureIndex().length}</b>scriptures indexed</a>
+      <a href="#/reminders"><b>${openReminders}</b>reminders open</a>
       <a href="#/insights">See insights ${Icon('chevron-right')}</a>
     </div>`;
 
@@ -210,6 +249,20 @@ Views.home = function (view) {
     Store.checkHabit(b.dataset.habitMinus, today, -1);
     Views.home(view);
   }));
+
+  const capBtn = view.querySelector('#quick-capture-btn');
+  if (capBtn) capBtn.addEventListener('click', () => Capture.open());
+  view.querySelectorAll('[data-rem-done]').forEach((b) => b.addEventListener('click', () => {
+    Reminders.complete(b.dataset.remDone);
+    App.refreshBell();
+    Views.home(view);
+  }));
+  view.querySelectorAll('[data-rem-go]').forEach((el) => el.addEventListener('click', () => { location.hash = '#/reminders/' + el.dataset.remGo; }));
+  const later = view.querySelector('#backup-later');
+  if (later) later.addEventListener('click', () => {
+    Store.meta({ backup: Object.assign({}, Store.get().meta.backup, { nudgeDismissedAt: Date.now() }) });
+    Views.home(view);
+  });
 };
 
 /* ================= COUNT YOUR BLESSINGS JOURNAL ================= */
@@ -245,17 +298,17 @@ Views.journal = function (view, params) {
     <div class="list">
       ${items.length === 0 ? `<div class="empty card"><div class="big">${favOnly ? Icon('star') : Icon('leaf')}</div><p>${favOnly ? 'No starred blessings yet.' : 'Begin by recording a blessing, an answered prayer, or a moment when you clearly saw Jehovah’s hand in your life.'}</p>${favOnly ? '' : '<a class="btn" href="#/journal/new">Record Your First Blessing</a>'}</div>` : ''}
       ${items.map((j) => `
-        <div class="list-item" data-open="${j.id}">
-          <div class="row space-between">
+        <div class="list-item has-action">
+          <div class="list-item-main" data-open="${j.id}" role="button" tabindex="0">
             <span class="li-title">${esc(j.title || 'Untitled blessing')}</span>
-            <button class="star ${j.favorite ? 'on' : ''}" data-star="${j.id}" title="Favourite">${Icon('star')}</button>
+            <div class="li-meta">
+              <span class="badge soft-amber">${esc(j.category || 'Blessing')}</span>
+              ${j.scripture ? ` · ${Icon('book-open')} <strong>${esc(j.scripture)}</strong>` : ''}
+              · ${fmtDate(j.createdAt)}
+            </div>
+            <div class="small muted" style="margin-top:6px">${esc((j.text || '').slice(0, 175))}${(j.text || '').length > 175 ? '…' : ''}</div>
           </div>
-          <div class="li-meta">
-            <span class="badge soft-amber">${esc(j.category || 'Blessing')}</span>
-            ${j.scripture ? ` · ${Icon('book-open')} <strong>${esc(j.scripture)}</strong>` : ''}
-            · ${fmtDate(j.createdAt)}
-          </div>
-          <div class="small muted" style="margin-top:6px">${esc((j.text || '').slice(0, 175))}${(j.text || '').length > 175 ? '…' : ''}</div>
+          <button class="star ${j.favorite ? 'on' : ''}" data-star="${j.id}" title="Favourite" aria-label="Favourite">${Icon('star')}</button>
         </div>`).join('')}
     </div>`;
 
@@ -343,7 +396,7 @@ Views.journalEditor = function (view, entry) {
   });
   const del = view.querySelector('#j-del');
   if (del) del.addEventListener('click', () => {
-    if (confirm('Delete this blessing entry?')) { Store.remove('journal', entry.id); location.hash = '#/journal'; }
+    if (UI.deleteWithUndo('journal', entry.id, 'Blessing')) location.hash = '#/journal';
   });
 };
 
@@ -446,6 +499,6 @@ Views.habits = function (view) {
   view.querySelectorAll('[data-plus]').forEach((b) => b.addEventListener('click', () => { Store.checkHabit(b.dataset.plus, today, 1); Views.habits(view); }));
   view.querySelectorAll('[data-minus]').forEach((b) => b.addEventListener('click', () => { Store.checkHabit(b.dataset.minus, today, -1); Views.habits(view); }));
   view.querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', () => {
-    if (confirm('Delete this habit and its streak history?')) { Store.remove('habits', b.dataset.del); Views.habits(view); }
+    if (UI.deleteWithUndo('habits', b.dataset.del, 'Habit')) Views.habits(view);
   }));
 };

@@ -285,7 +285,7 @@ Views.talkEditor = function (view, talk) {
   const del = view.querySelector('#t-del');
   if (del) del.addEventListener('click', () => {
     clearInterval(iv);
-    if (confirm('Delete this talk prep?')) { Store.remove('talks', currentTalk.id); location.hash = '#/talks'; }
+    if (UI.deleteWithUndo('talks', currentTalk.id, 'Talk prep')) location.hash = '#/talks';
   });
 };
 
@@ -309,8 +309,15 @@ Views.openSearch = function () {
   function go(hash) { close(); if (location.hash === hash) App.route(); else location.hash = hash; }
 
   const ACTIONS = [
+    { label: 'Quick capture', icon: 'plus', run: () => { close(); Capture.open(); } },
     { label: 'Record a blessing', icon: 'heart', run: () => go('#/journal/new') },
-    { label: 'New study note', icon: 'note', run: () => go('#/notes/new') },
+    { label: 'New note', icon: 'note', run: () => go('#/notebook/note/new') },
+    { label: 'New discovery', icon: 'lightbulb', run: () => go('#/notebook/discovery/new') },
+    { label: 'New finding', icon: 'flask', run: () => go('#/notebook/finding/new') },
+    { label: 'New reminder', icon: 'bell', run: () => go('#/reminders/new') },
+    { label: 'Open Notebook', icon: 'notebook', run: () => go('#/notebook') },
+    { label: 'Open Reminders', icon: 'bell', run: () => go('#/reminders') },
+    { label: 'Weekly review', icon: 'clipboard', run: () => go('#/review') },
     { label: 'Log field ministry', icon: 'briefcase', run: () => go('#/ministry/overview') },
     { label: 'Prepare a talk or student assignment', icon: 'mic', run: () => go('#/talks/new') },
     { label: 'New Midweek Meeting notebook', icon: 'book', run: () => go('#/meetings/midweek/new') },
@@ -324,7 +331,7 @@ Views.openSearch = function () {
     { label: 'Open Settings', icon: 'settings', run: () => go('#/settings') }
   ];
   const ICON_FOR = {
-    'Blessings': 'heart', 'Habit': 'sprout', 'Study Note': 'note', 'Midweek Meeting': 'book', 'Weekend Meeting': 'book',
+    'Blessings': 'heart', 'Habit': 'sprout', 'Notebook': 'notebook', 'Reminder': 'bell', 'Review': 'clipboard', 'Midweek Meeting': 'book', 'Weekend Meeting': 'book',
     'Family Worship': 'home', 'Assembly/Convention': 'calendar', 'Ministry': 'users', 'Song Lab': 'music',
     'Talk Prep': 'mic', 'Bible Study': 'bible', 'Cached Verse': 'book-open'
   };
@@ -445,8 +452,20 @@ Views.settings = function (view) {
       </div>
 
       <div class="card form-card">
+        <h3>${Icon('bell')} Notifications</h3>
+        <p class="small muted">Reminders appear inside Gnosis and, when allowed, as notifications on this device while the app is open. Browsers cannot wake a closed page — use “Add to calendar” on a reminder for alerts when Gnosis is closed.</p>
+        <p class="small" id="set-notify-status"></p>
+        <div class="row mt">
+          <button class="btn secondary small" id="set-notify-enable">Enable notifications</button>
+          <button class="btn secondary small" id="set-notify-test">Send a test</button>
+          <a class="btn ghost small" href="#/reminders">Open Reminders</a>
+        </div>
+        <p class="small muted mt">${Icon('phone')} On iPhone or iPad, add Gnosis to your Home Screen first (Share, then Add to Home Screen); notifications then work from the installed app.</p>
+      </div>
+
+      <div class="card form-card">
         <h3>${Icon('lock')} Privacy PIN Lock</h3>
-        <p class="small muted">Optional 4-digit local PIN to protect sensitive prayers, blessings, and return-visit notes. Stored only on this device (simple hash) — never uploaded.</p>
+        <p class="small muted">Optional 4-digit local PIN to protect sensitive prayers, blessings, and return-visit notes. Stored only on this device (simple hash) — never uploaded. Gnosis locks itself after 5 minutes in the background.</p>
         ${m.pinHash ? `
           <p class="small"><span class="badge green">PIN enabled</span></p>
           <div class="row mt">
@@ -469,11 +488,14 @@ Views.settings = function (view) {
         <p class="small" id="sw-status">Checking offline cache…</p>
         <p class="small muted">Gnosis is an installable Progressive Web App (PWA). After the first visit on GitHub Pages or localhost, every screen works <strong>100% offline</strong> with zero servers or tracking.</p>
         ${canInstall ? '<div class="row mt"><button class="btn" id="set-install">' + Icon('phone') + ' Install Gnosis on this device</button></div>' : ''}
+        <p class="small" id="backup-status"></p>
+        <p class="small muted" id="storage-status"></p>
         <div class="row mt">
-          <button class="btn secondary" id="export">${Icon('download')} Export JSON backup</button>
-          <label class="btn secondary" for="import" style="margin:0">${Icon('upload')} Restore JSON<input type="file" id="import" accept="application/json" style="display:none"></label>
+          <button class="btn" id="export">${Icon('download')} Export backup</button>
+          <button class="btn secondary" id="share-backup">${Icon('share')} Share</button>
+          <label class="btn secondary" for="import" style="margin:0">${Icon('upload')} Restore<input type="file" id="import" accept="application/json" style="display:none"></label>
         </div>
-        <p class="small muted mt">${Icon('lightbulb')} <strong>Google Drive backup:</strong> Export the JSON above, then upload the file to your Google Drive (or save it in the Drive app). To restore on another device, download the file and use <em>Restore JSON</em>. Gnosis itself never needs an account — your data stays on your device until you choose to back it up.</p>
+        <p class="small muted mt">${Icon('lightbulb')} <strong>Keep a copy elsewhere:</strong> use <em>Share</em> to send the backup to Google Drive, email or another app, or <em>Export</em> to download it. To restore on another device, open the file with <em>Restore</em>. Gnosis never needs an account — your data stays on your device until you choose to back it up.</p>
         <hr>
         <h3>${Icon('refresh')} Demo &amp; Reset</h3>
         <p class="small muted">Testing the app? Load sample data at any time, or wipe local storage cleanly.</p>
@@ -483,9 +505,20 @@ Views.settings = function (view) {
         </div>
       </div>
 
+      <div class="card">
+        <h3>${Icon('shield')} Safety net</h3>
+        <p class="small muted">Deleted items stay in Trash for 30 days and can be undone straight away. Gnosis also keeps automatic daily snapshots of your data on this device, so an accidental change can be rolled back.</p>
+        <div class="row">
+          <button class="btn secondary small" id="snap-now">${Icon('history')} Create snapshot</button>
+          <button class="btn secondary small" id="trash-open">${Icon('trash')} Trash <span class="tab-count" id="trash-count">0</span></button>
+        </div>
+        <div id="snap-list" class="mt small muted">Checking snapshots…</div>
+        <div id="trash-list" class="mt" hidden></div>
+      </div>
+
       <div class="card span-all">
         <h3>${Icon('shield')} Privacy &amp; Architecture</h3>
-        <p class="small muted">Gnosis stores your journal, habits, notebooks, events, Bible study notes, ministry logs, and talk outlines strictly inside your browser's local storage and IndexedDB. There are no accounts, no analytics, and no ads. Export a JSON backup periodically to keep a copy safe across devices.</p>
+        <p class="small muted">Gnosis stores your journal, habits, notebook, reminders, events, Bible study notes, ministry logs, and talk outlines strictly inside your browser's local storage and IndexedDB. There are no accounts, no analytics, and no ads. Because nothing is uploaded, a backup you export is the only copy that survives a lost or cleared device — export one regularly.</p>
       </div>
     </div>`;
 
@@ -550,8 +583,8 @@ Views.settings = function (view) {
     Views.settings(view);
   });
   const pinChange = view.querySelector('#pin-change');
-  if (pinChange) pinChange.addEventListener('click', () => {
-    const pin = prompt('Enter new 4-digit PIN:');
+  if (pinChange) pinChange.addEventListener('click', async () => {
+    const pin = await UI.prompt({ title: 'Change PIN', label: 'New 4-digit PIN', type: 'password', inputmode: 'numeric', maxlength: 4, placeholder: '••••' });
     if (pin === null) return;
     if (!/^\d{4}$/.test(pin.trim())) { toast('PIN must be exactly 4 digits'); return; }
     Store.meta({ pinHash: 'h:' + btoa(pin.trim().split('').reverse().join('')) });
@@ -560,8 +593,9 @@ Views.settings = function (view) {
     Views.settings(view);
   });
   const pinRemove = view.querySelector('#pin-remove');
-  if (pinRemove) pinRemove.addEventListener('click', () => {
-    if (confirm('Remove the PIN lock from this device?')) {
+  if (pinRemove) pinRemove.addEventListener('click', async () => {
+    const ok = await UI.confirm({ title: 'Remove the PIN lock?', message: 'Gnosis will open without a PIN on this device.', confirmLabel: 'Remove PIN', danger: true });
+    if (ok) {
       Store.meta({ pinHash: '' });
       SafeSession.remove('gnosis-unlocked');
       toast('PIN lock removed');
@@ -578,14 +612,59 @@ Views.settings = function (view) {
   const instBtn = view.querySelector('#set-install');
   if (instBtn) instBtn.addEventListener('click', () => App.promptInstall());
 
+  const backupStatus = view.querySelector('#backup-status');
+  const markExported = () => {
+    const b = Object.assign({}, Store.get().meta.backup, { lastExportAt: Date.now() });
+    Store.meta({ backup: b });
+    paintBackup();
+  };
+  const paintBackup = () => {
+    if (!backupStatus) return;
+    const b = Store.get().meta.backup || {};
+    const days = b.lastExportAt ? Math.floor((Date.now() - b.lastExportAt) / 864e5) : null;
+    backupStatus.innerHTML = b.lastExportAt
+      ? Icon('check-circle') + ' Last backup: ' + (days === 0 ? 'today' : days === 1 ? 'yesterday' : days + ' days ago') + '.'
+      : Icon('alert') + ' <strong>No backup yet.</strong> Export one now so a lost or cleared device does not take your data with it.';
+  };
+  paintBackup();
+
+  /* how much room is left on this device */
+  const storageStatus = view.querySelector('#storage-status');
+  if (storageStatus) {
+    const chars = JSON.stringify(Store.get()).length;
+    const pct = Math.min(100, Math.round((chars / (5 * 1024 * 1024)) * 100));
+    const size = chars < 1024 * 1024 ? Math.max(1, Math.round(chars / 1024)) + ' KB' : (chars / 1048576).toFixed(1) + ' MB';
+    storageStatus.innerHTML = Icon('shield') + ' Local data on this device: <strong>' + size + '</strong> — about ' + pct + '% of the usual 5 MB browser limit.'
+      + (pct >= 80 ? ' <strong>Nearly full.</strong> Export a backup, then remove old entries or recordings you no longer need.' : '');
+  }
   view.querySelector('#export').addEventListener('click', () => {
-    const blob = new Blob([Store.exportJSON()], { type: 'application/json' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'gnosis-backup-' + Store.todayKey() + '.json';
-    a.click();
-    URL.revokeObjectURL(a.href);
-    toast('Backup downloaded — upload it to Google Drive to keep it safe');
+    try {
+      const blob = new Blob([Store.exportJSON()], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'gnosis-backup-' + Store.todayKey() + '.json';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+      markExported();
+      toast('Backup downloaded — keep it somewhere safe');
+    } catch (e) {
+      toast('Could not download the backup on this device');
+    }
+  });
+  view.querySelector('#share-backup').addEventListener('click', async () => {
+    try {
+      const file = new File([Store.exportJSON()], 'gnosis-backup-' + Store.todayKey() + '.json', { type: 'application/json' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file], title: 'Gnosis backup', text: 'Gnosis backup ' + Store.todayKey() });
+        markExported();
+        toast('Backup shared');
+        return;
+      }
+    } catch (e) {
+      if (e && e.name === 'AbortError') return;
+    }
+    toast('Sharing files is not available here — downloading instead');
+    view.querySelector('#export').click();
   });
 
   view.querySelector('#import').addEventListener('change', (e) => {
@@ -599,29 +678,134 @@ Views.settings = function (view) {
         App.applyTheme();
         App.applyFontScale();
         App.refreshChrome();
+        Reminders.hideBanner();
         location.hash = '#/home';
       } catch (err) {
-        alert('That file could not be imported as a valid Gnosis JSON backup.');
+        toast('That file could not be imported as a valid Gnosis JSON backup');
       }
     };
     r.readAsText(f);
   });
 
-  view.querySelector('#seed-again').addEventListener('click', () => {
-    if (confirm('Load sample entries, habits, Bible notes, events, and talk outline into your workspace?')) {
-      Store.seedDemo();
-      toast('Sample workspace loaded');
-      location.hash = '#/home';
-    }
+  view.querySelector('#seed-again').addEventListener('click', async () => {
+    const ok = await UI.confirm({
+      title: 'Load sample data?',
+      message: 'This replaces the sample areas of your workspace (blessings, habits, notebook, meetings, ministry logs, Bible study, songs, talks and reminders) with example entries. A snapshot of your current data is saved first, so you can restore it from Safety net.',
+      confirmLabel: 'Load sample data'
+    });
+    if (!ok) return;
+    try { await Store.createSnapshot('before sample data'); } catch (e) { /* snapshots unavailable */ }
+    Store.seedDemo();
+    toast('Sample workspace loaded');
+    App.refreshBell();
+    location.hash = '#/home';
   });
 
-  view.querySelector('#wipe').addEventListener('click', () => {
-    if (confirm('Erase ALL data stored in Gnosis on this device? Export a JSON backup first if you want to keep anything!')) {
-      Store.wipe();
-      toast('Workspace cleared');
-      location.hash = '#/home';
-    }
+  view.querySelector('#wipe').addEventListener('click', async () => {
+    const ok = await UI.confirm({
+      title: 'Erase all data on this device?',
+      message: 'Every entry, habit, note, reminder and recording in Gnosis will be deleted from this browser, including Trash and snapshots. Export a backup first if you want to keep anything.',
+      confirmLabel: 'Erase everything',
+      danger: true,
+      typeToConfirm: 'ERASE'
+    });
+    if (!ok) return;
+    Store.wipe();
+    Promise.resolve().then(() => Store.clearDeviceStores()).catch(() => {});
+    Reminders.hideBanner();
+    App.refreshBell();
+    toast('Workspace cleared');
+    location.hash = '#/home';
   });
+
+  /* Notifications */
+  const notifyStatus = view.querySelector('#set-notify-status');
+  const paintNotify = () => {
+    if (!notifyStatus) return;
+    const p = Reminders.permission();
+    notifyStatus.innerHTML = p === 'granted'
+      ? Icon('check-circle') + ' <strong>Notifications are on</strong> for this device.'
+      : p === 'denied'
+        ? Icon('alert') + ' Notifications are blocked — allow them for this site in your browser settings.'
+        : p === 'unsupported'
+          ? Icon('lightbulb') + ' This browser cannot show system notifications; reminders still appear inside Gnosis.'
+          : Icon('bell') + ' Notifications are off.';
+    const en = view.querySelector('#set-notify-enable');
+    if (en) en.hidden = p !== 'default';
+    const te = view.querySelector('#set-notify-test');
+    if (te) te.disabled = p !== 'granted';
+  };
+  paintNotify();
+  const notifyEnable = view.querySelector('#set-notify-enable');
+  if (notifyEnable) notifyEnable.addEventListener('click', async () => { await Reminders.requestPermission(); paintNotify(); });
+  const notifyTest = view.querySelector('#set-notify-test');
+  if (notifyTest) notifyTest.addEventListener('click', async () => {
+    const ok = await Reminders.test();
+    toast(ok ? 'Test notification sent' : 'Notifications are not enabled on this device');
+  });
+
+  /* Safety net: snapshots + trash */
+  const snapList = view.querySelector('#snap-list');
+  const paintSnaps = async () => {
+    if (!snapList) return;
+    const snaps = await Store.listSnapshots();
+    if (!snaps.length) {
+      snapList.innerHTML = '<p class="small muted">No snapshots yet. Gnosis takes one automatically each day you use it.</p>';
+      return;
+    }
+    snapList.innerHTML = '<div class="list">' + snaps.map((x) => `
+      <div class="snap-row">
+        <span>${Icon('history')} ${esc(new Date(x.ts).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }))} <span class="muted">· ${Math.max(1, Math.round(x.size / 1024))} KB · ${esc(x.note || 'automatic')}</span></span>
+        <button class="btn secondary small" data-snap="${x.id}">Restore</button>
+      </div>`).join('') + '</div>';
+    snapList.querySelectorAll('[data-snap]').forEach((b) => b.addEventListener('click', async () => {
+      const when = new Date(Number(b.dataset.snap)).toLocaleString();
+      const ok = await UI.confirm({ title: 'Restore this snapshot?', message: 'Your current data will be replaced by the snapshot from ' + when + '. Export a backup first if you want to keep the current state.', confirmLabel: 'Restore', danger: true });
+      if (!ok) return;
+      const done = await Store.restoreSnapshot(Number(b.dataset.snap));
+      if (!done) { toast('That snapshot could not be read'); return; }
+      toast('Snapshot restored');
+      App.applyTheme();
+      App.applyFontScale();
+      App.refreshChrome();
+      Reminders.hideBanner();
+      location.hash = '#/home';
+    }));
+  };
+  paintSnaps();
+  const snapNow = view.querySelector('#snap-now');
+  if (snapNow) snapNow.addEventListener('click', async () => {
+    let made = null;
+    try { made = await Store.createSnapshot('manual'); } catch (e) { made = null; }
+    toast(made ? 'Snapshot created' : 'Snapshots are not available in this browser');
+    paintSnaps();
+  });
+
+  const trashList = view.querySelector('#trash-list');
+  const trashCount = view.querySelector('#trash-count');
+  const trashLabel = (x) => x.item.title || x.item.name || x.item.ref || x.item.topic || (x.item.text || '').slice(0, 40) || 'Untitled';
+  const paintTrash = () => {
+    const t = Store.get().trash || [];
+    if (trashCount) trashCount.textContent = String(t.length);
+    if (!trashList || trashList.hidden) return;
+    if (!t.length) { trashList.innerHTML = '<p class="small muted">Trash is empty.</p>'; return; }
+    trashList.innerHTML = '<div class="list">' + t.slice(0, 60).map((x) => `
+      <div class="snap-row">
+        <span><strong>${esc(trashLabel(x))}</strong> <span class="muted">· ${esc(Store.colLabel(x.col))} · ${esc(new Date(x.deletedAt).toLocaleDateString())}</span></span>
+        <span class="row" style="gap:6px;flex:none">
+          <button class="btn secondary small" data-tr-restore="${x.id}">Restore</button>
+          <button class="btn danger small" data-tr-purge="${x.id}">Delete</button>
+        </span>
+      </div>`).join('') + '</div>' +
+      '<div class="row mt"><button class="btn danger small" id="trash-empty">Empty trash</button><span class="small muted">Items are removed automatically after 30 days.</span></div>';
+    trashList.querySelectorAll('[data-tr-restore]').forEach((b) => b.addEventListener('click', () => { Store.restoreTrash(b.dataset.trRestore); toast('Restored'); paintTrash(); }));
+    trashList.querySelectorAll('[data-tr-purge]').forEach((b) => b.addEventListener('click', () => { Store.purgeTrash(b.dataset.trPurge); paintTrash(); }));
+    const empty = trashList.querySelector('#trash-empty');
+    if (empty) empty.addEventListener('click', () => { Store.emptyTrash(); toast('Trash emptied'); paintTrash(); });
+  };
+  paintTrash();
+  const trashOpen = view.querySelector('#trash-open');
+  if (trashOpen) trashOpen.addEventListener('click', () => { trashList.hidden = !trashList.hidden; paintTrash(); });
 
   const el = view.querySelector('#sw-status');
   if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistration) {

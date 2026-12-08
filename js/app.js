@@ -1,13 +1,17 @@
-/* Gnosis — router, chrome, PWA install prompt, PIN lock, init */
+/* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
+  const VERSION = '2.2';
+  const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
     home: 'Home',
     insights: 'Insights',
+    review: 'Weekly Review',
     journal: 'Journal',
     habits: 'Habits',
+    notebook: 'Notebook',
+    reminders: 'Reminders',
     bible: 'Bible Study',
-    notes: 'Study Library',
     meetings: 'Meetings & Family Worship',
     ministry: 'Field Ministry',
     events: 'Events',
@@ -16,6 +20,8 @@ const App = (() => {
     settings: 'Settings'
   };
   let deferredInstallPrompt = null;
+  let hiddenAt = 0;
+  let reloadOnUpdate = false;
 
   function applyTheme() {
     const t = Store.get().meta.theme === 'dark' ? 'dark' : 'light';
@@ -45,6 +51,24 @@ const App = (() => {
       lockBtn.innerHTML = Icon('lock');
       lockBtn.hidden = !m.pinHash;
     }
+    refreshBell();
+  }
+
+  /* Bell shows how many reminders are due right now. */
+  function refreshBell() {
+    const n = typeof Reminders === 'undefined' ? 0 : Reminders.dueNow().length;
+    ['bell-btn', 'bell-btn-m'].forEach((id) => {
+      const b = document.getElementById(id);
+      if (!b) return;
+      b.innerHTML = Icon('bell') + (n ? `<span class="bell-dot">${n > 9 ? '9+' : n}</span>` : '');
+      b.setAttribute('aria-label', n ? n + ' reminder' + (n === 1 ? '' : 's') + ' due' : 'Reminders');
+      b.title = n ? n + ' due — open reminders' : 'Reminders';
+    });
+    const nb = document.getElementById('rem-nav-badge');
+    if (nb) {
+      nb.textContent = n ? String(n) : '';
+      nb.hidden = !n;
+    }
   }
 
   function closeSidebar() {
@@ -65,29 +89,31 @@ const App = (() => {
   function route() {
     const hash = location.hash || '#/home';
     const parts = hash.replace(/^#\//, '').split('/');
-    const name = parts[0] || 'home';
+    const raw = parts[0] || 'home';
+    const name = raw === 'notes' ? 'notebook' : raw; // #/notes/… is the older address for the Notebook
     const params = parts.slice(1);
     const v = view();
-    v.dataset.q = '';
-    v.dataset.cat = '';
-    v.dataset.fav = '';
-    v.dataset.nb = '';
-    v.dataset.pl = '';
+    ['q', 'cat', 'fav', 'sel', 'pl', 'ym', 'freq', 'rdone'].forEach((k) => { v.dataset[k] = ''; });
     v.dataset.libtab = '';
-    v.dataset.ym = '';
-    v.dataset.freq = '';
 
     if (Views[name]) Views[name](v, params);
     else Views.home(v, []);
 
     document.querySelectorAll('[data-route]').forEach((a) => {
-      a.classList.toggle('active', a.dataset.route === name);
+      const on = a.dataset.route === name;
+      a.classList.toggle('active', on);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     const tb = document.getElementById('topbar-title');
     if (tb) tb.textContent = TITLES[name] || 'Gnosis';
     closeSidebar();
     v.scrollTop = 0;
     window.scrollTo(0, 0);
+    if (typeof UI !== 'undefined') UI.enhance(v);
+    if (typeof Reminders !== 'undefined') {
+      Reminders.check();
+      refreshBell();
+    }
   }
 
   function updateOnlineBadge() {
@@ -104,17 +130,36 @@ const App = (() => {
     }
   }
 
-  function toast(msg) {
+  /* Toast with an optional action button (Undo, Open). */
+  function toast(msg, action) {
     let t = document.querySelector('.toast');
     if (!t) {
       t = document.createElement('div');
       t.className = 'toast';
+      t.setAttribute('role', 'status');
+      t.setAttribute('aria-live', 'polite');
       document.body.appendChild(t);
     }
     t.textContent = msg;
+    if (action && action.label) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'toast-action';
+      b.textContent = action.label;
+      b.addEventListener('click', () => {
+        clearTimeout(t._h);
+        t.style.opacity = '0';
+        t.classList.remove('with-action');
+        action.run();
+      });
+      t.appendChild(b);
+      t.classList.add('with-action');
+    } else {
+      t.classList.remove('with-action');
+    }
     t.style.opacity = '1';
     clearTimeout(t._h);
-    t._h = setTimeout(() => { t.style.opacity = '0'; }, 2100);
+    t._h = setTimeout(() => { t.style.opacity = '0'; }, action ? 6500 : 2100);
   }
   window.toast = toast;
 
@@ -172,6 +217,52 @@ const App = (() => {
     }
   }
 
+  /* ---------- New version available ---------- */
+  function showUpdate(reg) {
+    const el = document.getElementById('update-banner');
+    if (!el || !el.hidden) return;
+    el.innerHTML = `${Icon('refresh')}<span>A new version of Gnosis is ready.</span><button class="btn small" id="update-reload">Reload</button>`;
+    el.hidden = false;
+    el.querySelector('#update-reload').addEventListener('click', () => {
+      reloadOnUpdate = true;
+      const waiting = reg && reg.waiting;
+      if (waiting && waiting.postMessage) waiting.postMessage({ type: 'SKIP_WAITING' });
+      else location.reload();
+    });
+  }
+
+  /* ---------- What is new (shown once after an update) ---------- */
+  function showWhatsNew() {
+    const root = document.getElementById('modal-root');
+    const done = () => { Store.meta({ seenVersion: VERSION }); root.innerHTML = ''; };
+    root.innerHTML = `
+      <div class="modal-overlay" id="wn-ov">
+        <div class="modal" role="dialog" aria-modal="true" aria-label="What is new in Gnosis">
+          <div class="modal-head">
+            <h2>${Icon('sparkles')} What is new</h2>
+            <button class="icon-btn" id="wn-close" aria-label="Close">${Icon('x')}</button>
+          </div>
+          <div class="modal-results whatsnew">
+            <div class="wn-item">${Icon('note')}<div><strong>Notebook</strong><span>Separate sections for Inbox, Notes, Discoveries and Findings — plus any sections you add yourself.</span></div></div>
+            <div class="wn-item">${Icon('bell')}<div><strong>Reminders with notifications</strong><span>Alerts while Gnosis is open, a bell for what is due, snooze and repeat, and one-tap export to your calendar.</span></div></div>
+            <div class="wn-item">${Icon('plus')}<div><strong>Quick capture</strong><span>Press <kbd>N</kbd> anywhere to jot a thought, discovery, finding, reminder or blessing without losing your place.</span></div></div>
+            <div class="wn-item">${Icon('undo')}<div><strong>Nothing lost by accident</strong><span>Deletes can be undone and stay in Trash for 30 days. Gnosis also keeps automatic daily snapshots.</span></div></div>
+            <div class="wn-item">${Icon('clipboard')}<div><strong>Weekly review</strong><span>A short look back over the week, with three questions worth answering.</span></div></div>
+          </div>
+          <div class="modal-foot">
+            <span class="spacer"></span>
+            <button class="btn" id="wn-ok">Got it</button>
+          </div>
+        </div>
+      </div>`;
+    root.querySelector('#wn-ok').addEventListener('click', done);
+    root.querySelector('#wn-close').addEventListener('click', done);
+    root.querySelector('#wn-ov').addEventListener('click', (e) => { if (e.target.id === 'wn-ov') done(); });
+    root.querySelector('#wn-ok').focus();
+  }
+
+  const isTyping = (el) => !!el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable);
+
   function init() {
     applyTheme();
     applyFontScale();
@@ -186,6 +277,15 @@ const App = (() => {
     if (kbd && /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent || '')) kbd.textContent = '⌘K';
     const sBtnM = document.getElementById('search-btn-m');
     if (sBtnM) sBtnM.addEventListener('click', Views.openSearch);
+
+    ['capture-btn', 'capture-btn-m'].forEach((id) => {
+      const b = document.getElementById(id);
+      if (b) b.addEventListener('click', () => Capture.open());
+    });
+    ['bell-btn', 'bell-btn-m'].forEach((id) => {
+      const b = document.getElementById(id);
+      if (b) b.addEventListener('click', () => Reminders.openCentre());
+    });
 
     ['theme-btn', 'theme-btn-desktop'].forEach((id) => {
       const btn = document.getElementById(id);
@@ -203,8 +303,22 @@ const App = (() => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         Views.openSearch();
+        return;
       }
-      if (e.key === 'Escape') closeSidebar();
+      if (e.key === 'Escape') { closeSidebar(); return; }
+      if (e.key.toLowerCase() === 'n' && !e.metaKey && !e.ctrlKey && !e.altKey && !isTyping(e.target) && !document.getElementById('modal-root').firstChild) {
+        e.preventDefault();
+        Capture.open();
+      }
+    });
+
+    /* Enter / Space activate card rows that are built from divs */
+    const v = view();
+    v.addEventListener('keydown', (e) => {
+      if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[role="button"]')) {
+        e.preventDefault();
+        e.target.click();
+      }
     });
 
     window.addEventListener('online', updateOnlineBadge);
@@ -222,7 +336,25 @@ const App = (() => {
     });
 
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.register('./sw.js').then((reg) => {
+        if (!reg) return;
+        if (reg.waiting) showUpdate(reg);
+        if (reg.addEventListener) {
+          reg.addEventListener('updatefound', () => {
+            const sw = reg.installing;
+            if (!sw || !sw.addEventListener) return;
+            sw.addEventListener('statechange', () => {
+              if (sw.state === 'installed' && navigator.serviceWorker.controller) showUpdate(reg);
+            });
+          });
+        }
+      }).catch(() => {});
+      if (navigator.serviceWorker.addEventListener) {
+        navigator.serviceWorker.addEventListener('controllerchange', () => { if (reloadOnUpdate) location.reload(); });
+        navigator.serviceWorker.addEventListener('message', (e) => {
+          if (e.data && e.data.type === 'OPEN_ROUTE') location.hash = e.data.route || '#/reminders';
+        });
+      }
     }
 
     /* PIN lock wiring */
@@ -239,16 +371,36 @@ const App = (() => {
 
     if (isLocked()) showLock();
 
+    /* Reminders: check while open, on return to the tab, and lock after a long absence */
+    setInterval(() => Reminders.check(), 30000);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { hiddenAt = Date.now(); return; }
+      Reminders.check();
+      if (hiddenAt && Store.get().meta.pinHash && !isLocked() && Date.now() - hiddenAt > AUTO_LOCK_MS) {
+        SafeSession.remove('gnosis-unlocked');
+        showLock();
+      }
+      hiddenAt = 0;
+    });
+
+    /* Daily safety snapshot (kept on this device) */
+    Promise.resolve().then(() => Store.autoSnapshot()).catch(() => {});
+
     /* Guided first-run setup — only for a genuinely new workspace */
     const d = Store.get();
+    const hasContent = !!(d.journal.length || d.habits.length || d.notes.length || d.talks.length || d.events.length ||
+      d.ministry.logs.length || d.ministry.people.length || d.meetings.midweek.length || d.meetings.weekend.length || d.meetings.family.length);
     if (!d.meta.onboarded) {
-      const hasContent = d.journal.length || d.habits.length || d.notes.length || d.talks.length || d.events.length ||
-        d.ministry.logs.length || d.ministry.people.length || d.meetings.midweek.length || d.meetings.weekend.length || d.meetings.family.length;
       if (hasContent) Store.meta({ onboarded: true });
       else SetupWizard.open(() => route());
+    }
+    if (d.meta.onboarded && d.meta.seenVersion !== VERSION) {
+      /* returning users see what changed once; a brand-new workspace does not need it */
+      if (d.meta.seenVersion || hasContent) showWhatsNew();
+      else Store.meta({ seenVersion: VERSION });
     }
   }
 
   document.addEventListener('DOMContentLoaded', init);
-  return { applyTheme, applyFontScale, refreshChrome, route, toggleTheme, canPromptInstall, promptInstall, showLock, isLocked };
+  return { applyTheme, applyFontScale, refreshChrome, refreshBell, route, toggleTheme, canPromptInstall, promptInstall, showLock, isLocked };
 })();

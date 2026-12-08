@@ -83,17 +83,22 @@ const Store = (() => {
           scripture: 'Matthew 5:3',
           text: 'Happy are those conscious of their spiritual need.'
         },
-        sync: { lastSync: null, count: 0, added: 0, note: 'not synced yet' }
+        sync: { lastSync: null, count: 0, added: 0, note: 'not synced yet' },
+        backup: { lastExportAt: 0, lastSnapshotAt: 0, nudgeDismissedAt: 0 },
+        seenVersion: ''
       },
       journal: [], // {id, createdAt, date, title, text, category, scripture, favorite, private}
       habits: [],  // {id, createdAt, name, frequency, target, checks:{'YYYY-MM-DD':n}}
-      notes: [],   // {id, createdAt, updatedAt, title, body, notebook, tags, favorite, audioFileId}
-      notebooks: [
-        { id: 'nb-general', name: 'Personal Study', color: '#5f865b' },
-        { id: 'nb-family', name: 'Family Worship', color: '#d98e2b' },
-        { id: 'nb-gems', name: 'Spiritual Gems', color: '#4d7ea8' },
-        { id: 'nb-prayers', name: 'Prayers & Meditation', color: '#9a6589' }
+      notes: [],   // {id, createdAt, updatedAt, section, title, body, tags, favorite, pinned, scripture, source, evidence, application, status, audioFileId}
+      sections: [  // Notebook sections — built-ins first, then your own
+        { id: 'inbox', name: 'Inbox', icon: 'inbox', color: '#4d7ea8', builtin: true, hint: 'Quick captures waiting to be filed into a section.' },
+        { id: 'note', name: 'Notes', icon: 'note', color: '#5f865b', builtin: true, hint: 'Personal notes — thoughts, lists, meeting points, things to remember.' },
+        { id: 'discovery', name: 'Discoveries', icon: 'lightbulb', color: '#d98e2b', builtin: true, hint: 'Something new you noticed or learned — and where it came from.' },
+        { id: 'finding', name: 'Findings', icon: 'flask', color: '#9a6589', builtin: true, hint: 'A conclusion from your research — the evidence, and how you will use it.' }
       ],
+      reminders: [], // {id, createdAt, title, notes, when:'YYYY-MM-DDTHH:mm', repeat:'none'|'daily'|'weekly'|'monthly', route, done, doneAt, notifiedAt, snoozedUntil}
+      reviews: [],   // {id, createdAt, weekStart, wins, lessons, next}
+      trash: [],     // {id, col, item, deletedAt} — deleted items stay recoverable for 30 days
       meetings: {
         midweek: [], // {id, weekStart, bibleReading, songOpen, treasuresNotes, gems:[{id,ref,insight}], ministryNotes, livingNotes, cbsNotes, audioFileId, updatedAt}
         weekend: [], // {id, weekStart, speaker, congregation, talkTitle, talkThemeScripture, publicTalkNotes, wtTitle, wtThemeScripture, wtParagraphs:[{id,para,note}], wtReviewNotes, audioFileId, updatedAt}
@@ -168,6 +173,33 @@ const Store = (() => {
     d.bible.studies = Array.isArray(parsed.bible && parsed.bible.studies) ? parsed.bible.studies : [];
     d.bible.plan = Array.isArray(parsed.bible && parsed.bible.plan) ? parsed.bible.plan : [];
     d.bible.memory = Array.isArray(parsed.bible && parsed.bible.memory) ? parsed.bible.memory : [];
+
+    /* Notebook sections and entries (migrates the earlier notebooks model) */
+    const builtins = defaults().sections;
+    const seen = new Set(builtins.map((x) => x.id).concat(['nb-general']));
+    const custom = [];
+    const addCustom = (x) => {
+      if (!x || !x.id || seen.has(x.id) || x.builtin) return;
+      seen.add(x.id);
+      custom.push({ id: x.id, name: x.name || 'Section', icon: x.icon || 'folder', color: x.color || '#7a9b76', builtin: false, hint: x.hint || '' });
+    };
+    (Array.isArray(parsed.sections) ? parsed.sections : []).forEach(addCustom);
+    (Array.isArray(parsed.notebooks) ? parsed.notebooks : []).forEach(addCustom);
+    d.sections = builtins.concat(custom);
+    delete d.notebooks;
+    d.notes = Array.isArray(parsed.notes) ? parsed.notes : [];
+    d.notes.forEach((n) => {
+      if (!n) return;
+      let sec = n.section || n.notebook || 'note';
+      if (sec === 'nb-general' || !seen.has(sec)) sec = 'note';
+      n.section = sec;
+      delete n.notebook;
+      if (n.pinned === undefined) n.pinned = false;
+    });
+    d.reminders = Array.isArray(parsed.reminders) ? parsed.reminders : [];
+    d.reviews = Array.isArray(parsed.reviews) ? parsed.reviews : [];
+    d.trash = Array.isArray(parsed.trash) ? parsed.trash : [];
+    d.meta.backup = Object.assign(defaults().meta.backup, (parsed.meta && parsed.meta.backup) || {});
     return d;
   }
 
@@ -181,15 +213,30 @@ const Store = (() => {
         }
       }
       if (!raw) return defaults();
-      return normalize(JSON.parse(raw));
+      const loaded = normalize(JSON.parse(raw));
+      const cutoff = Date.now() - 30 * 864e5;
+      loaded.trash = loaded.trash.filter((t) => (t.deletedAt || 0) >= cutoff);
+      return loaded;
     } catch (e) {
       return defaults();
     }
   }
   db = load();
 
+  let lastSaveWarn = 0;
   function save() {
-    try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) { console.warn('save failed', e); }
+    try {
+      localStorage.setItem(KEY, JSON.stringify(db));
+      return true;
+    } catch (e) {
+      console.warn('save failed', e);
+      const now = Date.now();
+      if (now - lastSaveWarn > 30000 && typeof toast === 'function') {
+        lastSaveWarn = now;
+        toast('Could not save — this device’s storage is full. Export a backup now.');
+      }
+      return false;
+    }
   }
   function log(label) {
     db.activity.unshift({ ts: Date.now(), label });
@@ -224,25 +271,49 @@ const Store = (() => {
     save();
     return it;
   }
+  /* Delete = move to Trash. Nothing is lost by accident: items can be undone or restored for 30 days. */
   function remove(col, id) {
     const arr = resolveCol(col);
     if (!arr) return false;
     const i = arr.findIndex((x) => x.id === id);
-    if (i >= 0) {
-      arr.splice(i, 1);
-      log('Deleted ' + colName(col));
-      save();
-      return true;
-    }
-    return false;
+    if (i < 0) return false;
+    const item = arr.splice(i, 1)[0];
+    db.trash.unshift({ id: uid(), col, item, deletedAt: Date.now() });
+    db.trash = db.trash.slice(0, 300);
+    log('Deleted ' + colName(col));
+    save();
+    return true;
   }
+  function restoreTrash(id) {
+    const i = db.trash.findIndex((t) => t.id === id);
+    if (i < 0) return null;
+    const t = db.trash[i];
+    const arr = resolveCol(t.col);
+    if (!arr) { db.trash.splice(i, 1); save(); return null; }
+    db.trash.splice(i, 1);
+    if (!arr.some((x) => x.id === t.item.id)) arr.unshift(t.item);
+    log('Restored ' + colName(t.col));
+    save();
+    return t;
+  }
+  function undoLast() { return db.trash.length ? restoreTrash(db.trash[0].id) : null; }
+  function purgeTrash(id) {
+    const i = db.trash.findIndex((t) => t.id === id);
+    if (i < 0) return false;
+    db.trash.splice(i, 1);
+    save();
+    return true;
+  }
+  function emptyTrash() { db.trash = []; save(); }
 
   function colName(col) {
     return {
       journal: 'blessing reflection',
       habits: 'spiritual habit',
-      notes: 'study note',
-      notebooks: 'notebook',
+      notes: 'notebook entry',
+      sections: 'section',
+      reminders: 'reminder',
+      reviews: 'weekly review',
       events: 'assembly / convention notebook',
       songs: 'song entry',
       playlists: 'playlist',
@@ -400,7 +471,7 @@ const Store = (() => {
     };
 
     list('journal').forEach((j) => record((j.scripture || '') + ' ' + (j.title || '') + ' ' + (j.text || ''), 'Blessings', j.title || 'Blessing entry', '#/journal/' + j.id));
-    list('notes').forEach((n) => record((n.title || '') + ' ' + (n.body || ''), 'Study Note', n.title || 'Untitled note', '#/notes/' + n.id));
+    list('notes').forEach((n) => record((n.title || '') + ' ' + (n.body || '') + ' ' + (n.scripture || '') + ' ' + (n.source || '') + ' ' + (n.evidence || ''), 'Notebook', n.title || 'Untitled entry', '#/notebook/entry/' + n.id));
     list('meetings.midweek').forEach((m) => {
       const gemsTxt = (m.gems || []).map((g) => g.ref + ' ' + g.insight).join(' ');
       record((m.bibleReading || '') + ' ' + (m.treasuresNotes || '') + ' ' + gemsTxt + ' ' + (m.ministryNotes || '') + ' ' + (m.livingNotes || '') + ' ' + (m.cbsNotes || ''), 'Midweek Meeting', 'Week of ' + weekLabel(m.weekStart), '#/meetings/midweek/' + m.id);
@@ -446,7 +517,9 @@ const Store = (() => {
 
     scan('journal', ['title', 'text', 'category', 'scripture'], 'Blessings', (it) => '#/journal/' + it.id);
     scan('habits', ['name'], 'Habit', () => '#/habits');
-    scan('notes', ['title', 'body', 'tags'], 'Study Note', (it) => '#/notes/' + it.id);
+    scan('notes', ['title', 'body', 'tags', 'scripture', 'source', 'evidence', 'application'], 'Notebook', (it) => '#/notebook/entry/' + it.id);
+    scan('reminders', ['title', 'notes'], 'Reminder', (it) => '#/reminders/' + it.id, (it) => it.title + (it.done ? ' (done)' : ''));
+    scan('reviews', ['wins', 'lessons', 'next'], 'Review', () => '#/review', (it) => 'Weekly review — ' + weekLabel(it.weekStart));
     scan('meetings.midweek', ['bibleReading', 'treasuresNotes', 'gems', 'ministryNotes', 'livingNotes', 'cbsNotes'], 'Midweek Meeting', (it) => '#/meetings/midweek/' + it.id, (it) => 'Midweek: ' + (it.bibleReading || weekLabel(it.weekStart)));
     scan('meetings.weekend', ['talkTitle', 'speaker', 'publicTalkNotes', 'wtTitle', 'wtParagraphs', 'wtReviewNotes'], 'Weekend Meeting', (it) => '#/meetings/weekend/' + it.id, (it) => 'Weekend: ' + (it.talkTitle || it.wtTitle || weekLabel(it.weekStart)));
     scan('meetings.family', ['topic', 'scriptures', 'notes'], 'Family Worship', () => '#/meetings/family', (it) => 'Family Worship: ' + it.topic);
@@ -470,6 +543,7 @@ const Store = (() => {
     const d0 = todayKey();
     const wk0 = weekKey();
     const plusDays = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return dateKey(d); };
+    const at = (day, time) => day + 'T' + time;
     const checksDaily = {};
     const checksText = {};
     for (let i = 0; i < 7; i++) checksText[plusDays(-i)] = 1;
@@ -567,9 +641,68 @@ const Store = (() => {
         updatedAt: now - 3600e3 * 10,
         title: 'Personal Study Project: Imitating Jehovah’s Patience',
         body: 'Research in Insight & Watchtower Online Library:\n• Exodus 34:6 — Jehovah places “slow to anger” right alongside mercy and loyal love.\n• 2 Peter 3:9 — His patience has a saving purpose: giving people every opportunity to repent.\n• Personal goal: Listen completely before offering counsel or reacting.',
-        notebook: 'nb-general',
+        section: 'note',
         tags: ['qualities', 'patience', 'personal-study'],
-        favorite: true
+        favorite: true,
+        pinned: true
+      },
+      {
+        id: uid(),
+        createdAt: now - 86400e3 * 2,
+        updatedAt: now - 3600e3 * 6,
+        title: 'Why Ezekiel 3:10 says “take all my words into your heart”',
+        body: 'Jehovah told Ezekiel to take in all His words — not only the comforting ones. The message was heavy, yet it tasted sweet (Ezekiel 3:3) because it came from Jehovah. My takeaway: before I try to reach anyone else’s heart, the message has to shape mine first.',
+        section: 'discovery',
+        scripture: 'Ezekiel 3:10',
+        source: 'Midweek Meeting — Treasures From God’s Word',
+        tags: ['ezekiel', 'preaching'],
+        favorite: false,
+        pinned: false
+      },
+      {
+        id: uid(),
+        createdAt: now - 86400e3,
+        updatedAt: now - 3600e3 * 2,
+        title: 'Jehovah’s patience is purposeful, not passive',
+        body: 'Conclusion after comparing Exodus 34:6 with 2 Peter 3:9 and Romans 2:4: Jehovah is “slow to anger” because He is giving people time to repent — His patience is an act of love with a saving purpose, never indifference.',
+        section: 'finding',
+        scripture: '2 Peter 3:9',
+        evidence: 'Exodus 34:6; 2 Peter 3:9; Romans 2:4; Insight on “Patience”.',
+        application: 'When someone irritates me, ask: what is Jehovah giving this person time for? Then show that same patience.',
+        status: 'confirmed',
+        tags: ['patience', 'qualities'],
+        favorite: true,
+        pinned: false
+      },
+      {
+        id: uid(),
+        createdAt: now - 3600e3 * 3,
+        updatedAt: now - 3600e3 * 3,
+        title: 'Pick two spiritual gems for the Midweek Meeting',
+        body: 'Mark them in the Bible reading for Ezekiel 3–4 before Wednesday.',
+        section: 'inbox',
+        tags: [],
+        favorite: false,
+        pinned: false
+      }
+    ];
+    db.sections = defaults().sections;
+    db.trash = [];
+
+    db.reminders = [
+      { id: uid(), createdAt: now - 86400e3, title: 'Prepare Midweek Meeting notes', when: at(plusDays(1), '18:00'), repeat: 'none', route: '#/meetings/midweek', notes: 'Read the Bible reading and choose two gems.', done: false, notifiedAt: null, snoozedUntil: 0 },
+      { id: uid(), createdAt: now - 86400e3, title: 'Return visit — Mr. Tunde O.', when: at(plusDays(5), '10:00'), repeat: 'none', route: '#/ministry/people', notes: 'Bring Enjoy Life Forever! Lesson 05 and the “Does God Have a Name?” video.', done: false, notifiedAt: null, snoozedUntil: 0 },
+      { id: uid(), createdAt: now - 86400e3 * 3, title: 'Daily Bible reading & meditation', when: at(plusDays(1), '07:00'), repeat: 'daily', route: '#/bible', notes: '', done: false, notifiedAt: null, snoozedUntil: 0 }
+    ];
+
+    db.reviews = [
+      {
+        id: uid(),
+        createdAt: now - 86400e3 * 2,
+        weekStart: weekKey(new Date(now - 7 * 864e5)),
+        wins: 'Jehovah gave me calm in the ministry and a warm return visit. Two habits kept every day.',
+        lessons: 'Preparation the day before makes the meeting a joy instead of a rush.',
+        next: 'Finish the study project on Jehovah’s patience and call Mr. Tunde before Saturday.'
       }
     ];
 
@@ -753,8 +886,12 @@ const Store = (() => {
 
   /* ----- IndexedDB for Voice Recordings & Offline Audio ----- */
   const idb = () => new Promise((res, rej) => {
-    const rq = indexedDB.open('gnosis-files', 1);
-    rq.onupgradeneeded = () => rq.result.createObjectStore('files');
+    const rq = indexedDB.open('gnosis-files', 2);
+    rq.onupgradeneeded = () => {
+      const dbh = rq.result;
+      if (!dbh.objectStoreNames.contains('files')) dbh.createObjectStore('files');
+      if (!dbh.objectStoreNames.contains('snapshots')) dbh.createObjectStore('snapshots');
+    };
     rq.onsuccess = () => res(rq.result);
     rq.onerror = () => rej(rq.error);
   });
@@ -776,6 +913,84 @@ const Store = (() => {
     });
   }
 
+  /* ----- Automatic local snapshots (rolling safety net, kept in IndexedDB) ----- */
+  const SNAPSHOT_KEEP = 10;
+  async function createSnapshot(note) {
+    if (typeof indexedDB === 'undefined') return null;
+    const json = JSON.stringify(db);
+    const ts = Date.now();
+    const dbh = await idb();
+    await new Promise((res, rej) => {
+      const tx = dbh.transaction('snapshots', 'readwrite');
+      tx.objectStore('snapshots').put({ ts, size: json.length, note: note || 'automatic', json }, ts);
+      tx.oncomplete = () => res(true);
+      tx.onerror = () => rej(tx.error);
+    });
+    const all = await listSnapshots();
+    const old = all.slice(SNAPSHOT_KEEP);
+    if (old.length) {
+      await new Promise((res) => {
+        const tx = dbh.transaction('snapshots', 'readwrite');
+        const st = tx.objectStore('snapshots');
+        old.forEach((x) => st.delete(x.id));
+        tx.oncomplete = () => res(true);
+        tx.onerror = () => res(false);
+      });
+    }
+    db.meta.backup.lastSnapshotAt = ts;
+    save();
+    return { id: ts, ts, size: json.length, note: note || 'automatic' };
+  }
+  async function listSnapshots() {
+    if (typeof indexedDB === 'undefined') return [];
+    try {
+      const dbh = await idb();
+      return await new Promise((res) => {
+        const rq = dbh.transaction('snapshots').objectStore('snapshots').getAll();
+        rq.onsuccess = () => res((rq.result || []).map((x) => ({ id: x.ts, ts: x.ts, size: x.size, note: x.note })).sort((a, b) => b.ts - a.ts));
+        rq.onerror = () => res([]);
+      });
+    } catch (e) {
+      return [];
+    }
+  }
+  async function restoreSnapshot(id) {
+    if (typeof indexedDB === 'undefined') return false;
+    const dbh = await idb();
+    const snap = await new Promise((res) => {
+      const rq = dbh.transaction('snapshots').objectStore('snapshots').get(id);
+      rq.onsuccess = () => res(rq.result || null);
+      rq.onerror = () => res(null);
+    });
+    if (!snap || !snap.json) return false;
+    db = normalize(JSON.parse(snap.json));
+    save();
+    return true;
+  }
+  async function clearDeviceStores() {
+    if (typeof indexedDB === 'undefined') return false;
+    try {
+      const dbh = await idb();
+      await new Promise((res) => {
+        const tx = dbh.transaction(['files', 'snapshots'], 'readwrite');
+        tx.objectStore('files').clear();
+        tx.objectStore('snapshots').clear();
+        tx.oncomplete = () => res(true);
+        tx.onerror = () => res(false);
+      });
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+  async function autoSnapshot() {
+    const b = db.meta.backup || {};
+    if (Date.now() - (b.lastSnapshotAt || 0) < 864e5) return false;
+    const total = db.journal.length + db.notes.length + db.habits.length + db.reminders.length + db.ministry.logs.length + db.talks.length + db.events.length;
+    if (!total) return false;
+    try { await createSnapshot('automatic'); return true; } catch (e) { return false; }
+  }
+
   /* ----- Bible Helpers ----- */
   function bibleVerse(ref) { return db.bible.verses[ref] || null; }
   function saveVerse(ref, text, source) {
@@ -792,8 +1007,15 @@ const Store = (() => {
     save();
   }
 
+  const sections = () => db.sections.slice();
+  const section = (id) => db.sections.find((x) => x.id === id) || db.sections[1] || db.sections[0];
+
   return {
     get, save, meta, list, one, insert, update, remove,
+    undoLast, restoreTrash, purgeTrash, emptyTrash,
+    sections, section,
+    createSnapshot, listSnapshots, restoreSnapshot, autoSnapshot, clearDeviceStores,
+    colLabel: colName,
     checkHabit, habitStreak, lastNDays,
     todayKey, dateKey, currentMonthKey, weekKey, weekLabel, uid,
     ministryMonthSummary, createEventFromTemplate, scriptureIndex,

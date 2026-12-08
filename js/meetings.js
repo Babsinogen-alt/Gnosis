@@ -158,10 +158,7 @@ Views.meetings = function (view, params) {
       Views.meetings(view, ['family']);
     });
     view.querySelectorAll('[data-fw-del]').forEach((b) => b.addEventListener('click', () => {
-      if (confirm('Delete this Family Worship entry?')) {
-        Store.remove('meetings.family', b.dataset.fwDel);
-        Views.meetings(view, ['family']);
-      }
+      if (UI.deleteWithUndo('meetings.family', b.dataset.fwDel, 'Family Worship entry')) Views.meetings(view, ['family']);
     }));
   }
 };
@@ -336,10 +333,7 @@ Views.midweekEditor = function (view, existing) {
   });
   const del = view.querySelector('#mw-del');
   if (del) del.addEventListener('click', () => {
-    if (confirm('Delete this Midweek Meeting notebook?')) {
-      Store.remove('meetings.midweek', current.id);
-      location.hash = '#/meetings/midweek';
-    }
+    if (UI.deleteWithUndo('meetings.midweek', current.id, 'Midweek notebook')) location.hash = '#/meetings/midweek';
   });
 };
 
@@ -512,9 +506,6 @@ Views.weekendEditor = function (view, existing) {
   });
   const del = view.querySelector('#we-del');
   if (del) del.addEventListener('click', () => {
-    if (confirm('Delete this Weekend Meeting notebook?')) {
-      Store.remove('meetings.weekend', current.id);
-      location.hash = '#/meetings/weekend';
-    }
+    if (UI.deleteWithUndo('meetings.weekend', current.id, 'Weekend notebook')) location.hash = '#/meetings/weekend';
   });
 };
