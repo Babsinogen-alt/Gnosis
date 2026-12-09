@@ -396,6 +396,35 @@ Views.entryEditor = function (view, sectionId, note) {
 };
 
 /* ================= EVENTS & CONVENTION/ASSEMBLY NOTEBOOKS ================= */
+let jwImport = null; /* result of the most recent paste import, shown under the paste box */
+
+const jwList = (arr, max) => arr.slice(0, max).map(esc).join('; ') + (arr.length > max ? '; and ' + (arr.length - max) + ' more' : '');
+const jwPlaces = (arr) => `${arr.length} place${arr.length === 1 ? '' : 's'} listed without a date (not added): ${jwList(arr, 8)}`;
+
+function jwResultHtml(res) {
+  if (!res) return '';
+  const out = [];
+  if (res.added) out.push(`<p class="small"><strong>Added ${res.added} event${res.added === 1 ? '' : 's'}:</strong> ${jwList(res.addedItems.map((it) => it.title + ' (' + Sync.dateLabel(it.date, it.endDate) + ')'), 8)}</p>`);
+  if (res.duplicates.length) out.push(`<p class="small muted">Already in your events: ${jwList(res.duplicates, 8)}</p>`);
+  if (res.noDate.length) out.push(`<p class="small muted">${jwPlaces(res.noDate)}. Paste the place again with its date, for example “${esc(res.noDate[0])} — Aug 14–16, 2026”.</p>`);
+  if (!res.found && !res.noDate.length) out.push('<p class="small muted">No place and date found in that text. Paste it like this: <strong>Ibadan, Nigeria — Aug 14–16, 2026</strong></p>');
+  return out.join('');
+}
+
+function jwPreviewHtml(text) {
+  const t = String(text || '').trim();
+  if (t.length < 4) return '';
+  const p = Sync.parseJW(t);
+  const out = [];
+  if (p.items.length) {
+    const shown = p.items.slice(0, 6).map((it) => `<strong>${esc(it.title)}</strong> (${esc(Sync.dateLabel(it.date, it.endDate))})`).join('; ');
+    out.push(`<p class="small">Ready to add ${p.items.length} event${p.items.length === 1 ? '' : 's'}: ${shown}${p.items.length > 6 ? '; …' : ''}</p>`);
+  }
+  if (p.noDate.length) out.push(`<p class="small muted">${jwPlaces(p.noDate)}.</p>`);
+  if (!p.items.length && !p.noDate.length) out.push('<p class="small muted">No place and date found yet — type it like “Ibadan, Nigeria — Aug 14–16, 2026”.</p>');
+  return out.join('');
+}
+
 Views.events = function (view, params) {
   const id = params[0];
   if (id === 'new') return Views.eventEditor(view, null);
@@ -418,7 +447,7 @@ Views.events = function (view, params) {
         <p class="page-sub">Conventions, circuit assemblies, and special meetings — free digital notebooks with session-by-session notes, voice memos, and checklists. No paywall, ever.</p>
       </div>
       <div class="row">
-        <button class="btn secondary" id="sync-btn">${Icon('refresh')} Sync from JW.org</button>
+        <button class="btn secondary" id="jw-import-btn">${Icon('inbox')} Import from JW.org</button>
         <a class="btn" href="#/events/new">${Icon('calendar')} New event</a>
       </div>
     </div>
@@ -442,7 +471,7 @@ Views.events = function (view, params) {
       ${events.length === 0 ? '<div class="empty card"><div class="big">' + Icon('calendar') + '</div><p>No events scheduled yet. Open a free notebook above or add your own event.</p><a class="btn" href="#/events/new">Add your first event</a></div>' : events.map((e) => {
         const days = Math.round((new Date(e.date + 'T00:00:00') - new Date(today + 'T00:00:00')) / 864e5);
         const done = (e.checklist || []).filter((c) => c.done).length;
-        const sub = [esc(e.date), e.location ? esc(e.location) : '', e.sessions && e.sessions.length ? e.sessions.length + ' sessions' : '', e.checklist && e.checklist.length ? done + '/' + e.checklist.length + ' checklist' : ''].filter(Boolean).join(' · ');
+        const sub = [esc(Sync.dateLabel(e.date, e.endDate)), e.location ? esc(e.location) : '', e.sessions && e.sessions.length ? e.sessions.length + ' sessions' : '', e.checklist && e.checklist.length ? done + '/' + e.checklist.length + ' checklist' : ''].filter(Boolean).join(' · ');
         return `<a class="link-row" href="#/events/${e.id}">
           <span class="tile tile-mint">${Icon('calendar')}</span>
           <span class="lr-main"><span class="lr-title">${esc(e.title)}${e.source === 'jw.org' ? ' <span class="pill pill-pink">JW.org</span>' : ''}</span><span class="lr-sub">${sub}</span></span>
@@ -452,14 +481,21 @@ Views.events = function (view, params) {
       }).join('')}
     </div>
 
-    <details class="card mt-lg">
-      <summary>${Icon('globe')} Import events from JW.org</summary>
+    <details class="card mt-lg" id="jw-import" ${events.length === 0 || jwImport ? 'open' : ''}>
+      <summary>${Icon('globe')} Add events from JW.org</summary>
       <p class="small muted">
-        ${syncInfo.lastSync ? `Last sync: ${new Date(syncInfo.lastSync).toLocaleString()} · ${esc(syncInfo.note || '')}` : 'Sync published convention dates from jw.org, or paste event details below to keep them cached offline.'}
+        A web page cannot read jw.org for you, so copy the place and date from the page and paste them here. Everything stays on this device.
       </p>
-      <label for="sync-paste">Paste event text from JW.org</label>
-      <textarea id="sync-paste" placeholder="Paste convention or assembly dates from jw.org (e.g. 'Ibadan, Nigeria  Aug 14–16, 2026' or '2026 Regional Convention')…" style="min-height:80px"></textarea>
+      <div class="row">
+        <a class="btn secondary small" href="https://permalink.jw-api.org/convention-search/E" target="_blank" rel="noopener">${Icon('map-pin')} Find a convention near you ${Icon('external')}</a>
+        <a class="btn secondary small" href="https://events.jw.org/en" target="_blank" rel="noopener">${Icon('globe')} International conventions ${Icon('external')}</a>
+      </div>
+      <label for="sync-paste">Paste the place and date</label>
+      <textarea id="sync-paste" placeholder="e.g. Ibadan, Nigeria — Aug 14–16, 2026" style="min-height:80px"></textarea>
+      <div id="sync-preview" class="small muted mt" aria-live="polite"></div>
       <button class="btn secondary small mt" id="sync-paste-btn">${Icon('inbox')} Import pasted events</button>
+      <div id="sync-result" class="mt" aria-live="polite">${jwResultHtml(jwImport)}</div>
+      ${jwImport ? '' : `<p class="small muted">${syncInfo.lastSync ? `Last import: ${new Date(syncInfo.lastSync).toLocaleString()} · ${esc(syncInfo.note || '')}` : 'Nothing imported yet.'}</p>`}
     </details>`;
 
   view.querySelectorAll('[data-tpl]').forEach((b) => b.addEventListener('click', () => {
@@ -469,24 +505,22 @@ Views.events = function (view, params) {
       location.hash = '#/events/' + created.id;
     }
   }));
-  const syncBtn = view.querySelector('#sync-btn');
-  if (syncBtn) syncBtn.addEventListener('click', async () => {
-    syncBtn.textContent = ' Syncing…';
-    syncBtn.disabled = true;
-    const res = await Sync.fromJW();
-    syncBtn.textContent = ' Sync from JW.org';
-    syncBtn.disabled = false;
-    if (res.added > 0) toast('Imported' + res.added + ' event(s) from JW.org');
-    else if (res.found > 0) toast('Already up to date with JW.org');
-    else toast(res.blocked ? 'Browser blocked cross-origin fetch — open the paste box below' : 'No new events found');
-    Views.events(view, []);
+  const importBox = view.querySelector('#jw-import');
+  const openImport = view.querySelector('#jw-import-btn');
+  if (openImport && importBox) openImport.addEventListener('click', () => {
+    importBox.open = true;
+    if (importBox.scrollIntoView) importBox.scrollIntoView({ block: 'nearest' });
+    view.querySelector('#sync-paste').focus();
   });
+  const pasteIn = view.querySelector('#sync-paste');
+  const previewEl = view.querySelector('#sync-preview');
+  pasteIn.addEventListener('input', () => { previewEl.innerHTML = jwPreviewHtml(pasteIn.value); });
   const pasteBtn = view.querySelector('#sync-paste-btn');
   if (pasteBtn) pasteBtn.addEventListener('click', () => {
-    const t = view.querySelector('#sync-paste').value.trim();
-    if (t.length < 10) { toast('Paste JW.org event text first'); return; }
-    const res = Sync.fromText(t);
-    toast(res.added > 0 ? 'Imported ' + res.added + ' event(s) ' : 'No new dates recognized in that text');
+    const t = pasteIn.value.trim();
+    if (t.length < 4) { toast('Paste a place and date first'); return; }
+    jwImport = Sync.fromText(t);
+    toast(jwImport.added ? 'Imported ' + jwImport.added + ' event' + (jwImport.added === 1 ? '' : 's') : (jwImport.found ? 'Already in your events' : 'No place and date found'));
     Views.events(view, []);
   });
 };

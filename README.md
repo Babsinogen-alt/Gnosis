@@ -40,12 +40,12 @@ Gnosis is served directly through **GitHub Pages** as an installable Progressive
 | **Spiritual Habits** | Daily, weekly, and monthly routines with streak counters, a 14-day consistency bar, and quick +/− check-ins. |
 | **Meetings & Family Worship** | Structured **Midweek** notebooks (*Treasures from God's Word*, Spiritual Gems, *Apply Yourself to the Field Ministry*, *Living as Christians*, CBS), **Weekend** notebooks (public talk + paragraph-by-paragraph *Watchtower* study), and a **Family Worship** planner with an idea bank and log. Each notebook prints as a clean notes page. |
 | **Field Ministry & Pioneer Companion** | Monthly service report, pioneer hour goal with progress bar, a **live ministry timer that keeps running while you browse**, return-visit & Bible-study organiser (next visit, publication, lesson, next question), a quick scripture toolbox, and a printable monthly report. |
-| **Deep Bible Study** | 66-book reference parser with **JW Library / JW.org Study Bible** deep links, offline verse caching, 4-colour highlights, cross-references, reading plan, and a 4-stage Scripture Memory tracker. |
+| **Deep Bible Study** | 66-book reference parser with **JW Library / JW.org Study Bible** deep links, verse text you paste in to keep offline, 4-colour highlights, cross-references, reading plan, and a 4-stage Scripture Memory tracker. |
 | **Notebook** | Your personal **Notes, Discoveries and Findings** (plus Inbox and any sections you create). Each entry has a title, free writing, tags, favourites, pinning, detected scriptures, and — for discoveries and findings — *source*, *evidence* and *how I will use it* fields. Includes a live preview, an automatic cross-app **Scripture Index**, favourites view, and an offline recordings hub. |
 | **Reminders & notifications** | Time-based nudges with repeat (once, daily, weekly, monthly), snooze, a bell centre in the top bar, an in-app banner, and system notifications while Gnosis is open. One-tap starters are generated from your own meeting schedule, Bible studies, return visits and events; any reminder can be added to your device calendar (`.ics`) for alerts when the app is closed. |
 | **Weekly Review** | A short three-question review (How did Jehovah bless you? What did you learn or discover? What will you focus on next week?) shown beside your week's ministry hours, habits, blessings and notebook entries. Saves automatically and keeps a history you can read or delete. |
 | **Quick capture (`N`)** | Press `N` anywhere (or the `+` button) to jot a thought, discovery, finding, reminder or blessing in seconds, with dictation. |
-| **Events & JW.org Sync** | Convention, assembly, and meeting organisers with day countdowns, session notes, checklists, and **JW.org convention import** (with offline paste fallback). |
+| **Events & JW.org import** | Convention, assembly, and meeting organisers with day countdowns, session notes, checklists, and **paste import** of the place and date you copy from a JW.org conventions page. |
 | **Joyful Song Lab** | Lyrics, chord/arrangement ideas, external links, custom playlists, and **on-device offline audio playback** via IndexedDB. |
 | **Talk & Student Assignment Prep** | Timed outlines, *th* brochure counsel point, illustrations, rehearsal checklists, status badges, offline voice practice, a **rehearsal stopwatch** with an overtime warning, and a print-ready outline. |
 | **Search & commands (`⌘K` / `Ctrl+K`)** | Instant cross-workspace search (including notebook entries, reminders and reviews) plus quick actions (quick capture, new blessing, note, reminder, talk, meeting notebook; log ministry; toggle theme; print the monthly report), arrow-key navigation, and scripture shortcuts: type `John 3:16` to open it in Gnosis or JW Library. |
@@ -92,7 +92,7 @@ Gnosis/
     ├── capture.js           # Quick capture dialog
     ├── review.js            # Weekly Review view
     ├── voice.js             # Speech-to-text dictation, offline audio recorder & detected-scripture renderer
-    ├── sync.js              # JW.org convention/assembly parser & importer
+    ├── sync.js              # Parser for place + date text pasted from JW.org conventions pages
     ├── views.js             # Home dashboard, Blessings Journal & Habits views
     ├── views2.js            # Notebook, Events & Song Lab views
     ├── views3.js            # Talk Prep, Search & command palette, Settings views

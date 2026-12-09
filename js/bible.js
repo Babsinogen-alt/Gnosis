@@ -1,6 +1,7 @@
-/* Gnosis — Bible study: JW.org Study Bible (WOL) integration + deep local study tools.
-   Verse text can be linked/cached from JW.org when online and stays available 100% offline.
-   All study notes, highlights, reading plans, and memory verses live privately on-device. */
+/* Gnosis — Bible study: JW.org Study Bible (WOL) deep links + deep local study tools.
+   Open any passage on JW.org or in JW Library, then paste the verse text you copied to keep
+   it available 100% offline. All study notes, highlights, reading plans, and memory verses
+   live privately on-device. */
 const BibleLib = Scripture;
 
 Views.bible = function (view, params) {
@@ -19,7 +20,7 @@ Views.bible = function (view, params) {
     <div class="page-header">
       <div>
         <h1 class="page-title">Bible Study &amp; Scripture Memory</h1>
-        <p class="page-sub">Direct lookup to the <strong>JW.org Study Bible</strong> (Watchtower Online Library) with offline verse caching, highlights, reading plan, and mastery tracker.</p>
+        <p class="page-sub">Deep links to the <strong>JW.org Study Bible</strong> (Watchtower Online Library) and JW Library, with verse text you paste in to keep offline, highlights, reading plan, and mastery tracker.</p>
       </div>
     </div>
 
@@ -49,17 +50,17 @@ Views.bible = function (view, params) {
           ${cached
             ? `<blockquote class="scripture-quote">“${esc(cached.text)}”</blockquote>
                <p class="small muted">Cached offline ${new Date(cached.fetchedAt).toLocaleDateString()} · ${esc(cached.source)}</p>`
-            : '<p class="muted small">Verse text is not cached locally yet — click <strong>Fetch from JW.org</strong> while online, or paste the verse below to save it permanently offline.</p>'}
+            : '<p class="muted small">Verse text is not saved on this device yet — open the passage on JW.org with the button above, copy the text, and paste it below to keep it offline.</p>'}
         </div>
 
         <div class="row mt">
-          <button class="btn secondary small" id="b-fetch">${Icon('globe')} Try fetching from JW.org</button>
           <button class="btn secondary small" id="b-plan">${Icon('plus')} Reading plan</button>
           <button class="btn secondary small" id="b-mem">${Icon('lightbulb')} Memorise</button>
         </div>
 
-        <details class="mt">
-          <summary class="small" style="cursor:pointer;font-weight:600;color:var(--accent-deep)">Paste or edit offline verse text</summary>
+        <details class="mt" id="b-paste-box" ${cached ? '' : 'open'}>
+          <summary class="small" style="cursor:pointer;font-weight:600;color:var(--accent-deep)">Paste or edit the verse text kept offline</summary>
+          <p class="small muted" style="margin-top:8px">Open the passage on JW.org with the button above, copy the verse text, and paste it here. It is saved on this device only.</p>
           <textarea id="b-paste" placeholder="Paste the verse text from JW.org here so it stays available offline…" style="min-height:76px;margin-top:8px">${esc(cached ? cached.text : '')}</textarea>
           <button class="btn secondary small mt" id="b-paste-save">${Icon('save')} Save verse offline</button>
         </details>
@@ -164,38 +165,11 @@ Views.bible = function (view, params) {
     view.querySelector('#b-note').addEventListener('input', refreshDetected);
     view.querySelector('#b-xref').addEventListener('input', refreshDetected);
 
-    const fetchBtn = view.querySelector('#b-fetch');
-    fetchBtn.addEventListener('click', async () => {
-      fetchBtn.textContent = ' Fetching…';
-      fetchBtn.disabled = true;
-      try {
-        const ctrl = new AbortController();
-        const to = setTimeout(() => ctrl.abort(), 8000);
-        const resp = await fetch(Scripture.wolUrl(r), { signal: ctrl.signal });
-        clearTimeout(to);
-        const html = await resp.text();
-        const m = html.match(new RegExp('(?:<p[^>]*class="[^"]*"[^>]*>)?\\s*' + (r.verse || '') + '\\s*[“"]([^<]{20,600})', 'i')) || html.match(/[“"]([^”"]{30,600})[”"]/);
-        if (m && m[1]) {
-          Store.saveVerse(r.label, m[1].trim());
-          toast('Verse cached offline');
-          Views.bible(view, [encodeURIComponent(r.label)]);
-        } else {
-          toast('Could not auto-extract — open on JW.org and paste below');
-          fetchBtn.textContent = ' Try fetching from JW.org';
-          fetchBtn.disabled = false;
-        }
-      } catch (e) {
-        toast('Direct browser fetch blocked by CORS/offline — open JW.org link and paste verse below');
-        fetchBtn.textContent = ' Try fetching from JW.org';
-        fetchBtn.disabled = false;
-      }
-    });
-
     const ps = view.querySelector('#b-paste-save');
     if (ps) ps.addEventListener('click', () => {
       const t = view.querySelector('#b-paste').value.trim();
       if (t.length < 5) { toast('Paste the verse text first'); return; }
-      Store.saveVerse(r.label, t);
+      Store.saveVerse(r.label, t, 'Pasted by you');
       toast('Verse saved offline');
       Views.bible(view, [encodeURIComponent(r.label)]);
     });

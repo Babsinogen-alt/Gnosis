@@ -87,7 +87,7 @@ const Store = (() => {
           scripture: 'Matthew 5:3',
           text: 'Happy are those conscious of their spiritual need.'
         },
-        sync: { lastSync: null, count: 0, added: 0, note: 'not synced yet' },
+        sync: { lastSync: null, count: 0, added: 0, note: 'nothing imported yet' },
         backup: { lastExportAt: 0, lastSnapshotAt: 0, nudgeDismissedAt: 0 },
         seenVersion: ''
       },
