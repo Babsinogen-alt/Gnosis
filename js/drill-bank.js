@@ -101,6 +101,13 @@ const DrillBank = (() => {
       kind: 'Magazine section',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1200274728',
       about: 'The Questions From Readers section of The Watchtower. It answers readers’ questions about Bible passages, teachings and Christian living, and sometimes explains an adjusted understanding. The link opens the index of these articles from 1986 onward.'
+    },
+    kr: {
+      title: 'God’s Kingdom Rules!',
+      short: 'Kingdom Rules',
+      kind: 'Book',
+      url: 'https://wol.jw.org/en/wol/publication/r1/lp-e/kr',
+      about: 'A book that traces how Jesus has guided his followers to understand God’s Kingdom, including when it began to rule, who its rulers and earthly subjects are, and what loyalty to it requires.'
     }
   };
 
@@ -735,11 +742,6 @@ const DrillBank = (() => {
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2003447',
       summary: 'Explains that although we cannot be dogmatic, it appears that neither Satan nor his demons can read our thoughts, though Satan can discern our weaknesses and put thoughts into our minds.'
     },
-    'qfr-sodom': {
-      pub: 'qfr', ref: 'June 1, 1988, pp. 30-31', title: 'Do Jesus’ words at Matthew 11:24 mean that the people of Sodom and Gomorrah will be resurrected?',
-      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1988410',
-      summary: 'Explains that Jesus’ words were hyperbole and that the evidence indicates that those whom God executed in Sodom and Gomorrah experienced irreversible destruction.'
-    },
     'qfr-stephen': {
       pub: 'qfr', ref: 'January 1, 2005, p. 31', title: 'Does Stephen’s exclamation at Acts 7:59 indicate that prayers should be directed to Jesus?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2005007',
@@ -984,6 +986,106 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'November 1, 1968, p. 672', title: 'Why did Abraham say that he and Isaac would return? (Genesis 22:5)',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1968806',
       summary: 'Explains that Abraham expected that God would resurrect Isaac so that the promised seed could come through him.'
+    },
+    'kr-kingdom-light': {
+      pub: 'kr', ref: 'Chapter 5', title: 'The King Shines Light on the Kingdom',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014244',
+      summary: 'Traces how Christ guided his followers to understand when God’s Kingdom began to rule, who its rulers and earthly subjects are, and what loyalty to it requires.'
+    },
+    'kr-moral-refinements': {
+      pub: 'kr', ref: 'Chapter 11', title: 'Moral Refinements—Reflecting God’s Holiness',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014250',
+      summary: 'Shows how Christ has refined his followers morally, including the 1908 vow, private conduct, the balanced view of alcohol, tobacco in 1973, blood, and keeping the congregation clean.'
+    },
+    'w-great-crowd-origin': {
+      pub: 'w', ref: 'February 1, 1995, pp. 9-14', title: 'A Great Crowd of True Worshipers—From Where Have They Come?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995083',
+      summary: 'Explains who the other sheep and the great crowd are, when the sheep and goats parable applies, and how the 1935 understanding of the great crowd corrected an earlier view.'
+    },
+    'w-flashes-1': {
+      pub: 'w', ref: 'May 15, 1995, pp. 15-20', title: 'Part 1—Flashes of Light—Great and Small',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995364',
+      summary: 'Reviews flashes of spiritual light from 1919 to 1936, including the sheep and goats, Armageddon, Christmas, the name Jehovah’s Witnesses, the restoration prophecies, the great crowd and the cross.'
+    },
+    'w-flashes-2': {
+      pub: 'w', ref: 'May 15, 1995, pp. 21-26', title: 'Part 2—Flashes of Light—Great and Small',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995365',
+      summary: 'Reviews further flashes of light, including “the higher powers” in 1962, congregation appointments, neutrality, the sanctity of blood, tobacco, and refinements in terminology.'
+    },
+    'w-watchman': {
+      pub: 'w', ref: 'January 1, 2000, pp. 6-11', title: 'Serving With the Watchman',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2000001',
+      summary: 'Reviews how Jehovah has used a watchman class since the 19th century, including the origin and 1919 fall of Babylon the Great and the 1928 rejection of the Great Pyramid.'
+    },
+    'qfr-blood-fractions': {
+      pub: 'qfr', ref: 'June 15, 2000, pp. 29-31', title: 'Do Jehovah’s Witnesses accept any medical products derived from blood?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2000447',
+      summary: 'Explains that whole blood and its four primary components are refused, while the use of fractions is a personal conscientious decision.'
+    },
+    'w-ransom-correspondence': {
+      pub: 'w', ref: 'June 15, 2011, pp. 11-15', title: 'God Recommends His Love to Us',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2011443',
+      summary: 'Explains how God declared men righteous on the basis of the ransom and clarifies what the “corresponding ransom” consists of.'
+    },
+    'w-great-tribulation': {
+      pub: 'w', ref: 'July 15, 2013, pp. 3-8', title: '“Tell Us, When Will These Things Be?”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2013530',
+      summary: 'Answers three “when” questions about Jesus’ prophecy, including the clarified timing of the great tribulation and of Jesus’ arrival.'
+    },
+    'w-faithful-slave': {
+      pub: 'w', ref: 'July 15, 2013, pp. 20-25', title: '“Who Really Is the Faithful and Discreet Slave?”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2013533',
+      summary: 'Explains the 2013 clarified understanding of Jesus’ illustration of the faithful and discreet slave, including when it is fulfilled and who the slave and the domestics are.'
+    },
+    'rr-christendom-jerusalem': {
+      pub: 'rr', ref: 'Teaching Box 16A, p. 174', title: 'Is Christendom the Antitypical Jerusalem?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017945',
+      summary: 'Explains why the publications no longer refer to Christendom as the antitype of apostate Jerusalem.'
+    },
+    'w-king-north': {
+      pub: 'w', ref: 'May 2020, pp. 2-7', title: '“The King of the North” in the Time of the End',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2020400',
+      summary: 'Identifies the king of the north and the king of the south from 1870 to 1991 and explains why the list of kings in Daniel chapter 11 was adjusted.'
+    },
+    'w-sodom-resurrection': {
+      pub: 'w', ref: 'May 2024, pp. 2-7', title: 'Trust in the Merciful “Judge of All the Earth”!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2024404',
+      summary: 'Explains what we do and do not know about the resurrection of unrighteous people, including those destroyed in Sodom and Gomorrah.'
+    },
+    'w-removed-help': {
+      pub: 'w', ref: 'August 2024, pp. 26-31', title: 'Help for Those Who Are Removed From the Congregation',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2024534',
+      summary: 'Explains the 2024 change from “disfellowshipping” to “removal from the congregation” and how elders and the congregation can help those who have been removed.'
+    },
+    'w-additional-education': {
+      pub: 'w', ref: 'May 2026, pp. 14-19', title: 'Make Wise Decisions Regarding Additional Education',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2026402',
+      summary: 'Discusses Bible principles for deciding whether to obtain additional education and explains that the decision is a personal one that no one should judge.'
+    },
+    'w-insight-given': {
+      pub: 'w', ref: 'March 15, 1989, pp. 17-22', title: 'Insight That Jehovah Has Given',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1989206',
+      summary: 'Reviews key truths that Jehovah gave his servants to discern, including the Trinity in 1882, God’s name, the soul in 1880 and 1894, neutrality in 1939, the issue of sovereignty in 1941, and Bible chronology.'
+    },
+    'w-first-resurrection': {
+      pub: 'w', ref: 'January 1, 2007, pp. 25-30', title: '“The First Resurrection”—Now Under Way!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2007006',
+      summary: 'Explains what the first resurrection is, why it is progressive during Christ’s presence, and why it began between 1914 and 1935, possibly in the spring of 1918.'
+    },
+    'w-future-judgments': {
+      pub: 'w', ref: 'May 2024, pp. 8-13', title: 'What Do We Know About Jehovah’s Future Judgments?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2024405',
+      summary: 'Explains why the Flood account is no longer viewed as a prophetic type and what we do and do not know about how people will be judged during the great tribulation.'
+    },
+    'w-heeding-warnings': {
+      pub: 'w', ref: 'September 2024, pp. 20-25', title: 'Are You Heeding the Warnings?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2024566',
+      summary: 'Reviews Jesus’ parables of the sheep and the goats, the virgins and the talents, and explains how his words about being taken along or abandoned apply.'
+    },
+    'w-psalm-91': {
+      pub: 'w', ref: 'September 2026, pp. 2-7', title: 'Trust In Jehovah for Protection',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2026560',
+      summary: 'Explains what kind of protection Psalm 91 promises and how Jesus’ response to Satan’s temptation shows that the psalm promises complete protection.'
     }
   };
 
@@ -2883,18 +2985,18 @@ const DrillBank = (() => {
       scriptures: ['Proverbs 17:3', 'Hebrews 4:13', 'Revelation 2:23', '2 Corinthians 2:11', 'Ephesians 6:17', 'James 4:7']
     },
     {
-      id: 'life-sodom', topic: 'life', src: 'qfr-sodom',
-      stem: 'Do Jesus’ words at Matthew 11:24 mean that those whom Jehovah destroyed by fire in Sodom and Gomorrah will be resurrected?',
+      id: 'life-sodom', topic: 'life', src: 'w-sodom-resurrection',
+      stem: 'What do the Scriptures lead us to conclude about the people of Sodom and Gomorrah whom God destroyed?',
       options: [
-        'Yes — Jesus said it would be more endurable for Sodom on Judgment Day, so they will be present there.',
-        'Yes — all who are in Hades will come forth, so the people of Sodom will be resurrected to life.',
-        'No — the people of Sodom were never in Sheol, so there is no hope of a resurrection for them at all.',
-        'Yes — Ezekiel 16:53-55 promises that Sodom and her dependent towns will be restored to their former state.',
-        'No — those words were hyperbole; the evidence indicates that they experienced irreversible destruction.'
+        'None will ever be resurrected, for they were judged and destroyed everlastingly.',
+        'All of them will be resurrected, since Jesus said that Sodom would fare better on Judgment Day.',
+        'They were never in Sheol, so there is no hope of a resurrection for any of them.',
+        'They have already been restored to their former state, as Ezekiel 16:53-55 promises.',
+        'We cannot say for sure that none will rise; some may receive a resurrection of judgment.'
       ],
       answer: 4,
-      why: 'The article says that a recent review suggests that these verses need not be taken as statements about the future for the people of Sodom and Gomorrah. Prior to 1964, the verses were taken to mean that the people of Chorazin, Bethsaida, and Capernaum merited eternal destruction. Watchtower articles in 1964 and 1965 made it clear that all in Hades, or Sheol, will come forth in the resurrection and thereafter be judged according to their deeds (Revelation 20:13), and they reasoned that since Jesus paralleled Tyre and Sidon with Sodom, and people of Sidon went to Sheol (Ezekiel 32:21, 30), the people of Sodom were in Sheol too. A reexamination of Matthew 11:20-24, though, has brought into question whether Jesus was discussing eternal judgment and resurrection. His point was how unresponsive the people in Chorazin, Bethsaida, and Capernaum were; saying that it would be “more endurable” for Tyre, Sidon and Sodom “on Judgment Day” was a form of hyperbole that Jesus need not have intended to be taken literally, any more than other graphic hyperboles that he used (Luke 16:17; 21:33; Mark 10:25). Hence, his saying did not necessarily mean that those people will be present on Judgment Day. Aside from Jesus’ words, Ezekiel 32:21, 30 does tell us that pagan people of ancient Tyre and Sidon are in Sheol, so they are in line for a resurrection; but the mere fact that Jesus paralleled Sidon with Sodom does not establish the future prospects of those whom God destroyed with sulfur and fire. Jude 7 says that Sodom and Gomorrah “are placed before us as a warning example by undergoing the judicial punishment of everlasting fire”; in view of Jude 5 and 6, this would mean a judicial punishment of individuals, so the wicked people of Sodom and Gomorrah were judged and destroyed everlastingly. The Bible uses Sodom and Gomorrah and the Flood as patterns for the destructive end of the present wicked system (Luke 17:26-30; 2 Peter 2:4-9; 3:5-13; 2 Thessalonians 1:6-9), and the goats cut off in the coming war of God will experience “everlasting cutting-off” in “the lake of fire,” which symbolizes permanent annihilation (Matthew 25:31-46; Revelation 19:11-21; Revelation 20:10, 14). Consequently, it is apparent that those whom God executed in those past judgments experienced irreversible destruction (Job 34:10, 12).',
-      scriptures: ['Matthew 11:20-24', 'Jude 7', '2 Peter 2:4-9', '2 Thessalonians 1:6-9', 'Revelation 20:10, 14']
+      why: 'Earlier publications stated that the people of Sodom and Gomorrah have no hope of a future resurrection. Further prayerful study has raised the question whether that can be said with certainty. Lot was a righteous man who lived among them, but we do not know that he preached to all of them. They were certainly wicked, yet did they all know better? The crowd that tried to abuse Lot’s guests ranged “from boy to old man” (Genesis 19:4), and Jehovah told Abraham that there were not even ten righteous men in the city (Genesis 18:32). So they were unrighteous and were justly held accountable, but we cannot say for sure that none of them will rise in the “resurrection of ... the unrighteous” (Acts 24:15). Jesus said that Sodom and Gomorrah would fare better “on Judgment Day” than those who rejected him and his teachings (Matthew 11:23, 24). We might think he was speaking hyperbolically, but that does not seem to be the case, any more than when he spoke of the Ninevites, who repented and will “rise up in the judgment” (Matthew 12:41). The “resurrection of judgment” will include “those who practiced vile things” (John 5:29), so some of the people of Sodom and Gomorrah may be resurrected, and we may have the opportunity to teach them about Jehovah and Jesus. Since Jehovah “does not desire anyone to be destroyed” (2 Peter 3:9), we should not assume that anyone has no hope of a resurrection unless we know that to be the case.',
+      scriptures: ['Genesis 19:4', 'Genesis 18:32', 'Acts 24:15', 'Matthew 11:23, 24', 'Matthew 12:41', 'John 5:29', '2 Peter 3:9']
     },
     {
       id: 'worship-stephen', topic: 'worship', src: 'qfr-stephen',
@@ -3581,6 +3683,398 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The article says that whether Abraham fully appreciated the truthfulness of his statement at Genesis 22:5 at the time, we do not know, but what he said was as if prophetic of what actually took place. Abraham did not doubt that Isaac would be offered up; he fully intended to obey God, and he had full faith in Jehovah and His power. He knew that he and Sarah had been as good as dead in regard to procreative ability, and yet God had brought that ability to life again so that Isaac was born (Romans 4:19-21; Hebrews 11:11, 12). Jehovah had promised that through Abraham a great nation would come and that all the families of the ground would be blessed, and God had said specifically that the seed would be called through Isaac (Genesis 12:1-3; Genesis 21:12). If Isaac were sacrificed, then for the blessing to come through that seed, Jehovah would have to resurrect him. Paul wrote that Abraham “reckoned that God was able to raise him up even from the dead” (Hebrews 11:19). So Abraham expected that if Isaac died, God would in time resurrect him so that he could produce the promised seed, and his words to his attendants reflected that confidence.',
       scriptures: ['Genesis 22:5', 'Genesis 12:1-3', 'Genesis 21:12', 'Romans 4:19-21', 'Hebrews 11:11, 12', 'Hebrews 11:19']
+    },
+    {
+      id: 'kingdom-birth-1925', topic: 'kingdom', src: 'kr-kingdom-light',
+      stem: 'What did the 1925 Watch Tower article “Birth of the Nation” make clear about God’s Kingdom?',
+      options: [
+        'The Kingdom would be fully set up in October 1914, when the harvest of the anointed reached its climax.',
+        'The Kingdom was born in 1914; until then Revelation 12 was read as a war between pagan and papal Rome.',
+        'Christ’s presence began in 1874 and his heavenly rule in 1878, just as the Bible Students had taught.',
+        'The Kingdom was born in 1918, when the war in heaven ended and the anointed were gathered to heaven in glory.',
+        'The Kingdom is still future, because the events expected for 1914 did not take place as foretold.'
+      ],
+      answer: 1,
+      why: 'Long before 1914 the Bible Students had pointed to that year as significant in Bible prophecy, yet they held that Christ’s presence had begun in 1874, that he had started to rule in heaven in 1878, and that the Kingdom would only be fully established in October 1914, when a harvest period running from 1874 would end with the gathering of the anointed to heaven. The 1925 article laid out convincing Scriptural evidence that the Messianic Kingdom had been born in 1914, fulfilling the prophetic picture of God’s heavenly woman giving birth, as recorded in Revelation chapter 12. Until then, that vision had been thought to describe a war between pagan Rome and papal Rome. The article further showed that the persecution and trouble that came upon Jehovah’s people during those war years were clear signs that Satan had been hurled down from heaven (Revelation 12:12). The chapter observes that such premature ideas do not cast doubt on whether Jesus was guiding those faithful ones; they prove willing to be corrected and humbly adjust their views (James 4:6).',
+      scriptures: ['Revelation 12:12', 'James 4:6']
+    },
+    {
+      id: 'kingdom-sheep-goats-1923', topic: 'kingdom', src: 'w-flashes-1',
+      stem: 'In 1923, what did The Watchtower make clear about when Jesus’ parable of the sheep and the goats is fulfilled?',
+      options: [
+        'It is fulfilled during the Millennium, when Jesus Christ judges all the people of the earth.',
+        'It was fulfilled in the first century, when the Jews rejected Jesus and the nations began to be gathered in.',
+        'It has no fulfillment at all, because it is only a general lesson about showing kindness to the poor.',
+        'It is fulfilled in the Lord’s day, whereas the Millennium was the setting previously thought.',
+        'It is fulfilled only after the thousand years end, when Jehovah judges everyone who has ever lived.'
+      ],
+      answer: 3,
+      why: 'Since 1919 in particular, Jehovah’s servants have received more and more flashes of light. At the 1922 Cedar Point convention, the Watch Tower Society’s second president, J. F. Rutherford, emphasized that their chief duty was to publicize the King and his Kingdom. The following year the parable of the sheep and the goats was understood in a new way: its fulfillment was in the Lord’s day then present, rather than in the Millennium to come, as had been assumed. The article reasons that during the Millennium Christ’s brothers would not be ill or in prison, so the treatment Jesus described could not apply then; and the judging at the end of the Millennium will be done by Jehovah, not by Jesus (Matthew 25:31-46).',
+      scriptures: ['Matthew 25:31-46']
+    },
+    {
+      id: 'kingdom-armageddon-1926', topic: 'kingdom', src: 'w-flashes-1',
+      stem: 'In 1926, what did The Watchtower make clear about the war of Armageddon?',
+      options: [
+        'It is a war in which God displays his power, a fact the Bible Students had failed to discern.',
+        'It is a social revolution in which the oppressed masses rise up and overthrow the rulers of this world by force.',
+        'It is a literal battle fought at a place called Megiddo in the land of Israel in Bible times.',
+        'It took place in 1914, when the nations entered their time of distress and the end began.',
+        'It is only a symbolic struggle between good and evil that goes on in the heart of each Christian.'
+      ],
+      answer: 0,
+      why: 'Earlier, the Bible Students had thought of Armageddon as a social revolution. In 1926 The Watchtower presented it differently: a war in which Jehovah makes his power so evident that everyone is left convinced that he is God (Revelation 16:14-16; Revelation 19:17-21). The article lists this among the flashes of light that have followed one another since 1919, along with the emphasis given at the 1922 Cedar Point convention to publicizing the King and his Kingdom.',
+      scriptures: ['Revelation 16:14-16', 'Revelation 19:17-21']
+    },
+    {
+      id: 'worship-christmas-1920s', topic: 'worship', src: 'w-flashes-1',
+      stem: 'Not long after 1926, what led the Bible Students to stop celebrating Christmas?',
+      options: [
+        'The Bible forbids celebrating any day, since the Mosaic Law is still binding on Christians today.',
+        'Christmas had never been celebrated by the Bible Students, so nothing really changed at that time.',
+        'The churches of Christendom had begun to abandon Christmas, and the Bible Students followed their lead in the 1920s.',
+        'A shortage of food made the festive celebration at Brooklyn headquarters impossible to continue.',
+        'It was seen to be pagan in origin, and the Bible shows that shepherds were outdoors when Jesus was born.'
+      ],
+      answer: 4,
+      why: 'Before that change, the Bible Students around the world observed Christmas, and the occasion was marked by special festivities at the Brooklyn headquarters. They came to see that the December 25 celebration was pagan in origin and that apostate Christendom had adopted it to make the conversion of pagans easier. Furthermore, the shepherds who were out in the fields with their flocks at the time of Jesus’ birth (Luke 2:8) would not have been doing so at night in late December, so his birth could not have been in winter; the article says the Scriptures point to about October 1. The visitors who came to see Jesus some two years after his birth were not the “wise men” of tradition but pagan magi. In time the conclusion was drawn that if the most important birth of all could not be celebrated, then no birthday should be; the Bible mentions just two birthday celebrations, those of Pharaoh and of Herod Antipas, and each one was accompanied by an execution (Genesis 40:20-22; Mark 6:21-28).',
+      scriptures: ['Luke 2:8', 'Genesis 40:20-22', 'Mark 6:21-28']
+    },
+    {
+      id: 'org-name-1931', topic: 'org', src: 'w-flashes-1',
+      stem: 'Why did the Bible Students adopt the name “Jehovah’s Witnesses” in 1931?',
+      options: [
+        'A court case forced them to register a new name for their legal corporation in New York.',
+        'The name was chosen by a vote of the members at a convention in Cedar Point, Ohio, in 1922.',
+        'Their old name did them injustice, and Isaiah 43:10 supplied a Scriptural name.',
+        'They wanted to be known as a denomination separate from other Bible students.',
+        'The name was given to them by the churches of Christendom in mockery of their preaching work.'
+      ],
+      answer: 2,
+      why: 'The Bible Students would not accept the nicknames others gave them — Russellites, Millennial Dawnists, “no hellers” — but they came to realize that the name they had chosen for themselves, International Bible Students, did not fit: they were more than students of the Bible, and many others studied the Bible without sharing their faith or hope. The Watch Tower had for years been giving prominence to the name Jehovah, so in 1931 it was appropriate for them to take the name found at Isaiah 43:10, where Jehovah says, “You are my witnesses,” and speaks of them as his servant whom he has chosen. The next verse, Isaiah 43:12, repeats that they are Jehovah’s witnesses.',
+      scriptures: ['Isaiah 43:10', 'Isaiah 43:12']
+    },
+    {
+      id: 'kingdom-restoration-1932', topic: 'kingdom', src: 'w-flashes-1',
+      stem: 'In 1932, what was clarified about the restoration prophecies of Isaiah, Jeremiah and Ezekiel?',
+      options: [
+        'They apply to the fleshly Jews who were returning to Palestine in unbelief at that time.',
+        'They were fulfilled completely when the Jews returned from Babylon in 537 B.C.E. under Zerubbabel and Joshua.',
+        'They apply only to the future Paradise, so they have no fulfillment in the present day at all.',
+        'They describe the restoration of the land of Israel after the war of Armageddon has ended.',
+        'They apply to spiritual Israel’s restoration from 1919; the natural Jews’ return was a minor fulfillment.'
+      ],
+      answer: 4,
+      why: 'The second volume of Vindication, issued in 1932, explained that the promises of restoration recorded by Isaiah, Jeremiah, Ezekiel and other prophets were not about the natural Jews who were then going back to Palestine in unbelief and with political aims, as had previously been assumed. Those prophecies had a smaller fulfillment when the Jews returned from Babylonian captivity in 537 B.C.E.; their major fulfillment is the deliverance and restoration of spiritual Israel that began in 1919, with the spiritual prosperity God’s servants enjoy today. Spiritual Israel is the Christian congregation, “the Israel of God” (Galatians 6:16).',
+      scriptures: ['Galatians 6:16']
+    },
+    {
+      id: 'kingdom-great-crowd-1935', topic: 'kingdom', src: 'w-great-crowd-origin',
+      stem: 'How was the understanding of the great crowd of Revelation 7:9 corrected in 1935?',
+      options: [
+        'It is a secondary heavenly class of Christians who were not fully faithful to their calling.',
+        'It is an earthly class, and the idea of a secondary heavenly class of the less faithful was wrong.',
+        'It is the same group as the 144,000, viewed from a different angle in the vision that the apostle John saw.',
+        'It is a group that will be gathered only after the great tribulation has come to its end.',
+        'It consists of the ancient worthies, such as Abraham and Moses, who will rule over mankind.'
+      ],
+      answer: 1,
+      why: 'For a while, the great multitude, or great crowd, was thought to be a class separate from the other sheep (John 10:16) and from the sheep of Jesus’ parable. Because Revelation 7:9 says they are “standing before the throne,” it was assumed that they would be in heaven — not on thrones ruling with Christ, but in a secondary position in front of the throne. They were regarded as less faithful Christians who lacked the spirit of true self-sacrifice. That view was corrected in 1935. Looking at Revelation 7:9 in the light of texts such as Matthew 25:31, 32 made it plain that people here on earth can be “before the throne.” And God does not have two standards of faithfulness: all who have his approval must keep integrity, so there is no such thing as being only partly faithful.',
+      scriptures: ['Revelation 7:9', 'John 10:16', 'Matthew 25:31, 32']
+    },
+    {
+      id: 'jesus-cross-1936', topic: 'jesus', src: 'w-flashes-1',
+      stem: 'For decades the Bible Students used the cross as a symbol. What changed in 1936?',
+      options: [
+        'The cross-and-crown pin was dropped, but the cross was kept on the cover of the magazine.',
+        'The Greek word stauros was shown to mean a two-beamed cross, confirming the traditional view.',
+        'The use of the cross was left to each Bible Student’s conscience, with no official change at all.',
+        'The book Riches showed that Jesus died on an upright stake, or pole, instead of a cross.',
+        'The cross was retained, but only as a symbol of the Christian’s suffering.'
+      ],
+      answer: 3,
+      why: 'For a long time the Bible Students treated the cross as a Christian symbol: they wore a “cross-and-crown” pin, and the emblem appeared on the cover of the Watch Tower for decades. Since the King James Version has Jesus telling his followers to take up their “cross” (Matthew 16:24), many concluded that he had been executed on one, as reflected in the account at Matthew 27:32. The book Riches, published by the Society in 1936, explained that Jesus was put to death on an upright pole, or stake, rather than on a cross. The Greek word rendered “cross” in the King James Version primarily denotes an upright pale or stake, according to a reference work quoted in the article; it is different from the ecclesiastical cross with two beams, which came from ancient Chaldea and was the symbol of the god Tammuz. The article concludes that the instrument on which Jesus was impaled should not be idolized but viewed with revulsion.',
+      scriptures: ['Matthew 16:24', 'Matthew 27:32']
+    },
+    {
+      id: 'bible-pyramid-1928', topic: 'bible', src: 'w-watchman',
+      stem: 'After The Watchtower of November 15 and December 1, 1928, how was Isaiah 19:19, 20 understood?',
+      options: [
+        'The altar and the pillar have a spiritual meaning, and “Egypt” pictures Satan’s world.',
+        'The Great Pyramid is the pillar, and its passages mark the time of the end.',
+        'The literal altar and pillar will be rebuilt in Egypt during the Thousand Year Reign of Christ.',
+        'The prophecy was fulfilled when the Jews returned from Babylon to rebuild Jerusalem in 537 B.C.E.',
+        'The altar pictures the temple in Jerusalem, and the pillar pictures the nation of Israel.'
+      ],
+      answer: 0,
+      why: 'C. T. Russell’s 1886 book, later called The Divine Plan of the Ages, included a chart that linked the ages of mankind with the Great Pyramid of Egypt, and the pyramid was thought to be the pillar of Isaiah 19:19, 20. For instance, the length of certain passages in the pyramid was said to show when the “great tribulation” of Matthew 24:21, as then understood, would begin, and some Bible Students measured its features to work out matters such as the day they would go to heaven. This “Bible in Stone” was valued for decades, until the Watchtower of November 15 and December 1, 1928, explained that Jehovah does not need a stone monument built by pagan pharaohs, with demonic signs of astrology, to confirm the Bible’s witness. Isaiah’s prophecy was seen to have a spiritual application: as at Revelation 11:8, “Egypt” stands for Satan’s world; the “altar to Jehovah” recalls the acceptable sacrifices of anointed Christians who live as temporary residents in the world (Romans 12:1); and the pillar at Egypt’s boundary points to the congregation of anointed Christians, which is “a pillar and support of the truth” (1 Timothy 3:15).',
+      scriptures: ['Isaiah 19:19, 20', 'Matthew 24:21', 'Revelation 11:8', 'Romans 12:1', '1 Timothy 3:15']
+    },
+    {
+      id: 'living-superior-1962', topic: 'living', src: 'w-flashes-2',
+      stem: 'What did The Watchtower clarify in 1962 about “the superior authorities” of Romans 13:1?',
+      options: [
+        'They are Jehovah God and Jesus Christ, so Christians owe no obedience to any human government.',
+        'They are the secular powers, and Christians must obey them absolutely, even in time of war.',
+        'They are the secular powers, and Christians obey them only as long as God’s law allows.',
+        'They are the congregation elders, who must be obeyed in everything they decide for the flock.',
+        'They are the angels who carry out Jehovah’s judgments on the nations of the world.'
+      ],
+      answer: 2,
+      why: 'The early Bible Students took “the higher powers” of Romans 13:1 to mean the civil authorities. They thought a Christian conscripted in wartime was obliged to wear a uniform, carry a weapon and go to the front, and that, because he could not kill a fellow human, he might have to shoot into the air. In reaction to that view, The Watch Tower of June 1 and 15, 1929, applied the expression to Jehovah God and Jesus Christ. It was chiefly that position which was set right in 1962. The Watchtower of November 15 and December 1, 1962, explained the matter by pointing to Jesus’ words at Matthew 22:21, “Pay back Caesar’s things to Caesar, but God’s things to God,” and to the apostles’ statement at Acts 5:29, “We must obey God as ruler rather than men.” So the superior authorities are the secular powers, but a Christian’s subjection to them is relative rather than absolute: he obeys them only as far as this does not mean going against God’s law.',
+      scriptures: ['Romans 13:1', 'Matthew 22:21', 'Acts 5:29']
+    },
+    {
+      id: 'kingdom-babylon-1963', topic: 'kingdom', src: 'kr-kingdom-light',
+      stem: 'What did The Watchtower make clear in 1963 about the scope of “Babylon the Great”?',
+      options: [
+        'It is Christendom alone, the churches that claim to be Christian but teach false doctrine.',
+        'It is the political powers of the world, including the United Nations and its member states.',
+        'It is the commercial system of big business that exploits the peoples of the earth.',
+        'It is ancient Babylon rebuilt in the land of Shinar during the last days of this system.',
+        'It is the whole world empire of false religion, which is broader than Christendom alone.'
+      ],
+      answer: 4,
+      why: 'The chapter notes that the faithful slave’s spiritual food has consistently called attention to the corruption of big business and warned God’s people against its materialism, and that the publications have kept attention on the religious part of Satan’s organization. In 1963 The Watchtower made clear that “Babylon the Great” stands for more than Christendom: it is the entire world empire of false religion. The call to get out of her therefore reaches people in every land and culture, not only those in the churches of Christendom, and it has helped God’s people everywhere to cleanse themselves of false religious practices (Revelation 18:2, 4).',
+      scriptures: ['Revelation 18:2, 4']
+    },
+    {
+      id: 'living-tobacco-1973', topic: 'living', src: 'kr-moral-refinements',
+      stem: 'How did the congregation’s handling of tobacco use change in 1973?',
+      options: [
+        'Tobacco use was still allowed in the congregation, though it barred one from Bethel service and the pioneer work.',
+        'Using tobacco now barred a Witness from good standing, and those who refused to stop were removed.',
+        'Tobacco use became a matter of personal conscience, with no congregation action of any kind.',
+        'Only those who smoked in public were to be disciplined, while private use was overlooked.',
+        'Tobacco users were required to move to a different congregation until they had stopped the habit.'
+      ],
+      answer: 1,
+      why: 'Even before the last days began, Christ’s servants viewed tobacco unfavorably. In the Watch Tower of August 1, 1895, Brother Russell commented on 2 Corinthians 7:1 that he could not see how using tobacco in any form would bring glory to God or profit to a Christian. In 1935 The Watchtower spoke of tobacco in very strong terms and made clear that anyone who chewed or smoked it could not stay in the Bethel family or represent the organization as a pioneer or in the traveling ministry. The Watchtower of June 1, 1973, went further: a Witness who kept up this harmful and defiling habit could no longer remain in good standing in the congregation, and those who refused to stop were to be disfellowshipped, as removal from the congregation was then called.',
+      scriptures: ['2 Corinthians 7:1']
+    },
+    {
+      id: 'living-blood-fractions', topic: 'living', src: 'qfr-blood-fractions',
+      stem: 'According to the June 15, 2000 Questions From Readers, how do Jehovah’s Witnesses view blood fractions?',
+      options: [
+        'Every fraction derived from blood is prohibited, so no Christian may accept any of them.',
+        'Fractions are approved for all Witnesses, since they are no longer really blood in any sense.',
+        'The elders of the congregation decide which fractions each member is permitted to accept.',
+        'Fractions may be accepted only in life-threatening emergencies, and never for chronic conditions at all.',
+        'The Bible is silent on details, so each Christian must make his own conscientious decision before God.'
+      ],
+      answer: 4,
+      why: 'The article begins by stating that Jehovah’s Witnesses do not accept blood, and that new questions have come up because blood can now be separated into four primary components — red cells, white cells, platelets and plasma — and into fractions taken from those components. When transfusions of whole blood became widespread after World War II, Witnesses saw that this was contrary to God’s law. Most transfusions today use one of the primary components rather than whole blood, and Witnesses hold that taking whole blood or any of those four primary components violates God’s law. On the matter of fractions the Bible gives no details; each Christian has to make his own conscientious decision before God. Some decline anything derived from blood, including fractions, because God’s law to Israel required that blood taken from a creature be poured out on the ground (Deuteronomy 12:22-24); their sincere, conscientious stand is to be respected. Others refuse whole blood and the primary components but may allow a doctor to treat them with a fraction extracted from those components. Either way, the matter is serious and each Christian must decide conscientiously, after careful and prayerful meditation (Acts 15:28, 29).',
+      scriptures: ['Deuteronomy 12:22-24', 'Acts 15:28, 29']
+    },
+    {
+      id: 'jesus-ransom-2011', topic: 'jesus', src: 'w-ransom-correspondence',
+      stem: 'What did the June 15, 2011 study article clarify about the “corresponding ransom”?',
+      options: [
+        'Only Jesus’ perfect life corresponded to Adam’s; his life alone made up the ransom for all mankind.',
+        'Jesus’ life plus the lives of all his potential perfect descendants together made up the ransom for mankind.',
+        'The ransom consisted of Jesus’ blood alone, without reference to his perfect human life at all.',
+        'The ransom was paid to Satan, who had the right to hold the human family in bondage to sin and death.',
+        'The ransom included the lives of the angels who supported Jesus during his earthly ministry.'
+      ],
+      answer: 0,
+      why: 'Paul describes Jesus’ sacrifice as “a corresponding ransom” (1 Timothy 2:6). Since Adam’s sin brought imperfection and death to billions of his descendants, and Jesus as a perfect man could have become the father of billions of perfect children, it used to be reasoned that the ransom consisted of Jesus’ life together with the lives of all those potential descendants — a sacrifice matching Adam and his imperfect offspring. The article points out that the Bible says nothing about any potential children of Jesus forming part of the ransom. Romans 5:15-19 attributes the release to the death of one man: the correspondence is between Jesus’ perfect life and Adam’s, and the focus should be on Jesus Christ alone. His “one act of justification,” his course of obedience that went as far as death, made it possible for people of all kinds to receive the free gift of life (2 Corinthians 5:14, 15).',
+      scriptures: ['1 Timothy 2:6', 'Romans 5:15-19', '2 Corinthians 5:14, 15']
+    },
+    {
+      id: 'org-slave-2013', topic: 'org', src: 'w-faithful-slave',
+      stem: 'What did the July 15, 2013 study article clarify about the faithful and discreet slave?',
+      options: [
+        'It is all anointed Christians on earth as a group, appointed at Pentecost 33 C.E. to feed the flock.',
+        'It is the Governing Body alone, acting as a board of directors with a president at its head.',
+        'It is every Christian who shares in the preaching work, whether anointed or of the other sheep.',
+        'It is a small group of anointed brothers at headquarters who prepare and dispense spiritual food.',
+        'It is a single individual who serves as the president of the Watch Tower Bible and Tract Society.'
+      ],
+      answer: 3,
+      why: 'Earlier publications said that Jesus appointed the faithful slave over his domestics at Pentecost 33 C.E.; that the slave stands for all anointed Christians on earth as a group at any one time since then; that the domestics are those same anointed ones viewed as individuals; and that in 1919 the slave was appointed “over all his belongings.” The 2013 article explained that the illustration is fulfilled only in the time of the end, after 1914, because it belongs to Jesus’ prophecy about the sign of his presence. The slave consists of a small group of anointed brothers who are directly involved in preparing and dispensing spiritual food during Christ’s presence. They have served together at headquarters throughout the last days, and in recent decades the slave has been closely identified with the Governing Body; the singular word “slave” shows that it is composite, and the Governing Body makes its decisions collectively. After Jesus and his Father inspected the spiritual temple from 1914 to early 1919 (Malachi 3:1-4), Jesus in 1919 chose capable anointed brothers from among the faithful Bible Students and appointed them over his domestics. The domestics are those who are fed: at first all anointed ones, and later the great crowd of other sheep as well (John 10:16); Governing Body members, as individuals, are domestics too. The second appointment, over all the Master’s belongings, comes when Jesus arrives for judgment during the great tribulation (Matthew 24:45-47), and the slave receives no greater heavenly reward than the rest of the 144,000 (Luke 22:28-30).',
+      scriptures: ['Malachi 3:1-4', 'John 10:16', 'Matthew 24:45-47', 'Luke 22:28-30']
+    },
+    {
+      id: 'kingdom-tribulation-2013', topic: 'kingdom', src: 'w-great-tribulation',
+      stem: 'How was the timing of the great tribulation clarified in the July 15, 2013 study article?',
+      options: [
+        'It began in 1914 with World War I and was cut short in 1918, with Armageddon still to come.',
+        'It begins when the United Nations attacks false religion; 1914 was the start of the pangs of distress.',
+        'It began in 66 C.E. when the Roman army attacked Jerusalem and will never be repeated again in our day.',
+        'It will begin with a war among the nations, followed later by the destruction of false religion.',
+        'It is a long period that started at Pentecost 33 C.E. and will end at the battle of Armageddon.'
+      ],
+      answer: 1,
+      why: 'For a number of years the great tribulation was thought to have begun in 1914 with World War I, with Jehovah cutting the days short in 1918 when the war ended so that the remnant could preach to all nations. It was thought to have three phases: a beginning (1914-1918), an interruption (from 1918 onward) and a conclusion at Armageddon. Further study of Jesus’ prophecy showed that part of it has two fulfillments, one in Judea in the first century and a worldwide one in our day. The events that began in 1914 are therefore not the start of the great tribulation but the “beginning of pangs of distress” (Matthew 24:8), corresponding to what happened in Jerusalem and Judea from 33 C.E. to 66 C.E. The great tribulation will begin, not with a war among nations, but with an attack on false religion: the disgusting thing will “stand in a holy place” when the United Nations attacks Christendom and the rest of Babylon the Great (Matthew 24:15, 16; Revelation 17:16-18). Jehovah will cut that attack short so that true religion is not destroyed along with the false, and Armageddon will be the climax of the great tribulation (Matthew 24:21, 22).',
+      scriptures: ['Matthew 24:8', 'Matthew 24:15, 16', 'Revelation 17:16-18', 'Matthew 24:21, 22']
+    },
+    {
+      id: 'kingdom-christendom-2018', topic: 'kingdom', src: 'rr-christendom-jerusalem',
+      stem: 'Why do the publications no longer call Christendom the antitypical Jerusalem?',
+      options: [
+        'The type-and-antitype method of interpreting Bible prophecy has been abandoned altogether in recent years.',
+        'Jerusalem was never a centre of pure worship, so it cannot be a picture of anything else.',
+        'The word “Christendom” is too modern to be used in connection with Bible prophecy.',
+        'The antitype of Jerusalem is now understood to be the congregation of anointed Christians.',
+        'Scripturally unsupported: Christendom has always taught false doctrine and has lacked God’s favor.'
+      ],
+      answer: 4,
+      why: 'Earlier literature called Christendom the antitype of apostate Jerusalem, and conditions in unfaithful Jerusalem — idolatry and widespread corruption — do remind us of Christendom. In recent years, though, the publications have avoided the type-antitype approach to prophecy unless the Bible gives a clear basis for it. Jerusalem was once a centre of pure worship before its inhabitants became apostate; Christendom has never practiced pure worship, having taught false doctrine from its beginning in the fourth century C.E. Moreover, after the Babylonians destroyed Jerusalem (2 Chronicles 36:17-20), Jehovah restored the city to his favor and it again became the centre of true worship. Christendom has never had God’s favor, and when it is destroyed during the great tribulation (Matthew 24:21), it will never rise again. So we may say that this or that prophecy fulfilled on unfaithful Jerusalem reminds us of what we see in Christendom, but there appears to be no Scriptural basis for calling Christendom the antitypical Jerusalem.',
+      scriptures: ['2 Chronicles 36:17-20', 'Matthew 24:21']
+    },
+    {
+      id: 'kingdom-north-2020', topic: 'kingdom', src: 'w-king-north',
+      stem: 'Why did the 2020 study articles stop listing Emperor Aurelian and Queen Zenobia as kings of Daniel 11?',
+      options: [
+        'Daniel 11 names only rulers who directly influenced God’s people, and no such group existed then.',
+        'Their reigns were too short to match the time periods that the prophecy of Daniel chapter 11 describes.',
+        'They ruled west of the land of Israel, not north or south of it, as the prophecy requires.',
+        'They were friendly to the Jews, so they could not have been enemies of God’s people at all.',
+        'The book of Daniel was written after their time, so it could not have referred to them.'
+      ],
+      answer: 0,
+      why: 'To understand Daniel chapter 11, the article says, we must remember that it names only rulers and governments that directly influenced God’s people. The angel told Daniel that he had come to explain what would befall “your people” in the final part of the days (Daniel 10:14). Three factors stayed constant: the kings dealt with God’s people in a significant way; their treatment of God’s people showed that they hated Jehovah; and the two kings struggled for power with each other. During the second century C.E. the true Christian congregation began to be overrun by false Christians, and from then until the late 19th century there was no organized group of God’s servants on earth (Matthew 13:36-43). The prophecy could not apply to rulers who held power between the second century and the second half of the 19th century, because there was no organized group of God’s people for them to attack. For that reason it is no longer considered appropriate to list Roman Emperor Aurelian (270-275 C.E.) as a king of the north or Queen Zenobia (267-272 C.E.) as a king of the south; this updates chapters 13 and 14 of the book Pay Attention to Daniel’s Prophecy! The kings would reappear in the late 19th century: God’s people began to organize from 1870 onward, and the king of the north reappeared in 1871 with the establishment of the German Empire.',
+      scriptures: ['Daniel 10:14', 'Matthew 13:36-43']
+    },
+    {
+      id: 'org-removed-help-2024', topic: 'org', src: 'w-removed-help',
+      stem: 'What did the August 2024 study article say about helping those who have been removed from the congregation?',
+      options: [
+        'They are still called disfellowshipped, and no Witness may greet them or invite them to a congregation meeting.',
+        'They are reinstated automatically after a few months if they have stopped the wrong conduct.',
+        'The congregation no longer announces their removal, in order not to humiliate them before others.',
+        'Elders visit them and appeal for them to return; greeting one at a meeting is a matter of conscience.',
+        'They may continue to socialize with congregation members as long as they attend the meetings.'
+      ],
+      answer: 3,
+      why: 'The article takes its direction from Paul’s words at 1 Corinthians 5:13, “Remove the wicked person from among yourselves.” When an unrepentant wrongdoer is removed, an announcement is made — not to humiliate him, but so that the congregation can “stop keeping company” with him, “not even eating with” him (1 Corinthians 5:9-11). A footnote says that such ones will no longer be referred to as disfellowshipped; in harmony with Paul’s words, they are now spoken of as removed from the congregation. We do not socialize with a removed person, but we should view him as a lost sheep, not a lost cause. When the elders inform him that he will be removed, they explain what steps he can take to return, and in most cases they tell him that they would like to meet him again after a few months to see whether he has had a change of heart; even if he has not, they will make periodic efforts to contact him. Elders also try to locate and visit people who were removed in the past, offer to pray with them and warmly appeal for them to return; if a person who has been away for many years wants to return, they might arrange for someone to conduct a Bible study with him even before he is reinstated, and when a sinner repents and abandons his wrong course, he can be reinstated without delay (2 Corinthians 2:6-8). In the past, we would not greet a removed person; now each Christian uses his Bible-trained conscience in deciding whether to invite him to a meeting or to greet and welcome him there, though without an extended conversation or socializing. If a person is actively promoting apostate teachings or other wrongdoing, the elders would not arrange to visit him, and we would neither greet him nor invite him to a meeting (2 John 9-11).',
+      scriptures: ['1 Corinthians 5:13', '1 Corinthians 5:9-11', '2 Corinthians 2:6-8', '2 John 9-11']
+    },
+    {
+      id: 'living-education-2026', topic: 'living', src: 'w-additional-education',
+      stem: 'What does the May 2026 study article say about deciding whether to obtain additional education?',
+      options: [
+        'Higher education is still discouraged for all Christians, since its dangers have not changed at all since 2005.',
+        'It is a personal matter; each Christian weighs Bible principles and decides for himself before God.',
+        'The elders must approve any course of study before a Christian may enrol in it.',
+        'Only young people who plan to pioneer may pursue additional education after finishing school.',
+        'Additional education is required for all Christians so that they can support the preaching work.'
+      ],
+      answer: 1,
+      why: 'The article recalls that in the past the publications discouraged certain kinds of additional education; for example, “Parents—What Future Do You Want for Your Children?” in the October 1, 2005, Watchtower commented on the dangers of higher education. Those dangers still exist, but whether to obtain additional education is now presented as a personal matter. Each Christian — or, for young children, each family head — should prayerfully consider Bible principles and the particular circumstances of the educational program before deciding, and no Christian, elders included, should judge a fellow Christian’s personal decision (James 4:12). Since each person must “carry his own load of responsibility” (Galatians 6:5), each adult Christian makes his or her own decision, while parents are responsible for decisions about a young child’s education. Education is to be viewed as a means of supporting oneself while giving priority to serving Jehovah wholeheartedly (Matthew 6:33).',
+      scriptures: ['James 4:12', 'Galatians 6:5', 'Matthew 6:33']
+    },
+    {
+      id: 'god-trinity-1882', topic: 'god', src: 'w-insight-given',
+      stem: 'What did the Watch Tower state about the Trinity in 1882?',
+      options: [
+        'The Father, the Son and the holy spirit are three persons in one God, just as the creeds say.',
+        'The Trinity is not mentioned in the Bible, but it is a helpful way to describe the one God.',
+        'The Son and the Father are the same person, so the Trinity is true in a sense.',
+        'The Bible does not say whether the Trinity is true, so the matter was left open for study.',
+        'The teaching of three Gods in one person, or one God in three persons, is unscriptural.'
+      ],
+      answer: 4,
+      why: 'Christendom has long treated those who do not confess the Trinity as heretics. Jehovah’s servants, however, have held that the Holy Scriptures, not the creeds and traditions of uninspired men, are the standard for determining truth. On that basis, in 1882 the dedicated Bible students stated plainly in the Watch Tower that they believed in Jehovah God, Jesus and the holy spirit but rejected as totally unscriptural the teaching that these are three Gods in one person, or one God in three persons. They had looked beneath the surface and found the roots of Trinitarian belief in non-Christian religions. They also saw that where certain Bible texts appeared to support the Trinity, this was due to the translators’ bias rather than to the oldest original-language manuscripts. The teaching that claims to honor Jesus actually contradicts his words and dishonors Jehovah: the Son said he could do nothing on his own initiative (John 5:19), that the Father is greater than he is (John 14:28), and that he was ascending to his Father and their God (John 20:17).',
+      scriptures: ['John 5:19', 'John 14:28', 'John 20:17']
+    },
+    {
+      id: 'life-soul-origin-1894', topic: 'life', src: 'w-insight-given',
+      stem: 'In 1894, what did the Watch Tower say about the origin of the teaching that human souls are immortal?',
+      options: [
+        'It is the essence of heathen religion, and its first teacher was Satan, as the Bible shows.',
+        'It was first taught by the Greek philosophers Socrates and Plato, who made a philosophy out of it.',
+        'It was taught by the ancient Egyptians and was later adopted by the nation of Israel.',
+        'It originated with the apostles and was later corrupted by the churches of Christendom.',
+        'It came from the Jews of the first century, who added it to the Law of Moses.'
+      ],
+      answer: 0,
+      why: 'More than a century ago, the faithful and discreet slave came to see that the soul is not an intelligent, detachable spirit living inside a human but is the person himself. In 1880 the Watch Tower examined the original-language words rendered Sheol and Hades and concluded that they mean the grave; it also showed that those consigned to Gehenna are destroyed, not tormented. In 1894 the magazine asked where the popular notion that all humans possess immortality came from. Its answer was that the doctrine is not taught by God’s inspired witnesses but is the very essence of all heathen religions. Socrates and Plato were not its first teachers; they refined it and turned it into a philosophy, making it more attractive to the educated class. The earliest record of the false teaching is in the Bible itself, and its teacher was Satan. He led Eve to believe that she would not die at all (Genesis 3:1-5), and later he originated the teaching that humans have an immortal soul that survives the death of the body.',
+      scriptures: ['Genesis 3:1-5']
+    },
+    {
+      id: 'god-vindication', topic: 'god', src: 'w-flashes-2',
+      stem: 'For a long time Witnesses spoke of “the vindication of Jehovah’s name.” Why is that expression no longer used?',
+      options: [
+        'The word “vindication” is not found in the Bible, so it was dropped from the vocabulary of the Witnesses.',
+        'Jehovah’s name needs no vindication because it has already been sanctified by his faithful people.',
+        'The name Jehovah is too sacred to be used in connection with any legal argument or court case.',
+        'Jehovah’s sovereignty is what is vindicated, while his name is sanctified, as Jesus taught us to pray.',
+        'The emphasis has shifted to the ransom, which is the central theme of the Bible’s message.'
+      ],
+      answer: 3,
+      why: 'For a long time Witnesses spoke of the vindication of Jehovah’s name. The article asks whether Satan or any of his agents ever called the name into question, as if Jehovah had no right to it, and answers no. What was challenged was Jehovah’s right to rule, so the publications no longer speak of his name as being vindicated; they speak of his sovereignty as being vindicated and of his name as being sanctified. This agrees with the petition Jesus taught us to pray, “Let your name be sanctified” (Matthew 6:9). The prophets often tell of Jehovah sanctifying his name, which the Israelites did not challenge but profaned (Ezekiel 36:23). The 1971 book “The Nations Shall Know That I Am Jehovah”—How? drew this distinction, and the 1973 and 1975 books followed the same pattern.',
+      scriptures: ['Matthew 6:9', 'Ezekiel 36:23']
+    },
+    {
+      id: 'kingdom-four-classes-1917', topic: 'kingdom', src: 'kr-kingdom-light',
+      stem: 'What did the 1917 book The Finished Mystery say about the four groups of people and their hopes?',
+      options: [
+        'There are two degrees of heavenly salvation and two degrees of earthly salvation, making four groups.',
+        'There is one heavenly class of 144,000 rulers and one earthly class of the great crowd, making two groups.',
+        'There are three groups: the 144,000, the great crowd, and the world of mankind in general.',
+        'There are four earthly groups, each one ruling over the group below it during the Millennium.',
+        'There is one group only, since all faithful people will go to heaven to rule with Jesus Christ.'
+      ],
+      answer: 0,
+      why: 'The 1917 book claimed that there were two levels of heavenly salvation and two levels of earthly salvation. First, there were the 144,000, who would rule with Christ. Second, there was the great multitude, thought to be nominal Christians still in the churches of Christendom who had a measure of faith but not enough to take a firm stand of integrity; they would be given lesser positions in heaven. As to the earth, it was thought that a third group, the “ancient worthies” — such faithful ones as Abraham and Moses — would have positions of authority over the fourth group, the world of mankind. The chapter notes that before it was Christ’s time to reveal the identity of the great crowd, much that was said on the subject veered wide of the clear truths known today. Holy spirit guided Christ’s followers progressively: in 1923 The Watch Tower drew attention to a group with no heavenly aspirations who would live on earth under Christ’s reign; in 1932 it discussed Jonadab, who attached himself to God’s anointed Israelite King Jehu to support him in the war against false worship (2 Kings 10:15-17), and applied this to a class that Jehovah would take through the Armageddon trouble to live on the earth; and in 1935 the great multitude was identified as an earthly class, the same as the sheep in Jesus’ parable (Matthew 25:33-40).',
+      scriptures: ['2 Kings 10:15-17', 'Matthew 25:33-40']
+    },
+    {
+      id: 'life-first-resurrection', topic: 'life', src: 'w-first-resurrection',
+      stem: 'According to the January 1, 2007 study article, when does “the first resurrection” of anointed Christians take place?',
+      options: [
+        'It began in 1914 and was completed when the last of the 144,000 were gathered to heaven in 1935.',
+        'It takes place all at once at the battle of Armageddon, when Christ comes to judge the nations.',
+        'It began early in Christ’s presence and has continued progressively since then, over a period of time.',
+        'It began at Pentecost 33 C.E. and has continued through the centuries whenever an anointed Christian dies.',
+        'It will not begin until the Thousand Year Reign of Christ starts, together with the earthly resurrection.'
+      ],
+      answer: 2,
+      why: 'The article presents strong evidence that the first resurrection is now under way. Anointed members of “the Israel of God” must join the Lord Jesus Christ in heavenly glory (Galatians 6:16; 1 Thessalonians 4:17). Revelation chapter 12 shows that the war in heaven began in 1914, and none of Christ’s anointed followers are said to be with Jesus in that heavenly war; but Revelation 17:14 says that “those called and chosen and faithful” will be with the Lamb when he conquers the nations after the destruction of Babylon the Great. Reasonably, then, anointed ones who die before Armageddon are resurrected sometime between 1914 and Armageddon. One of the 24 elders reveals the identity of the great crowd to John (Revelation 7:9-15); since the correct identity of the great crowd was made known to God’s anointed servants in 1935, that resurrected elder would have had to be in heaven by 1935 at the latest, indicating that the first resurrection began between 1914 and 1935. The spring of 1918 is a possible time, since Jesus was enthroned in the fall of 1914 and was resurrected three and a half years after his anointing. Paul wrote that “those who are dead in union with Christ will rise first” and that the living “who survive to the presence of the Lord” would not precede those who fell asleep in death (1 Thessalonians 4:15-17). So the first resurrection began early in Christ’s presence and continues “during his presence” (1 Corinthians 15:23); rather than occurring all at once, it takes place over a period of time. The white robes of Revelation 6:9-11 are given to the individuals whose blood was shed, showing that members of the 144,000 who died were raised to heavenly life.',
+      scriptures: ['Galatians 6:16', '1 Thessalonians 4:15-17', 'Revelation 7:9-15', '1 Corinthians 15:23', 'Revelation 6:9-11']
+    },
+    {
+      id: 'kingdom-tribulation-status-2024', topic: 'kingdom', src: 'w-future-judgments',
+      stem: 'What did the May 2024 study article clarify about those who have not yet taken a stand for Jehovah when the great tribulation begins?',
+      options: [
+        'Once the great tribulation begins, the door is shut, so no unbeliever can ever take a stand for Jehovah and survive.',
+        'The Flood is a prophetic type, so Noah’s ark shows exactly how God will judge people at that time.',
+        'The Flood is not a prophetic type, and some may still have a change of heart and support Christ’s brothers.',
+        'All who have not yet heard the good news will be resurrected, no matter how they later react.',
+        'Only those who were already baptized before the great tribulation will be judged as sheep.'
+      ],
+      answer: 2,
+      why: 'In the past, the publications said that once the great tribulation begins, no unbelievers will be able to take their stand for Jehovah and survive Armageddon. That conclusion rested on viewing the Flood account as a prophetic type: just as Jehovah shut the door of the ark before the Flood, he would “shut the door” on Satan’s system at the beginning of the great tribulation, preventing any more people from being saved (Matthew 24:37-39). The article says the answer is no — there is no direct Scriptural support for treating the Flood as a prophetic type. Jesus compared “the days of Noah” to the time of his presence, but he did not imply that each person and each event had a corresponding antitype, or that the closing of the ark door had prophetic significance. What we do know is that at Armageddon people will be dealt with on the basis of how they have treated Christ’s brothers (Matthew 25:40), and that some of those brothers will still be on earth after the great tribulation starts and will not be taken to heaven until shortly before Armageddon; as long as they are on earth, honesthearted individuals may have the opportunity to support them and the work they are doing (Matthew 25:31, 32). Even after the great tribulation starts, some who see the destruction of Babylon the Great may recall that Jehovah’s Witnesses had long spoken of it and have a change of heart (Revelation 17:5), like the “vast mixed company” that joined Israel in the Exodus (Exodus 12:38). A person’s eternal future does not depend on when he happens to die or where he happens to live; Jehovah, the perfect Judge, will do what is right (Genesis 18:25). We do not know how Jehovah will deal with those who never had a chance to hear the good news, and we do not know whether some who die during the great tribulation from natural causes, accidents, or at the hands of other humans will be among the unrighteous who are resurrected; outright opposers whom Jehovah and his forces destroy at Armageddon will not be (2 Thessalonians 1:6-10).',
+      scriptures: ['Matthew 24:37-39', 'Matthew 25:40', 'Matthew 25:31, 32', 'Revelation 17:5', 'Exodus 12:38', 'Genesis 18:25', '2 Thessalonians 1:6-10']
+    },
+    {
+      id: 'kingdom-taken-along-2024', topic: 'kingdom', src: 'w-heeding-warnings',
+      stem: 'How does the September 2024 study article apply Jesus’ words that one will be “taken along” and the other “abandoned”?',
+      options: [
+        'The one taken along is saved, and the other is abandoned to destruction when the world ends.',
+        'Both expressions apply to people in general, one being taken to heaven and the other left on the earth.',
+        'Both refer to the final judgment of the anointed; only faithful ones are taken along into the Kingdom.',
+        'They describe the destruction of false religion, when some clergy are taken along and others abandoned.',
+        'They apply only to the first century, when Christians were taken along and the Jewish nation was abandoned.'
+      ],
+      answer: 2,
+      why: 'Before relating the three parables, Jesus described a final judgment of the anointed that would reveal who was approved. He spoke of two men working in a field and of two women working at a hand mill; in each case the two appear to be doing the same work, but one would be “taken along and the other abandoned” (Matthew 24:40, 41). He then urged his followers to keep on the watch (Matthew 24:42), and he said something similar after the parable of the virgins (Matthew 25:13). The article notes that these comments appear to be connected. So Jesus’ words apply to the final judgment of the anointed: only genuine, faithful anointed ones will be “taken along,” received by Jesus into the heavenly Kingdom (John 14:3). Any anointed ones who do not remain spiritually alert will not be gathered with the “chosen ones” (Matthew 24:31). By extension, all of God’s people, regardless of their hope, should view Jesus’ words as a warning to keep on the watch and remain faithful. Earlier publications applied the words more generally: those who proved themselves ready would be “taken along,” or saved, when the ungodly world is destroyed, and others would be “abandoned” to destruction.',
+      scriptures: ['Matthew 24:40, 41', 'Matthew 24:42', 'John 14:3', 'Matthew 24:31']
+    },
+    {
+      id: 'bible-psalm-91', topic: 'bible', src: 'w-psalm-91',
+      stem: 'How did the September 2026 study article adjust the understanding of the protection promised in Psalm 91?',
+      options: [
+        'It promises only spiritual security, not any protection from physical harm.',
+        'It promises complete protection — spiritual, physical and emotional — for God’s people as a group.',
+        'It promises that angels will shield every Christian from every injury, so that no servant of God can die.',
+        'It applies only to the anointed, who will be kept safe from all harm during the great tribulation.',
+        'It was fulfilled in the first century, so it has no application to Christians living in the last days.'
+      ],
+      answer: 1,
+      why: 'As the publications had explained, Psalm 91 is a promise of spiritual security: Jehovah will always provide what his servants need so that they can protect themselves from spiritual dangers and safeguard their precious friendship with him. But the article asks whether the psalm promises only spiritual protection, and answers no: it is also a promise that Jehovah will protect his people as a group from physical and emotional harm at the hands of their enemies. Jesus’ response to Satan’s temptation shows this. Satan quoted Psalm 91:11, 12 as a promise of physical protection and tempted Jesus to jump off the temple battlement. Jesus did not say that the psalm does not promise physical protection; he replied, “You must not put Jehovah your God to the test” (Matthew 4:5-7). So Satan misused the psalm, not by referring to it as a promise of physical protection, but by using it to justify putting Jehovah to the test. Based on Jesus’ response, Psalm 91 is a promise of complete protection: spiritual as well as physical and emotional. Earlier publications had reasoned that the psalm promised spiritual security and that Satan misused it by suggesting that it promised protection from physical harm.',
+      scriptures: ['Psalm 91:11, 12', 'Matthew 4:5-7']
     }
   ];
 
