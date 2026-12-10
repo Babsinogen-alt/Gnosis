@@ -929,6 +929,61 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'September 2016, p. 13', title: 'What is “the word of God” that Hebrews 4:12 says “is alive and exerts power”?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2016690',
       summary: 'Explains that the context shows that Paul was referring to the message, or expression of God’s purpose, such as we find in the Bible.'
+    },
+    'qfr-storms-satan': {
+      pub: 'qfr', ref: 'December 1, 1974, pp. 735-736', title: 'Might Satan be responsible for some of the severe storms and floods?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1974886',
+      summary: 'Explains that there is no clear Scriptural indication that Satan directly causes destructive storms and floods; humans are often to blame, although Satan has indirectly influenced them.'
+    },
+    'qfr-abortion-law': {
+      pub: 'qfr', ref: 'August 1, 1977, pp. 478-480', title: 'What do Exodus 21:22, 23 really say about hurting a pregnant woman?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1977570',
+      summary: 'Examines the Hebrew text and shows that the “fatal accident” could apply to the mother or to the child in her womb, so that the Law required “soul for soul” for causing either death.'
+    },
+    'qfr-alpha-omega': {
+      pub: 'qfr', ref: 'January 1, 1953, p. 31', title: 'Is the “Alpha and Omega” of Revelation 22:13 Christ, or Jehovah?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1953008',
+      summary: 'Explains that the title is applied to Jehovah in its unlimited sense, while its use of Jesus is limited to his death and resurrection.'
+    },
+    'qfr-angels-worship': {
+      pub: 'qfr', ref: 'November 15, 1970, pp. 702-704', title: 'How are we to understand that all the angels worship Jesus? (Hebrews 1:6)',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1970847',
+      summary: 'Explains that the Hebrew and Greek verbs can mean to bow down or do obeisance, and that the angels render to Jesus the obeisance due to God’s representative, not worship as to a deity.'
+    },
+    'qfr-raise-temple': {
+      pub: 'qfr', ref: 'June 1, 1973, pp. 350-352', title: 'Does John 2:19 indicate that Jesus would resurrect himself?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1973406',
+      summary: 'Explains that God resurrected Jesus, and that Jesus could speak of raising up the temple of his body in a prophetic sense and because he had authority to receive life again.'
+    },
+    'qfr-adultery-confess': {
+      pub: 'qfr', ref: 'June 1, 1973, pp. 350-352', title: 'Must a Christian who commits adultery also confess it to his marriage mate?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1973406',
+      summary: 'Explains that he must make his transgression known to the innocent mate before the judicial committee can acknowledge his repentance as genuine.'
+    },
+    'qfr-speak-to-adam': {
+      pub: 'qfr', ref: 'November 1, 1978, p. 31', title: 'Did Jehovah God speak to Adam directly or through an angel?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1978808',
+      summary: 'Explains that likely God spoke to Adam through his Son, the Word, who later became Jesus.'
+    },
+    'qfr-predestined-die': {
+      pub: 'qfr', ref: 'March 15, 1985, p. 31', title: 'Was it predetermined that Adam and Eve would have to die? (Hebrews 9:27)',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1985209',
+      summary: 'Explains that the verse primarily applies to the high priest on Atonement Day and can also describe mankind’s inherited death, but that it does not support predestination.'
+    },
+    'qfr-430-years': {
+      pub: 'qfr', ref: 'March 1, 1953, p. 159', title: 'How do Galatians 3:17 and Exodus 12:40 fit together?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1953169',
+      summary: 'Explains that the 430 years of sojourning included about 215 years in Canaan and 215 years in Egypt, so the two texts do not clash.'
+    },
+    'qfr-judge-angels': {
+      pub: 'qfr', ref: 'December 1, 1979, pp. 30-31', title: 'How is it that Christians “judge angels”? (1 Corinthians 6:3)',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1979891',
+      summary: 'Explains that this evidently refers to anointed Christians sharing with Christ in the future execution of judgment on the wicked angels.'
+    },
+    'qfr-abraham-return': {
+      pub: 'qfr', ref: 'November 1, 1968, p. 672', title: 'Why did Abraham say that he and Isaac would return? (Genesis 22:5)',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1968806',
+      summary: 'Explains that Abraham expected that God would resurrect Isaac so that the promised seed could come through him.'
     }
   };
 
@@ -3372,6 +3427,160 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The article says the context shows that Paul meant the message, or expression of God’s purpose, such as we find in the Bible. Hebrews 4:12 is often quoted to show that the Bible can change lives, and that application is proper, but the article encourages reading the verse in its wider setting. Paul was urging Hebrew Christians to cooperate with God’s purposes, many of which were set out in the holy writings. He cited the Israelites who were delivered from Egypt and had the prospect of entering a land flowing with milk and honey (Exodus 3:8; Deuteronomy 12:9, 10). That was God’s expressed purpose, but most of them hardened their hearts and failed to enter that rest (Numbers 14:30; Hebrews 3:16-19). Paul argued that a promise of entering God’s rest still remained, and that promise is part of God’s expressed purpose. To show that it rests on the Scriptures, he quoted from Genesis 2:2 and Psalm 95:11. Today, people around the world study the Bible, learn of the expressions of God’s purpose, change their way of life, exercise faith, and get baptized; the effect on them demonstrates that God’s word is alive and exerts power (Hebrews 4:12).',
       scriptures: ['Hebrews 4:12', 'Exodus 3:8', 'Deuteronomy 12:9, 10', 'Numbers 14:30', 'Hebrews 3:16-19', 'Genesis 2:2', 'Psalm 95:11']
+    },
+    {
+      id: 'spirit-storms-satan', topic: 'spirit', src: 'qfr-storms-satan',
+      stem: 'Might Satan be responsible for some of the severe storms and floods that have been so destructive to life and property?',
+      options: [
+        'No — storms are caused only by natural forces, and Satan has no influence at all on human affairs today.',
+        'No — since the time of Job, Jehovah has forbidden Satan to cause any storm or flood.',
+        'Yes — the “air” over which Satan rules is the literal atmosphere, so he controls the weather.',
+        'No — there is no clear Scriptural indication that he directly causes them; humans are often to blame.',
+        'Yes — Satan directly causes every destructive storm, as he did in Job’s day.'
+      ],
+      answer: 3,
+      why: 'The article notes that the Bible reports one case in which Satan brought a destructive storm that killed Job’s children (Job 1:12, 18, 19), but that happened by special divine permission, so we should not assume that Satan directly causes all destructive storms. Often humans themselves are to blame for “natural” disasters: poor management of the earth’s resources and interference with natural cycles affect weather and climate, and flood damage is worsened by removing trees that prevent erosion and by building in flood plains. Also, mankind in general has ignored God’s law, and people reap what they sow (Galatians 6:7). In an indirect way, however, Satan bears responsibility, because he has influenced people to act in selfish and greedy ways that ruin the environment (Ephesians 2:1, 2). The “air” over which he rules as “the ruler of the authority of the air” is not the literal atmosphere, since Christians are affected by literal storms too; it is the superterrestrial realm where wicked spirit forces operate (Ephesians 6:12). So there are no clear indications, Scriptural or otherwise, for attributing particular storms and floods directly to superhuman powers.',
+      scriptures: ['Job 1:12, 18, 19', 'Galatians 6:7', 'Ephesians 2:1, 2', 'Ephesians 6:12']
+    },
+    {
+      id: 'life-exodus21-abortion', topic: 'life', src: 'qfr-abortion-law',
+      stem: 'Some Bible versions render Exodus 21:22, 23 so that it seems the only serious concern is the mother, not the fetus. What do those verses really say?',
+      options: [
+        'A fatal accident to the mother alone was punished by death; the fetus was not protected by the Law.',
+        'Only a fine was ever required, no matter what happened to the mother or to the child in her womb.',
+        'The verses refer only to a woman who is not pregnant, and so they say nothing about the unborn child.',
+        'The verses show that an unborn child is only a piece of tissue until it is fully formed.',
+        'The Hebrew does not limit the “fatal accident” to the mother; it could be the mother or the child.'
+      ],
+      answer: 4,
+      why: 'The article compares several renderings of Exodus 21:22, 23. The New World Translation speaks of men struggling and hurting a pregnant woman so that her children come out, with “no fatal accident,” in which case damages are imposed; but “if a fatal accident should occur,” the Law says “soul for soul.” Some other translations speak of a miscarriage and “no harm follows,” which can leave the impression that only the mother mattered and that causing an abortion was merely a fine. Josephus’ paraphrase reflects a similar Pharisaic view, while the Septuagint translators distinguished between an embryo not yet formed and a fully formed fetus. The article goes back to the Hebrew. The word rendered “injury” or “harm” is defined by a lexicon as “mortal accident,” and its other occurrences bear this out (Genesis 42:4, 38; Genesis 44:29). The Hebrew does not restrict this “fatal accident” to the mother; as the commentary by Keil and Delitzsch notes, a fine sufficed only when no fatal accident befell either the woman or the child. Some translations insert “she” to limit the harm to the mother, but the Hebrew has no such word. So a fine was imposed when the child was born alive prematurely with no fatal result to mother or child, but if the blow took the life of either the mother or her child in the womb, the Law required “soul for soul.” This agrees with other scriptures showing that God does not view a living embryo or fetus as mere tissue (Psalm 139:13-16; Jeremiah 1:5). The article concludes that the passage in no way minimizes the seriousness of abortion; it shows that the heavy penalty of “soul for soul” was set out in the Mosaic law for anyone who caused a “fatal accident” to a woman or to a child developing in her womb (Genesis 9:6).',
+      scriptures: ['Exodus 21:22, 23', 'Genesis 42:4, 38', 'Genesis 44:29', 'Psalm 139:13-16', 'Jeremiah 1:5', 'Genesis 9:6']
+    },
+    {
+      id: 'god-alpha-omega', topic: 'god', src: 'qfr-alpha-omega',
+      stem: 'Revelation 22:13 speaks of “the Alpha and the Omega, the first and the last, the beginning and the end,” while Revelation 1:17 applies “the First and the Last” to Jesus. Whom does Revelation 22:13 refer to?',
+      options: [
+        'Jesus Christ, because verse 16 shows that Jesus is the one speaking in that chapter.',
+        'Jehovah God; the title is used of him in its unlimited sense, and Jesus’ use of it is limited.',
+        'The angel who delivered the revelation to John, since he speaks on behalf of both God and of Christ.',
+        'Both Jehovah and Jesus, because the title is used indiscriminately for either one of them.',
+        'The 144,000 anointed Christians, who are the beginning and the end of the new creation.'
+      ],
+      answer: 1,
+      why: 'The article answers that Revelation 22:13 refers to Jehovah God. Alpha is the first letter of the Greek alphabet and omega the last, so “the Alpha and the Omega,” “the first and the last,” and “the beginning and the end” are parallel expressions meaning the same thing. They are applied to Jehovah, who says through Isaiah: “I am the first, and I am the last; and besides me there is no God” (Isaiah 44:6). Revelation 1:8 also applies the title to Jehovah God, “the One who is and who was and who is coming, the Almighty.” The fact that the preceding verse speaks of the Alpha and Omega as coming does not mean it refers to Christ, whose second coming is often mentioned; Jehovah too is spoken of as coming, representatively through Christ (Revelation 4:8; Revelation 21:3, 6, 7). Some argue that verse 16 shows Jesus speaking, but the quotation marks in the New World Translation indicate a change of speaker between verses 15 and 16; the angel who passed on the revelation sometimes spoke for Jehovah and sometimes for Christ, so the context must be watched. When “First and Last” is applied to Jesus at Revelation 1:17, the context limits it to his death and resurrection: he was the first raised in the first resurrection and the last to be raised directly by Jehovah (John 6:40; 1 Corinthians 6:14). One ancient manuscript even reads “Firstborn” at Revelation 1:17, and Christ is the firstfruits of those asleep in death (1 Corinthians 15:20). But when the title is used of Jehovah, no such limitation is set. Trinitarians try to use the expression to show that God and Christ are the same, but the article says that logic and reason do not allow that.',
+      scriptures: ['Revelation 22:13', 'Isaiah 44:6', 'Revelation 1:8', 'Revelation 1:17', '1 Corinthians 15:20']
+    },
+    {
+      id: 'worship-angels-jesus', topic: 'worship', src: 'qfr-angels-worship',
+      stem: 'How are we to understand Hebrews 1:6, which says that all the angels are commanded to worship Jesus?',
+      options: [
+        'The Greek verb can mean obeisance; the angels bow to Jesus as God’s representative, not as a deity.',
+        'The angels worship Jesus as a deity, in the same way that they worship Jehovah God.',
+        'The verse refers to the angels who appeared to the apostles after Jesus’ resurrection in Jerusalem.',
+        'The verse shows that Jesus is superior to the angels because he created them and they serve him.',
+        'The command is figurative and means that the angels must simply acknowledge Jesus as the promised Messiah.'
+      ],
+      answer: 0,
+      why: 'The article notes that at Hebrews 1:6 the writer quotes Psalm 97:7, where the Hebrew verb basically means “to bow down,” and the Septuagint reads “Worship him, all you his angels.” This seems to conflict with Jesus’ statement that it is Jehovah alone who must be worshipped (Matthew 4:10). The Hebrew term can denote respect shown to a king or a prophet, as when Abraham bowed to the sons of Heth, and it is also used of worship of the true God or of false gods; the context decides. The Greek verb corresponds closely, covering both obeisance to creatures and worship of a deity. Bowing to humans as an act of respect was allowed, but bowing to anyone other than Jehovah as a deity was forbidden (Exodus 23:24; Exodus 34:14), and worshipful bowing to images or created things was condemned (Exodus 20:4, 5). The article examines many cases where people bowed to Jesus and concludes that the circumstances resemble the obeisance given to earlier prophets and kings; those involved recognized him as God’s representative, not as God. If the rendering “worship” is kept, it must be understood in a relative sense: since the resurrected Christ is “the reflection of God’s glory and the exact representation of his very being” (Hebrews 1:1-3), worship directed to the Son through him is really directed to Jehovah (Revelation 14:7). Renderings such as “bow before” and “pay homage” are equally in harmony with the original language. The New World Translation therefore reads “let all God’s angels do obeisance to him.”',
+      scriptures: ['Hebrews 1:6', 'Psalm 97:7', 'Matthew 4:10', 'Exodus 20:4, 5', 'Hebrews 1:1-3', 'Revelation 14:7']
+    },
+    {
+      id: 'jesus-raise-temple', topic: 'jesus', src: 'qfr-raise-temple',
+      stem: 'Does John 2:19 indicate that Jesus would resurrect himself, when he said: “Break down this temple, and in three days I will raise it up”?',
+      options: [
+        'Yes — Jesus raised himself from the dead by his own power, as he said he would.',
+        'No — the words refer to the Christian congregation, which Jesus raised up in three days.',
+        'No — God resurrected him; Jesus spoke prophetically and had authority to receive life again.',
+        'No — the words refer to the literal temple in Jerusalem, which Jesus rebuilt in three days’ time.',
+        'Yes — he meant that he would raise his own body, but only after a thousand years.'
+      ],
+      answer: 2,
+      why: 'The article says that the context shows that John 2:19 refers to the death and resurrection of Jesus; he was speaking about the temple of his body (John 2:19-22). When the Bible reports the fulfillment, it does not say that he raised himself but that “he was raised up from the dead.” Other scriptures show that God was the One who resurrected his Son: Peter told Cornelius that “God raised this One up on the third day” (Acts 10:40); Hebrews 13:20 speaks of God as the One who brought up from the dead the great shepherd of the sheep; and Romans 8:11 says that the spirit of him who raised up Jesus from the dead dwells in us. So Jesus could not have meant that he would raise himself. Yet he knew in advance that he would die and be resurrected, as his words about the sign of Jonah show (Matthew 12:39, 40). Since he foretold it, it was as good as done, like Ezekiel’s prophecy that he would bring Jerusalem to ruin, which he did not carry out himself (Ezekiel 43:3; Jeremiah 1:10). Jesus could also speak of raising up the temple of his body in the sense that he had the authority to receive life again: he laid down his life of his own free will and had the right to receive it back, a charge he had received from his Father (John 10:17, 18). On the third day God commanded Jesus to rise, and he did so by receiving life at his Father’s hand; he also received the right to perfect human life that he had not forfeited, and he later presented the merit of his sacrifice to his Father in heaven (Hebrews 9:11-14, 24-28).',
+      scriptures: ['John 2:19', 'John 2:19-22', 'Acts 10:40', 'Romans 8:11', 'Matthew 12:39, 40', 'John 10:17, 18']
+    },
+    {
+      id: 'living-adultery-confess', topic: 'living', src: 'qfr-adultery-confess',
+      stem: 'If a Christian commits adultery, repents and confesses his sin to the congregation’s judicial committee, must he also make his adultery known to his marriage mate?',
+      options: [
+        'No — it is enough to confess to the elders, and the innocent mate need not be told.',
+        'No — the innocent mate should be told only if the elders decide that it is necessary.',
+        'Yes — but only if the innocent mate is the one who reported the matter to the elders.',
+        'No — confession to the innocent mate is required only if the couple decides to separate.',
+        'Yes — he must tell the innocent mate before the elders can acknowledge his repentance.'
+      ],
+      answer: 4,
+      why: 'The article answers yes: the Christian is under obligation to make his transgression known to the innocent mate before the judicial committee can acknowledge his professed repentance as genuine. Adultery defiles the marriage bed and is serious enough to allow the innocent mate to divorce and be Scripturally free to remarry (Matthew 19:9), so the innocent mate has every right to know what happened. The article points out that it is the adultery, not the confession, that hurts the innocent mate; the one who committed it should have considered the consequences beforehand. Learning of it does not necessarily end the marriage: the innocent mate may choose to forgive, and the confession gives both partners an opportunity to examine their marriage and work for improvement. The innocent mate may even have contributed to the unfaithfulness, for example by deliberately withholding the marital due (1 Corinthians 7:3-5). Confession can also prevent other serious problems: as long as the matter is hidden, the wrongdoer cannot have a good conscience toward his mate, and that can affect his relationship with God and his service.',
+      scriptures: ['Matthew 19:9', '1 Corinthians 7:3-5']
+    },
+    {
+      id: 'god-speak-to-adam', topic: 'god', src: 'qfr-speak-to-adam',
+      stem: 'Did Jehovah God speak to Adam directly, or through an angel?',
+      options: [
+        'He spoke to Adam through the angel Michael, who was the first spirit son that God created.',
+        'He likely spoke to Adam through His only-begotten Son, the Word, who became Jesus.',
+        'He spoke to Adam directly, because no one else was present in the garden of Eden at that time.',
+        'He spoke to Adam through the holy spirit, which is God’s active force.',
+        'He spoke to Adam through a group of angels, as He later did when giving the Law to Moses.'
+      ],
+      answer: 1,
+      why: 'The article answers that likely God spoke to Adam through his Son, who later became Jesus. The Bible shows that God often spoke to humans through an angel, who might even be spoken of as if he were Jehovah (Genesis 16:7-11; Judges 2:1-4), and the Law was transmitted through angels (Galatians 3:19; Hebrews 2:2, 3). But God’s chief spokesman was his only-begotten Son, called “the Word,” whom God often used to communicate with humans (John 1:1), and through whom God created all other things (John 1:3; Colossians 1:16). The Word would be the one to whom Jehovah said, “Let us make man in our image,” and the creation account says that God spoke to Adam and Eve (Genesis 1:26-28; Genesis 2:16; Genesis 3:8-13). So it is logical that God said these things through the Word, who was so involved with humans (Proverbs 8:31).',
+      scriptures: ['Genesis 16:7-11', 'Galatians 3:19', 'John 1:1', 'John 1:3', 'Colossians 1:16', 'Genesis 1:26-28']
+    },
+    {
+      id: 'life-predestined-die', topic: 'life', src: 'qfr-predestined-die',
+      stem: 'Was it predetermined that Adam and Eve would have to die, since Hebrews 9:27 says that “it is reserved for men to die once for all time, but after this a judgment”?',
+      options: [
+        'Yes — God had already decided before creating them that they would die.',
+        'No — the verse applies only to the angels, and not to human beings at all.',
+        'No — it means that death comes only once to those who are judged and condemned.',
+        'No — it refers to the high priest on Atonement Day; it can also describe inherited death.',
+        'Yes — the verse shows that every human must die, including those who will live in the new world.'
+      ],
+      answer: 3,
+      why: 'The article answers no. Adam and Eve were created with the prospect of endless life on earth; had they obeyed God, they could have lived forever, and their death resulted from their willful sin (Genesis 2:15-17). The context shows that the primary application of Hebrews 9:27 is to the high priest in ancient Israel, who on Atonement Day foreshadowed Jesus Christ (Hebrews 4:14, 15). In Hebrews chapters 8 and 9, Paul shows that many details of the Mosaic Law were “a typical representation and a shadow of the heavenly things” (Hebrews 8:5). Only on the Day of Atonement could the high priest enter the Most Holy, and he risked his life in doing so; any failure in his sacrifice would have meant his death. Christ came as a high priest and entered heaven itself, and his sacrifice did not have to be repeated (Romans 6:9). The article quotes the book Tabernacle Shadows, which explained that the “judgment” in this text was the judgment passed each year on the typical priests, and that Christ’s resurrection proved that his work stood the test of the divine judgment. So the verse is an observation on the superiority of Christ’s priestly service. It is also possible to apply the verse generally to mankind’s experience: Adam and Eve’s descendants were all born dying (Romans 5:12; Romans 6:23), so inherited death comes to mankind only once. If a resurrected person proves deserving of everlasting destruction during the thousand-year judgment, his death will result from his own wickedness, not from Adamic sin (Revelation 20:13-15); those who prove faithful receive the favorable judgment of everlasting life (Revelation 21:3-6). The verse therefore does not support the predestinarian view that Adam and Eve were destined to die before they were created.',
+      scriptures: ['Genesis 2:15-17', 'Hebrews 4:14, 15', 'Romans 5:12', 'Romans 6:23', 'Revelation 20:13-15']
+    },
+    {
+      id: 'bible-430-years', topic: 'bible', src: 'qfr-430-years',
+      stem: 'Galatians 3:17 says the Law covenant was made 430 years after the Abrahamic covenant, and Exodus 12:40 speaks of Israel sojourning 430 years. How do the two statements fit together?',
+      options: [
+        'The sojourning was 430 years in all — about half in Canaan and half in Egypt.',
+        'The 430 years were counted from the time that Jacob entered Egypt, not from Abraham.',
+        'The two texts disagree, and the difference cannot be explained at all.',
+        'The 430 years began when the Law covenant was made and ended when Israel entered Canaan.',
+        'The sojourning in Egypt lasted 430 years, and the Abrahamic covenant was made after that.'
+      ],
+      answer: 0,
+      why: 'The article explains that the apparent clash comes from a hasty reading. The Abrahamic covenant was made in 1943 B.C.E., when Abraham entered Canaan and began to sojourn there; that marked the start of the 430-year period. Thirty years later, when Isaac was mocked by Ishmael, the 400-year period of affliction began (Genesis 15:13; Genesis 21:8, 9; Acts 7:6). In 1728 B.C.E. Jacob and his family joined Joseph in Egypt, after 215 years of sojourning in Canaan; then another 215 years passed before Israel was delivered in 1513 B.C.E., when the Law covenant was established. So 430 years elapsed between the two covenants, in harmony with Galatians 3:17. Exodus 12:40 does not say that Israel dwelt in Egypt for 430 years but that they sojourned for that period; the last half was in Egypt, but not all of it. The Septuagint rendering makes the thought clear: the sojourning of the children of Israel while they sojourned in the land of Egypt and the land of Canaan was 430 years. The Samaritan Pentateuch also includes the sojourning in Canaan. So the time between the making of the two covenants was not the same as the time spent in Egypt, and there is no clash between the two texts when Exodus 12:40 is correctly understood.',
+      scriptures: ['Galatians 3:17', 'Exodus 12:40', 'Genesis 15:13', 'Genesis 21:8, 9', 'Acts 7:6']
+    },
+    {
+      id: 'kingdom-judge-angels', topic: 'kingdom', src: 'qfr-judge-angels',
+      stem: 'How is it that Christians “judge angels,” according to 1 Corinthians 6:3?',
+      options: [
+        'They are able to expel demons from people, as the first-century Christians sometimes did.',
+        'Their good conduct condemns the debased angels by contrast with their own bad conduct.',
+        'They will share with Christ in the future execution of judgment on the wicked angels.',
+        'They will decide which angels will be allowed to return to heaven in the new world.',
+        'They will rule over the angels as kings, since the angels will serve the 144,000 in heaven.'
+      ],
+      answer: 2,
+      why: 'The article says this evidently refers to anointed Christians sharing with Christ in the future judgment of wicked angels, the demons. Paul was urging Christians to settle personal disputes with the help of mature brothers rather than going to secular courts, and he argued from the greater to the lesser: the holy ones will judge the world, so they should be able to try trivial matters (1 Corinthians 6:3). Some have thought that “judging” meant that Christians could expel demons, but they had already been empowered to do that on occasion, whereas Paul was pointing to the future (Matthew 10:8; Acts 16:16-18). Others feel that Paul meant that Christians’ exemplary conduct condemns the debased angels by contrast, but that was not something restricted to the future either, and the context seems to rule it out. The Bible shows that judgment awaits the Devil: his being bruised in the head (Genesis 3:15). Revelation 20:1-3 describes the first phase, when a powerful angel seizes the Devil and binds him for a thousand years, and Revelation 20:7-10 describes his release and final destruction. Although Revelation does not pointedly say that the anointed king-priests will take part in executing that judgment, it also does not mention that the demons will be abyssed along with the Devil, which the Bible elsewhere indicates (Luke 8:31). Romans 16:20 says that God will crush Satan under their feet shortly. So the article concludes that the anointed will at least have a supportive role, approving of the judgment and standing behind Jesus.',
+      scriptures: ['1 Corinthians 6:3', 'Genesis 3:15', 'Revelation 20:1-3', 'Revelation 20:7-10', 'Romans 16:20']
+    },
+    {
+      id: 'bible-abraham-return', topic: 'bible', src: 'qfr-abraham-return',
+      stem: 'If Abraham actually believed that he was going to sacrifice his son Isaac, why did he tell his attendants that he and Isaac would return to them? (Genesis 22:5)',
+      options: [
+        'He was only trying to keep his attendants from following him to the place of sacrifice.',
+        'He had decided that he would not go through with the sacrifice after all.',
+        'He was speaking about his return alone, and Isaac was to stay behind as an offering.',
+        'He expected that God would resurrect Isaac so that the promised seed could come through him.',
+        'He believed that God would provide another son in place of Isaac before they reached the altar.'
+      ],
+      answer: 3,
+      why: 'The article says that whether Abraham fully appreciated the truthfulness of his statement at Genesis 22:5 at the time, we do not know, but what he said was as if prophetic of what actually took place. Abraham did not doubt that Isaac would be offered up; he fully intended to obey God, and he had full faith in Jehovah and His power. He knew that he and Sarah had been as good as dead in regard to procreative ability, and yet God had brought that ability to life again so that Isaac was born (Romans 4:19-21; Hebrews 11:11, 12). Jehovah had promised that through Abraham a great nation would come and that all the families of the ground would be blessed, and God had said specifically that the seed would be called through Isaac (Genesis 12:1-3; Genesis 21:12). If Isaac were sacrificed, then for the blessing to come through that seed, Jehovah would have to resurrect him. Paul wrote that Abraham “reckoned that God was able to raise him up even from the dead” (Hebrews 11:19). So Abraham expected that if Isaac died, God would in time resurrect him so that he could produce the promised seed, and his words to his attendants reflected that confidence.',
+      scriptures: ['Genesis 22:5', 'Genesis 12:1-3', 'Genesis 21:12', 'Romans 4:19-21', 'Hebrews 11:11, 12', 'Hebrews 11:19']
     }
   ];
 
