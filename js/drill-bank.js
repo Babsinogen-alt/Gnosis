@@ -1086,6 +1086,46 @@ const DrillBank = (() => {
       pub: 'w', ref: 'September 2026, pp. 2-7', title: 'Trust In Jehovah for Protection',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2026560',
       summary: 'Explains what kind of protection Psalm 91 promises and how Jesus’ response to Satan’s temptation shows that the psalm promises complete protection.'
+    },
+    'bh-10': {
+      pub: 'bh', ref: 'Chapter 10', title: 'Spirit Creatures—How They Affect Us',
+      url: 'https://www.jw.org/en/library/books/bible-teach/angels-and-demons-spirit-creatures/',
+      summary: 'Explains where angels came from, how they support God’s people, how some angels became demons, how demons mislead people, and how to resist wicked spirits.'
+    },
+    'bh-3': {
+      pub: 'bh', ref: 'Chapter 3', title: 'What Is God’s Purpose for the Earth?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/gods-purpose-earth-mankind/',
+      summary: 'Explains God’s purpose for an earthly paradise, how Satan became the Devil and challenged God’s way of ruling, who rules this world, and what the new earth will be like.'
+    },
+    'bh-4': {
+      pub: 'bh', ref: 'Chapter 4', title: 'Who Is Jesus Christ?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/who-is-jesus-christ/',
+      summary: 'Explains what the titles Messiah and Christ mean, how prophecy and Jesus’ baptism identify him, where he came from, and what kind of person he was.'
+    },
+    'bh-5': {
+      pub: 'bh', ref: 'Chapter 5', title: 'The Ransom—God’s Greatest Gift',
+      url: 'https://www.jw.org/en/library/books/bible-teach/the-ransom-jesus-sacrifice/',
+      summary: 'Explains what the ransom is, how Jehovah provided it through Jesus’ perfect human sacrifice, what it can mean for us, and how to show appreciation for it.'
+    },
+    'bh-6': {
+      pub: 'bh', ref: 'Chapter 6', title: 'Where Are the Dead?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/where-are-the-dead/',
+      summary: 'Explains what the Bible says happens at death, why humans die, and why knowing the truth about the dead is comforting.'
+    },
+    'bh-7': {
+      pub: 'bh', ref: 'Chapter 7', title: 'Real Hope for Your Loved Ones Who Have Died',
+      url: 'https://www.jw.org/en/library/books/bible-teach/hope-resurrection-of-dead-loved-ones/',
+      summary: 'Explains the resurrection hope, what the raising of Lazarus confirms, who will be resurrected, what Gehenna means, and the hope of the heavenly resurrection.'
+    },
+    'bh-8': {
+      pub: 'bh', ref: 'Chapter 8', title: 'What Is God’s Kingdom?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/what-is-gods-kingdom/',
+      summary: 'Explains what God’s Kingdom is, who its King and corulers are, what it will do, and when it began to rule.'
+    },
+    'bh-9': {
+      pub: 'bh', ref: 'Chapter 9', title: 'Are We Living in “the Last Days”?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/are-we-living-in-the-last-days/',
+      summary: 'Explains the sign of Jesus’ presence, the war in heaven, the major developments and attitudes of the last days, and the positive developments among Jehovah’s worshippers.'
     }
   };
 
@@ -4075,6 +4115,566 @@ const DrillBank = (() => {
       answer: 1,
       why: 'As The Watchtower and the Society’s other publications had explained, Psalm 91 is a promise of spiritual security: Jehovah will always provide what his servants need so that they can protect themselves from spiritual dangers and safeguard their precious friendship with him. But The Watchtower article “Trust In Jehovah for Protection” (September 2026, pp. 2-7) asks whether the psalm promises only spiritual protection, and answers no: it is also a promise that Jehovah will protect his people as a group from physical and emotional harm at the hands of their enemies. Jesus’ response to Satan’s temptation shows this. Satan quoted Psalm 91:11, 12 as a promise of physical protection and tempted Jesus to jump off the temple battlement. Jesus did not say that the psalm does not promise physical protection; he replied, “You must not put Jehovah your God to the test” (Matthew 4:5-7). So Satan misused the psalm, not by referring to it as a promise of physical protection, but by using it to justify putting Jehovah to the test. Based on Jesus’ response, Psalm 91 is a promise of complete protection: spiritual as well as physical and emotional. The earlier view, cited in the September 2026 article from The Watchtower of December 1, 1974, p. 722, was that the psalm promised spiritual security and that Satan misused it by suggesting that it promised protection from physical harm.',
       scriptures: ['Psalm 91:11, 12', 'Matthew 4:5-7']
+    },
+    {
+      id: 'spirit-bh10-origin', topic: 'spirit', src: 'bh-10',
+      stem: 'Where did the angels come from, and how many are there, according to chapter 10 of What Does the Bible Really Teach?',
+      options: [
+        'They were made from the same substance as humans, but they are invisible to human eyes.',
+        'They are a small group of ten thousand creatures who were created before the earth was made.',
+        'Jehovah created them through his firstborn Son; hundreds of millions of them were created.',
+        'They came into existence by themselves from the spirit realm and have existed from eternity.',
+        'They are the spirits of faithful humans who died and were taken into the heavenly courts.'
+      ],
+      answer: 2,
+      why: 'Chapter 10 of What Does the Bible Really Teach? says that Colossians 1:16 shows that all the spirit creatures called angels were individually created by Jehovah God through his firstborn Son. The Bible indicates that hundreds of millions of angels were created and that all of them are powerful (Psalm 103:20). When the earth was founded, “all the sons of God began shouting in applause,” which shows that angels existed before humans were created and even before the creation of the earth, and that they have feelings (Job 38:4-7).',
+      scriptures: ['Colossians 1:16', 'Psalm 103:20', 'Job 38:4-7']
+    },
+    {
+      id: 'spirit-bh10-support', topic: 'spirit', src: 'bh-10',
+      stem: 'Which examples of angelic support does chapter 10 of What Does the Bible Really Teach? give from the Bible?',
+      options: [
+        'Angels healed every sick person in the first-century congregations and fed the crowds.',
+        'Angels appeared to every believer in visions to tell them exactly what to do each day.',
+        'Angels led Lot out of Sodom, shut the lions’ mouths for Daniel, and freed Peter from prison.',
+        'Angels fought for Israel in every battle, and they made the sun stand still for Joshua at Gibeon.',
+        'Angels wrote the books of the Bible for the prophets and carried them to Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Chapter 10 of What Does the Bible Really Teach? gives several examples. Two angels helped Lot and his daughters to survive the destruction of Sodom and Gomorrah (Genesis 19:15, 16). Daniel escaped the lions’ pit and said: “My God sent his angel and shut the mouth of the lions” (Daniel 6:22). In the first century, an angel freed the apostle Peter from prison (Acts 12:6-11). Angels also supported Jesus at the start of his earthly ministry (Mark 1:13), and shortly before his death an angel appeared and “strengthened him” (Luke 22:43).',
+      scriptures: ['Genesis 19:15, 16', 'Daniel 6:22', 'Acts 12:6-11', 'Luke 22:43']
+    },
+    {
+      id: 'spirit-bh10-demons', topic: 'spirit', src: 'bh-10',
+      stem: 'How did some angels become demons, as chapter 10 of What Does the Bible Really Teach? explains?',
+      options: [
+        'They were created wicked from the beginning in order to test the obedience of the human family.',
+        'They are the spirits of the giants who were born before the Flood and who later became gods.',
+        'They were human kings who were worshiped as gods after their death and became powerful spirit creatures.',
+        'They are fallen humans who were resurrected as spirits and who now live in the atmosphere.',
+        'They left their place in God’s heavenly family and came to earth, taking on fleshly bodies.'
+      ],
+      answer: 4,
+      why: 'Chapter 10 of What Does the Bible Really Teach? says that in Noah’s day other angels rebelled against Jehovah. They left their place in God’s heavenly family, came down to the earth, and took on fleshly bodies, as Genesis 6:2 reports: “The sons of the true God began to notice that the daughters of men were beautiful.” When God brought the global Flood, the rebellious angels were forced to abandon their fleshly bodies and return to heaven as spirit creatures (Genesis 7:17, 23). There they were treated as outcasts (2 Peter 2:4), and they put themselves on the side of the Devil, who became “the ruler of the demons” (Matthew 9:34).',
+      scriptures: ['Genesis 6:2', 'Genesis 7:17, 23', '2 Peter 2:4', 'Matthew 9:34']
+    },
+    {
+      id: 'spirit-bh10-divination', topic: 'spirit', src: 'bh-10',
+      stem: 'What is divination, and why does chapter 10 of What Does the Bible Really Teach? say that we should avoid it?',
+      options: [
+        'It is the gift of prophecy that God gave to the first-century Christians in Jerusalem.',
+        'It is a scientific method of predicting the weather that was used in Bible times.',
+        'It is an attempt to learn the future or the unknown by astrology, tarot cards, or palm reading.',
+        'It is the study of ancient prophecies, and it is harmless as long as no one is paid for it.',
+        'It is a form of entertainment that is acceptable when it is practiced only on special occasions.'
+      ],
+      answer: 2,
+      why: 'Chapter 10 of What Does the Bible Really Teach? says that the demons use spiritism to mislead people and that the Bible condemns spiritism and warns us to keep free from everything connected with it (Galatians 5:19-21). One type of bait used by the demons is divination, which is an attempt to find out about the future or about something unknown. Some forms are astrology, the use of tarot cards, crystal gazing, palmistry, and the search for omens in dreams. Acts 16:16-18 mentions “a demon of divination” that enabled a girl to practice fortune-telling; she lost this ability when the demon was cast out of her.',
+      scriptures: ['Galatians 5:19-21', 'Acts 16:16-18']
+    },
+    {
+      id: 'spirit-bh10-dead', topic: 'spirit', src: 'bh-10',
+      stem: 'Why is it dangerous to try to communicate with the dead, according to chapter 10 of What Does the Bible Really Teach?',
+      options: [
+        'The dead are in a place of torment and may ask the living to pray for their release.',
+        'The dead need the help of the living in order to move on to a better place in the spirit realm.',
+        'The dead can become trapped between worlds and may return to haunt their own houses.',
+        'The dead have ceased to exist, and demons can imitate a dead person’s voice to mislead people.',
+        'The dead are angry when they are disturbed, and they can harm those who contact them.'
+      ],
+      answer: 3,
+      why: 'Chapter 10 of What Does the Bible Really Teach? says that the demons mislead people by encouraging them to inquire of the dead. A spirit medium may give special information or speak in a voice that seems to be that of a dead person, but the demons can imitate that voice and give the medium information about the one who died (1 Samuel 28:3-19). Moreover, the dead have ceased to exist (Psalm 115:17). So “anyone who inquires of the dead” has been misled by wicked spirits and is acting contrary to the will of God (Deuteronomy 18:10, 11; Isaiah 8:19).',
+      scriptures: ['1 Samuel 28:3-19', 'Psalm 115:17', 'Deuteronomy 18:10, 11', 'Isaiah 8:19']
+    },
+    {
+      id: 'living-bh10-resist', topic: 'living', src: 'bh-10',
+      stem: 'How can a person break free from wicked spirits, as chapter 10 of What Does the Bible Really Teach? explains?',
+      options: [
+        'By ignoring the problem, since wicked spirits have no real power and cannot harm anyone.',
+        'By destroying everything related to spiritism, studying the Bible daily, and praying to Jehovah.',
+        'By carrying an amulet for protection and by learning how to control the spirits for good purposes.',
+        'By moving to another country and by avoiding all contact with other people for a time.',
+        'By paying a medium to cast out the demon and by promising never to read the Bible again.'
+      ],
+      answer: 1,
+      why: 'Chapter 10 of What Does the Bible Really Teach? points to the example of first-century Christians in Ephesus who practiced spiritism before becoming Christians. They brought their books on magic together and burned them up before everybody (Acts 19:19). Today, those who want to serve Jehovah need to get rid of everything related to spiritism, including books, magazines, movies, posters, music recordings, and amulets (1 Corinthians 10:21). They also need to take up “the large shield of faith” (Ephesians 6:16), which is strengthened by studying the Bible, and to carry on prayer on every occasion, using Jehovah’s name (Ephesians 6:18; Proverbs 18:10).',
+      scriptures: ['Acts 19:19', '1 Corinthians 10:21', 'Ephesians 6:16', 'Ephesians 6:18', 'Proverbs 18:10']
+    },
+    {
+      id: 'kingdom-bh3-purpose', topic: 'kingdom', src: 'bh-3',
+      stem: 'What is God’s purpose for the earth, as chapter 3 of What Does the Bible Really Teach? explains it?',
+      options: [
+        'Jehovah wants the earth to remain mostly empty, with only a few survivors living in one garden.',
+        'Jehovah wants the earth to be filled with happy, healthy people who live forever on it.',
+        'Jehovah wants the earth destroyed by fire so that the righteous can live in heaven.',
+        'Jehovah wants a small number of people to rule the earth while the rest are kept in ignorance.',
+        'Jehovah wants people to live on the earth only for a short time before they pass into spirit life.'
+      ],
+      answer: 1,
+      why: 'Chapter 3 of What Does the Bible Really Teach? says that God planted a garden in Eden and told Adam and Eve: “Be fruitful and become many, fill the earth and subdue it” (Genesis 1:28; 2:8, 9, 15). God’s purpose will be fulfilled, for he says, “I have spoken, and I will also carry it out” (Isaiah 46:9-11; 55:11), and he formed the earth to be inhabited (Isaiah 45:18). The righteous will possess the earth and live forever on it (Psalm 37:29; Revelation 21:3, 4).',
+      scriptures: ['Genesis 1:28', 'Isaiah 45:18', 'Psalm 37:29']
+    },
+    {
+      id: 'spirit-bh3-devil', topic: 'spirit', src: 'bh-3',
+      stem: 'How did a powerful spirit son of God become Satan the Devil, according to chapter 3 of What Does the Bible Really Teach?',
+      options: [
+        'He came into existence by himself out of nothing and has always been equal to Jehovah in power.',
+        'A wrong desire built up in his heart, and he acted on it by deceiving Eve with lies about God.',
+        'God created him as a wicked creature from the beginning in order to test the first human pair.',
+        'He was a mere animal, a literal serpent that was able to speak to Eve in the garden of Eden.',
+        'He was the first human, Adam, who turned against God and was later called the Devil and Satan.'
+      ],
+      answer: 1,
+      why: 'Chapter 3 of What Does the Bible Really Teach? explains that all of Jehovah’s creations are perfect, so the Devil was not created wicked. One of the powerful spirit sons of God allowed a wrong desire to build up in his heart, as James 1:13-15 describes, and then acted on it. He evidently heard God tell Adam and Eve to fill the earth (Genesis 1:27, 28) and wanted their worship for himself, so he deceived Eve with lies (Genesis 3:1-5). He thus became “Devil,” meaning “Slanderer,” and “Satan,” meaning “Opposer.”',
+      scriptures: ['James 1:13-15', 'Genesis 3:1-5']
+    },
+    {
+      id: 'god-bh3-challenge', topic: 'god', src: 'bh-3',
+      stem: 'What challenge did Satan make when he led Adam and Eve into sin, as chapter 3 of What Does the Bible Really Teach? explains?',
+      options: [
+        'He challenged the right of humans to have children, claiming that the earth should stay empty.',
+        'He challenged the truthfulness of the Bible, claiming that it was written by human liars.',
+        'He challenged Jehovah’s way of ruling, claiming that humans can do better without God’s rule.',
+        'He challenged Jehovah’s power, claiming that he was stronger than the Creator of the universe.',
+        'He challenged the existence of the spirit realm, claiming that only material things are real.'
+      ],
+      answer: 2,
+      why: 'Chapter 3 of What Does the Bible Really Teach? says that Satan led a rebellion and in effect charged: ‘God is a bad ruler. He tells lies and holds back good things from his subjects. Humans do not need to have God ruling over them. They can decide for themselves what is good and what is bad. And they will be better off under my rulership.’ It asks whether putting the rebels to death at once would have answered that challenge and proved that God’s way of ruling is right. Because God is just, he allowed time to answer the challenge and to show that the Devil is a liar. Each of us can support Jehovah’s side (Psalm 73:28; Proverbs 27:11).',
+      scriptures: ['Psalm 73:28', 'Proverbs 27:11']
+    },
+    {
+      id: 'kingdom-bh3-ruler', topic: 'kingdom', src: 'bh-3',
+      stem: 'What evidence does chapter 3 of What Does the Bible Really Teach? give that Satan is the ruler of this world?',
+      options: [
+        'Satan rules only the spirit realm, while humans have always ruled themselves without his influence.',
+        'Satan became the ruler of this world only after the destruction of Jerusalem in the year 70 C.E.',
+        'Jesus called Satan “the ruler of this world” and did not deny that the kingdoms were Satan’s.',
+        'The Bible says that Jehovah and Jesus are the rulers of this world and that Satan has no authority.',
+        'Satan has never had any power over human governments, so the idea that he rules is a myth.'
+      ],
+      answer: 2,
+      why: 'Chapter 3 of What Does the Bible Really Teach? points to the temptation in which Satan showed Jesus all the kingdoms of the world and offered them to him (Matthew 4:8, 9; Luke 4:5, 6). Jesus did not deny that these governments were Satan’s, which he surely would have done if Satan were not the power behind them. Jesus called Satan “the ruler of this world” (John 12:31; 14:30; 16:11), the Bible calls him “the god of this system of things” (2 Corinthians 4:3, 4), and 1 John 5:19 says that the whole world is lying in the power of the wicked one.',
+      scriptures: ['Matthew 4:8, 9', 'John 12:31', '1 John 5:19']
+    },
+    {
+      id: 'life-bh3-new-earth', topic: 'life', src: 'bh-3',
+      stem: 'What does chapter 3 of What Does the Bible Really Teach? say the “new earth” is?',
+      options: [
+        'It is another name for heaven, the place where all faithful people will live with God.',
+        'It is the land of Israel, which will be restored and given back to the natural Jews.',
+        'It is a symbolic term for the Christian congregation, made up of the 144,000 alone.',
+        'It is a society of people who receive God’s approval and live righteously on the earth.',
+        'It is a new planet that God will create to replace the present earth after destroying it.'
+      ],
+      answer: 3,
+      why: 'Chapter 3 of What Does the Bible Really Teach? quotes 2 Peter 3:13 and Isaiah 65:17 about “new heavens and a new earth.” It explains that sometimes “the earth” in the Bible means the people who live on the earth (Genesis 11:1), so the righteous “new earth” is a society of people who receive God’s approval. It describes the blessings that this society will enjoy: no more wickedness, war or crime (Psalm 37:10, 11; Psalm 46:9), security (Isaiah 32:18; Micah 4:4), abundant food (Psalm 72:16), a global paradise (Isaiah 65:21-24), peace with animals (Isaiah 11:6-9), and no sickness (Isaiah 33:24).',
+      scriptures: ['2 Peter 3:13', 'Isaiah 65:17', 'Psalm 37:10, 11']
+    },
+    {
+      id: 'jesus-bh4-messiah', topic: 'jesus', src: 'bh-4',
+      stem: 'What do the titles “Messiah” and “Christ” mean, according to chapter 4 of What Does the Bible Really Teach?',
+      options: [
+        'Both titles mean “Anointed One,” one appointed by God to a special position.',
+        'Both titles mean “Savior,” one who delivers people from the power of sin and death.',
+        'Both titles mean “Prophet,” one who speaks to people on behalf of God the Father.',
+        'Both titles mean “High Priest,” one who offers sacrifices to God for the people.',
+        'Both titles mean “Son of Man,” one who rules over the nations of the earth.'
+      ],
+      answer: 0,
+      why: 'Chapter 4 of What Does the Bible Really Teach? explains that “Messiah” comes from a Hebrew word and “Christ” from a Greek word, and both mean “Anointed One.” The promised One would be anointed, that is, appointed by God to a special position. The disciples were fully convinced that Jesus was the foretold Messiah; Simon Peter said: “You are the Christ” (Matthew 16:16). At Jesus’ baptism in 29 C.E., God’s spirit was poured out on him and a voice from heaven said, “This is my Son, the beloved, whom I have approved” (Matthew 3:16, 17); at that moment Jesus became the Messiah, or Christ.',
+      scriptures: ['Matthew 16:16', 'Matthew 3:16, 17']
+    },
+    {
+      id: 'jesus-bh4-prophecy', topic: 'jesus', src: 'bh-4',
+      stem: 'Which two prophecies does chapter 4 of What Does the Bible Really Teach? cite as proof that Jesus was the promised Messiah?',
+      options: [
+        'Moses foretold that the Messiah would come out of Egypt, and Daniel 7 named the year 70.',
+        'Zechariah foretold that the Messiah would be born in Nazareth, and Micah 5 named the year 1914.',
+        'Amos foretold that the Messiah would be born in Hebron, and Isaiah 53 named the year 607 B.C.E.',
+        'Micah foretold the Messiah’s birth in Bethlehem, and Daniel 9:25 pointed to the year 29 C.E.',
+        'Isaiah foretold that the Messiah would be born in Jerusalem, and Psalm 2 named the year 33 C.E.'
+      ],
+      answer: 3,
+      why: 'Chapter 4 of What Does the Bible Really Teach? gives two examples. More than 700 years in advance, Micah foretold that the promised One would be born in Bethlehem, a small town in Judah (Micah 5:2), and Jesus was born in that very town (Matthew 2:1, 3-9). Many centuries in advance, Daniel 9:25 pointed to the very year when the Messiah was to appear, 29 C.E. It notes that the fulfillment of these and other prophecies proves that Jesus was the promised Messiah, and that Jesus became the Messiah at his baptism (Matthew 3:16, 17).',
+      scriptures: ['Micah 5:2', 'Daniel 9:25']
+    },
+    {
+      id: 'jesus-bh4-firstborn', topic: 'jesus', src: 'bh-4',
+      stem: 'What does chapter 4 of What Does the Bible Really Teach? say it means that Jesus is “the firstborn of all creation” and “the only-begotten Son”?',
+      options: [
+        'He was the first person to receive holy spirit, and he is the only one who can give it to others.',
+        'He was God’s first creation, the only one God directly created and used to make all other things.',
+        'He was the first human to be born again, and he is the only one who can be called a son of God.',
+        'He is the oldest of all created beings, but he was not involved in creating anything else in heaven or on earth.',
+        'He is the oldest of all created beings, but he was not involved in creating anything else at all.'
+      ],
+      answer: 1,
+      why: 'Chapter 4 of What Does the Bible Really Teach? says that Jesus is called “the firstborn of all creation” because he was God’s first creation (Colossians 1:15). He is the “only-begotten Son” (John 3:16), which means that he is the only one directly created by God. Jesus is also the only one whom God used when He created all other things (Colossians 1:16), and he is called “the Word” (John 1:14), which tells us that he spoke for God. It adds that the Son is not equal to God: he was created and had a beginning, whereas Jehovah has no beginning or end (Psalm 90:2), and the Father is greater than the Son (John 14:28; 1 Corinthians 11:3).',
+      scriptures: ['Colossians 1:15', 'John 3:16', 'Colossians 1:16']
+    },
+    {
+      id: 'jesus-bh4-birth', topic: 'jesus', src: 'bh-4',
+      stem: 'How did Jehovah’s only-begotten Son come to be born as a human, according to chapter 4 of What Does the Bible Really Teach?',
+      options: [
+        'Jehovah transferred his Son’s life to the womb of the virgin Mary; no human father was involved.',
+        'Jehovah created a new human life in Mary, so the Son did not exist before he was born as a human.',
+        'The Son took the form of a human spirit that looked like a man but had no real physical body.',
+        'Mary conceived by natural means, and the Son entered the child at his birth in Bethlehem.',
+        'The Son was born as a spirit creature in heaven and then appeared on earth as an adult man.'
+      ],
+      answer: 0,
+      why: 'Chapter 4 of What Does the Bible Really Teach? says that Jesus willingly left heaven to live as a human, and that Jehovah performed a miracle: he transferred the life of his firstborn Son from heaven to the womb of a Jewish virgin named Mary, and no human father was involved (Luke 1:30-35). Mary thus gave birth to a perfect son and named him Jesus. It also shows that Jesus lived in heaven before coming to earth, as Micah 5:2 said his origin was “from ancient times” and as Jesus himself said (John 3:13; 6:38, 62; 17:4, 5).',
+      scriptures: ['Luke 1:30-35', 'Micah 5:2', 'John 3:13']
+    },
+    {
+      id: 'jesus-bh4-teaching', topic: 'jesus', src: 'bh-4',
+      stem: 'What was Jesus’ primary message, and where did his teaching come from, as chapter 4 of What Does the Bible Really Teach? explains?',
+      options: [
+        'He taught that people should withdraw from society, and he kept his message to a few close friends.',
+        'He taught a new philosophy that he himself had devised, and he asked his disciples to keep it secret.',
+        'He taught that the Kingdom was only a future hope in the hearts of believers, not a real government at all.',
+        'He taught the good news of the Kingdom, and he said that what he taught came from the One who sent him.',
+        'He taught that the Law of Moses was the only way to please God, and he added his own rules to it.'
+      ],
+      answer: 3,
+      why: 'Chapter 4 of What Does the Bible Really Teach? says that Jesus was well-known as “Teacher” and that his message was primarily “the good news of the Kingdom,” the heavenly government that will rule over the entire earth (Matthew 4:23). As to the source of his teaching, Jesus said: “What I teach is not mine, but belongs to him who sent me” (John 7:16). He taught wherever he found people, because it was God’s will for him and because he felt compassion for the crowds, who were neglected by their religious leaders (Matthew 9:35, 36).',
+      scriptures: ['Matthew 4:23', 'John 7:16', 'Matthew 9:35, 36']
+    },
+    {
+      id: 'jesus-bh5-ransom', topic: 'jesus', src: 'bh-5',
+      stem: 'What is the ransom, as chapter 5 of What Does the Bible Really Teach? defines it?',
+      options: [
+        'Jehovah’s means to deliver humankind from sin and death, provided through Jesus’ sacrifice.',
+        'A payment that Jesus made to Satan in order to buy the human family back from his control.',
+        'A sacrifice that each Christian must offer to God in order to receive forgiveness of sins.',
+        'A reward that God gives to those who keep the Law of Moses perfectly without any failure.',
+        'A promise that God will remove all suffering from the earth without requiring anything of humans.'
+      ],
+      answer: 0,
+      why: 'Chapter 5 of What Does the Bible Really Teach? says, simply, that the ransom is Jehovah’s means to deliver, or save, humankind from sin and death (Ephesians 1:7). It explains that a ransom involves two things: the price paid to bring about a release, and the price that covers the cost of something. Since a perfect human life was lost, no imperfect human life could buy it back (Psalm 49:7, 8); another perfect human life, a “corresponding ransom,” was required (1 Timothy 2:6). Jehovah provided it by sending his only-begotten Son, who was born as a perfect human (1 John 4:9, 10; Philippians 2:7; Luke 1:35).',
+      scriptures: ['Ephesians 1:7', 'Psalm 49:7, 8', '1 Timothy 2:6']
+    },
+    {
+      id: 'jesus-bh5-last-adam', topic: 'jesus', src: 'bh-5',
+      stem: 'How could one man serve as a ransom for millions, according to chapter 5 of What Does the Bible Really Teach?',
+      options: [
+        'Jesus’ suffering itself, rather than his perfect life, made him worthy to be the ransom.',
+        'Jesus, “the last Adam,” was a perfect human who never sinned, so he could pay for Adam’s sin.',
+        'Jesus was a spirit creature who only appeared to be human, so his death had no real value.',
+        'Jesus’ death paid for only a limited number of people, so most humans are beyond hope.',
+        'Jesus earned merit by keeping the Law, and that merit is transferred to those who pay money to the priests.'
+      ],
+      answer: 1,
+      why: 'Chapter 5 of What Does the Bible Really Teach? asks how one man could serve as a ransom for millions. It answers that millions became sinners because Adam lost perfect human life and could pass on only sin and death. Jesus, whom the Bible calls “the last Adam,” had a perfect human life and never sinned (1 Corinthians 15:45). In a sense, Jesus stepped into Adam’s place; by sacrificing his perfect life in flawless obedience to God, he paid the price for Adam’s sin and brought hope to Adam’s offspring (Romans 5:19; 1 Corinthians 15:21, 22).',
+      scriptures: ['1 Corinthians 15:45', 'Romans 5:19', '1 Corinthians 15:21, 22']
+    },
+    {
+      id: 'life-bh5-paid', topic: 'life', src: 'bh-5',
+      stem: 'How and when was the ransom paid, according to chapter 5 of What Does the Bible Really Teach?',
+      options: [
+        'At his baptism in 29 C.E., Jesus offered his life to God and the ransom was paid at that moment.',
+        'On Pentecost 33 C.E., the apostles paid the ransom price to God on behalf of all believers.',
+        'After his resurrection, Jesus returned to earth and paid the ransom to the Jewish priests.',
+        'The ransom is paid gradually as each person believes, so no payment was made in the first century.',
+        'On Nisan 14, 33 C.E., Jesus sacrificed his perfect life and presented its value to God in heaven.'
+      ],
+      answer: 4,
+      why: 'Chapter 5 of What Does the Bible Really Teach? says that on the 14th day of the Jewish month Nisan in 33 C.E., God allowed his perfect and sinless Son to be executed, and Jesus thus sacrificed his perfect human life “once for all time” (Hebrews 10:10). On the third day Jehovah raised him back to spirit life. In heaven, Jesus presented to God the value of his perfect human life sacrificed as a ransom in exchange for Adam’s offspring (Hebrews 9:24), and Jehovah accepted it as the ransom needed to deliver mankind from slavery to sin and death (Romans 3:23, 24).',
+      scriptures: ['Hebrews 10:10', 'Hebrews 9:24', 'Romans 3:23, 24']
+    },
+    {
+      id: 'living-bh5-appreciate', topic: 'living', src: 'bh-5',
+      stem: 'How does chapter 5 of What Does the Bible Really Teach? say we can show appreciation for the ransom?',
+      options: [
+        'By making a large donation to the congregation and by lighting candles before an image of Jesus.',
+        'By observing a weekly ceremony and by repeating a set prayer word for word each day.',
+        'By giving up all worldly possessions and by living apart from other people in a monastery.',
+        'By fasting for forty days each year and by making a pilgrimage to the place where Jesus died.',
+        'By getting to know Jehovah, exercising faith in Jesus, and attending the annual Memorial.'
+      ],
+      answer: 4,
+      why: 'Chapter 5 of What Does the Bible Really Teach? lists three ways. First, get to know the Great Giver, Jehovah (John 17:3), which deepens our love for him and moves us to please him (1 John 5:3). Second, exercise faith in Jesus’ ransom sacrifice, a faith that is shown by works, by imitating Jesus in what we say and do (John 3:36; James 2:26; John 13:15). Third, attend the annual observance of the Lord’s Evening Meal, which Jesus instituted on Nisan 14, 33 C.E., and commanded: “Keep doing this in remembrance of me” (1 Corinthians 11:20; Matthew 26:26-28; Luke 22:19).',
+      scriptures: ['John 17:3', 'James 2:26', 'Luke 22:19']
+    },
+    {
+      id: 'life-bh6-condition', topic: 'life', src: 'bh-6',
+      stem: 'What does chapter 6 of What Does the Bible Really Teach? say happens to a person at death?',
+      options: [
+        'He continues to live as a spirit that can see, hear, and think apart from his physical body.',
+        'He goes to a spirit realm where he can watch over and help the living members of his family.',
+        'He is reborn in another body, and his actions in that new life depend on what he did in the previous one.',
+        'He falls asleep in the grave but remains conscious of what happens on the earth around him.',
+        'He ceases to exist; the dead do not see, hear, or think, and no part of us survives the body.'
+      ],
+      answer: 4,
+      why: 'Chapter 6 of What Does the Bible Really Teach? notes that almost every religion teaches that some part of us survives the death of the body, but our senses and thoughts are linked to the brain, which stops working at death. The Bible’s clear teaching is that when a person dies, he ceases to exist; the dead do not see or hear or think, and we do not possess an immortal soul or spirit. Solomon wrote that “the dead know nothing at all” (Ecclesiastes 9:5, 6, 10), and Psalm 146:4 says that when a man dies, “his thoughts perish.”',
+      scriptures: ['Ecclesiastes 9:5, 6, 10', 'Psalm 146:4']
+    },
+    {
+      id: 'life-bh6-sleep', topic: 'life', src: 'bh-6',
+      stem: 'How did Jesus describe death in the case of Lazarus, as chapter 6 of What Does the Bible Really Teach? explains?',
+      options: [
+        'He said that Lazarus had been reborn as a child and was living somewhere else on earth.',
+        'He compared death to sleep, and Lazarus was at rest as if in a deep, dreamless sleep.',
+        'He said that Lazarus had gone to heaven and was already awake in the presence of God.',
+        'He said that Lazarus was suffering in a place of torment until he was resurrected.',
+        'He said that Lazarus had become an angel who was watching over his sisters in Bethany.'
+      ],
+      answer: 1,
+      why: 'Chapter 6 of What Does the Bible Really Teach? says that Jesus told his disciples, “Lazarus our friend has fallen asleep,” and when they thought he meant natural sleep, he explained, “Lazarus has died” (John 11:11-14). Jesus thus compared death to sleep. Lazarus was neither in heaven nor in a burning hell; he was not meeting angels or ancestors and was not being reborn. He was at rest in death, as though in a deep sleep without dreams. Other scriptures also compare death to sleep (Acts 7:60; 1 Corinthians 15:6).',
+      scriptures: ['John 11:11-14', 'Acts 7:60', '1 Corinthians 15:6']
+    },
+    {
+      id: 'life-bh6-dust', topic: 'life', src: 'bh-6',
+      stem: 'What did Jehovah mean when he told Adam that he would “return to the dust,” according to chapter 6 of What Does the Bible Really Teach?',
+      options: [
+        'Adam would go to the spirit realm and live there as a disembodied spirit forever.',
+        'Adam would be reincarnated as a lower form of life because of his disobedience in Eden.',
+        'Adam would return to the garden of Eden and be made of dust once more by Jehovah.',
+        'Adam would return to nonexistence, as lifeless as the dust from which he was made.',
+        'Adam would be buried in the ground and then rise again in the body that he had on earth.'
+      ],
+      answer: 3,
+      why: 'Chapter 6 of What Does the Bible Really Teach? says that Adam and Eve died, just as God had said, and that they ceased to exist; they did not pass on to the spirit realm. God told Adam: “You will return to the ground, for out of it you were taken. For dust you are and to dust you will return” (Genesis 3:19). Since God had made Adam from the dust of the ground (Genesis 2:7) and Adam did not exist before that, returning to dust meant returning to a state of nonexistence, as lifeless as the dust from which he was made.',
+      scriptures: ['Genesis 3:19', 'Genesis 2:7']
+    },
+    {
+      id: 'life-bh6-comfort', topic: 'life', src: 'bh-6',
+      stem: 'Why does chapter 6 of What Does the Bible Really Teach? say that knowing the truth about the dead is comforting?',
+      options: [
+        'The dead have passed on to the spirit realm, where they can help their living relatives.',
+        'The dead will soon be reincarnated, so there is no need to mourn their loss for long.',
+        'The dead do not suffer and cannot harm us, and no religious leader can help them.',
+        'The dead are in a better place and can still send messages to the living through dreams.',
+        'The dead are aware of what happens on earth and can intercede for us before God.'
+      ],
+      answer: 2,
+      why: 'Chapter 6 of What Does the Bible Really Teach? explains that the dead do not suffer pain or heartache, so there is no reason to be afraid of them; they cannot harm us, they do not need our help, and they cannot help us. We cannot speak with them, and they cannot speak with us. Many religious leaders falsely claim that they can help those who have died, and people who believe them give them money, but knowing the truth protects us from such deception. It also says that the teaching of eternal torment dishonors Jehovah, who is a God of love (1 John 4:8), and that only Jehovah, our Creator, is to be worshiped (Revelation 4:11).',
+      scriptures: ['1 John 4:8', 'Revelation 4:11']
+    },
+    {
+      id: 'life-bh6-why-die', topic: 'life', src: 'bh-6',
+      stem: 'According to chapter 6 of What Does the Bible Really Teach?, why do humans die?',
+      options: [
+        'Death is a natural part of the cycle of life that God designed for the good of all living things.',
+        'Humans die because the earth cannot support more people than it already has.',
+        'Humans die because God’s original purpose was for them to live only for a short time.',
+        'Adam’s sin and death were passed on to all his descendants, and death is an enemy to us.',
+        'God purposed from the beginning that humans should grow old and die after a full life on earth.'
+      ],
+      answer: 3,
+      why: 'Chapter 6 of What Does the Bible Really Teach? says that it was not God’s purpose for people to die; he made man to live forever on earth and put eternity in the human heart (Ecclesiastes 3:11). Adam and Eve could have been alive today, but they died because they chose to disobey God (Genesis 2:16, 17; 3:1-5). The reason we die is that Adam’s sinful condition as well as death was passed on to all his descendants (Romans 5:12). That sin is like a terrible inherited disease, and its consequence, death, is a curse and an enemy (1 Corinthians 15:26).',
+      scriptures: ['Ecclesiastes 3:11', 'Romans 5:12', '1 Corinthians 15:26']
+    },
+    {
+      id: 'life-bh7-lazarus-grief', topic: 'life', src: 'bh-7',
+      stem: 'What does Jesus’ reaction to the death of Lazarus teach us, according to chapter 7 of What Does the Bible Really Teach?',
+      options: [
+        'Jesus refused to attend the funeral, showing that he did not care about Lazarus’ family.',
+        'Jesus wept, showing that he and his Father hate death and feel the pain that it brings.',
+        'Jesus remained unmoved, showing that Christians should not show grief when a loved one dies.',
+        'Jesus said that death is a friend and that we should not be sad when someone dies.',
+        'Jesus told the family that Lazarus had gone to heaven and that they should rejoice for him.'
+      ],
+      answer: 1,
+      why: 'Chapter 7 of What Does the Bible Really Teach? says that Jesus was close to Lazarus and his sisters (John 11:5) and that when he saw them grieving he “groaned within himself and became troubled” and “gave way to tears” (John 11:33, 35). His grief did not mean that he had no hope, for he knew what was about to happen (John 11:3, 4). It says that Jesus’ grief is encouraging because it teaches us that Jesus and his Father hate death, and that Jehovah is able to fight and overcome that enemy.',
+      scriptures: ['John 11:5', 'John 11:33, 35', 'John 11:3, 4']
+    },
+    {
+      id: 'life-bh7-lazarus-silence', topic: 'life', src: 'bh-7',
+      stem: 'What does the account of Lazarus’ resurrection confirm about the condition of the dead, as chapter 7 of What Does the Bible Really Teach? explains?',
+      options: [
+        'During the four days he was dead, Lazarus knew nothing at all; he was simply sleeping in death.',
+        'Lazarus described what he had seen in heaven, proving that the dead are conscious in another realm.',
+        'Lazarus told people about a burning hell, showing that the wicked suffer after death.',
+        'Lazarus reported that he had met angels and ancestors in the spirit realm while he was dead.',
+        'Lazarus said that he had watched his sisters from heaven during the four days of his death.'
+      ],
+      answer: 0,
+      why: 'Chapter 7 of What Does the Bible Really Teach? says that the Bible teaches that “the dead know nothing at all” (Ecclesiastes 9:5); they are not alive and have no conscious existence anywhere. The account of Lazarus confirms this. When he returned to life, he did not describe heaven or tell of a burning hell; the Bible contains no such words from him. During the four days that he was dead, he knew “nothing at all,” and he had simply been sleeping in death (John 11:11).',
+      scriptures: ['Ecclesiastes 9:5', 'John 11:11']
+    },
+    {
+      id: 'life-bh7-memory', topic: 'life', src: 'bh-7',
+      stem: 'What basis does chapter 7 of What Does the Bible Really Teach? give for believing that Jehovah can resurrect the dead?',
+      options: [
+        'He keeps a written record in heaven of every person’s deeds and will reward them accordingly in the end.',
+        'He has promised never to bring back anyone who has died, so the dead remain at rest forever.',
+        'As Creator of life, he remembers our dead loved ones in every detail and is eager to restore them.',
+        'He keeps a written record in heaven of every person’s deeds and will reward them accordingly.',
+        'He relies on the help of the angels, who preserve the souls of the dead until the resurrection.'
+      ],
+      answer: 2,
+      why: 'Chapter 7 of What Does the Bible Really Teach? says that it is not unrealistic to accept the resurrection as a fact, for Jesus taught that “all those in the memorial tombs” will be resurrected (John 5:28). Jehovah is the Creator of all life, and much depends on his memory. Countless trillions of stars fill the universe, yet God knows the name of each one (Isaiah 40:26), so he can remember our dead loved ones in every detail and is ready to restore them to life. Job spoke of waiting in the grave until God would remember him and said: “You will call, and I will answer you. You will long for the work of your hands” (Job 14:13-15).',
+      scriptures: ['John 5:28', 'Isaiah 40:26', 'Job 14:13-15']
+    },
+    {
+      id: 'life-bh7-gehenna', topic: 'life', src: 'bh-7',
+      stem: 'What is Gehenna, and what does it symbolize, according to chapter 7 of What Does the Bible Really Teach?',
+      options: [
+        'It was a garbage dump outside Jerusalem and symbolizes everlasting destruction.',
+        'It is a literal place of fire where the wicked are tortured forever after they die.',
+        'It is the name of the grave where all humans wait until the day of judgment.',
+        'It is a symbolic term for the paradise earth that the righteous will inherit.',
+        'It is a temporary place of correction where the unrighteous are purified by fire.'
+      ],
+      answer: 0,
+      why: 'Chapter 7 of What Does the Bible Really Teach? says that not every human who ever lived will be resurrected. The Bible says that some of the dead are in “Gehenna” (Luke 12:5). Gehenna got its name from a garbage dump outside ancient Jerusalem, where dead bodies and garbage were burned. The dead whose bodies were thrown there were considered by the Jews to be unworthy of a burial and a resurrection. So Gehenna is a fitting symbol of everlasting destruction. Jehovah is the final Judge (Acts 10:42), and he will never resurrect those whom he judges to be wicked and unwilling to change.',
+      scriptures: ['Luke 12:5', 'Acts 10:42']
+    },
+    {
+      id: 'kingdom-bh7-little-flock', topic: 'kingdom', src: 'bh-7',
+      stem: 'What does chapter 7 of What Does the Bible Really Teach? say about those who are resurrected to life in heaven?',
+      options: [
+        'Only Jesus and the angels have life in heaven; no human will ever be resurrected there.',
+        'The 144,000 are a symbolic number for the great crowd who will live on the earth.',
+        'Those who go to heaven do so as humans with physical bodies, not as spirit creatures.',
+        'Jesus’ “little flock” of 144,000 are raised to heaven during the presence of Christ.',
+        'All faithful Christians who have ever lived will be taken to heaven when they die.'
+      ],
+      answer: 3,
+      why: 'Chapter 7 of What Does the Bible Really Teach? says that the Bible refers to another kind of resurrection, one to life as a spirit creature in heaven, and that only one example is recorded, that of Jesus Christ, who was “put to death in the flesh but made alive in the spirit” (1 Peter 3:18). Jesus spoke of those going to heaven as his “little flock” (Luke 12:32), and Revelation 14:1 shows 144,000 standing with the Lamb on Mount Zion. Their resurrection occurs during Christ’s presence (1 Corinthians 15:23). The vast majority of mankind, however, have the prospect of being resurrected to life in Paradise on earth.',
+      scriptures: ['1 Peter 3:18', 'Luke 12:32', 'Revelation 14:1']
+    },
+    {
+      id: 'kingdom-bh8-what', topic: 'kingdom', src: 'bh-8',
+      stem: 'What is God’s Kingdom, and from where does it rule, according to chapter 8 of What Does the Bible Really Teach?',
+      options: [
+        'It is a human government that will be set up in Jerusalem and rule over the whole earth forever.',
+        'It is a religious organization that will replace all the churches at the end of the age.',
+        'It is a condition of the heart that Jesus set up in his disciples when he was on earth.',
+        'It is an invisible influence that will slowly change human society from within.',
+        'It is a government set up by Jehovah with Jesus as King, ruling from heaven over the earth.'
+      ],
+      answer: 4,
+      why: 'Chapter 8 of What Does the Bible Really Teach? says that God’s Kingdom is a government established by Jehovah God with a King chosen by God, and that the King is Jesus Christ, who is called “the King of those who rule as kings and Lord of those who rule as lords” (1 Timothy 6:15). Since Jesus ascended to heaven (Acts 2:33), that is where God’s Kingdom is, which is why the Bible calls it a “heavenly Kingdom” (2 Timothy 4:18). Although it is in heaven, it will rule over the earth (Revelation 11:15).',
+      scriptures: ['1 Timothy 6:15', '2 Timothy 4:18', 'Revelation 11:15']
+    },
+    {
+      id: 'kingdom-bh8-king', topic: 'kingdom', src: 'bh-8',
+      stem: 'What makes Jesus an outstanding King, as chapter 8 of What Does the Bible Really Teach? explains?',
+      options: [
+        'He will judge people only by what he hears from others, without considering their motives.',
+        'He will share his throne with Satan, so that both powers will rule together over the earth.',
+        'He will never die, and he will judge with fairness and compassion, not by outward appearances.',
+        'He will rule for a thousand years and then hand his authority over to a council of human kings.',
+        'He will use military force to bring peace and will reward only those who are rich and powerful.'
+      ],
+      answer: 2,
+      why: 'Chapter 8 of What Does the Bible Really Teach? says that Jesus will never die; the Bible calls him “the one alone having immortality, who dwells in unapproachable light” (1 Timothy 6:16), so all the good that he does will last. It quotes Isaiah 11:2-4, which shows that he was to be a righteous and compassionate King: he will not judge by what appears to his eyes or reprove simply according to what his ears hear, but he will judge the lowly with fairness. It also says that Jesus knows what it is like to be human and to suffer, so he can sympathize with our weaknesses (Hebrews 4:15; 5:8).',
+      scriptures: ['1 Timothy 6:16', 'Isaiah 11:2-4', 'Hebrews 4:15']
+    },
+    {
+      id: 'kingdom-bh8-rev1210', topic: 'kingdom', src: 'bh-8',
+      stem: 'What two important events does Revelation 12:10 describe, according to chapter 8 of What Does the Bible Really Teach?',
+      options: [
+        'The dead are resurrected, and the nations are gathered to the war of Armageddon.',
+        'The heavens and the earth pass away, and a new heaven and a new earth are created.',
+        'Jesus is born in Bethlehem, and the angels announce peace to those whom God approves.',
+        'The temple in Jerusalem is destroyed, and the people are taken into exile in Babylon.',
+        'God’s Kingdom begins to rule, and Satan and his demons are hurled down to the earth.'
+      ],
+      answer: 4,
+      why: 'Chapter 8 of What Does the Bible Really Teach? quotes Revelation 12:10: “Now have come to pass the salvation and the power and the Kingdom of our God and the authority of his Christ, because the accuser of our brothers has been hurled down.” It points out two important events in that verse: first, God’s Kingdom under Jesus Christ begins to rule; second, Satan is cast out of heaven down to the earth. As a result, the heavens rejoice because God’s will is being done there, but Revelation 12:12 says there is woe for the earth because the Devil has come down with great anger, knowing that his time is short.',
+      scriptures: ['Revelation 12:10', 'Revelation 12:12']
+    },
+    {
+      id: 'kingdom-bh8-daniel2', topic: 'kingdom', src: 'bh-8',
+      stem: 'What does the prophecy at Daniel 2:44 tell us about God’s Kingdom, as chapter 8 of What Does the Bible Really Teach? explains?',
+      options: [
+        'It will be given to the nation of Israel, which will rule over all the other peoples forever.',
+        'It is set up while other kingdoms exist, lasts forever, and crushes all human governments.',
+        'It will be set up only after all human governments have already disappeared from the earth.',
+        'It will last for a thousand years and then be replaced by a government of human kings.',
+        'It will share the earth with the governments of this world and gradually reform them.'
+      ],
+      answer: 1,
+      why: 'Chapter 8 of What Does the Bible Really Teach? quotes Daniel 2:44: “In the days of those kings the God of heaven will set up a kingdom that will never be destroyed. And this kingdom will not be passed on to any other people. It will crush and put an end to all these kingdoms, and it alone will stand forever.” It draws three conclusions. First, the Kingdom was to be established while other kingdoms still existed. Second, it will last forever and will never be replaced. Third, there will be war between God’s Kingdom and the kingdoms of this world, and God’s Kingdom will be victorious.',
+      scriptures: ['Daniel 2:44']
+    },
+    {
+      id: 'kingdom-bh8-when', topic: 'kingdom', src: 'bh-8',
+      stem: 'Why does chapter 8 of What Does the Bible Really Teach? say that God’s Kingdom did not begin to rule when Jesus was on earth or right after his resurrection?',
+      options: [
+        'The Kingdom could not be set up until the Jewish nation had accepted Jesus as the Messiah.',
+        'The Bible gives no indication of when the Kingdom would begin, so no date can be known.',
+        'The Kingdom was set up at Pentecost 33 C.E., but its existence was kept hidden from the apostles.',
+        'Peter and Paul both said that Psalm 110:1 was fulfilled in Jesus, so a waiting period came.',
+        'Jesus had not yet finished preaching, so he could not become King until the apostles had died.'
+      ],
+      answer: 3,
+      why: 'Chapter 8 of What Does the Bible Really Teach? says that when Jesus told his followers to pray, “Let your Kingdom come,” it was clear that the Kingdom had not come at that time. It did not come when Jesus ascended to heaven, because both Peter and Paul said that after Jesus was resurrected, Psalm 110:1 was fulfilled in him: “Jehovah declared to my Lord: ‘Sit at my right hand until I place your enemies as a stool for your feet’” (Acts 2:32-35; Hebrews 10:12, 13). There was a waiting period, which ended in 1914, when Christ became King and God’s heavenly Kingdom began to rule (Psalm 110:2; Revelation 12:12).',
+      scriptures: ['Psalm 110:1', 'Acts 2:32-35', 'Psalm 110:2']
+    },
+    {
+      id: 'kingdom-bh9-sign', topic: 'kingdom', src: 'bh-9',
+      stem: 'What did the disciples ask Jesus about the end, and what did he tell them, according to chapter 9 of What Does the Bible Really Teach?',
+      options: [
+        'They asked when the Kingdom would come, and he gave them the exact day and hour.',
+        'They asked who would sit on his right hand, and he named the two apostles who would.',
+        'They asked whether the end would come in their lifetime, and he said that it would not.',
+        'They asked how the world would end, and he told them to work out the date for themselves.',
+        'They asked for the sign of his presence, and he said only Jehovah knew the exact time.'
+      ],
+      answer: 4,
+      why: 'Chapter 9 of What Does the Bible Really Teach? says that Jesus’ disciples asked him: “What will be the sign of your presence and of the conclusion of the system of things?” (Matthew 24:3). In reply, Jesus told them that only Jehovah God knew exactly when the end of this system of things would come (Matthew 24:36), but he did foretell things that would take place on earth just before the Kingdom would bring true peace and security to mankind. It says that what he foretold is now taking place.',
+      scriptures: ['Matthew 24:3', 'Matthew 24:36']
+    },
+    {
+      id: 'spirit-bh9-war', topic: 'spirit', src: 'bh-9',
+      stem: 'What took place in heaven soon after Jesus received Kingdom power in 1914, as chapter 9 of What Does the Bible Really Teach? explains?',
+      options: [
+        'War broke out in heaven, and Michael and his angels hurled Satan and his demons to earth.',
+        'A great earthquake shook heaven, and the angels were judged and removed from their places.',
+        'The ark of the covenant appeared in heaven, and the angels began to blow seven trumpets.',
+        'The faithful angels were divided into two camps, and half of them left heaven with him.',
+        'Nothing happened in heaven, because the war in heaven is still future and has not begun.'
+      ],
+      answer: 0,
+      why: 'Chapter 9 of What Does the Bible Really Teach? says that Jesus Christ became King in heaven in 1914 (Daniel 7:13, 14) and that soon after he received Kingdom power, “war broke out in heaven”: “Michael and his angels battled with the dragon, and the dragon and its angels battled” (Revelation 12:7). Satan and his wicked angels, the demons, lost that war and were cast out of heaven to the earth. The result was woe for the earth, because the Devil came down with great anger, knowing that he has a short period of time (Revelation 12:9, 12).',
+      scriptures: ['Daniel 7:13, 14', 'Revelation 12:7', 'Revelation 12:9, 12']
+    },
+    {
+      id: 'kingdom-bh9-four', topic: 'kingdom', src: 'bh-9',
+      stem: 'Which four features of the sign of the last days does chapter 9 of What Does the Bible Really Teach? list first?',
+      options: [
+        'Floods, droughts, volcanic eruptions, and meteor showers, as foretold in the book of Revelation.',
+        'False prophets, religious wars, the rebuilding of Babylon, and the return of the Jews to Israel.',
+        'A great apostasy, the rise of the Antichrist, the mark of the beast, and the battle of Gog.',
+        'The darkening of the sun, the moon turning to blood, the falling of the stars, and the shaking of the heavens.',
+        'Wars, food shortages, great earthquakes, and pestilences, as Jesus foretold at Matthew 24:7 and Luke 21:11.'
+      ],
+      answer: 4,
+      why: 'Chapter 9 of What Does the Bible Really Teach? examines four features of the sign that Jesus said would mark the time in which we live. Jesus said: “Nation will rise against nation and kingdom against kingdom” and “there will be food shortages” (Matthew 24:7); he also said: “There will be great earthquakes” and “pestilences” (Luke 21:11). It cites reports showing that more than 100 million people have died in wars since 1914, that malnutrition plays a major role in the deaths of millions of children each year, that earthquakes have claimed over two million lives since 1900, and that old and new diseases continue to plague mankind.',
+      scriptures: ['Matthew 24:7', 'Luke 21:11']
+    },
+    {
+      id: 'living-bh9-traits', topic: 'living', src: 'bh-9',
+      stem: 'How did the apostle Paul describe people in general during the last days, as chapter 9 of What Does the Bible Really Teach? explains?',
+      options: [
+        'As lovers of themselves and money, disobedient to parents, disloyal, and without self-control.',
+        'As peaceful, generous, and devoted to God, so that the last days would be a time of great unity.',
+        'As indifferent to religion, so that the last days would be marked by a decline in all worship.',
+        'As more and more educated and moral, so that the world would gradually improve by itself.',
+        'As divided only by language and nationality, with no change in personal character or values.'
+      ],
+      answer: 0,
+      why: 'Chapter 9 of What Does the Bible Really Teach? says that the last days would be marked by a change in human society. Paul wrote that “critical times hard to deal with” would be here and listed traits such as being lovers of themselves, lovers of money, disobedient to parents, disloyal, having no natural affection, without self-control, fierce, and lovers of pleasures rather than lovers of God (2 Timothy 3:1-5). It notes that such traits show that God will soon act, for Psalm 92:7 says that the wicked sprout like weeds and flourish only in order to be annihilated forever.',
+      scriptures: ['2 Timothy 3:1-5', 'Psalm 92:7']
+    },
+    {
+      id: 'kingdom-bh9-positive', topic: 'kingdom', src: 'bh-9',
+      stem: 'What positive developments among Jehovah’s worshippers does chapter 9 of What Does the Bible Really Teach? point to in the last days?',
+      options: [
+        'True knowledge has become abundant, and the good news is preached in all the inhabited earth.',
+        'A great temple has been rebuilt in Jerusalem, and sacrifices have been offered there once more.',
+        'All the churches have united in one religion, and a single world government has been set up.',
+        'The nations have laid down their weapons, and hunger and disease have been eliminated everywhere.',
+        'People no longer need the Bible, because God has written his law directly on every human heart.'
+      ],
+      answer: 0,
+      why: 'Chapter 9 of What Does the Bible Really Teach? says that in this troubled world there are positive developments among the worshippers of Jehovah. Daniel foretold that “the true knowledge will become abundant” during “the time of the end” (Daniel 12:4), and especially since 1914 Jehovah has helped those who desire to serve him to grow in understanding. Jesus also foretold: “This good news of the Kingdom will be preached in all the inhabited earth” (Matthew 24:14), and it is being preached in over 230 lands and in hundreds of languages by Witnesses from “all nations and tribes and peoples and tongues” (Revelation 7:9).',
+      scriptures: ['Daniel 12:4', 'Matthew 24:14', 'Revelation 7:9']
     }
   ];
 
