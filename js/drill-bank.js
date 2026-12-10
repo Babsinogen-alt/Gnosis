@@ -714,6 +714,66 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'September 15, 1987, p. 31', title: 'What is “the seed of God” mentioned at Malachi 2:15?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1987689',
       summary: 'Explains that “the seed of God” refers to the nation of ancient Israel, which God created by bringing it into the Law covenant and which had to keep religiously pure.'
+    },
+    'qfr-baptism-attitude': {
+      pub: 'qfr', ref: 'April 1, 1995, pp. 30-31', title: 'What attitude should be displayed at Christian baptisms?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995247',
+      summary: 'Explains that baptism is a serious step that should be marked by joy, but not by grimness, outbursts, special gestures, robes, a victory parade, flowers or a party.'
+    },
+    'qfr-deal-satan': {
+      pub: 'qfr', ref: 'November 1, 1986, p. 31', title: 'How could Jehovah deal directly with Satan, as the book of Job shows?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1986809',
+      summary: 'Explains that God has always dealt with humans through his Son, the Word, even before Adam sinned; the book of Job does not say whether an intermediary was involved when Jehovah spoke with Satan.'
+    },
+    'qfr-means-of-death': {
+      pub: 'qfr', ref: 'July 1, 2003, p. 30', title: 'At Hebrews 2:14, why is Satan called “the one having the means to cause death”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2003486',
+      summary: 'Explains that Satan can cause the physical death of humans, personally or through agents, but that he does not have unlimited power over death.'
+    },
+    'qfr-read-minds': {
+      pub: 'qfr', ref: 'June 15, 2003, p. 30', title: 'Does Satan the Devil have the ability to read the human mind?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2003447',
+      summary: 'Explains that although we cannot be dogmatic, it appears that neither Satan nor his demons can read our thoughts, though Satan can discern our weaknesses and put thoughts into our minds.'
+    },
+    'qfr-sodom': {
+      pub: 'qfr', ref: 'June 1, 1988, pp. 30-31', title: 'Do Jesus’ words at Matthew 11:24 mean that the people of Sodom and Gomorrah will be resurrected?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1988410',
+      summary: 'Explains that Jesus’ words were hyperbole and that the evidence indicates that those whom God executed in Sodom and Gomorrah experienced irreversible destruction.'
+    },
+    'qfr-stephen': {
+      pub: 'qfr', ref: 'January 1, 2005, p. 31', title: 'Does Stephen’s exclamation at Acts 7:59 indicate that prayers should be directed to Jesus?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2005007',
+      summary: 'Explains that Stephen made an exceptional appeal to the resurrected Jesus whom he saw in vision; his words do not set a precedent for praying to Jesus.'
+    },
+    'qfr-jesus-name': {
+      pub: 'qfr', ref: 'April 15, 2002, p. 31', title: 'Is it proper to approach God in prayer without saying something like “in Jesus’ name”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002288',
+      summary: 'Explains that Christians ought to pray in Jesus’ name, but that Jehovah does not require a set formula; the heart condition is a key factor.'
+    },
+    'qfr-shechinah': {
+      pub: 'qfr', ref: 'August 15, 2005, p. 31', title: 'In ancient Israel, what was signified by the miraculous light sometimes called Shechinah?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2005608',
+      summary: 'Explains that the light represented Jehovah’s invisible presence in the Most Holy of the tabernacle and the temple, and that it did not mean that God was physically present.'
+    },
+    'qfr-other-sheep': {
+      pub: 'qfr', ref: 'April 15, 1995, p. 31', title: 'Is there a difference between the Biblical terms “other sheep” and “great crowd”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995288',
+      summary: 'Explains that “other sheep” is the broader term for all of God’s servants with an earthly hope, while the “great crowd” is the more limited category of those who survive the great tribulation.'
+    },
+    'qfr-unbelievers': {
+      pub: 'qfr', ref: 'May 15, 1993, p. 31', title: 'Will people be resurrected if they do not accept true Christianity now and die before the great tribulation?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1993368',
+      summary: 'Explains that many who die before the great tribulation will evidently be resurrected, but that those whom God judges to be goats will not; we should not speculate about individuals.'
+    },
+    'qfr-firstborn-line': {
+      pub: 'qfr', ref: 'December 2017, pp. 14-15', title: 'In ancient Israel, was the line leading to the Messiah tied to the right of the firstborn?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2018290',
+      summary: 'Explains that the Messianic line sometimes passed through the firstborn son but not always, as with David and Solomon; Hebrews 12:16 is not discussing the Messiah’s ancestry.'
+    },
+    'qfr-mephibosheth': {
+      pub: 'qfr', ref: 'March 2022, p. 13', title: 'Why does 2 Samuel 21:7-9 say that David showed compassion for Mephibosheth but then handed him over for execution?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2022328',
+      summary: 'Explains that two different men were named Mephibosheth: Jonathan’s son, to whom David showed compassion, and Saul’s son, who was among those handed over to the Gibeonites.'
     }
   };
 
@@ -928,11 +988,11 @@ const DrillBank = (() => {
       id: 'life-hell', topic: 'life', src: 'q-hell',
       stem: 'A coworker says: “Good people go to heaven and bad people burn forever in hell.” What does the Bible actually teach about “hell”?',
       options: [
-        'The Bible teaches that the wicked are tormented forever in fire, though the righteous are spared from it.',
+        'The Bible teaches that the wicked are tormented forever in fire, though the righteous are spared from it by God.',
         'Hell is a literal place of fire in the earth’s interior, where only the worst criminals go.',
         'The dead can see and speak to the living from the grave, as the account of the rich man shows.',
         'The Bible says nothing about the condition of the dead, so we cannot know what happens to them.',
-        'The words translated “hell” mean the Grave, where the dead are unconscious; the penalty for sin is death.'
+        'The words translated “hell” mean the Grave, where the dead are unconscious; sin’s penalty is death.'
       ],
       answer: 4,
       why: 'Older translations such as the King James Version use “hell” for the Hebrew Sheol and the Greek Hades, which basically refer to the Grave — the common grave of mankind. The dead are unconscious (Ecclesiastes 9:10; Psalm 146:3, 4). God told Adam that the penalty for sin would be death (Genesis 2:17), and that sin pays its wage in death (Romans 6:23). The idea of eternal torment is contrary to the Bible’s teaching that God is love (1 John 4:8). Faithful men such as Jacob and Job expected to go to “hell,” and even Jesus is spoken of as being in “hell” between his death and his resurrection (Acts 2:31, 32) — showing that the word simply means the Grave.',
@@ -1419,7 +1479,7 @@ const DrillBank = (() => {
         'To be baptized in water and to take part in the Lord’s Evening Meal every year without fail.'
       ],
       answer: 3,
-      why: 'Jesus named two principles that sum up what God asks of us. The first is to love Jehovah with our whole heart, soul and mind; this gives human life its purpose (Matthew 22:36-38). The second is to love our neighbour as ourselves, which leads to peaceful relationships with others (Matthew 22:39, 40). Jesus also gave the Golden Rule: treat others as you want them to treat you (Matthew 7:12).',
+      why: 'Jesus named two principles that sum up what God asks of us. The first is to love Jehovah with our whole heart, soul and mind; this gives human life its purpose (Matthew 22:36-38). The second is to love our neighbour as ourselves, which leads to peaceful relationships with others (Matthew 22:39, 40). Jesus also gave the Golden Rule: treat others as you want them to treat you (Matthew 7:12). Love is patient and kind and does not keep account of injury (1 Corinthians 13:4-7).',
       scriptures: ['Matthew 22:36-38', 'Matthew 22:39, 40', 'Matthew 7:12', '1 Corinthians 13:4-7']
     },
     {
@@ -1462,7 +1522,7 @@ const DrillBank = (() => {
       ],
       answer: 1,
       why: 'The Bible promises that false religion, which it calls Babylon the Great, will be brought to a sudden end (Revelation 17:5; 18:8). God is already gathering sincere people out of all religions and teaching them the truth (Micah 4:2, 5; Revelation 18:4). After that, everyone living will be united in the worship of the only true God, and false religion will never again mislead and divide mankind (Revelation 18:20, 21; 21:3, 4).',
-      scriptures: ['Revelation 17:5', 'Revelation 18:8', 'Micah 4:2, 5', 'Revelation 18:4', 'Revelation 21:3, 4']
+      scriptures: ['Revelation 17:5', 'Revelation 18:8', 'Micah 4:2, 5', 'Revelation 18:4', 'Revelation 18:20, 21', 'Revelation 21:3, 4']
     },
     {
       id: 'org-israel', topic: 'org', src: 'fg-14',
@@ -2056,11 +2116,11 @@ const DrillBank = (() => {
       id: 'org-pornography', topic: 'org', src: 'qfr-pornography',
       stem: 'A Christian has viewed pornography. What determines whether the elders should form a judicial committee in his case?',
       options: [
-        'The kind of material, how long and how often he viewed it, and whether he repents.',
-        'Every case of viewing pornography requires a judicial committee, without exception.',
+        'The kind of material, how long and how often he viewed it, and whether he repented.',
+        'Every case of viewing pornography requires a judicial committee, without fail.',
         'Only a second offense requires a judicial committee, whatever the material involved.',
         'The elders decide by counting how many times he viewed it, regardless of the material.',
-        'A judicial committee is needed only if he has been baptized for more than one year.'
+        'A judicial committee is needed only if he has been baptized for over a year.'
       ],
       answer: 0,
       why: 'The article says that the elders need discernment. Not all viewing of pornography calls for a hearing before a judicial committee. For example, if a brother viewed so-called soft-core pornography on several occasions, is ashamed, confesses to an elder, and is determined not to repeat it, no judicial action would be warranted, though strong Scriptural counsel and follow-up help would be given. On the other hand, if a Christian has secretly viewed abhorrent, sexually degrading pornography for years and has done everything possible to conceal the sin, the elders may determine that he has “given himself over” to the habit and has practiced “uncleanness with greediness,” that is, gross uncleanness (Ephesians 4:18, 19). A judicial committee would then be formed, and he would be disfellowshipped if he did not display godly repentance. Promoting pornography by inviting others to view it would be brazen conduct, loose conduct (Galatians 5:19-21; 1 Corinthians 5:5, 11).',
@@ -2204,7 +2264,7 @@ const DrillBank = (() => {
       ],
       answer: 0,
       why: 'Many years ago, the publications stated that such faithful men and women as Deborah, Elihu, Jephthah, Job, Rahab and Rebekah were types, or shadows, of either the anointed or the great crowd; for example, Jephthah, Job and Rebekah were thought to represent the anointed, while Deborah and Rahab were said to foreshadow the great crowd. In recent years such comparisons have not been drawn. The article explains that humans cannot know which Bible accounts are shadows of things to come and which are not. The clearest course is to accept as typical what the Scriptures teach is typical, and otherwise to be reluctant to assign an antitypical application. Even where the Bible indicates that someone is a type, not every detail is a picture of something greater: Paul says that Melchizedek is a type of Jesus, but says nothing about Melchizedek’s bringing out bread and wine for Abraham, so there is no Scriptural basis for finding a hidden meaning in that incident (Genesis 14:1, 18; Hebrews 7:1-3; Colossians 2:16, 17; Hebrews 10:1).',
-      scriptures: ['Hebrews 7:1-3', 'Genesis 14:1, 18', 'Colossians 2:16, 17', 'Hebrew 10:1']
+      scriptures: ['Hebrews 7:1-3', 'Genesis 14:1, 18', 'Colossians 2:16, 17', 'Hebrews 10:1']
     },
     {
       id: 'living-oaths', topic: 'living', src: 'qfr-oaths',
@@ -2228,7 +2288,7 @@ const DrillBank = (() => {
         'Whether the official asks for it, since a tip is always right if it is customary.',
         'Whether other people in the community give tips, since custom decides the matter.',
         'Whether the amount is small, since a small gift can never be considered a bribe.',
-        'Whether he can afford it, since giving a tip is a personal financial decision.'
+        'Whether he can afford it, since a tip is a personal financial decision.'
       ],
       answer: 0,
       why: 'The article says that Christians must be honest, obey the law of the land when this does not conflict with Jehovah’s law (Matthew 22:21; Romans 13:1, 2; Hebrews 13:18), respect local customs and sensibilities, and love their neighbor (Matthew 22:39; Romans 12:17, 18). In many lands it is illegal for government employees to seek or accept anything of value for an official action; such a gift would be a bribe even if it did not change the outcome. Where officials extort money and will not act without a gift, a Christian might view a tip as an additional fee required to obtain a legitimate service, but he needs to be on guard so that the boundary between what is acceptable and what is unacceptable does not become blurred. It is one thing to give a tip to obtain what one is legally entitled to, but quite another to seek an illegal favor or to offer a “tip” to avoid a proper fine; either would distort justice (Exodus 23:8; Deuteronomy 16:19; Proverbs 17:23). Most mature Christians are not comfortable giving tips solicited by officials, since they would be condoning or promoting corruption. Local circumstances may allow some to offer a small token of appreciation for a legitimate service, or to give gifts to doctors and nurses after free treatment has been received. Each should pursue a course that leaves him with a good conscience (Romans 14:1-6).',
@@ -2255,7 +2315,7 @@ const DrillBank = (() => {
         'It applied the blessings to the priests; the Hebrew word means “who” in every case.',
         'It applied the blessings to the wicked; that rendering is still the preferred one.',
         'It applied the blessings to the nation of Israel; the change removed a quotation.',
-        'It applied the blessings to the wicked; “then” shows they apply to the righteous.',
+        'It applied the blessings to the wicked; but “then” shows they apply to the righteous.',
         'It applied the blessings to the righteous; the wording was changed only to modernize it.'
       ],
       answer: 3,
@@ -2555,6 +2615,174 @@ const DrillBank = (() => {
       answer: 0,
       why: '“The seed” evidently refers to the nation of ancient Israel, which at the time the verse was written was in danger of religious contamination. Malachi prophesied during a period of national moral decay. Some Israelite men were not only taking “the daughters of a foreign god” as brides but also divorcing their original Jewish wives, the “wives of their youth” (Malachi 2:11, 13, 14; Deuteronomy 7:3, 4). Referring to individuals who refused to break their marriage covenant with a fellow worshiper of Jehovah, Malachi wrote that they had “what was remaining of the spirit” — God’s holy spirit, which he had poured out on the nation and which the disobedient Israelites were resisting and grieving (Isaiah 63:10; Acts 7:51-53; Ephesians 4:30). Of such a faithful one, Malachi wrote: “What was that one seeking? The seed of God.” This “seed” was the nation of ancient Israel, which Malachi said was “created by God.” That creation occurred when Jehovah drew the Israelites into a covenant with him at Mount Sinai, making them his “special property” and “a holy nation” (Malachi 2:10; Exodus 19:5, 6). The true “seed” of Abraham that would bless people of all the earth was to come through this nation (Genesis 22:18). The Israelites had to keep religiously pure by not intermarrying with people of the nations who did not worship Jehovah (Ezra 9:2; Nehemiah 13:23-27). Dedicated Christians today need to exercise the same diligence over their spirit, and a single Christian should marry “only in the Lord” (1 Corinthians 7:39).',
       scriptures: ['Malachi 2:10-15', 'Exodus 19:5, 6', 'Genesis 22:18', 'Ezra 9:2', '1 Corinthians 7:39']
+    },
+    {
+      id: 'worship-baptism-attitude', topic: 'worship', src: 'qfr-baptism-attitude',
+      stem: 'What attitude should be displayed at Christian baptisms?',
+      options: [
+        'It should be serious and joyful, but not grim, and without outbursts or a victory parade.',
+        'It should be a somber and grim occasion, with the candidates wearing white robes.',
+        'It should be a highly emotional event, with the candidates making a victory sign.',
+        'It should be celebrated with a party, flowers and a parade honoring the one baptized.',
+        'It should follow a set ceremony, with special postures and a recitation by the candidates.'
+      ],
+      answer: 0,
+      why: 'At Matthew 28:19, 20, Jesus told his followers to go and make disciples of people, teaching and baptizing them; he did not present baptism as a highly emotional experience, an act springing out of momentary excitement. It is a serious step, as we see from Jesus’ example. After coming up out of the water, he turned to his Father in prayer (Luke 3:21); we cannot imagine him making a victory sign, letting out a whoop, or pumping his arms in the air. The Bible does not suggest that baptism must be a somber or grim event, calling for special postures or recitation, as some churches require. At Pentecost, thousands “embraced his word heartily” and were baptized (Acts 2:41); they found joy in the exciting news about the Messiah, and angels in heaven rejoice over one sinner who repents (Luke 15:10). There is simply no Scriptural support for wearing white robes or black ones, though very skimpy or revealing bathing outfits would be inappropriate. The new Christian should not make special gestures or carry on as if he had won a great victory; this demonstration of faith is but an early step in the long course of integrity (Matthew 16:24). Observers share in the joy of the occasion, and to share fully they ought to listen to the entire discourse with the candidates, hear them publicly answer the questions presented to them, and join in the prayer. After the baptism, joy does not require a victory parade, a bouquet of flowers, or a party; but we could approach our new brother or sister to express pleasure and extend a very warm welcome. In summary, all should treat baptism with appropriate seriousness — it is not a time for outbursts, partying, or hilarity — but neither is it a somber or grim time.',
+      scriptures: ['Matthew 28:19, 20', 'Luke 3:21', 'Acts 2:41', 'Luke 15:10', 'Matthew 16:24']
+    },
+    {
+      id: 'god-deal-with-satan', topic: 'god', src: 'qfr-deal-satan',
+      stem: 'Since God has dealt with humans through his Son, how could Jehovah deal directly with Satan, as the book of Job shows?',
+      options: [
+        'God began to deal with humans through his Son only after Adam and Eve had sinned in Eden.',
+        'God never spoke directly to Satan; the book of Job is a symbolic account.',
+        'God has always used his Son with humans; Job does not say how he spoke with Satan then.',
+        'God dealt with Adam directly before he sinned, but not with any other creature in heaven.',
+        'God speaks to all spirit creatures through the Logos, as he did in the days of the prophet Job.'
+      ],
+      answer: 2,
+      why: 'The article says that God has dealt with humans through his Son both before and after Adam sinned and produced an imperfect race (Romans 5:12). Colossians 1:16, 17 and John 1:1-3 show that all other things were created through God’s firstborn Son, the Word, or Logos; even when all humans were perfect, before Adam and Eve had sinned, God dealt with them and communicated with them through his spokesman, the Word. So we should not think that God’s dealing with mankind through his Son is a consequence of man’s fall into sin and imperfection. The Bible does not provide great detail about how Jehovah communicates with spirit creatures. Job chapters 1 and 2 relate that Satan once appeared “before Jehovah” at an assemblage of angels, and “Jehovah said to Satan: ‘Where do you come from?’” (Job 1:6, 7). In this case, the book of Job does not depict Satan as communicating with Jehovah through an intermediary. Similarly, the prophet Micaiah had a vision of Jehovah seated upon his throne and saw an angel communicating with Jehovah, with no intermediary mentioned (1 Kings 22:19-23). The Logos is left out of the picture in these two cases; whether he was involved is not specifically stated. So God’s dealing with humans through the Word was not first because of human sin, nor need it be viewed as at variance with what we read in the book of Job.',
+      scriptures: ['Colossians 1:16, 17', 'John 1:1-3', 'Job 1:6, 7', '1 Kings 22:19-23']
+    },
+    {
+      id: 'spirit-means-of-death', topic: 'spirit', src: 'qfr-means-of-death',
+      stem: 'At Hebrews 2:14, why is Satan called “the one having the means to cause death”?',
+      options: [
+        'He has unlimited power over death and can kill anyone he chooses to kill at any time he wishes.',
+        'He can cause the physical death of humans, personally or through agents, within limits.',
+        'He has the power to keep the dead alive in a spirit world after their physical bodies have died.',
+        'He is the ruler of the grave and decides who will be resurrected and when that occurs.',
+        'He can take away a person’s hope of eternal life but cannot cause physical death.'
+      ],
+      answer: 1,
+      why: 'The article says that, in brief, Paul meant that Satan, personally or through his agents, can cause the physical death of humans; Jesus called Satan “a manslayer when he began” (John 8:44). Misunderstanding may arise because some translations render the phrase “power of death” or “power over death,” which could make it appear that Satan has unlimited ability to kill anyone he chooses. That is clearly not the case; if it were, he would very likely have wiped Jehovah’s worshipers off the face of the earth a long time ago (Genesis 3:15). The Greek word kratos basically means “force, strength, might” and denotes “the presence and significance of force or strength rather than its exercise”; so Paul does not imply that Satan has the ultimate power over death but points to Satan’s ability or potential to cause death. In the book of Job, Satan used a storm to cause the death of Job’s children, but only with God’s permission (Job 1:12, 18, 19), and he was not able to kill Job himself (Job 2:6). Satan has also caused death through human agents (Revelation 2:13) and by playing on human weaknesses, as Balaam counseled the Moabites to entice the Israelites to unfaithfulness, resulting in the death of more than 23,000 (Numbers 31:16; Numbers 25:9; 1 Corinthians 10:8); today some are lured into immorality and risk losing out on everlasting life (Ephesians 6:11). Christ died to bring Satan to nothing and to emancipate those who for fear of death were subject to slavery (Hebrews 2:14, 15; 2 Timothy 1:10). Jesus will break up the works of the Devil (1 John 3:8), resurrect the dead (John 5:28, 29), and abyss Satan, who is finally consigned to everlasting destruction (Revelation 20:1-10).',
+      scriptures: ['Hebrews 2:14, 15', 'John 8:44', 'Job 1:12, 18, 19', 'Job 2:6', 'Numbers 25:9', '1 John 3:8']
+    },
+    {
+      id: 'spirit-read-minds', topic: 'spirit', src: 'qfr-read-minds',
+      stem: 'Does Satan the Devil have the ability to read the human mind?',
+      options: [
+        'Yes — he can read every thought of every human, as he did in the case of the patriarch Job.',
+        'Yes — he knows the hearts of all people, as only Jehovah God and Jesus Christ can know them.',
+        'No — he has no knowledge of what people think or of how they will act.',
+        'It appears not; but he can discern our weaknesses and put thoughts into our minds.',
+        'Yes — but only the thoughts of those who have made a dedication to Jehovah God in baptism.'
+      ],
+      answer: 3,
+      why: 'The article says that although we cannot be dogmatic, it would appear that neither Satan nor his demons have the ability to read our thoughts. None of the descriptive names ascribed to Satan — Satan (Resister), Devil (Slanderer), Serpent (Deceiver), Tempter, and Liar — imply that he can read minds (Job 1:6; Matthew 4:3; John 8:44; 2 Corinthians 11:3; Revelation 12:9). By way of contrast, Jehovah is described as “the examiner of hearts” (Proverbs 17:3; 1 Samuel 16:7; 1 Chronicles 29:17), and “all things are naked and openly exposed to the eyes of him with whom we have an accounting” (Hebrews 4:13). Jehovah has granted the ability to examine hearts to his Son, Jesus (Revelation 2:23). The Bible does not say that Satan is able to search men’s hearts and minds; this is significant, since Paul assures us that Christians “are not ignorant of [Satan’s] designs” (2 Corinthians 2:11). Nevertheless, Satan can discern our weaknesses and vulnerabilities. He has had centuries to study human behavior, and he does not need to be able to read minds to discern patterns of behavior, to observe what entertainment we pursue, or to listen to what we talk about; our facial expressions and posture may also give clues. By and large, Satan uses the same devices that he used in the garden of Eden — lies, deception, and misinformation (Genesis 3:1-5). Christians need not fear that Satan will read their minds, but they do have reason to be concerned about what thoughts he might try to put into their minds (1 Timothy 6:5); they protect their minds by wearing “the helmet of salvation” (Ephesians 6:17). “Oppose the Devil, and he will flee from you” (James 4:7; John 14:30).',
+      scriptures: ['Proverbs 17:3', 'Hebrews 4:13', 'Revelation 2:23', '2 Corinthians 2:11', 'Ephesians 6:17', 'James 4:7']
+    },
+    {
+      id: 'life-sodom', topic: 'life', src: 'qfr-sodom',
+      stem: 'Do Jesus’ words at Matthew 11:24 mean that those whom Jehovah destroyed by fire in Sodom and Gomorrah will be resurrected?',
+      options: [
+        'Yes — Jesus said it would be more endurable for Sodom on Judgment Day, so they will be present there.',
+        'Yes — all who are in Hades will come forth, so the people of Sodom will be resurrected to life.',
+        'No — the people of Sodom were never in Sheol, so there is no hope of a resurrection for them at all.',
+        'Yes — Ezekiel 16:53-55 promises that Sodom and her dependent towns will be restored to their former state.',
+        'No — those words were hyperbole; the evidence indicates that they experienced irreversible destruction.'
+      ],
+      answer: 4,
+      why: 'The article says that a recent review suggests that these verses need not be taken as statements about the future for the people of Sodom and Gomorrah. Prior to 1964, the verses were taken to mean that the people of Chorazin, Bethsaida, and Capernaum merited eternal destruction. Watchtower articles in 1964 and 1965 made it clear that all in Hades, or Sheol, will come forth in the resurrection and thereafter be judged according to their deeds (Revelation 20:13), and they reasoned that since Jesus paralleled Tyre and Sidon with Sodom, and people of Sidon went to Sheol (Ezekiel 32:21, 30), the people of Sodom were in Sheol too. A reexamination of Matthew 11:20-24, though, has brought into question whether Jesus was discussing eternal judgment and resurrection. His point was how unresponsive the people in Chorazin, Bethsaida, and Capernaum were; saying that it would be “more endurable” for Tyre, Sidon and Sodom “on Judgment Day” was a form of hyperbole that Jesus need not have intended to be taken literally, any more than other graphic hyperboles that he used (Luke 16:17; 21:33; Mark 10:25). Hence, his saying did not necessarily mean that those people will be present on Judgment Day. Aside from Jesus’ words, Ezekiel 32:21, 30 does tell us that pagan people of ancient Tyre and Sidon are in Sheol, so they are in line for a resurrection; but the mere fact that Jesus paralleled Sidon with Sodom does not establish the future prospects of those whom God destroyed with sulfur and fire. Jude 7 says that Sodom and Gomorrah “are placed before us as a warning example by undergoing the judicial punishment of everlasting fire”; in view of Jude 5 and 6, this would mean a judicial punishment of individuals, so the wicked people of Sodom and Gomorrah were judged and destroyed everlastingly. The Bible uses Sodom and Gomorrah and the Flood as patterns for the destructive end of the present wicked system (Luke 17:26-30; 2 Peter 2:4-9; 3:5-13; 2 Thessalonians 1:6-9), and the goats cut off in the coming war of God will experience “everlasting cutting-off” in “the lake of fire,” which symbolizes permanent annihilation (Matthew 25:31-46; Revelation 19:11-21; Revelation 20:10, 14). Consequently, it is apparent that those whom God executed in those past judgments experienced irreversible destruction (Job 34:10, 12).',
+      scriptures: ['Matthew 11:20-24', 'Jude 7', '2 Peter 2:4-9', '2 Thessalonians 1:6-9', 'Revelation 20:10, 14']
+    },
+    {
+      id: 'worship-stephen', topic: 'worship', src: 'qfr-stephen',
+      stem: 'Stephen said, “Lord Jesus, receive my spirit” (Acts 7:59). Does this indicate that prayers should be directed to Jesus?',
+      options: [
+        'No — it was an exceptional appeal to the Jesus he saw in vision, not a precedent.',
+        'Yes — Stephen prayed to Jesus, so Christians today should pray to Jesus as well as to God.',
+        'Yes — the original Greek text says that Stephen was “calling upon God” in his prayer.',
+        'No — Stephen was speaking to the crowd, not to Jesus, while he was being stoned.',
+        'No — Stephen was quoting Psalm 31:5 and was not addressing anyone at all.'
+      ],
+      answer: 0,
+      why: 'The King James Version says that Stephen was “calling upon God” (Acts 7:59), and many draw the conclusion that Stephen prayed to Christ. But the word “God” is not in the original and is in none of the ancient manuscripts or versions; it was inserted by translators. Many versions do say that Stephen “prayed” to Jesus, and the footnote in the New World Translation shows that the term “made appeal” can also mean “invocation; prayer.” But in this setting the original Greek word means “to call upon, invoke; to appeal to an authority.” Paul used the same word when he declared: “I appeal to Caesar!” (Acts 25:11). Appropriately, The New English Bible says that Stephen “called out” to Jesus. What prompted Stephen to make such an appeal? Stephen, “being full of holy spirit, gazed into heaven and caught sight of God’s glory and of Jesus standing at God’s right hand” (Acts 7:55, 56). Normally, he would have addressed his requests to Jehovah in the name of Jesus. But seeing the resurrected Jesus in vision, Stephen apparently felt free to appeal to him directly. He knew that Jesus had been given authority to raise the dead (John 5:27-29), so he asked Jesus to safeguard his spirit, or life force, until the day when Jesus would raise him to immortal life in the heavens. Does Stephen’s brief utterance set a precedent for praying to Jesus? Not at all. Stephen clearly distinguished Jesus from Jehovah, for he saw Jesus “standing at God’s right hand,” and the circumstances were exceptional; the only other case of such an utterance being directed to Jesus is that of the apostle John, who similarly addressed Jesus directly when he saw him in vision (Revelation 22:16, 20). Christians today properly direct all their prayers to Jehovah God (John 11:25).',
+      scriptures: ['Acts 7:55, 56', 'Acts 7:59', 'Acts 25:11', 'John 5:27-29', 'Revelation 22:16, 20']
+    },
+    {
+      id: 'worship-jesus-name', topic: 'worship', src: 'qfr-jesus-name',
+      stem: 'Is it proper to approach God in prayer without saying something like “in Jesus’ name”?',
+      options: [
+        'Yes — the words are optional, and public prayers should not mention the name of Jesus at all.',
+        'No — a prayer is invalid unless the words “in Jesus’ name” are spoken aloud by the one praying.',
+        'Yes — Christians may pray without mentioning Jesus at all, as the Roman army officer Cornelius did.',
+        'Christians should pray in Jesus’ name, but God is not bound by a set formula.',
+        'No — God will not hear any prayer that does not end with the name of Jesus.'
+      ],
+      answer: 3,
+      why: 'The article says that the Bible shows that Christians desiring to approach Jehovah in prayer ought to do so in Jesus’ name. Jesus said: “No one comes to the Father except through me,” and “Whatever it is that you ask in my name, I will do this” (John 14:6, 13, 14). What if someone, after a very rewarding experience, says, “Thank you Jehovah” without adding “in Jesus’ name”? Not necessarily improper. If a Christian meets a sudden danger and cries out, “Help me, Jehovah!” God would hardly refuse to help because his servant did not say “in Jesus’ name.” Simply speaking out loud even to God does not in itself constitute a prayer, as in the case of Cain’s complaint (Genesis 4:13, 14). Casually addressing the Most High as if he were a mere human would show a lack of humility (James 4:6; Psalm 47:2; Revelation 14:7), and it would be disrespectful to know what God’s Word says about Jesus’ role and yet intentionally pray without recognition of Jesus Christ (Luke 1:32, 33). This is not to say that Jehovah expects a particular style or set formula when we pray; a key factor is a person’s heart condition (1 Samuel 16:7). Cornelius “made supplication to God continually”; though it is unlikely that he offered his prayers in Jesus’ name, they “ascended as a remembrance before God” because “the examiner of hearts” saw that he was “a devout man and one fearing God” (Acts 10:2, 4; Proverbs 17:3). In the final analysis, it is not for humans to decide which prayers God hears. If a Christian on occasion overlooked using such an expression, there would be no need for him to burden himself with guilt (Psalm 103:12-14; 1 John 5:13, 14). Especially when representing others in public prayer, true Christians acknowledge the Scripturally outlined role that Jesus occupies, and they obediently endeavor to honor Jesus by directing prayers to God through him.',
+      scriptures: ['John 14:6, 13, 14', 'Acts 10:2, 4', '1 Samuel 16:7', 'Psalm 103:12-14', '1 John 5:13, 14']
+    },
+    {
+      id: 'bible-shechinah', topic: 'bible', src: 'qfr-shechinah',
+      stem: 'In ancient Israel, what was signified by the miraculous light sometimes called Shechinah in the Most Holy of the tabernacle and the temple?',
+      options: [
+        'It showed that Jehovah himself was physically present in the Most Holy compartment of the temple.',
+        'It was the visible form of an angel who served as the high priest in the sanctuary of Israel.',
+        'It was a flame that the priests kept burning on the altar of incense in the tabernacle.',
+        'It represented Jehovah’s invisible presence; it did not mean he was physically there.',
+        'It was the glory of the Ark itself, which shone on the Day of Atonement.'
+      ],
+      answer: 3,
+      why: 'The article says that the striking light represented Jehovah’s invisible presence. It appeared in the Most Holy both of the tabernacle and of the temple that Solomon built. That miraculous light did not signify that Jehovah was physically present there; God cannot be confined in any building made by humans (2 Chronicles 6:18; Acts 17:24). The supernatural effulgence in God’s sanctuary could give confidence to the high priest and through him to all the Israelites that Jehovah’s protective presence attended to them and their needs. In postbiblical Aramaic, this light was called Shechinah, a word meaning “that which dwells” or “the dwelling”; the term does not occur in the Bible but is found in Aramaic translations of the Hebrew Scriptures, the Targums. Jehovah said to Moses: “I will present myself to you there and speak with you from above the cover, from between the two cherubs” (Exodus 25:21, 22), and “In a cloud I shall appear over the cover” (Leviticus 16:2). This cloud hovered over the sacred Ark between the two golden cherubs; the Bible does not reveal how high it was. The luminous cloud lit up the Most Holy and was the only source of illumination in that compartment; the high priest benefited from it when he entered on Atonement Day. For Christians, the apostle John saw in vision a city in which “night will not exist” — New Jerusalem, made up of anointed Christians resurrected to rule with Jesus. The light of this symbolic city is not from the sun or the moon; Jehovah’s glory directly lights up this organization, just as the Shechinah cloud illuminated the Most Holy, and the Lamb, Jesus Christ, is the city’s “lamp” (Revelation 21:22-25).',
+      scriptures: ['Exodus 25:21, 22', 'Leviticus 16:2', '2 Chronicles 6:18', 'Acts 17:24', 'Revelation 21:22-25']
+    },
+    {
+      id: 'kingdom-other-sheep', topic: 'kingdom', src: 'qfr-other-sheep',
+      stem: 'Technically speaking, is there a difference between the Biblical terms “other sheep” and “great crowd”?',
+      options: [
+        'No — the two terms are exactly the same and always refer to the same group of people.',
+        'Yes — “other sheep” is the broader term; the “great crowd” is a more limited category.',
+        'Yes — the “other sheep” are the anointed, and the “great crowd” are those with earthly hope.',
+        'Yes — the “great crowd” includes all who have ever lived, but the “other sheep” do not.',
+        'No — “other sheep” refers to the heavenly class, and “great crowd” to the earthly class.'
+      ],
+      answer: 1,
+      why: 'The article says yes, though we should not be unduly sensitive about word usage or be upset if someone uses the terms interchangeably. All of Jesus’ loyal followers are referred to as sheep; those who would go to heaven are the “little flock” (Luke 12:32), but there are others with a different hope whom Jesus also views as sheep: “I have other sheep, which are not of this fold” (John 10:16). Jehovah’s Witnesses have long recognized that in this verse Jesus was speaking of people having the prospect of life on earth. Many faithful ones in pre-Christian times, such as Abraham, Sarah, Noah, and Malachi, had such prospects, so we can rightly include them as part of the “other sheep”; during the Millennium they will be resurrected and will then learn of and accept Christ. Since the general call of the heavenly class ended, millions have become true Christians; these too are rightly termed “other sheep.” As for the “great crowd” of Revelation 7:9, Revelation 7:14 says: “These are the ones that come out of the great tribulation.” So the great crowd is composed of those who come out of, or survive, the great tribulation, and they will be guided to fountains of waters of life on earth (Revelation 7:17). For these to survive, they must earlier have washed their robes in the blood of the Lamb, becoming true worshipers; hence, though Revelation 7:9 describes this crowd after the tribulation, we may apply the term to all with earthly hopes who are rendering Jehovah sacred service now. In summary, “other sheep” is the broader term, encompassing all of God’s servants having the hope of living forever on earth; it includes the more limited category of sheeplike ones today who are being gathered as a “great crowd” with the hope of living right through the great tribulation. There is no need, though, to be overly word conscious; Paul warned about some who were “puffed up with pride” and involved in “debates about words” (1 Timothy 6:4).',
+      scriptures: ['John 10:16', 'Luke 12:32', 'Revelation 7:9', 'Revelation 7:14, 17', '1 Timothy 6:4']
+    },
+    {
+      id: 'life-unbelievers', topic: 'life', src: 'qfr-unbelievers',
+      stem: 'Will people be resurrected if they do not accept true Christianity now and die before the start of the great tribulation?',
+      options: [
+        'No — all who die without accepting the Kingdom message will never be resurrected.',
+        'Yes — everyone who dies before the great tribulation will be resurrected, without exception.',
+        'No — only those who were baptized as Witnesses before they died will be resurrected.',
+        'Yes — but only those who never heard the Kingdom message will be resurrected at all.',
+        'Many evidently will; but those whom God judges to be goats will not be resurrected.'
+      ],
+      answer: 4,
+      why: 'The article says that it is good for all of us to resist any inclination to act as judges, recognizing that in the final analysis Jehovah’s judgment by means of Jesus Christ is what counts (John 5:22; Acts 10:42; 2 Timothy 4:1). The worldwide preaching of the good news is resulting in a dividing of the people of all nations in fulfillment of Jesus’ illustration of the sheep and the goats (Matthew 24:3, 21, 22; Matthew 25:31-46). Jesus said that the goats “will depart into everlasting cutting-off”; so we can conclude that those who are determined by God to be goats will not receive a resurrection — they have a judgment similar to that of those who undergo “everlasting destruction” at the time of the great tribulation (2 Thessalonians 1:9). But what about those who may not seem to have been sufficiently exposed to the Kingdom message so as to have been able to make an intelligent choice before they died during the last days (2 Timothy 3:1)? Many who die while the preaching work is in progress prior to the great tribulation will evidently receive a resurrection. This is indicated by Revelation 6:7, 8 concerning the ride of the symbolic horsemen: many have died as victims of wars, food shortages, and deadly plagues; since it is “Hades” that claims these victims of “Death,” they will be resurrected during Christ’s Millennial Reign, when Hades gives up all the dead in it (Revelation 20:13). Imperfect humans cannot properly evaluate how much of an opportunity a person had to hear and accept the good news, so there is no reason for us to speculate about who among those who have died recently may or may not be resurrected (compare Luke 12:13, 14). It is far wiser to wait on the decisions of the righteous Judges, Jehovah God and Jesus Christ (Deuteronomy 32:4; Isaiah 11:1-5).',
+      scriptures: ['John 5:22', 'Matthew 25:31-46', '2 Thessalonians 1:9', 'Revelation 6:7, 8', 'Revelation 20:13']
+    },
+    {
+      id: 'jesus-firstborn-line', topic: 'jesus', src: 'qfr-firstborn-line',
+      stem: 'In ancient Israel, was the line leading to the Messiah tied to the right of the firstborn?',
+      options: [
+        'No — the line sometimes passed through the firstborn, but not always, as with David.',
+        'Yes — Jacob became an ancestor of the Messiah because he bought Esau’s rights as the firstborn.',
+        'Yes — the Messianic line always went through the firstborn son of each ancestor of Jesus Christ.',
+        'No — the line never passed through a firstborn son at any point in history.',
+        'Yes — the right of the firstborn was the only way that a man could be in the Messianic line.'
+      ],
+      answer: 0,
+      why: 'The article says: We have at times made comments to that effect. That seemed to agree with Hebrews 12:16, which says that Esau “gave up [to Jacob the] rights as firstborn” in exchange for one meal; this appeared to suggest that when Jacob gained the rights as firstborn, he also came in line to be an ancestor of the Messiah (Matthew 1:2, 16; Luke 3:23, 34). However, a review of Bible accounts shows that a man did not need to be a firstborn son to be an ancestor of the Messiah. Of the sons of Jacob, his firstborn by Leah was Reuben, and the right of firstborn passed to Joseph after Reuben became guilty of misconduct (Genesis 29:31-35; 30:22-25; 35:22-26; 49:22-26; 1 Chronicles 5:1, 2); still, the Messianic line came down through neither Reuben nor Joseph but through Judah, Jacob’s fourth son by Leah (Genesis 49:10). Luke 3:32 lists five later links in the line leading to the Messiah, and each man seems to have been a firstborn. However, Jesse’s son David was not a firstborn; he was the last of eight sons, yet the line of the Messiah was through David (1 Samuel 16:10, 11; 17:12; Matthew 1:5, 6). Similarly, the next link was Solomon, though he was not David’s firstborn (2 Samuel 3:2-5). This is not to say that being firstborn was of no importance: the firstborn son held an honored position, often became the next head of the household, and inherited a double portion of property (Genesis 43:33; Deuteronomy 21:17; Joshua 17:1). But the right of firstborn could be transferred, as from Ishmael to Isaac and from Reuben to Joseph. As for Hebrews 12:16, Paul was not discussing the ancestry of the Messiah; he had just urged Christians to “make straight paths for their feet” (Hebrews 12:12-16). If they engaged in sexual immorality, they would be like Esau, who failed to “appreciate sacred things” and gave in to what was profane; he gave away all such privileges for a bowl of stew and showed himself inclined toward the profane by marrying two pagan women (Genesis 26:34, 35). Consequently, the line of descent leading to Jesus sometimes passed to and through the firstborn son — but not always. The Jews recognized this, as when they admitted that the Christ was to descend through David, Jesse’s last son (Matthew 22:42).',
+      scriptures: ['Hebrews 12:16', 'Genesis 49:10', '1 Chronicles 5:1, 2', '1 Samuel 16:10, 11', '2 Samuel 3:2-5', 'Matthew 22:42']
+    },
+    {
+      id: 'bible-mephibosheth', topic: 'bible', src: 'qfr-mephibosheth',
+      stem: 'Why does 2 Samuel 21:7-9 say that David “showed compassion for Mephibosheth” but then handed Mephibosheth over for execution?',
+      options: [
+        'David changed his mind after the Gibeonites threatened to rebel against him.',
+        'The Hebrew text is corrupt, and the name of the son should be another name.',
+        'Two different men were named Mephibosheth — one was Saul’s son, the other Jonathan’s.',
+        'David was forced by the Law of Moses to hand over Jonathan’s son for Saul’s wrongdoing.',
+        'The Mephibosheth in chapter 9 was Saul’s son, and the one executed was Jonathan’s son.'
+      ],
+      answer: 2,
+      why: 'The article says that two different men named Mephibosheth were involved. King Saul had a son named Mephibosheth, born to his concubine Rizpah, and Jonathan also had a son named Mephibosheth. At some point, Saul turned against the Gibeonites living among the Israelites and attempted to wipe them out, contrary to the covenant of peace that the Israelite chieftains had made with them in Joshua’s day (Joshua 9:3-27); this resulted in “bloodguilt on Saul and on his house” (2 Samuel 21:1). After David became king, the surviving Gibeonites asked that seven sons of the man who “schemed to annihilate” them be handed over and put to death (Numbers 35:30, 31), and David granted their request (2 Samuel 21:2-6). By then Saul and Jonathan had died in battle, but Jonathan’s son Mephibosheth was alive; he was crippled as a child and was not party to his grandfather’s attack. David had made a covenant of friendship with Jonathan, which would benefit his offspring (1 Samuel 18:1; 1 Samuel 20:42), and “the king showed compassion for Mephibosheth, the son of Jonathan the son of Saul, because of the oath made before Jehovah” (2 Samuel 21:7). Still, David honored the Gibeonites’ request: he handed over two of Saul’s sons, one of whom was named Mephibosheth, and five of Saul’s grandsons (2 Samuel 21:8, 9). God’s Law stated: “Children should not be put to death for what their fathers do,” and “A person should be put to death only for his own sin” (Deuteronomy 24:16). Jehovah would not have approved of what was done to Saul’s two sons and five grandsons if they had been innocent; it seems that they had some share in Saul’s attempted genocide, and as a result the seven paid for their wrongdoing. This account illustrates that a person cannot excuse himself for doing wrong by thinking or saying that he was merely following directions (Proverbs 4:24-27; Ephesians 5:15).',
+      scriptures: ['2 Samuel 21:1-9', 'Joshua 9:3-27', '1 Samuel 18:1', '1 Samuel 20:42', 'Deuteronomy 24:16']
     }
   ];
 
