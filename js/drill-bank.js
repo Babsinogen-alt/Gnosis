@@ -1161,6 +1161,61 @@ const DrillBank = (() => {
       pub: 'bh', ref: 'Chapter 19', title: 'Remain in God’s Love',
       url: 'https://www.jw.org/en/library/books/bible-teach/love-god-with-your-whole-heart/',
       summary: 'Explains how to make Jehovah our refuge, what it means to love God, how to keep our love from cooling off, and how Jehovah rewards those who remain in his love.'
+    },
+    'bh-1': {
+      pub: 'bh', ref: 'Chapter 1', title: 'What Is the Truth About God?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/what-is-the-truth-about-god/',
+      summary: 'Opens the study by asking whether God cares, showing from the Bible what Jehovah is like, why he is not the cause of suffering, and how we can draw close to him.'
+    },
+    'bh-app2': {
+      pub: 'bh', ref: 'Appendix', title: 'How Daniel’s Prophecy Foretells the Messiah’s Arrival',
+      url: 'https://www.jw.org/en/library/books/bible-teach/daniels-prophecy-70-weeks-messiah/',
+      summary: 'Works through Daniel’s prophecy of the 69 weeks, showing how the years from 455 B.C.E. to 29 C.E. pinpoint the year the Messiah appeared.'
+    },
+    'bh-app3': {
+      pub: 'bh', ref: 'Appendix', title: 'Jesus Christ—The Promised Messiah',
+      url: 'https://www.jw.org/en/library/books/bible-teach/jesus-christ-the-promised-messiah/',
+      summary: 'Reviews prophecies about the Messiah’s birth and childhood, such as his descent from David, his birth in Bethlehem Ephrathah, and his being called out of Egypt.'
+    },
+    'bh-app5': {
+      pub: 'bh', ref: 'Appendix', title: 'Why True Christians Do Not Use the Cross in Worship',
+      url: 'https://www.jw.org/en/library/books/bible-teach/origin-cross-symbol-pagan/',
+      summary: 'Explains from the Greek words and from history why Jesus did not die on a cross and why true Christians do not use the cross in worship.'
+    },
+    'bh-app6': {
+      pub: 'bh', ref: 'Appendix', title: 'The Lord’s Evening Meal—An Observance That Honors God',
+      url: 'https://www.jw.org/en/library/books/bible-teach/the-lords-evening-meal/',
+      summary: 'Explains when and how often the Memorial is observed, who should partake of the emblems, and what the bread and the wine symbolize.'
+    },
+    'bh-app7': {
+      pub: 'bh', ref: 'Appendix', title: '“Soul” and “Spirit”—What Do These Terms Really Mean?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/what-is-a-soul-spirit-meaning/',
+      summary: 'Shows from the original languages that a soul is a person, an animal or a life, and that the spirit is an impersonal life-force that animates the body.'
+    },
+    'bh-app8': {
+      pub: 'bh', ref: 'Appendix', title: 'What Are Sheol and Hades?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/sheol-hades-in-the-bible-meaning/',
+      summary: 'Explains that Sheol and Hades mean the common grave of mankind and are linked with the Bible’s hope of the resurrection.'
+    },
+    'bh-app9': {
+      pub: 'bh', ref: 'Appendix', title: 'Judgment Day—What Is It?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/what-is-judgment-day-1000-year-reign/',
+      summary: 'Shows that Judgment Day is a thousand-year period after Armageddon, a time of education and restoration rather than of torment.'
+    },
+    'bh-app10': {
+      pub: 'bh', ref: 'Appendix', title: '1914—A Significant Year in Bible Prophecy',
+      url: 'https://www.jw.org/en/library/books/bible-teach/1914-significant-year-bible-prophecy/',
+      summary: 'Traces the “seven times” of Daniel chapter 4 from 607 B.C.E. to October 1914, when Jesus was installed as King in heaven.'
+    },
+    'bh-app13': {
+      pub: 'bh', ref: 'Appendix', title: 'Was Jesus Born in December?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/was-jesus-born-in-december/',
+      summary: 'Reasons from the weather in Bethlehem and from the shepherds who were living outdoors at night that Jesus was not born in December.'
+    },
+    'bh-app14': {
+      pub: 'bh', ref: 'Appendix', title: 'Should We Celebrate Holidays?',
+      url: 'https://www.jw.org/en/library/books/bible-teach/should-christians-celebrate-holidays/',
+      summary: 'Notes the pagan origins of popular holidays such as Easter, New Year and Halloween and explains why true Christians avoid them.'
     }
   };
 
@@ -5298,6 +5353,454 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Chapter 19 of What Does the Bible Really Teach? says that God’s Word urges us to “get a firm hold on the real life” (1 Timothy 6:19). Those words indicate that “the real life” is something we hope to attain in the future. When we are perfect, living on a paradise earth in complete health, peace, and happiness, we will at last enjoy “the real life,” everlasting life (1 Timothy 6:12). Paul also urged Christians to be rich in fine works, but such prospects depend on receiving undeserved kindness from God, not on earning life by works (Romans 5:15).',
       scriptures: ['1 Timothy 6:19', '1 Timothy 6:12', 'Romans 5:15']
+    },
+    {
+      id: 'god-bh1-titles', topic: 'god', src: 'bh-1',
+      stem: 'Chapter 1 of What Does the Bible Really Teach? discusses three titles of Jehovah. What do “the Almighty,” “King of eternity,” and “Creator” tell us about him?',
+      options: [
+        'He is stronger than other gods, he lives a long time, and he made the nations.',
+        'His power is shared with the angels, he measures time by the stars, and he made only the earth together with the sea.',
+        'He became almighty only after he created the universe, and his kingship began when Israel asked for a human king.',
+        'He rules as king over just one nation, keeps a record of the years, and created only the visible things on earth.',
+        'His power is supreme, he alone has always existed, and every created thing owes its existence to him.'
+      ],
+      answer: 4,
+      why: 'Chapter 1 of What Does the Bible Really Teach? points to Revelation 15:3, where Jehovah is called “the Almighty” and “King of eternity.” The title “the Almighty” shows that his power is supreme, and “King of eternity” reminds us that he alone has always existed, for Psalm 90:2 says: “From everlasting to everlasting, you are God.” The title “Creator” belongs to him alone, since Revelation 4:11 says that all things came into existence because of his will.',
+      scriptures: ['Revelation 15:3', 'Psalm 90:2', 'Revelation 4:11']
+    },
+    {
+      id: 'god-bh1-love', topic: 'god', src: 'bh-1',
+      stem: 'Why does chapter 1 of What Does the Bible Really Teach? say that our concern over injustice tells us something about God?',
+      options: [
+        'Because humans were made in God’s image, so our sense of right and wrong reflects the God who is love.',
+        'Because God gave humans a conscience, which replaced his standards after the Flood of Noah’s day.',
+        'Because only humans can feel pity, while God is described in the Bible as being completely without emotion.',
+        'Because God wants us to solve every injustice ourselves, since he has no interest in the problems of humans.',
+        'Because our sense of justice comes from human teachers, who passed it down from one generation to the next.'
+      ],
+      answer: 0,
+      why: 'Chapter 1 of What Does the Bible Really Teach? says that man was made in God’s image (Genesis 1:26), so our good qualities reflect his. Since “God is love” (1 John 4:8), our wish to see suffering end reflects his own feeling, and the Bible promises that he will end suffering and injustice.',
+      scriptures: ['Genesis 1:26', '1 John 4:8']
+    },
+    {
+      id: 'god-bh1-justice', topic: 'god', src: 'bh-1',
+      stem: 'What does chapter 1 of What Does the Bible Really Teach? say about how Jehovah feels when people suffer unjustly?',
+      options: [
+        'He feels the pain of injustice far less than humans do, because he already sees the final outcome of every human life.',
+        'He is troubled only by injustice against his worshippers and pays no attention to the suffering of others.',
+        'He loves justice and was saddened when badness filled the earth, and he still cares about those who suffer.',
+        'He is neutral about human suffering, since he decided long ago not to become involved in human affairs.',
+        'He allows suffering only when people deserve it, and he is never grieved by what happens to wicked people.'
+      ],
+      answer: 2,
+      why: 'Chapter 1 of What Does the Bible Really Teach? says that Jehovah “loves justice” (Psalm 37:28) and that his “heart was saddened” when badness filled the world before the Flood (Genesis 6:5, 6). He has not changed, and the Bible assures us that “he cares for you” (1 Peter 5:7).',
+      scriptures: ['Psalm 37:28', 'Genesis 6:5, 6', '1 Peter 5:7']
+    },
+    {
+      id: 'worship-bh1-close', topic: 'worship', src: 'bh-1',
+      stem: 'How can a person begin to draw close to Jehovah, according to chapter 1 of What Does the Bible Really Teach?',
+      options: [
+        'By joining a religious group whose leaders claim to have seen God face to face in visions.',
+        'By performing a pilgrimage to a holy place at least once in a lifetime, as the Law required.',
+        'By waiting for a personal sign from heaven that shows which religion has God’s approval today.',
+        'By separating from family and friends so that nothing can distract a person from religious study and prayer.',
+        'By learning about him from the Bible, since he is not far off from each of us and invites us to draw close.'
+      ],
+      answer: 4,
+      why: 'Chapter 1 of What Does the Bible Really Teach? says that Jehovah “is not far off from each one of us” (Acts 17:27) and invites us: “Draw close to God, and he will draw close to you” (James 4:8). We begin by learning about him, since Jesus said that taking in knowledge of God and of his Son leads to everlasting life (John 17:3).',
+      scriptures: ['Acts 17:27', 'James 4:8', 'John 17:3']
+    },
+    {
+      id: 'god-bh1-questions', topic: 'god', src: 'bh-1',
+      stem: 'Chapter 1 of What Does the Bible Really Teach? encourages readers to keep asking questions. What examples does it give?',
+      options: [
+        'Solomon advised young people to question everything their parents taught them, since each generation must decide for itself.',
+        'Jesus said that we should be humble like a little child, and the Beroeans carefully checked the Scriptures.',
+        'The Pharisees were praised for asking many questions about the Law and for testing everything they heard.',
+        'Timothy was told to stop asking questions and to accept without doubt whatever his teachers told him.',
+        'The apostles refused to ask Jesus for explanations, preferring to work out the meaning of his words alone.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of What Does the Bible Really Teach? reminds us that Jesus said it is good to be humble like a little child (Matthew 18:2-4), and children ask many questions. It also praises those who “carefully [checked] the Scriptures” to make sure that what they were learning was the truth (Acts 17:11).',
+      scriptures: ['Matthew 18:2-4', 'Acts 17:11']
+    },
+    {
+      id: 'jesus-app2-483', topic: 'jesus', src: 'bh-app2',
+      stem: 'How did Daniel’s prophecy of “7 weeks, also 62 weeks” point to the year Jesus became the Messiah, as the appendix of What Does the Bible Really Teach? explains?',
+      options: [
+        'The 70 weeks were counted from the temple’s rebuilding in 537 B.C.E. and ended at Jesus’ birth.',
+        'The weeks were symbolic of the 69 kings of Judah who ruled between David and the birth of the Messiah.',
+        'The prophecy counted 483 sabbath years, which ended when Jerusalem was destroyed by the Romans in 70 C.E.',
+        'The 69 weeks were weeks of years, so they amounted to 483 years from 455 B.C.E., ending in 29 C.E.',
+        'The 69 weeks were literal weeks of days, so they pointed to a date only 483 days after the command was given.'
+      ],
+      answer: 3,
+      why: 'The appendix “How Daniel’s Prophecy Foretells the Messiah’s Arrival” in What Does the Bible Really Teach? explains that the 69 weeks of Daniel 9:25 were weeks of years, or 483 years. Counted from 455 B.C.E., they ended in 29 C.E., the year Jesus was baptized and became the Messiah (Luke 3:1, 2, 21, 22).',
+      scriptures: ['Daniel 9:25', 'Luke 3:1, 2, 21, 22']
+    },
+    {
+      id: 'bible-app2-start', topic: 'bible', src: 'bh-app2',
+      stem: 'What starting point does the appendix of What Does the Bible Really Teach? use for Daniel’s prophecy about the Messiah?',
+      options: [
+        'The baptism of Jesus in the Jordan River, which the Gospel of Luke dates to the fifteenth year of Tiberius.',
+        'The word to restore and rebuild Jerusalem, issued in the 20th year of King Artaxerxes, or 455 B.C.E.',
+        'The decree of King Cyrus that allowed the Jews to return from Babylon, which historians date to 537 B.C.E.',
+        'The day Nehemiah finished rebuilding the walls of Jerusalem, which the Bible dates to the year 455 B.C.E.',
+        'The birth of Jesus in Bethlehem, from which the 69 weeks are counted backward to Persia.'
+      ],
+      answer: 1,
+      why: 'The appendix “How Daniel’s Prophecy Foretells the Messiah’s Arrival” in What Does the Bible Really Teach? says the period began “from the issuing of the word to restore and to rebuild Jerusalem” (Daniel 9:25). Nehemiah received that word “in the 20th year of King Artaxerxes” (Nehemiah 2:1, 5-8), which historians place at 455 B.C.E.',
+      scriptures: ['Daniel 9:25', 'Nehemiah 2:1, 5-8']
+    },
+    {
+      id: 'bible-app2-weeks', topic: 'bible', src: 'bh-app2',
+      stem: 'Why does the appendix of What Does the Bible Really Teach? say that Daniel’s “weeks” were weeks of years?',
+      options: [
+        'Because the Jews were familiar with seven-year units, such as the Sabbath year observed every seventh year.',
+        'Because Daniel was told that each week represented a thousand years in the plan of God for Israel.',
+        'Because the Hebrew word for week can also mean a month, and the prophecy uses it in that sense here.',
+        'Because the angel Gabriel explained to Daniel that the weeks stood for the complete years of the Babylonian exile.',
+        'Because the 70 weeks match the 70 years that the Israelites spent as captives in the land of Babylon.'
+      ],
+      answer: 0,
+      why: 'The appendix “How Daniel’s Prophecy Foretells the Messiah’s Arrival” in What Does the Bible Really Teach? notes that several translations show these to be weeks of years, each week standing for seven years. That idea was familiar to the Jews, who observed a Sabbath year every seventh year (Exodus 23:10, 11), so 69 weeks meant 483 years.',
+      scriptures: ['Exodus 23:10, 11']
+    },
+    {
+      id: 'jesus-app3-egypt', topic: 'jesus', src: 'bh-app3',
+      stem: 'Which prophecy about the Messiah’s childhood was fulfilled when Joseph took Jesus to Egypt and later returned, as the appendix of What Does the Bible Really Teach? notes?',
+      options: [
+        'Jeremiah’s words about Rachel weeping for her children, which were fulfilled when Herod killed the boys.',
+        'Malachi’s words about a messenger who would prepare the way, which were fulfilled by John the Baptizer.',
+        'Hosea’s words “Out of Egypt I called my son,” which Matthew says was fulfilled after Herod died.',
+        'Micah’s words about Bethlehem Ephrathah, which were fulfilled when Jesus was born in that town.',
+        'Isaiah’s words about a child born to a virgin, which were fulfilled at the time of Jesus’ birth in Judea.'
+      ],
+      answer: 2,
+      why: 'The appendix “Jesus Christ—The Promised Messiah” in What Does the Bible Really Teach? shows that the child Jesus was taken into Egypt and brought back after Herod’s death, fulfilling Hosea 11:1, quoted at Matthew 2:15: “Out of Egypt I called my son.”',
+      scriptures: ['Hosea 11:1', 'Matthew 2:15']
+    },
+    {
+      id: 'jesus-app3-bethlehem', topic: 'jesus', src: 'bh-app3',
+      stem: 'Why did Micah’s prophecy name “Bethlehem Ephrathah” rather than simply Bethlehem, as the appendix of What Does the Bible Really Teach? explains?',
+      options: [
+        'Because there were two towns named Bethlehem in Israel, and the added name identified the one near Jerusalem.',
+        'Because the town had two names in the Hebrew Scriptures, and the prophets used both of them together.',
+        'Because Ephrathah was the name of the field where the shepherds were watching their flocks at night.',
+        'Because Micah wanted to show that the Messiah would be born in a town that belonged to the ancient tribe of Ephraim.',
+        'Because the name Ephrathah means fruitful, pointing to the prosperity that the Messiah’s rule would bring.'
+      ],
+      answer: 0,
+      why: 'The appendix “Jesus Christ—The Promised Messiah” in What Does the Bible Really Teach? notes that at the time of Jesus’ birth there were two towns named Bethlehem. The one near Jerusalem in Judah was formerly called Ephrathah, and that is the town Micah named (Micah 5:2) and the town where Jesus was born (Matthew 2:1).',
+      scriptures: ['Micah 5:2', 'Matthew 2:1']
+    },
+    {
+      id: 'bible-app3-fulfilled', topic: 'bible', src: 'bh-app3',
+      stem: 'What did Jesus say about the prophecies that foretold details of his life, as the appendix of What Does the Bible Really Teach? points out?',
+      options: [
+        'He said that the prophets had written about him, but that some details would be fulfilled after his death.',
+        'He said that the prophecies were written after his resurrection by his followers, who wanted to honor him.',
+        'He said that only the prophecies of Isaiah applied to him personally, since the other prophets spoke about the nation of Israel.',
+        'He said that all the things written about him in the Law of Moses, the Prophets, and the Psalms must be fulfilled.',
+        'He said that most of the prophecies about the Messiah were fulfilled during his ministry in Galilee.'
+      ],
+      answer: 3,
+      why: 'The appendix “Jesus Christ—The Promised Messiah” in What Does the Bible Really Teach? quotes Jesus’ words at Luke 24:44: “All the things written about me in the Law of Moses and in the Prophets and Psalms must be fulfilled.” Those prophecies were written down hundreds of years before his birth, and they were fulfilled in every detail.',
+      scriptures: ['Luke 24:44']
+    },
+    {
+      id: 'jesus-app5-stauros', topic: 'jesus', src: 'bh-app5',
+      stem: 'What does the appendix of What Does the Bible Really Teach? say about the Greek word stauros, which is translated “cross” in many Bibles?',
+      options: [
+        'It means a tree with spreading branches, which is why some translations render the word as “tree” in the Gospels.',
+        'It basically means an upright pole or stake, and nothing in the Greek text implies two pieces of timber.',
+        'It refers to a wooden frame shaped like the letter T, which the Romans used for executions in Judea.',
+        'It describes a single beam that was carried by the condemned man and later laid on the ground outside the city.',
+        'It is a word used only by the Gospel writers, while other Bible writers use a different term for the cross.'
+      ],
+      answer: 1,
+      why: 'The appendix “Why True Christians Do Not Use the Cross in Worship” in What Does the Bible Really Teach? says the Greek word stauros basically means “an upright pale or stake.” It quotes The Companion Bible, which states that stauros never means two pieces of timber placed across one another at any angle. Other Bible writers use a different Greek word for the instrument of Jesus’ death, such as at Acts 5:30, and that word simply means “timber” or “a stick, club, or tree.”',
+      scriptures: ['Acts 5:30']
+    },
+    {
+      id: 'jesus-app5-constantine', topic: 'jesus', src: 'bh-app5',
+      stem: 'According to the appendix of What Does the Bible Really Teach?, when did the cross begin to be promoted among those claiming to be Christians?',
+      options: [
+        'In the fourth century, when the pagan Emperor Constantine promoted the cross as the symbol of Christianity.',
+        'In the first century, when the apostle Paul used the cross as a way of identifying true Christians.',
+        'In the second century, when Christians began to decorate their meeting places with images of Christ’s death on a cross.',
+        'In the Middle Ages, when the crusaders adopted the cross as the emblem on their shields and banners.',
+        'In the days of the apostles, when Jesus’ followers adopted the cross to remember his sacrifice each year.'
+      ],
+      answer: 0,
+      why: 'The appendix “Why True Christians Do Not Use the Cross in Worship” in What Does the Bible Really Teach? says there is no evidence that the cross was used in worship during the first 300 years after Christ’s death. In the fourth century, Emperor Constantine became a convert to apostate Christianity and promoted the cross as its symbol. Since devotion to any pagan symbol is clearly condemned (2 Corinthians 6:14-18) and the Scriptures forbid all forms of idolatry (Exodus 20:4, 5), true Christians do not use the cross in worship.',
+      scriptures: ['2 Corinthians 6:14-18', 'Exodus 20:4, 5']
+    },
+    {
+      id: 'worship-app6-annual', topic: 'worship', src: 'bh-app6',
+      stem: 'When and how often should the Memorial of Christ’s death be observed, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'Once a year, after sundown on Nisan 14, since Jesus instituted it on the night of the Passover in 33 C.E.',
+        'Every week, on the first day of the week, since that is when the early Christians met to break bread.',
+        'Every day, since Jesus told his followers to keep on doing this in remembrance of him wherever they happened to meet together.',
+        'Twice a year, at the Passover and at Pentecost, following the festivals that the Law of Moses commanded.',
+        'Once a year, on the day of Pentecost, when the holy spirit was poured out on the disciples in Jerusalem.'
+      ],
+      answer: 0,
+      why: 'The appendix “The Lord’s Evening Meal—An Observance That Honors God” in What Does the Bible Really Teach? explains that Jesus instituted this observance on the night of the Jewish Passover in 33 C.E. Because that meal replaced the Passover, which was held once a year on Nisan 14, it should be observed only once a year (1 Corinthians 11:20).',
+      scriptures: ['1 Corinthians 11:20']
+    },
+    {
+      id: 'worship-app6-partake', topic: 'worship', src: 'bh-app6',
+      stem: 'Who partakes of the bread and the wine at the Memorial, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'Only those who were baptized as adults and who have served Jehovah faithfully for many years in the congregation.',
+        'Only those in the new covenant, who have the heavenly hope and are convinced by God’s spirit of their selection.',
+        'All baptized members of the congregation, since the emblems are a sign of their dedication to Jehovah.',
+        'Only the elders, since they represent the congregation and are responsible for teaching the flock of God.',
+        'Everyone present, since Jesus invited all his followers to eat the bread and to drink from the cup.'
+      ],
+      answer: 1,
+      why: 'The appendix “The Lord’s Evening Meal—An Observance That Honors God” in What Does the Bible Really Teach? explains that only those in the new covenant, who have the hope of going to heaven, should partake. God’s holy spirit convinces such ones that they have been selected (Romans 8:16). Those with an earthly hope attend as respectful observers.',
+      scriptures: ['Romans 8:16']
+    },
+    {
+      id: 'worship-app6-symbols', topic: 'worship', src: 'bh-app6',
+      stem: 'What do the bread and the wine at the Memorial represent, as the appendix of What Does the Bible Really Teach? explains?',
+      options: [
+        'The bread pictures the manna that Israel ate in the wilderness, and the wine pictures the water from the rock.',
+        'The bread pictures God’s Word, and the wine pictures the holy spirit that guides Christians today.',
+        'The bread pictures Jesus’ sinless body, and the wine pictures the blood that makes the new covenant valid.',
+        'The bread pictures the body of Christ in a literal sense, and the wine is changed into his literal blood.',
+        'The bread pictures the congregation of anointed Christians, and the wine pictures their share in the Kingdom.'
+      ],
+      answer: 2,
+      why: 'The appendix “The Lord’s Evening Meal—An Observance That Honors God” in What Does the Bible Really Teach? says both emblems are only symbols. The unleavened bread represents Jesus’ perfect body, which was free of sin (1 Peter 2:22), and the red wine represents his blood, which makes the new covenant valid (Hebrews 9:14).',
+      scriptures: ['1 Peter 2:22', 'Hebrews 9:14']
+    },
+    {
+      id: 'life-app7-nephesh', topic: 'life', src: 'bh-app7',
+      stem: 'According to the appendix of What Does the Bible Really Teach?, what does the Bible’s word for “soul” basically refer to?',
+      options: [
+        'An invisible part of a human that survives the death of the body and lives on in another realm.',
+        'The breath that a person breathes, which returns to God at death and is kept in his memory until the resurrection.',
+        'The conscience, which the Bible describes as the inner voice that tells a person what is right and wrong.',
+        'The heart, which the Bible uses as a symbol for the feelings and motives that guide human conduct.',
+        'People, animals, or the life that a person or an animal has, as shown by how the word is used in the Bible.'
+      ],
+      answer: 4,
+      why: 'The appendix “‘Soul’ and ‘Spirit’—What Do These Terms Really Mean?” in What Does the Bible Really Teach? says the Hebrew word neʹphesh and the Greek word psy·kheʹ appear well over 800 times and basically refer to people, animals, or the life a person or animal has. For example, 1 Peter 3:20 speaks of “eight souls,” meaning eight people.',
+      scriptures: ['1 Peter 3:20']
+    },
+    {
+      id: 'life-app7-spirit', topic: 'life', src: 'bh-app7',
+      stem: 'How does the appendix of What Does the Bible Really Teach? describe the “spirit” that gives life to a body?',
+      options: [
+        'As an invisible force, like electricity in a radio, that animates the body but has no feeling and cannot think.',
+        'As a small invisible person inside the body, which leaves at death and continues to live somewhere else.',
+        'As the breath of life that God breathes into each newborn child, giving that child a personality and a conscience.',
+        'As a guardian angel assigned to each person at birth, who returns to God when the person dies.',
+        'As the spark of life that is passed from parents to children and that survives the death of the body.'
+      ],
+      answer: 0,
+      why: 'The appendix “‘Soul’ and ‘Spirit’—What Do These Terms Really Mean?” in What Does the Bible Really Teach? compares the spirit to electricity in a radio: it brings the body to life but has no feeling and cannot think. Psalm 104:29 says that when God takes away their spirit, they die, and James 2:26 says that “the body without spirit is dead.”',
+      scriptures: ['Psalm 104:29', 'James 2:26']
+    },
+    {
+      id: 'life-app7-mortal', topic: 'life', src: 'bh-app7',
+      stem: 'Why does the appendix of What Does the Bible Really Teach? say that the soul is mortal?',
+      options: [
+        'Because the soul must be purified by suffering after death before it can enter into God’s favor.',
+        'Because the Bible never links “immortal” or “everlasting” with the soul, and it says that a soul dies.',
+        'Because the soul ceases to exist at death and has no hope of being brought back to life by God.',
+        'Because the soul is passed on from parents to children and becomes weaker with each generation.',
+        'Because the soul is kept in a place called Sheol, where it waits in darkness until the day of the final judgment.'
+      ],
+      answer: 1,
+      why: 'The appendix “‘Soul’ and ‘Spirit’—What Do These Terms Really Mean?” in What Does the Bible Really Teach? observes that nowhere in the Bible are the terms “immortal” or “everlasting” linked with the word “soul.” Instead, the Scriptures say that a soul is mortal, for Ezekiel 18:4 states that “the soul that is sinning—it itself will die.”',
+      scriptures: ['Ezekiel 18:4']
+    },
+    {
+      id: 'life-app8-sheol', topic: 'life', src: 'bh-app8',
+      stem: 'What do the words “Sheol” and “Hades” refer to, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'A literal place under the earth where the souls of the dead are kept in darkness and silence.',
+        'A family grave where several generations of the same family are buried together near their home.',
+        'The place of eternal torment where the wicked are punished forever after they are judged by God at the end.',
+        'The mass grave outside Jerusalem where the bodies of criminals were thrown after execution.',
+        'The common grave of dead mankind, a figurative place where most of mankind are sleeping in death.'
+      ],
+      answer: 4,
+      why: 'The appendix “What Are Sheol and Hades?” in What Does the Bible Really Teach? shows that Sheol and Hades are not a specific burial site but the common grave of dead mankind. Isaiah 5:14 says that the Grave has opened its mouth wide without limit, and Proverbs 27:20 says that it is never satisfied.',
+      scriptures: ['Isaiah 5:14', 'Proverbs 27:20']
+    },
+    {
+      id: 'life-app8-resurrection', topic: 'life', src: 'bh-app8',
+      stem: 'How does the Bible teaching of the resurrection help us understand Sheol and Hades, as the appendix of What Does the Bible Really Teach? explains?',
+      options: [
+        'Sheol was emptied when Jesus died, so no one has been buried there since the first century.',
+        'Sheol refers only to the graves of the patriarchs, whose hope of a resurrection was mentioned by Job.',
+        'Those in Sheol include the righteous and the unrighteous, and both will be raised from the dead.',
+        'Only faithful worshippers of Jehovah are in Sheol, since the wicked go to a place of fiery torment.',
+        'Those in Sheol will be raised only if they were baptized, since baptism is required for a resurrection.'
+      ],
+      answer: 2,
+      why: 'The appendix “What Are Sheol and Hades?” in What Does the Bible Really Teach? associates Sheol and Hades with the kind of death from which there will be a resurrection. It says the Bible teaches “a resurrection of both the righteous and the unrighteous” (Acts 24:15), and those in Sheol include both groups.',
+      scriptures: ['Acts 24:15']
+    },
+    {
+      id: 'life-app9-thousand', topic: 'life', src: 'bh-app9',
+      stem: 'What is Judgment Day, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'A single day of twenty-four hours at the end of the world, when all people are judged at once.',
+        'A period of forty days after Christ’s return, during which the nations are gathered before his throne.',
+        'A thousand years of peace that begins before Armageddon, when the earth is restored to paradise.',
+        'A final test at the end of the thousand years, when Satan is released to mislead the nations of earth.',
+        'A period of a thousand years after Armageddon during which Jesus judges the living and the dead.'
+      ],
+      answer: 4,
+      why: 'The appendix “Judgment Day—What Is It?” in What Does the Bible Really Teach? shows that Judgment Day begins after Armageddon (Revelation 16:16) and lasts a thousand years, not a mere 24 hours. During that time Jesus “judge[s] the living and the dead” (2 Timothy 4:1) and the 144,000 rule as kings with him (Revelation 20:1-4).',
+      scriptures: ['2 Timothy 4:1', 'Revelation 20:1-4', 'Revelation 16:16']
+    },
+    {
+      id: 'life-app9-scrolls', topic: 'life', src: 'bh-app9',
+      stem: 'What do the “scrolls” opened at Judgment Day represent, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'The names of those who will rule with Christ, which the apostle John saw written in the scroll of life.',
+        'The Law of Moses, which will be the standard of judgment for all the nations during the thousand years.',
+        'The books of the Bible, which will be read aloud to the resurrected so that they can learn what God requires of them.',
+        'God’s further requirements, since those resurrected start with a clean slate and are judged by what they do then.',
+        'The record of each person’s past life, which will be used as the basis for judging the resurrected.'
+      ],
+      answer: 3,
+      why: 'The appendix “Judgment Day—What Is It?” in What Does the Bible Really Teach? explains that the scrolls are not a record of past deeds. Since “the one who has died has been acquitted from his sin” (Romans 6:7), the scrolls must represent God’s further requirements, and people will be judged by what they do during Judgment Day (Revelation 20:12).',
+      scriptures: ['Romans 6:7', 'Revelation 20:12']
+    },
+    {
+      id: 'life-app9-judge', topic: 'life', src: 'bh-app9',
+      stem: 'Who is the Judge on Judgment Day, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'The angels are the judges, since Jesus said that they will separate the wicked people from the righteous ones.',
+        'Each person judges himself or herself, since the scrolls contain the record of each person’s own deeds.',
+        'The elders of each congregation judge the people in their area during the thousand-year reign of Christ.',
+        'Jehovah is the ultimate Judge, but he has appointed his resurrected Son, Jesus Christ, to judge mankind.',
+        'The 144,000 heavenly joint heirs judge mankind by themselves, since they rule as kings with Christ.'
+      ],
+      answer: 3,
+      why: 'The appendix “Judgment Day—What Is It?” in What Does the Bible Really Teach? says Jehovah is the ultimate Judge, but he delegates the work of judging. Acts 17:31 says that God will judge the earth “by a man whom he has appointed,” and John 5:22 shows that this appointed Judge is Jesus Christ.',
+      scriptures: ['Acts 17:31', 'John 5:22']
+    },
+    {
+      id: 'kingdom-app10-tree', topic: 'kingdom', src: 'bh-app10',
+      stem: 'What did King Nebuchadnezzar’s dream of a great tree picture, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'How the Jewish people would be taken captive to Babylon and remain there for seventy years.',
+        'How the Messiah’s rule would begin in heaven and then be extended to the whole earth for all eternity.',
+        'How the kingdom of Babylon would be replaced by Medo-Persia and later by Greece and then by Rome.',
+        'How God’s rulership through the kings at Jerusalem would be interrupted for a period called “seven times.”',
+        'How the nations of the world would rise and fall one after another until the very end of human history arrives.'
+      ],
+      answer: 3,
+      why: 'The appendix “1914—A Significant Year in Bible Prophecy” in What Does the Bible Really Teach? explains that trees sometimes represent rulership in the Bible, as in Ezekiel 31:2-5. So the chopping down of the tree at Daniel 4:10-16 showed that God’s rulership through the kings at Jerusalem would be interrupted for “seven times.”',
+      scriptures: ['Daniel 4:10-16', 'Ezekiel 31:2-5']
+    },
+    {
+      id: 'kingdom-app10-2520', topic: 'kingdom', src: 'bh-app10',
+      stem: 'How long were the “seven times,” and when did they end, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        '3,600 years, counted from the days of Abraham, ending when the Messiah appeared in 29 C.E.',
+        '2,520 years, counted from the rebuilding of the temple in 537 B.C.E., ending in the year 1914.',
+        '2,520 years, counted from October 607 B.C.E., ending in October 1914 when Jesus became King.',
+        '2,520 days, counted from the fall of Jerusalem, ending when the Jews returned from Babylon.',
+        '1,260 years, counted from the fall of Jerusalem, ending when the temple was rebuilt in 537 B.C.E.'
+      ],
+      answer: 2,
+      why: 'The appendix “1914—A Significant Year in Bible Prophecy” in What Does the Bible Really Teach? reasons that the “seven times” of Daniel 4:16 amount to 2,520 days, which on the basis of “a day for a year” (Numbers 14:34; Ezekiel 4:6) become 2,520 years. They began in October 607 B.C.E. and ended in October 1914.',
+      scriptures: ['Daniel 4:16', 'Numbers 14:34', 'Ezekiel 4:6']
+    },
+    {
+      id: 'kingdom-app10-legal-right', topic: 'kingdom', src: 'bh-app10',
+      stem: 'Whom does the appendix of What Does the Bible Really Teach? identify as “the one who has the legal right” to the Davidic crown?',
+      options: [
+        'Zedekiah, the last king of Jerusalem, who was told to remove his turban and take off his crown.',
+        'Nebuchadnezzar of Babylon, whom Jehovah used to punish the unfaithful city of Jerusalem.',
+        'The high priest Joshua, who was given a crown as a symbol of the coming Branch in Zechariah’s day.',
+        'Any descendant of David who could prove his ancestry and claim the throne in the city of Jerusalem.',
+        'Christ Jesus, the permanent heir of David’s line, to whom Jehovah gave the kingship over mankind.'
+      ],
+      answer: 4,
+      why: 'The appendix “1914—A Significant Year in Bible Prophecy” in What Does the Bible Really Teach? quotes Ezekiel 21:26, 27, where Jerusalem’s last king is told that the crown “will not belong to anyone until the one who has the legal right comes.” That one is Christ Jesus, of whom Luke 1:32, 33 says that Jehovah will give him the throne of David.',
+      scriptures: ['Ezekiel 21:26, 27', 'Luke 1:32, 33']
+    },
+    {
+      id: 'worship-app13-shepherds', topic: 'worship', src: 'bh-app13',
+      stem: 'Why does the appendix of What Does the Bible Really Teach? conclude that Jesus was not born in December?',
+      options: [
+        'Because the Gospel of Luke dates the birth to the summer, when King Herod was visiting Jerusalem.',
+        'Because December was a month of mourning for the Jews, so no joyful events were recorded in that month.',
+        'Because shepherds were living out of doors with their flocks at night, which does not fit Bethlehem’s cold, rainy winter.',
+        'Because the Roman census would not have been taken in winter, when travel to Bethlehem with a pregnant wife was too difficult.',
+        'Because the Bible says that Jesus was born in the spring, at the time of the Passover festival in Jerusalem.'
+      ],
+      answer: 2,
+      why: 'The appendix “Was Jesus Born in December?” in What Does the Bible Really Teach? notes that at the time of Jesus’ birth shepherds were “living out of doors and keeping watch in the night over their flocks” near Bethlehem (Luke 2:8-12). That does not fit the chilly, rainy weather of December in that region.',
+      scriptures: ['Luke 2:8-12']
+    },
+    {
+      id: 'worship-app13-chislev', topic: 'worship', src: 'bh-app13',
+      stem: 'What does the appendix of What Does the Bible Really Teach? say about the weather in Bethlehem during the month of Chislev?',
+      options: [
+        'It was cold and rainy, and people gathered in Jerusalem were shivering because of the heavy rain.',
+        'It was warm and dry, so shepherds could sleep in the fields with their flocks without any shelter.',
+        'It was the beginning of the harvest, so farmers were working in the fields both day and night.',
+        'It was a month of snow, when travel was impossible and the roads to Jerusalem were closed.',
+        'It was the hottest month of the year, which is why the crowds chose to gather in Jerusalem only at night.'
+      ],
+      answer: 0,
+      why: 'The appendix “Was Jesus Born in December?” in What Does the Bible Really Teach? says that Chislev, corresponding to November and December, was a month of cold and rainy weather. Ezra 10:9, 13 shows that people gathered in Jerusalem at that time were “shivering . . . because of the heavy rain,” and they said: “It is not possible to stand outside.”',
+      scriptures: ['Ezra 10:9, 13']
+    },
+    {
+      id: 'worship-app13-ecc7', topic: 'worship', src: 'bh-app13',
+      stem: 'What does the Bible emphasize about Jesus’ birth and death, according to the appendix of What Does the Bible Really Teach?',
+      options: [
+        'It records the month of his birth in the book of Micah but leaves the year of his death uncertain.',
+        'It gives few details about the time of his birth but tells us precisely when he died.',
+        'It gives the exact date of his birth but nothing about the year of his death.',
+        'It gives the exact dates of both events, which is why his birth can be calculated from the Gospel of Luke.',
+        'It gives no information about either event, since such details are not important for Christians today.'
+      ],
+      answer: 1,
+      why: 'The appendix “Was Jesus Born in December?” in What Does the Bible Really Teach? observes that God’s Word tells us precisely when Jesus died but gives little direct indication as to when he was born. This fits Solomon’s words: “The day of death is better than the day of birth” (Ecclesiastes 7:1).',
+      scriptures: ['Ecclesiastes 7:1']
+    },
+    {
+      id: 'worship-app14-easter', topic: 'worship', src: 'bh-app14',
+      stem: 'What does the appendix of What Does the Bible Really Teach? say about the origin of Easter customs?',
+      options: [
+        'Easter replaced the Jewish Passover in the second century and kept only the customs that were Christian.',
+        'Easter began as a harvest festival in Europe, which later became a celebration of Christ’s resurrection.',
+        'Easter was first observed in the fourth century, when Constantine set a date for the whole empire.',
+        'The New Testament does not mention an Easter festival, and customs such as the bunny come from pagan worship.',
+        'Easter was instituted by the apostles themselves to commemorate the resurrection of Jesus on the first day of the week.'
+      ],
+      answer: 3,
+      why: 'The appendix “Should We Celebrate Holidays?” in What Does the Bible Really Teach? quotes The Encyclopædia Britannica as saying that there is no indication of the observance of the Easter festival in the New Testament. It adds that Easter is rooted in pagan worship, and that the rabbit has always been a pagan emblem of fertility. God’s Word tells his people: “Get out of her, my people” (Revelation 18:4).',
+      scriptures: ['Revelation 18:4']
+    },
+    {
+      id: 'worship-app14-newyear', topic: 'worship', src: 'bh-app14',
+      stem: 'According to the appendix of What Does the Bible Really Teach?, what is the origin of New Year’s celebrations on January 1?',
+      options: [
+        'The early Christians chose January 1 to mark the beginning of the year and to honor the birth of Jesus.',
+        'The Jews adopted the Roman calendar after the exile and kept the first day of January as a festival.',
+        'January 1 was chosen by the church during the Middle Ages to replace a pagan festival that was held in December.',
+        'The date comes from the Babylonians, who began their year with a festival in honor of the sun god Shamash.',
+        'Julius Caesar set the date in 46 B.C.E., and the Romans dedicated the day to Janus, their god of beginnings.'
+      ],
+      answer: 4,
+      why: 'The appendix “Should We Celebrate Holidays?” in What Does the Bible Really Teach? quotes The World Book Encyclopedia, which says that Julius Caesar established January 1 as New Year’s Day in 46 B.C.E. The Romans dedicated that day to Janus, the god of gates, doors and beginnings, so the celebration is founded on pagan traditions. The Bible also says that holidays exalting humans are not acceptable to Jehovah (Jeremiah 17:5-7).',
+      scriptures: ['Jeremiah 17:5-7']
     }
   ];
 
