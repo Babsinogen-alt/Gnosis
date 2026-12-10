@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>A calm, offline-first personal life &amp; Bible study Progressive Web App (PWA)</strong><br />
-  Blessings Journal · Spiritual Habits · Notebook (Notes, Discoveries, Findings) · Reminders with notifications · Weekly Review · Meetings &amp; Family Worship · Field Ministry &amp; Pioneer Companion · Bible Study · Events · Song Lab · Talk Prep
+  Blessings Journal · Spiritual Habits · Notebook (Notes, Discoveries, Findings) · Reminders with notifications · Weekly Review · Meetings &amp; Family Worship · Field Ministry &amp; Pioneer Companion · Bible Study · Bible Drill · Events · Song Lab · Talk Prep
 </p>
 
 <p align="center">
@@ -41,6 +41,7 @@ Gnosis is served directly through **GitHub Pages** as an installable Progressive
 | **Meetings & Family Worship** | Structured **Midweek** notebooks (*Treasures from God's Word*, Spiritual Gems, *Apply Yourself to the Field Ministry*, *Living as Christians*, CBS), **Weekend** notebooks (public talk + paragraph-by-paragraph *Watchtower* study), and a **Family Worship** planner with an idea bank and log. Each notebook prints as a clean notes page. |
 | **Field Ministry & Pioneer Companion** | Monthly service report, pioneer hour goal with progress bar, a **live ministry timer that keeps running while you browse**, return-visit & Bible-study organiser (next visit, publication, lesson, next question), a quick scripture toolbox, and a printable monthly report. |
 | **Deep Bible Study** | 66-book reference parser with **JW Library / JW.org Study Bible** deep links, verse text you paste in to keep offline, 4-colour highlights, cross-references, reading plan, and a 4-stage Scripture Memory tracker. |
+| **Bible Drill** | Five-option questions on Bible teachings and on how Jehovah's Witnesses are organized, each one a short real-life situation. **Tutor mode** shows why an answer is right or wrong straight away, with the supporting scriptures and a link to the official chapter, entry or article. **Timed exam mode** gives you a block of questions against the clock, with the explanations at the end. Results, review and history stay on your device, and the About tab lists every source. |
 | **Notebook** | Your personal **Notes, Discoveries and Findings** (plus Inbox and any sections you create). Each entry has a title, free writing, tags, favourites, pinning, detected scriptures, and — for discoveries and findings — *source*, *evidence* and *how I will use it* fields. Includes a live preview, an automatic cross-app **Scripture Index**, favourites view, and an offline recordings hub. |
 | **Reminders & notifications** | Time-based nudges with repeat (once, daily, weekly, monthly), snooze, a bell centre in the top bar, an in-app banner, and system notifications while Gnosis is open. One-tap starters are generated from your own meeting schedule, Bible studies, return visits and events; any reminder can be added to your device calendar (`.ics`) for alerts when the app is closed. |
 | **Weekly Review** | A short three-question review (How did Jehovah bless you? What did you learn or discover? What will you focus on next week?) shown beside your week's ministry hours, habits, blessings and notebook entries. Saves automatically and keeps a history you can read or delete. |
@@ -76,7 +77,7 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 Gnosis/
 ├── index.html               # App shell, grouped sidebar, mobile tab bar, PIN overlay & PWA metadata
 ├── manifest.webmanifest     # Standalone PWA manifest & app icons
-├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v11) & notification clicks
+├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v15) & notification clicks
 ├── .nojekyll                # Clean static serving on GitHub Pages
 ├── icon-192.png             # App icon (192×192)
 ├── icon-512.png             # High-res app & Apple Touch icon (512×512)
@@ -99,6 +100,8 @@ Gnosis/
     ├── meetings.js          # Midweek, Weekend & Family Worship notebooks
     ├── ministry.js          # Service log, pioneer goal, live timer, return visits & scripture toolbox
     ├── bible.js             # Bible study view, offline verse cache & memory tools
+    ├── drill-bank.js        # Bible Drill question bank: topics, publications, sources & the questions
+    ├── drill.js             # Bible Drill view: setup, tutor & timed-exam sessions, results, history, About
     ├── print.js             # Print layouts for talk outlines, meeting notes & the monthly ministry report
     ├── insights.js          # Insights dashboard
     ├── setup.js             # Guided first-run setup wizard
