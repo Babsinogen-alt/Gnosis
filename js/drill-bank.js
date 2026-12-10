@@ -1126,6 +1126,41 @@ const DrillBank = (() => {
       pub: 'bh', ref: 'Chapter 9', title: 'Are We Living in “the Last Days”?',
       url: 'https://www.jw.org/en/library/books/bible-teach/are-we-living-in-the-last-days/',
       summary: 'Explains the sign of Jesus’ presence, the war in heaven, the major developments and attitudes of the last days, and the positive developments among Jehovah’s worshippers.'
+    },
+    'bh-12': {
+      pub: 'bh', ref: 'Chapter 12', title: 'Living in a Way That Pleases God',
+      url: 'https://www.jw.org/en/library/books/bible-teach/please-godly-living-friend/',
+      summary: 'Explains how humans can become God’s friends, how Satan challenged the integrity of all humans, how Job answered that challenge, and how to live in a way that pleases God.'
+    },
+    'bh-13': {
+      pub: 'bh', ref: 'Chapter 13', title: 'A Godly View of Life',
+      url: 'https://www.jw.org/en/library/books/bible-teach/respect-life-gods-view-abortion-blood/',
+      summary: 'Explains that life is a gift from God, how to show respect for life and blood, why abortion is wrong, and what the only proper use of blood is.'
+    },
+    'bh-15': {
+      pub: 'bh', ref: 'Chapter 15', title: 'Worship That God Approves',
+      url: 'https://www.jw.org/en/library/books/bible-teach/how-to-worship-god-true-worshippers/',
+      summary: 'Explains why not all religions please God, lists six features that identify true worship, and shows what is gained by serving Jehovah.'
+    },
+    'bh-16': {
+      pub: 'bh', ref: 'Chapter 16', title: 'Take Your Stand for True Worship',
+      url: 'https://www.jw.org/en/library/books/bible-teach/true-worship-false-teachings/',
+      summary: 'Explains what the Bible says about images and ancestor worship, why the origins of holidays matter, how to deal tactfully with others, and how meetings help us to take a stand for true worship.'
+    },
+    'bh-17': {
+      pub: 'bh', ref: 'Chapter 17', title: 'Draw Close to God in Prayer',
+      url: 'https://www.jw.org/en/library/books/bible-teach/how-to-pray-draw-close-to-god/',
+      summary: 'Explains why we should pray, what requirements must be met for God to hear us, what we may pray for, and how Jehovah answers prayer.'
+    },
+    'bh-18': {
+      pub: 'bh', ref: 'Chapter 18', title: 'Baptism and Your Relationship With God',
+      url: 'https://www.jw.org/en/library/books/bible-teach/christian-baptism-dedication-to-god/',
+      summary: 'Explains how Christian baptism is performed, the steps that qualify a person for baptism, what dedication means, and what baptism symbolizes.'
+    },
+    'bh-19': {
+      pub: 'bh', ref: 'Chapter 19', title: 'Remain in God’s Love',
+      url: 'https://www.jw.org/en/library/books/bible-teach/love-god-with-your-whole-heart/',
+      summary: 'Explains how to make Jehovah our refuge, what it means to love God, how to keep our love from cooling off, and how Jehovah rewards those who remain in his love.'
     }
   };
 
@@ -4675,6 +4710,594 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Chapter 9 of What Does the Bible Really Teach? says that in this troubled world there are positive developments among the worshippers of Jehovah. Daniel foretold that “the true knowledge will become abundant” during “the time of the end” (Daniel 12:4), and especially since 1914 Jehovah has helped those who desire to serve him to grow in understanding. Jesus also foretold: “This good news of the Kingdom will be preached in all the inhabited earth” (Matthew 24:14), and it is being preached in over 230 lands and in hundreds of languages by Witnesses from “all nations and tribes and peoples and tongues” (Revelation 7:9).',
       scriptures: ['Daniel 12:4', 'Matthew 24:14', 'Revelation 7:9']
+    },
+    {
+      id: 'living-bh12-friends', topic: 'living', src: 'bh-12',
+      stem: 'Why did Jehovah consider Abraham, David, and Daniel to be his friends, as chapter 12 of What Does the Bible Really Teach? explains?',
+      options: [
+        'Because they were all kings who ruled over the nation of Israel with great power and authority.',
+        'Because they never made a mistake and were sinless from the day they were born.',
+        'Because they offered many sacrifices on the altar at the temple in Jerusalem.',
+        'Because they were born into families that had served Jehovah for many generations.',
+        'Because they listened to his voice and humbly did what he asked of them in all things.'
+      ],
+      answer: 4,
+      why: 'Chapter 12 of What Does the Bible Really Teach? says that Jehovah called Abraham his friend (James 2:23), referred to David as “a man agreeable to my heart” (Acts 13:22), and viewed Daniel as “someone very precious” (Daniel 9:23). Why did he consider them his friends? He told Abraham: “You have listened to my voice” (Genesis 22:18), and he told the Israelites: “Obey my voice, and I will become your God, and you will become my people” (Jeremiah 7:23). So Jehovah draws close to those who humbly do what he asks of them.',
+      scriptures: ['Genesis 22:18', 'Jeremiah 7:23', 'James 2:23']
+    },
+    {
+      id: 'god-bh12-job', topic: 'god', src: 'bh-12',
+      stem: 'What was Satan’s charge against humans, and how did Job answer it, according to chapter 12 of What Does the Bible Really Teach?',
+      options: [
+        'Satan claimed that Job was secretly worshiping idols, but Job proved that he was innocent.',
+        'Satan claimed that God was unjust, but Job agreed with him and cursed the day he was born.',
+        'Satan claimed that no human could obey God, but Job kept the Law of Moses perfectly.',
+        'Satan claimed that Job was a hypocrite, but Job offered a sacrifice for his own sins.',
+        'Satan claimed that people serve God only for what they get, but Job kept his integrity.'
+      ],
+      answer: 4,
+      why: 'Chapter 12 of What Does the Bible Really Teach? explains that after Adam and Eve sinned, Satan questioned the motive of all humans, charging that people do not serve God because they love him. Job was an upright man of integrity (Job 1:8), and Satan said that if Job were tested he would curse God to his face (Job 1:10, 11). Job lost his animals, his servants, and his ten children, yet “Job did not sin or accuse God of doing anything wrong” (Job 1:22). Even when struck with a painful disease, he said: “Until I die, I will not renounce my integrity!” (Job 27:5).',
+      scriptures: ['Job 1:8', 'Job 1:10, 11', 'Job 1:22', 'Job 27:5']
+    },
+    {
+      id: 'living-bh12-involved', topic: 'living', src: 'bh-12',
+      stem: 'How does chapter 12 of What Does the Bible Really Teach? show that Satan’s challenge involving Job applies to all humans?',
+      options: [
+        'Satan said that only Job was being tested, so no one else is involved in the challenge.',
+        'Satan said that only the nation of Israel was being tested, so other peoples are exempt.',
+        'Satan said that Job was the only faithful man on earth, so no one else could answer his charge.',
+        'Satan said that the challenge ended when Job died, so later generations are not involved.',
+        'Satan said that “a man” would give everything for his life, so his charge applies to everyone.'
+      ],
+      answer: 4,
+      why: 'Chapter 12 of What Does the Bible Really Teach? says that the issue of integrity raised by Satan was not directed against Job alone. Proverbs 27:11 says: “Be wise, my son, and make my heart rejoice, so that I can make a reply to him who taunts me.” Satan also said, “A man will give everything that he has for his life” (Job 2:4). By saying “a man,” Satan made it clear that his charge applied to all humans. When we live in a way that pleases Jehovah, we help to give an answer to Satan’s false charges.',
+      scriptures: ['Proverbs 27:11', 'Job 2:4']
+    },
+    {
+      id: 'living-bh12-methods', topic: 'living', src: 'bh-12',
+      stem: 'By what methods does Satan try to turn people away from God, as chapter 12 of What Does the Bible Really Teach? explains?',
+      options: [
+        'He attacks like a roaring lion, poses as an angel of light, and uses discouragement.',
+        'He forces people to worship him openly and threatens them with immediate death.',
+        'He appears visibly to each person and speaks to them in a voice from heaven.',
+        'He takes away the free will of his servants so that they cannot choose to obey God.',
+        'He sends disease and disaster only to those who have already stopped serving Jehovah.'
+      ],
+      answer: 0,
+      why: 'Chapter 12 of What Does the Bible Really Teach? says that Satan uses various methods to turn people away from God. On the one hand, he attacks “like a roaring lion, seeking to devour someone” (1 Peter 5:8), and his influence may be seen when friends or relatives oppose your efforts to study the Bible (John 15:19, 20). On the other hand, he “keeps disguising himself as an angel of light” (2 Corinthians 11:14) and can use subtle means, including discouragement, to make you feel that you are not good enough to please God (Proverbs 24:10).',
+      scriptures: ['1 Peter 5:8', '2 Corinthians 11:14', 'Proverbs 24:10']
+    },
+    {
+      id: 'living-bh12-obey', topic: 'living', src: 'bh-12',
+      stem: 'What is the main reason to obey Jehovah’s commandments, and why can we be sure that God does not ask too much of us?',
+      options: [
+        'Custom moves us to obey, and he has reduced his requirements for modern Christians.',
+        'Love for God moves us to obey, and he never lets us be tempted beyond what we can bear.',
+        'Fear of punishment moves us to obey, and he has promised to remove all temptation from us.',
+        'Hope of wealth moves us to obey, and he gives his servants everything they ask for.',
+        'Pride moves us to obey, and he has made his laws easy for the wise to keep.'
+      ],
+      answer: 1,
+      why: 'Chapter 12 of What Does the Bible Really Teach? answers that the main reason to obey is love: “You must love Jehovah your God with all your heart and all your soul and all your strength” (Deuteronomy 6:5), and “this is what the love of God means, that we observe his commandments” (1 John 5:3). God never asks more of us than we can do (Deuteronomy 30:11-14). He will not let us be tempted beyond what we can bear but will make the way out (1 Corinthians 10:13), and he gives us strength (Philippians 4:13).',
+      scriptures: ['Deuteronomy 6:5', '1 John 5:3', '1 Corinthians 10:13', 'Philippians 4:13']
+    },
+    {
+      id: 'living-bh12-qualities', topic: 'living', src: 'bh-12',
+      stem: 'What does chapter 12 of What Does the Bible Really Teach? say about developing godly qualities?',
+      options: [
+        'We should rely on our own conscience and ignore the counsel found in the Bible.',
+        'We should wait until we are perfect before we try to please Jehovah in any way.',
+        'We should love what God loves and display the fruitage of the spirit in our lives.',
+        'We should avoid all contact with other people so that we can remain pure before God.',
+        'We should copy the ways of the world so that we can win the respect of our neighbors.'
+      ],
+      answer: 2,
+      why: 'Chapter 12 of What Does the Bible Really Teach? says that pleasing Jehovah involves more than avoiding what he hates; we also need to love what he loves (Romans 12:9). Psalm 15:1-5 describes those whom God considers his friends, and Jehovah’s friends display “the fruitage of the spirit,” which includes love, joy, peace, patience, kindness, goodness, faith, mildness, and self-control (Galatians 5:22, 23). Reading and studying the Bible regularly helps us to develop these qualities, and the psalmist wrote that in keeping God’s commandments “there is a large reward” (Psalm 19:11).',
+      scriptures: ['Romans 12:9', 'Psalm 15:1-5', 'Galatians 5:22, 23', 'Psalm 19:11']
+    },
+    {
+      id: 'god-bh13-life-gift', topic: 'god', src: 'bh-13',
+      stem: 'How does chapter 13 of What Does the Bible Really Teach? describe life and the One who gives it?',
+      options: [
+        'Life is a gift from Jehovah, the Creator and Source of life, who sustains us daily.',
+        'Life is a product of nature that came into being by chance and continues by itself.',
+        'Life is a test that each person must pass alone without any help from the Creator.',
+        'Life is a burden that God has placed on humans to see whether they can endure it.',
+        'Life is a cycle that repeats itself endlessly, with no real purpose or lasting meaning.'
+      ],
+      answer: 0,
+      why: 'Chapter 13 of What Does the Bible Really Teach? says that Jehovah is “the living God” (Jeremiah 10:10) and the Creator of all living things (Revelation 4:11). David sang: “With you is the source of life” (Psalm 36:9). Life is therefore a gift from God. Jehovah also sustains our lives (Acts 17:28); he provides the food we eat, the water we drink, the air we breathe, and the land we live on (Acts 14:15-17), and he has done this in a way that makes life enjoyable.',
+      scriptures: ['Jeremiah 10:10', 'Revelation 4:11', 'Psalm 36:9', 'Acts 17:28']
+    },
+    {
+      id: 'living-bh13-own-life', topic: 'living', src: 'bh-13',
+      stem: 'Which practices does chapter 13 of What Does the Bible Really Teach? list as showing disrespect for our own life?',
+      options: [
+        'Enjoying music, reading good books, and spending time with close friends and family.',
+        'Exercising each day, studying the Bible, and praying to God in the name of Jesus.',
+        'Using tobacco, betel nut, or drugs for fun, and taking needless risks for pleasure.',
+        'Working hard at a lawful job, caring for a family, and resting when we are tired.',
+        'Eating meat, drinking water, and breathing fresh air when we are out in the country.'
+      ],
+      answer: 2,
+      why: 'Chapter 13 of What Does the Bible Really Teach? says that some people risk death for the sake of pleasure, using tobacco, chewing betel nut, or taking drugs for recreational purposes. Such substances harm the body and often kill the users, so a person who makes a practice of using them does not view life as sacred. These practices are unclean in God’s eyes (Romans 6:19; 2 Corinthians 7:1). Respect for life also means being safety conscious, avoiding reckless driving and violent or dangerous sports (Psalm 11:5; Deuteronomy 22:8).',
+      scriptures: ['Romans 6:19', '2 Corinthians 7:1', 'Psalm 11:5', 'Deuteronomy 22:8']
+    },
+    {
+      id: 'living-bh13-animals', topic: 'living', src: 'bh-13',
+      stem: 'How should we treat animals if we have respect for life, according to chapter 13 of What Does the Bible Really Teach?',
+      options: [
+        'We must never kill an animal for any reason, since all animal life is just as sacred to God as human life.',
+        'We may kill them whenever we wish, since animals were made only for the use of humans.',
+        'We should worship the spirits of animals and offer them food to keep them at peace.',
+        'We may use them in any way we like, since they have no feelings and no real life.',
+        'We may kill them for food, clothing, or protection, but cruelty and killing for sport are wrong.'
+      ],
+      answer: 4,
+      why: 'Chapter 13 of What Does the Bible Really Teach? says that the life of an animal is sacred to the Creator. God permits the killing of animals to obtain food and clothing or to protect people from danger (Genesis 9:3). However, being cruel to animals or killing them just for sport is wrong and shows utter disregard for the sacredness of life (Proverbs 12:10).',
+      scriptures: ['Genesis 9:3', 'Proverbs 12:10']
+    },
+    {
+      id: 'living-bh13-transfusion', topic: 'living', src: 'bh-13',
+      stem: 'Why does chapter 13 of What Does the Bible Really Teach? say that the command to abstain from blood includes blood transfusions?',
+      options: [
+        'The command was given only to the Jews, so Christians are free to accept a transfusion.',
+        'The command applies only to animal blood, so human blood may be used in any way at all.',
+        'The command was given only for the time of Moses, so it no longer applies to Christians.',
+        'Abstaining from blood means not taking it into our bodies at all, not just not drinking it.',
+        'The command applies only to eating blood, so accepting a transfusion would be a matter of conscience.'
+      ],
+      answer: 3,
+      why: 'Chapter 13 of What Does the Bible Really Teach? says that the command to abstain from blood (Acts 15:28, 29) includes blood transfusions. It illustrates this with a doctor who tells a patient to abstain from alcoholic beverages: that would not mean that the patient could have alcohol injected into his veins. Likewise, abstaining from blood means not taking it into our bodies at all, so a Christian would not allow anyone to transfuse blood into his veins.',
+      scriptures: ['Acts 15:28, 29']
+    },
+    {
+      id: 'jesus-bh13-blood-use', topic: 'jesus', src: 'bh-13',
+      stem: 'What was the only proper use of blood under the Mosaic Law, and what did it point to, as chapter 13 of What Does the Bible Really Teach? explains?',
+      options: [
+        'Sprinkling blood on the people; it pointed to the giving of the Law at Sinai.',
+        'Storing blood in vessels for the priests; it pointed to the Levitical priesthood.',
+        'Putting animal blood on the altar for atonement; it pointed to Jesus’ shed blood.',
+        'Drinking blood as part of a sacred meal; it pointed forward to the yearly Passover lamb.',
+        'Burning blood outside the camp; it pointed to the destruction of the temple.'
+      ],
+      answer: 2,
+      why: 'Chapter 13 of What Does the Bible Really Teach? says that the Mosaic Law emphasized one proper use of blood: “The life of the flesh is in the blood, and I myself have given it on the altar for you to make atonement for yourselves” (Leviticus 17:11). When the Israelites sinned, they could obtain forgiveness by offering an animal and having some of its blood put on the altar. That use of blood pointed forward to Jesus’ precious sacrifice, for he offered the value of his shed blood to God once for all time (Hebrews 9:11, 12; 1 Peter 1:18, 19).',
+      scriptures: ['Leviticus 17:11', 'Hebrews 9:11, 12', '1 Peter 1:18, 19']
+    },
+    {
+      id: 'living-bh13-clean', topic: 'living', src: 'bh-13',
+      stem: 'How can we be “clean from the blood of all men,” according to chapter 13 of What Does the Bible Really Teach?',
+      options: [
+        'By keeping ourselves separate from the world and refusing to speak about religion.',
+        'By making sure that no one is ever harmed by anything that we say or do.',
+        'By praying for the salvation of everyone who has died without knowing Jehovah.',
+        'By eagerly telling others about the opportunity to gain everlasting life through Jesus.',
+        'By avoiding all contact with people who do not yet know the truth about God and his purposes.'
+      ],
+      answer: 3,
+      why: 'Chapter 13 of What Does the Bible Really Teach? says that godly concern for the lives of fellow humans should move us to tell others about the opportunity to gain everlasting life on the basis of faith in Jesus’ sacrifice (Ezekiel 3:17-21). If we diligently fulfill this responsibility, we will be able to say, as did the apostle Paul: “I am clean from the blood of all men, for I have not held back from telling you all the counsel of God” (Acts 20:26, 27).',
+      scriptures: ['Ezekiel 3:17-21', 'Acts 20:26, 27']
+    },
+    {
+      id: 'worship-bh15-two-roads', topic: 'worship', src: 'bh-15',
+      stem: 'What did Jesus mean by the two roads, as chapter 15 of What Does the Bible Really Teach? explains?',
+      options: [
+        'The narrow road is for the clergy, the broad road is for the laity, and both lead to life.',
+        'The narrow road leads to wealth, the broad road leads to poverty, and few choose the narrow.',
+        'The narrow road leads to death, the broad road leads to life, and many find the narrow one.',
+        'The narrow road leads to life, the broad road to destruction, and few find the narrow road.',
+        'The narrow road leads to heaven, the broad road leads to earth, and most people find the narrow one.'
+      ],
+      answer: 3,
+      why: 'Chapter 15 of What Does the Bible Really Teach? says that Jehovah gives everyone the opportunity to gain everlasting life, but we must worship God properly and live now in a way that is acceptable to him. Jesus said: “Go in through the narrow gate, because broad is the gate and spacious is the road leading off into destruction, and many are going in through it; whereas narrow is the gate and cramped the road leading off into life, and few are finding it” (Matthew 7:13, 14). True religion leads to everlasting life, and false religion leads to destruction, though Jehovah does not want anyone to be destroyed (2 Peter 3:9).',
+      scriptures: ['Matthew 7:13, 14', '2 Peter 3:9']
+    },
+    {
+      id: 'worship-bh15-bible', topic: 'worship', src: 'bh-15',
+      stem: 'How do God’s servants view the Bible, and how did Jesus set the example, according to chapter 15 of What Does the Bible Really Teach?',
+      options: [
+        'They base their teachings on human wisdom, and Jesus quoted the Greek philosophers.',
+        'They base their teachings on their own feelings, and Jesus never quoted the Bible.',
+        'They base their teachings on the decisions of church councils, and Jesus avoided the Law.',
+        'They base their teachings on the Bible, and Jesus said in prayer, “Your word is truth.”',
+        'They base their teachings on church tradition, and Jesus never said, “It is written.”'
+      ],
+      answer: 3,
+      why: 'Chapter 15 of What Does the Bible Really Teach? lists basing teachings on the Bible as the first feature of true religion. It quotes 2 Timothy 3:16, 17, which says that all Scripture is inspired of God and beneficial for teaching, and 1 Thessalonians 2:13, which says that the word was accepted not as the word of men but as the word of God. Jesus set the example by saying, “Your word is truth” (John 17:17), and he often said, “It is written,” and then quoted a scripture (Matthew 4:4, 7, 10). God’s people today do not teach their own ideas.',
+      scriptures: ['2 Timothy 3:16, 17', '1 Thessalonians 2:13', 'John 17:17', 'Matthew 4:4, 7, 10']
+    },
+    {
+      id: 'worship-bh15-love', topic: 'worship', src: 'bh-15',
+      stem: 'How do true Christians show love for one another, as chapter 15 of What Does the Bible Really Teach? explains?',
+      options: [
+        'They show genuine, unselfish love that overcomes racial and national barriers.',
+        'They show love only to those who belong to their own nation, race, and social class.',
+        'They show love by taking up weapons to defend their Christian brothers in war.',
+        'They show love by keeping apart from everyone who has not been baptized.',
+        'They show love by giving money to the poor and ignoring the needs of the congregation.'
+      ],
+      answer: 0,
+      why: 'Chapter 15 of What Does the Bible Really Teach? says that genuine love is another feature of true religion. Jesus said: “By this all will know that you are my disciples—if you have love among yourselves” (John 13:35). Godly love overcomes racial, social, and national barriers (Colossians 3:14). True Christians do not take up weapons to kill their Christian brothers or anyone else (1 John 3:10-12); they use their time, energy, and resources to help and encourage one another and “work what is good toward all” (Galatians 6:10).',
+      scriptures: ['John 13:35', 'Colossians 3:14', '1 John 3:10-12', 'Galatians 6:10']
+    },
+    {
+      id: 'living-bh15-no-part', topic: 'living', src: 'bh-15',
+      stem: 'What does being no part of the world involve, according to chapter 15 of What Does the Bible Really Teach?',
+      options: [
+        'Christians must seek political office and work to reform the governments of this world.',
+        'Christians are neutral in politics and law-abiding, but they obey God rather than men.',
+        'Christians must join a political party and vote, and they must obey the government in all things.',
+        'Christians must withdraw from society and refuse to pay taxes to any government.',
+        'Christians must take up arms to defend their country and support its leaders in war.'
+      ],
+      answer: 1,
+      why: 'Chapter 15 of What Does the Bible Really Teach? says that true worshippers are no part of the world. Jesus said: “My Kingdom is no part of this world” (John 18:36). His followers maintain strict neutrality in the world’s political affairs and take no part in its conflicts, but they are law-abiding because God’s Word commands them to be in subjection to the governmental superior authorities (Romans 13:1). Where there is a conflict between what God requires and what a political system requires, they follow the apostles, who said: “We must obey God as ruler rather than men” (Acts 5:29).',
+      scriptures: ['John 18:36', 'Romans 13:1', 'Acts 5:29']
+    },
+    {
+      id: 'worship-bh15-babylon', topic: 'worship', src: 'bh-15',
+      stem: 'What is “Babylon the Great,” and why is it urgent to get out of her, as chapter 15 of What Does the Bible Really Teach? explains?',
+      options: [
+        'It is the government of the United Nations, which will be crushed by the Kingdom.',
+        'It is the world empire of false religion, which God foretold would come to a sudden end.',
+        'It is the ancient city of Babylon, which will be rebuilt and restored in the near future.',
+        'It is the capital city of the antichrist, which will be destroyed by fire from heaven.',
+        'It is a literal woman who ruled over the Roman Empire and will return to power.'
+      ],
+      answer: 1,
+      why: 'Chapter 15 of What Does the Bible Really Teach? says that all the many forms of false religion are part of “Babylon the Great” (Revelation 17:5). The name calls to mind ancient Babylon, where false religion started after the Flood; many teachings common in false religion, such as the Trinity and the immortal soul, originated there. Since ancient Babylonian worship spread throughout the earth, modern-day Babylon the Great is the world empire of false religion. God has foretold that this empire will come to a sudden end, and he wants us to “get out of her” quickly (Revelation 18:4, 8).',
+      scriptures: ['Revelation 17:5', 'Revelation 18:4, 8']
+    },
+    {
+      id: 'living-bh15-gain', topic: 'living', src: 'bh-15',
+      stem: 'What will you gain by serving Jehovah, according to chapter 15 of What Does the Bible Really Teach?',
+      options: [
+        'The respect of your neighbors and a peaceful life in this system of things.',
+        'A worldwide family of true Christians who show genuine love, and the hope of life.',
+        'Great riches and a high position in the government of the country where you live.',
+        'The approval of your former religious leaders and the peaceful return of your old religious customs.',
+        'A life free from all trials and problems, with no need for any further effort.'
+      ],
+      answer: 1,
+      why: 'Chapter 15 of What Does the Bible Really Teach? says that as a result of leaving false religion, some may stop associating with you, but by serving Jehovah with his people you gain far more than you could ever lose. Like Jesus’ early disciples, you come to have many spiritual brothers and sisters and become part of a large worldwide family of true Christians who show genuine love, with the hope of everlasting life in the coming system of things (Mark 10:28-30). God will soon replace this wicked system with a righteous new world, where there will be only one true form of worship (2 Peter 3:13).',
+      scriptures: ['Mark 10:28-30', '2 Peter 3:13']
+    },
+    {
+      id: 'worship-bh16-images', topic: 'worship', src: 'bh-16',
+      stem: 'What does the Bible teach about the use of images in worship, as chapter 16 of What Does the Bible Really Teach? explains?',
+      options: [
+        'Images are helpful aids to worship, so we should keep them in our homes as reminders of God.',
+        'Images are required for true worship, so every Christian should have at least one of them in the home.',
+        'Images should be used only by priests, so ordinary Christians may keep them in their homes.',
+        'Images are harmless decorations, so we may keep them as long as we do not bow down to them.',
+        'God does not want us to use images, so we should destroy any that are linked to false worship.'
+      ],
+      answer: 4,
+      why: 'Chapter 16 of What Does the Bible Really Teach? says that God is the one who says how he should be worshipped, and the Bible teaches that he does not want us to use images (Exodus 20:4, 5; Isaiah 42:8; 1 John 5:21). A person can take a stand for true worship by destroying any items he owns that are connected with false worship, coming to view them as Jehovah does, as something detestable (Deuteronomy 27:15).',
+      scriptures: ['Exodus 20:4, 5', 'Isaiah 42:8', '1 John 5:21', 'Deuteronomy 27:15']
+    },
+    {
+      id: 'worship-bh16-ancestor', topic: 'worship', src: 'bh-16',
+      stem: 'Why is ancestor worship futile, according to chapter 16 of What Does the Bible Really Teach?',
+      options: [
+        'The dead are reincarnated, so offerings should be given to them in their new bodies.',
+        'The dead are conscious in an invisible realm, but God has forbidden us to contact them.',
+        'The dead have no conscious existence, and messages from them really come from demons.',
+        'The dead can hear our prayers, but they are too weak to help the living in any way.',
+        'The dead become spirits that can harm the living unless they are offered food and gifts.'
+      ],
+      answer: 2,
+      why: 'Chapter 16 of What Does the Bible Really Teach? says that some used to believe that the dead are conscious in an invisible realm and can help or harm the living. But the dead have no conscious existence anywhere, so attempts to communicate with them are of no use, and any messages that seem to come from a dead loved one really originate with the demons. Therefore, Jehovah forbade the Israelites to try to talk with the dead or to participate in any other form of spiritism (Deuteronomy 18:10-12).',
+      scriptures: ['Deuteronomy 18:10-12']
+    },
+    {
+      id: 'worship-bh16-origins', topic: 'worship', src: 'bh-16',
+      stem: 'What illustration does chapter 16 of What Does the Bible Really Teach? use to show why the origins of holidays matter?',
+      options: [
+        'A river that flows from a dirty source is still clean, like a holiday with a pagan root.',
+        'A house that was built on sand can still stand, like a holiday that has a false origin.',
+        'Candy lying in the gutter is unclean, like the holidays picked up from unclean places.',
+        'A coin that has been passed from hand to hand is still valuable, like a popular holiday.',
+        'A tree that grows in a forest is still good, like a holiday that has a pagan origin.'
+      ],
+      answer: 2,
+      why: 'Chapter 16 of What Does the Bible Really Teach? asks whether the origins of holidays really matter and answers yes. It illustrates this with a piece of candy lying in the gutter: you would not pick it up and eat it, because it is unclean. Like that candy, holidays may seem sweet, but they have been picked up from unclean places. To take a stand for true worship, we need to have the viewpoint of the prophet Isaiah, who told true worshippers: “Touch nothing unclean!” (Isaiah 52:11). Our chief concern should be to keep making sure of what is acceptable to the Lord (Ephesians 5:10).',
+      scriptures: ['Isaiah 52:11', 'Ephesians 5:10']
+    },
+    {
+      id: 'living-bh16-greeting', topic: 'living', src: 'bh-16',
+      stem: 'How can a Christian respond if a holiday greeting is extended or a gift is offered, as chapter 16 of What Does the Bible Really Teach? advises?',
+      options: [
+        'Explain that the holiday is pagan, and insist that the other person must stop celebrating it.',
+        'Ignore the greeting and throw the gift away, since accepting it would mean taking part in it.',
+        'Be tactful and gracious, and make clear that you are not against gift-giving or gatherings.',
+        'Refuse the greeting and return the gift, since any contact with the holiday is wrong.',
+        'Accept the greeting and the gift, and take part in the celebration to avoid offending anyone.'
+      ],
+      answer: 2,
+      why: 'Chapter 16 of What Does the Bible Really Teach? says that good judgment is needed in each situation. If a holiday greeting is casually extended, you could simply thank the well-wisher; if you see the person regularly, you might choose to say more. In all cases, be tactful, and let your words be gracious, seasoned with salt (Colossians 4:6). If someone wants to give you a gift, much depends on the circumstances; accepting it may not be the same as taking part in the holiday, but it would be wise not to accept a gift given to show that you would compromise for material gain.',
+      scriptures: ['Colossians 4:6']
+    },
+    {
+      id: 'living-bh16-family', topic: 'living', src: 'bh-16',
+      stem: 'How can a Christian be tactful when family members do not share his beliefs about holidays, according to chapter 16 of What Does the Bible Really Teach?',
+      options: [
+        'Join in their celebrations for the sake of peace, since family ties matter more than truth.',
+        'Demand that they stop celebrating at once, and refuse to speak with them until they do.',
+        'Move out of the home and cut off all contact with them until they accept the truth.',
+        'Respect their right to their views, avoid taking part, and maintain a good conscience.',
+        'Make an issue of every custom they observe, and refuse to attend any family gathering.'
+      ],
+      answer: 3,
+      why: 'Chapter 16 of What Does the Bible Really Teach? says that if family members do not share your beliefs, there is no need to make an issue of every custom or celebration they choose to observe. Respect their right to their views, just as you want them to respect yours (Matthew 7:12). Avoid any actions that would make you a participant in the holiday, but be reasonable in matters that do not amount to actual celebration, always acting in a way that leaves you with a good conscience (1 Timothy 1:18, 19).',
+      scriptures: ['Matthew 7:12', '1 Timothy 1:18, 19']
+    },
+    {
+      id: 'living-bh16-meetings', topic: 'living', src: 'bh-16',
+      stem: 'How does attending Christian meetings help a person to take a stand for true worship, as chapter 16 of What Does the Bible Really Teach? explains?',
+      options: [
+        'Meetings are places for debate, where Christians argue about which doctrines are true.',
+        'Meetings are social events, where Christians make business contacts and friends.',
+        'Meetings are happy occasions for worship, where Christians encourage one another.',
+        'Meetings are optional, so a Christian may stop attending once he has learned the basics.',
+        'Meetings are times for entertainment, where Christians relax and forget about the Bible.'
+      ],
+      answer: 2,
+      why: 'Chapter 16 of What Does the Bible Really Teach? says that taking a stand for true worship includes attending Christian meetings. It quotes Hebrews 10:24, 25, which urges us to consider one another so as to incite to love and fine works and not to forsake meeting together. Christian meetings are happy occasions for worship in the way God approves (Psalm 122:1), and at such meetings there is “an interchange of encouragement” among faithful Christians (Romans 1:12).',
+      scriptures: ['Hebrews 10:24, 25', 'Psalm 122:1', 'Romans 1:12']
+    },
+    {
+      id: 'worship-bh17-why-pray', topic: 'worship', src: 'bh-17',
+      stem: 'Why should we pray to Jehovah, as chapter 17 of What Does the Bible Really Teach? explains?',
+      options: [
+        'He commands us to pray at set hours, and prayer is a duty rather than a privilege.',
+        'He needs our prayers to learn what is happening on the earth and to decide what to do.',
+        'He hears only the prayers of those who are already perfect in his sight.',
+        'He answers only the prayers that are repeated word for word from a prayer book.',
+        'He invites us to pray, and regular prayer strengthens our relationship with him.'
+      ],
+      answer: 4,
+      why: 'Chapter 17 of What Does the Bible Really Teach? says that prayer is a great privilege because the almighty Creator is near to all those calling on him in truth (Psalm 145:18, 19). One reason to pray is that God invites us to do so (Philippians 4:6, 7). Another is that regular prayer strengthens our relationship with him; true friends do not communicate only when they need something, and prayer lets us express our thoughts and innermost feelings to our heavenly Father (James 4:8).',
+      scriptures: ['Psalm 145:18, 19', 'Philippians 4:6, 7', 'James 4:8']
+    },
+    {
+      id: 'worship-bh17-requirements', topic: 'worship', src: 'bh-17',
+      stem: 'What requirements must we meet for Jehovah to listen to our prayers, according to chapter 17 of What Does the Bible Really Teach?',
+      options: [
+        'We must know the whole Bible by heart and never miss a congregation meeting.',
+        'We must give money to the congregation and pray in a language that few understand.',
+        'We must be perfect in every respect and have never committed a serious sin.',
+        'We must have faith, be humble and sincere, and act in harmony with our prayers.',
+        'We must be baptized, wear special clothing, and pray at the same hour every single day.'
+      ],
+      answer: 3,
+      why: 'Chapter 17 of What Does the Bible Really Teach? notes that Jehovah does not listen to all prayers; he told rebellious Israelites, “Although you offer many prayers, I am not listening; your hands are filled with blood” (Isaiah 1:15). A primary requirement is faith ( Hebrews 11:6), which is proved by our actions (James 2:26). We must also approach God with humility and sincerity (Matthew 6:7, 8) and act in harmony with what we pray for (Matthew 6:11; Colossians 3:5).',
+      scriptures: ['Isaiah 1:15', 'Hebrews 11:6', 'James 2:26', 'Matthew 6:7, 8']
+    },
+    {
+      id: 'worship-bh17-posture', topic: 'worship', src: 'bh-17',
+      stem: 'Does the Bible require a special position or posture when we pray, as chapter 17 of What Does the Bible Really Teach? explains?',
+      options: [
+        'Yes; we must close our eyes and repeat the same words whenever we pray to God.',
+        'No; we may pray sitting, bowing, kneeling, or standing, and the heart attitude matters.',
+        'Yes; we must kneel on both knees and fold our hands before we can be heard by God in prayer.',
+        'Yes; we must stand with our arms raised whenever we pray in the name of Jesus.',
+        'Yes; we must bow with our face to the ground whenever we pray to the Father.'
+      ],
+      answer: 1,
+      why: 'Chapter 17 of What Does the Bible Really Teach? says that Jehovah does not require any specific position of the hands or of the whole body. The Bible shows that it is acceptable to pray sitting, bowing, kneeling, and standing (1 Chronicles 17:16; Nehemiah 8:6; Daniel 6:10; Mark 11:25). What is important is not a posture that can be seen by others but the right heart attitude, and during daily activities or in an emergency we may offer a silent prayer wherever we are (Nehemiah 2:1-6).',
+      scriptures: ['1 Chronicles 17:16', 'Nehemiah 8:6', 'Daniel 6:10', 'Mark 11:25']
+    },
+    {
+      id: 'worship-bh17-what', topic: 'worship', src: 'bh-17',
+      stem: 'What may we pray for, according to chapter 17 of What Does the Bible Really Teach?',
+      options: [
+        'Only material things, since God does not care about our spiritual needs or our feelings.',
+        'Only the needs of other people, since praying for ourselves is displeasing to God.',
+        'Only matters that affect the whole congregation, since private matters are too small for God.',
+        'Anything in line with God’s will, including our own concerns and the needs of others.',
+        'Only the words of the model prayer, since asking for anything else is a sign of selfishness.'
+      ],
+      answer: 3,
+      why: 'Chapter 17 of What Does the Bible Really Teach? says that we may pray for anything that is in harmony with God’s will (1 John 5:14). Praying can be much like talking to a close friend, and we may pour out our heart to God (Psalm 62:8). It is proper to ask for holy spirit (Luke 11:13), for guidance in making wise decisions, for strength in coping with difficulties (James 1:5), and for forgiveness on the basis of Christ’s sacrifice (Ephesians 1:3, 7). We should also pray for others (Acts 12:5).',
+      scriptures: ['1 John 5:14', 'Psalm 62:8', 'Luke 11:13', 'James 1:5']
+    },
+    {
+      id: 'worship-bh17-amen', topic: 'worship', src: 'bh-17',
+      stem: 'Why should we say “Amen” at the end of a prayer, as chapter 17 of What Does the Bible Really Teach? explains?',
+      options: [
+        'It means “so be it” and affirms that the prayer was sincere or that we agree to it.',
+        'It is a magic word that makes the prayer effective and forces God to grant the request.',
+        'It is a title of respect that may be used only by the person who offers the prayer.',
+        'It is a command to the angels to carry the prayer to the throne of God in heaven.',
+        'It is a repetition of the last words of the prayer that helps the speaker to finish.'
+      ],
+      answer: 0,
+      why: 'Chapter 17 of What Does the Bible Really Teach? says that the word “amen” means “surely,” or “so be it.” Scriptural examples show that it is appropriate to say “Amen” at the close of personal and public prayers (1 Chronicles 16:36; Psalm 41:13). By saying it at the end of our own prayer, we affirm that our expressions were made with sincerity; by saying it at the end of someone else’s public prayer, we indicate that we agree with the thoughts expressed (1 Corinthians 14:16).',
+      scriptures: ['1 Chronicles 16:36', 'Psalm 41:13', '1 Corinthians 14:16']
+    },
+    {
+      id: 'worship-bh17-answers', topic: 'worship', src: 'bh-17',
+      stem: 'How does Jehovah answer the prayers of his servants, according to chapter 17 of What Does the Bible Really Teach?',
+      options: [
+        'He answers only after the one who prayed has waited for many years without any change.',
+        'He may use his angels, his earthly servants, his holy spirit, or his Word to answer.',
+        'He answers only by speaking audibly from heaven, so any other answer is only a coincidence.',
+        'He answers only by removing every trial from the life of the one who prayed to him.',
+        'He answers only when the prayer is repeated many times and is spoken in a loud voice.'
+      ],
+      answer: 1,
+      why: 'Chapter 17 of What Does the Bible Really Teach? says that Jehovah, the “Hearer of prayer,” answers sincere prayers in a variety of ways (Psalm 65:2). He uses his angels and his earthly servants (Hebrews 1:13, 14); many have prayed for help to understand the Bible and were soon contacted by one of Jehovah’s servants, which gives evidence of angelic direction of the preaching work (Revelation 14:6). He also uses his holy spirit and his Word to guide and strengthen us (2 Corinthians 4:7). If he seems to delay, he answers according to his will and in his due time (Luke 11:5-10; Philippians 4:13).',
+      scriptures: ['Psalm 65:2', 'Hebrews 1:13, 14', 'Revelation 14:6', '2 Corinthians 4:7']
+    },
+    {
+      id: 'worship-bh18-how', topic: 'worship', src: 'bh-18',
+      stem: 'How is Christian water baptism performed, according to chapter 18 of What Does the Bible Really Teach?',
+      options: [
+        'The candidate is washed by a river and then receives a certificate from the church.',
+        'The candidate is fully dipped, or immersed, in water, as Jesus’ own example shows.',
+        'The candidate is sprinkled with a few drops of water by a minister or a priest.',
+        'The candidate has a little water poured over the head while standing on dry ground.',
+        'The candidate is anointed with oil on the forehead and then confirmed by a bishop.'
+      ],
+      answer: 1,
+      why: 'Chapter 18 of What Does the Bible Really Teach? says that Jesus told his followers: “Go and make disciples of people of all the nations, baptizing them” (Matthew 28:19). Jesus himself set the example by being baptized in water; he was not sprinkled, and water was not just poured over his head (Matthew 3:16). The word “baptize” comes from a Greek term meaning “dip under water,” so Christian baptism means being fully dipped, or immersed, in water.',
+      scriptures: ['Matthew 28:19', 'Matthew 3:16']
+    },
+    {
+      id: 'worship-bh18-knowledge', topic: 'worship', src: 'bh-18',
+      stem: 'How much Bible knowledge is needed to qualify for baptism, as chapter 18 of What Does the Bible Really Teach? explains?',
+      options: [
+        'You need to know and accept the basic Bible teachings, but you will keep on learning.',
+        'You must know the entire Bible by heart before you can ask to be baptized in water.',
+        'You need no Bible knowledge at all, since baptism is a ceremony that replaces study.',
+        'You must finish a three-year course at a theological school before you can be baptized.',
+        'You must be able to explain every verse in the Bible to the elders before you are baptized.'
+      ],
+      answer: 0,
+      why: 'Chapter 18 of What Does the Bible Really Teach? says that the first step toward baptism is coming to know Jehovah and Jesus Christ (John 17:3) and being filled with accurate knowledge of God’s will (Colossians 1:9), with congregation meetings helping (Hebrews 10:24, 25). You do not need to know everything in the Bible; the Ethiopian court official had some knowledge but needed help (Acts 8:30, 31). Before baptism, however, you need to know and accept at least the basic Bible teachings (Hebrews 5:12), and you will never stop learning.',
+      scriptures: ['John 17:3', 'Colossians 1:9', 'Acts 8:30, 31', 'Hebrews 5:12']
+    },
+    {
+      id: 'worship-bh18-repentance', topic: 'worship', src: 'bh-18',
+      stem: 'Why are repentance and conversion necessary before baptism, according to chapter 18 of What Does the Bible Really Teach?',
+      options: [
+        'All humans are sinners, so we must regret our wrong course and turn to do what is right.',
+        'Only people who have lived an immoral life need to repent; a clean life needs no change.',
+        'Repentance means feeling sorry for a moment, and conversion is optional for those who are moral.',
+        'Repentance is needed only by those who have committed serious crimes against the state.',
+        'Conversion means joining a church, and repentance is a ceremony performed by the clergy.'
+      ],
+      answer: 0,
+      why: 'Chapter 18 of What Does the Bible Really Teach? quotes Peter: “Repent and turn around so as to get your sins blotted out” (Acts 3:19). To repent is to feel sincere regret over something you have done. Repentance is necessary even for those who have lived a relatively clean life, because all humans are sinners and need God’s forgiveness (Romans 3:23; Romans 5:12). Repentance must be followed by conversion, or turning around: rejecting your former way of life and being firmly determined to do what is right from now on.',
+      scriptures: ['Acts 3:19', 'Romans 3:23', 'Romans 5:12']
+    },
+    {
+      id: 'worship-bh18-dedication', topic: 'worship', src: 'bh-18',
+      stem: 'What does it mean to dedicate yourself to Jehovah, as chapter 18 of What Does the Bible Really Teach? explains?',
+      options: [
+        'In earnest prayer you promise to give Jehovah your exclusive devotion for all time.',
+        'You promise to attend every congregation meeting and to give a fixed amount.',
+        'You promise to become a member of an organization and to obey its leaders for life.',
+        'You promise to give up all worldly possessions and to live apart from other people.',
+        'You promise to serve God for a set number of years and then to return to your old life.'
+      ],
+      answer: 0,
+      why: 'Chapter 18 of What Does the Bible Really Teach? says that before getting baptized you must dedicate yourself to Jehovah in earnest prayer, promising to give him your exclusive devotion forever (Deuteronomy 6:15). It compares this to a man who courts a woman and, drawn by love, asks her to marry him. Anyone who follows Jesus has to “disown himself” (Mark 8:34), making sure that personal desires do not stand in the way of complete obedience, so that doing God’s will is his main purpose in life (1 Peter 4:2). We do not have to be perfect to make a dedication (Psalm 103:14).',
+      scriptures: ['Deuteronomy 6:15', 'Mark 8:34', '1 Peter 4:2', 'Psalm 103:14']
+    },
+    {
+      id: 'worship-bh18-symbol', topic: 'worship', src: 'bh-18',
+      stem: 'What does water baptism symbolize, according to chapter 18 of What Does the Bible Really Teach?',
+      options: [
+        'Going under the water means that we have been adopted as children of the church.',
+        'Going under the water means that we have reached the end of our earthly probation.',
+        'Going under the water means dying to our former course; coming up means doing God’s will.',
+        'Going under the water means that we have become a member of a religious organization for life.',
+        'Going under the water means that our sins are washed away by the water itself.'
+      ],
+      answer: 2,
+      why: 'Chapter 18 of What Does the Bible Really Teach? says that baptism is not a mere bath but a symbol of something very important. Going beneath the water symbolizes that you have died to your former life course, and being raised up out of the water indicates that you are now alive to do the will of God. The dedication is made to Jehovah himself, not to a work, a cause, other humans, or an organization (Psalm 25:14). Baptism is only a beginning and does not guarantee salvation, for we must keep working out our own salvation with fear and trembling (Philippians 2:12).',
+      scriptures: ['Psalm 25:14', 'Philippians 2:12']
+    },
+    {
+      id: 'living-bh18-publisher', topic: 'living', src: 'bh-18',
+      stem: 'What must a person do to qualify as an unbaptized publisher of the good news, as chapter 18 of What Does the Bible Really Teach? explains?',
+      options: [
+        'Understand and believe basic Bible teachings, live by God’s principles, and avoid serious sins.',
+        'Be baptized first, since no one can preach the good news before being baptized in water as a Christian.',
+        'Complete a full course in a Bible school and receive a diploma from the congregation elders.',
+        'Be a member of the congregation for at least five years and be approved by the whole body.',
+        'Be at least thirty years old and have a clean record with the government of the country.'
+      ],
+      answer: 0,
+      why: 'Chapter 18 of What Does the Bible Really Teach? says that a person who wants to share in the organized preaching work should talk things over with the Witness who is teaching him. Arrangements will then be made to meet with two congregation elders, who shepherd the flock of God (Acts 20:28; 1 Peter 5:2, 3). If they see that he understands and believes basic Bible teachings, is living in harmony with God’s principles, and truly wants to be one of Jehovah’s Witnesses, he qualifies as an unbaptized publisher. He may need to make changes, such as stopping serious sins (1 Corinthians 6:9, 10).',
+      scriptures: ['Acts 20:28', '1 Peter 5:2, 3', '1 Corinthians 6:9, 10']
+    },
+    {
+      id: 'living-bh19-refuge', topic: 'living', src: 'bh-19',
+      stem: 'How can we make Jehovah our refuge, as chapter 19 of What Does the Bible Really Teach? explains?',
+      options: [
+        'By avoiding all contact with the world and refusing to speak to anyone outside.',
+        'By trusting in him and remaining in his love, keeping a loving bond with him.',
+        'By building a secure shelter in a safe place and staying away from other people.',
+        'By storing up food and water so that we can survive any disaster on our own.',
+        'By moving to a country where there are no wars and no natural disasters at all.'
+      ],
+      answer: 1,
+      why: 'Chapter 19 of What Does the Bible Really Teach? says that we are living in stormy times, but there is a secure shelter: “I will say to Jehovah: ‘You are my refuge and my stronghold, my God, in whom I trust’” (Psalm 91:2). We make Jehovah our refuge by trusting in him and by keeping ourselves in God’s love (Jude 21), maintaining a loving bond with our heavenly Father. Even if we are harmed, Jehovah can undo all the bad effects.',
+      scriptures: ['Psalm 91:2', 'Jude 21']
+    },
+    {
+      id: 'living-bh19-love', topic: 'living', src: 'bh-19',
+      stem: 'Is loving God only a feeling, according to chapter 19 of What Does the Bible Really Teach?',
+      options: [
+        'Yes; love is a feeling that comes and goes, and no one can control it at all.',
+        'No; love is shown only by words, and actions are not needed to prove it.',
+        'No; love is a duty that has no feeling, and it is shown only by strict rules.',
+        'No; the feeling is only a beginning, and real love must be shown in actions.',
+        'Yes; love is only an emotion, and actions have nothing to do with loving God.'
+      ],
+      answer: 3,
+      why: 'Chapter 19 of What Does the Bible Really Teach? says that love for God is much more than a feeling. A feeling of love is essential, but it is only the beginning, like an apple seed that is essential to an apple tree. The Bible teaches: “This is what the love of God means, that we observe his commandments; and yet his commandments are not burdensome” (1 John 5:3). To be genuine, love for God must bear fine fruit and be expressed in actions (Matthew 7:16-20). Jesus said that the greatest command is to love Jehovah with our whole heart, soul, and mind (Matthew 22:37).',
+      scriptures: ['1 John 5:3', 'Matthew 7:16-20', 'Matthew 22:37']
+    },
+    {
+      id: 'living-bh19-cool', topic: 'living', src: 'bh-19',
+      stem: 'How can we prevent our love for Jehovah and Bible truth from cooling off, as chapter 19 of What Does the Bible Really Teach? explains?',
+      options: [
+        'By avoiding all contact with other believers and studying the Bible only in private.',
+        'By taking a break from Bible study so that our feelings can recover by themselves.',
+        'By setting a limit on how much we learn so that we do not become overburdened with knowledge.',
+        'By repeating the same prayer every day without thinking about the words we say.',
+        'By continuing to learn, meditating on God’s Word, and praying regularly from the heart.'
+      ],
+      answer: 4,
+      why: 'Chapter 19 of What Does the Bible Really Teach? says that learning about Jehovah is a process that should never stop; as wood fuels a fire, so “the knowledge of God” keeps our love for Jehovah strong (Proverbs 2:1-5). Jesus foretold that “the love of the greater number will grow cold” (Matthew 24:12). To prevent our love from cooling off, we continue to learn about Jehovah and Jesus (John 17:3), meditate on what we learn (1 Timothy 4:15), and pray regularly, speaking openly and from the heart (1 Thessalonians 5:17; Psalm 62:8).',
+      scriptures: ['Proverbs 2:1-5', 'Matthew 24:12', 'John 17:3', '1 Timothy 4:15']
+    },
+    {
+      id: 'living-bh19-ministry', topic: 'living', src: 'bh-19',
+      stem: 'Why may we view the Kingdom-preaching work as a privilege and a treasure, according to chapter 19 of What Does the Bible Really Teach?',
+      options: [
+        'It is a way to earn money and to gain a high position in the Christian congregation.',
+        'It is a duty that brings no joy at all, but it must be done if we want to avoid punishment.',
+        'It is a task for a small group of specially trained preachers, not for all Christians.',
+        'It is a way to win arguments with people who belong to other religions around us.',
+        'It serves the best Master, helps others to gain life, and strengthens our own faith.'
+      ],
+      answer: 4,
+      why: 'Chapter 19 of What Does the Bible Really Teach? says that preaching the good news of the Kingdom is an important assignment given to all true Christians (Matthew 24:14). Paul viewed his ministry as a treasure (2 Corinthians 4:7). Talking to people about Jehovah and his purposes is service to the best Master; it helps honesthearted people to draw close to God and get on the road to everlasting life, and it increases our own faith and love. The work is urgent, for the great day of Jehovah is near (Zephaniah 1:14).',
+      scriptures: ['Matthew 24:14', '2 Corinthians 4:7', 'Zephaniah 1:14']
+    },
+    {
+      id: 'living-bh19-congregation', topic: 'living', src: 'bh-19',
+      stem: 'How can we strengthen the bonds of love in the congregation, as chapter 19 of What Does the Bible Really Teach? explains?',
+      options: [
+        'Compare yourself with others, and withdraw from those who seem to be less spiritual.',
+        'Wait until the congregation is perfect before you associate with its members at all.',
+        'Look for the good in one another, do not expect perfection, and build close friendships.',
+        'Expect every believer to be perfect, and correct every mistake in front of the whole group.',
+        'Keep to yourself, avoid close friendships, and attend meetings only when you feel like it.'
+      ],
+      answer: 2,
+      why: 'Chapter 19 of What Does the Bible Really Teach? says that Jehovah wants us to worship him publicly in association with true Christians, as Hebrews 10:24, 25 urges. As we associate with other worshippers, we strengthen the bonds of love and friendship. We should look for the good in one another, as Jehovah looks for the good in us, and not expect perfection, since all are at different stages of spiritual growth and everyone makes mistakes (Colossians 3:13). Seeking close friendships with those who love Jehovah intensely will help us to grow spiritually.',
+      scriptures: ['Hebrews 10:24, 25', 'Colossians 3:13']
+    },
+    {
+      id: 'life-bh19-real-life', topic: 'life', src: 'bh-19',
+      stem: 'What is “the real life” that Paul urged Christians to get a firm hold on, according to chapter 19 of What Does the Bible Really Teach?',
+      options: [
+        'A life of wealth and comfort that God gives to his servants in this system.',
+        'A life of strict rule-keeping that earns the reward of life by human effort.',
+        'A secret spiritual existence that begins the moment a person is baptized.',
+        'Everlasting life in the fullest sense on a paradise earth, which we hope for.',
+        'The present life of eating and drinking, which is all that humans can ever enjoy.'
+      ],
+      answer: 3,
+      why: 'Chapter 19 of What Does the Bible Really Teach? says that God’s Word urges us to “get a firm hold on the real life” (1 Timothy 6:19). Those words indicate that “the real life” is something we hope to attain in the future. When we are perfect, living on a paradise earth in complete health, peace, and happiness, we will at last enjoy “the real life,” everlasting life (1 Timothy 6:12). Paul also urged Christians to be rich in fine works, but such prospects depend on receiving undeserved kindness from God, not on earning life by works (Romans 5:15).',
+      scriptures: ['1 Timothy 6:19', '1 Timothy 6:12', 'Romans 5:15']
     }
   ];
 
