@@ -869,6 +869,66 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'September 15, 1991, p. 31', title: 'Why does Isaiah 11:6 say that the wolf will reside “for a while” with the male lamb?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1991688',
       summary: 'Explains that the peace among animals will be permanent, but that the Hebrew word means to reside for a time, so the animals will not be together constantly.'
+    },
+    'qfr-not-peace': {
+      pub: 'qfr', ref: 'July 2022, p. 31', title: 'What did Jesus mean when he said: “Do not think I came to bring peace”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2022487',
+      summary: 'Explains that Jesus’ teachings would cause divisions in some families, so that those who become his disciples must keep their love for God in first place while continuing to love their relatives.'
+    },
+    'qfr-psalm22': {
+      pub: 'qfr', ref: 'April 2021, pp. 30-31', title: 'Why did Jesus just before his death quote David’s words found at Psalm 22:1?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2021363',
+      summary: 'Explains that it would be wrong to conclude that Jesus was disappointed or lacked faith, and considers possible reasons why he quoted the psalm, such as drawing attention to the whole psalm and to his own innocence.'
+    },
+    'qfr-lend': {
+      pub: 'qfr', ref: 'October 15, 2004, p. 29', title: 'Did Jesus mean that his followers should not ask back even the principal of a loan?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2004767',
+      summary: 'Explains that Jesus’ words at Luke 6:35 are best understood against the background of the Mosaic Law, and that an interest-free loan with a view to full repayment may be fitting, while a gift to a needy brother is also an expression of love.'
+    },
+    'qfr-narrow-door': {
+      pub: 'qfr', ref: 'June 15, 1998, pp. 30-31', title: 'What did Jesus mean by “exert yourselves vigorously to get in through the narrow door”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1998447',
+      summary: 'Explains that in the first century the “many” were the Jews who wanted God’s favor on their own terms, and that today Jesus’ words call for wholehearted effort in God’s service.'
+    },
+    'qfr-prepare-place': {
+      pub: 'qfr', ref: 'May 15, 1988, p. 31', title: 'What did Jesus do “to prepare a place” in heaven for his followers?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1988369',
+      summary: 'Explains that Jesus promised abiding places in the spiritual heavens, and that he prepared the way by presenting to God the value of his lifeblood, on the basis of which the new covenant was established.'
+    },
+    'qfr-slaves-friends': {
+      pub: 'qfr', ref: 'June 15, 1988, p. 31', title: 'Should Christians view themselves as Jesus’ “slaves,” or as his “friends”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1988449',
+      summary: 'Explains that Christians are both slaves of God and of Christ and, at the same time, trusted friends to whom Jesus makes known the things he has heard from his Father.'
+    },
+    'qfr-all-israel': {
+      pub: 'qfr', ref: 'June 15, 2008, p. 28', title: 'Did Paul mean that at some point all Jews would be converted to Christianity?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2008446',
+      summary: 'Explains that “all Israel” refers to the 144,000 spirit-anointed Christians, the Israel of God, and that Paul was not foretelling a mass conversion of Jews.'
+    },
+    'qfr-as-often': {
+      pub: 'qfr', ref: 'January 1, 2003, p. 31', title: 'What did Paul mean when he said: “As often as you eat this loaf and drink this cup”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2003007',
+      summary: 'Explains that Paul used a Greek word meaning “whenever,” not “frequently,” and that the Memorial of Jesus’ death is properly observed once a year.'
+    },
+    'qfr-every-family': {
+      pub: 'qfr', ref: 'January 15, 1996, p. 31', title: 'Are there families in heaven, and does each human family get its name from Jehovah?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1996048',
+      summary: 'Explains that there are no fleshly families in heaven but that the Bible speaks figuratively of a spiritual family in heaven; on earth, Paul had in mind extended family lines, and Jehovah originated the family arrangement.'
+    },
+    'qfr-name-above': {
+      pub: 'qfr', ref: 'November 15, 1995, p. 30', title: 'What is “the name that is above every other name” that God gave to Jesus?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995849',
+      summary: 'Explains that Jesus received his elevated name after his resurrection and that it is the highest name of all God’s creatures, not a name above Jehovah’s.'
+    },
+    'qfr-widow': {
+      pub: 'qfr', ref: 'April 1, 2007, p. 31', title: 'How are we to understand that a widow must be “a wife of one husband”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2007247',
+      summary: 'Explains that “a wife of one husband” does not mean that a widow must have been married only once, but that she must have been a devoted and loyal wife who was faithful to her husband and free from moral lapses.'
+    },
+    'qfr-word-of-god': {
+      pub: 'qfr', ref: 'September 2016, p. 13', title: 'What is “the word of God” that Hebrews 4:12 says “is alive and exerts power”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2016690',
+      summary: 'Explains that the context shows that Paul was referring to the message, or expression of God’s purpose, such as we find in the Bible.'
     }
   };
 
@@ -3144,6 +3204,174 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The article says that the refreshing peace in the animal creation prophesied at Isaiah 11:6-9 will be permanent. But a careful rendering of Isaiah 11:6 makes it clear that such animals will not be together constantly. The New World Translation reads: “The wolf will actually reside for a while with the male lamb, and with the kid the leopard itself will lie down, and the calf and the maned young lion and the well-fed animal all together; and a mere little boy will be leader over them.” Many Bible versions read something like: “The wolf also shall dwell with the lamb.” Such renderings might convey an image of a wolf and a lamb being continual companions, as if in a new family or living arrangement. However, the Hebrew word translated “dwell” or “live” means “to sojourn, to dwell for a time, to live as not at home, i.e. as a stranger, foreigner, guest,” according to lexicographer William Gesenius; the lexicon by Brown, Driver, and Briggs gives the meaning “sojourn, dwell for a (definite or indefinite) time, dwell as a new-comer . . . without original rights.” God used this word in telling Abraham to “reside as an alien” in Canaan; the patriarch would not own the land, but he could be a protected resident there (Genesis 26:3; Exodus 6:2-4; Hebrews 11:9, 13). Likewise, Jacob said that he was residing as an alien in the area of Haran, for he would return to Canaan (Genesis 29:4; 32:4). In the Paradise that God will soon establish, animals and humans will be at peace; the lamb will be at no risk to be with a wolf or a calf with a leopard. As if to show the contrast with the present, the language even allows for the idea that the wolf would be a resident protected by the lamb (Isaiah 35:9; Isaiah 65:25). Yet such animals might still have distinct habitats. Some animals are suited to the forests, others to the plains, still others to the coastal regions or mountains. Even at the time of the original Paradise, God spoke of domestic animals and wild beasts (Genesis 1:24); the wild beast, though not ferocious, apparently preferred to live away from mankind. So, as Isaiah’s prophecy foretells, the wolf will “reside for a while with the male lamb,” but it will not continuously be around such domestic animals.',
       scriptures: ['Isaiah 11:6-9', 'Genesis 26:3', 'Genesis 29:4', 'Isaiah 35:9', 'Isaiah 65:25', 'Genesis 1:24']
+    },
+    {
+      id: 'living-not-peace', topic: 'living', src: 'qfr-not-peace',
+      stem: 'What did Jesus mean when he said: “Do not think I came to bring peace to the earth; I came to bring, not peace, but a sword”? (Matthew 10:34, 35)',
+      options: [
+        'His teachings would cause divisions in some families; our love for God must come first.',
+        'He meant that his followers should take up literal swords and fight against their relatives.',
+        'He meant that Christians should no longer try to be peaceable with other people at all.',
+        'He meant that he had come to start a war against the Roman Empire and its army.',
+        'He meant that family ties would be broken only after his return in glory in the future.'
+      ],
+      answer: 0,
+      why: 'The article notes that Jesus’ ministry was a message of peace, yet he warned that his teaching would act like a sword within some households. Anyone deciding to become his disciple and be baptized needed to be aware of the consequences, because relatives might oppose the step, and holding on to his teaching in that situation could be hard. The counsel to be peaceable with all (Romans 12:18) is not set aside; the division arises when one family member accepts what Jesus taught while the others reject or resist it. In that case the members of the household become the new disciple’s “enemies” in the sense of Matthew 10:36. The situation can become a test of where our affection really lies — for example, when relatives who do not share our faith press us to join in a religious holiday. Jesus’ statement at Matthew 10:37 does not require his followers to love their parents less; it puts love for God in first place while love for family continues. Opposition from relatives can be very painful, but Jesus’ words at Matthew 10:38 show that such hostility is part of the suffering his disciples accept willingly. The article encourages disciples to keep conducting themselves well, since that may soften the opposition and move the relatives to examine the Bible’s message for themselves (1 Peter 3:1, 2). The words of Matthew 10:34, 35 are the ones being explained.',
+      scriptures: ['Matthew 10:34, 35', 'Matthew 10:36', 'Matthew 10:37', 'Matthew 10:38', 'Romans 12:18', '1 Peter 3:1, 2']
+    },
+    {
+      id: 'jesus-psalm22', topic: 'jesus', src: 'qfr-psalm22',
+      stem: 'Why did Jesus, just before his death, quote David’s words found at Psalm 22:1: “My God, my God, why have you forsaken me?”',
+      options: [
+        'He was disappointed in Jehovah and had a momentary lack of faith, as the psalm shows.',
+        'We cannot be dogmatic; he may have drawn attention to the whole psalm and to his innocence.',
+        'He was saying that Jehovah had abandoned him and that he would no longer be resurrected at all.',
+        'He was predicting that David would be forsaken by Jehovah many years after his death.',
+        'He was asking the crowd to recite the rest of the psalm for him on the stake.'
+      ],
+      answer: 1,
+      why: 'The words of Psalm 22:1 appear on Jesus’ lips at Matthew 27:46 and Mark 15:34. The article cautions against reading the quotation as a sign of disappointment or of a brief loss of faith on Jesus’ part. He knew why he had to die and was willing to go through with it (Matthew 16:21; Matthew 20:28). He also understood that Jehovah would withdraw the protection He had given him (Job 1:10), so that Jesus could demonstrate his loyalty under the worst possible circumstances (Mark 14:35, 36). The article does not try to settle the matter dogmatically; it lists several possible explanations. One is that Jesus was stressing that his death had to be accomplished without divine intervention, as a full human paying the ransom. Another is that he wanted his hearers to recall the entire psalm, which many Jews knew by heart; it contains a number of details that were fulfilled in his death and ends with Jehovah’s kingship reaching to the ends of the earth (Psalm 22:27-31). A third is that the words highlighted his innocence, since the trial that condemned him for blasphemy was held in haste late at night and did not meet the legal standards of the day. A fourth is that he was reminding his followers that David’s suffering did not mean that David had lost God’s approval; the psalm goes on to express confidence in Jehovah. A fifth is that he was giving voice to the anguish of being without God’s protection for the first time in his life, something that became necessary only after the first rebellion. A sixth is that he was helping his disciples to see why he had to die in that way, so that they would not stumble over a criminal’s death but recognize him as the Savior. Whatever his reason, he knew he was doing Jehovah’s will, and shortly afterward he said that it was accomplished (Luke 24:44).',
+      scriptures: ['Psalm 22:1', 'Matthew 27:46', 'Mark 15:34', 'Matthew 16:21', 'Matthew 20:28', 'Job 1:10', 'Mark 14:35, 36', 'Psalm 22:27-31', 'Luke 24:44']
+    },
+    {
+      id: 'living-lend', topic: 'living', src: 'qfr-lend',
+      stem: 'When Jesus instructed his followers “to lend without interest, not hoping for anything back,” did he mean that they should not ask back even the principal? (Luke 6:35)',
+      options: [
+        'Yes — a Christian who lends money must never expect to receive the principal back.',
+        'Yes — Christians should give loans only as gifts and never ask for any repayment.',
+        'No — an interest-free loan may be made with a view to full repayment; a gift is also loving.',
+        'No — Christians may charge interest to fellow believers, as the Mosaic Law allowed it.',
+        'No — the words apply only to the Israelites who were under the Mosaic Law, and not to Christians today.'
+      ],
+      answer: 2,
+      why: 'The article sets Luke 6:35 against the background of the Mosaic Law, which required Israelites to lend to fellow Israelites who had fallen into poverty, without charging interest (Exodus 22:25; Leviticus 25:35-37). Such loans were acts of relief, not business transactions, and the lender was entitled to recover the principal, sometimes taking a pledge as security (Deuteronomy 15:7, 8). Jesus went further by saying that the helper should not count on getting anything back. Christians too can suffer financial hardship. When a brother is in dire need through no fault of his own, love moves others to help; a gift may be appropriate even if it is smaller than a loan would have been. The article recalls the famine relief carried from Asia Minor to Judea in the first century, and notes that relief sent to needy brothers today also gives a good witness. The attitude of the one asking for help matters; Paul said that a person who does not want to work should not eat (2 Thessalonians 3:10). Where the need is temporary, an interest-free loan with full repayment in view is not contrary to Jesus’ words; the terms should be put in writing, and the borrower should do his best to repay. A lender or giver must also consider his own household, since caring for one’s family is a Scriptural obligation (1 Timothy 5:8).',
+      scriptures: ['Luke 6:35', 'Exodus 22:25', 'Leviticus 25:35-37', 'Deuteronomy 15:7, 8', '2 Thessalonians 3:10', '1 Timothy 5:8']
+    },
+    {
+      id: 'kingdom-narrow-door', topic: 'kingdom', src: 'qfr-narrow-door',
+      stem: 'Jesus urged: “Exert yourselves vigorously to get in through the narrow door, because many will seek to get in but will not be able.” (Luke 13:24) What did he mean, and how does it apply today?',
+      options: [
+        'He meant that only a limited number of people can be saved, so most will never gain life.',
+        'He meant that God puts obstacles in the way of those who want to enter the Kingdom.',
+        'He meant that Christians should wait until the end comes before they start to serve God.',
+        'The “many” were Jews who wanted God’s favor on their own terms; today we must give our all.',
+        'He meant that the door is closed to all who do not expect to go to heaven in the future kingdom.'
+      ],
+      answer: 3,
+      why: 'The article works from the setting of the words. About six months before his death, Jesus was in Jerusalem at the time of the temple rededication; he spoke of himself as the shepherd of God’s sheep and said that the Jews in general were not of his sheep because they would not listen (John 10:1-40). Later, in Perea, someone asked whether only a few were being saved (Luke 13:23); many Jews then thought that only a limited number would merit salvation. For about two years Jesus had offered them the opportunity to become heirs of the heavenly Kingdom, but pride in Abrahamic descent and in possessing the Law kept most from responding. Only a comparatively small number, mostly from the lowly class, accepted the message and stayed with him. At Pentecost 33 C.E. those were the ones who received the spirit (Acts 2:1-38). So in the first century the “many” were the Jews, especially their religious leaders, who claimed to want God’s favor but only on their own terms. The article finds a further application in our time: many in Christendom have been taught that they will go to heaven, an unscriptural hope, and they too want God’s favor on their own terms. A relatively few have responded humbly to the Kingdom message and have become “sons of the kingdom” (Matthew 13:38). Luke 13:24 does not apply chiefly to those who do not expect to go to heaven, but it gives them wise counsel as well. Jesus was not saying that God or he puts obstacles in the way; God’s requirements simply exclude those who are unworthy. The expression “exert yourselves vigorously” calls for strenuous effort, like an athlete giving his all. Some might be tempted to slow down because the end has not yet come, but the apostles kept serving wholeheartedly until death, and Paul could say that he had fought the fine fight and run the course to the finish (2 Timothy 4:7).',
+      scriptures: ['Luke 13:23', 'Luke 13:24', 'John 10:1-40', 'Acts 2:1-38', 'Matthew 13:38', '2 Timothy 4:7']
+    },
+    {
+      id: 'jesus-prepare-place', topic: 'jesus', src: 'qfr-prepare-place',
+      stem: 'What did Jesus do “to prepare a place” in heaven for his followers? (John 14:2)',
+      options: [
+        'He built many literal rooms in heaven for the apostles to stay in on their way to heaven.',
+        'He went to heaven to create resting-places for the apostles on their journey to heaven.',
+        'He prepared a place for all people, so that everyone will eventually go to heaven.',
+        'He cast Satan out of heaven, which was the only thing needed to prepare the place.',
+        'He presented to God the value of his lifeblood, so others could follow him to heaven.'
+      ],
+      answer: 4,
+      why: 'The article observes that Jesus spoke these words on the night of the Lord’s Evening Meal, shortly before he died; he was telling the apostles that he was returning to his Father (John 14:1-3). Some translations make John 14:2 sound as though the apostles would need resting places on the way to heaven or separate rooms there, but the Greek word simply denotes a place to abide, as a scholar quoted in the article points out. Jesus was therefore promising permanent dwelling places in the spiritual heavens. The preparation consisted in his appearing before God on behalf of his followers. After his sacrificial death he entered heaven itself, not a copy made by hands, to present the value of his lifeblood (Hebrews 9:12, 24-28). Until that was done, no human could follow him there; the apostles were joint heirs with Christ (Romans 8:17) and their citizenship was in heaven (Philippians 3:20, 21). The article adds that Jesus would later take up kingly power and expel Satan and his demons from heaven (Revelation 12:7-9) before the heavenly resurrection of the anointed, but it does not say whether that was included in the preparation. What is certain is that he prepared the way by presenting his precious blood to God (1 Peter 1:19), and on that basis the new covenant was made between Jehovah and the spirit-anointed Christians.',
+      scriptures: ['John 14:1-3', 'John 14:2', 'Hebrews 9:12, 24-28', 'Romans 8:17', 'Philippians 3:20, 21', 'Revelation 12:7-9', '1 Peter 1:19']
+    },
+    {
+      id: 'living-slaves-friends', topic: 'living', src: 'qfr-slaves-friends',
+      stem: 'In view of Jesus’ words at John 15:15, should Christians view themselves as his “slaves,” or can we consider ourselves to be his “friends”?',
+      options: [
+        'They are slaves only, and it is wrong for Christians to think of themselves as friends of Christ.',
+        'Both — slaves of God and of Christ, but also trusted friends to whom he makes things known.',
+        'They are friends only, since Jesus said that he no longer calls them slaves.',
+        'They are slaves of sin until they are baptized, and friends of Christ after that.',
+        'They are friends of Christ if they are anointed, and slaves if they are not.'
+      ],
+      answer: 1,
+      why: 'The article answers that both descriptions apply. On his last night with the apostles, Jesus said that they were his friends if they did what he commanded, that he no longer called them slaves because a slave does not know what his master is doing, and that he had made known to them everything he had heard from his Father (John 15:13-15). He did not mean that the apostles were no longer slaves in any sense. They had once been slaves of sin, as all Adam’s descendants are, but his sacrifice provided release; yet because they were bought with a price, they became slaves of God and of Christ (1 Corinthians 6:20; 1 Corinthians 7:22, 23). John 15:20 shows that Jesus still regarded them as slaves. Such servitude is not oppressive; it is loving and life-preserving, and a Christian would face permanent death only if he rejected the sacrifice and returned to sin. The apostles were more than slaves because Jesus shared with them things that had been kept secret, as a friend confides in a friend (Matthew 13:10-12; Psalm 25:14). That warm intimacy was not to end with the apostles; Christians today may also be both slaves and trusted friends.',
+      scriptures: ['John 15:13-15', 'John 15:20', '1 Corinthians 6:20', '1 Corinthians 7:22, 23', 'Matthew 13:10-12', 'Psalm 25:14']
+    },
+    {
+      id: 'kingdom-all-israel', topic: 'kingdom', src: 'qfr-all-israel',
+      stem: 'The apostle Paul stated that ‘all Israel would be saved’ (Romans 11:26). Did he mean that at some point all Jews would be converted to Christianity?',
+      options: [
+        'Yes — in the last days every Jewish person will accept Jesus as the Messiah.',
+        'Yes — the nation of Israel will be restored and become a Christian nation.',
+        'No — God’s purpose to have 144,000 spiritual Israelites ruling with Jesus would be fulfilled.',
+        'No — he meant that only the Jews who lived in the first century would be saved.',
+        'No — he meant that the natural descendants of Abraham would never be saved at all, in any age.'
+      ],
+      answer: 2,
+      why: 'The article says no. The natural nation of Israel rejected Jesus, and it soon became evident that there would be no general conversion of the Jews. Jesus told the religious leaders that the Kingdom would be taken from them and given to a nation producing its fruits (Matthew 21:43); that new nation is a spiritual one, which Paul called “the Israel of God” (Galatians 6:16). Other scriptures show that it consists of 144,000 spirit-anointed Christians (Romans 8:15-17; Revelation 7:4), and that it is drawn from every tribe, tongue, people, and nation. Although the nation was rejected, individual Jews could still be reconciled to God, as the apostles and many early Christians were; they too had to be bought with Christ’s blood. The loss of the opportunity by most first-century Jews did not frustrate God’s purpose, for His word does not return to Him without results (Isaiah 55:11). He purposed that a complete number of 144,000 would rule with His Son, and not one would be missing (Revelation 14:1-5). So Paul’s statement at Romans 11:26 means that God’s purpose to have 144,000 spiritual Israelites in a saved condition, ruling as kings and priests in the Messianic Kingdom, would be fulfilled in His due time.',
+      scriptures: ['Romans 11:26', 'Matthew 21:43', 'Galatians 6:16', 'Romans 8:15-17', 'Revelation 7:4', 'Revelation 14:1-5', 'Isaiah 55:11']
+    },
+    {
+      id: 'worship-as-often', topic: 'worship', src: 'qfr-as-often',
+      stem: 'What did Paul mean when he said: “As often as you eat this loaf and drink this cup, you keep proclaiming the death of the Lord”? (1 Corinthians 11:25, 26)',
+      options: [
+        'He used a word meaning “whenever,” not “frequently”; the Memorial is observed once a year.',
+        'He meant that the Memorial should be celebrated as often as possible, even every day.',
+        'He meant that the Memorial should be observed every Sunday, as the churches of Christendom do.',
+        'He meant that the Memorial should be observed once a month, at the time of the new moon.',
+        'He meant that each congregation may decide for itself how often to observe the Memorial.'
+      ],
+      answer: 0,
+      why: 'The article notes that some readers take the word “often” to require frequent celebrations, more than once a year. But nearly two thousand years have passed since the Memorial was instituted, so even an annual observance has been “often” repeated. In 1 Corinthians 11:25, 26 Paul was discussing how the Memorial should be observed, not how many times. The Greek word he used means “as often as” or “whenever,” not “frequently”; his point was that every time they did this, they proclaimed the Lord’s death. The article concludes that an annual observance is appropriate, since a memorial is normally kept once a year. Jesus died at the time of the annual Passover, and Paul called him “Christ our passover” (1 Corinthians 5:7), comparing the way his sacrifice opened life to spiritual Israel (Galatians 6:16) with the way the first Passover lamb preserved the firstborn in Egypt. Paul also linked Jesus’ death to the Day of Atonement, an annual sacrifice; Jesus offered himself once for all time, not repeatedly like the high priest (Hebrews 9:25, 26). The article adds that second-century Christians in Asia Minor observed the Memorial on the fourteenth day of Nisan, and that more frequent celebrations came in later.',
+      scriptures: ['1 Corinthians 11:25, 26', '1 Corinthians 5:7', 'Galatians 6:16', 'Hebrews 9:25, 26']
+    },
+    {
+      id: 'bible-every-family', topic: 'bible', src: 'qfr-every-family',
+      stem: 'Ephesians 3:14, 15 says that to God “every family in heaven and on earth owes its name.” Are there families in heaven, and does each human family somehow get its name from Jehovah?',
+      options: [
+        'Yes — angels marry and have children, so there are fleshly families in heaven.',
+        'Yes — every human family on earth was given its name directly by Jehovah at the beginning.',
+        'No — the words refer only to the nation of Israel and to no other family at all.',
+        'A figurative family exists in heaven; on earth, Paul meant family lines from God.',
+        'No — the words mean that family names are of no importance to Christians at all.'
+      ],
+      answer: 3,
+      why: 'The article says there are no families in heaven like those on earth. Jesus said that those resurrected neither marry nor are given in marriage, and angels do not marry or have offspring (Matthew 22:30). Still, the Bible uses family language figuratively: Jehovah is spoken of as married to His heavenly organization, which has produced spirit sons such as the angels (Isaiah 54:5), and a new heavenly family is being formed, made up of Jesus and his bride of 144,000. As for the words at Ephesians 3:14, 15, Paul was not saying that each household receives its name directly from God. He was thinking of the larger family lines that carried a name down through the generations. The account at Joshua 7:16-19 illustrates the point: the search for Achan’s sin moved from the tribe of Judah to the Zerahite family and then to the household of Zabdi, so that Achan’s household was identified with the family line of his grandfather. Among the Hebrews, preserving such lines mattered greatly, and the Law made provision for a brother-in-law marriage so that a family name would not die out (Deuteronomy 25:5, 6). Only in a few cases, such as with Abraham and Isaac, did God personally name a family head. More generally, God originated the family arrangement when He told the first human pair to be fruitful and fill the earth (Genesis 1:28). So He can be called the Originator of family names in more than one sense. Even where family names are no longer preserved, Christians thank Jehovah for the family arrangement and work hard to make their own family a success.',
+      scriptures: ['Ephesians 3:14, 15', 'Matthew 22:30', 'Isaiah 54:5', 'Joshua 7:16-19', 'Deuteronomy 25:5, 6', 'Genesis 1:28']
+    },
+    {
+      id: 'jesus-name-above', topic: 'jesus', src: 'qfr-name-above',
+      stem: 'At Philippians 2:9, Paul said that God “kindly gave him the name that is above every other name.” What is this name, and how is Jesus’ name above every other name if Jesus is inferior to Jehovah?',
+      options: [
+        'It is the name Jehovah, which proves that Jesus is the same person as Jehovah.',
+        'It is the name Jesus, which was given to him before he came to the earth.',
+        'It is the name Christ, which shows that he is equal to the Father in every way.',
+        'It is the name Michael, which he received when he was exalted to heaven.',
+        'It is the highest name of all God’s creatures, given after his resurrection.'
+      ],
+      answer: 4,
+      why: 'The article says the passage does not teach that Jesus is Jehovah. Philippians 2:8, 9 shows that Jesus was given his elevated name after his resurrection; he did not have it before, whereas Jehovah has always been supreme and His position has never changed. The fact that Jesus received a name higher than the one he had during his earthly service is itself proof that he is not the same as Jehovah. What Paul meant is that Jesus now has the highest name of all God’s creatures. Isaiah 9:6 helps us to see what that name involves: the Messiah’s name is given as Wonderful Counselor, Mighty God, Eternal Father, and Prince of Peace. The name therefore has to do with his high position and authority. Every knee is to bend in recognition of the authority Jehovah has given him, an authority higher than that of any other creature. The word “other” is not in the Greek, but it is implied by the sense: Jesus’ name is above every other creature’s name, not above Jehovah’s. We honor that name by subjecting ourselves to Jesus in the position Jehovah has given him, to the glory of God the Father (Philippians 2:11; Matthew 28:18).',
+      scriptures: ['Philippians 2:8, 9', 'Philippians 2:11', 'Isaiah 9:6', 'Matthew 28:18']
+    },
+    {
+      id: 'org-widow-one-husband', topic: 'org', src: 'qfr-widow',
+      stem: 'How are we to understand Paul’s words that a widow must be “a wife of one husband” in order to qualify for assistance from the Christian congregation? (1 Timothy 5:9)',
+      options: [
+        'She must have been married only once in her life and never have remarried.',
+        'She must have been a devoted and loyal wife, faithful to her husband while he lived.',
+        'She must have been married to an elder or to a ministerial servant in the congregation.',
+        'She must have had children who are all serving as Witnesses in the congregation.',
+        'She must have been a widow for at least five years before she can be helped.'
+      ],
+      answer: 1,
+      why: 'The article notes that the phrase at 1 Timothy 5:9 refers to the woman’s situation before her husband died. Some have taken it to mean that she must have been married only once, and in many cultures a widow who did not remarry was regarded as especially virtuous. But that view conflicts with Paul’s counsel elsewhere: he said that a widow is free to marry whom she wants, only in the Lord (1 Corinthians 7:39, 40), and he desired the younger widows to marry (1 Timothy 5:14), so no stigma attached to remarriage. The phrase occurs only here, and in the original language it reads “woman of one man.” Paul used a similar expression for overseers and ministerial servants, “husband of one wife” (1 Timothy 3:2, 12; Titus 1:6), where it means that a married man must be faithful to his wife and be morally irreprehensible. By the same token, the phrase about the widow points to her having been a devoted and loyal wife, faithful to her husband while he lived and free from moral lapses. The other qualifications Paul listed at 1 Timothy 5:10 fit that understanding.',
+      scriptures: ['1 Timothy 5:9', '1 Timothy 5:10', '1 Timothy 5:14', '1 Corinthians 7:39, 40', '1 Timothy 3:2, 12', 'Titus 1:6']
+    },
+    {
+      id: 'bible-word-of-god', topic: 'bible', src: 'qfr-word-of-god',
+      stem: 'What is “the word of God” that Hebrews 4:12 says “is alive and exerts power”?',
+      options: [
+        'It is Jesus Christ himself, who is called the Word of God in the Bible.',
+        'It is the holy spirit, which is active in the lives of Christians today.',
+        'The context shows it is the message, or expression of God’s purpose, as in the Bible.',
+        'It is the preaching work that Christians carry out in the world, and not the Bible itself.',
+        'It is the Mosaic Law, which was given to the Israelites at Mount Sinai.'
+      ],
+      answer: 2,
+      why: 'The article says the context shows that Paul meant the message, or expression of God’s purpose, such as we find in the Bible. Hebrews 4:12 is often quoted to show that the Bible can change lives, and that application is proper, but the article encourages reading the verse in its wider setting. Paul was urging Hebrew Christians to cooperate with God’s purposes, many of which were set out in the holy writings. He cited the Israelites who were delivered from Egypt and had the prospect of entering a land flowing with milk and honey (Exodus 3:8; Deuteronomy 12:9, 10). That was God’s expressed purpose, but most of them hardened their hearts and failed to enter that rest (Numbers 14:30; Hebrews 3:16-19). Paul argued that a promise of entering God’s rest still remained, and that promise is part of God’s expressed purpose. To show that it rests on the Scriptures, he quoted from Genesis 2:2 and Psalm 95:11. Today, people around the world study the Bible, learn of the expressions of God’s purpose, change their way of life, exercise faith, and get baptized; the effect on them demonstrates that God’s word is alive and exerts power (Hebrews 4:12).',
+      scriptures: ['Hebrews 4:12', 'Exodus 3:8', 'Deuteronomy 12:9, 10', 'Numbers 14:30', 'Hebrews 3:16-19', 'Genesis 2:2', 'Psalm 95:11']
     }
   ];
 
