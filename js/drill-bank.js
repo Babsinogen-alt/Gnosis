@@ -108,6 +108,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://wol.jw.org/en/wol/publication/r1/lp-e/kr',
       about: 'A book that traces how Jesus has guided his followers to understand God’s Kingdom, including when it began to rule, who its rulers and earthly subjects are, and what loyalty to it requires.'
+    },
+    lff: {
+      title: 'Enjoy Life Forever!—An Interactive Bible Course',
+      short: 'Enjoy Life Forever',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/',
+      about: 'A 60-lesson interactive Bible course, arranged in four sections, that walks a student from trusting the Bible and knowing God through to baptism and faithful living.'
     }
   };
 
@@ -1326,6 +1333,41 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'May 15, 2013, p. 13', title: 'Did the Israelites execute criminals by hanging them on stakes?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2013367',
       summary: 'Explains that under the Law a criminal was put to death first and then his body was hung on a stake as a warning that he was accursed of God.'
+    },
+    'lff-3': {
+      pub: 'lff', ref: 'Lesson 3', title: 'Can You Trust the Bible?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-03/',
+      summary: 'Shows why the Bible can be trusted: it records real events, it agrees with modern science, and it foretold events such as Babylon’s fall and today’s world conditions.'
+    },
+    'lff-4': {
+      pub: 'lff', ref: 'Lesson 4', title: 'Who Is God?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-04/',
+      summary: 'Introduces Jehovah by his name, explains the difference between his titles and his personal name, and describes why he alone is the true God.'
+    },
+    'lff-7': {
+      pub: 'lff', ref: 'Lesson 7', title: 'What Is Jehovah Like?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-07/',
+      summary: 'Describes Jehovah as an invisible Spirit with appealing qualities, explains that the holy spirit is his active force, and shows that he cares about human suffering.'
+    },
+    'lff-9': {
+      pub: 'lff', ref: 'Lesson 9', title: 'Draw Close to God Through Prayer',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-09/',
+      summary: 'Explains to whom we should pray, what we may pray about, how to pray from the heart, and how prayer gives peace of mind and strength.'
+    },
+    'lff-15': {
+      pub: 'lff', ref: 'Lesson 15', title: 'Who Is Jesus?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-15/',
+      summary: 'Shows that Jesus is God’s firstborn Son and the Messiah, that he is not Almighty God, and that learning about him leads to everlasting life.'
+    },
+    'q-soul-eden': {
+      pub: 'qfr', ref: 'December 2019, p. 15', title: 'Did Satan introduce the idea of an immortal soul in Eden?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2019683',
+      summary: 'Explains that Satan told Eve she would simply not die, not that an invisible part of her would survive, and that the immortal-soul teaching arose after the Flood.'
+    },
+    'q-head-covering': {
+      pub: 'qfr', ref: 'July 15, 2002, pp. 26-27', title: 'When should a Christian woman wear a head covering?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002526',
+      summary: 'Sets out the situations in which a sister covers her head for spiritual reasons and those in which no covering is needed.'
     }
   };
 
@@ -6569,6 +6611,258 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The May 15, 2013 Questions From Readers notes that Deuteronomy 21:23 says, “Something accursed of God is the one hung up.” The public display of the corpse of a vile person who was “accursed of God” would surely have had an effect on the Israelites, and hanging the body on a stake or a tree served as a warning to others.',
       scriptures: ['Deuteronomy 21:23']
+    },
+    {
+      id: 'bible-lff3-fact', topic: 'bible', src: 'lff-3',
+      stem: 'What does lesson 3 of Enjoy Life Forever! say about the Bible being a record of fact rather than fiction?',
+      options: [
+        'It states that its first chapters are poetry and its later chapters are accurate history.',
+        'It admits that its writers could not check the facts and relied on traditions they had heard.',
+        'Its writers copied from older Babylonian records, yet they claimed that God guided them to record only what was true.',
+        'It calls itself “accurate words of truth” and relates real events that involved real people.',
+        'It presents its stories as parables, which teach lessons without claiming to be history.'
+      ],
+      answer: 3,
+      why: 'Lesson 3 of Enjoy Life Forever! notes that the Bible claims to be a record of “accurate words of truth” (Ecclesiastes 12:10), and it relates real events that involved real people, as Luke shows by naming rulers and dates (Luke 1:3; 3:1, 2). Many historians and archaeologists have confirmed the accuracy of important dates, people, places and events described in it.',
+      scriptures: ['Ecclesiastes 12:10', 'Luke 1:3']
+    },
+    {
+      id: 'bible-lff3-science', topic: 'bible', src: 'lff-3',
+      stem: 'Which two examples does lesson 3 of Enjoy Life Forever! give to show that the Bible agrees with modern science?',
+      options: [
+        'The earth is round, and the sun is shown to be larger than the moon and the stars combined.',
+        'The human body is made of dust, and the moon is shown to govern the seasons of the year.',
+        'The oceans are deeper than the mountains are high, and the wind blows in fixed circles.',
+        'The earth is suspended in space, and rain, rivers, and oceans are shown to be parts of one continuous cycle.',
+        'The earth hangs upon nothing, and the water cycle is described in a simple but accurate way.'
+      ],
+      answer: 4,
+      why: 'Lesson 3 of Enjoy Life Forever! points to Job 26:7, which says that God is “hanging the earth upon nothing,” a striking statement for a book written some 3,500 years ago. It also points to Job 36:27, 28, a simple description of the water cycle that was not well understood until the 1800’s. Such passages show that the Bible is “always reliable, now and forever” (Psalm 111:8).',
+      scriptures: ['Job 26:7', 'Job 36:27, 28', 'Psalm 111:8']
+    },
+    {
+      id: 'bible-lff3-babylon', topic: 'bible', src: 'lff-3',
+      stem: 'Which prophecy about Babylon does lesson 3 of Enjoy Life Forever! use to show that the Bible foretells the future?',
+      options: [
+        'Daniel foretold that Babylon would fall to Greece in the days of Alexander the Great.',
+        'Isaiah foretold the conqueror’s name, the diverting of the river, and the fact that the city gates would be left open.',
+        'Isaiah foretold that Babylon would fall to a ruler named Cyrus and that its river gates would be left open.',
+        'Jeremiah foretold that Babylon would be rebuilt by the Medes and become their capital city.',
+        'Ezekiel foretold that Babylon would be spared destruction because its king honored Jehovah.'
+      ],
+      answer: 2,
+      why: 'Lesson 3 of Enjoy Life Forever! says the Bible foretold details of Babylon’s fall some 200 years in advance (Isaiah 44:27–45:2). History confirms that King Cyrus of Persia conquered the city in 539 B.C.E.: his army diverted the river that protected it and entered through gates that had been left open. The Bible also foretold that Babylon would become uninhabited ruins (Isaiah 13:19, 20), which is what it is today.',
+      scriptures: ['Isaiah 44:27–45:2', 'Isaiah 13:19, 20']
+    },
+    {
+      id: 'god-lff4-name', topic: 'god', src: 'lff-4',
+      stem: 'What does lesson 4 of Enjoy Life Forever! say about God’s name, Jehovah?',
+      options: [
+        'It means “The Eternal One,” and it appears fewer than a hundred times in the Hebrew text.',
+        'It is a title given to God by the Israelites, and it replaced the name he had revealed to Moses.',
+        'It was first used by Christian scholars in the Middle Ages and later accepted by the Jews.',
+        'It is only a title meaning “Lord,” and many nations used it for their gods.',
+        'It means “He Causes to Become,” and God included it in the Bible over 7,000 times.'
+      ],
+      answer: 4,
+      why: 'Lesson 4 of Enjoy Life Forever! says God introduces himself with the words “I am Jehovah. That is my name” (Isaiah 42:8). “Jehovah” is the translation of a Hebrew name that evidently means “He Causes to Become,” and God included his name over 7,000 times in the Bible. He also told Moses that this is his name forever (Exodus 3:15).',
+      scriptures: ['Isaiah 42:8', 'Exodus 3:15']
+    },
+    {
+      id: 'god-lff4-unique', topic: 'god', src: 'lff-4',
+      stem: 'Why is Jehovah the only true God, according to lesson 4 of Enjoy Life Forever!?',
+      options: [
+        'He alone is Most High, he alone is Almighty, he alone created the universe and all life, and he has always existed.',
+        'He alone is the Most High, he is the Almighty, he created all things, and he has always existed.',
+        'He alone is worshipped by more people than any other god, and his name is the oldest recorded name.',
+        'He alone has a personal name, since all other gods are merely forces of nature without names.',
+        'He alone answers prayers today, while the other gods spoken of in the Bible never existed at all.'
+      ],
+      answer: 1,
+      why: 'Lesson 4 of Enjoy Life Forever! gives several reasons. Jehovah has supreme authority and is “the Most High over all the earth” (Psalm 83:18); he is “the Almighty,” with power to do whatever he chooses; he “created all things” (Revelation 4:11); and, unlike anyone else, he has always existed and will exist forever (Psalm 90:2).',
+      scriptures: ['Psalm 83:18', 'Revelation 4:11', 'Psalm 90:2']
+    },
+    {
+      id: 'god-lff4-titles', topic: 'god', src: 'lff-4',
+      stem: 'What point does lesson 4 of Enjoy Life Forever! make about God’s titles compared with his name?',
+      options: [
+        'Titles are more important than the name, since the Bible uses “Lord” far more often than “Jehovah”.',
+        'A title shows what a person is or does, while a name identifies who he is, and Jehovah revealed his personal name.',
+        'Titles such as “Lord” describe a position, but “Jehovah” is a personal name that identifies him.',
+        'Titles are older than the name Jehovah, since the name was revealed only after the exile in Babylon.',
+        'Titles are the same as names in Hebrew, so both can be used interchangeably.'
+      ],
+      answer: 2,
+      why: 'Lesson 4 of Enjoy Life Forever! explains the difference between a title, such as “Lord,” and a name. The Bible acknowledges that people worship many gods and lords (Psalm 136:1-3), but Jehovah is “the God of gods and the Lord of lords,” and he wants people to use his name, for “everyone who calls on the name of Jehovah will be saved” (Romans 10:13).',
+      scriptures: ['Psalm 136:1-3', 'Romans 10:13']
+    },
+    {
+      id: 'god-lff7-spirit-being', topic: 'god', src: 'lff-7',
+      stem: 'Why can no one see God, according to lesson 7 of Enjoy Life Forever!?',
+      options: [
+        'Because God lives on a distant planet that is too far away for any telescope to observe.',
+        'Because God made himself invisible after the Flood, when humans became too wicked to see him.',
+        'Because Jehovah is a Spirit, he has no physical body, and he lives in a heaven that human eyes are not able to see.',
+        'Because “God is a Spirit,” without a physical body, and he lives in a heaven we cannot see.',
+        'Because God hides himself behind a bright cloud that no human eye is able to look at directly.'
+      ],
+      answer: 3,
+      why: 'Lesson 7 of Enjoy Life Forever! says plainly that “God is a Spirit” (John 4:24). Jehovah does not have a physical body; he is a Spirit who lives in heaven, a place that we cannot see. Even so, he is a real Person with qualities that endear him to those who know him.',
+      scriptures: ['John 4:24']
+    },
+    {
+      id: 'god-lff7-qualities', topic: 'god', src: 'lff-7',
+      stem: 'How does lesson 7 of Enjoy Life Forever! describe the way Jehovah feels about people and their conduct?',
+      options: [
+        'He loves justice but remains unmoved by human feelings, since a perfect judge cannot show emotion.',
+        'He is merciful to the faithful but indifferent to the suffering of those who do not yet serve him.',
+        'He is pleased by every person who worships him, whatever their conduct may be toward others.',
+        'He loves justice, shows tender affection and mercy, draws close to the brokenhearted, and is saddened by human wrongdoing.',
+        'He loves justice, is tender and merciful, is close to the brokenhearted, and is saddened by wrongdoing.'
+      ],
+      answer: 4,
+      why: 'Lesson 7 of Enjoy Life Forever! says that “Jehovah loves justice, and he will not abandon his loyal ones” (Psalm 37:28). He is “very tender in affection and merciful” (James 5:11) and is “close to the brokenhearted” (Psalm 34:18). He is also affected by the way we act: wrongdoing makes him sad (Psalm 78:40, 41), while a person who does what is right makes him happy (Proverbs 27:11).',
+      scriptures: ['Psalm 37:28', 'James 5:11', 'Psalm 34:18', 'Proverbs 27:11']
+    },
+    {
+      id: 'spirit-lff7-active-force', topic: 'spirit', src: 'lff-7',
+      stem: 'How does lesson 7 of Enjoy Life Forever! describe the holy spirit?',
+      options: [
+        'As God’s active force, which he uses to accomplish things, not as a person equal to God.',
+        'As a person who speaks to prophets and who intercedes for Christians before God’s throne.',
+        'As the breath of life that every human receives at birth and that returns to God at death.',
+        'As the power that God gave to the angels so that they could create the universe under him.',
+        'It is a person, distinct from God, whom he sends to teach his worshippers.'
+      ],
+      answer: 0,
+      why: 'Lesson 7 of Enjoy Life Forever! says that just as we use our hands to do work, Jehovah uses his holy spirit. The Bible shows that holy spirit is, not a person, but the force God uses to get things done. God will “pour out” his spirit on those who ask for it (Luke 11:13; Acts 2:17), and he used it to create the universe and to inspire the Bible writers (Psalm 33:6; 2 Peter 1:20, 21).',
+      scriptures: ['Luke 11:13', 'Acts 2:17', 'Psalm 33:6', '2 Peter 1:20, 21']
+    },
+    {
+      id: 'worship-lff9-whom', topic: 'worship', src: 'lff-9',
+      stem: 'To whom should we pray, and what may we pray about, according to lesson 9 of Enjoy Life Forever!?',
+      options: [
+        'We should pray only to Jehovah, our heavenly Father, and we may pray about anything in harmony with his will.',
+        'Only to our heavenly Father, about practically anything that is in harmony with his will.',
+        'To Jesus as our mediator, about matters that concern the congregation and its elders.',
+        'To any member of the Trinity, since the three persons share the same divine nature.',
+        'To angels, since they carry our requests before the throne of God and present them.'
+      ],
+      answer: 1,
+      why: 'Lesson 9 of Enjoy Life Forever! says that Jesus taught his followers to pray only to our heavenly Father: “You must pray, then, this way: ‘Our Father in the heavens’” (Matthew 6:9). We can pray about practically any matter, but for God to answer, our prayers must be in harmony with his will, for “no matter what we ask according to [God’s] will, he hears us” (1 John 5:14).',
+      scriptures: ['Matthew 6:9', '1 John 5:14']
+    },
+    {
+      id: 'worship-lff9-how', topic: 'worship', src: 'lff-9',
+      stem: 'What does lesson 9 of Enjoy Life Forever! say about the way we should pray?',
+      options: [
+        'We should pray only in the morning, since that is when Jehovah is said to hear his servants.',
+        'We should pour out our hearts sincerely, aloud or silently, in any respectful position, at any time, and in any place.',
+        'We should pour out our hearts sincerely, aloud or silently, in any respectful position and place.',
+        'We should pray only while kneeling and facing Jerusalem, as the Israelites did after the exile.',
+        'We should use a set form of words so that every prayer contains the same important expressions.'
+      ],
+      answer: 2,
+      why: 'Lesson 9 of Enjoy Life Forever! says the Bible encourages us to “pour out [our] hearts before [God]” (Psalm 62:8), so our prayers should be sincere and heartfelt. We can pray aloud or silently, in any respectful body position, at any time and in any location. We should avoid saying “the same things over and over again” (Matthew 6:7), and the word “amen” means “so be it” (1 Chronicles 16:36).',
+      scriptures: ['Psalm 62:8', 'Matthew 6:7', '1 Chronicles 16:36']
+    },
+    {
+      id: 'jesus-lff15-firstborn', topic: 'jesus', src: 'lff-15',
+      stem: 'Why is Jesus called “the firstborn of all creation,” according to lesson 15 of Enjoy Life Forever!?',
+      options: [
+        'Jehovah created him before everything else, and Jesus then worked alongside his Father in creating all other things.',
+        'Because Jehovah created him before everything else and then used him to create all other things.',
+        'Because he was born first in Bethlehem, ahead of the other children in his family.',
+        'Because he was the first person to be raised from the dead and the first to enter heaven.',
+        'Because he is the firstborn of the nation of Israel, which God called his firstborn son.'
+      ],
+      answer: 1,
+      why: 'Lesson 15 of Enjoy Life Forever! says that Jesus is a powerful spirit who lives in heaven, and that he was created by Jehovah God before everything else (Colossians 1:15). He is God’s “only-begotten Son” because Jesus alone was directly created by Jehovah (John 3:16), and he worked closely with his Father in creating all other things (Proverbs 8:30).',
+      scriptures: ['Colossians 1:15', 'John 3:16', 'Proverbs 8:30']
+    },
+    {
+      id: 'jesus-lff15-not-always', topic: 'jesus', src: 'lff-15',
+      stem: 'What does lesson 15 of Enjoy Life Forever! say about Jesus’ position in relation to Jehovah?',
+      options: [
+        'He is greater than Jehovah in authority now, since Jehovah gave him all judgment.',
+        'He is a human who was adopted as God’s Son only after his resurrection from the dead.',
+        'He became God’s only Son at his baptism, and he was a mere man before that.',
+        'He is a powerful spirit creature who is subject to his God and Father, Jehovah.',
+        'He is equal to Jehovah in power and authority, since he shares the same throne in heaven.'
+      ],
+      answer: 3,
+      why: 'Lesson 15 of Enjoy Life Forever! teaches that although Jesus is a powerful spirit creature in heaven, he is subject to his God and Father, Jehovah. The angel called him “Son of the Most High” (Luke 1:30-32); at his baptism a voice from heaven said, “This is my Son, the beloved” (Matthew 3:16, 17); and Jesus himself said, “The Father is greater than I am” (John 14:28).',
+      scriptures: ['Luke 1:30-32', 'Matthew 3:16, 17', 'John 14:28']
+    },
+    {
+      id: 'jesus-lff15-messiah', topic: 'jesus', src: 'lff-15',
+      stem: 'How do we know that Jesus is the Messiah, according to lesson 15 of Enjoy Life Forever!?',
+      options: [
+        'Prophecies about the Messiah’s birthplace and death were all fulfilled in him.',
+        'His disciples declared him to be the Messiah after he rose from the dead and appeared to them.',
+        'The Roman authorities recorded his claim to be the Messiah in the official archives of Judea.',
+        'He alone fulfilled the Law of Moses perfectly, as no other man ever did.',
+        'The place of his birth and the details of his death were foretold centuries in advance, and all of them came true.'
+      ],
+      answer: 0,
+      why: 'Lesson 15 of Enjoy Life Forever! says that all the Bible’s prophecies about the Messiah were fulfilled in Jesus, enabling people to identify him as “the Christ, the Son of the living God” (Matthew 16:16). Micah foretold his birthplace (Micah 5:2; Matthew 2:1), and Psalm 34:20 and Zechariah 12:10 foretold details of his death that came true at John 19:33-37.',
+      scriptures: ['Matthew 16:16', 'Micah 5:2', 'Matthew 2:1', 'John 19:33-37']
+    },
+    {
+      id: 'life-qfr-soul-eden', topic: 'life', src: 'q-soul-eden',
+      stem: 'Did Satan introduce the teaching of the immortality of the soul when he spoke to Eve in Eden?',
+      options: [
+        'Yes, because the serpent told Eve that her soul would be carried to a place of torment after death.',
+        'No, since the account shows that Satan said nothing at all about what would happen after death.',
+        'He did not say that Eve would merely appear to die while an invisible part of her kept living somewhere else.',
+        'Apparently not, since he said she would not die at all, not that part of her would survive.',
+        'Yes, for his words implied that an invisible part of Eve would live on.'
+      ],
+      answer: 3,
+      why: 'The December 2019 Questions From Readers says the Devil did not tell Eve that she would only appear to die while an invisible part of her kept living elsewhere. Speaking through the serpent, he claimed that if she ate the fruit she “certainly [would] not die” at all, as Genesis 2:17 and Genesis 3:3-5 show, implying that she would keep living on earth, independent of God.',
+      scriptures: ['Genesis 2:17', 'Genesis 3:3-5']
+    },
+    {
+      id: 'life-qfr-soul-after-flood', topic: 'life', src: 'q-soul-eden',
+      stem: 'When did the teaching that humans have an immortal soul arise, according to the December 2019 Questions From Readers?',
+      options: [
+        'After the Flood, since false worship was wiped out then and the idea spread after Babel.',
+        'Before the Flood, since the wicked angels taught it to their children in the days of Noah.',
+        'In Egypt, since the Israelites learned the idea while they were slaves there.',
+        'In the first century, since Greek philosophers introduced it to the early Christian congregation.',
+        'All false worship was wiped out in the Flood, so the idea must have spread again after the languages were confused.'
+      ],
+      answer: 0,
+      why: 'The December 2019 Questions From Readers observes that all false worship was wiped out in the Flood, since only Noah and his family survived. So in its present form the teaching must have come about after the Flood. When God confused the languages at Babel, people scattered over the earth and no doubt carried the idea with them (Genesis 11:8, 9). Behind it all was “the father of the lie,” Satan (John 8:44).',
+      scriptures: ['Genesis 11:8, 9', 'John 8:44']
+    },
+    {
+      id: 'worship-qfr-head-covering', topic: 'worship', src: 'q-head-covering',
+      stem: 'When should a Christian woman wear a head covering, according to the July 15, 2002 Questions From Readers?',
+      options: [
+        'When she handles worship duties that would normally be performed by her husband or a baptized man.',
+        'Whenever she attends a congregation meeting, since Paul told women to cover their heads in public.',
+        'Whenever she preaches from door to door, since she is then representing the congregation.',
+        'Whenever she prays privately at home, since prayer always requires a sign of authority on the head.',
+        'When she handles matters of worship that ordinarily would be handled by her husband or by a baptized brother.'
+      ],
+      answer: 0,
+      why: 'The July 15, 2002 Questions From Readers explains the principle of headship at 1 Corinthians 11:3-10: “The head of a woman is the man.” Praying or preaching in the congregation is normally the responsibility of a man, so when a Christian woman cares for matters of worship that ordinarily would be performed by her husband or by a baptized man, she should wear a head covering.',
+      scriptures: ['1 Corinthians 11:3-10']
+    },
+    {
+      id: 'worship-qfr-head-covering-not', topic: 'worship', src: 'q-head-covering',
+      stem: 'In which situations does the July 15, 2002 Questions From Readers say a sister does not need a head covering?',
+      options: [
+        'When conducting a Bible study with her unbaptized children while her unbelieving husband is at home.',
+        'When praying aloud at a meeting for field service where no baptized brothers are present.',
+        'When conducting a scheduled Bible study in her home with a baptized brother present.',
+        'When she reads paragraphs at a meeting, translates a talk, relates an experience, or preaches with a brother present.',
+        'When translating, reading paragraphs, giving demonstrations, or preaching to outsiders with a brother present.'
+      ],
+      answer: 4,
+      why: 'The July 15, 2002 Questions From Readers says sisters handling oral or sign-language translation, publicly reading paragraphs from a study aid, taking part in demonstrations, relating experiences or handling student talks are not presiding or teaching, so no covering is required. Nor is one needed when a sister speaks about God’s Word to outsiders in the presence of a male Witness, since both men and women preach outside the congregation (Matthew 24:14; Matthew 28:19, 20).',
+      scriptures: ['Matthew 24:14', 'Matthew 28:19, 20']
     }
   ];
 
