@@ -1276,6 +1276,56 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'October 2023, pp. 30-31', title: 'Did the Israelites have anything to eat in the wilderness besides manna and quail?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2023607',
       summary: 'Notes that manna was the main food but that oases with date palms, dough brought from Egypt and some livestock also supplied the Israelites.'
+    },
+    'q-gog': {
+      pub: 'qfr', ref: 'May 15, 2015, pp. 29-30', title: 'Who is Gog of Magog mentioned in the book of Ezekiel?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2015364',
+      summary: 'Explains why Gog of Magog is not Satan but a coalition of nations that attacks God’s people, and why the name also fits the rebels at the end of the Millennium.'
+    },
+    'q-hunting': {
+      pub: 'qfr', ref: 'December 1, 2007, p. 31', title: 'How should a Christian view hunting and fishing?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2007887',
+      summary: 'Shows that the Bible does not condemn hunting or fishing but that respect for life, humility, obedience to law and consideration for others’ consciences all apply.'
+    },
+    'q-great-crowd-temple': {
+      pub: 'qfr', ref: 'May 1, 2002, pp. 30-31', title: 'In which part of the temple does the great crowd serve?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002327',
+      summary: 'Concludes that the great crowd serves in an earthly courtyard of Jehovah’s spiritual temple, not in a counterpart of Herod’s Court of the Gentiles, and gives five reasons.'
+    },
+    'q-other-sheep': {
+      pub: 'qfr', ref: 'April 15, 1995, p. 31', title: 'Is there a difference between the “other sheep” and the “great crowd”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995288',
+      summary: 'Explains that “other sheep” is the broader term for all with an earthly hope, while “great crowd” describes those who survive the great tribulation.'
+    },
+    'q-funeral-church': {
+      pub: 'qfr', ref: 'May 15, 2002, p. 28', title: 'Should a Christian attend a funeral or wedding in a church?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002366',
+      summary: 'Weighs attendance at religious funerals and weddings, allowing for quiet observation in some circumstances but never participation in false worship.'
+    },
+    'q-funeral-flowers': {
+      pub: 'qfr', ref: 'October 15, 1991, pp. 30-31', title: 'Is it proper for Christians to send flowers to a funeral?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1991768',
+      summary: 'Discusses the religious history of funeral flowers and customs and shows how to judge whether a particular practice conflicts with Bible truth.'
+    },
+    'q-jericho': {
+      pub: 'qfr', ref: 'November 15, 2015, p. 13', title: 'What evidence is there that Jericho was conquered without a long siege?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2015847',
+      summary: 'Uses the large stores of grain found in Jericho’s ruins to corroborate the Bible’s account of a short siege at harvesttime.'
+    },
+    'q-forgiven-woman': {
+      pub: 'qfr', ref: 'August 15, 2010, pp. 6-7', title: 'Why could Jesus tell a woman known to be a sinner that her sins were forgiven?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2010602',
+      summary: 'Explains that forgiveness rested on the ransom that was certain to be provided, so God could pardon repentant sinners even before Jesus died.'
+    },
+    'q-john-baptizer': {
+      pub: 'qfr', ref: 'February 15, 1992, p. 29', title: 'Did Jesus know in advance that John the Baptizer would die before him?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1992127',
+      summary: 'Shows from Matthew 11:11 that John would not live to Pentecost 33 C.E. and so would not be among those anointed to rule with Christ in heaven.'
+    },
+    'q-impalement': {
+      pub: 'qfr', ref: 'May 15, 2013, p. 13', title: 'Did the Israelites execute criminals by hanging them on stakes?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2013367',
+      summary: 'Explains that under the Law a criminal was put to death first and then his body was hung on a stake as a warning that he was accursed of God.'
     }
   };
 
@@ -6197,6 +6247,328 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The October 2023 Questions From Readers quotes Deuteronomy 8:3, where Moses told the Israelites that Jehovah had fed them with manna “in order to make [them] know that man does not live by bread alone but man lives by every expression from Jehovah’s mouth.” The manna continued until the people entered the Promised Land and ate the produce of the land (Joshua 5:10-12).',
       scriptures: ['Deuteronomy 8:3', 'Joshua 5:10-12']
+    },
+    {
+      id: 'kingdom-gog-identity', topic: 'kingdom', src: 'q-gog',
+      stem: 'Who is Gog of Magog, according to the May 15, 2015 Questions From Readers?',
+      options: [
+        'A coalition of nations that attacks God’s people, not Satan himself as was once explained.',
+        'Satan the Devil after he is cast out of heaven, as the book of Revelation shows.',
+        'The king of the north alone, since Daniel identifies him as the final human ruler, as some have claimed..',
+        'The demons who are released from the abyss at the end of the thousand years.',
+        'A single world leader who will be destroyed before the great tribulation begins.'
+      ],
+      answer: 0,
+      why: 'The May 15, 2015 Questions From Readers notes that our publications long explained Gog as Satan after his ouster from heaven, but that raised problems. Jehovah says of Gog: “I will give you as food to all kinds of birds of prey” (Ezekiel 39:4) and “I will give Gog a burial place there in Israel” (Ezekiel 39:11), which could not apply to a spirit creature. At Revelation 20:8 Satan is shown misleading “Gog and Magog,” so he cannot be Gog. The name therefore refers to a coalition of nations.',
+      scriptures: ['Ezekiel 39:4', 'Ezekiel 39:11', 'Revelation 20:8']
+    },
+    {
+      id: 'kingdom-gog-attacks', topic: 'kingdom', src: 'q-gog',
+      stem: 'How does the May 15, 2015 Questions From Readers connect the attack of Gog of Magog with “the king of the north” and “the kings of the earth”?',
+      options: [
+        'They are likely the same final attack described under different names, since all nations are involved.',
+        'They are three separate attacks that occur at intervals during the great tribulation and after it, as some have claimed..',
+        'They describe only past attacks on Israel, which were fulfilled before the Christian era began.',
+        'They are three names for Satan’s attacks on individual Christians rather than on the organization.',
+        'They refer to attacks that will take place only after the thousand years have ended on the earth.'
+      ],
+      answer: 0,
+      why: 'The May 15, 2015 Questions From Readers compares Ezekiel 38:2, 10-13 with Daniel 11:40, 44, 45 and Revelation 17:14 and 19:19. Since all the nations of the earth are involved in the final attack that leads to Armageddon (Revelation 16:14, 16), the Bible is evidently describing the same event under different names. Whether the coalition will be led by the figurative “king of the north” cannot be stated with certainty.',
+      scriptures: ['Ezekiel 38:2, 10-13', 'Daniel 11:40, 44, 45', 'Revelation 16:14, 16']
+    },
+    {
+      id: 'kingdom-gog-revelation20', topic: 'kingdom', src: 'q-gog',
+      stem: 'Who are “Gog and Magog” at Revelation 20:8, after the thousand years have ended?',
+      options: [
+        'The kings of the earth who survived Armageddon and were kept alive for the final test.',
+        'Rebels who show the same murderous attitude as the nations that attack God’s people before Armageddon.',
+        'The same coalition of nations that fought at Armageddon, raised again for a second final test, as some have claimed..',
+        'Satan and his demons, who are named Gog and Magog once they are released from the abyss.',
+        'The resurrected wicked, who are judged and destroyed at the great white throne of judgment.'
+      ],
+      answer: 1,
+      why: 'The May 15, 2015 Questions From Readers answers the question raised by Revelation 20:8. During the final test, those who rebel against Jehovah manifest the same murderous attitude as “Gog of Magog,” the nations that attack God’s people at the end of the great tribulation. The outcome for both groups is the same—everlasting death, as Revelation 19:20, 21 and Revelation 20:9 show. It seems fitting, then, that all those rebels be called “Gog and Magog.”',
+      scriptures: ['Revelation 20:8', 'Revelation 19:20, 21', 'Revelation 20:9']
+    },
+    {
+      id: 'living-hunting-attitude', topic: 'living', src: 'q-hunting',
+      stem: 'What does the Bible say about killing animals for sport, according to the December 1, 2007 Questions From Readers?',
+      options: [
+        'The Bible permits any use of animals, since God gave humans authority over every living creature.',
+        'Hunting for sport is acceptable as long as the meat is eaten and nothing is left to waste.',
+        'Only fishing is acceptable, since Jesus and his apostles were fishermen by trade in Galilee.',
+        'Animals were given to humans as food, so how they are killed does not matter to God.',
+        'Christians respect life as coming from God, so they do not kill animals merely for sport or fun.'
+      ],
+      answer: 4,
+      why: 'The December 1, 2007 Questions From Readers notes that Jehovah permitted Noah and his descendants to kill and eat animals, provided they bled them first (Genesis 9:3, 4). That directive emphasized that animal life originated with God, so Christians do not kill animals merely for sport or for fun and with wanton disregard for life, for “the righteous one takes care of his domestic animal” (Proverbs 12:10).',
+      scriptures: ['Genesis 9:3, 4', 'Proverbs 12:10']
+    },
+    {
+      id: 'living-hunting-spirit', topic: 'living', src: 'q-hunting',
+      stem: 'What attitude should a Christian avoid in hunting or fishing, according to the December 1, 2007 Questions From Readers?',
+      options: [
+        'Hunting only in foreign lands, since local laws make the practice unlawful for Christians.',
+        'Hunting is acceptable if the animal is eaten, since nothing is wasted and no life is lost.',
+        'Bragging about prowess or competing to prove manhood and to enjoy the thrill of the kill.',
+        'Hunting or fishing at all, since the Bible forbids the taking of any animal life today.',
+        'Fishing with nets, since Jesus told his disciples to use a different method after his resurrection.'
+      ],
+      answer: 2,
+      why: 'The December 1, 2007 Questions From Readers notes that the apostles who were fishermen were likely gratified by a good catch, but there is no indication that they bragged about their prowess or competed with others to prove their manhood or to have the thrill of the chase, the fight or the kill. Jehovah hates “anyone loving violence” (Psalm 11:5), and Paul warned against egotism and competition (Galatians 5:26).',
+      scriptures: ['Psalm 11:5', 'Galatians 5:26']
+    },
+    {
+      id: 'living-hunting-priorities', topic: 'living', src: 'q-hunting',
+      stem: 'What priorities does the December 1, 2007 Questions From Readers say a Christian who hunts or fishes should keep?',
+      options: [
+        'Hunt only with brothers, since close association with unbelievers is the main danger.',
+        'Report catches to the authorities, since fish and game belong to the government first.',
+        'Family and recreation come first, since Jehovah understands that we need rest and enjoyment.',
+        'Obey all hunting laws and never let the sport take priority over God’s interests or family.',
+        'Stop hunting during the preaching season only, since the rest of the year is free for recreation.'
+      ],
+      answer: 3,
+      why: 'The December 1, 2007 Questions From Readers says we show faith when we do not let anything take priority over God’s interests (Matthew 6:33). Christians obey all of “Caesar’s” laws on hunting and fishing whether the authorities enforce them or not (Matthew 22:21; Romans 13:1), and they ask whether the sport causes them to neglect their family or to keep close association with unbelievers.',
+      scriptures: ['Matthew 6:33', 'Matthew 22:21', 'Romans 13:1']
+    },
+    {
+      id: 'kingdom-great-crowd-court', topic: 'kingdom', src: 'q-great-crowd-temple',
+      stem: 'In which part of Jehovah’s spiritual temple does the “great crowd” render sacred service, according to the May 1, 2002 Questions From Readers?',
+      options: [
+        'A spiritual equivalent of the Court of the Gentiles that existed in Jesus’ day.',
+        'The temple building itself, since Revelation says that the sanctuary was opened for them.',
+        'One of the earthly courtyards, corresponding to the outer courtyard of Solomon’s temple.',
+        'The Most Holy, since Revelation says that the temple sanctuary was opened in heaven.',
+        'The inner courtyard, where the priests performed their duties in the earthly temple.'
+      ],
+      answer: 2,
+      why: 'The May 1, 2002 Questions From Readers answers the question raised by Revelation 7:9-15. It says it is reasonable to conclude that the great crowd worships Jehovah in one of the earthly courtyards of his great spiritual temple, specifically the one corresponding to the outer courtyard of Solomon’s temple. It adds that the great crowd is not in the inner courtyard, which represents the condition of perfect, righteous human sonship of the “holy priesthood” while on earth (1 Peter 2:5).',
+      scriptures: ['Revelation 7:9-15', '1 Peter 2:5']
+    },
+    {
+      id: 'kingdom-great-crowd-gentiles', topic: 'kingdom', src: 'q-great-crowd-temple',
+      stem: 'Why does the May 1, 2002 Questions From Readers reject the idea that the great crowd is in a spiritual Court of the Gentiles?',
+      options: [
+        'That court was built by Herod to glorify himself, was not part of God’s temple plans, and was open to anyone.',
+        'That court was reserved for women, and Revelation shows that men and women serve together in the temple, as some have claimed..',
+        'That court was destroyed before Jesus’ ministry, so it could not picture anything in the Christian era.',
+        'That court was used only for teaching, while the great crowd is shown actually offering sacrifices.',
+        'That court was built only for Gentiles, and the great crowd is made up of Jews and Gentiles alike.'
+      ],
+      answer: 0,
+      why: 'The May 1, 2002 Questions From Readers gives five reasons. Neither Solomon’s temple nor Ezekiel’s visionary temple had a Court of the Gentiles; Herod built his to glorify himself and to curry favor with Rome; almost anyone—the blind, the lame and uncircumcised Gentiles—could enter it (Matthew 21:14, 15); and the Greek word used of it (hi·e·ronʹ) refers to the whole complex rather than to the temple itself.',
+      scriptures: ['Matthew 21:14, 15']
+    },
+    {
+      id: 'kingdom-other-sheep-broader', topic: 'kingdom', src: 'q-other-sheep',
+      stem: 'According to the April 15, 1995 Questions From Readers, how do “other sheep” and “great crowd” differ?',
+      options: [
+        '“Other sheep” refers only to the anointed, while “great crowd” refers to all Christians with an earthly hope.',
+        'The two terms are exactly equivalent, and the article says they may be used interchangeably.',
+        '“Great crowd” is the broader term, since it includes the anointed as well as the other sheep.',
+        'The two terms describe the same group, but one is used in the Gospels and the other in Revelation.',
+        '“Other sheep” is the broader term; “great crowd” describes those who survive the tribulation.'
+      ],
+      answer: 4,
+      why: 'The April 15, 1995 Questions From Readers explains that “other sheep” at John 10:16 is the broader term, encompassing all of God’s servants who hope to live forever on earth, including faithful ones of pre-Christian times such as Abraham and Noah. The “great crowd” of Revelation 7:9 is more limited: “These are the ones that come out of the great tribulation” (Revelation 7:14).',
+      scriptures: ['John 10:16', 'Revelation 7:9', 'Revelation 7:14']
+    },
+    {
+      id: 'kingdom-great-crowd-today', topic: 'kingdom', src: 'q-other-sheep',
+      stem: 'Why may the term “great crowd” be applied today to those with earthly hopes, according to the April 15, 1995 Questions From Readers?',
+      options: [
+        'Because the great tribulation has already begun, so the crowd is now being gathered out of it.',
+        'Because the number of the great crowd was completed at Pentecost, when the spirit was poured out, as some have claimed..',
+        'Because the great crowd is the same as the little flock, only described with a different picture.',
+        'Because to survive the coming tribulation they must already be true worshippers serving Jehovah now.',
+        'Because Revelation 7:9 describes the crowd as standing before the throne in heaven right now.'
+      ],
+      answer: 3,
+      why: 'The April 15, 1995 Questions From Readers notes that Revelation 7:9 describes the crowd after the tribulation. But for these to survive, they must earlier have washed their robes in the blood of the Lamb and become true worshipers, so the term may be applied to all with earthly hopes who are rendering Jehovah sacred service now, just before the tribulation breaks out.',
+      scriptures: ['Revelation 7:9']
+    },
+    {
+      id: 'living-funeral-church', topic: 'living', src: 'q-funeral-church',
+      stem: 'What does the May 15, 2002 Questions From Readers say about attending a funeral or wedding held in a church?',
+      options: [
+        'A Christian may attend and take part in the singing, since hymns are not false worship.',
+        'A Christian may attend as a quiet observer in some cases but must never share in the religious ceremonies.',
+        'A Christian may attend and join in the prayers, since showing respect for the dead honors God, as many today assume..',
+        'A Christian must never attend, even as an observer, since the building itself is unclean.',
+        'A Christian may attend only if the service is held for a close relative and no hymns are sung.'
+      ],
+      answer: 1,
+      why: 'The May 15, 2002 Questions From Readers says that taking part in any form of false religion is displeasing to Jehovah (2 Corinthians 6:14-17; Revelation 18:4). A church funeral may include a sermon on the immortality of the soul, the sign of the cross or joining in prayer with the priest. If an unbelieving husband insists, a Christian wife might attend as a mere observer, but she must not share in the ceremonies, sing hymns or bow her head, and the decision is hers to make with a clean conscience (1 Timothy 1:19).',
+      scriptures: ['2 Corinthians 6:14-17', 'Revelation 18:4', '1 Timothy 1:19']
+    },
+    {
+      id: 'living-funeral-conscience', topic: 'living', src: 'q-funeral-church',
+      stem: 'What else should a Christian weigh besides personal conscience when deciding whether to attend a religious funeral?',
+      options: [
+        'The effect on fellow believers, whose resistance to idolatry might be weakened by the example.',
+        'The opinion of the undertaker, who is responsible for the conduct of everyone present.',
+        'The number of people attending, since a large crowd makes a Christian’s presence unnoticed.',
+        'The cost of the flowers, since gifts to the family are expected at every religious funeral.',
+        'The view of the local priest, who decides whether a Christian may be present at the service, as many today assume..'
+      ],
+      answer: 0,
+      why: 'The May 15, 2002 Questions From Readers says we must not overlook the effect our attending a service in a religious building might have on fellow believers. Could it injure the conscience of some, or weaken their resistance to idolatry? Paul admonished: “Make sure of the more important things, so that you may be flawless and not be stumbling others up to the day of Christ” (Philippians 1:10).',
+      scriptures: ['Philippians 1:10']
+    },
+    {
+      id: 'living-funeral-flowers', topic: 'living', src: 'q-funeral-flowers',
+      stem: 'Is it proper for a Christian to give or send flowers when someone dies, according to the October 15, 1991 Questions From Readers?',
+      options: [
+        'Yes, provided the flowers are given privately and never displayed at the funeral home.',
+        'No, because the Bible never mentions flowers except in connection with false worship.',
+        'Yes, provided the flowers are white, since other colors were used in pagan ceremonies.',
+        'Yes, flowers are part of God’s good gifts, though forms with a religious meaning locally should be avoided.',
+        'No, because flowers were used in the worship of pagan goddesses and are therefore unclean, as many today assume..'
+      ],
+      answer: 3,
+      why: 'The October 15, 1991 Questions From Readers acknowledges that flowers have been used in false religion, but says they are part of God’s good gifts for the living to enjoy (Acts 14:15-17; James 1:17), and floral beauty was used in true worship—the tabernacle lampstand was decorated with “flowers of almond” (Exodus 25:31-34). A Christian would, however, avoid forms that are well known locally to have a false religious meaning.',
+      scriptures: ['Acts 14:15-17', 'James 1:17', 'Exodus 25:31-34']
+    },
+    {
+      id: 'living-funeral-customs', topic: 'living', src: 'q-funeral-flowers',
+      stem: 'What principle does the October 15, 1991 Questions From Readers give for judging whether a funeral custom is acceptable?',
+      options: [
+        'Consult the encyclopedia in every case, since only scholars can judge a custom’s origin.',
+        'Avoid all funeral customs, since every one of them began in false religion at some time.',
+        'Ask what the common view of the custom is where you live, since the time and place affect its meaning.',
+        'Avoid every custom that any nation has ever linked with religion, since the risk is too great.',
+        'Follow the local custom exactly, since Paul said that we should become all things to all people, as many today assume..'
+      ],
+      answer: 2,
+      why: 'The October 15, 1991 Questions From Readers says that a custom might have had a false religious meaning millenniums ago or might have such meaning today in a distant land. Without time-consuming investigation, the Christian should ask, “What is the common view where I live?” (compare 1 Corinthians 10:25-29). If it is well known that a custom has a false religious meaning, he avoids it.',
+      scriptures: ['1 Corinthians 10:25-29']
+    },
+    {
+      id: 'bible-jericho-grain', topic: 'bible', src: 'q-jericho',
+      stem: 'What archaeological evidence supports the Bible’s account of a short siege of Jericho, according to the November 15, 2015 Questions From Readers?',
+      options: [
+        'Egyptian records describe the Israelite attack and give the exact number of days it lasted.',
+        'The city was found empty of any food, showing that the siege lasted until the people starved.',
+        'Large supplies of grain were found in the ruins, which a long siege would have consumed or plundered.',
+        'The walls of the city were found intact on every side, showing that no battle took place there, as some scholars say..',
+        'Coins stamped with Joshua’s name were found in the lowest layer of the ruined city.'
+      ],
+      answer: 2,
+      why: 'The November 15, 2015 Questions From Readers quotes Biblical Archaeology Review as saying that “the most abundant item found in the destruction, apart from pottery, was grain,” which is exceptional in Palestinian archaeology. The Israelites had good reason not to plunder it, since Jehovah had forbidden them to do so (Joshua 6:17, 18). They attacked in the spring after harvesttime (Joshua 3:15-17; Joshua 5:10), the grain that remained shows that the siege was of short duration.',
+      scriptures: ['Joshua 6:17, 18', 'Joshua 3:15-17', 'Joshua 5:10']
+    },
+    {
+      id: 'bible-jericho-march', topic: 'bible', src: 'q-jericho',
+      stem: 'How did the Israelites capture Jericho, as the November 15, 2015 Questions From Readers summarizes the account?',
+      options: [
+        'They entered through a gate opened by Rahab, who had made a covenant with the spies.',
+        'They marched around the city once a day for six days and seven times on the seventh, then Jehovah made the walls fall.',
+        'They surrounded the city for forty days, cutting off its water supply until the people surrendered.',
+        'They built siege towers against the walls at night and entered through a breach made by battering rams, as some scholars say..',
+        'They tunneled under the walls during the night and opened the city gate for the rest of the army.'
+      ],
+      answer: 1,
+      why: 'The November 15, 2015 Questions From Readers summarizes Joshua 6:10-15 and Joshua 6:20: the Israelite forces marched around Jericho once a day for six days, and on the seventh day they went around the city seven times. Then God caused Jericho’s formidable walls to fall, which allowed the Israelites to enter and conquer the city.',
+      scriptures: ['Joshua 6:10-15', 'Joshua 6:20']
+    },
+    {
+      id: 'jesus-forgiven-woman', topic: 'jesus', src: 'q-forgiven-woman',
+      stem: 'Since the ransom had not yet been offered, on what basis could Jesus tell the sinful woman that her sins were forgiven?',
+      options: [
+        'Her pardon was only a picture of the forgiveness that baptism would bring later.',
+        'The ransom was certain to be paid, so from God’s viewpoint it was already as good as paid.',
+        'Jesus forgave her sins by his own authority as a prophet, without any need for a sacrifice.',
+        'The woman had already offered the sacrifices required by the Law of Moses for her sin.',
+        'Jesus was granting her only a temporary pardon that would expire when he died.'
+      ],
+      answer: 1,
+      why: 'The August 15, 2010 Questions From Readers explains that the first prophecy after the rebellion spoke of a “seed” who would be bruised (Genesis 3:15). Since nothing can prevent Jehovah from accomplishing his purpose, the ransom was as good as paid from God’s viewpoint as soon as those words were spoken, so he could forgive those who exercised faith. Romans 3:25, 26 shows that God was thus righteous when declaring righteous the man who has faith in Jesus.',
+      scriptures: ['Genesis 3:15', 'Romans 3:25, 26']
+    },
+    {
+      id: 'jesus-debt-illustration', topic: 'jesus', src: 'q-forgiven-woman',
+      stem: 'What point did Jesus make with his illustration of the two debtors in the house of Simon the Pharisee?',
+      options: [
+        'The size of a person’s sin determines whether he can ever be forgiven by God.',
+        'Lenders who forgive debts are more righteous than those who insist on payment.',
+        'The two debtors picture the Jews and the Gentiles, who owe different amounts to God, as some readers think..',
+        'Sin is like a debt we cannot repay, and the one forgiven more will show greater love.',
+        'God requires that every debt be repaid before he will consider forgiving a sinner.'
+      ],
+      answer: 3,
+      why: 'The August 15, 2010 Questions From Readers says Jesus likened sin to a debt too big to be repaid. Two men owed five hundred and fifty denarii; when they could not pay, the lender freely forgave both, and the one forgiven more would love him more (Luke 7:41-43). We all owe God obedience, so when we sin we fail to pay what is due him, and Jesus taught his followers to pray: “Forgive us our debts” (Matthew 6:12).',
+      scriptures: ['Luke 7:41-43', 'Matthew 6:12']
+    },
+    {
+      id: 'jesus-woman-sinner', topic: 'jesus', src: 'q-forgiven-woman',
+      stem: 'What does it mean that the woman at Luke 7:37 “was known in the city to be a sinner”?',
+      options: [
+        'Her sins were notorious, and she was likely a prostitute, though all humans are imperfect.',
+        'She had been convicted of theft in the local court and was required to make restitution.',
+        'She was a Gentile, and the Jews regarded every Gentile as a sinner by definition.',
+        'She had been disfellowshipped from the synagogue for refusing to pay the temple tax.',
+        'She was a Samaritan woman, and the Jews of that time would not associate with Samaritans, as some readers think..'
+      ],
+      answer: 0,
+      why: 'The August 15, 2010 Questions From Readers notes that every imperfect human is a sinner, but the Scriptures usually use the term to describe a person whose sins are notorious or who has a reputation for sinning. In this case the woman was likely a prostitute, and it was to such a person that Jesus said: “Your sins are forgiven” (Luke 7:36-38; Luke 7:48).',
+      scriptures: ['Luke 7:36-38', 'Luke 7:48']
+    },
+    {
+      id: 'jesus-john-lesser', topic: 'jesus', src: 'q-john-baptizer',
+      stem: 'Why did Jesus say that “a person that is a lesser one in the kingdom of the heavens is greater” than John the Baptizer?',
+      options: [
+        'John belonged to the tribe of Levi, and only members of Judah can rule with Christ in heaven.',
+        'John had already received a heavenly reward, so he could not serve on earth any longer.',
+        'John would die before Pentecost 33 C.E., so he would not be anointed to rule with Christ in heaven.',
+        'John had committed a serious sin by questioning whether Jesus was really the promised Messiah, as some readers think..',
+        'John was not baptized, and baptism is required before a person can enter the Kingdom.'
+      ],
+      answer: 2,
+      why: 'The February 15, 1992 Questions From Readers explains that when Jesus spoke the words of Matthew 11:11, John was already imprisoned. Jesus made known that this prophet was lesser than the least one who would serve as a king-priest in the heavens. John was to die before the “new” way to heavenly life was opened (Hebrews 10:19, 20), so he would not survive until Pentecost 33 C.E., when the anointing with spirit began.',
+      scriptures: ['Matthew 11:11', 'Hebrews 10:19, 20']
+    },
+    {
+      id: 'bible-impalement-order', topic: 'bible', src: 'q-impalement',
+      stem: 'Under the Mosaic Law, was a criminal first impaled and then left to die, as the May 15, 2013 Questions From Readers explains?',
+      options: [
+        'Yes, the body was hung on a stake first and then stoned by the people of the city.',
+        'No, he was first put to death and then his dead body was hung on a stake or a tree.',
+        'Yes, impalement on a stake was the ordinary method of execution among the Israelites.',
+        'No, the Law did not allow any body to be hung on a stake under any circumstance.',
+        'Yes, but only for idolaters, who were hung alive on a stake until they died of exposure.'
+      ],
+      answer: 1,
+      why: 'The May 15, 2013 Questions From Readers quotes Deuteronomy 21:22, 23: “In case there comes to be in a man a sin deserving the sentence of death, and he has been put to death, and you have hung him upon a stake, his dead body should not stay all night on the stake.” Evidently, then, the person was first put to death and afterward hung on a stake or a tree.',
+      scriptures: ['Deuteronomy 21:22, 23']
+    },
+    {
+      id: 'bible-impalement-stoning', topic: 'bible', src: 'q-impalement',
+      stem: 'What was the principal method of execution among the early Israelites, according to the May 15, 2013 Questions From Readers?',
+      options: [
+        'Impalement on a wooden stake, as shown in the account of the Gibeonites in Joshua.',
+        'Drowning in the Jordan River, as shown in the account of Naaman the leper.',
+        'Impalement on a wooden stake, as shown in the account of the Gibeonites.',
+        'Burning at the stake, as shown in the account of Achan and his family in Joshua chapter seven.',
+        'Stoning, as shown in the laws about Molech worship and about an engaged girl who sinned.'
+      ],
+      answer: 4,
+      why: 'The May 15, 2013 Questions From Readers says that among the early Israelites, stoning was the principal method of executing those guilty of an atrocious crime. Leviticus 20:2 says that anyone who gave offspring to Molech “should be pelted to death with stones,” and Deuteronomy 22:23, 24 gives the same penalty for a girl engaged to a man who did not scream for help in the city.',
+      scriptures: ['Leviticus 20:2', 'Deuteronomy 22:23, 24']
+    },
+    {
+      id: 'bible-impalement-warning', topic: 'bible', src: 'q-impalement',
+      stem: 'What purpose did hanging an executed criminal’s body on a stake serve among the Israelites?',
+      options: [
+        'It allowed the family to claim the body only after the priests had pronounced it clean.',
+        'It marked the place where the person’s property would be given to the poor.',
+        'It fulfilled the requirement that every criminal be buried outside the camp of Israel.',
+        'It kept wild animals away from the city, since they feared the smell of a dead body.',
+        'It showed that the person was accursed of God and served as a warning to others.'
+      ],
+      answer: 4,
+      why: 'The May 15, 2013 Questions From Readers notes that Deuteronomy 21:23 says, “Something accursed of God is the one hung up.” The public display of the corpse of a vile person who was “accursed of God” would surely have had an effect on the Israelites, and hanging the body on a stake or a tree served as a warning to others.',
+      scriptures: ['Deuteronomy 21:23']
     }
   ];
 
