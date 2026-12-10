@@ -1368,6 +1368,36 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'July 15, 2002, pp. 26-27', title: 'When should a Christian woman wear a head covering?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002526',
       summary: 'Sets out the situations in which a sister covers her head for spiritual reasons and those in which no covering is needed.'
+    },
+    'lff-10': {
+      pub: 'lff', ref: 'Lesson 10', title: 'How Can the Meetings of Jehovah’s Witnesses Benefit You?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-10/',
+      summary: 'Explains why Jehovah’s Witnesses meet together, what happens at a Kingdom Hall, and why attending is worth the effort.'
+    },
+    'lff-11': {
+      pub: 'lff', ref: 'Lesson 11', title: 'How You Can Get the Most Out of the Bible',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-11/',
+      summary: 'Gives practical help for Bible reading: read a little each day, meditate on what you read, schedule a time, and prepare for your study.'
+    },
+    'lff-12': {
+      pub: 'lff', ref: 'Lesson 12', title: 'What Will Help You to Keep Studying the Bible?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-12/',
+      summary: 'Shows why Bible study is valuable, how to make it a priority, how to persevere when others oppose it, and how Jehovah helps.'
+    },
+    'lff-13': {
+      pub: 'lff', ref: 'Lesson 13', title: 'How False Religion Misrepresents God',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-13/',
+      summary: 'Describes how false religion misrepresents God by its teachings and its actions, how God feels about it, and what he will do about it.'
+    },
+    'lff-14': {
+      pub: 'lff', ref: 'Lesson 14', title: 'How Can Our Worship Be Pleasing to God?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-14/',
+      summary: 'Shows that acceptable worship is based on the Bible, gives Jehovah exclusive devotion without images, and is offered with fellow believers.'
+    },
+    'q-sons-of-god': {
+      pub: 'qfr', ref: 'June 15, 2013, pp. 22-23', title: 'Who were “the sons of the true God,” and what did Jesus preach to the spirits in prison?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2013447',
+      summary: 'Identifies the “sons of the true God” at Genesis 6:2, 4 as angels who materialized bodies, and explains that Jesus’ preaching to the spirits in prison was a proclamation of judgment.'
     }
   };
 
@@ -6863,6 +6893,314 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The July 15, 2002 Questions From Readers says sisters handling oral or sign-language translation, publicly reading paragraphs from a study aid, taking part in demonstrations, relating experiences or handling student talks are not presiding or teaching, so no covering is required. Nor is one needed when a sister speaks about God’s Word to outsiders in the presence of a male Witness, since both men and women preach outside the congregation (Matthew 24:14; Matthew 28:19, 20).',
       scriptures: ['Matthew 24:14', 'Matthew 28:19, 20']
+    },
+    {
+      id: 'worship-lff10-why-meet', topic: 'worship', src: 'lff-10',
+      stem: 'What does lesson 10 of Enjoy Life Forever! give as the most important reason for meeting together?',
+      options: [
+        'To receive counsel from the elders about personal problems and decisions.',
+        'To show the community that Jehovah’s Witnesses are a united religious group.',
+        'To learn the rules of the congregation before a person can be baptized.',
+        'To praise Jehovah in the great congregation, singing and praying to him each week, as the Bible writer resolved to do.',
+        'To praise Jehovah in the congregation, just as the psalmist resolved to do.'
+      ],
+      answer: 4,
+      why: 'Lesson 10 of Enjoy Life Forever! points to the psalmist’s words, “In the great congregation, I will praise Jehovah” (Psalm 26:12). Jehovah’s Witnesses find great joy in meeting together to praise God, to sing and to pray, and a few times each year they also attend larger gatherings for worship.',
+      scriptures: ['Psalm 26:12']
+    },
+    {
+      id: 'worship-lff10-what-learn', topic: 'worship', src: 'lff-10',
+      stem: 'What is the focus of the teaching at the meetings of Jehovah’s Witnesses, according to lesson 10?',
+      options: [
+        'God’s own Word, which is read aloud and then clearly explained, with its meaning made plain to everyone who attends.',
+        'God’s Word, which is read and then clearly explained with its meaning made plain.',
+        'The writings of the Governing Body, which are studied paragraph by paragraph.',
+        'Current world events, which are compared with the headlines of the daily news.',
+        'The experiences of congregation members, which are related from the platform.'
+      ],
+      answer: 1,
+      why: 'Lesson 10 of Enjoy Life Forever! says that at the meetings we focus on God’s Word, “clearly explaining it and putting meaning into it” (Nehemiah 8:8). By attending, a person learns about Jehovah and his qualities and discovers how he can help us to have a satisfying life (Isaiah 48:17, 18).',
+      scriptures: ['Nehemiah 8:8', 'Isaiah 48:17, 18']
+    },
+    {
+      id: 'worship-lff10-free', topic: 'worship', src: 'lff-10',
+      stem: 'What does lesson 10 of Enjoy Life Forever! say about the cost of attending meetings?',
+      options: [
+        'The meetings are free, since no admission is charged and no collection plate is passed.',
+        'A small admission fee is charged to cover the cost of literature and the hall.',
+        'A collection plate is passed twice at each meeting to pay the congregation’s bills.',
+        'The meetings are free, but only for guests who have been invited by a publisher.',
+        'The meetings cost nothing at all: no admission is charged and no collection plate is ever passed.'
+      ],
+      answer: 0,
+      why: 'Lesson 10 of Enjoy Life Forever! lists among the features of the meetings: “Our meetings are free. Jehovah’s Witnesses do not charge admission or pass a collection plate.” This reflects 2 Corinthians 9:7, which Lesson 10 of Enjoy Life Forever! has readers consider on why the meetings are free of charge.',
+      scriptures: ['2 Corinthians 9:7']
+    },
+    {
+      id: 'bible-lff11-meditate', topic: 'bible', src: 'lff-11',
+      stem: 'What does lesson 11 of Enjoy Life Forever! say we must do to benefit most from reading the Bible?',
+      options: [
+        'Read as many chapters as possible each day so that we finish the Bible quickly.',
+        'Read only the passages that our teacher assigns for the next study session.',
+        'Read the Bible in the original languages so that no meaning is lost in translation.',
+        'Pause and think carefully about what we have just read, asking how it applies to us, since we must meditate on it.',
+        'Pause and think about what we read, meditating on it as we go through the passage.'
+      ],
+      answer: 4,
+      why: 'Lesson 11 of Enjoy Life Forever! says that to benefit the most from reading the Bible, we need to pause and think about what we are reading; we should both read it and “meditate on it” (Joshua 1:8, footnote). It suggests asking: What does this tell me about Jehovah? How can I apply it? How can I use these verses to help others?',
+      scriptures: ['Joshua 1:8']
+    },
+    {
+      id: 'bible-lff11-time', topic: 'bible', src: 'lff-11',
+      stem: 'How does lesson 11 of Enjoy Life Forever! suggest making time for Bible reading?',
+      options: [
+        'Set aside a specific time each day, whether early in the morning, during a lunch break, or in the evening before going to bed.',
+        'Set aside a specific time each day, such as early morning or before going to bed.',
+        'Wait until a large block of free time opens up, and then read several chapters.',
+        'Read only on the day of the congregation meetings, when the schedule is lighter.',
+        'Let the Bible reading happen whenever you happen to feel a strong desire to read.'
+      ],
+      answer: 1,
+      why: 'Lesson 11 of Enjoy Life Forever! encourages us to make “the best use of your time” (Ephesians 5:16) by setting aside a specific time to read the Bible each day. Some read early in the morning, others during a lunch break, and still others in the evening before going to bed.',
+      scriptures: ['Ephesians 5:16']
+    },
+    {
+      id: 'bible-lff11-prepare', topic: 'bible', src: 'lff-11',
+      stem: 'Which method does lesson 11 of Enjoy Life Forever! give for preparing a lesson in the Enjoy Life Forever! course?',
+      options: [
+        'Watch the video for the lesson first, then read the lesson aloud to your teacher.',
+        'Read the summary and the review questions only, since these contain the answers.',
+        'Read the opening paragraphs, look up the cited scriptures, then highlight the key words answering each question.',
+        'Read the opening paragraphs, look up the scriptures, and then highlight the key words.',
+        'Memorize the review questions first, then read the lesson from the end backward.'
+      ],
+      answer: 3,
+      why: 'Lesson 11 of Enjoy Life Forever! gives a three-step method: read the opening paragraphs of each lesson; look up and read the scriptures and try to understand how they relate to the material; and highlight key words or phrases that answer each question, which will help you to discuss it with your teacher. It also suggests praying first, as Psalm 119:34 shows.',
+      scriptures: ['Psalm 119:34']
+    },
+    {
+      id: 'bible-lff12-valuable', topic: 'bible', src: 'lff-12',
+      stem: 'Why is Bible study valuable, according to lesson 12 of Enjoy Life Forever!?',
+      options: [
+        'Because the word of God is alive and exerts power; it reveals Jehovah’s thoughts and feelings and helps us to become his friend.',
+        'The word of God is alive and exerts power, revealing God’s thoughts and feelings.',
+        'It guarantees success in this life, since God rewards every student with prosperity.',
+        'It replaces the need for prayer and for attending congregation meetings.',
+        'It gives a person knowledge of Hebrew and Greek, which no other book can give.'
+      ],
+      answer: 1,
+      why: 'Lesson 12 of Enjoy Life Forever! quotes Hebrews 4:12, “The word of God is alive and exerts power.” The Bible is valuable because it reveals God’s thoughts and his feelings toward you, helps you to gain wisdom and hope, and most important, helps you to become Jehovah’s friend. Bible truths are like treasures, so we are urged to “buy truth and never sell it” (Proverbs 23:23).',
+      scriptures: ['Hebrews 4:12', 'Proverbs 23:23']
+    },
+    {
+      id: 'bible-lff12-priority', topic: 'bible', src: 'lff-12',
+      stem: 'What illustration does lesson 12 of Enjoy Life Forever! use to show the value of putting Bible study first?',
+      options: [
+        'A bucket filled first with large rocks, which then still has room for sand.',
+        'A lamp that is kept burning only if a person adds oil to it every morning.',
+        'A house that stands firm in a storm because its foundation is dug deep.',
+        'A field that produces a crop only when the seed is planted in good soil.',
+        'A bucket that is filled with large rocks first and then with sand, since the rocks would never fit if the sand went in first.'
+      ],
+      answer: 0,
+      why: 'Lesson 12 of Enjoy Life Forever! uses a bucket of rocks and sand. If you fill the bucket with sand first, the rocks will not fit; but if you put the rocks in first, there is room for most of the sand. Similarly, if you put “the more important things” first in your life (Philippians 1:10), you can accomplish them and still have time for other things.',
+      scriptures: ['Philippians 1:10']
+    },
+    {
+      id: 'bible-lff12-jehovah-helps', topic: 'bible', src: 'lff-12',
+      stem: 'How does lesson 12 of Enjoy Life Forever! say Jehovah helps a person to keep studying the Bible?',
+      options: [
+        'He removes all obstacles, so that no one ever faces any opposition again.',
+        'He gives the student a natural talent for languages and for memorizing.',
+        'He can give both the desire and the power to act, providing motivation to study and strength to overcome obstacles.',
+        'He can give both the desire and the power to act, especially in answer to prayer.',
+        'He sends an angel to study the Bible with each person who asks for help.'
+      ],
+      answer: 3,
+      why: 'Lesson 12 of Enjoy Life Forever! says that Jehovah, as our almighty Creator and Friend, wants to help us learn about him. He can give us “both the desire and the power to act” (Philippians 2:13), providing motivation to study and strength to overcome obstacles or opposition, and we should regularly ask him in prayer to help us continue (1 Thessalonians 5:17).',
+      scriptures: ['Philippians 2:13', '1 Thessalonians 5:17']
+    },
+    {
+      id: 'bible-lff12-opposition', topic: 'bible', src: 'lff-12',
+      stem: 'According to lesson 12 of Enjoy Life Forever!, how should a student respond when someone is unhappy about the Bible study?',
+      options: [
+        'By reporting the person to the elders, who will then visit him formally.',
+        'With gentle and mild words, and with patience, just as Paul instructed Timothy when others oppose the truth of God’s Word.',
+        'With gentleness and mildness, as Paul told Timothy to instruct opponents.',
+        'By ending the discussion at once and never speaking of the Bible again.',
+        'By arguing from the Scriptures until the other person admits he is wrong.'
+      ],
+      answer: 2,
+      why: 'Lesson 12 of Enjoy Life Forever! has the student read 2 Timothy 2:24, 25 and discuss how to respond when someone is not happy about the study. Its summary says to continue to rely on Jehovah, who rewards those “earnestly seeking him” (Hebrews 11:6), even when friends or family react badly.',
+      scriptures: ['2 Timothy 2:24, 25', 'Hebrews 11:6']
+    },
+    {
+      id: 'worship-lff13-teachings', topic: 'worship', src: 'lff-13',
+      stem: 'How has false religion misrepresented God by its teachings, according to lesson 13?',
+      options: [
+        'It has exchanged the truth of God for the lie, failing to use his name and wrongly claiming that terrible events are his will.',
+        'It has exchanged the truth of God for the lie, hiding his name and blaming him for evil.',
+        'It has taught that God is too distant to be interested in the conduct of ordinary people.',
+        'It has added books to the Bible, while leaving the Bible’s own teachings untouched.',
+        'It has taught that God created the earth recently, while the Bible says it is ancient.'
+      ],
+      answer: 1,
+      why: 'Lesson 13 of Enjoy Life Forever! says false religion has “exchanged the truth of God for the lie” (Romans 1:25). Most religions have not taught their followers God’s name, although the Bible says it must be used (Romans 10:13, 14). Some leaders say that when something terrible happens it is God’s will, but God is never the source of evil (James 1:13).',
+      scriptures: ['Romans 1:25', 'Romans 10:13, 14', 'James 1:13']
+    },
+    {
+      id: 'worship-lff13-actions', topic: 'worship', src: 'lff-13',
+      stem: 'What actions does lesson 13 of Enjoy Life Forever! mention as evidence that false religion does not represent God?',
+      options: [
+        'Refusing to accept money from members, which makes its work impossible.',
+        'Meddling in politics, supporting wars, and enjoying a lavish lifestyle at the expense of their followers.',
+        'Meddling in politics, supporting wars, and amassing wealth from their followers.',
+        'Building hospitals and schools, which it uses mainly to attract new members.',
+        'Translating the Bible into modern languages without approval from scholars.'
+      ],
+      answer: 2,
+      why: 'Lesson 13 of Enjoy Life Forever! says false religion’s “sins have massed together clear up to heaven” (Revelation 18:5). For centuries religions have meddled in politics, supported wars, and caused or approved the death of countless people, and some leaders enjoy a lavish lifestyle and demand money from their followers. Such actions prove that they do not even know God (1 John 4:8).',
+      scriptures: ['Revelation 18:5', '1 John 4:8']
+    },
+    {
+      id: 'worship-lff13-destroyed', topic: 'worship', src: 'lff-13',
+      stem: 'What does lesson 13 of Enjoy Life Forever! say God will do about false religion?',
+      options: [
+        'He will purify it gradually by raising up honest leaders within its ranks.',
+        'He will leave it in place until the end of the Thousand Year Reign of Christ.',
+        'He will merge it with true worship after all the nations have been judged.',
+        'He will put an end to it completely, so that Babylon the Great will never be found again, just as Revelation foretells.',
+        'He will destroy it completely, so that it will never be found again anywhere.'
+      ],
+      answer: 4,
+      why: 'Lesson 13 of Enjoy Life Forever! says Jehovah is angry with religious leaders who misrepresent him and mistreat their followers. He promises that false religion will be destroyed and “will never be found again” (Revelation 18:21); soon God will put an end to all of it (Revelation 18:8). He also invites honest people to get out of it so that they can be saved (Revelation 18:4).',
+      scriptures: ['Revelation 18:21', 'Revelation 18:8', 'Revelation 18:4']
+    },
+    {
+      id: 'worship-lff13-narrow-road', topic: 'worship', src: 'lff-13',
+      stem: 'How does lesson 13 of Enjoy Life Forever! answer the idea that all religions are roads leading to God?',
+      options: [
+        'The Bible compares religions to rivers, all of which flow into the same sea.',
+        'It points out that the Bible describes the road to life as cramped and narrow, not as many roads leading to God.',
+        'The Bible describes the road leading to life as cramped, and few are finding it.',
+        'The Bible names no particular religion, so any sincere worship is accepted.',
+        'The Bible says all roads reach God as long as the worshipper is sincere.'
+      ],
+      answer: 2,
+      why: 'Lesson 13 of Enjoy Life Forever! asks whether religions are like different roads that all lead to God, and has the student read Matthew 7:13, 14, which describes the road leading to life as cramped and few as finding it. It then considers the video on whether God accepts all forms of worship, showing that he does not.',
+      scriptures: ['Matthew 7:13, 14']
+    },
+    {
+      id: 'worship-lff14-basis', topic: 'worship', src: 'lff-14',
+      stem: 'On what should our worship be based, according to lesson 14 of Enjoy Life Forever!?',
+      options: [
+        'On the decisions of the congregation elders, who interpret the Bible for us.',
+        'On God’s inspired Word, since Jesus himself said to God in prayer, “Your word is truth,” and God rejects traditions.',
+        'On the Bible itself, since Jesus said to God in prayer, “Your word is truth.”',
+        'On the traditions that the church has handed down since the first century.',
+        'On the conscience of each individual worshipper and his own understanding.'
+      ],
+      answer: 2,
+      why: 'Lesson 14 of Enjoy Life Forever! says our worship should be based on the Bible, for Jesus said to God, “Your word is truth” (John 17:17). Some religions ignore that truth and replace it with human teachings and traditions, but Jehovah is not pleased with those who “disregard the commandment of God” (Mark 7:9).',
+      scriptures: ['John 17:17', 'Mark 7:9']
+    },
+    {
+      id: 'worship-lff14-no-images', topic: 'worship', src: 'lff-14',
+      stem: 'What does lesson 14 of Enjoy Life Forever! say about the use of images in worship?',
+      options: [
+        'Images are permitted if they are used only as aids to help a person concentrate.',
+        'Images are forbidden in public worship but allowed in private prayer at home.',
+        'Images of Jesus are acceptable, since he is the visible image of the invisible God.',
+        'Jehovah deserves exclusive devotion, so he must be loved and worshipped without the use of any idol, image, or icon at all.',
+        'Jehovah deserves exclusive devotion, so worship must be without any idol or image.'
+      ],
+      answer: 4,
+      why: 'Lesson 14 of Enjoy Life Forever! says that as our Creator, Jehovah deserves our exclusive devotion (Revelation 4:11). That means we must love him and worship only him, without the use of any idol, image or icon (Isaiah 42:8), and Lesson 14 of Enjoy Life Forever! has the student read Exodus 20:4-6 and Psalm 106:35, 36 on how Jehovah views images.',
+      scriptures: ['Revelation 4:11', 'Isaiah 42:8', 'Exodus 20:4-6', 'Psalm 106:35, 36']
+    },
+    {
+      id: 'worship-lff14-moral', topic: 'worship', src: 'lff-14',
+      stem: 'What does it mean for our worship to be “holy and acceptable” to Jehovah, according to lesson 14?',
+      options: [
+        'It means living by his moral standards, including his standards for marriage and family life.',
+        'It means attending every meeting, regardless of how a person lives at home.',
+        'It means dressing formally for worship and avoiding casual clothing at the hall.',
+        'It means giving generously to the congregation so that the hall can be maintained.',
+        'It means living by Jehovah’s moral standards, including his standards for marriage, and avoiding tobacco and drugs.'
+      ],
+      answer: 0,
+      why: 'Lesson 14 of Enjoy Life Forever! says our worship must be “holy and acceptable” to Jehovah (Romans 12:1), which means that we need to live by his moral standards. For example, those who love Jehovah love and follow his standards for marriage, and they avoid harmful practices such as the use of tobacco or the misuse of drugs or alcohol.',
+      scriptures: ['Romans 12:1']
+    },
+    {
+      id: 'worship-lff14-singing', topic: 'worship', src: 'lff-14',
+      stem: 'How do we praise Jehovah at congregation meetings, according to lesson 14 of Enjoy Life Forever!?',
+      options: [
+        'By singing praises to God and by giving upbuilding comments, so that all present are encouraged and drawn closer to him.',
+        'By singing praises to him and by giving heartfelt comments that build others up.',
+        'By listening quietly, since only the brothers may speak at the meetings.',
+        'By reciting the Lord’s Prayer together at the start of every single meeting.',
+        'By reading the week’s Bible reading aloud, with one verse for each person.'
+      ],
+      answer: 1,
+      why: 'Lesson 14 of Enjoy Life Forever! says our weekly meetings give us the opportunity to “praise Jehovah . . . in the congregation” (Psalm 111:1, 2). One way we do this is by singing praises to God (Psalm 104:33), and we also build each other up by giving comments (Psalm 22:22).',
+      scriptures: ['Psalm 111:1, 2', 'Psalm 104:33', 'Psalm 22:22']
+    },
+    {
+      id: 'spirit-sons-of-god-identity', topic: 'spirit', src: 'q-sons-of-god',
+      stem: 'Who were “the sons of the true God” mentioned at Genesis 6:2, 4, according to the June 15, 2013 Questions From Readers?',
+      options: [
+        'Spirit sons of God, that is, angels, who came to the earth before the Flood.',
+        'The descendants of Seth, who married the daughters of Cain and corrupted the line.',
+        'The giants born to the daughters of men, who became mighty men of old.',
+        'The faithful men of old, such as Enoch and Noah, who walked with God faithfully.',
+        'Spirit sons of God, namely angels, who left their proper place and came to the earth in the days before the Flood.'
+      ],
+      answer: 0,
+      why: 'The June 15, 2013 Questions From Readers says the evidence is that this expression refers to spirit sons of God. The “sons of the true God” at Job 1:6 were spirit creatures assembled in God’s presence, and the “sons of God” at Job 38:4-7 shouted in applause when God laid the earth’s cornerstone, so they were angelic sons, since humans did not yet exist. Psalm 89:6 likewise describes heavenly creatures.',
+      scriptures: ['Job 1:6', 'Job 38:4-7', 'Psalm 89:6']
+    },
+    {
+      id: 'spirit-sons-of-god-bodies', topic: 'spirit', src: 'q-sons-of-god',
+      stem: 'How does the June 15, 2013 Questions From Readers explain that angels could have sexual relations with women?',
+      options: [
+        'The account is symbolic, describing the attraction of faithful men to idolatrous women.',
+        'The angels possessed the bodies of wicked men and acted through them on earth.',
+        'Angels had on occasion materialized human bodies, even eating and drinking with men, so in such a form they could do this.',
+        'Angels had on occasion materialized human bodies, even eating and drinking with men.',
+        'Angels were originally created with physical bodies, which they later abandoned.'
+      ],
+      answer: 3,
+      why: 'The June 15, 2013 Questions From Readers acknowledges that some find it hard to accept that angels might be interested in sexual relations, since Jesus’ words at Matthew 22:30 show that marriage and sex relations do not exist in heaven. Yet angels have on occasion materialized human bodies, even eating and drinking with men (Genesis 18:1-8; 19:1-3). Hence it is reasonable to conclude that in such a form they could have sexual relations with women.',
+      scriptures: ['Matthew 22:30', 'Genesis 18:1-8']
+    },
+    {
+      id: 'spirit-sons-of-god-evidence', topic: 'spirit', src: 'q-sons-of-god',
+      stem: 'Which scriptures does the June 15, 2013 Questions From Readers use to show that some angels did sin in Noah’s day?',
+      options: [
+        'Matthew 24:37-39 and Luke 17:26, 27, which compare our day to the days of Noah.',
+        'Ezekiel 14:14 and Isaiah 54:9, which mention Noah with Daniel and Job.',
+        'Jude 6, 7, which compares their sin to Sodom’s, and 1 Peter 3:19, 20, which links these angels with Noah’s days.',
+        'Jude 6, 7 and 1 Peter 3:19, 20, together with 2 Peter 2:4, 5, which link them to Noah.',
+        'Genesis 6:9 and Hebrews 11:7, which praise Noah as a preacher of righteousness.'
+      ],
+      answer: 3,
+      why: 'The June 15, 2013 Questions From Readers says Jude 6, 7 compares the sin of the men of Sodom with that of “the angels that did not keep their original position but forsook their own proper dwelling place,” since both “committed fornication excessively and [went] out after flesh for unnatural use.” A similar passage at 1 Peter 3:19, 20 links disobedient angels with “Noah’s days,” and 2 Peter 2:4, 5 makes the same connection.',
+      scriptures: ['Jude 6, 7', '1 Peter 3:19, 20', '2 Peter 2:4, 5']
+    },
+    {
+      id: 'spirit-prison-preaching', topic: 'spirit', src: 'q-sons-of-god',
+      stem: 'What did Jesus’ preaching to “the spirits in prison” mean, according to the June 15, 2013 Questions From Readers?',
+      options: [
+        'It was the preaching that Jesus did through Noah to the people of that generation.',
+        'It was a proclamation of judgment, made after his resurrection, to the disobedient angels who had sinned in Noah’s day.',
+        'It was a proclamation of judgment to the disobedient angels of Noah’s day.',
+        'It was an offer of salvation to the wicked who had died before the Flood.',
+        'It was a sermon preached to the dead in Sheol during the three days in the tomb.'
+      ],
+      answer: 2,
+      why: 'The June 15, 2013 Questions From Readers identifies these spirits as those who had “once been disobedient when the patience of God was waiting in Noah’s days” (1 Peter 3:20), that is, spirit creatures who joined Satan’s rebellion. Sometime after his resurrection (1 Peter 3:18, 19) Jesus made a proclamation to them regarding the punishment they are due; it held out no hope but was a preaching of judgment. As Jude 6 notes, such angels are reserved for judgment. They await destruction, when they will be thrown into the abyss with Satan (Revelation 20:1-3).',
+      scriptures: ['1 Peter 3:20', 'Jude 6', 'Revelation 20:1-3']
     }
   ];
 
