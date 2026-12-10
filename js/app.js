@@ -1,6 +1,6 @@
 /* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
-  const VERSION = '2.6';
+  const VERSION = '2.7';
   const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
@@ -12,6 +12,7 @@ const App = (() => {
     notebook: 'Notebook',
     reminders: 'Reminders',
     bible: 'Bible Study',
+    drill: 'Bible Drill',
     meetings: 'Meetings & Family Worship',
     ministry: 'Field Ministry',
     events: 'Events',
@@ -25,12 +26,12 @@ const App = (() => {
   const HUES = {
     home: 'gold', insights: 'terra', review: 'green', journal: 'terra', habits: 'green', notebook: 'gold',
     reminders: 'yellow', meetings: 'terra', ministry: 'green', bible: 'gold', talks: 'yellow', events: 'green',
-    songs: 'gold', settings: 'brand'
+    drill: 'green', songs: 'gold', settings: 'brand'
   };
   const GROUPS = {
     insights: 'Overview', review: 'Overview', journal: 'Personal', habits: 'Personal', notebook: 'Personal',
     reminders: 'Personal', meetings: 'Congregation', ministry: 'Congregation', bible: 'Study', talks: 'Study',
-    events: 'Library', songs: 'Library', settings: 'Library'
+    drill: 'Study', events: 'Library', songs: 'Library', settings: 'Library'
   };
   /* the main colour: terracotta (default), warm gold, yellow or light green */
   const PALETTES = ['terra', 'gold', 'yellow', 'green'];
@@ -302,6 +303,7 @@ const App = (() => {
             <button class="icon-btn" id="wn-close" aria-label="Close">${Icon('x')}</button>
           </div>
           <div class="modal-results whatsnew">
+            <div class="wn-item">${Icon('target')}<div><strong>Bible Drill</strong><span>Five-option questions on Bible teachings and on how Jehovah’s Witnesses are organized. Practise with instant explanations, or take a timed exam and read the explanations at the end. Every question links to the official article it was checked against.</span></div></div>
             <div class="wn-item">${Icon('sparkles')}<div><strong>A calmer, more refined design</strong><span>Cream pages, white cards with warm hairlines, one terracotta accent, soft pastel icon tiles and photographs.</span></div></div>
             <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman for writing, Inter for controls</strong><span>Titles and anything you write stay in Times New Roman. Buttons, labels, tabs and menus now use Inter, bundled so it works offline.</span></div></div>
             <div class="wn-item">${Icon('play')}<div><strong>Continue where you left off</strong><span>Home opens with a photo carousel of your current study, quick actions, and this week’s meetings counted down.</span></div></div>
@@ -405,7 +407,7 @@ const App = (() => {
       const busy = () => {
         const a = document.activeElement;
         const typing = !!a && (a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && !/^(checkbox|radio|button|submit|file|range|color)$/.test(a.type)) || a.isContentEditable);
-        return typing || !!document.querySelector('.modal-overlay, .lock-overlay.show, #t-timer, #m-live-disp');
+        return typing || !!document.querySelector('.modal-overlay, .lock-overlay.show, #t-timer, #m-live-disp, #dr-timer');
       };
       navigator.serviceWorker.register('./sw.js').then((reg) => {
         if (!reg) return;

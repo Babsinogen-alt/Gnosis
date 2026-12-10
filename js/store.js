@@ -134,6 +134,11 @@ const Store = (() => {
         plan: [],    // { id, createdAt, ref, done }
         memory: []   // { id, createdAt, ref, level }
       },
+      drill: {
+        attempts: [], // {id, createdAt, finishedAt, mode:'tutor'|'exam', topic, label, total, score, ms, limitMs, reason:'done'|'time'|'ended', results:[{id, pick, correct}]}
+        seen: {},     // { questionId: { n: times answered, ok: times correct, at: last answered } }
+        prefs: {}     // last chosen mode, topic, number of questions and minutes
+      },
       activity: []
     };
   }
@@ -185,6 +190,13 @@ const Store = (() => {
     });
     d.bible.plan = Array.isArray(parsed.bible && parsed.bible.plan) ? parsed.bible.plan : [];
     d.bible.memory = Array.isArray(parsed.bible && parsed.bible.memory) ? parsed.bible.memory : [];
+
+    /* Bible Drill: finished drills, how each question has been answered, and the last setup chosen */
+    const isObj = (x) => !!x && typeof x === 'object' && !Array.isArray(x);
+    d.drill = Object.assign(defaults().drill, parsed.drill || {});
+    d.drill.attempts = Array.isArray(parsed.drill && parsed.drill.attempts) ? parsed.drill.attempts.filter((a) => a && a.id) : [];
+    d.drill.seen = isObj(parsed.drill && parsed.drill.seen) ? parsed.drill.seen : {};
+    d.drill.prefs = isObj(parsed.drill && parsed.drill.prefs) ? parsed.drill.prefs : {};
 
     /* Notebook sections and entries (migrates the earlier notebooks model) */
     const builtins = defaults().sections;
@@ -339,7 +351,8 @@ const Store = (() => {
       'ministry.topics': 'ministry topic',
       'bible.studies': 'Bible study note',
       'bible.plan': 'Bible reading item',
-      'bible.memory': 'memory scripture'
+      'bible.memory': 'memory scripture',
+      'drill.attempts': 'drill result'
     }[col] || col;
   }
 
