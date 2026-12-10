@@ -8,7 +8,7 @@
 const Drill = (() => {
   const B = typeof DrillBank !== 'undefined' ? DrillBank : null;
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
-  const COUNT_CHOICES = [5, 10, 20, 0];   // 0 = every question in the chosen topic
+  const COUNT_CHOICES = [5, 10, 20, 0];   // 0 = every question in the chosen topic and publication
   const MINUTE_CHOICES = [3, 5, 10, 15, 20];
   let session = null;        // the drill in progress (kept while the reader moves around the app)
   let ticker = null;         // the exam clock
@@ -58,9 +58,14 @@ const Drill = (() => {
   }
   function prefs() {
     const p = store().prefs;
+    const topic = typeof p.topic === 'string' && (p.topic === 'all' || B.topicCounts().some((t) => t.topic.id === p.topic)) ? p.topic : 'all';
+    let pub = typeof p.pub === 'string' && (p.pub === 'all' || B.pubCounts().some((x) => x.id === p.pub)) ? p.pub : 'all';
+    /* a saved pair that no longer overlaps (or a bank that has changed) falls back to "all" */
+    if (matchCount(topic, pub) === 0) pub = 'all';
     return {
       mode: p.mode === 'exam' ? 'exam' : 'tutor',
-      topic: typeof p.topic === 'string' && (p.topic === 'all' || B.topicCounts().some((t) => t.topic.id === p.topic)) ? p.topic : 'all',
+      topic: matchCount(topic, pub) === 0 ? 'all' : topic,
+      pub,
       count: COUNT_CHOICES.includes(p.count) ? p.count : 10,
       minutes: MINUTE_CHOICES.includes(p.minutes) ? p.minutes : 10,
       shuffleQ: p.shuffleQ !== false,
@@ -95,7 +100,14 @@ const Drill = (() => {
     const t = B.TOPICS.find((x) => x.id === topic);
     return t ? t.name : 'All topics';
   };
-  const poolSize = (topic) => (topic === 'all' ? B.QUESTIONS.length : B.QUESTIONS.filter((q) => q.topic === topic).length);
+  const pubLabel = (pub) => {
+    if (pub === 'all') return 'All publications';
+    const x = B.pubCounts().find((p) => p.id === pub);
+    return x ? x.pub.short : 'All publications';
+  };
+  /* how many questions sit in a topic (or all topics) and in a publication (or all publications) */
+  const matchCount = (topic, pub) => B.QUESTIONS.filter((q) => (topic === 'all' || q.topic === topic) && (pub === 'all' || B.sourceOf(q).pub === pub)).length;
+  const scopeLabel = (topic, pub) => topicLabel(topic) + (pub === 'all' ? '' : ' · ' + pubLabel(pub));
 
   /* ---------- shared page furniture ---------- */
   function header(tab) {
@@ -130,11 +142,12 @@ const Drill = (() => {
     const p = prefs();
     const life = lifetime();
     const topics = B.topicCounts();
-    const size = poolSize(p.topic);
+    const pubs = B.pubCounts();
+    const size = matchCount(p.topic, p.pub);
     const weak = weakSpots();
     const count = p.count && p.count > size ? 0 : p.count;
     const describe = (p.mode === 'exam' ? 'Timed exam' : 'Tutor') + ' · ' + (count ? count + ' question' + (count === 1 ? '' : 's') : 'All ' + size + ' questions') +
-      ' · ' + topicLabel(p.topic) + (p.mode === 'exam' ? ' · ' + p.minutes + ' minutes' : '');
+      ' · ' + scopeLabel(p.topic, p.pub) + (p.mode === 'exam' ? ' · ' + p.minutes + ' minutes' : '');
 
     view.innerHTML = `<div id="dr-page">
       ${header('practice')}
@@ -163,20 +176,33 @@ const Drill = (() => {
         <div class="dr-step">
           <div class="dr-step-title" id="dr-l2">2. Which topic?</div>
           <div class="chips" role="radiogroup" aria-labelledby="dr-l2">
-            <button type="button" class="chip${p.topic === 'all' ? ' active' : ''}" data-topic="all" role="radio" aria-checked="${p.topic === 'all'}">All topics <span class="tab-count">${B.QUESTIONS.length}</span></button>
-            ${topics.map((t) => `<button type="button" class="chip${p.topic === t.topic.id ? ' active' : ''}" data-topic="${t.topic.id}" role="radio" aria-checked="${p.topic === t.topic.id}">${icon(t.topic.icon)} ${esc(t.topic.name)} <span class="tab-count">${t.n}</span></button>`).join('')}
+            <button type="button" class="chip${p.topic === 'all' ? ' active' : ''}" data-topic="all" role="radio" aria-checked="${p.topic === 'all'}">All topics <span class="tab-count">${matchCount('all', p.pub)}</span></button>
+            ${topics.map((t) => {
+              const n = matchCount(t.topic.id, p.pub);
+              return `<button type="button" class="chip${p.topic === t.topic.id ? ' active' : ''}" data-topic="${t.topic.id}" role="radio" aria-checked="${p.topic === t.topic.id}"${n ? '' : ' disabled title="Nothing in this publication covers that topic"'}>${icon(t.topic.icon)} ${esc(t.topic.name)} <span class="tab-count">${n}</span></button>`;
+            }).join('')}
           </div>
         </div>
         <div class="dr-step">
-          <div class="dr-step-title" id="dr-l3">3. How many questions?</div>
+          <div class="dr-step-title" id="dr-l3">3. Which publication?</div>
           <div class="chips" role="radiogroup" aria-labelledby="dr-l3">
-            ${COUNT_CHOICES.map((c) => `<button type="button" class="chip${count === c ? ' active' : ''}" data-count="${c}" role="radio" aria-checked="${count === c}"${c > size ? ' disabled title="More than this topic has"' : ''}>${c ? c : 'All (' + size + ')'}</button>`).join('')}
+            <button type="button" class="chip${p.pub === 'all' ? ' active' : ''}" data-pub="all" role="radio" aria-checked="${p.pub === 'all'}">All publications <span class="tab-count">${matchCount(p.topic, 'all')}</span></button>
+            ${pubs.map((x) => {
+              const n = matchCount(p.topic, x.id);
+              return `<button type="button" class="chip${p.pub === x.id ? ' active' : ''}" data-pub="${x.id}" role="radio" aria-checked="${p.pub === x.id}"${n ? '' : ' disabled title="This publication has nothing on that topic"'}>${esc(x.pub.short)} <span class="tab-count">${n}</span></button>`;
+            }).join('')}
+          </div>
+        </div>
+        <div class="dr-step">
+          <div class="dr-step-title" id="dr-l4">4. How many questions?</div>
+          <div class="chips" role="radiogroup" aria-labelledby="dr-l4">
+            ${COUNT_CHOICES.map((c) => `<button type="button" class="chip${count === c ? ' active' : ''}" data-count="${c}" role="radio" aria-checked="${count === c}"${c > size ? ' disabled title="More than this choice has"' : ''}>${c ? c : 'All (' + size + ')'}</button>`).join('')}
           </div>
         </div>
         ${p.mode === 'exam' ? `
         <div class="dr-step">
-          <div class="dr-step-title" id="dr-l4">4. How much time?</div>
-          <div class="chips" role="radiogroup" aria-labelledby="dr-l4">
+          <div class="dr-step-title" id="dr-l5">5. How much time?</div>
+          <div class="chips" role="radiogroup" aria-labelledby="dr-l5">
             ${MINUTE_CHOICES.map((m) => `<button type="button" class="chip${p.minutes === m ? ' active' : ''}" data-minutes="${m}" role="radio" aria-checked="${p.minutes === m}">${m} min</button>`).join('')}
           </div>
         </div>` : ''}
@@ -211,7 +237,9 @@ const Drill = (() => {
     let pending = {};
     const rerender = (sel) => { setPref(pending); pending = {}; renderHome(view, sel); };
     root.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { pending = { mode: b.dataset.mode }; rerender('[data-mode="' + b.dataset.mode + '"]'); }));
+    /* topic and publication narrow each other: a chip with nothing left in it is not offered */
     root.querySelectorAll('[data-topic]').forEach((b) => b.addEventListener('click', () => { pending = { topic: b.dataset.topic }; rerender('[data-topic="' + b.dataset.topic + '"]'); }));
+    root.querySelectorAll('[data-pub]').forEach((b) => b.addEventListener('click', () => { pending = { pub: b.dataset.pub }; rerender('[data-pub="' + b.dataset.pub + '"]'); }));
     root.querySelectorAll('[data-count]').forEach((b) => b.addEventListener('click', () => {
       const c = +b.dataset.count;
       const n = c || size;
@@ -228,11 +256,12 @@ const Drill = (() => {
       start(view, {
         mode: now.mode,
         topic: now.topic,
+        pub: now.pub,
         count,
         minutes: now.minutes,
         shuffleQ: root.querySelector('#dr-shuf-q').checked,
         shuffleO: root.querySelector('#dr-shuf-o').checked,
-        label: topicLabel(now.topic)
+        label: scopeLabel(now.topic, now.pub)
       });
     });
     const weakBtn = root.querySelector('#dr-weak-go');
@@ -244,7 +273,7 @@ const Drill = (() => {
   /* ---------- a drill in progress ---------- */
   function start(view, opts) {
     let pool = opts.ids ? opts.ids.map((id) => B.get(id)).filter(Boolean)
-      : B.QUESTIONS.filter((q) => opts.topic === 'all' || q.topic === opts.topic);
+      : B.QUESTIONS.filter((q) => (opts.topic === 'all' || q.topic === opts.topic) && (opts.pub === 'all' || B.sourceOf(q).pub === opts.pub));
     if (!pool.length) { toast('There are no questions for that choice yet.'); return; }
     let items = pool.map((q) => ({ id: q.id, order: opts.shuffleO ? shuffle([0, 1, 2, 3, 4]) : [0, 1, 2, 3, 4] }));
     if (opts.shuffleQ) items = shuffle(items);
@@ -255,7 +284,8 @@ const Drill = (() => {
     session = {
       mode: exam ? 'exam' : 'tutor',
       topic: opts.topic || 'all',
-      label: opts.label || topicLabel(opts.topic),
+      pub: opts.pub || 'all',
+      label: opts.label || scopeLabel(opts.topic, opts.pub),
       items,
       i: 0,
       answers: items.map(() => null),   // { pick: position on screen, correct, at }
@@ -478,6 +508,7 @@ const Drill = (() => {
       finishedAt: now,
       mode: s.mode,
       topic: s.topic,
+      pub: s.pub,
       label: s.label,
       total: results.length,
       score,

@@ -25,6 +25,20 @@ const DrillBank = (() => {
       url: 'https://www.jw.org/en/library/books/bible-teach/',
       about: 'A book of 19 chapters that explains the Bible’s basic teachings in plain language, with appendices on subjects such as God’s name, the Trinity, Michael, Babylon the Great and the cross.'
     },
+    bhs: {
+      title: 'What Can the Bible Teach Us?',
+      short: 'Bible Teach Us',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/bible-study/',
+      about: 'A Bible study book of 19 chapters that teaches the Bible’s basic truths step by step, from God’s purpose for humans to baptism and staying close to God.'
+    },
+    fg: {
+      title: 'Good News From God!',
+      short: 'Good News',
+      kind: 'Brochure',
+      url: 'https://www.jw.org/en/library/brochures/good-news-from-god/',
+      about: 'A 15-lesson brochure for people who are learning the Bible from the start. Each lesson answers a common question about God, Jesus, the Kingdom and true worship.'
+    },
     it: {
       title: 'Insight on the Scriptures',
       short: 'Insight',
@@ -73,6 +87,13 @@ const DrillBank = (() => {
       kind: 'Pages on jw.org',
       url: 'https://www.jw.org/en/jehovahs-witnesses/',
       about: 'The overview pages on jw.org: what Witnesses believe, how they are organized, their meetings, the Memorial and their conventions.'
+    },
+    wa: {
+      title: 'Who Are Jehovah’s Witnesses?',
+      short: 'Who Are Witnesses?',
+      kind: 'Tract',
+      url: 'https://www.jw.org/en/library/tracts/Who-Are-Jehovahs-Witnesses/Who-Are-Jehovahs-Witnesses/',
+      about: 'A short leaflet, available on jw.org, that explains in plain words who Jehovah’s Witnesses are, what they believe, and how they live.'
     }
   };
 
@@ -126,6 +147,46 @@ const DrillBank = (() => {
       pub: 'bh', ref: 'Appendix', title: 'Identifying “Babylon the Great”',
       url: 'https://www.jw.org/en/library/books/bible-teach/babylon-the-great-revelation/',
       summary: 'Identifies the woman of Revelation chapters 17 and 18 as the world empire of false religion and shows how the Bible distinguishes her from political and commercial powers.'
+    },
+    'bhs-10': {
+      pub: 'bhs', ref: 'Chapter 10', title: 'The Truth About the Angels',
+      url: 'https://www.jw.org/en/library/books/bible-study/angels-in-the-bible/',
+      summary: 'Explains what the Bible says about angels, where the demons came from, how they mislead people, and why Christians avoid spiritism and divination.'
+    },
+    'bhs-13': {
+      pub: 'bhs', ref: 'Chapter 13', title: 'Respect the Gift of Life',
+      url: 'https://www.jw.org/en/library/books/bible-study/respect-gods-gift-of-life-blood/',
+      summary: 'Shows how God views life: why murder and abortion are wrong, how animals should be treated, and why blood is holy.'
+    },
+    'bhs-15': {
+      pub: 'bhs', ref: 'Chapter 15', title: 'The Right Way to Worship God',
+      url: 'https://www.jw.org/en/library/books/bible-study/how-to-worship-god/',
+      summary: 'Sets out what marks true worship: it is based on the Bible, worships only Jehovah, shows genuine love, obeys Jesus, stays out of politics and preaches the Kingdom.'
+    },
+    'fg-11': {
+      pub: 'fg', ref: 'Lesson 11', title: 'How Do Bible Principles Benefit Us?',
+      url: 'https://www.jw.org/en/library/brochures/good-news-from-god/bible-principles-benefit-us/',
+      summary: 'Explains what Bible principles are, which two are of prime importance, and how applying them protects families, health and honesty.'
+    },
+    'fg-12': {
+      pub: 'fg', ref: 'Lesson 12', title: 'How Can You Draw Close to God?',
+      url: 'https://www.jw.org/en/library/brochures/good-news-from-god/draw-close-to-god/',
+      summary: 'Answers whether God listens to all prayers, how we should pray, why Christians meet together, and how to draw close to God.'
+    },
+    'fg-13': {
+      pub: 'fg', ref: 'Lesson 13', title: 'What Is the Good News About Religion?',
+      url: 'https://www.jw.org/en/library/brochures/good-news-from-god/good-news-about-religion/',
+      summary: 'Explains why God will end false religion, how he is uniting sincere people in true worship, and what he asks them to do.'
+    },
+    'fg-14': {
+      pub: 'fg', ref: 'Lesson 14', title: 'Why Does God Have an Organization?',
+      url: 'https://www.jw.org/en/library/brochures/good-news-from-god/jehovahs-witnesses-organization/',
+      summary: 'Shows how God organized Israel and then the Christian congregation, why true Christians are organized, and how the modern-day organization began.'
+    },
+    'wa-tract': {
+      pub: 'wa', ref: 'Tract', title: 'Who Are Jehovah’s Witnesses?',
+      url: 'https://www.jw.org/en/library/tracts/Who-Are-Jehovahs-Witnesses/Who-Are-Jehovahs-Witnesses/',
+      summary: 'A plain-language summary of what Jehovah’s Witnesses believe and how they live: no Trinity, no immortal soul, no hellfire, no clergy class, no idolatry, and no part in politics.'
     },
     'it-ransom': {
       pub: 'it', ref: '“Ransom” (it-2, pp. 733-736)', title: 'Ransom',
@@ -307,13 +368,13 @@ const DrillBank = (() => {
       stem: 'While preparing a talk, Amara notices that her friend’s Bible never prints God’s personal name — only “LORD” or “God.” She asks what the Hebrew text shows and what the name means. Which answer fits the Bible’s own presentation?',
       options: [
         'The name occurs only a few dozen times, and it is a title meaning “the Almighty,” not a personal name.',
-        'The name occurs nearly 7,000 times, and God explained it as “I Will Become What I Choose to Become.”',
+        'The name occurs nearly 7,000 times, and God said it means that he becomes whatever he chooses.',
         'The name was added to the text by later translators, so Christians have no reason to use it today.',
         'The name was given to the nation of Israel alone, and Jesus never used it when he prayed.',
         'The name is a Hebrew acronym for “God of mercy,” and its meaning has been lost over time.'
       ],
       answer: 1,
-      why: 'The personal name (YHWH, rendered Jehovah) appears nearly 7,000 times in the Hebrew Scriptures. When Moses asked God’s name, God answered: “I Will Become What I Choose to Become” (Exodus 3:14) — he becomes whatever is needed to fulfil his purposes. Replacing the name with titles makes God seem remote, whereas the Bible urges his worshippers to call on his name and to cultivate close friendship with him.',
+      why: 'The personal name (YHWH, rendered Jehovah) appears nearly 7,000 times in the Hebrew Scriptures. When Moses asked God’s name, God answered that he would become whatever he chose to become (Exodus 3:14) — he becomes whatever is needed to fulfil his purposes. Replacing the name with titles makes God seem remote, whereas the Bible urges his worshippers to call on his name and to cultivate close friendship with him.',
       scriptures: ['Psalm 83:18', 'Exodus 3:14', 'Matthew 6:9']
     },
     {
@@ -327,7 +388,7 @@ const DrillBank = (() => {
         'The verse was written only for Jeremiah’s day and has no meaning for Christians today.'
       ],
       answer: 2,
-      why: 'The Bible says that God does change his mind in the sense that he changes his attitude when people change their behaviour. Through Jeremiah he said that if the people turned from their bad ways, he would change his mind about the calamity he intended to bring on them. But his standards stay the same: “I am Jehovah; I have not changed” (Malachi 3:6), and with him there is no variation (James 1:17). There are also things God has determined not to change — for example, his promise that his Son would be a priest forever (Psalm 110:4).',
+      why: 'The Bible says that God does change his mind in the sense that he changes his attitude when people change their behaviour. Through Jeremiah he said that if the people turned from their bad ways, he would change his mind about the calamity he intended to bring on them. But his standards stay the same: he says that he is Jehovah and that he has not changed (Malachi 3:6), and with him there is no variation (James 1:17). There are also things God has determined not to change — for example, his promise that his Son would be a priest forever (Psalm 110:4).',
       scriptures: ['Jeremiah 26:3', 'Malachi 3:6', 'James 1:17', 'Psalm 110:4']
     },
     {
@@ -341,7 +402,7 @@ const DrillBank = (() => {
         'Suffering is proof that God does not exist, since a loving God would not permit it at all.'
       ],
       answer: 0,
-      why: 'The Bible rules out the idea that God causes bad things (Job 34:10) and assures us that he cares (1 Peter 5:7). Suffering began with the rebellion in Eden. Satan did not question God’s power — he questioned God’s right to rule, implying that mankind would be better off without God. Three things explain the suffering we see: the influence of Satan, who is “misleading the entire inhabited earth”; human imperfection and sin; and “time and unexpected events.”',
+      why: 'The Bible rules out the idea that God causes bad things (Job 34:10) and assures us that he cares (1 Peter 5:7). Suffering began with the rebellion in Eden. Satan did not question God’s power — he questioned God’s right to rule, implying that mankind would be better off without God. Three things explain the suffering we see: the influence of Satan, who is described as misleading the entire inhabited earth (Revelation 12:9); human imperfection and sin; and the unforeseen events of life (Ecclesiastes 9:11).',
       scriptures: ['Job 34:10', '1 Peter 5:7', 'Genesis 3:2-5', 'Revelation 12:9', 'Ecclesiastes 9:11']
     },
     {
@@ -394,14 +455,14 @@ const DrillBank = (() => {
       id: 'jesus-word', topic: 'jesus', src: 'bh-trinity',
       stem: 'A neighbour points to John 1:1 in a translation that reads “the Word was God” and says that this proves Jesus is Almighty God. How does the Bible’s own use of the expression answer him?',
       options: [
-        'It calls the Word “a god” — a divine one, but not Almighty God, whom Jesus called “the only true God.”',
+        'It calls the Word “a god” — a divine one, but not Almighty God, whom Jesus called the only true God.',
         'It says the Word is the Father himself, so the Father and the Son are one and the same divine person in heaven.',
         'It says the Word is a human prophet like Moses, who was sent to speak to people on God’s behalf.',
         'It was added to the Gospel in the fourth century, so it is not part of the original Greek text.',
         'It says nothing about the nature of the Word, since it only describes his work as a preacher.'
       ],
       answer: 0,
-      why: 'In the Greek text the word “god” in John 1:1 has no definite article and comes before the verb, so the New World Translation reads “the Word was a god” — the Word is divine, but is not Almighty God. The rest of John’s Gospel confirms this: Jesus calls his Father “the only true God” (John 17:3), and John says that Jesus is “the Christ, the Son of God” (John 20:31). Jesus also said that the Father knows more than the Son does (Matthew 24:36), which shows that the Son and the Father are not equal.',
+      why: 'In the Greek text the word “god” in John 1:1 has no definite article and comes before the verb, so the New World Translation renders the last part of the verse with the indefinite article, “a god” — the Word is divine, but is not Almighty God. The rest of John’s Gospel confirms this: Jesus calls his Father the only true God (John 17:3), and John says that Jesus is the Christ, the Son of God (John 20:31). Jesus also said that the Father knows more than the Son does (Matthew 24:36), which shows that the Son and the Father are not equal.',
       scriptures: ['John 1:1', 'John 17:3', 'John 20:31', 'Matthew 24:36']
     },
     {
@@ -415,7 +476,7 @@ const DrillBank = (() => {
         'An angel who is not mentioned anywhere else in the Bible and who appears only in this vision.'
       ],
       answer: 3,
-      why: 'Michael is the only angel the Bible calls “the archangel” (Jude 9), and 1 Thessalonians 4:16 says that “the Lord himself will descend with a commanding call, with an archangel’s voice.” So the Lord Jesus is the archangel. He fights the dragon (Revelation 12:7), and at Revelation 19:14-16 the armies of heaven follow the One called “The Word of God,” the King of kings. At 2 Thessalonians 1:7 the Lord Jesus is revealed from heaven with his powerful angels.',
+      why: 'Michael is the only angel the Bible calls “the archangel” (Jude 9), and 1 Thessalonians 4:16 says that the Lord himself will descend with a commanding call, with the voice of an archangel. So the Lord Jesus is the archangel. He fights the dragon (Revelation 12:7), and at Revelation 19:14-16 the armies of heaven follow the One called “The Word of God,” the King of kings. At 2 Thessalonians 1:7 the Lord Jesus is revealed from heaven with his powerful angels.',
       scriptures: ['Jude 9', '1 Thessalonians 4:16', 'Revelation 12:7', 'Revelation 19:14-16', '2 Thessalonians 1:7']
     },
     {
@@ -429,7 +490,7 @@ const DrillBank = (() => {
         'The ransom benefits Adam and Eve as well as their offspring, since it covers every sin that humans commit.'
       ],
       answer: 1,
-      why: 'Adam possessed human perfection and lost it for himself and his offspring, so God’s justice required a corresponding price — a perfect human life, “like for like” (Exodus 21:23-25; Deuteronomy 19:21). Jesus, “the last Adam,” was born free from inherited sin and kept his life sinless, so he could give “his soul a ransom in exchange for many” (Matthew 20:28). The ransom is available to all sorts of people, but each one must accept it; Adam and Eve, who deliberately brought death on mankind, do not benefit from it (Numbers 35:31).',
+      why: 'Adam possessed human perfection and lost it for himself and his offspring, so God’s justice required a corresponding price — a perfect human life, “like for like” (Exodus 21:23-25; Deuteronomy 19:21). Jesus, “the last Adam,” was born free from inherited sin and kept his life sinless, so he could give his soul as a ransom in exchange for many (Matthew 20:28). The ransom is available to all sorts of people, but each one must accept it; Adam and Eve, who deliberately brought death on mankind, do not benefit from it (Numbers 35:31).',
       scriptures: ['1 Timothy 2:6', 'Matthew 20:28', '1 Corinthians 15:45', 'Exodus 21:23-25', 'Numbers 35:31']
     },
     {
@@ -457,7 +518,7 @@ const DrillBank = (() => {
         'A term the Bible never uses, since antichrist is a word that was invented in the Middle Ages.'
       ],
       answer: 2,
-      why: 'The word “antichrist” comes from a Greek word meaning “against (or instead of) Christ.” The Bible says there are “many antichrists” (1 John 2:18). They deny that Jesus is the Christ or the Son of God (1 John 2:22), oppose him, pretend to be the Christ (Matthew 24:24), persecute his followers (Acts 9:5), or falsely claim to be Christian while practising lawlessness or deception (Matthew 7:22, 23). The antichrist first appeared in the time of the apostles and has been active ever since (1 John 4:3; 2 John 7).',
+      why: 'The word “antichrist” comes from a Greek word meaning “against (or instead of) Christ.” The Bible says that many antichrists have come (1 John 2:18). They deny that Jesus is the Christ or the Son of God (1 John 2:22), oppose him, pretend to be the Christ (Matthew 24:24), persecute his followers (Acts 9:5), or falsely claim to be Christian while practising lawlessness or deception (Matthew 7:22, 23). The antichrist first appeared in the time of the apostles and has been active ever since (1 John 4:3; 2 John 7).',
       scriptures: ['1 John 2:18', '1 John 2:22', '1 John 4:3', '2 John 7', 'Matthew 24:24']
     },
 
@@ -478,7 +539,7 @@ const DrillBank = (() => {
     },
     {
       id: 'spirit-prison', topic: 'spirit', src: 'it-tartarus',
-      stem: 'At 1 Peter 3:19, 20, Peter says that Jesus “preached to the spirits in prison.” A friend asks whether this means that Jesus preached to the spirits of dead people. What does the Bible show?',
+      stem: 'At 1 Peter 3:19, 20, Peter says that Jesus preached to spirits in prison. A friend asks whether this means that Jesus preached to the spirits of dead people. What does the Bible show?',
       options: [
         'They were the souls of people who had died before Jesus’ time and who needed to hear the good news.',
         'They were the dead prophets of Israel, who had spoken God’s word but had not yet been rewarded.',
@@ -487,7 +548,7 @@ const DrillBank = (() => {
         'The verse is a parable and does not refer to any real spirits, so it has no literal meaning.'
       ],
       answer: 3,
-      why: 'Peter links these spirits with “the angels that did not keep their original position but forsook their own proper dwelling place” (Jude 6) and with the account at Genesis 6:1-4. They are wicked superhuman spirits, not human souls. The “prison” is Tartarus — a degraded condition of dense darkness, a condition rather than a location — and the Bible never says that human souls are detained there. Peter also shows that Jesus preached to them, not during the three days he was in the grave, but after his resurrection.',
+      why: 'Peter links these spirits with the angels that abandoned their proper dwelling in heaven (Jude 6) and with the account at Genesis 6:1-4. They are wicked superhuman spirits, not human souls. The “prison” is Tartarus — a degraded condition of dense darkness, a condition rather than a location — and the Bible never says that human souls are detained there. Peter also shows that Jesus preached to them, not during the three days he was in the grave, but after his resurrection.',
       scriptures: ['1 Peter 3:19, 20', '2 Peter 2:4', 'Jude 6', 'Genesis 6:1-4']
     },
 
@@ -503,7 +564,7 @@ const DrillBank = (() => {
         'The Bible does not say whether the soul can die, so the question must be left unanswered.'
       ],
       answer: 1,
-      why: 'The Hebrew word nephesh and the Greek word psykhe, translated “soul,” refer to the entire living creature, not to something inside that survives the body’s death. Adam was not given a soul — he “became a living soul” (Genesis 2:7). The Bible says that the soul can work, crave food, eat and touch a dead body, and it even speaks of “dead souls,” so the soul is mortal (Ezekiel 18:4). The idea that the soul is immortal is not taught in the Bible.',
+      why: 'The Hebrew word nephesh and the Greek word psykhe, translated “soul,” refer to the entire living creature, not to something inside that survives the body’s death. Adam was not given a soul — the Bible says that he became a living soul (Genesis 2:7). The Bible says that the soul can work, crave food, eat and touch a dead body, and it even speaks of dead souls, so the soul is mortal (Ezekiel 18:4). The idea that the soul is immortal is not taught in the Bible.',
       scriptures: ['Genesis 2:7', 'Ezekiel 18:4', 'Leviticus 23:30', 'Deuteronomy 12:20']
     },
     {
@@ -517,12 +578,12 @@ const DrillBank = (() => {
         'The words translated “hell” mean the Grave, where the dead are unconscious; the penalty for sin is death.'
       ],
       answer: 4,
-      why: 'Older translations such as the King James Version use “hell” for the Hebrew Sheol and the Greek Hades, which basically refer to the Grave — the common grave of mankind. The dead are unconscious (Ecclesiastes 9:10; Psalm 146:3, 4). God told Adam that the penalty for sin would be death (Genesis 2:17), and “the wages sin pays is death” (Romans 6:23). The idea of eternal torment is contrary to the Bible’s teaching that “God is love” (1 John 4:8). Faithful men such as Jacob and Job expected to go to “hell,” and even Jesus is spoken of as being in “hell” between his death and his resurrection (Acts 2:31, 32) — showing that the word simply means the Grave.',
+      why: 'Older translations such as the King James Version use “hell” for the Hebrew Sheol and the Greek Hades, which basically refer to the Grave — the common grave of mankind. The dead are unconscious (Ecclesiastes 9:10; Psalm 146:3, 4). God told Adam that the penalty for sin would be death (Genesis 2:17), and that sin pays its wage in death (Romans 6:23). The idea of eternal torment is contrary to the Bible’s teaching that God is love (1 John 4:8). Faithful men such as Jacob and Job expected to go to “hell,” and even Jesus is spoken of as being in “hell” between his death and his resurrection (Acts 2:31, 32) — showing that the word simply means the Grave.',
       scriptures: ['Ecclesiastes 9:10', 'Psalm 146:3, 4', 'Genesis 2:17', 'Romans 6:23', '1 John 4:8', 'Acts 2:31, 32']
     },
     {
       id: 'life-lake', topic: 'life', src: 'it-lake',
-      stem: 'Revelation 20:10 says that the Devil is thrown into “the lake of fire” and “tormented day and night forever and ever.” What does the lake of fire represent?',
+      stem: 'Revelation 20:10 says that the Devil is thrown into “the lake of fire” and that his torment goes on forever. What does the lake of fire represent?',
       options: [
         'A literal lake of fire in which the wicked are consciously tortured forever and ever.',
         'A temporary punishment that ends after the thousand years, when the wicked are released.',
@@ -531,7 +592,7 @@ const DrillBank = (() => {
         'A symbol of the troubles of this present life, which the Bible compares to a fire.'
       ],
       answer: 2,
-      why: 'The expression is clearly symbolic: the Bible itself defines it — “This means the second death, the lake of fire” (Revelation 20:14; 21:8). Death and Hades are thrown into it, and the Devil, an invisible spirit creature, is thrown into it too; literal fire could not harm a spirit. In death there is no consciousness and so no feeling of pain (Ecclesiastes 9:5). Those “tormented forever” in the lake undergo the second death, from which there is no resurrection — they are held under restraint, or “jailed,” in death throughout eternity. Jesus will destroy the Devil (Hebrews 2:14).',
+      why: 'The expression is clearly symbolic: the Bible itself defines it: the lake of fire means the second death (Revelation 20:14; 21:8). Death and Hades are thrown into it, and the Devil, an invisible spirit creature, is thrown into it too; literal fire could not harm a spirit. In death there is no consciousness and so no feeling of pain (Ecclesiastes 9:5). Those described as being tormented forever in the lake undergo the second death, from which there is no resurrection — they remain in death, restrained as in a prison, throughout eternity. Jesus will destroy the Devil (Hebrews 2:14).',
       scriptures: ['Revelation 20:10', 'Revelation 20:14', 'Revelation 21:8', 'Ecclesiastes 9:5', 'Hebrews 2:14']
     },
     {
@@ -559,12 +620,12 @@ const DrillBank = (() => {
         'It refers to the baptism of the twelve apostles, who were baptized on behalf of the whole nation of Israel.'
       ],
       answer: 3,
-      why: 'Paul is defending the resurrection. He asks what those who are “being baptized for the purpose of being dead ones” will do if the dead are not raised at all. The Greek preposition can mean “for the purpose of” rather than “on behalf of.” The context shows the meaning: right after this, Paul says that he and his companions were in peril every hour and that he faced death daily (1 Corinthians 15:30, 31). Anointed Christians are baptized into a life course that leads to a death of integrity like Christ’s, in hope of a resurrection like his (Romans 6:3-5). Proxy baptism cannot be proved from the first century and would not fit the Bible’s requirement of personal belief and decision (Matthew 28:19, 20).',
+      why: 'Paul is defending the resurrection. He asks what those who are baptized with the dead in view will do if the dead are not raised at all. The Greek preposition can mean “for the purpose of” rather than “on behalf of.” The context shows the meaning: right after this, Paul says that he and his companions were in peril every hour and that he faced death daily (1 Corinthians 15:30, 31). Anointed Christians are baptized into a life course that leads to a death of integrity like Christ’s, in hope of a resurrection like his (Romans 6:3-5). Proxy baptism cannot be proved from the first century and would not fit the Bible’s requirement of personal belief and decision (Matthew 28:19, 20).',
       scriptures: ['1 Corinthians 15:29', '1 Corinthians 15:30, 31', 'Romans 6:3-5', 'Matthew 28:19, 20']
     },
     {
       id: 'life-paradise', topic: 'life', src: 'it-paradise',
-      stem: 'Jesus told the evildoer dying beside him: “Truly I tell you today, You will be with me in Paradise” (Luke 23:43). A friend says this proves that the dead go to heaven the same day. What does the Bible show?',
+      stem: 'Jesus told the evildoer dying beside him that he would be with him in Paradise (Luke 23:43). A friend says this proves that the dead go to heaven the same day. What does the Bible show?',
       options: [
         'The evildoer went to heaven the same day he died, as Jesus promised him at the cross.',
         '“Today” marks the day the promise was made; the man will live again in the earthly Paradise.',
@@ -578,7 +639,7 @@ const DrillBank = (() => {
     },
     {
       id: 'life-rest-of-dead', topic: 'life', src: 'it-resurrection',
-      stem: 'Revelation 20:5 says: “The rest of the dead did not come to life until the thousand years were ended.” A brother asks whether this means that most people are not resurrected until the end of the thousand years. What does the verse mean?',
+      stem: 'At Revelation 20:5, the dead who are not part of the first resurrection are said to come to life only when the thousand years have ended. A brother asks whether this means that most people are not resurrected until the end of the thousand years. What does the verse mean?',
       options: [
         'Most of mankind will be resurrected only at the end of the thousand years, in a second resurrection.',
         'The rest of the dead are never resurrected, since they rejected the opportunity to serve God.',
@@ -587,7 +648,7 @@ const DrillBank = (() => {
         'They “come to life” when they reach human perfection at the end of the thousand years.'
       ],
       answer: 4,
-      why: 'The parenthetical statement at Revelation 20:5 is not about when the resurrection takes place. Verse 4 describes those who share in the first resurrection and rule with Christ for a thousand years; the “rest of the dead” are all others of mankind who need to be relieved of the effects of Adamic sin. For them, “coming to life” means attaining to human perfection — the fullness of life, free from sin — which will be reached at the end of the thousand years. The resurrection of the dead takes place during the thousand years (Acts 24:15).',
+      why: 'The parenthetical statement at Revelation 20:5 is not about when the resurrection takes place. Verse 4 describes those who share in the first resurrection and rule with Christ for a thousand years; the rest of the dead are all others of mankind who need to be relieved of the effects of Adamic sin. For them, coming to life means attaining to human perfection — the fullness of life, free from sin — which will be reached at the end of the thousand years. The resurrection of the dead takes place during the thousand years (Acts 24:15).',
       scriptures: ['Revelation 20:4-6', 'Revelation 20:5', 'Acts 24:15', '1 Corinthians 15:54']
     },
 
@@ -603,12 +664,12 @@ const DrillBank = (() => {
         'The Kingdom was established in 33 C.E., and nothing of Bible significance happened in 1914.'
       ],
       answer: 2,
-      why: 'Daniel chapter 4 records a prophetic dream of a great tree that was chopped down and could not regrow for “seven times.” It had an initial fulfilment on King Nebuchadnezzar, who lost his sanity and his kingship for seven years (Daniel 4:25). The prophecy has a greater fulfilment: it shows that “the Most High is Ruler in the kingdom of mankind” (Daniel 4:17). Counting a day for a year (Numbers 14:34; Ezekiel 4:6), the seven times are 2,520 years. They began in October 607 B.C.E., when Jerusalem was destroyed, and ended in October 1914, when Jesus was installed as King in heaven (Luke 21:24).',
+      why: 'Daniel chapter 4 records a prophetic dream of a great tree that was chopped down and could not regrow for “seven times.” It had an initial fulfilment on King Nebuchadnezzar, who lost his sanity and his kingship for seven years (Daniel 4:25). The prophecy has a greater fulfilment: it shows that the Most High rules in the kingdom of mankind (Daniel 4:17). Counting a day for a year (Numbers 14:34; Ezekiel 4:6), the seven times are 2,520 years. They began in October 607 B.C.E., when Jerusalem was destroyed, and ended in October 1914, when Jesus was installed as King in heaven (Luke 21:24).',
       scriptures: ['Daniel 4:16', 'Daniel 4:17', 'Daniel 4:25', 'Numbers 14:34', 'Ezekiel 4:6', 'Luke 21:24']
     },
     {
       id: 'kingdom-generation', topic: 'kingdom', src: 'w-generation',
-      stem: 'Jesus said: “This generation will by no means pass away until all these things happen” (Matthew 24:34). To whom does “this generation” refer?',
+      stem: 'At Matthew 24:34 Jesus says that “this generation” will still be alive when all these things take place. To whom does “this generation” refer?',
       options: [
         'Two overlapping groups of anointed Christians: those alive in 1914 and those anointed while they lived.',
         'Everyone alive at any time during the last days, since the last days began in the year 1914.',
@@ -631,7 +692,7 @@ const DrillBank = (() => {
         'A symbolic name for the clergy of Christendom, who mislead people by false teaching.'
       ],
       answer: 3,
-      why: 'Ezekiel’s prophecy points to a visible human enemy — a coalition of nations that will fight against pure worship. Gog is not a spirit creature: he is given “as food to all kinds of birds of prey” and receives a burial place on earth, which does not fit Satan. The attack comes “in the final part of the years” (Ezekiel 38:8) — after false religious institutions have been destroyed and before Armageddon begins. It is different from the “Gog and Magog” of Revelation 20:8, which describes nations misled by Satan after his release at the end of the thousand years; the similar names fit the similar pattern of an attack on God’s people.',
+      why: 'Ezekiel’s prophecy points to a visible human enemy — a coalition of nations that will fight against pure worship. Gog is not a spirit creature: he is given as food to birds of prey and receives a burial place on earth, which does not fit Satan. The attack comes in the final part of the years (Ezekiel 38:8) — after false religious institutions have been destroyed and before Armageddon begins. It is different from the “Gog and Magog” of Revelation 20:8, which describes nations misled by Satan after his release at the end of the thousand years; the similar names fit the similar pattern of an attack on God’s people.',
       scriptures: ['Ezekiel 38:2', 'Ezekiel 38:8', 'Ezekiel 39:4', 'Ezekiel 39:11', 'Revelation 20:8']
     },
     {
@@ -641,16 +702,16 @@ const DrillBank = (() => {
         'The political governments of the world, which the Bible compares to a harlot riding a beast.',
         'The world empire of false religion — every religion that opposes Jehovah God and his people.',
         'The ancient city of Babylon, which was the capital of the Babylonian Empire in the seventh century B.C.E.',
-        'The global financial system, which the Bible calls “the merchants of the earth” in Revelation.',
+        'The global financial system, which Revelation describes as the merchants of the earth.',
         'The congregation of anointed Christians, which the Bible compares to a faithful woman.'
       ],
       answer: 1,
-      why: 'John sees a woman “sitting on a scarlet-colored wild beast” and says that the waters she sits on are “peoples and crowds and nations and tongues” (Revelation 17:15), and that she is “the great city that has a kingdom over the kings of the earth” (Revelation 17:18). She is a harlot, and she persecutes and even murders “the witnesses of Jesus” (Revelation 17:6). So Babylon the Great is the world empire of false religion. Political powers are represented separately, by the wild beast, and commerce by “the merchants of the earth” (Revelation 18:3). God calls his people to get out of her (Revelation 18:4).',
+      why: 'John sees a woman sitting on a scarlet-colored wild beast. The waters she sits on stand for peoples, crowds, nations and tongues (Revelation 17:15), and she is the great city that rules over the kings of the earth (Revelation 17:18). She is a harlot, and she persecutes and even murders the witnesses of Jesus (Revelation 17:6). So Babylon the Great is the world empire of false religion. Political powers are represented separately, by the wild beast, and commerce by the merchants of the earth (Revelation 18:3). God calls his people to get out of her (Revelation 18:4).',
       scriptures: ['Revelation 17:1, 2', 'Revelation 17:5', 'Revelation 17:15', 'Revelation 17:18', 'Revelation 18:2, 3', 'James 4:4']
     },
     {
       id: 'kingdom-man', topic: 'kingdom', src: 'nwt-man',
-      stem: 'Paul wrote about “the man of lawlessness” who “sits down in the temple of God” (2 Thessalonians 2:3, 4). Who is this “man”?',
+      stem: 'Paul wrote about the man of lawlessness, who sits down in the temple of God (2 Thessalonians 2:3, 4). Who is this “man”?',
       options: [
         'One future dictator who will rule the whole world for three and a half years before the battle of Armageddon.',
         'The Roman emperor Nero, who persecuted the Christians in the days of the apostles in Rome.',
@@ -678,7 +739,7 @@ const DrillBank = (() => {
     },
     {
       id: 'kingdom-in-midst', topic: 'kingdom', src: 'nwt-luke17',
-      stem: 'When the Pharisees asked when God’s Kingdom would come, Jesus said: “The Kingdom of God is in your midst” (Luke 17:21). What did he mean?',
+      stem: 'When the Pharisees asked when God’s Kingdom would come, Jesus told them that the Kingdom of God was in their midst (Luke 17:21). What did he mean?',
       options: [
         'The appointed King, Jesus, was present among them; the Kingdom was represented by him.',
         'The Kingdom was in the hearts of the Pharisees, since God’s rule begins inside a person.',
@@ -703,7 +764,7 @@ const DrillBank = (() => {
         'Prayer should be directed to the congregation’s elders, who are appointed to speak for God.'
       ],
       answer: 3,
-      why: 'Jesus told his disciples: “This is how you are to pray: Our Father in heaven” (Matthew 6:9), and he said: “No one comes to the Father except through me” (John 14:6). Praying in Jesus’ name is the only way God has approved for us to approach him (John 16:23). It honours Jesus and his Father, shows appreciation for Jesus’ death as God’s provision for salvation, and recognizes Jesus’ unique role as Intercessor and High Priest (Hebrews 7:25). God demands exclusive allegiance, so praying to anyone else, even to saints or angels, offends him (Exodus 20:5; Isaiah 48:11). When the apostle John tried to worship an angel, the angel said: “Worship God” (Revelation 19:10).',
+      why: 'Jesus taught his disciples to address their prayers to the Father in heaven (Matthew 6:9), and he said that no one comes to the Father except through him (John 14:6). Praying in Jesus’ name is the only way God has approved for us to approach him (John 16:23). It honours Jesus and his Father, shows appreciation for Jesus’ death as God’s provision for salvation, and recognizes Jesus’ unique role as Intercessor and High Priest (Hebrews 7:25). God demands exclusive allegiance, so praying to anyone else, even to saints or angels, offends him (Exodus 20:5; Isaiah 48:11). When the apostle John tried to worship an angel, the angel told him to worship God (Revelation 19:10).',
       scriptures: ['Matthew 6:9', 'John 14:6', 'John 16:23', 'Hebrews 7:25', 'Exodus 20:5', 'Revelation 19:10']
     },
     {
@@ -717,7 +778,7 @@ const DrillBank = (() => {
         'There is no way to tell true religion from false, so everyone should decide for themselves what to believe.'
       ],
       answer: 1,
-      why: 'Jesus said: “By their fruits you will recognize them” (Matthew 7:16). True religion teaches truth based on the Bible, not human philosophy (John 17:17); it helps people to know God, including his name, Jehovah (Psalm 83:18); it highlights Jesus Christ as the one through whom God grants salvation (Acts 4:12); it focuses on God’s Kingdom as mankind’s only hope, and its followers tell others about it (Matthew 24:14); it promotes unselfish love that crosses racial and national barriers (John 13:35); it has no paid clergy and does not give high-sounding religious titles (Matthew 23:8-12); and it is neutral in political affairs while its followers respect and obey the government where they live (Romans 13:1).',
+      why: 'Jesus said that people would be recognized by their fruits (Matthew 7:16). True religion teaches truth based on the Bible, not human philosophy (John 17:17); it helps people to know God, including his name, Jehovah (Psalm 83:18); it highlights Jesus Christ as the one through whom God grants salvation (Acts 4:12); it focuses on God’s Kingdom as mankind’s only hope, and its followers tell others about it (Matthew 24:14); it promotes unselfish love that crosses racial and national barriers (John 13:35); it has no paid clergy and does not give high-sounding religious titles (Matthew 23:8-12); and it is neutral in political affairs while its followers respect and obey the government where they live (Romans 13:1).',
       scriptures: ['Matthew 7:16', 'John 17:17', 'Psalm 83:18', 'Acts 4:12', 'Matthew 24:14', 'John 13:35', 'Matthew 23:8-12', 'Romans 13:1']
     },
     {
@@ -759,7 +820,7 @@ const DrillBank = (() => {
         'It is a funeral service for the members who died during the past year, held once a year.'
       ],
       answer: 0,
-      why: 'Jesus instituted the Memorial on the night he was betrayed, and the Bible says: “Keep doing this in remembrance of me” (Luke 22:19). It is observed once a year on Nisan 14, the date of Jesus’ death. The meeting lasts about an hour and includes a Bible-based talk, a song and prayer. All are welcome to attend, and no collections are taken. The next dates listed on jw.org are Monday, March 22, 2027; Sunday, April 9, 2028; and Thursday, March 29, 2029 — check jw.org for the current listing.',
+      why: 'Jesus instituted the Memorial on the night he was betrayed, and the Bible says to keep doing this in remembrance of him (Luke 22:19). It is observed once a year on Nisan 14, the date of Jesus’ death. The meeting lasts about an hour and includes a Bible-based talk, a song and prayer. All are welcome to attend, and no collections are taken. The next dates listed on jw.org are Monday, March 22, 2027; Sunday, April 9, 2028; and Thursday, March 29, 2029 — check jw.org for the current listing.',
       scriptures: ['Luke 22:19', 'Luke 22:17-20']
     },
 
@@ -775,7 +836,7 @@ const DrillBank = (() => {
         'The Bible gives no guidance for family life, so each couple must work out their own roles and responsibilities.'
       ],
       answer: 3,
-      why: 'A family is an organization, and it needs a head. Even Jesus has One he submits to: “the head of the Christ is God” (1 Corinthians 11:3). Husbands are told to love their wives just as Christ loved the congregation and gave himself up for it (Ephesians 5:25-29), to keep on loving them and not be bitterly angry (Colossians 3:19), and to assign them honor as “a weaker vessel” (1 Peter 3:7). Wives are told to have deep respect for their husbands (Ephesians 5:33), and a quiet and mild spirit is of great value in God’s sight (1 Peter 3:4). Both are equally precious to God, and both need to forgive each other (Matthew 6:12, 14, 15).',
+      why: 'A family is an organization, and it needs a head. Even Jesus has One he submits to: the head of the Christ is God (1 Corinthians 11:3). Husbands are told to love their wives just as Christ loved the congregation and gave himself up for it (Ephesians 5:25-29), to keep on loving them and not be bitterly angry (Colossians 3:19), and to assign them honor as “a weaker vessel” (1 Peter 3:7). Wives are told to have deep respect for their husbands (Ephesians 5:33), and a quiet and mild spirit is of great value in God’s sight (1 Peter 3:4). Both are equally precious to God, and both need to forgive each other (Matthew 6:12, 14, 15).',
       scriptures: ['1 Corinthians 11:3', 'Ephesians 5:25-29', 'Colossians 3:19', '1 Peter 3:7', 'Ephesians 5:33', '1 Peter 3:4', 'Matthew 6:12']
     },
     {
@@ -789,7 +850,7 @@ const DrillBank = (() => {
         'She should leave the household, since a difference of opinion shows that the marriage has already failed.'
       ],
       answer: 1,
-      why: 'Whether her husband is a fellow believer or not, a wife is not showing disrespect if she tactfully expresses an opinion that differs from his. Her viewpoint may be correct, and the whole family could benefit if he listened to her. When Sarah recommended a practical solution to a household problem, God told Abraham: “Listen to her” (Genesis 21:9-12). Of course, when a husband makes a final decision that does not conflict with God’s law, his wife shows her submission by supporting it. God’s law always comes first (Acts 5:29).',
+      why: 'Whether her husband is a fellow believer or not, a wife is not showing disrespect if she tactfully expresses an opinion that differs from his. Her viewpoint may be correct, and the whole family could benefit if he listened to her. When Sarah recommended a practical solution to a household problem, God told Abraham to listen to her (Genesis 21:9-12). Of course, when a husband makes a final decision that does not conflict with God’s law, his wife shows her submission by supporting it. God’s law always comes first (Acts 5:29).',
       scriptures: ['Genesis 21:9-12', '1 Peter 3:1, 2', 'Ephesians 5:24', 'Acts 5:29']
     },
     {
@@ -817,7 +878,7 @@ const DrillBank = (() => {
         'They vote only in local elections, where the issues are less likely to involve national or international politics.'
       ],
       answer: 2,
-      why: 'Jehovah’s Witnesses remain politically neutral for religious reasons. They do not lobby, vote for political parties or candidates, run for government office, or take part in any action to change governments. They follow the example of Jesus, who refused to accept political office (John 6:15) and taught his disciples to be “no part of the world” (John 17:14, 16; 18:36). They are loyal to God’s Kingdom, whose good news they proclaim (Matthew 24:14). Neutrality also allows them to speak freely to people of all political persuasions. They respect the rights of others to make their own decisions — they do not disrupt elections or interfere with those who choose to vote — and they obey the law, pay taxes and pray for rulers (Romans 13:1; 1 Timothy 2:1, 2).',
+      why: 'Jehovah’s Witnesses remain politically neutral for religious reasons. They do not lobby, vote for political parties or candidates, run for government office, or take part in any action to change governments. They follow the example of Jesus, who refused to accept political office (John 6:15) and taught his disciples to be no part of the world (John 17:14, 16; 18:36). They are loyal to God’s Kingdom, whose good news they proclaim (Matthew 24:14). Neutrality also allows them to speak freely to people of all political persuasions. They respect the rights of others to make their own decisions — they do not disrupt elections or interfere with those who choose to vote — and they obey the law, pay taxes and pray for rulers (Romans 13:1; 1 Timothy 2:1, 2).',
       scriptures: ['John 6:15', 'John 17:14-16', 'John 18:36', 'Matthew 24:14', 'Romans 13:1', '1 Timothy 2:1, 2', 'Mark 12:17']
     },
 
@@ -847,7 +908,7 @@ const DrillBank = (() => {
         'There is no governing body at all; every congregation decides everything for itself, as in the first century.'
       ],
       answer: 3,
-      why: 'The Governing Body is a small group of mature Christians who provide direction for Jehovah’s Witnesses worldwide. Their work is twofold: they oversee the preparation of Bible-based instruction through the publications, meetings and schools, and they supervise the worldwide work by directing the public ministry and overseeing the use of donated assets (Luke 12:42). They follow the pattern set by “the apostles and elders in Jerusalem” in the first century (Acts 15:2). Like those faithful men, the members are not the leaders of the organization; they look to the Bible for guidance and acknowledge that Jehovah God has appointed Jesus Christ as the Head of the congregation (1 Corinthians 11:3; Ephesians 5:23).',
+      why: 'The Governing Body is a small group of mature Christians who provide direction for Jehovah’s Witnesses worldwide. Their work is twofold: they oversee the preparation of Bible-based instruction through the publications, meetings and schools, and they supervise the worldwide work by directing the public ministry and overseeing the use of donated assets (Luke 12:42). They follow the pattern set by the apostles and elders in Jerusalem in the first century (Acts 15:2). Like those faithful men, the members are not the leaders of the organization; they look to the Bible for guidance and acknowledge that Jehovah God has appointed Jesus Christ as the Head of the congregation (1 Corinthians 11:3; Ephesians 5:23).',
       scriptures: ['Acts 15:2', 'Luke 12:42', '1 Corinthians 11:3', 'Ephesians 5:23']
     },
     {
@@ -861,7 +922,7 @@ const DrillBank = (() => {
         'Every member must give a tenth of his or her income to support the congregation’s work.'
       ],
       answer: 1,
-      why: 'No one is paid for any form of the ministry, including door-to-door preaching; Witnesses use their own time, money and resources, following Jesus’ words: “You received free, give free” (Matthew 10:7, 8). Elders conduct all religious services at no charge, including baptisms, weddings and funerals; most work secularly to provide for their families. Members of the religious order — missionaries, traveling elders, special pioneers and full-time workers — receive food, lodging, health care and a small allowance for personal needs. There is no tithing: the work is financed by voluntary donations, as the Bible directs (2 Corinthians 9:7).',
+      why: 'No one is paid for any form of the ministry, including door-to-door preaching; Witnesses use their own time, money and resources, following Jesus’ direction to give free what they received free (Matthew 10:7, 8). Elders conduct all religious services at no charge, including baptisms, weddings and funerals; most work secularly to provide for their families. Members of the religious order — missionaries, traveling elders, special pioneers and full-time workers — receive food, lodging, health care and a small allowance for personal needs. There is no tithing: the work is financed by voluntary donations, as the Bible directs (2 Corinthians 9:7).',
       scriptures: ['Matthew 10:7, 8', '2 Corinthians 2:17', '2 Corinthians 9:7', '2 Corinthians 11:9', 'Philippians 4:16, 17']
     },
     {
@@ -875,7 +936,7 @@ const DrillBank = (() => {
         'No — tithing belonged to the Law of Israel; the work is supported by voluntary donations.'
       ],
       answer: 4,
-      why: 'The commandment to tithe was part of the Law given to ancient Israel, and the Bible makes clear that the Law — including the “commandment to collect tithes” — does not apply to Christians (Hebrews 7:5, 18; Colossians 2:13, 14). Rather than giving required tithes, Jehovah’s Witnesses imitate the early Christians by performing their personal ministerial work without pay and by making voluntary donations. They follow the Bible’s direction: “Let each one do just as he has resolved in his heart, not grudgingly or under compulsion, for God loves a cheerful giver” (2 Corinthians 9:7).',
+      why: 'The commandment to tithe was part of the Law given to ancient Israel, and the Bible makes clear that the Law — including the commandment to collect tithes — does not apply to Christians (Hebrews 7:5, 18; Colossians 2:13, 14). Rather than giving required tithes, Jehovah’s Witnesses imitate the early Christians by performing their personal ministerial work without pay and by making voluntary donations. They follow the Bible’s direction that each person should give as he has decided in his heart, willingly rather than reluctantly, because God loves a cheerful giver (2 Corinthians 9:7).',
       scriptures: ['Hebrews 7:5', 'Colossians 2:13, 14', '2 Corinthians 9:7', 'Matthew 10:7, 8']
     },
     {
@@ -933,6 +994,174 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The steps are described by Jesus at Matthew 28:19, 20. First, learn what the Bible teaches — a disciple is a learner. Second, put what is learned into practice, observing all the things Jesus commanded; this may call for changes in thinking and behaviour. Those who learn and obey are moved to make a personal decision to dedicate their lives to Jehovah and to get baptized (Matthew 16:24). Before a person is baptized, congregation elders review whether he is ready (Acts 20:28; 1 Peter 5:1-3). The same steps apply to children who grow up in a Witness family (Ephesians 6:4).',
       scriptures: ['Matthew 28:19, 20', 'Matthew 16:24', 'Acts 20:28', '1 Peter 5:1-3', 'Ephesians 6:4']
+    },
+    {
+      id: 'living-abortion', topic: 'living', src: 'bhs-13',
+      stem: 'A pregnant student is told that ending her pregnancy is the simplest way to finish school. A Christian friend wonders how God views the unborn child. What does the Bible show?',
+      options: [
+        'God values the unborn child as a life, and his Law protected the mother and her baby from harm.',
+        'The unborn child has no standing with God until it draws its first breath outside the womb.',
+        'God leaves the decision entirely to the mother, since only she can judge her own circumstances.',
+        'The Bible speaks only of the mother’s life, so it gives no guidance about the child before birth.',
+        'The matter is a private medical choice in which Bible principles have no bearing on the decision.'
+      ],
+      answer: 0,
+      why: 'The Bible shows that Jehovah views the life of an unborn child as precious. In the Law he gave to Israel, a person who injured a pregnant woman so that her baby died had to answer for it with his own life (Exodus 21:22, 23). The psalmist describes God as seeing the embryo in the womb (Psalm 139:16), and children are called a gift from God (Psalm 127:3). An unborn child can even respond to God’s spirit (Luke 1:41, 44). So abortion is wrong in God’s sight, and the Christian will look for another way to care for both mother and child.',
+      scriptures: ['Exodus 21:22, 23', 'Psalm 139:16', 'Psalm 127:3', 'Luke 1:41, 44']
+    },
+    {
+      id: 'living-animals', topic: 'living', src: 'bhs-13',
+      stem: 'A neighbour enjoys hunting wild animals purely for sport and says that animals are simply there for people to use. How does the Bible direct a Christian?',
+      options: [
+        'Animals have the same standing as humans, so a Christian may never kill one for any reason.',
+        'The Bible says nothing about how animals should be treated, so it is entirely a private matter.',
+        'A Christian may kill animals only as part of a religious ceremony, never for food or for clothing.',
+        'Animals were made for people to use in any way they wish, including hunting them for sport.',
+        'God allows animals to be used for food and clothing, but not for cruelty or killing for sport.'
+      ],
+      answer: 4,
+      why: 'The Bible shows that animals matter to Jehovah. He gave humans permission to eat animals and to use their skins for clothing (Genesis 3:21; 9:3), and he allows a person to kill an animal that threatens human life (Exodus 21:28). But he does not allow cruelty to animals or killing them just for sport. A righteous person cares for the animals he owns (Proverbs 12:10).',
+      scriptures: ['Genesis 3:21', 'Genesis 9:3', 'Exodus 21:28', 'Proverbs 12:10']
+    },
+    {
+      id: 'worship-belief-alone', topic: 'worship', src: 'bhs-15',
+      stem: 'A man says: “I believe in God, and that is enough — what I do with my life is my own business.” What does the Bible say about belief alone?',
+      options: [
+        'He is right: belief in God is all that matters, and a person’s way of life makes no difference.',
+        'Belief is enough for salvation, but a person should also attend a religious service now and then.',
+        'Even the demons believe, so faith must be shown by doing what God says if we want to please him.',
+        'God accepts everyone who believes in him, whatever they do, because his mercy has no conditions.',
+        'Belief matters only at the end of a person’s life; until then, actions are of no concern to God.'
+      ],
+      answer: 2,
+      why: 'The Bible shows that believing in God’s existence is not enough. Even the demons believe that God exists, but they do not obey him (James 2:19). Jesus said that not everyone who calls him Lord would enter the Kingdom, but only the one doing his Father’s will (Matthew 7:21-23). So those who want God to accept their worship must not only believe but also do what he says (Luke 6:46; James 2:14-17).',
+      scriptures: ['James 2:19', 'Matthew 7:21-23', 'Luke 6:46', 'James 2:14-17']
+    },
+    {
+      id: 'spirit-demons', topic: 'spirit', src: 'bhs-10',
+      stem: 'A Bible student asks where the demons came from, since the Bible says that God made everything good. What does the Bible explain?',
+      options: [
+        'Demons are the spirits of wicked humans who died and now live on in another realm.',
+        'They are angels who rebelled in Noah’s day and joined Satan; God did not take them back.',
+        'They are a second group of creatures that God made to test the loyalty of the human family.',
+        'They are only symbols of human wrongdoing and do not exist as real spirit creatures at all.',
+        'They are fallen humans who were judged in the Flood and were given a second life in heaven.'
+      ],
+      answer: 1,
+      why: 'The Bible shows that the demons were once angels. In Noah’s time some angels rebelled against God, left their home in heaven and came to live as humans because they wanted wives (Genesis 6:1, 2). That was wrong (Jude 6). When the Flood came, those angels returned to heaven, but God did not receive them back into his family (2 Peter 2:4). The Bible calls them demons; they chose to join Satan’s rebellion, and the Devil became their ruler (Matthew 9:34). They can no longer take human form, but they still mislead people (Revelation 12:9).',
+      scriptures: ['Genesis 6:1, 2', 'Jude 6', '2 Peter 2:4', 'Matthew 9:34', 'Revelation 12:9']
+    },
+    {
+      id: 'living-two-commands', topic: 'living', src: 'fg-11',
+      stem: 'A young Christian is overwhelmed by the many rules people give for living a good life. Which two principles did Jesus say are of prime importance?',
+      options: [
+        'To keep the Sabbath and to honour one’s parents, since those are the first commands given to Israel.',
+        'To give to the poor and to fast regularly, since these are the marks of a sincere worshipper.',
+        'To avoid all contact with unbelievers and to keep oneself separate from the rest of society.',
+        'To love Jehovah with your whole heart and soul, and to love your neighbour as you love yourself.',
+        'To be baptized in water and to take part in the Lord’s Evening Meal every year without fail.'
+      ],
+      answer: 3,
+      why: 'Jesus named two principles that sum up what God asks of us. The first is to love Jehovah with our whole heart, soul and mind; this gives human life its purpose (Matthew 22:36-38). The second is to love our neighbour as ourselves, which leads to peaceful relationships with others (Matthew 22:39, 40). Jesus also gave the Golden Rule: treat others as you want them to treat you (Matthew 7:12).',
+      scriptures: ['Matthew 22:36-38', 'Matthew 22:39, 40', 'Matthew 7:12', '1 Corinthians 13:4-7']
+    },
+    {
+      id: 'living-alcohol', topic: 'living', src: 'fg-11',
+      stem: 'A new brother asks whether it is wrong for a Christian to drink alcohol at all. What does the Bible teach?',
+      options: [
+        'God permits drinking in moderation, but he condemns drunkenness and the harm that it causes.',
+        'Alcohol is a poison, so a Christian must never touch it in any amount or on any occasion.',
+        'The Bible gives no guidance about alcohol, so a Christian may drink as much as he wishes.',
+        'Drinking is approved only as part of a religious ritual, never in ordinary daily life at home.',
+        'Alcohol is a gift from God, so a Christian may use it as often and as freely as he likes.'
+      ],
+      answer: 0,
+      why: 'The Bible does not forbid a Christian to drink alcohol. It says that Jehovah gives wine that makes the heart glad (Psalm 104:15), and it approves of his people drinking in moderation. But it also warns his people not to keep company with heavy drinkers of wine (Proverbs 23:20), and it lists drunkards among those who will not inherit God’s Kingdom (1 Corinthians 6:10). So drinking in moderation is a personal matter, while drunkenness is a sin that harms health, judgment and family life.',
+      scriptures: ['Psalm 104:15', 'Proverbs 23:20', '1 Corinthians 6:10']
+    },
+    {
+      id: 'worship-prayer-heard', topic: 'worship', src: 'fg-12',
+      stem: 'A man who speaks harshly to his wife says that his prayers seem to go no higher than the ceiling. What does the Bible say about whether God hears every prayer?',
+      options: [
+        'God hears every prayer in exactly the same way, whatever the person’s conduct and attitude may be.',
+        'God answers only prayers said aloud in a church building, so he should go there to pray.',
+        'God does not listen to any human prayer, since he already knows what everyone needs.',
+        'Prayer works like a charm: the right words, repeated often enough, will make God respond.',
+        'God does not accept all prayers; a wrong course can hinder them, but he hears the repentant.'
+      ],
+      answer: 4,
+      why: 'The Bible invites people of all sorts to draw close to God in prayer (Psalm 65:2), but it also shows that God does not listen to, or accept, all prayers. A husband who mistreats his wife may find that his prayers are hindered (1 Peter 3:7). When the Israelites persisted in badness, God refused to hear their prayers (Isaiah 1:15). Prayer is a privilege, yet God accepts the prayers even of gross sinners when they repent (Isaiah 55:7). So a person who wants God to hear him should turn away from his wrong course (Psalm 66:18).',
+      scriptures: ['Psalm 65:2', '1 Peter 3:7', 'Isaiah 1:15', 'Isaiah 55:7', 'Psalm 66:18']
+    },
+    {
+      id: 'worship-unity', topic: 'worship', src: 'fg-13',
+      stem: 'A friend asks: “There are so many religions and they all disagree — will people always be divided like this?” What good news does the Bible give?',
+      options: [
+        'Yes — the divisions will always remain, because each religion must keep its own traditions.',
+        'God will end false religion and unite everyone living in the worship of the only true God.',
+        'All religions will eventually merge into one world church that keeps every existing custom.',
+        'God will force everyone to worship him against their will, so the divisions will end at once.',
+        'The divisions will end when all governments agree on one religion and ban the others.'
+      ],
+      answer: 1,
+      why: 'The Bible promises that false religion, which it calls Babylon the Great, will be brought to a sudden end (Revelation 17:5; 18:8). God is already gathering sincere people out of all religions and teaching them the truth (Micah 4:2, 5; Revelation 18:4). After that, everyone living will be united in the worship of the only true God, and false religion will never again mislead and divide mankind (Revelation 18:20, 21; 21:3, 4).',
+      scriptures: ['Revelation 17:5', 'Revelation 18:8', 'Micah 4:2, 5', 'Revelation 18:4', 'Revelation 21:3, 4']
+    },
+    {
+      id: 'org-israel', topic: 'org', src: 'fg-14',
+      stem: 'A Bible student asks: “God chose Israel as his people, so what changed?” What does the Bible say about who God’s people are now?',
+      options: [
+        'Nothing changed: natural Jews are still God’s people, and the Christian congregation plays no part.',
+        'Israel was never really God’s people; the Christian congregation was the only nation he chose.',
+        'God now accepts everyone as his people, with no requirements and no organization of any kind.',
+        'Israel lost God’s favour, and the Christian congregation took its place as Jehovah’s witnesses.',
+        'God chose a different nation, and the Christian congregation is made up only of former Jews.'
+      ],
+      answer: 3,
+      why: 'Jehovah organized the descendants of Abraham into the nation of Israel and made it the custodian of true worship and of his word (Psalm 147:19, 20). But Israel lost God’s favour when it rejected Jesus, and Jehovah replaced that nation with the Christian congregation (Matthew 21:43; 23:37, 38). Now, in place of the Israelites, true Christians serve as Jehovah’s witnesses (Acts 15:14, 17; 1 Peter 2:9, 10).',
+      scriptures: ['Psalm 147:19, 20', 'Matthew 21:43', 'Matthew 23:37, 38', 'Acts 15:14, 17', '1 Peter 2:9, 10']
+    },
+    {
+      id: 'org-clergy', topic: 'org', src: 'wa-tract',
+      stem: 'A visitor asks whether Jehovah’s Witnesses have ordained priests or ministers who stand between the congregation and God. What does the Bible show?',
+      options: [
+        'No — worshippers are all brothers and sisters, equal in God’s eyes, with no clergy class.',
+        'Yes — each congregation has a priest who is the only one allowed to teach and pray for others.',
+        'Yes — a bishop ordains ministers, and only they may explain the Bible to the congregation.',
+        'Only the Governing Body may teach; the congregation members may not speak about the Bible.',
+        'Yes — but the clergy are unpaid volunteers who hold the same standing as everyone else.'
+      ],
+      answer: 0,
+      why: 'The Bible does not authorize a clergy class. Everyone dedicated to God is equal in his eyes, and true worshippers are all brothers and sisters. Jesus warned against religious leaders who elevate themselves over others (Matthew 23:4-12), and he said that those who exalt themselves will be humbled, but those who humble themselves will be exalted (Luke 18:14). In the Christian congregation, qualified men serve as elders, or overseers, who care for God’s flock, but they are not priests standing between the congregation and God (1 Peter 5:2, 3).',
+      scriptures: ['Matthew 23:4-12', 'Luke 18:14', '1 Peter 5:2, 3']
+    },
+    {
+      id: 'living-fate', topic: 'living', src: 'wa-tract',
+      stem: 'A man who was caught cheating says: “It was my fate — I could not help it.” How does the Bible describe human responsibility?',
+      options: [
+        'God decides everything a person does before birth, so no one is really responsible for his actions.',
+        'Fate rules the lives of most people, but Christians are exempt from it because they are chosen.',
+        'Each person is responsible for the choices he makes and will render an account for them to God.',
+        'A person is responsible only for the things he planned in advance, not for what he does by habit.',
+        'Human actions are caused by the stars and cannot be judged by God or by other people at all.'
+      ],
+      answer: 2,
+      why: 'The Bible does not teach that a person’s future is fixed in advance. There is no destiny that forces anyone to act; each one is responsible for what he does and for the choices he makes. The Bible says that each of us will render an account for himself to God (Romans 14:12). That is why it urges people to turn away from their wrong course and choose to do what is right (Isaiah 55:7; Acts 3:19).',
+      scriptures: ['Romans 14:12', 'Isaiah 55:7', 'Acts 3:19']
+    },
+    {
+      id: 'life-resurrection-both', topic: 'life', src: 'wa-tract',
+      stem: 'A grieving woman asks whether her husband, who never knew God, has any hope of being raised from the dead. What does the Bible say?',
+      options: [
+        'Only those who served God faithfully during this life will be resurrected; all the others are lost.',
+        'He will be resurrected only if the family pays for prayers and services on his behalf.',
+        'The dead are already alive in another realm, so they do not need to be resurrected at all.',
+        'He will be judged by his deeds in this life and raised only to be sentenced immediately.',
+        'Both the righteous and the unrighteous will be resurrected, and the unrighteous will learn.'
+      ],
+      answer: 4,
+      why: 'The Bible says that there will be a resurrection of both the righteous and the unrighteous (Acts 24:15). Those who served God will be blessed for their faithfulness. Those who died without finding God will be raised and given the opportunity to learn about him and his purpose. Only those whom God judges unworthy will not receive a resurrection (John 5:28, 29; Revelation 20:15).',
+      scriptures: ['Acts 24:15', 'John 5:28, 29', 'Revelation 20:15']
     }
   ];
 
