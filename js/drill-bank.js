@@ -1216,6 +1216,66 @@ const DrillBank = (() => {
       pub: 'bh', ref: 'Appendix', title: 'Should We Celebrate Holidays?',
       url: 'https://www.jw.org/en/library/books/bible-teach/should-christians-celebrate-holidays/',
       summary: 'Notes the pagan origins of popular holidays such as Easter, New Year and Halloween and explains why true Christians avoid them.'
+    },
+    'q-fruitage': {
+      pub: 'qfr', ref: 'June 2020, p. 17', title: 'Are the qualities at Galatians 5:22, 23 the only fruitage of the spirit?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2020446',
+      summary: 'Explains that the nine qualities Paul listed are not a complete list, since he spoke of “such things” and other passages name further qualities that the spirit helps us develop.'
+    },
+    'q-spirit-equally': {
+      pub: 'qfr', ref: 'June 15, 1996, p. 31', title: 'Do those with the earthly hope have as much of God’s spirit as anointed Christians?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1996447',
+      summary: 'Shows that the “other sheep” can share equally in receiving holy spirit, even though the spirit may operate in different ways on different servants of God.'
+    },
+    'q-grieve-spirit': {
+      pub: 'qfr', ref: 'May 15, 2004, pp. 29-31', title: 'How can we grieve God’s holy spirit?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2004367',
+      summary: 'Explains that the holy spirit is God’s active force, not a person, and that we grieve it by ignoring spirit-inspired counsel and working against its leadings.'
+    },
+    'q-camel-needle': {
+      pub: 'qfr', ref: 'May 15, 2004, p. 30', title: 'Did Jesus have in mind a literal camel and a sewing needle?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2004367',
+      summary: 'Shows from Luke’s wording and the Greek terms that Jesus spoke of a real sewing needle, not a small gate in Jerusalem’s wall.'
+    },
+    'q-family-names': {
+      pub: 'qfr', ref: 'January 15, 1996, p. 31', title: 'Does every family get its name directly from Jehovah?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1996048',
+      summary: 'Explains Ephesians 3:14, 15, showing that Jehovah originated the family arrangement and that extended family lines preserved names, as with Achan’s household.'
+    },
+    'q-trickery': {
+      pub: 'qfr', ref: 'May 1, 1989, p. 31', title: 'Does Jehovah use trickery or deception with people?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1989330',
+      summary: 'Reconciles Jeremiah 4:10 and 20:7 with God’s truthfulness, showing that he did not silence false prophets and that he used Jeremiah beyond his own strength.'
+    },
+    'q-mercy-justice': {
+      pub: 'qfr', ref: 'March 1, 2002, p. 30', title: 'Is it correct to say that Jehovah’s mercy tempers his justice?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002166',
+      summary: 'Explains why the expression is best avoided: Jehovah’s justice is not harsh, and his justice and mercy are both perfect and work together.'
+    },
+    'q-matchmaking': {
+      pub: 'qfr', ref: 'July 2021, pp. 30-31', title: 'How should Jehovah’s Witnesses view using matchmaking websites?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2021483',
+      summary: 'Weighs the dangers of online matchmaking against Bible principles and recommends getting acquainted in person at congregation gatherings and meetings.'
+    },
+    'q-gambling': {
+      pub: 'qfr', ref: 'November 1, 2002, p. 31', title: 'Is it wrong to bet if only small amounts of money are involved?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002808',
+      summary: 'Shows that even small bets feed greed, rivalry and superstition and that petty bets have led many to compulsive gambling.'
+    },
+    'q-service-report': {
+      pub: 'qfr', ref: 'August 15, 2011, p. 22', title: 'How are we to understand the figures in the annual service report?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2011609',
+      summary: 'Explains the service year, peak and average publishers, total hours and Memorial partakers, and cautions against reading too much into the figures.'
+    },
+    'q-posting-publications': {
+      pub: 'qfr', ref: 'April 2018, pp. 30-31', title: 'Why is it not permissible to post our publications on a personal website?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2018364',
+      summary: 'Gives the reasons behind the Terms of Use: copyright protection, the danger of altered material, and the value of directing people to the official websites.'
+    },
+    'q-wilderness-food': {
+      pub: 'qfr', ref: 'October 2023, pp. 30-31', title: 'Did the Israelites have anything to eat in the wilderness besides manna and quail?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2023607',
+      summary: 'Notes that manna was the main food but that oases with date palms, dough brought from Egypt and some livestock also supplied the Israelites.'
     }
   };
 
@@ -5801,6 +5861,342 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The appendix “Should We Celebrate Holidays?” in What Does the Bible Really Teach? quotes The World Book Encyclopedia, which says that Julius Caesar established January 1 as New Year’s Day in 46 B.C.E. The Romans dedicated that day to Janus, the god of gates, doors and beginnings, so the celebration is founded on pagan traditions. The Bible also says that holidays exalting humans are not acceptable to Jehovah (Jeremiah 17:5-7).',
       scriptures: ['Jeremiah 17:5-7']
+    },
+    {
+      id: 'spirit-fruitage-only', topic: 'spirit', src: 'q-fruitage',
+      stem: 'A student asks whether the nine qualities at Galatians 5:22, 23 are the complete “fruitage of the spirit.” What does the June 2020 Questions From Readers answer say?',
+      options: [
+        'They are examples chosen by Paul from the Law, and each one has a matching work of the flesh.',
+        'They are the only qualities that God’s spirit produces, although other good qualities come from study alone.',
+        'They are not a complete list, since Paul wrote of “such things” and other passages name further qualities.',
+        'They are the complete list, and no other quality can be called part of the spirit’s fruitage.',
+        'They are a complete list only for anointed Christians, while the other sheep need further qualities.'
+      ],
+      answer: 2,
+      why: 'The June 2020 Questions From Readers explains that Paul was not trying to list every fine quality. Just as he ended his list of “works of the flesh” with “and things like these” (Galatians 5:19-21), so after the nine qualities he wrote, “Against such things there is no law.” Ephesians 5:8, 9 speaks of “every sort of goodness and righteousness and truth,” and 1 Timothy 6:11 names six qualities that Timothy was to pursue. The list at Galatians 5:22, 23 is therefore not exhaustive.',
+      scriptures: ['Galatians 5:19-21', 'Galatians 5:22, 23', 'Ephesians 5:8, 9', '1 Timothy 6:11']
+    },
+    {
+      id: 'spirit-fruitage-timothy', topic: 'spirit', src: 'q-fruitage',
+      stem: 'What point does the June 2020 Questions From Readers make about the six qualities Paul told Timothy to pursue at 1 Timothy 6:11?',
+      options: [
+        'The six qualities were given to Timothy alone as an elder, since they were not required of any other Christians.',
+        'The six qualities replaced the fruitage of the spirit after Pentecost, when the Law was taken away.',
+        'The six qualities were natural abilities that Timothy already had before he became a believer.',
+        'Only faith, love and mildness appear in the Galatians list, yet Timothy also needed the spirit for the others.',
+        'All six appear in the list at Galatians 5:22, 23, which shows that the two passages are parallel.'
+      ],
+      answer: 3,
+      why: 'The June 2020 Questions From Readers notes that Paul urged Timothy to “pursue righteousness, godly devotion, faith, love, endurance, and mildness” (1 Timothy 6:11). Only three of those—faith, love and mildness—are named as aspects of “the fruitage of the spirit,” yet Timothy would also need the spirit’s help to develop righteousness, godly devotion and endurance. Compare Colossians 3:12 and 2 Peter 1:5-7. See Galatians 5:22, 23.',
+      scriptures: ['1 Timothy 6:11', 'Galatians 5:22, 23', 'Colossians 3:12', '2 Peter 1:5-7']
+    },
+    {
+      id: 'spirit-both-classes', topic: 'spirit', src: 'q-spirit-equally',
+      stem: 'Can Christians with the earthly hope have as much of God’s spirit as anointed Christians? What did the June 15, 1996 Questions From Readers say?',
+      options: [
+        'Yes, but the spirit works only through the congregation meetings, not in their personal lives.',
+        'Yes, faithful ones of the other sheep can share equally in receiving holy spirit, though it operates differently.',
+        'No, the other sheep receive only a small measure of the spirit until the great tribulation begins.',
+        'Yes, but only from the time they are appointed as elders, since that appointment includes a special anointing of the spirit.',
+        'No, the spirit is given only to the 144,000, while the other sheep rely on the anointed for guidance.'
+      ],
+      answer: 1,
+      why: 'The June 15, 1996 Questions From Readers answers, “Fundamentally, the answer is, yes,” citing John 10:16, where Jesus speaks of “other sheep.” It quotes the April 15, 1952 Watchtower as saying that “the Lord’s spirit is available in equal portions to both classes.” All of God’s servants, whatever their hope, must “keep getting filled with spirit” (Ephesians 5:18).',
+      scriptures: ['John 10:16', 'Ephesians 5:18']
+    },
+    {
+      id: 'spirit-operates', topic: 'spirit', src: 'q-spirit-equally',
+      stem: 'If all of God’s servants can receive holy spirit equally, does that mean the spirit always operates in the same way? What does the June 15, 1996 Questions From Readers explain?',
+      options: [
+        'Yes, the spirit produces exactly the same gifts in every Christian who receives it today.',
+        'No, only the anointed receive gifts of the spirit, while the other sheep receive none at all.',
+        'Yes, but the gifts appear only at baptism and never change during a person’s life.',
+        'No, the gifts of the spirit ended with the apostles and are no longer available to anyone.',
+        'No, the spirit distributes gifts to each one just as it wills, as the gifts at Corinth show.'
+      ],
+      answer: 4,
+      why: 'The June 15, 1996 Questions From Readers points to 1 Corinthians chapter 12, where Paul says that “all these operations the one and the same spirit performs, making a distribution to each one respectively just as it wills” (1 Corinthians 12:11). It also notes that faithful servants before Christ received the spirit, as at Judges 13:24, 25, even though they were not of the anointed class.',
+      scriptures: ['1 Corinthians 12:11', 'Judges 13:24, 25']
+    },
+    {
+      id: 'spirit-grieve-how', topic: 'spirit', src: 'q-grieve-spirit',
+      stem: 'How can a Christian grieve God’s holy spirit, even though the spirit is not a person?',
+      options: [
+        'By praying to Jehovah without a set form of words, since the spirit requires exact wording.',
+        'By reading the Bible without a teacher, since the spirit speaks only through congregation elders.',
+        'By feeling sad about personal mistakes, since the spirit shares the feelings of every Christian.',
+        'By singing at meetings without musical accompaniment, since the spirit works through instruments.',
+        'By ignoring spirit-inspired counsel and drifting toward a course that could lead to willful sin.'
+      ],
+      answer: 4,
+      why: 'The May 15, 2004 Questions From Readers explains that God’s holy spirit is his invisible active force (Genesis 1:2), not a person, so grieving it does not mean hurting its feelings. Paul’s warning at Ephesians 4:30 means that if we ignore Scriptural counsel penned under the spirit’s guidance, we could develop traits leading to willful sin against the spirit (Matthew 12:31, 32).',
+      scriptures: ['Ephesians 4:30', 'Genesis 1:2', 'Matthew 12:31, 32']
+    },
+    {
+      id: 'spirit-grieve-unity', topic: 'spirit', src: 'q-grieve-spirit',
+      stem: 'Which congregation habits would grieve God’s holy spirit, according to the May 15, 2004 Questions From Readers?',
+      options: [
+        'Using a different Bible translation, since the spirit works only through one approved English version and no other.',
+        'Serving in the ministry in a foreign language, since the spirit is given for one language.',
+        'Spreading harmful gossip, encouraging cliques and undermining respect for spirit-appointed men.',
+        'Attending meetings irregularly, since the spirit is present only at every single meeting.',
+        'Asking questions about the Scriptures, since the spirit has already explained every verse.'
+      ],
+      answer: 2,
+      why: 'The May 15, 2004 Questions From Readers says that Jehovah’s spirit promotes unity in the congregation. Spreading harmful gossip or encouraging cliques would work against the spirit’s leadings, as happened in Corinth (1 Corinthians 1:10; 3:1-4). We would also grieve the spirit by deliberately undermining respect for spirit-appointed men (Acts 20:28; Jude 8).',
+      scriptures: ['1 Corinthians 1:10', 'Acts 20:28', 'Jude 8']
+    },
+    {
+      id: 'jesus-camel-needle', topic: 'jesus', src: 'q-camel-needle',
+      stem: 'When Jesus spoke of a camel going through a needle’s eye, did he have in mind a small gate in Jerusalem’s wall?',
+      options: [
+        'Yes, he meant a gap in the city wall through which pack animals could be led with difficulty.',
+        'No, he meant a rope made of camel hair, which was a common figure for something impossible.',
+        'Yes, he meant the narrow passage between the stones at the temple’s Beautiful Gate.',
+        'No, he meant a real sewing needle, as Luke’s wording “the eye of a sewing needle” shows.',
+        'Yes, he meant the small pedestrian gate that was opened at night beside the main gate.'
+      ],
+      answer: 3,
+      why: 'The May 15, 2004 Questions From Readers says that Jesus apparently referred to a sewing needle, since bone and metal needles of ancient origin have been found in that region. Luke 18:25 removes any doubt: “It is easier, in fact, for a camel to get through the eye of a sewing needle than for a rich man to get into the kingdom of God.” The Greek word at Matthew 19:24 and Mark 10:25 comes from a verb meaning “sew.”',
+      scriptures: ['Matthew 19:24', 'Mark 10:25', 'Luke 18:25']
+    },
+    {
+      id: 'god-family-names', topic: 'god', src: 'q-family-names',
+      stem: 'Does Ephesians 3:14, 15 mean that Jehovah gives each human family its own name directly?',
+      options: [
+        'Yes, every family name is chosen by Jehovah before a child is born, and parents merely accept it.',
+        'Yes, each surname is recorded in heaven and will restore family identity in the resurrection.',
+        'No, the verse refers only to the tribes of Israel, whose names were fixed at Mount Sinai.',
+        'No, family names were invented by humans after the Flood and have no connection with God.',
+        'No, Paul had in mind extended family lines that preserved a name, as with Achan’s household.'
+      ],
+      answer: 4,
+      why: 'The January 15, 1996 Questions From Readers says that at Ephesians 3:14, 15 Paul evidently had in mind extended family lines that preserve a name. Joshua 7:16-19 shows guilt narrowed from the tribe of Judah to the family of the Zerahites and then to Achan’s household, which preserved the name of his ancestor Zerah. Jehovah literally named a few family heads, as with Abraham and Isaac (Genesis 17:5, 19), but those were exceptions; he originated the family unit when he told Adam and Eve to fill the earth (Genesis 1:28).',
+      scriptures: ['Ephesians 3:14, 15', 'Joshua 7:16-19', 'Genesis 17:5, 19', 'Genesis 1:28']
+    },
+    {
+      id: 'god-family-heaven', topic: 'god', src: 'q-family-names',
+      stem: 'Are there really families in heaven, since Ephesians 3:15 speaks of “every family in heaven and on earth”?',
+      options: [
+        'Not fleshly families, but Jehovah is figuratively married to his heavenly organization, which produced angels.',
+        'Yes, the angels live in family units with fathers, mothers and children, just as humans do on the earth.',
+        'Yes, the 144,000 form literal families in heaven, each with a father, a mother and children.',
+        'No, the verse is a figure of speech with no meaning beyond the human families on the earth.',
+        'No, the angels were created as one single family, which is why the Bible never calls them sons anywhere in its pages.'
+      ],
+      answer: 0,
+      why: 'The January 15, 1996 Questions From Readers says there are no fleshly families in heaven, for angels do not marry (Matthew 22:30). However, the Bible speaks figuratively of Jehovah as married to his heavenly organization (Isaiah 54:5), which produced offspring such as the angels (Job 1:6; 38:4-7). A new figurative family is also developing—Jesus Christ and his congregational bride of 144,000 (2 Corinthians 11:2), who look forward to “the marriage of the Lamb” (Revelation 19:7).',
+      scriptures: ['Matthew 22:30', 'Isaiah 54:5', 'Revelation 19:7']
+    },
+    {
+      id: 'god-not-deceptive', topic: 'god', src: 'q-trickery',
+      stem: 'Do Jeremiah 4:10 and 20:7 mean that Jehovah uses trickery or deception with people?',
+      options: [
+        'No, he is never deceptive; he allowed false prophets to speak and used Jeremiah beyond his strength.',
+        'Yes, Jehovah sometimes misleads people so that they will reveal what is really in their hearts.',
+        'Yes, the prophets were told to mislead the nations in order to accomplish God’s purpose for ancient Israel.',
+        'No, but he does deceive the wicked by hiding his purposes until the day of judgment arrives.',
+        'No, those verses are copyists’ errors that should read “you have been deceived” instead.'
+      ],
+      answer: 0,
+      why: 'The May 1, 1989 Questions From Readers says the Creator is not deceptive, devious or cunning. At Jeremiah 4:10 the point is that Jehovah did not prevent false prophets from announcing “Peace is what you people will come to have” (Jeremiah 23:16, 17), and the people loved it that way (Jeremiah 5:31). At Jeremiah 20:7 the prophet felt fooled because God used his strength to accomplish what Jeremiah could not do himself, as shown at Jeremiah 20:11. Both verses harmonize with Job 34:12.',
+      scriptures: ['Jeremiah 4:10', 'Jeremiah 20:7', 'Jeremiah 23:16, 17', 'Job 34:12']
+    },
+    {
+      id: 'bible-jeremiah-410', topic: 'bible', src: 'q-trickery',
+      stem: 'What did Jeremiah mean when he said that Jehovah had “absolutely deceived this people” at Jeremiah 4:10?',
+      options: [
+        'The people chose to believe self-made prophets who promised peace, and God did not stop them.',
+        'Jehovah had promised peace through Jeremiah and then changed his mind without telling anyone.',
+        'The false prophets were sent by Jehovah with a message that he knew to be untrue from the start.',
+        'Jeremiah had misunderstood the earlier prophecies and admitted that his own message was wrong.',
+        'The nation had been deceived by the Babylonians, and Jeremiah blamed God for the invasion.'
+      ],
+      answer: 0,
+      why: 'The May 1, 1989 Questions From Readers explains the words at Jeremiah 4:10. While Jehovah sent Jeremiah to foretell calamity (Jeremiah 1:10, 15-19), others claimed to be prophets and said: “No calamity will come upon you people” (Jeremiah 23:16, 17). Jehovah did not send them, but neither did he stop them, so the people had to choose between the hard but true prophecies and the pleasant lies of men like Hananiah (Jeremiah 28:1-4, 11).',
+      scriptures: ['Jeremiah 4:10', 'Jeremiah 1:10, 15-19', 'Jeremiah 23:16, 17', 'Jeremiah 28:1-4, 11']
+    },
+    {
+      id: 'god-mercy-justice', topic: 'god', src: 'q-mercy-justice',
+      stem: 'Is it accurate to say that Jehovah’s mercy tempers his justice, as some have put it?',
+      options: [
+        'No, mercy has no place in Jehovah’s dealings, since justice requires that every sin be punished.',
+        'No, mercy and justice never meet in the same act, so only one quality is shown at a time.',
+        'No, the wording suggests that justice is harsh and needs softening, but both qualities are perfect.',
+        'Yes, mercy is the stronger quality in Jehovah, and it holds back the punishment justice demands.',
+        'Yes, justice belongs to the Law, while mercy belongs to the Christian arrangement that was introduced later on.'
+      ],
+      answer: 2,
+      why: 'The March 1, 2002 Questions From Readers says it is best to avoid the expression, since it implies that Jehovah’s mercy softens or restrains a harsher justice. Jehovah’s justice is not harsh, and his justice and mercy are both perfect and work together harmoniously (Exodus 34:6, 7; Psalm 116:5). Isaiah 30:18 shows that Jehovah’s justice motivates acts of mercy rather than the reverse.',
+      scriptures: ['Exodus 34:6, 7', 'Psalm 116:5', 'Isaiah 30:18']
+    },
+    {
+      id: 'bible-james-mercy', topic: 'bible', src: 'q-mercy-justice',
+      stem: 'What does James mean when he says that “mercy exults triumphantly over judgment,” and to whom does it apply?',
+      options: [
+        'He speaks of the angels, who plead for mercy on behalf of the nations during the great tribulation.',
+        'He speaks of the Law of Moses, which taught that mercy was more important than every sacrifice.',
+        'He speaks of the final judgment, when all sins will be overlooked because of Christ’s sacrifice.',
+        'He speaks of Christians who show mercy, whose conduct Jehovah notes and mercifully forgives.',
+        'He speaks of Jehovah’s own mercy, which cancels the judgment that his justice requires.'
+      ],
+      answer: 3,
+      why: 'The March 1, 2002 Questions From Readers notes that James 2:13b is not speaking of Jehovah but of Christians who show mercy, for example toward the afflicted and the poor (James 1:27; 2:1-9). When such merciful ones are brought into judgment, Jehovah takes note of their conduct and mercifully forgives them on the basis of his Son’s sacrifice (Matthew 5:7; 6:12).',
+      scriptures: ['James 2:13', 'James 1:27', 'Matthew 5:7']
+    },
+    {
+      id: 'living-matchmaking-risks', topic: 'living', src: 'q-matchmaking',
+      stem: 'What dangers does the July 2021 Questions From Readers point out about using matchmaking websites to find a marriage mate?',
+      options: [
+        'The time spent online, which is better used in the field ministry during the same hours.',
+        'Fake accounts and scams, emotional exploitation, and no way to verify a person’s real character.',
+        'The high cost of subscriptions, which makes dating sites unfair to Christians who have very little money.',
+        'The requirement to post photographs, which the Bible forbids because it encourages vanity.',
+        'The possibility of meeting someone from another country, which would require moving abroad.'
+      ],
+      answer: 1,
+      why: 'The July 2021 Questions From Readers warns that some have been taken advantage of emotionally by strangers met online and that dishonest people set up fake accounts to scam naive ones, at times claiming to be Witnesses. It adds that mathematical algorithms have no proven value and that meeting online makes it hard to know a person’s real character, so Proverbs 22:3 and 14:15 apply.',
+      scriptures: ['Proverbs 22:3']
+    },
+    {
+      id: 'living-matchmaking-better', topic: 'living', src: 'q-matchmaking',
+      stem: 'What better ways of becoming acquainted does the July 2021 Questions From Readers recommend to those who want to marry?',
+      options: [
+        'Attending public events where many unbelievers gather, since this widens the choice of partners.',
+        'Getting acquainted in person at meetings, assemblies, conventions and other gatherings of Witnesses.',
+        'Using private chat groups arranged by relatives, since family members can check a person’s past.',
+        'Corresponding by letter for a full year, since written words reveal more about a person than speech does.',
+        'Asking the elders to choose a mate, since they know the spiritual condition of everyone in the area.'
+      ],
+      answer: 1,
+      why: 'The July 2021 Questions From Readers recommends meeting potential mates in person while attending congregation meetings, assemblies, conventions and other gatherings, where a person’s participation and expressions of faith can be observed. When such gatherings are not possible, virtual meetings and social gatherings with groups of Witnesses can reveal a person’s true character (1 Peter 3:4), and Proverbs 18:22 promises that finding a good mate brings Jehovah’s favor.',
+      scriptures: ['1 Peter 3:4', 'Proverbs 18:22']
+    },
+    {
+      id: 'living-gambling-small', topic: 'living', src: 'q-gambling',
+      stem: 'Is it wrong for Christians to bet small amounts of money while playing a friendly game with relatives?',
+      options: [
+        'No, because the Bible discusses gambling only in connection with large sums of money and with professional players.',
+        'No, because a friendly game among relatives is entertainment, and the amount bet is irrelevant.',
+        'Yes, but only where the law of the land forbids betting, since Christians must obey the law.',
+        'Yes, but only for elders, who must avoid any appearance of greed because of their example.',
+        'Yes, because gambling feeds greed, rivalry and superstition, and small bets have led many to addiction.'
+      ],
+      answer: 4,
+      why: 'The November 1, 2002 Questions From Readers says all gambling is incompatible with Bible principles. It incites greed, and the Bible says that greedy persons will not inherit God’s Kingdom (1 Corinthians 6:9, 10; Colossians 3:5); it also stirs up egotism and competition (Galatians 5:26) and encourages superstitious reliance on luck, like those who set a table for the god of Good Luck (Isaiah 65:11). Many compulsive gamblers began with petty bets, as Luke 16:10 warns.',
+      scriptures: ['1 Corinthians 6:9, 10', 'Colossians 3:5', 'Galatians 5:26', 'Isaiah 65:11', 'Luke 16:10']
+    },
+    {
+      id: 'living-gambling-children', topic: 'living', src: 'q-gambling',
+      stem: 'Why is small-scale betting especially dangerous for children, according to the November 1, 2002 Questions From Readers?',
+      options: [
+        'Many gambling addicts started as children with small bets, then were tempted to risk larger sums.',
+        'Children cannot legally enter a contract, so any bet they make creates a debt their parents owe.',
+        'Children are more likely to win small bets, which gives them a false idea of their own ability.',
+        'Children imitate their schoolteachers, who often organize card games during the lunch break.',
+        'Children are naturally competitive, and a small bet teaches them to accept losing with good humor and grace.'
+      ],
+      answer: 0,
+      why: 'The November 1, 2002 Questions From Readers cites studies showing that many gambling addicts began at an early age by placing small bets on sports or card games with family and friends, and that 30 percent of children who gambled started before their eleventh birthday. It notes that the excitement of winning a small bet can tempt a child to go for larger sums (1 Timothy 6:10), which is why Christians avoid this snare (Proverbs 27:12).',
+      scriptures: ['1 Timothy 6:10', 'Proverbs 27:12']
+    },
+    {
+      id: 'org-service-year', topic: 'org', src: 'q-service-report',
+      stem: 'What period does the “service year” cover in the annual report, according to the August 15, 2011 Questions From Readers?',
+      options: [
+        'It runs from October to September, so that the report matches the start of the preaching campaign.',
+        'It runs from September 1 of one year through August 31 of the next, and the Yearbook reports it later.',
+        'It runs from January 1 through December 31, and the report appears in the Yearbook published at the end of that same year.',
+        'It runs from Passover to the Festival of Ingathering, following the calendar of ancient Israel.',
+        'It runs from the Memorial to the following Memorial, since that is the start of the Christian year.'
+      ],
+      answer: 1,
+      why: 'The August 15, 2011 Questions From Readers explains that the service year extends from September of one year through August of the next. The Yearbook contains the report for the preceding service year, so the 2011 Yearbook covers the 2010 service year, which ran from September 1, 2009, to August 31, 2010. After all, the report reflects the willing service of God’s people (Psalm 110:3).',
+      scriptures: ['Psalm 110:3']
+    },
+    {
+      id: 'org-service-peak', topic: 'org', src: 'q-service-report',
+      stem: 'What does “peak publishers” mean in the annual service report, and why might some publishers be counted twice?',
+      options: [
+        'It is the total number of publishers who reported every month of the service year without a break.',
+        'It is the number of publishers who reached the pioneer hour requirement during the service year.',
+        'It is the number of unbaptized publishers who later qualified for baptism during that year.',
+        'It is the number of publishers who reported at least one hour in the ministry every month during that service year.',
+        'It is the highest number reporting in any one month, and late reports may add some publishers twice.'
+      ],
+      answer: 4,
+      why: 'The August 15, 2011 Questions From Readers says that “publishers” includes baptized Witnesses as well as unbaptized ones who qualify to preach. “Peak publishers” is the highest number reporting in any one month and may include late reports not added to the previous month, so some may be counted twice. The peak does not include publishers who shared in the ministry but forgot to report, which is why prompt reporting matters. All of it is part of the work of preaching the good news (Matthew 24:14).',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'org-memorial-partakers', topic: 'org', src: 'q-service-report',
+      stem: 'Does the number of Memorial partakers in the annual report show exactly how many anointed Christians are on earth?',
+      options: [
+        'No, because the report counts only partakers in a few countries where the Memorial is observed.',
+        'No, because the figure counts only those who partook in the countries where the Memorial was reported.',
+        'No, some may mistakenly think they have the heavenly calling, and the Governing Body keeps no list.',
+        'Yes, since each partaker is interviewed by the elders and confirmed before the emblems are passed.',
+        'Yes, because the emblems are offered only to those whose anointing the Governing Body has already verified.'
+      ],
+      answer: 2,
+      why: 'The August 15, 2011 Questions From Readers says the total does not necessarily represent the number of anointed ones on earth. Past religious beliefs or even mental or emotional imbalance might cause some to assume mistakenly that they have the heavenly calling, so “we have no way of knowing the exact number of anointed ones on earth; nor do we need to know.” The Governing Body does not keep a list of partakers, but Revelation 7:1-3 assures us that some anointed ones will still be on earth when the great tribulation begins.',
+      scriptures: ['Revelation 7:1-3']
+    },
+    {
+      id: 'org-posting-material', topic: 'org', src: 'q-posting-publications',
+      stem: 'Why is it not permissible to post our publications on a personal website or on social media, according to the April 2018 Questions From Readers?',
+      options: [
+        'It makes the material available to people who have not yet been baptized as Jehovah’s Witnesses.',
+        'It is allowed only for elders, since they are the ones authorized to teach from the publications.',
+        'It is permitted only for elders, since they alone are authorized to teach from the publications.',
+        'It violates the Terms of Use and weakens the legal protection against opposers and commercial misuse.',
+        'It uses too much computer storage, which the organization has to pay for on behalf of every single user.'
+      ],
+      answer: 3,
+      why: 'The April 2018 Questions From Readers explains that all the material on our websites is copyrighted, and the Terms of Use forbid posting artwork, publications, trademarks, music, photos, videos or articles on any website or social network. Apostates and other opposers use our publications on their sites to sow doubts (Psalm 26:4; Proverbs 22:5), and if we knowingly allowed such posting, the courts might not support efforts to stop commercial misuse.',
+      scriptures: ['Psalm 26:4', 'Proverbs 22:5']
+    },
+    {
+      id: 'org-official-sources', topic: 'org', src: 'q-posting-publications',
+      stem: 'Why is it potentially dangerous to download our publications from anywhere other than jw.org, as the April 2018 Questions From Readers explains?',
+      options: [
+        'Because downloads from other sites are slower and often stop before the file is completely saved.',
+        'Because the organization cannot track how many people are reading the publications on those sites.',
+        'Because the organization cannot track how many people are reading the publications on those other sites.',
+        'Because the faithful slave publishes only through jw.org, wol.jw.org and the JW Library app, where food is unaltered.',
+        'Because other websites charge money for the publications that Jehovah’s Witnesses offer free of charge to the general public.'
+      ],
+      answer: 3,
+      why: 'The April 2018 Questions From Readers says that Jehovah has entrusted the providing of spiritual food to “the faithful and discreet slave” alone (Matthew 24:45), and that slave uses only its official websites—jw.org and wol.jw.org—along with one official app, JW Library. If spiritual food passes through other channels, there is no guarantee that it has not been altered or contaminated (Psalm 18:26; 19:8).',
+      scriptures: ['Matthew 24:45', 'Psalm 18:26']
+    },
+    {
+      id: 'bible-wilderness-food', topic: 'bible', src: 'q-wilderness-food',
+      stem: 'Besides manna and quail, what other food did the Israelites have during their 40 years in the wilderness, according to the October 2023 Questions From Readers?',
+      options: [
+        'Fish from the springs of Rephidim, which the Bible says the people caught in large numbers.',
+        'Barley bread baked by angels, which the Bible says was left for the people at the camp each week.',
+        'Dates from palm trees at oases such as Elim, dough brought from Egypt, and some milk and meat.',
+        'Wild honey and locusts, which the Israelites gathered daily in the desert along with the manna.',
+        'Grain that fell with the dew each morning, which they ground into flour and baked on stones.'
+      ],
+      answer: 2,
+      why: 'The October 2023 Questions From Readers says manna was the main food (Exodus 16:35), but Jehovah sometimes led his people to a resting-place that provided natural supplies. One was the oasis at Elim, “where there were 12 springs of water and 70 palm trees” (Exodus 15:27), no doubt date palms. The Israelites also brought along flour dough, kneading troughs and livestock (Exodus 12:34-39), which may have provided milk and occasionally meat.',
+      scriptures: ['Exodus 16:35', 'Exodus 15:27', 'Exodus 12:34-39']
+    },
+    {
+      id: 'bible-wilderness-manna', topic: 'bible', src: 'q-wilderness-food',
+      stem: 'For what purpose did Jehovah provide the manna, according to Moses’ words quoted in the October 2023 Questions From Readers?',
+      options: [
+        'To make the people strong enough to build a permanent camp at Kadesh before the conquest began.',
+        'To teach the people that man does not live by bread alone but by every expression from Jehovah’s mouth.',
+        'To test whether the people would obey the Sabbath law by not gathering any food at all on the seventh day.',
+        'To prove to the surrounding nations that Israel’s God was more powerful than the gods of Egypt.',
+        'To keep the people alive until they could plant crops in the land of Canaan after the conquest.'
+      ],
+      answer: 1,
+      why: 'The October 2023 Questions From Readers quotes Deuteronomy 8:3, where Moses told the Israelites that Jehovah had fed them with manna “in order to make [them] know that man does not live by bread alone but man lives by every expression from Jehovah’s mouth.” The manna continued until the people entered the Promised Land and ate the produce of the land (Joshua 5:10-12).',
+      scriptures: ['Deuteronomy 8:3', 'Joshua 5:10-12']
     }
   ];
 
