@@ -1428,6 +1428,31 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'November 15, 1989, p. 31', title: 'Why did the Law require a man who seduced an unengaged virgin to marry her?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1989850',
       summary: 'Explains the law at Exodus 22:16, 17 and Deuteronomy 22:28, 29 as a deterrent to premarital fornication that also protected the woman and limited illegitimacy.'
+    },
+    'lff-1': {
+      pub: 'lff', ref: 'Lesson 1', title: 'How Can the Bible Help You?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-01/',
+      summary: 'Introduces the course: the Bible answers life’s big questions, gives practical advice for daily living, acts as a light for decisions, and can be understood with help.'
+    },
+    'lff-2': {
+      pub: 'lff', ref: 'Lesson 2', title: 'The Bible Gives Hope',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-1/lesson-02/',
+      summary: 'Shows how the Bible’s promises give hope: a future without death, sickness, injustice and war, with resurrection and life forever in Paradise on earth.'
+    },
+    'lff-16': {
+      pub: 'lff', ref: 'Lesson 16', title: 'What Did Jesus Do While on Earth?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-16/',
+      summary: 'Describes Jesus’ main work of declaring the good news of the Kingdom, the purpose of his miracles, the model he left, and the four Gospels.'
+    },
+    'q-clean-beasts': {
+      pub: 'qfr', ref: 'March 15, 2007, p. 31', title: 'How many clean beasts did Noah take into the ark?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2007208',
+      summary: 'Explains that the Hebrew “seven seven” at Genesis 7:2 is distributive, so Noah took seven of each clean beast, not seven pairs, with the seventh used for sacrifice.'
+    },
+    'q-zipporah': {
+      pub: 'qfr', ref: 'March 15, 2004, p. 28', title: 'What happened at Exodus 4:24-26, and whose life was in danger?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2004207',
+      summary: 'Explains that the life in danger was that of Moses’ uncircumcised son, that Zipporah touched the angel’s feet with the foreskin, and that “bridegroom of blood” acknowledged the covenant.'
     }
   };
 
@@ -7497,6 +7522,244 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The November 15, 1989 Questions From Readers explains that the option of divorce disappeared after such premarital fornication, which might cause a man or a woman to resist temptation, since a man could not think, ‘She is pretty and exciting, so I’ll have a good time with her.’ The law also lessened illegitimacy, since God decreed that “no illegitimate son may come into the congregation of Jehovah” (Deuteronomy 23:2). Christians are not under the Mosaic Law, but premarital fornication is still a sin to be avoided (1 Thessalonians 4:3-6; Hebrews 13:4).',
       scriptures: ['Deuteronomy 23:2', '1 Thessalonians 4:3-6', 'Hebrews 13:4']
+    },
+    {
+      id: 'bible-lff1-questions', topic: 'bible', src: 'lff-1',
+      stem: 'Which questions does lesson 1 of Enjoy Life Forever! say the Bible answers?',
+      options: [
+        'Who wrote each of its books, when they were written, and who copied them.',
+        'How life began, why we are here, why innocent people suffer, what happens when a person dies, and what will happen to the earth.',
+        'How life began, why we are here, why the innocent suffer, and what happens at death.',
+        'Which nation will rule next, how to become rich, and how to defeat one’s enemies.',
+        'How to build a house, how to raise livestock, and how to travel safely by sea.'
+      ],
+      answer: 2,
+      why: 'Lesson 1 of Enjoy Life Forever! lists the important questions the Bible answers: How did life begin? Why are we here? Why do innocent people suffer? What happens when a person dies? If everyone wants peace, why is there so much war? What will happen to the earth in the future? The Bible encourages us to seek such answers (Matthew 7:7), and millions have found its answers very satisfying.',
+      scriptures: ['Matthew 7:7']
+    },
+    {
+      id: 'bible-lff1-daily', topic: 'bible', src: 'lff-1',
+      stem: 'How does the Bible help with daily life, according to lesson 1 of Enjoy Life Forever!?',
+      options: [
+        'It promises wealth and health to everyone who reads it every single day.',
+        'It explains the meaning of dreams, which is its main practical value today.',
+        'It teaches families how to be truly happy and offers advice on dealing with stress and on how to enjoy our work.',
+        'It teaches families how to be truly happy and gives advice on stress and on enjoying work.',
+        'It settles every legal dispute, since its laws apply to all governments today.'
+      ],
+      answer: 3,
+      why: 'Lesson 1 of Enjoy Life Forever! says the Bible gives us good advice: it teaches families how to be truly happy, and it offers advice on how to deal with stress and how to enjoy our work. One may come to agree that “all Scripture [everything in the Bible] is . . . beneficial” (2 Timothy 3:16).',
+      scriptures: ['2 Timothy 3:16']
+    },
+    {
+      id: 'bible-lff1-light', topic: 'bible', src: 'lff-1',
+      stem: 'To what does lesson 1 of Enjoy Life Forever! compare the Bible when describing its guidance?',
+      options: [
+        'A sword that cuts through the clever arguments of false teachers everywhere.',
+        'A powerful light that we can use to see how to make good decisions and to help us see what lies ahead.',
+        'A powerful light that shows us how to make good decisions and to see what lies ahead.',
+        'A map that marks every city, every road and every border of the ancient world.',
+        'A mirror that shows a person what he is really like deep inside himself.'
+      ],
+      answer: 2,
+      why: 'Lesson 1 of Enjoy Life Forever! says the Bible is like a powerful light. We can use it to show us how to make good decisions and to help us see what lies ahead, and it has the student read Psalm 119:105, where the psalmist calls God’s word a lamp to his foot and a light to his roadway.',
+      scriptures: ['Psalm 119:105']
+    },
+    {
+      id: 'bible-lff1-help-needed', topic: 'bible', src: 'lff-1',
+      stem: 'Which Bible account does lesson 1 of Enjoy Life Forever! use to show that others can help us understand the Bible?',
+      options: [
+        'Philip explaining the Scriptures to the Ethiopian man who was reading in his chariot.',
+        'Paul reasoning with the philosophers on the Areopagus in the city of Athens.',
+        'Ezra reading the Law to the assembled people from a wooden platform in the square.',
+        'Jesus reading from Isaiah in the synagogue at Nazareth on the Sabbath day.',
+        'Philip the evangelizer, who explained the Scriptures to the Ethiopian man when he asked how he could understand them.'
+      ],
+      answer: 0,
+      why: 'Lesson 1 of Enjoy Life Forever! has the student read Acts 8:26-31 and note verses 30 and 31, where Philip asks the Ethiopian whether he understands what he is reading and the man replies, “How could I ever do so, unless someone guided me?” Many have found, as he did, that discussing the Bible with others is helpful.',
+      scriptures: ['Acts 8:26-31']
+    },
+    {
+      id: 'bible-lff2-hope', topic: 'bible', src: 'lff-2',
+      stem: 'How does the Bible give hope, according to lesson 2 of Enjoy Life Forever!?',
+      options: [
+        'It teaches that suffering is caused by fate, which no one is able to change.',
+        'It explains why the world is full of problems and says that they are temporary and will soon be gone.',
+        'It explains why the world is full of problems and says they will soon be gone.',
+        'It shows that problems are permanent, so we should learn to accept them calmly.',
+        'It promises that believing people will escape every problem in this life immediately.'
+      ],
+      answer: 2,
+      why: 'Lesson 2 of Enjoy Life Forever! says the Bible not only explains why the world is filled with problems but also shares the good news that these problems are temporary and will soon be gone, so its promises can “give you a future and a hope” (Jeremiah 29:11, 12). Those promises help us to cope, to keep a positive attitude and to find lasting happiness.',
+      scriptures: ['Jeremiah 29:11, 12']
+    },
+    {
+      id: 'bible-lff2-future', topic: 'bible', src: 'lff-2',
+      stem: 'What kind of future does the Bible describe, according to lesson 2 of Enjoy Life Forever!?',
+      options: [
+        'A time when poverty will end but sickness and death will continue as before.',
+        'A time when all people will enjoy perfect health for a thousand years and then die.',
+        'A time when “death will be no more, neither will mourning nor outcry nor pain be anymore,” and life forever in Paradise.',
+        'A time when death will be no more and humans will live forever in Paradise on earth.',
+        'A time when the earth will be replaced and the faithful will live in heaven.'
+      ],
+      answer: 3,
+      why: 'Lesson 2 of Enjoy Life Forever! quotes Revelation 21:4, that “death will be no more, neither will mourning nor outcry nor pain be anymore.” The problems that make life seem hopeless today, such as poverty, injustice, sickness and death, will no longer exist, and the Bible promises that humans will enjoy life forever in Paradise on earth (Psalm 37:29).',
+      scriptures: ['Revelation 21:4', 'Psalm 37:29']
+    },
+    {
+      id: 'bible-lff2-examine', topic: 'bible', src: 'lff-2',
+      stem: 'How can a person build up trust in the hope the Bible gives, according to lesson 2 of Enjoy Life Forever!?',
+      options: [
+        'By waiting for a sign that confirms the promises in a personal and visible way.',
+        'By trusting the explanations of religious leaders rather than reading the Bible.',
+        'By “carefully examining the Scriptures,” as the Beroeans did, so that a person can decide for himself whether to believe them.',
+        'By carefully examining the Scriptures for himself, as the noble-minded Beroeans did.',
+        'By accepting the promises on faith alone, without asking any questions.'
+      ],
+      answer: 3,
+      why: 'Lesson 2 of Enjoy Life Forever! notes that many people hope for good things without being sure their hopes will be fulfilled, but what the Bible promises is different. We can build up our trust in what it says by “carefully examining the Scriptures” (Acts 17:11). As we study, we will be able to decide for ourselves whether to believe what it says about the future.',
+      scriptures: ['Acts 17:11']
+    },
+    {
+      id: 'life-lff2-resurrection', topic: 'life', src: 'lff-2',
+      stem: 'Which promise about the dead does lesson 2 of Enjoy Life Forever! list among the Bible’s hopes for the future?',
+      options: [
+        'The dead are conscious in another realm and can communicate with the living.',
+        'The dead will be remembered forever in the memory of God but never raised.',
+        'Only the faithful of old will be raised, and they will rule with Christ in heaven.',
+        'Dead loved ones will be resurrected and brought back to life on earth, as John 5:28, 29 promises.',
+        'Dead loved ones will be resurrected and brought back to life here on the earth.'
+      ],
+      answer: 4,
+      why: 'Lesson 2 of Enjoy Life Forever! lists Bible promises for the future, including that everyone will see dead loved ones resurrected and brought back to life on earth, with John 5:28, 29 cited. Other promises in the same list say that no one will feel pain, weaken with age or have to die (Isaiah 25:8) and that everyone will enjoy good health and youthful energy (Job 33:25).',
+      scriptures: ['John 5:28, 29', 'Isaiah 25:8', 'Job 33:25']
+    },
+    {
+      id: 'jesus-lff16-main-work', topic: 'jesus', src: 'lff-16',
+      stem: 'What was Jesus’ main work while on earth, according to lesson 16 of Enjoy Life Forever!?',
+      options: [
+        'To restore the kingdom of Israel and to free the Jews from Roman rule entirely.',
+        'To declare the good news of the Kingdom of God, which he shared tirelessly for three and a half years.',
+        'To declare the good news of the Kingdom of God, which he did for three and a half years.',
+        'To heal the sick, since his preaching was only a means to gather crowds.',
+        'To train twelve apostles who would later write the entire New Testament.'
+      ],
+      answer: 2,
+      why: 'Lesson 16 of Enjoy Life Forever! says Jesus’ main work was to “declare the good news of the Kingdom of God” (Luke 4:43). He preached that God would establish a kingdom, or government, that would solve all of humankind’s problems, and he tirelessly shared this positive message for three and a half years (Matthew 9:35).',
+      scriptures: ['Luke 4:43', 'Matthew 9:35']
+    },
+    {
+      id: 'jesus-lff16-miracles', topic: 'jesus', src: 'lff-16',
+      stem: 'What was the purpose of Jesus’ miracles, according to lesson 16 of Enjoy Life Forever!?',
+      options: [
+        'They made it clear that God had sent Jesus, and they showed that Jehovah has the power to solve all our problems.',
+        'They made it clear that God had sent him and that God can solve our problems.',
+        'They proved that Jesus was Almighty God, since only God can perform miracles.',
+        'They were meant to impress the religious leaders so that they would accept him.',
+        'They were given mainly to reward the faith of the people who followed him.'
+      ],
+      answer: 1,
+      why: 'Lesson 16 of Enjoy Life Forever! refers to the “powerful works and wonders and signs that God did through [Jesus]” (Acts 2:22). With God’s power Jesus controlled the weather, fed thousands, healed the sick and even raised the dead. His miracles made it clear that God had sent him, and they showed that Jehovah has the power to solve all our problems (John 5:36).',
+      scriptures: ['Acts 2:22', 'John 5:36']
+    },
+    {
+      id: 'jesus-lff16-model', topic: 'jesus', src: 'lff-16',
+      stem: 'What can we learn from the way Jesus lived, according to lesson 16 of Enjoy Life Forever!?',
+      options: [
+        'He avoided difficult situations, so that his life was free of opposition.',
+        'He kept his beliefs private, so that no one could accuse him of anything.',
+        'He relied on the religious leaders of his day to guide all his decisions.',
+        'He obeyed Jehovah in every situation, even under opposition, leaving “a model for [us] to follow his steps closely.”',
+        'He obeyed Jehovah in every situation, leaving a model for his followers to imitate.'
+      ],
+      answer: 4,
+      why: 'Lesson 16 of Enjoy Life Forever! says Jesus obeyed Jehovah in every situation (John 8:29). Despite opposition, he faithfully did what his Father asked right up until his death, proving that it is possible for humans to serve God even under difficult conditions, and so he left “a model for [us] to follow his steps closely” (1 Peter 2:21).',
+      scriptures: ['John 8:29', '1 Peter 2:21']
+    },
+    {
+      id: 'jesus-lff16-gospels', topic: 'jesus', src: 'lff-16',
+      stem: 'What does lesson 16 of Enjoy Life Forever! say about the four Gospels?',
+      options: [
+        'Each writer included different details, and together they give a full picture.',
+        'They were all written by the same man, who used four different names for himself.',
+        'They were written centuries later from memory and contain many errors.',
+        'They repeat one another almost word for word, with no unique details at all.',
+        'Each Gospel writer included different details, and those details all fit together to provide a fascinating picture of his life.'
+      ],
+      answer: 0,
+      why: 'In its “Did you know?” box, lesson 16 of Enjoy Life Forever! says most of what we know about Jesus comes from the four Gospels: Matthew, Mark, Luke and John. Each writer included different details, and these details all fit together to provide a fascinating picture of his life. Matthew emphasizes Jesus’ teaching about the Kingdom (Matthew 9:35), Mark is the shortest and fast-moving, Luke gives attention to prayer and to how Jesus treated women, and John relates many conversations.',
+      scriptures: ['Matthew 9:35']
+    },
+    {
+      id: 'bible-qfr-clean-beasts', topic: 'bible', src: 'q-clean-beasts',
+      stem: 'How many of the clean beasts did Noah take into the ark, according to the March 15, 2007 Questions From Readers?',
+      options: [
+        'Seven of each clean beast, since the Hebrew expression “seven seven” is distributive and does not mean seven pairs.',
+        'Seven of each clean beast, since the Hebrew text literally reads “seven seven.”',
+        'Seven pairs of each clean beast, that is, fourteen animals of each kind.',
+        'Two of each clean beast, just as with every unclean beast taken aboard.',
+        'Fourteen pairs of each clean beast, so that sacrifice would be possible.'
+      ],
+      answer: 1,
+      why: 'The March 15, 2007 Questions From Readers explains that Jehovah told Noah, “Of every clean beast you must take to yourself by sevens” (Genesis 7:1, 2). In the original language the expression “sevens” literally reads “seven seven,” and the repetition of a number in Hebrew expresses a distributive relation rather than addition, just as the repeated “six” at 2 Samuel 21:20 does not mean six pairs of fingers. So clean animals went in “by sevens,” while of the unclean ones “just two” were taken.',
+      scriptures: ['Genesis 7:1, 2', '2 Samuel 21:20']
+    },
+    {
+      id: 'bible-qfr-clean-beasts-sacrifice', topic: 'bible', src: 'q-clean-beasts',
+      stem: 'Why did Noah need a seventh animal of each clean kind, according to the March 15, 2007 Questions From Readers?',
+      options: [
+        'So that he could offer sacrifices to Jehovah after coming out of the ark.',
+        'So that the extra animal could be used to test whether the ark was safe.',
+        'So that the extra animal could be used to test whether the ark was safe and dry.',
+        'So that the seventh could replace any animal that died during the Flood.',
+        'So that he would have an animal for sacrifice after the Flood, leaving three mated pairs to multiply on the earth.'
+      ],
+      answer: 0,
+      why: 'The March 15, 2007 Questions From Readers explains that the clean beasts were preserved not strictly for procreation. Genesis 8:20 tells us that after coming out of the ark, “Noah began to build an altar to Jehovah and to take some of all the clean beasts and of all the clean flying creatures and to offer burnt offerings upon the altar.” Having the seventh animal from each clean kind gave Noah an animal for sacrifice, leaving three mated pairs to propagate their kind.',
+      scriptures: ['Genesis 8:20']
+    },
+    {
+      id: 'bible-qfr-zipporah-life', topic: 'bible', src: 'q-zipporah',
+      stem: 'Whose life was in danger at Exodus 4:24-26, according to the March 15, 2004 Questions From Readers?',
+      options: [
+        'The life of Zipporah, since she had objected to the act of circumcision.',
+        'The life of the angel, who was threatened by Zipporah and her flint knife.',
+        'The life of Moses’ uncircumcised son, since Moses had neglected to circumcise him as the covenant required.',
+        'The life of Moses’ uncircumcised son, not the life of Moses himself at all.',
+        'The life of Moses, since he had delayed in returning to the land of Egypt.'
+      ],
+      answer: 3,
+      why: 'The March 15, 2004 Questions From Readers says the account does not explicitly state whose life was in danger, but it was reasonably not Moses’ life, for he had just received a divine commission to lead Israel out of Egypt (Exodus 3:10). It therefore would be the life of one of his sons, for the law given to Abraham said that an uncircumcised male “must be cut off from his people” (Genesis 17:14). Moses had apparently neglected to circumcise his son, so the boy’s life was threatened by Jehovah’s angel.',
+      scriptures: ['Genesis 17:14', 'Exodus 3:10']
+    },
+    {
+      id: 'bible-qfr-zipporah-feet', topic: 'bible', src: 'q-zipporah',
+      stem: 'Whose feet were touched when Zipporah cut off her son’s foreskin, according to the March 15, 2004 Questions From Readers?',
+      options: [
+        'The feet of Moses, so that he would know what his wife had done for their son.',
+        'The feet of the boy, since the sign was for his own benefit and future.',
+        'The feet of Zipporah’s father, who had come out from Midian to meet the family.',
+        'The feet of Jehovah’s angel, who had the power to put the uncircumcised son to death, as evidence of compliance.',
+        'The feet of Jehovah’s angel, who had power to put the uncircumcised boy to death.'
+      ],
+      answer: 4,
+      why: 'The March 15, 2004 Questions From Readers reasons that it was the angel of Jehovah who had the power to put the uncircumcised son to death. Exodus 4:25, 26 records that Zipporah “caused it to touch his feet,” and logically she would have presented the foreskin to the angel as evidence that she had complied with the covenant.',
+      scriptures: ['Exodus 4:25, 26']
+    },
+    {
+      id: 'bible-qfr-zipporah-bridegroom', topic: 'bible', src: 'q-zipporah',
+      stem: 'What did Zipporah’s words “you are a bridegroom of blood to me” indicate, according to the March 15, 2004 Questions From Readers?',
+      options: [
+        'She acknowledged a covenant relationship with Jehovah and accepted a wifely position in it, with God as the husband.',
+        'She acknowledged a covenant relationship with Jehovah and her submission to it.',
+        'She was complaining that the circumcision had cost her husband too much blood.',
+        'She was giving her son a new name in memory of the event at the lodging place.',
+        'She was expressing anger at Moses for having brought them on such a journey.'
+      ],
+      answer: 1,
+      why: 'The March 15, 2004 Questions From Readers calls the expression unusual. By complying with the requirements of the circumcision covenant, Zipporah acknowledged a covenant relationship with Jehovah. The Law covenant later made with Israel showed that in such a relationship Jehovah can be thought of as a husband and the other party as a wife (Jeremiah 31:32), so in addressing Jehovah through his angel as “a bridegroom of blood,” she appears to have been acknowledging her own submission to the covenant’s terms.',
+      scriptures: ['Jeremiah 31:32']
     }
   ];
 
