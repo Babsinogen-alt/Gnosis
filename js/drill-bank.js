@@ -765,15 +765,110 @@ const DrillBank = (() => {
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1993368',
       summary: 'Explains that many who die before the great tribulation will evidently be resurrected, but that those whom God judges to be goats will not; we should not speculate about individuals.'
     },
-    'qfr-firstborn-line': {
-      pub: 'qfr', ref: 'December 2017, pp. 14-15', title: 'In ancient Israel, was the line leading to the Messiah tied to the right of the firstborn?',
-      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2018290',
-      summary: 'Explains that the Messianic line sometimes passed through the firstborn son but not always, as with David and Solomon; Hebrews 12:16 is not discussing the Messiah’s ancestry.'
-    },
     'qfr-mephibosheth': {
       pub: 'qfr', ref: 'March 2022, p. 13', title: 'Why does 2 Samuel 21:7-9 say that David showed compassion for Mephibosheth but then handed him over for execution?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2022328',
       summary: 'Explains that two different men were named Mephibosheth: Jonathan’s son, to whom David showed compassion, and Saul’s son, who was among those handed over to the Gibeonites.'
+    },
+    'qfr-mediator': {
+      pub: 'qfr', ref: 'August 15, 1989, pp. 30-31', title: 'Is Jesus the Mediator only for spirit-anointed Christians or for all mankind?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1989609',
+      summary: 'Explains that the Bible uses “mediator” in a legal sense: Jesus is the Mediator of the new covenant, which God made with anointed Christians, while others benefit from his ransom and approach Jehovah through him.'
+    },
+    'qfr-great-crowd-now': {
+      pub: 'qfr', ref: 'August 1, 1986, p. 31', title: 'Can a Christian who has earthly hopes be called part of the “great crowd” now?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1986569',
+      summary: 'Explains that it is appropriate to apply the term “great crowd” to loyal Christians with an earthly hope now, in view of their prospects, since they must be gathered before the great tribulation.'
+    },
+    'qfr-token-seal': {
+      pub: 'qfr', ref: 'April 2016, p. 32', title: 'What are the “token” and the “seal” that each anointed Christian receives from God?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2016289',
+      summary: 'Explains that the “token” is a first instalment or pledge of the heavenly reward, and that the “seal” is holy spirit marking the anointed as God’s possession.'
+    },
+    'qfr-high-priest': {
+      pub: 'qfr', ref: 'June 1, 1995, pp. 30-31', title: 'How do the benefits of Jesus’ high-priestly services apply to the “other sheep” now?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1995405',
+      summary: 'Explains that Christians with an earthly hope benefit now from Jesus’ service as High Priest, approaching God with freeness of speech and receiving mercy and help at the right time.'
+    },
+    'qfr-life-in-himself': {
+      pub: 'qfr', ref: 'September 15, 2003, pp. 30-31', title: 'What does having “life in himself” mean?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2003687',
+      summary: 'Explains that for Jesus, having “life in himself” means the power to give life and to resurrect, while for his followers having “life in yourselves” means entering into the fullness of life.'
+    },
+    'qfr-keep-silent': {
+      pub: 'qfr', ref: 'March 1, 2006, pp. 28-29', title: 'What did Paul mean when he said that women should “keep silent in the congregations”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2006167',
+      summary: 'Explains that Christian women “keep silent” by not trying to assume the role of a male and instruct the congregation, not by refraining from all speaking at meetings.'
+    },
+    'qfr-business': {
+      pub: 'qfr', ref: 'October 1, 1993, pp. 29-30', title: 'Would it be fitting for a Christian to go into business with an unbeliever?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1993727',
+      summary: 'Explains that Paul was not setting out a formal rule against going into business with an unbeliever, but that his counsel should not be ignored and can help Christians avoid problems and compromise.'
+    },
+    'qfr-unbelievers-term': {
+      pub: 'qfr', ref: 'July 1, 2004, pp. 30-31', title: 'At 2 Corinthians 6:14, to whom is Paul referring when he uses the term “unbelievers”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2004486',
+      summary: 'Explains that “unbelievers” are those who are clearly no part of the Christian congregation; Bible students and unbaptized publishers should not be called unbelievers, but marriage is to be “only in the Lord.”'
+    },
+    'qfr-pray-expelled': {
+      pub: 'qfr', ref: 'December 1, 2001, pp. 30-31', title: 'Does Jeremiah 7:16 mean that Christians would not pray about someone expelled from the congregation?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2001887',
+      summary: 'Explains that not all who are expelled have committed a sin that incurs death; one who feels moved to pray about such a person should do so only in private.'
+    },
+    'qfr-144000': {
+      pub: 'qfr', ref: 'September 1, 2004, pp. 30-31', title: 'Why do Jehovah’s Witnesses take the number 144,000 literally and not symbolically?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2004647',
+      summary: 'Explains that the context of Revelation 7:4 contrasts a definite number with the unnumbered great crowd, and that Revelation also contains literal numbers.'
+    },
+    'qfr-harmagedon': {
+      pub: 'qfr', ref: 'February 1, 2007, p. 31', title: 'What is “the war of God the Almighty” at Har–Magedon, and what will be the outcome?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2007087',
+      summary: 'Explains that Har–Magedon is the future earth-wide battle in which Jesus Christ destroys God’s enemies, that the place is not literal, and that the outcome will be a paradise earth.'
+    },
+    'qfr-sand-of-sea': {
+      pub: 'qfr', ref: 'December 1, 2002, p. 29', title: 'Does Revelation 20:8 imply that a vast number will be misled by Satan at the final test?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2002886',
+      summary: 'Explains that the expression “as the sand of the sea” often represents a number that is unknown but sizable, not necessarily immense or overwhelming.'
+    },
+    'qfr-kingdom-come': {
+      pub: 'qfr', ref: 'June 1, 1996, p. 31', title: 'Is it correct to speak of or pray for God’s Kingdom to come to the earth?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1996407',
+      summary: 'Explains that strictly speaking God’s Kingdom is heavenly and will never be transferred to the earth, but that praying in line with the words “Let your kingdom come” is still proper.'
+    },
+    'qfr-flesh-saved': {
+      pub: 'qfr', ref: 'February 15, 1997, p. 29', title: 'Does Matthew 24:22 mean that many new ones will come over to God’s side during the great tribulation?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1997128',
+      summary: 'Explains that Jesus’ words do not suggest that people will wake up and become disciples after the great tribulation begins; now is the time to preach and make disciples.'
+    },
+    'qfr-no-man-ascended': {
+      pub: 'qfr', ref: 'June 15, 2006, p. 30', title: 'What did Jesus mean when he said: “No man has ascended into heaven”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2006447',
+      summary: 'Explains that Jesus could teach Nicodemus about heavenly things because he had descended from heaven; no one else had been there to explain them.'
+    },
+    'qfr-never-die': {
+      pub: 'qfr', ref: 'January 15, 1989, p. 31', title: 'Why did Jesus promise that those putting faith in him “would never die at all”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1989049',
+      summary: 'Explains that Jesus meant that faith in him leads to everlasting life; faithful ones who die will be resurrected, and those who survive the great tribulation will not have to die at all.'
+    },
+    'qfr-peters-angel': {
+      pub: 'qfr', ref: 'June 1, 2005, p. 31', title: 'Why did the disciples say, “It is his angel,” when Peter was at the door?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2005407',
+      summary: 'Explains that the disciples may have assumed that an angelic messenger representing Peter stood at the gate; the idea that each servant of God has his own angel is not taught in the Bible.'
+    },
+    'qfr-new-heavens': {
+      pub: 'qfr', ref: 'June 15, 2001, p. 31', title: 'Why does 2 Peter 3:13 speak of “new heavens” whereas Revelation 21:1 says “a new heaven”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2001447',
+      summary: 'Explains that the difference is a grammatical detail of the original languages: Peter used the Greek plural, while John drew on the Septuagint rendering of Isaiah 65:17, which has the singular.'
+    },
+    'qfr-proverbs8': {
+      pub: 'qfr', ref: 'August 1, 2006, p. 31', title: 'How do we know that Proverbs 8:22-31 applies to Jesus in his prehuman existence?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2006567',
+      summary: 'Explains that the wisdom described in Proverbs 8 was produced, brought forth, speaks and acts as a person, and was beside Jehovah as a master worker, so it cannot be merely divine wisdom in the abstract.'
+    },
+    'qfr-wolf-lamb': {
+      pub: 'qfr', ref: 'September 15, 1991, p. 31', title: 'Why does Isaiah 11:6 say that the wolf will reside “for a while” with the male lamb?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1991688',
+      summary: 'Explains that the peace among animals will be permanent, but that the Hebrew word means to reside for a time, so the animals will not be together constantly.'
     }
   };
 
@@ -1689,8 +1784,8 @@ const DrillBank = (() => {
         'Yes — every name in the genealogy of Jesus was a firstborn son, from Abraham down to Joseph.'
       ],
       answer: 2,
-      why: 'The article says that this had at times been stated, based on Hebrews 12:16, but a review of the Bible accounts shows otherwise. The Messianic line came through Judah, Jacob’s fourth son, not through Reuben the firstborn or Joseph, who received the firstborn’s right (Genesis 49:10; 1 Chronicles 5:1, 2). David was the last of Jesse’s eight sons, and Solomon was not David’s firstborn, yet the line passed through them (1 Samuel 16:10, 11; 2 Samuel 3:2-5). The right of the firstborn was an honored position and could be transferred, but the line leading to the Messiah sometimes passed to and through the firstborn and sometimes did not. At Hebrews 12:16 Paul was warning against sexual immorality and not appreciating sacred things, not discussing the Messiah’s ancestry.',
-      scriptures: ['Hebrews 12:16', 'Genesis 49:10', '1 Chronicles 5:1, 2', '1 Samuel 16:10, 11', '2 Samuel 3:2-5']
+      why: 'The article says: We have at times made comments to that effect. That seemed to agree with Hebrews 12:16, which says that Esau “gave up [to Jacob the] rights as firstborn” in exchange for one meal; this appeared to suggest that when Jacob gained the rights as firstborn, he also came in line to be an ancestor of the Messiah (Matthew 1:2, 16; Luke 3:23, 34). However, a review of Bible accounts shows that a man did not need to be a firstborn son to be an ancestor of the Messiah. Of the sons of Jacob, his firstborn by Leah was Reuben, and the right of firstborn passed to Joseph after Reuben became guilty of misconduct (Genesis 29:31-35; 30:22-25; 35:22-26; 49:22-26; 1 Chronicles 5:1, 2); still, the Messianic line came down through neither Reuben nor Joseph but through Judah, Jacob’s fourth son by Leah (Genesis 49:10). Luke 3:32 lists five later links in the line leading to the Messiah, and each man seems to have been a firstborn. However, Jesse’s son David was not a firstborn; he was the last of eight sons, yet the line of the Messiah was through David (1 Samuel 16:10, 11; 17:12; Matthew 1:5, 6). Similarly, the next link was Solomon, though he was not David’s firstborn (2 Samuel 3:2-5). This is not to say that being firstborn was of no importance: the firstborn son held an honored position, often became the next head of the household, and inherited a double portion of property (Genesis 43:33; Deuteronomy 21:17; Joshua 17:1). But the right of firstborn could be transferred, as from Ishmael to Isaac and from Reuben to Joseph. As for Hebrews 12:16, Paul was not discussing the ancestry of the Messiah; he had just urged Christians to “make straight paths for their feet” (Hebrews 12:12-16). If they engaged in sexual immorality, they would be like Esau, who failed to “appreciate sacred things” and gave in to what was profane; he gave away all such privileges for a bowl of stew and showed himself inclined toward the profane by marrying two pagan women (Genesis 26:34, 35). Consequently, the line of descent leading to Jesus sometimes passed to and through the firstborn son — but not always. The Jews recognized this, as when they admitted that the Christ was to descend through David, Jesse’s last son (Matthew 22:42).',
+      scriptures: ['Hebrews 12:16', 'Genesis 49:10', '1 Chronicles 5:1, 2', '1 Samuel 16:10, 11', '2 Samuel 3:2-5', 'Matthew 22:42']
     },
     {
       id: 'jesus-third-heaven', topic: 'jesus', src: 'qfr-third-heaven',
@@ -2757,20 +2852,6 @@ const DrillBank = (() => {
       scriptures: ['John 5:22', 'Matthew 25:31-46', '2 Thessalonians 1:9', 'Revelation 6:7, 8', 'Revelation 20:13']
     },
     {
-      id: 'jesus-firstborn-line', topic: 'jesus', src: 'qfr-firstborn-line',
-      stem: 'In ancient Israel, was the line leading to the Messiah tied to the right of the firstborn?',
-      options: [
-        'No — the line sometimes passed through the firstborn, but not always, as with David.',
-        'Yes — Jacob became an ancestor of the Messiah because he bought Esau’s rights as the firstborn.',
-        'Yes — the Messianic line always went through the firstborn son of each ancestor of Jesus Christ.',
-        'No — the line never passed through a firstborn son at any point in history.',
-        'Yes — the right of the firstborn was the only way that a man could be in the Messianic line.'
-      ],
-      answer: 0,
-      why: 'The article says: We have at times made comments to that effect. That seemed to agree with Hebrews 12:16, which says that Esau “gave up [to Jacob the] rights as firstborn” in exchange for one meal; this appeared to suggest that when Jacob gained the rights as firstborn, he also came in line to be an ancestor of the Messiah (Matthew 1:2, 16; Luke 3:23, 34). However, a review of Bible accounts shows that a man did not need to be a firstborn son to be an ancestor of the Messiah. Of the sons of Jacob, his firstborn by Leah was Reuben, and the right of firstborn passed to Joseph after Reuben became guilty of misconduct (Genesis 29:31-35; 30:22-25; 35:22-26; 49:22-26; 1 Chronicles 5:1, 2); still, the Messianic line came down through neither Reuben nor Joseph but through Judah, Jacob’s fourth son by Leah (Genesis 49:10). Luke 3:32 lists five later links in the line leading to the Messiah, and each man seems to have been a firstborn. However, Jesse’s son David was not a firstborn; he was the last of eight sons, yet the line of the Messiah was through David (1 Samuel 16:10, 11; 17:12; Matthew 1:5, 6). Similarly, the next link was Solomon, though he was not David’s firstborn (2 Samuel 3:2-5). This is not to say that being firstborn was of no importance: the firstborn son held an honored position, often became the next head of the household, and inherited a double portion of property (Genesis 43:33; Deuteronomy 21:17; Joshua 17:1). But the right of firstborn could be transferred, as from Ishmael to Isaac and from Reuben to Joseph. As for Hebrews 12:16, Paul was not discussing the ancestry of the Messiah; he had just urged Christians to “make straight paths for their feet” (Hebrews 12:12-16). If they engaged in sexual immorality, they would be like Esau, who failed to “appreciate sacred things” and gave in to what was profane; he gave away all such privileges for a bowl of stew and showed himself inclined toward the profane by marrying two pagan women (Genesis 26:34, 35). Consequently, the line of descent leading to Jesus sometimes passed to and through the firstborn son — but not always. The Jews recognized this, as when they admitted that the Christ was to descend through David, Jesse’s last son (Matthew 22:42).',
-      scriptures: ['Hebrews 12:16', 'Genesis 49:10', '1 Chronicles 5:1, 2', '1 Samuel 16:10, 11', '2 Samuel 3:2-5', 'Matthew 22:42']
-    },
-    {
       id: 'bible-mephibosheth', topic: 'bible', src: 'qfr-mephibosheth',
       stem: 'Why does 2 Samuel 21:7-9 say that David “showed compassion for Mephibosheth” but then handed Mephibosheth over for execution?',
       options: [
@@ -2783,6 +2864,286 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The article says that two different men named Mephibosheth were involved. King Saul had a son named Mephibosheth, born to his concubine Rizpah, and Jonathan also had a son named Mephibosheth. At some point, Saul turned against the Gibeonites living among the Israelites and attempted to wipe them out, contrary to the covenant of peace that the Israelite chieftains had made with them in Joshua’s day (Joshua 9:3-27); this resulted in “bloodguilt on Saul and on his house” (2 Samuel 21:1). After David became king, the surviving Gibeonites asked that seven sons of the man who “schemed to annihilate” them be handed over and put to death (Numbers 35:30, 31), and David granted their request (2 Samuel 21:2-6). By then Saul and Jonathan had died in battle, but Jonathan’s son Mephibosheth was alive; he was crippled as a child and was not party to his grandfather’s attack. David had made a covenant of friendship with Jonathan, which would benefit his offspring (1 Samuel 18:1; 1 Samuel 20:42), and “the king showed compassion for Mephibosheth, the son of Jonathan the son of Saul, because of the oath made before Jehovah” (2 Samuel 21:7). Still, David honored the Gibeonites’ request: he handed over two of Saul’s sons, one of whom was named Mephibosheth, and five of Saul’s grandsons (2 Samuel 21:8, 9). God’s Law stated: “Children should not be put to death for what their fathers do,” and “A person should be put to death only for his own sin” (Deuteronomy 24:16). Jehovah would not have approved of what was done to Saul’s two sons and five grandsons if they had been innocent; it seems that they had some share in Saul’s attempted genocide, and as a result the seven paid for their wrongdoing. This account illustrates that a person cannot excuse himself for doing wrong by thinking or saying that he was merely following directions (Proverbs 4:24-27; Ephesians 5:15).',
       scriptures: ['2 Samuel 21:1-9', 'Joshua 9:3-27', '1 Samuel 18:1', '1 Samuel 20:42', 'Deuteronomy 24:16']
+    },
+    {
+      id: 'jesus-mediator', topic: 'jesus', src: 'qfr-mediator',
+      stem: 'Since 1 Timothy 2:5, 6 speaks of Jesus as the “mediator” who “gave himself a corresponding ransom for all,” is Jesus the Mediator for all mankind or only for spirit-anointed Christians?',
+      options: [
+        'He is the Mediator for everyone who has ever lived, including those who died before he came to earth.',
+        'He is the legal Mediator of the new covenant, which God made with the anointed; others benefit too.',
+        'He is the Mediator for the Jews only, as Moses was the mediator of the Law covenant.',
+        'He is the Mediator between God and all mankind, in the broad sense in which many languages use the word.',
+        'He is the Mediator only for the 144,000, and those with an earthly hope have no part in his ransom.'
+      ],
+      answer: 1,
+      why: 'The article says that the Bible sets out two destinies for faithful humans: perfect life on a restored earthly paradise and life in heaven for Christ’s “little flock” (Luke 12:32; Revelation 5:10; 14:1-3). Christendom teaches that all good people go to heaven, and that unscriptural position has colored the general view, so that Jesus is considered a go-between for all such people. The Greek word for “mediator” means ‘one who finds himself between two bodies or parties’ and was a technical term of legal language. Paul wrote that the Law was “transmitted through angels by the hand of a mediator” (Galatians 3:19, 20); that mediator was Moses, the intermediary agent between Jehovah and the fleshly nation of Israel for establishing a covenant. Jesus “is also the mediator of a correspondingly better covenant, which has been legally established upon better promises” (Hebrews 8:6); the new covenant replaced the covenant mediated by Moses and laid the basis for some of Christ’s followers, beginning with the apostles, to gain entry into heaven itself (Hebrews 9:24; 10:16-19). Jesus has also become “the one given in pledge” of a better covenant (Hebrews 7:22), a legal guarantee. Clearly, the new covenant is not a loose arrangement open to all mankind; it is a carefully arranged legal provision involving God and anointed Christians. So 1 Timothy 2:5, 6 is not using “mediator” in the broad sense common in many languages. It refers to Christ as legal Mediator of the new covenant. Jesus is also a corresponding ransom for all in that covenant, both Jews and Gentiles, who will receive immortal life in heaven (1 John 2:2). But John also indicated that others receive the benefit of Christ’s sacrifice: “He is a propitiatory sacrifice for our sins, yet not for ours only but also for the whole world’s.” Those of the whole world are all who will gain eternal life in a restored earthly paradise. Though Jesus is not their legal Mediator, for they are not in the new covenant, he is their means of approaching Jehovah: “No one comes to the Father except through me” (John 14:6). All who will gain life on earth must direct their prayers to Jehovah through Jesus (John 14:13, 23, 24). He also serves as a compassionate High Priest who is able to apply in their behalf the benefits of his sacrifice (Acts 4:12; Hebrews 4:15). They rely on Jesus’ ransom, which is available to them, just as it will be to men such as Abraham, David, and John the Baptizer when these are resurrected (Matthew 20:28).',
+      scriptures: ['1 Timothy 2:5, 6', 'Galatians 3:19, 20', 'Hebrews 8:6', 'John 14:6', '1 John 2:2', 'Matthew 20:28']
+    },
+    {
+      id: 'kingdom-great-crowd-now', topic: 'kingdom', src: 'qfr-great-crowd-now',
+      stem: 'Can a Christian who has earthly hopes be spoken of as part of the “great crowd” now, before he has survived the great tribulation?',
+      options: [
+        'No — the term can be used only of people who have already survived the great tribulation.',
+        'Yes — in view of his prospects; those who survive must be gathered before that tribulation.',
+        'No — the great crowd is the 144,000 who are sealed out of every tribe of the sons of Israel.',
+        'Yes — but only those who were baptized before the year 1914 can be called the great crowd.',
+        'Yes — the term includes all who have ever served God, including those who died before Christ.'
+      ],
+      answer: 1,
+      why: 'The article says yes, that is appropriate in view of his or her prospects. Revelation chapter 7 mentions two groups: first the 144,000 “sealed out of every tribe of the sons of Israel” (Revelation 7:4), who are “bought from the earth” to become “firstfruits to God” and will reign in heaven with Christ (Revelation 14:1-5; Galatians 6:16; 2 Timothy 4:18); and second, “a great crowd, which no man was able to number,” who “come out of the great tribulation.” In its setting, Revelation 7:9-17 depicts the earthly survivors of the coming tribulation. So someone who wanted to be extremely exacting might restrict the term “great crowd” to persons who have survived that tribulation. But is it necessary to be that restrictive? The article says no. Obviously, those who will survive had to have been gathered before the great tribulation so that they could qualify for survival. Thus the term “great crowd” is applied to loyal Christians who at this time serve Jehovah God with the prospect of survival and of being ‘guided to fountains of waters of life’ on earth (Revelation 7:17). If one of the “great crowd” should die now, just before the great tribulation, there is every reason to look forward to his or her resurrection to life on earth. Similar points can be made concerning the term “other sheep.” In John 10:7-16, Jesus first spoke of his “sheep,” the “little flock” destined for heavenly life (Luke 12:32), and then of “other sheep, which are not of this fold.” Someone might reason that Jesus was pointing to a future gathering, so the term applies only to those who after Jesus spoke would accept the Biblical hope of everlasting life on earth. But it seems unnecessary to confine the term thusly, as if Jesus were defining matters chronologically. He was stressing that he was the shepherd of the unified sheep. Having this view, the term “other sheep” includes men of faith who died before Jesus inaugurated the way to heaven, such as Noah, Abraham, Job, David, and John the Baptizer (Matthew 11:11; Acts 2:29; Hebrews 10:19, 20). When these are resurrected, they can accept the Fine Shepherd and have the prospect of endless earthly life with the rest of Jesus’ “other sheep.”',
+      scriptures: ['Revelation 7:4', 'Revelation 7:9-17', 'Revelation 14:1-5', 'John 10:7-16', 'Luke 12:32', 'Matthew 11:11']
+    },
+    {
+      id: 'spirit-token-seal', topic: 'spirit', src: 'qfr-token-seal',
+      stem: 'What are the “token” and the “seal” that each anointed Christian receives from God? (2 Corinthians 1:21, 22)',
+      options: [
+        'The token is a first instalment or pledge of the reward; the seal is spirit marking them as God’s own.',
+        'The token is a literal mark on the forehead, and the seal is a visible sign of the new covenant.',
+        'The token is the anointing itself, and the seal is the water baptism that follows the anointing.',
+        'The token is the gift of tongues, and the seal is the laying on of hands by the apostles.',
+        'The token is a written certificate of adoption, and the seal is the crown of life that is given in heaven.'
+      ],
+      answer: 0,
+      why: 'The article says that the Greek term translated “token” at 2 Corinthians 1:21, 22 was “a legal and commercial technical term” meaning “first instalment, deposit, down payment, pledge,” that pays a part of the purchase price in advance, and so secures a legal claim to the article in question, or makes a contract valid. In the case of anointed ones, the full payment, or reward, is described at 2 Corinthians 5:1-5 as involving the putting on of an incorruptible heavenly body; the reward also includes receiving the gift of immortality (1 Corinthians 15:48-54). In modern Greek, a related expression is used for an engagement ring, which is a fitting illustration for those who will become part of Christ’s figurative wife (2 Corinthians 11:2; Revelation 21:2, 9). As for the “seal,” in the past a seal was used as a signature to prove ownership, authenticity, or agreement. In the case of the anointed, they are “sealed,” or branded, figuratively by holy spirit as God’s possession (Ephesians 1:13, 14). This seal is not made permanent, though, until either sometime before the person dies faithful or sometime before the outbreak of the great tribulation (Ephesians 4:30; Revelation 7:2-4).',
+      scriptures: ['2 Corinthians 1:21, 22', '2 Corinthians 5:1-5', '1 Corinthians 15:48-54', 'Ephesians 1:13, 14', 'Revelation 7:2-4']
+    },
+    {
+      id: 'jesus-high-priest-other-sheep', topic: 'jesus', src: 'qfr-high-priest',
+      stem: 'How do the benefits of Christ Jesus’ high-priestly services, mentioned at Hebrews 4:15, 16, apply to the “other sheep” now?',
+      options: [
+        'They will benefit only in the new world, when Jesus applies the merit of his sacrifice to them.',
+        'They benefit now only by offering sacrifices through the elders of the Christian congregation.',
+        'They can now approach God with freeness of speech and obtain mercy and help at the right time.',
+        'They do not benefit at all, since Jesus serves as High Priest only for the anointed Christians.',
+        'They benefit now by being made perfect in mind and body, as Jesus was when he was on earth.'
+      ],
+      answer: 2,
+      why: 'The article says that though Jesus’ role as High Priest has primary significance for those who will be with him in heaven, Christians with earthly hopes benefit even now from Jesus’ priestly services. Since Adam, humans have been burdened with sin; the Israelites turned to a long line of high priests who offered sacrifices for their own sins and for those of the people. Jesus was anointed as a priest “according to the manner of Melchizedek,” and after being resurrected he appeared before Jehovah to present the value of his perfect human sacrifice (Psalm 110:1, 4). Paul wrote that Jesus “learned obedience from the things he suffered; and after he had been made perfect he became responsible for everlasting salvation to all those obeying him” (Hebrews 5:8, 9). That might make us think of the new world, when the sinful state of the loyal will be removed; but we may benefit right now. Hebrews 4:15, 16 says: “We have as high priest, not one who cannot sympathize with our weaknesses, but one who has been tested in all respects like ourselves, but without sin. Let us, therefore, approach with freeness of speech to the throne of undeserved kindness, that we may obtain mercy and find undeserved kindness for help at the right time.” Jesus, now a priest in heaven, has also been a human, so he can be empathetic. When he was a human, he experienced stresses and pressures common to humans; on occasion he was hungry and thirsty, and despite being perfect he got tired. He had to contend with jealous bickering among his apostles (Mark 9:33-37; Luke 22:24) and had disappointments. So he understands when we get disappointed or discouraged. Paul did not say that we just have to wait until the new world; “the right time” includes the present. We — both the anointed and those of the other sheep — can approach God with freeness of speech (John 10:16). This does not mean that in prayer we can say just anything we want, even angry, irreverent things; rather, on the basis of Jesus’ sacrifice and his role as High Priest, we can approach God despite our being sinners. Another way we benefit involves our sins. We do not expect that in the present system Jesus would apply to us the full merit of his sacrifice; even if he did, we would still not have everlasting life. When Jesus told the paralyzed man, “Man, your sins are forgiven you” (Luke 5:18-26), the man was blessed with a degree of forgiveness at that time, but he would sin again and in time he died (Romans 5:12; 6:23). Being imperfect, we err daily (James 3:2); in heaven we have a merciful High Priest through whom we can approach Jehovah in prayer. All today who are of the other sheep are gaining wonderful benefits, including a clear conscience, from Christ’s high-priestly services. In the new world, our heavenly High Priest will fully apply the merit of his sacrifice, leading to complete forgiveness of sin.',
+      scriptures: ['Hebrews 4:15, 16', 'Psalm 110:1, 4', 'Hebrews 5:8, 9', 'John 10:16', 'Luke 5:18-26', 'James 3:2']
+    },
+    {
+      id: 'life-in-himself', topic: 'life', src: 'qfr-life-in-himself',
+      stem: 'The Bible speaks of Jesus as having “life in himself” (John 5:26) and of his followers as having “life in yourselves” (John 6:53). Do these expressions mean the same thing?',
+      options: [
+        'Yes — both mean that they have the power to resurrect others and to give life to them.',
+        'No — for Jesus it means power to give life and resurrect; for his followers, fullness of life.',
+        'No — for Jesus it means that he has eternal life; for his followers it means immortality.',
+        'Yes — both mean that they are sinless and that they cannot die at all.',
+        'No — for Jesus it means that he is God himself; for his followers it means that they are divine too.'
+      ],
+      answer: 1,
+      why: 'The article says that these two scriptures do not have the same meaning. Jesus stated: “Just as the Father has life in himself, so he has granted also to the Son to have life in himself” (John 5:26). Prior to that, he said that the dead would hear the voice of the Son of God and that those who have given heed will live (John 5:24-26). Jesus was referring to an extraordinary power bestowed upon him by the Father — the ability to give humans a fine standing before God. Moreover, Jesus is able to resurrect those sleeping in death and to impart life to them. For Jesus, having “life in himself” means that he is granted these powers. About a year later, Jesus said: “Unless you eat the flesh of the Son of man and drink his blood, you have no life in yourselves. He that feeds on my flesh and drinks my blood has everlasting life, and I shall resurrect him at the last day” (John 6:53, 54). Here Jesus equates having “life in yourselves” with gaining “everlasting life.” Expressions with the same grammatical construction are found elsewhere, such as “Have salt in yourselves” and “receiving in themselves the full recompense” (Mark 9:50; Romans 1:27); these do not signify power to bestow salt on others or to mete out recompense, but internal completeness, or fullness. Thus “life in yourselves” at John 6:53 simply means entering into the very fullness of life. Does this apply only to anointed Christians? No. The two occasions were a year apart, and those who heard Jesus’ words at John 6:53, 54 had no knowledge of an annual observance with emblems representing Christ’s flesh and blood. Jesus compared his flesh to manna; his flesh, along with his blood, was greater than literal manna in that it was given for “the life of the world,” making everlasting life possible. So the statement applies to all those receiving everlasting life — in heaven or on earth (John 6:48-51). When do Christ’s followers receive life in themselves? For the anointed Kingdom heirs, at their resurrection to heavenly life as immortal spirit creatures (1 Corinthians 15:52, 53; 1 John 3:2). Jesus’ “other sheep” experience entry into the fullness of life after the end of his Thousand Year Reign; by then they will have been tested, found faithful, and declared righteous for everlasting life in the Paradise earth (John 10:16; Revelation 20:5, 7-10).',
+      scriptures: ['John 5:24-26', 'John 6:53, 54', 'Mark 9:50', 'Romans 1:27', 'John 6:48-51', 'Revelation 20:5, 7-10']
+    },
+    {
+      id: 'org-keep-silent', topic: 'org', src: 'qfr-keep-silent',
+      stem: 'What did the apostle Paul mean when he stated that women should “keep silent in the congregations”? (1 Corinthians 14:33, 34)',
+      options: [
+        'They must never speak during a congregation meeting, under any circumstances at all.',
+        'They may not give comments or student talks, but they may sing and pray at the meetings.',
+        'They must not speak to any man in the congregation, but they may speak to the women.',
+        'They should not try to assume the role of a male and instruct the congregation, or raise arguments.',
+        'They may teach the congregation only when they wear a head covering, as the Mosaic Law required of women.'
+      ],
+      answer: 3,
+      why: 'The article says that Paul wrote to the congregation in Corinth: “As in all the congregations of the holy ones, let the women keep silent in the congregations, for it is not permitted for them to speak” (1 Corinthians 14:33, 34). In 1 Corinthians chapter 14 he discussed matters relating to meetings of the congregation and stressed their objective, “that the congregation may receive upbuilding” (1 Corinthians 14:4, 5, 12, 26). His instruction to “keep silent” appears three times, each time addressed to a different group but always for the same reason — that “all things take place decently and by arrangement” (1 Corinthians 14:40). First, one speaking in a tongue should keep silent if there is no translator (1 Corinthians 14:27, 28); that did not mean he was never to speak at meetings. Second, a prophet should keep silent when another receives a revelation (1 Corinthians 14:26-31). Third, Paul addressed Christian women: “Let the women keep silent in the congregations, for it is not permitted for them to speak, but let them be in subjection” (1 Corinthians 14:34). Why? To preserve order. He says: “If, then, they want to learn something, let them question their own husbands at home, for it is disgraceful for a woman to speak in a congregation” (1 Corinthians 14:35). Perhaps some sisters were challenging what was said in the congregation; the counsel helped them to shun such a disorderly spirit and humbly accept their position within Jehovah’s headship arrangement, particularly with regard to their husbands (1 Corinthians 11:3). In addition, by keeping silent, sisters would show that they did not aspire to be teachers in the congregation; Paul wrote that he did not permit a woman to teach or to exercise authority over a man (1 Timothy 2:12). Does that mean that a Christian woman must never speak during a congregation meeting? No. In Paul’s day, there were occasions when Christian women, perhaps impelled by holy spirit, prayed or prophesied in the congregation; on such occasions they acknowledged their position by wearing a head covering (1 Corinthians 11:5). Further, sisters along with brothers are urged to make a public declaration of their hope (Hebrews 10:23-25); besides doing this in the field ministry, sisters declare their hope and encourage others during congregation meetings by giving well-thought-out comments when invited to do so and by accepting assignments to share in demonstrations or student talks. Hence, Christian women “keep silent” by refraining from trying to assume the role of a male and instruct the congregation; they do not raise argumentative questions that could challenge the authority of those who teach.',
+      scriptures: ['1 Corinthians 14:33, 34', '1 Corinthians 14:26-31', '1 Corinthians 14:35', '1 Corinthians 11:3', '1 Timothy 2:12', '1 Corinthians 11:5']
+    },
+    {
+      id: 'living-business-unbeliever', topic: 'living', src: 'qfr-business',
+      stem: 'Would it be fitting for a Christian to go into business with an unbeliever, since the Bible tells us: “Do not become unevenly yoked with unbelievers”?',
+      options: [
+        'Paul was not making a formal rule, but the counsel should not be ignored; the risks are real.',
+        'No — a Christian must not have any business dealings of any kind with people who are not Christians.',
+        'Yes — a Christian may enter any business partnership, since Paul was not making a rule.',
+        'No — entering a business partnership with an unbeliever is a disfellowshipping offense.',
+        'Yes — the counsel has no bearing on business at all; it applies only to marriage.'
+      ],
+      answer: 0,
+      why: 'The article says there is no reason to believe that Paul offered this counsel at 2 Corinthians 6:14-16 with the intent of establishing specific prohibitions, such as against a Christian’s being in business with an unbeliever; yet his counsel certainly bears on that, as well as on other avenues of life. Paul wrote to Christians in ancient Corinth, a city that was particularly corrupt; they had allowed a case of gross immorality to exist in their midst, so Paul directed them to expel the unrepentant sinner (1 Corinthians 5:1). That did not mean that they needed to separate themselves entirely from unbelievers: “In my letter I wrote you to quit mixing in company with fornicators, not meaning entirely with the fornicators of this world . . . Otherwise, you would actually have to get out of the world” (1 Corinthians 5:9, 10). The context shows that Paul was not focusing on some specific area of life, such as business or employment, and setting out a formal rule to be enforced. The counsel certainly applies in the case of a Christian who is interested in marriage; Paul counseled Christians to marry “only in the Lord” (1 Corinthians 7:39), and the fundamental incompatibility with an unbeliever would invite problems, including spiritual ones. What about going into business with an unbeliever? In some cases a Christian might feel that earning a living and caring for his family requires it (1 Timothy 5:8). A Christian who did so might well encounter unexpected problems and temptations: perhaps the partner concludes that the way to make a reasonable profit is to underreport earnings or employ workers off the books; or the unbelieving associate might want to stock items related to pagan holidays, send holiday cards in the company’s name, and decorate the business for religious holidays. Paul asked: “What agreement does God’s temple have with idols?” (2 Corinthians 6:16, 17). In applying that wise counsel, many Christians have chosen types of secular work that would expose them to as few potential problems as possible (Hebrews 13:5, 6, 18). The congregation is not charged with keeping watch over or investigating all that Christians do in their secular work; of course, if it became known that a Christian is party to wrongdoing, such as promoting false worship or some form of lying or stealing, the congregation would have to take steps to uphold Jehovah’s standards. Basically, Paul was not setting out a formal, enforceable rule against going into business with an unbeliever. Still, his counsel should not be ignored. If someone feels that he must go into business with an unbeliever, others need not be quick to judge or criticize him, realizing that he will have to bear the responsibility for his choice.',
+      scriptures: ['2 Corinthians 6:14-16', '1 Corinthians 5:9, 10', '1 Corinthians 7:39', '1 Timothy 5:8', '2 Corinthians 6:16, 17', 'Hebrews 13:5, 6, 18']
+    },
+    {
+      id: 'living-unbelievers', topic: 'living', src: 'qfr-unbelievers-term',
+      stem: 'At 2 Corinthians 6:14, to whom is Paul referring when he uses the term “unbelievers”?',
+      options: [
+        'Those who are clearly no part of the congregation; a publisher is not an unbeliever.',
+        'All who do not belong to the same religion as the one who is reading the verse.',
+        'Only the Jews who rejected Jesus in the first century and who opposed his followers at that time.',
+        'Everyone who is not baptized, including Bible students and unbaptized publishers.',
+        'Only those who are opposed to Jehovah’s servants and who persecute them.'
+      ],
+      answer: 0,
+      why: 'The article says that at 2 Corinthians 6:14 we read: “Do not become unevenly yoked with unbelievers.” If we look at the context, it is evident that Paul is speaking of individuals who are clearly no part of the Christian congregation. This is supported by other verses. Paul reprimands Christians for going to court “before unbelievers” (1 Corinthians 6:6); there the unbelievers are judges serving in the court system of Corinth. Paul states that Satan “has blinded the minds of the unbelievers” (2 Corinthians 4:4); the eyes of such unbelievers are veiled from the good news, and they have made no move toward serving Jehovah (2 Corinthians 3:16). Some unbelievers are involved in lawlessness or idolatry (2 Corinthians 6:15, 16). However, not all are opposed to Jehovah’s servants; some show an interest in the truth, and many have Christian mates and are happy to stay with them (1 Corinthians 7:12-14; 10:27; 14:22-25; 1 Peter 3:1, 2). What of individuals who study the Bible and associate with the Christian congregation, and those who are unbaptized publishers? Are they unbelievers? No. Individuals who have accepted the truth of the good news and are progressing steadily toward baptism should not be called unbelievers (Romans 10:10; 2 Corinthians 4:13). Before his baptism Cornelius was called “a devout man and one fearing God” (Acts 10:2). Would it be wise, then, for a dedicated Christian to pursue courtship and marriage with someone who has been accepted as an unbaptized publisher? No, that is not wise, because of the counsel Paul gave regarding Christian widows: “She is free to be married to whom she wants, only in the Lord” (1 Corinthians 7:39). To “marry in the Lord” means to marry someone who has demonstrated that he is truly a believer, a dedicated “slave of God and of the Lord Jesus Christ” (James 1:1); a person becomes such when he dedicates himself to God, offers himself for baptism, and becomes an ordained minister (Matthew 16:24). A Bible student has not yet dedicated himself to Jehovah and committed himself to a life of service; he needs to complete the major changes involved in becoming a dedicated, baptized Christian before contemplating another major life change, such as marriage. While an unbaptized publisher is not an unbeliever, he cannot be spoken of as being “in the Lord.” When both prospective mates have dedicated themselves to Jehovah, their commitment to each other in marriage has a solid spiritual foundation (Psalm 18:25).',
+      scriptures: ['2 Corinthians 6:14', '1 Corinthians 6:6', '2 Corinthians 4:4', '1 Corinthians 7:39', 'Acts 10:2', 'James 1:1']
+    },
+    {
+      id: 'org-pray-expelled', topic: 'org', src: 'qfr-pray-expelled',
+      stem: 'Does God’s direction recorded at Jeremiah 7:16 mean that Christians would not pray about someone who has been expelled from the congregation as an unrepentant sinner?',
+      options: [
+        'No — the congregation should pray publicly for every expelled person at its meetings.',
+        'No — not all expelled ones have committed a sin that incurs death; pray only in private.',
+        'No — Christians should pray that Jehovah will reverse His judgment on the expelled one.',
+        'Yes — Christians should never pray about anyone who has been expelled from the congregation.',
+        'Yes — it is a sin to pray even privately for someone who has been disfellowshipped.'
+      ],
+      answer: 1,
+      why: 'The article says that Jehovah’s direction at Jeremiah 7:16 forbade Jeremiah to pray for the Israelites because of their flagrant transgressions of his Law; they were stealing, murdering, committing adultery, swearing falsely, making sacrificial smoke to Baal and walking after other gods, so it would have been out of place for Jeremiah, or anyone else, to pray for Jehovah to reverse His judgment (Jeremiah 7:9, 15). In line with this, John wrote that God hears us when we ask according to his will, but that there is a sin that incurs death, and “it is concerning that sin that I do not tell him to make request” (1 John 5:14, 16); Jesus also spoke of sin that “will not be forgiven” (Matthew 12:31, 32). Does this mean that all who are expelled from the Christian congregation for sinning unrepentantly have committed sins that “incur death” and thus should not be prayed about? Not necessarily, because in some instances such transgressions are not sins that incur death; in fact, it is difficult to tell if they are. A typical example is King Manasseh of Judah, who erected altars to false gods, offered up his own sons in sacrifice, practiced spiritism, and put a carved image in Jehovah’s temple (2 Kings 21:1-9; 2 Chronicles 33:1-11). Were Manasseh’s sins the kind that incur death? Apparently not, for “as soon as it caused him distress, he softened the face of Jehovah his God and kept humbling himself greatly,” and Jehovah heard his request for favor and restored him to Jerusalem (2 Chronicles 33:12, 13). Thus, we should not jump to the conclusion that a person must be guilty of sin that incurs death solely because he is expelled from the congregation. It may take time for the true heart condition of the individual to be revealed; one of the purposes of disfellowshipping is to cause the sinner to wake up and hopefully to repent. Those close to him, such as a marriage mate or family members, may observe changes and may be moved to pray that he may draw strength from God’s inspired Word and that Jehovah will act toward the sinner in harmony with His will (Psalm 44:21; Ecclesiastes 12:14). While some may be in a position to observe sufficient evidence to believe that the sinner has repented, this may not be the case with the congregation in general; they would be puzzled, troubled, even stumbled if they were to hear someone praying publicly about the erring one. For this reason, those who feel moved to pray about the sinner should do so only in private, leaving any further development in the matter in the hands of the responsible elders in the congregation.',
+      scriptures: ['Jeremiah 7:16', 'Jeremiah 7:9, 15', '1 John 5:14, 16', 'Matthew 12:31, 32', '2 Chronicles 33:12, 13']
+    },
+    {
+      id: 'kingdom-144000-literal', topic: 'kingdom', src: 'qfr-144000',
+      stem: 'Why do Jehovah’s Witnesses take the number 144,000 mentioned in the book of Revelation literally and not symbolically?',
+      options: [
+        'Because every number in the book of Revelation is to be taken literally, without exception.',
+        'Because the 144,000 are the literal descendants of the twelve tribes of Israel in the first century.',
+        'Because the context contrasts a definite number with a great crowd that no man can number.',
+        'Because the number 144,000 is the total number of people who will ever be saved by God.',
+        'Because the Bible says that no symbolic number can appear in the book of Revelation.'
+      ],
+      answer: 2,
+      why: 'The article says that “those who were sealed” refers to a group of individuals who are chosen from among mankind to rule with Christ in heaven over the coming Paradise earth (2 Corinthians 1:21, 22; Revelation 5:9, 10; 20:6). Their number, 144,000, is understood literally for several reasons. One is found in the immediate context of Revelation 7:4. After John was told in vision about this group, he was shown another group: “a great crowd, which no man was able to number, out of all nations and tribes and peoples and tongues,” who will survive the coming great tribulation (Revelation 7:9, 14). John draws a contrast between verses 4 and 9: the first group has a definite number, while the second is without a definite number. If the number 144,000 were symbolic and referred to a group that is actually numberless, the force of that contrast would be lost. Various Bible scholars reached the same conclusion. Some argue that since Revelation contains highly symbolic language, all numbers found in this book must be symbolic (Revelation 1:1, 4; 2:10). That conclusion is clearly not correct. Granted, Revelation contains numerous symbolic numbers, but it also includes literal numbers; for instance, John speaks of “the twelve names of the twelve apostles of the Lamb” (Revelation 21:14), and of “the thousand years” of Christ’s reign (Revelation 20:3, 5-7). Whether a number in Revelation is to be taken literally or symbolically depends on its background and setting. The conclusion that the number 144,000 is literal also harmonizes with other Bible passages. The 144,000 are described as those who “were bought from among mankind as firstfruits” (Revelation 14:1, 4); the expression “firstfruits” refers to a small representative selection. Jesus also called those who will rule with him a “little flock” (Luke 12:32; 22:29). So the number refers to those who will rule in heaven with Christ over a paradise earth, which will be filled with a large and undetermined number of happy people who worship Jehovah (Psalm 37:29).',
+      scriptures: ['Revelation 7:4', 'Revelation 7:9, 14', 'Revelation 14:1, 4', 'Luke 12:32', 'Revelation 21:14', 'Psalm 37:29']
+    },
+    {
+      id: 'kingdom-harmagedon', topic: 'kingdom', src: 'qfr-harmagedon',
+      stem: 'What is “the war of God the Almighty” at Har–Magedon, and what will be the outcome? (Revelation 16:14, 16)',
+      options: [
+        'It is a literal battle to be fought on a mountain called Megiddo in the Middle East.',
+        'It is a spiritual struggle within the Christian congregation that is going on at the present time in the world.',
+        'It is the future earth-wide battle in which Jesus Christ destroys God’s enemies; the place is not literal.',
+        'It is a war between the nations that will take place at the end of the Thousand Year Reign.',
+        'It is the name of the place where the kings of the earth will gather to fight the great crowd.'
+      ],
+      answer: 2,
+      why: 'The article says that, simply stated, the war of Har–Magedon is the future earth-wide battle in which Jehovah’s appointed King, Jesus Christ, will destroy God’s enemies. The Bible explains that these enemies, “the kings of the entire inhabited earth,” are mobilized by “expressions inspired by demons” and are gathered together “to the war of the great day of God the Almighty . . . to the place that is called in Hebrew Har–Magedon” (Revelation 16:14, 16). The place where the warring parties gather is not literal. The name Har–Magedon, rendered “Armageddon” in some Bible translations, means “Mountain of Megiddo”; there has never been a mountain that bears that name. Furthermore, “the kings of the earth and their armies” could not literally gather in one place (Revelation 19:19). Rather, “the place” refers to the condition or situation into which earth’s political rulers and their supporters are led — one of opposition to Jehovah and to “the armies that were in heaven” under the military command of the “King of kings and Lord of lords,” Jesus Christ (Revelation 19:14, 16). The term is related to the ancient Israelite city of Megiddo, which dominated major trade and military routes and was the site of decisive battles: “by the waters of Megiddo” Judge Barak defeated the Canaanite army led by General Sisera (Judges 4:12-24; 5:19, 20), and in that vicinity Judge Gideon routed the Midianites (Judges 7:1-22). By linking Megiddo to the coming war, the Bible assures us that God, through his Son, will completely conquer all opposing forces. What will be the outcome? The war of Har–Magedon will rid the earth of all corruption and wickedness and will open the way for the most glorious era in all human history (Revelation 21:1-4). Under the loving oversight of God’s Kingdom, the earth will be transformed into a paradise in which righteous ones will live forever (Psalm 37:29).',
+      scriptures: ['Revelation 16:14, 16', 'Revelation 19:14, 16', 'Judges 4:12-24', 'Judges 7:1-22', 'Revelation 21:1-4', 'Psalm 37:29']
+    },
+    {
+      id: 'life-sand-of-sea', topic: 'life', src: 'qfr-sand-of-sea',
+      stem: 'Should we conclude from Revelation 20:8 that there will be a vast number of people misled by Satan at the final test?',
+      options: [
+        'Yes — the expression always means an innumerable, astronomical number of people.',
+        'No — the expression means only a small number, a few thousand people at the most.',
+        'Yes — the number will be equal to the number of the stars that are in the heavens.',
+        'No — the expression often means a number that is unknown but sizable, not immense.',
+        'No — it means that no one at all will follow Satan when he makes his final assault on God’s people.'
+      ],
+      answer: 3,
+      why: 'The article says that Revelation 20:8 describes the final assault by Satan on the people living on earth at the end of the thousand-year rule of the Messianic Kingdom: “He will go out to mislead those nations in the four corners of the earth, Gog and Magog, to gather them together for the war. The number of these is as the sand of the sea.” In spite of advances in scientific methods and instrumentation, “the sand of the sea” remains an unknown quantity or number. But does it imply an immense, overwhelming, even astronomical number, or is it simply one that is unknown yet substantial? In the Bible, the expression is used in a number of ways. At Genesis 41:49, Joseph piled up grain “like the sand of the sea, until finally they gave up counting it, because it was without number”; the emphasis is on its being uncountable. Likewise, Jehovah stated that just as the army of the heavens cannot be counted, neither the sand of the sea be measured, so he would multiply the seed of David (Jeremiah 33:22). Often the expression refers to something of a substantial and impressive quantity: the Philistine army was “like the grains of sand that are upon the seashore for multitude” (1 Samuel 13:5, 6; Judges 7:12), and God gave Solomon wisdom “like the sand that is upon the seashore” (1 Kings 4:29). Though what was spoken of was substantial, it was still finite. The expression can also stand for an unknown number without suggesting its being immense: Jehovah told Abraham that he would multiply his seed “like the stars of the heavens and like the grains of sand that are on the seashore” (Genesis 22:17), and to Jacob he used the expression “the dust particles of the earth” (Genesis 28:14; 32:12). As matters turned out, aside from Jesus Christ, Abraham’s “seed” numbers 144,000, which Jesus called the “little flock” (Luke 12:32; Galatians 3:16, 29; Revelation 7:4; 14:1, 3). So the expression does not always mean an infinite, astronomical number, nor is it always used to describe something immense or overwhelming in size; often it represents a number unknown but sizable. Thus, it is reasonable to believe that the rebellious crowd supporting Satan in his final assault on God’s people will be, not vast, or immense, but substantial and large enough to pose a threat. The number remains unknown for now.',
+      scriptures: ['Revelation 20:8', 'Genesis 41:49', 'Jeremiah 33:22', '1 Samuel 13:5, 6', 'Genesis 22:17', 'Galatians 3:16, 29']
+    },
+    {
+      id: 'kingdom-come-to-earth', topic: 'kingdom', src: 'qfr-kingdom-come',
+      stem: 'We sometimes hear brothers speak of or pray for God’s Kingdom to come to the earth. Is this a correct expression?',
+      options: [
+        'Strictly speaking, no — the Kingdom is heavenly and will never be transferred to the earth.',
+        'Yes — the Kingdom was established on the earth in the year 1914 and rules from Jerusalem.',
+        'No — the Kingdom is not a government at all, but only the rule of God in the hearts of people.',
+        'Yes — the Kingdom will literally move from heaven to the earth after the battle of Armageddon.',
+        'No — Christians should no longer pray, “Let your kingdom come,” since the Kingdom is already here.'
+      ],
+      answer: 0,
+      why: 'The article says that strictly speaking, it is not a Scriptural way of expressing things. God’s Kingdom is heavenly. Thus Paul could write: “The Lord will deliver me from every wicked work and will save me for his heavenly kingdom” (2 Timothy 4:18; Matthew 13:44; 1 Corinthians 15:50). The Kingdom was established in heaven in 1914, and it will never be transferred to the restored earthly Paradise or elsewhere. Jesus Christ is King of the Kingdom; as King, he has authority over the angels, so his proper place of rulership is at God’s right hand in the heavens. Anointed Christians join him as kings and priests in heaven (Ephesians 1:19-21; Revelation 5:9, 10; Revelation 20:6). Does this mean that we should no longer express to God the petitions found in the Lord’s Prayer, “Let your kingdom come. Let your will take place, as in heaven, also upon earth”? (Matthew 6:10). On the contrary, that prayer is proper and is still full of meaning. God’s Kingdom will yet act in a decisive way toward this earth, and this is what we have in mind when we pray and use expressions similar to the wording of the Lord’s Prayer. For example, Daniel 2:44 foretells that the Kingdom will “come” to destroy all the nations and will take over the rulership of this earth. Revelation 21:2 speaks of New Jerusalem coming down out of heaven; New Jerusalem is made up of the 144,000 anointed Christians who will be the bride of Christ, and they are joint heirs with Jesus in the Kingdom. So Revelation 21:2 describes their turning attention to the earth, with great blessings resulting to faithful mankind (Revelation 21:3, 4). Until these and other wonderful prophecies are fulfilled, it will continue to be proper to pray to Jehovah God in line with Jesus’ words, “Let your kingdom come.” But we should bear in mind that the Kingdom will not come to the planet Earth in a literal sense. The Kingdom government resides in heaven, not on earth.',
+      scriptures: ['2 Timothy 4:18', 'Matthew 6:10', 'Daniel 2:44', 'Revelation 21:2', 'Revelation 21:3, 4', 'Revelation 20:6']
+    },
+    {
+      id: 'kingdom-flesh-saved', topic: 'kingdom', src: 'qfr-flesh-saved',
+      stem: 'Does Jesus’ promise that “flesh” will be saved (Matthew 24:22) mean that after the first phase of the great tribulation many new ones will come over to God’s side?',
+      options: [
+        'Yes — a great crowd of new converts will join the congregation after the great tribulation starts.',
+        'Yes — the Bible says that most of mankind will accept the truth during the great tribulation.',
+        'No — no one can be saved at all during the great tribulation, whoever they may be.',
+        'No — that was not the point; Jesus did not say that people would wake up and become disciples.',
+        'No — the words apply only to the Jews who lived in the first century and to nobody else.'
+      ],
+      answer: 3,
+      why: 'The article says that was not the point being made. Jesus’ words at Matthew 24:22 will primarily be fulfilled in the future by a salvation through the first part of the coming great tribulation, the attack on religion. The article in question had said: “Recall that ‘flesh,’ both of the anointed remnant and of the ‘great crowd,’ already will have been saved when Babylon the Great goes down swiftly and completely in the first part of the tribulation.” Such faithful ones will be in no danger when Jesus and his heavenly army act in the final part of the tribulation. As to whether any new ones may be able to learn the truth and come over to God’s side after the great tribulation begins, note Jesus’ words at Matthew 24:29-31. After the outbreak of the tribulation, the sign of the Son of man will appear; Jesus said that all the tribes of the earth will beat themselves and lament. He did not say anything about people waking up to the situation, repenting, taking God’s side, and becoming true disciples. Similarly, in the parable of the sheep and the goats, the Son of man appears and judicially separates people on the basis of what they had done or not done in the past; Jesus said nothing about people who long displayed goatlike attributes suddenly turning around and becoming like sheep (Matthew 25:31-46). He comes to judge on the basis of what people had already proved to be. But, again, there is no reason to be dogmatic on this point. God’s people, both of the anointed and of the great crowd, know what they have to do now — preach and make disciples (Matthew 28:19, 20; Mark 13:10). Right now is the period to take to heart the exhortation: “Look! Now is the especially acceptable time. Look! Now is the day of salvation” (2 Corinthians 6:1, 2).',
+      scriptures: ['Matthew 24:22', 'Matthew 24:29-31', 'Matthew 25:31-46', 'Matthew 28:19, 20', '2 Corinthians 6:1, 2']
+    },
+    {
+      id: 'jesus-no-man-ascended', topic: 'jesus', src: 'qfr-no-man-ascended',
+      stem: 'What did Jesus mean when he told Nicodemus: “No man has ascended into heaven but he that descended from heaven, the Son of man”? (John 3:13)',
+      options: [
+        'No one had been in heaven to explain heavenly things; Jesus could, because he came from heaven.',
+        'Jesus meant that he had already ascended to heaven and had come back down again to the earth.',
+        'No human will ever ascend to heaven, because the way into heaven has never been opened to any of them.',
+        'No one has ever seen heaven, so no one can know anything at all about what happens there.',
+        'No one can enter heaven without first being born again as a spirit creature in the flesh.'
+      ],
+      answer: 0,
+      why: 'The article says that when Jesus spoke the words recorded at John 3:13, he was then on earth and had not yet ascended to heaven; but what we know about Jesus and the context of his words can help us to grasp his point. Jesus “descended from heaven” in that he had previously lived in the spirit realm with his Father, but at the appointed time his life was transferred to the womb of Mary, leading to Jesus’ birth as a human (Luke 1:30-35; Galatians 4:4; Hebrews 2:9, 14, 17). After his death, he would be resurrected as a spirit creature and return to be with Jehovah, so shortly before he was put to death he could pray: “Father, glorify me alongside yourself with the glory that I had alongside you before the world was” (John 17:5; Romans 6:4, 9; Hebrews 9:24; 1 Peter 3:18). When Jesus spoke to Nicodemus, no other human had died and ascended to the spirit realm. Peter explained that even faithful King David had died and was still in his tomb; David did not ascend into heaven (Acts 2:29, 34). There was a reason why those who died before Jesus, such as David, John the Baptist, and other men of faith, did not go to heaven: they died before Jesus inaugurated the way or possibility for humans to be resurrected to heavenly life (Hebrews 6:19, 20; 9:24; 10:19, 20). So what did Jesus mean? Consider the context. Jesus told Nicodemus: “Unless anyone is born again, he cannot see the kingdom of God” (John 3:3). Nicodemus did not comprehend this divine teaching. Was there any way that he could learn about it? Not from a human standpoint; no man could instruct him about it because no one had been in heaven and thus in a position to explain anything about getting into the Kingdom. The only exception was Jesus. He could teach Nicodemus and others because he had descended from heaven and was qualified to instruct people about such things. This illustrates a valuable point about studying God’s Word: it is not reasonable to stumble over a passage just because it seems hard to understand; what the Bible says in one place must be viewed in the light of other passages, and often the context can help us to find the reasonable, logical meaning of a puzzling text.',
+      scriptures: ['John 3:13', 'John 3:3', 'John 17:5', 'Acts 2:29, 34', 'Hebrews 6:19, 20', '1 Peter 3:18']
+    },
+    {
+      id: 'life-never-die', topic: 'life', src: 'qfr-never-die',
+      stem: 'Why did Jesus promise that those putting faith in him “would never die at all,” when in fact all his listeners did die? (John 11:25, 26)',
+      options: [
+        'He meant that his listeners would never experience physical death at all, although in fact they did die.',
+        'He meant that the apostles would be taken to heaven without dying, as Enoch and Elijah were.',
+        'He meant that all Christians would be alive when the end comes, without any exception at all.',
+        'He meant that the dead would continue living as spirits in another realm after they died.',
+        'He meant that faith in him leads to life; the dead will be resurrected, and some will not die.'
+      ],
+      answer: 4,
+      why: 'The article says that when Jesus spoke about not dying, or of living forever, he clearly did not mean that his listeners back then would never experience human death. The basic point he was making was that faith in him could lead to everlasting life. He called himself “the bread of life” and said that anyone eating of this bread would live forever (John 6:48-51); but the context shows that he had just said that he should lose nothing out of all that the Father had given him “but that I should resurrect it at the last day” (John 6:39-44), and later he added: “He that feeds on my flesh and drinks my blood has everlasting life, and I shall resurrect him at the last day” (John 6:54). Hence, his promise of living forever could not justifiably be understood to mean that his listeners would never experience death. It is similar with his promise to Martha: “I am the resurrection and the life. He that exercises faith in me, even though he dies, will come to life; and everyone that is living and exercises faith in me will never die at all” (John 11:25, 26). Jesus obviously did not mean that the faithful apostles, for example, would never die as did other humans; within a year they would be anointed with holy spirit and given the hope of reigning as kings in heaven, and to receive that reward they would have to die as humans (Romans 8:14-23; 1 Corinthians 15:36-50). His promise will be fulfilled toward devoted servants of God who have lived and died before the time when everlasting life begins to be provided; such faithful ones are in line for a future resurrection, and by remaining faithful after they are raised, they will never experience “the second death,” eternal death (Revelation 20:15; 21:8; John 8:51). But Bible prophecy indicates that we today have a special opportunity: living in the conclusion of the system of things, we may survive the coming great tribulation and pass right on into the new world. Such ones who have the hope of everlasting life on a paradise earth and who maintain their loyalty to God will not have to experience human death at all; surviving the great tribulation, they will be guided “to fountains of waters of life” (Revelation 7:9-17).',
+      scriptures: ['John 11:25, 26', 'John 6:39-44', 'John 6:54', 'Romans 8:14-23', 'Revelation 20:15', 'Revelation 7:9-17']
+    },
+    {
+      id: 'spirit-peters-angel', topic: 'spirit', src: 'qfr-peters-angel',
+      stem: 'Upon hearing that the imprisoned Peter was at the door, why did the disciples say: “It is his angel”? (Acts 12:15)',
+      options: [
+        'They believed that Peter had died and that his disembodied spirit was at the gate.',
+        'They knew that Peter had been killed and that his ghost had returned to warn them.',
+        'They may have assumed that an angelic messenger representing Peter stood at the gate.',
+        'They were referring to Peter’s guardian angel, whom the Bible says each Christian has.',
+        'They were speaking symbolically about the angel who had delivered Peter from the prison.'
+      ],
+      answer: 2,
+      why: 'The article says that the disciples may erroneously have assumed that an angelic messenger representing Peter stood at the gate. Peter had been arrested by Herod, who had put James to death, so the disciples had good reason to believe that Peter would meet a similar end; bound by chains, he was guarded by four shifts of four soldiers each. Then one night he was miraculously freed and led out of the prison by an angel (Acts 12:1-11). Peter went to the house of Mary the mother of John Mark, where a number of the disciples were gathered; when he knocked on the door of the gateway, a servant girl named Rhoda went to answer, recognized Peter’s voice, and ran to tell the others without even letting him in. At first the disciples could not believe that Peter was at the gate; instead, they erroneously assumed: “It is his angel” (Acts 12:12-15). Did the disciples believe that Peter had already been put to death and that his disembodied spirit was at the gate? This could hardly be the case, for Jesus’ followers knew the Scriptural truth about the dead — that they are “conscious of nothing at all” (Ecclesiastes 9:5, 10). Jesus’ disciples knew that throughout history angels rendered personal assistance to God’s people; Jacob spoke of “the angel who has been recovering me from all calamity” (Genesis 48:16), and Jesus said that the little ones’ angels in heaven always behold the face of his Father (Matthew 18:10). Young’s Literal Translation renders the word for “angel” as “messenger.” It appears that there was a belief among some Jews that each servant of God had his own angel — in effect, a “guardian angel.” Of course, this view is not directly taught in God’s Word. Still, it is possible that when the disciples said, “It is his angel,” they were assuming that an angelic messenger representing Peter stood at the gate.',
+      scriptures: ['Acts 12:1-11', 'Acts 12:12-15', 'Ecclesiastes 9:5, 10', 'Genesis 48:16', 'Matthew 18:10']
+    },
+    {
+      id: 'bible-new-heavens', topic: 'bible', src: 'qfr-new-heavens',
+      stem: 'Why does the New World Translation at 2 Peter 3:13 speak of “new heavens” (plural) and a new earth, whereas Revelation 21:1 foretells “a new heaven” (singular) and a new earth?',
+      options: [
+        'The difference shows that Peter and John were describing two different future worlds.',
+        'Peter was speaking of a literal new sky, while John was speaking of the new government in heaven.',
+        'The plural shows that there are two heavens, one for the anointed and one for the angels.',
+        'The singular in Revelation shows that only the earth will be made new, and not the heavens.',
+        'It is a grammatical detail of the original languages; there is no difference in meaning.'
+      ],
+      answer: 4,
+      why: 'The article says that this is basically a grammatical detail involving the original languages; it does not seem to have any special significance as far as the meaning is concerned. In the Hebrew Scriptures, the word rendered “heaven(s)” is always plural; its plurality appears to reflect the idea of “a whole composed of innumerable separate parts or points,” which is understandable since the physical heavens extend far from the earth in all directions and include billions of stars. When the word is preceded by the definite article, the New World Translation almost invariably renders it “heavens,” as at Isaiah 66:22; without the definite article it can be rendered by the singular (“heaven,” as at Genesis 1:8; 14:19, 22; Psalm 69:34) or the plural (“heavens,” as at Genesis 49:25; Judges 5:4; Job 9:8; Isaiah 65:17). At both Isaiah 65:17 and 66:22, the Hebrew word for heavens is in the plural form, and the consistent rendering chosen is “new heavens and a new earth.” The Greek word for “heaven” also has a plural form; interestingly, the translators of the Greek Septuagint employed the singular form at both Isaiah 65:17 and 66:22. At 2 Peter 3:13, the apostle used the Greek plural; just before that, he spoke of the present wicked “heavens,” using the plural (2 Peter 3:7, 10, 12), so he was consistent. Moreover, he seems to have been quoting from the original of Isaiah 65:17, where the Hebrew is in the plural, just as at 2 Peter 2:22 he quoted from the Hebrew text of Proverbs 26:11. In slight contrast, at Revelation 21:1 the apostle John evidently drew on the rendering of Isaiah 65:17 in the Septuagint, which contained the Greek word for “heaven” in the singular form. These are grammatical details related to translation; there does not appear to be any difference in meaning whether one reads of, or speaks of, “new heavens” or “new heaven.”',
+      scriptures: ['2 Peter 3:13', 'Revelation 21:1', 'Isaiah 65:17', 'Isaiah 66:22', '2 Peter 3:7, 10, 12']
+    },
+    {
+      id: 'jesus-proverbs8', topic: 'jesus', src: 'qfr-proverbs8',
+      stem: 'How do we know that the description of wisdom at Proverbs 8:22-31 applies to Jesus Christ in his prehuman existence?',
+      options: [
+        'It applies to the holy spirit, which was produced as the beginning of Jehovah’s way long ago.',
+        'It is only a figure of speech for Jehovah’s own wisdom, which was never created or brought forth.',
+        'It applies to the nation of Israel, which was produced as the beginning of Jehovah’s way.',
+        'It applies to the written Word of God, which was produced before the mountains were settled.',
+        'The wisdom described was created, speaks and acts as a person, and was beside God as a worker.'
+      ],
+      answer: 4,
+      why: 'The article says that the passage at Proverbs 8:22-31 cannot be speaking merely about divine wisdom or wisdom in the abstract. Why not? Because the wisdom that is here described was “produced,” or created, as the beginning of Jehovah’s way. Jehovah God has always existed and has always been wise (Psalm 90:1, 2); his wisdom had no beginning; it was neither created nor produced, and it was not “brought forth as with labor pains.” Furthermore, this wisdom is said to speak and act, representing a person (Proverbs 8:1). The book of Proverbs says that long ago wisdom was beside Jehovah, the Creator, as “a master worker.” That certainly applies to Jesus. Long before he came to earth, Jesus worked so closely with Jehovah that God’s Word says: “He is before all other things and by means of him all other things were made to exist” (Colossians 1:17; Revelation 3:14). Depicting the Son of God as wisdom is appropriate, since he was the One who revealed Jehovah’s wise purposes and decrees. During his prehuman existence, Jesus was God’s Word, or Spokesman (John 1:1). He is described as being “the power of God and the wisdom of God” (1 Corinthians 1:24, 30). What a beautiful description of the Son of God, whose fondness for mankind moved him to give his life as a ransom in their behalf (John 3:16).',
+      scriptures: ['Proverbs 8:22-31', 'Psalm 90:1, 2', 'Colossians 1:17', 'Revelation 3:14', 'John 1:1', '1 Corinthians 1:24, 30']
+    },
+    {
+      id: 'life-wolf-lamb', topic: 'life', src: 'qfr-wolf-lamb',
+      stem: 'Why does Isaiah 11:6 say that “the wolf will actually reside for a while with the male lamb”? Will such peace not be permanent?',
+      options: [
+        'The animals will be at peace only when a little boy is present to lead them, as the verse says.',
+        'The peace between the animals will last only a short time, and then the wolf will attack the lamb.',
+        'The prophecy describes a temporary truce that will end when the Thousand Year Reign of Christ comes to an end.',
+        'The wolf will live with the lamb permanently, as if it were a member of the same family.',
+        'The peace will be permanent, but the animals will not be together constantly; the word means to sojourn.'
+      ],
+      answer: 4,
+      why: 'The article says that the refreshing peace in the animal creation prophesied at Isaiah 11:6-9 will be permanent. But a careful rendering of Isaiah 11:6 makes it clear that such animals will not be together constantly. The New World Translation reads: “The wolf will actually reside for a while with the male lamb, and with the kid the leopard itself will lie down, and the calf and the maned young lion and the well-fed animal all together; and a mere little boy will be leader over them.” Many Bible versions read something like: “The wolf also shall dwell with the lamb.” Such renderings might convey an image of a wolf and a lamb being continual companions, as if in a new family or living arrangement. However, the Hebrew word translated “dwell” or “live” means “to sojourn, to dwell for a time, to live as not at home, i.e. as a stranger, foreigner, guest,” according to lexicographer William Gesenius; the lexicon by Brown, Driver, and Briggs gives the meaning “sojourn, dwell for a (definite or indefinite) time, dwell as a new-comer . . . without original rights.” God used this word in telling Abraham to “reside as an alien” in Canaan; the patriarch would not own the land, but he could be a protected resident there (Genesis 26:3; Exodus 6:2-4; Hebrews 11:9, 13). Likewise, Jacob said that he was residing as an alien in the area of Haran, for he would return to Canaan (Genesis 29:4; 32:4). In the Paradise that God will soon establish, animals and humans will be at peace; the lamb will be at no risk to be with a wolf or a calf with a leopard. As if to show the contrast with the present, the language even allows for the idea that the wolf would be a resident protected by the lamb (Isaiah 35:9; Isaiah 65:25). Yet such animals might still have distinct habitats. Some animals are suited to the forests, others to the plains, still others to the coastal regions or mountains. Even at the time of the original Paradise, God spoke of domestic animals and wild beasts (Genesis 1:24); the wild beast, though not ferocious, apparently preferred to live away from mankind. So, as Isaiah’s prophecy foretells, the wolf will “reside for a while with the male lamb,” but it will not continuously be around such domestic animals.',
+      scriptures: ['Isaiah 11:6-9', 'Genesis 26:3', 'Genesis 29:4', 'Isaiah 35:9', 'Isaiah 65:25', 'Genesis 1:24']
     }
   ];
 
