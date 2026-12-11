@@ -1954,6 +1954,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 1, pp. 81-86', title: 'Altar',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Altar/',
       summary: 'Traces altars from Noah to the temple and describes the copper and gold altars of the tabernacle and their use.'
+    },
+    'it-synagogue': {
+      pub: 'it', ref: 'Vol. 2, pp. 1050-1052', title: 'Synagogue',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Synagogue/',
+      summary: 'Describes the synagogue’s origin and features, its program of worship, and the way it prefigured Christian meetings.'
+    },
+    'it-incense': {
+      pub: 'it', ref: 'Vol. 2, pp. 1195-1196', title: 'Incense',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Incense/',
+      summary: 'Explains the holy incense formula, its use at the tabernacle, the judgments on presumptuous burning, and its meaning as prayer.'
     }
   };
 
@@ -15863,6 +15873,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The Insight article “Altar” says that Moses constructed an altar following the victory over Amalek, naming it Jehovah-nissi, which means “Jehovah Is My Signal Pole,” as Exodus 17:15, 16 records. It also notes that Abraham built an altar at Shechem, at a point between Bethel and Ai, at Hebron, and evidently on Mount Moriah, where he sacrificed a ram given him by God in substitution for Isaac, as Genesis 22:9-13 shows, and that Isaac later built an altar at Beer-sheba while Jacob built altars at Shechem and at Bethel, as Genesis 26:23, 25 and 33:18, 20 indicate.',
       scriptures: ['Exodus 17:15, 16', 'Genesis 22:9-13']
+    },
+    {
+      id: 'bible-it-synagogue-origin', topic: 'bible', src: 'it-synagogue',
+      stem: 'What does the word “synagogue” mean, and when did synagogues likely begin?',
+      options: [
+        '“A bringing together,” likely during the Babylonian exile or after the return.',
+        '“A place of prayer,” likely during the days of the patriarchs in Canaan.',
+        '“A house of the Law,” likely when Moses organized the judges in the wilderness.',
+        '“A holy assembly,” likely when Solomon dedicated the temple in Jerusalem.',
+        '“A school of wisdom,” likely when the prophets began to teach in Israel.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Synagogue” says that in the Greek Septuagint the two words ek·kle·siʹa, meaning “assembly” or “congregation,” and sy·na·go·geʹ, a bringing together, are used interchangeably, and that the word “synagogue” eventually took on the meaning of the place or building where the assembly was held. It explains that it is not known just when synagogues were instituted, but that it seems to have been during the 70-year Babylonian exile, when there was no temple in existence, or shortly following the return from exile, after Ezra the priest had so strongly stressed the need for knowledge of the Law, as James 2:2 shows the word used of a Christian gathering.',
+      scriptures: ['James 2:2']
+    },
+    {
+      id: 'worship-it-synagogue-features', topic: 'worship', src: 'it-synagogue',
+      stem: 'What feature of ancient synagogues housed the Scripture rolls, and where did the reader stand?',
+      options: [
+        'A copper chest for the rolls, with reading done from the steps outside the building.',
+        'A wooden cabinet in the courtyard, with the reading done from the roof of the synagogue building.',
+        'An ark or chest for the rolls, with the reading done from an elevated platform in the center.',
+        'A stone altar for the scrolls, with reading done from the doorway of the hall.',
+        'A curtained recess for the rolls, with reading done from the seat of the president.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Synagogue” says that one feature of ancient synagogues was a repository for Scripture rolls, that evidently the oldest custom was to keep the scrolls either outside the main building or in a separate room for safety’s sake, and that eventually they came to be kept in a portable ark, or chest, that was put in position during worship, while in later synagogues the ark became an architectural feature of the building itself. It adds that the reading of the Law was done from an elevated platform, traditionally located in the center of the synagogue, and that an effort was made to have the worshipers face Jerusalem, as Daniel 6:10 illustrates.',
+      scriptures: ['Daniel 6:10']
+    },
+    {
+      id: 'org-it-synagogue-program', topic: 'org', src: 'it-synagogue',
+      stem: 'What did the program of synagogue worship consist of?',
+      options: [
+        'Sacrifices, incense, and the burning of offerings by the priests on the Sabbath.',
+        'The singing of psalms only, since the Law could not be read outside the temple.',
+        'The reading of the prophets only, since the Law was reserved for the priests.',
+        'The reciting of genealogies and the payment of tithes and firstfruits each week of the year.',
+        'Praise, prayer, reading of the Scriptures, exposition, and exhortation or preaching.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Synagogue” says that the synagogue served as a place for instruction, not sacrifice, since sacrifices were made only at the temple, and that synagogue exercises appear to have consisted of praise, prayer, recital and reading of the Scriptures, as well as exposition and exhortation or preaching. It explains that the giving of praise featured the Psalms, that one element was the reciting of the Shema, or Jewish confession of faith, which received its name from the first word of the first scripture used, “Listen, O Israel: Jehovah our God is one Jehovah,” as Deuteronomy 6:4 reads, and that the most important part of the service was the reading of the Torah on Mondays, Thursdays, and each Sabbath, as Acts 15:21 indicates.',
+      scriptures: ['Deuteronomy 6:4', 'Acts 15:21']
+    },
+    {
+      id: 'jesus-it-synagogue-nazareth', topic: 'jesus', src: 'it-synagogue',
+      stem: 'What happened when Jesus entered the synagogue of his hometown Nazareth?',
+      options: [
+        'He was asked to read the Law, but the elders refused because he was a carpenter.',
+        'He taught only the children, since the adults had already left the synagogue.',
+        'He was handed the scroll of the Law and read the entire Pentateuch to the people.',
+        'He refused to speak, since a prophet is honored everywhere except in his own hometown and family.',
+        'He was handed a scroll of the prophets, read from it, and then made an exposition upon it.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Synagogue” says that the Mishnah refers to the practice of reading excerpts of the prophets, known as the haftarahs, each with its exposition, and that when Jesus entered the synagogue of his hometown Nazareth, he was handed one of the scrolls that contained the haftarahs to be read, after which he made an exposition upon it, as was the custom, as Luke 4:17-21 records. It adds that after the reading of the Torah and the haftarahs, together with their exposition, came preaching or exhortation, that Jesus taught and preached in the synagogues throughout the whole of Galilee, as Matthew 4:23 shows, and that Paul and Barnabas were invited to speak after the public reading of the Law and of the Prophets, as Acts 13:15, 16 states.',
+      scriptures: ['Luke 4:17-21', 'Matthew 4:23']
+    },
+    {
+      id: 'org-it-synagogue-paul', topic: 'org', src: 'it-synagogue',
+      stem: 'How did Paul use the synagogues in his preaching work?',
+      options: [
+        'He went first to the synagogue in each city and preached there on the Sabbath.',
+        'He avoided the synagogues and preached only in the marketplaces and streets.',
+        'He preached in the synagogues only after the Gentiles had accepted the message.',
+        'He used the synagogues on Sunday, when the Jews gathered for their weekly worship.',
+        'He preached in the synagogues only when invited by the Sanhedrin at Jerusalem.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Synagogue” says that following Pentecost of 33 C.E. and the establishment of the Christian congregation, the apostles, particularly Paul, did much preaching in the synagogues, and that when entering a city, Paul usually went first to the synagogue and preached there, giving the Jews the first opportunity of hearing the good news of the Kingdom, afterward going to the Gentiles. It explains that in some cases he spent considerable time, preaching for several Sabbaths, in the synagogue, and that in Ephesus he taught in the synagogue for three months, and after opposition arose, he withdrew the disciples who believed and used the school auditorium of Tyrannus for about two years, as Acts 19:8-10 records, and that he reasoned with them for several Sabbaths, as Acts 17:1, 2 states.',
+      scriptures: ['Acts 17:1, 2', 'Acts 19:8-10']
+    },
+    {
+      id: 'living-it-synagogue-similarities', topic: 'living', src: 'it-synagogue',
+      stem: 'In what ways did the synagogue prefigure Christian meetings?',
+      options: [
+        'Meetings held only on the Sabbath, with women leading the reading of the Law.',
+        'No set-apart clergy, open sharing, presiding officers, and men doing the teaching.',
+        'A hereditary priesthood, a fixed liturgy, and a choir that sang the responses.',
+        'Silent attendance, an offering collected at every meeting, and weekly sacrifices by priests.',
+        'A single speaker chosen each year, a raised throne, and guards at the doors.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Synagogue” says that it was not difficult for the first Jewish Christians to conduct orderly, educational Bible study meetings, for they had the basic pattern in the synagogues with which they were familiar, and that in the Jewish synagogue, as also in the Christian congregation, there was no set-apart priesthood or clergyman who did virtually all the talking, while sharing in the reading and in the exposition was open to any devout Jew. It adds that in the synagogue women did not teach or exercise authority over men, neither did they do so in the Christian assembly, as 1 Corinthians 14:31-35 and 1 Timothy 2:11, 12 show, and that synagogues had presiding officers and overseers, as did the early Christian congregations, as Acts 20:28 and Romans 12:8 indicate.',
+      scriptures: ['1 Corinthians 14:31-35', 'Acts 20:28']
+    },
+    {
+      id: 'life-it-synagogue-discipline', topic: 'life', src: 'it-synagogue',
+      stem: 'How did discipline in the synagogue differ from discipline in the Christian congregation?',
+      options: [
+        'The synagogue could impose the death penalty, while the congregation could only fine.',
+        'The synagogue expelled no one, while the congregation expelled unrepentant sinners.',
+        'The synagogue required a sacrifice, while the congregation required a public confession of sin.',
+        'The synagogue tried cases by lot, while the congregation tried them by witnesses.',
+        'The synagogue administered stripes, while the congregation limited punishment to rebukes.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Synagogue” says that while the synagogue arrangement made provision for the administering of stripes, in the Christian congregation such punishment was limited to rebukes, and that similar to the arrangement for Jews in the synagogue, in the Christian congregation the severest measure that could be taken against the one professing to be a Christian was that of expelling him, disfellowshipping or excommunicating him, as 1 Corinthians 5:1-8 and 5:11-13 show. It adds that Jesus foretold that his followers would be scourged in the synagogues, as Matthew 10:17 and 23:34 record, and that they would be put out, expelled, as John 16:2 states.',
+      scriptures: ['Matthew 10:17', 'John 16:2']
+    },
+    {
+      id: 'bible-it-incense-terms', topic: 'bible', src: 'it-incense',
+      stem: 'What is incense, and from what Hebrew root do its names come?',
+      options: [
+        'Aromatic gums and balsams burned slowly, from a root meaning to make sacrificial smoke.',
+        'A powder of crushed stone burned quickly, from a root meaning to cover the altar.',
+        'A resin taken from the acacia tree, from a root meaning to heal the wounded.',
+        'A liquid poured out at the base of the altar, from a root meaning to pour out.',
+        'A cake of fine flour baked on the altar, from a root meaning to present an offering to God.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Incense” says that incense is a compound of aromatic gums and balsams that will burn slowly, giving off a fragrant aroma, and that the Hebrew words qetoʹreth and qetoh·rahʹ are from the root qa·tarʹ, meaning “make sacrificial smoke,” while the equivalent in the Christian Greek Scriptures is thy·miʹa·ma. It adds that the sacred incense prescribed for use in the wilderness tabernacle was made of costly materials that the congregation contributed, as Exodus 25:1, 2 and Exodus 25:6 show. The fourfold formula itself is given at Exodus 30:34.',
+      scriptures: ['Exodus 25:6', 'Exodus 30:34']
+    },
+    {
+      id: 'worship-it-incense-formula', topic: 'worship', src: 'it-incense',
+      stem: 'What was the divine formula for the holy incense, and what warning enforced its exclusivity?',
+      options: [
+        'Stacte, saffron, spikenard, and wine in unequal portions; imitators were exiled.',
+        'Onycha, amber, aloes, and wax in unequal portions; imitators were put in custody.',
+        'Stacte, onycha, galbanum, and pure frankincense in equal portions; imitators were cut off.',
+        'Myrrh, cinnamon, cassia, and olive oil in equal portions; imitators were fined.',
+        'Frankincense, honey, salt, and wheat flour in equal portions; imitators were flogged by the elders.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Incense” says that in giving the divine formula for this fourfold mixture, Jehovah told Moses: “Take to yourself perfumes: stacte drops and onycha and perfumed galbanum and pure frankincense. There should be the same portion of each. And you must make it into an incense, a spice mixture, the work of an ointment maker, salted, pure, something holy,” as Exodus 30:34-38 records. It adds that to impress upon them the exclusiveness and holiness of the incense, Jehovah said: “Whoever makes any like it to enjoy its smell must be cut off from his people,” and that at a later time the rabbinic Jews added other ingredients, Josephus saying it was made of 13 sweet-smelling spices.',
+      scriptures: ['Exodus 30:34-38']
+    },
+    {
+      id: 'worship-it-incense-daily', topic: 'worship', src: 'it-incense',
+      stem: 'Where did the incense altar stand, and when was the sacred incense burned on it?',
+      options: [
+        'At the eastern entrance of the tabernacle, burned whenever a sacrifice was offered.',
+        'On the roof of the tabernacle, burned at sunrise so the smoke would be seen far off.',
+        'At the west end of the Holy, next to the curtain, burned every morning and evening.',
+        'In the courtyard before the tabernacle, burned at noon and at the evening meal.',
+        'Inside the Most Holy beside the ark, burned only by the high priest each Sabbath.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Incense” says that at the west end of the Holy compartment of the tabernacle, next to the curtain dividing it off from the Most Holy, was located “the altar of incense,” as Exodus 30:1 and 40:26, 27 show, and that there was also a similar incense altar in Solomon’s temple, as 1 Chronicles 28:18 and 2 Chronicles 2:4 indicate. It adds that upon these altars, every morning and evening the sacred incense was burned, as Exodus 30:7, 8 and 2 Chronicles 13:11 record, and that once a year on the Day of Atonement coals from the altar were taken in a censer, or fire holder, together with two handfuls of incense, into the Most Holy, where the incense was made to smoke before the mercy seat of the ark of the testimony, as Leviticus 16:12, 13 states.',
+      scriptures: ['Exodus 30:7, 8', '2 Chronicles 13:11']
+    },
+    {
+      id: 'worship-it-incense-presumption', topic: 'worship', src: 'it-incense',
+      stem: 'What happened to Aaron’s sons Nadab and Abihu, and why?',
+      options: [
+        'They were forgiven after Aaron offered a sin offering in their behalf that same day.',
+        'They were struck dead by Jehovah for offering up incense with illegitimate fire.',
+        'They were removed from the priesthood for burning incense at the wrong hour of the day.',
+        'They were rebuked publicly for using incense that had been bought from the Gentiles.',
+        'They were banished to the wilderness for burning incense to an Egyptian god.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Incense” says that soon after the tabernacle service began to function, Aaron’s two sons Nadab and Abihu were struck dead by Jehovah for attempting to offer up incense with “illegitimate fire,” as Leviticus 10:1, 2 shows and as Exodus 30:9 warns. It adds that later Korah and 250 others, all Levites but not of the priestly line, rebelled against the Aaronic priesthood, and that as a test they were instructed by Moses to take fire holders and burn incense at the tabernacle entrance so that Jehovah might indicate whether he accepted them as his priests, and that the group perished while in the act, their fire holders in hand, as Numbers 16:6, 7 and 16:35-40 record.',
+      scriptures: ['Leviticus 10:1, 2', 'Numbers 16:6, 7']
+    },
+    {
+      id: 'living-it-incense-uzziah', topic: 'living', src: 'it-incense',
+      stem: 'What happened when King Uzziah presumptuously burned incense in the temple?',
+      options: [
+        'He was struck blind for a time and had to be led out by the priests of the temple.',
+        'He was removed from the throne by the people and replaced by his son Jotham.',
+        'He was spared because of his good record, though the priests refused to serve with him.',
+        'He was stricken with leprosy and remained a leper until the day of his death.',
+        'He was rebuked by the high priest and returned to his palace without further harm.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Incense” says that King Uzziah was stricken with leprosy when he presumptuously attempted to burn incense in the temple, as 2 Chronicles 26:16-21 records. It also explains that as time went on, the nation of Israel became so negligent in the prescribed worship of Jehovah that they closed the temple and burned incense on other altars, as 2 Chronicles 29:7 and 30:14 show, and that worse than that, they burned incense to other gods before whom they prostituted themselves, desecrating the holy incense, all of which was detestable in Jehovah’s sight, as Ezekiel 8:10, 11 and Isaiah 1:13 indicate.',
+      scriptures: ['2 Chronicles 26:16-21', '2 Chronicles 29:7']
+    },
+    {
+      id: 'worship-it-incense-prayer', topic: 'worship', src: 'it-incense',
+      stem: 'What did the burning of incense under the Law represent?',
+      options: [
+        'The thanksgiving of the nation for the harvest that Jehovah had given.',
+        'The confession of the people’s sins, made by the priest in their behalf.',
+        'The covenant between Jehovah and Israel, renewed at each festival in Jerusalem.',
+        'The acceptable prayers of God’s faithful servants, offered night and day.',
+        'The atoning blood of the sacrifices, presented before Jehovah in the temple.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Incense” says that the Law covenant had a shadow of better things to come, as Hebrews 10:1 shows, and that it seems the burning of incense under that arrangement represented the acceptable prayers of God’s faithful servants, for the psalmist declared, “May my prayer be prepared as incense before you,” as Psalm 141:2 reads. It adds that Revelation describes those around God’s heavenly throne as having “golden bowls that were full of incense, and the incense means the prayers of the holy ones,” as Revelation 5:8 and 8:3, 4 record, and that in several respects the burning incense served as a fitting symbol of the prayers of the holy ones that are offered up night and day and are pleasant to Jehovah, as Proverbs 15:8 indicates.',
+      scriptures: ['Psalm 141:2', 'Revelation 5:8']
+    },
+    {
+      id: 'org-it-incense-christians', topic: 'org', src: 'it-incense',
+      stem: 'Why do Christians not burn incense in worship?',
+      options: [
+        'Because the early Christians could not afford the costly spices that were used in the incense.',
+        'Because the apostles replaced incense with the singing of psalms in their meetings.',
+        'Because the Roman authorities forbade any religious use of incense in the empire.',
+        'Scripture gives no authorization for it, and the Law with its regulations was removed.',
+        'Because incense was unknown in the Roman Empire until the sixth century of our era.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Incense” says that though incense is burned today in certain religions of Christendom, as also in Buddhist temples, we find no basis in Scripture for such practice by Christians, that censers are not listed among church vessels for the first four centuries of the Common Era, and that not until Gregory the Great, in the latter part of the sixth century, is there clear evidence of incense being used in church services. It explains that this is because with the coming of Christ and the nailing of the Law covenant and its regulations to the torture stake, as Colossians 2:14 states, and especially after the temple and its Aaronic priesthood were completely removed, the burning of incense in the worship of God ceased, and no authorization for its use in the Christian congregation was given.',
+      scriptures: ['Colossians 2:14']
+    },
+    {
+      id: 'life-it-incense-emperor', topic: 'life', src: 'it-incense',
+      stem: 'How did early Christians respond when asked to burn incense in honor of the emperor?',
+      options: [
+        'They offered to burn it to Jehovah instead, and the Romans accepted the substitute.',
+        'Almost none did so, even though a pinch of incense would have freed them.',
+        'Most did so privately, while refusing to do it publicly before the crowd.',
+        'They burned it but declared that they were not worshiping the emperor.',
+        'They asked the apostles, who allowed it as a matter of conscience for peace.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Incense” says that early Christians refused to burn incense in honor of the emperor, even though it cost them their lives. It quotes Daniel P. Mannix: “Very few of the Christians recanted, although an altar with a fire burning on it was generally kept in the arena for their convenience. All a prisoner had to do was scatter a pinch of incense on the flame and he was given a Certificate of Sacrifice and turned free. It was also carefully explained to him that he was not worshiping the emperor; merely acknowledging the divine character of the emperor as head of the Roman state. Still, almost no Christians availed themselves of the chance to escape,” and it adds that Tertullian says Christians would not even engage in the incense trade, as Revelation 18:11, 13 bears on the merchants of symbolic Babylon the Great.',
+      scriptures: ['Revelation 18:11, 13']
     }
   ];
 
