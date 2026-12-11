@@ -1618,6 +1618,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 42', title: 'What Does the Bible Say About Singleness and Marriage?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021242',
       summary: 'Shows that singleness and marriage are both gifts, how Jehovah views marriage and divorce, and how to choose a mate wisely.'
+    },
+    'lff-43': {
+      pub: 'lff', ref: 'Lesson 43', title: 'How Should Christians View Alcohol?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021243',
+      summary: 'Shows that the Bible does not condemn drinking alcohol but forbids drunkenness, that each Christian decides whether to drink, and how to respect the decisions of others.'
+    },
+    'lff-44': {
+      pub: 'lff', ref: 'Lesson 44', title: 'Do All Celebrations Please God?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021244',
+      summary: 'Explains why many celebrations displease Jehovah, how to evaluate a holiday, how to refuse tactfully, and that Jehovah still wants his people to enjoy good times.'
     }
   };
 
@@ -10067,6 +10077,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 42 of Enjoy Life Forever! says that the Bible can help us know what to look for in a mate, and that above all we should look for someone who loves Jehovah. It directs readers to 1 Corinthians 7:39 and 2 Corinthians 6:14, and illustrates the point with two very different animals yoked together, which suffer.',
       scriptures: ['1 Corinthians 7:39', '2 Corinthians 6:14']
+    },
+    {
+      id: 'living-lff43-not-wrong', topic: 'living', src: 'lff-43',
+      stem: 'Is it wrong to drink alcoholic beverages?',
+      options: [
+        'It is acceptable only at the Memorial, where the wine is passed among the members.',
+        'It is wrong unless the drinker has first asked the congregation elders for permission.',
+        'No; the Bible lists “wine that makes man’s heart rejoice” among God’s gifts.',
+        'Yes; the Bible forbids all alcoholic drinks, even a single glass of wine.',
+        'Only for elders and ministerial servants, who must set an example for others.'
+      ],
+      answer: 2,
+      why: 'Lesson 43 of Enjoy Life Forever! says the Bible does not condemn drinking alcohol; on the contrary, when listing many gifts God has given us, it includes “wine that makes man’s heart rejoice” (Psalm 104:14, 15). It notes that some faithful men and women mentioned in the Bible drank alcoholic beverages (1 Timothy 5:23).',
+      scriptures: ['Psalm 104:14', '1 Timothy 5:23']
+    },
+    {
+      id: 'worship-lff43-heavy', topic: 'worship', src: 'lff-43',
+      stem: 'What does Jehovah condemn regarding alcohol?',
+      options: [
+        'Drunkenness only when it becomes known to the congregation and brings reproach.',
+        'Drinking at social gatherings, though a glass at home with a meal is acceptable.',
+        'Heavy drinking among young people, while older men are permitted to drink freely.',
+        'Heavy drinking and drunkenness, whether it happens in public or in private.',
+        'Any drinking at all, since alcohol can lead a person into serious sin.'
+      ],
+      answer: 3,
+      why: 'Lesson 43 of Enjoy Life Forever! says that Jehovah condemns heavy drinking and drunkenness (Galatians 5:21), and it quotes Proverbs 23:20: “Do not be among those who drink too much wine.” It adds that if we choose to drink, even in private, we should not drink so much that we cannot think clearly or control our speech.',
+      scriptures: ['Galatians 5:21', 'Proverbs 23:20']
+    },
+    {
+      id: 'living-lff43-limit', topic: 'living', src: 'lff-43',
+      stem: 'Why is it wise to set a definite limit on how much you will drink?',
+      options: [
+        'Because setting a limit is required before a Christian may serve at a social gathering.',
+        'Because being modest means being aware of our limitations and avoiding overdrinking.',
+        'Because the congregation expects every member to state his limit to the elders.',
+        'Because a limit protects a person from the criticism of workmates and neighbors.',
+        'Because a definite limit removes all risk that the person will ever drink too much.'
+      ],
+      answer: 1,
+      why: 'Lesson 43 of Enjoy Life Forever! asks how we can avoid drinking too much, and it says that we need to be modest, or aware of our limitations, directing readers to Proverbs 11:2. It asks why it is a good idea to set a definite limit on how much we will drink.',
+      scriptures: ['Proverbs 11:2']
+    },
+    {
+      id: 'living-lff43-hosea', topic: 'living', src: 'lff-43',
+      stem: 'What can happen when a person drinks too much?',
+      options: [
+        'He sleeps better that night, though he may feel more tired the following morning than usual.',
+        'He finds it easier to speak about his faith with workmates and relatives.',
+        'His thinking is affected and he loses good sense, which leads to shameful conduct.',
+        'His health improves for a time, though his judgment becomes slightly slower.',
+        'He becomes more spiritual and more generous toward the people around him.'
+      ],
+      answer: 2,
+      why: 'Lesson 43 of Enjoy Life Forever! says that while Jehovah does not condemn the drinking of alcohol, he does condemn overdrinking, and it points to Hosea 4:11, 18, which shows that strong drink takes away good sense and leads people into shameful conduct.',
+      scriptures: ['Hosea 4:11']
+    },
+    {
+      id: 'worship-lff43-respect', topic: 'worship', src: 'lff-43',
+      stem: 'How do we respect the decisions of others about alcohol?',
+      options: [
+        'By asking the elders to settle any difference of opinion about drinking.',
+        'By keeping our own decision private so that no one is influenced by it.',
+        'By not judging those who drink moderately and not pressuring those who abstain.',
+        'By encouraging everyone to drink, since the Bible allows alcohol freely.',
+        'By refusing to associate with anyone in the congregation who chooses to drink at all.'
+      ],
+      answer: 2,
+      why: 'Lesson 43 of Enjoy Life Forever! says that each person must decide whether to drink alcoholic beverages, that we should not judge someone who chooses to drink in moderation, and that we should not pressure someone to drink who does not want to. It directs readers to Romans 14:10 and 14:21.',
+      scriptures: ['Romans 14:10']
+    },
+    {
+      id: 'living-lff43-factors', topic: 'living', src: 'lff-43',
+      stem: 'Which factors might influence whether you will drink alcohol?',
+      options: [
+        'The price of the drink and the number of friends who are present at the gathering at the time.',
+        'The occasion and whether the host would be offended if you refused to drink.',
+        'Your age and the example set by the elders in your own congregation nearby.',
+        'Whether other members of your family drink and expect you to join them.',
+        'Driving, pregnancy, a doctor’s advice, trouble controlling intake, or the law.'
+      ],
+      answer: 4,
+      why: 'Lesson 43 of Enjoy Life Forever! quotes Proverbs 22:3 and lists factors that might influence whether a Christian will drink: driving or operating machinery, pregnancy, a doctor’s advice not to drink, trouble controlling the amount, a law that does not allow drinking, and being with someone who has chosen to abstain.',
+      scriptures: ['Proverbs 22:3']
+    },
+    {
+      id: 'living-lff43-changed', topic: 'living', src: 'lff-43',
+      stem: 'What shows that a person who misuses alcohol can change?',
+      options: [
+        'Only medical treatment can free a person, so the congregation cannot help him.',
+        'A person who misuses alcohol must first prove himself for a year before baptism.',
+        'Change is possible only for those who have never been baptized as Witnesses.',
+        'The Corinthians had been drunkards, yet the Bible says they were washed clean.',
+        'Alcoholism is a disease that disappears on its own once the person stops working.'
+      ],
+      answer: 3,
+      why: 'Lesson 43 of Enjoy Life Forever! says that drunkenness is serious, and it directs readers to 1 Corinthians 6:10, 11, which lists drunkards among those who will not inherit God’s Kingdom but then says of the Corinthians: “And yet that is what some of you were. But you have been washed clean.”',
+      scriptures: ['1 Corinthians 6:10']
+    },
+    {
+      id: 'worship-lff44-why', topic: 'worship', src: 'lff-44',
+      stem: 'Why do many celebrations displease Jehovah?',
+      options: [
+        'They rest on unscriptural teachings, pagan origins, spiritism, or superstition.',
+        'They are expensive, and the money spent on them could support the preaching work.',
+        'They take place on days when Christians should be attending congregation meetings.',
+        'They include food that was offered to idols and is sold in the marketplaces.',
+        'They are organized by governments that Christians are told to oppose openly.'
+      ],
+      answer: 0,
+      why: 'Lesson 44 of Enjoy Life Forever! says that many celebrations are based on unscriptural teachings or have pagan origins, that they may be connected with false religion, spiritism, the idea that the soul is immortal, or a belief in luck (Isaiah 65:11). Jehovah therefore tells his worshippers: “Separate yourselves . . . and quit touching the unclean thing” (2 Corinthians 6:17).',
+      scriptures: ['Isaiah 65:11', '2 Corinthians 6:17']
+    },
+    {
+      id: 'worship-lff44-honor-humans', topic: 'worship', src: 'lff-44',
+      stem: 'Why should Christians be careful about holidays that give honor to humans?',
+      options: [
+        'Because Jehovah warns us not to put our trust in mere humans, who cannot save.',
+        'Because such holidays always require money that poor families do not have.',
+        'Because holidays that honor humans are usually held on religious feast days.',
+        'Because honoring any human being is wrong, even within a family circle.',
+        'Because such holidays rarely include anything that the whole family can enjoy together at home.'
+      ],
+      answer: 0,
+      why: 'Lesson 44 of Enjoy Life Forever! cautions us not to fall into the trap of putting our “trust in mere humans” (Jeremiah 17:5). It notes that some holidays honor rulers or soldiers, others celebrate national symbols or independence, and still others promote political or social movements (1 John 5:21).',
+      scriptures: ['Jeremiah 17:5', '1 John 5:21']
+    },
+    {
+      id: 'living-lff44-behavior', topic: 'living', src: 'lff-44',
+      stem: 'What behavior can make a celebration unacceptable to Jehovah?',
+      options: [
+        'Holding the celebration in a home where no Christian has ever been welcomed.',
+        'Overdrinking, wild parties, and drinking bouts, along with immoral conduct.',
+        'Loud music and dancing, which the Bible associates with false worship.',
+        'Eating rich food and wearing expensive clothing in front of poorer guests.',
+        'Inviting unbelieving relatives, who may influence the children of the family.'
+      ],
+      answer: 1,
+      why: 'Lesson 44 of Enjoy Life Forever! says that the Bible condemns “overdrinking, wild parties, [and] drinking bouts” (1 Peter 4:3), and that some celebrations feature unrestrained and immoral behavior. To remain Jehovah’s friends, we need to stay far away from such moral uncleanness.',
+      scriptures: ['1 Peter 4:3']
+    },
+    {
+      id: 'worship-lff44-birthdays', topic: 'worship', src: 'lff-44',
+      stem: 'What do the two birthday celebrations recorded in the Bible have in common?',
+      options: [
+        'Both took place in Israel during the reign of King David over the nation.',
+        'Both were followed by a feast that lasted for seven days in the open air.',
+        'Both were occasions when Jehovah blessed the person whose birth was honored.',
+        'Both were held by people who did not serve Jehovah, and both led to a death.',
+        'Both were celebrated by faithful worshippers who wanted to honor a family member.'
+      ],
+      answer: 3,
+      why: 'Lesson 44 of Enjoy Life Forever! notes that the Bible never refers to a worshipper of Jehovah celebrating a birthday, but it does record two birthdays celebrated by people who did not serve him, in Genesis 40:20-22 and Matthew 14:6-10. It then asks what the two accounts have in common and how Jehovah feels about birthdays.',
+      scriptures: ['Genesis 40:20', 'Matthew 14:6']
+    },
+    {
+      id: 'worship-lff44-three-questions', topic: 'worship', src: 'lff-44',
+      stem: 'Which questions help you judge whether a celebration displeases God?',
+      options: [
+        'Does it involve gifts, and are those gifts exchanged among members of the same family?',
+        'Is it popular locally, do workmates expect you to join, and would refusing cost you friends among your neighbors?',
+        'Would celebrating it offend any relatives, and would declining to join upset the people who invited you to their home?',
+        'Is it expensive, is it held at night, and does it last for more than a single day?',
+        'Did your parents celebrate it, and do the elders of your congregation approve of it?'
+      ],
+      answer: 1,
+      why: 'Lesson 44 of Enjoy Life Forever! gives three questions for judging a celebration: Is it based on unscriptural teachings? Does it give undue honor to humans, organizations, or national symbols? Do its customs and practices conflict with Bible standards? It also directs readers to Ephesians 5:10, which urges us to make sure of what is acceptable to the Lord.',
+      scriptures: ['Ephesians 5:10']
+    },
+    {
+      id: 'living-lff44-explain', topic: 'living', src: 'lff-44',
+      stem: 'How should we respond when others pressure us to join a celebration we cannot share in?',
+      options: [
+        'Refuse without explanation, since our reasons are a private matter between us and God alone.',
+        'Attend the celebration but take no part, so that no one is offended by our absence.',
+        'Tell our relatives that they too must stop celebrating if they want our respect.',
+        'Avoid the subject entirely and hope that the invitation is not repeated next year.',
+        'Explain our decision patiently and tactfully, treating others as we want to be treated.'
+      ],
+      answer: 4,
+      why: 'Lesson 44 of Enjoy Life Forever! says that it can be hard to resist when others pressure us to participate in celebrations that displease Jehovah, and it advises us to explain our decisions patiently and tactfully. It directs readers to Matthew 7:12 and asks whether we should tell unbelieving family members what they may or may not celebrate.',
+      scriptures: ['Matthew 7:12']
+    },
+    {
+      id: 'worship-lff44-happy', topic: 'worship', src: 'lff-44',
+      stem: 'Does Jehovah want his people to enjoy good times?',
+      options: [
+        'Yes; he wants us to enjoy good times with our family and friends and to be happy.',
+        'No; Christians should be serious at all times, since these are the last days of this system.',
+        'Only at congregation gatherings, where the entertainment is supervised by elders.',
+        'Only after baptism, when a person has proved that he puts spiritual things first.',
+        'It is a matter of personal preference, since the Bible says nothing about fun.'
+      ],
+      answer: 0,
+      why: 'Lesson 44 of Enjoy Life Forever! says that Jehovah wants us to enjoy good times with our family and friends, and it directs readers to Ecclesiastes 8:15. It notes that Jehovah wants his people to have fun and enjoy good times together, which is evident at our international conventions (Galatians 6:10).',
+      scriptures: ['Ecclesiastes 8:15', 'Galatians 6:10']
+    },
+    {
+      id: 'living-lff44-family', topic: 'living', src: 'lff-44',
+      stem: 'How can you reassure your family if you do not join their holiday celebrations?',
+      options: [
+        'Promise to join them next year if they agree to attend a meeting with you first of all.',
+        'Give them gifts on the holiday, since giving is not the same as celebrating.',
+        'Say nothing about the matter, so that the family is not upset by your decision.',
+        'Explain that their celebration is wrong and that they should stop it immediately.',
+        'Tell them that we still love and appreciate them, and share good times in other ways.'
+      ],
+      answer: 4,
+      why: 'Lesson 44 of Enjoy Life Forever! asks what we might do to reassure our family that even though we will not celebrate with them, we love and appreciate them. It also notes that many Witnesses occasionally organize something special for their children and even surprise them with gifts, so good times do not depend on holidays. It directs readers to Matthew 7:12, which teaches us to treat others as we would want them to treat us.',
+      scriptures: ['Matthew 7:12']
     }
   ];
 
