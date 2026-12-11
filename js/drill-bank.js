@@ -1453,6 +1453,36 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'March 15, 2004, p. 28', title: 'What happened at Exodus 4:24-26, and whose life was in danger?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2004207',
       summary: 'Explains that the life in danger was that of Moses’ uncircumcised son, that Zipporah touched the angel’s feet with the foreskin, and that “bridegroom of blood” acknowledged the covenant.'
+    },
+    'lff-17': {
+      pub: 'lff', ref: 'Lesson 17', title: 'What Is Jesus Like?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-17/',
+      summary: 'Shows that Jesus reflects his Father’s personality, that he loves Jehovah and obeys him, that he loves people and is generous, and that knowing him helps us know Jehovah.'
+    },
+    'lff-18': {
+      pub: 'lff', ref: 'Lesson 18', title: 'How to Identify Real Christians',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-18/',
+      summary: 'Identifies real Christians by four marks: they hold to Jesus’ word, love one another self-sacrificially, preach the Kingdom, and practise what they preach.'
+    },
+    'lff-19': {
+      pub: 'lff', ref: 'Lesson 19', title: 'Are Jehovah’s Witnesses Real Christians?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-19/',
+      summary: 'Gives the reasons Jehovah’s Witnesses believe they are real Christians: belief based on the Bible, the name they bear since 1931, and love within a worldwide family.'
+    },
+    'q-kid-milk': {
+      pub: 'qfr', ref: 'April 1, 2006, p. 31', title: 'What can we learn from “You must not boil a kid in its mother’s milk”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2006246',
+      summary: 'Shows that the law at Exodus 23:19 reflected Jehovah’s sense of propriety, his compassion for animals, and his abhorrence of a pagan rain ritual.'
+    },
+    'q-fatty-things': {
+      pub: 'qfr', ref: 'December 15, 2008, p. 32', title: 'How can Nehemiah 8:10 and Leviticus 3:17 be harmonized?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2008927',
+      summary: 'Explains that “the fatty things” at Nehemiah 8:10 and “fat” at Leviticus 3:17 translate two different Hebrew words, one meaning rich food and the other animal fat.'
+    },
+    'q-jashar': {
+      pub: 'qfr', ref: 'March 15, 2009, p. 32', title: 'Were “the book of Jashar” and “the book of the Wars of Jehovah” inspired writings that were lost?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2009207',
+      summary: 'Concludes that those two books were existing but uninspired documents, probably collections of poetry about Israel’s conflicts, which Jehovah did not preserve.'
     }
   };
 
@@ -7760,6 +7790,244 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The March 15, 2004 Questions From Readers calls the expression unusual. By complying with the requirements of the circumcision covenant, Zipporah acknowledged a covenant relationship with Jehovah. The Law covenant later made with Israel showed that in such a relationship Jehovah can be thought of as a husband and the other party as a wife (Jeremiah 31:32), so in addressing Jehovah through his angel as “a bridegroom of blood,” she appears to have been acknowledging her own submission to the covenant’s terms.',
       scriptures: ['Jeremiah 31:32']
+    },
+    {
+      id: 'jesus-lff17-like-father', topic: 'jesus', src: 'lff-17',
+      stem: 'In what ways is Jesus like his Father, according to lesson 17 of Enjoy Life Forever!?',
+      options: [
+        'He learned his Father’s ways only after he came to earth and lived as a man.',
+        'He reflects his Father’s personality so perfectly that he could say, “Whoever has seen me has seen the Father also.”',
+        'He thinks, feels and acts just like his Father, so seeing him is like seeing Jehovah.',
+        'He looks like his Father, since spirit creatures have a form that can be seen.',
+        'He shares his Father’s power but not his personality or his feelings for people.'
+      ],
+      answer: 2,
+      why: 'Lesson 17 of Enjoy Life Forever! says that in heaven Jesus watched his loving Father and learned from him for billions of years, so he thinks, feels and acts just like him (John 5:19). Jesus reflects his Father’s personality so perfectly that he said, “Whoever has seen me has seen the Father also” (John 14:9), so learning about Jesus’ personality helps us to know Jehovah better.',
+      scriptures: ['John 5:19', 'John 14:9']
+    },
+    {
+      id: 'jesus-lff17-loves-father', topic: 'jesus', src: 'lff-17',
+      stem: 'How did Jesus show that he loves Jehovah, according to lesson 17 of Enjoy Life Forever!?',
+      options: [
+        'By obeying his Father even when it was difficult and by helping others to cultivate a friendship with him.',
+        'By obeying him even when it was difficult and by talking about him to others.',
+        'By keeping his Father’s name secret until after his resurrection from the dead.',
+        'By offering sacrifices in the temple each year, as the Law of Moses required.',
+        'By teaching that the Father is too distant for humans to know personally.'
+      ],
+      answer: 1,
+      why: 'Lesson 17 of Enjoy Life Forever! quotes Jesus: “For the world to know that I love the Father, I am doing just as the Father has commanded me to do” (John 14:31). While on earth he showed his love by obeying his Father even when it was difficult, and he also loved to talk about his Father and to help others cultivate a friendship with him (John 14:23).',
+      scriptures: ['John 14:31', 'John 14:23']
+    },
+    {
+      id: 'jesus-lff17-loves-people', topic: 'jesus', src: 'lff-17',
+      stem: 'How did Jesus show that he loves people, according to lesson 17 of Enjoy Life Forever!?',
+      options: [
+        'He healed only those who first proved themselves worthy by their good conduct.',
+        'He helped people mainly when it also served to advertise his message widely.',
+        'He avoided contact with the sick, since the Law forbade touching them.',
+        'He encouraged and selflessly helped people, performing miracles that showed not only power but also compassion.',
+        'He treated people kindly and impartially, and his miracles showed his compassion.'
+      ],
+      answer: 4,
+      why: 'Lesson 17 of Enjoy Life Forever! says the Bible calls Jesus “especially fond of mankind” (Proverbs 8:31, footnote). He demonstrated that love by encouraging and selflessly helping people, and his miracles showed not only his power but also his compassion (Mark 1:40-42). He treated people kindly and impartially, his words gave comfort and hope, and he was willing to suffer and die out of love for mankind (John 15:13, 14).',
+      scriptures: ['Proverbs 8:31', 'Mark 1:40-42', 'John 15:13, 14']
+    },
+    {
+      id: 'jesus-lff17-generous', topic: 'jesus', src: 'lff-17',
+      stem: 'What did Jesus say about happiness and giving, according to lesson 17 of Enjoy Life Forever!?',
+      options: [
+        'There is more happiness in giving than there is in receiving, as Jesus said.',
+        'Happiness comes from receiving generous gifts from others, especially from God.',
+        'Happiness depends on how much a person owns, so Jesus urged his disciples to save.',
+        'Happiness comes from being praised by others for the good things we do.',
+        'There is more happiness in giving than in receiving, as Jesus said, even if a person has little materially.'
+      ],
+      answer: 0,
+      why: 'Lesson 17 of Enjoy Life Forever! notes that Jesus was generous even though he did not have many material things, and that he encouraged us to be generous. It has the student read Acts 20:35, where Jesus is quoted as saying, “There is more happiness in giving than there is in receiving.”',
+      scriptures: ['Acts 20:35']
+    },
+    {
+      id: 'worship-lff18-what-is-christian', topic: 'worship', src: 'lff-18',
+      stem: 'What is a Christian, according to lesson 18 of Enjoy Life Forever!?',
+      options: [
+        'Anyone who was baptized in a church and attends its services regularly.',
+        'Anyone who lives in a country where Christianity is the traditional religion.',
+        'Anyone who performs miracles in Jesus’ name and calls him Lord publicly.',
+        'A disciple, or follower, of Jesus Christ who remains in his word, obeys his teachings and bases beliefs on the Bible.',
+        'A disciple of Jesus who remains in his word and bases beliefs on the Bible.'
+      ],
+      answer: 4,
+      why: 'Lesson 18 of Enjoy Life Forever! says Christians are disciples, or followers, of Jesus Christ (Acts 11:26). Jesus said, “If you remain in my word, you are really my disciples” (John 8:31), which means that real Christians must obey Jesus’ teachings. And just as Jesus relied on the Scriptures, real Christians base their beliefs on the Bible (Luke 24:27).',
+      scriptures: ['Acts 11:26', 'John 8:31', 'Luke 24:27']
+    },
+    {
+      id: 'worship-lff18-love', topic: 'worship', src: 'lff-18',
+      stem: 'How do real Christians show love, according to lesson 18 of Enjoy Life Forever!?',
+      options: [
+        'They do more than talk about love; they show it by their words and actions.',
+        'They say that they love one another, which is the main test Jesus gave.',
+        'They give money to the poor, since Jesus said that love means charity only.',
+        'They avoid contact with outsiders, so that their love stays within the group.',
+        'They do more than talk about love: they show by their words and actions that they love one another, as Jesus loved them.'
+      ],
+      answer: 0,
+      why: 'Lesson 18 of Enjoy Life Forever! quotes Jesus’ command, “Love one another just as I have loved you” (John 15:12). Jesus showed his love by spending time with his disciples, encouraging them and helping them, and he even gave up his life for them (1 John 3:16). Similarly, real Christians do more than talk about love; they show by their words and actions that they love one another.',
+      scriptures: ['John 15:12', '1 John 3:16']
+    },
+    {
+      id: 'worship-lff18-preaching', topic: 'worship', src: 'lff-18',
+      stem: 'In what activity are real Christians busy, according to lesson 18 of Enjoy Life Forever!?',
+      options: [
+        'They preach only inside their places of worship, to those who come to them.',
+        'They print literature but leave it to others to explain the Bible’s message.',
+        'They preach only to their own families and close neighbors and friends.',
+        'They preach the Kingdom of God publicly, in other public places and at the homes of people, just as the early Christians did.',
+        'They preach the Kingdom of God in public places and from house to house.'
+      ],
+      answer: 4,
+      why: 'Lesson 18 of Enjoy Life Forever! says Jesus gave his disciples work: “He sent them out to preach the Kingdom of God” (Luke 9:2). The early Christians preached not only in their places of worship but also in other public places and at people’s homes (Acts 5:42; 17:17). Real Christians today likewise preach Bible truth wherever people are, because they love their neighbors (Mark 12:31).',
+      scriptures: ['Luke 9:2', 'Acts 5:42', 'Mark 12:31']
+    },
+    {
+      id: 'worship-lff18-practice', topic: 'worship', src: 'lff-18',
+      stem: 'What means more to Jesus, according to lesson 18 of Enjoy Life Forever!?',
+      options: [
+        'What we prove by our actions, not what we merely claim to believe, since not everyone calling him Lord enters the Kingdom.',
+        'What we prove by our actions, not what we merely claim to believe about him at all.',
+        'What we claim to believe, since Jesus accepted everyone who publicly called him Lord.',
+        'How often we attend meetings, since that is the main measure of loyalty.',
+        'How well we can quote the Scriptures from memory when we are in front of others.'
+      ],
+      answer: 1,
+      why: 'Lesson 18 of Enjoy Life Forever! says actions speak louder than words. It has the student read Matthew 7:21, where Jesus says that not everyone saying “Lord, Lord” will enter the Kingdom, but the one doing the will of his Father. So it is what we prove by our actions, not what we merely claim, that means more to him.',
+      scriptures: ['Matthew 7:21']
+    },
+    {
+      id: 'worship-lff19-basis', topic: 'worship', src: 'lff-19',
+      stem: 'On what do Jehovah’s Witnesses base their beliefs, according to lesson 19 of Enjoy Life Forever!?',
+      options: [
+        'On the ancient creeds that were agreed at the great church councils of the past.',
+        'On the traditions passed down from one generation of members to the next.',
+        'On God’s Word, the Bible, which they have always held to be truth, even when their beliefs differed from church doctrines.',
+        'On the Bible, since they hold that God’s word is truth and that it must guide what they believe.',
+        'On the writings of their founders, which they study alongside the Bible.'
+      ],
+      answer: 3,
+      why: 'Lesson 19 of Enjoy Life Forever! quotes Jesus’ words to God, “[God’s] word is truth” (John 17:17), and says that like Jesus, Jehovah’s Witnesses have always based their beliefs on God’s Word. In the late 19th century a group of Bible students carefully began to examine the Bible and based their beliefs on what it said, even when those beliefs differed from church doctrines.',
+      scriptures: ['John 17:17']
+    },
+    {
+      id: 'worship-lff19-name', topic: 'worship', src: 'lff-19',
+      stem: 'When and why did the Bible Students adopt the name Jehovah’s Witnesses, according to lesson 19?',
+      options: [
+        'In 1914, when Jesus began to rule as King in the midst of his enemies.',
+        'In 1945, after the end of the Second World War and the persecutions that came with it.',
+        'In 1931, because Jehovah calls his worshippers his witnesses, who tell the truth about him, and Jesus is “the Faithful Witness.”',
+        'In 1931, because Jehovah calls his worshippers his witnesses, who tell the truth about him.',
+        'In 1879, when the first issue of the Watchtower magazine was published.'
+      ],
+      answer: 3,
+      why: 'Lesson 19 of Enjoy Life Forever! says Jehovah refers to his worshippers as his witnesses because they tell the truth about him (Hebrews 11:4–12:1). In ancient times God told his people, “You are my witnesses” (Isaiah 43:10), and Jesus is called “the Faithful Witness” (Revelation 1:5). Thus, in 1931 the Bible Students adopted the name Jehovah’s Witnesses.',
+      scriptures: ['Isaiah 43:10', 'Revelation 1:5']
+    },
+    {
+      id: 'worship-lff19-love-family', topic: 'worship', src: 'lff-19',
+      stem: 'How do Jehovah’s Witnesses imitate Jesus’ love, according to lesson 19 of Enjoy Life Forever!?',
+      options: [
+        'They meet only in small local groups and rarely cooperate across borders.',
+        'They help one another mainly by providing literature and meeting facilities.',
+        'They greet one another warmly but keep their help within their own nation.',
+        'They are a united worldwide family, which is why they call one another brother and sister and help fellow believers in need.',
+        'They are a united worldwide family who call one another brother and sister.'
+      ],
+      answer: 4,
+      why: 'Lesson 19 of Enjoy Life Forever! notes that Jesus loved his disciples so much that they were like family to him (Mark 3:35). Similarly, Jehovah’s Witnesses are a united, worldwide family, which is why they call each other brother and sister (Philemon 1, 2), and they obey the command, “Have love for the whole association of brothers” (1 Peter 2:17), helping fellow believers in times of need.',
+      scriptures: ['Mark 3:35', '1 Peter 2:17']
+    },
+    {
+      id: 'bible-qfr-kid-milk', topic: 'worship', src: 'q-kid-milk',
+      stem: 'What did the law “You must not boil a kid in its mother’s milk” teach about Jehovah, according to the April 1, 2006 Questions From Readers?',
+      options: [
+        'It applied only to the priests, who alone offered boiled offerings at the temple.',
+        'It taught respect for the natural order, since the mother’s milk was provided to nourish the kid and help it grow.',
+        'It taught respect for the bond Jehovah established between a mother and her young.',
+        'It prevented Israelites from eating meat that had been cooked in any milk.',
+        'It forbade the Israelites to keep goats or sheep in their households at all.'
+      ],
+      answer: 2,
+      why: 'The April 1, 2006 Questions From Readers says this directive of the Mosaic Law, which appears three times, helps us appreciate Jehovah’s sense of propriety, his compassion and his tenderness (Exodus 23:19; 34:26; Deuteronomy 14:21). To boil a young goat in its mother’s milk would be contrary to Jehovah’s natural arrangement of things, since he provided the mother’s milk to nourish the kid and help it grow.',
+      scriptures: ['Exodus 23:19', 'Deuteronomy 14:21']
+    },
+    {
+      id: 'worship-qfr-kid-milk-pagan', topic: 'worship', src: 'q-kid-milk',
+      stem: 'What may that prohibition also have guarded the Israelites against, according to the April 1, 2006 Questions From Readers?',
+      options: [
+        'It may have been a pagan ritual meant to produce rain, so the law kept Israel from it.',
+        'It was a custom of the Egyptians, who offered boiled meat to their gods.',
+        'It was required at Israel’s annual festivals, so the law limited its use.',
+        'It was practiced only by the priests of Baal during long periods of drought and famine.',
+        'Some suggest it was a pagan ritual meant to produce rain, so the prohibition protected Israel from heartless practices.'
+      ],
+      answer: 0,
+      why: 'The April 1, 2006 Questions From Readers notes that some suggest boiling a kid in its mother’s milk may have been a pagan ritual performed to produce rain. If so, the prohibition would have protected the Israelites from the senseless and heartless religious practices of surrounding nations, for the Law specifically forbade them to walk in the statutes of those nations (Leviticus 20:23). The Law also contained similar injunctions against cruelty to animals (Leviticus 22:27, 28; Deuteronomy 22:6, 7).',
+      scriptures: ['Leviticus 20:23', 'Leviticus 22:27, 28', 'Deuteronomy 22:6, 7']
+    },
+    {
+      id: 'worship-qfr-fatty-things', topic: 'worship', src: 'q-fatty-things',
+      stem: 'How are Nehemiah 8:10 (“eat the fatty things”) and Leviticus 3:17 (“You must not eat any fat”) harmonized, according to the December 15, 2008 Questions From Readers?',
+      options: [
+        'The fat ban applied only to animals offered at the temple in Jerusalem.',
+        'Nehemiah spoke to priests, who were allowed to eat fat on festival days.',
+        'The Hebrew word rendered “fat” differs from the one rendered “the fatty things,” which refers to rich food.',
+        'Two different Hebrew words are used, one for animal fat and one for rich food.',
+        'The text at Nehemiah is a copyist’s error, so it should read “fat” as well.'
+      ],
+      answer: 3,
+      why: 'The December 15, 2008 Questions From Readers explains that in the original language the words translated “the fatty things” at Nehemiah 8:10 and “fat” at Leviticus 3:17 are different. The Hebrew word cheʹlev, translated “fat” at Leviticus 3:17, refers to the layers of fat around the intestines and kidneys and upon the loins, which belonged to Jehovah (Leviticus 3:14-16). The word at Nehemiah, mash·man·nimʹ, seems to refer to food prepared with a large quantity of oil.',
+      scriptures: ['Nehemiah 8:10', 'Leviticus 3:17', 'Leviticus 3:14-16']
+    },
+    {
+      id: 'worship-qfr-fatty-things-rich', topic: 'worship', src: 'q-fatty-things',
+      stem: 'What did “the fatty things” at Nehemiah 8:10 mean, according to the December 15, 2008 Questions From Readers?',
+      options: [
+        'It referred to rich, tasty food, perhaps prepared with a large quantity of olive oil.',
+        'It referred to the layers of fat that were removed from sacrificial animals.',
+        'It referred to the firstfruits, which were eaten only at the temple courts.',
+        'It referred to meat that had first been offered to idols before being sold in the market.',
+        'It seems to refer to food prepared with a large quantity of oil, and it may have included meat with traces of fat.'
+      ],
+      answer: 0,
+      why: 'The December 15, 2008 Questions From Readers says the word mash·man·nimʹ is derived from a verb meaning “be fat, grow fat,” and the group of words related to it conveys prosperity and well-being. As used at Nehemiah 8:10 it seems to refer to food prepared with a large quantity of oil and may even have included meat with traces of fat but not layers of pure animal fat, so the Israelites could eat rich, tasty food.',
+      scriptures: ['Nehemiah 8:10']
+    },
+    {
+      id: 'bible-qfr-jashar', topic: 'bible', src: 'q-jashar',
+      stem: 'Were “the book of Jashar” and “the book of the Wars of Jehovah” inspired writings that were lost, according to the March 15, 2009 Questions From Readers?',
+      options: [
+        'They were written by prophets whose writings were later added to the Bible.',
+        'They seem to have been existing documents that were not inspired, so Jehovah did not see to their preservation.',
+        'They seem to have been existing documents that were not inspired at all, so God did not preserve them.',
+        'They were inspired books that were lost when Jerusalem was destroyed by the Babylonians.',
+        'They are other names for the books of Joshua and Numbers in our Bibles.'
+      ],
+      answer: 2,
+      why: 'The March 15, 2009 Questions From Readers says there is no reason to conclude that those two books were produced under inspiration and later lost (Joshua 10:13; Numbers 21:14). They seem to have been existing documents that were not inspired, and because of that Jehovah did not see to their preservation. What he did preserve is “the word of our God,” which “will last to time indefinite” (Isaiah 40:8).',
+      scriptures: ['Joshua 10:13', 'Numbers 21:14', 'Isaiah 40:8']
+    },
+    {
+      id: 'bible-qfr-jashar-content', topic: 'bible', src: 'q-jashar',
+      stem: 'What were those two books probably, according to the March 15, 2009 Questions From Readers?',
+      options: [
+        'They were likely collections of poetry or songs dealing with conflicts between Israel and its foes.',
+        'They were likely collections of poetry or songs about the conflicts of Israel with its foes.',
+        'They were legal codes that governed the kings of Israel and of Judah in turn.',
+        'They were genealogies that traced the tribes back to the twelve sons of Jacob.',
+        'They were temple records that listed the sacrifices offered year after year.'
+      ],
+      answer: 1,
+      why: 'The March 15, 2009 Questions From Readers says the Biblical references to those two books lead scholars to conclude that they were collections of poetry or songs dealing with conflicts between Israel and its foes (2 Samuel 1:17-27). One Bible encyclopedia suggests their contents may have been “the familiar oral repertoire of professional singers in ancient Israel who preserved Israel’s epic and lyric traditions.”',
+      scriptures: ['2 Samuel 1:17-27']
     }
   ];
 
