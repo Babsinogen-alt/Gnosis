@@ -1483,6 +1483,36 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'March 15, 2009, p. 32', title: 'Were “the book of Jashar” and “the book of the Wars of Jehovah” inspired writings that were lost?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2009207',
       summary: 'Concludes that those two books were existing but uninspired documents, probably collections of poetry about Israel’s conflicts, which Jehovah did not preserve.'
+    },
+    'lff-20': {
+      pub: 'lff', ref: 'Lesson 20', title: 'How the Congregation Is Organized',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-20/',
+      summary: 'Shows that Christ is head of the congregation, that the Governing Body and elders serve under him, and that every Witness shares in praising Jehovah.'
+    },
+    'lff-21': {
+      pub: 'lff', ref: 'Lesson 21', title: 'How Is the Good News Being Preached?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-21/',
+      summary: 'Explains how Matthew 24:14 is being fulfilled: worldwide preaching in over a thousand languages, from house to house and in public places, freely.'
+    },
+    'lff-22': {
+      pub: 'lff', ref: 'Lesson 22', title: 'How Can You Share the Good News?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-22/',
+      summary: 'Gives practical ways to begin sharing the good news with family, friends and workmates, respectfully and with joy, trusting Jehovah’s help.'
+    },
+    'lff-23': {
+      pub: 'lff', ref: 'Lesson 23', title: 'Baptism—A Worthwhile Goal!',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-23/',
+      summary: 'Explains baptism as full immersion following a private dedication to Jehovah, the steps that lead to it, and the family it brings a person into.'
+    },
+    'q-moses-allowed': {
+      pub: 'qfr', ref: 'October 1, 2006, p. 31', title: 'Why does the New World Translation say Moses was “not allowed” rather than “not able” to lead Israel?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2006727',
+      summary: 'Shows from Deuteronomy 34:7 that Moses was still strong at 120, so he stopped leading Israel because Jehovah did not allow it, not because of infirmity.'
+    },
+    'q-david-captives': {
+      pub: 'qfr', ref: 'February 15, 2005, p. 27', title: 'Did David treat his Ammonite captives savagely?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2005127',
+      summary: 'Argues that David put the Ammonite captives to forced labour rather than torturing them, and that older translations obscure this meaning of 2 Samuel 12:31.'
     }
   };
 
@@ -8028,6 +8058,244 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The March 15, 2009 Questions From Readers says the Biblical references to those two books lead scholars to conclude that they were collections of poetry or songs dealing with conflicts between Israel and its foes (2 Samuel 1:17-27). One Bible encyclopedia suggests their contents may have been “the familiar oral repertoire of professional singers in ancient Israel who preserved Israel’s epic and lyric traditions.”',
       scriptures: ['2 Samuel 1:17-27']
+    },
+    {
+      id: 'org-lff20-head', topic: 'org', src: 'lff-20',
+      stem: 'Who is the head of the congregation, according to lesson 20 of Enjoy Life Forever!?',
+      options: [
+        'The circuit overseer, who visits congregations and appoints the elders.',
+        'Christ, who is head of the congregation and from heaven oversees the activities of Jehovah’s people worldwide.',
+        'Christ, who from heaven oversees the activities of Jehovah’s people worldwide.',
+        'The Governing Body, which rules the organisation from its headquarters.',
+        'The local body of elders, since they are the ones who know the flock best.'
+      ],
+      answer: 2,
+      why: 'Lesson 20 of Enjoy Life Forever! quotes Ephesians 5:23, “Christ is head of the congregation.” From heaven he oversees the activities of Jehovah’s people worldwide, and he appointed “the faithful and discreet slave,” a small group of mature elders also known as the Governing Body (Matthew 24:45-47). Like the first-century apostles and elders in Jerusalem, these men give direction (Acts 15:2), but they are not the leaders of the organisation; they look to Jehovah and his Word and submit to Jesus’ headship.',
+      scriptures: ['Ephesians 5:23', 'Matthew 24:45-47', 'Acts 15:2']
+    },
+    {
+      id: 'org-lff20-elders', topic: 'org', src: 'lff-20',
+      stem: 'What is the role of the elders, according to lesson 20 of Enjoy Life Forever!?',
+      options: [
+        'They rule the congregation and decide which members may attend the meetings.',
+        'They serve for a fixed term of years and then hand over to newly elected men.',
+        'They teach from the Scriptures and shepherd Jehovah’s people by helping and encouraging them, serving willingly and without pay.',
+        'They teach from the Scriptures and shepherd the flock, serving willingly and unpaid.',
+        'They form a clergy class that is supported by the contributions of the congregation.'
+      ],
+      answer: 3,
+      why: 'Lesson 20 of Enjoy Life Forever! says elders are mature Christian men who teach from the Scriptures and shepherd Jehovah’s people by helping and encouraging them. They are not paid for their work; rather, they serve “willingly before God; not for love of dishonest gain, but eagerly” (1 Peter 5:1, 2). They are assisted by ministerial servants, who in time may qualify to serve as elders themselves.',
+      scriptures: ['1 Peter 5:1, 2']
+    },
+    {
+      id: 'org-lff20-every-witness', topic: 'org', src: 'lff-20',
+      stem: 'What is the role of each Witness in the congregation, according to lesson 20?',
+      options: [
+        'To wait quietly until he is given a public assignment by the body of elders.',
+        'To contribute money regularly, since that is the main way to support the congregation.',
+        'To attend only the Memorial each year, since meetings are for the appointed men.',
+        'To praise the name of Jehovah by commenting at meetings and sharing in the ministry according to their circumstances.',
+        'To praise the name of Jehovah by commenting at meetings and sharing in the ministry.'
+      ],
+      answer: 4,
+      why: 'Lesson 20 of Enjoy Life Forever! says that all in the congregation “praise the name of Jehovah” by participating at congregation meetings and sharing in the ministry according to their circumstances, and it has the student read Psalm 148:12, 13, where young men and maidens, old men and boys, are all urged to praise the name of Jehovah.',
+      scriptures: ['Psalm 148:12, 13']
+    },
+    {
+      id: 'org-lff20-cooperate', topic: 'org', src: 'lff-20',
+      stem: 'Why does the Bible encourage us to cooperate with the elders, according to lesson 20 of Enjoy Life Forever!?',
+      options: [
+        'They are keeping watch over our souls and must render an account for us to God.',
+        'They hold authority by appointment, so obedience is required without question.',
+        'They decide who will receive everlasting life, so their favour must be earned.',
+        'They speak for Jehovah directly, so their counsel is equal to Scripture.',
+        'They are keeping watch over our souls as those who will render an account, so we should be obedient and submissive.'
+      ],
+      answer: 0,
+      why: 'Lesson 20 of Enjoy Life Forever! has the student read Hebrews 13:17, which says that those taking the lead are keeping watch over our souls as those who will render an account, and it asks whether it is reasonable for the Bible to encourage obedience and submission to them. It also uses Luke 16:10 to show why it is important to cooperate with the elders even in seemingly small matters.',
+      scriptures: ['Hebrews 13:17', 'Luke 16:10']
+    },
+    {
+      id: 'org-lff21-worldwide', topic: 'org', src: 'lff-21',
+      stem: 'How is Matthew 24:14 being fulfilled today, according to lesson 21 of Enjoy Life Forever!?',
+      options: [
+        'A few large congregations preach it in the principal cities of each land.',
+        'The message is spread mainly by radio and television in a few languages.',
+        'The good news is being preached in all the inhabited earth, worldwide, in over a thousand languages, with Jehovah’s help.',
+        'The good news is being preached worldwide in over a thousand languages right now.',
+        'The good news has already been preached to every person now living on the earth.'
+      ],
+      answer: 3,
+      why: 'Lesson 21 of Enjoy Life Forever! quotes Jesus’ words at Matthew 24:14, “This good news of the Kingdom will be preached in all the inhabited earth.” Jehovah’s Witnesses are happy to share in that work, preaching the good news worldwide in over 1,000 languages. Lesson 21 of Enjoy Life Forever! says this colossal work requires tremendous effort and organisation and could not be done without Jehovah’s help.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'org-lff21-methods', topic: 'org', src: 'lff-21',
+      stem: 'What methods of preaching does lesson 21 of Enjoy Life Forever! describe?',
+      options: [
+        'From house to house, as the first-century Christians did, and also in many public places, always looking for opportunities.',
+        'From house to house and also in many public places, wherever people are found.',
+        'Mainly by inviting people to come to the Kingdom Hall on Sundays and listen.',
+        'By mailing printed sermons to every household in a territory once a year.',
+        'By holding large public conventions and letting interested ones approach us.'
+      ],
+      answer: 1,
+      why: 'Lesson 21 of Enjoy Life Forever! says we preach wherever we can find people. Like first-century Christians, we preach “from house to house” (Acts 5:42), a systematic method that reaches millions each year. Since people are not always at home, we also preach in many public places, always looking for opportunities to tell others about Jehovah and his purposes.',
+      scriptures: ['Acts 5:42']
+    },
+    {
+      id: 'org-lff21-free', topic: 'org', src: 'lff-21',
+      stem: 'Who has the responsibility to preach, and at what cost, according to lesson 21?',
+      options: [
+        'All real Christians, who preach as much as their circumstances allow and do the work free of charge, since they received free.',
+        'All real Christians, who preach free of charge, since they received free.',
+        'Only full-time pioneers, who are supported by the congregation’s funds.',
+        'Only the elders, since they are the appointed teachers of the congregation.',
+        'Any Witness who volunteers, and each is paid a small sum for his time.'
+      ],
+      answer: 1,
+      why: 'Lesson 21 of Enjoy Life Forever! says all real Christians have the responsibility to share the good news, and we preach as much as our personal circumstances allow because we realise that lives are at stake (1 Timothy 4:16). We are not paid to do this work, for the Bible says, “You received free, give free” (Matthew 10:7, 8). Not everyone accepts the message, but we continue because preaching is part of our worship and it makes Jehovah happy.',
+      scriptures: ['1 Timothy 4:16', 'Matthew 10:7, 8']
+    },
+    {
+      id: 'worship-lff22-starting', topic: 'worship', src: 'lff-22',
+      stem: 'How can a student begin sharing what he has learned, according to lesson 22 of Enjoy Life Forever!?',
+      options: [
+        'By waiting until he has completed every lesson in the course before saying anything.',
+        'By preaching only to strangers, since relatives are usually not interested.',
+        'By giving public talks at the Kingdom Hall as soon as he has studied for a month.',
+        'By looking for opportunities to tell family and friends respectfully what he has learned, perhaps with a scripture.',
+        'By respectfully telling family and friends what he has learned when opportunities arise.'
+      ],
+      answer: 4,
+      why: 'Lesson 22 of Enjoy Life Forever! quotes the disciples’ words, “We cannot stop speaking about the things that we have seen and heard” (Acts 4:20). It suggests looking for opportunities to tell family and friends respectfully what you have learned (Colossians 4:6), for example by saying, “I learned something interesting this week,” sharing an encouraging scripture with a sick friend, or showing friends the jw.org website.',
+      scriptures: ['Acts 4:20', 'Colossians 4:6']
+    },
+    {
+      id: 'worship-lff22-by-twos', topic: 'worship', src: 'lff-22',
+      stem: 'Why is preaching with the congregation a worthwhile goal, according to lesson 22 of Enjoy Life Forever!?',
+      options: [
+        'It allows a student to count his hours so that he can qualify for baptism.',
+        'It is required before a person may comment at the congregation meetings.',
+        'It gives the elders a way to check whether a student is ready for baptism.',
+        'Jesus sent his disciples out by twos into every city, and that organised preaching work brought much joy to them.',
+        'Jesus sent his disciples out by twos, and the organised work brought them joy.'
+      ],
+      answer: 4,
+      why: 'Lesson 22 of Enjoy Life Forever! notes that Jesus’ disciples did more than share the good news with people they knew: Jesus “sent them out by twos ahead of him into every city” to preach (Luke 10:1). That organised work gave many more people an opportunity to hear the good news, and preaching together also brought much joy to the disciples (Luke 10:17).',
+      scriptures: ['Luke 10:1', 'Luke 10:17']
+    },
+    {
+      id: 'worship-lff22-respectful', topic: 'worship', src: 'lff-22',
+      stem: 'How should a Christian share the good news, according to lesson 22 of Enjoy Life Forever!?',
+      options: [
+        'With gentleness and deep respect, using tactful questions rather than forceful statements, as Paul and Peter advised.',
+        'With gentleness and deep respect, using tactful questions rather than force.',
+        'With bold statements that leave no room for the other person to reply.',
+        'By quoting as many scriptures as possible in a single brief conversation.',
+        'By avoiding the subject of religion unless the other person asks first.'
+      ],
+      answer: 1,
+      why: 'Lesson 22 of Enjoy Life Forever! says that when sharing the good news we should consider not only what to say but also how to say it, and it has the student read 2 Timothy 2:24 and 1 Peter 3:15. It asks why it might be better to use tactful questions rather than forceful statements, and how to act when family or friends do not agree.',
+      scriptures: ['2 Timothy 2:24', '1 Peter 3:15']
+    },
+    {
+      id: 'worship-lff23-what-is-baptism', topic: 'worship', src: 'lff-23',
+      stem: 'What is baptism, according to lesson 23 of Enjoy Life Forever!?',
+      options: [
+        'A public declaration made without water, since water is only a symbol.',
+        'Being fully dipped, or immersed, in water, since “baptize” comes from a Greek term meaning “to dip” under water.',
+        'Complete immersion in water, since the Greek word means “to dip” under water.',
+        'A sprinkling of water on the head, following the practice of the early church.',
+        'A ceremony in which a person is marked with water on the forehead only.'
+      ],
+      answer: 2,
+      why: 'Lesson 23 of Enjoy Life Forever! explains that the word “baptize” comes from a Greek term meaning “to dip” under water. When Jesus was baptized he was immersed in the Jordan River and then came “up out of the water” (Mark 1:9, 10). Similarly, true Christians are baptized by being fully dipped, or immersed, in water.',
+      scriptures: ['Mark 1:9, 10']
+    },
+    {
+      id: 'worship-lff23-dedication', topic: 'worship', src: 'lff-23',
+      stem: 'What does baptism show, according to lesson 23 of Enjoy Life Forever!?',
+      options: [
+        'That the person has been chosen by God for life in heaven with Christ.',
+        'That the person has dedicated himself to Jehovah in a private prayer, promising to serve him forever and to do his will.',
+        'That the person has already dedicated himself to Jehovah in a private prayer.',
+        'That the congregation has voted to accept the person as one of its members.',
+        'That the person has finished the Bible course and knows every doctrine.'
+      ],
+      answer: 2,
+      why: 'Lesson 23 of Enjoy Life Forever! says that by getting baptized a person shows he has dedicated himself to Jehovah. Before baptism, in a private prayer, he tells Jehovah that he wants to serve Him forever, promises to worship only Jehovah and to make God’s will the most important thing in his life, and chooses to “disown himself and . . . keep following” Jesus (Matthew 16:24).',
+      scriptures: ['Matthew 16:24']
+    },
+    {
+      id: 'worship-lff23-progress', topic: 'worship', src: 'lff-23',
+      stem: 'How can a person progress toward baptism, according to lesson 23 of Enjoy Life Forever!?',
+      options: [
+        'By learning about Jehovah and building faith, so that love grows and he lives worthily of Jehovah in order to please him fully.',
+        'By learning about Jehovah, building faith in him, and living worthily of him.',
+        'By attending a set number of meetings until the elders announce his readiness.',
+        'By memorising the answers to all the review questions in the whole course.',
+        'By preaching for a full year before he can be considered for baptism at all.'
+      ],
+      answer: 1,
+      why: 'Lesson 23 of Enjoy Life Forever! says a person can prepare for baptism by learning about Jehovah and building faith in him (Hebrews 11:6). As knowledge and faith grow, so will love for Jehovah, and the person will want to preach about him and live by his standards (2 Timothy 4:2; 1 John 5:3). Once he is living “worthily of Jehovah in order to please him fully,” he may decide to dedicate his life to God and get baptized (Colossians 1:9, 10).',
+      scriptures: ['Hebrews 11:6', '1 John 5:3', 'Colossians 1:9, 10']
+    },
+    {
+      id: 'bible-qfr-moses-allowed', topic: 'bible', src: 'q-moses-allowed',
+      stem: 'Why does the New World Translation say Moses was “no more allowed” rather than “no longer able” to lead Israel?',
+      options: [
+        'Because the Hebrew word can mean only “able,” and the translators made a mistake.',
+        'Because Moses had sinned by striking the rock, which removed his physical strength.',
+        'Because Moses was still strong at 120, so he stopped leading Israel because Jehovah did not allow it, not because of infirmity.',
+        'Because Moses was still strong at 120; Jehovah simply did not allow him to lead.',
+        'Because Moses had become too weak at 120 to carry out the work of leading.'
+      ],
+      answer: 3,
+      why: 'The October 1, 2006 Questions From Readers notes that some translations suggest Moses was infirm at the end of his life, but Deuteronomy 34:7 shows otherwise: “Moses was a hundred and twenty years old at his death. His eye had not grown dim, and his vital strength had not fled.” He was physically able to lead, but it was not Jehovah’s will for him to continue, as Moses went on to say: “Jehovah has said to me, ‘You will not cross this Jordan’” (Deuteronomy 31:2), apparently reiterating what had been decreed at the waters of Meribah (Numbers 20:9-12).',
+      scriptures: ['Deuteronomy 31:2', 'Deuteronomy 34:7', 'Numbers 20:9-12']
+    },
+    {
+      id: 'bible-qfr-moses-three-periods', topic: 'bible', src: 'q-moses-allowed',
+      stem: 'How does the October 1, 2006 Questions From Readers divide Moses’ 120 years?',
+      options: [
+        'Thirty years in Egypt, thirty in Midian, and sixty leading the nation.',
+        'Forty years in Egypt, forty years in Midian, and forty years guiding and governing the Israelites.',
+        'Forty years in Egypt, forty in Midian, and forty years leading the nation of Israel.',
+        'Forty years in Egypt, twenty years in Midian, and sixty years leading Israel.',
+        'Eighty years in Egypt and forty years leading Israel through the wilderness.'
+      ],
+      answer: 2,
+      why: 'The October 1, 2006 Questions From Readers says Moses’ long life can be divided into three periods. For 40 years he lived in Egypt, where he was “instructed in all the wisdom of the Egyptians” and was “powerful in his words and deeds” (Acts 7:20-22). For another 40 years he resided in Midian, where he cultivated the spiritual qualities needed to lead Jehovah’s people. Finally, for 40 years he guided and governed the Israelites, until Jehovah decided that Joshua would lead the nation across the Jordan (Deuteronomy 31:3).',
+      scriptures: ['Acts 7:20-22', 'Deuteronomy 31:3']
+    },
+    {
+      id: 'bible-qfr-david-captives', topic: 'bible', src: 'q-david-captives',
+      stem: 'Did David treat his Ammonite captives savagely, according to the February 15, 2005 Questions From Readers?',
+      options: [
+        'No, he consigned them to forced labour, as victorious kings commonly did in his day.',
+        'Yes, he had them sawn apart and burned in the brickkiln of the captured city.',
+        'Yes, he copied the brutal war customs of the Ammonites against their enemies.',
+        'No, he released them all unharmed, since the Law forbade taking captives.',
+        'No, he merely consigned the Ammonite captives to forced labour, which was standard practice for victorious kings of that time.'
+      ],
+      answer: 0,
+      why: 'The February 15, 2005 Questions From Readers answers no: David merely consigned the Ammonite captives to forced labour. His actions have been misunderstood because of the way some translations render 2 Samuel 12:31 and 1 Chronicles 20:3. The New World Translation reads that he “brought out that he might put them at sawing stones and at sharp instruments of iron and at axes of iron, and he made them serve at brickmaking.”',
+      scriptures: ['2 Samuel 12:31', '1 Chronicles 20:3']
+    },
+    {
+      id: 'bible-qfr-david-translation', topic: 'bible', src: 'q-david-captives',
+      stem: 'Why do some translations make David appear cruel at 2 Samuel 12:31, according to the February 15, 2005 Questions From Readers?',
+      options: [
+        'A difference of one letter in the Hebrew allows “he put them into the saw.”',
+        'The Hebrew text is missing at that point, so translators had to guess.',
+        'The verse was deliberately changed by copyists who opposed David’s rule.',
+        'The Ammonites recorded their own account, which the translators followed.',
+        'A difference of one letter in the Hebrew allows “he put them into the saw” or “he cut them in pieces.”'
+      ],
+      answer: 0,
+      why: 'The February 15, 2005 Questions From Readers explains that by a difference of one letter the Hebrew text can read “he put them into the saw” or “he cut (sawed) them in pieces.” Moreover, the word for “brick kiln” can also mean “brick mold,” and such a mold would be too narrow for anyone to pass through. That is why modern translations such as the New English Translation render 2 Samuel 12:31 to make it clear that David made the captives do hard labour.',
+      scriptures: ['2 Samuel 12:31']
     }
   ];
 
