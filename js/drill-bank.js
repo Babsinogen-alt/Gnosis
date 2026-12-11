@@ -150,6 +150,13 @@ const DrillBank = (() => {
       kind: 'Brochure',
       url: 'https://www.jw.org/en/library/brochures/origin-of-life-5-questions/',
       about: 'A brochure of five questions that examine the cell, DNA, and the fossil record, asking whether life was created or evolved.'
+    },
+    ct: {
+      title: 'Is There a Creator Who Cares About You?',
+      short: 'Creator',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/',
+      about: 'A book of 14 chapters that weighs the evidence for a Creator in the universe and in living things, and what the Bible says about him and his care for us.'
     }
   };
 
@@ -2028,6 +2035,16 @@ const DrillBank = (() => {
       pub: 'lf', ref: 'Questions 1-4, pp. 3-27', title: 'The Origin of Life—Five Questions Worth Asking',
       url: 'https://www.jw.org/en/library/brochures/origin-of-life-5-questions/',
       summary: 'Asks how life began, whether the cell is simple, where the instructions in DNA came from, and whether all life descended from one ancestor.'
+    },
+    'ct-universe': {
+      pub: 'ct', ref: 'Chapter 2, pp. 10-25', title: 'How Did Our Universe Get Here?—The Controversy',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/How-Did-Our-Universe-Get-Here-The-Controversy/',
+      summary: 'Weighs the evidence that the universe had a beginning, the fine-tuning of the four fundamental forces, the earth’s ideal size, orbit and rotation, and the order that the second law of thermodynamics would predict should fade.'
+    },
+    'ct-origin-life': {
+      pub: 'ct', ref: 'Chapter 3, pp. 28-44', title: 'What Is the Origin of Life?',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/What-Is-the-Origin-of-Life/',
+      summary: 'Reviews Pasteur’s disproof of spontaneous generation, the assumptions behind Miller’s experiment, the failure to synthesize protein and DNA, the puzzle of left-handed amino acids, and the information in the genes.'
     }
   };
 
@@ -17197,6 +17214,216 @@ const DrillBank = (() => {
       answer: 1,
       why: '“The Origin of Life—Five Questions Worth Asking” describes molecular machines called enzymes that travel along the DNA at a rate of about 100 base pairs every second, and it notes that in the human cell armies of hundreds of these replication machines work at different spots and copy the entire genome in just eight hours, with the DNA being proofread and errors corrected. It asks whether such machinery could arise without a designer, and it agrees with the psalmist who praised God because he is wonderfully made, as Psalm 139:14 states.',
       scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'bible-ct-universe-galaxies', topic: 'bible', src: 'ct-universe',
+      stem: 'At least how many galaxies does the observable universe contain, according to the book?',
+      options: [
+        'At least fifty thousand galaxies, most of them smaller than the Milky Way.',
+        'At least five hundred galaxies, all of them grouped in a single supercluster.',
+        'At least fifty million galaxies, though only a few hundred can be seen.',
+        'At least five billion galaxies, each containing only a few thousand stars.',
+        'At least fifty billion galaxies, each of them containing billions of stars.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that our universe contains at least 50,000,000,000 galaxies, and that we do not mean 50 billion stars but at least 50 billion galaxies, each with billions of stars like our sun. It notes that the Milky Way alone is estimated to have more than 100 billion stars, and it agrees with the One who counts the number of the stars and calls them all by name, as Psalm 147:4 states.',
+      scriptures: ['Psalm 147:4']
+    },
+    {
+      id: 'bible-ct-universe-expanding', topic: 'bible', src: 'ct-universe',
+      stem: 'What did astronomers conclude when galactic light was passed through a prism and the light waves were stretched?',
+      options: [
+        'That the light of distant galaxies is dimmed by dust, which makes them look farther away.',
+        'That the stars in those galaxies are cooler than the sun and so give off redder light.',
+        'That the galaxies are rotating so quickly that their outer arms are being thrown outward into surrounding space.',
+        'That the galaxies are receding, the more distant ones faster, which points to an expanding universe.',
+        'That the galaxies are all moving toward one another, which points to a coming collapse.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that when galactic light was passed through a prism, the light waves were seen to be stretched, indicating motion away from us at great speed, and that the more distant a galaxy, the faster it appeared to be receding, which points to an expanding universe. It observes that something must have started the process, and it credits the One who stretches out the heavens like a curtain, as Isaiah 40:22 reads.',
+      scriptures: ['Isaiah 40:22']
+    },
+    {
+      id: 'god-ct-forces-finetuned', topic: 'god', src: 'ct-universe',
+      stem: 'Why does the electromagnetic force have to be finely tuned for life to exist?',
+      options: [
+        'Because it determines the rate at which radioactive elements decay inside the earth.',
+        'Because it is the force that glues protons and neutrons together inside the atomic nucleus.',
+        'Because it controls the speed at which the sun burns its hydrogen fuel in the core.',
+        'Because if it were weaker, electrons would leave the atom, and if stronger, atoms could not react.',
+        'Because it is the force that holds the planets in their orbits around the sun and keeps the moon in its orbit.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that if the electromagnetic force were significantly weaker, electrons would not be held around the nucleus of an atom, and that atoms could not combine to form molecules, while if it were much stronger, electrons would be trapped on the nucleus, so there could be no chemical reactions between atoms, meaning no life. It asks who proclaimed the rules that govern the heavens, as Job 38:33 records.',
+      scriptures: ['Job 38:33']
+    },
+    {
+      id: 'god-ct-nuclear-force', topic: 'god', src: 'ct-universe',
+      stem: 'What would happen if the strong nuclear force were a mere 2 percent weaker?',
+      options: [
+        'Only hydrogen would exist, so there would be no water, no food, and no fuel for the sun.',
+        'The sun would burn its fuel far too quickly and would have died out long ago.',
+        'Every element would be radioactive, so no stable molecules could ever form.',
+        'Gravity would overcome the outward expansion of the universe and everything would collapse.',
+        'The earth would lose its magnetic field and its atmosphere would be stripped away.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the strong nuclear force glues protons and neutrons together in the nucleus, and that if this binding force were a mere 2 percent weaker, only hydrogen would exist, while if it were slightly stronger, only heavier elements, but no hydrogen, could be found. It adds that without hydrogen the sun would have no fuel and we would have no water or food, and it points to the God who founded the earth and set its measurements, as Job 38:4, 5 asks.',
+      scriptures: ['Job 38:4, 5']
+    },
+    {
+      id: 'bible-ct-earth-size', topic: 'bible', src: 'ct-universe',
+      stem: 'Why must the earth be just the right size for life to be possible?',
+      options: [
+        'If larger, its mountains would be too high; if smaller, its oceans would be too deep.',
+        'If larger, its gravity would hold hydrogen; if smaller, oxygen and water would escape.',
+        'If larger, it would spin too slowly; if smaller, it could not hold the moon in orbit.',
+        'If larger, its core would cool too fast; if smaller, it could not generate a magnetic field.',
+        'If larger, the sun would be too distant; if smaller, the sun would burn it up.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that if the earth were slightly larger, its gravity would be stronger and hydrogen, a light gas, would collect and be unable to escape, so the atmosphere would be inhospitable to life, while if it were slightly smaller, life-sustaining oxygen would escape and surface water would evaporate. It adds that in either case we could not live, and it honors the One who formed the earth and made it to be inhabited, as Isaiah 45:18 states.',
+      scriptures: ['Isaiah 45:18']
+    },
+    {
+      id: 'bible-ct-earth-distance', topic: 'bible', src: 'ct-universe',
+      stem: 'What do calculations show about the earth’s distance from the sun?',
+      options: [
+        'Five percent closer would shorten the year; one percent farther would lengthen the day.',
+        'Five percent closer would tilt the axis of the earth; one percent farther would stop its rotation.',
+        'Five percent closer would enlarge the moon; one percent farther would lose it entirely.',
+        'Five percent closer would thin the air; one percent farther would thicken it greatly.',
+        'Five percent closer would bring runaway heat; one percent farther would bring runaway ice.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes Professor David L. Block, who notes that calculations show that had the earth been situated only 5 percent closer to the sun, a runaway greenhouse effect would have occurred about 4,000 million years ago, and that if the earth had been placed only 1 percent farther from the sun, runaway glaciation would have occurred some 2,000 million years ago. It echoes the questions Jehovah put to Job about the founding and measuring of the earth, as Job 38:4, 5 reads.',
+      scriptures: ['Job 38:4, 5']
+    },
+    {
+      id: 'life-ct-earth-rotation', topic: 'life', src: 'ct-universe',
+      stem: 'Why does the book point to the speed of the earth’s daily rotation?',
+      options: [
+        'Because it determines the length of the year and so the cycle of the seasons.',
+        'Because it keeps the temperatures moderate, while Venus takes 243 days to turn once.',
+        'Because it causes the tides, which keep the oceans from becoming too salty.',
+        'Because it makes the winds blow, which carry moisture from the sea to the dry land each day.',
+        'Because it produces the magnetic field that shields the earth from radiation.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the earth rotates on its axis once a day, the right speed to produce moderate temperatures, and it asks the reader to think what would happen if the earth took as long as Venus, which takes 243 days to rotate, since the resulting extreme temperatures could not be survived. It credits the Maker of the sun and moon, of whom the psalm says that the sun knows its setting, as Psalm 104:19 reads.',
+      scriptures: ['Psalm 104:19']
+    },
+    {
+      id: 'bible-ct-second-law', topic: 'bible', src: 'ct-universe',
+      stem: 'Why does the ordered state of the universe puzzle scientists who study disorder, or entropy?',
+      options: [
+        'Because the second law of thermodynamics says things tend toward disorder, yet order remains.',
+        'Because the universe is expanding so slowly that its order ought to have faded already.',
+        'Because every measurement of entropy so far has given results that contradict one another completely.',
+        'Because the universe is too young for any measurable disorder to have appeared in it.',
+        'Because the stars are all the same age, which no theory of entropy can account for.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that all things tend toward disorder, a tendency scientists call the second law of thermodynamics, and that a new automobile left alone will become scrap, yet the universe does not seem to be running down, so it is logical to conclude that the universe started off in an ordered state and is still highly organized. It quotes Alan Lightman on the mystery, and it worships the One because of whose will all things existed and were created, as Revelation 4:11 states.',
+      scriptures: ['Revelation 4:11']
+    },
+    {
+      id: 'life-ct-pasteur', topic: 'life', src: 'ct-origin-life',
+      stem: 'What did Louis Pasteur’s experiments establish about life arising from nonliving matter?',
+      options: [
+        'That even minute bacteria did not form in sterilized water protected from contamination.',
+        'That bacteria could be produced from sterilized water if it were left in the sun.',
+        'That only the simplest of the microbes could arise spontaneously, but never any of the larger living creatures.',
+        'That spontaneous generation occurred often in nature but could not be repeated in a lab.',
+        'That life arose from nonliving matter only when oxygen was entirely absent.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Pasteur demonstrated that even minute bacteria did not form in sterilized water protected from contamination, and that in 1864 he announced that the doctrine of spontaneous generation would never recover from the mortal blow struck by that simple experiment. It notes that no experiment has ever produced life from nonliving matter, and it points to the God with whom the source of life is, as Psalm 36:9 reads.',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'life-ct-miller-atmosphere', topic: 'life', src: 'ct-origin-life',
+      stem: 'On what presumption did the validity of Miller’s 1953 experiment rest?',
+      options: [
+        'That amino acids would be preserved indefinitely in water that contained no free oxygen at all.',
+        'That the primitive atmosphere contained the same mixture of gases as it does today.',
+        'That the early atmosphere was reducing, containing only the smallest amount of free oxygen.',
+        'That the early oceans were fresh water rather than the salty water of today.',
+        'That lightning struck the primitive earth far more often than it does now.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the validity of Miller’s explanation rests on the presumption that the earth’s primordial atmosphere was reducing, meaning that it contained only the smallest amount of free oxygen, since if much free oxygen had been present none of the amino acids could even have been formed. It notes that Miller himself wrote that these ideas are of course speculation and that no direct evidence has yet been found, and it asks us to trust the One who made life, as Psalm 36:9 indicates.',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'life-ct-miller-results', topic: 'life', src: 'ct-origin-life',
+      stem: 'After thousands of experiments with so-called prebiotic conditions, what did scientists achieve?',
+      options: [
+        'Equal success with amino acids, with proteins, and with the nucleic acids found in living cells.',
+        'Success with DNA, but failure to produce the amino acids that proteins require.',
+        'Failure with every molecule they tried, including the simplest amino acids.',
+        'Considerable success with amino acids, but consistent failure to make protein and DNA.',
+        'Complete success in making proteins, but no success at all with amino acids.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes “The Mystery of Life’s Origin,” which notes an impressive contrast between the considerable success in synthesizing amino acids and the consistent failure to synthesize protein and DNA, the latter efforts being characterized by uniform failure. It adds that origin-of-life scientists have not ceased trying to formulate a plausible scenario, and it praises the God in whose hand is the life of every living thing, as Job 12:9, 10 states.',
+      scriptures: ['Job 12:9, 10']
+    },
+    {
+      id: 'life-ct-rna-protein', topic: 'bible', src: 'ct-origin-life',
+      stem: 'Why is the partnership between nucleic acids and proteins called a critical and unsolved problem?',
+      options: [
+        'Because nucleic acids are too large to enter a cell that is fully formed.',
+        'Because proteins can be made in a laboratory, but nucleic acids cannot be analyzed.',
+        'Because each depends on the other, and no one can show how the partnership began.',
+        'Because proteins are found only in animals, while nucleic acids occur only in plants.',
+        'Because the two kinds of molecule repel each other whenever they are placed together.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that it is only the partnership of the two molecules, protein and nucleic acid, that makes contemporary life on earth possible, yet that how that partnership could come about remains a critical and unsolved problem in the origin of life. It reviews that teamwork in an appendix and asks where such ordered arrangements came from, since every house is constructed by someone, as Hebrews 3:4 states.',
+      scriptures: ['Hebrews 3:4']
+    },
+    {
+      id: 'bible-ct-chance', topic: 'bible', src: 'ct-origin-life',
+      stem: 'What does the book say about using “chance” to explain how life began?',
+      options: [
+        'That chance is a well-understood force and the most reasonable explanation available.',
+        'That chance operates only in living things and never in the chemistry of the laboratory.',
+        'That chance has been measured precisely and shown to be capable of producing cells.',
+        'That chance played no part whatever in the thinking of scientists who study origins.',
+        'That it substitutes an unknown cause, and personifying it turns it into a kind of myth.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the vague word “chance” is used as a substitute for a more precise word such as “cause,” especially when the cause is not known, and it quotes biophysicist Donald M. MacKay, who says that to personify chance as if it were a causal agent is an illegitimate switch from a scientific to a quasi-religious mythological concept. It holds that the heavens and the earth were made by God, as Genesis 1:1 states, and not by an unknown cause.',
+      scriptures: ['Genesis 1:1']
+    },
+    {
+      id: 'life-ct-left-handed', topic: 'life', src: 'ct-origin-life',
+      stem: 'What puzzle about amino acids does the book highlight?',
+      options: [
+        'Amino acids cannot be detected by any instrument, so their structure remains unknown.',
+        'Proteins use only left-handed ones, but laboratory synthesis yields an equal mix.',
+        'Proteins use only right-handed ones, though all laboratory amino acids are left-handed.',
+        'There are only twenty known amino acids, and no others can be made in a laboratory.',
+        'Amino acids found in meteorites are all right-handed, unlike living things.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” explains that of some 100 known amino acids only 20 are used in proteins and all are left-handed, yet when scientists make amino acids in laboratories in imitation of a prebiotic soup they find an equal number of right-handed and left-handed molecules. It reports that this 50-50 distribution is not characteristic of life and that the reason organisms use only left-handed amino acids is called a great mystery, and it praises the God who made us in a fear-inspiring way, as Psalm 139:14 reads.',
+      scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'god-ct-information', topic: 'god', src: 'ct-origin-life',
+      stem: 'What did the geneticist Maciej Giertych say about the information stored in the genes?',
+      options: [
+        'That it is the same in every species, which is why the theory of evolution is sound.',
+        'That it can be explained by the chemical properties of the molecules that carry it.',
+        'That it requires an intelligence, since there is no known way for it to arise from chance.',
+        'That it arose gradually, one random letter at a time, over hundreds of millions of years of time.',
+        'That it is small in quantity, far less than the information in a single encyclopedia.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes Professor Maciej Giertych, a geneticist, who says that we have become aware of the massive information contained in the genes, that there is no known way to science how that information can arise spontaneously, that it requires an intelligence, and that just mixing letters does not produce words. It concludes that the origin of life requires an intelligent source, and it asks whether the One forming the eye cannot look, as Psalm 94:9 states.',
+      scriptures: ['Psalm 94:9']
     }
   ];
 
