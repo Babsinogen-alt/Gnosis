@@ -2075,6 +2075,16 @@ const DrillBank = (() => {
       pub: 'ct', ref: 'Chapter 7, pp. 103-119', title: 'What Can You Learn About the Creator From a Book?',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/What-Can-You-Learn-About-the-Creator-From-a-Book/',
       summary: 'Shows what kind of book the Bible is, who wrote it and when, and how the prophecy naming Cyrus supports its claim to come from God.'
+    },
+    'ct-reveals': {
+      pub: 'ct', ref: 'Chapter 8, pp. 120-143', title: 'The Creator Reveals Himself—To Our Benefit!',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/The-Creator-Reveals-Himself-To-Our-Benefit/',
+      summary: 'Surveys the Hebrew Scriptures from Mount Sinai to the return from exile, showing how the Creator dealt with a real nation and what those dealings reveal about his feelings.'
+    },
+    'ct-teacher': {
+      pub: 'ct', ref: 'Chapter 9, pp. 144-164', title: 'A Great Teacher Shows Us the Creator More Clearly',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/A-Great-Teacher-Shows-Us-the-Creator-More-Clearly/',
+      summary: 'Weighs the credentials of Jesus as the Messiah, follows his dealings with a Samaritan woman and with Peter, and explains why he had to die.'
     }
   };
 
@@ -18084,6 +18094,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The book “Is There a Creator Who Cares About You?” says that Bible writers pointed forward to the time when mankind will live more directly under God’s rulership and described some of the thrilling conditions we may then enjoy, including the promise that the meek will possess the earth, as Psalm 37:10, 11 shows, and the promise that God will wipe out every tear from our eyes, as Revelation 21:3-5 states. It also refers to the prophecy of Isaiah about the nations beating their swords into plowshares.',
       scriptures: ['Psalm 37:10, 11', 'Revelation 21:3-5']
+    },
+    {
+      id: 'bible-ct-sinai-covenant', topic: 'bible', src: 'ct-reveals',
+      stem: 'What did the Israelites experience at Mount Sinai when they entered a covenant with the Creator?',
+      options: [
+        'A pillar of fire that led the whole nation across the Jordan River into the land of Canaan.',
+        'A feast of seven days in which the seventy elders of Israel saw the Creator face to face on the summit.',
+        'A written code delivered by angels directly to each family tent throughout the camp of Israel.',
+        'Thunder, lightning, a cloud-covered mountain, and trembling ground before some three million people.',
+        'A quiet voice in a dream that came to Moses alone while the people waited far below in the camp, afraid.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” describes how, amid thunder and lightning, some three million people stood before a lofty mountain on the Sinai Peninsula, clouds enveloped Mount Sinai, and the ground trembled as Moses led ancient Israel into a formal relationship with the Creator of heaven and earth, as Exodus 19:16-19 records. It explains that Jehovah revealed himself in a special way to that one nation because of his love for them and his sworn statement to their forefathers, as Deuteronomy 7:6-8 shows.',
+      scriptures: ['Exodus 19:16-19', 'Deuteronomy 7:6-8']
+    },
+    {
+      id: 'god-ct-hears-groaning', topic: 'god', src: 'ct-reveals',
+      stem: 'What does the account of Israel in Egyptian slavery show about how the Creator regards the suffering?',
+      options: [
+        'He waited until the nation had finally earned its freedom by its own endurance and unending hard labor.',
+        'He remained distant from their cries until a whole generation had passed away in slavery and silence.',
+        'He allowed the oppression to continue so that the Israelites would learn to fear Egypt.',
+        'He sent no help at all until the people had first built an altar and offered sacrifices.',
+        'He heard their groaning and took notice, showing sympathy for people who are downtrodden.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Israelites suffered ill-treatment for decades and that their cry for help kept going up to the true God, and that Jehovah heard Israel’s groaning and took notice, which shows that the Creator is sympathetic toward people who are downtrodden and suffering, as Exodus 2:23-25 relates. It adds that turning to Jehovah was the wise course, since he was interested in Abraham’s descendants and determined to fulfill his purpose.',
+      scriptures: ['Exodus 2:23-25']
+    },
+    {
+      id: 'bible-ct-pharaoh-challenge', topic: 'bible', src: 'ct-reveals',
+      stem: 'How did Pharaoh answer Moses and Aaron when they asked him to let the enslaved people leave?',
+      options: [
+        'He offered to let only the women and children leave, keeping the men in the brickyards.',
+        'He asked, “Who is Jehovah, so that I should obey his voice?” and then faced ten plagues.',
+        'He agreed at once but broke his word after the first night, sending his army to the border.',
+        'He demanded that Moses prove his commission by turning the Nile into blood for a week.',
+        'He consulted his priests, who advised him to release the people before the harvest.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that when Moses and his brother, Aaron, came to ask Egypt’s Pharaoh that the enslaved people be allowed to leave, he responded defiantly with the words of Exodus 5:2, asking who Jehovah was that he should obey his voice. It relates that God struck Pharaoh and the Egyptians with a series of plagues and that after the tenth plague Pharaoh agreed to release the Israelites, only to pursue them to the Red Sea, where his army drowned, as Exodus 14:1-31 recounts.',
+      scriptures: ['Exodus 5:2', 'Exodus 14:1-31']
+    },
+    {
+      id: 'bible-ct-law-hygiene', topic: 'bible', src: 'ct-reveals',
+      stem: 'Why do the Law’s rules on hygiene, sanitation, and disease command respect, according to the book?',
+      options: [
+        'They were intended only for the priests and had no application at all to the daily life of ordinary families.',
+        'They were later additions made by scribes long after the nation returned from Babylon.',
+        'They simply repeated the customs that the surrounding nations already followed for centuries.',
+        'They reflect knowledge of scientific facts that human experts discovered only in the last century.',
+        'They were copied from the medical texts of Egypt and Babylon and later improved by the priests of Israel.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Law code contains many directives admired for their excellence, including regulations about hygiene, sanitation, and disease that centered on Israelite life back then. It observes that while such laws were set out initially for an ancient people, they reflect knowledge of scientific facts that human experts have discovered only in the last century or so, and it points to Leviticus 13:46 and Deuteronomy 23:12, 13 as examples, asking how the laws could be superior to what contemporary nations knew.',
+      scriptures: ['Leviticus 13:46', 'Deuteronomy 23:12, 13']
+    },
+    {
+      id: 'bible-ct-joshua-31', topic: 'bible', src: 'ct-reveals',
+      stem: 'What did Joshua accomplish after Moses died and God commissioned him to lead Israel?',
+      options: [
+        'He brought the nation into Canaan and defeated 31 kings, occupying most of the Promised Land.',
+        'He ruled as the first human king of Israel and built a splendid palace in the city of Jerusalem.',
+        'He led the people back to Egypt when food ran short and they longed for the fish and onions.',
+        'He served only as a prophet and left the whole conquest of Canaan to the tribes settled on the east side.',
+        'He divided the land among the priests alone and gave no inheritance to the other tribes.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that after Moses’ death God commissioned Joshua to lead Israel, and that this valiant and loyal man brought the nation into Canaan and courageously embarked on the conquest of the land. It states that within a short period Joshua defeated 31 kings and occupied most of the Promised Land, a total that Joshua 12:24 confirms when it counts the kings defeated by Israel.',
+      scriptures: ['Joshua 12:24']
+    },
+    {
+      id: 'kingdom-ct-rejecting-king', topic: 'kingdom', src: 'ct-reveals',
+      stem: 'When Israel demanded a human king in Samuel’s day, whom did Jehovah say the people were really rejecting?',
+      options: [
+        'The elders of their cities, who had grown far too old to judge the tribes.',
+        'Not Samuel but Jehovah himself, for they had rejected him from being king over them.',
+        'Only the sons of Samuel, whose corrupt ways had long angered the elders.',
+        'The prophet Moses, whose Law they wished to replace with the customs of other nations.',
+        'The high priest at Shiloh, whom they blamed for the defeat at the hands of the Philistines.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the people finally demanded of Samuel that he appoint a king to judge them like all the nations, and that Jehovah explained the import of their demand by telling Samuel that it was not him whom they had rejected but Jehovah himself, whom they had rejected from being king over them, as 1 Samuel 8:1-9 reports. It adds that Jehovah foresaw the sad consequences of that development yet designated a modest man named Saul.',
+      scriptures: ['1 Samuel 8:1-9']
+    },
+    {
+      id: 'god-ct-sees-heart', topic: 'god', src: 'ct-reveals',
+      stem: 'When Samuel viewed David’s older brothers as candidates for the kingship, what did Jehovah tell him?',
+      options: [
+        'That the new king must first prove himself by defeating the Philistine giant in battle.',
+        'That the eldest son was the proper heir and that custom should not be set aside.',
+        'That mere man sees what appears to the eyes, while Jehovah looks at what the heart is.',
+        'That the youngest son should be passed over because he was only a shepherd of sheep.',
+        'That the choice would be settled by casting lots before the whole assembly at Mizpah.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that David was the youngest son in a family of the tribe of Judah and that, as to this surprising choice, God told Samuel that mere man sees what appears to the eyes but that Jehovah sees what the heart is, as 1 Samuel 16:7 states. It asks whether it is not encouraging that the Creator looks at what we are inside and not at outward appearances.',
+      scriptures: ['1 Samuel 16:7']
+    },
+    {
+      id: 'bible-ct-ten-tribes', topic: 'bible', src: 'ct-reveals',
+      stem: 'What happened to the kingdom of Israel after Solomon died in 997 B.C.E.?',
+      options: [
+        'Ten tribes broke away and moved to Egypt, where they lived as slaves until the Persians freed them.',
+        'The kingdom passed peacefully to Solomon’s brother, and no division ever took place among the tribes.',
+        'Judah broke away from the northern tribes, which kept Jerusalem and the temple for themselves.',
+        'Ten tribes broke away under Rehoboam, and that northern kingdom fell to Assyria in 740 B.C.E.',
+        'All twelve tribes remained united under Rehoboam and prospered for another century in peace.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that when Solomon died his son Rehoboam came to power and made life hard for the people, which led to a revolt in which ten tribes broke away to become the kingdom of Israel, as 1 Kings 12:1-4, 16-20 relates. It adds that the Assyrians conquered that northern kingdom in 740 B.C.E., while 19 successive kings of David’s house ruled over Judah in the south until the Babylonians conquered Jerusalem in 607 B.C.E.',
+      scriptures: ['1 Kings 12:1-4, 16-20']
+    },
+    {
+      id: 'god-ct-moses-effect', topic: 'god', src: 'ct-reveals',
+      stem: 'What did two physicists at the University of Tokyo demonstrate about water in a strong magnetic field?',
+      options: [
+        'The water rushed to the ends of a tube, leaving the middle dry, an effect named the Moses Effect.',
+        'The water froze instantly into a solid block of ice that could not be melted by any heat.',
+        'The water separated into hydrogen and oxygen gas that then burned with a bright and steady blue flame.',
+        'The water climbed the walls of its container and spilled over the top without any pressure at all.',
+        'The water became heavier than mercury and sank to the bottom of every vessel used.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that New Scientist reported that two physicists at the University of Tokyo applied an extremely strong magnetic field to a horizontal tube partly filled with water, so that the water rushed to the ends of the tube and left the middle section dry. It notes that the phenomenon, discovered in 1994, works because water is weakly diamagnetic and was dubbed the Moses Effect, and it reasons that the Creator could control one natural law by employing another, so the dividing of the Red Sea at Exodus 14:21 need not be doubted.',
+      scriptures: ['Exodus 14:21']
+    },
+    {
+      id: 'jesus-ct-impostor-messiahs', topic: 'jesus', src: 'ct-teacher',
+      stem: 'What does the Jewish historian Josephus report about men who claimed to be messiahs?',
+      options: [
+        'Theudas promised that the Jordan would part, and an Egyptian said Jerusalem’s wall would fall.',
+        'A Galilean teacher actually raised the dead and was acclaimed by the crowds in the temple courts.',
+        'A priest in Jerusalem produced a scroll that he said had been hidden since the days of Moses.',
+        'A Roman officer claimed to be of David’s line and gathered a band of followers in the desert.',
+        'A scribe foretold the exact day of the Messiah’s coming and was proved right by the event itself.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that self-made messiahs would arise and that the Jewish historian Josephus mentions some of them: Theudas, who led his followers to the Jordan River and claimed that its waters would be parted; a man from Egypt who led people to the Mount of Olives, asserting that Jerusalem’s wall would fall at his command; and an impostor in Governor Festus’ time who promised rest from troubles, the sort of men alluded to at Acts 5:36 and Acts 21:38. It contrasts them with Jesus of Nazareth, whose credentials the Gospels confirm.',
+      scriptures: ['Acts 5:36', 'Acts 21:38']
+    },
+    {
+      id: 'jesus-ct-life-transfer', topic: 'jesus', src: 'ct-teacher',
+      stem: 'To what everyday medical procedure does the book compare the transfer of Jesus’ life to Mary?',
+      options: [
+        'A blood transfusion, in which life is passed from a healthy donor to a patient who is in urgent need.',
+        'An organ transplant, in which a vital organ is moved from one living human body into another person.',
+        'A vaccination, in which a mild form of a disease is introduced to build up resistance.',
+        'A Caesarean section, in which a child is delivered surgically rather than by natural birth.',
+        'In vitro fertilization, in which a life that begins in a test tube is transferred into a woman.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Bible reports that the Son was transferred from the spirit realm and came to be in the likeness of men, as Philippians 2:5-8 states. It illustrates the possibility by what some physicians accomplish with in vitro fertilization, since a life that begins in a test tube is transferred into a woman and later born as a babe, and it says that in the case of Jesus his life was transferred into a virgin named Mary by the power of the Most High, as Luke 1:26-38 relates.',
+      scriptures: ['Philippians 2:5-8', 'Luke 1:26-38']
+    },
+    {
+      id: 'jesus-ct-seen-father', topic: 'jesus', src: 'ct-teacher',
+      stem: 'Why could Jesus say: “He that has seen me has seen the Father also”?',
+      options: [
+        'Because the Father had spoken through Jesus in the same way that he spoke through the prophets.',
+        'Because of his intimate relationship with the Creator and his likeness to him in personality.',
+        'Because Jesus and the Father are one person, appearing in different forms at different times.',
+        'Because Jesus had studied the Law so thoroughly that he could quote every verse from memory.',
+        'Because the disciples had literally seen a vision of the Father standing beside Jesus on the mount.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that on the basis of his intimate relationship with and likeness to the Creator, Jesus said that he that has seen him has seen the Father also, as John 14:9 records. It adds that Jesus had also said that who the Father is no one knows but the Son, and he to whom the Son is willing to reveal him, as Luke 10:22 states, so that in learning what Jesus taught and did we can see the Creator’s personality more clearly.',
+      scriptures: ['John 14:9', 'Luke 10:22']
+    },
+    {
+      id: 'worship-ct-gerizim', topic: 'worship', src: 'ct-teacher',
+      stem: 'Where had the Samaritan woman’s worship centered before she met Jesus, and on what was it based?',
+      options: [
+        'On the synagogue in Sychar, and it was based on the oral law preserved by the Pharisees and scribes.',
+        'On Mount Sinai, and it was based on the scrolls that Moses had left with the priests of Midian.',
+        'On Mount Gerizim, and it was based on just the first five books of the Bible.',
+        'On the temple in Jerusalem, and it was based on the entire Hebrew Scriptures and the prophets.',
+        'On a shrine at Bethel, and it was based on traditions from Jeroboam’s time.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Samaritan woman’s earlier religious activities centered on worship at Mount Gerizim and were based on just the first five books of the Bible, and that the Jews shunned Samaritans, many of whom descended from a mix between the ten tribes of Israel and other peoples. It relates that Jesus, observing her keen spiritual interest, shared profound truths centering on the need to worship the Father with spirit and truth and in time revealed that he was really the Christ, as John 4:3-26 records.',
+      scriptures: ['John 4:3-26']
+    },
+    {
+      id: 'jesus-ct-hearsay', topic: 'jesus', src: 'ct-teacher',
+      stem: 'Why did Jesus strictly charge his disciples not to tell others that he was the Christ?',
+      options: [
+        'He intended to announce it himself at the Passover in Jerusalem at the end of his ministry.',
+        'He wanted the Pharisees to discover his identity from the prophecies of the Hebrew Scriptures.',
+        'He was available in their midst and did not want people to conclude this from mere hearsay.',
+        'He feared that the Romans would arrest him before the time appointed for his death.',
+        'He knew that the people would not believe the testimony of unlettered and ordinary men.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that after Peter confessed that Jesus was the Christ, Jesus strictly charged the disciples not to tell anyone, and that the reason was that Jesus was available in their midst, so he did not want people to reach conclusions based on mere hearsay, as Mark 8:27-30 shows. It adds that our Creator likewise wants us to find out about him through our own investigation of solid evidence and to have convictions based on facts, as Acts 17:27 suggests.',
+      scriptures: ['Mark 8:27-30', 'Acts 17:27']
+    },
+    {
+      id: 'living-ct-widow-coins', topic: 'living', src: 'ct-teacher',
+      stem: 'What did Jesus say about the two small coins that a poor widow dropped into the temple treasury?',
+      options: [
+        'Her gift was too small to count and was returned to her by the priests at the treasury.',
+        'She should have kept the coins for food, since the temple did not need such a gift.',
+        'Her offering was equal in value to the large sums that the rich people had contributed.',
+        'She gave only a part of her money and kept the rest hidden away for the coming feast.',
+        'She had dropped in more than all the others, for she gave out of her want all she had.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that at the Court of the Women in Jerusalem’s temple Jesus observed people putting contributions into the treasury chests, and that when a poor widow dropped in two coins of very little value, he told Peter, John, and the others that she had dropped in more than all the others, for they dropped in out of their surplus but she, out of her want, dropped in all of what she had, as Mark 12:41-44 records. It notes that Jesus looked for the good in people and appreciated each one’s efforts.',
+      scriptures: ['Mark 12:41-44']
     }
   ];
 
