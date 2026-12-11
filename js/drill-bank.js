@@ -1844,6 +1844,21 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 7, pp. 68-77', title: 'Methods of Preaching—Using Every Means to Reach People',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014246',
       summary: 'Recounts the newspapers that carried Russell’s sermons, the Photo-Drama of Creation, and the lessons in humility and initiative that these methods teach.'
+    },
+    'it-passover': {
+      pub: 'it', ref: 'Vol. 2, pp. 580-583', title: 'Passover',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Passover/',
+      summary: 'Gives the origin and date of the Passover, the laws governing its observance, the meaning of “between the two evenings,” and its fulfillment in Christ.'
+    },
+    'it-pentecost': {
+      pub: 'it', ref: 'Vol. 2, pp. 597-599', title: 'Pentecost',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Pentecost/',
+      summary: 'Explains the festival names, its fiftieth-day reckoning from Nisan 16, the leavened loaves of the wheat firstfruits, and the rejoicing that included the poor.'
+    },
+    'it-tabernacle': {
+      pub: 'it', ref: 'Vol. 2, pp. 1058-1060', title: 'Tabernacle',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tabernacle/',
+      summary: 'Describes the transportable tent of worship, its two compartments, its inauguration in 1512 B.C.E., its pattern from the mountain, and its coverings.'
     }
   };
 
@@ -14073,6 +14088,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The book God’s Kingdom Rules! says that Russell and his associates worked some three years to produce the “Photo-Drama of Creation,” which was released in 1914, as Proverbs 21:5 illustrates. The Drama was described as an innovative combination of moving pictures, sound recordings, and colored glass slides, with hundreds of people taking part in reenacting Bible scenes that were captured on film, and with artists in London, New York, Paris, and Philadelphia coloring each of the hundreds of slides by hand.',
       scriptures: ['Proverbs 21:5']
+    },
+    {
+      id: 'worship-it-passover-lamb', topic: 'worship', src: 'it-passover',
+      stem: 'What were the requirements for the Passover animal and for its blood?',
+      options: [
+        'Two turtledoves or two young pigeons, their blood sprinkled on the mercy seat.',
+        'A female lamb in its first year, its blood poured over the horns of the altar.',
+        'A ram three years old, its blood applied to the thumb and the ear of the householder.',
+        'A sound male sheep or goat a year old, its blood splashed on doorposts with hyssop.',
+        'A young bull without defect, its blood poured out at the base of the altar.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Passover” says that each household was to choose a male sheep or goat that was sound and a year old, that it was taken into the house on the 10th day of Abib and kept until the 14th, and that it was then slaughtered and its blood splashed with a bunch of hyssop on the doorposts and the upper part of the doorway, not on the threshold where the blood would be trampled on, as Exodus 12:1-11 shows.',
+      scriptures: ['Exodus 12:1-11']
+    },
+    {
+      id: 'bible-it-passover-evenings', topic: 'bible', src: 'it-passover',
+      stem: 'To what time does “between the two evenings” point, according to the weight of evidence?',
+      options: [
+        'The time from noon until three in the afternoon, so the meal began before sunset.',
+        'The time from three until six in the evening, as the rabbis later reckoned the day.',
+        'The time just before dawn, so that the meal was finished before the sun rose on Nisan 14.',
+        'The whole of the daylight hours, so the animal could be slaughtered at any time.',
+        'The time between sunset and darkness, so the meal was eaten after sundown on Nisan 14.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Passover” explains that the Israelites measured their day from sundown to sundown and that the animal was to be slaughtered “between the two evenings,” as Exodus 12:6 states. It notes that some scholars, the Karaite Jews, and the Samaritans took this to mean the time between sunset and deep twilight, and that in view of Exodus 12:17, 18, Leviticus 23:5-7, and Deuteronomy 16:6, 7, the weight of evidence points to the time between sunset and dark.',
+      scriptures: ['Exodus 12:6', 'Deuteronomy 16:6, 7']
+    },
+    {
+      id: 'jesus-it-passover-christ', topic: 'jesus', src: 'it-passover',
+      stem: 'How does the Passover relate to the death of Christ?',
+      options: [
+        'Christ died at the Festival of Booths, when Israel lived in temporary shelters.',
+        'Christ is the Passover sacrifice, and he died on Nisan 14 after observing the meal.',
+        'Christ died on Nisan 15, the day the Israelites left Egypt under Moses.',
+        'Christ died at Pentecost, the day the firstfruits of wheat were presented.',
+        'Christ died on the Day of Atonement, when the high priest entered the Most Holy compartment.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Passover” says that since the Bible definitely states that Christ is the Passover sacrifice, as 1 Corinthians 5:7 shows, and since he observed the Passover meal the evening before he was put to death, the date of his death would be Nisan 14, not Nisan 15, in order to fulfill accurately the time feature of the type, or shadow, provided in the Law, as Hebrews 10:1 explains.',
+      scriptures: ['1 Corinthians 5:7', 'Hebrews 10:1']
+    },
+    {
+      id: 'worship-it-passover-bread', topic: 'worship', src: 'it-passover',
+      stem: 'With what was the Passover meal eaten, and what did those items signify?',
+      options: [
+        'Barley cakes and milk, to picture the flocks and herds that they would inherit.',
+        'Unfermented cakes, “the bread of affliction,” and bitter greens for their bitter slavery.',
+        'Leavened bread and honey, to picture the sweetness of the land that lay ahead.',
+        'Roasted grain and new wine, to picture the harvest that they would enjoy in the land of Canaan.',
+        'Salt and olive oil, to picture the covenant that Jehovah had made with Abraham.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Passover” says that the animal was eaten with unfermented cakes, called “the bread of affliction,” and with bitter greens, for their life had been bitter under slavery in Egypt, as Exodus 1:14 and Exodus 12:1-11 show; the meal itself is described at Exodus 12:8. It adds that anything left over was to be burned before morning, as Exodus 12:10 and 34:25 state.',
+      scriptures: ['Exodus 12:8', 'Exodus 1:14']
+    },
+    {
+      id: 'bible-it-passover-date', topic: 'bible', src: 'it-passover',
+      stem: 'When was the first Passover observed, and what followed it?',
+      options: [
+        'On Nisan 10 in 1512 B.C.E., followed by the setting up of the tabernacle in the wilderness.',
+        'On Sivan 6 in 1513 B.C.E., followed by the offering of the firstfruits of the wheat harvest.',
+        'On Tishri 10 in 1512 B.C.E., followed by the annual Day of Atonement for the nation.',
+        'On Nisan 16 in 1513 B.C.E., followed by the waving of the barley sheaf before Jehovah.',
+        'On Nisan 14 in 1513 B.C.E., followed by seven days of the Festival of Unfermented Cakes.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Passover” says that the first Passover was observed about the time of full moon, on the 14th day of Abib, later called Nisan, in the year 1513 B.C.E., and that it was thereafter to be celebrated annually, as Exodus 12:17-20 and 12:24-27 show. It adds that the Passover was followed by seven days of the Festival of Unfermented Cakes, from Nisan 15 to 21, and that seasonally it fell at the beginning of the barley harvest, which Leviticus 23:10 ties to the waving of the sheaf.',
+      scriptures: ['Exodus 12:17-20', 'Leviticus 23:10']
+    },
+    {
+      id: 'bible-it-pentecost-names', topic: 'bible', src: 'it-pentecost',
+      stem: 'By what names is the festival that the Christian Greek Scriptures call Pentecost known?',
+      options: [
+        'The Festival of Booths, the Festival of Ingathering, and the day of rejoicing.',
+        'The Festival of Unleavened Bread, the Passover, and the day of the barley sheaf.',
+        'The Festival of Trumpets, the Day of Atonement, and the day of the great fast.',
+        'The Festival of Dedication, the Festival of Lights, and the day of the temple’s cleansing.',
+        'The Festival of Harvest, the Festival of Weeks, and the day of the first ripe fruits.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Pentecost” says that Pentecost is a name used in the Christian Greek Scriptures to denote the Festival of Harvest, as Exodus 23:16 calls it, or the Festival of Weeks, as Exodus 34:22 names it, called also “the day of the first ripe fruits,” as Numbers 28:26 describes it. Instructions for the festival are found at Leviticus 23:15-21, Numbers 28:26-31, and Deuteronomy 16:9-12.',
+      scriptures: ['Exodus 23:16', 'Numbers 28:26']
+    },
+    {
+      id: 'bible-it-pentecost-fifty', topic: 'bible', src: 'it-pentecost',
+      stem: 'How was the date of Pentecost reckoned, and on what calendar date did it fall?',
+      options: [
+        'The 7th day from Nisan 16, the day the barley sheaf was waved, falling on the 23rd of Nisan.',
+        'The 50th day from the new moon of Tishri, which falls in the autumn of the year.',
+        'The 40th day from the Passover, which fell in the month that followed Nisan.',
+        'The 50th day from Nisan 16, the day the barley sheaf was offered, falling on Sivan 6.',
+        'The 50th day from Nisan 14, the day of the Passover meal, falling on Sivan 4.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Pentecost” says that the festival was to be celebrated on the 50th day, since Pentecost means “Fiftieth \\[Day\\],” from Nisan 16, the day that the barley sheaf was offered, as Leviticus 23:15, 16 shows, and that in the Jewish calendar it falls on Sivan 6. It was after the barley harvest and at the beginning of the harvest of wheat, which ripened later than the barley, as Exodus 9:31, 32 indicates.',
+      scriptures: ['Leviticus 23:15, 16']
+    },
+    {
+      id: 'worship-it-pentecost-loaves', topic: 'worship', src: 'it-pentecost',
+      stem: 'What was presented as the firstfruits of the wheat harvest at Pentecost?',
+      options: [
+        'Twelve cakes of unleavened bread, one for each of the tribes of Israel.',
+        'A single loaf of wheat bread that was placed on the table of showbread.',
+        'Two loaves of fine wheat flour baked with leaven, brought out of the dwelling places.',
+        'Two loaves of unleavened bread baked from barley flour and brought to the temple by the priests.',
+        'One sheaf of barley that the priest waved before Jehovah on the day of the festival.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Pentecost” says that the firstfruits of the wheat harvest were treated differently from the barley firstfruits, and that two tenths of an ephah of fine wheat flour along with leaven was to be baked into two loaves, as Leviticus 23:17 records. They were to be “out of your dwelling places,” meaning that they were loaves like those made for the daily use of the household and not expressly for holy purposes, and the priest waved them before Jehovah together with two male lambs of a communion offering, as Leviticus 23:18-20 shows.',
+      scriptures: ['Leviticus 23:17', 'Leviticus 23:18-20']
+    },
+    {
+      id: 'worship-it-pentecost-rejoice', topic: 'worship', src: 'it-pentecost',
+      stem: 'Who was to share in the rejoicing of the Festival of Harvest, and what provision was made for the poor?',
+      options: [
+        'Everyone in the household, including Levites, aliens, and widows, with gleanings left for them.',
+        'Only the male members of the household, with a portion set aside for the priests and the Levites.',
+        'Only those who owned land, with a tenth of the harvest given to the poor of the city.',
+        'Everyone in the household, with the poor provided for out of the tithes brought to the storehouse.',
+        'Only the priests and the Levites, with the remainder of the harvest shared among the tribes.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Pentecost” quotes Deuteronomy 16:11, which says: “You must rejoice before Jehovah your God, you and your son and your daughter and your man slave and your slave girl and the Levite who is inside your gates and the alien resident and the fatherless boy and the widow.” It adds that Jehovah commanded that the edge of the field not be reaped completely and that the gleaning be left for the afflicted one and the alien resident, as Leviticus 23:22 states, so that the poor would have real incentive for thanking the Lord and enjoying the festival.',
+      scriptures: ['Deuteronomy 16:11', 'Leviticus 23:22']
+    },
+    {
+      id: 'org-it-pentecost-convention', topic: 'org', src: 'it-pentecost',
+      stem: 'What kind of day was Pentecost for the nation, and who was required to attend?',
+      options: [
+        'A holy convention, a sabbath day on which no work was done, attended by every male.',
+        'An ordinary working day, attended only by those who lived near the sanctuary.',
+        'A day of fasting, attended by every male who had reached the age of twenty years.',
+        'A day of mourning, attended by the elders and the priests on behalf of the whole nation.',
+        'A day of private devotion, attended by each family in its own home and village.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Pentecost” says that the day was a holy convention, a sabbath day, as Leviticus 23:21 and Numbers 28:26 state, and that every male was required to attend, as the instructions at Deuteronomy 16:16 show. It notes that in contrast with the Passover, which was a close family observance, the Festival of Harvest called for a more open and hospitable liberality, in this sense resembling the Festival of Booths.',
+      scriptures: ['Leviticus 23:21', 'Deuteronomy 16:16']
+    },
+    {
+      id: 'bible-it-tabernacle-names', topic: 'bible', src: 'it-tabernacle',
+      stem: 'What Hebrew and Greek terms are used for the tabernacle, and what do they mean?',
+      options: [
+        'Miz·beʹach, meaning altar; kap·poʹreth, meaning cover; and ʼa·rohnʹ, meaning ark.',
+        'Shul·chanʹ, meaning table; me·no·rahʹ, meaning lampstand; and qeʹtoreth, meaning incense.',
+        'Pa·roʹkheth, meaning curtain; chat·serʹ, meaning courtyard; and ʽoh·lah, meaning offering.',
+        'Mish·kanʹ, meaning residence; ʼoʹhel, meaning tent; and ske·neʹ, meaning tent or booth.',
+        'Heh·khalʹ, meaning palace; baʹyith, meaning house; and hi·e·ronʹ, meaning sanctuary.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Tabernacle” says that the tabernacle was a transportable tent of worship used by Israel, at times also called “the tent of meeting,” as Exodus 39:32, 40 shows. In Hebrew it is called mish·kanʹ, meaning residence, dwelling, or tabernacle; ʼoʹhel, meaning tent; and miq·dashʹ, meaning sanctuary, while in Greek it is referred to as ske·neʹ, meaning tent, booth, residence, or dwelling place.',
+      scriptures: ['Exodus 39:32']
+    },
+    {
+      id: 'worship-it-tabernacle-compartments', topic: 'worship', src: 'it-tabernacle',
+      stem: 'What did the two compartments of the tabernacle contain?',
+      options: [
+        'The Holy held the table of showbread alone; the Most Holy held the golden lampstand.',
+        'The Holy held the ark of the covenant; the Most Holy held the altar of burnt offering.',
+        'The Holy held the lampstand, the incense altar, and the showbread; the Most Holy held the ark.',
+        'The Holy held the ark and the golden cherubs; the Most Holy held the lampstand and the table of showbread.',
+        'The Holy held the copper altar of sacrifice; the Most Holy held the laver for washing.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Tabernacle” says that the tabernacle consisted of two compartments: the first, the Holy, contained a golden lampstand, the golden altar of incense, the table of showbread, and golden utensils; and the innermost compartment, the Most Holy, contained the ark of the covenant, surmounted by two golden cherubs. The two compartments and their furnishings are described at Hebrews 9:2-5, and the tabernacle was a central feature of Jehovah’s arrangement for approach to him by the nation of Israel.',
+      scriptures: ['Hebrews 9:2-5']
+    },
+    {
+      id: 'org-it-tabernacle-instituted', topic: 'org', src: 'it-tabernacle',
+      stem: 'When was the tabernacle constructed and inaugurated, and how was the priesthood installed?',
+      options: [
+        'In 1024 B.C.E. in Jerusalem, set up on the threshing floor of Araunah, by King David.',
+        'In 967 B.C.E. in Jerusalem, set up on the second day of the month, by King Solomon.',
+        'In 1512 B.C.E. at Mount Sinai, set up on Nisan 1, with installation services lasting seven days.',
+        'In 1513 B.C.E. at Mount Sinai, set up on Nisan 14, with the Passover observed that same night.',
+        'In 1473 B.C.E. on the plains of Moab, set up on Tishri 1, before the nation crossed the Jordan River.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Tabernacle” says that the tabernacle, or “tent of meeting,” was constructed in the wilderness at Mount Sinai in 1512 B.C.E. and was completely set up, with its furniture and utensils installed, on the first day of the first month, Abib or Nisan, as Exodus 40 records. It adds that the priesthood was installed at Jehovah’s direction by the mediator Moses on that day, that the full installation services occupied seven days, and that on the eighth day the priests began to carry out their official functions. The setting up is dated at Exodus 40:17, and the installation services are described at Leviticus 8:33.',
+      scriptures: ['Exodus 40:17', 'Leviticus 8:33']
+    },
+    {
+      id: 'bible-it-tabernacle-pattern', topic: 'bible', src: 'it-tabernacle',
+      stem: 'Why did the tabernacle have to be built exactly according to the pattern shown to Moses?',
+      options: [
+        'Because the priests had to memorize its layout in order to teach the people the Law.',
+        'Because it served as a shadow of the heavenly things, so accuracy mattered in every detail.',
+        'Because the materials were so costly that any mistake would waste the people’s contributions.',
+        'Because the surrounding nations would compare it with the temples of their own gods.',
+        'Because Moses had seen the temple in Jerusalem and was told to reproduce it in the wilderness.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Tabernacle” says that Jehovah had spoken to Moses in the mountain, giving him the complete pattern for the tabernacle, and commanded him: “See that you make all things after their pattern that was shown to you in the mountain,” as Hebrews 8:5 records. It explains that the tabernacle served in providing “a shadow of the heavenly things” and therefore had to be accurate to the least detail, and that Jehovah inspired Bezalel and Oholiab so that the work could be done perfectly, as Exodus 39:42 shows.',
+      scriptures: ['Hebrews 8:5', 'Exodus 39:42']
+    },
+    {
+      id: 'worship-it-tabernacle-coverings', topic: 'worship', src: 'it-tabernacle',
+      stem: 'What coverings were placed over the framework of the tabernacle?',
+      options: [
+        'A linen covering embroidered with cherubs, then goat’s hair, ram skins dyed red, and sealskins.',
+        'A covering of fine gold, then curtains of purple wool, and a roof of cedar boards.',
+        'A covering of white linen only, with a screen of blue thread at the entrance on the east.',
+        'A covering of woven rushes, then a layer of clay, and a final roof of acacia planks.',
+        'A covering of dyed rams’ skins only, with no inner curtain at all between the two compartments of the tent.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Tabernacle” says that the entire framework of the structure was covered first by a linen covering embroidered with colorful figures of cherubs, that on top of the linen covering went a goat’s hair cover made in two sections, and that over this was put the covering of ram skins dyed red and, finally, one of sealskins, as Exodus 26:1-14 describes. It adds that another curtain placed inside, between the Holy and Most Holy, was embroidered with cherubs, as Exodus 36:35 shows.',
+      scriptures: ['Exodus 26:1-14', 'Exodus 36:35']
     }
   ];
 
