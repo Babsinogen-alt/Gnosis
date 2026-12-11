@@ -1994,6 +1994,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 876-879', title: 'Scribe',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Scribe/',
       summary: 'Explains the work of secretaries and copyists, the care of the Sopherim, and the scribes as a class in Jesus day.'
+    },
+    'it-mediator': {
+      pub: 'it', ref: 'Vol. 2, pp. 360-363', title: 'Mediator',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Mediator/',
+      summary: 'Explains the mediatorship of Moses for the Law covenant and of Jesus Christ for the new covenant.'
+    },
+    'it-priest': {
+      pub: 'it', ref: 'Vol. 2, pp. 682-689', title: 'Priest',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Priest/',
+      summary: 'Explains the work of priests from patriarchal times, the Aaronic priesthood, its qualifications, and its support.'
     }
   };
 
@@ -16743,6 +16753,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The Insight article “Scribe” says that Jesus warned the crowds about the greed of the scribes, who liked to walk in robes and wanted the most prominent places, and that these would receive a heavier judgment, as Mark 12:37-40 shows. It adds that their religion was a front, a ritual, and that they were hypocrites, so that Jesus said to them, “Serpents, offspring of vipers, how are you to flee from the judgment of Gehenna?” as Matthew 23:1-33 records, and that they took away the key of knowledge, as Luke 11:52 states.',
       scriptures: ['Mark 12:37-40', 'Luke 11:52']
+    },
+    {
+      id: 'bible-it-mediator-def', topic: 'bible', src: 'it-mediator',
+      stem: 'To whom does the Bible apply the term “mediator” in the sense of one who interposes between two parties?',
+      options: [
+        'To Abraham, who pleaded for Sodom, and to David, who pleaded for the people after the census.',
+        'To Moses, mediator of the Law covenant, and to Jesus, mediator of the new covenant.',
+        'To Aaron, the first high priest, and to Melchizedek, the priest of the Most High God.',
+        'To Elijah, who turned the heart of Israel back, and to John, who prepared the way.',
+        'To Joshua, who led Israel into Canaan, and to Samuel, who judged the nation in Ramah.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Mediator” defines a mediator as one who interposes between two parties at variance to reconcile them, an intercessor or go-between, and says that in the Scriptures the term is applied to Moses and Jesus, the mediators respectively of the Law covenant and the new covenant, as Galatians 3:19 and 1 Timothy 2:5 show. It notes that the inspired writer of Hebrews discusses the Law covenant and the new covenant and refers to Christ’s mediating the new covenant, as Hebrews 9:15 states.',
+      scriptures: ['Galatians 3:19', '1 Timothy 2:5', 'Hebrews 9:15']
+    },
+    {
+      id: 'bible-it-mediator-blood', topic: 'bible', src: 'it-mediator',
+      stem: 'Why did both the Law covenant and the new covenant require the shedding of blood?',
+      options: [
+        'Because the blood identified the guilty party if the covenant was later broken by anyone.',
+        'Because without blood the covenant could not go into operation or be effective before God.',
+        'Because the parties to a covenant drank a cup of blood to bind themselves to its terms.',
+        'Because blood was the only substance that could seal a document in the ancient world.',
+        'Because the terms of a covenant had to be written with the blood of a bird on a scroll of skin.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Mediator” says that it is quite obvious that the Law covenant and the new covenant required the shedding of blood in order to go into operation or to be effective before God, and that otherwise God would not have recognized them as valid or dealt with the persons involved on the basis of a covenant relationship, as Hebrews 9:17 indicates. It adds that approaches to God and covenants with God were regularly based on sacrifices, the victims sometimes being cut in pieces on the occasion of entering a covenant.',
+      scriptures: ['Hebrews 9:17']
+    },
+    {
+      id: 'worship-it-mediator-law', topic: 'worship', src: 'it-mediator',
+      stem: 'For the validation of the Law covenant, what sacrifice was used?',
+      options: [
+        'Bulls and goats, which took the place of Moses, the mediator of the covenant.',
+        'The kidneys and the fat of a bull, burned on the altar outside the camp.',
+        'A lamb without blemish, slain each morning and again between the evenings.',
+        'The firstborn sons of Israel, who had been sanctified to Jehovah in the land of Egypt.',
+        'A heifer, a goat, a ram, a turtledove, and a young pigeon, divided in two.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Mediator” says that for the validation of the Law covenant the sacrifice used was that of animals, bulls and goats, these taking the place of Moses, the mediator, as Hebrews 9:19 shows, while for validating the new covenant the sacrifice was the human life of Jesus Christ, as Luke 22:20 indicates. It adds that Moses sprinkled the blood on the scroll, or the book of the covenant, and on the people, as Exodus 24:3-8 records.',
+      scriptures: ['Hebrews 9:19', 'Luke 22:20', 'Exodus 24:3-8']
+    },
+    {
+      id: 'jesus-it-mediator-new', topic: 'jesus', src: 'it-mediator',
+      stem: 'What served to validate the new covenant?',
+      options: [
+        'The covenant of circumcision, which was given as a seal to the descendants of Abraham.',
+        'The blood of bulls and goats, offered by the high priest on the annual day of atonement.',
+        'The human life of Jesus Christ, offered once for all as the better sacrifice.',
+        'The oath that Jehovah swore to Abraham, which could never be set aside.',
+        'The sprinkling of the blood of a red heifer on the people assembled at the temple.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Mediator” says that for validating the new covenant the sacrifice was the human life of Jesus Christ, as Luke 22:20 shows. It explains that since the blood of animals cannot actually remove sins, as Hebrews 10:4 indicates, a better sacrifice is necessary, and that Jesus Christ is that better sacrifice, as Hebrews 10:5-10 shows, so that he is a mediator of a new covenant, as Hebrews 9:11-17 states.',
+      scriptures: ['Luke 22:20', 'Hebrews 10:4', 'Hebrews 9:11-17']
+    },
+    {
+      id: 'bible-it-mediator-moses-need', topic: 'bible', src: 'it-mediator',
+      stem: 'Why did the nation of Israel need Moses as a mediator between them and Jehovah?',
+      options: [
+        'Because Moses was the oldest man among all of the Israelites who came out of the land of Egypt as free men.',
+        'Because Moses had lived in Midian and knew the customs of the surrounding nations.',
+        'Because Moses was of the tribe of Levi and so was entitled to speak for the priests.',
+        'Because their sinful condition kept them from approaching God, and they asked Moses to speak.',
+        'Because Jehovah had promised Abraham that his descendants would have a spokesman.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Mediator” says that in the Law covenant God was one party and the nation of Israel the other party, and that because of their sinful condition the Israelites were unable to approach God in a covenant, so they needed a mediator. It adds that their weakness was demonstrated in their request to Moses, “You speak with us, and let us listen; but let not God speak with us for fear we may die,” as Exodus 20:19 records, and that Paul states the principle at Galatians 3:20 that there is no mediator where only one person is concerned.',
+      scriptures: ['Exodus 20:19', 'Galatians 3:20']
+    },
+    {
+      id: 'org-it-mediator-inaugurate', topic: 'org', src: 'it-mediator',
+      stem: 'At the inauguration of the Law covenant, what did Moses do with the blood of the sacrifices?',
+      options: [
+        'He carried it into the Most Holy and sprinkled it before the ark of the covenant.',
+        'He put it on the horns of the altar and then poured the rest on the ground.',
+        'He gave it to the older men, who drank it as a sign of their agreement.',
+        'He poured it all out at the base of the altar and washed the scroll in water.',
+        'He sprinkled it on the scroll of the book of the covenant and on the people.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Mediator” says that on the occasion of the inauguration of the covenant Moses officiated, directing the sacrifice of the animals, that he sprinkled their blood on the scroll, or the book of the covenant, that he read the book to the people and they agreed to obey, and that he then sprinkled them with the blood, saying, “Here is the blood of the covenant that Jehovah has concluded with you,” as Exodus 24:3-8 records and as Hebrews 9:18-22 states.',
+      scriptures: ['Exodus 24:3-8', 'Hebrews 9:18-22']
+    },
+    {
+      id: 'org-it-mediator-install', topic: 'org', src: 'it-mediator',
+      stem: 'How did Moses install Aaron and his sons to serve as priests?',
+      options: [
+        'He had them offer the first sacrifice on the altar without any instruction from God.',
+        'He laid the Urim and the Thummim on the breastpiece of judgment and had Aaron put the breastpiece on.',
+        'He had the nation vote on the appointment and then announced the result to the people.',
+        'He anointed them with oil, filled their hands with sacrificial materials, and spattered them.',
+        'He gave each of them a linen ephod and had them stand at the door of the tabernacle.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Mediator” says that the designated priests of the house of Aaron could not begin functioning on their own but had to be installed under the direction of God’s mediator Moses, who anointed the tabernacle and its utensils and anointed Aaron with the oil of special composition. It adds that after filling the hands of Aaron and his sons with sacrificial materials, Moses waved their filled hands before Jehovah and afterward spattered them with the anointing oil and blood from the altar, as Leviticus 8 records.',
+      scriptures: ['Leviticus 8']
+    },
+    {
+      id: 'jesus-it-mediator-whom', topic: 'jesus', src: 'it-mediator',
+      stem: 'For whom is Jesus Christ the mediator of the new covenant?',
+      options: [
+        'For the angels who kept their position, since they also receive the benefit of the ransom.',
+        'For the nation of Israel according to the flesh, who were the first to hear the good news.',
+        'For those taken into the new covenant, the congregation of spiritual Israel.',
+        'For the kings of the earth, who will rule with him over the nations in the thousand years.',
+        'For all mankind without exception, since every person is included in it.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Mediator” says that Paul declares that there is one mediator between God and men, a man, Christ Jesus, who gave himself a corresponding ransom for all, as 1 Timothy 2:5, 6 states, and that he mediates the new covenant between God and those taken into the new covenant, the congregation of spiritual Israel, as Hebrews 8:10-13 shows. It adds that the new covenant is made with God’s holy nation, the Israel of God, as Galatians 6:15, 16 indicates.',
+      scriptures: ['1 Timothy 2:5, 6', 'Hebrews 8:10-13', 'Galatians 6:15, 16']
+    },
+    {
+      id: 'bible-it-priest-role', topic: 'bible', src: 'it-priest',
+      stem: 'What did the priests of Jehovah do for the people they served?',
+      options: [
+        'They represented God to the people and the people before God, offering sacrifices.',
+        'They served as judges in all cases and had the final word in matters of property.',
+        'They kept the records of the nation and enrolled the men who were fit for war.',
+        'They guarded the borders of the land and led the army when the nation was attacked.',
+        'They taught the people to read and write and copied the books of the Law for them.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Priest” says that among true worshipers of Jehovah before the formation of the Christian congregation, priests officially represented God to the people they served, instructing them about God and his laws, and that in turn they represented the people before God, offering sacrifices as well as interceding and pleading for the people. It quotes Hebrews 5:1: “Every high priest taken from among men is appointed in behalf of men over the things pertaining to God, that he may offer gifts and sacrifices for sins,” and notes that the Hebrew term is ko·henʹ and the Greek hi·e·reusʹ.',
+      scriptures: ['Hebrews 5:1']
+    },
+    {
+      id: 'living-it-priest-family-head', topic: 'living', src: 'it-priest',
+      stem: 'In patriarchal times, who served as priest for the family?',
+      options: [
+        'A man chosen by the family from among the Levites who lived in a nearby city.',
+        'The mother of the household, who offered the sacrifices on the family altar.',
+        'Any member of the family who received a dream or a vision from Jehovah.',
+        'The oldest living son of the father, who inherited the office at the father’s death.',
+        'The family head, whose duty passed to the firstborn son if the father died.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Priest” says that in patriarchal times the family head served as priest for his family, the duty passing to the firstborn son in the event of the father’s death, and that in very early times Noah represented his family in a priestly capacity, as Genesis 8:20, 21 shows. It adds that Abraham built altars at his various places of encampment, and that Job regularly offered sacrifices in behalf of his children, as Job 1:4, 5 records.',
+      scriptures: ['Genesis 8:20, 21', 'Job 1:4, 5']
+    },
+    {
+      id: 'jesus-it-priest-melchizedek', topic: 'jesus', src: 'it-priest',
+      stem: 'Why was the priesthood of Melchizedek greater than the Levitical priesthood?',
+      options: [
+        'Because Levi, in effect, paid tithes to Melchizedek while still in Abraham’s loins.',
+        'Because Melchizedek served in the temple that Solomon later built in Jerusalem.',
+        'Because Melchizedek lived longer than any of the Levite priests who served later.',
+        'Because Melchizedek offered a better sacrifice than the priests of the house of Aaron.',
+        'Because Melchizedek was anointed directly by Jehovah on the mountain in Salem.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Priest” says that Melchizedek king of Salem was a priest extraordinary, that the Bible gives no record of his ancestry, his birth, or his death, that his priesthood was not by inheritance, and that he had no predecessors or successors in office. It explains that his priesthood was greater than the Levitical priesthood, for Levi, in effect, paid tithes to Melchizedek, since he was still in the loins of Abraham, as Genesis 14:18-20 and Hebrews 7:4-10 show, and that in these things Melchizedek foreshadowed Jesus Christ.',
+      scriptures: ['Genesis 14:18-20', 'Hebrews 7:4-10']
+    },
+    {
+      id: 'org-it-priest-firstborn', topic: 'org', src: 'it-priest',
+      stem: 'Why did Jehovah take the male members of the tribe of Levi to serve at the sanctuary instead of the firstborn sons?',
+      options: [
+        'Because the Levites were the smallest tribe and had no land of their own in Canaan.',
+        'Because he permitted the Levite males to be substituted for the firstborn of the other tribes.',
+        'Because the firstborn sons had all been defiled by the worship of the Egyptian gods.',
+        'Because the Levites were the only tribe that had not been enslaved in the land of Egypt.',
+        'Because the Levites had been faithful when the other tribes bowed down before the golden calf in the wilderness.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Priest” says that Jehovah sanctified to himself every firstborn son of Israel when he destroyed Egypt’s firstborn, that God could have designated all of these firstborn males as priests and caretakers of the sanctuary, but that instead it suited his purpose to take male members of the tribe of Levi, permitting the nation to substitute the Levite males for the firstborn of the other tribes, as Numbers 3:11-16 shows. It adds that there proved to be 273 more firstborn non-Levite sons, so God required a ransom price of five shekels for each, as Numbers 3:40-51 records.',
+      scriptures: ['Numbers 3:11-16', 'Numbers 3:40-51']
+    },
+    {
+      id: 'worship-it-priest-qualify', topic: 'worship', src: 'it-priest',
+      stem: 'What requirement did Jehovah lay on a man of Aaron’s family line who would serve at the altar?',
+      options: [
+        'He had to be a firstborn son, since the firstborn belonged to Jehovah.',
+        'He had to be at least thirty years old and married to a woman of the nation of Israel.',
+        'He had to be able to read the Law and to write a copy of it for himself.',
+        'He had to be physically sound and of normal appearance to approach the altar.',
+        'He had to have served ten years as a Levite before he could be made a priest.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Priest” says that Jehovah laid down the qualifications for those of Aaron’s family line who would serve at God’s altar, and that to be a priest a man had to be physically sound and of normal appearance, since otherwise he could not approach the altar with offerings or come near to the curtain between the Holy and Most Holy compartments, as Leviticus 21:16-23 states. It adds that such a one was entitled to receive support from the tithe and could partake of the holy things provided as food for the priesthood.',
+      scriptures: ['Leviticus 21:16-23']
+    },
+    {
+      id: 'org-it-priest-cities', topic: 'org', src: 'it-priest',
+      stem: 'How was the tribe of Levi provided for, since it received no block of land as an inheritance?',
+      options: [
+        'Each Levite family was given a farm of its own in the territory of its nearest tribe.',
+        'The Levites received the firstfruits of every field and the wool of every flock.',
+        'They were given forty-eight cities to dwell in, thirteen of them for the priests.',
+        'They lived in the cities of refuge and were supported by the gifts of fugitives.',
+        'They were supported by a yearly tax that each household paid at the temple.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Priest” says that the tribe of Levi was not given a block of land as an inheritance but was scattered in Israel, receiving 48 cities in which to live with their families and cattle, and that 13 of these cities went to the priests, as Joshua 21:1-11 shows. It adds that the Levites received no region as a tribal inheritance because Jehovah said, “I am your share and your inheritance in the midst of the sons of Israel,” as Numbers 18:20 states, and that Hebron, one of the cities of refuge, was a priestly city.',
+      scriptures: ['Joshua 21:1-11', 'Numbers 18:20']
+    },
+    {
+      id: 'living-it-priest-tithe', topic: 'living', src: 'it-priest',
+      stem: 'What did the Levites give to the priests out of the tithe they received from the other tribes?',
+      options: [
+        'The whole of the tithe, since the priests were the ones who served at the altar.',
+        'A share equal to that of the Levites, so that each of the two groups received the same amount.',
+        'The firstfruits only, since the rest of the tithe belonged to the Levite families.',
+        'Nothing, since the priests were supported by the redemption money for the firstborn.',
+        'A tenth of the very best of it, so that the priests received 1 percent of the produce.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Priest” says that Jehovah provided for the Levites by arranging for them to receive a tithe of all the produce of the land from the other 12 tribes, as Numbers 18:21-24 shows, and that of this tithe the Levites were in turn to give a tenth of the very best as a tithe to the priesthood, as Numbers 18:25-29 states. It adds that the priesthood would thereby receive 1 percent of the national produce, enabling them to devote all their time to their assigned service of God, as Nehemiah 10:38, 39 indicates.',
+      scriptures: ['Numbers 18:25-29', 'Nehemiah 10:38, 39']
     }
   ];
 
