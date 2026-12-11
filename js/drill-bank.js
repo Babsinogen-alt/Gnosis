@@ -1919,6 +1919,21 @@ const DrillBank = (() => {
       pub: 'w', ref: 'February 2025, Study Article 8', title: 'Jehovah’s Forgiveness—How Can You Imitate It?',
       url: 'https://www.jw.org/en/library/magazines/watchtower-study-february-2025/Jehovahs-Forgiveness-How-Can-You-Imitate-It/',
       summary: 'Shows how to acknowledge hurt feelings, deal with them, build positive feelings, and focus on the benefits of forgiving.'
+    },
+    'it-refuge': {
+      pub: 'it', ref: 'Vol. 1, pp. 471-472', title: 'Cities of Refuge',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Cities-of-Refuge/',
+      summary: 'Explains the six Levite cities that sheltered the unintentional manslayer, their locations, and the legal procedure.'
+    },
+    'it-nazirite': {
+      pub: 'it', ref: 'Vol. 1, pp. 477-478', title: 'Nazirite',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nazirite/',
+      summary: 'Explains the vow of the dedicated one, its three restrictions, what defilement required, and the offerings at its end.'
+    },
+    'it-tithe': {
+      pub: 'it', ref: 'Vol. 2, pp. 1109-1111', title: 'Tithe',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tithe/',
+      summary: 'Explains the tenth given under the Law, the two tenths of Israel’s income, and what happened when the nation neglected them.'
     }
   };
 
@@ -15198,6 +15213,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Study Article 8 of the February 2025 Watchtower gives reasons to be forgiving: first, we imitate and please our merciful Father, Jehovah, as Luke 6:36 shows; second, we show gratitude for the forgiveness Jehovah has kindly extended to us, as Matthew 6:12 states; and third, we enjoy better health and keep our friendships strong. It adds that when we forgive others, we may experience unexpected blessings, since forgiving someone may be one of the hardest things we ever do but also one of the most rewarding, as Matthew 5:7 indicates.',
       scriptures: ['Luke 6:36', 'Matthew 5:7']
+    },
+    {
+      id: 'worship-it-refuge-purpose', topic: 'worship', src: 'it-refuge',
+      stem: 'Why did Jehovah provide cities of refuge in Israel?',
+      options: [
+        'To store the tithes that were brought from the surrounding villages each year.',
+        'To serve as the places where the people could gather for the three yearly festivals of Israel.',
+        'To shelter the unintentional manslayer from the avenger of blood who pursued him.',
+        'To shelter any manslayer who fled there from the judges of his own city.',
+        'To house the Levites, who had no inheritance among the other tribes of Israel.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Cities of Refuge” says that Jehovah’s law on the sanctity of blood was very explicit, since the shedding of human blood polluted the land, as Genesis 9:5, 6 and Numbers 35:33, 34 show. It explains that in the case of a murderer, the blood of his victim was avenged and the law of “life for life” was satisfied when he was put to death by the avenger of blood, as Exodus 21:23 and Numbers 35:21 state, but that for the unintentional manslayer, such as the one who killed his brother when the axhead accidentally flew off, Jehovah lovingly provided six cities of refuge, as Deuteronomy 19:4, 5 and Joshua 20:2-9 show.',
+      scriptures: ['Numbers 35:21', 'Deuteronomy 19:4, 5']
+    },
+    {
+      id: 'bible-it-refuge-six', topic: 'bible', src: 'it-refuge',
+      stem: 'Which six cities were set aside as cities of refuge?',
+      options: [
+        'Heshbon, Dibon, and Aroer east of the Jordan; Jattir, Eshtemoa, and Holon to the west.',
+        'Jericho, Ai, and Bethel east of the Jordan; Beersheba, Arad, and Eglon west.',
+        'Penuel, Succoth, and Mahanaim east of the Jordan; Ziklag, Adullam, and Keilah west.',
+        'Bezer, Ramoth, and Golan east of the Jordan; Hebron, Shechem, and Kedesh west of it.',
+        'Kadesh, Gilgal, and Shiloh east of the Jordan; Bethel, Gibeon, and Bethlehem west.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Cities of Refuge” says that before his death Moses appointed three of these cities east of the Jordan: Bezer, in the south on the tableland of Reuben’s territory, Ramoth in Gilead, belonging to Gad, and Golan in Bashan, to the north in Manasseh’s territory, as Deuteronomy 4:43 and Joshua 21:27, 36, 38 show. After the crossing of the Jordan, Joshua designated three more: Hebron to the south in Judah, Shechem in the central mountainous region of Ephraim, and Kedesh to the north in Naphtali, later known as Galilee, as Joshua 21:13, 21, 32 records.',
+      scriptures: ['Deuteronomy 4:43', 'Joshua 21:13, 21, 32']
+    },
+    {
+      id: 'org-it-refuge-procedure', topic: 'org', src: 'it-refuge',
+      stem: 'What legal procedure did a fugitive follow after reaching a city of refuge?',
+      options: [
+        'He was handed over to the avenger of blood if he could not prove his innocence there.',
+        'He stated his case to the older men at the gate and was tried in the city of jurisdiction.',
+        'He paid a fine to the city elders and was then given a house inside the walls.',
+        'He swore an oath at the altar and was immediately confirmed as a permanent resident of the city.',
+        'He remained outside the gate for seven days while the priests examined his case.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Cities of Refuge” says that upon reaching a city of refuge, the fugitive was to state his case to the older men at the city gate and was to be received hospitably. It explains that to prevent willful murderers from taking cover under this provision, the fleeing one, after entering the city of refuge, had to stand trial at the city gates in the city having jurisdiction where the killing occurred, in order to prove his innocence, and that if found innocent, he was returned to the city of refuge, as Numbers 35:22-29 and Joshua 20:4-6 record.',
+      scriptures: ['Numbers 35:22-29', 'Joshua 20:4-6']
+    },
+    {
+      id: 'living-it-refuge-term', topic: 'living', src: 'it-refuge',
+      stem: 'How long did a manslayer have to stay in the city of refuge, and what could not change that?',
+      options: [
+        'For life or until the high priest died; no ransom could alter the terms.',
+        'For seven years; after that he could buy his release from the avenger.',
+        'Until the next Jubilee; then all such men were released without penalty.',
+        'Until the judges of his city examined the case a second time and acquitted him.',
+        'For forty years; after that the avenger of blood could no longer pursue him.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Cities of Refuge” says that although the innocent manslayer was returned to the city of refuge, his safety could be guaranteed only if he remained in the city the rest of his life or until the death of the high priest, and that no ransom could be accepted to alter these terms, as Numbers 35:25-29 and Joshua 20:6 show, and that the law added that no ransom was to be taken, as Numbers 35:32 states. It adds that even Jehovah’s sacred altar provided no protection for murderers, as was illustrated in the case of Joab, as Exodus 21:14 and 1 Kings 2:28-34 record.',
+      scriptures: ['Numbers 35:32', 'Exodus 21:14']
+    },
+    {
+      id: 'worship-it-refuge-contrast', topic: 'worship', src: 'it-refuge',
+      stem: 'How did Israel’s cities of refuge differ from the sanctuaries of pagan nations and of Christendom?',
+      options: [
+        'They were open only to priests and Levites who had fled from their duties.',
+        'They were maintained by the taxes of the surrounding pagan cities and of their villages.',
+        'They protected only the unintentional manslayer, and then only under restrictions.',
+        'They protected everyone who reached them, whatever crime he had committed.',
+        'They allowed the fugitive to leave whenever he wished without any conditions.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Cities of Refuge” asks how different Jehovah’s arrangement for the protection of unintentional manslayers was from the sanctuaries provided by ancient pagan nations and by Christendom’s churches down through the ages. It explains that whereas those sanctuaries offered shelter for criminals along with the innocent, Israel’s cities of refuge gave protection only to the unintentional manslayer and then only under restrictions, and that in this way respect for the sanctity of life was promoted, as the law on blood at Numbers 35:33, 34 shows.',
+      scriptures: ['Numbers 35:33, 34']
+    },
+    {
+      id: 'bible-it-nazirite-restrictions', topic: 'bible', src: 'it-nazirite',
+      stem: 'What three restrictions rested on a person taking the Nazirite vow?',
+      options: [
+        'No marriage for the period, no ownership of property, and no contact with Gentiles.',
+        'No eating of meat, no wearing of wool, and no living inside a walled city.',
+        'No work on the Sabbath, no harvest from his field, and no attendance at funerals.',
+        'No shaving of the beard, no anointing with oil, and no offering of any animal sacrifices at all.',
+        'No intoxicating drink or grapevine product, no cutting the hair, no touching a dead body.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Nazirite” says that there were three principal restrictions resting on those taking the Nazirite vow: they were to drink no intoxicating beverage, nor eat any product of the grapevine, whether unripe, ripe, or dried, nor drink any of its juice, whether fresh, fermented, or vinegar; they were not to cut the hair of their heads; and they were not to touch a dead body, even that of the closest relative, father, mother, brother, or sister, as Numbers 6:1-7 shows.',
+      scriptures: ['Numbers 6:1-7']
+    },
+    {
+      id: 'worship-it-nazirite-classes', topic: 'worship', src: 'it-nazirite',
+      stem: 'What two classes of Nazirites existed, and who could cancel a volunteer’s vow?',
+      options: [
+        'Men and women; only the elders of the city could cancel a vow once it was made.',
+        'Adults and children; a parent could cancel the vow until the child came of age.',
+        'Israelites and aliens; the judges could cancel the vow after hearing the evidence.',
+        'Volunteers and those by divine appointment; a father or husband could cancel it.',
+        'Priests and Levites; only the high priest could cancel the vow of either group.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Nazirite” says that there were two classes of Nazirites: those who volunteered and those who were such by divine appointment, and that the regulations governing volunteer Nazirites are found in Numbers chapter 6, where the vow is introduced at Numbers 6:2. It explains that either men or women could take a special vow to Jehovah to live as Nazirites for a period of time, but that if a daughter’s father or a wife’s husband heard the vow and did not approve, he could cancel it, as Numbers 30:1-8 states.',
+      scriptures: ['Numbers 6:2', 'Numbers 30:1-8']
+    },
+    {
+      id: 'life-it-nazirite-defiled', topic: 'life', src: 'it-nazirite',
+      stem: 'What was required if a Nazirite became defiled by touching a dead body?',
+      options: [
+        'He was unclean three days, washed his clothes, and continued counting from that day.',
+        'He was unclean until evening and then resumed the vow without any offering at all.',
+        'He was permanently disqualified and could never again take a Nazirite vow in Israel.',
+        'He was required to serve at the sanctuary for a whole year before he could resume his Nazirite vow.',
+        'He was unclean seven days, shaved on the seventh, offered sacrifices, and restarted the count.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Nazirite” says that a Nazirite would become unclean for seven days if he touched a dead body, even if, because of an accident beyond his control, he inadvertently touched someone that died alongside him. On the seventh day he was to shave the head and purify himself, and the next day he was to take to the priest two turtledoves, or two young pigeons, one as a sin offering and the other as a burnt sacrifice, along with a young ram as a guilt offering, and he must now begin all over again counting the days of the vow, as Numbers 6:8-12 records.',
+      scriptures: ['Numbers 6:8-12']
+    },
+    {
+      id: 'worship-it-nazirite-conclusion', topic: 'worship', src: 'it-nazirite',
+      stem: 'What happened when the period of a Nazirite vow came to an end?',
+      options: [
+        'He continued as a Nazirite for life, since the Law did not allow the vow to end.',
+        'He brought prescribed sacrifices, cut his hair onto the communion offering, and was waved.',
+        'He simply returned to ordinary life, since no ceremony marked the end of the vow.',
+        'He paid a sum of silver to the priests and was released from the vow by the elders.',
+        'He brought a single lamb, shaved his head at the gate of the city, and went home to his family.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Nazirite” says that when the specified duration of the vow came to an end, the Nazirite presented himself to the priests before the tent of meeting, bringing a young ram for a burnt offering, a female lamb for a sin offering, and a ram for a communion sacrifice, along with a basket of unfermented cakes and well-oiled wafers and the proper grain and drink offerings, as Numbers 6:13-17, 21 shows. Next his long hair was cut off and placed on the fire under the communion sacrifice, and portions of the offerings were waved before Jehovah, as Numbers 6:18-20 states.',
+      scriptures: ['Numbers 6:13-17', 'Numbers 6:18-20']
+    },
+    {
+      id: 'living-it-nazirite-hair', topic: 'living', src: 'it-nazirite',
+      stem: 'What did the Nazirite’s uncut hair signify, and what did the restrictions impress on him?',
+      options: [
+        'A visible sign of dedication, teaching him self-denial and submission to Jehovah’s will.',
+        'A mark of mourning, reminding him of the death that sin had brought upon mankind.',
+        'A sign of royalty, showing that he would rule over the tribes when he came of age.',
+        'A token of health, since long hair was believed to give strength to the whole body of a man.',
+        'A mark of poverty, since Nazirites were not allowed to own any personal property.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Nazirite” says that the Nazirite, Hebrew na·zirʹ, “should prove holy by letting the locks of the hair of his head grow,” such serving as a crowning sign by which all could quickly recognize his holy Naziriteship, as Numbers 6:5 shows. It explains that such requirements, uncut hair being unnatural for the man, total abstinence from wine, and the need to be clean and undefiled, impressed on the dedicated Nazirite the importance of self-denial and complete submission to the will of Jehovah, as 1 Corinthians 11:2-16 illustrates with the woman’s hair.',
+      scriptures: ['Numbers 6:5', '1 Corinthians 11:2-16']
+    },
+    {
+      id: 'bible-it-tithe-before', topic: 'bible', src: 'it-tithe',
+      stem: 'Was tithing a law among the early Hebrews before the Law covenant?',
+      options: [
+        'Yes; Abraham commanded his descendants to pay a tenth of all the spoil that they took in war.',
+        'Yes; Jacob established the practice for his family when he built an altar at Bethel.',
+        'Yes; the patriarchs paid tithes to Melchizedek as their permanent priest and king.',
+        'No; the first tithe mentioned in the Bible was paid by Moses at Mount Sinai.',
+        'No; Abraham and Jacob gave a tenth voluntarily, and no law required it of Israel.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Tithe” says that the Bible tells of two instances prior to the setting up of the Law covenant in which a tenth part of possessions was paid to God or to his representative: Abraham gave Melchizedek one tenth of the spoils of his victory over Chedorlaomer, as Genesis 14:18-20 shows, and Jacob vowed at Bethel to give one tenth of his substance to God, as Genesis 28:20-22 records. It explains that these are merely instances of voluntarily giving one tenth, that no record shows Abraham or Jacob commanding their descendants to follow such examples, and that the tithing arrangement was instituted with the inauguration of the Law covenant, not before.',
+      scriptures: ['Genesis 14:18-20', 'Genesis 28:20-22']
+    },
+    {
+      id: 'org-it-tithe-levites', topic: 'org', src: 'it-tithe',
+      stem: 'Who received the first tithe under the Law, and what did they do with a part of it?',
+      options: [
+        'The king, who used it to pay the soldiers and the officials of his household.',
+        'The Levites, who gave a tenth of what they received to the Aaronic priesthood.',
+        'The priests, who gave a tenth of what they received to the Levites and the poor.',
+        'The elders of each city, who distributed it among the widows and fatherless boys.',
+        'The sanctuary treasury, which used it for the upkeep of the tabernacle furnishings.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Tithe” says that the first tithe, consisting of one tenth of the produce of the land and fruit trees and evidently of the increase of the herds and flocks, was brought to the sanctuary and given to the Levites, since they had no inheritance in the land but were devoted to the service of the sanctuary, as Leviticus 27:30-32 and Numbers 18:21, 24 show. It adds that the Levites, in turn, gave a tenth of what they received to the Aaronic priesthood for their support, as Numbers 18:25-29 states.',
+      scriptures: ['Numbers 18:21', 'Numbers 18:25-29']
+    },
+    {
+      id: 'living-it-tithe-herds', topic: 'living', src: 'it-tithe',
+      stem: 'How was the tenth of the herds and flocks counted, and how could produce be replaced with money?',
+      options: [
+        'The herd was divided by lot, and one lot was given to the sanctuary without payment.',
+        'The firstborn of every animal was tithed, and no money could ever replace produce.',
+        'Every tenth animal passing under the rod was marked; money required an added fifth.',
+        'Every tenth animal was chosen by the owner; money was accepted at face value.',
+        'The animals were weighed, and a tenth of the weight was paid in silver each year.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Tithe” says that if an Israelite wished to give money instead of the produce of grain, wine, and oil, he could do so, provided he added an additional fifth to the valuation, as Leviticus 27:31 shows. But it was different with the flock and the herd: as the animals came out of the pen one by one through a gate, the owner stood by the gate with a rod and marked every tenth one as the tithe, without examination or selection, as Leviticus 27:32, 33 records.',
+      scriptures: ['Leviticus 27:31', 'Leviticus 27:32, 33']
+    },
+    {
+      id: 'life-it-tithe-second', topic: 'life', src: 'it-tithe',
+      stem: 'For what was the second tenth normally used, and what changed in the third and sixth years?',
+      options: [
+        'The family’s expenses at the national festivals, then it went to the poor locally.',
+        'The support of the Levites, then it went to the priests in the temple at Jerusalem.',
+        'The repair of the temple, then it went to the purchase of animals for sacrifice.',
+        'The training of the priests, then it went to the maintenance of the Levite cities.',
+        'The relief of debtors, then it was lent to the poor without any interest at all.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Tithe” says that there seems to have been an additional tithe, a second tenth, set aside each year for purposes other than the direct support of the Levitical priesthood, and that normally it was used and enjoyed in large measure by the Israelite family when assembling together at the national festivals, as Deuteronomy 12:4-7, 11, 17, 18 show, and as Deuteronomy 14:22-27 states. It adds that at the end of every third and sixth years of the seven-year sabbatical cycle, this tithe was instead set aside for the Levites, alien residents, widows, and fatherless boys in the local community, as Deuteronomy 14:28, 29 and 26:12 state.',
+      scriptures: ['Deuteronomy 14:22-27', 'Deuteronomy 14:28, 29']
+    },
+    {
+      id: 'worship-it-tithe-neglect', topic: 'worship', src: 'it-tithe',
+      stem: 'What happened in Israel when the people became negligent about tithing?',
+      options: [
+        'The nation prospered, since the tithe had been a burden on the poor farmers.',
+        'The Levites moved to Jerusalem, where the priests supported them from their own fields.',
+        'The Law was suspended for a year, and the people were forgiven automatically.',
+        'The priesthood suffered, and unfaithfulness led to a decline in true worship.',
+        'The sanctuary remained fully staffed, since the king made up any shortfall.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Tithe” says that the tithing laws binding on Israel were not excessive and that God promised to prosper Israel by opening “the floodgates of the heavens” if his tithing laws were obeyed, as Malachi 3:10 and Deuteronomy 28:1, 2, 11-14 show. It explains that when the people became negligent as to tithing, the priesthood suffered, for the priests and Levites were forced to spend their time in secular work and consequently neglected their ministerial services, as Nehemiah 13:10 states, and that such unfaithfulness tended to bring about a decline in true worship, as the ten tribes used the tithe to support calf worship, according to Amos 4:4, 5.',
+      scriptures: ['Malachi 3:10', 'Nehemiah 13:10']
     }
   ];
 
