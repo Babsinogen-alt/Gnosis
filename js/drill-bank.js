@@ -2085,6 +2085,16 @@ const DrillBank = (() => {
       pub: 'ct', ref: 'Chapter 9, pp. 144-164', title: 'A Great Teacher Shows Us the Creator More Clearly',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/A-Great-Teacher-Shows-Us-the-Creator-More-Clearly/',
       summary: 'Weighs the credentials of Jesus as the Messiah, follows his dealings with a Samaritan woman and with Peter, and explains why he had to die.'
+    },
+    'ct-suffering': {
+      pub: 'ct', ref: 'Chapter 10, pp. 165-183', title: 'If the Creator Cares, Why So Much Suffering?',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/If-the-Creator-Cares-Why-So-Much-Suffering/',
+      summary: 'Weighs the karma explanation of suffering, walks through the book of Job and the challenge raised in heaven, and explains why the Creator has allowed time to pass.'
+    },
+    'ct-meaning': {
+      pub: 'ct', ref: 'Chapter 11, pp. 184-191', title: 'Add Meaning to Your Life Permanently',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/Add-Meaning-to-Your-Life-Permanently/',
+      summary: 'Argues that knowledge of the universe is not enough for a meaningful life, then follows Elihu, Moses and Paul in showing where lasting meaning is found.'
     }
   };
 
@@ -18304,6 +18314,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The book “Is There a Creator Who Cares About You?” says that at the Court of the Women in Jerusalem’s temple Jesus observed people putting contributions into the treasury chests, and that when a poor widow dropped in two coins of very little value, he told Peter, John, and the others that she had dropped in more than all the others, for they dropped in out of their surplus but she, out of her want, dropped in all of what she had, as Mark 12:41-44 records. It notes that Jesus looked for the good in people and appreciated each one’s efforts.',
       scriptures: ['Mark 12:41-44']
+    },
+    {
+      id: 'bible-ct-karma', topic: 'bible', src: 'ct-suffering',
+      stem: 'What teaching underlies the belief that a person suffers because of what he did in a past life?',
+      options: [
+        'The teaching that the Devil was allowed to test every human with trials.',
+        'The teaching that suffering comes only from a person’s own careless choices in his present life.',
+        'The teaching that the Creator is indifferent to the conduct of the people whom he has made.',
+        'The teaching that humans have an immortal soul that survives the body and suffers again.',
+        'The teaching that all suffering is inherited from Adam and passes to every one of his offspring.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” notes that millions believe that present suffering is punishment for what a person did in a past life, a view that Daisetz T. Suzuki expressed when he said that human suffering is due to our being bound in Karma, and it observes that underlying the idea of rebirth is the teaching found throughout Christendom that humans have an immortal soul. It shows from Genesis 2:17 that God said nothing about Adam’s having an immortal soul but warned that he would positively die, and it cites Ezekiel 18:4, which says that the soul that is sinning will itself die.',
+      scriptures: ['Genesis 2:17', 'Ezekiel 18:4']
+    },
+    {
+      id: 'god-ct-tower-siloam', topic: 'god', src: 'ct-suffering',
+      stem: 'Jesus mentioned 18 people killed when a tower fell on them. What point did he make about them?',
+      options: [
+        'They were Galileans whose blood Pilate had mixed with their own sacrifices at the altar.',
+        'They were not worse sinners than others; they suffered because they were in the wrong place.',
+        'They had been singled out because of secret sins that they had carefully hidden from others around them.',
+        'They were being punished for the sins of their parents, as the Law had warned Israel.',
+        'They had refused to repent when they heard the preaching of John the Baptizer nearby.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Jesus referred to a news item of his day, that 18 people were killed when a tower fell on them, and that he made it clear that these victims were not worse sinners than others, as Luke 13:1-5 shows. It explains that they suffered because they were in the wrong place at the wrong time, and it adds that the Bible alerts us to the fact that time and unforeseen occurrence befall all humans, as Ecclesiastes 9:11 states.',
+      scriptures: ['Luke 13:1-5', 'Ecclesiastes 9:11']
+    },
+    {
+      id: 'bible-ct-job-comforters', topic: 'bible', src: 'ct-suffering',
+      stem: 'What did Job’s three acquaintances conclude about the cause of his suffering?',
+      options: [
+        'That his suffering was the result of the sins of his children, who had died suddenly.',
+        'That he was being refined like silver in a furnace so that his faith might be proved.',
+        'That the climate of Arabia had brought on the disease that covered him with boils.',
+        'That he must have sinned secretly, even denying bread to the needy and oppressing widows.',
+        'That Satan had been allowed to test him because of his unusual faithfulness to God and his blameless course.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that three acquaintances came to Job and that Eliphaz assumed Job must have acted wickedly, asking where the upright had ever been effaced, as Job 4:7 reads. It relates that he accused Job of secret sins, even of denying bread to the needy and having oppressed widows and orphans, as Job 22:6-9 shows, and it notes that the two other sham comforters also berated Job as though he were responsible for his sufferings, though they were not correct.',
+      scriptures: ['Job 4:7', 'Job 22:6-9']
+    },
+    {
+      id: 'bible-ct-job-wealth', topic: 'bible', src: 'ct-suffering',
+      stem: 'How does the Bible describe Job’s standing and family before his trials began?',
+      options: [
+        'A respected elder of Israel, with twelve sons and great herds in the land of Goshen.',
+        'A priest of Midian, with a wife and two daughters who tended the flocks in the field.',
+        'The greatest of all the Orientals, with seven sons, three daughters, and 3,000 camels.',
+        'A poor herdsman of the desert, with one son and a small flock of goats and sheep and no servants.',
+        'A wealthy merchant of Tyre, with ships at sea and storehouses filled with grain.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the man Job lived in what is now Arabia and that the record shows he was upright, benevolent, and well respected, having great wealth in the form of livestock and even being called the greatest of all the Orientals, as Job 1:1-3 states. On a personal level he had a fine family, a wife, seven sons, and three daughters, and the Chaldeans later took away his 3,000 camels, as Job 1:13-19 relates.',
+      scriptures: ['Job 1:1-3', 'Job 1:13-19']
+    },
+    {
+      id: 'living-ct-job-wife', topic: 'living', src: 'ct-suffering',
+      stem: 'When Job was struck with painful boils, what did his wife urge him to do, and how did he answer?',
+      options: [
+        'She said, “Curse God and die!” but he would not accuse God and did not sin with his lips.',
+        'She urged him to offer a sacrifice for his children, and he did so without any delay.',
+        'She begged him to leave Arabia and return to his homeland across the river, and he refused to go away.',
+        'She told him to consult the three friends who had come, and he listened to her advice.',
+        'She wanted him to hide the disease from his neighbours, and he refused to conceal it.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Job was afflicted with a horrible disease that covered him with malignant boils and that he became so sick and repugnant that his wife blamed God, telling him to curse God and die, as Job 2:9 records. It adds that Job did not know why he was suffering, yet he would not accuse God of causing it, and that in all this Job did not sin with his lips, as Job 2:6-10 shows.',
+      scriptures: ['Job 2:9', 'Job 2:6-10']
+    },
+    {
+      id: 'god-ct-james-trial', topic: 'god', src: 'ct-suffering',
+      stem: 'What did the disciple James say about the claim that God is the one trying a person with evil?',
+      options: [
+        'God tries his servants with illness in order to teach them patience and to refine their faith.',
+        'God permits Satan to test the faithful, and so he shares the blame for the suffering they endure.',
+        'God tries only those who have shown themselves unfaithful and have long neglected prayer.',
+        'God allows trials but never notices them, being far from human affairs.',
+        'With evil things God cannot be tried, nor does he himself try anyone at any time.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” asks how we should feel when we see or face suffering, and it cites the conviction of the Bible writer James that when under trial no one should say that he is being tried by God, for with evil things God cannot be tried nor does he himself try anyone, as James 1:13 states. It explains instead that accidents, sinful human tendencies, man’s mismanagement of the earth, and Satan the Devil are causes of suffering.',
+      scriptures: ['James 1:13']
+    },
+    {
+      id: 'bible-ct-habakkuk-why', topic: 'bible', src: 'ct-suffering',
+      stem: 'Why has Jehovah allowed time to pass before he ends the suffering that fills the earth?',
+      options: [
+        'To allow the earth’s climate to recover from the damage that human greed has caused it.',
+        'To prove that rulership apart from the Creator leads only to unhappiness and that his rule is right.',
+        'To give the wicked every chance to destroy one another before he rescues the righteous.',
+        'Because he lacks the power to stop the violence and despoiling that the prophet Habakkuk described to him.',
+        'Because the number of those who will rule with Christ in heaven has not yet been completed.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” records the prophet Habakkuk’s cry, “How long, O Jehovah, must I cry for help, and you do not hear?” at Habakkuk 1:2, 3, and it explains that when the first human couple chose total independence, Jehovah wisely allowed time to pass in order to prove that rulership apart from the Creator leads only to unhappiness and, conversely, that living in harmony with him is right and brings happiness. It adds that God has meanwhile maintained the earth as a reasonably pleasant environment, as Acts 14:16, 17 shows.',
+      scriptures: ['Habakkuk 1:2, 3', 'Acts 14:16, 17']
+    },
+    {
+      id: 'spirit-ct-satan-hurled', topic: 'spirit', src: 'ct-suffering',
+      stem: 'What does Revelation 12:7-12 say explains the woe and anger that have come upon the earth?',
+      options: [
+        'The abyss was opened so that locusts could torment those who did not have God’s seal.',
+        'The sea and the earth were given into the hand of the wild beast for forty-two months.',
+        'The Devil was hurled down to the earth with great anger, knowing that he has a short period.',
+        'The nations were allowed to rule without restraint while the heavens waited patiently for them to change.',
+        'The four horsemen of Revelation were released to bring war, famine, and pestilence.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the last book of the Bible, Revelation, focuses on a conflict that took place in the heavens, with the result that Satan was hurled down to the earth with his demon hordes, as Revelation 12:7-12 relates. It quotes the resulting announcement, “Woe for the earth and for the sea, because the Devil has come down to you, having great anger, knowing he has a short period of time,” and it observes that human suffering is on the increase, which shows that the time for it to end is near.',
+      scriptures: ['Revelation 12:7-12']
+    },
+    {
+      id: 'god-ct-thousand-years-brief', topic: 'god', src: 'ct-suffering',
+      stem: 'How does the book answer the objection that the Creator has waited a very long time to end suffering?',
+      options: [
+        'Some 1,600 years passed from Job to Jesus, but to the King of eternity a thousand years are as yesterday.',
+        'The delay has lasted only a few generations, since the earth itself and mankind upon it are less than 6,000 years old.',
+        'The Creator measures time by the lives of the angels, each of whom lives for a thousand years.',
+        'The waiting period will end when every nation has heard the good news, and that is now near.',
+        'The delay seems long only to the wicked, while the righteous do not notice the passing years.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” acknowledges that from Job’s day to Jesus’ might seem like a long time for suffering to continue, some 1,600 years, and that for a human 100 years would appear a long time to wait. It explains that in God’s view the allowance of suffering and wickedness has been brief, since he is the King of eternity for whom a thousand years are but as yesterday when it is past, as Psalm 90:4 states, and as 1 Timothy 1:17 calls him.',
+      scriptures: ['Psalm 90:4', '1 Timothy 1:17']
+    },
+    {
+      id: 'living-ct-weinberg-pointless', topic: 'living', src: 'ct-meaning',
+      stem: 'What did physicist Steven Weinberg write that shows knowledge of the universe does not by itself give life meaning?',
+      options: [
+        'The more the universe seems comprehensible, the more it also seems pointless to him.',
+        'The universe is so finely tuned that it must have been designed by an intelligent Creator.',
+        'The universe is a closed system that will finally collapse back into a single point.',
+        'The universe is an illusion, and the material world that we see around us does not really exist.',
+        'The universe is a vast machine that runs blindly and has no purpose to it.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that many scientists are devoted to studying the universe but still feel empty, finding no lasting meaning, and it quotes the physicist Steven Weinberg, who wrote that the more the universe seems comprehensible, the more it also seems pointless. It contrasts such emptiness with David’s words that the heavens are declaring the glory of God, at Psalm 19:1, and it goes on to show that real meaning involves coming to know the Creator, as Romans 1:20 indicates.',
+      scriptures: ['Psalm 19:1', 'Romans 1:20']
+    },
+    {
+      id: 'god-ct-grand-maker', topic: 'god', src: 'ct-meaning',
+      stem: 'What did Elihu observe about people who cry out under oppression and hardship?',
+      options: [
+        'They blame their own parents for their troubles and never look to heaven for any help or relief at all.',
+        'They trust in the wisdom of the older men and find relief through their counsel.',
+        'They look to the beasts of the earth for an example of how to endure hardship.',
+        'They keep calling for aid, but no one asks, “Where is God my Grand Maker, who teaches us?”',
+        'They always turn to the Creator first, and he answers them without any delay at all.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes Elihu, a wise man of long ago, who observed that because of the multitude of oppressions people keep calling for aid and keep crying for help, and yet no one says, “Where is God my Grand Maker?” as Job 35:9-11 reads. It notes that Elihu’s words underscore that we humans are not the true center of meaning, that our Grand Creator is that center, and that any real meaning to our existence logically involves him and depends upon him.',
+      scriptures: ['Job 35:9-11']
+    },
+    {
+      id: 'living-ct-count-days', topic: 'living', src: 'ct-meaning',
+      stem: 'Though Moses knew that human life lasts only 70 or 80 years, what did he ask God to do?',
+      options: [
+        'To lengthen the lives of the Israelites to twice the length of the days of the patriarchs.',
+        'To give the nation a written law that would teach them to number their years exactly.',
+        'To let him enter the Promised Land so that he might die in the land of his forefathers.',
+        'To hide the knowledge of death from the people so that they need not fear it.',
+        'To show his people how to count their days so as to bring in a heart of wisdom.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes Moses, who realistically admitted that in themselves the days of our years are 70 years, and if because of special mightiness they are 80 years, yet their insistence is on trouble and hurtful things, as Psalm 90:10 reads. It shows that this realization did not make Moses gloomy or pessimistic but helped him to appreciate the value of turning to our Creator, and it quotes his prayer that God would show his people just how to count their days so that they might bring a heart of wisdom in, at Psalm 90:12.',
+      scriptures: ['Psalm 90:10', 'Psalm 90:12']
+    },
+    {
+      id: 'life-ct-fossel', topic: 'life', src: 'ct-meaning',
+      stem: 'What did Dr. Michael Fossel report after studying the genes in human cells?',
+      options: [
+        'No amount of genetic repair can extend the life of a cell beyond 120 years.',
+        'The genes we already possess, properly expressed, can maintain our cells without aging.',
+        'The genes that control aging are switched off permanently at the moment of birth.',
+        'Human cells can divide only a fixed number of times before they finally die out.',
+        'The quality of male reproductive cells deteriorates sharply with age, unlike other cells.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that after studying the genes in human cells, Dr. Michael Fossel reported that the quality of male reproductive cells does not deteriorate with age and that the genes we already possess, properly expressed, can maintain our cells without aging. It observes that such side points are supplemental to what the Bible says directly, namely that God will wipe out every tear from our eyes and that death will be no more, as Revelation 21:4 states.',
+      scriptures: ['Revelation 21:4']
+    },
+    {
+      id: 'living-ct-poor-maker', topic: 'living', src: 'ct-meaning',
+      stem: 'According to the book, how should recognizing that there is a caring Creator affect the way we treat other people?',
+      options: [
+        'We should leave the poor to care for themselves, since the Creator helps only the diligent and thrifty.',
+        'We should give to the poor only when the elders of the congregation ask us to do so.',
+        'Charity is a private matter that has nothing to do with our relationship with the Creator.',
+        'We honor the Creator chiefly by attending meetings, not by the way we treat the poor.',
+        'Defrauding the lowly one reproaches his Maker, while showing favor to the poor glorifies him.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that recognizing that there is a loving, caring Creator should move us to action and shows the link between such recognition and the way we treat others, quoting the words that the one defrauding the lowly one has reproached his Maker but the one showing favor to the poor one is glorifying him, at Proverbs 14:31. It also cites the question, “Is it not one God that has created us? Why is it that we deal treacherously with one another?” at Malachi 2:10, concluding that we should show greater care for others of his creation.',
+      scriptures: ['Proverbs 14:31', 'Malachi 2:10']
+    },
+    {
+      id: 'worship-ct-create-heart', topic: 'worship', src: 'ct-meaning',
+      stem: 'In what sense is Jehovah still creating today, according to the book?',
+      options: [
+        'He creates new heavenly bodies in distant galaxies that astronomers have not yet seen.',
+        'He creates new scrolls of prophecy that are opened at the end of the thousand years.',
+        'He creates a new figurative heart in people, helping them to put on a new personality.',
+        'He creates new species of animals and plants to replace those that have become extinct.',
+        'He creates new angelic messengers to carry his word to the nations of the earth.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that even though Jehovah is not now producing new earthly creations, he is still creating in another way, since he actively and productively helps humans who seek his guidance. It notes that after sinning, David asked God to create in him a pure heart and to put within him a new spirit, a steadfast one, at Psalm 51:10, and it says that Jehovah can create a new figurative heart in people, helping them to put on the new personality that is created according to God’s will, as Ephesians 4:22-24 states.',
+      scriptures: ['Psalm 51:10', 'Ephesians 4:22-24']
     }
   ];
 
