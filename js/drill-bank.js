@@ -1974,6 +1974,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 639-643', title: 'Divorce',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Divorce/',
       summary: 'Explains the original standard, Moses’ concession and its regulation, the certificate of divorce, and Jesus’ teaching on the matter.'
+    },
+    'it-blood': {
+      pub: 'it', ref: 'Vol. 1, pp. 344-346', title: 'Blood',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Blood/',
+      summary: 'Explains the sanctity of blood and life, the one approved use of blood, and the command to abstain from blood that runs to Christians.'
+    },
+    'it-proselyte': {
+      pub: 'it', ref: 'Vol. 2, pp. 699-700', title: 'Proselyte',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Proselyte/',
+      summary: 'Explains how a non-Israelite could become a full worshiper of Jehovah, the spread of Judaism, and proselytes who became Christians.'
     }
   };
 
@@ -16303,6 +16313,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The Insight article “Divorce” says that among the Israelites a man customarily paid a dowry for the woman who became his wife, and she was considered his possession, hers being the subordinate role in the marital union, and that Deuteronomy 24:1-4 pointed out that the husband might divorce his wife but said nothing about the wife’s divorcing her husband, since being considered his property, she could not divorce him. It notes that in secular history the first recorded instance of a woman in Israel trying to divorce her husband was when King Herod’s sister Salome sent her husband a bill of divorce, and that Christ’s words at Mark 10:12, “If ever a woman, after divorcing her husband, marries another, she commits adultery,” may indicate that such action had begun to crop up when Jesus was on earth.',
       scriptures: ['Deuteronomy 24:1-4', 'Mark 10:12']
+    },
+    {
+      id: 'bible-it-blood-soul', topic: 'bible', src: 'it-blood',
+      stem: 'Why does the Bible say that the soul is in the blood?',
+      options: [
+        'Because the priests poured out blood on the altar before every act of worship in Israel.',
+        'Because blood carries the breath that God breathed into the first man in Eden.',
+        'Because the Hebrew word for blood is the same as the Hebrew word for life itself.',
+        'Because blood is so intimately involved in the life processes of the human body.',
+        'Because blood was the first thing that God created when life began here on earth.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Blood” says that blood is a truly marvelous fluid that circulates in the vascular system of humans and most multicelled animals, and that in the Bible the soul is said to be in the blood because blood is so intimately involved in the life processes. It quotes God’s Word: “For the soul of the flesh is in the blood, and I myself have put it upon the altar for you to make atonement for your souls, because it is the blood that makes atonement by the soul in it,” as Leviticus 17:11 reads, and it adds that for a like reason, but making the connection even more direct, the Bible says, “The soul of every sort of flesh is its blood,” as Leviticus 17:14 states.',
+      scriptures: ['Leviticus 17:11', 'Leviticus 17:14']
+    },
+    {
+      id: 'worship-it-blood-poured', topic: 'worship', src: 'it-blood',
+      stem: 'When an Israelite killed an animal for food, what did he have to do with its blood?',
+      options: [
+        'Bring it to the sanctuary and give it to the priests for use on the altar there.',
+        'Bury it beside the animal’s hide, outside the camp of Israel, in a clean place.',
+        'Sprinkle it on the doorposts of his house, as the Israelites did at the Passover.',
+        'Keep it in a vessel until the next festival, when it was poured out at the altar.',
+        'Pour it out as water on the ground, giving the life back to the God who gave it.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Blood” says that after the Flood, Noah and his sons were commanded to show respect for the life, the blood, of fellowmen, as Genesis 9:1, 5, 6 shows, and that God kindly allowed them to add animal flesh to their diet, but they had to acknowledge that the life of any animal killed for food belonged to God, doing so by pouring its blood out as water on the ground, which was like giving it back to God, not using it for one’s own purposes, as Deuteronomy 12:15, 16 indicates. It adds that under the Law the blood of an animal to be used for food was to be poured out on the ground and covered with dust, as Leviticus 17:13, 14 states.',
+      scriptures: ['Deuteronomy 12:15, 16', 'Leviticus 17:13, 14']
+    },
+    {
+      id: 'living-it-blood-hatred', topic: 'living', src: 'it-blood',
+      stem: 'Besides murder, what other conduct made a person guilty in connection with the blood of his fellowman?',
+      options: [
+        'Hating one’s brother, slandering him, or bearing false witness against him.',
+        'Failing to bring the yearly tithe to the sanctuary at the appointed time.',
+        'Eating meat that had not first been presented to Jehovah at the tabernacle.',
+        'Marrying a woman from a tribe other than the one to which he belonged.',
+        'Traveling outside the borders of Israel without the permission of the elders.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Blood” says that man was entitled to enjoy the life that God granted him, and that anyone who deprived him of that life would be answerable to God, as shown when God said to the murderer Cain: “Your brother’s blood is crying out to me from the ground,” as Genesis 4:10 records. It explains that even a person hating his brother, and so wishing him dead, or slandering him or bearing false witness against him, and so endangering his life, would bring guilt upon himself in connection with the blood of his fellowman, as Leviticus 19:16, Deuteronomy 19:18-21, and 1 John 3:15 indicate.',
+      scriptures: ['Genesis 4:10', '1 John 3:15']
+    },
+    {
+      id: 'org-it-blood-unsolved', topic: 'org', src: 'it-blood',
+      stem: 'What was required when a murder victim was found and the killer could not be identified?',
+      options: [
+        'The nearest of kin took an oath and was then released from all bloodguilt.',
+        'The city nearest the body was counted bloodguilty, and its elders followed God’s procedure.',
+        'The whole nation fasted for seven days until the guilty man was finally discovered and brought to judgment.',
+        'The high priest offered a bull as a sin offering for the sins of the whole people.',
+        'The case was closed, since no one could be executed without two witnesses.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Blood” says that even in cases where the manslayer could not be found on investigation, the city nearest the site where the body was found was counted bloodguilty, and that to remove the bloodguilt the responsible city elders had to perform the procedure required by God, had to disclaim any guilt or knowledge of the murder, and had to pray to God for his mercy, as Deuteronomy 21:1-9 records. It adds that if an accidental manslayer was not seriously concerned over the taking of a life and did not follow God’s arrangement for his protection by fleeing to the city of refuge and remaining there, the dead man’s nearest of kin was the avenger authorized and obligated to kill him to remove bloodguilt from the land, as Numbers 35:26, 27 shows.',
+      scriptures: ['Deuteronomy 21:1-9', 'Numbers 35:26, 27']
+    },
+    {
+      id: 'worship-it-blood-sacrifice', topic: 'worship', src: 'it-blood',
+      stem: 'What was the only use of blood that God ever approved?',
+      options: [
+        'Drinking it as a public sign of devotion to the God who had given the life within it.',
+        'Anointing the body with it before entering the courtyard of the sanctuary.',
+        'Sprinkling it on the fields so that the crops would be blessed with rain.',
+        'Burning it apart from the animal so that its smoke would rise to heaven.',
+        'Sacrifice, as when animal offerings were made to atone for the sins of the people.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Blood” says that there was only one use of blood that God ever approved, namely, for sacrifice, and that he directed that those under the Mosaic Law offer animal sacrifices to make atonement for sin, as Leviticus 17:10, 11 shows. It explains that it was also in harmony with his will that his Son, Jesus Christ, offered up his perfect human life as a sacrifice for sins, as Hebrews 10:5, 10 indicates, and that the legal power that blood has in God’s sight as accepted by him for atonement purposes was illustrated by the pouring of blood at the base, or foundation, of the altar and the putting of it on the horns of the altar, as Leviticus 9:9 and Hebrews 9:22 record.',
+      scriptures: ['Leviticus 17:10, 11', 'Hebrews 9:22']
+    },
+    {
+      id: 'jesus-it-blood-heaven', topic: 'jesus', src: 'it-blood',
+      stem: 'With what did Jesus enter heaven as the real High Priest?',
+      options: [
+        'The blood of the bulls and of the goats that were offered on the Day of Atonement.',
+        'The blood of the martyrs who had died faithful to God before his coming to earth.',
+        'The blood of the new covenant, which he kept in a vessel at his ascension.',
+        'The value of his perfect human life as represented by blood, not literal blood.',
+        'The literal blood that flowed from his side when the Roman soldier pierced him on the stake.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Blood” says that the high priest in Israel used to take a token portion of the blood into the Most Holy of the earthly sanctuary, as Leviticus 16:14 shows, and that Jesus Christ as the real High Priest entered into heaven itself, not with his blood, which was poured out on the ground, as John 19:34 records, but with the value of his perfect human life as represented by blood. It explains that this life right he never forfeited by sin, but retained as usable for sin atonement, as Hebrews 7:26 indicates, and that he entered the holy place with his own blood, as Hebrews 9:11, 12 states, and that the blood of Christ cries out for better things than the blood of righteous Abel did, as Hebrews 12:24 and Revelation 6:9-11 show.',
+      scriptures: ['John 19:34', 'Hebrews 9:11, 12']
+    },
+    {
+      id: 'god-it-blood-noah', topic: 'god', src: 'it-blood',
+      stem: 'To whom did God’s prohibition on eating blood originally apply?',
+      options: [
+        'To the generation that entered Canaan, and to their children after them forever.',
+        'To Noah and his sons, and therefore to all mankind living since the Flood of Noah’s day.',
+        'To the Israelites alone, from the day the Law was given to them at Mount Sinai.',
+        'To the priests alone, since they were the ones who handled blood at the altar.',
+        'To the alien residents alone, since the Hebrews had already been taught the law by Moses.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Blood” says that Noah and his sons were allowed by Jehovah to add animal flesh to their diet after the Flood, but they were strictly commanded not to eat blood, as Genesis 9:1 and Genesis 9:3, 4 show, and that God here set out a regulation that applied, not merely to Noah and his immediate family, but to all mankind from that time on, because all those living since the Flood are descendants of Noah’s family. It quotes Joseph Benson: “It ought to be observed, that this prohibition of eating blood, given to Noah and all his posterity, and repeated to the Israelites, in a most solemn manner, under the Mosaic dispensation, has never been revoked, but, on the contrary, has been confirmed under the New Testament, Acts xv; and thereby made of perpetual obligation,” and it notes that anyone who ate blood of any sort of flesh was to be cut off from among his people, as Leviticus 17:10 states.',
+      scriptures: ['Genesis 9:3, 4', 'Leviticus 17:10']
+    },
+    {
+      id: 'org-it-blood-decree', topic: 'org', src: 'it-blood',
+      stem: 'What did the first-century governing body decree about blood?',
+      options: [
+        'To pour out the blood of every animal but to eat it if no Israelite was present.',
+        'To leave the matter of blood to each congregation, which could set its own rule.',
+        'To abstain from blood only until the temple was destroyed, after which the decree was no longer binding.',
+        'To abstain from idol sacrifices, from blood, from strangled things, and from fornication.',
+        'To abstain from blood only when the life of a fellow believer was in danger.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Blood” says that the governing body of the first-century Christian congregation, under the direction of the holy spirit, ruled on the matter of blood, and their decree states: “For the holy spirit and we ourselves have favored adding no further burden to you, except these necessary things, to keep abstaining from things sacrificed to idols and from blood and from things strangled and from fornication,” as Acts 15:22 records, and the decree itself reads, as Acts 15:28, 29 states. It explains that the prohibition included flesh with the blood in it, “things strangled,” and that this decree rests, ultimately, on God’s command not to eat blood, as given to Noah and his sons and, therefore, to all mankind, as Sir Isaac Newton also observed.',
+      scriptures: ['Acts 15:28, 29']
+    },
+    {
+      id: 'bible-it-proselyte-def', topic: 'bible', src: 'it-proselyte',
+      stem: 'What was a proselyte, and what was he responsible to do?',
+      options: [
+        'A foreigner who lived in Israel but continued to keep the laws of his own nation and gods.',
+        'A priest who served in the temple without being of the tribe of Levi at all.',
+        'A merchant who traded with Israel and paid a tax to the sanctuary each year.',
+        'A soldier who served in Israel’s army without becoming an Israelite by birth.',
+        'A convert to Judaism who was circumcised and was responsible to obey the whole Law.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Proselyte” says that a proselyte is a convert, that is, one who embraced Judaism, getting circumcised if a male, as the footnote to Matthew 23:15 shows, and that the Greek word pro·seʹly·tos is used in both the Septuagint and the Christian Greek Scriptures. It explains that an “alien resident” could become a full worshiper of Jehovah, being circumcised if a male in acknowledgment of his acceptance of true worship, as Exodus 12:48, 49 states, and that a proselyte was responsible to obey all of the Law and was to be treated by natural Jews as a brother, as Leviticus 19:33, 34 and Galatians 5:3 indicate.',
+      scriptures: ['Exodus 12:48, 49', 'Galatians 5:3']
+    },
+    {
+      id: 'org-it-proselyte-arrangement', topic: 'org', src: 'it-proselyte',
+      stem: 'How did the Mosaic Law make room for a person of non-Israelite origin?',
+      options: [
+        'A non-Israelite could keep the festivals but not the Sabbath or the tithe laws of Israel.',
+        'A non-Israelite could become a priest if the high priest approved his request.',
+        'An alien resident could become a full worshiper of Jehovah by accepting true worship.',
+        'A non-Israelite could join the nation only by marrying into one of the tribes.',
+        'A non-Israelite could worship at the temple but had to remain outside the camp.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Proselyte” says that for more than 19 centuries Jehovah dealt with a special, select people, the family of Abraham and his seed, primarily the nation of Israel, yet it was possible for a non-Hebrew or a non-Israelite who desired to serve Jehovah according to the requirements of true worship to do so, though he would have to convert to true religion, that is, become a proselyte. It explains that the Mosaic Law made specific provisions for a person of non-Israelite origin dwelling in Israel, and that such an “alien resident” could become a full worshiper of Jehovah, being circumcised if a male in acknowledgment of his acceptance of true worship, as Exodus 12:48, 49 shows, while the Hebrew word ger, rendered “alien resident,” does not always signify such a religious convert, as Genesis 15:13 and Exodus 2:22 indicate.',
+      scriptures: ['Exodus 12:48, 49', 'Genesis 15:13']
+    },
+    {
+      id: 'living-it-proselyte-ruth', topic: 'living', src: 'it-proselyte',
+      stem: 'What words of a Moabitess are used to describe the spirit of those who became proselytes?',
+      options: [
+        'The words of Naaman, who asked for two mules’ load of earth from Israel.',
+        'The words of the widow of Zarephath, who fed Elijah during the famine.',
+        'Ruth’s words to Naomi: “Your people will be my people, and your God my God.”',
+        'Orpah’s words to Naomi, when she wept and kissed her mother-in-law farewell.',
+        'The words of the queen of Sheba, who came to test Solomon with hard questions.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Proselyte” says that throughout Israelite history non-Jews became proselytes, in effect saying about the Jews what Moabitess Ruth said to Naomi: “Your people will be my people, and your God my God,” as Ruth 1:16 records, and it notes that Ruth became an ancestress of David and of Jesus, as Joshua 6:25 and Matthew 1:5 show. It adds that non-Jews mentioned by name who evidently became proselytes included Doeg the Edomite, as 1 Samuel 21:7 shows, Uriah the Hittite, as 2 Samuel 11:3, 11 indicates, and Ebed-melech the Ethiopian, as Jeremiah 38:7-13 records.',
+      scriptures: ['Ruth 1:16', 'Matthew 1:5']
+    },
+    {
+      id: 'worship-it-proselyte-solomon', topic: 'worship', src: 'it-proselyte',
+      stem: 'What did Solomon’s prayer at the temple’s inauguration show about foreigners?',
+      options: [
+        'That foreigners had to wait seven generations before they could enter the temple.',
+        'That foreigners were welcome only if their own nation had made peace with Israel.',
+        'That Jehovah’s spirit was open and generous toward those of many nations who served him.',
+        'That foreigners were to be kept outside the temple and could pray only in the courtyard.',
+        'That foreigners could bring sacrifices only through an Israelite who stood in their place.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Proselyte” says that Solomon’s prayer at the inauguration of the temple reflected God’s open and generous spirit toward those of many nations who might want to serve him as proselytes, as 1 Kings 8:41-43 records. It also notes that when the Jews in Mordecai’s time received permission to stand and defend themselves, “many of the peoples of the land were declaring themselves Jews,” as Esther 8:17 shows, and that the Septuagint reads: “And many of the Gentiles were circumcised, and became Jews,” while the Hebrew word ger is rendered by the Greek pro·seʹly·tos in more than 70 instances where the translators of the Septuagint possibly believed it meant a religious convert.',
+      scriptures: ['1 Kings 8:41-43', 'Esther 8:17']
+    },
+    {
+      id: 'life-it-proselyte-spread', topic: 'life', src: 'it-proselyte',
+      stem: 'What made it easier for people throughout the Roman world to learn of the Jewish religion?',
+      options: [
+        'The establishment of synagogues and the Greek translation of the Hebrew Scriptures.',
+        'The building of the temple in Jerusalem and the yearly festivals held there.',
+        'The sending of priests to every city of the empire to teach the Law to the Gentiles.',
+        'The translation of the Mishnah into Latin, which the Romans could read.',
+        'The roads built by the Romans, which the Jews used for their trading caravans.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Proselyte” says that as a result of the Babylonian exile Judaism became widespread, that Jews of the Dispersion came into contact with pagans of many nations, and that the establishment of synagogues and the availability of the Hebrew Scriptures in the Greek language made it easier for persons throughout the Roman world to learn of the Jewish religion. It adds that ancient writers such as Horace and Seneca testified that numerous persons in various lands joined themselves to the Jews, thus becoming proselytes, and that Josephus reported that Jews in Syrian Antioch “were constantly attracting to their religious ceremonies multitudes of Greeks,” while Jesus said of the hypocritical scribes and Pharisees: “You traverse sea and dry land to make one proselyte,” as Matthew 23:15 states.',
+      scriptures: ['Matthew 23:15']
+    },
+    {
+      id: 'living-it-proselyte-forced', topic: 'living', src: 'it-proselyte',
+      stem: 'How were some proselytes made, according to the historian Josephus?',
+      options: [
+        'By inheritance, as when the children of proselytes were enrolled without their consent.',
+        'By force, as when John Hyrcanus told the Idumeans to submit to circumcision or leave.',
+        'By purchase, as when wealthy Jews paid poor Gentiles to embrace the Jewish religion.',
+        'By marriage, as when Jewish women were given to foreign princes in exchange for peace.',
+        'By treaty, as when foreign kings agreed to adopt Judaism for their whole nation.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Proselyte” says that not all the Jewish proselytes were won over by peaceful means, and that historian Josephus related that when John Hyrcanus I conquered the Idumeans, about 125 B.C.E., he told the people that they could stay in their country only if they submitted to circumcision, thus forcing them to become proselytes. It adds that Aristobulus, the son of John Hyrcanus, did the same with the Ituraeans, that later Jews under Alexander Jannaeus demolished Pella because the inhabitants refused to become proselytes, and that political considerations, rather than missionary zeal, were undoubtedly the basis for such deeds, which stands in contrast with Jesus’ charge that the Pharisees would “traverse sea and dry land to make one proselyte,” as Matthew 23:15 states.',
+      scriptures: ['Matthew 23:15']
+    },
+    {
+      id: 'jesus-it-proselyte-christians', topic: 'jesus', src: 'it-proselyte',
+      stem: 'Which proselytes are mentioned among the first Christians?',
+      options: [
+        'Those in the Pentecost crowd from many lands and the Ethiopian official whom Philip baptized.',
+        'The Roman centurion Cornelius and the jailer of Philippi, both of whom were converts to Judaism.',
+        'The Syrophoenician woman and the Samaritan woman at the well of Sychar.',
+        'The two disciples on the road to Emmaus, who had come from the Dispersion.',
+        'The household of Stephanas in Corinth, who were the firstfruits of Achaia.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Proselyte” says that the record in the Christian Greek Scriptures indicates that some of the circumcised Jewish proselytes were sincere in their worship of Jehovah, and that the crowd from many lands who heard Peter on the day of Pentecost 33 C.E. and became Christians was made up of “both Jews and proselytes,” as Acts 2:10 shows. It adds that the Ethiopian eunuch whom Philip baptized had gone to Jerusalem to worship and was reading God’s Word as he traveled homeward, as Acts 8:27-38 records, and that he must have been a eunuch in the sense of “court official,” for had he been castrated he could not have become a proselyte, as Deuteronomy 23:1 states.',
+      scriptures: ['Acts 2:10', 'Acts 8:27-38']
     }
   ];
 
