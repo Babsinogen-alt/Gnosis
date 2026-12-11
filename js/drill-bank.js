@@ -1698,6 +1698,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 58', title: 'Remain Loyal to Jehovah',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021258',
       summary: 'Shows how apostates and false teachers test our loyalty, how to respond when a brother sins, and why Christians must separate themselves from false religion.'
+    },
+    'lff-59': {
+      pub: 'lff', ref: 'Lesson 59', title: 'You Can Endure Persecution',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021259',
+      summary: 'Explains why Christians expect persecution, how to prepare for it, how to endure family opposition, and how Jehovah helps us endure any trial.'
+    },
+    'lff-60': {
+      pub: 'lff', ref: 'Lesson 60', title: 'Continue Making Progress',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021260',
+      summary: 'Encourages continued growth after baptism through prayer, Bible reading, personal study, and spiritual goals, and shows how Jehovah helps us keep drawing closer to him.'
     }
   };
 
@@ -11827,6 +11837,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Lesson 58 of Enjoy Life Forever! answers the claim “I need to know what apostates are saying about Jehovah’s Witnesses so that I can defend the truth” by asking whether that would be wise. It warns that it is dangerous to argue with opposers, to read their books or blogs, or to watch their videos, and it points to Proverbs 14:15 and Jesus’ warning at Matthew 15:14 about blind guides.',
       scriptures: ['Proverbs 14:15', 'Matthew 15:14']
+    },
+    {
+      id: 'worship-lff59-expect', topic: 'worship', src: 'lff-59',
+      stem: 'Why do we expect to be persecuted as Christians?',
+      options: [
+        'Because opposition is a punishment for those who serve Jehovah halfheartedly.',
+        'Because Jesus was persecuted for being no part of the world, and his followers are likewise no part of it.',
+        'Because the Bible says that persecution will end before the great tribulation begins.',
+        'Because all who desire to live with godly devotion in association with Christ Jesus will be persecuted.',
+        'Because persecution proves that a Christian has abandoned the truth of God.'
+      ],
+      answer: 3,
+      why: 'Lesson 59 of Enjoy Life Forever! quotes the clear statement at 2 Timothy 3:12 that all those desiring to live with godly devotion in association with Christ Jesus will also be persecuted. Jesus was persecuted because he was no part of Satan’s world, and since we are also no part of the world, we are not surprised when governments and religious organizations persecute us, as John 15:18, 19 shows.',
+      scriptures: ['2 Timothy 3:12', 'John 15:18, 19']
+    },
+    {
+      id: 'living-lff59-prepare', topic: 'living', src: 'lff-59',
+      stem: 'How can we prepare now for the persecution that may come?',
+      options: [
+        'By avoiding all contact with people who might oppose the truth later on.',
+        'By waiting until persecution actually arrives and then asking for help.',
+        'By storing up food and supplies so that we can endure a long period of hardship.',
+        'By studying the history of persecution so that we know exactly what to expect from opposers.',
+        'By strengthening our trust in Jehovah through daily prayer, Bible reading, and meetings.'
+      ],
+      answer: 4,
+      why: 'Lesson 59 of Enjoy Life Forever! says that we need to strengthen our trust in Jehovah now, making time every day to pray to him and to read a portion of his Word and attending congregation meetings regularly. These activities give us the strength to face any persecution courageously, since Jehovah is our helper, as Hebrews 13:6 says.',
+      scriptures: ['Hebrews 13:6']
+    },
+    {
+      id: 'living-lff59-preaching', topic: 'living', src: 'lff-59',
+      stem: 'How does regular preaching help us prepare for persecution?',
+      options: [
+        'It trains us to answer every objection so that opposers will finally accept the truth.',
+        'It teaches us to trust in Jehovah and to overcome our natural fear of man.',
+        'It makes us popular with our neighbors, our workmates, and our relatives.',
+        'It guarantees that no government will ever restrict our preaching work.',
+        'It shows us which of our neighbors are likely to oppose us later on in the work.'
+      ],
+      answer: 1,
+      why: 'Lesson 59 of Enjoy Life Forever! explains that we can build our courage by preaching regularly, since preaching teaches us to trust in Jehovah and to overcome any fear of man, as Proverbs 29:25 indicates. If we develop the courage to preach now, we will be prepared to keep preaching even if the government restricts our work, following the example described at 1 Thessalonians 2:2.',
+      scriptures: ['Proverbs 29:25', '1 Thessalonians 2:2']
+    },
+    {
+      id: 'worship-lff59-benefit', topic: 'worship', src: 'lff-59',
+      stem: 'How do we benefit when we endure persecution successfully?',
+      options: [
+        'Our faith becomes stronger, and we draw closer to Jehovah as we experience his help.',
+        'We earn the respect of the government and of our religious opposers today.',
+        'We prove that we are stronger than the people who persecute us at the present time.',
+        'We receive immediate relief from the persecution and are spared any further trials.',
+        'We become qualified for special privileges of service in the congregation and the circuit.'
+      ],
+      answer: 0,
+      why: 'Lesson 59 of Enjoy Life Forever! says that when we endure persecution successfully, our faith becomes stronger and we draw closer to Jehovah because we experience his help when we feel we can no longer go on, as James 1:2-4 describes. It adds that it pleases Jehovah to see us endure, which is the agreeable thing that 1 Peter 2:20 mentions, and that the reward is eternal life, as Matthew 24:13 promises.',
+      scriptures: ['James 1:2-4', '1 Peter 2:20', 'Matthew 24:13']
+    },
+    {
+      id: 'living-lff59-family', topic: 'living', src: 'lff-59',
+      stem: 'What may happen when a family member decides to serve Jehovah?',
+      options: [
+        'His family will always be the first to encourage him in the truth today.',
+        'His family will be legally obliged to support him in every decision he makes about worship.',
+        'The congregation will take the place of his family, so he will lose all contact with them.',
+        'Jesus came to bring a sword, not peace, so some relatives may oppose us.',
+        'Every relative will eventually accept the truth and support him fully.'
+      ],
+      answer: 3,
+      why: 'Lesson 59 of Enjoy Life Forever! acknowledges realistically that our family may not support our decision to worship Jehovah, and it points to Matthew 10:34, 36, where Jesus says that he came to bring a sword rather than peace. It also cites Psalm 27:10 and Mark 10:29, 30 to show that Jehovah will take us in and give us a large spiritual family.',
+      scriptures: ['Matthew 10:34, 36', 'Psalm 27:10', 'Mark 10:29, 30']
+    },
+    {
+      id: 'worship-lff59-keep-worshipping', topic: 'worship', src: 'lff-59',
+      stem: 'Why is it important to keep worshipping Jehovah even when our work is restricted?',
+      options: [
+        'Because the apostles said that Christians should quietly wait until restrictions are lifted.',
+        'Because we must obey God as ruler rather than men, and we need to meet together.',
+        'Because restrictions show that Jehovah has abandoned his people for a time.',
+        'Because worship becomes optional when a government forbids it by means of law.',
+        'Because meeting together strengthens us, and we obey God rather than any human ruler.'
+      ],
+      answer: 1,
+      why: 'Lesson 59 of Enjoy Life Forever! asks why it is so important to continue worshipping Jehovah even if our preaching work or meetings are restricted, and it points to Acts 5:27-29, where the apostles answered that we must obey God as ruler rather than men. It also cites Hebrews 10:24, 25, which urges us not to forsake gathering together.',
+      scriptures: ['Acts 5:27-29', 'Hebrews 10:24, 25']
+    },
+    {
+      id: 'worship-lff59-jehovah-helps', topic: 'worship', src: 'lff-59',
+      stem: 'How does Jehovah help us to endure any trial?',
+      options: [
+        'He promises that we will never face any trial that is too difficult for our own natural strength.',
+        'He sends angels to remove our opposers before we have to speak to them.',
+        'He gives us strength through Christ, and nothing can separate us from his love.',
+        'He removes every trial from our path as soon as we ask him to do so today.',
+        'He guarantees that we will never again feel sad or discouraged during trials.'
+      ],
+      answer: 2,
+      why: 'Lesson 59 of Enjoy Life Forever! points to Romans 8:35, 37-39, which assure us that nothing can separate us from God’s love, and to Philippians 4:13, which says that we can do all things through the One who gives us power. It also cites Matthew 5:10-12, showing that we can be happy in spite of persecution because our reward is great in the heavens.',
+      scriptures: ['Romans 8:35, 37-39', 'Philippians 4:13', 'Matthew 5:10-12']
+    },
+    {
+      id: 'bible-lff60-never-drift', topic: 'bible', src: 'lff-60',
+      stem: 'Why should we keep strengthening our friendship with Jehovah?',
+      options: [
+        'So that we do not lose the joy we had when we first learned the truth.',
+        'So that we can stop studying once we are baptized and fully approved of by God.',
+        'So that we never drift away, but keep serving Jehovah faithfully by staying busy in the ministry.',
+        'So that we can keep pace with other members of the congregation in knowledge and privileges.',
+        'So that we never drift away from him and lose the friendship we have built.'
+      ],
+      answer: 4,
+      why: 'Lesson 60 of Enjoy Life Forever! says that we must work hard to continue strengthening our friendship with Jehovah so that we never drift away from him, a warning found at Hebrews 2:1. It adds that we can stay busy in the preaching work and look for other ways to serve our God more fully, as Philippians 3:16 encourages.',
+      scriptures: ['Hebrews 2:1', 'Philippians 3:16']
+    },
+    {
+      id: 'living-lff60-new-personality', topic: 'living', src: 'lff-60',
+      stem: 'What else should we continue to do after our Bible course ends?',
+      options: [
+        'Rest from further study, since baptism marks the end of all learning for us.',
+        'Put on the new personality by continuing to study and imitating Jehovah’s qualities closely.',
+        'Repeat the same course with another student so as to keep the lessons fresh in mind.',
+        'Put on the new personality, keep studying, and keep making changes that please Jehovah.',
+        'Continue attending meetings, since personal study is no longer necessary.'
+      ],
+      answer: 3,
+      why: 'Lesson 60 of Enjoy Life Forever! says that although the Bible course is ending, our life as a Christian will continue, and the Bible tells us to “put on the new personality,” as Ephesians 4:23, 24 says. As we keep studying God’s Word and attending meetings, we learn new things about Jehovah and look for ways to imitate his personality more closely.',
+      scriptures: ['Ephesians 4:23, 24']
+    },
+    {
+      id: 'worship-lff60-finish-training', topic: 'worship', src: 'lff-60',
+      stem: 'How does Jehovah help us to keep making progress?',
+      options: [
+        'He removes every temptation before it can ever reach us or affect us at all.',
+        'He expects us to train ourselves without any help from him whatsoever.',
+        'He gives us a list of rules that covers every situation we will ever face in life.',
+        'He gives us a detailed list of rules that covers every situation we will ever face in our lives.',
+        'He finishes our training, makes us firm and strong, and gives us the desire to serve him.'
+      ],
+      answer: 4,
+      why: 'Lesson 60 of Enjoy Life Forever! quotes 1 Peter 5:10, which says that God will himself finish our training, making us firm, strong, and firmly grounded. It also cites Psalm 139:23, 24 and Philippians 2:13, which show that Jehovah promises to give us both the desire and the power to serve him faithfully.',
+      scriptures: ['1 Peter 5:10', 'Psalm 139:23, 24', 'Philippians 2:13']
+    },
+    {
+      id: 'bible-lff60-prayers', topic: 'bible', src: 'lff-60',
+      stem: 'How can we improve the quality of our prayers?',
+      options: [
+        'By using longer prayers and more formal language so as to show proper respect.',
+        'By praying mostly about our own needs and leaving the congregation to the elders entirely.',
+        'By pouring out our hearts to Jehovah and being specific and sincere in what we say.',
+        'By repeating the same words each day so as not to forget any of them at all.',
+        'By praying only at the meetings, where the words are already prepared.'
+      ],
+      answer: 2,
+      why: 'Lesson 60 of Enjoy Life Forever! asks how we can improve the quality of our prayers so as to strengthen our friendship with Jehovah, and it points to Psalm 62:8, which invites us to pour out our hearts before him.',
+      scriptures: ['Psalm 62:8']
+    },
+    {
+      id: 'bible-lff60-bible-reading', topic: 'bible', src: 'lff-60',
+      stem: 'How can we improve our Bible reading?',
+      options: [
+        'By reading each day for a set amount of time without stopping to think about it.',
+        'By concentrating on the parts we already understand and skipping the rest.',
+        'By taking time to meditate on what we read and on how it applies to our own life.',
+        'By reading as quickly as possible so as to finish the whole Bible within a single year.',
+        'By reading only the verses that the meetings ask us to consider each week.'
+      ],
+      answer: 2,
+      why: 'Lesson 60 of Enjoy Life Forever! asks how we can improve our Bible reading so as to draw closer to Jehovah, and it points to Psalm 1:2 and its footnote, which describe the happy man who meditates on God’s law day and night.',
+      scriptures: ['Psalm 1:2']
+    },
+    {
+      id: 'bible-lff60-personal-study', topic: 'bible', src: 'lff-60',
+      stem: 'How can we make our personal study more meaningful?',
+      options: [
+        'By depending entirely on what others say rather than checking the Scriptures ourselves.',
+        'By preparing for it, researching what we do not understand, and meditating on it.',
+        'By studying many subjects at once without ever finishing any one of them.',
+        'By reading the material once and then moving on to the next publication.',
+        'By studying only for the parts of the meeting where we expect to comment.'
+      ],
+      answer: 1,
+      why: 'Lesson 60 of Enjoy Life Forever! asks how we can make our personal study more meaningful and points to the video “Improve Your Personal Study,” which offers practical suggestions. It encourages us to keep studying God’s Word, as Psalm 1:2 describes the happy man who meditates on it day and night, so that we continue learning new things about Jehovah and his qualities.',
+      scriptures: ['Psalm 1:2']
+    },
+    {
+      id: 'living-lff60-goals', topic: 'living', src: 'lff-60',
+      stem: 'Why do spiritual goals help us to keep making progress?',
+      options: [
+        'They give us direction and help us to stay busy and productive in Jehovah’s service.',
+        'They show others that we are more spiritual than they are in the congregation.',
+        'They are required only of pioneers and of brothers seeking privileges.',
+        'They help us to plan what we want to do, since the plans of the diligent surely lead to success.',
+        'They guarantee that Jehovah will bless us with a position of responsibility in the congregation.'
+      ],
+      answer: 0,
+      why: 'Lesson 60 of Enjoy Life Forever! says that having goals in Jehovah’s service will help us to continue making progress, and it points to Proverbs 21:5, which shows that the plans of the diligent lead to success. It lists goals to consider, such as improving our prayers, reading the entire Bible, getting to know everyone in the congregation, starting a Bible study, and serving as a pioneer.',
+      scriptures: ['Proverbs 21:5']
+    },
+    {
+      id: 'living-lff60-enjoy-life', topic: 'living', src: 'lff-60',
+      stem: 'What can we do to enjoy life now and forever?',
+      options: [
+        'Keep strengthening our friendship with Jehovah and set spiritual goals for the future.',
+        'Wait for the new world, since nothing we do now can bring us real joy.',
+        'Focus on material things now, since paradise will bring spiritual joy later.',
+        'Enjoy life now by pursuing our own interests, since Jehovah wants us to be happy.',
+        'Set many goals at once so that we can accomplish more than other members of the congregation.'
+      ],
+      answer: 0,
+      why: 'Lesson 60 of Enjoy Life Forever! closes by inviting us to keep strengthening our friendship with Jehovah and to set spiritual goals, so that we can enjoy life forever. It points to Psalm 22:26, which speaks of the meek eating and being satisfied and of those seeking Jehovah praising him.',
+      scriptures: ['Psalm 22:26']
     }
   ];
 
