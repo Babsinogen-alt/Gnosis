@@ -122,6 +122,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/Pay-Attention-to-Daniels-Prophecy/',
       about: 'A chapter-by-chapter commentary on the Bible book of Daniel that defends its authenticity and explains its prophecies about world powers, the Messianic Kingdom and the time of the end.'
+    },
+    ip: {
+      title: 'Isaiah’s Prophecy—Light for All Mankind I',
+      short: 'Isaiah’s Prophecy',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/Isaiahs-Prophecy-Light-for-All-Mankind-1/',
+      about: 'The first of two volumes that discuss the Bible book of Isaiah chapter by chapter, showing how its prophecies were fulfilled in the past and how they apply to true worship today.'
     }
   };
 
@@ -1730,6 +1737,16 @@ const DrillBank = (() => {
       pub: 'dp', ref: 'Chapter 10', title: 'Who Can Stand Against the Prince of Princes?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999029',
       summary: 'Explains Daniel’s vision of the ram, the he-goat and the small horn, showing how it foretold Medo-Persia, Greece and the time of the end.'
+    },
+    'ip-1-ch01': {
+      pub: 'ip', ref: 'Chapter 1', title: 'An Ancient Prophet With a Modern Message',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000021',
+      summary: 'Introduces Isaiah, his family and his turbulent times, and explains why his message of salvation still has meaning for people today.'
+    },
+    'ip-1-ch04': {
+      pub: 'ip', ref: 'Chapter 4', title: 'Jehovah’s House Lifted Up',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000024',
+      summary: 'Explains Isaiah 2:1-5, showing that the streaming of the nations to the mountain of Jehovah pictures the gathering of many peoples to pure worship in the last days.'
     }
   };
 
@@ -12489,6 +12506,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Chapter 10 of Pay Attention to Daniel’s Prophecy! relates that the angel Gabriel told Daniel: “Here I am causing you to know what will occur in the final part of the denunciation, because it is for the appointed time of the end,” as Daniel 8:16, 17, 19 record. The vision therefore has profound meaning for us who live in the time of the end.',
       scriptures: ['Daniel 8:16, 17, 19']
+    },
+    {
+      id: 'bible-ip1-who', topic: 'bible', src: 'ip-1-ch01',
+      stem: 'Who was Isaiah, and during which kings did he serve as Jehovah’s prophet?',
+      options: [
+        'The son of Amoz, who served during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah.',
+        'The son of Nun, who served under David, Solomon, and Rehoboam of Judah.',
+        'The son of Hilkiah, who served under Josiah and the kings who followed him on the throne of Judah.',
+        'The son of Buzi, who served among the Jewish exiles in Babylon itself.',
+        'The son of Asaph, who served as a temple musician during the monarchy.'
+      ],
+      answer: 0,
+      why: 'Chapter 1 of Isaiah’s Prophecy—Light for All Mankind I says that Isaiah introduces himself as “the son of Amoz” and tells us that he served as God’s prophet in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, as Isaiah 1:1 states. That would mean he served as Jehovah’s prophet to Judah for no less than 46 years, likely beginning about 778 B.C.E.',
+      scriptures: ['Isaiah 1:1']
+    },
+    {
+      id: 'god-ip1-name', topic: 'god', src: 'ip-1-ch01',
+      stem: 'What does the name Isaiah mean, and how does it relate to his message?',
+      options: [
+        '“Salvation of Jehovah,” which could well be called the central theme of his message.',
+        '“Servant of Jehovah,” which describes his role as a messenger sent to the kings of Judah and Israel.',
+        '“Strength of Jehovah,” which reflects his boldness before wicked King Ahaz.',
+        '“Judge of Jehovah,” which points to his many prophecies of coming judgment.',
+        '“Light of Jehovah,” which explains the title given to the two-volume set.'
+      ],
+      answer: 0,
+      why: 'Chapter 1 of Isaiah’s Prophecy—Light for All Mankind I explains that Isaiah’s name means “Salvation of Jehovah,” and that this could well be called the theme of his message. Although some of his prophecies are of judgment, the theme of salvation comes through loud and clear. This fits the way Isaiah 1:1 introduces the prophet and his book of prophecies.',
+      scriptures: ['Isaiah 1:1']
+    },
+    {
+      id: 'kingdom-ip1-fifth-gospel', topic: 'kingdom', src: 'ip-1-ch01',
+      stem: 'Why is the book of Isaiah sometimes called the “Fifth Gospel”?',
+      options: [
+        'Because it contains the same four accounts of Jesus’ life that the four Gospels contain.',
+        'Because it was the favorite book of the apostle Paul when he preached.',
+        'Because it begins with the same words as the opening of the Gospel of John.',
+        'Because a large portion of it focuses on the foretold Messiah and his Kingdom rule.',
+        'Because it was written after the four Gospels and completes their account.'
+      ],
+      answer: 3,
+      why: 'Chapter 1 of Isaiah’s Prophecy—Light for All Mankind I notes that a large portion of Isaiah’s writings focuses on the foretold Messiah, who would rule as King of God’s Kingdom, and because Jesus was not born until some seven centuries after Isaiah’s day, the book of Isaiah is sometimes called the “Fifth Gospel.” It points to Isaiah 32:1, 2, which describe a king who reigns for righteousness itself.',
+      scriptures: ['Isaiah 32:1, 2']
+    },
+    {
+      id: 'bible-ip1-send-me', topic: 'bible', src: 'ip-1-ch01',
+      stem: 'How did Isaiah respond when Jehovah asked, “Whom shall I send?”',
+      options: [
+        'He remained silent until the king finally gave him permission to speak to the people.',
+        'He asked for a miraculous sign before agreeing to speak to the people.',
+        'He answered at once, without hesitation: “Here I am! Send me,” eager to serve.',
+        'He protested that he was far too young to deliver God’s messages to them.',
+        'He requested that his brother accompany him on the difficult assignment.'
+      ],
+      answer: 2,
+      why: 'Chapter 1 of Isaiah’s Prophecy—Light for All Mankind I says that delivering God’s messages to a stubborn people would not be an easy assignment, yet when Jehovah asked, “Whom shall I send, and who will go for us?” Isaiah did not hesitate. He exclaimed: “Here I am! Send me,” as Isaiah 6:8 records.',
+      scriptures: ['Isaiah 6:8']
+    },
+    {
+      id: 'worship-ip1-family', topic: 'worship', src: 'ip-1-ch01',
+      stem: 'How did Isaiah and his wife make worship of God a family matter?',
+      options: [
+        'His wife served as a temple singer, and his sons became priests in the temple at Jerusalem.',
+        'He moved his family to the temple so that they could serve there each day.',
+        'He refused to allow his children to associate with any of their neighbors.',
+        'He sent his sons to be trained by the prophets in the schools of the land.',
+        'His wife was called “the prophetess,” and his sons were given prophetic names.'
+      ],
+      answer: 4,
+      why: 'Chapter 1 of Isaiah’s Prophecy—Light for All Mankind I points out that Isaiah referred to his wife as “the prophetess,” as Isaiah 8:3 says, and that the couple had at least two sons, each given a name with prophetic significance. The firstborn, Shear-jashub, even accompanied Isaiah when he delivered God’s messages to wicked King Ahaz, as Isaiah 7:3 relates.',
+      scriptures: ['Isaiah 8:3', 'Isaiah 7:3']
+    },
+    {
+      id: 'kingdom-ip1-new-heavens', topic: 'kingdom', src: 'ip-1-ch01',
+      stem: 'What glorious word picture does Isaiah paint of the future?',
+      options: [
+        'A period when the nations of the earth will unite under one human ruler.',
+        'A future when the land of Judah will be restored to its former borders.',
+        'An age when all religion will disappear and people will live without worship.',
+        '“New heavens and a new earth,” where a king will reign for righteousness.',
+        'A time when the temple in Jerusalem will be rebuilt with stones of gold.'
+      ],
+      answer: 3,
+      why: 'Chapter 1 of Isaiah’s Prophecy—Light for All Mankind I says that Isaiah paints a glorious word picture of “new heavens and a new earth” wherein “a king will reign for righteousness itself” and princes will rule for justice, citing Isaiah 32:1, 2 and Isaiah 65:17, 18, and comparing 2 Peter 3:13. Thus the book of Isaiah points to the hope of God’s Kingdom under the Messiah.',
+      scriptures: ['Isaiah 32:1, 2', 'Isaiah 65:17, 18']
+    },
+    {
+      id: 'bible-ip1-judah', topic: 'bible', src: 'ip-1-ch01',
+      stem: 'What were conditions like in Judah during much of Isaiah’s ministry?',
+      options: [
+        'Peaceful and prosperous, with the people loyally following the good example of their kings.',
+        'So chaotic that the temple had already been destroyed by the Assyrian army.',
+        'So corrupt that the prophets refused to speak to the people at all any longer.',
+        'Spiritually strong, though the nation faced constant attacks from Egypt.',
+        'Political unrest, bribery in the courts, religious hypocrisy, and widespread idolatry.'
+      ],
+      answer: 4,
+      why: 'Chapter 1 of Isaiah’s Prophecy—Light for All Mankind I describes a turbulent period in Judah’s history, when political unrest was common, bribery tainted the courts, and hypocrisy tore the religious fabric of society, and it notes that King Ahaz even made his own offspring pass through the fire to Molech, as 2 Kings 16:3, 4 records.',
+      scriptures: ['2 Kings 16:3, 4']
+    },
+    {
+      id: 'bible-ip1-un-wall', topic: 'bible', src: 'ip-1-ch04',
+      stem: 'What words inscribed at the United Nations plaza come from the book of Isaiah?',
+      options: [
+        '“Peace, peace,” from the vision recorded by the prophet Zechariah long ago in Judah.',
+        '“They shall beat their swords into plowshares,” from the second chapter of Isaiah.',
+        '“Nation shall not lift up sword against nation,” from the prophecy of Micah only.',
+        '“The earth endures forever,” from the opening words of the book of Genesis.',
+        '“They will sit each one under his vine,” from the prophecy of the prophet Micah.'
+      ],
+      answer: 1,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I notes that the words “They shall beat their swords into plowshares” are inscribed on a wall at the United Nations plaza in New York City, and that in 1975 the name Isaiah was chiseled into the wall below the quotation. Those words were recorded as a prophecy over 2,700 years ago in Isaiah 2:4.',
+      scriptures: ['Isaiah 2:4']
+    },
+    {
+      id: 'worship-ip1-nations', topic: 'worship', src: 'ip-1-ch04',
+      stem: 'Who are the “nations” that beat their swords into plowshares?',
+      options: [
+        'The angels who will destroy all weapons at the start of the Millennium.',
+        'Representatives from all the nations who worship Jehovah, the God of peace.',
+        'The political governments that finally agree to disarm after a devastating world war.',
+        'The members of the United Nations who signed its founding charter in 1945.',
+        'The ancient nations that made peace with Israel during Hezekiah’s reign.'
+      ],
+      answer: 1,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I explains that the nations beating their swords into plowshares are not the modern-day political nations and governments, since their tendency has been to beat their plowshares into swords. Instead, the prophecy finds fulfillment in representatives from all nations, people who worship Jehovah, “the God of peace,” as Philippians 4:9 describes him.',
+      scriptures: ['Philippians 4:9']
+    },
+    {
+      id: 'kingdom-ip1-when', topic: 'kingdom', src: 'ip-1-ch04',
+      stem: 'When does the prophecy of Isaiah 2:2-4 find its fulfillment?',
+      options: [
+        'After the Jews returned from Babylon and rebuilt the temple in Jerusalem.',
+        'During the thousand-year reign, after all human governments have ended.',
+        'At the moment when the United Nations was founded in 1945 in New York.',
+        '“In the final part of the days,” the last days of this present system of things.',
+        'In the days of King Hezekiah, when Judah was delivered from the Assyrian army once for all.'
+      ],
+      answer: 3,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I says that Isaiah’s prophecy is to be fulfilled “in the final part of the days.” The Christian Greek Scriptures foretold the features identifying that period, including wars, earthquakes, pestilences, food shortages, and critical times hard to deal with, as 2 Timothy 3:1-5 and Luke 21:10, 11 describe.',
+      scriptures: ['2 Timothy 3:1-5', 'Luke 21:10, 11']
+    },
+    {
+      id: 'worship-ip1-mountain', topic: 'worship', src: 'ip-1-ch04',
+      stem: 'What does “the mountain of the house of Jehovah” represent today?',
+      options: [
+        'The literal site of the temple in Jerusalem, which will be rebuilt in the future.',
+        'The headquarters of Jehovah’s Witnesses in the United States of America.',
+        'The mountain on which Jesus gave his famous Sermon on the Mount to his disciples and the crowds.',
+        'The heavenly Jerusalem, where only the anointed will worship God forever.',
+        'The exalted pure worship of Jehovah, not any geographic location on earth.'
+      ],
+      answer: 4,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I explains that Jehovah’s temple in Jerusalem was destroyed by Roman armies in 70 C.E. and that the tabernacle and temple were pictorial, representing the greater spiritual reality that Hebrews 8:2 calls “the true tent.” It concludes that “the mountain of the house of Jehovah” at Isaiah 2:2 represents the exalted pure worship of Jehovah in our time.',
+      scriptures: ['Hebrews 8:2', 'Isaiah 2:2']
+    },
+    {
+      id: 'bible-ip1-sure', topic: 'bible', src: 'ip-1-ch04',
+      stem: 'What underscores the reliability of what Isaiah foretold about the nations?',
+      options: [
+        'The prophecy was confirmed by the United Nations when it quoted the words.',
+        'The prophecy was fulfilled within Isaiah’s own lifetime, before he died.',
+        'The prophecy says these things “must occur,” and Micah recorded the same words.',
+        'The prophecy was repeated by Isaiah’s sons, who served as prophets after him.',
+        'The words were carved on the temple wall so that all the people could read them.'
+      ],
+      answer: 2,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I points out that what Isaiah foretells is not mere speculation, since he was directed to record events that “must occur” without fail, and whatever Jehovah purposes has certain success, as Isaiah 55:11 states. Evidently to emphasize that reliability, God inspired the prophet Micah to record the same prophecy, as Micah 4:1, 3 shows.',
+      scriptures: ['Isaiah 55:11', 'Micah 4:1, 3']
+    },
+    {
+      id: 'worship-ip1-hills', topic: 'worship', src: 'ip-1-ch04',
+      stem: 'Why did hills and mountains have special significance in Isaiah’s day?',
+      options: [
+        'They marked the boundaries between the tribes of Judah and of Benjamin.',
+        'They were considered too holy for anyone except the priests to enter them.',
+        'They were sites of idolatrous worship, while Jehovah’s temple stood on Mount Moriah.',
+        'They were the only places where the Israelites were allowed to build houses and live.',
+        'They served as natural fortresses against the armies of Assyria and Egypt.'
+      ],
+      answer: 2,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I explains that in Isaiah’s day hills and mountains were often associated with worship, serving as sites for idolatrous worship and for sanctuaries of false gods, as Deuteronomy 12:2 and Jeremiah 3:6 show. Jehovah’s house, by contrast, adorned the summit of Mount Moriah in Jerusalem.',
+      scriptures: ['Deuteronomy 12:2', 'Jeremiah 3:6']
+    },
+    {
+      id: 'bible-ip1-three-times', topic: 'bible', src: 'ip-1-ch04',
+      stem: 'What did faithful Israelites do three times a year?',
+      options: [
+        'They assembled at Bethel, where Jacob had seen the vision of the ladder.',
+        'They journeyed to Jerusalem and ascended Mount Moriah to worship Jehovah there.',
+        'They gathered at Shiloh to hear the Law of God read aloud by the high priest.',
+        'They fasted for a whole week in remembrance of the deliverance from the land of Egypt.',
+        'They brought the firstfruits of their harvest to the prophet Isaiah in Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I says that faithful Israelites journeyed to Jerusalem three times a year and ascended Mount Moriah to worship the true God, as Deuteronomy 16:16 requires.',
+      scriptures: ['Deuteronomy 16:16']
+    },
+    {
+      id: 'kingdom-ip1-stream', topic: 'kingdom', src: 'ip-1-ch04',
+      stem: 'What does the streaming of the nations to “the mountain of the house of Jehovah” picture?',
+      options: [
+        'The gathering of many peoples from all the nations to the pure worship of Jehovah.',
+        'The pilgrimage that the Jews made to Jerusalem after their return from exile.',
+        'The trade that flowed through Jerusalem because of its position high on a mountain.',
+        'The angels who ascend and descend between heaven and the earthly temple.',
+        'The armies of the nations that will come to Jerusalem to be judged by Jehovah.'
+      ],
+      answer: 0,
+      why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I explains that peoples of all nations yearn to ascend to the mountain of the house of Jehovah and stream to it. It says that this pictures the gathering of many peoples to true worship, since those embracing pure worship do not gather at any geographic location but gather in unity of worship. The words of Isaiah 2:3 describe the peoples inviting one another to go up to the mountain of Jehovah.',
+      scriptures: ['Isaiah 2:3']
     }
   ];
 
