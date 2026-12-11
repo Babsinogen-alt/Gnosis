@@ -1513,6 +1513,31 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'February 15, 2005, p. 27', title: 'Did David treat his Ammonite captives savagely?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2005127',
       summary: 'Argues that David put the Ammonite captives to forced labour rather than torturing them, and that older translations obscure this meaning of 2 Samuel 12:31.'
+    },
+    'lff-24': {
+      pub: 'lff', ref: 'Lesson 24', title: 'What Is the Truth About Angels?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-24/',
+      summary: 'Explains who the angels are, who Satan and the demons are, why spiritism is dangerous, and that Michael is another name for Jesus.'
+    },
+    'lff-25': {
+      pub: 'lff', ref: 'Lesson 25', title: 'What Is God’s Purpose for Us?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-25/',
+      summary: 'Shows Jehovah’s purpose for humans to live forever in a paradise earth, that the purpose has not changed, and how worship gives life meaning.'
+    },
+    'lff-26': {
+      pub: 'lff', ref: 'Lesson 26', title: 'Why Do Evil and Suffering Exist?',
+      url: 'https://www.jw.org/en/library/books/enjoy-life-forever/section-2/lesson-26/',
+      summary: 'Traces evil to Satan’s lie and the first humans’ rebellion, shows that God is not the source of evil, and that he cares and will end suffering.'
+    },
+    'q-samson-nazirite': {
+      pub: 'qfr', ref: 'January 15, 2005, pp. 30-31', title: 'How could Samson touch dead bodies and remain a Nazirite?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2005048',
+      summary: 'Explains that Samson, Samuel and John were lifelong Nazirites by divine appointment rather than by vow, and that the lion comparison at Judges 14:6 is a simile.'
+    },
+    'q-saul-david': {
+      pub: 'qfr', ref: 'August 1, 2007, p. 31', title: 'Why did Saul ask David, “Whose son are you, boy?”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2007568',
+      summary: 'Argues that Saul already knew David and was asking about his background and family, and defends the verses some Septuagint copies omit.'
     }
   };
 
@@ -8296,6 +8321,244 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The February 15, 2005 Questions From Readers explains that by a difference of one letter the Hebrew text can read “he put them into the saw” or “he cut (sawed) them in pieces.” Moreover, the word for “brick kiln” can also mean “brick mold,” and such a mold would be too narrow for anyone to pass through. That is why modern translations such as the New English Translation render 2 Samuel 12:31 to make it clear that David made the captives do hard labour.',
       scriptures: ['2 Samuel 12:31']
+    },
+    {
+      id: 'spirit-lff24-angels', topic: 'spirit', src: 'lff-24',
+      stem: 'Who are the angels, according to lesson 24 of Enjoy Life Forever!?',
+      options: [
+        'A single class of beings who all look alike and act together without variety.',
+        'Powerful creatures made after the earth, who rule over the nations of mankind.',
+        'Invisible spirits whom Jehovah created before he made the earth, millions in number and each one unique, who obey his voice.',
+        'Invisible spirits created before the earth, millions of them, each one unique and obedient.',
+        'Departed humans who now live in heaven and watch over the living people.'
+      ],
+      answer: 3,
+      why: 'Lesson 24 of Enjoy Life Forever! says Jehovah created angels before he made the earth, and like him they are invisible spirits who live in heaven (Hebrews 1:14). There are millions of angels and each one is unique (Revelation 5:11), and they “carry out [Jehovah’s] word, obeying his voice” (Psalm 103:20). In ancient times God sometimes sent them to deliver messages and to rescue his people; today they guide Christians to people who want to learn about God.',
+      scriptures: ['Hebrews 1:14', 'Revelation 5:11', 'Psalm 103:20']
+    },
+    {
+      id: 'spirit-lff24-satan-demons', topic: 'spirit', src: 'lff-24',
+      stem: 'Who are Satan and his demons, according to lesson 24 of Enjoy Life Forever!?',
+      options: [
+        'Servants of God who test humans but remain loyal to Jehovah in every way.',
+        'Rebellious angels who joined Satan, were expelled from heaven to the earth, and will be destroyed, as Revelation 12 foretells.',
+        'Rebellious angels who were expelled from heaven to the earth and will be destroyed.',
+        'Departed wicked humans who return to trouble the living as ghosts and spirits.',
+        'Angels who were created evil from the beginning and never served God at all.'
+      ],
+      answer: 2,
+      why: 'Lesson 24 of Enjoy Life Forever! says some angels did not remain faithful. The first to rebel is “the one called Devil and Satan, who is misleading the entire inhabited earth” (Revelation 12:9). Satan wanted to rule over others, so he influenced the first humans and later other angels to join his rebellion; those rebellious angels are called demons, and Jehovah had them expelled from heaven to the earth, where they await destruction (Revelation 12:9 and Revelation 12:12).',
+      scriptures: ['Revelation 12:9', 'Revelation 12:12']
+    },
+    {
+      id: 'worship-lff24-spiritism', topic: 'worship', src: 'lff-24',
+      stem: 'How do Satan and the demons try to mislead people, according to lesson 24 of Enjoy Life Forever!?',
+      options: [
+        'Through astronomy, which studies the stars and planets to understand the universe.',
+        'Through traditional medicine, which uses herbs gathered from the forest nearby.',
+        'Through learning foreign languages, which some believed the demons invented.',
+        'Through spiritism, which includes astrologers, fortune-tellers, psychics and witch doctors, and which Jehovah forbids.',
+        'Through spiritism, which includes consulting mediums, fortune-tellers and astrologers.'
+      ],
+      answer: 4,
+      why: 'Lesson 24 of Enjoy Life Forever! says Satan and the demons mislead many through demonism, or spiritism, the bad practice of trying to communicate with spirits. Some consult astrologers, fortune-tellers, psychics and witch doctors, or seek treatment that involves spiritism, and people are tricked into believing they can speak to the dead. Jehovah warns, “Do not turn to the spirit mediums, and do not consult fortune-tellers” (Leviticus 19:31), to protect us from God’s enemies.',
+      scriptures: ['Leviticus 19:31']
+    },
+    {
+      id: 'spirit-lff24-michael', topic: 'spirit', src: 'lff-24',
+      stem: 'Who is Michael, according to lesson 24 of Enjoy Life Forever!?',
+      options: [
+        'The first angel created, who leads the faithful angels loyally in every battle.',
+        'The name of the angel who spoke to Moses at the burning bush in the wilderness.',
+        'Michael, which is another name for Jesus, directs the faithful angels and is more powerful than Satan and his demons.',
+        'Another name for Jesus, whose faithful angels are more powerful than the demons.',
+        'An angel who rules in heaven instead of Jesus during the last days of this system.'
+      ],
+      answer: 3,
+      why: 'Lesson 24 of Enjoy Life Forever! says the demons are ruled by Satan, but the faithful angels are directed by the archangel Michael, which is another name for Jesus. Revelation 12:7-9 shows Michael and his angels waging war on the dragon and his angels, so the faithful angels are stronger. Lesson 24 of Enjoy Life Forever! adds that we can win the fight against Satan and his demons, for James 4:7 says, “Oppose the Devil, and he will flee from you.”',
+      scriptures: ['Revelation 12:7-9', 'James 4:7']
+    },
+    {
+      id: 'kingdom-lff25-original-purpose', topic: 'kingdom', src: 'lff-25',
+      stem: 'What was Jehovah’s original purpose for humans, according to lesson 25 of Enjoy Life Forever!?',
+      options: [
+        'For obedient humans to have children, make the whole earth a paradise, care for the animals and live forever.',
+        'For people to fill the earth, make it a paradise and live forever in perfect health.',
+        'For people to build cities and rule over one another in peace and good order.',
+        'For Adam and Eve to live in Eden for a time and then go to heaven above.',
+        'For humans to multiply and spread out, without any real hope of living forever.'
+      ],
+      answer: 1,
+      why: 'Lesson 25 of Enjoy Life Forever! says Jehovah placed the first humans in the garden of Eden and told them, “Be fruitful and become many, fill the earth and subdue it” (Genesis 1:28). He wanted them to have children, to make the whole earth a paradise and to take care of the animals, and his purpose was for all people to enjoy perfect health and live forever.',
+      scriptures: ['Genesis 1:28']
+    },
+    {
+      id: 'kingdom-lff25-purpose-unchanged', topic: 'kingdom', src: 'lff-25',
+      stem: 'How do we know that Jehovah’s purpose for humans has not changed, according to lesson 25?',
+      options: [
+        'Because the prophets said that Eden would be rebuilt in the same place.',
+        'Because his purpose changed after the Flood, when he made a new covenant.',
+        'Because he declares the end from the beginning, and his word will not return to him without accomplishing what he pleases.',
+        'Because his word will not return to him without accomplishing what he pleases.',
+        'Because he has promised to restore the earth only for those now living.'
+      ],
+      answer: 3,
+      why: 'Lesson 25 of Enjoy Life Forever! says that although things did not work out as first intended, God’s purpose has not changed (Isaiah 46:10, 11). He still wants obedient humans to live forever in perfect conditions (Revelation 21:3, 4), and it has the student read Psalm 37:11, 29 and Isaiah 55:11, where Jehovah says his word “will not return to me without results, but it will certainly accomplish whatever is my delight.”',
+      scriptures: ['Isaiah 46:10, 11', 'Psalm 37:11, 29', 'Isaiah 55:11']
+    },
+    {
+      id: 'worship-lff25-spiritual-need', topic: 'worship', src: 'lff-25',
+      stem: 'How can we enjoy a meaningful life now, according to lesson 25 of Enjoy Life Forever!?',
+      options: [
+        'By satisfying our spiritual need through a close friendship with Jehovah.',
+        'By meeting our need for food, shelter and security before anything else.',
+        'By becoming independent, so that we do not need to rely on anyone at all.',
+        'By building strong friendships with people who share our interests and goals.',
+        'By satisfying the “spiritual need” Jehovah gave us, so that we enjoy a close friendship with him and our life has real meaning.'
+      ],
+      answer: 0,
+      why: 'Lesson 25 of Enjoy Life Forever! says Jehovah created us with a “spiritual need,” a desire to know and worship him (Matthew 5:3-6). He wants us to have a close friendship with him, “to walk in all his ways, to love him,” and to serve him “with all [our] heart” (Deuteronomy 10:12; Psalm 25:14). When we do so we can be truly happy even though we have problems, for worshipping Jehovah gives life real meaning and purpose.',
+      scriptures: ['Matthew 5:3-6', 'Deuteronomy 10:12', 'Psalm 25:14']
+    },
+    {
+      id: 'worship-lff25-whole-duty', topic: 'worship', src: 'lff-25',
+      stem: 'Because Jehovah has done so much for us, what are we obligated to do, according to lesson 25?',
+      options: [
+        'To fear God and keep his commandments, which is the whole obligation of man, as the wise writer said.',
+        'To fear God and keep his commandments, which is the whole obligation of man.',
+        'To enjoy as many pleasures as possible while a person is still young and strong.',
+        'To leave a name behind by building monuments that will outlast us all.',
+        'To gain as much knowledge as possible, since knowledge alone satisfies us.'
+      ],
+      answer: 1,
+      why: 'Lesson 25 of Enjoy Life Forever! has the student read Ecclesiastes 12:13 and ask what we are obligated to do because Jehovah has done so much for us. That verse answers: “Fear the true God and keep his commandments, for this is the whole obligation of man,” and Lesson 25 of Enjoy Life Forever! also uses Ecclesiastes 3:11 to show that God put eternity in the human heart.',
+      scriptures: ['Ecclesiastes 12:13', 'Ecclesiastes 3:11']
+    },
+    {
+      id: 'living-lff26-satan-lie', topic: 'living', src: 'lff-26',
+      stem: 'How did Satan introduce evil into the world, according to lesson 26 of Enjoy Life Forever!?',
+      options: [
+        'He told Eve that God had created her to live forever in heaven above with him.',
+        'He told Eve that the tree was poisonous and would kill her husband Adam quickly.',
+        'He made Eve think Jehovah was withholding something good and told her she would not die at all, so the Bible calls him a liar.',
+        'He told Eve that she would not die and implied that God was holding back good.',
+        'He told Eve that she would die that very day if she ate the forbidden fruit.'
+      ],
+      answer: 3,
+      why: 'Lesson 26 of Enjoy Life Forever! says Satan rebelled against God and wanted to rule over others, so he influenced the first humans to join him by telling Eve a lie (Genesis 3:1-5). He made her think Jehovah was wrongly withholding something good, and he implied that humans would be happier without obeying God. He told the first lie by saying that she would not die, so the Bible calls him “a liar and the father of the lie” (John 8:44).',
+      scriptures: ['Genesis 3:1-5', 'John 8:44']
+    },
+    {
+      id: 'bible-lff26-sin-spread', topic: 'bible', src: 'lff-26',
+      stem: 'How has Adam and Eve’s decision affected us, according to lesson 26 of Enjoy Life Forever!?',
+      options: [
+        'Through one man sin entered into the world and death through sin, and so death spread to all men, as Romans 5:12 says.',
+        'Through one man sin entered into the world and death spread to all men.',
+        'Through many generations of disobedience the human race gradually weakened.',
+        'Through the Flood, which destroyed all wicked people and left a curse.',
+        'Through the rebellion of the angels, who corrupted the human bloodline.'
+      ],
+      answer: 1,
+      why: 'Lesson 26 of Enjoy Life Forever! says that when Adam and Eve sinned they became imperfect and passed imperfection on to all their descendants. It quotes Romans 5:12: “Through one man sin entered into the world and death through sin, and so death spread to all men.” Lesson 26 of Enjoy Life Forever! adds that we suffer for various reasons: sometimes because of our own bad decisions, sometimes because of other people’s, and sometimes because we are in the wrong place at the wrong time (Ecclesiastes 9:11).',
+      scriptures: ['Romans 5:12', 'Ecclesiastes 9:11']
+    },
+    {
+      id: 'bible-lff26-responsibility', topic: 'bible', src: 'lff-26',
+      stem: 'Is God responsible for the evil and suffering in the world, according to lesson 26?',
+      options: [
+        'No, since suffering is simply an accident of nature with no cause at all.',
+        'No, for God is never the source of evil and the whole world lies in the power of the wicked one.',
+        'No, for God is not the source of evil, and the whole world lies in the power of the wicked one.',
+        'Yes, since God controls everything that happens on the earth today without exception.',
+        'Yes, since he allows suffering and could stop it at any moment he chooses.'
+      ],
+      answer: 2,
+      why: 'Lesson 26 of Enjoy Life Forever! asks whether God controls the whole world and has the student read James 1:13 and 1 John 5:19. James says that God is not trying anyone with evil and is never the source of evil, and John says that “the whole world is lying in the power of the wicked one.” So Satan and the first humans are mainly responsible for the evil in the world, and Ecclesiastes 8:9 shows what human rule without Jehovah has produced.',
+      scriptures: ['James 1:13', '1 John 5:19', 'Ecclesiastes 8:9']
+    },
+    {
+      id: 'bible-lff26-cares', topic: 'bible', src: 'lff-26',
+      stem: 'How does Jehovah feel about our suffering, according to lesson 26 of Enjoy Life Forever!?',
+      options: [
+        'He notices our suffering and cares deeply about it, and he will soon undo it completely.',
+        'He is indifferent to it, since he has a higher purpose to fulfil first.',
+        'He feels it but cannot end it until humans have tried every form of rule.',
+        'He sends angels to comfort the faithful, but he himself takes no notice.',
+        'He notices our suffering and cares about it, and he will soon undo its effects, which will also vindicate his name.'
+      ],
+      answer: 0,
+      why: 'Lesson 26 of Enjoy Life Forever! has the student read Psalm 31:7 and 1 Peter 5:7 on how Jehovah notices and cares about our suffering, and Isaiah 65:17 and Revelation 21:3, 4 on how he will end it. It also notes that when Satan told the first lie he slandered Jehovah, damaging his reputation as a fair and loving Ruler, so when Jehovah undoes human suffering he will vindicate himself and prove that his rulership is best (Matthew 6:9, 10).',
+      scriptures: ['Psalm 31:7', '1 Peter 5:7', 'Revelation 21:3, 4', 'Matthew 6:9, 10']
+    },
+    {
+      id: 'bible-qfr-samson-nazirite', topic: 'bible', src: 'q-samson-nazirite',
+      stem: 'How could Samson touch dead bodies and still remain a Nazirite, according to the January 15, 2005 Questions From Readers?',
+      options: [
+        'He took the usual Nazirite vow for thirty days, which he later renewed.',
+        'He was not really a Nazirite, since the account uses the word loosely.',
+        'He broke his vow when he touched a corpse and had to begin the period again.',
+        'He was a Nazirite by divine appointment for life, not by a vow, so the rule about dead bodies did not apply to him.',
+        'He was a Nazirite by divine appointment for life, not by any voluntary vow.'
+      ],
+      answer: 4,
+      why: 'The January 15, 2005 Questions From Readers explains that a voluntary Nazirite was told, “All the days of his keeping separate to Jehovah he may not come toward any dead soul,” and if defiled accidentally he had to purify himself and start the period over (Numbers 6:6-12). Samson was different: Jehovah’s angel told his mother that “a Nazirite of God is what the child will become on leaving the belly” (Judges 13:5). He took no vow; he was a Nazirite by divine appointment for life, so the restriction about a corpse could not apply to him.',
+      scriptures: ['Numbers 6:6-12', 'Judges 13:5']
+    },
+    {
+      id: 'bible-qfr-three-nazirites', topic: 'bible', src: 'q-samson-nazirite',
+      stem: 'Which three lifelong Nazirites does the January 15, 2005 Questions From Readers mention, and what was each told?',
+      options: [
+        'Samson, Samuel and John the Baptizer, each with a lifelong restriction from God.',
+        'Samson, Samuel and Elijah, who were all Nazirites from the day of their birth.',
+        'Samson, Saul and David, who were set apart by God to lead Israel in its wars.',
+        'Samson, John the Baptizer and Jesus, who were all lifelong Nazirites of God.',
+        'Samson, Samuel and John the Baptizer, each with a lifelong restriction such as uncut hair, no razor, or no wine and strong drink.'
+      ],
+      answer: 0,
+      why: 'The January 15, 2005 Questions From Readers names Samson, Samuel and John the Baptizer as the three lifelong Nazirites. Samson was required not to cut the hair of his head; Hannah vowed that “no razor will come upon his head” for Samuel (1 Samuel 1:11); and of John the angel said, “He must drink no wine and strong drink at all” (Luke 1:15). None of the three was commanded not to come near a dead soul.',
+      scriptures: ['1 Samuel 1:11', 'Luke 1:15']
+    },
+    {
+      id: 'bible-qfr-lion-simile', topic: 'bible', src: 'q-samson-nazirite',
+      stem: 'What does the comparison at Judges 14:6 mean, according to the January 15, 2005 Questions From Readers?',
+      options: [
+        'It shows that tearing young goats apart was a common practice in his day.',
+        'It indicates that Samson actually killed a goat before he killed the lion.',
+        'It proves that Samson had unusual strength even before God’s spirit came.',
+        'It is a simile showing that with Jehovah’s help a powerful lion was no more ferocious to Samson than a kid would be to others.',
+        'It is a comparison showing that a lion was no match for Samson with God’s help.'
+      ],
+      answer: 4,
+      why: 'The January 15, 2005 Questions From Readers says there is no evidence that tearing young goats apart was common in the days of the Judges. Judges 14:6 says Samson tore the lion in two “just as someone tears a male kid in two, and there was nothing at all in his hand,” and this is likely an illustration. Whether he tore apart the lion’s jaws or tore it limb from limb, the point of the simile is that Jehovah’s spirit empowered him for a task requiring extraordinary strength.',
+      scriptures: ['Judges 14:6']
+    },
+    {
+      id: 'bible-qfr-saul-question', topic: 'bible', src: 'q-saul-david',
+      stem: 'Why did Saul ask David, “Whose son are you, boy?” according to the August 1, 2007 Questions From Readers?',
+      options: [
+        'Saul was testing David’s memory, since he suspected him of being a spy.',
+        'Having seen David in a new light, Saul wanted to know what kind of man had raised such a boy.',
+        'Saul wanted to know David’s background, not who he was, since he knew him.',
+        'Saul had forgotten David entirely, since their first meeting was very brief.',
+        'Saul doubted that David was an Israelite and wanted proof of his tribe.'
+      ],
+      answer: 2,
+      why: 'The August 1, 2007 Questions From Readers rejects the idea that Saul forgot David, since 1 Samuel 16:18-23 shows that Saul had specifically sent for him, came to love him and made him his armour-bearer. Having seen David in a completely new light as a man of great faith and courage, Saul wanted to know what kind of man had raised such a boy, and he may have had in mind adding David’s father Jesse or other family members to the army.',
+      scriptures: ['1 Samuel 16:18-23']
+    },
+    {
+      id: 'bible-qfr-septuagint', topic: 'bible', src: 'q-saul-david',
+      stem: 'What does the August 1, 2007 Questions From Readers say about the verses some Septuagint copies omit?',
+      options: [
+        'The verses are missing from every ancient manuscript of the Hebrew text.',
+        'The verses were added by a later writer who wanted to praise David greatly.',
+        'The Septuagint is the only reliable witness to the Hebrew text available today.',
+        'Some copies of the Septuagint lack these verses, but the passages appear in other authoritative Hebrew manuscripts.',
+        'Some Septuagint copies lack them, but other Hebrew manuscripts contain them.'
+      ],
+      answer: 4,
+      why: 'The August 1, 2007 Questions From Readers notes that some scholars treat 1 Samuel 17:12-31 and 17:55–18:5 as later additions because those verses are not found in certain copies of the Greek Septuagint. It says it is unwise to draw such a conclusion from those copies alone, since the passages appear in other authoritative manuscripts of the Hebrew Scriptures, and it refers the reader to Insight on the Scriptures for the authenticity of the omitted passages.',
+      scriptures: ['1 Samuel 17:12-31']
     }
   ];
 
