@@ -1638,6 +1638,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 46', title: 'Why Make a Dedication and Get Baptized?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021246',
       summary: 'Shows that love motivates a dedication made in prayer, that baptism follows it publicly, and what blessings come to Jehovah’s baptized Witnesses.'
+    },
+    'lff-47': {
+      pub: 'lff', ref: 'Lesson 47', title: 'Are You Ready to Get Baptized?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021247',
+      summary: 'Explains how much a student needs to know before baptism, the steps of repentance and turning around, and how to overcome fear and obstacles by trusting in Jehovah’s help.'
+    },
+    'lff-48': {
+      pub: 'lff', ref: 'Lesson 48', title: 'Choose Your Friends Wisely',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021248',
+      summary: 'Shows how friends shape us, why Jehovah cares about our choice of friends, the danger of bad association, and how to build good friendships.'
     }
   };
 
@@ -10507,6 +10517,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 46 of Enjoy Life Forever! says that if you learn about Jehovah, love him, put faith in his Son, and dedicate your life to him, and then get baptized, you will be on the path to enjoying life forever, for God’s Word says: “Baptism . . . is also now saving you” (1 Peter 3:21).',
       scriptures: ['1 Peter 3:21']
+    },
+    {
+      id: 'org-lff47-knowledge', topic: 'org', src: 'lff-47',
+      stem: 'How much do you need to know before you get baptized?',
+      options: [
+        'A complete knowledge of every teaching, including the deep prophecies of Daniel.',
+        'Enough knowledge to answer every objection that a workmate might raise.',
+        'A knowledge of Bible history that matches what a baptized brother has.',
+        'An accurate knowledge of basic truths, along with training in public speaking.',
+        'An accurate knowledge of basic Bible truths, not the answer to every question.'
+      ],
+      answer: 4,
+      why: 'Lesson 47 of Enjoy Life Forever! says that to get baptized you need to have “an accurate knowledge of truth” (1 Timothy 2:4), but that this does not mean knowing the answer to every Bible question, since even long-baptized Christians keep learning (Colossians 1:9, 10). It adds that congregation elders will help you find out whether you have enough knowledge.',
+      scriptures: ['1 Timothy 2:4', 'Colossians 1:9']
+    },
+    {
+      id: 'worship-lff47-repent', topic: 'worship', src: 'lff-47',
+      stem: 'What does it mean to repent and turn around?',
+      options: [
+        'Feel regret for the past and promise to make up for it by doing good works.',
+        'Feel deeply sorry for your sins and make a public confession of them at the Kingdom Hall.',
+        'Feel deeply sorry for your sins, ask Jehovah’s forgiveness, and reject bad conduct.',
+        'Confess your sins to the elders and agree to a period of probation before baptism.',
+        'Show that you are sorry by attending more meetings than the congregation requires.'
+      ],
+      answer: 2,
+      why: 'Lesson 47 of Enjoy Life Forever! says that before you can get baptized, you must “repent . . . and turn around” (Acts 3:19). It explains that this means feeling deeply sorry for any sins you have committed, asking Jehovah to forgive you, firmly rejecting bad conduct, and being determined to live in a way that pleases God.',
+      scriptures: ['Acts 3:19']
+    },
+    {
+      id: 'org-lff47-steps', topic: 'org', src: 'lff-47',
+      stem: 'Which steps come before baptism?',
+      options: [
+        'Learning about Jehovah, repenting, turning around, and preaching as an unbaptized publisher.',
+        'Learning about Jehovah, attending the Memorial once, and then asking the elders to make the arrangements.',
+        'Reporting a set number of hours in the ministry before the elders will even consider a person for baptism.',
+        'Passing a written examination prepared by the circuit overseer at the assembly.',
+        'Completing the Enjoy Life Forever! book and signing the congregation’s record card.'
+      ],
+      answer: 0,
+      why: 'Lesson 47 of Enjoy Life Forever! says that before baptism a person repents and turns around, and that he begins to participate in congregation activities by attending meetings and preaching as an unbaptized publisher. It also notes that he needs an accurate knowledge of basic Bible truths (1 Timothy 2:4).',
+      scriptures: ['1 Timothy 2:4']
+    },
+    {
+      id: 'worship-lff47-fear', topic: 'worship', src: 'lff-47',
+      stem: 'Why should fear of failure not hold you back from baptism?',
+      options: [
+        'Baptism removes the need to change, so fear of making mistakes is groundless.',
+        'Jehovah forgives every mistake automatically, so baptism carries no responsibility.',
+        'The elders are responsible for our mistakes once we are baptized and serving.',
+        'Fear is a natural barrier that even mature Christians cannot overcome fully.',
+        'Jehovah does not expect perfection, and nothing can separate us from his love.'
+      ],
+      answer: 4,
+      why: 'Lesson 47 of Enjoy Life Forever! says that some are afraid they will not be able to do what they promised Jehovah, and it directs readers to Psalm 103:13, 14, explaining that Jehovah does not expect his worshippers to be perfect. It adds that he is pleased when we do our best, and that nothing “will be able to separate us from [his] love” (Romans 8:38).',
+      scriptures: ['Psalm 103:13', 'Romans 8:38']
+    },
+    {
+      id: 'worship-lff47-courage', topic: 'worship', src: 'lff-47',
+      stem: 'What gives us the courage to overcome obstacles to baptism?',
+      options: [
+        'Trust in Jehovah, who gives us a spirit of power, love, and soundness of mind.',
+        'Trust in ourselves, since Jehovah helps those who help themselves in this matter.',
+        'The support of the elders, who shield us from family opposition when it comes.',
+        'The example of the congregation, which has endured the same obstacles before.',
+        'The promise that baptism ends the trials that a Bible student has been facing.'
+      ],
+      answer: 0,
+      why: 'Lesson 47 of Enjoy Life Forever! asks what gives us the courage to overcome obstacles, and it directs readers to Proverbs 29:25 and 2 Timothy 1:7. Those verses show that the fear of man is a snare but that Jehovah gives his people power, love, and soundness of mind.',
+      scriptures: ['Proverbs 29:25', '2 Timothy 1:7']
+    },
+    {
+      id: 'org-lff47-elders', topic: 'org', src: 'lff-47',
+      stem: 'Who helps a Bible student find out whether he has enough knowledge to be baptized?',
+      options: [
+        'The congregation elders, who help the student determine whether he knows enough.',
+        'The student’s Bible teacher, who alone decides when a student is ready for baptism.',
+        'The assembly committee, which reviews the student’s record before the baptism day.',
+        'The student himself, since the Bible sets no requirement about Bible knowledge.',
+        'The governing body, which approves each candidate before he is immersed.'
+      ],
+      answer: 0,
+      why: 'Lesson 47 of Enjoy Life Forever! says that you need an accurate knowledge of basic Bible teachings (1 Timothy 2:4), and that congregation elders will help you find out if you have enough knowledge. It also notes that a student begins to participate in congregation activities by attending meetings and preaching as an unbaptized publisher.',
+      scriptures: ['1 Timothy 2:4']
+    },
+    {
+      id: 'worship-lff47-isaiah4110', topic: 'worship', src: 'lff-47',
+      stem: 'Why can you be confident that you can fulfill the promise you make at your dedication?',
+      options: [
+        'Because the promise of baptism guarantees that a person will never face any trials again in his life.',
+        'Because the congregation promises to assume responsibility for our mistakes.',
+        'Because Jehovah will make us perfect once we have taken the step of baptism.',
+        'Because a dedication is a private matter that no one else will ever know about.',
+        'Because Jehovah says, “Do not be afraid, I will help you,” and takes hold of your hand.'
+      ],
+      answer: 4,
+      why: 'Lesson 47 of Enjoy Life Forever! says that Jehovah will help you to please him, and it directs readers to Isaiah 41:10, 13, where Jehovah says: “Do not be afraid, for I am with you” and promises to take hold of the hand of his servant.',
+      scriptures: ['Isaiah 41:10']
+    },
+    {
+      id: 'living-lff48-be-like', topic: 'living', src: 'lff-48',
+      stem: 'How do the friends you choose affect you?',
+      options: [
+        'We remain unchanged, since each person’s faith is his own responsibility.',
+        'We become more tolerant of their habits but never adopt them ourselves.',
+        'We are affected only if we spend long hours with them in person, not online.',
+        'We tend to become like them, whether we are with them in person or online.',
+        'We influence them far more than they influence us, since we know the truth.'
+      ],
+      answer: 3,
+      why: 'Lesson 48 of Enjoy Life Forever! says that we tend to become like the people we spend time with, whether in person or on social media, and it quotes Proverbs 13:20: “The one walking with the wise will become wise, but the one who has dealings with the stupid will fare badly.”',
+      scriptures: ['Proverbs 13:20']
+    },
+    {
+      id: 'worship-lff48-jehovah-feel', topic: 'worship', src: 'lff-48',
+      stem: 'How would Jehovah feel if we chose friends who do not love him?',
+      options: [
+        'He would feel as he always does, since he never takes any interest at all in our friends.',
+        'He would be very disappointed, since friendship with the world is enmity with God.',
+        'He would accept it, since friends are a private matter and do not affect worship.',
+        'He would wait until the person is baptized before he expressed any concern.',
+        'He would be pleased, since the person might help such friends to learn the truth.'
+      ],
+      answer: 1,
+      why: 'Lesson 48 of Enjoy Life Forever! says that Jehovah chooses his friends carefully and that “his close friendship is with the upright” (Proverbs 3:32). It asks how Jehovah would feel if we were to choose friends who do not love him, and it directs readers to James 4:4 and Psalm 15:1-4.',
+      scriptures: ['Proverbs 3:32', 'James 4:4']
+    },
+    {
+      id: 'living-lff48-bad-assoc', topic: 'living', src: 'lff-48',
+      stem: 'What does the Bible warn about bad association?',
+      options: [
+        'That bad associations spoil only those who have not yet been baptized.',
+        'That bad associations are those who commit serious sins against the law.',
+        'That bad associations damage the reputation of the congregation in the community.',
+        'That bad associations spoil useful habits, so the wrong friends can ruin us.',
+        'That bad associations should be avoided only during our teenage years.'
+      ],
+      answer: 3,
+      why: 'Lesson 48 of Enjoy Life Forever! says that people who do not love God and his standards are bad association, and it directs readers to 1 Corinthians 15:33. It illustrates the danger with a bowl of apples, showing that one rotten apple can spoil the rest.',
+      scriptures: ['1 Corinthians 15:33']
+    },
+    {
+      id: 'living-lff48-look-for', topic: 'living', src: 'lff-48',
+      stem: 'What should you look for in a friend?',
+      options: [
+        'Those who can help you advance socially and find a better position at work.',
+        'Those who fear Jehovah and keep his commandments, whatever their age may be.',
+        'Those who share your age, your interests, and your taste in entertainment.',
+        'Those who never disagree with you and always approve of your decisions.',
+        'Those who are respected in the congregation for their deep knowledge of Bible prophecy.'
+      ],
+      answer: 1,
+      why: 'Lesson 48 of Enjoy Life Forever! says that bad association includes people who do not love God and his standards, and it directs readers to Psalm 119:63, where the psalmist says that he is a companion of all who fear Jehovah and keep his orders.',
+      scriptures: ['Psalm 119:63']
+    },
+    {
+      id: 'living-lff48-david-jonathan', topic: 'living', src: 'lff-48',
+      stem: 'What does the friendship of David and Jonathan show?',
+      options: [
+        'That deep friendships always form between an older person and a younger one.',
+        'That friends do not need to come from our own age group or from a similar social status.',
+        'That a friendship between two men is stronger than any other kind of friendship can ever be.',
+        'That friends should be chosen among those who hold the same position in society.',
+        'That King Saul’s family became a model of friendship for every young Christian.'
+      ],
+      answer: 1,
+      why: 'Lesson 48 of Enjoy Life Forever! describes David and Jonathan, two men in ancient Israel who were very different in age and circumstances and yet had a remarkable friendship, directing readers to 1 Samuel 18:1. It asks why our friends do not always have to come from our own age group or social status.',
+      scriptures: ['1 Samuel 18:1']
+    },
+    {
+      id: 'living-lff48-be-a-friend', topic: 'living', src: 'lff-48',
+      stem: 'How can you develop good friendships?',
+      options: [
+        'By offering gifts and favors so that others will want to spend time with you.',
+        'By choosing friends who need your help rather than friends who can help you.',
+        'By being a good friend yourself and showing personal interest in other people.',
+        'By waiting for others to approach you, since true friends will always find you.',
+        'By attending every congregation gathering and talking with the elders first.'
+      ],
+      answer: 2,
+      why: 'Lesson 48 of Enjoy Life Forever! says that to have good friends, you need to be a good friend, and it directs readers to Philippians 2:4, which tells us to keep an eye not only on our own interests but also on the interests of others.',
+      scriptures: ['Philippians 2:4']
+    },
+    {
+      id: 'living-lff48-real-friends', topic: 'living', src: 'lff-48',
+      stem: 'How do real friends help each other?',
+      options: [
+        'They compete with each other to see who can serve Jehovah more zealously.',
+        'They keep their problems private so as not to burden a friend with them.',
+        'They correct one another publicly so that the whole congregation can learn from the correction.',
+        'They sharpen each other, as iron sharpens iron, and they build each other up.',
+        'They rarely disagree, since real friends share the same tastes in everything.'
+      ],
+      answer: 3,
+      why: 'Lesson 48 of Enjoy Life Forever! directs readers to Proverbs 18:24 and Proverbs 27:17 and asks how real friends help each other, noting that friends who love Jehovah encourage each other and build each other up (1 Thessalonians 5:11).',
+      scriptures: ['Proverbs 18:24', 'Proverbs 27:17']
+    },
+    {
+      id: 'living-lff48-any-friends', topic: 'living', src: 'lff-48',
+      stem: 'Why is the saying “Any friends are better than no friends at all” misleading?',
+      options: [
+        'That it is false only for those who are already baptized and active in service.',
+        'That it is a matter of personal preference, since the Bible gives no counsel on friends.',
+        'That it is false, since bad associates can draw us away from Jehovah and his standards.',
+        'That it is true, since lonely people are more likely to abandon the truth.',
+        'That it is true for young people, who need companions more than adults do.'
+      ],
+      answer: 2,
+      why: 'Lesson 48 of Enjoy Life Forever! answers the claim that any friends are better than none at all by showing that friends who do not love Jehovah can cause us to draw away from him. It notes that when our friends are people who love God, we benefit both ourselves and them (1 Thessalonians 5:11).',
+      scriptures: ['1 Thessalonians 5:11']
     }
   ];
 
