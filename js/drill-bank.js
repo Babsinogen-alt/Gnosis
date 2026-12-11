@@ -1538,6 +1538,21 @@ const DrillBank = (() => {
       pub: 'qfr', ref: 'August 1, 2007, p. 31', title: 'Why did Saul ask David, “Whose son are you, boy?”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/2007568',
       summary: 'Argues that Saul already knew David and was asking about his background and family, and defends the verses some Septuagint copies omit.'
+    },
+    'lff-27': {
+      pub: 'lff', ref: 'Lesson 27', title: 'How Can Jesus’ Death Save Us?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021227',
+      summary: 'Explains the ransom as the price Jesus paid with his perfect human life, how his death benefits us now and in the future, and why his sacrifice is called a corresponding ransom.'
+    },
+    'lff-28': {
+      pub: 'lff', ref: 'Lesson 28', title: 'Show Appreciation for What Jehovah and Jesus Did for You',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021228',
+      summary: 'Shows how exercising faith, imitating Jesus, and observing the Memorial of Christ’s death express gratitude for what Jehovah and Jesus did.'
+    },
+    'lff-29': {
+      pub: 'lff', ref: 'Lesson 29', title: 'What Happens When We Die?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021229',
+      summary: 'Explains that the dead are unconscious, that no immortal soul survives death, and that Bible truth frees us from fear of the dead and from customs that honor them.'
     }
   };
 
@@ -8559,6 +8574,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The August 1, 2007 Questions From Readers notes that some scholars treat 1 Samuel 17:12-31 and 17:55–18:5 as later additions because those verses are not found in certain copies of the Greek Septuagint. It says it is unwise to draw such a conclusion from those copies alone, since the passages appear in other authoritative manuscripts of the Hebrew Scriptures, and it refers the reader to Insight on the Scriptures for the authenticity of the omitted passages.',
       scriptures: ['1 Samuel 17:12-31']
+    },
+    {
+      id: 'jesus-lff27-ransom', topic: 'jesus', src: 'lff-27',
+      stem: 'What is a ransom, as lesson 27 of Enjoy Life Forever! explains it?',
+      options: [
+        'The value of the perfect life that Adam lost in Eden, which is now restored to all people without any requirement.',
+        'A gift that God gives to everyone who attends a Christian meeting faithfully.',
+        'The price paid to release someone, which Jesus paid with his perfect human life.',
+        'A payment that a person makes to God in order to earn forgiveness for his sins.',
+        'A sacrifice that covers only the sins that a person commits before his baptism.'
+      ],
+      answer: 2,
+      why: 'Lesson 27 of Enjoy Life Forever! says that a ransom is the price paid to release someone, and that the price Jesus paid was the value of his perfect human life (Matthew 20:28). Because we sin, suffer, and die through the disobedience of the first human couple, Jehovah provided a way for us to be delivered from the curse of sin and death by means of his Son.',
+      scriptures: ['Matthew 20:28']
+    },
+    {
+      id: 'jesus-lff27-corresponding', topic: 'jesus', src: 'lff-27',
+      stem: 'Why is Jesus’ sacrifice called “a corresponding ransom”?',
+      options: [
+        'He gave up his life gradually over three years of preaching rather than at once.',
+        'He was a perfect man who obeyed God, matching the perfect man Adam who had sinned.',
+        'He paid the ransom with the value of the temple treasures rather than his life.',
+        'He was an angel who took human form temporarily in order to suffer and to die.',
+        'Adam, a perfect man, put humans on a path to sin and death; Jesus, also perfect, put them on a path to life.'
+      ],
+      answer: 1,
+      why: 'Lesson 27 of Enjoy Life Forever! draws the comparison: Adam was a perfect man who disobeyed God and put humans on a path to sin and death, while Jesus was a perfect man who obeyed God and put humans on a path to perfection and eternal life. That is why the Bible speaks of his perfect human life as a corresponding ransom (Romans 5:12).',
+      scriptures: ['Romans 5:12']
+    },
+    {
+      id: 'jesus-lff27-faith-everlasting', topic: 'jesus', src: 'lff-27',
+      stem: 'According to John 3:16, what does faith in Jesus make possible?',
+      options: [
+        'Being freed from all sickness immediately after a person is baptized as a disciple.',
+        'Receiving a perfect human body at the moment of death and waking up in Eden.',
+        'Having one’s sins forgiven only until the next serious mistake, after which the gift is withdrawn permanently.',
+        'Living forever in heaven as a spirit creature alongside the angels of God.',
+        'Not being destroyed but having everlasting life, thanks to what Jesus did for us.'
+      ],
+      answer: 4,
+      why: 'Lesson 27 of Enjoy Life Forever! quotes John 3:16, where Jehovah sent Jesus so that everyone exercising faith in him “might not be destroyed but have everlasting life.” Because of what Jesus did, Jehovah will soon undo all the bad things caused by Adam’s disobedience, and those who exercise faith will have the opportunity to enjoy life forever on a paradise earth (Isaiah 65:21-23).',
+      scriptures: ['John 3:16', 'Isaiah 65:21-23']
+    },
+    {
+      id: 'worship-lff27-benefit-now', topic: 'worship', src: 'lff-27',
+      stem: 'How can we benefit from Jesus’ death right now, today?',
+      options: [
+        'By being forgiven of our sins and enjoying a close friendship with God when we repent.',
+        'By earning a place among the 144,000 through our diligent preaching activity.',
+        'By being spared from all trials and hardships during the last days of this system.',
+        'By being released from every obligation to keep God’s commandments from the day of our baptism onward.',
+        'By receiving health and wealth as a reward for our faithfulness in his service.'
+      ],
+      answer: 0,
+      why: 'Lesson 27 of Enjoy Life Forever! explains that because we are sinners we do many things that displease Jehovah, but if we are truly sorry, ask forgiveness through Jesus Christ, and do our best not to repeat those mistakes, we can enjoy a close bond of friendship with God (1 John 2:1). It also quotes 1 Peter 3:18: Christ died once for all time for sins, a righteous person for unrighteous ones, in order to lead us to God.',
+      scriptures: ['1 John 2:1', '1 Peter 3:18']
+    },
+    {
+      id: 'bible-lff27-adam-lost', topic: 'bible', src: 'lff-27',
+      stem: 'What did Adam lose that Jesus’ sacrifice opens the way for us to regain?',
+      options: [
+        'Everlasting life on earth, along with all that Adam and Eve lost by their disobedience.',
+        'A perfect marriage arrangement that will be restored only during the Thousand Year Reign.',
+        'The right to rule over the earth as God’s representative, which was transferred to the angels after the Flood.',
+        'A position as a spirit son of God, seated beside Jesus in the heavenly kingdom.',
+        'The privilege of naming the animals and of tending the garden that God had planted.'
+      ],
+      answer: 0,
+      why: 'Lesson 27 of Enjoy Life Forever! says that when Jesus willingly surrendered his right to everlasting life on earth, he opened the way for us to regain all that Adam and Eve had lost. Because of Adam’s disobedience we sin, suffer, and die (Romans 5:12), but Jehovah has provided a way for us to be delivered from the curse of sin and death by means of his Son.',
+      scriptures: ['Romans 5:12']
+    },
+    {
+      id: 'worship-lff28-memorial-name', topic: 'worship', src: 'lff-28',
+      stem: 'What name does the Bible give the observance that Jesus instituted the night before he died?',
+      options: [
+        'The Love Feast, also known as the Supper of the Lamb and of his bride, the congregation.',
+        'The Lord’s Evening Meal, also known as the Memorial of Christ’s death, which he instituted.',
+        'The Festival of Unleavened Bread, also known as the Passover of Christians.',
+        'The Covenant Meal, also known as the Marriage Supper of the Lamb of God.',
+        'The Great Assembly, also known as the annual Feast of Tabernacles that Christians keep together.'
+      ],
+      answer: 1,
+      why: 'Lesson 28 of Enjoy Life Forever! notes that the evening before he died, Jesus told his followers about a special observance that the Bible calls “the Lord’s Evening Meal,” also known as the Memorial of Christ’s death (1 Corinthians 11:20). He instituted it so that his apostles, and all true Christians after them, would remember that he gave his life for us, and he commanded: “Keep doing this in remembrance of me” (Luke 22:19).',
+      scriptures: ['1 Corinthians 11:20', 'Luke 22:19']
+    },
+    {
+      id: 'worship-lff28-once-year', topic: 'worship', src: 'lff-28',
+      stem: 'How often do Jehovah’s Witnesses observe the Memorial of Christ’s death?',
+      options: [
+        'Three times a year, at the festivals that Israel kept in Jerusalem each year.',
+        'Every day, since each meal that a Christian eats is said to be a remembrance of Jesus and his sacrifice.',
+        'Every week, usually on the first day of the week, as the early disciples did.',
+        'Once a year, on the anniversary of his death, in the way that he commanded his disciples.',
+        'Once a month, at the time of the new moon, following the pattern of Israel.'
+      ],
+      answer: 3,
+      why: 'Lesson 28 of Enjoy Life Forever! states that Jesus intended for his disciples to observe the Lord’s Evening Meal once a year on the anniversary of his death, and that Jehovah’s Witnesses meet together yearly to remember Christ’s death in the way that he commanded (Luke 22:19).',
+      scriptures: ['Luke 22:19']
+    },
+    {
+      id: 'worship-lff28-emblems', topic: 'worship', src: 'lff-28',
+      stem: 'What do the bread and the wine at the Memorial represent?',
+      options: [
+        'The two greatest commandments, which sum up the Law and the Prophets for Christians.',
+        'His teachings, which nourish his disciples, and the new covenant that he made.',
+        'His perfect human body that he sacrificed, and his blood that was poured out.',
+        'The manna that Israel ate in the wilderness and the water from the rock.',
+        'The unity of the congregation and the love that its members show one another.'
+      ],
+      answer: 2,
+      why: 'Lesson 28 of Enjoy Life Forever! explains that the bread and the wine are emblems: the bread represents Jesus’ perfect human body that he sacrificed for us, and the wine represents his blood. Lesson 28 of Enjoy Life Forever! directs readers to the account of the first observance of the Lord’s Evening Meal (see Luke 22:19, 20).',
+      scriptures: ['Luke 22:19']
+    },
+    {
+      id: 'jesus-lff28-exercise-faith', topic: 'jesus', src: 'lff-28',
+      stem: 'What does it mean to exercise faith in Jesus?',
+      options: [
+        'Teaching others about Jesus while leaving one’s own habits and speech unchanged.',
+        'Trusting that God will forgive every sin automatically, so that no repentance or change of conduct is ever needed.',
+        'Attending the Memorial each year and otherwise living as one chooses to live.',
+        'More than simply believing: showing faith by the choices we make and the things we do.',
+        'Agreeing that Jesus lived and died, without any need to change one’s conduct.'
+      ],
+      answer: 3,
+      why: 'Lesson 28 of Enjoy Life Forever! says that exercising faith means more than just believing in Jesus; we also need to show our faith by the choices we make and the things we do (James 2:17). When we show our faith by what we do and what we say, we strengthen our friendship with Jesus and his Father, Jehovah (John 14:21).',
+      scriptures: ['James 2:17', 'John 14:21']
+    },
+    {
+      id: 'living-lff28-imitate', topic: 'living', src: 'lff-28',
+      stem: 'How can we imitate Jesus as a way of showing gratitude for his sacrifice?',
+      options: [
+        'By keeping to ourselves and focusing on our own spiritual needs above all else.',
+        'By following the traditions that our family has kept for many generations.',
+        'By traveling to distant lands to see the places where Jesus lived, taught his disciples, and performed miracles.',
+        'By living a quiet life and avoiding contact with people who do not share our faith.',
+        'By loving God’s Word, preaching the good news, and helping other people wherever we can.'
+      ],
+      answer: 4,
+      why: 'Lesson 28 of Enjoy Life Forever! says that another way to show our appreciation is by imitating Jesus. It highlights three examples from the Gospels: Jesus loved God’s Word, he preached the good news, and he helped others. Lesson 28 of Enjoy Life Forever! directs readers to 1 Peter 2:21, which says that Christ left us a model so that we should follow his steps closely.',
+      scriptures: ['1 Peter 2:21']
+    },
+    {
+      id: 'bible-lff29-dead-know-nothing', topic: 'bible', src: 'lff-29',
+      stem: 'What does the Bible teach about the condition of the dead?',
+      options: [
+        'They live on in an immortal soul that leaves the body at the moment of death and never ceases to exist.',
+        'They remain conscious in an invisible realm where they watch over the living.',
+        'They know nothing at all; death is like a sleep in which no one feels anything.',
+        'They are conscious of reward or punishment immediately after they die.',
+        'They sleep until the Judgment Day, when they are awakened to be judged.'
+      ],
+      answer: 2,
+      why: 'Lesson 29 of Enjoy Life Forever! says that Jesus compared death to a deep sleep, since a person in a deep sleep is not aware of what is happening around him. After someone dies, he does not feel pain or loneliness, for “the dead know nothing at all” (Ecclesiastes 9:5). Lesson 29 of Enjoy Life Forever! also points to Ecclesiastes 3:20 and to Jesus’ words about Lazarus in John 11:11-14.',
+      scriptures: ['Ecclesiastes 9:5', 'Ecclesiastes 3:20', 'John 11:11-14']
+    },
+    {
+      id: 'living-lff29-no-immortal-soul', topic: 'living', src: 'lff-29',
+      stem: 'Does the Bible teach that an immortal soul lives on after death?',
+      options: [
+        'Yes; only the souls of the wicked remain conscious after death, and they suffer.',
+        'No; the dead are unconscious, so no one suffers after death and they cannot harm us.',
+        'Yes; every soul goes either to heaven or to a place of fiery torment at death.',
+        'No; but the souls of the faithful are kept awake in heaven until the resurrection.',
+        'Yes; the soul survives the body, though it must be helped by prayers and offerings made by the living on its behalf.'
+      ],
+      answer: 1,
+      why: 'Lesson 29 of Enjoy Life Forever! says that, contrary to what some religions claim, the Bible does not teach that a person has an immortal soul that lives on after death. Thus no one suffers after death, and since the dead are not aware of anything they cannot harm us. Lesson 29 of Enjoy Life Forever! supports this with Romans 6:7, which says that the one who has died has been acquitted from his sin, and with Deuteronomy 32:4 and 1 John 4:8, which show that Jehovah would never torment the dead.',
+      scriptures: ['Romans 6:7', 'Deuteronomy 32:4']
+    },
+    {
+      id: 'spirit-lff29-demons-pretend', topic: 'spirit', src: 'lff-29',
+      stem: 'According to the Bible, who may be behind the claim that someone is speaking with the dead?',
+      options: [
+        'Demons who pretend to be people who have died, which is why God warns us.',
+        'Angels who are permitted to carry messages between heaven and the earth.',
+        'Departed ancestors, who watch over the family and can be asked to help it.',
+        'A person’s own immortal soul, which continues to speak through another medium.',
+        'The dead themselves, who are eager to pass on messages to their loved ones.'
+      ],
+      answer: 0,
+      why: 'Lesson 29 of Enjoy Life Forever! says that some people claim they can communicate with the dead, but this is impossible because the dead “know nothing at all.” Those who think they are communicating with dead loved ones may actually be communicating with demons who pretend to be people who have died. Jehovah warns us about trying to communicate with the dead because contact with the demons will harm us (Deuteronomy 18:10-12).',
+      scriptures: ['Deuteronomy 18:10-12']
+    },
+    {
+      id: 'living-lff29-free-from-fear', topic: 'living', src: 'lff-29',
+      stem: 'From what does the Bible’s truth about death set us free?',
+      options: [
+        'From any obligation to attend congregation meetings or to preach the good news.',
+        'From grief, since a Christian is expected never to mourn for a loved one who died.',
+        'From the hope of a resurrection, because the dead are said to be already aware of their reward in heaven.',
+        'From the need to care for our health, since sickness will soon be removed forever.',
+        'It frees us from fear of the dead and from customs that seek their help or worship them.'
+      ],
+      answer: 4,
+      why: 'Lesson 29 of Enjoy Life Forever! says that knowing the truth about death frees us from fear of the dead, and that Bible truth also protects us from the belief that the dead must be appeased or even worshipped. It directs readers to Ecclesiastes 9:10 and to Isaiah 8:19 and Revelation 4:11, which show how Jehovah feels about a person who worships or seeks the help of someone who has died.',
+      scriptures: ['Ecclesiastes 9:10', 'Isaiah 8:19', 'Revelation 4:11']
+    },
+    {
+      id: 'bible-lff29-lazarus-sleep', topic: 'bible', src: 'lff-29',
+      stem: 'How did Jesus describe the condition of his friend Lazarus?',
+      options: [
+        'He said Lazarus had been reborn as another person in a distant part of Israel.',
+        'He said Lazarus had become an angel who could no longer be seen by his sisters.',
+        'He said Lazarus was already in heaven, enjoying the reward that faithful men receive from God.',
+        'He said Lazarus had fallen asleep, meaning that he would awaken him from death.',
+        'He said Lazarus was suffering for his sins in a place of fiery torment.'
+      ],
+      answer: 3,
+      why: 'Lesson 29 of Enjoy Life Forever! tells about the death of Lazarus, a close friend of Jesus, and asks readers to notice how Jesus referred to his condition in John 11:11-14. Jesus spoke of Lazarus as having fallen asleep, and Lesson 29 of Enjoy Life Forever! explains that this comparison shows death to be a sleep in which the dead are unaware of anything.',
+      scriptures: ['John 11:11-14']
     }
   ];
 
