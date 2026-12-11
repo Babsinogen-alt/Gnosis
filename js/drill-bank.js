@@ -1568,6 +1568,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 32', title: 'God’s Kingdom Now Rules!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021232',
       summary: 'Shows from the “seven times” of Daniel and the sign Jesus gave that the Kingdom began ruling in 1914, and explains why conditions worsened when Satan was hurled to the earth.'
+    },
+    'lff-33': {
+      pub: 'lff', ref: 'Lesson 33', title: 'What the Kingdom Will Accomplish',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021233',
+      summary: 'Describes what God’s Kingdom will do: end wickedness at Armageddon, restore peace and justice, make the earth a paradise during the Thousand Year Reign, and sanctify Jehovah’s name.'
+    },
+    'lff-34': {
+      pub: 'lff', ref: 'Lesson 34', title: 'How Can We Show Our Love for Jehovah?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021234',
+      summary: 'Shows that love for Jehovah is shown by willing obedience from the heart, that Job’s integrity answered Satan’s accusation, and that obeying Jehovah is always best for us.'
     }
   };
 
@@ -9009,6 +9019,188 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Lesson 32 of Enjoy Life Forever! says that after Jesus began ruling in heaven as King, the things he foretold would become evident: war, food shortages, and earthquakes (Matthew 24:7). The Bible also foretold that people’s attitudes in “the last days” would make life “hard to deal with” (2 Timothy 3:1-5).',
       scriptures: ['Matthew 24:7', '2 Timothy 3:1-5']
+    },
+    {
+      id: 'kingdom-lff33-armageddon', topic: 'kingdom', src: 'lff-33',
+      stem: 'What will Jesus do at the war of Armageddon?',
+      options: [
+        'He will use natural disasters to warn the nations, and then wait another thousand years.',
+        'He will destroy wicked people and governments so that peace and justice fill the earth.',
+        'He will give human rulers a final chance to prove that they can govern fairly.',
+        'He will remove only the demons, leaving human governments to rule under his direction.',
+        'He will bring all faithful humans to heaven before the earth is cleansed of wickedness.'
+      ],
+      answer: 1,
+      why: 'Lesson 33 of Enjoy Life Forever! says that Jesus, the King of God’s Kingdom, will destroy wicked people and governments at the war of Armageddon (Revelation 16:14). Then the promise will be completely fulfilled: “Just a little while longer, and the wicked will be no more” (Psalm 37:10), and through the Kingdom Jesus will make sure that peace and justice fill the earth (Isaiah 11:4).',
+      scriptures: ['Revelation 16:14', 'Psalm 37:10', 'Isaiah 11:4']
+    },
+    {
+      id: 'kingdom-lff33-thousand-years', topic: 'kingdom', src: 'lff-33',
+      stem: 'What will happen during the 1,000 years after the wicked are destroyed?',
+      options: [
+        'The earth will rest while the 144,000 are judged in heaven for their faithfulness.',
+        'Humans will be tested by Satan, who will be released for a short time at the start.',
+        'The resurrection will take place at the beginning of that period, after which each person will be judged immediately.',
+        'Jesus will rule alone, since his corulers will have finished their work in heaven.',
+        'Jesus and his 144,000 corulers will help humans on earth to become perfect and sinless.'
+      ],
+      answer: 4,
+      why: 'Lesson 33 of Enjoy Life Forever! says that after the wicked are destroyed, Jesus will rule as King for 1,000 years, and during that time he and his 144,000 corulers will help humans on earth to become perfect and sinless. By the end of that period, the earth will be turned into a beautiful paradise filled with happy people who benefit from obeying Jehovah’s laws (Matthew 6:9, 10).',
+      scriptures: ['Matthew 6:9']
+    },
+    {
+      id: 'kingdom-lff33-handover', topic: 'kingdom', src: 'lff-33',
+      stem: 'What will Jesus do at the end of the Thousand Year Reign?',
+      options: [
+        'He will destroy the earth and create a new one where only the faithful will live.',
+        'He will take his faithful earthly subjects to heaven to live with him there forever.',
+        'He will hand the rulership back to his Father, Jehovah, who will from then on be the direct Ruler.',
+        'He will continue to rule as King forever, with all of his 144,000 corulers ruling beside him over a peaceful earth.',
+        'He will step down so that the earth can be governed by perfect human rulers.'
+      ],
+      answer: 2,
+      why: 'Lesson 33 of Enjoy Life Forever! says that when the earth has been turned into a paradise, Jesus will hand the rulership back to his Father, Jehovah, and Jehovah’s “name [will] be sanctified” (Matthew 6:9). It will have been proved that Jehovah is a good Ruler who cares about his subjects, and the perfect conditions brought about by the Kingdom will last forever.',
+      scriptures: ['Matthew 6:9']
+    },
+    {
+      id: 'kingdom-lff33-paradise', topic: 'kingdom', src: 'lff-33',
+      stem: 'What will the earth be like by the end of the Thousand Year Reign?',
+      options: [
+        'A place where everyone lives forever, though each person must still work to earn his food.',
+        'A beautiful paradise filled with happy people who benefit from obeying Jehovah’s laws.',
+        'A restored garden of Eden that only the 144,000 and the ancient faithful will enjoy.',
+        'A peaceful earth where people still grow old and die but without any sickness or pain.',
+        'A world divided among the nations, each governed by one of the 144,000 corulers.'
+      ],
+      answer: 1,
+      why: 'Lesson 33 of Enjoy Life Forever! says that by the end of the Thousand Year Reign the earth will be turned into a beautiful paradise, filled with happy people who benefit from obeying Jehovah’s laws. It adds that no one will get sick and everyone will live forever, for “the righteous will possess the earth, and they will live forever on it” (Psalm 37:29).',
+      scriptures: ['Psalm 37:29']
+    },
+    {
+      id: 'kingdom-lff33-jesus-preview', topic: 'kingdom', src: 'lff-33',
+      stem: 'What did Jesus’ miracles while on earth preview?',
+      options: [
+        'The way that angels will care for the earth after wicked people are destroyed.',
+        'The miracles that the demons can imitate in order to mislead people today.',
+        'What the Kingdom will accomplish for its earthly subjects when he rules from heaven.',
+        'The powers that the 144,000 will receive when they begin ruling with him.',
+        'The blessings that faithful humans would enjoy only after the Thousand Year Reign has ended.'
+      ],
+      answer: 2,
+      why: 'Lesson 33 of Enjoy Life Forever! says that while on earth Jesus gave a preview of what the Kingdom would accomplish. He controlled earth’s natural forces, fed thousands, healed the sicknesses of many, and brought people back to life (Mark 4:36-41); from heaven he will solve the earth’s environmental problems, eliminate hunger, ensure perfect health, and reverse the effects of death.',
+      scriptures: ['Mark 4:36-41']
+    },
+    {
+      id: 'bible-lff33-blessings', topic: 'bible', src: 'lff-33',
+      stem: 'Which blessings does the Bible promise under Kingdom rule?',
+      options: [
+        'Better schools, fairer taxes, and honest courts in every nation of the world.',
+        'Longer life spans and improved medicine, so that most people live past a hundred.',
+        'A worldwide government that shares wealth equally among all of its citizens.',
+        'Peace between nations through treaties that the United Nations will help to enforce.',
+        'Environmental problems solved, hunger gone, perfect health, and death undone.'
+      ],
+      answer: 4,
+      why: 'Lesson 33 of Enjoy Life Forever! promises that the Kingdom will solve the earth’s environmental problems, eliminate world hunger, ensure perfect health for all, and reverse the effects of death (Isaiah 33:24). Those blessings match what Jesus did on a small scale while he was on earth, and the Bible says that God “will wipe out every tear” from the eyes of his people (Revelation 21:3).',
+      scriptures: ['Isaiah 33:24', 'Revelation 21:3']
+    },
+    {
+      id: 'kingdom-lff33-name-sanctified', topic: 'kingdom', src: 'lff-33',
+      stem: 'How will Jehovah’s name be sanctified?',
+      options: [
+        'It will be cleansed of all reproach when the 144,000 are raised to heaven.',
+        'It will be praised by the angels in a new song that only the faithful will learn.',
+        'It will be proved that Jehovah is a good Ruler who cares about his subjects.',
+        'It will be declared holy by a decree that all the nations must obey or die.',
+        'It will be honored because humans will finally pronounce it in the correct way.'
+      ],
+      answer: 2,
+      why: 'Lesson 33 of Enjoy Life Forever! says that after the Thousand Year Reign, Jesus will hand the rulership back to his Father, and then Jehovah’s “name [will] be sanctified” (Matthew 6:9). It will have been proved that Jehovah is a good Ruler who cares about his subjects, and he will then destroy Satan, the demons, and any others who choose to rebel against his rulership (Revelation 20:7-10).',
+      scriptures: ['Matthew 6:9', 'Revelation 20:7-10']
+    },
+    {
+      id: 'worship-lff34-obey', topic: 'worship', src: 'lff-34',
+      stem: 'How do we show Jehovah that we love him?',
+      options: [
+        'By obeying him because we love him, rather than because we are forced to.',
+        'By telling others about him even on the days when we do not feel like it.',
+        'By studying the Bible daily and keeping a careful record of the good things we do.',
+        'By obeying every command perfectly, since one mistake would prove that we do not love him.',
+        'By attending meetings regularly and by giving generously of our means.'
+      ],
+      answer: 0,
+      why: 'Lesson 34 of Enjoy Life Forever! says that we show our love for Jehovah by obeying him (1 John 5:3). He does not force anyone to obey him; instead, he gives each of us the opportunity to choose, because he wants us to be “obedient from the heart” (Romans 6:17).',
+      scriptures: ['1 John 5:3', 'Romans 6:17']
+    },
+    {
+      id: 'worship-lff34-heart', topic: 'worship', src: 'lff-34',
+      stem: 'What does it mean to be “obedient from the heart”?',
+      options: [
+        'Obeying God because we fear the punishment that disobedience would bring.',
+        'Obeying God in private while keeping our conduct secret from other people.',
+        'Obeying God after studying a matter carefully and then deciding which of his laws actually apply to us.',
+        'Obeying God willingly because we love him, rather than because we are required to obey.',
+        'Obeying God only on the occasions when our emotions move us to do what he asks.'
+      ],
+      answer: 3,
+      why: 'Lesson 34 of Enjoy Life Forever! explains that Jehovah wants us to be “obedient from the heart” (Romans 6:17): he wants us to obey him, not because we have to, but because we love him. It adds that the later sections of the course are designed to help a student show love for Jehovah by doing what pleases him and avoiding what displeases him.',
+      scriptures: ['Romans 6:17']
+    },
+    {
+      id: 'living-lff34-job-satan', topic: 'living', src: 'lff-34',
+      stem: 'What did Satan claim about Job?',
+      options: [
+        'That Job would remain loyal only if Jehovah protected his children from all harm.',
+        'That Job served Jehovah only for what he could get and would curse God if harmed.',
+        'That Job was secretly a wicked man who hid his sins from his three companions.',
+        'That Job obeyed Jehovah out of fear, because he was afraid of losing his riches.',
+        'That Job was the most faithful man on earth and could not be turned away from God.'
+      ],
+      answer: 1,
+      why: 'Lesson 34 of Enjoy Life Forever! points to Job 1:9-11, where Satan asks whether Job serves God without any selfish reason, and to Job 2:4, where he claims that a man will give everything he has for his own life. Job proved that he truly loved Jehovah by remaining loyal to him even when he lost everything (Job 27:5).',
+      scriptures: ['Job 1:9-11', 'Job 2:4', 'Job 27:5']
+    },
+    {
+      id: 'living-lff34-proverbs2711', topic: 'living', src: 'lff-34',
+      stem: 'How does Jehovah feel when we are wise and obey him?',
+      options: [
+        'He is satisfied, because his own wisdom is proved right by our obedience.',
+        'He is glorified, since every act of obedience adds something to his greatness.',
+        'He waits to see whether we will remain faithful before he allows himself to feel joy.',
+        'His heart rejoices, since he invites us to make his heart glad by our wisdom.',
+        'He is pleased, though our conduct makes little difference to him personally.'
+      ],
+      answer: 3,
+      why: 'Lesson 34 of Enjoy Life Forever! directs readers to Proverbs 27:11, where Jehovah says: “Be wise, my son, and make my heart rejoice, so that I can make a reply to him who taunts me.” Our obedience matters to him personally, because it gives him an answer to Satan’s accusation.',
+      scriptures: ['Proverbs 27:11']
+    },
+    {
+      id: 'worship-lff34-love-hate', topic: 'worship', src: 'lff-34',
+      stem: 'What makes it easier to remain loyal to Jehovah?',
+      options: [
+        'Loving what Jehovah loves and hating what he hates, as Psalm 97:10 urges.',
+        'Remembering that loyalty will be rewarded with privileges in the congregation.',
+        'Relying on our own strength of character when we face opposition to the truth.',
+        'Keeping busy in good works so that we have no time to think about our doubts.',
+        'Spending time with people who share our beliefs and avoiding all others.'
+      ],
+      answer: 0,
+      why: 'Lesson 34 of Enjoy Life Forever! says that it is easier to be loyal to Jehovah when we love what he loves and hate what he hates, and it directs readers to Psalm 97:10. It also notes that our love for Jehovah moves us to tell others about him, and our loyalty moves us to do so even when it is not easy.',
+      scriptures: ['Psalm 97:10']
+    },
+    {
+      id: 'living-lff34-benefit', topic: 'living', src: 'lff-34',
+      stem: 'Why is obeying Jehovah always best for us?',
+      options: [
+        'Because he knows what is best for us, and he teaches us the way that benefits us.',
+        'Because obedience earns us a place in heaven if we remain faithful to the end.',
+        'Because his laws protect us from the consequences of other people’s mistakes.',
+        'Because obeying him guarantees that we will not face hardship or opposition.',
+        'Because his commandments are few, so obeying them leaves room for personal freedom.'
+      ],
+      answer: 0,
+      why: 'Lesson 34 of Enjoy Life Forever! says that obeying Jehovah is always best, and it directs readers to Isaiah 48:17, 18, where Jehovah describes himself as the One who teaches his people “the way you should walk.” We can trust that he always knows what is best for us, even when the wrong path looks easier.',
+      scriptures: ['Isaiah 48:17']
     }
   ];
 
