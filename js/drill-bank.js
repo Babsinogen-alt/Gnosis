@@ -1859,6 +1859,21 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 1058-1060', title: 'Tabernacle',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tabernacle/',
       summary: 'Describes the transportable tent of worship, its two compartments, its inauguration in 1512 B.C.E., its pattern from the mountain, and its coverings.'
+    },
+    'w25-name': {
+      pub: 'w', ref: 'May 2025, Study Article 23, pp. 26-31', title: 'Jehovah’s Name—What It Should Mean to Us',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-may-2025/Jehovahs-Name-What-It-Should-Mean-to-Us/',
+      summary: 'Shows how Jesus upheld his Father’s name, how Gentiles became “a people for his name,” and how worshipers share in sanctifying that name.'
+    },
+    'w25-comfort': {
+      pub: 'w', ref: 'May 2025, Study Article 20', title: 'Look to Jehovah for Comfort',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-may-2025/Look-to-Jehovah-for-Comfort/',
+      summary: 'Considers three ways Jehovah comforted the exiles in Babylon: he promised to forgive repentant ones, he gave them hope, and he calmed their fears.'
+    },
+    'w25-contentment': {
+      pub: 'w', ref: 'July 2025, Study Article 31, pp. 20-25', title: 'Have You “Learned the Secret” of Contentment?',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-july-2025/Have-You-Learned-the-Secret-of-Contentment/',
+      summary: 'Explains contentment as joy and peace with one’s present blessings, cultivated through gratitude, focus, humility, and meditation on the hope ahead.'
     }
   };
 
@@ -14298,6 +14313,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The Insight article “Tabernacle” says that the entire framework of the structure was covered first by a linen covering embroidered with colorful figures of cherubs, that on top of the linen covering went a goat’s hair cover made in two sections, and that over this was put the covering of ram skins dyed red and, finally, one of sealskins, as Exodus 26:1-14 describes. It adds that another curtain placed inside, between the Holy and Most Holy, was embroidered with cherubs, as Exodus 36:35 shows.',
       scriptures: ['Exodus 26:1-14', 'Exodus 36:35']
+    },
+    {
+      id: 'god-w25-name-jesus', topic: 'god', src: 'w25-name',
+      stem: 'How do we know that Jehovah’s name is of utmost importance to Jesus?',
+      options: [
+        'He spoke of the name as belonging to the angels rather than to his Father in heaven above.',
+        'He is the principal one who upholds his Father’s name and was willing to die for it.',
+        'He used the name only when teaching in the temple during the festivals.',
+        'He commanded his disciples to keep the name hidden from Gentile believers.',
+        'He said the name would be revealed only after his thousand-year reign began.'
+      ],
+      answer: 1,
+      why: 'The Watchtower study article “Jehovah’s Name—What It Should Mean to Us” says that Jehovah’s name is of utmost importance to Jesus, that he is the principal one who upholds his Father’s name, and that he was willing to die for Jehovah’s name and all it represents, as Mark 14:36 and Hebrews 10:7-9 show. It adds that after his Thousand Year Reign, Jesus will be willing to give up all authority for the sanctification of Jehovah’s name, as 1 Corinthians 15:26-28 states.',
+      scriptures: ['Mark 14:36', '1 Corinthians 15:26-28']
+    },
+    {
+      id: 'jesus-w25-name-meaning', topic: 'jesus', src: 'w25-name',
+      stem: 'What does Jesus’ name mean, and what did he come to the earth to do?',
+      options: [
+        '“Emmanuel,” and he came to dwell among the people of Israel as their king.',
+        '“The Word of God,” and he came to judge all the nations at the end of this present age.',
+        '“Jehovah Is Salvation,” and he came to offer himself in behalf of all mankind.',
+        '“The Anointed One,” and he came to rule over the twelve tribes of Israel.',
+        '“Son of David,” and he came to restore the throne of Israel in Jerusalem.'
+      ],
+      answer: 2,
+      why: 'The Watchtower study article “Jehovah’s Name—What It Should Mean to Us” says that Jesus’ very name means “Jehovah Is Salvation,” and that he proved to be Jehovah’s means of saving those who exercise faith. It explains that Jesus came to the earth to offer himself in behalf of mankind, as Matthew 20:28 records, and that by paying the ransom he made it possible for mankind to be saved and to gain everlasting life, as John 3:16 states.',
+      scriptures: ['Matthew 20:28', 'John 3:16']
+    },
+    {
+      id: 'org-w25-name-people', topic: 'org', src: 'w25-name',
+      stem: 'What did James conclude at the meeting of apostles and older men in 49 C.E.?',
+      options: [
+        'Gentile believers had to be circumcised and to observe the whole Law of Moses.',
+        'The good news was to be preached only to the Jews until the temple fell.',
+        'The Gentiles were to be baptized in the name of Jesus alone and not of Jehovah.',
+        'The governing body moved from Jerusalem to Antioch to direct the work.',
+        'God turned attention to the nations to take out of them a people for his name.'
+      ],
+      answer: 4,
+      why: 'The Watchtower study article “Jehovah’s Name—What It Should Mean to Us” says that in 49 C.E. the apostles and older men met in Jerusalem, and that James stated: “\\[Peter\\] has related thoroughly how God for the first time turned his attention to the nations to take out of them a people for his name,” as Acts 15:14-18 records. It explains that these new disciples would not only learn about Jehovah but would also be called by his name, bearing it and being identified by it.',
+      scriptures: ['Acts 15:14-18']
+    },
+    {
+      id: 'god-w25-name-slander', topic: 'god', src: 'w25-name',
+      stem: 'Why was the salvation of mankind connected to an issue greater than human salvation?',
+      options: [
+        'Jehovah’s name had been slandered in Eden, so its sanctification was at stake.',
+        'The angels had questioned whether Jehovah could create a perfect human family.',
+        'The Law of Moses required that the nations be blessed through Abraham’s seed.',
+        'The prophets had foretold that the Messiah would be rejected by his own people.',
+        'The ransom had to be paid before the thousand-year reign of Christ could begin.'
+      ],
+      answer: 0,
+      why: 'The Watchtower study article “Jehovah’s Name—What It Should Mean to Us” says that mankind’s original parents rebelled against Jehovah and lost the opportunity to live forever, as Genesis 3:6, 24 records, but that something even more important than the salvation of sinful mankind was involved: Jehovah’s name was slandered, as Genesis 3:4, 5 shows. It explains that the salvation of Adam and Eve’s descendants was connected to a greater issue, the sanctification of Jehovah’s name.',
+      scriptures: ['Genesis 3:4, 5']
+    },
+    {
+      id: 'jesus-w25-name-prayer', topic: 'jesus', src: 'w25-name',
+      stem: 'What did Jesus ask his Father regarding his disciples, and what did he say about the name?',
+      options: [
+        'He asked Jehovah to give them authority over the angels in heaven and on earth.',
+        'He asked Jehovah to keep the name hidden until the day of Pentecost had fully come.',
+        'He asked Jehovah to watch over them on account of His own name, so that none would be lost.',
+        'He asked Jehovah to give them wealth so that they could care for the poor.',
+        'He asked Jehovah to remove them from the world before his death on the torture stake outside the city.'
+      ],
+      answer: 2,
+      why: 'The Watchtower study article “Jehovah’s Name—What It Should Mean to Us” says that Jesus came in his Father’s name and made that name known to his followers, as John 5:43 and John 17:6, 26 record, and that he asked Jehovah to watch over his disciples “on account of \\[His\\] own name,” as John 17:11 states. It asks how someone can claim to be a genuine follower of Christ and yet not know or use the name of his Father.',
+      scriptures: ['John 17:11', 'John 17:6, 26']
+    },
+    {
+      id: 'god-w25-comfort-three', topic: 'god', src: 'w25-comfort',
+      stem: 'In what three ways did Jehovah comfort the Jewish exiles, according to the article?',
+      options: [
+        'He sent them prophets, he gave them great wealth, and he restored their temple quickly.',
+        'He removed their captivity, he defeated Babylon, and he brought them home at once.',
+        'He forgave all of them, he forgot their sins, and he gave them a new covenant.',
+        'He sent angels to them, he gave them visions, and he spoke to them from heaven.',
+        'He promised to forgive repentant ones, he gave them hope, and he calmed their fears.'
+      ],
+      answer: 4,
+      why: 'The Watchtower study article “Look to Jehovah for Comfort” says that Jehovah is “the God of all comfort,” as 2 Corinthians 1:3 states, and that more than 100 years before the exile he inspired Isaiah to write: “‘Comfort, comfort my people,’ says your God,” as Isaiah 40:1 records. It explains that we will consider three ways Jehovah comforted the exiles: he promised to forgive repentant ones, he gave his people hope, and he calmed their fears.',
+      scriptures: ['2 Corinthians 1:3', 'Isaiah 40:1']
+    },
+    {
+      id: 'worship-w25-comfort-ransom', topic: 'worship', src: 'w25-comfort',
+      stem: 'On what basis can our sins be “blotted out,” and why do we appreciate this more than the exiles did?',
+      options: [
+        'The discipline that Jehovah gives, which gradually removes the guilt that the wrongdoer feels.',
+        'The ransom sacrifice of God’s Son, which provides the basis for complete erasure of sins.',
+        'The prayers of the elders, which are offered on behalf of the repentant sinner.',
+        'The keeping of the Law of Moses, which provided for annual forgiveness at Atonement.',
+        'The intercession of the angels, who present the sinner’s confession before God.'
+      ],
+      answer: 1,
+      why: 'The Watchtower study article “Look to Jehovah for Comfort” says that Jehovah promised to forgive repentant exiles, as Isaiah 55:7 shows, and that he said: “With everlasting loyal love I will have mercy on you,” as Isaiah 54:8 records. It explains that we have even more reason to appreciate this mercy, since we understand the basis for Jehovah’s forgiveness: he sent his beloved Son to provide a ransom, which provides the basis for sins to be “blotted out,” as Acts 3:19, Isaiah 1:18, and Ephesians 1:7 show.',
+      scriptures: ['Isaiah 55:7', 'Acts 3:19']
+    },
+    {
+      id: 'living-w25-comfort-guilt', topic: 'living', src: 'w25-comfort',
+      stem: 'What can we be sure of if we have confessed our sins and corrected our course?',
+      options: [
+        'That Jehovah will require a period of probation before he restores us to his full favor.',
+        'That Jehovah has recorded the sin but promises not to mention it publicly.',
+        'That Jehovah expects us to keep feeling guilty until we prove ourselves.',
+        'That Jehovah has forgiven us and chooses not to remember our sin against us.',
+        'That Jehovah will remove every consequence of our mistake in this life.'
+      ],
+      answer: 3,
+      why: 'The Watchtower study article “Look to Jehovah for Comfort” says that if we have confessed our sins and corrected our course, we can be sure that Jehovah has forgiven us, and that when Jehovah forgives, he chooses not to remember our sin, as Jeremiah 31:34 indicates. It adds that what counts with Jehovah is what we are doing now, not what mistakes we made in the past, as Ezekiel 33:14-16 shows, and that soon he will permanently free us from the consequences of our mistakes.',
+      scriptures: ['Jeremiah 31:34', 'Ezekiel 33:14-16']
+    },
+    {
+      id: 'living-w25-comfort-elders', topic: 'living', src: 'w25-comfort',
+      stem: 'What should a Christian do if a hidden serious sin troubles his conscience?',
+      options: [
+        'Confess the sin publicly to the whole congregation at the next weekly congregation meeting.',
+        'Ask a family member to approach the elders on his behalf without naming him.',
+        'Ask the elders for help, trusting that Jehovah and the men he appointed will show mercy.',
+        'Wait until the Memorial season and then confess the sin in prayer only.',
+        'Keep the matter private so as not to bring reproach on the congregation.'
+      ],
+      answer: 2,
+      why: 'The Watchtower study article “Look to Jehovah for Comfort” says that if we are afflicted by a guilty conscience because of hiding a serious sin, the Bible encourages us to ask the elders for help, as James 5:14, 15 states. It relates that a brother weighed down by what he had done found relief when the elders reminded him that Jehovah had not rejected him and that he disciplines us because he loves us.',
+      scriptures: ['James 5:14, 15']
+    },
+    {
+      id: 'life-w25-comfort-hope', topic: 'life', src: 'w25-comfort',
+      stem: 'What hope did Jehovah give the exiles, even though Babylon was known for refusing to release captives?',
+      options: [
+        'He promised to set his people free, and in his eyes Babylon was like a film of dust.',
+        'He promised to send an angel to break the gates of the city open at night.',
+        'He promised that the exiles would be honored by the kings of Babylon and Media.',
+        'He promised that the exile would last for seventy generations of their sons.',
+        'He promised that the temple would be rebuilt before the exiles returned to their own home in Jerusalem.'
+      ],
+      answer: 0,
+      why: 'The Watchtower study article “Look to Jehovah for Comfort” says that from a human standpoint the Jewish captives were in a hopeless situation, since the Babylonian World Power was known for refusing to release its captives, as Isaiah 14:17 shows. However, Jehovah promised to set his people free, and nothing could stop him, as Isaiah 44:26 and 55:12 state; in his eyes Babylon was like a film of dust, as Isaiah 40:15 records, and those hoping in Jehovah would regain power, as Isaiah 40:29-31 promises.',
+      scriptures: ['Isaiah 40:15', 'Isaiah 40:29-31']
+    },
+    {
+      id: 'living-w25-content-def', topic: 'living', src: 'w25-contentment',
+      stem: 'What does contentment mean, and what does it not mean?',
+      options: [
+        'Being satisfied with whatever happens, even if it means neglecting one’s service.',
+        'Having enough money to live comfortably without needing to work for others.',
+        'Accepting one’s lot without ever reaching out for added privileges of service.',
+        'Feeling no desire at all for the hope of the resurrection or the new world.',
+        'Finding joy and peace in present blessings, not complacency about serving God.'
+      ],
+      answer: 4,
+      why: 'The Watchtower study article “Have You ‘Learned the Secret’ of Contentment?” says that someone who is content finds joy and peace by focusing on his current blessings and does not feel bitter or angry because of what he lacks, but that being content does not mean being complacent, since a Christian rightly reaches out for opportunities to expand his service, as Romans 12:1 and 1 Timothy 3:1 show. Paul’s own words about learning contentment are found at Philippians 4:11.',
+      scriptures: ['Philippians 4:11', '1 Timothy 3:1']
+    },
+    {
+      id: 'living-w25-content-gratitude', topic: 'living', src: 'w25-contentment',
+      stem: 'How can we cultivate gratitude, according to the article?',
+      options: [
+        'By setting aside a yearly day on which to count all the blessings of the past.',
+        'By avoiding contact with people who are struggling so as to keep our joy intact.',
+        'By asking Jehovah for wealth so that we can prove our gratitude by giving.',
+        'By thinking daily about good things, expressing thanks, and choosing thankful friends.',
+        'By comparing our blessings with those of brothers who have received greater privileges of service.'
+      ],
+      answer: 3,
+      why: 'The Watchtower study article “Have You ‘Learned the Secret’ of Contentment?” says that a grateful spirit nurtures contentment, as 1 Thessalonians 5:18 shows, and it gives three ways to cultivate gratitude: make time each day to think about the good things you enjoy, express your gratitude to others and regularly to Jehovah, and choose as close friends those who are thankful. It cites Jeremiah’s words that Jehovah’s mercies are new each morning, as Lamentations 3:22, 23 records.',
+      scriptures: ['1 Thessalonians 5:18', 'Lamentations 3:22, 23']
+    },
+    {
+      id: 'bible-w25-content-baruch', topic: 'bible', src: 'w25-contentment',
+      stem: 'What warning did Jehovah give through Jeremiah to his secretary Baruch?',
+      options: [
+        '“You must write the scroll again, and you must add to it many similar words.”',
+        '“You must not marry or raise a family, for the disaster of this nation is close at hand.”',
+        '“You must go to the king and plead with him for the lives of the people of this city.”',
+        '“You are seeking great things for yourself. Stop seeking such things,” Jehovah said.',
+        '“You must leave Jerusalem and settle in Babylon with the rest of the exiles.”'
+      ],
+      answer: 3,
+      why: 'The Watchtower study article “Have You ‘Learned the Secret’ of Contentment?” says that the prophet Jeremiah’s secretary, Baruch, temporarily fell into a trap, since he had the difficult assignment of supporting Jeremiah as he delivered a strong message to an ungrateful nation. At one point Baruch lost his focus and apparently began thinking too much about himself and what he wanted to do, so Jehovah told him through Jeremiah: “You are seeking great things for yourself. Stop seeking such things,” as Jeremiah 45:5 records.',
+      scriptures: ['Jeremiah 45:5']
+    },
+    {
+      id: 'life-w25-content-hope', topic: 'life', src: 'w25-contentment',
+      stem: 'What hope for the future helps us to be content?',
+      options: [
+        'A share in judging the twelve tribes of Israel alongside the apostles.',
+        'Safe housing, meaningful work, wholesome food, and no fear for our children.',
+        'A position of responsibility in the congregation during the thousand years.',
+        'A resurrection to life in heaven for all who remain faithful to the end.',
+        'The rebuilding of the temple in Jerusalem and the restoration of its sacrifices.'
+      ],
+      answer: 1,
+      why: 'The Watchtower study article “Have You ‘Learned the Secret’ of Contentment?” says that we feel more content when we meditate on the wonderful hope ahead of us, and that Jehovah’s own words recorded by the prophet Isaiah acknowledge how frustrating life can be today and assure us that he will relieve those frustrations, as Isaiah 65:21-25 records. It explains that we will live in safe and comfortable housing, have meaningful work, eat healthful and delicious food, and never again worry about dangers to ourselves or to our children.',
+      scriptures: ['Isaiah 65:21-25']
+    },
+    {
+      id: 'worship-w25-content-child', topic: 'worship', src: 'w25-contentment',
+      stem: 'To what does the article compare the contentment Jehovah wants for us?',
+      options: [
+        'A weaned child that is calm and quiet with its mother, as described in Psalm 131.',
+        'A shepherd who rests beside still waters after leading his flock all day.',
+        'A bird that has found a nest near the altar of the sanctuary in Jerusalem and rests there.',
+        'A servant who has completed his work and waits for his master’s approval.',
+        'A traveler who has reached the end of a long and difficult journey home.'
+      ],
+      answer: 0,
+      why: 'The Watchtower study article “Have You ‘Learned the Secret’ of Contentment?” says that Jehovah wants you to be content, as Psalm 131:1, 2 shows, and it encourages the reader to endeavor to learn the secret of contentment, so that after cultivating gratitude, remaining focused and humble, and strengthening hope, one can say: “Yes, I am content,” as Psalm 16:5, 6 expresses.',
+      scriptures: ['Psalm 131:1, 2']
     }
   ];
 
