@@ -1769,6 +1769,21 @@ const DrillBank = (() => {
       pub: 'jv', ref: 'Chapter 3', title: 'Christian Witnesses of Jehovah in the First Century',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101993004',
       summary: 'Explains the commission to make disciples of all nations and how the first-century Christians carried it out from Pentecost onward.'
+    },
+    'it-kingdom': {
+      pub: 'it', ref: 'Vol. 1, pp. 158-159', title: 'Kingdom',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Kingdom/',
+      summary: 'Defines a kingdom, traces the first kingdoms of human history, and explains the broad ways the Bible uses the term and how Israel’s kingdom was meant to honor God.'
+    },
+    'it-soul': {
+      pub: 'it', ref: 'Vol. 2, pp. 1004-1007', title: 'Soul',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Soul/',
+      summary: 'Shows from the Hebrew and Greek words that a soul is a person, an animal, or the life one enjoys, and traces the immortal-soul teaching to Greek philosophy.'
+    },
+    'it-har-magedon': {
+      pub: 'it', ref: 'Vol. 1, pp. 1037-1038', title: 'Har–magedon',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Har-magedon/',
+      summary: 'Explains the meaning of Har–Magedon, its link with the ancient city of Megiddo, and the war of the great day of God the Almighty led by Jesus Christ.'
     }
   };
 
@@ -12948,6 +12963,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Chapter 3 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom relates that starting in 36 C.E., with the conversion of Cornelius, an uncircumcised Gentile, the good news began to spread to non-Jewish people of all nations, as Acts 10:1 introduces the account.',
       scriptures: ['Acts 10:1']
+    },
+    {
+      id: 'kingdom-it-kingdom-basic', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What does the word “kingdom” basically mean in the Bible?',
+      options: [
+        'A tribe that has no ruler but makes its decisions at a public assembly of its older men.',
+        'A religious festival at which a new ruler is publicly anointed and then crowned.',
+        'A royal government, and also the territory and the peoples who are under its king.',
+        'A single walled city that governs itself and the farmland around its walls.',
+        'A family that passes its property and its name from one generation to the next.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Kingdom” explains that a kingdom is basically a royal government, and also the territory and peoples under the rule of a king or, less frequently, under a female monarch or queen. It notes that in Bible times the kingship was often hereditary and that a sovereign ruler might bear other titles, such as Pharaoh or Caesar. Joseph’s elevation under Pharaoh shows how a ruler could delegate authority within a kingdom, as the account at Genesis 41:40 states.',
+      scriptures: ['Genesis 41:40']
+    },
+    {
+      id: 'kingdom-it-nimrod', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What was the first kingdom of human history, and where was it based?',
+      options: [
+        'Egypt, which began along the banks of the river Nile and was ruled by a Pharaoh.',
+        'Assyria, which began at Nineveh and later conquered the whole of the east.',
+        'Melchizedek’s kingdom of Salem, which began in the land of Canaan in Abraham’s day.',
+        'Cain’s settlement east of Eden, which he built and named after his son Enoch.',
+        'Nimrod’s kingdom, which began as a city-kingdom based at Babel and later grew.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Kingdom” says that the first kingdom of human history, that of Nimrod, seems to have been initially a city-kingdom, later extending its realm to include other cities, with its base remaining at Babel, as the record at Genesis 10:9-11 relates.',
+      scriptures: ['Genesis 10:9-11']
+    },
+    {
+      id: 'kingdom-it-salem', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'Which kingdom was the first one with divine approval, and who ruled it?',
+      options: [
+        'Judah, over which King David ruled after the death of Saul and after he had captured Jerusalem from the Jebusites.',
+        'Salem, over which the King-Priest Melchizedek ruled in the days of the patriarch Abraham.',
+        'Egypt, over which Pharaoh ruled when Abraham visited that land in a famine.',
+        'Babylon, over which Nimrod ruled after the confusion of the languages at Babel.',
+        'Israel, over which Saul ruled after the people demanded a human king to judge them.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Kingdom” says that Salem, over which King-Priest Melchizedek ruled, was apparently a city-kingdom and the first kingdom with divine approval, as Genesis 14:18-20 records and as Hebrews 7:1-17 discusses at length.',
+      scriptures: ['Genesis 14:18-20', 'Hebrews 7:1-17']
+    },
+    {
+      id: 'kingdom-it-broad', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'In what broad senses does the Bible use the term “kingdom”?',
+      options: [
+        'The dynasty of David, which ruled over the tribes of Israel from Jerusalem for centuries.',
+        'The territory that Israel conquered when Joshua led the people across the Jordan River into the land of Canaan.',
+        'The realm ruled, human governments generally, and the royal office or position of kingship itself.',
+        'The capital city where the king lives and holds his royal court throughout the year.',
+        'The standing army that the king maintains during a time of war with his neighbors.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Kingdom” explains that the term may refer to the realm or geographic area over which sovereignty is exercised, to any or all human governments whether headed by a king or not, and to kingship, the royal office or position of the king with its dignity, power, and authority. Solomon’s realm reached to the border of Egypt, as 1 Kings 4:21 describes, and Luke 17:21 shows the term used of God’s royal rule.',
+      scriptures: ['1 Kings 4:21', 'Luke 17:21']
+    },
+    {
+      id: 'kingdom-it-law', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What did the Law covenant provide concerning Israel’s king?',
+      options: [
+        'A king was to rule for God’s honor and the good of his brothers, not for his own exaltation.',
+        'A king was to be chosen from among the priests and the Levites of the nation.',
+        'A king was to be selected by the people through a vote of the older men of the city.',
+        'A king was to serve for only seven years and then surrender the throne to his oldest son without delay.',
+        'A king was to live in the temple and offer the sacrifices alongside the priests there.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Kingdom” says that the Law covenant given through Moses made provision for a kingdom rule, as Deuteronomy 17:14, 15 shows, and that the one heading the kingdom was given royal dignity, not for personal exaltation, but to serve for the honor of God and the good of his Israelite brothers, as Deuteronomy 17:19, 20 urges.',
+      scriptures: ['Deuteronomy 17:14, 15', 'Deuteronomy 17:19, 20']
+    },
+    {
+      id: 'bible-it-soul-basic', topic: 'bible', src: 'it-soul',
+      stem: 'What do the Hebrew and Greek words translated “soul” show it to be?',
+      options: [
+        'A separate spirit creature that lives inside the body and leaves it at the moment of death.',
+        'A person, an animal, or the life that a person or an animal is enjoying at the time.',
+        'An invisible and immortal part of a human that survives the death of the body.',
+        'A spark of the divine nature that every human being receives at the moment of birth.',
+        'A force that exists only in humans and that sets them apart from all the animals.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Soul” explains that the original-language terms (Hebrew neʹphesh and Greek psy·kheʹ) as used in the Scriptures show “soul” to be a person, an animal, or the life that a person or an animal enjoys. It notes that the connotations that the English word commonly carries do not agree with the meaning of the Hebrew and Greek words used by the inspired writers. The record at Genesis 2:7 says that the man became a living soul when God breathed into his nostrils the breath of life.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'bible-it-soul-origin', topic: 'bible', src: 'it-soul',
+      stem: 'Where does the teaching that the human soul is invisible and immortal come from?',
+      options: [
+        'From the early Jewish rabbis, who preserved this teaching from the days of Moses.',
+        'From the law of Moses, which speaks of the soul as continuing to live on among the dead in Sheol after death.',
+        'From ancient Greek philosophy, which actually reflects pagan religious thought rather than the Scriptures.',
+        'From the Hebrew Scriptures, which describe the soul as a breath that returns to God.',
+        'From the writings of the apostles, who taught that the soul lives on after death.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Soul” says that the difficulty lies in the fact that the meanings popularly attached to the English word “soul” stem primarily, not from the Hebrew or Christian Greek Scriptures, but from ancient Greek philosophy, actually pagan religious thought. It quotes Plato’s Phaedo, where Socrates describes the soul as departing into the invisible and immortal. The Hebrew word appears at Genesis 35:18, where the account speaks of Rachel’s soul going out as she died.',
+      scriptures: ['Genesis 35:18']
+    },
+    {
+      id: 'bible-it-soul-orlinsky', topic: 'bible', src: 'it-soul',
+      stem: 'What did Professor H. M. Orlinsky say about the word “soul” in the Hebrew Scriptures?',
+      options: [
+        'That the word ought to be translated “spirit” in order to avoid any confusion at all.',
+        'That nefesh appears only in the book of Psalms and in the other writings attributed to King Solomon.',
+        'That the word was added by later copyists who were influenced by Greek philosophers.',
+        'That nefesh means the person himself, and that the Bible does not say that we have a soul.',
+        'That nefesh means an immortal spirit that leaves the body at the moment of death.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Soul” quotes H. M. Orlinsky, editor-in-chief of a new translation of the Torah, as saying in The New York Times of October 12, 1962: “Other translators have interpreted it to mean ‘soul,’ which is completely inaccurate. The Bible does not say we have a soul. ‘Nefesh’ is the person himself, his need for food, the very blood in his veins, his being.” The same word is used of the living creatures of the sea at Genesis 1:20, showing that animals too are souls.',
+      scriptures: ['Genesis 1:20']
+    },
+    {
+      id: 'bible-it-soul-catholic', topic: 'bible', src: 'it-soul',
+      stem: 'According to The New Catholic Encyclopedia, what does the Hebrew word neʹphesh mean?',
+      options: [
+        'The conscience, which guides a man in matters of right and wrong throughout life.',
+        'The spirit of life, which God breathes into a person at the moment of birth.',
+        'The breath of life that leaves the body and returns to God at the moment a person dies.',
+        'Not a part of man but the whole man, that is, man as a living being with a body.',
+        'The immortal part of man, which is separated from the body at death and lives on.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Soul” quotes The New Catholic Encyclopedia as saying that nepesh is a term of far greater extension than our “soul,” signifying life and its various vital manifestations, and that the soul in the Old Testament means not a part of man but the whole man, man as a living being, as reported in its 1967 edition, Volume XIII, page 467. The point agrees with Leviticus 17:11, which says that the soul of the flesh is in the blood.',
+      scriptures: ['Leviticus 17:11']
+    },
+    {
+      id: 'bible-it-soul-breather', topic: 'bible', src: 'it-soul',
+      stem: 'From what root does the Hebrew word neʹphesh come, and how may it be rendered literally?',
+      options: [
+        'From a root meaning “return,” so that it may be rendered “one who returns to the dust at death.”',
+        'From a root meaning “breathe,” so that literally it may be rendered “a breather.”',
+        'From a root meaning “live,” so that it may be rendered “a living spirit.”',
+        'From a root meaning “shadow,” so that it may be rendered “a passing shade.”',
+        'From a root meaning “breathe,” so that it may be rendered “a living breath.”'
+      ],
+      answer: 1,
+      why: 'The Insight article “Soul” says that neʹphesh evidently comes from a root meaning “breathe” and that in a literal sense neʹphesh could be rendered as “a breather.” It also quotes Koehler and Baumgartner’s lexicon, which defines the word as the breathing substance that makes man and animal living beings. The record at Genesis 2:7 says that the man became a living soul when God breathed into his nostrils the breath of life.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'kingdom-it-har-mean', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'What does the name Har–Magedon mean, and with what is it associated?',
+      options: [
+        '“Mountain of Megiddo,” and it is associated with the war of the great day of God the Almighty.',
+        '“Valley of Decision,” and it is associated with the final judgment of all the nations.',
+        '“Hill of the Lord,” and it is associated with the place where Abraham offered Isaac.',
+        '“City of Peace,” and it is associated with the ancient city of Salem and its king.',
+        '“Plain of Assembly,” and it is associated with the gathering of all Israel before the conquest of Canaan.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Har–magedon” explains that the name, taken from Hebrew, means simply “Mountain of Megiddo,” and that it is directly associated with “the war of the great day of God the Almighty,” as Revelation 16:14, 16 shows. The term applies specifically to the condition, or situation, to which the kings of the entire inhabited earth are gathered in opposition to Jehovah and his Kingdom.',
+      scriptures: ['Revelation 16:14, 16']
+    },
+    {
+      id: 'kingdom-it-har-literal', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'Was there ever a literal place called “Mountain of Megiddo”?',
+      options: [
+        'Yes; it was the mountain on which the prophet Elijah called down fire from heaven in the days of Ahab.',
+        'No; the name refers to a city in Egypt where the Israelites were once held as slaves.',
+        'Yes; it was the mountain where King Saul and his sons were killed in the battle.',
+        'No; the name evidently draws its significance from the events linked with ancient Megiddo.',
+        'Yes; it was a hill just outside the walls of the city of Megiddo in the Promised Land.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Har–magedon” says that there does not appear to have been a literal place called “Mountain of Megiddo,” either inside or outside the Promised Land, before or during the days of the apostle John, who recorded the vision. Hence, Har–Magedon evidently draws its significance from the events associated with the ancient city of Megiddo. Megiddo is listed among the cities that Joshua conquered, as Joshua 12:21 shows.',
+      scriptures: ['Joshua 12:21']
+    },
+    {
+      id: 'kingdom-it-har-barak', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'What happened near Megiddo in the days of Barak and the prophetess Deborah?',
+      options: [
+        'Jehovah stopped the sun over the valley so that Israel could win the battle there.',
+        'Gideon defeated the Midianites with only three hundred men who carried torches.',
+        'Josiah was killed when he met Pharaoh Nechoh in battle on the plain near Megiddo.',
+        'Joshua defeated the five kings of the Amorites who had gathered to fight against Gibeon.',
+        'Jehovah threw Sisera’s army into confusion, and the Kishon torrent washed them away.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Har–magedon” says that near Megiddo, Jabin’s army under Sisera was destroyed, and that Jehovah there employed natural forces to assist the Israelite army under Barak, as Judges 4:14-16 records. It quotes the song of Deborah, which says that from heaven the stars fought and that the torrent of Kishon washed them away, as Judges 5:19-22 relates.',
+      scriptures: ['Judges 4:14-16', 'Judges 5:19-22']
+    },
+    {
+      id: 'kingdom-it-har-kings', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'Which two kings of Judah died at Megiddo?',
+      options: [
+        'Saul, who fell on his own sword, and Jonathan, who died in the same battle.',
+        'Joram, struck down by Jehu’s arrow, and Ahab, killed at Ramoth-gilead.',
+        'Hezekiah, who died of sickness in Jerusalem, and Manasseh, taken captive to Babylon.',
+        'Rehoboam, who was defeated by Shishak, and Abijah, who died after a short reign.',
+        'Ahaziah, mortally wounded on Jehu’s orders, and Josiah, killed by Pharaoh Nechoh.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Har–magedon” says that it was at Megiddo that King Ahaziah of Judah died after he was mortally wounded on orders of Jehu, as 2 Kings 9:27 records, and that there King Josiah of Judah was killed in an encounter with Pharaoh Nechoh, as 2 Kings 23:29, 30 shows.',
+      scriptures: ['2 Kings 9:27', '2 Kings 23:29, 30']
+    },
+    {
+      id: 'jesus-it-har-commander', topic: 'jesus', src: 'it-har-magedon',
+      stem: 'Who commands God’s heavenly armies in the war at Har–Magedon?',
+      options: [
+        'Jesus Christ, the one called “Faithful and True” and “The Word of God,” who leads them.',
+        'The archangel Michael, who is the only angel named by name in Daniel’s prophecy.',
+        'The thousand elders who reign with Christ as kings and priests over the earth during the Millennium.',
+        'The four living creatures who stand before the throne of Jehovah in heaven above.',
+        'The twenty-four elders who sit on thrones around the throne of God in the heavens.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Har–magedon” cites Revelation 19:19, which describes the wild beast and the kings of the earth gathered to wage the war with the one seated on the horse and with his army. It explains that Revelation 19:11-13 identifies that leader as the one called “Faithful and True” and “The Word of God,” so it is Jesus Christ, The Word, who acts as the commander of God’s heavenly armies.',
+      scriptures: ['Revelation 19:11-13', 'Revelation 19:19']
     }
   ];
 
