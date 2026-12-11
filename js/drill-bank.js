@@ -1874,6 +1874,21 @@ const DrillBank = (() => {
       pub: 'w', ref: 'July 2025, Study Article 31, pp. 20-25', title: 'Have You “Learned the Secret” of Contentment?',
       url: 'https://www.jw.org/en/library/magazines/watchtower-study-july-2025/Have-You-Learned-the-Secret-of-Contentment/',
       summary: 'Explains contentment as joy and peace with one’s present blessings, cultivated through gratitude, focus, humility, and meditation on the hope ahead.'
+    },
+    'w25-husbands': {
+      pub: 'w', ref: 'January 2025, Study Article 2', title: 'Husbands, Honor Your Wife',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-january-2025/Husbands-Honor-Your-Wife/',
+      summary: 'Explains what it means for a husband to honor his wife, the conduct that dishonors her, and how Jesus’ example helps a husband to change.'
+    },
+    'w25-alone': {
+      pub: 'w', ref: 'April 2025, Study Article 17', title: 'We Are Never Alone',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-april-2025/We-Are-Never-Alone/',
+      summary: 'Shows four ways Jehovah helps his servants: he guides them, provides for them, protects them, and comforts them.'
+    },
+    'w25-draw-near': {
+      pub: 'w', ref: 'April 2025, Study Article 15', title: '“Drawing Near to God Is Good” for Us!',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-april-2025/Drawing-Near-to-God-Is-Good-for-Us/',
+      summary: 'Considers the happiness, purpose, and hope that come from drawing close to Jehovah, and how the writer of Psalm 73 recovered his joy.'
     }
   };
 
@@ -14523,6 +14538,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The Watchtower study article “Have You ‘Learned the Secret’ of Contentment?” says that Jehovah wants you to be content, as Psalm 131:1, 2 shows, and it encourages the reader to endeavor to learn the secret of contentment, so that after cultivating gratitude, remaining focused and humble, and strengthening hope, one can say: “Yes, I am content,” as Psalm 16:5, 6 expresses.',
       scriptures: ['Psalm 131:1, 2']
+    },
+    {
+      id: 'living-w25-husbands-honor', topic: 'living', src: 'w25-husbands',
+      stem: 'What does it mean for a husband to honor his wife, according to the theme text of the article?',
+      options: [
+        'To protect her from physical danger and from the influence of bad associates and worldly friends.',
+        'To praise her publicly at congregation gatherings and in front of relatives.',
+        'To treat her in a kind and loving way, as someone whom he deeply respects and cherishes.',
+        'To provide for her material needs and leave the household decisions to her.',
+        'To consult her before making any decision that affects the family’s finances.'
+      ],
+      answer: 2,
+      why: 'The Watchtower study article “Husbands, Honor Your Wife” quotes 1 Peter 3:7, where Jehovah commands husbands to honor their wife, and it explains that honor refers to the way we treat someone whom we respect, so that a husband who honors his wife will treat her in a kind and loving way. It then considers the conduct that dishonors wives and the example of Jesus that helps a husband to change.',
+      scriptures: ['1 Peter 3:7']
+    },
+    {
+      id: 'worship-w25-husbands-prayers', topic: 'worship', src: 'w25-husbands',
+      stem: 'What may happen to a husband’s relationship with God if he does not treat his wife well?',
+      options: [
+        'Jehovah may not even listen to his prayers, since the way he treats her matters.',
+        'He may lose his privilege of commenting at the congregation meetings for a considerable time.',
+        'He may be barred from attending the Memorial celebration of Christ’s death.',
+        'He may be required to bring a guilt offering to the elders of the congregation.',
+        'He may lose the opportunity to serve as an elder only after a second offense.'
+      ],
+      answer: 0,
+      why: 'The Watchtower study article “Husbands, Honor Your Wife” says that Jehovah hates anyone who is violent, as Psalm 11:5 states, and that he specifically condemns husbands who abuse their wife, as Malachi 2:16 and Colossians 3:19 show. According to the theme scripture at 1 Peter 3:7, if a husband does not treat his wife well, his relationship with God will be affected, and Jehovah may not even listen to his prayers.',
+      scriptures: ['1 Peter 3:7', 'Colossians 3:19']
+    },
+    {
+      id: 'living-w25-husbands-speech', topic: 'living', src: 'w25-husbands',
+      stem: 'What kind of speech must a husband avoid, and why does it matter to Jehovah?',
+      options: [
+        'Sarcasm used in public, since it embarrasses the congregation before outsiders.',
+        'Discussing family problems with elders, since that exposes private matters.',
+        'Speaking about Bible truth to unbelieving relatives without a companion being present.',
+        'Using humor at mealtimes, since it distracts from the discussion of the text.',
+        'Anger, wrath, screaming, and abusive speech, for Jehovah hears even private words.'
+      ],
+      answer: 4,
+      why: 'The Watchtower study article “Husbands, Honor Your Wife” says that some husbands abuse their wife with angry words and hurtful speech, but that Jehovah hates “anger, wrath, screaming, and abusive speech,” as Ephesians 4:31, 32 records. It explains that Jehovah hears everything, that the way a husband speaks to his wife even in the privacy of their home matters to him, and that harsh speech damages both the marriage and the husband’s friendship with God, as James 1:26 shows.',
+      scriptures: ['Ephesians 4:31, 32', 'James 1:26']
+    },
+    {
+      id: 'bible-w25-husbands-pornography', topic: 'bible', src: 'w25-husbands',
+      stem: 'How does Jehovah view pornography, and what did Jesus say about the heart?',
+      options: [
+        'He treats it as a weakness of the flesh that requires no confession to the elders.',
+        'He views it as a matter for the civil authorities rather than for the congregation.',
+        'He considers it harmful only when it leads a husband to abandon his family.',
+        'He hates it, and Jesus said that a passionate look already commits adultery in the heart.',
+        'He tolerates it privately, but he condemns any discussion of the matter in the congregation today.'
+      ],
+      answer: 3,
+      why: 'The Watchtower study article “Husbands, Honor Your Wife” says that Jehovah hates pornography, that a husband who views unclean images damages his relationship with Jehovah and degrades his wife, and that Jehovah expects a husband to remain loyal to his wife not only in actions but also in thoughts. It cites Jesus’ words that a man who looks at another woman in a passionate way has already committed adultery “in his heart,” as Matthew 5:28, 29 records.',
+      scriptures: ['Matthew 5:28, 29']
+    },
+    {
+      id: 'jesus-w25-husbands-example', topic: 'jesus', src: 'w25-husbands',
+      stem: 'How did Jesus treat his apostles in a way that husbands should imitate?',
+      options: [
+        'Firmly and with authority, showing them that a leader must command respect.',
+        'Patiently but distantly, keeping his feelings hidden from them until the end.',
+        'Openly and strictly, correcting every mistake in front of the whole group.',
+        'Generously but briefly, since he knew that his time with them was short.',
+        'Kindly and with dignity, never harsh or domineering, humbly serving them.'
+      ],
+      answer: 4,
+      why: 'The Watchtower study article “Husbands, Honor Your Wife” says that although Jesus never married, the way he treated his disciples is a model for how a husband should treat his wife, as Ephesians 5:25 shows. It explains that Jesus treated his apostles in a kind and dignified way, that he was never harsh or domineering, and that although he was their Lord and Master, he did not feel the need to prove his authority through displays of power but humbly served them, as John 13:12-17 records.',
+      scriptures: ['Ephesians 5:25', 'John 13:12-17']
+    },
+    {
+      id: 'god-w25-alone-four', topic: 'god', src: 'w25-alone',
+      stem: 'In what four ways does Jehovah help his servants, according to the article?',
+      options: [
+        'He provides for them, heals them, gives them visions, and speaks through dreams.',
+        'He protects them, gives them wealth, gives them long life, and gives them many children.',
+        'He guides them, provides for them, protects them, and comforts them in every trial.',
+        'He guides them, disciplines them, tests them, and rewards them at the end.',
+        'He teaches them, corrects them, sends angels to them, and warns them of danger.'
+      ],
+      answer: 2,
+      why: 'The Watchtower study article “We Are Never Alone” says that it will discuss how Jehovah helps us by guiding us, by providing for us, by protecting us, and by comforting us. It adds that Jehovah assures us that no matter what challenges we face in life, he will never forget about us and will never abandon us, so that we are never alone, and it points to Psalm 48:14 as the basis for that confidence.',
+      scriptures: ['Psalm 48:14']
+    },
+    {
+      id: 'bible-w25-alone-accounts', topic: 'bible', src: 'w25-alone',
+      stem: 'What two benefits come from reading the Bible’s accounts of real people?',
+      options: [
+        'We appreciate the Hebrew language, and we can read the Scriptures aloud well.',
+        'We realize that we are not alone, and we learn how to cope with our trials.',
+        'We learn the history of Israel, and we memorize the names of its kings.',
+        'We see how prophecy was fulfilled, and we can date the events accurately.',
+        'We understand the Law of Moses, and we can explain its sacrifices to others.'
+      ],
+      answer: 1,
+      why: 'The Watchtower study article “We Are Never Alone” says that Jehovah included accounts in his Word of real people who had trials and feelings similar to ours, as 1 Corinthians 10:13 and James 5:17 indicate, and that when we read these true-life accounts and apply the lessons, we benefit in at least two ways. First, we realize that we are not alone, since others have faced similar situations and endured them successfully, as 1 Peter 5:9 shows, and second, we learn how to cope with our trials, as Romans 15:4 states.',
+      scriptures: ['1 Corinthians 10:13', 'Romans 15:4']
+    },
+    {
+      id: 'org-w25-alone-guides', topic: 'org', src: 'w25-alone',
+      stem: 'Whom does Jehovah use to guide his people along the road to life?',
+      options: [
+        'The prophets of old, whose writings are the only source of guidance today.',
+        'The governing body alone, since elders are not authorized to give counsel.',
+        'Traveling merchants, who carry news from one congregation to another distant place.',
+        'Circuit overseers, congregation elders, parents, and mature Christian women.',
+        'Angels, who are sent to direct the preaching work in each congregation.'
+      ],
+      answer: 3,
+      why: 'The Watchtower study article “We Are Never Alone” says that Jehovah has also arranged for fellow believers to guide us. It notes that circuit overseers regularly visit congregations to encourage us, as Acts 15:40-16:5 relates, that congregation elders take a sincere interest in each publisher’s welfare, as 1 Peter 5:2, 3 shows, that parents guide their children spiritually, as Proverbs 22:6 advises, and that mature Christian women help younger sisters by example, advice, and encouragement, as Titus 2:3-5 states.',
+      scriptures: ['1 Peter 5:2, 3', 'Titus 2:3-5']
+    },
+    {
+      id: 'worship-w25-alone-trust', topic: 'worship', src: 'w25-alone',
+      stem: 'What must we do to benefit from Jehovah’s guidance?',
+      options: [
+        'Trust in Jehovah with all our heart and not rely on our own understanding.',
+        'Wait for a direct answer in a dream before making any important decision.',
+        'Consult several counselors until all of them agree on the same advice.',
+        'Follow the customs of the local culture so as not to offend our neighbors and relatives.',
+        'Rely on our own experience, since Jehovah expects us to guide ourselves.'
+      ],
+      answer: 0,
+      why: 'The Watchtower study article “We Are Never Alone” says that Jehovah does not expect us to guide ourselves, and it quotes Proverbs 3:5, 6: “Trust in Jehovah with all your heart, and do not rely on your own understanding.” It explains that when we do so, he will make our paths straight, that is, he will help us avoid many problems and enjoy a happier life, and it adds that we can be grateful that Jehovah provides loving, personal advice, as Psalm 32:8 promises.',
+      scriptures: ['Proverbs 3:5, 6', 'Psalm 32:8']
+    },
+    {
+      id: 'life-w25-alone-relief', topic: 'life', src: 'w25-alone',
+      stem: 'How did Jehovah provide for his people during times of disaster, both in the first century and today?',
+      options: [
+        'Angels brought supplies then, and today relief comes only through unbelievers.',
+        'Christians sent provisions to needy brothers then, and today relief includes food and repair work.',
+        'The Roman authorities distributed grain, and today governments handle all of the relief work in each country.',
+        'Elders sold congregation property then, and today brothers borrow from banks.',
+        'Apostles performed miracles then, and today the sick are healed at assemblies.'
+      ],
+      answer: 1,
+      why: 'The Watchtower study article “We Are Never Alone” says that when a famine arose in the first century, Christians from various lands sent provisions to their brothers and sisters who were in need, as Acts 11:27-30 and Romans 15:25, 26 record. It explains that when disaster strikes today, Jehovah lovingly moves his people to provide such necessities as food, water, clothing, and medicine, that construction teams repair damaged homes and Kingdom Halls, and that support is given emotionally and spiritually to those who have suffered loss.',
+      scriptures: ['Acts 11:27-30', 'Romans 15:25, 26']
+    },
+    {
+      id: 'worship-w25-draw-meditate', topic: 'worship', src: 'w25-draw-near',
+      stem: 'Why should we meditate on the benefits that come from drawing close to Jehovah?',
+      options: [
+        'Meditation is required only of elders, who must teach the congregation.',
+        'Meditation removes trials, so that faithful ones no longer face any hardship.',
+        'Meditating on how good it is motivates us to keep drawing closer to him.',
+        'Meditation replaces the need for prayer, since it requires no words at all.',
+        'Meditation earns us a reward, since Jehovah counts the hours that we spend.'
+      ],
+      answer: 2,
+      why: 'The Watchtower study article “Drawing Near to God Is Good” for Us! says that although we agree that drawing close to Jehovah is good, meditating on exactly how good it is can motivate us to continue drawing closer to him, as Psalm 63:6-8 shows. It compares this to healthy habits: the more often we think about how they benefit us, the more likely we are to maintain them, and it cites Psalm 119:27-30 in support.',
+      scriptures: ['Psalm 63:6-8', 'Psalm 119:27-30']
+    },
+    {
+      id: 'living-w25-draw-joy', topic: 'living', src: 'w25-draw-near',
+      stem: 'What caused the writer of Psalm 73 to lose his joy?',
+      options: [
+        'He was prevented from serving as a musician because of his Levite ancestry.',
+        'He lost his family in a disaster and felt that Jehovah had abandoned him.',
+        'He was disciplined by the elders for a serious sin that he had committed.',
+        'He gave in to negative thinking and envied those who ignored God’s standards.',
+        'He was persecuted by the wealthy men who worshiped at the temple in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'The Watchtower study article “Drawing Near to God Is Good” for Us! says that the writer of Psalm 73 lost his joy when he gave in to negative thinking, becoming annoyed and envious because, in his mind, bad people who did not care about God or his standards had it easy, as Psalm 73:3-7 and 73:12 record. The psalmist was so troubled that at one point he wondered if his efforts to serve Jehovah were worth it, as Psalm 73:13 shows.',
+      scriptures: ['Psalm 73:3-7', 'Psalm 73:13']
+    },
+    {
+      id: 'worship-w25-draw-sanctuary', topic: 'worship', src: 'w25-draw-near',
+      stem: 'How did the psalmist recover from the sadness that threatened his happiness?',
+      options: [
+        'He stopped attending the temple until his sadness had entirely passed away.',
+        'He asked the priests to offer a sacrifice on his behalf at the copper altar in the temple courtyard.',
+        'He wrote a song of complaint and taught it to the other temple musicians.',
+        'He withdrew from his companions until he could hide his feelings from them.',
+        'He took action and entered the grand sanctuary of God, where his thinking was corrected.'
+      ],
+      answer: 4,
+      why: 'The Watchtower study article “Drawing Near to God Is Good” for Us! says that the psalmist did not allow sadness to paralyze him but took action: he “entered the grand sanctuary of God,” where Jehovah corrected his thinking, as Psalm 73:17-19 records. It adds that when we pray to Jehovah for guidance and accept the help he provides through his Word and the congregation, we will receive inner strength to endure sadness, and that even when we feel overwhelmed, Jehovah will comfort and soothe us, as Psalm 94:19 promises.',
+      scriptures: ['Psalm 73:17-19', 'Psalm 94:19']
+    },
+    {
+      id: 'life-w25-draw-purpose', topic: 'life', src: 'w25-draw-near',
+      stem: 'What two other important benefits does drawing near to God bring?',
+      options: [
+        'A fulfilling purpose in life and a solid hope for the future, both gifts from Jehovah.',
+        'Good health and a long life in the present system of things here on earth.',
+        'Freedom from all anxiety and a guarantee of material prosperity for the whole family and household.',
+        'The respect of neighbors and a good name among all the nations around us.',
+        'The ability to understand all prophecy and to explain it clearly to other people.'
+      ],
+      answer: 0,
+      why: 'The Watchtower study article “Drawing Near to God Is Good” for Us! says that drawing near to God is good for us in two other important ways: it gives us a fulfilling purpose in life and a solid hope for the future, as Jeremiah 29:11 shows. It explains that we live happier lives because we are doing what we were designed to do, serving our heavenly Father, as Deuteronomy 10:12, 13 states, and that our future includes worshipping him forever in Paradise, as Psalm 37:29 promises.',
+      scriptures: ['Jeremiah 29:11', 'Deuteronomy 10:12, 13']
+    },
+    {
+      id: 'bible-w25-draw-forgive', topic: 'bible', src: 'w25-draw-near',
+      stem: 'What does Jehovah promise to those who are close to him and repent of their sins?',
+      options: [
+        'That he will require a sin offering to be brought to the elders of the city.',
+        'That he will forgive them, so that they need not carry a guilty conscience over past sins.',
+        'That he will overlook their sins without any need for repentance on their part.',
+        'That he will delay their judgment until the very end of the thousand-year reign of Christ over the earth.',
+        'That he will record their sins but will keep the record hidden from others.'
+      ],
+      answer: 1,
+      why: 'The Watchtower study article “Drawing Near to God Is Good” for Us! says that drawing near to God is good for us in many other ways, and that Jehovah promises to forgive the sins of repentant ones who are close to him, as Isaiah 1:18 states. As a result, we do not have to carry the weight of a guilty conscience because of past sins, as Psalm 32:1-5 shows.',
+      scriptures: ['Isaiah 1:18', 'Psalm 32:1-5']
     }
   ];
 
