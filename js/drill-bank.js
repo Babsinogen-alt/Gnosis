@@ -1984,6 +1984,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 699-700', title: 'Proselyte',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Proselyte/',
       summary: 'Explains how a non-Israelite could become a full worshiper of Jehovah, the spread of Judaism, and proselytes who became Christians.'
+    },
+    'it-covenant': {
+      pub: 'it', ref: 'Vol. 1, pp. 520-525', title: 'Covenant',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Covenant/',
+      summary: 'Explains what a covenant is, how covenants were ratified, and the covenants Jehovah made from Eden onward.'
+    },
+    'it-scribe': {
+      pub: 'it', ref: 'Vol. 2, pp. 876-879', title: 'Scribe',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Scribe/',
+      summary: 'Explains the work of secretaries and copyists, the care of the Sopherim, and the scribes as a class in Jesus day.'
     }
   };
 
@@ -16523,6 +16533,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The Insight article “Proselyte” says that the record in the Christian Greek Scriptures indicates that some of the circumcised Jewish proselytes were sincere in their worship of Jehovah, and that the crowd from many lands who heard Peter on the day of Pentecost 33 C.E. and became Christians was made up of “both Jews and proselytes,” as Acts 2:10 shows. It adds that the Ethiopian eunuch whom Philip baptized had gone to Jerusalem to worship and was reading God’s Word as he traveled homeward, as Acts 8:27-38 records, and that he must have been a eunuch in the sense of “court official,” for had he been castrated he could not have become a proselyte, as Deuteronomy 23:1 states.',
       scriptures: ['Acts 2:10', 'Acts 8:27-38']
+    },
+    {
+      id: 'bible-it-covenant-word', topic: 'bible', src: 'it-covenant',
+      stem: 'What is the basic meaning of the Hebrew word berithʹ, which appears over 280 times in the Hebrew Scriptures?',
+      options: [
+        'A prediction that a prophet speaks while under inspiration and that later comes true.',
+        'An agreement between two or more persons to do or to refrain from doing some act.',
+        'A decree that a king issued for his subjects and that could never afterward be changed.',
+        'A gift that a superior gave to an inferior to seal their new friendship.',
+        'A solemn oath that a man swears only when he is about to lead an army into battle.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Covenant” says that the Hebrew word berithʹ, whose etymology is uncertain, appears over 280 times in the Hebrew Scriptures, and that its basic meaning is “covenant,” comparable to our modern legal word “contract,” being an agreement between two or more persons to do or refrain from doing some act. It notes that the marriage compact is called a covenant, as Malachi 2:14 shows, and that the expression “owners of a covenant” has the sense of confederates, as at Genesis 14:13 indicates.',
+      scriptures: ['Malachi 2:14', 'Genesis 14:13']
+    },
+    {
+      id: 'bible-it-covenant-cut', topic: 'bible', src: 'it-covenant',
+      stem: 'Why do the Scriptures speak of the parties to a covenant as “cutting” a covenant?',
+      options: [
+        'Because a garment was cut in two, and each party kept half of it as a reminder.',
+        'Because a reed was cut and broken in the presence of the elders who witnessed the oath.',
+        'Because the terms were cut into a stone pillar that stood at the city gate as a witness.',
+        'Because each party cut off a lock of his hair and exchanged it with the other party.',
+        'Because animals were killed and divided, and the parties passed between the pieces.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Covenant” says that one method of ratifying a covenant was to kill and divide animals, the covenanting parties passing between the pieces, and that from this custom came the standard Hebrew idiom “cut a covenant,” as when Jehovah had Abraham take the animals and divide them, as Genesis 15:9-11, 17, 18 records, and as the men of Judah did in the days of Jeremiah, as Jeremiah 34:18, 19 states.',
+      scriptures: ['Genesis 15:9-11', 'Jeremiah 34:18']
+    },
+    {
+      id: 'worship-it-covenant-salt', topic: 'worship', src: 'it-covenant',
+      stem: 'What does the Bible expression “covenant of salt” indicate about a covenant?',
+      options: [
+        'That the parties were required to scatter salt on the ground where they stood.',
+        'That the covenant was binding only while the temple sacrifices continued.',
+        'That the covenant had to be renewed each year by the offering of a young unblemished bull.',
+        'That it was made only between men who had shared a meal in the temple courts.',
+        'That it was permanent and unchangeable, a bond of enduring loyalty and fidelity.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Covenant” says that the Bible uses the expression “covenant of salt” to denote the permanence and immutability of a covenant, as at Numbers 18:19 and 2 Chronicles 13:5, and that among ancient peoples it was a sign of friendship to eat salt together and it denoted enduring fidelity and loyalty, the eating of salt with communion sacrifices symbolizing perpetual loyalty, as Leviticus 2:13 shows.',
+      scriptures: ['Numbers 18:19', '2 Chronicles 13:5', 'Leviticus 2:13']
+    },
+    {
+      id: 'jesus-it-covenant-woman', topic: 'jesus', src: 'it-covenant',
+      stem: 'In the promise recorded at Genesis 3:15, who is the “woman” whose “seed” would crush the serpent?',
+      options: [
+        'The nation of Israel as a whole, which was later called Jehovah’s firstborn son in Egypt.',
+        'The city of Jerusalem on earth, where the temple of Jehovah was later built.',
+        '“The Jerusalem above,” the heavenly mother of Christ and his spirit-begotten brothers.',
+        'Sarah, the wife of Abraham, through whom the promised line of descent came.',
+        'Eve, the first woman, since the promise was spoken in her hearing in the garden.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Covenant” reasons that the “woman” of Genesis 3:15 could not be Eve, who had become God’s enemy, and that Paul points to the answer when he says that Abraham, Sarah, Isaac, Hagar, and Ishmael figured in a symbolic drama in which Isaac represented those with heavenly hopes, their mother being “the Jerusalem above,” as Galatians 4:21-29 shows. It adds that Jesus calls these his brothers, indicating that they have the same mother, and that the “serpent” is Satan the Devil, as Revelation 12:9 informs us.',
+      scriptures: ['Genesis 3:15', 'Galatians 4:21-29', 'Revelation 12:9']
+    },
+    {
+      id: 'god-it-covenant-rainbow', topic: 'god', src: 'it-covenant',
+      stem: 'What did Jehovah give as the sign of his covenant never again to destroy all flesh by a flood?',
+      options: [
+        'A wind that blew across the waters until they had gone down from the earth.',
+        'An altar of unhewn stones that Noah built and that was kept for generations.',
+        'A pillar of cloud that stood above the mountains of Ararat for seven days and nights.',
+        'The rainbow, a sign that the covenant endures as long as mankind lives on the earth.',
+        'A star that appeared in the eastern sky over the land of Shinar each spring.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Covenant” says that the rainbow covenant was made between Jehovah God and all flesh, human and animal, as represented by Noah and his family, in 2369 B.C.E. in the mountains of Ararat, that Jehovah stated that he would never again destroy all flesh by means of a flood, and that the rainbow was given as a sign of the covenant, which endures as long as mankind lives on earth, as Genesis 9:8-17 shows and as Psalm 37:29 indicates.',
+      scriptures: ['Genesis 9:8-17', 'Psalm 37:29']
+    },
+    {
+      id: 'bible-it-covenant-abraham', topic: 'bible', src: 'it-covenant',
+      stem: 'When did the covenant with Abraham evidently go into effect?',
+      options: [
+        'When Abraham parted from Lot and chose the land that lay toward the east of Canaan.',
+        'When Abraham received the visit of the three angels beside the big trees of Mamre.',
+        'When Abraham offered up his son Isaac on a mountain in the land of Moriah.',
+        'When Abraham was circumcised at the age of ninety-nine in his own tent.',
+        'When Abraham crossed the Euphrates on Nisan 14, 1943 B.C.E., on his way to Canaan.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Covenant” says that the covenant with Abraham apparently went into effect when Abram crossed the Euphrates on his way to Canaan, and that since the Law covenant was made 430 years later, as Galatians 3:17 shows, and since the day Israel was delivered from Egypt was Nisan 14, 1513 B.C.E., Abraham evidently crossed the river on Nisan 14, 1943 B.C.E. It adds that Jehovah had spoken to Abraham in Ur of the Chaldeans, as Acts 7:2, 3 indicates, and later enlarged on the promise in Canaan.',
+      scriptures: ['Galatians 3:17', 'Acts 7:2, 3']
+    },
+    {
+      id: 'org-it-covenant-mediator', topic: 'org', src: 'it-covenant',
+      stem: 'Why was no mediator needed for the covenant that Jehovah made with Abraham?',
+      options: [
+        'Because angels acted as go-betweens and carried the terms to Abraham in Haran.',
+        'Because Abraham was the head of his household and could speak for all his seed.',
+        'Because Abraham was a prophet and spoke to Jehovah face to face as a friend of God.',
+        'Because it was unilateral, a promise with no conditions that Abraham had to meet.',
+        'Because the covenant was ratified by the blood of animals that Abraham offered.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Covenant” says that Jehovah made the covenant with Abraham unilaterally, that it was in reality a promise, and that Jehovah set forth no conditions that Abraham must meet in order for the promise to be fulfilled, as Galatians 3:18 shows. It cites Paul’s principle that “there is no mediator where only one person is concerned,” as Galatians 3:20 states, and contrasts the Law covenant, which was bilateral and made with Israel with Moses as mediator, as Exodus 24:3-8 records.',
+      scriptures: ['Galatians 3:18', 'Galatians 3:20', 'Exodus 24:3-8']
+    },
+    {
+      id: 'worship-it-covenant-circumcision', topic: 'worship', src: 'it-covenant',
+      stem: 'Under the covenant of circumcision, who in Abraham’s household had to be circumcised?',
+      options: [
+        'Every male, including slaves born in the household or bought with money from a stranger.',
+        'Only the firstborn son, who was regarded as the representative of the whole family.',
+        'Every male who wished to offer a sacrifice at the place that Jehovah would choose.',
+        'Only the sons of Abraham and Sarah, since slaves were counted as part of another family.',
+        'Only those who had reached the age of twenty, when a man was enrolled for service in the army.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Covenant” says that the covenant of circumcision was made in 1919 B.C.E. when Abraham was 99 years old, that Jehovah made it with Abraham and his natural seed, that all males of the household, including slaves, were to be circumcised, and that anyone refusing was to be cut off from his people, as Genesis 17:9-14 records. It adds that later an alien resident who desired to eat the passover had to circumcise the males of his household, as Exodus 12:48, 49 states.',
+      scriptures: ['Genesis 17:9-14', 'Exodus 12:48, 49']
+    },
+    {
+      id: 'bible-it-scribe-word', topic: 'bible', src: 'it-scribe',
+      stem: 'From a root meaning what does the Hebrew word so·pherʹ, rendered “scribe,” come?',
+      options: [
+        'From a root meaning “count,” a term that implies that a scribe was a man of learning.',
+        'From a root meaning “teach,” because scribes were the instructors of the common people.',
+        'From a root meaning “judge,” because scribes decided cases that were brought before them.',
+        'From a root meaning “write,” because a scribe was the one who put words on a scroll.',
+        'From a root meaning “read,” because a scribe read the Law aloud to the congregation.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Scribe” says that the Hebrew word so·pherʹ comes from a root meaning “count” and is translated “secretary,” “scribe,” and “copyist,” that the Greek word gram·ma·teusʹ is rendered “scribe” and “public instructor,” and that the term implies one who has learning. It notes that the tribe of Zebulun had those who possessed “the equipment of a scribe” for numbering and enrolling troops, as Judges 5:14 shows, and that there were scribes in connection with the temple, as 2 Chronicles 34:9, 13 indicates.',
+      scriptures: ['Judges 5:14', '2 Chronicles 34:9']
+    },
+    {
+      id: 'living-it-scribe-baruch', topic: 'living', src: 'it-scribe',
+      stem: 'Who wrote down the words that the prophet Jeremiah dictated?',
+      options: [
+        'Hananiah the prophet, who opposed Jeremiah and broke the wooden yoke from his neck.',
+        'Baruch, the secretary who wrote the scroll at Jeremiah’s dictation and later read it aloud.',
+        'Ebed-melech the Ethiopian, who served in the household of King Zedekiah of Judah.',
+        'Shaphan the secretary of the king, who read the law book found in the temple.',
+        'Ezra the priest, who later carried the scrolls of the Law and the Prophets back from Babylon to Jerusalem.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Scribe” says that Baruch wrote at the prophet Jeremiah’s dictation, as Jeremiah 36:32 records, and that secretaries of King Ahasuerus of Persia worked under the direction of Haman in writing out the decree for the destruction of the Jews, as Esther 3:12 shows, and under Mordecai when the counterdecree was sent out. It adds that King Jehoash’s secretary worked with the high priest in counting the money contributed for repairing the temple, as 2 Kings 12:10-12 indicates.',
+      scriptures: ['Jeremiah 36:32', 'Esther 3:12']
+    },
+    {
+      id: 'bible-it-scribe-sopherim', topic: 'bible', src: 'it-scribe',
+      stem: 'In whose days did the scribes first begin to come into prominence as a distinct group of copyists?',
+      options: [
+        'In the days of King Josiah, when the book of the Law was found in the temple.',
+        'In the days of Ezra the priest, when the Sopherim became copyists of the Scriptures.',
+        'In the days of the prophet Daniel, when the Jews were taken into exile in Babylon.',
+        'In the days of Nehemiah, when the wall of Jerusalem was rebuilt in fifty-two days.',
+        'In the days of King Solomon, when the temple was built and its records and archives began.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Scribe” says that it was in the days of Ezra the priest that the scribes, known as the Sopherim, first began to come into prominence as a distinct group, that they were copyists of the Hebrew Scriptures, very careful in their work and regarding mistakes with terror, and that they came to count not only the words copied but the letters also. It notes that at first the priests served as scribes, as Ezra 7:1-6 shows, and that the change from Hebrew to Aramaic script is associated with that period.',
+      scriptures: ['Ezra 7:1-6']
+    },
+    {
+      id: 'org-it-scribe-tradition', topic: 'org', src: 'it-scribe',
+      stem: 'What did Jesus cite as an example of the scribes making God’s word invalid because of their tradition?',
+      options: [
+        'Permitting a priest to marry a widow, though the Law allowed only a virgin of Israel.',
+        'Permitting a man to divorce his wife for any reason by giving her a written certificate.',
+        'Allowing a man to withhold help from his parents by calling his property a gift to God.',
+        'Excusing a man from attending the festivals if he lived far from the city of Jerusalem.',
+        'Letting a man swear by the gold of the temple instead of by the temple itself.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Scribe” says that the scribes of the Jews along with the Pharisees were strongly condemned by Jesus because they had added to the Law and had provided loopholes by which to circumvent it, so that he said to them, “You have made the word of God invalid because of your tradition,” as Matthew 15:1-9 records. It cites the instance he gave: they would permit one who should have helped his father or mother to avoid doing so by claiming that the substance he had was a gift dedicated to God, as Mark 7:10-13 shows.',
+      scriptures: ['Matthew 15:1-9', 'Mark 7:10-13']
+    },
+    {
+      id: 'org-it-scribe-courts', topic: 'org', src: 'it-scribe',
+      stem: 'What authority did the scribes have in addition to developing and teaching the Law?',
+      options: [
+        'They had judicial authority and sat on the Sanhedrin, expressing sentence in courts.',
+        'They commanded the temple guard and could arrest anyone who taught in the temple.',
+        'They decided which books would be read in the synagogues on each sabbath day.',
+        'They alone could offer the sacrifices on the altar in the temple at Jerusalem each morning.',
+        'They appointed the high priest and could remove him from his office at will.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Scribe” says that in their office the scribes were not only responsible for theoretic development of the Law and the teaching of it but also had judicial authority, expressing sentence in courts of justice, and that there were scribes on the Jewish high court, the Sanhedrin, as Matthew 26:57 and Mark 15:1 show. It adds that they were not to receive any pay for judging, because the Law prohibited presents or bribes, and that nearly all practiced a trade of which they were proud.',
+      scriptures: ['Matthew 26:57', 'Mark 15:1']
+    },
+    {
+      id: 'jesus-it-scribe-rabbi', topic: 'jesus', src: 'it-scribe',
+      stem: 'What title did the scribes love, which Jesus forbade his disciples to take for themselves?',
+      options: [
+        '“Teacher,” the word that Nicodemus used when he came to Jesus at night.',
+        '“Elder,” the word used for the older men who sat at the gate of the city.',
+        '“Master,” the word that the disciples used when they addressed Jesus in the boat on the sea.',
+        '“Rabbi,” meaning “My great one,” a title of respect used for teachers of the Law.',
+        '“Father,” the word that the Jews used for the patriarchs of the nation of Israel.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Scribe” says that the scribes were looked up to by the people and were called “Rabbi,” a title of respect with which teachers were addressed, and that at John 1:38 it is interpreted as meaning “Teacher.” It adds that Jesus forbade his disciples to covet that designation or to apply it to themselves as a title, as Matthew 23:8 states, and that he condemned the scribes who liked greetings in the marketplaces and the most prominent places at evening meals, as Matthew 23:2, 6, 7 shows.',
+      scriptures: ['John 1:38', 'Matthew 23:8']
+    },
+    {
+      id: 'worship-it-scribe-titles', topic: 'worship', src: 'it-scribe',
+      stem: 'What did Jesus say would be the outcome for the scribes who loved greetings and prominent seats?',
+      options: [
+        'They would be given the chief seats in the kingdom because of their knowledge of the Law.',
+        'They would be forgiven, since they had copied the Scriptures carefully for the people.',
+        'They would receive a heavier judgment, since their religion was a front and a ritual.',
+        'They would be sent to teach the Gentiles, since the Jews had rejected their teaching.',
+        'They would lose their place in the synagogue but keep their right to judge cases.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Scribe” says that Jesus warned the crowds about the greed of the scribes, who liked to walk in robes and wanted the most prominent places, and that these would receive a heavier judgment, as Mark 12:37-40 shows. It adds that their religion was a front, a ritual, and that they were hypocrites, so that Jesus said to them, “Serpents, offspring of vipers, how are you to flee from the judgment of Gehenna?” as Matthew 23:1-33 records, and that they took away the key of knowledge, as Luke 11:52 states.',
+      scriptures: ['Mark 12:37-40', 'Luke 11:52']
     }
   ];
 
