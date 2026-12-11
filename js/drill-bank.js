@@ -129,6 +129,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/Isaiahs-Prophecy-Light-for-All-Mankind-1/',
       about: 'The first of two volumes that discuss the Bible book of Isaiah chapter by chapter, showing how its prophecies were fulfilled in the past and how they apply to true worship today.'
+    },
+    jv: {
+      title: 'Jehovah’s Witnesses—Proclaimers of God’s Kingdom',
+      short: 'Proclaimers',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/Jehovahs-Witnesses-Proclaimers-of-Gods-Kingdom/',
+      about: 'A 30-chapter history of Jehovah’s Witnesses that traces the proclamation of God’s Kingdom from the first century to the modern era, including beliefs, organization, persecution and growth.'
     }
   };
 
@@ -1747,6 +1754,21 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 4', title: 'Jehovah’s House Lifted Up',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000024',
       summary: 'Explains Isaiah 2:1-5, showing that the streaming of the nations to the mountain of Jehovah pictures the gathering of many peoples to pure worship in the last days.'
+    },
+    'jv-1': {
+      pub: 'jv', ref: 'Chapter 1', title: 'Why Should Jehovah Have Witnesses?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101993002',
+      summary: 'Sets out the issues of Jehovah’s sovereignty and human integrity, and shows why God has always had witnesses on the earth.'
+    },
+    'jv-2': {
+      pub: 'jv', ref: 'Chapter 2', title: 'Jesus Christ, the Faithful Witness',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101993003',
+      summary: 'Shows how Jesus became Jehovah’s greatest witness by bearing testimony to the truth and making God’s name known.'
+    },
+    'jv-3': {
+      pub: 'jv', ref: 'Chapter 3', title: 'Christian Witnesses of Jehovah in the First Century',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101993004',
+      summary: 'Explains the commission to make disciples of all nations and how the first-century Christians carried it out from Pentecost onward.'
     }
   };
 
@@ -12716,6 +12738,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Chapter 4 of Isaiah’s Prophecy—Light for All Mankind I explains that peoples of all nations yearn to ascend to the mountain of the house of Jehovah and stream to it. It says that this pictures the gathering of many peoples to true worship, since those embracing pure worship do not gather at any geographic location but gather in unity of worship. The words of Isaiah 2:3 describe the peoples inviting one another to go up to the mountain of Jehovah.',
       scriptures: ['Isaiah 2:3']
+    },
+    {
+      id: 'god-jv1-issues', topic: 'god', src: 'jv-1',
+      stem: 'What two great issues were raised by the rebellion in Eden?',
+      options: [
+        'Would Jehovah create other inhabited planets, and who would be allowed to govern them?',
+        'Does Jehovah have the right to rule, and can humans under trial be faithful to him?',
+        'Will the earth be destroyed, and who will be the ones who survive its destruction?',
+        'Which angel will become the ruler of the earth, and exactly when will he appear?',
+        'How many humans will finally be saved, and where will they spend eternity?'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom explains that a spirit creature later known as Satan spoke through a serpent in Eden and led Eve and Adam away from subjection to God’s sovereignty, as Revelation 12:9 and Genesis 3:1 show. The issue thus raised was, Does Jehovah have the right to rule humankind, and does he exercise his sovereignty in the best interests of his subjects, along with the related question whether humans under test can be faithful to God.',
+      scriptures: ['Revelation 12:9', 'Genesis 3:1']
+    },
+    {
+      id: 'god-jv1-job', topic: 'god', src: 'jv-1',
+      stem: 'What charge did Satan make against Job, and what issue did it raise?',
+      options: [
+        'That Job served God only for selfish reasons, so humans cannot be faithful under test.',
+        'That Job had secretly worshiped other gods while pretending to serve Jehovah.',
+        'That Job was too wealthy to understand the needs of ordinary people around him.',
+        'That Job’s children had sinned and that their father refused to correct them.',
+        'That Job had cursed God to his face after losing his property, his children, and his health.'
+      ],
+      answer: 0,
+      why: 'Chapter 1 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that Satan, the ‘voice’ behind the serpent, challenged Jehovah to His face, asking: “Is it for nothing that Job has feared God?” as Job 1:9 records. Satan charged that Jehovah had put a hedge about Job and everything he had, implying that Job served God only for selfish reasons, which raised the issue whether humans under test can be faithful to God.',
+      scriptures: ['Job 1:9']
+    },
+    {
+      id: 'worship-jv1-nations', topic: 'worship', src: 'jv-1',
+      stem: 'How did Jehovah challenge the gods of the nations, and what did he say of Israel?',
+      options: [
+        'Let them rule the nations for a year, and then Israel would choose which God to serve.',
+        'Let them furnish witnesses, and “you are my witnesses,” Jehovah declares to Israel.',
+        'Let them perform a miracle, and then Israel would serve those gods as their own.',
+        'Let them send prophets, and Israel would judge which of those prophets was true.',
+        'Let them build temples, and Israel would compare them with Jehovah’s own house.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom relates that in 1513 B.C.E. Jehovah laid the groundwork for producing a nation of witnesses and issued the challenge: “Who is there among them that can tell this? Or can they cause us to hear even the first things? Let them furnish their witnesses,” as Isaiah 43:9 reads. Jehovah then told Israel: “You are my witnesses, . . . even my servant whom I have chosen,” as recorded at Isaiah 43:10.',
+      scriptures: ['Isaiah 43:9', 'Isaiah 43:10']
+    },
+    {
+      id: 'org-jv1-nation', topic: 'org', src: 'jv-1',
+      stem: 'When and how did Jehovah begin producing a nation of witnesses?',
+      options: [
+        'In 33 C.E., when he poured out holy spirit upon the disciples at Pentecost.',
+        'In 1513 B.C.E., when he formed Israel into a witness nation at Mount Sinai.',
+        'In 2370 B.C.E., when he preserved Noah and his family through the Flood.',
+        'In 607 B.C.E., when he allowed Jerusalem to be destroyed by the Babylonian army.',
+        'In 537 B.C.E., when he brought a remnant of the Jews back to their own land.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that in 1513 B.C.E., Jehovah laid the groundwork for producing a nation of witnesses, and through the prophet Isaiah he made clear to Israel their responsibility in settling the question, Who is the true God, telling them: “You are my witnesses,” as Isaiah 43:10 states.',
+      scriptures: ['Isaiah 43:10']
+    },
+    {
+      id: 'kingdom-jv1-unsettled', topic: 'kingdom', src: 'jv-1',
+      stem: 'Why was God’s side of the issues not completely settled by the pre-Christian witnesses?',
+      options: [
+        'Because Jehovah had not yet decided how he would settle the matter himself.',
+        'Because the nations had destroyed every copy of the Hebrew Scriptures in existence.',
+        'Because the angels refused to testify about what they had seen in Eden.',
+        'Because a perfect spirit son had to come to earth and prove faithful under test.',
+        'Because the pre-Christian witnesses had all died without leaving any record.'
+      ],
+      answer: 3,
+      why: 'Chapter 1 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom explains that despite the abundant testimony of that ‘cloud mass’ of pre-Christian witnesses, God’s side of the issues was not completely settled, because at God’s own appointed time Jehovah must execute judgment upon all who refuse to respect his rightful authority. Hence, Jehovah purposed for a spirit son to come to the earth, where Satan would have full opportunity to put him to the test, and having proved loyal, that son would be empowered as Jehovah’s great vindicator. Isaiah 43:12 records Jehovah’s own words that his people are his witnesses.',
+      scriptures: ['Isaiah 43:12']
+    },
+    {
+      id: 'jesus-jv2-selected', topic: 'jesus', src: 'jv-2',
+      stem: 'Whom did Jehovah select to settle the issues, and why was he the right choice?',
+      options: [
+        'A perfect angel chosen by lot from among the millions of spirit sons of God.',
+        'The nation of Israel as a whole, since it had been Jehovah’s witness nation.',
+        'His Firstborn, his only-begotten Son, who was most anxious to clear God’s name.',
+        'The archangel Michael, since he had already fought against Satan in heaven.',
+        'The prophet Elijah, since he had defended Jehovah’s worship against the priests.'
+      ],
+      answer: 2,
+      why: 'Chapter 2 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that out of all his millions of spirit sons, Jehovah selected his Firstborn, his only-begotten Son, Jesus, as John 3:16 and Colossians 1:15 show. It notes that Jesus eagerly and humbly accepted the assignment out of deep love for Jehovah and a zealous desire to see His name cleared of all reproach.',
+      scriptures: ['John 3:16', 'Colossians 1:15']
+    },
+    {
+      id: 'jesus-jv2-dates', topic: 'jesus', src: 'jv-2',
+      stem: 'When was Jesus born, and when was he baptized and anointed with holy spirit?',
+      options: [
+        'Born in the spring of 1 B.C.E., and baptized and anointed with holy spirit in 30 C.E.',
+        'Born in the autumn of 4 B.C.E., and baptized and anointed with holy spirit in 27 C.E.',
+        'Born in the summer of 2 C.E., and baptized and anointed with holy spirit in 31 C.E.',
+        'Born in the winter of 5 B.C.E., and baptized and anointed with holy spirit early in 26 C.E.',
+        'Born in early autumn of 2 B.C.E., and baptized and anointed with holy spirit in 29 C.E.'
+      ],
+      answer: 4,
+      why: 'Chapter 2 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that Jesus’ birth on earth took place in early autumn of the year 2 B.C.E., made possible by holy spirit, by means of which Jehovah transferred Jesus’ life from heaven to the womb of the Jewish virgin Mary, as Matthew 1:18 and Luke 1:26-38 relate. At Jesus’ baptism in the Jordan River in 29 C.E., Jehovah anointed him with holy spirit, as Matthew 3:16 records.',
+      scriptures: ['Matthew 1:18', 'Matthew 3:16']
+    },
+    {
+      id: 'jesus-jv2-titles', topic: 'jesus', src: 'jv-2',
+      stem: 'What titles does the Bible give Jesus in connection with his witnessing?',
+      options: [
+        '“The Lion of the tribe of Judah,” and also “the Root of David” and “the Lamb.”',
+        '“The Word of God,” and also “the King of kings” and “the Lord of lords.”',
+        '“The Son of Man,” and also “the Son of David” and “the Holy One of Israel.”',
+        '“The Faithful Witness,” and also “the Amen” and “the faithful and true witness.”',
+        '“The Wonderful Counselor,” and also “the Prince of Peace” and “the Mighty God” of Isaiah.'
+      ],
+      answer: 3,
+      why: 'Chapter 2 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that the apostle John, who stood near Jesus at the time of his death, calls Jesus “the Faithful Witness,” as Revelation 1:5 shows, and that at Revelation 3:14 the glorified Jesus calls himself “the Amen” and “the faithful and true witness.”',
+      scriptures: ['Revelation 1:5', 'Revelation 3:14']
+    },
+    {
+      id: 'jesus-jv2-truth', topic: 'jesus', src: 'jv-2',
+      stem: 'In what way did Jesus bear witness to the truth?',
+      options: [
+        'He wrote down the truth so that his followers could read it after his death.',
+        'He trained a group of scribes to copy the Hebrew Scriptures accurately.',
+        'He revealed the truth only to his apostles, keeping it hidden from the crowds entirely.',
+        'He confirmed the truth by calling down fire on those who rejected his message.',
+        'He not only preached the truth but lived so as to fulfill all that was prophesied.'
+      ],
+      answer: 4,
+      why: 'Chapter 2 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom explains that the Greek verb for “bear witness to” also means “declare, confirm, testify favorably,” so by his ministry Jesus had to confirm God’s truth. It notes that Jesus said, “I am . . . the truth,” as John 14:6 records, and that by his entire earthly life course he fulfilled all the things prophesied about him, so that God’s promises became Yes by means of him, as 2 Corinthians 1:20 says.',
+      scriptures: ['John 14:6', '2 Corinthians 1:20']
+    },
+    {
+      id: 'worship-jv2-name', topic: 'worship', src: 'jv-2',
+      stem: 'In what sense did Jesus make Jehovah’s name manifest, or known?',
+      options: [
+        'By revealing all the qualities that his worshippers sum up in that very name.',
+        'By teaching his disciples to pronounce the divine name correctly in Hebrew.',
+        'By writing the divine name into the Greek Scriptures for the very first time.',
+        'By forbidding his followers to use any title other than the divine name.',
+        'By showing that the divine name should be replaced by the word “Lord” in worship.'
+      ],
+      answer: 0,
+      why: 'Chapter 2 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that in Bible times names were not mere labels, and it quotes J. H. Thayer’s lexicon to show that the name of God in the New Testament stands for all those qualities which to his worshippers are summed up in that name. Jesus therefore made God’s name known by revealing those qualities, as he said in prayer at John 17:6, 26, and he taught his followers to pray, “Let your name be sanctified,” as Matthew 6:9 reads.',
+      scriptures: ['John 17:6, 26', 'Matthew 6:9']
+    },
+    {
+      id: 'org-jv3-commission', topic: 'org', src: 'jv-3',
+      stem: 'What commission did Jesus give his disciples before ascending to heaven?',
+      options: [
+        'To be witnesses of him to the most distant part of the earth, beginning in Jerusalem.',
+        'To remain in Jerusalem until he returned to establish his Kingdom in power.',
+        'To write down his teachings carefully so that later generations of disciples could read them.',
+        'To appoint elders in every city before the good news spread any further.',
+        'To rebuild the temple in Jerusalem as a sign of his second presence there.'
+      ],
+      answer: 0,
+      why: 'Chapter 3 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that with the parting words “You will be witnesses of me . . . to the most distant part of the earth,” Jesus commissioned his disciples to be witnesses, as Acts 1:8 records. It explains that they were given the unprecedented privilege of being witnesses of both Jehovah and Jesus.',
+      scriptures: ['Acts 1:8']
+    },
+    {
+      id: 'org-jv3-all-nations', topic: 'org', src: 'jv-3',
+      stem: 'What was especially challenging about Jesus’ command to “go and make disciples”?',
+      options: [
+        'They were to wait for the Gentiles to come to Jerusalem and ask for instruction.',
+        'They were to teach only the men, since women were not to be instructed.',
+        'They were to charge a fee for the instruction so as to support the work.',
+        'They were to go to people of all the nations, not only to the house of Israel.',
+        'They were to preach only in Galilee, where Jesus had done most of his work.'
+      ],
+      answer: 3,
+      why: 'Chapter 3 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom explains that Jesus commanded his followers to “go therefore and make disciples of people of all the nations,” as Matthew 28:19, 20 reads. It notes that this was a new command, especially challenging for Jewish believers, since earlier Jesus had told the apostles to preach only to “the lost sheep of the house of Israel,” as Matthew 10:6 says.',
+      scriptures: ['Matthew 28:19, 20', 'Matthew 10:6']
+    },
+    {
+      id: 'living-jv3-disciple', topic: 'living', src: 'jv-3',
+      stem: 'What does it mean to be a disciple of Jesus?',
+      options: [
+        'It means attending meetings regularly and agreeing with everything that is taught there.',
+        'It means being baptized and then leaving the teaching of others behind.',
+        'It means memorizing the Gospels so as to repeat them word for word to others.',
+        'It means following Jesus only in private while keeping silent in public.',
+        'It means being a learner and adherent whose attachment to him shapes his whole life.'
+      ],
+      answer: 4,
+      why: 'Chapter 3 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom explains that a disciple is a learner, a taught one, not just a pupil but an adherent who accepts Jesus’ authority not only inwardly by believing in him but outwardly by obeying him. It quotes the Theological Dictionary of the New Testament as saying that the Greek word implies a personal attachment which shapes the whole life of the disciple. This is the import of Jesus’ command at Matthew 28:19, 20 to make disciples and teach them.',
+      scriptures: ['Matthew 28:19, 20']
+    },
+    {
+      id: 'org-jv3-pentecost', topic: 'org', src: 'jv-3',
+      stem: 'When did the extensive disciple-making work get under way?',
+      options: [
+        'When the apostles received the vision of the sheet let down from heaven at Joppa.',
+        'When Paul was converted on the road to Damascus and began to preach in the synagogues.',
+        'On the day of Pentecost 33 C.E., when holy spirit was poured out upon them all.',
+        'On the day Jesus was resurrected, when he appeared to Mary Magdalene at the tomb.',
+        'When Jesus gave the Sermon on the Mount to his disciples and to the crowds.'
+      ],
+      answer: 2,
+      why: 'Chapter 3 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom says that ten days after Jesus returned to the heavenly courts, on the day of Pentecost 33 C.E., the extensive disciple-making work got under way, when Jesus poured out the promised holy spirit upon his waiting disciples, as Acts 2:1, 4 records.',
+      scriptures: ['Acts 2:1, 4']
+    },
+    {
+      id: 'org-jv3-cornelius', topic: 'org', src: 'jv-3',
+      stem: 'When did the good news begin to spread to people of all nations, and with whom?',
+      options: [
+        'In 49 C.E., with the decision of the governing body meeting in Jerusalem.',
+        'In 70 C.E., with the flight of the Christians from Jerusalem to Pella.',
+        'In 36 C.E., with the conversion of Cornelius, the first uncircumcised Gentile.',
+        'In 33 C.E., with the conversion of the Ethiopian official on the desert road to Gaza.',
+        'In 34 C.E., with the conversion of Saul of Tarsus just outside Damascus.'
+      ],
+      answer: 2,
+      why: 'Chapter 3 of Jehovah’s Witnesses—Proclaimers of God’s Kingdom relates that starting in 36 C.E., with the conversion of Cornelius, an uncircumcised Gentile, the good news began to spread to non-Jewish people of all nations, as Acts 10:1 introduces the account.',
+      scriptures: ['Acts 10:1']
     }
   ];
 
