@@ -1588,6 +1588,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 36', title: 'Be Honest in All Things',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021236',
       summary: 'Shows why honesty matters to Jehovah, lists ways to be honest at home, at work, and with the authorities, and describes the benefits honesty brings.'
+    },
+    'lff-37': {
+      pub: 'lff', ref: 'Lesson 37', title: 'What the Bible Says About Work and Money',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021237',
+      summary: 'Gives a balanced view of work and money: enjoy your work without letting it crowd out worship, be content rather than loving money, and use money generously.'
+    },
+    'lff-38': {
+      pub: 'lff', ref: 'Lesson 38', title: 'Appreciate the Gift of Life',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021238',
+      summary: 'Explains that life is a gift from Jehovah, that we honor it by caring for our health and safety and by respecting the life of an unborn child.'
     }
   };
 
@@ -9407,6 +9417,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 36 of Enjoy Life Forever! says that in the long run honesty is always the best policy, and it illustrates this with three pictures: honest husbands and wives strengthen their marriage, honest workers earn the trust of their employers, and honest citizens gain a good reputation with government officials (Psalm 34:12-16).',
       scriptures: ['Psalm 34:12-16']
+    },
+    {
+      id: 'living-lff37-enjoy-work', topic: 'living', src: 'lff-37',
+      stem: 'What does the Bible say about our work?',
+      options: [
+        'Every Christian should choose the same kind of work that his own parents did before him, if possible.',
+        'God wants us to enjoy our work, just as he himself finds pleasure in working.',
+        'Work is a curse that we must endure until the Kingdom brings relief from it.',
+        'The only work that really matters to God is the preaching of the good news.',
+        'Work is worthwhile only if it brings enough money to support our family.'
+      ],
+      answer: 1,
+      why: 'Lesson 37 of Enjoy Life Forever! says that God wants us to enjoy our work, quoting the words that “there is nothing better for a man than to . . . find enjoyment in his hard work” (Ecclesiastes 2:24). Jehovah himself works hard, and when we imitate him by working diligently, we please him and feel a sense of satisfaction.',
+      scriptures: ['Ecclesiastes 2:24']
+    },
+    {
+      id: 'worship-lff37-work-not-first', topic: 'worship', src: 'lff-37',
+      stem: 'Work is important, but what should it never become?',
+      options: [
+        'A reason to spend less time with our families than with our workmates.',
+        'A means of escaping the responsibilities that we have in our own homes.',
+        'More important than our worship of Jehovah, who promises to care for us.',
+        'A way to earn the approval of the elders and of the whole congregation.',
+        'A substitute for the rest that our bodies and minds need each day and week.'
+      ],
+      answer: 2,
+      why: 'Lesson 37 of Enjoy Life Forever! says that work is important but that we should never allow it to become more important than our worship of Jehovah (John 6:27). It adds that Jehovah promises that when we put him first, he will care for our physical needs (Matthew 6:25-34).',
+      scriptures: ['John 6:27', 'Matthew 6:25-34']
+    },
+    {
+      id: 'living-lff37-money-protection', topic: 'living', src: 'lff-37',
+      stem: 'What balanced view of money does the Bible give?',
+      options: [
+        'Money is the root of all evil, so Christians should refuse to handle it at all.',
+        'Money is a measure of God’s blessing, so wealth shows that he is pleased.',
+        'Money matters only to the extent that it can buy comfort and enjoyment.',
+        'Money should be saved in large amounts, since the future is completely uncertain.',
+        'Money is a protection, but money alone cannot make a person truly happy.'
+      ],
+      answer: 4,
+      why: 'Lesson 37 of Enjoy Life Forever! says that while the Bible acknowledges that “money is a protection,” it also warns that money alone cannot make us happy (Ecclesiastes 7:12). It therefore encourages us not to love money but to be “content with the present things” (Hebrews 13:5).',
+      scriptures: ['Ecclesiastes 7:12', 'Hebrews 13:5']
+    },
+    {
+      id: 'living-lff37-content', topic: 'living', src: 'lff-37',
+      stem: 'What does it mean to be “content with the present things”?',
+      options: [
+        'Avoiding any planning for the future, since the end of this system is very near at hand.',
+        'Being satisfied with what we have and free from always wanting something more.',
+        'Being pleased with our possessions and never giving anything away to others.',
+        'Accepting our circumstances without ever trying to improve our situation.',
+        'Trusting that God will give us whatever we ask for when we pray to him daily.'
+      ],
+      answer: 1,
+      why: 'Lesson 37 of Enjoy Life Forever! says that when we remain content with what we have, we free ourselves from the frustration of always wanting more. Contentment helps us avoid unnecessary debt (Proverbs 22:7) and escape the dangers of gambling and pursuing get-rich-quick schemes (1 Timothy 6:6-8).',
+      scriptures: ['Proverbs 22:7', '1 Timothy 6:6-8']
+    },
+    {
+      id: 'living-lff37-debt', topic: 'living', src: 'lff-37',
+      stem: 'What warning does Proverbs 22:7 give about borrowing?',
+      options: [
+        'That lending money to a friend is the surest way to lose both the money and the friend.',
+        'That borrowing is acceptable whenever the loan is used to buy a family home.',
+        'That a Christian may borrow freely, since the Bible gives no advice about debt.',
+        'That lenders must charge no interest, no matter how large the sum might be.',
+        'That the borrower becomes a slave to the lender, so unnecessary debt is unwise.'
+      ],
+      answer: 4,
+      why: 'Lesson 37 of Enjoy Life Forever! says that when we remain content, we avoid unnecessary debt, and it directs readers to Proverbs 22:7. It also warns against gambling and pursuing get-rich-quick schemes, since the love of money brings trouble rather than happiness.',
+      scriptures: ['Proverbs 22:7']
+    },
+    {
+      id: 'living-lff37-generous', topic: 'living', src: 'lff-37',
+      stem: 'How can we use our money unselfishly?',
+      options: [
+        'By loaning it to neighbors at a fair rate of interest when they ask us.',
+        'By giving it only to causes that can provide a public record of our gifts.',
+        'By spending it on modest luxuries that make our homes pleasant for guests and family.',
+        'By supporting the congregation and helping others, especially fellow worshippers.',
+        'By saving it so that our children will inherit a comfortable life later on.'
+      ],
+      answer: 3,
+      why: 'Lesson 37 of Enjoy Life Forever! says that Jehovah is a generous God, and we imitate him when we are “generous, ready to share” (1 Timothy 6:18). We can use our money unselfishly by supporting the congregation and by helping others in need, especially fellow worshippers.',
+      scriptures: ['1 Timothy 6:18']
+    },
+    {
+      id: 'worship-lff37-motive', topic: 'worship', src: 'lff-37',
+      stem: 'What matters most to Jehovah about our giving?',
+      options: [
+        'The amount we give, since larger gifts build up the congregation much faster.',
+        'The regularity of our gifts, since a steady amount shows real loyalty.',
+        'The way our gifts are announced, since this encourages other brothers.',
+        'The proportion we give, since each Christian must give exactly a tenth.',
+        'Our motive for giving, more than the amount that we are able to give him.'
+      ],
+      answer: 4,
+      why: 'Lesson 37 of Enjoy Life Forever! says that Jehovah is most interested in, not the amount we give, but our motive for giving. When we give generously from the heart, we will be happy and we will please Jehovah, for Jesus said that there is more happiness in giving than in receiving (Acts 20:35).',
+      scriptures: ['Acts 20:35']
+    },
+    {
+      id: 'living-lff37-attitude-work', topic: 'living', src: 'lff-37',
+      stem: 'Why does our attitude toward work matter?',
+      options: [
+        'Because diligence is the surest way to be promoted and to earn more money.',
+        'Because a good reputation at work opens the way to more privileges in the truth.',
+        'Because the amount of work we do shows how much faith we actually have.',
+        'Because we can work whole-souled as for Jehovah, honoring him through it.',
+        'Because our employers judge the congregation by the way its members work.'
+      ],
+      answer: 3,
+      why: 'Lesson 37 of Enjoy Life Forever! says that our friendship with Jehovah should influence our attitude toward work, and it directs readers to Colossians 3:23, 24, which says that whatever we do, we should work at it whole-souled as for Jehovah. Working diligently pleases him and gives us a sense of satisfaction.',
+      scriptures: ['Colossians 3:23']
+    },
+    {
+      id: 'living-lff37-rich-fool', topic: 'living', src: 'lff-37',
+      stem: 'What lesson did Jesus teach with the illustration of a rich man who built bigger storehouses?',
+      options: [
+        'That life does not result from the things we possess, so we must guard against greed.',
+        'That wise planning for the future is the clearest mark of a responsible and loving Christian man.',
+        'That a man who works hard deserves to enjoy the fruit of his labors in peace.',
+        'That wealth is a reward from God for those who manage their affairs carefully.',
+        'That the poor should be helped by men whose barns are full of surplus grain.'
+      ],
+      answer: 0,
+      why: 'Lesson 37 of Enjoy Life Forever! says that Jesus illustrated the danger of having much and still wanting more, and it directs readers to Luke 12:15-21. Jesus warned: “Keep your eyes open and guard against every sort of covetousness, because even when a person has an abundance his life does not result from the things he possesses.”',
+      scriptures: ['Luke 12:15']
+    },
+    {
+      id: 'god-lff38-source-of-life', topic: 'god', src: 'lff-38',
+      stem: 'Why should we appreciate the gift of life?',
+      options: [
+        'Because life is a gift that we earn by good conduct and religious devotion.',
+        'Because life is the one possession that no one else can ever take away from us, no matter what.',
+        'Because it comes from Jehovah, the source of life, who gives us all things freely.',
+        'Because life is short, so we should enjoy as much of it as we possibly can.',
+        'Because life is our own, to use in whatever way that seems best to us.'
+      ],
+      answer: 2,
+      why: 'Lesson 38 of Enjoy Life Forever! says that we should appreciate life because it is a gift from our loving Father, Jehovah, who is “the source of life” (Psalm 36:9). It adds that “he himself gives to all people life and breath and all things” (Acts 17:25), and that he sustains our life in a way that allows us to enjoy it (Acts 14:17).',
+      scriptures: ['Psalm 36:9', 'Acts 17:25', 'Acts 14:17']
+    },
+    {
+      id: 'bible-lff38-embryo', topic: 'bible', src: 'lff-38',
+      stem: 'What does Psalm 139:16 show about Jehovah’s view of an unborn child?',
+      options: [
+        'He leaves the development of an unborn child entirely to the laws of nature.',
+        'He values the unborn child only if its parents are faithful worshippers of his.',
+        'His eyes saw the psalmist even as an embryo, so he values life from conception.',
+        'He pays no attention to a baby until it is born and takes its first breath.',
+        'He counts the months of pregnancy but forms the child only at the moment of birth.'
+      ],
+      answer: 2,
+      why: 'Lesson 38 of Enjoy Life Forever! says that from the moment we were conceived, Jehovah cared about us. David said to him: “Your eyes even saw me as an embryo” (Psalm 139:16), and Lesson 38 of Enjoy Life Forever! adds that Jehovah greatly values our life (Matthew 10:29-31).',
+      scriptures: ['Psalm 139:16', 'Matthew 10:29-31']
+    },
+    {
+      id: 'living-lff38-precautions', topic: 'living', src: 'lff-38',
+      stem: 'What does Proverbs 22:3 encourage us to do?',
+      options: [
+        'Warn others about danger but leave the choice of precautions to them alone.',
+        'See the danger ahead and take precautions so that we and others stay safe.',
+        'Avoid all forms of travel, since the world is filled with unseen dangers.',
+        'Trust that Jehovah will protect us, no matter what risks we choose to take.',
+        'Leave safety decisions to the authorities, since they are responsible for us.'
+      ],
+      answer: 1,
+      why: 'Lesson 38 of Enjoy Life Forever! says that the Bible encourages us to avoid practices that are dangerous, and it directs readers to Proverbs 22:3. It suggests thinking about how to be safe at home, at work, when playing sports, and when operating or riding in a vehicle.',
+      scriptures: ['Proverbs 22:3']
+    },
+    {
+      id: 'worship-lff38-value-life', topic: 'worship', src: 'lff-38',
+      stem: 'How does Jehovah feel when someone deliberately puts an end to a human life?',
+      options: [
+        'It hurts him deeply, since he commands that human life must never be taken.',
+        'He accepts it if the person was suffering from an incurable and painful disease.',
+        'He allows it when the family agrees that the burden has become too great.',
+        'He leaves the matter to the courts, since he takes no interest in such cases.',
+        'He views it as a private matter between the person and his own conscience.'
+      ],
+      answer: 0,
+      why: 'Lesson 38 of Enjoy Life Forever! says that Jehovah greatly values our life, and that it would hurt him deeply if anyone deliberately put an end to someone’s life, even his or her own (Exodus 20:13). It adds that it would also hurt him if we needlessly put our life in danger or failed to protect the lives of others.',
+      scriptures: ['Exodus 20:13']
+    },
+    {
+      id: 'bible-lff38-unborn-law', topic: 'bible', src: 'lff-38',
+      stem: 'What did Jehovah’s Law require when a struggle caused the loss of an unborn child?',
+      options: [
+        'Only a warning was given, because the loss of an unborn child was not serious.',
+        'The full death penalty was demanded, whether the harm had been accidental or not.',
+        'The matter was left to the husband, who alone could decide what penalty applied.',
+        'A penalty was imposed even for an accident, showing that the unborn life was valued.',
+        'Nothing was required, since the unborn child was not counted as a living person at all.'
+      ],
+      answer: 3,
+      why: 'Lesson 38 of Enjoy Life Forever! says that Jehovah’s laws for ancient Israel protected mothers and their unborn children, and it directs readers to Exodus 21:22, 23. The Law imposed a penalty even when a struggle caused the loss of an unborn child by accident, which shows that Jehovah viewed that life as valuable.',
+      scriptures: ['Exodus 21:22']
+    },
+    {
+      id: 'living-lff38-abortion-help', topic: 'living', src: 'lff-38',
+      stem: 'Where can a woman turn if she feels pressure to have an abortion?',
+      options: [
+        'To Jehovah, who says “Do not be afraid, for I am with you,” and to his people.',
+        'To her doctor alone, since medical advice settles the question of what is right.',
+        'To the courts, which are able to protect her from the pressure of her family.',
+        'To her own judgment alone, since the decision belongs to the mother by law.',
+        'To her employer, who may be able to provide the money and the time that she needs.'
+      ],
+      answer: 0,
+      why: 'Lesson 38 of Enjoy Life Forever! acknowledges that even a woman who appreciates the value of life may feel that an abortion is her only option. It directs readers to Isaiah 41:10, where Jehovah says: “Do not be afraid, for I am with you,” and it encourages such a woman to turn to him for help rather than face the pressure alone.',
+      scriptures: ['Isaiah 41:10']
     }
   ];
 
