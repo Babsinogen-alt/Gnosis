@@ -1829,6 +1829,21 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 18, pp. 189-199', title: '“My Great Rage Will Flare Up”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017178',
       summary: 'Shows why Jehovah’s rage flares up at Gog’s attack, how his anger differs from man’s, and what lessons his dealings with Israel teach his worshipers.'
+    },
+    'kr-ch04': {
+      pub: 'kr', ref: 'Chapter 4, pp. 39-48', title: 'Jehovah Exalts His Name',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014243',
+      summary: 'Shows how the New World Translation restored the divine name, how the meaning of that name came to be understood, and how worshipers can sanctify it.'
+    },
+    'kr-ch06': {
+      pub: 'kr', ref: 'Chapter 6, pp. 60-67', title: 'People Who Preach—Ministers Offer Themselves Willingly',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014245',
+      summary: 'Explains how the King raised up an army of willing preachers, from the tabernacle contributions and Psalm 110 to the 1919 Cedar Point convention.'
+    },
+    'kr-ch07': {
+      pub: 'kr', ref: 'Chapter 7, pp. 68-77', title: 'Methods of Preaching—Using Every Means to Reach People',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014246',
+      summary: 'Recounts the newspapers that carried Russell’s sermons, the Photo-Drama of Creation, and the lessons in humility and initiative that these methods teach.'
     }
   };
 
@@ -13848,6 +13863,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The book Pure Worship of Jehovah—Restored At Last! answers no, since we know that Jehovah is patient and forgiving, as Isaiah 55:7 and Romans 2:4 show, but we also recognize that he is not weakly sentimental, and that we develop a healthy respect for him, knowing that his anger will blaze against those who become hardened in a course of sin and that he will not allow them to remain among his people, as 1 Corinthians 5:11-13 states.',
       scriptures: ['Isaiah 55:7', 'Romans 2:4']
+    },
+    {
+      id: 'god-kr4-foremost', topic: 'god', src: 'kr-ch04',
+      stem: 'What did the introduction of the New World Translation call its foremost feature?',
+      options: [
+        'The use of modern English in place of the older Elizabethan style of speech.',
+        'The restoration of the Hebrew order of the books in the Hebrew Scriptures.',
+        'The printing of the translator’s notes alongside every verse of the text.',
+        'The inclusion of maps and detailed charts that explain the geography of all the Bible lands and cities.',
+        'The restoration of the divine name, Jehovah, to its rightful place throughout the text.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! quotes the introduction of the New World Translation, which stated: “The foremost feature of this translation is the restoration of the divine name to its rightful place.” It notes that the translation uses God’s personal name, Jehovah, more than 7,000 times, even though many translations of the Bible leave that name out altogether. God’s own declaration of his name to Moses is recorded at Exodus 3:15.',
+      scriptures: ['Exodus 3:15']
+    },
+    {
+      id: 'god-kr4-name-meaning', topic: 'god', src: 'kr-ch04',
+      stem: 'What did Jehovah’s people come to understand that his name means?',
+      options: [
+        '“I Am That I Am,” pointing to a God who exists without any beginning at all.',
+        '“The Almighty,” pointing to a God whose strength can never be measured by man.',
+        '“The Most High,” pointing to a God who rules over all the nations of the earth.',
+        '“The Ancient of Days,” pointing to a God who has existed for all eternity past and will exist forever.',
+        '“He Causes to Become,” pointing to a God who has purpose and who is active in fulfilling it.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! explains that in earlier years the Bible Students understood God’s name to mean “I am that I am,” as the King James Version renders Exodus 3:14, and that The Watch Tower of January 1, 1926, called Jehovah the self-existing One. However, by the time the translators of the New World Translation began their work, Jehovah had helped his people to discern that his name signifies foremost that he is a God of purpose and activity, since the name literally means “He Causes to Become.” Jehovah’s words to Moses at Exodus 3:14 lie behind both renderings.',
+      scriptures: ['Exodus 3:14']
+    },
+    {
+      id: 'org-kr4-release', topic: 'org', src: 'kr-ch04',
+      stem: 'When and where was the final volume of the complete New World Translation released?',
+      options: [
+        'On September 1, 1919, at a convention of the Bible Students in Cedar Point, Ohio.',
+        'On October 31, 1916, at a convention in Pittsburgh, Pennsylvania, after a debate.',
+        'On March 13, 1950, at an assembly in Yankee Stadium, New York, before thousands of delegates.',
+        'On June 18, 1960, at a convention in Manchester, England, released by Nathan Knorr.',
+        'On December 2, 1947, at a meeting in Brooklyn, New York, with the Bethel family.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that a small group of anointed brothers from Bethel in Brooklyn began work on December 2, 1947, and kept at the task for the next 12 years, completing the final text on Sunday, March 13, 1960. Three months later, on June 18, 1960, Brother Nathan Knorr released the final volume of the complete New World Translation of the Holy Scriptures to a convention audience in Manchester, England. The translation served the worldwide preaching commanded at Matthew 24:14.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'worship-kr4-sanctified', topic: 'worship', src: 'kr-ch04',
+      stem: 'What are we asking for when we pray, “Let your name be sanctified”?',
+      options: [
+        'That his name would be written in every copy of the Scriptures in the world.',
+        'That his name would be announced to the nations before the end of the age.',
+        'That Jehovah act to clear his name of all the reproach heaped on it since Eden.',
+        'That people everywhere would stop using his name in an irreverent manner.',
+        'That his name would be spoken only by the priests who served in the temple at Jerusalem.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! explains that just as we ask Jehovah to take action to cause his Kingdom to come and his will to take place, so we ask him to sanctify his name, that is, to act to clear his name of all the reproach that has been heaped upon it since the rebellion in Eden, as Matthew 6:9 and 6:10 show. It adds that Jehovah states: “I will certainly sanctify my great name, which was profaned among the nations,” as Ezekiel 36:23 and 38:23 record, and that at Armageddon he will sanctify his name before the eyes of all creation.',
+      scriptures: ['Matthew 6:9', 'Ezekiel 36:23']
+    },
+    {
+      id: 'worship-kr4-how', topic: 'worship', src: 'kr-ch04',
+      stem: 'How can we sanctify God’s name, since it is already holy?',
+      options: [
+        'By keeping the name hidden from those who are not yet ready to hear it.',
+        'By using the name only in the congregation and not in the public ministry.',
+        'By writing the name on the doorposts of our houses as Israel did in Egypt.',
+        'By regarding it as separate and higher than all other names, and helping others to do so.',
+        'By repeating the name often in our prayers and in our conversations so that it becomes familiar to us.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that we cannot make God’s name more sacred, since it is already holy in the absolute sense, but that Isaiah states: “Jehovah of armies—he is the One you should regard as holy,” as Isaiah 8:13 and 29:23 show. Thus we sanctify God’s name by regarding it as separate from and higher than all other names, by respecting what it represents, and by helping others to regard it as holy, especially when we recognize Jehovah as our Ruler and obey him with all our heart, as Proverbs 3:1 and Revelation 4:11 urge.',
+      scriptures: ['Isaiah 8:13', 'Revelation 4:11']
+    },
+    {
+      id: 'kingdom-kr6-prophesied', topic: 'kingdom', src: 'kr-ch06',
+      stem: 'What did Jesus’ words “will be preached” express about the last days?',
+      options: [
+        'Concern that the preaching work might fail because of widespread apathy.',
+        'Hope that the angels would do the preaching if humans refused the task.',
+        'Doubt that his followers would remain faithful after his return to heaven.',
+        'Confidence that he would have willing supporters to preach the good news.',
+        'Certainty that every person alive would accept the message before the end.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that Jesus foretold: “This good news of the Kingdom will be preached in all the inhabited earth,” as Matthew 24:14 states, and that the fulfillment of those words would be part of the sign of his presence in Kingdom power. It explains that the words “will be preached” express confidence; Jesus was sure that he would have willing supporters in the last days, a confidence he learned from his Father, as John 12:45 and 14:9 show. Jesus also said that whoever has seen him has seen the Father, at John 14:9.',
+      scriptures: ['Matthew 24:14', 'John 14:9']
+    },
+    {
+      id: 'worship-kr6-tabernacle', topic: 'worship', src: 'kr-ch06',
+      stem: 'How did the Israelites respond when invited to contribute to building the tabernacle?',
+      options: [
+        'They complained that the burden was too heavy for a people newly freed.',
+        'They asked Moses to hire skilled workers from the surrounding nations.',
+        'They brought voluntary offerings morning after morning until they were restrained.',
+        'They brought only what the Law required of them and nothing at all beyond that amount.',
+        'They waited until the priests had first given a tenth of all their goods.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that Jehovah, through Moses, invited all the people to support the work of building the tabernacle, telling them: “Let everyone with a willing heart bring a contribution for Jehovah,” as Exodus 35:5 records. The result was that the people “continued to bring . . . voluntary offerings, morning after morning,” and brought so much that they had to be “restrained from bringing in anything else,” as Exodus 36:3, 6 shows.',
+      scriptures: ['Exodus 35:5', 'Exodus 36:3, 6']
+    },
+    {
+      id: 'worship-kr6-dewdrops', topic: 'worship', src: 'kr-ch06',
+      stem: 'To what does Psalm 110 compare the willing supporters of the newly installed King?',
+      options: [
+        'Sparrows on a rooftop, because they would be found in every land on the earth.',
+        'Rivers in a desert, because they would bring refreshing life to places that were dry and barren.',
+        'Dewdrops that blanket the ground in the morning, because they would be countless.',
+        'Stars in the night sky, because each of them would shine with a different glory.',
+        'Sheep in a fold, because they would follow the voice of their shepherd closely.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that more than 1,000 years before Jesus was born on earth, Jehovah inspired David to write about the time when the Messiah would begin to rule, as Psalm 110:1-3 records. It explains that Jesus would have an army of supporters who would not have to be forced into serving the King, that even the young among them would offer themselves freely, and that they would become a multitude so great that they could aptly be compared to the countless dewdrops that blanket the ground in the morning sun.',
+      scriptures: ['Psalm 110:1-3']
+    },
+    {
+      id: 'org-kr6-inspection', topic: 'org', src: 'kr-ch06',
+      stem: 'What did Jesus do between 1914 and early 1919, and what did he do in 1919?',
+      options: [
+        'He restored the temple in Jerusalem, then reestablished the daily sacrifices there for Israel.',
+        'He inspected and cleansed his followers, then appointed the faithful slave in 1919.',
+        'He gathered all the nations for judgment, then rewarded the righteous ones.',
+        'He completed the writing of the Scriptures, then closed their canon forever.',
+        'He sent the apostles to the nations, then granted them the gift of tongues.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that shortly after he was installed as King, Jesus took steps to prepare his followers for the vast work to be done, and that he did an inspection and a cleansing work from 1914 to early 1919, as Malachi 3:1-4 foretold. Then, in 1919, he appointed the faithful slave to take the lead among his followers, as Matthew 24:45 shows, and from that time onward that slave began dispensing spiritual food that repeatedly emphasized the responsibility of all Christians to have a personal share in preaching.',
+      scriptures: ['Malachi 3:1-4', 'Matthew 24:45']
+    },
+    {
+      id: 'org-kr6-convention', topic: 'org', src: 'kr-ch06',
+      stem: 'What happened at the 1919 convention at Cedar Point, Ohio?',
+      options: [
+        'The New World Translation was released to the delegates in the main auditorium.',
+        'The Photo-Drama of Creation was shown publicly for the very first time.',
+        'The name Jehovah’s Witnesses was adopted by a unanimous vote of the delegates.',
+        'The preaching work was suspended until the end of the Great War in Europe.',
+        'The Golden Age magazine was announced, and six thousand rose to distribute it.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that the Bible Students gathered at Cedar Point, Ohio, from September 1 to 8, 1919, for their first major convention following World War I, and that the climax came when Brother Rutherford delivered the talk entitled “Address to Co-laborers.” In that discourse he announced that a new magazine, The Golden Age, now called Awake!, would be published, and when he asked how many wanted a share in distributing it, six thousand people, as one person, arose. The commission behind the convention’s enthusiasm is recorded at Matthew 24:14.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'living-kr7-boat', topic: 'living', src: 'kr-ch07',
+      stem: 'Why did Jesus board a boat to teach the crowd gathered on the shore?',
+      options: [
+        'The boat belonged to a man who had asked to hear the message in private.',
+        'The surface of the water would amplify his voice so the crowd could hear.',
+        'The crowd was too large to be seated on the land, so he moved to the water.',
+        'The Pharisees had forbidden him to teach anywhere within the city walls.',
+        'He wanted to demonstrate that his disciples would soon become fishers of men.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that crowds gathered around Jesus on the shore of a lake, but that he boarded a boat and pulled away a short distance because he knew that the surface of the water would amplify his voice and that the large audience would be able to hear his message more clearly, as Mark 4:1, 2 records. It notes that faithful disciples of Christ have followed his example by using every available means to reach people.',
+      scriptures: ['Mark 4:1, 2']
+    },
+    {
+      id: 'org-kr7-newspapers', topic: 'org', src: 'kr-ch07',
+      stem: 'How did the newspaper publishing of Russell’s sermons grow before 1914?',
+      options: [
+        'From eleven papers in 1908 to over two thousand papers in four languages by 1914.',
+        'From one paper in 1903 to exactly one hundred papers by the year 1914.',
+        'From a single column in 1879 to a full page in every paper by the year 1909.',
+        'From eleven papers in 1914 to over four thousand papers in many languages by the year 1919.',
+        'From two papers in 1903 to twenty papers in two languages by the year 1914.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that by 1908 The Watch Tower could report that Russell’s sermons were published in “eleven newspapers regularly,” and that after the offices were moved to Brooklyn in 1909, some 400 newspapers were publishing the lectures just months later. By the time the Kingdom was established in 1914, over 2,000 newspapers in four languages were publishing Russell’s sermons and articles. This growth served the commission recorded at Matthew 24:14.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'org-kr7-humility', topic: 'org', src: 'kr-ch07',
+      stem: 'What lesson does Russell’s decision to move the offices to Brooklyn teach?',
+      options: [
+        'Those with authority should consider the advice of others before deciding what to do.',
+        'Those with authority should never change a method that has proved successful.',
+        'Those with authority should avoid publicity and work quietly behind the scenes.',
+        'Those with authority should consult only the oldest members of the congregation before acting.',
+        'Those with authority should spend the organization’s funds on large buildings.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that brothers familiar with newspaper work advised Russell that if he moved the Society’s offices from Pittsburgh to a better-known city, more newspapers would carry the Bible-based articles, and that after weighing that advice and other factors he moved the offices to Brooklyn, New York, in 1909. It draws this lesson: those who have a measure of authority in God’s organization today do well to imitate Russell’s humility and consider the advice of others, as Proverbs 15:22 counsels.',
+      scriptures: ['Proverbs 15:22']
+    },
+    {
+      id: 'org-kr7-1916', topic: 'org', src: 'kr-ch07',
+      stem: 'What two events in 1916 caused those taking the lead to reassess the use of newspapers?',
+      options: [
+        'The introduction of radio broadcasting and the closing of several newspapers.',
+        'The shortage of printing supplies during the Great War and the death of Russell.',
+        'The destruction of the Society’s printing plant and the outbreak of influenza in the city.',
+        'The banning of the sermons in Britain and the imprisonment of the officers.',
+        'The failure of the debates with the clergy and the loss of many subscribers.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that in 1916 two key events caused those taking the lead to reassess the use of newspapers: the Great War raging at the time made printing supplies difficult to obtain, and Brother Russell died on October 31, 1916. Thus, The Watch Tower of December 15, 1916, announced that the sermon feature would be discontinued entirely, although other methods, such as the “Photo-Drama of Creation,” continued to have great success. Such truths are living and powerful, as Hebrews 4:12 describes.',
+      scriptures: ['Hebrews 4:12']
+    },
+    {
+      id: 'org-kr7-photodrama', topic: 'org', src: 'kr-ch07',
+      stem: 'What was the “Photo-Drama of Creation”?',
+      options: [
+        'A combination of moving pictures, sound recordings, and colored glass slides.',
+        'A printed book that explained the book of Genesis with many illustrations.',
+        'A stage play that reenacted the life of Christ before large audiences.',
+        'A traveling museum that displayed Bible artifacts from the ancient world.',
+        'A radio program that broadcast sermons to listeners in several countries at the same time.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that Russell and his associates worked some three years to produce the “Photo-Drama of Creation,” which was released in 1914, as Proverbs 21:5 illustrates. The Drama was described as an innovative combination of moving pictures, sound recordings, and colored glass slides, with hundreds of people taking part in reenacting Bible scenes that were captured on film, and with artists in London, New York, Paris, and Philadelphia coloring each of the hundreds of slides by hand.',
+      scriptures: ['Proverbs 21:5']
     }
   ];
 
