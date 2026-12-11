@@ -1814,6 +1814,21 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 3, pp. 32-38', title: 'Jehovah Reveals His Purpose',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014242',
       summary: 'Traces Jehovah’s progressive revelation of his purpose, from the first prophecy in Eden through Abraham, Jacob, David, and Daniel, and shows to whom he reveals it.'
+    },
+    'rr-ch16': {
+      pub: 'rr', ref: 'Chapter 16, pp. 172-180', title: '“Put a Mark on the Foreheads”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017176',
+      summary: 'Explains Ezekiel’s vision of the man with the secretary’s inkhorn, who marked those sighing over Jerusalem’s detestable things, and its fulfillment in 607 B.C.E.'
+    },
+    'rr-ch17': {
+      pub: 'rr', ref: 'Chapter 17, pp. 181-188', title: '“I Am Against You, O Gog”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017177',
+      summary: 'Identifies Gog of Magog as a visible coalition of nations rather than a spirit creature, and compares his end with that of the king of the north.'
+    },
+    'rr-ch18': {
+      pub: 'rr', ref: 'Chapter 18, pp. 189-199', title: '“My Great Rage Will Flare Up”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017178',
+      summary: 'Shows why Jehovah’s rage flares up at Gog’s attack, how his anger differs from man’s, and what lessons his dealings with Israel teach his worshipers.'
     }
   };
 
@@ -13623,6 +13638,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The book God’s Kingdom Rules! says that by means of Jacob, Jehovah disclosed that the Promised One would be a descendant of Jacob’s son Judah, and that Jacob prophesied that this descendant of Judah would receive a “scepter,” a rod symbolizing royal authority, and that to this one “the obedience of the peoples would belong,” as Genesis 49:10 records.',
       scriptures: ['Genesis 49:10']
+    },
+    {
+      id: 'worship-rr16-mark', topic: 'worship', src: 'rr-ch16',
+      stem: 'What assignment did the man dressed in linen receive in Ezekiel’s vision?',
+      options: [
+        'To go through Jerusalem and mark the foreheads of those sighing and groaning.',
+        'To measure the temple and its courtyards before the city was destroyed.',
+        'To carry a report of the vision back to the exiles who were living in the land of Babylon.',
+        'To anoint a new king from the line of David to replace the wicked ruler.',
+        'To seal the doors of the sanctuary so that no one could enter it again.'
+      ],
+      answer: 0,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that the man dressed in linen, who had a secretary’s inkhorn rather than a weapon, received a weighty assignment from Jehovah himself: “Go through the city, through Jerusalem, and put a mark on the foreheads of the men who are sighing and groaning over all the detestable things that are being done in the city,” as Ezekiel 9:4 records.',
+      scriptures: ['Ezekiel 9:4']
+    },
+    {
+      id: 'worship-rr16-basis', topic: 'worship', src: 'rr-ch16',
+      stem: 'On what basis was the mark put on a person’s forehead?',
+      options: [
+        'On those who had never committed a single sin in the whole of their lives.',
+        'On those who were descended from the priests and from the Levites who served at the temple.',
+        'On those who had fled the city and taken refuge in the surrounding hills.',
+        'On those who were the oldest members of the tribes and the family heads.',
+        'On those deeply grieved over the idolatry, violence, and corruption around them.'
+      ],
+      answer: 4,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that the mark was to be put on the foreheads of those who were “sighing and groaning” over the detestable things being done in the city, and it explains that such ones were deeply grieved not only over the idolatry at the temple but also over all the violence, immorality, and corruption that filled Jerusalem, as Ezekiel 22:9-12 shows, and that they did not hide their feelings. The instruction is recorded at Ezekiel 9:4.',
+      scriptures: ['Ezekiel 9:4', 'Ezekiel 22:9-12']
+    },
+    {
+      id: 'worship-rr16-sanctuary', topic: 'worship', src: 'rr-ch16',
+      stem: 'Where did the six men with weapons for smashing begin their work, and on whom?',
+      options: [
+        'At the palace, beginning with the household of the wicked king Zedekiah.',
+        'At the marketplaces, beginning with the merchants who cheated the poor.',
+        'At the walls, beginning with the soldiers who were defending the city against attack.',
+        'At Jehovah’s sanctuary, beginning with the seventy elders offering incense.',
+        'At the city gate, beginning with the guards who were stationed there at night.'
+      ],
+      answer: 3,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that Jehovah directed the six men with the weapons for smashing: “You should start from my sanctuary,” as Ezekiel 9:6 records. The executioners were to begin at Jerusalem’s heart, the temple, which was no longer sacred to Jehovah, and the first to be slain were “the elders who were in front of the house,” the 70 elders who were offering incense to false gods, as Ezekiel 8:11, 12 shows.',
+      scriptures: ['Ezekiel 9:6', 'Ezekiel 8:11, 12']
+    },
+    {
+      id: 'bible-rr16-passover', topic: 'bible', src: 'rr-ch16',
+      stem: 'What earlier event may Ezekiel have recalled when he saw the mark being put on foreheads?',
+      options: [
+        'The writing on the wall that appeared at Belshazzar’s feast in Babylon.',
+        'The blood-mark on the doorways that spared Israel’s firstborn sons in Egypt.',
+        'The mark that Cain received so that no one would kill him in the field.',
+        'The rainbow that appeared after the Flood as a sign to Noah and his sons.',
+        'The pillar of cloud that guided Israel through the wilderness for many years.'
+      ],
+      answer: 1,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that Ezekiel perhaps thought back to the faithful Israelite parents who had put a blood-mark on the upper part of their doorway and on their doorposts as a sign that their firstborn children were to be saved from destruction, as Exodus 12:7, 22, 23 records, and it asks whether the mark on the forehead would serve a similar purpose as a sign that the one bearing it should be spared.',
+      scriptures: ['Exodus 12:7, 22, 23']
+    },
+    {
+      id: 'bible-rr16-fulfilled', topic: 'bible', src: 'rr-ch16',
+      stem: 'When was Ezekiel’s vision of the marked ones fulfilled in his own day?',
+      options: [
+        'In 537 B.C.E., when the Jewish exiles were released to return to their land.',
+        'In 455 B.C.E., when Nehemiah rebuilt the walls of Jerusalem in fifty-two days.',
+        'In 70 C.E., when the Roman armies under Titus destroyed the second temple.',
+        'In 607 B.C.E., when the Babylonian army destroyed Jerusalem and its temple.',
+        'In 539 B.C.E., when Babylon itself fell to the armies of Cyrus the Persian.'
+      ],
+      answer: 3,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that Ezekiel’s prophecy was fulfilled in 607 B.C.E., when the Babylonian army destroyed Jerusalem, as 2 Chronicles 36:17-20 records, and it notes that the destruction was not random but selective, so that deserving ones survived the city’s fall.',
+      scriptures: ['2 Chronicles 36:17-20']
+    },
+    {
+      id: 'kingdom-rr17-war', topic: 'kingdom', src: 'rr-ch17',
+      stem: 'What great war does the book say is just ahead, and where is it described?',
+      options: [
+        'The war of Gog against Israel, which is described in the book of Joel.',
+        'The final war of the nations, which is described in the book of Daniel.',
+        '“The war of the great day of God the Almighty,” described in Ezekiel 38 and 39.',
+        'The war of Megiddo, which is described in the books of Joshua and Judges and in Revelation.',
+        'The war against Babylon, which is described in the prophecy of Jeremiah.'
+      ],
+      answer: 2,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that the greatest war of all human history is just ahead, and that it will be “the war of the great day of God the Almighty,” as Revelation 16:14 calls it. It explains that an arrogant enemy will invade a land precious to God, that this invasion will cause Jehovah to unleash the greatest demonstration of his destructive power ever seen on earth, and that the answers are found in Ezekiel chapters 38 and 39. The prophecy opens with Jehovah’s command to Ezekiel at Ezekiel 38:1, 2.',
+      scriptures: ['Revelation 16:14', 'Ezekiel 38:1, 2']
+    },
+    {
+      id: 'kingdom-rr17-gog', topic: 'kingdom', src: 'rr-ch17',
+      stem: 'Who is Gog of Magog, according to the adjusted understanding of Ezekiel’s prophecy?',
+      options: [
+        'A single world ruler who will unite all religions under one false system.',
+        'The king of the north, who is identified with the ancient city of Babylon.',
+        'The wild beast of Revelation, which is understood as a symbol for the Roman Empire and its armies.',
+        'A visible human enemy, a coalition of nations that will fight against pure worship.',
+        'Satan the Devil, who is the invisible leader of all opposition to true worship.'
+      ],
+      answer: 3,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that for many decades the publications said that Gog was a prophetic name for Satan, but that a further consideration of Ezekiel’s prophecy led to an adjustment in understanding, and that The Watchtower explained that the title Gog of Magog refers, not to an invisible spirit creature, but to a visible human enemy, a coalition of nations that will fight against pure worship. The title itself appears in the command recorded at Ezekiel 38:2.',
+      scriptures: ['Ezekiel 38:2']
+    },
+    {
+      id: 'bible-rr17-birds', topic: 'bible', src: 'rr-ch17',
+      stem: 'Why does the promise that Gog becomes food for birds of prey show that he is no spirit creature?',
+      options: [
+        'The expression is a figure of speech that has no bearing on Gog’s identity.',
+        'The birds of prey represent the demons that will destroy Gog and his armies.',
+        'Birds and wild beasts eat flesh, not spirit, and such warnings were given to humans.',
+        'Birds of prey are used in the Scriptures as symbols of the angels in heaven.',
+        'The promise refers to a symbolic feast that the nations hold after a great victory over their enemies.'
+      ],
+      answer: 2,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that the Scriptures often use the idea of birds of prey devouring a carcass as a warning of divine judgment, and that God gave such warnings to the nation of Israel as well as to non-Israelite nations, as Deuteronomy 28:26, Jeremiah 7:33, and Ezekiel 29:3, 5 show. It then notes that those divine warnings were given, not to spirit creatures, but to flesh-and-blood humans, since birds of prey and wild beasts eat flesh, not spirit. The verse under discussion is Ezekiel 39:4.',
+      scriptures: ['Ezekiel 39:4', 'Deuteronomy 28:26']
+    },
+    {
+      id: 'bible-rr17-burial', topic: 'bible', src: 'rr-ch17',
+      stem: 'What second clue in Ezekiel’s prophecy shows that Gog is not a spirit creature?',
+      options: [
+        'Gog is given “a burial place” in Israel, and spirits are not buried on earth.',
+        'Gog is said to come from the north, and spirits cannot travel in any direction.',
+        'Gog gathers an army, and spirits are never described as having any soldiers.',
+        'Gog is defeated by fire, and spirits cannot be harmed by any material fire.',
+        'Gog is called a king, and no spirit creature is ever given a royal title.'
+      ],
+      answer: 0,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that the Scriptures do not speak of spirit creatures as being buried on earth, but that Satan and his demons will be abyssed for 1,000 years and later hurled into the symbolic lake of fire, signifying everlasting destruction, as Luke 8:31 and Revelation 20:1-3, 10 show. Since Gog is spoken of as being given “a burial place” on earth, as Ezekiel 39:11 states, we may conclude that he is not a spirit creature.',
+      scriptures: ['Ezekiel 39:11', 'Revelation 20:1-3']
+    },
+    {
+      id: 'kingdom-rr17-north', topic: 'kingdom', src: 'rr-ch17',
+      stem: 'How is Gog’s end similar to that of “the king of the north”?',
+      options: [
+        'Both are killed by the sword of the very nations that they had once led into the battle.',
+        'Both come to their end after they have failed in an attack on Jehovah’s worshipers.',
+        'Both are defeated by a coalition of nations that is led by the king of Egypt.',
+        'Both are destroyed by fire that comes down from the city of Jerusalem.',
+        'Both are taken captive and led away into the land of the Chaldeans in the east.'
+      ],
+      answer: 1,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that regarding the final campaign of the king of the north in “the time of the end,” Daniel said: “He will go out in a great rage to annihilate and to devote many to destruction,” as Daniel 11:40-45 records, and that Jehovah’s worshipers are the primary target of that king. It notes that, like Gog of Magog, the king of the north comes “to his end” after failing in his attack on God’s people.',
+      scriptures: ['Daniel 11:40-45']
+    },
+    {
+      id: 'kingdom-rr18-rage', topic: 'kingdom', src: 'rr-ch18',
+      stem: 'How will Jehovah carry out judgment during the war of Armageddon?',
+      options: [
+        'In a calm, clinical manner, limited to the armies that take up weapons.',
+        'Through the angels, who will remove only the leaders of the nations at war.',
+        'Through natural disasters, which will strike only the land of Israel itself.',
+        'Through the United Nations, which will act as his appointed instrument of judgment.',
+        'In a “great rage,” against countless individuals living across the whole globe.'
+      ],
+      answer: 4,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that during the war of Armageddon, Jehovah will execute people, not in a cold, clinical manner, but in a “great rage,” as Ezekiel 38:18 states. It adds that he will direct the explosive force of his anger, not against one army or one nation, but against countless individuals living across the globe, so that those slain by Jehovah “will be from one end of the earth clear to the other end of the earth,” as Jeremiah 25:29, 33 foretells.',
+      scriptures: ['Ezekiel 38:18', 'Jeremiah 25:29, 33']
+    },
+    {
+      id: 'god-rr18-anger', topic: 'god', src: 'rr-ch18',
+      stem: 'How is Jehovah’s anger different from the anger of imperfect humans?',
+      options: [
+        'It is directed only at nations and never at individuals within those nations.',
+        'It lasts for a set number of years and then ends when the nation repents.',
+        'It is always controlled and predictable, and he never acts in an unrighteous way.',
+        'It is slower to appear but far more severe once it has finally been aroused.',
+        'It is expressed only through angels, who carry out his judgments on the earth below.'
+      ],
+      answer: 2,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that when man’s anger boils over into rage the results are often uncontrolled and seldom good, citing Cain’s murder of Abel and David’s near revenge on Nabal, as Genesis 4:3-8 and 1 Samuel 25:9-14, 32, 33 record. In contrast, Jehovah’s disposition is always controlled and predictable, and even when motivated by great rage he acts righteously, never sweeping away “the righteous with the wicked,” as Genesis 18:22-25 shows. James put the same truth in words at James 1:20.',
+      scriptures: ['Genesis 18:22-25', 'James 1:20']
+    },
+    {
+      id: 'god-rr18-name', topic: 'god', src: 'rr-ch18',
+      stem: 'What is one reason Jehovah’s anger is ignited, and how does he limit his response?',
+      options: [
+        'His laws are ignored, and he withholds the rain from the land until the people repent.',
+        'His temple is neglected, and he allows an enemy to carry off its sacred utensils.',
+        'His prophets are rejected, and he sends a famine of hearing his words on the land.',
+        'His day is forgotten, and he shortens the lives of those who fail to observe it.',
+        'His name is profaned, and he punishes only to the proper degree, with no resentment.'
+      ],
+      answer: 4,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that those who claim to represent Jehovah but who act wickedly damage his reputation and rightly provoke his anger, as Ezekiel 36:23 shows, and that although the nation of Israel brought great reproach on Jehovah’s name, he never lost control of his rage, for he punished his people only to the proper degree, never beyond it, as Jeremiah 30:11 states, and once his anger accomplished its purpose, it ended with no residual resentment, as Psalm 103:9 says.',
+      scriptures: ['Ezekiel 36:23', 'Psalm 103:9']
+    },
+    {
+      id: 'worship-rr18-lessons', topic: 'worship', src: 'rr-ch18',
+      stem: 'What lesson does the book draw from Jehovah’s dealings with ancient Israel?',
+      options: [
+        'We should keep our worship private so as not to invite opposition from others.',
+        'We bear Jehovah’s name, so our speech and conduct reflect directly on him.',
+        'We should expect the same national judgments that fell on ancient Israel.',
+        'We should avoid studying the Hebrew Scriptures, which describe his rage.',
+        'We should leave the judging of wrongdoing entirely to the civil authorities.'
+      ],
+      answer: 1,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! says that like the ancient Israelites, we have the privilege of bearing Jehovah’s name, as Isaiah 43:10 states, and that our speech and actions reflect directly on the God we represent. It warns that we would never want to become brazen in doing wrong and bring reproach on Jehovah’s name, since such a hypocritical course will spark his anger, as Hebrews 3:13, 15 and 2 Peter 2:1, 2 indicate.',
+      scriptures: ['Isaiah 43:10', 'Hebrews 3:13, 15']
+    },
+    {
+      id: 'worship-rr18-close', topic: 'worship', src: 'rr-ch18',
+      stem: 'Should the warning that Jehovah is capable of “great rage” keep us from drawing close to him?',
+      options: [
+        'No, for he is patient and forgiving, though he is never weakly sentimental or indulgent.',
+        'Yes, for his anger is unpredictable and can fall on the faithful at any time.',
+        'No, for his rage was shown only in ancient times and will not be repeated.',
+        'Yes, for a proper fear of God means keeping a safe distance from him at all times and seasons.',
+        'No, for his anger is merely a figure of speech with no bearing on conduct.'
+      ],
+      answer: 0,
+      why: 'The book Pure Worship of Jehovah—Restored At Last! answers no, since we know that Jehovah is patient and forgiving, as Isaiah 55:7 and Romans 2:4 show, but we also recognize that he is not weakly sentimental, and that we develop a healthy respect for him, knowing that his anger will blaze against those who become hardened in a course of sin and that he will not allow them to remain among his people, as 1 Corinthians 5:11-13 states.',
+      scriptures: ['Isaiah 55:7', 'Romans 2:4']
     }
   ];
 
