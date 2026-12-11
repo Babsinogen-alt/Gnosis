@@ -1944,6 +1944,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 1, pp. 516-519', title: 'Court, Judicial',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Court-Judicial/',
       summary: 'Traces judges from the family head to the sanctuary, the court at the city gate, and the justice the Law required.'
+    },
+    'it-leaven': {
+      pub: 'it', ref: 'Vol. 2, pp. 229-231', title: 'Leaven',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Leaven/',
+      summary: 'Explains leaven and sourdough, where the Law allowed and forbade it, and its use as a symbol of corruption.'
+    },
+    'it-altar': {
+      pub: 'it', ref: 'Vol. 1, pp. 81-86', title: 'Altar',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Altar/',
+      summary: 'Traces altars from Noah to the temple and describes the copper and gold altars of the tabernacle and their use.'
     }
   };
 
@@ -15643,6 +15653,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The Insight article “Court, Judicial” says that since the judges were to be upright men, judging according to Jehovah’s law, they represented Jehovah, and that therefore standing before the judges was considered as standing before Jehovah, as Deuteronomy 1:17, Deuteronomy 19:17, Joshua 7:19, and 2 Chronicles 19:6 show. It adds that the judges were to be treated with respect, inasmuch as they stood in a position representing Jehovah, as Exodus 22:28 and Acts 23:3-5 indicate, and that the term “assembly” or “congregation” in most cases means the general assembly of the people, but when speaking of taking cases for judgment it refers to the representative members thereof, the judges, as Numbers 35:12, 24, 25 and Matthew 18:17 show.',
       scriptures: ['Deuteronomy 1:17', 'Exodus 22:28']
+    },
+    {
+      id: 'bible-it-leaven-terms', topic: 'bible', src: 'it-leaven',
+      stem: 'What is leaven, and which Hebrew and Greek words are used for it?',
+      options: [
+        'A preserving salt taken from the Dead Sea and used in offerings, called meʹlach in Hebrew and haʹlas in Greek.',
+        'A fine flour sifted for the grain offerings, called soʹleth in Hebrew and se·miʹda·lis in Greek.',
+        'A drink offering of fermented juice, called ti·rohshʹ in Hebrew and oiʹnos in Greek.',
+        'A fermenting agent such as sourdough, called seʼorʹ in Hebrew and zyʹme in Greek, used in dough.',
+        'A sweetening agent made from dates, called deʹvash in Hebrew and gly·kysʹ in Greek.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Leaven” says that leaven is a substance added to dough or liquids to cause fermentation, especially a portion of fermenting dough preserved for baking purposes, and that this type of leavening agent is specified by the Hebrew word seʼorʹ, meaning sourdough, as Exodus 12:15 shows, and by the Greek word zyʹme, as Luke 13:21 has it. It adds that a leavened thing is designated by the Hebrew word cha·metsʹ, as Leviticus 2:11 indicates, and that in Egypt, as in Israel, the primary practice in breadmaking seems to have been to save some dough from a batch, let it ferment, and use the resulting sourdough to leaven a fresh batch.',
+      scriptures: ['Exodus 12:15', 'Leviticus 2:11']
+    },
+    {
+      id: 'worship-it-leaven-offerings', topic: 'worship', src: 'it-leaven',
+      stem: 'Where did the Law allow leaven, and where did it forbid it?',
+      options: [
+        'Forbidden in grain offerings burned on the altar, allowed in thanksgiving communion cakes.',
+        'Forbidden in every offering presented at the sanctuary, and allowed only in bread eaten at home.',
+        'Allowed in all grain offerings, forbidden only in the two loaves waved at Pentecost.',
+        'Allowed in the Passover meal, forbidden in the cakes eaten during the following week.',
+        'Forbidden in the drink offerings, allowed in the grain offerings that were smoked.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Leaven” says that no grain offering that the Israelites presented by fire to Jehovah was to be made of “a leavened thing,” as Leviticus 2:11 shows. It explains that leaven could be used in connection with thanksgiving communion offerings, in which the offerer voluntarily made the presentation in a spirit of thankfulness for Jehovah’s many blessings, since the meal was to be one of cheerfulness and leavened bread was normally eaten on happy occasions, and that along with the animal offered and the unfermented cakes he would bring ring-shaped cakes of leavened bread, which were not put on the altar but were eaten by the offerer and by the officiating priest, as Leviticus 7:11-15 records.',
+      scriptures: ['Leviticus 2:11', 'Leviticus 7:11-15']
+    },
+    {
+      id: 'jesus-it-leaven-pentecost', topic: 'jesus', src: 'it-leaven',
+      stem: 'What did the two leavened loaves waved at Pentecost foreshadow?',
+      options: [
+        'The anointing of the first disciples in 33 C.E. and later of Gentile believers.',
+        'The baking of bread for the priests, which sustained them during their temple service.',
+        'The offering of the firstfruits of the barley, which began the harvest season.',
+        'The entrance of Israel into the Promised Land, where they first ate leavened bread.',
+        'The rebuilding of the temple after the exile, when leaven was again used in worship.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Leaven” says that at the presentation of the firstfruits of the wheat harvest, on the day of Pentecost, the high priest waved before Jehovah two loaves of leavened wheat bread, as Leviticus 23:15-21 shows. It observes that on Pentecost day, 33 C.E., the first members of the Christian congregation, the disciples of Jesus Christ taken from among the Jews, were anointed with holy spirit, as Acts 2:1-4, 41 records, that Jesus as Jehovah’s great High Priest was able to present before God the first of his spirit-begotten brothers taken from sinful mankind, and that about three years and four months later Cornelius and his household were likewise anointed, as Acts 10:24, 44-48 indicates.',
+      scriptures: ['Leviticus 23:15-21', 'Acts 2:1-4']
+    },
+    {
+      id: 'life-it-leaven-unfermented', topic: 'life', src: 'it-leaven',
+      stem: 'What did the Festival of Unfermented Cakes require, and what did it remind the Israelites of?',
+      options: [
+        'No work was to be done for a week, reminding them of the rest given after creation.',
+        'No meat was to be eaten for a whole week, reminding them of the years of scarcity they had known in Egypt.',
+        'No fire was to be lit in their homes, reminding them of the darkness over Egypt.',
+        'No wine was to be drunk for a week, reminding them of the water from the rock.',
+        'No leaven was to be found in their houses, reminding them of their hurried departure from Egypt.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Leaven” says that the Festival of Unfermented Cakes occupied the seven days following Passover day, namely Abib, or Nisan, 15-21, and that during those days nothing leavened nor any sourdough was even to be found in the Israelites’ houses or “seen” with them, as Exodus 12:14-20, Exodus 13:6, 7, and Exodus 23:15 show. It explains that this served to remind them of their hasty deliverance from Egypt by Jehovah’s hand, when they did not have time to wait for their dough to ferment but, in their hurry, carried it with them along with their kneading troughs, as Exodus 12:34 records.',
+      scriptures: ['Exodus 12:14-20', 'Exodus 12:34']
+    },
+    {
+      id: 'living-it-leaven-symbol', topic: 'living', src: 'it-leaven',
+      stem: 'What did Jesus mean by “the leaven of the Pharisees,” and how did Paul use the same figure?',
+      options: [
+        'Their long prayers, which leavened the disciples with a desire to pray more.',
+        'Their teaching and hypocrisy, which spreads; Paul used it of badness and wickedness.',
+        'Their wealth and political power, which corrupted the Sanhedrin and the whole priesthood.',
+        'Their knowledge of the Law, which leavened the whole nation with true worship.',
+        'Their friendship with Herod, which leavened the nation with loyalty to Rome.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Leaven” says that “leaven” is often used in the Bible to denote sin or corruption, and that Jesus told his disciples: “Watch out for the leaven of the Pharisees and Sadducees,” and, “Watch out for the leaven of the Pharisees, which is hypocrisy.” It explains that the disciples finally discerned that he was warning them against false doctrine and hypocritical practices, “the teaching of the Pharisees and Sadducees,” as Matthew 16:6, 11, 12 and Luke 12:1 show, and it notes that Paul used the same symbolism when he told the Corinthians to clear away the old leaven, “neither with leaven of badness and wickedness, but with unfermented cakes of sincerity and truth,” as 1 Corinthians 5:6-8 records.',
+      scriptures: ['Matthew 16:6, 11, 12', '1 Corinthians 5:6-8']
+    },
+    {
+      id: 'bible-it-altar-meaning', topic: 'bible', src: 'it-altar',
+      stem: 'What does the Hebrew word for altar literally mean?',
+      options: [
+        'A place of remembrance, from a root verb meaning to call on the name of God there.',
+        'A place of lifting up, from a root verb meaning to raise the sacrifice high above the altar of God.',
+        'A place of slaughtering or sacrificing, from a root verb that means to slaughter an animal.',
+        'A place of burning, from a root verb meaning to set fire to the offering on the altar.',
+        'A place of meeting, from a root verb meaning to gather the people together for worship.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Altar” says that an altar is basically a raised structure or place on which sacrifices are offered or incense is burned in worship of the true God or of another deity, and that the Hebrew word miz·beʹach comes from the root verb za·vachʹ, meaning slaughter or sacrifice, and thus basically refers to a place of slaughtering or sacrificing, as Genesis 8:20 and Deuteronomy 12:21 show. It adds that similarly the Greek thy·si·a·steʹri·on comes from the root verb thyʹo, also meaning slaughter or sacrifice, as Matthew 22:4 and Mark 14:12 indicate, while the Greek word bo·mosʹ refers to the altar of a false god, as Acts 17:23 shows.',
+      scriptures: ['Genesis 8:20', 'Acts 17:23']
+    },
+    {
+      id: 'worship-it-altar-noah', topic: 'worship', src: 'it-altar',
+      stem: 'Where is the first mention of an altar in the Bible, and who built it?',
+      options: [
+        'At Shechem, when Abraham built an altar after entering the land of Canaan.',
+        'At Mount Moriah, when Abraham built an altar to offer up his son Isaac there.',
+        'At Beer-sheba, when Isaac built an altar after the Philistines made peace with him.',
+        'After the Flood, when Noah built an altar to Jehovah and offered burnt offerings.',
+        'Before the Flood, when Cain built an altar and presented the fruit of the ground.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Altar” says that the first mention of an altar occurs after the Flood when “Noah began to build an altar to Jehovah” and offered burnt offerings thereon, as Genesis 8:20 records. It explains that the only offerings mentioned prior to the Flood were those of Cain and Abel, and that though it is likely that they did so, it is not stated whether they used altars or not, as Genesis 4:3, 4 shows. It adds that Abraham built altars at Shechem, between Bethel and Ai, at Hebron, and evidently on Mount Moriah, and that these altars made by the patriarchs were doubtless of the type later mentioned by God in the Law covenant, either mounds of earth or platforms of natural unhewn stones, as Exodus 20:24, 25 states.',
+      scriptures: ['Genesis 8:20', 'Exodus 20:24, 25']
+    },
+    {
+      id: 'jesus-it-altar-covenant', topic: 'jesus', src: 'it-altar',
+      stem: 'What was done with the blood at the making of the Law covenant at Mount Sinai?',
+      options: [
+        'It was placed on the horns of the altar and then wiped away with a linen cloth by Moses.',
+        'It was drunk by the elders of Israel as a sign that they had accepted all the terms of the Law.',
+        'It was sprinkled on the altar, on the book, and on the people, putting the covenant in force.',
+        'It was poured out at the foot of the mountain, where the people had gathered to hear.',
+        'It was taken into the Most Holy by Moses, who spattered it before the ark of Jehovah.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Altar” says that at the making of the Law covenant with Israel, an altar was built by Moses at the foot of Mount Sinai and sacrifices were offered up on it, and that blood from the sacrifices was sprinkled on the altar, on the book, and on the people, thereby validating and putting in force the covenant, as Exodus 24:4-8 records. It adds that Hebrews 9:17-20 cites this, showing that a covenant is made valid by the shedding of blood, which is why the new covenant also required the blood of a better sacrifice.',
+      scriptures: ['Exodus 24:4-8', 'Hebrews 9:17-20']
+    },
+    {
+      id: 'worship-it-altar-copper', topic: 'worship', src: 'it-altar',
+      stem: 'How was the altar of burnt offering of the tabernacle built?',
+      options: [
+        'Of acacia wood in the form of a table, overlaid with gold and fitted with a grating.',
+        'Of acacia wood in the form of a hollow chest, overlaid with copper and fitted with horns.',
+        'Of cedar wood in the form of a solid block, overlaid with silver and fitted with rings.',
+        'Of unhewn stone in the form of a mound, plastered with clay and fitted with a ramp.',
+        'Of copper throughout in the form of a bowl, resting on four wheels so that it could be moved.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Altar” says that the altar of burnt offering, also called “the altar of copper,” was made of acacia wood in the form of a hollow chest, apparently without top or bottom, that it was 2.2 m, or 7.3 ft, square and 1.3 m, or 4.4 ft, high with “horns” projecting from the upper four corners, and that all its surfaces were overlaid with copper, as Exodus 27:1-8 and Exodus 38:1-7 show. It adds that a grating or network of copper was placed below the altar’s rim, that four rings were placed at the four extremities near the grating, and that copper equipment was made in the form of cans and shovels for the ashes, bowls for catching the blood, forks for handling the flesh, and fire holders.',
+      scriptures: ['Exodus 27:1-8', 'Exodus 38:1-7']
+    },
+    {
+      id: 'org-it-altar-incense', topic: 'org', src: 'it-altar',
+      stem: 'How was the altar of incense built, and how was it used?',
+      options: [
+        'Of cedar wood overlaid with gold, 2.2 m square, with incense burned on it each morning.',
+        'Of silver, cast in one piece, with incense burned on it whenever a priest entered the Holy.',
+        'Of acacia wood overlaid with gold, 44.5 cm square, with incense burned on it twice daily.',
+        'Of acacia wood overlaid with copper, 89 cm square, with incense burned on it once a week.',
+        'Of solid gold, measured by weight, with incense burned on it only on Atonement Day.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Altar” says that the altar of incense, also called “the altar of gold,” was likewise made of acacia wood, the top and sides being overlaid with gold, with a border of gold running around the top. It measured 44.5 cm, or 17.5 in., square and 89 cm, or 2.9 ft, high, had “horns” extending out from the four top corners and two gold rings for the carrying poles, and a special incense was burned on it twice daily, in the morning and in the evening, as Exodus 30:1-5 shows, and that the incense was burned morning and evening, as Exodus 30:7-9 state. It stood within the tabernacle just before the curtain of the Most Holy, so that it is spoken of as being “before the ark of the testimony,” as Exodus 30:6 and 40:26, 27 state.',
+      scriptures: ['Exodus 30:1-5', 'Exodus 30:7-9']
+    },
+    {
+      id: 'worship-it-altar-fire', topic: 'worship', src: 'it-altar',
+      stem: 'What was true of the fire on the altar of burnt offering?',
+      options: [
+        'It was relit each morning by the high priest from a fire kept in the courtyard of the tabernacle.',
+        'It was allowed to die at night and was rekindled from the lamps of the golden lampstand.',
+        'It burned only when a sacrifice was being offered and was otherwise covered over with ashes.',
+        'It was brought from Egypt and was regarded as sacred by the whole nation of Israel.',
+        'It was kept burning continually on the altar and was never allowed to go out at any time.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Altar” says that in all the animal sacrifices presented, portions of the animal were made to smoke upon the altar, and that for this purpose a fire was maintained on the altar and was never allowed to go out, as Leviticus 6:9-13 shows. It adds that from here the fire was obtained for the burning of incense, as Numbers 16:46 indicates, and that both altars were anointed and sanctified at the time of the installation ceremonies, as Exodus 40:9, 10 records, while in all, seven days were required for the sanctification of the altar of burnt offering, as Exodus 29:37 states.',
+      scriptures: ['Leviticus 6:9-13', 'Numbers 16:46']
+    },
+    {
+      id: 'org-it-altar-priests', topic: 'org', src: 'it-altar',
+      stem: 'Who was permitted to serve at the altar, and what served as a warning to others?',
+      options: [
+        'The Levites in rotation by family, as determined by lot each year at the sanctuary.',
+        'Only Aaron’s descendants free from defects; the plates from Korah’s fire holders.',
+        'Any Levite, since the whole tribe was set aside for the service of the sanctuary.',
+        'Any Israelite who was ceremonially clean and had brought the required offering.',
+        'Only the high priest, since the other priests were barred from the altar of copper.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Altar” says that only Aaron and those of his descendants who were free from defects were permitted to serve at the altar, as Leviticus 21:21-23 shows, while the other Levites were only assistants, and that any man not of the seed of Aaron drawing near was to be put to death, as Numbers 16:40 and 18:1-7 state. It adds that Korah and his assembly were destroyed for failing to recognize this divine assignment, and that the copper fire holders they had taken were made into thin metal plates and overlaid on the altar as a sign that no one not of the offspring of Aaron should draw near, as Numbers 16:1-11 records, and that the plates were overlaid on the altar, as Numbers 16:36-40 states.',
+      scriptures: ['Leviticus 21:21-23', 'Numbers 16:36-40']
+    },
+    {
+      id: 'life-it-altar-gibeon', topic: 'life', src: 'it-altar',
+      stem: 'What became of the wilderness copper altar before the temple was built?',
+      options: [
+        'It was taken to Shiloh, where it remained until the ark was captured by the Philistines in battle.',
+        'It was destroyed by the Philistines and replaced by an altar that Samuel built at Ramah.',
+        'It was stored in a cave near Bethlehem and later restored by King Josiah of Judah.',
+        'It was melted down by Solomon and used to make the furnishings of the new temple.',
+        'It served at the high place in Gibeon until Solomon’s temple was dedicated in Jerusalem.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Altar” says that prior to the dedication of Solomon’s temple, the copper altar made in the wilderness served for Israel’s sacrificial offerings at the high place in Gibeon, as 1 Kings 3:4, 1 Chronicles 16:39, 40, and 2 Chronicles 1:3-6 show. It adds that the copper altar thereafter made for the temple covered an area 16 times as large as the one made for the tabernacle, and it explains that when being transported by the sons of Kohath, both the altar of incense and the altar of burnt offerings were covered, the first with a blue cloth and sealskins, the second with a reddish-purple wool cloth and sealskins, as Numbers 4:11-14 records.',
+      scriptures: ['1 Kings 3:4', 'Numbers 4:11-14']
+    },
+    {
+      id: 'living-it-altar-transport', topic: 'living', src: 'it-altar',
+      stem: 'How were the two tabernacle altars protected when the camp moved?',
+      options: [
+        'Each was covered, the gold altar with blue cloth and sealskins, the copper one with purple wool.',
+        'Each was wrapped in linen and carried by the priests without any protective covering.',
+        'Each was placed on a wagon drawn by oxen, guarded by the sons of Kohath with spears.',
+        'Each was disassembled and packed in a chest of acacia wood for the journey.',
+        'Each was left standing until the new camp had been prepared, and then carried at night by the Levites.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Altar” says that when being transported by the sons of Kohath, both the altar of incense and the altar of burnt offerings were covered, the first with a blue cloth and sealskins, the second with a reddish-purple wool cloth and sealskins, as Numbers 4:11-14 shows. It adds that once a year the golden altar of incense was also atoned for by the placing of sacrificial blood upon its horns, as Exodus 30:10 and Leviticus 4:7 indicate, and that on Atonement Day the altar of burnt offering was cleansed and sanctified by the high priest’s placing some of the animals’ blood on its horns and by spattering it seven times upon the altar, as Leviticus 16:18, 19 states.',
+      scriptures: ['Numbers 4:11-14', 'Leviticus 16:18, 19']
+    },
+    {
+      id: 'god-it-altar-nissi', topic: 'god', src: 'it-altar',
+      stem: 'What name did Moses give the altar he built after the victory over Amalek?',
+      options: [
+        'Jehovah-shalom, meaning “Jehovah Is Peace,” given after the covenant made with Gideon.',
+        'Jehovah-rapha, meaning “Jehovah Is Healer,” given after the bitter waters were sweetened.',
+        'Jehovah-shammah, meaning “Jehovah Is There,” given after the vision of the restored city.',
+        'Jehovah-nissi, meaning “Jehovah Is My Signal Pole,” given after the victory over Amalek.',
+        'Jehovah-jireh, meaning “Jehovah Will Provide,” given after the rescue of Isaac on Mount Moriah.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Altar” says that Moses constructed an altar following the victory over Amalek, naming it Jehovah-nissi, which means “Jehovah Is My Signal Pole,” as Exodus 17:15, 16 records. It also notes that Abraham built an altar at Shechem, at a point between Bethel and Ai, at Hebron, and evidently on Mount Moriah, where he sacrificed a ram given him by God in substitution for Isaac, as Genesis 22:9-13 shows, and that Isaac later built an altar at Beer-sheba while Jacob built altars at Shechem and at Bethel, as Genesis 26:23, 25 and 33:18, 20 indicate.',
+      scriptures: ['Exodus 17:15, 16', 'Genesis 22:9-13']
     }
   ];
 
