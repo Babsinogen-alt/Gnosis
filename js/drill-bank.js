@@ -1668,6 +1668,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 52', title: 'Why Our Clothing and Appearance Matter',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021252',
       summary: 'Explains the principles of appropriate dress, modesty, soundness of mind, and devotion to God, and how our appearance affects others and honors Jehovah.'
+    },
+    'lff-53': {
+      pub: 'lff', ref: 'Lesson 53', title: 'Choose Entertainment That Pleases Jehovah',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021253',
+      summary: 'Explains how to choose entertainment that is acceptable to Jehovah, why to avoid what he hates, how to budget leisure time, and how to find wholesome recreation.'
+    },
+    'lff-54': {
+      pub: 'lff', ref: 'Lesson 54', title: 'The Role of “the Faithful and Discreet Slave”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021254',
+      summary: 'Identifies the faithful and discreet slave as the Governing Body, and shows how it provides spiritual food, organizes the preaching work, and gives direction under Christ.'
     }
   };
 
@@ -11167,6 +11177,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Lesson 52 of Enjoy Life Forever! asks what the most important reason is for us to care about our appearance, and it directs readers to Psalm 47:2 and asks how the fact that we represent Jehovah should affect the way we dress. It also says that our appearance can show whether we respect humans with authority.',
       scriptures: ['Psalm 47:2']
+    },
+    {
+      id: 'worship-lff53-happy', topic: 'worship', src: 'lff-53',
+      stem: 'Why does Jehovah want us to enjoy wholesome recreation?',
+      options: [
+        'Because rest and recreation are requirements every Christian must fulfill daily.',
+        'Because he is “the happy God,” who wants us to be happy and to enjoy our life.',
+        'Because he expects his servants to keep busy in the ministry, never resting.',
+        'Because he measures our loyalty by the number of hobbies, trips, and activities that we pursue.',
+        'Because our lasting happiness depends on how much recreation and travel we can afford to buy.'
+      ],
+      answer: 1,
+      why: 'Lesson 53 of Enjoy Life Forever! opens by calling Jehovah “the happy God” (1 Timothy 1:11) and says that he wants us to be happy and to enjoy our life, being pleased when we set aside time from work to relax. It adds that our entertainment should be “acceptable to the Lord” (Ephesians 5:10).',
+      scriptures: ['1 Timothy 1:11', 'Ephesians 5:10']
+    },
+    {
+      id: 'living-lff53-standard', topic: 'living', src: 'lff-53',
+      stem: 'What standard should guide the entertainment we choose?',
+      options: [
+        'Whatever costs the least money, since thrift is the mark of a good and faithful Christian steward.',
+        'Whatever is popular among our workmates and neighbors, since tastes differ.',
+        'Whatever our own conscience allows, since the Bible gives no guidance here.',
+        'What is acceptable to the Lord, since much popular entertainment includes what he hates.',
+        'Whatever is approved by the government of the country in which we happen to live.'
+      ],
+      answer: 3,
+      why: 'Lesson 53 of Enjoy Life Forever! says that whatever our preference in leisure, we need to make sure that our choice of entertainment is “acceptable to the Lord” (Ephesians 5:10). It explains that much popular entertainment features things Jehovah hates, such as violence, sexual immorality, or spiritism, and it points to Psalm 11:5.',
+      scriptures: ['Ephesians 5:10', 'Psalm 11:5']
+    },
+    {
+      id: 'living-lff53-questions', topic: 'living', src: 'lff-53',
+      stem: 'Which questions can help you analyze the entertainment you enjoy?',
+      options: [
+        'How much does it cost, how long does it last, and how often is it recommended?',
+        'Is it popular, is it new, and is it approved by the people we associate with?',
+        'Is it legal, is it cheap, and is it available in the language that we speak?',
+        'Does it bore us, does it tire us, and does it leave us with enough money for travel, rest, and hobbies?',
+        'What does it include, when does it take time from better things, and who does it draw near.'
+      ],
+      answer: 4,
+      why: 'Lesson 53 of Enjoy Life Forever! gives a box titled “How to Choose Your Entertainment Wisely,” which asks three questions: What — does it include anything that Jehovah hates? When — does it interfere with more important activities? Who — does it bring me in close or regular contact with people who do not love Jehovah? Those questions also reflect Proverbs 13:20, which warns that the one walking with the unwise will fare badly.',
+      scriptures: ['Proverbs 13:20']
+    },
+    {
+      id: 'living-lff53-time', topic: 'living', src: 'lff-53',
+      stem: 'Why should we limit the time we spend on entertainment, even when it is wholesome?',
+      options: [
+        'Because we need to make the best use of our time for more important activities.',
+        'Because the Bible commands Christians to avoid all forms of recreation and relaxation.',
+        'Because time spent relaxing is time that could be given entirely to the preaching work.',
+        'Because too much leisure makes a person unpopular with the elders of the congregation.',
+        'Because entertainment is harmful, no matter how wholesome it may appear.'
+      ],
+      answer: 0,
+      why: 'Lesson 53 of Enjoy Life Forever! warns that even wholesome entertainment can take too much time and leave us without enough time for more important activities. The Bible encourages us to make “the best use of your time,” as Ephesians 5:15, 16 says.',
+      scriptures: ['Ephesians 5:15, 16']
+    },
+    {
+      id: 'living-lff53-suspect', topic: 'living', src: 'lff-53',
+      stem: 'Why is it wise to avoid entertainment that we merely suspect might be harmful?',
+      options: [
+        'Because suspicion always proves correct, and such entertainment harms us.',
+        'Because the Bible forbids Christians to read, watch, or listen to anything at all.',
+        'Because it is safer for us to stay as far away from danger as we possibly can.',
+        'Because doubtful entertainment soon leads to serious sin within a few weeks or months.',
+        'Because the elders would then have to remove us from the congregation.'
+      ],
+      answer: 2,
+      why: 'Lesson 53 of Enjoy Life Forever! says that it is safer to stay as far away from danger as possible, and that is why we should stay away from any entertainment that we suspect might not be good for us. Romans 12:9 likewise tells Christians to abhor what is wicked and to cling to what is good.',
+      scriptures: ['Romans 12:9']
+    },
+    {
+      id: 'worship-lff53-wholesome', topic: 'worship', src: 'lff-53',
+      stem: 'What can we enjoy even though some entertainment displeases Jehovah?',
+      options: [
+        'Only quiet reading of the Bible, since other leisure activities are a waste of time.',
+        'Only what can be done alone at home, since recreation with others is dangerous.',
+        'Only activities that cost nothing at all, since spending money is displeasing to God.',
+        'Many enjoyable things, such as music, sports, games, and time outdoors with friends.',
+        'Only the activities that are organized by the congregation and its elders.'
+      ],
+      answer: 3,
+      why: 'Lesson 53 of Enjoy Life Forever! explains that even though some entertainment displeases Jehovah, there are many enjoyable things that do not, and it invites readers to name the wholesome recreation they enjoy. It points to Ecclesiastes 8:15 and Philippians 4:8.',
+      scriptures: ['Ecclesiastes 8:15', 'Philippians 4:8']
+    },
+    {
+      id: 'worship-lff53-some-people-say', topic: 'worship', src: 'lff-53',
+      stem: 'How would you answer someone who says violent or immoral entertainment is fine as long as he is not doing those things?',
+      options: [
+        'Our entertainment must be acceptable to the Lord, and what we watch does affect us.',
+        'He is partly right, since only entertainment that shows spiritism is truly harmful.',
+        'He is partly right, since adults may watch anything as long as children are absent.',
+        'He is right, since only our own actions, not what we watch, matter to Jehovah.',
+        'He is right, because entertainment is a private matter that the Bible never mentions.'
+      ],
+      answer: 0,
+      why: 'Lesson 53 of Enjoy Life Forever! answers the claim “There’s nothing wrong with entertainment that features violence, immorality, or spiritism, as long as I’m not doing those things” by reminding us that our entertainment must be “acceptable to the Lord” (Ephesians 5:10). Psalm 11:5 shows that Jehovah hates violence, and Romans 12:9 tells us to abhor what is wicked.',
+      scriptures: ['Ephesians 5:10', 'Psalm 11:5', 'Romans 12:9']
+    },
+    {
+      id: 'org-lff54-who', topic: 'org', src: 'lff-54',
+      stem: 'Who is “the faithful and discreet slave” today?',
+      options: [
+        'Every baptized Christian who shares in the preaching work from house to house.',
+        'A small group of spirit-anointed elders, the Governing Body of Jehovah’s Witnesses.',
+        'The elders of each congregation, who are appointed by the circuit overseer.',
+        'All the missionaries who serve in lands where the work is restricted by law.',
+        'The members of the legal corporations that handle the finances of the organization worldwide.'
+      ],
+      answer: 1,
+      why: 'Lesson 54 of Enjoy Life Forever! explains that today a small group of elders, the Governing Body of Jehovah’s Witnesses, provides spiritual food and directs the preaching work. This group is “the faithful and discreet slave whom [Jesus] appointed,” and all its members are spirit-anointed Christians, as Matthew 24:45a shows.',
+      scriptures: ['Matthew 24:45']
+    },
+    {
+      id: 'org-lff54-pattern', topic: 'org', src: 'lff-54',
+      stem: 'What pattern has Jehovah followed when giving direction to his people?',
+      options: [
+        'He has used angels alone, without involving any imperfect humans in the task.',
+        'He has left his people with no direction at all, expecting them to reason things out.',
+        'He has always used a man or a small group of men to provide clear direction.',
+        'He has always spoken directly to each individual through dreams and visions.',
+        'He has allowed each family to decide for itself what direction to follow.'
+      ],
+      answer: 2,
+      why: 'Lesson 54 of Enjoy Life Forever! says that Jehovah has always used a man or a small group of men to give direction to his people, and it cites Malachi 2:7 and Hebrews 1:1. After Jesus’ death, the apostles and elders in Jerusalem took the lead, as Acts 15:2 relates.',
+      scriptures: ['Malachi 2:7', 'Hebrews 1:1', 'Acts 15:2']
+    },
+    {
+      id: 'org-lff54-food', topic: 'org', src: 'lff-54',
+      stem: 'What spiritual food does the faithful slave provide, and how does it come to us?',
+      options: [
+        'Bible readings, broadcast only on the radio stations of each country and region.',
+        'Instruction from God’s Word at the proper time, through meetings and publications.',
+        'Printed books and magazines, which are sent by mail only to those who request them.',
+        'Material assistance, distributed by the elders to families who are in need.',
+        'Personal advice, given privately by the circuit overseer during his visits.'
+      ],
+      answer: 1,
+      why: 'Lesson 54 of Enjoy Life Forever! says that Jesus promised the faithful slave would give fellow Christians “their food at the proper time” (Matthew 24:45b). That spiritual food is instruction from God’s Word, which gives us strength to remain loyal, and we receive it through meetings, assemblies, conventions, literature, and videos, as 1 Timothy 4:6 indicates.',
+      scriptures: ['Matthew 24:45', '1 Timothy 4:6']
+    },
+    {
+      id: 'org-lff54-organized', topic: 'org', src: 'lff-54',
+      stem: 'Why does Jehovah’s people need to be organized?',
+      options: [
+        'Because an impressive organization attracts observers and draws many new members into it.',
+        'Because the law of every country requires religious groups to have a leader.',
+        'Because organized meetings are the only way to keep members from leaving.',
+        'Because Jesus told his followers to imitate the government of the Roman Empire.',
+        'Because Jehovah is a God of order, and the preaching work must be directed earth wide.'
+      ],
+      answer: 4,
+      why: 'Lesson 54 of Enjoy Life Forever! states that under Jesus’ direction the Governing Body organizes the work of Jehovah’s Witnesses, just as a similar arrangement existed among the early Christians. It points to 1 Corinthians 14:33, 40, which show that Jehovah wants his people to do things decently and by arrangement.',
+      scriptures: ['1 Corinthians 14:33, 40']
+    },
+    {
+      id: 'org-lff54-guidance', topic: 'org', src: 'lff-54',
+      stem: 'Where does the Governing Body look for guidance when it makes decisions?',
+      options: [
+        'To the customs of the countries where the preaching work is most successful.',
+        'To the opinions of well-known religious scholars and university professors.',
+        'To God’s Word and to evidence of his blessing, as the early governing body did.',
+        'To the traditions handed down by the apostles, which are not found in Scripture.',
+        'To surveys of the membership, to learn what the majority prefer to believe.'
+      ],
+      answer: 2,
+      why: 'Lesson 54 of Enjoy Life Forever! shows that the early governing body settled a dispute by considering what the Scriptures said and how God had blessed the work, as Acts 15:12, 15, 28 records. Today the Governing Body likewise looks to God’s Word, which is inspired and beneficial, as 2 Timothy 3:16 says, and prays for wisdom, as James 1:5 invites us to do.',
+      scriptures: ['Acts 15:12, 15, 28', '2 Timothy 3:16', 'James 1:5']
+    },
+    {
+      id: 'org-lff54-obey', topic: 'org', src: 'lff-54',
+      stem: 'How did the early Christians respond to direction from the governing body in Jerusalem?',
+      options: [
+        'They accepted the letter but continued to require obedience to the Law of Moses.',
+        'They objected publicly and sent Paul to Jerusalem to protest the decision.',
+        'They waited until the apostles died before applying the direction they received.',
+        'They ignored the letter and kept teaching that circumcision was required.',
+        'They rejoiced over the encouragement and obeyed, and Jehovah blessed them.'
+      ],
+      answer: 4,
+      why: 'Lesson 54 of Enjoy Life Forever! relates that when the early Christians read the letter from Jerusalem, they rejoiced over the encouragement, and the congregations went on being strengthened in the faith. It points to Acts 15:30, 31 and Acts 16:4, 5 and asks how Jehovah blessed their obedience.',
+      scriptures: ['Acts 15:30, 31', 'Acts 16:4, 5']
+    },
+    {
+      id: 'worship-lff54-head', topic: 'worship', src: 'lff-54',
+      stem: 'Who is the Head of the Christian congregation, and what does that mean for the faithful slave?',
+      options: [
+        'The apostles are the head, and the Governing Body continues their authority.',
+        'The elders are the head, and the Governing Body merely advises them from a distance.',
+        'The congregation is the head, and the Governing Body answers to the members’ wishes.',
+        'Jesus is the Head, and the slave remains his slave, serving Christ’s brothers.',
+        'The Governing Body is the head, and the congregation serves it as Christ’s representative.'
+      ],
+      answer: 3,
+      why: 'Lesson 54 of Enjoy Life Forever! begins by saying that Jesus is the Head of the Christian congregation (Ephesians 5:23) and that he directs his followers on earth through the faithful and discreet slave. Although that slave has received an appointment from Jesus, it remains a slave of Christ and serves Christ’s brothers.',
+      scriptures: ['Ephesians 5:23']
+    },
+    {
+      id: 'worship-lff54-men', topic: 'worship', src: 'lff-54',
+      stem: 'How would you answer the claim that listening to the Governing Body means following men?',
+      options: [
+        'Jesus himself appointed and is leading the Governing Body, as its fruits show.',
+        'The claim is mistaken, since the Governing Body cannot make mistakes in doctrine.',
+        'The claim is true, since the Governing Body is only made up of imperfect men.',
+        'The claim is true, since only the Bible, not men, can direct a Christian today.',
+        'The claim is mistaken, since the Governing Body receives new revelations directly from heaven.'
+      ],
+      answer: 0,
+      why: 'Lesson 54 of Enjoy Life Forever! answers the objection “If you listen to the Governing Body, you’re just following men” by asking what proves that Jesus is leading the Governing Body. It shows that Jesus appointed the slave (Matthew 24:45a) and that Jehovah is directing the work of teaching his people.',
+      scriptures: ['Matthew 24:45']
     }
   ];
 
