@@ -115,6 +115,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/enjoy-life-forever/',
       about: 'A 60-lesson interactive Bible course, arranged in four sections, that walks a student from trusting the Bible and knowing God through to baptism and faithful living.'
+    },
+    dp: {
+      title: 'Pay Attention to Daniel’s Prophecy!',
+      short: 'Daniel’s Prophecy',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/Pay-Attention-to-Daniels-Prophecy/',
+      about: 'A chapter-by-chapter commentary on the Bible book of Daniel that defends its authenticity and explains its prophecies about world powers, the Messianic Kingdom and the time of the end.'
     }
   };
 
@@ -1708,6 +1715,21 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 60', title: 'Continue Making Progress',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021260',
       summary: 'Encourages continued growth after baptism through prayer, Bible reading, personal study, and spiritual goals, and shows how Jehovah helps us keep drawing closer to him.'
+    },
+    'dp-1': {
+      pub: 'dp', ref: 'Chapter 1', title: 'The Book of Daniel and You',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999020',
+      summary: 'Introduces Daniel, his exile and training in Babylon, and shows why his book about world rulership matters for people living today.'
+    },
+    'dp-2': {
+      pub: 'dp', ref: 'Chapter 2', title: 'Daniel—A Book on Trial',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999021',
+      summary: 'Examines the critics’ charges against the book of Daniel, starting with Porphyry, and answers them with evidence such as the cuneiform tablets naming Belshazzar.'
+    },
+    'dp-10': {
+      pub: 'dp', ref: 'Chapter 10', title: 'Who Can Stand Against the Prince of Princes?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999029',
+      summary: 'Explains Daniel’s vision of the ram, the he-goat and the small horn, showing how it foretold Medo-Persia, Greece and the time of the end.'
     }
   };
 
@@ -12257,6 +12279,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Chapter 3 of the Bible Teach book explains that Adam became imperfect when he sinned, and all his offspring inherited sin from him, as Romans 5:12 says. It illustrates this with a dented bread pan: every loaf baked in it comes out with the same dent, and likewise each human has inherited a “dent” of imperfection from Adam, which is why all humans grow old and die, as Romans 3:23 confirms.',
       scriptures: ['Romans 5:12', 'Romans 3:23']
+    },
+    {
+      id: 'kingdom-dp1-why', topic: 'kingdom', src: 'dp-1',
+      stem: 'Why is the Bible book of Daniel of such interest to people living today?',
+      options: [
+        'Because it contains the only complete history of the Babylonian Empire that was ever written by a witness.',
+        'Because it explains the origin of the nations that surround the land of Israel today.',
+        'Because it records the exact dates when every world power would rise and collapse.',
+        'Because it describes the daily life and customs of the Jewish exiles in great detail.',
+        'Because it centers on world rulership and shows that God’s Kingdom will replace human governments.'
+      ],
+      answer: 4,
+      why: 'Chapter 1 of Pay Attention to Daniel’s Prophecy! says that much of the book of Daniel focuses on the theme of world rulership, a subject of paramount concern today, and that it is God’s Kingdom that will replace all human rulerships to mankind’s eternal blessing. It notes that Jehovah does not need the permission of human governments to accomplish his purpose, since to him the nations are as a drop from a bucket, as Isaiah 40:15 states.',
+      scriptures: ['Isaiah 40:15']
+    },
+    {
+      id: 'god-dp1-desirable', topic: 'god', src: 'dp-1',
+      stem: 'How did Jehovah’s angel describe Daniel, and what does that description mean?',
+      options: [
+        'As “someone very desirable,” which can mean “greatly beloved” or “a favorite.”',
+        'As “a faithful servant,” which means that he had never made a single mistake.',
+        'As “a mighty prophet,” which indicates that he spoke for God more than any other man.',
+        'As “a man of sorrows,” which shows that his life in Babylon was full of grief.',
+        'As “the king’s counselor,” which means that he ruled Babylon in the king’s absence.'
+      ],
+      answer: 0,
+      why: 'Chapter 1 of Pay Attention to Daniel’s Prophecy! says that Jehovah God had great affection for Daniel, and that God’s angel described him as “someone very desirable,” as recorded at Daniel 9:23. The original Hebrew term can mean “greatly beloved,” “highly esteemed,” even “a favorite,” so Daniel was especially precious in God’s sight.',
+      scriptures: ['Daniel 9:23']
+    },
+    {
+      id: 'bible-dp1-exile', topic: 'bible', src: 'dp-1',
+      stem: 'How did Daniel come to be in Babylon, and what training did he receive there?',
+      options: [
+        'He was born there to Jewish parents who had themselves settled in the city in earlier generations.',
+        'He was taken captive and trained for three years in the writing and language of the Chaldeans.',
+        'He traveled there as a merchant and learned the trade of the Babylonian craftsmen.',
+        'He was sent there as an ambassador and studied the laws of the Medes and Persians.',
+        'He fled there from a famine and worked as a scribe in the king’s royal kitchen.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of Pay Attention to Daniel’s Prophecy! relates that in 618 B.C.E. Nebuchadnezzar besieged Jerusalem, and that certain well-educated Jewish youths, Daniel among them, were taken into exile in Babylon, as Daniel 1:1 says. Daniel and his companions were selected to receive three years of training in the writing and the tongue of the Chaldeans, which likely prepared them for government service, as Daniel 1:3, 4 indicates.',
+      scriptures: ['Daniel 1:1', 'Daniel 1:3, 4']
+    },
+    {
+      id: 'kingdom-dp1-domination', topic: 'kingdom', src: 'dp-1',
+      stem: 'What has been the result of human rulership, according to King Solomon?',
+      options: [
+        'Human rule has proved that people are capable of governing themselves peacefully.',
+        '“Man has dominated man to his injury,” as the book of Ecclesiastes observes.',
+        'Human governments have steadily eliminated sickness, war, and poverty.',
+        'Rulers have generally used their authority to protect the poor and the weak.',
+        'Each new empire has improved on the justice of the empire that came before it.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of Pay Attention to Daniel’s Prophecy! says that no government has been exempt from the truthfulness of King Solomon’s observation: “Man has dominated man to his injury,” as Ecclesiastes 4:1 and Ecclesiastes 8:9 record. It adds that no king, president, or dictator can eradicate sickness and death or restore the earth to the Paradise that God purposed.',
+      scriptures: ['Ecclesiastes 4:1', 'Ecclesiastes 8:9']
+    },
+    {
+      id: 'god-dp1-most-high', topic: 'god', src: 'dp-1',
+      stem: 'What does the book of Daniel magnify about Jehovah?',
+      options: [
+        'That he is one of several gods who share authority over the whole earth.',
+        'That he has delegated all authority to the kings of Babylon and Persia.',
+        'That he governs only the nation of Israel and leaves other nations alone.',
+        'That he will rule directly only after all human beings have died out entirely.',
+        'That he is the Most High and the Ruler in the kingdom of mankind forever.'
+      ],
+      answer: 4,
+      why: 'Chapter 1 of Pay Attention to Daniel’s Prophecy! says that Daniel’s assignment was a crucial one, and that the book of Daniel magnifies Jehovah God as the Most High and as Ruler in “the kingdom of mankind,” as Daniel 4:17 expresses it.',
+      scriptures: ['Daniel 4:17']
+    },
+    {
+      id: 'bible-dp2-critics', topic: 'bible', src: 'dp-2',
+      stem: 'Why do critics claim that the book of Daniel was written in the second century B.C.E.?',
+      options: [
+        'They say that Daniel’s name appears nowhere in the book that bears his name.',
+        'They deny that prophecy is possible and say it was written during Antiochus IV’s persecution.',
+        'They believe that Daniel actually wrote it in Egypt and later brought it back to Jerusalem with him.',
+        'They argue that the Hebrew language of the book did not exist in Daniel’s day.',
+        'They claim that the book was written by Ezra after the Jews returned from exile.'
+      ],
+      answer: 1,
+      why: 'Chapter 2 of Pay Attention to Daniel’s Prophecy! notes that The New Encyclopædia Britannica claims the book of Daniel was written in a later time of national crisis, when the Jews were suffering severe persecution under Syrian King Antiochus IV Epiphanes, and dates it between 167 and 164 B.C.E. It explains that in the view of higher critics and rationalists, prophecy, the foretelling of future events, is impossible, so Daniel became a favorite target. The book itself presents its writer as a Jew of the exile, which began when Nebuchadnezzar besieged Jerusalem, as Daniel 1:1 states.',
+      scriptures: ['Daniel 1:1']
+    },
+    {
+      id: 'bible-dp2-porphyry', topic: 'bible', src: 'dp-2',
+      stem: 'Who began the criticism of the book of Daniel, and when?',
+      options: [
+        'Jerome, a translator of the fourth century, who questioned its authorship.',
+        'Voltaire, a French writer of the eighteenth century, who mocked its miracles.',
+        'Hitzig, a German scholar of the nineteenth century, who first examined the text closely.',
+        'Porphyry, a philosopher of the third century C.E., who wrote 15 books against it.',
+        'Celsus, a Roman official of the first century, who banned the book from use.'
+      ],
+      answer: 3,
+      why: 'Chapter 2 of Pay Attention to Daniel’s Prophecy! relates that criticism of the book of Daniel started back in the third century C.E. with a philosopher named Porphyry, who wrote 15 books to undermine Christianity and directed the 12th against the book of Daniel, pronouncing it a forgery written by a Jew in the second century B.C.E. Similar attacks came in the 18th and 19th centuries. Such attacks ignore texts like Daniel 2:1, which place the prophet in the second year of Nebuchadnezzar’s reign.',
+      scriptures: ['Daniel 2:1']
+    },
+    {
+      id: 'bible-dp2-belshazzar', topic: 'bible', src: 'dp-2',
+      stem: 'How was the existence of King Belshazzar finally confirmed?',
+      options: [
+        'A stone monument found in Egypt listed him among the kings of Babylon.',
+        'Greek historians wrote about him during the reign of Alexander the Great.',
+        'A temple record found in Jerusalem recorded his gifts to the Jewish exiles.',
+        'Coins bearing his image were discovered in the ruins of the city of Babylon.',
+        'Clay cylinders found at Ur in 1854 named “Bel-sar-ussur, my eldest son.”'
+      ],
+      answer: 4,
+      why: 'Chapter 2 of Pay Attention to Daniel’s Prophecy! explains that Belshazzar’s name was long absent outside the Bible, so critics called him a fictional character. Then in 1854 small clay cylinders were unearthed in the ruins of the ancient Babylonian city of Ur, and these cuneiform documents from King Nabonidus included a prayer for “Bel-sar-ussur, my eldest son,” which even critics had to accept as the Belshazzar of the book of Daniel. Daniel 5:1 introduces him as the king who was feasting when Babylon fell.',
+      scriptures: ['Daniel 5:1']
+    },
+    {
+      id: 'bible-dp2-grandson', topic: 'bible', src: 'dp-2',
+      stem: 'Why can the Bible rightly call Belshazzar the son of Nebuchadnezzar?',
+      options: [
+        'Because Belshazzar was a title rather than the name of a particular ruler.',
+        'Because the two men were brothers who ruled Babylon at the same time together.',
+        'Because he was his grandson, and those languages use “son” for a descendant.',
+        'Because Nabonidus adopted him and gave him the name of Nebuchadnezzar.',
+        'Because the Bible writers often confused the names of Babylonian kings.'
+      ],
+      answer: 2,
+      why: 'Chapter 2 of Pay Attention to Daniel’s Prophecy! explains that Nabonidus apparently married the daughter of Nebuchadnezzar, which would make Belshazzar the grandson of Nebuchadnezzar. Neither the Hebrew nor the Aramaic language has words for “grandfather” or “grandson,” so “son of” can mean “grandson of” or even “descendant of.” Daniel 5:11 has the queen reminding Belshazzar of what his father had learned.',
+      scriptures: ['Daniel 5:11']
+    },
+    {
+      id: 'bible-dp2-stakes', topic: 'bible', src: 'dp-2',
+      stem: 'Why does it matter whether the book of Daniel is authentic?',
+      options: [
+        'If it is genuine, it proves that the Jews returned from Babylon in 537 B.C.E.',
+        'If it is a fraud, the book should still be read as an example of Jewish literature.',
+        'If it is genuine, the other prophetic books lose much of their importance.',
+        'If it is a fraud, its promises are hollow; if genuine, its prophecies matter to us today.',
+        'If it is a fraud, the Bible has fewer books, but its main teachings would remain the same.'
+      ],
+      answer: 3,
+      why: 'Chapter 2 of Pay Attention to Daniel’s Prophecy! says that a lot is at stake, since it is not just the reputation of this ancient book but also our future that is involved. If the book of Daniel is a fraud, its promises for mankind’s future are just hollow words at best, but if it contains genuine prophecies, we should be eager to learn what these mean for us today. The book presents itself as a revelation of what would happen in the final part of the days, as Daniel 2:28 states.',
+      scriptures: ['Daniel 2:28']
+    },
+    {
+      id: 'kingdom-dp10-ram', topic: 'kingdom', src: 'dp-10',
+      stem: 'What did the two-horned ram of Daniel’s vision stand for?',
+      options: [
+        'The kings of Media and Persia, the taller horn picturing the later Persians.',
+        'The kings of Babylon and Egypt, joined together in one great empire of the ancient world.',
+        'The kings of Greece and Rome, who together conquered the Persian Empire.',
+        'The two divisions of the nation of Israel after the death of King Solomon.',
+        'The kings of the north and the south described later in the same book.'
+      ],
+      answer: 0,
+      why: 'Chapter 10 of Pay Attention to Daniel’s Prophecy! quotes the angel Gabriel’s explanation: “The ram that you saw possessing the two horns stands for the kings of Media and Persia,” as Daniel 8:20 records. It explains that the taller horn that came up afterward pictures the Persians, whereas the other horn represents the Medes.',
+      scriptures: ['Daniel 8:20']
+    },
+    {
+      id: 'kingdom-dp10-thrusts', topic: 'kingdom', src: 'dp-10',
+      stem: 'What did the ram’s thrusts to the west, north, and south picture?',
+      options: [
+        'The invasions that Greece later made into Asia, Africa, and southern Europe.',
+        'The plagues that God sent on the nations that opposed the rebuilding of Jerusalem’s walls.',
+        'The trade routes that connected Persia with India, Arabia, and the Mediterranean.',
+        'The conquests of Medo-Persia under Cyrus’s successors, including Egypt and distant Thrace.',
+        'The attacks that Babylon launched against Media and Persia before its own final fall occurred.'
+      ],
+      answer: 3,
+      why: 'Chapter 10 of Pay Attention to Daniel’s Prophecy! explains that the Medo-Persian World Power did as it pleased, making thrusts to the west, the north, and the south, as Daniel 8:4 describes. King Cambyses II conquered Egypt, and his successor Darius I invaded Thrace and conquered Macedonia, so the ram had seized territory in three principal directions.',
+      scriptures: ['Daniel 8:4']
+    },
+    {
+      id: 'kingdom-dp10-goat', topic: 'kingdom', src: 'dp-10',
+      stem: 'What did the he-goat coming from the sunset represent?',
+      options: [
+        'Egypt, its conspicuous horn picturing the king who fought the king of the north.',
+        'The kingdom of God, which finally destroyed the entire Medo-Persian Empire.',
+        'Greece, its conspicuous horn picturing its first king, Alexander the Great.',
+        'Rome, its conspicuous horn picturing the emperor who destroyed Jerusalem.',
+        'Persia, its conspicuous horn picturing Cyrus, who conquered the city of Babylon.'
+      ],
+      answer: 2,
+      why: 'Chapter 10 of Pay Attention to Daniel’s Prophecy! explains that the hairy he-goat that struck down the ram pictures Greece, and the conspicuous horn between its eyes pictures its first king, as Gabriel’s words at Daniel 8:21 show. The angel went on to describe how that kingdom would be broken and divided.',
+      scriptures: ['Daniel 8:21']
+    },
+    {
+      id: 'kingdom-dp10-four', topic: 'kingdom', src: 'dp-10',
+      stem: 'What did the angel say would happen when the great horn of the he-goat was broken?',
+      options: [
+        'Four kingdoms would come up in its place, though not with anything like its power.',
+        'The empire would be restored to the ram and would last for many centuries.',
+        'The whole earth would come under the rule of a single new world power.',
+        'The Grecian kingdom would disappear and leave no successor at all behind it.',
+        'The Jewish exiles would be released at once and allowed to return to their homeland.'
+      ],
+      answer: 0,
+      why: 'Chapter 10 of Pay Attention to Daniel’s Prophecy! explains Gabriel’s words about the he-goat and its great horn, showing that when the horn was broken, four kingdoms would come up in its place, as Daniel 8:22 states, though they would not have the power of the first kingdom.',
+      scriptures: ['Daniel 8:22']
+    },
+    {
+      id: 'kingdom-dp10-gabriel', topic: 'kingdom', src: 'dp-10',
+      stem: 'Who explained Daniel’s vision of the ram and the he-goat, and what did it concern?',
+      options: [
+        'The prophet Jeremiah, who visited Daniel during the third year of Belshazzar.',
+        'King Belshazzar, who interpreted the vision through his own royal wise men.',
+        'The angel Gabriel, who said that it concerned the appointed time of the end of all things.',
+        'The angel Michael, who said it concerned the fall of the city of Babylon.',
+        'A heavenly voice, which told Daniel to seal up the vision until the last days had arrived on earth.'
+      ],
+      answer: 2,
+      why: 'Chapter 10 of Pay Attention to Daniel’s Prophecy! relates that the angel Gabriel told Daniel: “Here I am causing you to know what will occur in the final part of the denunciation, because it is for the appointed time of the end,” as Daniel 8:16, 17, 19 record. The vision therefore has profound meaning for us who live in the time of the end.',
+      scriptures: ['Daniel 8:16, 17, 19']
     }
   ];
 
