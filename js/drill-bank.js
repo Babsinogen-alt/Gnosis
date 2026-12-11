@@ -1658,6 +1658,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 50', title: 'How Can Your Family Be Happy?—Part 2',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021250',
       summary: 'Shows what Jehovah expects of parents and children, how to inculcate God’s words, train children with love, protect them, and worship together as a family.'
+    },
+    'lff-51': {
+      pub: 'lff', ref: 'Lesson 51', title: 'How Can You Please Jehovah With Your Speech?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021251',
+      summary: 'Shows how to use the gift of speech to build others up, what speech to avoid, how friends and entertainment affect our words, and how to speak kindly at home.'
+    },
+    'lff-52': {
+      pub: 'lff', ref: 'Lesson 52', title: 'Why Our Clothing and Appearance Matter',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021252',
+      summary: 'Explains the principles of appropriate dress, modesty, soundness of mind, and devotion to God, and how our appearance affects others and honors Jehovah.'
     }
   };
 
@@ -10947,6 +10957,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 50 of Enjoy Life Forever! says that children and teenagers can show respect for their parents by the way they speak to them, and it directs readers to Proverbs 1:8, which says: “Listen, my son, to the discipline of your father, and do not forsake the instruction of your mother.”',
       scriptures: ['Proverbs 1:8']
+    },
+    {
+      id: 'living-lff51-gift', topic: 'living', src: 'lff-51',
+      stem: 'What gift did Jehovah give us, and does he care how we use it?',
+      options: [
+        'The ability to reason, which he expects us to use when we speak to others.',
+        'The ability to sing his praises, which is the only use of speech that matters.',
+        'The ability to speak, and he cares only about what we say in the ministry.',
+        'The ability to speak, and he certainly cares about the way we use that gift.',
+        'The ability to speak, though he leaves the use of it to our own conscience.'
+      ],
+      answer: 3,
+      why: 'Lesson 51 of Enjoy Life Forever! says that when Jehovah created us, he gave us a wonderful gift, the ability to speak, and that he certainly cares about the way we use that gift. It directs readers to James 1:26, which shows that a man who does not bridle his tongue has a form of worship that is futile.',
+      scriptures: ['James 1:26']
+    },
+    {
+      id: 'living-lff51-upbuilding', topic: 'living', src: 'lff-51',
+      stem: 'How should we use the gift of speech?',
+      options: [
+        'To teach the truth boldly, even when our words may hurt someone’s feelings deeply.',
+        'To encourage and build others up, speaking to them in a kind and genuinely mild way.',
+        'To correct others quickly, so that error does not spread through the congregation.',
+        'To share interesting news with others, since conversation keeps a friendship alive and well.',
+        'To share interesting news with others, since conversation keeps a friendship alive.'
+      ],
+      answer: 1,
+      why: 'Lesson 51 of Enjoy Life Forever! says that the Bible tells us to keep encouraging one another and building one another up (1 Thessalonians 5:11). It suggests assuring others that we care about them and telling them what we appreciate, and it notes that the way we say something can affect others as deeply as the words we use, so we should speak kindly and mildly (Proverbs 15:1).',
+      scriptures: ['1 Thessalonians 5:11', 'Proverbs 15:1']
+    },
+    {
+      id: 'living-lff51-avoid', topic: 'living', src: 'lff-51',
+      stem: 'What type of speech must we avoid?',
+      options: [
+        'Speaking about our own experiences, which draws attention to ourselves.',
+        'Asking questions about Bible prophecy, which can lead to useless arguments.',
+        'Foul language, cruel remarks, harmful gossip, and slander against others.',
+        'Any discussion of problems, since such talk always discourages the hearers.',
+        'Conversation about sports or entertainment, which wastes valuable time.'
+      ],
+      answer: 2,
+      why: 'Lesson 51 of Enjoy Life Forever! says that the Bible tells us not to let a rotten word come out of our mouth (Ephesians 4:29), which means that we do not use foul language or make cruel and offensive remarks meant to hurt someone’s feelings. We must also avoid harmful gossip and slander (Proverbs 16:28).',
+      scriptures: ['Ephesians 4:29', 'Proverbs 16:28']
+    },
+    {
+      id: 'living-lff51-heart', topic: 'living', src: 'lff-51',
+      stem: 'What do our conversations often reveal?',
+      options: [
+        'How much education we have received and how widely we have traveled abroad.',
+        'Whether we were raised in a family that valued conversation, courtesy, and good manners at home.',
+        'How much time we spend with workmates and neighbors rather than with brothers.',
+        'The kind of entertainment we enjoy, though not what we truly believe or feel.',
+        'What is really in our heart or what is weighing heavily on our mind at the time.'
+      ],
+      answer: 4,
+      why: 'Lesson 51 of Enjoy Life Forever! says that often the things we talk about reveal what is really in our heart or weighing on our mind (Luke 6:45). So we need to train ourselves to focus on positive things, things that are righteous, chaste, lovable, and praiseworthy (Philippians 4:8).',
+      scriptures: ['Luke 6:45', 'Philippians 4:8']
+    },
+    {
+      id: 'living-lff51-think', topic: 'living', src: 'lff-51',
+      stem: 'What does Proverbs 12:18 say about the power of words?',
+      options: [
+        'Kind words are wasted on the foolish, but they strengthen the wise man.',
+        'Words spoken in private are soon forgotten, while public words are remembered for years.',
+        'Thoughtless speech stabs like a sword, but the tongue of the wise brings healing.',
+        'Honest speech offends some people, but silence offends even more of them.',
+        'Wise speech wins arguments, while gentle speech is often simply ignored.'
+      ],
+      answer: 2,
+      why: 'Lesson 51 of Enjoy Life Forever! says that it helps to take the time to think before we speak and to consider how our words will affect others, quoting Proverbs 12:18: “Thoughtless speech is like the stabs of a sword, but the tongue of the wise is a healing.”',
+      scriptures: ['Proverbs 12:18']
+    },
+    {
+      id: 'living-lff51-friends', topic: 'living', src: 'lff-51',
+      stem: 'What can influence the kind of language we use?',
+      options: [
+        'The size of our congregation, since bigger groups use coarser language.',
+        'The weather and the season, since people are more irritable in hot weather.',
+        'Our health, since pain and tiredness always make a person speak harshly.',
+        'Our choice of friends and entertainment, since bad associations spoil habits.',
+        'Our age and education, since older people naturally speak more carefully than the young do.'
+      ],
+      answer: 3,
+      why: 'Lesson 51 of Enjoy Life Forever! says that to focus on positive things we must choose our entertainment and friends wisely (Proverbs 13:20), and it asks what effect our choice of friends and entertainment might have on the language we use. It directs readers to 1 Corinthians 15:33, which says that bad associations spoil useful habits.',
+      scriptures: ['Proverbs 13:20', '1 Corinthians 15:33']
+    },
+    {
+      id: 'worship-lff51-silence', topic: 'worship', src: 'lff-51',
+      stem: 'When might it be wise to keep silent or wait for a better time to speak?',
+      options: [
+        'When we have nothing new to contribute to the conversation in progress.',
+        'Never, since a Christian should always be ready to defend the truth boldly before others.',
+        'When speaking would hurt someone or when a better moment to speak will come.',
+        'Only when an elder asks us to be quiet during a congregation meeting of the congregation.',
+        'Whenever we are angry, since the Bible forbids all speech at such times.'
+      ],
+      answer: 2,
+      why: 'Lesson 51 of Enjoy Life Forever! says that we all say things we later regret (James 3:2), and it asks when it might be wise to keep silent or to wait for a better time to say something, directing readers to Ecclesiastes 3:1, 7, which shows that there is a time for every matter and a time to speak.',
+      scriptures: ['James 3:2', 'Ecclesiastes 3:1']
+    },
+    {
+      id: 'worship-lff51-family', topic: 'worship', src: 'lff-51',
+      stem: 'What kind of speech builds up a family?',
+      options: [
+        'Speech limited to necessary matters, so that no time is wasted on idle conversation.',
+        'Kind, tender, and forgiving speech, with genuine commendation freely given to one another.',
+        'Quiet speech, since families communicate best when no one ever raises an issue at home.',
+        'Frank speech, since family members should never hide their true feelings or disappointments from one another.',
+        'Speech that settles disputes quickly, even if voices are raised loudly to do so.'
+      ],
+      answer: 1,
+      why: 'Lesson 51 of Enjoy Life Forever! says that Jehovah wants us to communicate with our family in a kind and loving way, and it directs readers to Ephesians 4:31, 32, which tells us to put away wrath and abusive speech and to become kind and tenderly compassionate. It points to the example of Jehovah, who expressed how he felt about his Son, Jesus (Matthew 17:5).',
+      scriptures: ['Ephesians 4:31', 'Matthew 17:5']
+    },
+    {
+      id: 'worship-lff52-principles', topic: 'worship', src: 'lff-52',
+      stem: 'What principles should guide our choices in dress and grooming?',
+      options: [
+        'Appropriate dress, modesty, soundness of mind, and devotion to God in all things.',
+        'Fashion, comfort, personal taste, and the approval of our workmates and neighbors.',
+        'Modesty, thrift, and the customs of the country in which we happen to be living.',
+        'Neatness, cleanliness, and the example set by well-known members of the community.',
+        'Simplicity, humility, and a refusal to follow any style that is currently popular anywhere.'
+      ],
+      answer: 0,
+      why: 'Lesson 52 of Enjoy Life Forever! says that we should choose “appropriate dress, with modesty and soundness of mind,” and maintain a clean appearance that reflects our “devotion to God” (1 Timothy 2:9, 10). Those four principles are that our dress should be appropriate, modest, sound in mind rather than following every fad, and reflecting our devotion to God (1 Corinthians 10:31).',
+      scriptures: ['1 Timothy 2:9', '1 Corinthians 10:31']
+    },
+    {
+      id: 'worship-lff52-modesty', topic: 'worship', src: 'lff-52',
+      stem: 'What does dressing with modesty mean?',
+      options: [
+        'That our clothing is inexpensive and similar to what others in the congregation wear.',
+        'That we wear plain colors and avoid any jewelry or decorative accessories.',
+        'That we copy the style of the elders’ wives so as not to stand out in the hall.',
+        'That we refuse all fashion trends, whatever the culture may consider modest or proper.',
+        'That our appearance is not sexually provocative and does not draw too much attention.'
+      ],
+      answer: 4,
+      why: 'Lesson 52 of Enjoy Life Forever! explains that dressing with modesty means that our appearance would not be sexually provocative, nor should it draw too much attention to ourselves. It adds that we show soundness of mind when we do not adopt every fad of dress and grooming that comes along (1 Timothy 2:9, 10).',
+      scriptures: ['1 Timothy 2:9']
+    },
+    {
+      id: 'living-lff52-soundness', topic: 'living', src: 'lff-52',
+      stem: 'What does soundness of mind mean regarding dress and grooming?',
+      options: [
+        'That we avoid mirrors and fashion magazines, which only promote vanity in people.',
+        'That we do not adopt every new fad of dress and grooming that comes along around us.',
+        'That we buy only the cheapest clothes, since money should go to the preaching work instead.',
+        'That we wear the same style of clothing throughout our entire adult lives.',
+        'That we leave all decisions about appearance to the elders and their wives.'
+      ],
+      answer: 1,
+      why: 'Lesson 52 of Enjoy Life Forever! says that we show soundness of mind when we do not adopt every fad of dress and grooming that comes along, and that our appearance should always reflect our devotion to God, indicating to others that we worship the true God (1 Timothy 2:9, 10).',
+      scriptures: ['1 Timothy 2:9']
+    },
+    {
+      id: 'living-lff52-neighbor', topic: 'living', src: 'lff-52',
+      stem: 'How should we think about the effect our appearance has on others?',
+      options: [
+        'We try not to offend anyone but to please our neighbor for his good, to build him up.',
+        'We dress as we please, since appearance is a matter of personal freedom and taste.',
+        'We follow the customs of the community around us, whatever those customs may happen to be.',
+        'We think mainly about how our clothing will look in photographs taken that day.',
+        'We ask the elders to approve our clothing before we attend a congregation meeting.'
+      ],
+      answer: 0,
+      why: 'Lesson 52 of Enjoy Life Forever! says that while we have the freedom to choose what we wear, we should think of the effect our appearance might have on others, and that we try our best not to offend anyone but rather to “please [our] neighbor for his good, to build him up,” directing readers to Romans 15:1, 2.',
+      scriptures: ['Romans 15:1']
+    },
+    {
+      id: 'worship-lff52-meetings', topic: 'worship', src: 'lff-52',
+      stem: 'Why do we pay particular attention to our dress at meetings and in the ministry?',
+      options: [
+        'So that visitors will see that our congregation is prosperous and well organized.',
+        'So that we will feel more confident when we speak with householders at the doors.',
+        'So that we will be recognized as one of Jehovah’s Witnesses wherever we happen to be serving.',
+        'So that no one in the congregation will criticize the way we look at the meetings.',
+        'So that our appearance adorns the teaching and does not detract from the message we bring.'
+      ],
+      answer: 4,
+      why: 'Lesson 52 of Enjoy Life Forever! says that while we try to dress appropriately on every occasion, we pay particular attention to our dress when we attend congregation meetings and share in the ministry. We do not want to detract from the important message, and our appearance can make the truth attractive and “adorn the teaching of our Savior” (Titus 2:10).',
+      scriptures: ['Titus 2:10']
+    },
+    {
+      id: 'living-lff52-clean', topic: 'living', src: 'lff-52',
+      stem: 'What should our clothing be, whether it is expensive or costs little?',
+      options: [
+        'Clean and appropriate for the specific situations in which we find ourselves.',
+        'Expensive enough to show that we value the privilege of worshipping Jehovah each week.',
+        'Modest in cost, since costly clothing suggests a lack of humility in a Christian.',
+        'Similar to the clothing worn by the missionaries who visit the congregation.',
+        'New rather than worn, so that no one will think that we are poor or neglected.'
+      ],
+      answer: 0,
+      why: 'Lesson 52 of Enjoy Life Forever! says that whether our clothes are expensive or cost little, they should be clean and appropriate for the specific situations we find ourselves in, directing readers to 1 Corinthians 10:24 and 1 Timothy 2:9, 10. It also asks why we would avoid clothing that is sloppy or overly casual, or that is tight-fitting and provocative.',
+      scriptures: ['1 Corinthians 10:24', '1 Timothy 2:9']
+    },
+    {
+      id: 'worship-lff52-glory', topic: 'worship', src: 'lff-52',
+      stem: 'What is the most important reason to care about our appearance?',
+      options: [
+        'Because our families expect us to dress well when we attend congregation meetings.',
+        'Because the congregation’s reputation in the local community depends on how its members look.',
+        'Because modest clothing protects us from unwanted attention and from real danger.',
+        'Because we represent Jehovah, so our dress should reflect respect for him and his name.',
+        'Because a neat appearance helps us to find better work and higher wages in the world.'
+      ],
+      answer: 3,
+      why: 'Lesson 52 of Enjoy Life Forever! asks what the most important reason is for us to care about our appearance, and it directs readers to Psalm 47:2 and asks how the fact that we represent Jehovah should affect the way we dress. It also says that our appearance can show whether we respect humans with authority.',
+      scriptures: ['Psalm 47:2']
     }
   ];
 
