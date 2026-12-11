@@ -1964,6 +1964,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 1195-1196', title: 'Incense',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Incense/',
       summary: 'Explains the holy incense formula, its use at the tabernacle, the judgments on presumptuous burning, and its meaning as prayer.'
+    },
+    'it-marriage': {
+      pub: 'it', ref: 'Vol. 2, pp. 340-344', title: 'Marriage',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Marriage/',
+      summary: 'Explains marriage as a divine institution, the original standard of monogamy, how marriages were arranged, the bride-price, and the ceremony.'
+    },
+    'it-divorce': {
+      pub: 'it', ref: 'Vol. 2, pp. 639-643', title: 'Divorce',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Divorce/',
+      summary: 'Explains the original standard, Moses’ concession and its regulation, the certificate of divorce, and Jesus’ teaching on the matter.'
     }
   };
 
@@ -16083,6 +16093,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The Insight article “Incense” says that early Christians refused to burn incense in honor of the emperor, even though it cost them their lives. It quotes Daniel P. Mannix: “Very few of the Christians recanted, although an altar with a fire burning on it was generally kept in the arena for their convenience. All a prisoner had to do was scatter a pinch of incense on the flame and he was given a Certificate of Sacrifice and turned free. It was also carefully explained to him that he was not worshiping the emperor; merely acknowledging the divine character of the emperor as head of the Roman state. Still, almost no Christians availed themselves of the chance to escape,” and it adds that Tertullian says Christians would not even engage in the incense trade, as Revelation 18:11, 13 bears on the merchants of symbolic Babylon the Great.',
       scriptures: ['Revelation 18:11, 13']
+    },
+    {
+      id: 'bible-it-marriage-origin', topic: 'bible', src: 'it-marriage',
+      stem: 'When and where did Jehovah establish marriage, and who performed the first wedding?',
+      options: [
+        'At Bethel, when Jacob made a covenant with the family of Laban his father-in-law.',
+        'In Eden, where Jehovah himself brought the woman to the man and performed the first wedding.',
+        'After the Flood, when Noah blessed his sons and their wives before the growing families scattered abroad.',
+        'At Sinai, when the Law set out the duties of husbands and wives in Israel.',
+        'In Egypt, when the Hebrews adopted the marriage customs of their neighbors there.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Marriage” says that marriage is a divine institution, authorized and established by Jehovah in Eden, that it brings into being the family unit, and that its basic purpose was the reproducing of the members of the human family, as Genesis 1:27, 28 shows. It explains that the first human wedding was performed by Jehovah, as described at Genesis 2:22-24, and that Jehovah created woman as a mate for man by using the man’s rib as a base, thereby making woman man’s closest fleshly relative on earth, his own flesh, as Genesis 2:21 states.',
+      scriptures: ['Genesis 2:22-24', 'Genesis 2:21']
+    },
+    {
+      id: 'jesus-it-marriage-monogamy', topic: 'jesus', src: 'it-marriage',
+      stem: 'What did Jesus show about the original standard for marriage?',
+      options: [
+        'That God joined the two as one flesh, so monogamy was the standard from the beginning.',
+        'That Moses had improved on the original arrangement by allowing a man more than one wife.',
+        'That the custom of the nations was to be followed where the Law said nothing.',
+        'That a man could take a second wife if the first remained honored in his household.',
+        'That marriage was a private matter, which the Law was not to regulate at all.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Marriage” says that, as Jesus pointed out, it was not Adam but God who said, “That is why a man will leave his father and his mother and he must stick to his wife and they must become one flesh,” and that the wording of this text makes it evident that monogamy was the original standard for marriage in the eyes of Jehovah God, as Matthew 19:4-6 and Genesis 2:24 show. It adds that marriage was designed to form a permanent bond of union between man and woman, that they might be mutually helpful to each other, and that living together in love and confidence, they could enjoy great happiness.',
+      scriptures: ['Matthew 19:4-6', 'Genesis 2:24']
+    },
+    {
+      id: 'life-it-marriage-children', topic: 'life', src: 'it-marriage',
+      stem: 'How central was having children to marriage among the Hebrews?',
+      options: [
+        'It was optional, since many couples in Israel chose to remain childless all their lives.',
+        'It was delayed until the couple had lived for a year in their own home.',
+        'It was discouraged during times of famine, when food was scarce throughout the land.',
+        'It was its basic purpose, and the Hebrew Scriptures contain no word for bachelor.',
+        'It was secondary to the joining of two families and of their property and herds.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Marriage” says that marriage was the normal way of life among the Hebrews and that there is no word for bachelor in the Hebrew Scriptures. It explains that the basic purpose of marriage being to have children, the statement of blessing by Rebekah’s family is understandable, “May you become thousands times ten thousand,” as Genesis 24:60 reads, as is Rachel’s appeal to Jacob, “Give me children or otherwise I shall be a dead woman,” as Genesis 30:1 records.',
+      scriptures: ['Genesis 24:60', 'Genesis 30:1']
+    },
+    {
+      id: 'org-it-marriage-arranged', topic: 'org', src: 'it-marriage',
+      stem: 'Who normally arranged a marriage among the Hebrews, and why was it a family matter?',
+      options: [
+        'The elders of the city, who assigned wives according to the family’s rank.',
+        'The priests, who consulted Jehovah by the Urim and the Thummim in each particular case.',
+        'The bride herself, who chose from among the men approved by her father.',
+        'The parents or guardians, since a marriage affected the tribe and its economy.',
+        'The young man alone, since a wife was considered his personal possession.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Marriage” says that marriage was a matter affecting the family, and not only the family but the entire tribe or patriarchal community, for it could have an effect on the strength of the tribe as well as its economy. It explains that it was natural and seemed necessary, therefore, that the selection of a wife and the arrangement of all contractual and financial matters connected with it should be decided upon by the parents or guardians involved, though the consent of the parties was sometimes sought, as Genesis 24:8 shows, and romantic attachments often accompanied the arrangements, as Genesis 29:20 and 1 Samuel 18:20 indicate, and that the initial steps or proposals were generally made by the parents of the young man, but sometimes by the father of the girl, especially if there was a difference of rank, as Joshua 15:16, 17 records.',
+      scriptures: ['Genesis 24:8', 'Genesis 29:20']
+    },
+    {
+      id: 'living-it-marriage-worshipers', topic: 'living', src: 'it-marriage',
+      stem: 'What did the Law say about marriage to people who did not worship Jehovah?',
+      options: [
+        'Alliances with the seven Canaanite nations were prohibited, as such marriages were disloyalty.',
+        'Such marriages were permitted if the foreign mate agreed to live in Israel’s land.',
+        'Such marriages were permitted for the tribal chiefs but not for the common people.',
+        'Such marriages were allowed after the foreign mate had offered a sacrifice at the sanctuary in Shiloh.',
+        'Such marriages were left entirely to the conscience of the individual Israelite.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Marriage” says that it seems to have been generally customary for a man to look for a wife within the circle of his own relations or tribe, and that especially was this observed among the worshipers of Jehovah, as exemplified by Abraham when he sent to his relatives in his own country to get a wife for his son Isaac rather than take one from the daughters of the Canaanites among whom he was dwelling, as Genesis 24:3, 4 shows. It explains that marriage to nonworshipers of Jehovah was frowned upon and strongly discouraged, that it was a form of disloyalty, as Genesis 26:34, 35 indicates, and that under the Law marriage alliances with persons of the seven Canaanite nations were prohibited, as Deuteronomy 7:1-4 states.',
+      scriptures: ['Genesis 24:3, 4', 'Deuteronomy 7:1-4']
+    },
+    {
+      id: 'living-it-marriage-brideprice', topic: 'living', src: 'it-marriage',
+      stem: 'What was the bride-price, and how could it sometimes be paid?',
+      options: [
+        'A payment to the elders of the city, who witnessed the marriage contract and kept a record.',
+        'A payment to the girl’s father, sometimes made in the form of service rendered to him.',
+        'A gift from the bride’s family to the groom, given on the day of the wedding celebration.',
+        'A tax paid to the sanctuary before a marriage could be registered in Israel.',
+        'A sum held in trust for the bride, which she received if her husband died.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Marriage” says that before the marriage contract was concluded, the young man or the father of the young man had to pay to the girl’s father the bride-price, or marriage price, as Genesis 34:11, 12 and 1 Samuel 18:23, 25 show. It explains that this was doubtless regarded as compensation for the loss of the services of the daughter and for the effort and expense required of the parents in caring for and educating her, that sometimes the bride-price was paid in services to the father, as Genesis 29:18, 20, 27 and 31:15 indicate, and that in the Law there was an established purchase price for an unengaged virgin who was seduced by a man, as Exodus 22:16 states.',
+      scriptures: ['Genesis 29:18, 20', 'Exodus 22:16']
+    },
+    {
+      id: 'bible-it-marriage-captive', topic: 'bible', src: 'it-marriage',
+      stem: 'Under what conditions could an Israelite soldier marry a captive woman from another nation?',
+      options: [
+        'Only if the priests confirmed that she had no relatives among the Canaanites.',
+        'Only if she agreed to serve his household for seven years before the wedding.',
+        'After a purification period in which she mourned her parents and left her religion behind.',
+        'Immediately after the battle, since she became his property as part of the spoil that he had taken.',
+        'Only if she was a virgin and her father had been killed in the same battle.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Marriage” says that while marriage alliances with persons of the seven Canaanite nations were prohibited, a soldier might marry a captive virgin from another foreign nation after she had undergone a purification period, during which she mourned her dead parents and got rid of all features of her past religious connections, as Deuteronomy 21:10-14 records. It adds that the central and characteristic feature of the wedding itself was the solemn bringing of the bride from her father’s home to her husband’s home on the date agreed upon, in which act the significance of marriage as representing admission of the bride into the family of her husband found expression, as Matthew 1:24 illustrates.',
+      scriptures: ['Deuteronomy 21:10-14', 'Matthew 1:24']
+    },
+    {
+      id: 'org-it-marriage-ceremony', topic: 'org', src: 'it-marriage',
+      stem: 'What was the central and characteristic feature of the Hebrew wedding?',
+      options: [
+        'The exchange of rings, which sealed the agreement between the two families before witnesses.',
+        'The seven-day fast kept by the couple before they began living together.',
+        'The solemn bringing of the bride from her father’s home to her husband’s home.',
+        'The sacrifice offered at the sanctuary by the bridegroom on the wedding day.',
+        'The reading of the marriage contract aloud by the elders at the city gate.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Marriage” says that as to the wedding itself, the central and characteristic feature was the solemn bringing of the bride from her father’s home to her husband’s home on the date agreed upon, in which act the significance of marriage as representing admission of the bride into the family of her husband found expression, as Matthew 1:24 shows. It adds that marriage was designed to form a permanent bond of union between man and woman, that they might be mutually helpful to each other, and that Jehovah created woman as a mate for man by using the man’s rib as a base, thereby making woman man’s closest fleshly relative on earth.',
+      scriptures: ['Matthew 1:24']
+    },
+    {
+      id: 'bible-it-divorce-terms', topic: 'bible', src: 'it-divorce',
+      stem: 'What do the original-language terms for divorce literally mean?',
+      options: [
+        '“Unbind,” “uncover,” and “wash the hands,” as in a washing of innocence.',
+        '“Divide the flock,” “separate the house,” and “close the door of the courtyard behind her.”',
+        '“Send away,” “release,” “drive out,” and “cut off,” as in a certificate, a “book of cutting off.”',
+        '“Break the vow,” “tear the written paper,” and “return the bride with her dowry to her father’s house.”',
+        '“Set aside,” “leave the tent,” and “pay back the bride-price to the father.”'
+      ],
+      answer: 2,
+      why: 'The Insight article “Divorce” says that various original-language terms for “divorce” literally mean “send away,” as Deuteronomy 22:19 shows in its footnote, “release” or “loose off,” as Matthew 1:19 indicates and as the Pharisees’ question at Matthew 19:3 shows, “drive out; cast out,” as Leviticus 22:13 has it, and “cut off,” and it notes that at Deuteronomy 24:1, 3 the expression “a certificate of divorce” literally means “a book of cutting off.” It also explains that divorce is the legal dissolution of the marital union, hence the severance of the marriage bond between a husband and a wife.',
+      scriptures: ['Deuteronomy 24:1', 'Matthew 19:3']
+    },
+    {
+      id: 'jesus-it-divorce-eden', topic: 'jesus', src: 'it-divorce',
+      stem: 'What did Jesus say about divorce as it related to the beginning?',
+      options: [
+        'God permitted it from the beginning, since he knew that hearts would grow hard.',
+        'God required it whenever a wife found no favor in the eyes of her husband.',
+        'God left it to Moses to decide, since the Law was given to govern such matters.',
+        'God allowed it only for the priests, whose service required an undefiled household.',
+        'God made no provision for it, so what he yoked together no man should put apart.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Divorce” says that when Jehovah united Adam and Eve in wedlock, he made no provision for divorce, and that Jesus Christ made this clear when answering the Pharisees’ question: “Is it lawful for a man to divorce his wife on every sort of ground?” It explains that Christ showed that God purposed for man to leave his father and his mother and stick to his wife, the two becoming one flesh, and then added: “So that they are no longer two, but one flesh. Therefore, what God has yoked together let no man put apart,” as Matthew 19:3-6 records and Genesis 2:22-24 shows.',
+      scriptures: ['Matthew 19:3-6', 'Genesis 2:22-24']
+    },
+    {
+      id: 'worship-it-divorce-concession', topic: 'worship', src: 'it-divorce',
+      stem: 'Why did Moses give the Israelites a concession to divorce?',
+      options: [
+        'Out of regard for their hardheartedness; such was not the case from the beginning.',
+        'Because the Law could not otherwise protect the property rights of the wife.',
+        'Because the nation had grown too large for the judges to handle such cases.',
+        'Because Jehovah wished to keep the tribes separate from the Canaanites.',
+        'Because the priests needed a way to discipline husbands who had neglected true worship.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Divorce” says that though divorce was allowed among the Israelites on various grounds as a concession, Jehovah God regulated it in his Law given to Israel through Moses, as Deuteronomy 24:1 records. It explains that when the Pharisees asked, “Why, then, did Moses prescribe giving a certificate of dismissal and divorcing her?” Christ replied: “Moses, out of regard for your hardheartedness, made the concession to you of divorcing your wives, but such has not been the case from the beginning,” as Matthew 19:7, 8 shows.',
+      scriptures: ['Deuteronomy 24:1', 'Matthew 19:7, 8']
+    },
+    {
+      id: 'bible-it-divorce-indecent', topic: 'bible', src: 'it-divorce',
+      stem: 'What was the “something indecent” that Deuteronomy 24:1 allowed as a ground for divorce?',
+      options: [
+        'Adultery, which the husband could punish either by divorce or by death.',
+        'Barrenness, which was viewed as proof that Jehovah had withheld his blessing from her.',
+        'Refusal to move into the husband’s father’s house after the wedding feast.',
+        'The wife’s failure to bring the agreed bride-price into the marriage as promised.',
+        'Something serious such as gross disrespect, but not adultery, which carried death.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Divorce” says that Deuteronomy 24:1 reads that if a wife should find no favor in her husband’s eyes because he has found something indecent on her part, he must write out a certificate of divorce for her and put it in her hand and dismiss her from his house, and that just what “something indecent,” literally “the nakedness of a thing,” was is not specifically stated. It explains that it was not adultery, which is indicated by the fact that God’s law decreed that those guilty of adultery be put to death rather than merely divorced, as Deuteronomy 22:22-24 shows, and that doubtless the indecency involved serious matters, perhaps gross disrespect for the husband or bringing shame on the household, since the Law specified, “You must love your fellow as yourself,” as Leviticus 19:18 states.',
+      scriptures: ['Deuteronomy 24:1', 'Deuteronomy 22:22-24']
+    },
+    {
+      id: 'god-it-divorce-malachi', topic: 'god', src: 'it-divorce',
+      stem: 'How did Jehovah view the divorces being obtained in Malachi’s day?',
+      options: [
+        'With sorrow, since the husbands had no other way to protect their households from harm.',
+        'With great displeasure, since husbands were dealing treacherously with their wives.',
+        'With approval, since the wives had turned to the worship of foreign gods.',
+        'With indifference, since divorce was a private matter between the couple.',
+        'With patience, since the priests had ruled that no fault had been proven.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Divorce” says that in the days of Malachi many Jewish husbands were dealing treacherously with their wives, divorcing them on all kinds of grounds, ridding themselves of the wives of their youth, possibly in order to marry younger, pagan women, and that instead of upholding God’s law, the priests allowed this, and Jehovah was greatly displeased, as Malachi 2:10-16 records. It adds that Jewish men were using many grounds for divorce when Jesus Christ was on earth, as is indicated by the Pharisees’ question: “Is it lawful for a man to divorce his wife on every sort of ground?” as Matthew 19:3 shows.',
+      scriptures: ['Malachi 2:10-16', 'Matthew 19:3']
+    },
+    {
+      id: 'org-it-divorce-certificate', topic: 'org', src: 'it-divorce',
+      stem: 'What did writing a certificate of divorce involve, and how did it protect the wife?',
+      options: [
+        'A payment of silver to the sanctuary, which recorded the divorce in its register.',
+        'A hearing before the priests, who alone could dissolve a marriage in Israel.',
+        'A public reading of the husband’s grievance before the elders and the whole city.',
+        'Formal steps before authorized men who might reconcile them, giving time to reconsider.',
+        'A single declaration at the city gate, after which the husband could send her away freely.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Divorce” says that it should not be concluded from the later abuses that the original Mosaic divorce concession made it easy for an Israelite husband to divorce his wife, since in order to do so he had to take formal steps. It explains that it was necessary to write a document, to “write out a certificate of divorce for her,” to “put it in her hand and dismiss her from his house,” as Deuteronomy 24:1 states, and that while the Scriptures do not provide additional details, this legal step apparently involved consultation with duly authorized men, who might first endeavor to effect a reconciliation. It adds that the time involved in preparing the certificate and legally implementing the divorce would afford the husband opportunity to reconsider, that there would have to be a basis for the divorce, and that the wife’s rights and interests were thus protected.',
+      scriptures: ['Deuteronomy 24:1']
+    },
+    {
+      id: 'living-it-divorce-wife', topic: 'living', src: 'it-divorce',
+      stem: 'What was the wife’s position regarding divorce in Israel, and what did Jesus say about a woman divorcing her husband?',
+      options: [
+        'She could divorce him on the same grounds that he could divorce her under the Law.',
+        'She could divorce him only with the approval of the elders at the gate of the city where they lived.',
+        'She could divorce him after seven years if no child had been born to the marriage.',
+        'She could divorce him only if he had taken a second wife into the household.',
+        'She was considered her husband’s possession and therefore could not divorce him at all.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Divorce” says that among the Israelites a man customarily paid a dowry for the woman who became his wife, and she was considered his possession, hers being the subordinate role in the marital union, and that Deuteronomy 24:1-4 pointed out that the husband might divorce his wife but said nothing about the wife’s divorcing her husband, since being considered his property, she could not divorce him. It notes that in secular history the first recorded instance of a woman in Israel trying to divorce her husband was when King Herod’s sister Salome sent her husband a bill of divorce, and that Christ’s words at Mark 10:12, “If ever a woman, after divorcing her husband, marries another, she commits adultery,” may indicate that such action had begun to crop up when Jesus was on earth.',
+      scriptures: ['Deuteronomy 24:1-4', 'Mark 10:12']
     }
   ];
 
