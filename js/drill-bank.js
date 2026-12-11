@@ -2055,6 +2055,16 @@ const DrillBank = (() => {
       pub: 'ct', ref: 'Chapter 4, pp. 49-72', title: 'How Unique You Are!',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/How-Unique-You-Are/',
       summary: 'Considers the five senses, the human brain with its neurons and synapses, its lifelong flexibility, and the frontal lobe that sets humans apart from the animals.'
+    },
+    'ct-rna-world': {
+      pub: 'ct', ref: 'Appendix B, p. 48', title: 'From “the RNA World” or Another World?',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/From-the-RNA-World-or-Another-World/',
+      summary: 'Weighs the RNA world theory and the idea that life was seeded from space, noting the missing energy source, the missing self-replicating RNA, and the mystery that is only relocated.'
+    },
+    'ct-creation-record': {
+      pub: 'ct', ref: 'Chapter 6, pp. 85-102', title: 'An Ancient Creation Record—Can You Trust It?',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/An-Ancient-Creation-Record-Can-You-Trust-It/',
+      summary: 'Compares Genesis with ancient creation myths, identifies the firstborn Son as a master worker, and explains how the Bible’s language of energy and matter and its six creative days fit the facts.'
     }
   };
 
@@ -17644,6 +17654,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The book “Is There a Creator Who Cares About You?” quotes a medical text saying that the prefrontal cortex is most involved with elaboration of thought, intelligence, motivation, and personality, that it associates experiences necessary for the production of abstract ideas, judgment, persistence, planning, concern for others, and conscience, and that it is the elaboration of this region that sets human beings apart from other animals. It connects such conscience and soundness of mind with the Bible, as Acts 26:24, 25 mentions.',
       scriptures: ['Acts 26:24, 25']
+    },
+    {
+      id: 'bible-ct-rna-world', topic: 'bible', src: 'ct-rna-world',
+      stem: 'What does the “RNA world” theory propose about the beginning of life?',
+      options: [
+        'That proteins were the first molecules of life and that RNA came much later.',
+        'That all three molecules arrived from space at the same time on a meteorite.',
+        'That there never was a first molecule, since life has existed forever.',
+        'That RNA by itself was the first spark of life and that it later gave rise to DNA.',
+        'That DNA appeared first and then produced the RNA and the proteins that it needed for life.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that in view of the DNA-RNA-protein team impasse some researchers have offered the RNA world theory, and that instead of asserting that DNA, RNA, and proteins originated simultaneously, they say that RNA by itself was the first spark of life, later forming cell membranes and finally giving rise to DNA. It notes that not all scientists accept the scenario, and it reasons that every house is constructed by someone, as Hebrews 3:4 states.',
+      scriptures: ['Hebrews 3:4']
+    },
+    {
+      id: 'life-ct-rna-splice', topic: 'life', src: 'ct-rna-world',
+      stem: 'What did researchers discover in their laboratory in the 1980’s that gave rise to the RNA world theory?',
+      options: [
+        'That RNA could be formed from amino acids without the aid of any other molecule.',
+        'That RNA molecules could act as their own enzymes, snipping themselves and splicing back.',
+        'That RNA molecules could survive boiling water and so must have existed on the early earth from the very first.',
+        'That RNA could build a complete cell membrane without any help from proteins.',
+        'That RNA could copy an entire strand of DNA faster than any known enzyme.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that in the 1980’s researchers discovered in their laboratory that RNA molecules could act as their own enzymes by snipping themselves in two and splicing themselves back together, so it was speculated that RNA might have been the first self-replicating molecule. It reports that skeptics argued it was too great a leap from that test-tube result to claiming that RNA could run a cell single-handed, and it points to the evidence of design, as Romans 1:20 describes.',
+      scriptures: ['Romans 1:20']
+    },
+    {
+      id: 'life-ct-rna-energy', topic: 'life', src: 'ct-rna-world',
+      stem: 'What did the biologist Carl Woese say is fatally flawed about the RNA world theory?',
+      options: [
+        'It assumes that RNA is simpler than DNA, though the opposite is the case.',
+        'It claims that cells existed before RNA, which contradicts the theory of the RNA world itself.',
+        'It depends on a fossil that later turned out to be a mineral formation.',
+        'It fails to explain where the energy came from to fuel production of the first RNA.',
+        'It relies on an experiment that no laboratory has ever been able to repeat.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes the biologist Carl Woese, who holds that the RNA world theory is fatally flawed because it fails to explain where the energy came from to fuel the production of the first RNA molecules. It adds that researchers have never located a piece of RNA that can replicate itself from scratch, and it asks who supplied the energy and the design, agreeing that in God’s hand is the life of every living thing, as Job 12:9, 10 states.',
+      scriptures: ['Job 12:9, 10']
+    },
+    {
+      id: 'life-ct-rna-self-replicate', topic: 'life', src: 'ct-rna-world',
+      stem: 'What have researchers never located, according to the book, and what does one call the theory?',
+      options: [
+        'An enzyme that can splice RNA; the theory is called a settled matter of modern science that is no longer debated.',
+        'A protein that can copy itself without any instructions from a nucleic acid.',
+        'A piece of RNA that can copy itself from scratch; the theory is called speculative optimism.',
+        'A cell that can live without water; the theory is called a proved laboratory fact.',
+        'A protein that can copy DNA; the theory is called an abandoned hypothesis.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that researchers have never located a piece of RNA that can replicate itself from scratch, that there is also the issue of where RNA came from in the first place, and that though the RNA world theory appears in many textbooks, most of it is, according to researcher Gary Olsen, speculative optimism. It holds that life comes from the living God, with whom the source of life is, as Psalm 36:9 reads.',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'living-ct-space-seeding', topic: 'living', src: 'ct-rna-world',
+      stem: 'Why does the idea that life was seeded from outer space fail to answer the question?',
+      options: [
+        'Because it merely changes the location of the mystery rather than explaining life’s origin.',
+        'Because no scientist has ever proposed that life could travel between the stars.',
+        'Because the conditions in space are known to be ideal for the survival of cells.',
+        'Because it has been proved that no planet outside our own solar system exists anywhere in the universe at all.',
+        'Because the same theory was taught by the ancient Greek philosophers of Athens.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that another theory some scientists have espoused is that our planet was seeded with life that came from outer space, but that this theory does not really address the question, What originated life? It quotes science writer Boyce Rensberger, who notes that saying life comes from outer space merely changes the location of the mystery, and it directs attention to the Creator who made the heavens and the earth, as Genesis 1:1 states.',
+      scriptures: ['Genesis 1:1']
+    },
+    {
+      id: 'bible-ct-genesis-different', topic: 'bible', src: 'ct-creation-record',
+      stem: 'How does the Bible’s creation record differ from the ancient myths of India, Babylon, and Egypt?',
+      options: [
+        'It was written by many writers, while the other records each had a single author.',
+        'It presents a Creator who existed before the universe, not gods born after it.',
+        'It gives the exact date of creation, which the other records leave out.',
+        'It was written in poetry, whereas the other records were written in prose.',
+        'It names the angels who took part, which the other records never mention.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that writings from Babylon and Egypt offer myths about the birth of their gods in a universe that already existed, and that those myths could not say where the original universe came from, whereas the Bible opens with the words “In the beginning God created the heavens and the earth,” as Genesis 1:1 reads. It notes that Moses wrote that statement some 3,500 years ago and that it focuses on a Creator who transcends the material universe because he made it.',
+      scriptures: ['Genesis 1:1']
+    },
+    {
+      id: 'bible-ct-god-is-spirit', topic: 'bible', src: 'ct-creation-record',
+      stem: 'What does the Bible mean when it says that “God is a Spirit”?',
+      options: [
+        'That he is the wind, which can be felt but never seen by any human being.',
+        'That he lives on a distant planet that no telescope has yet been able to find.',
+        'That he is a force like gravity, without any mind or personality of his own.',
+        'That he is a spirit that lives inside every tree, river, and mountain on the earth.',
+        'That he exists in a form our eyes cannot see, though its effects can be detected.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Bible teaches that God is a Spirit, which means he exists in a form that our eyes cannot see, as John 4:24 states, and that such an existence is perhaps more conceivable today since scientists have described powerful neutron stars and black holes, invisible objects that are detectable by the effects they produce. It adds that the Creator transcends the material universe because he made it and existed before it.',
+      scriptures: ['John 4:24']
+    },
+    {
+      id: 'jesus-ct-firstborn-son', topic: 'jesus', src: 'ct-creation-record',
+      stem: 'According to the ancient creation record, what was the first step of creation?',
+      options: [
+        'The bringing into existence of a spirit Son, who was the firstborn of all creation.',
+        'The making of the heavens and the earth in a single act on the very first creative day of all.',
+        'The formation of the angels, who then assisted in making the whole universe.',
+        'The creation of light, which is described in the opening verses of Genesis.',
+        'The making of the spirit creatures who later rebelled and became demons.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that according to the Biblical record the visible realm was not the first thing created, and that this ancient creation account reports that the first step of creation was the bringing into existence of another spirit person, the firstborn Son, who was the firstborn of all creation, or the beginning of the creation by God, as Colossians 1:15 and Revelation 3:14 state. It notes that he was the only creation God produced directly.',
+      scriptures: ['Colossians 1:15', 'Revelation 3:14']
+    },
+    {
+      id: 'jesus-ct-master-worker', topic: 'jesus', src: 'ct-creation-record',
+      stem: 'What did the wise king call the firstborn Son, and what was his role?',
+      options: [
+        '“The Lamb of God,” who was slain before the founding of the world of mankind.',
+        '“The Word of God,” who spoke the universe into existence without any work.',
+        '“The Prince of Peace,” who would later rule over the whole earth from heaven.',
+        '“A master worker,” who was employed in all of the subsequent creative works of his Father.',
+        '“The faithful witness,” who was sent to the earth after the whole creation had been finished.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the firstborn Son was endowed with great wisdom, and that a later writer, a king renowned for his own wisdom, described this Son as a master worker who was employed in all subsequent creative works, as Proverbs 8:22, 30 shows. It adds that Paul wrote that by means of him all other things were created in the heavens and upon the earth, and it refers also to Hebrews 1:1, 2.',
+      scriptures: ['Proverbs 8:22, 30', 'Hebrews 1:1, 2']
+    },
+    {
+      id: 'jesus-ct-created-through-son', topic: 'jesus', src: 'ct-creation-record',
+      stem: 'What did the apostle Paul write about the Son’s part in creation?',
+      options: [
+        'That he was created along with the angels at the beginning of the universe.',
+        'That he watched the creation from heaven but took no part in the work.',
+        'That he was the first man, Adam, who was given dominion over all the earth and its animals.',
+        'That he was the one who gave the Law to Israel at Mount Sinai in the wilderness.',
+        'That by means of him all other things were created, the visible and the invisible.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes the apostle Paul, who wrote that by means of him all other things were created in the heavens and upon the earth, the things visible and the things invisible, as Colossians 1:16 states, and it compares John 1:1-3, which says that all things came into existence through him. It explains that the visible things include our sun and the other billions of stars and the materials that make up the universe.',
+      scriptures: ['Colossians 1:16', 'John 1:1-3']
+    },
+    {
+      id: 'spirit-ct-invisible-creatures', topic: 'spirit', src: 'ct-creation-record',
+      stem: 'What does the Bible mean by the “heavenly bodies” that are contrasted with earthly bodies?',
+      options: [
+        'The stars and planets that astronomers study with their telescopes and probes.',
+        'The clouds and winds of the atmosphere that bring rain upon the earth.',
+        'The resurrected humans who will later live in the heavens with Christ.',
+        'The invisible gases of the upper atmosphere that protect the earth from radiation.',
+        'Intelligent spirit creatures with spirit bodies, hundreds of millions of them.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Bible reports that there are heavenly bodies and earthly bodies, and that the glory of each is of a different sort, as 1 Corinthians 15:40, 44 shows, but that this does not refer to the invisible cosmic matter that astronomers study, since the heavenly bodies mentioned are intelligent spirit bodies. It adds that the Bible refers to hundreds of millions of spirit creatures with spirit bodies.',
+      scriptures: ['1 Corinthians 15:40, 44']
+    },
+    {
+      id: 'god-ct-happy-god', topic: 'god', src: 'ct-creation-record',
+      stem: 'Why can we conclude that God chose to have the association of other intelligent persons?',
+      options: [
+        'Because the universe would be unstable unless many minds were holding it together.',
+        'Because every intelligent creature had to be created before the universe could be made.',
+        'Because the Bible calls him the happy God, whose intentions and actions reflect love.',
+        'Because a creator must always be lonely until he has made someone to rule over.',
+        'Because the angels demanded to be created before they would serve him at all.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that just as a study of the universe can answer some questions about its Cause, a study of the Bible can give us information about its Author, and that the Bible tells us he is the happy God, whose intentions and actions reflect love, as 1 Timothy 1:11 and 1 John 4:8 show. It reasons that God therefore chose to have the association of other intelligent spirit persons who could also enjoy life.',
+      scriptures: ['1 Timothy 1:11', '1 John 4:8']
+    },
+    {
+      id: 'living-ct-freedom', topic: 'living', src: 'ct-creation-record',
+      stem: 'How did God endow the spirit creatures he created, according to the book?',
+      options: [
+        'With a body of flesh and blood like ours, so that they could live on the earth.',
+        'With intelligence and free will, so that they were not like robots in obeying him.',
+        'With instinct only, so that they would always do exactly what they were told.',
+        'With a share of his own creative power, so that they could make worlds of their own.',
+        'With the ability to see the future, so that they would never make a mistake.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that nothing suggests that the spirit creatures were to be like robots in obeying God, and that rather he endowed them with intelligence and free will, the Biblical accounts indicating that God encourages freedom of thought and freedom of action. It quotes Paul, who wrote that where the spirit of Jehovah is, there is freedom, as 2 Corinthians 3:17 states.',
+      scriptures: ['2 Corinthians 3:17']
+    },
+    {
+      id: 'bible-ct-mass-energy', topic: 'bible', src: 'ct-creation-record',
+      stem: 'What did the explosions of the atomic and hydrogen bombs show about Lavoisier’s law of the conservation of matter?',
+      options: [
+        'That the mass of the products is always greater than the mass of the ingredients.',
+        'That the law was correct all along and only the instruments were badly calibrated.',
+        'That some of the mass is converted into energy, so matter is not strictly conserved.',
+        'That matter is always conserved exactly, and the apparent loss was a measuring error.',
+        'That energy cannot be changed into matter under any conditions whatsoever.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Lavoisier proposed a law of conservation of mass and that in 1910 the Encyclopædia Britannica explained that matter can neither be created nor destroyed, but that the explosion at Hiroshima in 1945 publicly exposed a flaw, since some of the mass of the uranium was converted into an awesome flash of energy, and that a thermonuclear device in 1952 did the same with hydrogen. It observes that the Bible shows the relationship between energy and matter, as Isaiah 40:26 describes the One bringing forth the starry army by abundant dynamic energy.',
+      scriptures: ['Isaiah 40:26']
+    },
+    {
+      id: 'bible-ct-creative-days-length', topic: 'bible', src: 'ct-creation-record',
+      stem: 'Why does the book conclude that the six creative “days” were long periods rather than 24-hour days?',
+      options: [
+        'Because the Hebrew word for day can be a long period, and all six are called one day.',
+        'Because the sun was not made until the fourth day, so the first days had no hours.',
+        'Because Moses wrote that each day was a thousand years long in the book of Genesis itself.',
+        'Because the seventh day has already ended, showing that each day was very short.',
+        'Because the account says that each day was a thousand years long in so many words.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the book of Genesis was written in Hebrew, in which day refers to a period of time that can be either lengthy or a literal day of 24 hours, and that even in Genesis all six days are spoken of collectively as one lengthy period, the day in which Jehovah made earth and heaven, as Genesis 2:4 shows. It adds that the seventh day was still continuing in the first century, as Hebrews 4:4-6 indicates, so the creative days span thousands of years.',
+      scriptures: ['Genesis 2:4', 'Hebrews 4:4-6']
     }
   ];
 
