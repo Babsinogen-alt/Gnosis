@@ -1648,6 +1648,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 48', title: 'Choose Your Friends Wisely',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021248',
       summary: 'Shows how friends shape us, why Jehovah cares about our choice of friends, the danger of bad association, and how to build good friendships.'
+    },
+    'lff-49': {
+      pub: 'lff', ref: 'Lesson 49', title: 'How Can Your Family Be Happy?—Part 1',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021249',
+      summary: 'Gives Bible advice to husbands and wives on headship, love, respect, communication, and overcoming problems so that a marriage can stay happy.'
+    },
+    'lff-50': {
+      pub: 'lff', ref: 'Lesson 50', title: 'How Can Your Family Be Happy?—Part 2',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021250',
+      summary: 'Shows what Jehovah expects of parents and children, how to inculcate God’s words, train children with love, protect them, and worship together as a family.'
     }
   };
 
@@ -10727,6 +10737,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Lesson 48 of Enjoy Life Forever! answers the claim that any friends are better than none at all by showing that friends who do not love Jehovah can cause us to draw away from him. It notes that when our friends are people who love God, we benefit both ourselves and them (1 Thessalonians 5:11).',
       scriptures: ['1 Thessalonians 5:11']
+    },
+    {
+      id: 'living-lff49-head', topic: 'living', src: 'lff-49',
+      stem: 'What has Jehovah appointed the husband to be in the family?',
+      options: [
+        'The head of the family only after he has been appointed by the elders.',
+        'The spokesman of the family, while the wife takes the lead in the home and in spiritual matters.',
+        'The head of the family, who is expected to decide what benefits the family.',
+        'The head of the family, who may decide matters without consulting his wife.',
+        'The provider of the family, while the wife decides all spiritual matters.'
+      ],
+      answer: 2,
+      why: 'Lesson 49 of Enjoy Life Forever! says that Jehovah has appointed the husband as the head of the family (Ephesians 5:23), and that Jehovah expects him to make decisions that will benefit the family. It adds that a loving husband treats his wife kindly and takes the lead in caring for her spiritual needs.',
+      scriptures: ['Ephesians 5:23']
+    },
+    {
+      id: 'living-lff49-husband-love', topic: 'living', src: 'lff-49',
+      stem: 'What does it mean for a husband to “continue loving” his wife?',
+      options: [
+        'He gives her gifts and takes her on trips whenever the family can afford them.',
+        'He treats her kindly, protects her, and cares for her physical and spiritual needs.',
+        'He provides for the family’s material needs and leaves the rest to his wife.',
+        'He makes all decisions for the family without explaining them to his wife.',
+        'He praises her in public while treating her however he wishes to at home before the children.'
+      ],
+      answer: 1,
+      why: 'Lesson 49 of Enjoy Life Forever! says that a loving husband treats his wife kindly, both at home and in public, protects her from harm, and does his best to care for her physical and emotional needs (1 Timothy 5:8). Most important, he takes the lead in caring for her spiritual needs, praying and reading the Bible with her (Matthew 4:4).',
+      scriptures: ['1 Timothy 5:8', 'Matthew 4:4']
+    },
+    {
+      id: 'living-lff49-respect', topic: 'living', src: 'lff-49',
+      stem: 'How can a wife show deep respect for her husband?',
+      options: [
+        'By allowing him to decide every matter, including those that concern her health.',
+        'By speaking well of him publicly while correcting him privately before others in the family.',
+        'By keeping her own opinions to herself so that no disagreement ever arises.',
+        'By thinking about his good qualities and supporting the decisions that he makes.',
+        'By agreeing with everything he says, even when she knows that he is wrong.'
+      ],
+      answer: 3,
+      why: 'Lesson 49 of Enjoy Life Forever! says that God’s Word tells a wife to have deep respect for her husband (Ephesians 5:33). She can do that by thinking about his good qualities and the efforts he makes to care for her and their children, by supporting the decisions he makes, and by speaking kindly to him and about him, even if he is not a believer.',
+      scriptures: ['Ephesians 5:33']
+    },
+    {
+      id: 'living-lff49-one-flesh', topic: 'living', src: 'lff-49',
+      stem: 'What does it mean that a married couple “will be one flesh”?',
+      options: [
+        'They must fight any tendency to grow apart by sharing their thoughts regularly.',
+        'They must agree on every decision so that no difference of opinion ever arises.',
+        'They must spend all of their free time together, apart from congregation meetings.',
+        'They must keep their relationship private and avoid discussing it with others.',
+        'They must put their marriage ahead of everything else, including the worship of Jehovah.'
+      ],
+      answer: 0,
+      why: 'Lesson 49 of Enjoy Life Forever! quotes Jesus’ words that “the two will be one flesh” (Matthew 19:5) and explains that this means a couple must fight against any tendency to grow apart. They do so by regularly spending time together and by openly and lovingly sharing their thoughts and feelings, never letting anything other than Jehovah be more important than their mate.',
+      scriptures: ['Matthew 19:5']
+    },
+    {
+      id: 'living-lff49-unbelieving', topic: 'living', src: 'lff-49',
+      stem: 'What is most effective for a wife whose husband does not serve Jehovah?',
+      options: [
+        'Constant reminders of his spiritual need, so that he sees the importance of worship.',
+        'Telling the elders about his habits so that they can counsel him personally.',
+        'Attending fewer meetings so that he does not feel neglected or criticized.',
+        'Keeping her faith private until he shows some interest in studying the Bible.',
+        'Good conduct and a respectful attitude, rather than constantly preaching to him.'
+      ],
+      answer: 4,
+      why: 'Lesson 49 of Enjoy Life Forever! encourages a wife to respect her husband whether he serves Jehovah or not, and it directs readers to 1 Peter 3:1, 2. It asks whether a wife would be more effective by constantly preaching to him or by displaying good conduct and a respectful attitude.',
+      scriptures: ['1 Peter 3:1']
+    },
+    {
+      id: 'living-lff49-disagree', topic: 'living', src: 'lff-49',
+      stem: 'What may a wife do if she disagrees with her husband’s decision?',
+      options: [
+        'Ask the elders to overrule him, since the decision affects her as well.',
+        'Make her own decision quietly, since each mate answers to God for himself.',
+        'Express her disagreement in front of the children so that they see the issue clearly.',
+        'Express her thoughts calmly and respectfully, then do her best to support it.',
+        'Refuse to cooperate until he changes his mind and follows her advice on the matter.'
+      ],
+      answer: 3,
+      why: 'Lesson 49 of Enjoy Life Forever! says that a wife may express her thoughts calmly and respectfully, but that she must recognize that Jehovah has given her husband the responsibility to decide what is best for the family, and she should do her best to support his decision, directing readers to 1 Peter 3:3-5.',
+      scriptures: ['1 Peter 3:3']
+    },
+    {
+      id: 'worship-lff49-honor', topic: 'worship', src: 'lff-49',
+      stem: 'Should a husband or wife wait for the mate to show honor first?',
+      options: [
+        'No; each should honor the other only when the congregation is watching.',
+        'No; each should take the lead in showing honor to the other, as the Bible says.',
+        'Yes; honor should follow good behavior, so each waits to see what the other does.',
+        'No; but honor is mainly the husband’s duty, since he is the head of the family.',
+        'Yes; the mate who feels wronged should wait until an apology has been offered.'
+      ],
+      answer: 1,
+      why: 'Lesson 49 of Enjoy Life Forever! says that the Bible tells us to honor one another, which includes treating a person in a kind and respectful way, and it directs readers to Romans 12:10. It asks whether husbands or wives should wait for their mate to honor them first.',
+      scriptures: ['Romans 12:10']
+    },
+    {
+      id: 'living-lff50-parents', topic: 'living', src: 'lff-50',
+      stem: 'What does Jehovah expect of parents?',
+      options: [
+        'To send their children to the best schools so that they can support themselves later.',
+        'To discipline their children firmly whenever they disobey, whatever the reason.',
+        'To let their children decide for themselves whether they want to serve Jehovah.',
+        'To love their children, spend time with them, and bring them up in his admonition.',
+        'To provide food and clothing, leaving spiritual training to the congregation.'
+      ],
+      answer: 3,
+      why: 'Lesson 50 of Enjoy Life Forever! says that Jehovah expects parents to love their children, to spend as much time as possible with them, to protect them from harm, and to use Bible principles as the basis for training them (Proverbs 1:8). It tells fathers to go on bringing their children up in the admonition of Jehovah (Ephesians 6:4).',
+      scriptures: ['Proverbs 1:8', 'Ephesians 6:4']
+    },
+    {
+      id: 'living-lff50-obey', topic: 'living', src: 'lff-50',
+      stem: 'What does Jehovah instruct children to do?',
+      options: [
+        'Respect their parents privately while following their own plans in public.',
+        'Obey their parents only when the parents explain the reason for each rule.',
+        'Be obedient to their parents, which makes both Jehovah and their parents happy.',
+        'Obey their parents in spiritual matters but decide other matters themselves.',
+        'Obey their parents until they are old enough to reason for themselves and decide.'
+      ],
+      answer: 2,
+      why: 'Lesson 50 of Enjoy Life Forever! says that Jehovah instructs children: “Be obedient to your parents” (Colossians 3:20), and that when children respect and obey their parents, they make both Jehovah and their parents happy (Proverbs 23:22-25).',
+      scriptures: ['Colossians 3:20', 'Proverbs 23:22']
+    },
+    {
+      id: 'jesus-lff50-example', topic: 'jesus', src: 'lff-50',
+      stem: 'Whose example shows how a child should treat his parents?',
+      options: [
+        'Joseph, who obeyed his father Jacob in everything until the family moved to Egypt.',
+        'Jesus, who although perfect, obeyed and respected his parents as a child.',
+        'Solomon, who asked his father David for the wisdom to rule the nation.',
+        'Timothy, who learned the Scriptures from his mother and his grandmother.',
+        'Samuel, who served at the tabernacle under the direction of the high priest.'
+      ],
+      answer: 1,
+      why: 'Lesson 50 of Enjoy Life Forever! says that Jesus set a good example when he was a child, and that although he was perfect, he obeyed and respected his parents, directing readers to Luke 2:51, 52. Children who imitate him make both Jehovah and their parents happy.',
+      scriptures: ['Luke 2:51']
+    },
+    {
+      id: 'worship-lff50-inculcate', topic: 'worship', src: 'lff-50',
+      stem: 'What does it mean to inculcate Jehovah’s words in your children?',
+      options: [
+        'To read the Bible to them once a week and require them to memorize verses.',
+        'To send them to every congregation gathering so that others can teach them.',
+        'To explain Bible teachings only when a child asks a question about them.',
+        'To write Bible texts on cards and place them where the children will see them every day.',
+        'To teach by repeating, looking for regular opportunities to talk about Jehovah.'
+      ],
+      answer: 4,
+      why: 'Lesson 50 of Enjoy Life Forever! says that parents should inculcate Jehovah’s words in their children and speak of them when sitting in the house and walking on the road (Deuteronomy 6:7). It explains that to inculcate means to teach by repeating something, so parents should look for regular opportunities to talk to their children about Jehovah.',
+      scriptures: ['Deuteronomy 6:7']
+    },
+    {
+      id: 'worship-lff50-family-worship', topic: 'worship', src: 'lff-50',
+      stem: 'What habit does the lesson encourage for drawing closer to God as a family?',
+      options: [
+        'Letting each family member study alone and then report what he has learned.',
+        'Reading a Bible chapter together once a year at the time of the Memorial.',
+        'Setting aside time each week to worship together as a family, or to study.',
+        'Attending an extra congregation meeting on a weekday evening each week of the month.',
+        'Holding a family discussion only when a serious problem arises in the home.'
+      ],
+      answer: 2,
+      why: 'Lesson 50 of Enjoy Life Forever! says that it is a good idea to set aside some time each week to worship as a family (Deuteronomy 6:7), and that even a person without children benefits by taking time each week to study God’s Word. It notes that the families of Jehovah’s Witnesses set aside a specific time each week to worship together.',
+      scriptures: ['Deuteronomy 6:7']
+    },
+    {
+      id: 'living-lff50-anger', topic: 'living', src: 'lff-50',
+      stem: 'Why should a parent never discipline his children when he is angry?',
+      options: [
+        'Because discipline given in anger is remembered longer than calm correction.',
+        'Because children learn to shout when they see that anger gets results at home.',
+        'Because the Bible forbids all forms of discipline except calm reasoning with a child.',
+        'Because an angry parent may say something that the congregation would criticize.',
+        'Because man’s anger does not produce God’s righteousness, so it does no good.'
+      ],
+      answer: 4,
+      why: 'Lesson 50 of Enjoy Life Forever! says that training a child can be challenging, and it directs readers to James 1:19, 20, which shows that man’s anger does not produce God’s righteousness. It therefore asks why a parent should never discipline his children when he is angry.',
+      scriptures: ['James 1:19']
+    },
+    {
+      id: 'living-lff50-protect', topic: 'living', src: 'lff-50',
+      stem: 'Why is it so important for parents to talk to their children about sex?',
+      options: [
+        'Because wicked men grow worse, so children must know how to protect themselves.',
+        'Because schools no longer teach the subject, leaving children completely ignorant.',
+        'Because children who learn about sex at home are less curious about it later.',
+        'Because the congregation requires parents to have this talk before baptism.',
+        'Because children who know the facts are less likely to ask questions of others.'
+      ],
+      answer: 0,
+      why: 'Lesson 50 of Enjoy Life Forever! says that to safeguard children it is crucial that parents talk to each child about sex, and it directs readers to 2 Timothy 3:1, 13, which shows that wicked men will advance from bad to worse. Some of those wicked people sexually abuse children, so parents must teach them how to protect themselves from abusers.',
+      scriptures: ['2 Timothy 3:1']
+    },
+    {
+      id: 'living-lff50-respect-speech', topic: 'living', src: 'lff-50',
+      stem: 'How should a young person react when his parents give him direction?',
+      options: [
+        'Listen to it and accept it, since it is discipline from Jehovah through them.',
+        'Follow it when it seems reasonable and set it aside when it does not seem so.',
+        'Obey it without question, and never explain his own view to his parents.',
+        'Discuss it with the elders first, since they can overrule his parents’ decision.',
+        'Accept it quietly and then do as he thinks best once he leaves the home.'
+      ],
+      answer: 0,
+      why: 'Lesson 50 of Enjoy Life Forever! says that children and teenagers can show respect for their parents by the way they speak to them, and it directs readers to Proverbs 1:8, which says: “Listen, my son, to the discipline of your father, and do not forsake the instruction of your mother.”',
+      scriptures: ['Proverbs 1:8']
     }
   ];
 
