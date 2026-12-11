@@ -1598,6 +1598,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 38', title: 'Appreciate the Gift of Life',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021238',
       summary: 'Explains that life is a gift from Jehovah, that we honor it by caring for our health and safety and by respecting the life of an unborn child.'
+    },
+    'lff-39': {
+      pub: 'lff', ref: 'Lesson 39', title: 'God’s View of Blood',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021239',
+      summary: 'Explains that blood represents life, that God forbids eating or transfusing blood, that fractions and a person’s own blood are matters of personal decision, and how to make health-care decisions that please Jehovah.'
+    },
+    'lff-40': {
+      pub: 'lff', ref: 'Lesson 40', title: 'How Can We Be Clean in God’s Eyes?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021240',
+      summary: 'Shows that Jehovah wants his people clean physically and morally, which habits defile a person, and how prayer, study, and decisive action help someone overcome unclean practices.'
     }
   };
 
@@ -9627,6 +9637,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 38 of Enjoy Life Forever! acknowledges that even a woman who appreciates the value of life may feel that an abortion is her only option. It directs readers to Isaiah 41:10, where Jehovah says: “Do not be afraid, for I am with you,” and it encourages such a woman to turn to him for help rather than face the pressure alone.',
       scriptures: ['Isaiah 41:10']
+    },
+    {
+      id: 'living-lff39-blood-life', topic: 'living', src: 'lff-39',
+      stem: 'What does Jehovah say that blood represents?',
+      options: [
+        'A symbol of the covenant that God made with Noah after the Flood waters receded.',
+        'The guilt of the person whose body that blood flowed through while alive.',
+        'The life of every sort of flesh, which is why Jehovah views blood as sacred.',
+        'The guilt of the person whose body that blood flowed through while he lived.',
+        'The bond of family love that unites all of the members of a household together.'
+      ],
+      answer: 2,
+      why: 'Lesson 39 of Enjoy Life Forever! quotes Jehovah’s words: “The life of every sort of flesh is its blood” (Leviticus 17:14). It explains that to Jehovah, blood represents life, and since life is a sacred, or holy, gift from God, blood is also sacred.',
+      scriptures: ['Leviticus 17:14']
+    },
+    {
+      id: 'living-lff39-abstain', topic: 'living', src: 'lff-39',
+      stem: 'What command did the governing body give Christians about blood?',
+      options: [
+        'To keep abstaining from blood, since the command was given only to the apostles.',
+        'To keep abstaining from blood, just as God had commanded his worshippers before.',
+        'To avoid blood only when it came from animals that had been strangled or torn.',
+        'To abstain from blood for a time, until the Christian congregation was established.',
+        'To abstain from blood when it was offered to idols, and otherwise to use it freely.'
+      ],
+      answer: 1,
+      why: 'Lesson 39 of Enjoy Life Forever! says that Jehovah commanded his pre-Christian worshippers not to eat blood (Genesis 9:4), and that he confirmed this command when the governing body instructed Christians to “keep abstaining . . . from blood” (Acts 15:28, 29).',
+      scriptures: ['Genesis 9:4', 'Acts 15:28']
+    },
+    {
+      id: 'living-lff39-what-abstain', topic: 'living', src: 'lff-39',
+      stem: 'What does abstaining from blood include?',
+      options: [
+        'Refusing all medical treatment that involves any product at all taken from human blood.',
+        'Not drinking blood, not eating unbled meat, and not eating food with blood added.',
+        'Not drinking blood, though meat that has not been bled may still be eaten freely.',
+        'Not eating meat at all, since every animal contains some blood in its flesh.',
+        'Avoiding blood only in the memorial emblems, which are passed at the Memorial.'
+      ],
+      answer: 1,
+      why: 'Lesson 39 of Enjoy Life Forever! compares abstaining from blood to abstaining from alcohol: you would not drink it, nor would you eat foods containing it or have it injected into your veins. So God’s command means that we should not drink blood or eat meat that has not been bled, nor eat any food to which blood has been added. That is the sense of the law Jehovah gave through Moses (Leviticus 17:14).',
+      scriptures: ['Leviticus 17:14']
+    },
+    {
+      id: 'living-lff39-transfusion', topic: 'living', src: 'lff-39',
+      stem: 'Which medical use of blood clearly violates God’s law?',
+      options: [
+        'Transfusing whole blood or its main parts: red cells, white cells, platelets, plasma.',
+        'Using fractions taken from plasma, which each Christian must decide about for himself alone.',
+        'Storing a person’s own blood before surgery, which each Christian may decide about.',
+        'Accepting a medicine that contains a fraction of a blood component, such as albumin.',
+        'Receiving fluids and iron to build up the blood without using any blood at all.'
+      ],
+      answer: 0,
+      why: 'Lesson 39 of Enjoy Life Forever! says that some procedures clearly violate God’s law, including the transfusion of whole blood or any of its main components: red cells, white cells, platelets, and plasma. It adds that other procedures, such as those involving fractions or a person’s own blood, call for a personal decision, since each of us must carry his own responsibility (Galatians 6:5).',
+      scriptures: ['Galatians 6:5']
+    },
+    {
+      id: 'living-lff39-fractions', topic: 'living', src: 'lff-39',
+      stem: 'Who decides whether a Christian may accept a treatment that uses blood fractions?',
+      options: [
+        'Each Christian, who must decide for himself on the basis of his trained conscience.',
+        'The elders, who decide what is acceptable for the members of their congregation.',
+        'The Governing Body, which publishes a list of the fractions that are permitted.',
+        'The doctor, who knows which fractions are safe for the patient to receive.',
+        'The family, which weighs the risks and the benefits and then decides for the patient.'
+      ],
+      answer: 0,
+      why: 'Lesson 39 of Enjoy Life Forever! explains that blood has four main components, which contain many smaller parts called fractions, and that some fractions are used in medicines. It says that when it comes to blood fractions, each Christian must make his own decision based on his Bible-trained conscience, for each Christian must carry his own responsibility (Galatians 6:5).',
+      scriptures: ['Galatians 6:5']
+    },
+    {
+      id: 'worship-lff39-steps', topic: 'worship', src: 'lff-39',
+      stem: 'Which steps help you make health-care decisions that please Jehovah?',
+      options: [
+        'Pray for wisdom, research the principles, and check that your decision is clean.',
+        'Ask the doctor to decide, since he knows what is best for your health and life.',
+        'Choose the treatment that is cheapest, so that your family is not burdened by debt.',
+        'Wait until the emergency comes, and then decide quickly under the pressure of events.',
+        'Follow what most brothers in the congregation have chosen in similar situations.'
+      ],
+      answer: 0,
+      why: 'Lesson 39 of Enjoy Life Forever! lists steps for making medical decisions: pray for wisdom (James 1:5), research Bible principles and how they apply (Proverbs 13:16), find out what options are available, identify which ones are clearly unacceptable, and make sure the decision leaves a clean conscience (Acts 24:16). It also advises putting the decision in writing.',
+      scriptures: ['James 1:5', 'Proverbs 13:16', 'Acts 24:16']
+    },
+    {
+      id: 'worship-lff39-no-one-decides', topic: 'worship', src: 'lff-39',
+      stem: 'Who should tell you what decision to make about the medical use of blood?',
+      options: [
+        'The congregation, which can decide by majority what its members should accept.',
+        'No one; each person answers to Jehovah for his own decision in such matters.',
+        'Your spouse, who knows your circumstances and has your best interests at heart.',
+        'The elders, who are appointed to give direction on questions of conscience.',
+        'Your Bible teacher, who has studied the publications on this subject carefully.'
+      ],
+      answer: 1,
+      why: 'Lesson 39 of Enjoy Life Forever! says that no one, not even your spouse, an elder, or your Bible teacher, should tell you what decision to make in matters of conscience, and it directs readers to Romans 14:12, which says that each of us will render an account for himself to God.',
+      scriptures: ['Romans 14:12']
+    },
+    {
+      id: 'living-lff39-nonblood', topic: 'living', src: 'lff-39',
+      stem: 'Why should we show a cooperative and mild spirit when dealing with medical professionals?',
+      options: [
+        'Because a mild spirit guarantees that the doctor will agree with our decisions.',
+        'Because the law requires patients to be polite to the staff who are treating them.',
+        'Because the congregation’s good reputation depends on how its members treat their doctors.',
+        'Because it honors Jehovah and helps them to cooperate in giving us nonblood care.',
+        'Because they may otherwise refuse to treat us and we would have no other option.'
+      ],
+      answer: 3,
+      why: 'Lesson 39 of Enjoy Life Forever! says that it is possible to adhere to God’s law about blood and still receive quality nonblood medical care. It directs readers to Titus 3:2 and asks why we should show a cooperative and mild spirit, since our conduct can affect how medical professionals respond to our requests.',
+      scriptures: ['Titus 3:2']
+    },
+    {
+      id: 'living-lff40-physical', topic: 'living', src: 'lff-40',
+      stem: 'How can we be physically clean?',
+      options: [
+        'By being clean when we attend meetings and more relaxed at other times.',
+        'By wearing our very best clothes to the meetings, whatever their condition may happen to be.',
+        'By bathing regularly and by keeping our clothes, home, and vehicle neat and clean.',
+        'By bathing regularly, though our clothes and homes matter far less to Jehovah.',
+        'By keeping our own bodies clean while leaving the Kingdom Hall to the cleaners.'
+      ],
+      answer: 2,
+      why: 'Lesson 40 of Enjoy Life Forever! says that we can be physically clean by bathing regularly and by keeping our clothes, home, and vehicle neat and clean, and that we can also help clean our Kingdom Hall. By keeping physically clean, we bring honor to Jehovah (2 Corinthians 6:3, 4).',
+      scriptures: ['2 Corinthians 6:3']
+    },
+    {
+      id: 'living-lff40-substances', topic: 'living', src: 'lff-40',
+      stem: 'Which habits defile the body and should be avoided?',
+      options: [
+        'Tobacco, coffee, and tea, since all of them contain a stimulating substance.',
+        'Recreational drugs only, since tobacco is a personal choice for each person.',
+        'Any food that is expensive, since such food shows a lack of self-control.',
+        'Tobacco, the chewing of betel nut or coca leaves, and recreational drugs.',
+        'Tobacco and heavy drinking, though moderate drinking is also forbidden.'
+      ],
+      answer: 3,
+      why: 'Lesson 40 of Enjoy Life Forever! says that some substances can contaminate our body, and that we therefore avoid such things as tobacco, the chewing of betel nut or coca leaves, and the recreational use of drugs. By avoiding these, we are healthier and we show respect for the gift of life (2 Corinthians 7:1).',
+      scriptures: ['2 Corinthians 7:1']
+    },
+    {
+      id: 'living-lff40-speech', topic: 'living', src: 'lff-40',
+      stem: 'What does clean speech require of us?',
+      options: [
+        'Avoiding profanity only when we are speaking with brothers and sisters.',
+        'Speaking kindly to others while speaking quite freely among our own family.',
+        'Avoiding lies and gossip while allowing angry words when we are provoked.',
+        'Guarding our speech in public, since words spoken at home are not counted against us.',
+        'Putting away anger, wrath, badness, abusive speech, and obscene talk of every kind.'
+      ],
+      answer: 4,
+      why: 'Lesson 40 of Enjoy Life Forever! says that we strive to use clean speech, and it directs readers to Colossians 3:8, which tells us to put away anger, wrath, badness, abusive speech, and obscene talk. It also says that our thoughts should please Jehovah, so we reject improper thoughts (Psalm 104:34).',
+      scriptures: ['Colossians 3:8', 'Psalm 104:34']
+    },
+    {
+      id: 'worship-lff40-moral-clean', topic: 'worship', src: 'lff-40',
+      stem: 'What decisive action did Jesus’ illustration about the eye and the hand teach?',
+      options: [
+        'That a person should harm himself if that is the only way to stop sinning.',
+        'That unclean thoughts are harmless as long as a person does not act on them.',
+        'That only the most serious unclean acts need to be confessed to the elders.',
+        'That it is enough to avoid unclean practices, since our thoughts cannot really be controlled.',
+        'That we must act decisively to avoid unclean thoughts, without harming our bodies.'
+      ],
+      answer: 4,
+      why: 'Lesson 40 of Enjoy Life Forever! says that Jesus used an illustration to show that we must act decisively to stay morally clean, and it directs readers to Matthew 5:29, 30. It explains that Jesus was not suggesting that we harm ourselves physically, but he did indicate that we need to take action to avoid unclean thoughts.',
+      scriptures: ['Matthew 5:29']
+    },
+    {
+      id: 'living-lff40-relapse', topic: 'living', src: 'lff-40',
+      stem: 'What does a relapse mean in the fight against a bad habit?',
+      options: [
+        'It proves that the person did not really want to change his way of living.',
+        'It means that all the progress he had made has now been completely erased.',
+        'It does not mean defeat; relapses are normal and they are part of the road to recovery.',
+        'It means that the person has lost the race and must begin the fight over again.',
+        'It shows that the habit cannot be conquered without the help of professional medical treatment.'
+      ],
+      answer: 2,
+      why: 'Lesson 40 of Enjoy Life Forever! compares a relapse to a runner who stumbles and falls: it does not mean that he has lost the race, nor does he have to start the race over again. It says that relapses are normal, that they are part of the road to recovery, and that they do not erase the progress already made. Prayerful reliance on Jehovah gives the strength to keep fighting (Philippians 4:13).',
+      scriptures: ['Philippians 4:13']
+    },
+    {
+      id: 'worship-lff40-efforts', topic: 'worship', src: 'lff-40',
+      stem: 'How does Jehovah view your efforts to overcome an unclean habit?',
+      options: [
+        'He accepts only the efforts that end in complete success within a short time.',
+        'He ignores them until the habit has been conquered completely and for good.',
+        'He counts them only if we confess the habit to the elders before we begin.',
+        'He is disappointed by every relapse, since he expects Christians to be perfect.',
+        'He values them, remembering that we are dust, and he is merciful toward us.'
+      ],
+      answer: 4,
+      why: 'Lesson 40 of Enjoy Life Forever! says that if you are fighting to overcome unclean thoughts, Jehovah values your efforts, and it directs readers to Psalm 103:13, 14, which describes Jehovah as merciful and compassionate, remembering that we are dust.',
+      scriptures: ['Psalm 103:13']
+    },
+    {
+      id: 'living-lff40-clean-honors', topic: 'living', src: 'lff-40',
+      stem: 'Why does physical cleanness matter so much to Jehovah?',
+      options: [
+        'Because clean homes are required before a brother can be appointed as an elder.',
+        'Because it keeps us healthy, and health is the most important part of worship.',
+        'Because it makes the congregation attractive to people who value good grooming.',
+        'Because it honors him and dignifies our preaching, wherever we may live.',
+        'Because it proves that we are more spiritual than the people around us.'
+      ],
+      answer: 3,
+      why: 'Lesson 40 of Enjoy Life Forever! says that Jehovah tells us, “You must be holy” (1 Peter 1:16), and that holiness is related to physical and moral cleanness. It adds that being physically clean takes time and effort but is possible no matter where we live or what our circumstances are, and that keeping our belongings neat and clean dignifies our preaching work.',
+      scriptures: ['1 Peter 1:16']
     }
   ];
 
