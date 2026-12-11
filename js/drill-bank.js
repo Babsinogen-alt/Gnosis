@@ -12047,6 +12047,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 60 of Enjoy Life Forever! closes by inviting us to keep strengthening our friendship with Jehovah and to set spiritual goals, so that we can enjoy life forever. It points to Psalm 22:26, which speaks of the meek eating and being satisfied and of those seeking Jehovah praising him.',
       scriptures: ['Psalm 22:26']
+    },
+    {
+      id: 'god-bh1-blame', topic: 'god', src: 'bh-1',
+      stem: 'Why is it unfair to blame God for the suffering and wickedness in the world?',
+      options: [
+        'Because our suffering is a test that God personally designs for each individual.',
+        'Because God allows bad things to happen, but he is never the cause of them.',
+        'Because God causes suffering only when people deserve to be punished for sin.',
+        'Because suffering does not really exist but is only a matter of opinion.',
+        'Because God has explained every reason for suffering in the pages of the Bible.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of the Bible Teach book says that God is never the source of the wickedness we see around us, quoting James 1:13, which states that God cannot be tried by evil things nor does he himself try anyone. It illustrates the difference between allowing something and causing it with a father whose grown son leaves home and pursues a bad course, as in the account at Luke 15:11-13.',
+      scriptures: ['James 1:13', 'Luke 15:11-13']
+    },
+    {
+      id: 'god-bh1-name', topic: 'god', src: 'bh-1',
+      stem: 'What is the difference between God’s personal name and his titles?',
+      options: [
+        '“God” and “Lord” are only titles, while Jehovah is his own personal name.',
+        '“Jehovah” is a title, while “God” is his personal name in the pages of the Bible.',
+        'God has no personal name, so his people use titles out of deep respect.',
+        'His personal name is unknown, since it was lost from the ancient manuscripts.',
+        'Only the priests of ancient Israel were permitted to know his personal name.'
+      ],
+      answer: 0,
+      why: 'Chapter 1 of the Bible Teach book explains that many religions answer that God’s name is “God” or “Lord,” but those are titles, just as “king” and “president” are titles. The Bible teaches that God has a personal name, Jehovah, as Psalm 83:18 says: “You, whose name is Jehovah, you alone are the Most High over all the earth.”',
+      scriptures: ['Psalm 83:18']
+    },
+    {
+      id: 'god-bh1-meaning', topic: 'god', src: 'bh-1',
+      stem: 'What does the name Jehovah mean?',
+      options: [
+        'That God began to exist at the moment when he created the physical universe.',
+        'That God can fulfill any promise he makes and carry out any purpose he has in mind.',
+        'That God is one of many powerful gods who rule over different nations.',
+        'That God is a distant ruler who does not concern himself with human affairs.',
+        'That God chose the nation of Israel to be the only people he would ever bless on the earth.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of the Bible Teach book says that God gave himself a name that is full of meaning, and that his name, Jehovah, means that God can fulfill any promise he makes and can carry out any purpose he has in mind. It also notes that God’s name is unique and belongs only to him. It links this name to Psalm 83:18, which declares that Jehovah alone is the Most High over all the earth.',
+      scriptures: ['Psalm 83:18']
+    },
+    {
+      id: 'god-bh1-almighty', topic: 'god', src: 'bh-1',
+      stem: 'What do the titles “the Almighty” and “King of eternity” teach us about Jehovah?',
+      options: [
+        'He is mighty in heaven but has no authority at all over the rulers of the earth.',
+        'He is the most powerful being there is, and he alone has always existed.',
+        'He is the strongest of many gods, and he was created before the others.',
+        'He is powerful now, but his strength will pass to another in the future.',
+        'He rules only during the present age and then hands his throne to Jesus.'
+      ],
+      answer: 1,
+      why: 'Chapter 1 of the Bible Teach book says that the title “the Almighty” teaches us that Jehovah is the most powerful being there is, and that “King of eternity” reminds us that he alone has always existed, as Revelation 15:3 and Psalm 90:2 show.',
+      scriptures: ['Revelation 15:3', 'Psalm 90:2']
+    },
+    {
+      id: 'god-bh1-draw-close', topic: 'god', src: 'bh-1',
+      stem: 'How can we draw close to Jehovah even though we cannot see him?',
+      options: [
+        'By learning about him from the Bible, which helps us know him as a Person.',
+        'By imagining his appearance and then praying to the picture we have formed.',
+        'By waiting for a vision in which he reveals himself to faithful worshippers.',
+        'By relying on the traditions of the church rather than on personal study.',
+        'By keeping his laws perfectly, since knowledge of him is less important.'
+      ],
+      answer: 0,
+      why: 'Chapter 1 of the Bible Teach book notes that we cannot see God because he is an invisible Spirit, but that by learning about him through the pages of the Bible we can come to know him as a Person. It cites Jesus’ words at John 17:3 and Jehovah’s invitation at James 4:8 to draw close to him.',
+      scriptures: ['John 17:3', 'James 4:8']
+    },
+    {
+      id: 'bible-bh2-inspired', topic: 'bible', src: 'bh-2',
+      stem: 'In what way is the Bible “inspired of God”?',
+      options: [
+        'The writers copied older religious books that had been preserved for centuries.',
+        'The Bible is a collection of human wisdom that religious leaders later approved and collected.',
+        'The writers recorded their own ideas, which God then corrected centuries later.',
+        'Only the parts that mention prophecy were inspired; the rest is human history.',
+        'Men spoke from God as they were moved by holy spirit, so the whole message is his.'
+      ],
+      answer: 4,
+      why: 'Chapter 2 of the Bible Teach book says the Bible is “inspired of God,” as 2 Timothy 3:16 states, because men spoke from God as they were moved by holy spirit, as 2 Peter 1:21 explains. It compares the Bible to a letter written by a secretary for a businessman: the message belongs to the one who gave it, not to the one who wrote it down.',
+      scriptures: ['2 Timothy 3:16', '2 Peter 1:21']
+    },
+    {
+      id: 'bible-bh2-harmony', topic: 'bible', src: 'bh-2',
+      stem: 'Why is the harmony of the Bible particularly noteworthy?',
+      options: [
+        'It was produced in one generation by a group of scholars working together.',
+        'All its writers were priests who had received the same formal training.',
+        'It contains only one theme, so harmony would naturally be expected of it.',
+        'About 40 writers of varied backgrounds wrote it over a period of some 1,600 years.',
+        'It was written by a single author who edited the works of the earlier prophets and kings.'
+      ],
+      answer: 3,
+      why: 'Chapter 2 of the Bible Teach book notes that the Bible was written over a 1,600-year period by writers who lived at different times and came from many walks of life, including farmers, fishermen, shepherds, prophets, judges, kings, and a doctor. Despite their varied backgrounds, the Bible is harmonious from beginning to end. Such a book could only come from God, whose eternity is described at Psalm 90:2.',
+      scriptures: ['Psalm 90:2']
+    },
+    {
+      id: 'bible-bh2-science', topic: 'bible', src: 'bh-2',
+      stem: 'What examples show that the Bible is scientifically accurate?',
+      options: [
+        'It described the stars as lights attached to a solid heavenly dome above the earth.',
+        'It described sickness as caused by the influence of the moon and of the stars.',
+        'It described the earth as a circle and as suspended upon nothing in space.',
+        'It described the earth as flat and resting on foundations of solid stone.',
+        'It described the sun as moving around a stationary earth each single day.'
+      ],
+      answer: 2,
+      why: 'Chapter 2 of the Bible Teach book says that at a time when there were wrong ideas about the shape of the earth, the Bible referred to it as a circle, or sphere, as Isaiah 40:22 shows. It also accurately said that the earth is suspended “upon nothing,” as Job 26:7 states, and it contained laws on quarantine and hygiene in Leviticus long before surrounding nations knew of such matters.',
+      scriptures: ['Isaiah 40:22', 'Job 26:7']
+    },
+    {
+      id: 'bible-bh2-babylon', topic: 'bible', src: 'bh-2',
+      stem: 'What details did Isaiah foretell about the conquest of Babylon?',
+      options: [
+        'Its walls would be scaled by soldiers using ladders in a long and costly siege of the city.',
+        'Its people would surrender after a famine that lasted for several years.',
+        'Its temples would be spared, and the city would continue to be inhabited.',
+        'Its kings would be killed by an earthquake that would split the city in two.',
+        'Its river would be dried up, its gates left open, and Cyrus named as the conqueror.'
+      ],
+      answer: 4,
+      why: 'Chapter 2 of the Bible Teach book says that Isaiah foretold how Babylon would be conquered: invading armies would dry up Babylon’s river and march into the city without a battle, and the prophecy even named Cyrus as the king who would conquer it, as recorded at Isaiah 44:27–45:2. Isaiah also foretold that Babylon would never again be inhabited, as Isaiah 13:20 says.',
+      scriptures: ['Isaiah 44:27–45:2', 'Isaiah 13:20']
+    },
+    {
+      id: 'bible-bh2-alive', topic: 'bible', src: 'bh-2',
+      stem: 'What did the apostle Paul write about “the word of God”?',
+      options: [
+        'It is powerful only when it is read aloud at the meetings of the congregation.',
+        'It is a collection of wise sayings that must be interpreted by trained clergy.',
+        'It is alive and exerts power, discerning the thoughts and intentions of the human heart.',
+        'It is a record of the past that has very little bearing on the decisions that we face today.',
+        'It is useful mainly for scholars, since ordinary readers cannot understand it.'
+      ],
+      answer: 2,
+      why: 'Chapter 2 of the Bible Teach book quotes the apostle Paul’s statement at Hebrews 4:12 that the word of God is alive and exerts power, is sharper than any two-edged sword, and is able to discern thoughts and intentions of the heart. It adds that reading God’s word can change our life and help us examine ourselves.',
+      scriptures: ['Hebrews 4:12']
+    },
+    {
+      id: 'kingdom-bh3-earth-purpose', topic: 'kingdom', src: 'bh-3',
+      stem: 'What is God’s purpose for the earth?',
+      options: [
+        'That it remain a wilderness forever, untouched by the hands of humans.',
+        'That it be ruled by angels who would govern the affairs of all mankind.',
+        'That it be destroyed and replaced by a completely different and better planet.',
+        'That it be filled with happy, healthy people who live in a global paradise.',
+        'That it serve as a temporary testing ground before humans are taken to heaven.'
+      ],
+      answer: 3,
+      why: 'Chapter 3 of the Bible Teach book says that God’s purpose for the earth is that it be filled with happy, healthy people. Jehovah planted a garden in Eden, and after creating Adam and Eve he told them to be fruitful, fill the earth, and subdue it, as Genesis 1:28 and Genesis 2:8, 9, 15 record.',
+      scriptures: ['Genesis 1:28', 'Genesis 2:8, 9, 15']
+    },
+    {
+      id: 'kingdom-bh3-sure', topic: 'kingdom', src: 'bh-3',
+      stem: 'How do we know that God’s purpose for the earth will be fulfilled?',
+      options: [
+        'Because the earth has slowly been improving ever since the days of Adam.',
+        'Because the Bible says that humans will gradually evolve into perfection over time.',
+        'Because the angels have been given the task of completing the work on the earth.',
+        'Because Jehovah says, “I have spoken, and I will also carry it out for you.”',
+        'Because human leaders have promised to restore the earth to a paradise.'
+      ],
+      answer: 3,
+      why: 'Chapter 3 of the Bible Teach book quotes Jehovah’s declaration “I have spoken, and I will also carry it out,” as found at Isaiah 46:9-11 and Isaiah 55:11. It adds that God did not create the earth simply for nothing but formed it to be inhabited, as Isaiah 45:18 says, and that the righteous will possess the earth and live forever on it, as Psalm 37:29 promises.',
+      scriptures: ['Isaiah 46:9-11', 'Isaiah 55:11', 'Isaiah 45:18', 'Psalm 37:29']
+    },
+    {
+      id: 'kingdom-bh3-satan', topic: 'kingdom', src: 'bh-3',
+      stem: 'How did a powerful spirit son of God become Satan the Devil?',
+      options: [
+        'He was created evil from the beginning, since God made both good angels and bad angels.',
+        'He was corrupted by the influence of the first man, Adam, after creation.',
+        'He was appointed by God to test humans and later turned against his assignment.',
+        'He learned rebellion from the other angels who had already left God’s family.',
+        'He allowed a wrong desire to grow in his heart and then acted on that desire.'
+      ],
+      answer: 4,
+      why: 'Chapter 3 of the Bible Teach book explains that one of the powerful spirit sons of God turned himself into the Devil by allowing a wrong desire to develop in his heart, much as a formerly honest person may become a thief, which is the process described at James 1:13-15. He became “Devil,” meaning “Slanderer,” and “Satan,” meaning “Opposer,” as Revelation 12:9 identifies him.',
+      scriptures: ['James 1:13-15', 'Revelation 12:9']
+    },
+    {
+      id: 'kingdom-bh3-challenge', topic: 'kingdom', src: 'bh-3',
+      stem: 'Why did Jehovah not destroy the rebels in Eden immediately?',
+      options: [
+        'Because the angels pleaded with him to give the rebels another opportunity.',
+        'Because he had promised the serpent that it would be allowed to live forever on the earth.',
+        'Because time was needed to answer Satan’s challenge and to prove him a liar.',
+        'Because he lacked the power to destroy spirit creatures who had rebelled.',
+        'Because he wanted to see whether Adam and Eve would return to the garden.'
+      ],
+      answer: 2,
+      why: 'Chapter 3 of the Bible Teach book says that Satan was really leading a rebellion and challenging Jehovah’s way of ruling, in effect claiming that God is a bad ruler and that humans would be better off under his rulership. Jehovah’s perfect sense of justice would not allow him to put the rebels to death right away, so time was needed to answer the challenge in a satisfying way and to prove that the Devil is a liar. This rebellion began when Satan deceived Eve, as Genesis 3:1-5 relates.',
+      scriptures: ['Genesis 3:1-5']
+    },
+    {
+      id: 'kingdom-bh3-die', topic: 'kingdom', src: 'bh-3',
+      stem: 'Why do all of Adam’s offspring grow old and die?',
+      options: [
+        'Because Adam became imperfect when he sinned, and we inherited sin from him.',
+        'Because each person commits the same sin that Adam committed in the garden.',
+        'Because God shortened human life spans after the flood as a punishment.',
+        'Because the human body was designed from the beginning to wear out and die.',
+        'Because death passed to humans through the disobedience of the first woman only.'
+      ],
+      answer: 0,
+      why: 'Chapter 3 of the Bible Teach book explains that Adam became imperfect when he sinned, and all his offspring inherited sin from him, as Romans 5:12 says. It illustrates this with a dented bread pan: every loaf baked in it comes out with the same dent, and likewise each human has inherited a “dent” of imperfection from Adam, which is why all humans grow old and die, as Romans 3:23 confirms.',
+      scriptures: ['Romans 5:12', 'Romans 3:23']
     }
   ];
 
