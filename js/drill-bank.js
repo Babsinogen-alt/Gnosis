@@ -1678,6 +1678,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 54', title: 'The Role of “the Faithful and Discreet Slave”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021254',
       summary: 'Identifies the faithful and discreet slave as the Governing Body, and shows how it provides spiritual food, organizes the preaching work, and gives direction under Christ.'
+    },
+    'lff-55': {
+      pub: 'lff', ref: 'Lesson 55', title: 'Support Your Local Congregation',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021255',
+      summary: 'Shows how Christians support their congregation with time and energy, material things, and willing volunteer work, and how brothers can reach out for more responsibility.'
+    },
+    'lff-56': {
+      pub: 'lff', ref: 'Lesson 56', title: 'Maintain Unity in the Congregation',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021256',
+      summary: 'Explains how to promote unity by loving all brothers, overcoming prejudice, forgiving freely, making peace, and focusing on the good qualities of others.'
     }
   };
 
@@ -11387,6 +11397,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 54 of Enjoy Life Forever! answers the objection “If you listen to the Governing Body, you’re just following men” by asking what proves that Jesus is leading the Governing Body. It shows that Jesus appointed the slave (Matthew 24:45a) and that Jehovah is directing the work of teaching his people.',
       scriptures: ['Matthew 24:45']
+    },
+    {
+      id: 'org-lff55-time-energy', topic: 'org', src: 'lff-55',
+      stem: 'What are some practical ways we can use our time and energy to support the congregation?',
+      options: [
+        'By attending every meeting, since attendance is the only form of support that counts.',
+        'By giving money, since time and energy are of little value to the congregation.',
+        'By avoiding any work that might distract the elders from their teaching duties.',
+        'By reporting to the circuit overseer each month on the conduct of fellow believers in the congregation.',
+        'By helping the elderly and infirm and by helping to clean and maintain the Kingdom Hall.'
+      ],
+      answer: 4,
+      why: 'Lesson 55 of Enjoy Life Forever! suggests helping elderly or infirm brothers and sisters travel to meetings or with practical matters such as shopping and housework, which is the worship that James 1:27 describes as clean and undefiled. It also invites us to volunteer to clean and maintain the Kingdom Hall, offering ourselves willingly as Psalm 110:3 says.',
+      scriptures: ['James 1:27', 'Psalm 110:3']
+    },
+    {
+      id: 'org-lff55-willingly', topic: 'org', src: 'lff-55',
+      stem: 'Since no one forces us to volunteer, what moves us to support the congregation?',
+      options: [
+        'The desire to be well known among the brothers and sisters of the surrounding area.',
+        'A wish to avoid being counseled by the elders for a lack of support in the congregation.',
+        'Love for God and for our brothers moves us to offer ourselves willingly and joyfully.',
+        'A sense of duty that the elders quietly expect of every publisher in the congregation.',
+        'The hope of being given special privileges at the next circuit assembly or convention.'
+      ],
+      answer: 2,
+      why: 'Lesson 55 of Enjoy Life Forever! says that no one forces us to help, but that love for God and for our brothers moves us to “offer ourselves willingly,” as Psalm 110:3 expresses it.',
+      scriptures: ['Psalm 110:3']
+    },
+    {
+      id: 'living-lff55-material', topic: 'living', src: 'lff-55',
+      stem: 'How can we use our material resources to support the congregation?',
+      options: [
+        'By letting the elders decide how much each family should give at the congregation meetings.',
+        'By honoring Jehovah with our valuable things, contributing to the local and worldwide work.',
+        'By paying a tithe of ten percent of our income to the congregation every month.',
+        'By giving only to the local congregation, since the worldwide work is funded by others.',
+        'By donating only when a special need arises, such as a disaster in some faraway part of the world.'
+      ],
+      answer: 1,
+      why: 'Lesson 55 of Enjoy Life Forever! says that we can “honor Jehovah with [our] valuable things” (Proverbs 3:9) and that we count it a privilege to contribute to the local congregation and the worldwide preaching work, giving as we have resolved in our heart, as 2 Corinthians 9:7 encourages. Many also “set something aside” regularly, following 1 Corinthians 16:2.',
+      scriptures: ['Proverbs 3:9', '2 Corinthians 9:7', '1 Corinthians 16:2']
+    },
+    {
+      id: 'living-lff55-widow', topic: 'living', src: 'lff-55',
+      stem: 'Does Jehovah require us to make large donations in order to please him?',
+      options: [
+        'No; he asks only that we give whatever amount the elders suggest to us.',
+        'Yes; each family is expected to give according to a scale set by the congregation.',
+        'No; donations are unnecessary, since the work is financed by a legal corporation.',
+        'No; he values heartfelt gifts, as Jesus showed by noticing a poor widow’s coins.',
+        'Yes; only gifts that are truly costly are counted as acceptable to our God.'
+      ],
+      answer: 3,
+      why: 'Lesson 55 of Enjoy Life Forever! shows that Jehovah loves a cheerful giver, and it points to the account at Luke 21:1-4, where Jesus took note of a poor widow and her small contribution. Large donations are not what please Jehovah; he values the heartfelt gift.',
+      scriptures: ['Luke 21:1-4']
+    },
+    {
+      id: 'org-lff55-temple', topic: 'org', src: 'lff-55',
+      stem: 'How did the Israelites in Bible times care for Jehovah’s place of worship?',
+      options: [
+        'They left the work entirely to the priests, who alone were permitted to touch the temple and its courts.',
+        'They paid a fixed tax and hired foreign craftsmen to do all the repairs on their behalf.',
+        'They contributed once a year at a festival and then took no further interest in the work.',
+        'They relied on the king to maintain the building from his treasury alone.',
+        'They all shared in the work, contributing money and labor to repair the temple.'
+      ],
+      answer: 4,
+      why: 'Lesson 55 of Enjoy Life Forever! relates that in Bible times worshippers of Jehovah zealously worked to maintain their places of worship, and that this involved more than contributing money. It points to 2 Chronicles 34:9-11, which shows how the people gave for the repair of Jehovah’s house.',
+      scriptures: ['2 Chronicles 34:9-11']
+    },
+    {
+      id: 'org-lff55-reach-out', topic: 'org', src: 'lff-55',
+      stem: 'How can baptized brothers reach out to support the congregation more fully?',
+      options: [
+        'By qualifying to serve as ministerial servants and, in time, as congregation elders.',
+        'By asking the circuit overseer for an appointment as a pioneer or an elder.',
+        'By waiting quietly until the elders invite them to comment at the congregation meetings.',
+        'By serving only when there is no one else available to do the work in the congregation.',
+        'By attending the meetings regularly and setting a good example for younger publishers.'
+      ],
+      answer: 0,
+      why: 'Lesson 55 of Enjoy Life Forever! explains that baptized brothers can support the congregation by reaching out to serve as ministerial servants and, in time, as elders, and that the Bible lists the qualifications for these privileges at 1 Timothy 3:1-13.',
+      scriptures: ['1 Timothy 3:1-13']
+    },
+    {
+      id: 'org-lff55-someone-may-ask', topic: 'org', src: 'lff-55',
+      stem: 'How would you answer someone who asks how Jehovah’s Witnesses fund their work?',
+      options: [
+        'Through the sale of Bibles, books, and magazines at the local Kingdom Hall.',
+        'Through voluntary donations, which also support disaster relief and the worldwide work.',
+        'Through a tithe that every baptized member is required to pay to the congregation.',
+        'Through collection plates passed at every meeting, as is done in other churches.',
+        'Through government grants given to registered religious organizations in each land and territory.'
+      ],
+      answer: 1,
+      why: 'Lesson 55 of Enjoy Life Forever! answers the question “How do Jehovah’s Witnesses fund their work?” by explaining that our work is supported by voluntary donations, given as each one has resolved in his heart, as 2 Corinthians 9:7 says. Those donations support the local congregation, the worldwide preaching work, and disaster relief.',
+      scriptures: ['2 Corinthians 9:7']
+    },
+    {
+      id: 'worship-lff56-remarkable', topic: 'worship', src: 'lff-56',
+      stem: 'What is remarkable among God’s people everywhere?',
+      options: [
+        'Wherever we go, we study with the same publications and worship Jehovah in unity.',
+        'Every congregation uses its own publications, suited to the local culture.',
+        'Every congregation follows the customs of the country in which it happens to be located.',
+        'Each publisher is free to choose which Bible teachings he will accept.',
+        'Meetings are conducted in the same language in every part of the world.'
+      ],
+      answer: 0,
+      why: 'Lesson 56 of Enjoy Life Forever! says that our unity is not an accident: because we study the Bible using the same publications everywhere and strive to show love for one another, we feel at home among fellow believers in any land. It cites the words of Psalm 133:1 about brothers dwelling together in unity, and Zephaniah 3:9 about worshipping Jehovah in unity.',
+      scriptures: ['Psalm 133:1', 'Zephaniah 3:9']
+    },
+    {
+      id: 'living-lff56-promote', topic: 'living', src: 'lff-56',
+      stem: 'What can we do to promote unity in the congregation?',
+      options: [
+        'Love one another intensely, look for good qualities, and know brothers of other backgrounds.',
+        'Associate mainly with the brothers who share our own interests and background.',
+        'Focus on the imperfections of others so as to help them improve over time.',
+        'Avoid brothers whose customs seem strange to us until we know them better.',
+        'Correct our brothers publicly when their conduct does not match our own views and personal standards.'
+      ],
+      answer: 0,
+      why: 'Lesson 56 of Enjoy Life Forever! urges us to “love one another intensely from the heart” (1 Peter 1:22). It says that rather than focusing on the imperfections of others, we should look for their good qualities, get to know brothers and sisters from different backgrounds, and work hard to root out any feelings of prejudice, as 1 Peter 2:17 encourages.',
+      scriptures: ['1 Peter 1:22', '1 Peter 2:17']
+    },
+    {
+      id: 'living-lff56-disagreement', topic: 'living', src: 'lff-56',
+      stem: 'What should we do when we have a disagreement with a fellow Christian?',
+      options: [
+        'Avoid that brother from then on, so as to keep the peace in the congregation.',
+        'Tell others about the problem so that they can judge who is right in the whole matter.',
+        'Continue forgiving one another and take the initiative to settle matters peacefully.',
+        'Wait for the other person to apologize before we speak to him about it again.',
+        'Report the matter to the elders and let them decide who is really at fault.'
+      ],
+      answer: 2,
+      why: 'Lesson 56 of Enjoy Life Forever! says that God’s Word tells us to “continue . . . forgiving one another,” adding that just as Jehovah freely forgave us, we must do the same, as Colossians 3:13 says. If we realize that we have hurt someone, we should take the initiative to settle matters, following the counsel at Matthew 5:23, 24.',
+      scriptures: ['Colossians 3:13', 'Matthew 5:23, 24']
+    },
+    {
+      id: 'living-lff56-prejudice', topic: 'living', src: 'lff-56',
+      stem: 'What can help us to overcome feelings of prejudice?',
+      options: [
+        'Remembering that prejudice is a small matter that will disappear with time.',
+        'Associating only with those who share our culture until we feel comfortable with them.',
+        'Assuming that brothers from other backgrounds will always approach us first.',
+        'Avoiding any discussion of race or culture at the meetings and assemblies.',
+        'Remembering that Jehovah accepts all sorts of people, and opening our hearts wide.'
+      ],
+      answer: 4,
+      why: 'Lesson 56 of Enjoy Life Forever! explains that Jehovah accepts as his Witnesses all sorts of people, as Acts 10:34, 35 shows, and that this should affect our view of those from a different background. It also points to 2 Corinthians 6:11, 13 and urges us to open our hearts wide to our brothers.',
+      scriptures: ['Acts 10:34, 35', '2 Corinthians 6:11, 13']
+    },
+    {
+      id: 'worship-lff56-forgiveness', topic: 'worship', src: 'lff-56',
+      stem: 'How great is Jehovah’s forgiveness?',
+      options: [
+        'He forgives us only after we have made up for our wrongs by performing good works.',
+        'He forgives us fully, but he remembers our sins for a long time afterward.',
+        'He forgives only those who have never repeated the same wrong more than once.',
+        'He is good and ready to forgive, abundant in loyal love to all who call on him.',
+        'He forgives only the sins that were committed before a person is baptized.'
+      ],
+      answer: 3,
+      why: 'Lesson 56 of Enjoy Life Forever! asks how great Jehovah’s forgiveness is and points to Psalm 86:5, which describes him as good and ready to forgive, abundant in loyal love to all who call on him. It notes that Jehovah forgives us freely even though he will never need us to forgive him.',
+      scriptures: ['Psalm 86:5']
+    },
+    {
+      id: 'living-lff56-offended', topic: 'living', src: 'lff-56',
+      stem: 'What can help when someone annoys or offends you?',
+      options: [
+        'Distance, since avoiding the person prevents any further disagreement.',
+        'Courage, since speaking sharply to the offender settles the matter quickly.',
+        'Insight, which slows down anger and helps a person overlook a transgression.',
+        'Silence, since refusing to speak to the offender shows that we have been hurt.',
+        'Patience, since waiting for an apology proves that we were in the right.'
+      ],
+      answer: 2,
+      why: 'Lesson 56 of Enjoy Life Forever! asks what we can do to make the situation better when someone annoys or offends us, and it points to Proverbs 19:11, which says that the insight of a man certainly slows down his anger and that it is beauty on his part to overlook a transgression.',
+      scriptures: ['Proverbs 19:11']
+    },
+    {
+      id: 'living-lff56-good-qualities', topic: 'living', src: 'lff-56',
+      stem: 'What can help us to see the good qualities of our brothers and sisters?',
+      options: [
+        'Serving only with those whose qualities we already know and appreciate well.',
+        'Imitating Jehovah, who focuses on our good qualities even though we are imperfect.',
+        'Comparing our brothers with others who seem more spiritual and reliable than they are.',
+        'Remembering that a person’s flaws are what make him valuable to God and to us.',
+        'Focusing on the strengths that we hope our brothers will develop in the future.'
+      ],
+      answer: 1,
+      why: 'Lesson 56 of Enjoy Life Forever! uses the illustration of a diamond ring: even a beautiful diamond has flaws, but it is still valuable, and likewise our brothers are imperfect yet precious to Jehovah. It points to 2 Chronicles 16:9a, which shows that Jehovah focuses on our good qualities.',
+      scriptures: ['2 Chronicles 16:9']
+    },
+    {
+      id: 'worship-lff56-some-people-say', topic: 'worship', src: 'lff-56',
+      stem: 'How would you answer someone who says that a person must earn our forgiveness first?',
+      options: [
+        'It is wise to forgive only after the offender has apologized in front of others.',
+        'We should forgive, but only after enough time has passed to prove that he is sincere.',
+        'Forgiving freely would only encourage others to treat us badly yet again.',
+        'Jehovah forgave us freely, so we should be eager to forgive our brothers as well.',
+        'Forgiveness must be earned; otherwise the offender will never change his ways.'
+      ],
+      answer: 3,
+      why: 'Lesson 56 of Enjoy Life Forever! answers the claim “Before I forgive someone, he has to earn my forgiveness” by reminding us that Jehovah forgives us freely even though he will never need us to forgive him. Since we have hurt Jehovah countless times and he has forgiven us, he expects us to forgive our brothers, as Colossians 3:13 says.',
+      scriptures: ['Colossians 3:13']
     }
   ];
 
