@@ -2045,6 +2045,16 @@ const DrillBank = (() => {
       pub: 'ct', ref: 'Chapter 3, pp. 28-44', title: 'What Is the Origin of Life?',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/What-Is-the-Origin-of-Life/',
       summary: 'Reviews Pasteur’s disproof of spontaneous generation, the assumptions behind Miller’s experiment, the failure to synthesize protein and DNA, the puzzle of left-handed amino acids, and the information in the genes.'
+    },
+    'ct-teamwork': {
+      pub: 'ct', ref: 'Appendix A, pp. 45-47', title: 'Teamwork for Life',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/Teamwork-for-Life/',
+      summary: 'Reviews the molecular teamwork of DNA, RNA and proteins in the cell: the letters of the DNA code, the messenger that carries the blueprint, and the folding of the finished protein.'
+    },
+    'ct-unique': {
+      pub: 'ct', ref: 'Chapter 4, pp. 49-72', title: 'How Unique You Are!',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/How-Unique-You-Are/',
+      summary: 'Considers the five senses, the human brain with its neurons and synapses, its lifelong flexibility, and the frontal lobe that sets humans apart from the animals.'
     }
   };
 
@@ -17424,6 +17434,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The book “Is There a Creator Who Cares About You?” quotes Professor Maciej Giertych, a geneticist, who says that we have become aware of the massive information contained in the genes, that there is no known way to science how that information can arise spontaneously, that it requires an intelligence, and that just mixing letters does not produce words. It concludes that the origin of life requires an intelligent source, and it asks whether the One forming the eye cannot look, as Psalm 94:9 states.',
       scriptures: ['Psalm 94:9']
+    },
+    {
+      id: 'bible-ct-dna-alphabet', topic: 'bible', src: 'ct-teamwork',
+      stem: 'What are the four types of nucleotide that make up the DNA alphabet in the ladder of the double helix?',
+      options: [
+        'Adenine, guanine, cytosine, and thymine, which pair as A with T or G with C.',
+        'Adenine, guanine, cytosine, and uracil, which pair in any order along the strand.',
+        'Adenine, glycine, cysteine, and threonine, pairing as A with C or G with T.',
+        'Arginine, guanine, cytosine, and thymine, which pair three at a time in a rung.',
+        'Adenine, guanine, carnitine, and thiamine, which pair only when RNA is present.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the shape of DNA molecules resembles a twisted rope ladder, termed a double helix, that each strand consists of a vast number of smaller parts called nucleotides, which exist in one of four types, adenine, guanine, cytosine, and thymine, and that with this DNA alphabet a pair of letters, either A with T or G with C, forms one rung in the ladder. It observes that the ladder contains thousands of genes, and it agrees with the psalmist who said that in God’s book all its parts were down in writing, as Psalm 139:16 reads.',
+      scriptures: ['Psalm 139:16']
+    },
+    {
+      id: 'life-ct-dna-master', topic: 'life', src: 'ct-teamwork',
+      stem: 'Why does the book call DNA the master molecule of life?',
+      options: [
+        'Because it can be seen with the naked eye and so was the first molecule discovered.',
+        'Because it supplies the energy that every cell needs in order to carry out its work.',
+        'Because it carries the coded instructions for proteins and passes them on to new cells.',
+        'Because it is the largest molecule in the body and so dominates every one of the other molecules.',
+        'Because it is found only in the brain, where it directs all of the body’s activities.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the instructions needed for producing proteins are contained in the DNA molecules, that DNA stores and transmits genetic information from one generation of cells to the next, and that a gene holds the information needed to build a protein, so that the DNA with all its subunits is the master molecule of life. It adds that without its coded instructions diverse proteins could not exist, and it reasons that every house is constructed by someone, as Hebrews 3:4 states.',
+      scriptures: ['Hebrews 3:4']
+    },
+    {
+      id: 'life-ct-rna-carrier', topic: 'life', src: 'ct-teamwork',
+      stem: 'Why is RNA needed in the production of proteins?',
+      options: [
+        'Because it replaces DNA in the nucleus whenever the DNA ladder has been unzipped.',
+        'Because it supplies the amino acids that the cell cannot obtain from any of the food that it takes in.',
+        'Because it folds into the shape of the finished protein and so becomes the protein.',
+        'Because it dissolves the cell membrane so that the protein can leave the cell.',
+        'Because it carries the blueprint out of the nucleus to the place where proteins are built.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” explains that the blueprint for building a protein is stored in the nucleus of the cell and that the actual site for building proteins is outside the nucleus, so help is needed to get the coded blueprint from the nucleus to the building site, and RNA molecules provide this help. It describes how the DNA ladder unzips and DNA letters are transcribed into RNA letters, and it asks who has taken the measurements of Jehovah’s spirit and whom did he consult, as Isaiah 40:13, 14 reads.',
+      scriptures: ['Isaiah 40:13, 14']
+    },
+    {
+      id: 'bible-ct-rna-codon', topic: 'bible', src: 'ct-teamwork',
+      stem: 'How is the message carried by RNA translated into a protein?',
+      options: [
+        'Each set of three RNA letters marks the end of one gene and the beginning of the next gene.',
+        'Each set of three RNA letters forms a word that calls for one specific amino acid.',
+        'Each single RNA letter stands for one whole protein that the cell then assembles.',
+        'Each pair of RNA letters forms a word that calls for one of twenty enzymes.',
+        'Each set of four RNA letters forms a word that calls for one of the four bases.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that at the protein-production site the RNA letters are decoded, that each set of three RNA letters forms a word that calls for one specific amino acid, and that another form of RNA looks for that amino acid, grabs it with the help of an enzyme, and tows it to the construction site. It notes that the growing chain of amino acids curls and folds into a unique shape and that there may well be over 50,000 kinds in our body, and it points to the One in whose hand is the life of every living thing, as Job 12:9, 10 says.',
+      scriptures: ['Job 12:9, 10']
+    },
+    {
+      id: 'life-ct-protein-folding', topic: 'life', src: 'ct-teamwork',
+      stem: 'What did the 1996 computer competition to predict protein folding end in?',
+      options: [
+        'A tie, since the proteins folded in a way that no program could describe at all.',
+        'The contest was cancelled because no protein of that size could be isolated.',
+        'The proteins were declared the winners only because the rules favored them.',
+        'The computers lost and the proteins won, since trying every shape would take ages.',
+        'The computers won, since they found the correct shape in less than one single second of computing.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” reports that in 1996 scientists around the world, armed with their best computer programs, competed to solve one of the most complex problems in biology, how a single protein folds itself into the intricate shape that determines its role, and that the result was that the computers lost and the proteins won, scientists estimating that solving the folding problem by trying every possibility would take a billion billion billion years. It sees in this the work of a Designer, and it asks whether every house is not constructed by someone, as Hebrews 3:4 reads.',
+      scriptures: ['Hebrews 3:4']
+    },
+    {
+      id: 'life-ct-teamwork-three', topic: 'life', src: 'ct-teamwork',
+      stem: 'Why does the book say that life could not have come about without a complete and functioning team?',
+      options: [
+        'Because each of the three molecules can be made separately and then joined at random.',
+        'Because only one of the three molecules is needed, provided that it is complete.',
+        'Because the three molecules never meet inside a cell but work in different organs.',
+        'Because the three molecules are identical and so can substitute for one another.',
+        'Because a protein needs information from DNA, and DNA needs several forms of RNA.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the term teamwork hardly describes the precise interaction required to produce a protein molecule, since a protein needs information from DNA molecules and DNA needs several forms of specialized RNA molecules, and it quotes New Scientist as saying that taking away any one of the three would make life grind to a halt. It asks whether it is reasonable that all three arose spontaneously at the same time and were so precisely tuned, and it agrees that God’s invisible qualities are perceived by the things made, as Romans 1:20 states.',
+      scriptures: ['Romans 1:20']
+    },
+    {
+      id: 'bible-ct-protein-speed', topic: 'bible', src: 'ct-teamwork',
+      stem: 'How quickly does the cell build a chain of twenty amino acids, according to the book?',
+      options: [
+        'In about one second, and this happens constantly in the cells from head to foot.',
+        'In about one minute, and only while a person is awake and mentally active each day.',
+        'In about one hour, which is why the body needs so many millions of cells.',
+        'In about one day, so that a complete protein is finished by the next morning.',
+        'In about one week, which is why the body stores proteins in the liver.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that a chain of 20 amino acids forms in about one second, and that this process goes on constantly in our body cells, from our head to our foot and everywhere in between. It describes the molecular teamwork as awe-inspiring and asks whether such ordered activity could be the product of accident rather than design, and it praises the God who made us in a fear-inspiring way, as Psalm 139:14 reads.',
+      scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'bible-ct-color-vision', topic: 'bible', src: 'ct-unique',
+      stem: 'What does the book note about the gift of color vision?',
+      options: [
+        'That the eye sees only in black and white, and color is supplied by the brain.',
+        'That color vision develops only after a child has learned to read and write.',
+        'That we view the world in full color even though color vision is not vital to life.',
+        'That color vision is the one sense that human beings share with every animal.',
+        'That color vision is essential to life and is missing only in a few people who are blind.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that your eyes enable you to view yourself in full color, even though color vision is not vital to life, and it goes on to describe the stereophonic hearing provided by the position of the ears and the millions of receptors in the nose that discern some 10,000 nuances of smell. It asks who gave such gifts, and it agrees with the proverb that the hearing ear and the seeing eye were both made by Jehovah, as Proverbs 20:12 states.',
+      scriptures: ['Proverbs 20:12']
+    },
+    {
+      id: 'bible-ct-ears-hearing', topic: 'bible', src: 'ct-unique',
+      stem: 'What does the position of the ears make possible?',
+      options: [
+        'Stereophonic hearing, so that you can locate the source of a sound such as a voice.',
+        'A sense of balance that keeps the head level while the body is in motion or standing still.',
+        'The ability to hear sounds far beyond the range that any animal can detect.',
+        'A cooling effect that protects the brain from overheating in hot weather.',
+        'The power to tell the direction of the wind by the pressure on the eardrum.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the position of your ears gives you stereophonic hearing, so that you can locate the source of sounds, such as the voice of a loved one, and it quotes a book for sound engineers which says that it is difficult to escape the conclusion that the intricate functions and structures of the human hearing system indicate some beneficent hand in its design. It honors the One who planted the ear, as Psalm 94:9 asks.',
+      scriptures: ['Psalm 94:9']
+    },
+    {
+      id: 'bible-ct-smell', topic: 'bible', src: 'ct-unique',
+      stem: 'How many nuances of smell can the nose discern, according to the book?',
+      options: [
+        'Some 100, by means of the same receptors that detect flavors on the tongue itself.',
+        'Some 10,000, though only in children, since the sense fades by adulthood.',
+        'Some 1,000, and only when the air is warm and moist enough to carry odors.',
+        'Some 10,000, by means of the millions of tiny sense receptors that line the nose.',
+        'Some 10,000,000, by means of a few hundred receptors inside each nostril.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that through your nose you can breathe air, which keeps you alive, and that it also has millions of sense receptors, enabling you to discern some 10,000 nuances of smell, while thousands of taste buds convey flavors and other receptors on the tongue help you to feel. It marvels at the five senses and credits their Maker, agreeing with the proverb that Jehovah made both the hearing ear and the seeing eye, as Proverbs 20:12 reads.',
+      scriptures: ['Proverbs 20:12']
+    },
+    {
+      id: 'life-ct-brain-numbers', topic: 'life', src: 'ct-unique',
+      stem: 'What figures does the book give for the human brain?',
+      options: [
+        'Some 5 million neurons with only a hundred thousand connections between them altogether.',
+        'Some 50 billion neurons, with a million billion connections between them all.',
+        'Some 50 million neurons with a thousand connections between them in all.',
+        'Some 5 billion neurons with a billion connections between them in the brain.',
+        'Some 500 billion neurons with a trillion connections between them in the brain.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes Dr. Richard M. Restak, who asks how one begins to comprehend the functioning of an organ with somewhere in the neighborhood of 50 billion neurons with a million billion synapses and an overall firing rate of perhaps 10 million billion times per second. It observes that the human brain is in a class by itself, and it praises the God who formed our minds, saying with the psalmist that we are wonderfully made, as Psalm 139:14 states.',
+      scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'life-ct-brain-computer', topic: 'life', src: 'ct-unique',
+      stem: 'How does the book compare the most advanced computers with the human brain?',
+      options: [
+        'The best computer has a capacity about ten thousand times that of a human brain.',
+        'The best computer and the human brain are so close that no test can separate them.',
+        'The best computer can repair itself, rewrite its own program, and improve over the years as the brain does.',
+        'The best neural-network computer has about one ten-thousandth the capacity of a housefly.',
+        'The best computer now equals the brain of a housefly but not that of a human.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes Dr. Richard M. Restak, who says that the performance of even the most advanced of the neural-network computers has about one ten-thousandth the mental capacity of a housefly, so that a computer fails to measure up to the human brain. It notes that no man-made computer can repair itself, rewrite its program, or improve over the years, and it gives thanks to the One who gave us such a mind, as Psalm 139:14 reads.',
+      scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'life-ct-brain-flexible', topic: 'life', src: 'ct-unique',
+      stem: 'What two main factors does the book say shape the brain throughout life?',
+      options: [
+        'The genes inherited from the father and the language spoken in the home.',
+        'The amount of exercise taken each day and the number of close friends that a person has.',
+        'What we allow to enter it through the senses and what we choose to think about.',
+        'The size of the skull at birth and the number of hours a person sleeps.',
+        'The diet of the mother during pregnancy and the climate of the country.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the brain is not fixed by our genes at the time of conception, that it can keep changing according to the way it is used or abused, and that two main factors seem responsible for how it develops, what we allow to enter it through our senses and what we choose to think about. It notes that this flexibility accords with the Bible’s advice to be transformed by making the mind over, as Romans 12:2 states.',
+      scriptures: ['Romans 12:2']
+    },
+    {
+      id: 'life-ct-synapses', topic: 'living', src: 'ct-unique',
+      stem: 'What did scientists find when they compared the brains of mentally active people with those of the mentally lazy?',
+      options: [
+        'A difference only in older people, and only if they had studied a language.',
+        'Up to 40 percent more connections between nerve cells in the active ones.',
+        'Up to 4 percent more connections, a difference too small to be measured.',
+        'The same number of connections, though the active ones were larger in size.',
+        'Fewer connections in the active ones, since activity wears the cells out.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that scientists find that the brains of people who remain mentally active have up to 40 percent more connections, or synapses, between nerve cells than do the brains of the mentally lazy, and that neuroscientists conclude that you have to use it or you lose it. It notes that this matches the Bible’s counsel to be made new through accurate knowledge, as Colossians 3:10 indicates.',
+      scriptures: ['Colossians 3:10']
+    },
+    {
+      id: 'bible-ct-frontal-lobe', topic: 'bible', src: 'ct-unique',
+      stem: 'What does the book say the prefrontal cortex is most involved with?',
+      options: [
+        'Breathing, heartbeat, and the digestion of food, all of which continue even during sleep.',
+        'Balance, coordination, and the storing of memories of movements and skills.',
+        'Vision and the recognition of faces, including the faces of family members.',
+        'Speech alone, since every other mental function is spread through the brain.',
+        'Thought, intelligence, motivation and personality, including judgment and conscience.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes a medical text saying that the prefrontal cortex is most involved with elaboration of thought, intelligence, motivation, and personality, that it associates experiences necessary for the production of abstract ideas, judgment, persistence, planning, concern for others, and conscience, and that it is the elaboration of this region that sets human beings apart from other animals. It connects such conscience and soundness of mind with the Bible, as Acts 26:24, 25 mentions.',
+      scriptures: ['Acts 26:24, 25']
     }
   ];
 
