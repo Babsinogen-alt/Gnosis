@@ -1608,6 +1608,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 40', title: 'How Can We Be Clean in God’s Eyes?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021240',
       summary: 'Shows that Jehovah wants his people clean physically and morally, which habits defile a person, and how prayer, study, and decisive action help someone overcome unclean practices.'
+    },
+    'lff-41': {
+      pub: 'lff', ref: 'Lesson 41', title: 'What Does the Bible Say About Sex?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021241',
+      summary: 'Explains that sex is a gift for marriage, what sexual immorality includes, how Joseph fled from temptation, and why Jehovah’s moral standards benefit us.'
+    },
+    'lff-42': {
+      pub: 'lff', ref: 'Lesson 42', title: 'What Does the Bible Say About Singleness and Marriage?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021242',
+      summary: 'Shows that singleness and marriage are both gifts, how Jehovah views marriage and divorce, and how to choose a mate wisely.'
     }
   };
 
@@ -9847,6 +9857,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Lesson 40 of Enjoy Life Forever! says that Jehovah tells us, “You must be holy” (1 Peter 1:16), and that holiness is related to physical and moral cleanness. It adds that being physically clean takes time and effort but is possible no matter where we live or what our circumstances are, and that keeping our belongings neat and clean dignifies our preaching work.',
       scriptures: ['1 Peter 1:16']
+    },
+    {
+      id: 'living-lff41-gift', topic: 'living', src: 'lff-41',
+      stem: 'What is Jehovah’s view of sex?',
+      options: [
+        'A private matter that each couple may decide about without any guidance from God.',
+        'A gift that is meant only for producing children, not for showing affection.',
+        'A privilege that God grants only to couples who have already had children together after marriage.',
+        'A gift from Jehovah to be enjoyed by a man and a woman who are married to each other.',
+        'A gift that God gave to humans so that the earth could be filled with people.'
+      ],
+      answer: 3,
+      why: 'Lesson 41 of Enjoy Life Forever! says that sex is a gift from Jehovah, who wants it to be enjoyed by a man and a woman who are married to each other. This gift allows couples not only to have children but also to express their mutual love and affection, which is why the Bible says: “May you rejoice with the wife of your youth” (Proverbs 5:18, 19).',
+      scriptures: ['Proverbs 5:18']
+    },
+    {
+      id: 'worship-lff41-adultery', topic: 'worship', src: 'lff-41',
+      stem: 'What does Jehovah expect of married Christians?',
+      options: [
+        'Loyalty that is required of wives but only encouraged for husbands in the congregation.',
+        'Faithfulness to the marriage vow, which includes avoiding any contact with the opposite sex.',
+        'Loyalty to their mate, so that they would never commit adultery against him or her.',
+        'Loyalty to their mate, though occasional unfaithfulness can be forgiven easily.',
+        'Faithfulness that lasts only while both partners are happy with the marriage.'
+      ],
+      answer: 2,
+      why: 'Lesson 41 of Enjoy Life Forever! says that Jehovah expects married Christians to be loyal to their mate, so they would never commit adultery, and it directs readers to Hebrews 13:4. That same standard appears in lesson 42, which says that Jehovah hates an unjust divorce because of the harm it does.',
+      scriptures: ['Hebrews 13:4']
+    },
+    {
+      id: 'bible-lff41-porneia', topic: 'bible', src: 'lff-41',
+      stem: 'What does the Greek word for sexual immorality, porneia, include?',
+      options: [
+        'Only adultery, since other sexual sins are not mentioned in the Greek Scriptures.',
+        'Sex between people who are not married, along with any physical contact at all.',
+        'Any sexual relationship that takes place outside the congregation’s knowledge.',
+        'Sexual relations between unmarried people, which the Bible calls the only immorality.',
+        'Sex between people who are not married to each other, homosexuality, and bestiality.'
+      ],
+      answer: 4,
+      why: 'Lesson 41 of Enjoy Life Forever! says that Bible writers who wrote in Greek used the word porneia to describe sexual immorality, and that the word includes sexual relations between people who are not married to each other, homosexuality, and bestiality. It notes that those who are sexually immoral will not inherit God’s Kingdom (1 Corinthians 6:9, 10).',
+      scriptures: ['1 Corinthians 6:9']
+    },
+    {
+      id: 'living-lff41-joseph', topic: 'living', src: 'lff-41',
+      stem: 'What motivated Joseph to flee from Potiphar’s wife?',
+      options: [
+        'He had promised his father Jacob that he would keep himself morally pure.',
+        'He said that he could not commit this great sin and so sin against his God.',
+        'He was afraid of what his master would do to him if the matter was discovered.',
+        'He wanted to protect the reputation of his master’s household in the eyes of Egypt.',
+        'He knew that Potiphar’s wife would soon lose interest and leave him alone.'
+      ],
+      answer: 1,
+      why: 'Lesson 41 of Enjoy Life Forever! says that a faithful man named Joseph struggled to stay morally clean, and it directs readers to Genesis 39:1-12, and especially to Genesis 39:9, where Joseph refuses the offer because it would be a great sin against God. Joseph’s example shows that love for Jehovah moves a person to flee.',
+      scriptures: ['Genesis 39:9']
+    },
+    {
+      id: 'living-lff41-flee', topic: 'living', src: 'lff-41',
+      stem: 'What does the Bible tell us to do about sexual immorality?',
+      options: [
+        'To confess it quickly to the elders before the congregation learns of it.',
+        'To fight it by promising God that we will never commit such a sin again.',
+        'To flee from sexual immorality rather than test how close we can get to it.',
+        'To resist it by our own strength, since God gives no help in such temptations at all.',
+        'To avoid it by staying away from members of the opposite sex entirely.'
+      ],
+      answer: 2,
+      why: 'Lesson 41 of Enjoy Life Forever! says that Jehovah wants all of us to reject immorality, and it directs readers to 1 Corinthians 6:18, which says to flee from sexual immorality. Lesson 41 of Enjoy Life Forever! asks what situations could lead someone to commit it and how a person can flee from it, rather than seeing how close he can come.',
+      scriptures: ['1 Corinthians 6:18']
+    },
+    {
+      id: 'living-lff41-think', topic: 'living', src: 'lff-41',
+      stem: 'What kind of things should we think about?',
+      options: [
+        'Whatever the congregation’s publications recommend, and nothing else at all.',
+        'Whatever is true, serious, righteous, chaste, lovable, and praiseworthy, as Paul wrote.',
+        'Whatever helps us to relax, including entertainment that is not openly immoral or violent.',
+        'Whatever our friends and workmates are talking about, so that we fit in.',
+        'Whatever is pleasant to us personally, since thoughts do not affect conduct.'
+      ],
+      answer: 1,
+      why: 'Lesson 41 of Enjoy Life Forever! says that even faithful Christians struggle at times to keep their thoughts clean, and it directs readers to Philippians 4:8. It asks what kind of things we should think about and notes that reading the Bible and keeping busy in Jehovah’s service help us to resist temptation.',
+      scriptures: ['Philippians 4:8']
+    },
+    {
+      id: 'living-lff41-consequences', topic: 'living', src: 'lff-41',
+      stem: 'What can sexual immorality cost a person?',
+      options: [
+        'Few consequences, since God forgives immorality as soon as the person is sorry.',
+        'Consequences only if the sin becomes known to the congregation and the elders.',
+        'Loss of privileges in the congregation, but no effect on the person’s health.',
+        'Problems that last only for a short time and then disappear once the person eventually marries.',
+        'Serious consequences; immorality can ruin a person’s health, happiness, and life.'
+      ],
+      answer: 4,
+      why: 'Lesson 41 of Enjoy Life Forever! says that Jehovah’s standards benefit us, and it directs readers to Proverbs 7:7-27, which shows how a young man walked into a tempting situation and what immorality cost him. Lesson 41 of Enjoy Life Forever! asks what problems we can avoid by staying morally clean, and how that helps us to enjoy life forever.',
+      scriptures: ['Proverbs 7:7']
+    },
+    {
+      id: 'worship-lff41-standards', topic: 'worship', src: 'lff-41',
+      stem: 'Why are Jehovah’s moral standards reasonable?',
+      options: [
+        'They are demanding, but they earn us the respect and the admiration of the people who know us.',
+        'They are right, they rejoice the heart, and obeying them brings a great reward.',
+        'They are strict, but they protect the congregation’s reputation among outsiders.',
+        'They are ancient rules that wise Christians follow only when it is convenient.',
+        'They are reasonable because they apply equally to men and to women in the congregation.'
+      ],
+      answer: 1,
+      why: 'Lesson 41 of Enjoy Life Forever! says that Jehovah knows what is best for us and tells us how to keep morally clean and what the benefits are. It directs readers to Psalm 19:8, 11, which describes Jehovah’s orders as right and as rejoicing the heart, and says that in keeping them there is a great reward.',
+      scriptures: ['Psalm 19:8']
+    },
+    {
+      id: 'living-lff42-single-benefits', topic: 'living', src: 'lff-42',
+      stem: 'What are some benefits of being single?',
+      options: [
+        'More freedom to expand the ministry and to spend more time drawing close to Jehovah.',
+        'Freedom to change congregations often without consulting a marriage mate.',
+        'Freedom from the need to work, since the congregation cares for single ones.',
+        'Freedom to travel and to enjoy pleasures that married couples must give up.',
+        'Freedom from family responsibilities, which single Christians never need to carry at any time in life.'
+      ],
+      answer: 0,
+      why: 'Lesson 42 of Enjoy Life Forever! quotes 1 Corinthians 7:32, 33, 38, which says that whoever marries does well but whoever does not marry will do better. It explains that single Christians do not have to look after the needs of a mate, so they generally have more freedom, and some use it to expand their ministry or to draw closer to Jehovah.',
+      scriptures: ['1 Corinthians 7:32']
+    },
+    {
+      id: 'living-lff42-marriage-benefits', topic: 'living', src: 'lff-42',
+      stem: 'What benefits does a legal marriage bring?',
+      options: [
+        'A legal contract that guarantees the couple will never face financial hardship.',
+        'A relationship that is stronger than any other, since couples never disagree.',
+        'A bond that protects the couple from the temptations that single people face every day of their lives.',
+        'A commitment to love, respect, and cherish each other, which brings real security.',
+        'A public ceremony that earns the respect of the community and the congregation.'
+      ],
+      answer: 3,
+      why: 'Lesson 42 of Enjoy Life Forever! says that marriage, like singleness, brings unique benefits, and it quotes Ecclesiastes 4:9: “Two are better than one.” It explains that couples who legally marry make a commitment to love, respect, and cherish each other, so they often feel more secure than couples who simply live together, and marriage provides a secure foundation for raising a family.',
+      scriptures: ['Ecclesiastes 4:9']
+    },
+    {
+      id: 'worship-lff42-marriage-view', topic: 'worship', src: 'lff-42',
+      stem: 'How does Jehovah view marriage?',
+      options: [
+        'A husband and wife should stick to each other for as long as they are both alive.',
+        'A husband and wife should stick to each other as long as they are both happy together.',
+        'A husband may take a second wife if the first one is unable to have children.',
+        'A marriage may be ended by either mate whenever the couple cannot agree.',
+        'A husband and wife should remain together until their children have grown up.'
+      ],
+      answer: 0,
+      why: 'Lesson 42 of Enjoy Life Forever! says that when Jehovah performed the first marriage, he said: “A man will leave his father and his mother and he will stick to his wife” (Genesis 2:24). Jehovah wants a husband and wife to love and stick to each other for as long as they are alive.',
+      scriptures: ['Genesis 2:24']
+    },
+    {
+      id: 'worship-lff42-divorce', topic: 'worship', src: 'lff-42',
+      stem: 'When does Jehovah allow a divorce?',
+      options: [
+        'Whenever the couple agrees between themselves that their marriage can no longer be happy, even after counseling with the elders.',
+        'Whenever one mate becomes a baptized Witness and the other refuses to study the Bible.',
+        'Only when a mate is guilty of adultery, and then the elders decide for the couple.',
+        'Only when a mate is guilty of adultery, and then the innocent one is free to decide.',
+        'Only when a mate is guilty of adultery, and then the injured mate must divorce.'
+      ],
+      answer: 3,
+      why: 'Lesson 42 of Enjoy Life Forever! says that Jehovah allows divorce only when a mate is guilty of adultery, and that in such a case he gives the innocent mate the right to decide whether he or she will get a divorce (Matthew 19:9). Lesson 42 of Enjoy Life Forever! also says that Jehovah hates an unjust divorce, which hurts the innocent mate and the children.',
+      scriptures: ['Matthew 19:9']
+    },
+    {
+      id: 'living-lff42-polygamy', topic: 'living', src: 'lff-42',
+      stem: 'What is Jehovah’s view of polygamy among Christians?',
+      options: [
+        'He permits it in lands where local custom and law allow more than one wife.',
+        'He allows it if the first wife agrees and the husband can support them all.',
+        'He tolerates it among unbaptized husbands but never among baptized brothers of the congregation.',
+        'He accepts it if the husband treats each of his wives with equal love and honor.',
+        'He does not approve of it, since a Christian husband must be a one-woman man.'
+      ],
+      answer: 4,
+      why: 'Lesson 42 of Enjoy Life Forever! says plainly that Jehovah does not approve of polygamy among Christians, and it directs readers to 1 Timothy 3:2, which describes an overseer as a one-woman man. The same standard of loyalty appears in lesson 41, which says that married Christians would never commit adultery (Hebrews 13:4).',
+      scriptures: ['1 Timothy 3:2']
+    },
+    {
+      id: 'living-lff42-bloom', topic: 'living', src: 'lff-42',
+      stem: 'What does the Bible advise about the age for marriage?',
+      options: [
+        'To wait until the man can support a family, though the woman may be young.',
+        'To wait until the couple has known each other for at least a full year.',
+        'To wait until past the bloom of youth, a time when strong feelings can distort judgment.',
+        'To marry as soon as possible, since the Bible does not set any minimum age for marriage at all.',
+        'To wait until both families agree that the couple is old enough to marry.'
+      ],
+      answer: 2,
+      why: 'Lesson 42 of Enjoy Life Forever! notes in its “Did you know?” box that the Bible does not give a minimum age for marriage, but that it encourages a person to wait until he is “past the bloom of youth,” a time when strong sexual feelings can distort a young person’s judgment (1 Corinthians 7:36).',
+      scriptures: ['1 Corinthians 7:36']
+    },
+    {
+      id: 'worship-lff42-marry-believer', topic: 'worship', src: 'lff-42',
+      stem: 'Whom should a Christian marry?',
+      options: [
+        'Only a fellow Christian, since the Bible calls an unequal yoke a source of suffering.',
+        'A person who respects your beliefs, even if he never becomes a worshipper.',
+        'Anyone you love, since love is what makes a marriage succeed in God’s eyes.',
+        'A person from your own culture and background, whatever his religion or beliefs may be.',
+        'A person who is willing to study the Bible after the wedding has taken place.'
+      ],
+      answer: 0,
+      why: 'Lesson 42 of Enjoy Life Forever! says that the Bible can help us know what to look for in a mate, and that above all we should look for someone who loves Jehovah. It directs readers to 1 Corinthians 7:39 and 2 Corinthians 6:14, and illustrates the point with two very different animals yoked together, which suffer.',
+      scriptures: ['1 Corinthians 7:39', '2 Corinthians 6:14']
     }
   ];
 
