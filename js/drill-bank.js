@@ -2065,6 +2065,16 @@ const DrillBank = (() => {
       pub: 'ct', ref: 'Chapter 6, pp. 85-102', title: 'An Ancient Creation Record—Can You Trust It?',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/An-Ancient-Creation-Record-Can-You-Trust-It/',
       summary: 'Compares Genesis with ancient creation myths, identifies the firstborn Son as a master worker, and explains how the Bible’s language of energy and matter and its six creative days fit the facts.'
+    },
+    'ct-handiwork': {
+      pub: 'ct', ref: 'Chapter 5, pp. 73-84', title: 'The Handiwork—What Is Behind It?',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/The-Handiwork-What-Is-Behind-It/',
+      summary: 'Weighs the idea of an impersonal First Cause, follows Paul’s speech in Athens, and reads the Creator’s qualities in the cycles that feed us and the immune system that guards us.'
+    },
+    'ct-bible-book': {
+      pub: 'ct', ref: 'Chapter 7, pp. 103-119', title: 'What Can You Learn About the Creator From a Book?',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/What-Can-You-Learn-About-the-Creator-From-a-Book/',
+      summary: 'Shows what kind of book the Bible is, who wrote it and when, and how the prophecy naming Cyrus supports its claim to come from God.'
     }
   };
 
@@ -17864,6 +17874,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The book “Is There a Creator Who Cares About You?” says that the book of Genesis was written in Hebrew, in which day refers to a period of time that can be either lengthy or a literal day of 24 hours, and that even in Genesis all six days are spoken of collectively as one lengthy period, the day in which Jehovah made earth and heaven, as Genesis 2:4 shows. It adds that the seventh day was still continuing in the first century, as Hebrews 4:4-6 indicates, so the creative days span thousands of years.',
       scriptures: ['Genesis 2:4', 'Hebrews 4:4-6']
+    },
+    {
+      id: 'bible-ct-unknown-god', topic: 'bible', src: 'ct-handiwork',
+      stem: 'What did the apostle Paul mean by the Athenian altar inscribed “To an Unknown God”?',
+      options: [
+        'That the Athenians had invented a god who did not really exist at all in their own city.',
+        'That the Creator had hidden himself from all the nations of the earth until that day.',
+        'That only the philosophers of ancient Greece had been given the knowledge of God.',
+        'That the Creator was unknown to those Athenians, not that he is unknowable to anyone.',
+        'That the Creator can never be known by any human being in any age or place at all.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Paul, speaking at a high court in Athens, mentioned an altar inscribed “To an Unknown God,” and that rather than saying that the Creator was unknowable, Paul was simply saying that he was unknown to those Athenians, as the words of Acts 17:23-26 show. It adds that Paul urged his hearers to seek to know the Creator, for he is not far off from each one of us, as Acts 17:27 states.',
+      scriptures: ['Acts 17:23-26', 'Acts 17:27']
+    },
+    {
+      id: 'god-ct-impersonal-cause', topic: 'god', src: 'ct-handiwork',
+      stem: 'What did Albert Einstein say he wanted to know, though he did not believe in a personal God?',
+      options: [
+        'He wanted to discover the name of the Creator in the ancient Greek writings.',
+        'He wanted to demonstrate that nature came into existence entirely by itself over time.',
+        'He wanted to know how God created the world, yet he spoke of a cosmic feeling.',
+        'He wanted to prove that the universe had always existed and never had a beginning.',
+        'He wanted to show that the Bible’s account of creation was literally true in detail.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Albert Einstein was convinced that the universe had a beginning and expressed his desire to know how God created the world, yet that he did not admit to belief in a personal God, speaking instead of a cosmic religious feeling that knows no dogma and no God conceived in man’s image. It observes that such belief in an impersonal cause parallels much Eastern religious thinking, and it notes that anyone drawing near to God must believe that he is, as Hebrews 11:6 states.',
+      scriptures: ['Hebrews 11:6']
+    },
+    {
+      id: 'god-ct-nature-characters', topic: 'god', src: 'ct-handiwork',
+      stem: 'What do the Chinese characters for “nature” literally mean, according to the book?',
+      options: [
+        '“Living breath,” which refers to the spirit that animates every living creature here.',
+        '“Great harmony,” which describes the balance of the four elements of the Greeks.',
+        '“Cycle of seasons,” which points to the yearly round of planting and of harvest time.',
+        '“Becomes by itself,” or “self-existing,” which leaves no room for a maker of nature.',
+        '“Gift of heaven,” which credits a personal Creator for everything that exists around us.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that many Orientals believe that nature came into existence on its own, and that this idea is even expressed in the Chinese characters for nature, which literally mean “becomes by itself” or “self-existing.” It contrasts that with the Bible, which says of the Creator that he himself made us and not we ourselves, as Psalm 100:3 reads, and it shows that such thinking is not far removed from the views of ancient Greece.',
+      scriptures: ['Psalm 100:3']
+    },
+    {
+      id: 'bible-ct-athens-stoics', topic: 'bible', src: 'ct-handiwork',
+      stem: 'Whom did Paul face when he spoke at the high court in Athens, and what did they believe?',
+      options: [
+        'Pharisees and Sadducees, who argued with one another about the resurrection of the dead.',
+        'Roman officials and soldiers, who worshiped the emperor as a god of the empire.',
+        'Egyptian priests and magicians, who served the many gods of the river Nile.',
+        'Jewish elders and scribes, who demanded that he keep the Law of Moses in everything.',
+        'Epicureans and Stoics, who did not believe in a personal God at all in that age.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the famous teacher Paul was invited to a high court in Athens, where he faced Epicureans and Stoics, who did not believe in a personal God, and that in his opening remarks he mentioned an altar inscribed “To an Unknown God.” It notes that the Stoics gave nature the position of God and that similar views are heard today, and it shows that God bore witness to himself by doing good, as Acts 14:16, 17 records.',
+      scriptures: ['Acts 14:16, 17']
+    },
+    {
+      id: 'life-ct-photosynthesis', topic: 'life', src: 'ct-handiwork',
+      stem: 'What happens in photosynthesis that makes the cycle so vital to us?',
+      options: [
+        'Plants convert nitrogen from the air directly into sugars for their own food supply.',
+        'Plants absorb phosphates and release them as carbon dioxide during the dark hours of the night.',
+        'Plants use carbon dioxide and water to make sugars and release oxygen into the air for us.',
+        'Plants take in oxygen and give off nitrogen, which animals then breathe in every day.',
+        'Plants store sunlight as fat, which animals then burn for energy during the winter.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that in the vital process of photosynthesis plants use carbon dioxide and water as raw materials to produce sugars, using sunlight as the energy source, and that during photosynthesis plants release oxygen, which is hardly a waste product since we must breathe it in to metabolize food and then exhale carbon dioxide that the plants recycle. It credits the One who causes grass to grow for the beasts, as Psalm 104:14 states.',
+      scriptures: ['Psalm 104:14']
+    },
+    {
+      id: 'life-ct-nitrogen', topic: 'life', src: 'ct-handiwork',
+      stem: 'How is the nitrogen in the air converted into a form that plants can use?',
+      options: [
+        'By evaporation of sea water, which leaves nitrogen behind on the surface of the land for us.',
+        'By lightning and by bacteria in nodules on the roots of legumes such as peas and soybeans.',
+        'By the action of sunlight on the leaves of trees during the hours of the day.',
+        'By fungi that grow on the surface of rocks and slowly dissolve the minerals in them.',
+        'By the respiration of animals, which releases nitrogen into the soil of the fields.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that although about 78 percent of the air is nitrogen, neither plants nor animals can absorb it directly, so it must be converted, one way being by the action of lightning and another by bacteria that live in nodules on the roots of legumes such as peas, soybeans, and alfalfa. It marvels at these recycling systems and their Provider, and it praises the One who prepares rain for the earth, as Isaiah 55:10 reads.',
+      scriptures: ['Isaiah 55:10']
+    },
+    {
+      id: 'life-ct-immune-receptors', topic: 'life', src: 'ct-handiwork',
+      stem: 'How many different kinds of immunological receptor does the immune system generate?',
+      options: [
+        'On the order of 100 billion, so that some receptor can recognize any invader at all.',
+        'On the order of 100, so that only a few known diseases can ever be resisted by the body.',
+        'On the order of 100 million, all of them specific to a single kind of virus or germ.',
+        'On the order of 10,000, which is the number of white blood cells that we have in us.',
+        'On the order of 100 trillion, which is more than all the cells of the human body.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes Daniel E. Koshland, Jr., editor of Science, who explains that the immune system is designed to recognize foreign invaders and to do so generates on the order of 100,000,000,000 different kinds of immunological receptors, so that no matter what the shape of the invader there will be some complementary receptor to recognize it and effect its elimination. It sees in this the care of the One who made us, as Psalm 139:14 says.',
+      scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'living-ct-impartial-provider', topic: 'living', src: 'ct-handiwork',
+      stem: 'What qualities of the Creator does the book see in the immune system that comes to all free of charge?',
+      options: [
+        'Severity and strictness, since sickness is a punishment for the wrongdoing of men.',
+        'Indifference and distance, since the system works without any design behind it.',
+        'Wealth and power, since only the prosperous can afford good health care in the world.',
+        'Silence and mystery, since no one can explain how the body defends itself from germs.',
+        'Love, impartiality, and justice, since the rich and the poor alike receive it free.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that our intricate immune system came free of charge, regardless of our family’s financial or social standing, and it contrasts that with the inequity in health care available to most people. It asks whether the Provider of such a system does not more significantly bespeak the Creator’s sense of love, impartiality, and justice, and it agrees that God is not partial, as Acts 10:34, 35 states.',
+      scriptures: ['Acts 10:34, 35']
+    },
+    {
+      id: 'bible-ct-bible-66-books', topic: 'bible', src: 'ct-bible-book',
+      stem: 'What kind of collection is the book we call the Bible?',
+      options: [
+        'Seventy books written by the scribes of the second century before the common era.',
+        'Sixty-six smaller books written over more than 1,500 years by some 40 men of God.',
+        'One long book written by Moses in a single year in the wilderness of Sinai.',
+        'Twenty-seven books written by the apostles within a single generation of the church.',
+        'Thirty-nine books written by the prophets after the return from the land of Babylon.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the book we refer to as the Bible is actually a collection of 66 smaller books written over a span of more than 1,500 years, and that during that period from Moses to John some 40 individuals shared in writing it. It adds that millions are convinced that God is its real Author and that he guided the thoughts of its writers, as 2 Peter 1:20, 21 states.',
+      scriptures: ['2 Peter 1:20, 21']
+    },
+    {
+      id: 'bible-ct-john-last-writer', topic: 'bible', src: 'ct-bible-book',
+      stem: 'Who was the last of the Bible writers, and what did he write?',
+      options: [
+        'The scribe Ezra, who wrote the history of the return of the Jews from Babylon.',
+        'The physician Luke, who wrote a Gospel and the Acts of Apostles for Theophilus.',
+        'The apostle John, who wrote a Gospel, three letters, and the book of Revelation.',
+        'The apostle Paul, who wrote the letter to the Romans from the city of Corinth.',
+        'The prophet Malachi, who wrote the last book of the Hebrew Scriptures of ancient Israel.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that John, one of Jesus’ apostles, was the last of the Bible writers, and that he wrote a history of Jesus’ life, the Gospel of John, as well as shorter letters and the book of Revelation, which appears as the last book in most Bibles. It adds that the writers described thrilling future conditions, including the time when God will wipe out every tear, as Revelation 21:3-5 shows.',
+      scriptures: ['Revelation 21:3-5']
+    },
+    {
+      id: 'bible-ct-isaiah-cyrus', topic: 'bible', src: 'ct-bible-book',
+      stem: 'What did Isaiah foretell about a king named Cyrus, some two centuries before the king was born?',
+      options: [
+        'That Cyrus would conquer Babylon and free the Jews to return to their own homeland.',
+        'That Cyrus would rebuild the temple in Jerusalem with his own money and his own craftsmen.',
+        'That Cyrus would be defeated by Babylon and never enter the city gates at all.',
+        'That Cyrus would become a worshiper of Jehovah and be baptized in the Jordan.',
+        'That Cyrus would lead the Assyrians in the destruction of Samaria and Israel.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Isaiah foretold that calamity would come upon Jerusalem and Judah, that the land would be devastated and the survivors taken captive to Babylon, and that God would not forget the captive nation but would use a foreign king named Cyrus to conquer Babylon and free the Jews, as Isaiah 44:24-28 and Isaiah 45:1 show. It notes that Isaiah describes God as the One saying of Cyrus, He is my shepherd.',
+      scriptures: ['Isaiah 44:24-28', 'Isaiah 45:1']
+    },
+    {
+      id: 'bible-ct-isaiah-date', topic: 'bible', src: 'ct-bible-book',
+      stem: 'What made Isaiah’s prediction about Babylon seem unbelievable when it was written?',
+      options: [
+        'Babylon was not yet a significant power but was subject to the Assyrian Empire.',
+        'Babylon had already been destroyed and its site had long been lost in the desert sands.',
+        'The Jews had already returned from exile when Isaiah wrote the prophecy down.',
+        'Cyrus was already reigning in Persia when the book of Isaiah was written.',
+        'No one in Israel had ever heard of the city of Babylon at that early date.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Isaiah wrote about 732 B.C.E., and that in his day such predictions might have seemed unbelievable, since Babylon was not even a significant military power but was subject to the real world power of the time, the Assyrian Empire, so that the prophet himself wrote, Who has heard of a thing like this, as Isaiah 66:8 reads. It adds that the later history of the Jews proved that the prophecy was fulfilled in detail.',
+      scriptures: ['Isaiah 66:8']
+    },
+    {
+      id: 'bible-ct-isaiah-hoax-claim', topic: 'bible', src: 'ct-bible-book',
+      stem: 'What did some 19th-century critics claim about the book of Isaiah?',
+      options: [
+        'That the name of Cyrus had been added by a Christian copyist in the fourth century.',
+        'That a later writer in the time of Cyrus made up the rest to look like prophecy.',
+        'That the book had been translated from Greek rather than written in Hebrew first.',
+        'That the prophecies were copied from the records of the Babylonian priests.',
+        'That Isaiah had never existed and the book was the work of a whole school.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that so exactly did the prophesied details turn out that in the 19th century critics claimed that Isaiah’s book was a hoax, in effect saying that Isaiah may have written the first chapters but a later writer in the time of King Cyrus made up the rest so that it would appear to be a prophecy. It answers that the God of Isaiah is the One telling from the beginning the finale, as Isaiah 46:8-11 shows.',
+      scriptures: ['Isaiah 46:8-11']
+    },
+    {
+      id: 'worship-ct-ecclesiastes-words', topic: 'worship', src: 'ct-bible-book',
+      stem: 'What did the Bible writer noted for wisdom say that he sought?',
+      options: [
+        'He sought “the hidden wisdom of the nations and the secrets of the stars” of the sky.',
+        'He sought “the riches of the kings and the treasures of the temple” of Jehovah.',
+        'He sought “the praise of men and the honor of the elders of Israel” in the gate.',
+        'He sought “the long life of the patriarchs and the continued health of the body” for himself.',
+        'He sought “the delightful words and the writing of correct words of truth” for his readers.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Bible is an informative and interesting book in which you find gripping life stories that set forth high moral values and vivid illustrations of important truths, and that one of its writers who was noted for wisdom said that he sought to find the delightful words and the writing of correct words of truth, as Ecclesiastes 12:10 records. It adds that from such writings we can gain insight into God’s personality.',
+      scriptures: ['Ecclesiastes 12:10']
+    },
+    {
+      id: 'kingdom-ct-bible-hope', topic: 'kingdom', src: 'ct-bible-book',
+      stem: 'What future conditions did the Bible writers point forward to?',
+      options: [
+        'A time when the Law of Moses will be restored in a rebuilt temple in Jerusalem.',
+        'A time when all nations will be judged by fire and the earth left empty.',
+        'A time when the dead will be forgotten and no resurrection will take place.',
+        'A time when the meek will possess the earth and God will wipe out every tear.',
+        'A time when the faithful will leave the earth and live forever in the stars.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Bible writers pointed forward to the time when mankind will live more directly under God’s rulership and described some of the thrilling conditions we may then enjoy, including the promise that the meek will possess the earth, as Psalm 37:10, 11 shows, and the promise that God will wipe out every tear from our eyes, as Revelation 21:3-5 states. It also refers to the prophecy of Isaiah about the nations beating their swords into plowshares.',
+      scriptures: ['Psalm 37:10, 11', 'Revelation 21:3-5']
     }
   ];
 
