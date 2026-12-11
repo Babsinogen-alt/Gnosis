@@ -1784,6 +1784,21 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 1, pp. 1037-1038', title: 'Har–magedon',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Har-magedon/',
       summary: 'Explains the meaning of Har–Magedon, its link with the ancient city of Megiddo, and the war of the great day of God the Almighty led by Jesus Christ.'
+    },
+    'it-faith': {
+      pub: 'it', ref: 'Vol. 1, pp. 803-805', title: 'Faith',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Faith/',
+      summary: 'Traces the Greek and Hebrew words behind “faith,” explains Hebrews 11:1 as a title deed of things hoped for, and shows that faith rests on evidence rather than credulity.'
+    },
+    'it-prayer': {
+      pub: 'it', ref: 'Vol. 2, pp. 667-671', title: 'Prayer',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Prayer/',
+      summary: 'Defines prayer as worshipful address to God, identifies Jehovah as the Hearer of prayer, and shows that prayer is offered through Jesus Christ.'
+    },
+    'it-repentance': {
+      pub: 'it', ref: 'Vol. 2, pp. 770-777', title: 'Repentance',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Repentance/',
+      summary: 'Distinguishes the two Greek verbs for repentance, one stressing a changed viewpoint and the other the feeling of regret, and explains why sin makes repentance necessary.'
     }
   };
 
@@ -13173,6 +13188,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The Insight article “Har–magedon” cites Revelation 19:19, which describes the wild beast and the kings of the earth gathered to wage the war with the one seated on the horse and with his army. It explains that Revelation 19:11-13 identifies that leader as the one called “Faithful and True” and “The Word of God,” so it is Jesus Christ, The Word, who acts as the commander of God’s heavenly armies.',
       scriptures: ['Revelation 19:11-13', 'Revelation 19:19']
+    },
+    {
+      id: 'god-it-faith-pistis', topic: 'god', src: 'it-faith',
+      stem: 'From what Greek word is “faith” translated, and what does it primarily convey?',
+      options: [
+        'Eʹleg·khos, which conveys a public and formal legal accusation before a court.',
+        'Hy·poʹsta·sis, which conveys a written contract between two merchants.',
+        'A·gaʹpe, which conveys an affection that is based on principle rather than feeling.',
+        'Ka·ta·bo·leʹ, which conveys the act of founding a city or of laying the foundation of the world.',
+        'Piʹstis, which conveys confidence, trust, and firm persuasion in the thing believed.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Faith” says that the word “faith” is translated from the Greek piʹstis, which primarily conveys the thought of confidence, trust, and firm persuasion. Depending on the context, it may also be understood to mean “faithfulness” or “fidelity,” as 1 Thessalonians 3:7 and Titus 2:10 illustrate.',
+      scriptures: ['1 Thessalonians 3:7', 'Titus 2:10']
+    },
+    {
+      id: 'bible-it-faith-titledeed', topic: 'bible', src: 'it-faith',
+      stem: 'How do Moulton and Milligan suggest rendering Hebrews 11:1, and why?',
+      options: [
+        '“Faith is the evidence of things seen,” since it rests on visible proof.',
+        '“Faith is the reward of obedience,” since it follows a person’s good works.',
+        '“Faith is the gift of God,” since it is given without any effort by man.',
+        '“Faith is the hope of the faithful,” since it depends entirely on a person’s own expectation.',
+        '“Faith is the title deed of things hoped for,” since it guarantees a future possession.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Faith” explains that “assured expectation” translates the Greek hy·poʹsta·sis, a term common in ancient papyrus business documents that conveys the idea of something underlying visible conditions and guaranteeing a future possession. In view of this, Moulton and Milligan suggest the rendering “Faith is the title deed of things hoped for,” as found in their Vocabulary of the Greek Testament of 1963, page 660. The rendering rests on the word that Paul uses at Hebrews 11:1.',
+      scriptures: ['Hebrews 11:1']
+    },
+    {
+      id: 'bible-it-faith-elegkhos', topic: 'bible', src: 'it-faith',
+      stem: 'What does the Greek word rendered “evident demonstration” in Hebrews 11:1 convey?',
+      options: [
+        'Bringing forth evidence that makes clear what had not been discerned before and refutes appearances.',
+        'Producing a witness who speaks from personal knowledge in a court of law.',
+        'Repeating an argument over and over until the listeners finally accept it as true.',
+        'Consulting the writings of older teachers and accepting their conclusions.',
+        'Holding firmly to a tradition that has been handed down from generation to generation among the people.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Faith” says that the Greek word eʹleg·khos, rendered “evident demonstration,” conveys the idea of bringing forth evidence that demonstrates something, particularly something contrary to what appears to be the case. Thereby this evidence makes clear what has not been discerned before and so refutes what has only appeared to be the case, so that faith is said to be that evidence for conviction. Both Greek expressions come from the same verse, Hebrews 11:1.',
+      scriptures: ['Hebrews 11:1']
+    },
+    {
+      id: 'bible-it-faith-not-credulity', topic: 'bible', src: 'it-faith',
+      stem: 'Why is faith not credulity, according to the article “Faith”?',
+      options: [
+        'Because it grows stronger as a person refuses to consider any evidence that speaks against it.',
+        'Because it rests on concrete evidence, such as creation’s testimony about the Creator.',
+        'Because it is inherited from parents and confirmed by the traditions of the family.',
+        'Because it is a feeling that cannot be examined or explained to another person.',
+        'Because it is proved by the number of people who have accepted the same teaching.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Faith” says that faith is based on concrete evidence: the visible creative works testify to the existence of an invisible Creator, as Romans 1:20 shows, and the occurrences during Jesus’ ministry identify him as the Son of God, as Matthew 27:54 records. It adds that faith in the stability of natural laws underlies human plans and that “faith follows the thing heard,” as Romans 10:17 states.',
+      scriptures: ['Romans 1:20', 'Matthew 27:54']
+    },
+    {
+      id: 'life-it-faith-aman', topic: 'life', src: 'it-faith',
+      stem: 'What sense do the Hebrew word ʼa·manʹ and closely related words convey?',
+      options: [
+        'Wisdom, prudence, and the skill needed to plan a difficult course of action.',
+        'Obedience, submission, and the willingness to accept without question whatever a master instructs.',
+        'Trustworthiness, faithfulness, steadiness, and being firmly established and long-lasting.',
+        'Fear, trembling, and a dread of the judgment that is coming upon the wicked.',
+        'Zeal, fervor, and an intense emotion that moves a person to act quickly.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Faith” says that in the Hebrew Scriptures the word ʼa·manʹ and other words closely related convey the sense of trustworthiness, faithfulness, steadiness, steadfastness, being firmly established, and long-lasting, as passages such as Exodus 17:12, Psalm 37:3, and 2 Samuel 7:16 show. One related noun, ʼemethʹ, usually denotes “truth” but also “faithfulness” or “trustworthiness.”',
+      scriptures: ['Exodus 17:12', 'Psalm 37:3']
+    },
+    {
+      id: 'worship-it-prayer-def', topic: 'worship', src: 'it-prayer',
+      stem: 'How does the article “Prayer” define prayer?',
+      options: [
+        'A silent meditation that needs no words and asks nothing at all of the Almighty.',
+        'Worshipful address to God, involving devotion, trust, respect, and dependence.',
+        'Any speech that a person directs to a supernatural being in a time of need.',
+        'A set of words that must be repeated at fixed hours by every worshiper.',
+        'A request that a person makes to a priest, who then repeats it to God.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Prayer” defines prayer as worshipful address to the true God, or to false gods, and says that prayer involves devotion, trust, respect, and a sense of dependence on the one to whom the prayer is directed. It adds that the Hebrew and Greek words relating to prayer convey such ideas as to ask, petition, entreat, supplicate, praise, thank, and bless. The psalmist’s own plea at Psalm 5:1, 2 shows what such address sounds like.',
+      scriptures: ['Psalm 5:1, 2']
+    },
+    {
+      id: 'worship-it-prayer-not-mere-speech', topic: 'worship', src: 'it-prayer',
+      stem: 'Why does the article say that mere speech to God is not necessarily prayer?',
+      options: [
+        'Because prayer is valid only when it is offered inside the temple at Jerusalem.',
+        'Because prayer must be offered in the Hebrew language to be heard by God.',
+        'In the cases cited, God was speaking, and the humans were only answering him.',
+        'Because prayer must always be offered by a priest on behalf of the people.',
+        'Because words spoken aloud are worth less than words that are thought silently.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Prayer” says that mere speech to God is not necessarily prayer, as is seen in the judgment in Eden and in the case of Cain, recorded at Genesis 3:8-13 and Genesis 4:9-14, where God was the one speaking and the humans were answering. Prayer, by contrast, involves devotion, trust, respect, and a sense of dependence on the one to whom it is directed.',
+      scriptures: ['Genesis 3:8-13', 'Genesis 4:9-14']
+    },
+    {
+      id: 'god-it-prayer-hearer', topic: 'god', src: 'it-prayer',
+      stem: 'Who is “the Hearer of prayer,” and how does the article describe him?',
+      options: [
+        'The angels, who carry the prayers of the saints before the throne of God.',
+        'The holy spirit, which is described as a person who intercedes for believers.',
+        'The congregation’s elders, who pray on behalf of every member of the flock that is in their care.',
+        'Jehovah, the Hearer of prayer, who has power to act in behalf of those who petition him.',
+        'Jesus Christ, who listens to his disciples and answers them from heaven.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Prayer” says that the entire Scriptural record testifies that Jehovah is the One to whom prayer should be directed, as Psalm 5:1, 2 and Matthew 6:9 show, that he is the “Hearer of prayer,” as Psalm 65:2 and Psalm 66:19 state, and that he has power to act in behalf of the petitioners, as Mark 11:24 and Ephesians 3:20 indicate.',
+      scriptures: ['Psalm 65:2', 'Psalm 66:19']
+    },
+    {
+      id: 'jesus-it-prayer-way', topic: 'jesus', src: 'it-prayer',
+      stem: 'According to the article “Prayer,” through whom is prayer directed to God?',
+      options: [
+        'Through the departed saints, who are thought to present the prayers of the living to God.',
+        'Through the priests who serve in the temple and offer incense there daily.',
+        'Through the prophets, whose words are recorded in the Hebrew Scriptures and read aloud.',
+        'Through Jesus Christ, who is the one and only way of approach to the Father.',
+        'Through any of the faithful angels who stand before the throne of God in heaven.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Prayer” says that Christ Jesus is the one through whom prayer is directed, and that through his blood offered to God in sacrifice “we have boldness for the way of entry into the holy place,” as Hebrews 10:19-22 states. It concludes that Jesus Christ is therefore the one and only “way” of reconciliation with God and approach to God in prayer, as John 14:6 and John 16:23, 24 show.',
+      scriptures: ['Hebrews 10:19-22', 'John 14:6']
+    },
+    {
+      id: 'worship-it-prayer-idols', topic: 'worship', src: 'it-prayer',
+      stem: 'Why does the article expose prayer to false gods and their images as stupidity?',
+      options: [
+        'Because such prayers are always offered in languages that no one understands.',
+        'Because the gods of the nations were once human rulers who died long ago.',
+        'Because such prayers take up time that should be spent in helping the poor and the needy.',
+        'The idols cannot hear or act, and the gods they represent are unworthy of trust.',
+        'Because the worshipers of such gods are usually uneducated and very poor.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Prayer” says that to pray to false gods and their idol images is exposed as stupidity, for the idols do not have the ability either to hear or to act, and the gods they represent are unworthy of comparison with the true God, as Judges 10:11-16, Psalm 115:4, 6, and Isaiah 45:20 show. It notes that the contest on Mount Carmel demonstrated the foolishness of prayer to false deities. The contest between Baal and Jehovah on Mount Carmel is recorded at 1 Kings 18:21-39.',
+      scriptures: ['Psalm 115:4, 6', '1 Kings 18:21-39']
+    },
+    {
+      id: 'bible-it-repentance-metanoeo', topic: 'bible', src: 'it-repentance',
+      stem: 'What does the Greek verb me·ta·no·eʹo literally mean, and what does it signify?',
+      options: [
+        '“After knowing,” signifying a change in one’s mind, attitude, or purpose toward the wrong.',
+        '“Feeling pain,” signifying sorrow over the loss of something that was valuable.',
+        '“Turning back,” signifying a return to a place that was left behind long ago.',
+        '“Caring for,” signifying an interest in the welfare of another human being.',
+        '“Speaking out,” signifying a public confession of a wrong that a person has done before the congregation.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Repentance” explains that me·ta·no·eʹo is composed of me·taʹ, meaning “after,” and no·eʹo, meaning “perceive, discern, mentally grasp, or be aware,” so that it literally means after knowing and signifies a change in one’s mind, attitude, or purpose. It stresses the changed viewpoint or disposition, a rejecting of the past or intended course as undesirable, as Revelation 2:5 and 3:3 show.',
+      scriptures: ['Revelation 2:5']
+    },
+    {
+      id: 'bible-it-repentance-metamelomai', topic: 'bible', src: 'it-repentance',
+      stem: 'How does me·ta·meʹlo·mai differ from me·ta·no·eʹo?',
+      options: [
+        'It lays emphasis on the feeling of regret that the person experiences over what he did.',
+        'It describes a repentance that is offered only by people who are not believers.',
+        'It refers to a change of mind that lasts for only a very short period of time.',
+        'It is used only of God and never of a human being in the Greek Scriptures.',
+        'It means to confess a sin publicly before the whole congregation and to ask for their forgiveness.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Repentance” says that me·ta·meʹlo·mai comes from meʹlo, meaning “care for or have interest in,” and that the prefix me·taʹ gives it the sense of “regretting” or “repenting.” Thus me·ta·no·eʹo stresses the changed viewpoint or disposition, while me·ta·meʹlo·mai lays emphasis on the feeling of regret experienced by the person, as Matthew 21:29 illustrates.',
+      scriptures: ['Matthew 21:29']
+    },
+    {
+      id: 'bible-it-repentance-sin', topic: 'bible', src: 'it-repentance',
+      stem: 'What makes repentance necessary, and who stands in need of it?',
+      options: [
+        'Weakness of the body, for sickness keeps a person from serving God as he should.',
+        'Youth, for young people have not yet learned to control their conduct and their speech as adults do.',
+        'Sin, for all of Adam’s descendants have inherited sin and fallen short of God’s glory.',
+        'Ignorance, for people who have never heard God’s requirements are excused.',
+        'Poverty, for those who lack the means to offer the sacrifices that are required.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Repentance” says that the cause making repentance necessary is sin, failure to meet God’s righteous requirements, as 1 John 5:17 shows, and that since all mankind was sold into sin by Adam, all of his descendants have had need of repentance, as Psalm 51:5, Romans 3:23, and Romans 5:12 indicate.',
+      scriptures: ['1 John 5:17', 'Romans 3:23']
+    },
+    {
+      id: 'living-it-repentance-reconcile', topic: 'living', src: 'it-repentance',
+      stem: 'What is repentance a prerequisite for, and what should follow it?',
+      options: [
+        'A period of mourning, which lasts until the person feels inwardly forgiven.',
+        'Being reconciled to God, and repentance should be followed by conversion.',
+        'Baptism in water, which alone removes the guilt of a person’s past sins.',
+        'Membership in the congregation, which the elders grant after an interview.',
+        'The forgiveness of other humans, which must be obtained before anything else.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Repentance” says that repentance, followed by conversion, is a prerequisite for man’s being reconciled to God, as the entry “Reconciliation” shows. It also explains that repentance may concern one’s whole life course, which has been contrary to God’s purpose and will, or a particular wrong practice, a single act of wrongdoing, or even a wrong tendency, inclination, or attitude. Peter’s words at Acts 3:19 likewise link repentance with a turning back to God.',
+      scriptures: ['Acts 3:19']
+    },
+    {
+      id: 'worship-it-repentance-false-step', topic: 'worship', src: 'it-repentance',
+      stem: 'How should those with spiritual qualifications treat a man who takes a false step?',
+      options: [
+        'They should remove him from the congregation until he proves that he has really changed his ways.',
+        'They should announce his error publicly so that others will be warned by it.',
+        'They should leave him alone, since repentance is a private matter for him.',
+        'They should require him to fast for a set period and then to bring an offering.',
+        'They should try to readjust him in a spirit of mildness, remembering their own weakness.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Repentance” quotes Galatians 6:1, which speaks of the “man who takes some false step before he is aware of it” and counsels that those with spiritual qualifications “try to readjust such a man in a spirit of mildness.” It adds that since Jehovah mercifully considers the fleshly weakness of his servants, they need not live in a constant state of remorse, as Psalm 103:8-14 shows.',
+      scriptures: ['Galatians 6:1', 'Psalm 103:8-14']
     }
   ];
 
