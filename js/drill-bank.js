@@ -1578,6 +1578,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 34', title: 'How Can We Show Our Love for Jehovah?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021234',
       summary: 'Shows that love for Jehovah is shown by willing obedience from the heart, that Job’s integrity answered Satan’s accusation, and that obeying Jehovah is always best for us.'
+    },
+    'lff-35': {
+      pub: 'lff', ref: 'Lesson 35', title: 'How to Make Good Decisions',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021235',
+      summary: 'Explains how prayer, Bible commands and principles, research, and a trained conscience help us make good decisions, and why we should respect the consciences of others.'
+    },
+    'lff-36': {
+      pub: 'lff', ref: 'Lesson 36', title: 'Be Honest in All Things',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021236',
+      summary: 'Shows why honesty matters to Jehovah, lists ways to be honest at home, at work, and with the authorities, and describes the benefits honesty brings.'
     }
   };
 
@@ -9201,6 +9211,202 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lesson 34 of Enjoy Life Forever! says that obeying Jehovah is always best, and it directs readers to Isaiah 48:17, 18, where Jehovah describes himself as the One who teaches his people “the way you should walk.” We can trust that he always knows what is best for us, even when the wrong path looks easier.',
       scriptures: ['Isaiah 48:17']
+    },
+    {
+      id: 'living-lff35-steps', topic: 'living', src: 'lff-35',
+      stem: 'What is the first step the Bible suggests for making a good decision?',
+      options: [
+        'List the advantages and disadvantages, and then choose the option that costs less.',
+        'Wait until the matter becomes urgent, so that the right choice becomes obvious.',
+        'Follow the advice of the majority, since wise counsel is found in many voices.',
+        'Pray for Jehovah’s help, then research the Bible to see how he views the matter.',
+        'Ask several experienced Christians to tell you what they would decide in your place.'
+      ],
+      answer: 3,
+      why: 'Lesson 35 of Enjoy Life Forever! says that before making a decision we should pray for Jehovah’s help and examine the Bible to see how he views the matter (Proverbs 2:3-6). It lists asking Jehovah to help us decide as the first step (James 1:5), followed by doing research in the Bible and Bible-based publications, which may include consulting experienced Christians.',
+      scriptures: ['Proverbs 2:3-6', 'James 1:5']
+    },
+    {
+      id: 'bible-lff35-principles', topic: 'bible', src: 'lff-35',
+      stem: 'What are Bible principles?',
+      options: [
+        'Commands that tell us exactly what to do in every situation we may face.',
+        'Rules that applied only in Bible times and no longer guide Christians today.',
+        'Suggestions that each person may accept or reject according to his own taste.',
+        'Teachings that the congregation elders apply to each member’s private decisions.',
+        'Basic truths that reveal God’s thoughts and feelings about matters of conduct.'
+      ],
+      answer: 4,
+      why: 'Lesson 35 of Enjoy Life Forever! explains that Bible principles are basic truths that reveal God’s thoughts and feelings, and that we often learn how God feels about a matter when we read an account in the Bible. When we discern how Jehovah feels, we can make decisions that please him (Isaiah 48:17).',
+      scriptures: ['Isaiah 48:17']
+    },
+    {
+      id: 'living-lff35-ponder', topic: 'living', src: 'lff-35',
+      stem: 'What does it mean that “the shrewd one ponders each step”?',
+      options: [
+        'That a prudent man lets others test his decisions before he acts on any of them at all.',
+        'That a wise person takes the time to think about each choice before he decides.',
+        'That a shrewd person keeps his plans secret until he has carried them out.',
+        'That wise people make decisions quickly, before doubts can weaken their resolve.',
+        'That a careful person thinks only about the money that each choice will cost him.'
+      ],
+      answer: 1,
+      why: 'Lesson 35 of Enjoy Life Forever! quotes Proverbs 14:15, “The shrewd one ponders each step,” and explains that before we make a decision we should take the time to think about our choices. It suggests asking: What Bible principles apply? Which option will give me peace of mind? How will my decision affect others? And most important, will it make Jehovah happy?',
+      scriptures: ['Proverbs 14:15']
+    },
+    {
+      id: 'worship-lff35-jehovah-happy', topic: 'worship', src: 'lff-35',
+      stem: 'Which question matters most when you weigh your options?',
+      options: [
+        'Which choice will make Jehovah happy, since that is the most important question?',
+        'Which choice will cost the least money and take the least amount of my time?',
+        'Which choice would my family and my closest friends expect me to make in this case?',
+        'Which choice will bring the greatest benefit to the largest number of people involved?',
+        'Which choice will give me the most peace of mind for the longest time?'
+      ],
+      answer: 0,
+      why: 'Lesson 35 of Enjoy Life Forever! says that as we evaluate each option we should ask what Bible principles apply, which option will give us peace of mind, how our decision will affect others, and, most important, whether it will make Jehovah happy (Deuteronomy 32:29).',
+      scriptures: ['Deuteronomy 32:29']
+    },
+    {
+      id: 'living-lff35-conscience', topic: 'living', src: 'lff-35',
+      stem: 'What is the conscience?',
+      options: [
+        'A set of rules that the congregation gives to each member at his baptism.',
+        'The feeling of guilt that we have when other people criticize our conduct.',
+        'Our memory of the mistakes we have made and the punishments that followed.',
+        'A gift that only mature Christians receive after many years of faithful service to God.',
+        'Our inner sense of right and wrong, which can be trained to help us make decisions.'
+      ],
+      answer: 4,
+      why: 'Lesson 35 of Enjoy Life Forever! explains that the conscience is our inner sense of right and wrong (Romans 2:14, 15), and that when we get acquainted with Jehovah’s laws and principles and are determined to follow them, we are developing a good conscience. A trained conscience will help us make good decisions.',
+      scriptures: ['Romans 2:14']
+    },
+    {
+      id: 'bible-lff35-discernment', topic: 'bible', src: 'lff-35',
+      stem: 'Why should we not ask others to make decisions that we should make ourselves?',
+      options: [
+        'Because our powers of discernment should be trained to distinguish right from wrong.',
+        'Because elders are too busy to answer the many questions that members ask.',
+        'Because each Christian is free to decide for himself what the Bible commands.',
+        'Because asking for advice shows a lack of faith in Jehovah’s guidance.',
+        'Because decisions that other people make for us are never accepted by Jehovah as our own.'
+      ],
+      answer: 0,
+      why: 'Lesson 35 of Enjoy Life Forever! directs readers to Hebrews 5:14 and asks what we should be able to distinguish for ourselves, since it may seem easier to let others decide. It explains that our perceptive powers need to be trained by use so that we can distinguish both right and wrong, and that Bible-based research and counsel help us develop our conscience.',
+      scriptures: ['Hebrews 5:14']
+    },
+    {
+      id: 'worship-lff35-respect-conscience', topic: 'worship', src: 'lff-35',
+      stem: 'How can you respect the conscience of a brother whose conscience forbids what yours allows?',
+      options: [
+        'By doing as you please, since each person answers for his own conscience to God.',
+        'By avoiding him entirely so that neither of you is ever troubled by the matter.',
+        'By asking the elders to decide which of the two consciences is the one that Jehovah approves.',
+        'By holding back from that practice when we are together, so as not to stumble him.',
+        'By explaining to him that his conscience is overly sensitive and should be ignored.'
+      ],
+      answer: 3,
+      why: 'Lesson 35 of Enjoy Life Forever! uses two situations: a sister who likes to wear makeup moves to a congregation where many are bothered by it, and a brother who abstains from alcohol sees others drinking. It directs readers to Romans 15:1 and 1 Corinthians 10:23, 24, which show that we should not please ourselves but should seek the good of others.',
+      scriptures: ['Romans 15:1', '1 Corinthians 10:23']
+    },
+    {
+      id: 'worship-lff36-why-honest', topic: 'worship', src: 'lff-36',
+      stem: 'What is the most important reason to be honest?',
+      options: [
+        'Because honest people avoid the guilt that makes life unhappy and friendships difficult.',
+        'Because honesty shows Jehovah that we love and respect him, and he notices it.',
+        'Because dishonest people are eventually caught and punished by the authorities.',
+        'Because honesty earns the trust of employers and leads to better wages.',
+        'Because the congregation requires honesty from everyone who wants to be baptized.'
+      ],
+      answer: 1,
+      why: 'Lesson 36 of Enjoy Life Forever! says that when we are honest with others, we show Jehovah that we love and respect him. Jehovah knows everything we think and do (Hebrews 4:13), he notices when we choose to be honest, and he appreciates it.',
+      scriptures: ['Hebrews 4:13']
+    },
+    {
+      id: 'bible-lff36-proverbs332', topic: 'bible', src: 'lff-36',
+      stem: 'What does Jehovah do for the person who is upright?',
+      options: [
+        'He ignores the devious, and he remembers the upright in the resurrection only.',
+        'He warns the devious, and he waits for the upright to prove themselves over time.',
+        'He detests the devious, but he makes his close friendship with the upright.',
+        'He forgives the devious, and he gives the upright a place beside the angels.',
+        'He tests the devious, and he rewards the upright with riches in this life.'
+      ],
+      answer: 2,
+      why: 'Lesson 36 of Enjoy Life Forever! quotes Proverbs 3:32: “Jehovah detests a devious person, but His close friendship is with the upright.” It adds that Jehovah knows everything we think and do, so we cannot hide the truth from him (Psalm 44:21).',
+      scriptures: ['Proverbs 3:32', 'Psalm 44:21']
+    },
+    {
+      id: 'living-lff36-ways', topic: 'living', src: 'lff-36',
+      stem: 'Which of these are ways to be honest in daily life?',
+      options: [
+        'Keeping promises, working hard, and respecting the authorities in the land.',
+        'Telling the truth at work only, since private matters are our own business.',
+        'Refusing to lie, while keeping quiet about mistakes that no one else would ever discover.',
+        'Speaking the truth, not stealing or defrauding anyone, and paying all the taxes owed.',
+        'Speaking kindly, avoiding gossip, and giving to the poor when we can afford it.'
+      ],
+      answer: 3,
+      why: 'Lesson 36 of Enjoy Life Forever! says that Jehovah wants us to “speak the truth with one another” (Zechariah 8:16), whether we are speaking to family, workmates, brothers and sisters, or government officials. Honest people do not steal or defraud, and they pay all the taxes they owe (Romans 13:5-7), conducting themselves honestly in all things.',
+      scriptures: ['Zechariah 8:16', 'Romans 13:5-7']
+    },
+    {
+      id: 'worship-lff36-benefits', topic: 'worship', src: 'lff-36',
+      stem: 'What are some benefits of being known as an honest person?',
+      options: [
+        'We gain wealth, we avoid criticism, and our family enjoys a better reputation.',
+        'We are spared from trials, and we receive more privileges in the congregation.',
+        'We earn the respect of the world, and we find it easier to make business deals and win contracts.',
+        'We feel better about ourselves, and we are less likely to be accused of any crime.',
+        'Others trust us, we keep a clean conscience, and our honesty adorns God’s teaching.'
+      ],
+      answer: 4,
+      why: 'Lesson 36 of Enjoy Life Forever! says that when we have a reputation for being honest, others trust us, we contribute to the warm familylike atmosphere in the congregation, and we enjoy a clean conscience. Our honesty can also “adorn the teaching of our Savior, God” and attract those outside the congregation to true worship (Titus 2:10).',
+      scriptures: ['Titus 2:10']
+    },
+    {
+      id: 'god-lff36-small-lies', topic: 'god', src: 'lff-36',
+      stem: 'Why does even a “small” lie matter to Jehovah?',
+      options: [
+        'Because a person who lies even once cannot be forgiven unless he confesses the matter to the elders.',
+        'Because he sees everything, so no lie is hidden from him and none escapes his notice.',
+        'Because a small lie usually grows into a habit that ruins a person’s reputation.',
+        'Because the Bible says that every lie, however small, deserves the death penalty.',
+        'Because lies damage the trust that the congregation puts in its members and elders.'
+      ],
+      answer: 1,
+      why: 'Lesson 36 of Enjoy Life Forever! asks why we believe that Jehovah hates all lies, and it points to Psalm 44:21 and Malachi 3:16, which show that nothing is hidden from him. It says that it is unwise to believe we can hide the truth, and that when we tell the truth we make Jehovah happy.',
+      scriptures: ['Psalm 44:21', 'Malachi 3:16']
+    },
+    {
+      id: 'living-lff36-taxes', topic: 'living', src: 'lff-36',
+      stem: 'What does the Bible say about paying taxes?',
+      options: [
+        'We should pay taxes only if the officials who collect them are honest men.',
+        'We are free to pay less than we owe if our income is barely enough for our needs.',
+        'We should pay all the taxes we owe, as part of conducting ourselves honestly.',
+        'We may withhold taxes from a government that uses the money for warfare.',
+        'We should pay only the taxes that we agree with, and refuse the rest quietly.'
+      ],
+      answer: 2,
+      why: 'Lesson 36 of Enjoy Life Forever! says that honest people pay all the taxes that they owe (Romans 13:5-7), and that in these and other ways we “conduct ourselves honestly in all things” (Hebrews 13:18).',
+      scriptures: ['Romans 13:5-7', 'Hebrews 13:18']
+    },
+    {
+      id: 'living-lff36-marriage-work', topic: 'living', src: 'lff-36',
+      stem: 'How does honesty make life better, according to lesson 36?',
+      options: [
+        'Honest mates strengthen their marriage, and honest workers earn the trust of their employers.',
+        'Honest people avoid all conflict, since others learn not to question their word.',
+        'Honest workers are promoted quickly, and honest businessmen attract more customers and greater profits.',
+        'Honest citizens receive favors from officials, and their taxes are sometimes reduced.',
+        'Honest people have fewer friends, but those friendships last much longer than others.'
+      ],
+      answer: 0,
+      why: 'Lesson 36 of Enjoy Life Forever! says that in the long run honesty is always the best policy, and it illustrates this with three pictures: honest husbands and wives strengthen their marriage, honest workers earn the trust of their employers, and honest citizens gain a good reputation with government officials (Psalm 34:12-16).',
+      scriptures: ['Psalm 34:12-16']
     }
   ];
 
