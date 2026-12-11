@@ -1799,6 +1799,21 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 770-777', title: 'Repentance',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Repentance/',
       summary: 'Distinguishes the two Greek verbs for repentance, one stressing a changed viewpoint and the other the feeling of regret, and explains why sin makes repentance necessary.'
+    },
+    'kr-ch01': {
+      pub: 'kr', ref: 'Chapter 1, pp. 6-12', title: '“Let Your Kingdom Come”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014240',
+      summary: 'Shows that Jesus spoke about God’s Kingdom more than any other subject, examines the model prayer, and explains what it mean to ask that the Kingdom come.'
+    },
+    'kr-ch02': {
+      pub: 'kr', ref: 'Chapter 2, pp. 13-29', title: 'The Kingdom Is Born in Heaven',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014241',
+      summary: 'Explains how Jehovah prepared his people for the birth of the Kingdom in 1914, John’s vision of the woman and the male child, and the hurling of Satan to the earth.'
+    },
+    'kr-ch03': {
+      pub: 'kr', ref: 'Chapter 3, pp. 32-38', title: 'Jehovah Reveals His Purpose',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014242',
+      summary: 'Traces Jehovah’s progressive revelation of his purpose, from the first prophecy in Eden through Abraham, Jacob, David, and Daniel, and shows to whom he reveals it.'
     }
   };
 
@@ -13398,6 +13413,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The Insight article “Repentance” quotes Galatians 6:1, which speaks of the “man who takes some false step before he is aware of it” and counsels that those with spiritual qualifications “try to readjust such a man in a spirit of mildness.” It adds that since Jehovah mercifully considers the fleshly weakness of his servants, they need not live in a constant state of remorse, as Psalm 103:8-14 shows.',
       scriptures: ['Galatians 6:1', 'Psalm 103:8-14']
+    },
+    {
+      id: 'jesus-kr1-listen', topic: 'jesus', src: 'kr-ch01',
+      stem: 'What did Jehovah say from the cloud at the transfiguration, and how did the apostles respond?',
+      options: [
+        '“Listen to him,” and the apostles heeded that direction and urged others to do the same.',
+        '“This is my Son,” and the three apostles fell down and worshiped the vision there.',
+        '“Do not tell anyone,” and the apostles kept silent until they reached Jerusalem.',
+        '“Go and teach,” and the apostles at once began preaching to the crowds that were waiting below.',
+        '“Fear not,” and the apostles returned to their fishing boats the next morning without saying anything.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that Peter, James, and John heard Jehovah’s own voice on a lofty mountain, where he affirmed that Jesus was his Son and then said pointedly: “Listen to him,” as Matthew 17:1-5 records. The apostles heeded that divine direction, listening to what Jesus taught and urging others to do the same, as Acts 3:19-23 and Acts 4:18-20 show.',
+      scriptures: ['Matthew 17:1-5', 'Acts 3:19-23']
+    },
+    {
+      id: 'kingdom-kr1-subject', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'About what subject did Jesus speak more than any other, and what is that Kingdom?',
+      options: [
+        'The Law of Moses, which he came to explain in its fullest spiritual sense.',
+        'The temple in Jerusalem, which he said would be destroyed and then rebuilt.',
+        'The Sabbath, which he showed was made for man and not man for the Sabbath.',
+        'The resurrection, which he discussed at length with the Sadducees who denied that it would ever occur.',
+        'God’s Kingdom, the heavenly Messianic government of Christ and his 144,000 corulers.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that Jesus spoke more about God’s Kingdom, the heavenly Messianic government made up of Christ Jesus and his 144,000 corulers, than he did about any other subject, as Revelation 5:9, 10, Revelation 14:1-3, and Revelation 20:6 show. It notes that there are over 100 references to the Kingdom in the four Gospels, most of them in statements made by Jesus.',
+      scriptures: ['Revelation 14:1-3', 'Revelation 20:6']
+    },
+    {
+      id: 'kingdom-kr1-theme', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'What did Jesus make the theme of his preaching, and what reason did he give?',
+      options: [
+        'The good news of the Kingdom of God, for which he said he had been sent to other cities.',
+        'The coming judgment, which he said was near when he first began to preach publicly.',
+        'The restoration of Israel’s throne, which he promised to his apostles.',
+        'The forgiveness of sins, which he said was available to every person who repented.',
+        'The kingdom of David, which he said would be restored during his own lifetime in Jerusalem.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that Jesus made the Kingdom the theme of his preaching, telling the crowds: “I must also declare the good news of the Kingdom of God to other cities, because for this I was sent,” as Luke 4:43 records. It adds that even after his resurrection Jesus continued to speak about the Kingdom to his disciples, as Acts 1:3 shows.',
+      scriptures: ['Luke 4:43', 'Acts 1:3']
+    },
+    {
+      id: 'worship-kr1-model', topic: 'worship', src: 'kr-ch01',
+      stem: 'What do the first three petitions of the model prayer concern?',
+      options: [
+        'The apostles themselves: their unity, their preaching, and their final reward.',
+        'The angels in heaven: their worship, their service, and their obedience to God.',
+        'Jehovah’s purposes: the sanctification of his name, the coming of his Kingdom, and his will on earth.',
+        'The disciple’s needs: daily bread, forgiveness of sins, and protection from evil.',
+        'The nation of Israel: its restoration as a kingdom, its temple, and its priesthood in the city of Jerusalem.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! explains that the model prayer consists of seven petitions, and that the first three concern Jehovah’s purposes: the sanctification of his name, the coming of his Kingdom, and the carrying out of his will on earth as in heaven, as Matthew 6:9, 10 records. It adds that those three petitions are closely related, since the Messianic Kingdom is the instrument through which Jehovah will sanctify his name and carry out his will.',
+      scriptures: ['Matthew 6:9, 10']
+    },
+    {
+      id: 'kingdom-kr1-come', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'What are we asking for when we pray, “Let your Kingdom come”?',
+      options: [
+        'That the Kingdom remain in heaven and that its subjects live quietly on earth.',
+        'That the Kingdom begin its rule at some future date that no one can know.',
+        'That the Kingdom influence the hearts of rulers so that they govern righteously.',
+        'That the Kingdom’s message be preached to every nation as a witness before the end arrives.',
+        'That the Kingdom take decisive action, removing man-made rule and bringing a new world.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that when we pray, “Let your Kingdom come,” we are asking that the Kingdom take decisive action, and that when it comes it will exert its full power toward the earth, removing the present wicked system of things, including all man-made governments, and bringing in a righteous new world, as Daniel 2:44 and 2 Peter 3:13 show. Then, under Kingdom rule, the entire earth will become a paradise, as Luke 23:43 promises.',
+      scriptures: ['Daniel 2:44', '2 Peter 3:13']
+    },
+    {
+      id: 'kingdom-kr2-birth', topic: 'kingdom', src: 'kr-ch02',
+      stem: 'What does the book call the greatest event ever to occur in world history?',
+      options: [
+        'The giving of the Law at Mount Sinai, which formed the nation of Israel.',
+        'The birth in heaven of God’s Kingdom, the Messianic government, in the year 1914.',
+        'The creation of the first man, who was made in the image and likeness of God in Eden.',
+        'The Flood of Noah’s day, which destroyed every wicked person on the earth.',
+        'The resurrection of Jesus Christ, which opened the way to everlasting life.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! refers to the birth in heaven of God’s Kingdom, the long-promised Messianic government that will soon bring this whole world system to its end, as the greatest event ever to occur in world history, and it connects that birth with Daniel 2:34, 35, 44, 45. It notes that the event took place out of human view, so that there were no human eyewitnesses to the glorious events in heaven.',
+      scriptures: ['Daniel 2:34, 35, 44, 45']
+    },
+    {
+      id: 'org-kr2-messenger', topic: 'org', src: 'kr-ch02',
+      stem: 'Whom did Jehovah use as the foretold “messenger” to prepare his people for the Kingdom’s birth?',
+      options: [
+        'The apostles Peter and John, who preached in Jerusalem on the day of Pentecost.',
+        'The reformer Martin Luther, who translated the Bible into the German language.',
+        'The prophet Daniel, who was told to seal up the prophecy until the time of the end.',
+        'The remnant of Israel, who returned from Babylon to rebuild the temple and the walls of Jerusalem.',
+        'Charles T. Russell and his close associates, who came to be known as the Bible Students.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that in the latter part of the 19th century one small group of faithful people was emerging as the only body of genuine Christians, and that Charles T. Russell and his close associates did, indeed, act as the foretold “messenger” of Malachi 3:1, giving spiritual direction to God’s people and preparing them for the events ahead.',
+      scriptures: ['Malachi 3:1']
+    },
+    {
+      id: 'jesus-kr2-vision', topic: 'jesus', src: 'kr-ch02',
+      stem: 'What did John’s vision of the woman and the male child depict?',
+      options: [
+        'The city of Jerusalem, which is described as the mother of all the faithful.',
+        'The congregation, which is described as a bride that is prepared for her husband.',
+        'The birth of the Messianic Kingdom, with the child being snatched away to God.',
+        'The birth of Jesus in Bethlehem, which the shepherds came to see that night.',
+        'The nation of Israel, which is pictured as a woman who gives birth in travail.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! explains that the apostle John was given a vision describing heavenly matters in symbolic terms, in which God’s “woman,” his organization of spirit creatures, is pregnant and gives birth to a male child that is “snatched away to God and to his throne,” and it says that John saw in vision the birth of the Messianic Kingdom, as Revelation 12:1, 5, 10 shows.',
+      scriptures: ['Revelation 12:1, 5, 10']
+    },
+    {
+      id: 'kingdom-kr2-war', topic: 'kingdom', src: 'kr-ch02',
+      stem: 'What happened in heaven and on earth after the Kingdom was born?',
+      options: [
+        'The dead were raised to life, and the thousand-year reign of Christ began.',
+        'The nations were judged, and the wicked were destroyed in a worldwide flood.',
+        'The temple in Jerusalem was rebuilt, and the sacrifices were again offered there.',
+        'Satan and his demons were hurled down to the earth, and the last days began.',
+        'The faithful angels were sent to the earth to gather the wheat into barns.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! relates that Satan and his demons warred against the faithful angels under the leadership of Michael, or Christ, and were hurled down to the earth, as Revelation 12:7, 9 records, and that in 1914 the first world war broke out while the sign of Christ’s presence in kingly power began to see global fulfillment, so that the “last days” of this system of things had begun, as 2 Timothy 3:1 shows.',
+      scriptures: ['Revelation 12:7, 9', '2 Timothy 3:1']
+    },
+    {
+      id: 'worship-kr2-joy', topic: 'worship', src: 'kr-ch02',
+      stem: 'Why was there joy in heaven after the Kingdom’s birth?',
+      options: [
+        'The marriage of the Lamb had taken place, and the bride was fully ready.',
+        'The temple in heaven had been opened, and the ark of the covenant was seen inside it.',
+        'Satan and the demons were banished forever, and Jesus Christ was enthroned as King.',
+        'The angels had won a great victory over the nations that opposed Israel.',
+        'The 144,000 had finished their course and were raised to heavenly life.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that there was joy in heaven because Satan and his demons were banished forever, quoting the words “On this account be glad, you heavens and you who reside in them!” from Revelation 12:12, and it explains that with the heavens cleansed and Jesus enthroned as King, the Messianic Kingdom was now poised to act in behalf of God’s people on earth.',
+      scriptures: ['Revelation 12:12']
+    },
+    {
+      id: 'god-kr3-predestinate', topic: 'god', src: 'kr-ch03',
+      stem: 'Did Jehovah predestinate the path of human history?',
+      options: [
+        'No, for he created humans with free will and told them to fill the earth and subdue it.',
+        'Yes, for he determined in advance every choice that each human would make.',
+        'Yes, for the Kingdom was part of his purpose from the time of creation.',
+        'No, for he left the outcome of history entirely to the angels in heaven.',
+        'No, for he did not know in advance how Adam and Eve would respond to the test in the garden of Eden.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that originally the Messianic Kingdom was not part of Jehovah’s purpose, because Jehovah did not predestinate the path of human history, since he created humans with free will, and that he told Adam and Eve: “Be fruitful and become many, fill the earth and subdue it,” as Genesis 1:28 records. It adds that if they and their descendants had remained loyal, the Kingdom ruled by Christ would not have been needed to fulfill God’s purpose.',
+      scriptures: ['Genesis 1:28']
+    },
+    {
+      id: 'kingdom-kr3-purpose', topic: 'kingdom', src: 'kr-ch03',
+      stem: 'When did Jehovah purpose to set up the Kingdom, and why did the rebellion not change his purpose?',
+      options: [
+        'When Israel demanded a human king, and the rebellion of Saul hastened its arrival by many years.',
+        'When Daniel received his vision, and the exile of Israel was its direct cause.',
+        'When Jesus was baptized, and the rejection of the Jews made it necessary.',
+        'After the rebellion in Eden, and his purpose could not be derailed by any force.',
+        'Before he created the earth, and the rebellion only delayed its fulfillment.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that in response to the rebellion in Eden, Jehovah purposed to set up the Kingdom, as Matthew 25:34 and Genesis 3:14-19 show, and that his purpose is not like a train that must run on a certain track and can be derailed by the actions of others, for once Jehovah states his purpose, no force in the universe can prevent its fulfillment, as Isaiah 55:11 states.',
+      scriptures: ['Isaiah 55:11', 'Matthew 25:34']
+    },
+    {
+      id: 'bible-kr3-first-prophecy', topic: 'bible', src: 'kr-ch03',
+      stem: 'What did Jehovah promise with the very first prophecy, and what did he not reveal?',
+      options: [
+        'That the nations would be blessed, though the means by which this would happen was not yet explained.',
+        'That an “offspring” would crush the serpent, though the identities were not disclosed.',
+        'That a king from Judah would rule forever, though his name was kept hidden.',
+        'That the earth would be destroyed by fire, though the time was left unstated.',
+        'That a prophet like Moses would arise, though his birthplace was not given.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that with the very first prophecy Jehovah promised that a certain “offspring” would crush the serpent, as Genesis 3:15 records, but that the identities of that offspring and the offspring of the serpent were not revealed at that time. In fact, Jehovah did not shed more light on such details for some 2,000 years.',
+      scriptures: ['Genesis 3:15']
+    },
+    {
+      id: 'worship-kr3-fear', topic: 'worship', src: 'kr-ch03',
+      stem: 'To whom does Jehovah reveal his purpose, and what example shows this?',
+      options: [
+        'To those who study the creation closely, as the astronomers of Babylon did.',
+        'To those who have a reverential fear of him, as Abraham did when he listened.',
+        'To those who are wise in the world’s eyes, as the philosophers of Athens were.',
+        'To those who are appointed as priests, as Aaron and his sons were at Sinai.',
+        'To those who are born into the nation of Israel, as the prophets of old were.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that Jehovah chose Abraham because he “listened to \\[Jehovah’s\\] voice,” as Genesis 22:18 states, and that we learn a key lesson from that fact: Jehovah reveals his purpose only to those who have a reverential fear of him, as Psalm 25:14 confirms. It notes that later revelations showed that the promised offspring would be human.',
+      scriptures: ['Psalm 25:14', 'Genesis 22:18']
+    },
+    {
+      id: 'bible-kr3-scepter', topic: 'bible', src: 'kr-ch03',
+      stem: 'What did Jacob prophesy about the Promised One?',
+      options: [
+        'That he would come through Joseph and govern the land of Egypt as its vizier.',
+        'That he would come through Benjamin and lead the tribes in the final battle.',
+        'That he would come through Ephraim and become the firstborn among all the tribes of Israel.',
+        'That he would come through Judah and receive a scepter, a symbol of royal authority.',
+        'That he would come through Levi and serve as a priest in the temple forever.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that by means of Jacob, Jehovah disclosed that the Promised One would be a descendant of Jacob’s son Judah, and that Jacob prophesied that this descendant of Judah would receive a “scepter,” a rod symbolizing royal authority, and that to this one “the obedience of the peoples would belong,” as Genesis 49:10 records.',
+      scriptures: ['Genesis 49:10']
     }
   ];
 
