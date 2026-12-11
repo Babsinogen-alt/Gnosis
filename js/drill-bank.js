@@ -136,6 +136,20 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/Jehovahs-Witnesses-Proclaimers-of-Gods-Kingdom/',
       about: 'A 30-chapter history of Jehovah’s Witnesses that traces the proclamation of God’s Kingdom from the first century to the modern era, including beliefs, organization, persecution and growth.'
+    },
+    lc: {
+      title: 'Was Life Created?',
+      short: 'Was Life Created?',
+      kind: 'Brochure',
+      url: 'https://www.jw.org/en/library/brochures/was-life-created/',
+      about: 'A short brochure that weighs the claims of evolution against the evidence for design in the earth, in living things, and in the Genesis account.'
+    },
+    lf: {
+      title: 'The Origin of Life—Five Questions Worth Asking',
+      short: 'Origin of Life',
+      kind: 'Brochure',
+      url: 'https://www.jw.org/en/library/brochures/origin-of-life-5-questions/',
+      about: 'A brochure of five questions that examine the cell, DNA, and the fossil record, asking whether life was created or evolved.'
     }
   };
 
@@ -2004,6 +2018,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 682-689', title: 'Priest',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Priest/',
       summary: 'Explains the work of priests from patriarchal times, the Aaronic priesthood, its qualifications, and its support.'
+    },
+    'lc-was-life-created': {
+      pub: 'lc', ref: 'Parts 3 and 4, pp. 18-28', title: 'Was Life Created?',
+      url: 'https://www.jw.org/en/library/brochures/was-life-created/',
+      summary: 'Examines the myths and facts of evolution, the evidence for design in the earth, and what the Genesis account really says about the creative days.'
+    },
+    'lf-origin-of-life': {
+      pub: 'lf', ref: 'Questions 1-4, pp. 3-27', title: 'The Origin of Life—Five Questions Worth Asking',
+      url: 'https://www.jw.org/en/library/brochures/origin-of-life-5-questions/',
+      summary: 'Asks how life began, whether the cell is simple, where the instructions in DNA came from, and whether all life descended from one ancestor.'
     }
   };
 
@@ -16963,6 +16987,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The Insight article “Priest” says that Jehovah provided for the Levites by arranging for them to receive a tithe of all the produce of the land from the other 12 tribes, as Numbers 18:21-24 shows, and that of this tithe the Levites were in turn to give a tenth of the very best as a tithe to the priesthood, as Numbers 18:25-29 states. It adds that the priesthood would thereby receive 1 percent of the national produce, enabling them to devote all their time to their assigned service of God, as Nehemiah 10:38, 39 indicates.',
       scriptures: ['Numbers 18:25-29', 'Nehemiah 10:38, 39']
+    },
+    {
+      id: 'bible-lc-micro-macro', topic: 'bible', src: 'lc-was-life-created',
+      stem: 'How does the brochure Was Life Created? define macroevolution?',
+      options: [
+        'The teaching that the earth is only a few thousand years old and that each day was literal.',
+        'The slight changes that breeders can produce in dogs, pigeons, and other domestic animals over a few generations.',
+        'The claim that small changes over billions of years turned fish into amphibians and apes into men.',
+        'The idea that every species was created separately in its present form and has never changed.',
+        'The process by which one species splits into two when a river or a mountain separates it.'
+      ],
+      answer: 2,
+      why: '“Was Life Created?” says that many scientists have noted that over time the descendants of living things may change slightly, and that some attach to such slight changes the term “microevolution,” but that evolutionists teach that small changes accumulated slowly over billions of years and produced the big changes needed to make fish into amphibians and apelike creatures into men, which are defined as “macroevolution.” It notes that the Bible describes living things as reproducing according to their kinds, as Genesis 1:11, 12 states.',
+      scriptures: ['Genesis 1:11, 12']
+    },
+    {
+      id: 'life-lc-mutations', topic: 'life', src: 'lc-was-life-created',
+      stem: 'After some 70 years of mutation research, what did the plant geneticist Wolf-Ekkehard Lönnig conclude?',
+      options: [
+        'That mutations can turn a species into an entirely new family of plants or animals if enough time is allowed.',
+        'That mutations cannot transform an original species of plant or animal into an entirely new one.',
+        'That radiation breeding had produced dozens of valuable new species of food plants.',
+        'That natural selection acts on mutations fast enough to build new body plans.',
+        'That the boundaries between species are only a matter of the labels scientists choose.'
+      ],
+      answer: 1,
+      why: '“Was Life Created?” says that Wolf-Ekkehard Lönnig, who spent some 30 years studying mutation genetics in plants, concluded that mutations cannot transform an original species into an entirely new one, and that this conclusion agrees with all the experiences and results of mutation research of the 20th century. It reports that by the 1980s the hopes of mutation breeding had ended in worldwide failure, and that properly defined species have real boundaries, just as the Bible says creatures bring forth according to their kinds, as Genesis 1:24, 25 shows.',
+      scriptures: ['Genesis 1:24, 25']
+    },
+    {
+      id: 'life-lc-finches', topic: 'life', src: 'lc-was-life-created',
+      stem: 'What did years of study of Darwin’s finches on the Galápagos Islands actually reveal?',
+      options: [
+        'That the finches had lost the ability to interbreed with one another and so had become separate species.',
+        'That larger beaks were permanently fixed in the population after the year of drought.',
+        'That the thirteen kinds of finch were in fact one species that never varied at all.',
+        'That a new species of finch arose within about 200 years, as the academy brochure claimed.',
+        'That beak sizes shifted back and forth with the climate and that the birds remained finches.'
+      ],
+      answer: 4,
+      why: '“Was Life Created?” says that in the 1970’s a research group led by Peter R. and B. Rosemary Grant found that after a year of drought finches with slightly bigger beaks survived more readily, but that in the years following the drought finches with smaller beaks again dominated the population, and that some of the different species were interbreeding. It concludes that at best Darwin’s finches show that a species can adapt to changing climates and that they are still finches, matching the Bible statement that winged creatures bring forth according to their kind, as Genesis 1:20, 21 reads.',
+      scriptures: ['Genesis 1:20, 21']
+    },
+    {
+      id: 'bible-lc-fossils', topic: 'bible', src: 'lc-was-life-created',
+      stem: 'According to many researchers, what does the vast catalog of fossils show about the major groups of animals?',
+      options: [
+        'That they appeared suddenly in the fossil record and then remained virtually unchanged for ages.',
+        'That they changed so gradually that scientists cannot tell where one major group ends and another begins.',
+        'That the oldest fossils are of mammals, with fish and reptiles appearing much later in time.',
+        'That every major group left a complete series of intermediate forms in the sedimentary rock.',
+        'That the fossil record is far too scanty to allow scientists to say anything at all about the history of animal life.'
+      ],
+      answer: 0,
+      why: '“Was Life Created?” says that scientists worldwide have unearthed and cataloged some 200 million large fossils and billions of small ones, and that many researchers agree that this vast and detailed record shows that all the major groups of animals appeared suddenly and remained virtually unchanged, with many species disappearing as suddenly as they arrived. It quotes the evolutionist Niles Eldredge, who says that for long periods of time little or no evolutionary change accumulates in most species, and it points to the God who speaks and it comes to be, as Psalm 33:9 states.',
+      scriptures: ['Psalm 33:9']
+    },
+    {
+      id: 'living-lc-evolution-faith', topic: 'living', src: 'lc-was-life-created',
+      stem: 'Why does the brochure describe belief in evolution as an act of faith?',
+      options: [
+        'Because every experiment designed to test evolution has produced the opposite result.',
+        'Because the Bible forbids a Christian to study the findings of modern science at all.',
+        'Because evolution has never been discussed in any textbook used in the schools.',
+        'Because many scientists accept it out of a prior commitment to materialism rather than proof.',
+        'Because the theory was invented by men who had no training in any branch of science or medicine.'
+      ],
+      answer: 3,
+      why: '“Was Life Created?” quotes the evolutionist Richard Lewontin, who wrote candidly that many scientists are willing to accept unproven scientific claims because they have a prior commitment, a commitment to materialism, and who said that we cannot allow a Divine Foot in the door. It observes that many refuse even to consider the possibility of an intelligent Designer, and it contrasts that with the Bible definition of faith as the assured expectation of things hoped for, as Hebrews 11:1 reads.',
+      scriptures: ['Hebrews 11:1']
+    },
+    {
+      id: 'god-lc-earth-address', topic: 'god', src: 'lc-was-life-created',
+      stem: 'Why does the brochure call earth’s location in the Milky Way “prime real estate”?',
+      options: [
+        'Because the earth is the largest planet in the solar system and so attracts the most light.',
+        'Because the Milky Way is the only galaxy in the universe that contains any stars at all.',
+        'Because the earth lies at the very center of the galaxy, where radiation is strongest.',
+        'Because the solar system travels through the galaxy faster than any other known system.',
+        'Because the solar system sits in a habitable zone with the right mix of needed elements.'
+      ],
+      answer: 4,
+      why: '“Was Life Created?” says that our solar system is located in the ideal region of the Milky Way galaxy, not too close to the center and not too far from it, and that this habitable zone, as scientists call it, contains just the right concentrations of the chemical elements needed to support life. It quotes Scientific American as saying that we live in prime real estate, and it notes that earth’s orbit lies about 93 million miles from the sun, in harmony with the One who formed the earth to be inhabited, as Isaiah 45:18 states.',
+      scriptures: ['Isaiah 45:18']
+    },
+    {
+      id: 'god-lc-moon', topic: 'god', src: 'lc-was-life-created',
+      stem: 'Why does the brochure call the moon the earth’s perfect “neighbor”?',
+      options: [
+        'Because the moon was formed at the same time as the sun and shares its chemical makeup.',
+        'Because the moon is unusually large for its planet, drives the tides, and steadies the axis.',
+        'Because the moon gives off its own light, which keeps the nights warm enough for life.',
+        'Because the moon is the smallest moon in the whole solar system and so has little effect on earth.',
+        'Because the moon circles the earth once a day, producing the winds that carry the rain.'
+      ],
+      answer: 1,
+      why: '“Was Life Created?” says that the moon’s diameter measures just over a quarter of that of the earth, that it is unusually large in relation to its host planet, that it is the principal cause of ocean tides, which play a vital role in earth’s ecology, and that it contributes to the planet’s stable spin axis. It adds that without its tailor-made moon the planet would wobble like a spinning top, and it echoes the psalmist who marveled at the moon and the stars that God prepared, as Psalm 8:3 reads.',
+      scriptures: ['Psalm 8:3']
+    },
+    {
+      id: 'bible-lc-creative-days', topic: 'bible', src: 'lc-was-life-created',
+      stem: 'What does the brochure say about the length of the six creative days in Genesis?',
+      options: [
+        'That the days were seasons of the year, since the Hebrew word also means summer.',
+        'That each of the six days was exactly 24 hours long, since the Sabbath that followed was a literal day.',
+        'That the Bible does not say, and that the Hebrew word for day can mean various lengths of time.',
+        'That the creative days were each a thousand years, as one psalm is said to indicate.',
+        'That the days overlapped so much that the account really describes only three periods.'
+      ],
+      answer: 2,
+      why: '“Was Life Created?” says that the Hebrew word translated “day” can mean various lengths of time, not just a 24-hour period, that when summarizing God’s creative work Moses refers to all six creative days as one day, as Genesis 2:4 shows, and that on the first creative day only a portion of a 24-hour period is defined by the term “day,” as Genesis 1:5 indicates. It concludes that the Bible does not say how long the days were, and it notes that Israel was later told to rest on the Sabbath in memory of Jehovah’s rest, as Exodus 20:11 states.',
+      scriptures: ['Genesis 2:4', 'Exodus 20:11']
+    },
+    {
+      id: 'worship-lf-test-teachings', topic: 'worship', src: 'lf-origin-of-life',
+      stem: 'What counsel does the brochure draw from the Bible about accepting what others teach?',
+      options: [
+        'That a teaching should be accepted if the majority of the people in the community happen to believe it.',
+        'That questions about creation should be left to the elders and never discussed at home.',
+        'That a Christian should accept the word of his teacher without asking any questions.',
+        'That the inexperienced puts faith in every word, while the shrewd one considers his steps.',
+        'That only men who have studied at a university are able to judge matters of science.'
+      ],
+      answer: 3,
+      why: '“The Origin of Life—Five Questions Worth Asking” says that the Bible warns against blindly believing what others teach, quoting the words “Anyone inexperienced puts faith in every word, but the shrewd one considers his steps,” as Proverbs 14:15 reads. It adds that the Bible encourages Christians to use their power of reason and to prove to themselves the things they are taught, as Romans 12:1, 2 states, and it invites the reader to examine the evidence for evolution and for creation and then decide.',
+      scriptures: ['Proverbs 14:15', 'Romans 12:1, 2']
+    },
+    {
+      id: 'life-lf-miller', topic: 'life', src: 'lf-origin-of-life',
+      stem: 'What did Stanley Miller’s 1953 experiment actually produce?',
+      options: [
+        'The gases that scientists believe made up the atmosphere of primitive earth.',
+        'A living cell that could feed itself and divide into two daughter cells.',
+        'Some amino acids, but not the nucleotides needed to build an RNA molecule.',
+        'A complete set of all the proteins found in the simplest known living bacterium.',
+        'Self-replicating RNA molecules that could copy themselves without help.'
+      ],
+      answer: 2,
+      why: '“The Origin of Life—Five Questions Worth Asking” says that in 1953 Stanley L. Miller produced some amino acids, the chemical building blocks of proteins, by discharging electricity into a mixture of gases thought to represent the atmosphere of primitive earth, but that Robert Shapiro of New York University says it is not the case that all of life’s building blocks could be formed with ease in Miller-type experiments. It notes that no nucleotides of any kind have been reported as products of spark-discharge experiments, and it points to the God with whom the source of life is, as Psalm 36:9 states.',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'life-lf-cell-factory', topic: 'life', src: 'lf-origin-of-life',
+      stem: 'How does the brochure describe what goes on inside even the simplest living cell?',
+      options: [
+        'A simple bag of water in which a few hundred kinds of molecule float freely about.',
+        'A machine that builds only one product, which is the protein called hemoglobin.',
+        'A random mixing of chemicals that occasionally produces a useful protein by accident.',
+        'A factory-like organization of thousands of reactions carried out in a set order.',
+        'A quiet storeroom in which molecules wait until they are needed by the organism.'
+      ],
+      answer: 3,
+      why: '“The Origin of Life—Five Questions Worth Asking” likens the interior of a cell to an efficiently run factory, saying that the cell organizes thousands of chemical reactions so that they take place in a specific order and according to a set timetable, that ribosomes link amino acids in a precise order, and that many functions are governed by a code known as DNA. It adds that each protein folds into a unique shape and carries an address tag, evidence that the invisible qualities of the Creator are perceived by the things made, as Romans 1:20 states.',
+      scriptures: ['Romans 1:20']
+    },
+    {
+      id: 'bible-lf-interdependence', topic: 'bible', src: 'lf-origin-of-life',
+      stem: 'What problem does the brochure point out about the molecules that a cell needs in order to live?',
+      options: [
+        'Each kind depends on the others, since enzymes need energy and DNA needs enzymes.',
+        'Each kind can be made in the laboratory without any help from the others.',
+        'Each kind is so small that it could drift through space from another planet.',
+        'Each kind breaks down so quickly that no experiment can ever detect it at all.',
+        'Each kind is found in such great abundance that no living cell ever runs short of any of them.'
+      ],
+      answer: 0,
+      why: '“The Origin of Life—Five Questions Worth Asking” says that the complex molecules in the simplest living thing cannot reproduce alone: outside the cell they break down, and inside the cell they cannot reproduce without the help of other complex molecules, since enzymes are needed to produce ATP but energy from ATP is needed to produce enzymes, and DNA is required to make enzymes while enzymes are required to make DNA. It quotes Radu Popa, who says that a simultaneous emergence by chance seems impossible, and it reasons that every house is constructed by someone, as Hebrews 3:4 states.',
+      scriptures: ['Hebrews 3:4']
+    },
+    {
+      id: 'bible-lf-genome-book', topic: 'bible', src: 'lf-origin-of-life',
+      stem: 'How much information does the human genome hold, according to the brochure?',
+      options: [
+        'About three million base pairs, about the same as the genome of a simple bacterium.',
+        'About three thousand genes, which is fewer than the number found in a grain of wheat.',
+        'About three hundred base pairs, which a person could copy out in a single afternoon.',
+        'About three billion letters, which is far more than all the books in the world contain together.',
+        'About three billion base pairs, enough to fill 428 volumes of over a thousand pages each.'
+      ],
+      answer: 4,
+      why: '“The Origin of Life—Five Questions Worth Asking” says that the human genome is made up of about three billion base pairs, and that this would fill 428 volumes of over a thousand pages each, or 856 volumes with the second copy found in each cell, so that typing it out would be a full-time job lasting some 80 years. It observes that such a book of instructions argues for an author, and it agrees with the psalmist, who said that in God’s book all its parts were down in writing, as Psalm 139:16 states.',
+      scriptures: ['Psalm 139:16']
+    },
+    {
+      id: 'bible-lf-fossil-film', topic: 'bible', src: 'lf-origin-of-life',
+      stem: 'In the brochure’s illustration of the fossil record as a film, what does the great majority of the evidence show?',
+      options: [
+        'That species change very little over time, while a few frames are arranged to imply change.',
+        'That every frame of the film fits smoothly into a single story of slow and gradual transformation.',
+        'That the film is complete, since paleontologists have found every frame they need.',
+        'That the fossil record is far too fragmentary to allow any conclusion whatever.',
+        'That the first frames show human beings, with simpler creatures appearing later.'
+      ],
+      answer: 0,
+      why: '“The Origin of Life—Five Questions Worth Asking” cites an article likening the fossil record to a film of evolution from which 999 of every 1,000 frames have been lost, and it asks why paleontologists arrange the few frames that seem to fit their theory while the vast majority show that species change very little over time. It quotes Richard Morris, who says that paleontologists held onto the idea of gradual change even when they found evidence to the contrary, and it holds that living things bring forth according to their kinds, as Genesis 1:24, 25 reads.',
+      scriptures: ['Genesis 1:24, 25']
+    },
+    {
+      id: 'life-lf-replication', topic: 'life', src: 'lf-origin-of-life',
+      stem: 'What especially impressed the brochure about the copying of DNA in the human cell?',
+      options: [
+        'The copying requires the cell to be opened and its contents poured out first.',
+        'The copying is done by molecular machines that finish the whole genome in eight hours.',
+        'The copying happens only once in a person’s lifetime, when that person reaches full adulthood.',
+        'The copying is so slow that a single gene takes about a year to be duplicated.',
+        'The copying produces many errors, which is how new species are said to arise.'
+      ],
+      answer: 1,
+      why: '“The Origin of Life—Five Questions Worth Asking” describes molecular machines called enzymes that travel along the DNA at a rate of about 100 base pairs every second, and it notes that in the human cell armies of hundreds of these replication machines work at different spots and copy the entire genome in just eight hours, with the DNA being proofread and errors corrected. It asks whether such machinery could arise without a designer, and it agrees with the psalmist who praised God because he is wonderfully made, as Psalm 139:14 states.',
+      scriptures: ['Psalm 139:14']
     }
   ];
 
