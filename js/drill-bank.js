@@ -1904,6 +1904,21 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 1, pp. 121-123', title: 'Jubilee',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jubilee/',
       summary: 'Explains the fiftieth year of liberty, its sabbatical cycles, the return of hereditary land, and the stability it gave the nation.'
+    },
+    'it-azazel': {
+      pub: 'it', ref: 'Vol. 1, pp. 225-226', title: 'Azazel',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Azazel/',
+      summary: 'Explains the name “Goat That Disappears,” the transfer of life value to the live goat, and how it pictures Christ’s sacrifice.'
+    },
+    'w25-forgive-why': {
+      pub: 'w', ref: 'February 2025, Study Article 6', title: 'Jehovah’s Forgiveness—Why We Appreciate It',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-february-2025/Jehovahs-Forgiveness-Why-We-Appreciate-It/',
+      summary: 'Explains sin as a debt, then reconciliation, atonement, propitiation, ransom, redemption, and being declared righteous.'
+    },
+    'w25-forgive-imitate': {
+      pub: 'w', ref: 'February 2025, Study Article 8', title: 'Jehovah’s Forgiveness—How Can You Imitate It?',
+      url: 'https://www.jw.org/en/library/magazines/watchtower-study-february-2025/Jehovahs-Forgiveness-How-Can-You-Imitate-It/',
+      summary: 'Shows how to acknowledge hurt feelings, deal with them, build positive feelings, and focus on the benefits of forgiving.'
     }
   };
 
@@ -14973,6 +14988,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The Insight article “Jubilee” says that when the Jubilee arrangement was properly observed, the nation was restored in the Jubilee year to the full and proper theocratic state that God purposed and established at the beginning, that government was on a sound basis, that the national economy would always be stable, and that the nation would have no crushing debt, as Deuteronomy 15:6 states. It adds that the Jubilee law, when obeyed, preserved the nation from gravitating to the sad state seen in many lands, where there are virtually only two classes, the extremely rich and the extremely poor. Jehovah’s promise was that no one should come to be poor among them, as Deuteronomy 15:4, 5 states.',
       scriptures: ['Deuteronomy 15:6', 'Deuteronomy 15:4, 5']
+    },
+    {
+      id: 'bible-it-azazel-name', topic: 'bible', src: 'it-azazel',
+      stem: 'What does the name “Azazel” mean, and how often does it occur in the Bible?',
+      options: [
+        '“Lamb That Is Slain,” occurring three times in the rules about the Passover meal.',
+        '“Scapegoat of the Wilderness,” occurring nine times in the laws about the sanctuary.',
+        '“Goat of the Atonement,” occurring five times in the commands about the sin offering.',
+        '“Goat That Disappears,” occurring four times in the regulations for Atonement Day.',
+        '“Ram That Is Released,” occurring seven times in the laws about the Jubilee year.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Azazel” says that the word occurs four times in the Bible, in regulations pertaining to Atonement Day. It explains that if we hold to the spelling in the Hebrew Masoretic text, ʽazaʼ·zelʹ seems to be a combination of two root words meaning “goat” and “disappear,” thus “Goat That Disappears,” while the Latin Vulgate renders it caper emissarius, “the emissary goat,” or “the scapegoat,” and the Greek Septuagint expression means “the one carrying away (averting) evil.” The command regarding the live goat is stated at Leviticus 16:10 and its disposal at Leviticus 16:26.',
+      scriptures: ['Leviticus 16:10', 'Leviticus 16:26']
+    },
+    {
+      id: 'worship-it-azazel-value', topic: 'worship', src: 'it-azazel',
+      stem: 'How did the live goat for Azazel come to have sin-atoning value?',
+      options: [
+        'The life value of the slain goat was transferred to it, the life being in the blood.',
+        'The high priest laid the blood of the bull on its head before it was led away.',
+        'It was led around the altar seven times, and its wool was then cut and burned.',
+        'It was anointed with oil by the high priest and then presented before the doorway of the tent.',
+        'It was kept in the courtyard for a year and offered on the next Atonement Day.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Azazel” says that the goat for Azazel was preserved alive for a time “before Jehovah to make atonement for it, so as to send it away for Azazel into the wilderness.” It explains that atonement for this live goat issued from the blood of the goat for Jehovah, which had just been killed as a sin offering, the life of the flesh being in the blood, as Leviticus 17:11 states, so that the blood value, or life value, of the slain goat was transferred to the live goat. The lot that set the live goat apart for Azazel is described at Leviticus 16:10.',
+      scriptures: ['Leviticus 16:10', 'Leviticus 17:11']
+    },
+    {
+      id: 'bible-it-azazel-bird', topic: 'bible', src: 'it-azazel',
+      stem: 'What ritual showed that a living creature could carry away sin?',
+      options: [
+        'A living dove placed on the altar of burnt offering, then released over the fields of the city.',
+        'A living bird dipped in the blood of a killed bird, then released to fly away.',
+        'A living goat led into the wilderness, then brought back after seven days.',
+        'A living lamb kept in the temple court, then given to the priests for food.',
+        'A living bull taken outside the camp, then slaughtered on a heap of stones.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Azazel” says that a correspondency with the transfer of merit to the live goat was the prescribed manner of cleansing an Israelite who was healed of leprosy, or of cleansing a house healed of that plague. In this case a living bird was dipped in the blood of a bird that had been killed, and the living bird was then permitted to fly away, carrying away sin, as Leviticus 14:1-8 shows. The law for cleansing the house is given at Leviticus 14:49-53, and the fact that the live goat was presented before Jehovah evidently indicates that he recognized this transfer of merit.',
+      scriptures: ['Leviticus 14:1-8', 'Leviticus 14:49-53']
+    },
+    {
+      id: 'worship-it-azazel-oneoffering', topic: 'worship', src: 'it-azazel',
+      stem: 'Why were the two goats of Atonement Day spoken of as one sin offering?',
+      options: [
+        'Because the high priest confessed the same sins over each of the two animals.',
+        'Both together emphasized what the day accomplished in atoning for the people’s sins.',
+        'Because they were bought with a single payment of silver from the assembly of the sons of Israel.',
+        'Because they were of the same age and were both brought by the same household.',
+        'Because the Law counted every pair of animals as a single sacrifice to Jehovah.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Azazel” says that the two goats were referred to as one sin offering, as Leviticus 16:5 shows, and that two were used apparently to add emphasis to what was accomplished by this provision to atone for the sins of the people. It explains that the first goat was sacrificed, while the second, having the sins of the people confessed over it and being sent far away into the wilderness, added force to the forgiveness that Jehovah grants to repentant ones, as Psalm 103:12 assures: “As far off as the sunrise is from the sunset, so far off from us he has put our transgressions.”',
+      scriptures: ['Leviticus 16:5', 'Psalm 103:12']
+    },
+    {
+      id: 'jesus-it-azazel-christ', topic: 'jesus', src: 'it-azazel',
+      stem: 'How does the goat for Azazel picture the sacrifice of Jesus Christ?',
+      options: [
+        'He was led into the wilderness for forty days before beginning his ministry.',
+        'He was presented alive before Jehovah and then released by the high priest.',
+        'He suffered outside the gate of Jerusalem, just as the goat was led out of the camp of Israel.',
+        'He was chosen by lot from among his disciples, as the goat was chosen by lot.',
+        'He carried away the sins of those exercising faith, taking sinfulness into oblivion.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Azazel” says that by Jesus’ offering of his own perfect human life as a sacrifice for the sins of mankind, he accomplished far more than had been achieved by “the blood of bulls and of goats,” as Hebrews 10:4, 11, 12 states. It explains that he thus served as “the scapegoat,” being the “carrier of our sicknesses,” the one “pierced for our transgression,” as Isaiah 53:4, 5, Matthew 8:17, and 1 Peter 2:24 show, and that he “carried away” the sins of all who exercise faith in the value of his sacrifice, demonstrating God’s provision to take sinfulness into complete oblivion.',
+      scriptures: ['Hebrews 10:4', '1 Peter 2:24']
+    },
+    {
+      id: 'bible-w25-forgive-debts', topic: 'bible', src: 'w25-forgive-why',
+      stem: 'Why did Jesus liken our sins to “debts”?',
+      options: [
+        'Sin incurs a debt to Jehovah whose penalty must be paid or canceled only by death.',
+        'Sin must be repaid in silver to the congregation before it can be forgiven.',
+        'Sin is recorded in a ledger that the elders read aloud at the yearly assembly in the synagogue.',
+        'Sin creates a debt to the person sinned against, which he alone can cancel.',
+        'Sin is a debt inherited from the angels, which no human could ever settle.'
+      ],
+      answer: 0,
+      why: 'Study Article 6 of the February 2025 Watchtower says that Jesus likened sins to “debts,” as Matthew 6:12 and Luke 11:4 show. It explains that when we sin, it is as if we incur a debt to Jehovah, that we have to pay the penalty for the sin, and that should this debt be left unpaid, it would be canceled only when we die, as Romans 6:7 states, and that the wages sin pays is death, as Romans 6:23 states. It adds that the inheritance Adam passed on to us is sin resulting in death, an inherited sin like a huge debt that none of us can pay off, as Psalm 49:8 indicates.',
+      scriptures: ['Matthew 6:12', 'Romans 6:23']
+    },
+    {
+      id: 'worship-w25-forgive-ransom', topic: 'worship', src: 'w25-forgive-why',
+      stem: 'What is the difference between the atonement arrangement and the ransom?',
+      options: [
+        'Atonement is the law given to Israel; the ransom is the forgiveness granted under it.',
+        'Atonement is the action God takes to restore the relationship; the ransom is the price paid.',
+        'Atonement is the price paid for sin; the ransom is the record that is wiped clean.',
+        'Atonement is the releasing from sin; the ransom is the friendship with God that results from it.',
+        'Atonement is the sacrifice offered on earth; the ransom is its acceptance in heaven.'
+      ],
+      answer: 1,
+      why: 'Study Article 6 of the February 2025 Watchtower says that the atonement arrangement is the action God takes to restore a good relationship between him and mankind, whereas the ransom is the price paid to make atonement possible for sinful mankind, this price being represented by Jesus’ precious blood poured out in our behalf, as Ephesians 1:7 and Hebrews 9:14 show. It also explains that propitiation is the act that allows one to be at peace with God and to have a good relationship with him, as Romans 3:25 indicates.',
+      scriptures: ['Ephesians 1:7', 'Hebrews 9:14']
+    },
+    {
+      id: 'jesus-w25-forgive-qualified', topic: 'jesus', src: 'w25-forgive-why',
+      stem: 'What three things qualified Jesus to pay the ransom price?',
+      options: [
+        'He was a firstborn son, was of the tribe of Judah, and was trained as a carpenter.',
+        'He was sinless, was a descendant of David, and was recognized by the priests.',
+        'He was a prophet like Moses, kept the Law fully, and taught in the temple daily.',
+        'He was the Son of God, had authority over the demons, and had raised the dead back to life.',
+        'He was perfect, could have lived forever on earth, and was willing to give that life.'
+      ],
+      answer: 4,
+      why: 'Study Article 6 of the February 2025 Watchtower says that the ransom could be paid only by an adult man who was perfect, who had the potential of living forever on earth, and who was willing to give up, or sacrifice, that life for us, as 1 Timothy 2:6 indicates. It shows that Jesus met all three requirements: he was perfect, for “he committed no sin,” as 1 Peter 2:22 states, he therefore had the potential of living forever on earth, and he was willing to die and give up that life for us, as Hebrews 10:9, 10 shows.',
+      scriptures: ['1 Timothy 2:6', '1 Peter 2:22']
+    },
+    {
+      id: 'life-w25-forgive-redemption', topic: 'life', src: 'w25-forgive-why',
+      stem: 'What does the Bible mean by “redemption”?',
+      options: [
+        'The record of sins that Jehovah keeps on file until the day of judgment finally arrives.',
+        'The promise of everlasting life that is given to those who have died faithful.',
+        'The adoption of humans as sons of God with a heavenly inheritance and a throne.',
+        'The cleansing of the congregation that takes place at the Memorial each year.',
+        'The releasing, or acquittal, that results because the ransom price has been paid.'
+      ],
+      answer: 4,
+      why: 'Study Article 6 of the February 2025 Watchtower says that in the Bible, redemption refers to the releasing, or acquittal, that results because of the payment of the ransom, and it cites the apostle Peter’s words that we were set free, or ransomed, not with corruptible things, with silver or gold, but with precious blood, like that of an unblemished and spotless lamb, that of Christ, as 1 Peter 1:18, 19 shows. It adds that because of the ransom sacrifice, we can be set free from the oppressive rule of sin and death, as Romans 5:21 states.',
+      scriptures: ['1 Peter 1:18, 19', 'Romans 5:21']
+    },
+    {
+      id: 'living-w25-forgive-righteous', topic: 'living', src: 'w25-forgive-why',
+      stem: 'What does it mean to be declared righteous?',
+      options: [
+        'We are judged innocent because our sins were committed under inherited weakness.',
+        'We are placed on probation until the end of the Thousand Year Reign of Christ.',
+        'The charges against us are dropped and our record is expunged, or wiped clean.',
+        'We are rewarded according to the good works we have performed during our life.',
+        'We are given a new nature that cannot sin and no longer needs forgiveness.'
+      ],
+      answer: 2,
+      why: 'Study Article 6 of the February 2025 Watchtower says that being declared righteous means that the charges against us have been dropped and that our record has been expunged, or wiped clean. It explains that Jehovah does not declare us righteous on our own merit, nor does he condone our sins, but that because of our faith in the atonement arrangement and the ransom price that was paid, he has a basis for canceling our debts, as Romans 3:24 and Galatians 2:16 show.',
+      scriptures: ['Romans 3:24', 'Galatians 2:16']
+    },
+    {
+      id: 'bible-w25-forgive-feelings', topic: 'bible', src: 'w25-forgive-imitate',
+      stem: 'Why can hurt feelings not simply be ignored, and to what is the pain likened?',
+      options: [
+        'To a debt, since it grows larger the longer the creditor waits for his payment.',
+        'To a drought, since the ground stays hard until the rains finally arrive in spring.',
+        'To a broken bone, since it must be set immediately or it will heal crooked.',
+        'To being stabbed, since ignoring the wound is like leaving the knife in it to fester.',
+        'To a fever, since it passes on its own if the patient rests long enough in his bed at home.'
+      ],
+      answer: 3,
+      why: 'Study Article 8 of the February 2025 Watchtower says that at times the emotional pain we suffer because of what someone says or does can be likened to being stabbed, as Proverbs 12:18 indicates, a pain that may be especially deep when the one who offends us is a close friend or relative, as Psalm 55:12-14 describes. It explains that we may try to suppress or ignore our hurt feelings, but that doing so might be like getting stabbed and then leaving the knife in the wound, and that we cannot expect our hurt feelings to get better if we simply ignore them, since we cannot control what others say or do to us, but we can try to control our response.',
+      scriptures: ['Proverbs 12:18', 'Psalm 55:12-14']
+    },
+    {
+      id: 'living-w25-forgive-anger', topic: 'living', src: 'w25-forgive-imitate',
+      stem: 'What does the February 2025 study article say about anger?',
+      options: [
+        'Anger is inherited from Adam, so it cannot be controlled by anyone at any time.',
+        'Anger is useful, since it moves us to correct those who have hurt us deeply.',
+        'Getting angry is a reaction, but remaining angry is a choice that we must make.',
+        'Anger is always sinful, so a Christian must never allow himself to feel it at all.',
+        'Anger is healthy, since it shows others that we have firm convictions about right.'
+      ],
+      answer: 2,
+      why: 'Study Article 8 of the February 2025 Watchtower says that when someone offends us, our initial reaction may be to get angry, and that the Bible acknowledges that we may become wrathful while it warns against allowing that emotion to dominate us, as Psalm 4:4 and Ephesians 4:26 show. It explains that our emotions often lead to actions and that anger seldom leads to good results, as James 1:20 states, and it summarizes the point in the words: “Getting angry is a reaction, but remaining angry is a choice.”',
+      scriptures: ['Psalm 4:4', 'Ephesians 4:26']
+    },
+    {
+      id: 'life-w25-forgive-time', topic: 'life', src: 'w25-forgive-imitate',
+      stem: 'Why does forgiving someone often take time?',
+      options: [
+        'The offender must complete a period of probation set by the congregation first.',
+        'Jehovah withholds his help until the offended person has suffered long enough to deserve it.',
+        'Forgiveness can be granted only at the annual Memorial of Christ’s death.',
+        'Emotional injuries, like physical ones, need proper care and time before they heal.',
+        'The elders must first decide whether the offense is serious enough to forgive.'
+      ],
+      answer: 3,
+      why: 'Study Article 8 of the February 2025 Watchtower says that one way to overcome hurt feelings is by giving yourself time to heal, since after receiving medical care, a person who has been severely injured needs time to heal physically. In a similar way, we may need time to heal emotionally before we are ready to forgive someone from the heart, as Ecclesiastes 3:3 and 1 Peter 1:22 indicate. It adds that prayer helps, as when a sister asked Jehovah to forgive each member of her family for things they did not handle well.',
+      scriptures: ['Ecclesiastes 3:3', '1 Peter 1:22']
+    },
+    {
+      id: 'worship-w25-forgive-trust', topic: 'worship', src: 'w25-forgive-imitate',
+      stem: 'Why should we trust Jehovah rather than our own feelings when forgiving others?',
+      options: [
+        'He knows what is best for us and never asks us to do something that will harm us.',
+        'He knows our feelings from afar and will excuse us when we choose to hold a grudge.',
+        'He will remove the person who hurt us from the congregation if we simply ask him.',
+        'He has promised to avenge every wrong within the same year in which it happens.',
+        'He rewards those who prove their hurt to the elders with a good reputation later.'
+      ],
+      answer: 0,
+      why: 'Study Article 8 of the February 2025 Watchtower says that we should trust Jehovah, not our feelings, as Proverbs 3:5, 6 states, since Jehovah always knows what is best for us, as Isaiah 55:8, 9 shows, and he will never ask us to do something that will harm us. It explains that just because Jehovah understands our feelings, it does not mean that he agrees with them, and that if we trust our feelings, we may never be able to forgive, as Proverbs 14:12 and Jeremiah 17:9 indicate.',
+      scriptures: ['Proverbs 3:5, 6', 'Jeremiah 17:9']
+    },
+    {
+      id: 'living-w25-forgive-benefits', topic: 'living', src: 'w25-forgive-imitate',
+      stem: 'What benefits come from being forgiving?',
+      options: [
+        'We secure a good standing that protects us if we later commit a serious sin.',
+        'We receive the forgiveness of sins committed after our baptism without repentance.',
+        'We imitate our merciful Father, show gratitude for his mercy, and enjoy better health.',
+        'We gain the respect of the congregation and are recommended for special privileges of service.',
+        'We are released from the obligation to attend meetings when we feel hurt.'
+      ],
+      answer: 2,
+      why: 'Study Article 8 of the February 2025 Watchtower gives reasons to be forgiving: first, we imitate and please our merciful Father, Jehovah, as Luke 6:36 shows; second, we show gratitude for the forgiveness Jehovah has kindly extended to us, as Matthew 6:12 states; and third, we enjoy better health and keep our friendships strong. It adds that when we forgive others, we may experience unexpected blessings, since forgiving someone may be one of the hardest things we ever do but also one of the most rewarding, as Matthew 5:7 indicates.',
+      scriptures: ['Luke 6:36', 'Matthew 5:7']
     }
   ];
 
