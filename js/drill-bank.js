@@ -1934,6 +1934,16 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 1109-1111', title: 'Tithe',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Tithe/',
       summary: 'Explains the tenth given under the Law, the two tenths of Israel’s income, and what happened when the nation neglected them.'
+    },
+    'it-circumcision': {
+      pub: 'it', ref: 'Vol. 1, pp. 469-470', title: 'Circumcision',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Circumcision/',
+      summary: 'Explains the sign of the covenant given to Abraham, why the eighth day, its end under the Law, and circumcision of the heart.'
+    },
+    'it-court': {
+      pub: 'it', ref: 'Vol. 1, pp. 516-519', title: 'Court, Judicial',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Court-Judicial/',
+      summary: 'Traces judges from the family head to the sanctuary, the court at the city gate, and the justice the Law required.'
     }
   };
 
@@ -15423,6 +15433,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The Insight article “Tithe” says that the tithing laws binding on Israel were not excessive and that God promised to prosper Israel by opening “the floodgates of the heavens” if his tithing laws were obeyed, as Malachi 3:10 and Deuteronomy 28:1, 2, 11-14 show. It explains that when the people became negligent as to tithing, the priesthood suffered, for the priests and Levites were forced to spend their time in secular work and consequently neglected their ministerial services, as Nehemiah 13:10 states, and that such unfaithfulness tended to bring about a decline in true worship, as the ten tribes used the tithe to support calf worship, according to Amos 4:4, 5.',
       scriptures: ['Malachi 3:10', 'Nehemiah 13:10']
+    },
+    {
+      id: 'bible-it-circumcision-covenant', topic: 'bible', src: 'it-circumcision',
+      stem: 'When did Jehovah make circumcision mandatory, and what was it called?',
+      options: [
+        'For Moses at Mount Sinai, after the Exodus, as the seal of the Law given to Israel.',
+        'For Noah after the Flood, when God made a covenant with him and with his sons.',
+        'For Jacob at Bethel, when he vowed to give a tenth of all his substance to God.',
+        'For Joshua at Gilgal, when the whole nation first entered the Promised Land together as one people under him.',
+        'For Abraham in 1919 B.C.E., a year before Isaac’s birth, as the sign of the covenant made with him.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Circumcision” says that Jehovah God made circumcision mandatory for Abraham in 1919 B.C.E., a year before Isaac’s birth, when God said: “This is my covenant that you men will keep . . . Every male of yours must get circumcised,” as Genesis 17:9-14 records. It explains that every male in Abraham’s household of both his descendants and dependents was included, so that Abraham, his 13-year-old son Ishmael, and all his slaves took upon themselves this “sign of the covenant,” as Genesis 17:23-27 shows, and that disregard for this divine requirement was punishable by death, as Genesis 17:14 states.',
+      scriptures: ['Genesis 17:9-14', 'Genesis 17:14']
+    },
+    {
+      id: 'life-it-circumcision-eighth', topic: 'life', src: 'it-circumcision',
+      stem: 'Why was the eighth day a fitting time for circumcision?',
+      options: [
+        'The Law required three offerings, which could be brought only after a week had passed.',
+        'Vitamin K and prothrombin both reach levels then that help to avoid dangerous hemorrhage.',
+        'The child was considered to have no name until that day, when he was formally presented.',
+        'The mother was ceremonially clean only after the eighth day following the birth of a son to her.',
+        'The priests were available at the sanctuary only on the eighth day of the week.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Circumcision” says that Jehovah did not explain why the Law specified the eighth day, but that in recent years man has learned some of the physical reasons why it was a good time to circumcise. Normal amounts of the blood-clotting element called vitamin K are not found in the blood until the fifth to seventh day after birth, and another clotting factor known as prothrombin is present in amounts only about 30 percent of normal on the third day but on the eighth day is as much as 110 percent of normal. Following Jehovah’s instruction would thus help avoid the danger of hemorrhage, as Leviticus 12:2, 3 shows.',
+      scriptures: ['Leviticus 12:2, 3']
+    },
+    {
+      id: 'org-it-circumcision-gilgal', topic: 'org', src: 'it-circumcision',
+      stem: 'What happened with circumcision during the wilderness wandering and after the Jordan crossing?',
+      options: [
+        'It was postponed until the nation reached Mount Nebo, where Moses blessed them.',
+        'It was replaced by the offering of a lamb, which the families brought each spring.',
+        'It was performed with iron knives by the Levites, who traveled with each tribe.',
+        'It was not performed for forty years, so Joshua circumcised the males at Gilgal.',
+        'It was performed on every male child as usual, but only by the priests at the camp.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Circumcision” says that during the 40-year wilderness wandering, circumcision of the baby boys was not performed, and that after crossing the Jordan, Joshua had all those males circumcised with flint knives at Gilgal, and Jehovah protected them until they recuperated, as Joshua 5:2-9 records. It adds that circumcision was usually, though not always, performed by the head of the house, that in later times an official designated and trained for the operation was used, and that by the first century it appears to have become the custom to name the boy when he was circumcised, as Luke 1:59, 60 and 2:21 show.',
+      scriptures: ['Joshua 5:2-9']
+    },
+    {
+      id: 'worship-it-circumcision-christians', topic: 'worship', src: 'it-circumcision',
+      stem: 'What did the governing body in Jerusalem decide about circumcision for Christians?',
+      options: [
+        'It was required of all believers until the end of the first century of our Common Era, when it ended.',
+        'It was left to each congregation, which could decide the matter by a vote of its members.',
+        'It was required only of elders and of those who traveled as missionaries to other lands.',
+        'It was not among the “necessary things” required of either Gentile or Jewish believers.',
+        'It was required of Gentile believers but not of those who had been born as Jews.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Circumcision” says that after Jehovah showed his acceptance of Gentiles into the Christian congregation, and since many from the nations were responding to the preaching of the good news, a decision had to be made by the governing body at Jerusalem on the question whether Gentile Christians needed to be circumcised in the flesh, and that the conclusion was that the “necessary things” for Gentiles and Jews alike did not include circumcision, as Acts 15:6-29 records. It notes that Paul circumcised Timothy shortly afterward, not as a matter of faith, but to avoid prejudicing the Jews to whom they were going to preach, as Acts 16:1-3 and 1 Corinthians 9:20 show.',
+      scriptures: ['Acts 15:6-29', 'Acts 16:1-3']
+    },
+    {
+      id: 'living-it-circumcision-heart', topic: 'living', src: 'it-circumcision',
+      stem: 'What does “circumcision of the heart” mean?',
+      options: [
+        'Serving at the sanctuary for a period after a serious sin has been committed.',
+        'Cutting away the foreskin of a son on the eighth day, exactly as Abraham did.',
+        'Removing from one’s thinking, affections, and motives whatever is displeasing to Jehovah.',
+        'Memorizing the Law so that it can be recited at the city gate on market days.',
+        'Being born into a family that has kept the covenant of circumcision faithfully for generations.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Circumcision” says that circumcision of the heart was a divine requirement of even the Israelites who were already circumcised in the flesh, as Moses told Israel: “You must circumcise the foreskin of your hearts and not harden your necks any longer,” as Deuteronomy 10:16 records, and as Deuteronomy 30:6 and Jeremiah 4:4 also show. It explains that “circumcision of the heart” means getting rid of anything in one’s thinking, affections, or motives that is displeasing and unclean in Jehovah’s eyes and that makes the heart unresponsive, and that ears that are not sensitive or responsive are spoken of as “uncircumcised,” as Jeremiah 6:10 and Acts 7:51 indicate.',
+      scriptures: ['Deuteronomy 10:16', 'Acts 7:51']
+    },
+    {
+      id: 'god-it-court-supreme', topic: 'god', src: 'it-court',
+      stem: 'Who is the Supreme Judge, and how did Abraham address him?',
+      options: [
+        'The elders, whom the people addressed as the judges of the city and of its gates.',
+        'Jehovah, whom the family head Abraham addressed as the “Judge of all the earth.”',
+        'Moses, whom the people addressed as the judge of Israel and of all its tribes.',
+        'The high priest, whom the people addressed as the judge of the sanctuary and the Law.',
+        'The king, whom the nation addressed as the judge of the living and of the dead.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Court, Judicial” says that Jehovah God as the Creator of the universe has the supreme sovereignty, and that as acknowledged by the ancient nation of Israel, he is to the universe Judge, Statute-Giver, and King, as Isaiah 33:22 states. It adds that the family head Abraham acknowledged him as “Judge of all the earth,” as Genesis 18:25 shows, that Jehovah portrays himself as Supreme Judge in a legal case against Israel, as Micah 6:2 indicates, and that he calls on his people as witnesses in a case involving a challenge of his Godship by the worshipers of false gods, as Isaiah 43:9-12 records.',
+      scriptures: ['Isaiah 33:22', 'Genesis 18:25']
+    },
+    {
+      id: 'org-it-court-patriarchal', topic: 'org', src: 'it-court',
+      stem: 'In patriarchal society, who served as judge, and how did Jacob exercise that role?',
+      options: [
+        'The tribe’s priest judged each family, as Melchizedek did in the days of Abraham.',
+        'The heads of the twelve tribes judged together, as they did during the years of famine.',
+        'The mother of the household judged in domestic matters, as Sarah did in the case of Hagar.',
+        'The family head judged his own household, as Jacob did when Laban made his accusation.',
+        'The oldest son judged the family, as Esau did after the death of their father Israel.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Court, Judicial” says that the family head was judge of the family, which included the slaves and all those living under the household of the family head, just as Jehovah God is the great family Head and Judge, as Genesis 38:24 shows, and that disputes between families were settled between family heads when it was possible to settle them peaceably. It explains that Jacob acted as judge for those in his household when Laban brought accusations that his teraphim had been stolen by someone in Jacob’s camp, saying: “Whoever it is with whom you may find your gods, let him not live,” as Genesis 31:32 records, and that Jacob also sat in judgment when Joseph’s blood-soaked garment was presented to him, as Genesis 37:33 shows.',
+      scriptures: ['Genesis 31:32', 'Genesis 37:33']
+    },
+    {
+      id: 'org-it-court-organization', topic: 'org', src: 'it-court',
+      stem: 'How did Moses organize the judging of Israel, and on whose counsel?',
+      options: [
+        'On Aaron’s counsel he appointed one judge for each of the twelve tribes of Israel.',
+        'On Joshua’s counsel he appointed the Levites to judge every case in the camp.',
+        'On Zipporah’s counsel he appointed the elders of Egypt to settle disputes among them.',
+        'On the priests’ counsel he appointed a court of seventy men to sit at the sanctuary.',
+        'On Jethro’s counsel he appointed chiefs of thousands, hundreds, fifties, and tens.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Court, Judicial” says that with the Exodus, Moses as Jehovah’s representative became judge, and that at first he was trying to handle all the cases, which were so numerous that he was busy from morning to evening. It explains that on the counsel of Jethro he appointed capable men as chiefs of thousands, of hundreds, of fifties, and of tens, as Exodus 18:13-26 records, that the nation was thus organized with chiefs authorized to handle smaller cases, and that anything unusually complicated or of national importance was to be brought to Moses or to the sanctuary before the priests.',
+      scriptures: ['Exodus 18:13-26']
+    },
+    {
+      id: 'living-it-court-qualified', topic: 'living', src: 'it-court',
+      stem: 'What sort of men were to be selected as judges in Israel?',
+      options: [
+        'Men trained in Egypt, where the art of judging had been perfected over centuries.',
+        'Men chosen by lot, so that Jehovah himself made the final selection of each judge.',
+        'Capable and trustworthy men who feared Jehovah and hated unjust profit of any kind.',
+        'Wealthy men who could afford to serve without any pay from the people of their own city.',
+        'Older men who had many sons and who had lived for a long time in the city.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Court, Judicial” says that the men selected as judges were to be capable, trustworthy men, fearing Jehovah, hating unjust profit, as Exodus 18:21 states, and that they were generally family heads or heads of tribes, older men of the city in which they acted as judges, while the Levites, who were set aside by Jehovah as special instructors in the Law, served prominently also as judges, as Deuteronomy 1:15 shows. It adds that many are the admonitions against the perversion of judgment, the taking of bribes, or partiality, as Exodus 23:6-8, Deuteronomy 16:19, and Proverbs 17:23 indicate.',
+      scriptures: ['Exodus 18:21', 'Deuteronomy 1:15']
+    },
+    {
+      id: 'bible-it-court-hardcases', topic: 'bible', src: 'it-court',
+      stem: 'Which cases were considered too hard for the lower courts and were brought to Moses or the sanctuary?',
+      options: [
+        'Disputes over property lines, the sale of slaves, and the repayment of loans.',
+        'Cases of theft, the return of lost animals, and damage caused by stray livestock.',
+        'Disputes between neighbors over wells, and arguments about the use of pastureland.',
+        'Questions about the Sabbath, the tithe, and the eating of meat that still had blood in it.',
+        'A husband’s suspicion of his wife, disputed bloodshed, and unclear charges of revolt.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Court, Judicial” says that anything unusually complicated or difficult, or a matter of national importance, was to be brought to Moses or to the sanctuary before the priests. It lists the hard matters for judgment as including where the husband was suspicious of the chastity of his wife, as Numbers 5:11-31 shows, a case of bloodshed where there was a dispute, as Deuteronomy 17:8, 9 states, and certain cases where revolt was charged against a man but where the evidence was unclear or suspicious, as Deuteronomy 19:15-20 indicates, and it adds that the priests would officiate in a case of unsolved murder, as Deuteronomy 21:1-9 records.',
+      scriptures: ['Numbers 5:11-31', 'Deuteronomy 17:8, 9']
+    },
+    {
+      id: 'living-it-court-partiality', topic: 'living', src: 'it-court',
+      stem: 'What did the Law say about rich and poor, and about aliens, widows, and orphans in judgment?',
+      options: [
+        'The poor were not favored and the rich not advantaged; the defenseless were protected.',
+        'The poor were to be favored, since they could not afford to hire witnesses.',
+        'The rich were to be given more seats at the gate, since they owned the land.',
+        'Aliens were to be judged by their own elders, according to the laws of their own nations.',
+        'Widows and orphans were to bring their cases only after the harvest was complete.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Court, Judicial” says that a poor man was not to be favored merely because he was poor, nor was the rich man to be given advantage over the poor, as Leviticus 19:15 shows. It explains that the rights of the alien resident were to be regarded, that the judges were not to oppress such ones, nor widows and orphans, who seemed to have no protector, for Jehovah was their fatherly Judge and Protector, as Leviticus 19:33, 34, Exodus 22:21, and Deuteronomy 10:18 indicate, and that these statutes came to be disregarded by the princes and judges in Israel, which was one of the causes for God’s adverse judgment of the nation.',
+      scriptures: ['Leviticus 19:15', 'Deuteronomy 10:18']
+    },
+    {
+      id: 'org-it-court-gate', topic: 'org', src: 'it-court',
+      stem: 'Why was the local court held at the gate of the city?',
+      options: [
+        'Witnesses were easy to find there, and the publicity promoted care and justice.',
+        'The gate was the only place where the priests were allowed to pronounce sentence.',
+        'The gate could be locked at night, keeping the accused from escaping the city.',
+        'The gate was the coolest place in the city during the heat of the afternoon.',
+        'The gate belonged to the king, who received a fee for every case judged there.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Court, Judicial” says that the local court was situated at the gate of a city, as Deuteronomy 16:18 and Ruth 4:1 show, and that by “gate” is meant the open space inside the city near the gate, where the Law was read to the congregated people and ordinances were proclaimed, as Nehemiah 8:1-3 records. It explains that at the gate it was easy to acquire witnesses to a civil matter such as property sales, and that the publicity afforded any trial at the gate would tend to influence the judges toward care and justice in the trial proceedings and in their decisions, and that evidently there was a place provided near the gate where the judges could comfortably preside, as Job 29:7 indicates.',
+      scriptures: ['Deuteronomy 16:18', 'Ruth 4:1']
+    },
+    {
+      id: 'bible-it-court-binding', topic: 'bible', src: 'it-court',
+      stem: 'How binding was a decision from the priests or the judge of the nation?',
+      options: [
+        'It could be set aside if both parties agreed to settle the matter privately between them.',
+        'It was binding for one year, after which the case could be reopened by either of the parties involved.',
+        'It was binding, and anyone who refused to abide by it was put to death without any mercy at all.',
+        'It was advisory, and the parties could appeal to the king for a completely new trial.',
+        'It was binding only in religious matters, but not in disputes over property or debts.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Court, Judicial” says that when a decision was handed down by the priests, by the Levites at the sanctuary, or by the judge who was acting in those days, for example Moses or Samuel, it was binding, and anyone who refused to abide by the decision was put to death, as Deuteronomy 17:8-13 shows. It adds that the judges were to be treated with respect, inasmuch as they stood in a position representing Jehovah, as Exodus 22:28 and Acts 23:3-5 indicate, and that standing before the judges was considered as standing before Jehovah, as Deuteronomy 1:17 and 2 Chronicles 19:6 state.',
+      scriptures: ['Deuteronomy 17:8-13', '2 Chronicles 19:6']
+    },
+    {
+      id: 'life-it-court-imprisonment', topic: 'life', src: 'it-court',
+      stem: 'Was imprisonment part of the judicial system of the Law?',
+      options: [
+        'Yes; but only for debtors, who remained in custody until all their debts had been paid.',
+        'No; the Law provided no imprisonment, though difficult cases were held in custody.',
+        'Yes; every convicted thief served a term in a house of detention at the gate.',
+        'Yes; the cities of refuge served as prisons for the unintentional manslayer.',
+        'No; offenders were always released after paying a fine to the injured party.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Court, Judicial” says that justice was administered speedily, and that the only instances where a person was held for a time was when a matter was difficult and the judgment had to be received from Jehovah, when the accused was held in custody until the decision was received, as Leviticus 24:12 and Numbers 15:34 show. It explains that the Law did not provide for imprisonment, and that only later on, as the nation deteriorated, and also during the time of Gentile domination, was imprisonment practiced, as 2 Chronicles 18:25, 26, Jeremiah 20:2, and Acts 12:3, 4 indicate.',
+      scriptures: ['Leviticus 24:12', 'Acts 12:3, 4']
+    },
+    {
+      id: 'worship-it-court-respect', topic: 'worship', src: 'it-court',
+      stem: 'Why were Israel’s judges to be treated with respect?',
+      options: [
+        'They represented Jehovah, so that standing before them was the same as standing before him.',
+        'They were the oldest men of the city and had the most experience in life there.',
+        'They had been anointed with oil, which made their persons sacred to all the people.',
+        'They were chosen by the high priest, who gave them authority over the whole nation of Israel and its tribes.',
+        'They could impose the death penalty on anyone who spoke against them publicly.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Court, Judicial” says that since the judges were to be upright men, judging according to Jehovah’s law, they represented Jehovah, and that therefore standing before the judges was considered as standing before Jehovah, as Deuteronomy 1:17, Deuteronomy 19:17, Joshua 7:19, and 2 Chronicles 19:6 show. It adds that the judges were to be treated with respect, inasmuch as they stood in a position representing Jehovah, as Exodus 22:28 and Acts 23:3-5 indicate, and that the term “assembly” or “congregation” in most cases means the general assembly of the people, but when speaking of taking cases for judgment it refers to the representative members thereof, the judges, as Numbers 35:12, 24, 25 and Matthew 18:17 show.',
+      scriptures: ['Deuteronomy 1:17', 'Exodus 22:28']
     }
   ];
 
