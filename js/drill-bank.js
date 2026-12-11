@@ -1628,6 +1628,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 44', title: 'Do All Celebrations Please God?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021244',
       summary: 'Explains why many celebrations displease Jehovah, how to evaluate a holiday, how to refuse tactfully, and that Jehovah still wants his people to enjoy good times.'
+    },
+    'lff-45': {
+      pub: 'lff', ref: 'Lesson 45', title: 'What It Means to Be Neutral',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021245',
+      summary: 'Explains that Christians respect governments yet stay neutral in politics and war, do not worship national symbols, and obey God rather than men when the two conflict.'
+    },
+    'lff-46': {
+      pub: 'lff', ref: 'Lesson 46', title: 'Why Make a Dedication and Get Baptized?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021246',
+      summary: 'Shows that love motivates a dedication made in prayer, that baptism follows it publicly, and what blessings come to Jehovah’s baptized Witnesses.'
     }
   };
 
@@ -10287,6 +10297,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Lesson 44 of Enjoy Life Forever! asks what we might do to reassure our family that even though we will not celebrate with them, we love and appreciate them. It also notes that many Witnesses occasionally organize something special for their children and even surprise them with gifts, so good times do not depend on holidays. It directs readers to Matthew 7:12, which teaches us to treat others as we would want them to treat us.',
       scriptures: ['Matthew 7:12']
+    },
+    {
+      id: 'living-lff45-no-part', topic: 'living', src: 'lff-45',
+      stem: 'What did Jesus teach about his followers and the world?',
+      options: [
+        'That they should separate from the world by living in isolated communities.',
+        'That they should be no part of the world, yet may join its political parties.',
+        'That they should avoid all contact with unbelievers, including workmates.',
+        'That they should share the world’s political goals while preaching the good news of the Kingdom.',
+        'That they should be no part of the world, and that this includes staying neutral.'
+      ],
+      answer: 4,
+      why: 'Lesson 45 of Enjoy Life Forever! says that Jesus taught that his followers should be “no part of the world” (John 15:19), and that this includes being neutral, not taking sides in the world’s politics and wars. It also quotes Jesus’ words in John 17:16.',
+      scriptures: ['John 15:19', 'John 17:16']
+    },
+    {
+      id: 'worship-lff45-respect-gov', topic: 'worship', src: 'lff-45',
+      stem: 'How do true Christians view human governments?',
+      options: [
+        'We obey them except when their laws require us to pay the taxes that we owe.',
+        'We respect them only as long as they never ask us to do anything at all.',
+        'We respect them, obey the laws, and pay taxes, since God allows them to rule.',
+        'We obey them in everything, since their authority comes directly from God.',
+        'We ignore them, since Christians belong to a kingdom that is not of this world.'
+      ],
+      answer: 2,
+      why: 'Lesson 45 of Enjoy Life Forever! says that Christians respect the government and do as Jesus said, “pay back Caesar’s things to Caesar,” obeying the laws of the land, such as those that require us to pay taxes (Mark 12:17). It adds that human governments rule only because Jehovah allows them to rule (Romans 13:1).',
+      scriptures: ['Mark 12:17', 'Romans 13:1']
+    },
+    {
+      id: 'living-lff45-king', topic: 'living', src: 'lff-45',
+      stem: 'What did Jesus do when the crowd tried to make him king?',
+      options: [
+        'He refused quietly, though he later allowed them to crown him in private.',
+        'He told them to wait until the appointed time, when he would accept the crown.',
+        'He allowed them to proclaim him king for a day, and then withdrew to pray in the wilderness.',
+        'He withdrew, since his Kingdom is no part of this world and he would not be its king.',
+        'He accepted their offer, since he wanted to rule the nations from Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Lesson 45 of Enjoy Life Forever! says that when the people saw one of Jesus’ miracles and tried to make him their king on earth, he did not let them (John 6:15). Why not? Because, as he later said, “my Kingdom is no part of this world” (John 18:36).',
+      scriptures: ['John 6:15', 'John 18:36']
+    },
+    {
+      id: 'living-lff45-ways', topic: 'living', src: 'lff-45',
+      stem: 'In what ways do Jesus’ disciples show that they are neutral?',
+      options: [
+        'We do not go to war, though we may vote when the issues seem important to us.',
+        'We stay out of politics but serve in the military when the law requires it.',
+        'We avoid politics entirely but honor national symbols as objects of worship.',
+        'We keep silent about politics but join parties that promise to help our families and neighbors.',
+        'We do not go to war, worship national flags, or take sides for or against any party.'
+      ],
+      answer: 4,
+      why: 'Lesson 45 of Enjoy Life Forever! lists ways that Jesus’ disciples show their neutrality: we do not go to war (Micah 4:3), we respect national symbols such as flags but do not worship them (1 John 5:21), and we do not take sides for or against any political party or candidate.',
+      scriptures: ['Micah 4:3', '1 John 5:21']
+    },
+    {
+      id: 'worship-lff45-flag', topic: 'worship', src: 'lff-45',
+      stem: 'What is the Christian position on national flags and other symbols?',
+      options: [
+        'We honor them in private, where no one can be stumbled by anything that we do.',
+        'We respect them but do not worship them or treat them as sacred objects of devotion.',
+        'We salute them at school and at work, since respect for the state is required of everyone.',
+        'We treat them as sacred, since they represent the government that God allows.',
+        'We refuse to look at them, since the Bible calls every kind of image an idol.'
+      ],
+      answer: 1,
+      why: 'Lesson 45 of Enjoy Life Forever! says that we respect national symbols, such as flags, but we do not worship them, and it directs readers to 1 John 5:21, which tells us to guard ourselves from idols. Neutrality therefore means honoring the authorities without treating a symbol as sacred.',
+      scriptures: ['1 John 5:21']
+    },
+    {
+      id: 'worship-lff45-conflict', topic: 'worship', src: 'lff-45',
+      stem: 'What do we do when human law conflicts with God’s law?',
+      options: [
+        'We ask the elders to decide whether the law or God’s command should be obeyed.',
+        'We obey the human law unless it would cost us our privileges in the congregation.',
+        'We do as our conscience directs, since the Bible gives no guidance in this matter.',
+        'We obey God as ruler rather than men, as the apostles did before the Sanhedrin.',
+        'We obey the human law, since God commands us to be in subjection to rulers.'
+      ],
+      answer: 3,
+      why: 'Lesson 45 of Enjoy Life Forever! says that if secular authorities demand something that conflicts with God’s law, we follow the example of the apostles, who told the Sanhedrin: “We must obey God as ruler rather than men” (Acts 5:28, 29).',
+      scriptures: ['Acts 5:28']
+    },
+    {
+      id: 'living-lff45-sports', topic: 'living', src: 'lff-45',
+      stem: 'How might our neutrality be tested at an international sporting event?',
+      options: [
+        'By the chance to travel to another country for an international competition.',
+        'By the temptation to celebrate a victory as if one nation were better than another before God.',
+        'By the pull to cheer for one nation against another during a competition.',
+        'By the wish to learn about the cultures of the nations that are competing.',
+        'By the opportunity to invite workmates to watch a match with us at home.'
+      ],
+      answer: 2,
+      why: 'Lesson 45 of Enjoy Life Forever! asks how we can remain neutral when it comes to international sporting events, how we remain neutral even when we are personally affected by the decisions of politicians, and how the news media or our associations could affect our neutrality. God’s Kingdom, not a nation, will settle the disputes of peoples (Micah 4:3).',
+      scriptures: ['Micah 4:3']
+    },
+    {
+      id: 'worship-lff46-dedication', topic: 'worship', src: 'lff-46',
+      stem: 'What is a dedication to Jehovah?',
+      options: [
+        'A promise made to Jehovah in prayer to worship only him and put his will first.',
+        'A promise made before the congregation to attend meetings every week without fail.',
+        'A private decision to become a better person, which need not be spoken to God.',
+        'A vow to give a fixed share of our income to the congregation each month.',
+        'An agreement with the elders that we will preach from door to door regularly.'
+      ],
+      answer: 0,
+      why: 'Lesson 46 of Enjoy Life Forever! says that you dedicate yourself to Jehovah by promising him in a prayer that you will worship only him and put his will first in your life (Psalm 40:8). Afterward, you get baptized, showing others that you have made a dedication.',
+      scriptures: ['Psalm 40:8']
+    },
+    {
+      id: 'worship-lff46-baptism-shows', topic: 'worship', src: 'lff-46',
+      stem: 'What does baptism show to others?',
+      options: [
+        'That a person has made a dedication to Jehovah and now belongs to his spiritual family.',
+        'That a person has completed the Enjoy Life Forever! course with his teacher.',
+        'That a person has been approved by the elders as ready to serve as a pioneer.',
+        'That a person has reached the age at which he can make his own decisions.',
+        'That a person has promised the congregation to attend every meeting and every assembly from then on.'
+      ],
+      answer: 0,
+      why: 'Lesson 46 of Enjoy Life Forever! says that after you dedicate yourself in prayer, you get baptized, and by doing so you show others that you have made a dedication. Baptism is the public step that follows the private prayer, and God’s Word says that baptism is also now saving you (1 Peter 3:21).',
+      scriptures: ['1 Peter 3:21']
+    },
+    {
+      id: 'worship-lff46-motivated', topic: 'worship', src: 'lff-46',
+      stem: 'What motivates a person to make a dedication to Jehovah?',
+      options: [
+        'Pressure from family members, who expect every member to be baptized in time.',
+        'Love for Jehovah, which shows itself in what we do as well as in what we say to others.',
+        'Gratitude for the congregation’s help, which moves a person to please the elders in every way possible.',
+        'Fear of the judgment, which moves a person to be baptized before it is too late.',
+        'A desire to belong to a group of people who share the same beliefs and customs.'
+      ],
+      answer: 1,
+      why: 'Lesson 46 of Enjoy Life Forever! says that our dedication to Jehovah is motivated by love (1 John 4:10, 19), and it quotes Jesus’ words: “Love Jehovah your God with your whole heart and with your whole soul and with your whole mind and with your whole strength” (Mark 12:30). Just as a couple who love each other get married, so love moves us to dedicate ourselves to God.',
+      scriptures: ['1 John 4:10', 'Mark 12:30']
+    },
+    {
+      id: 'org-lff46-blessings', topic: 'org', src: 'lff-46',
+      stem: 'What blessings come to a person who gets baptized?',
+      options: [
+        'Receiving the hope of ruling with Christ in heaven alongside the 144,000.',
+        'Being freed from the need to preach, since baptism completes a Christian’s work.',
+        'Gaining the right to decide for yourself which Bible commands apply to you.',
+        'Being given a position of responsibility in the congregation soon afterward.',
+        'Becoming part of Jehovah’s family, with brothers and sisters around the world.'
+      ],
+      answer: 4,
+      why: 'Lesson 46 of Enjoy Life Forever! says that when you get baptized, you become a member of Jehovah’s happy family, you experience his love in many ways, and you draw even closer to him (Malachi 3:16-18). In addition to having Jehovah as your Father, you gain a spiritual family of brothers and sisters around the world (Mark 10:29, 30).',
+      scriptures: ['Malachi 3:16', 'Mark 10:29']
+    },
+    {
+      id: 'living-lff46-two-masters', topic: 'living', src: 'lff-46',
+      stem: 'Why can we not worship both Jehovah and someone or something else?',
+      options: [
+        'Because the other master is always a false god that has no real existence at all.',
+        'Because no one can slave for two masters; we must choose whom we will serve.',
+        'Because one master will always be more demanding than the other one is.',
+        'Because worship of anything else is impossible until a person is baptized.',
+        'Because Jehovah is jealous and will not share his worshippers with anyone.'
+      ],
+      answer: 1,
+      why: 'Lesson 46 of Enjoy Life Forever! says that we, like the Israelites, must choose whom we will serve, and it directs readers to Luke 16:13, where Jesus says that no one can slave for two masters. It asks why we cannot worship both Jehovah and someone or something else.',
+      scriptures: ['Luke 16:13']
+    },
+    {
+      id: 'worship-lff46-elijah', topic: 'worship', src: 'lff-46',
+      stem: 'What choice did Elijah put before the Israelites?',
+      options: [
+        'To leave Israel and settle in Judah, where the worship of Jehovah was pure.',
+        'To wait for a sign from heaven before making up their minds about Baal.',
+        'To stop limping between two opinions and choose once and for all whom they would serve.',
+        'To rebuild the altar of Baal before the drought would finally come to an end.',
+        'To appoint a new king who would lead the whole nation back to the pure worship of Jehovah.'
+      ],
+      answer: 2,
+      why: 'Lesson 46 of Enjoy Life Forever! says that in ancient Israel some people thought they could worship both Jehovah and the false god Baal, and that Jehovah sent the prophet Elijah to correct this wrong idea, directing readers to 1 Kings 18:21.',
+      scriptures: ['1 Kings 18:21']
+    },
+    {
+      id: 'living-lff46-paul', topic: 'living', src: 'lff-46',
+      stem: 'How did the apostle Paul view the career he gave up?',
+      options: [
+        'As a preparation for his work as an apostle, which he valued very highly.',
+        'As a sacrifice that earned him a place among the 144,000 in the heavenly Kingdom of God.',
+        'As something he regretted giving up, though he knew it was necessary for him.',
+        'As a lot of refuse, or garbage, when compared with knowing Christ Jesus his Lord.',
+        'As a wasted opportunity, since he could have used his training to serve God.'
+      ],
+      answer: 3,
+      why: 'Lesson 46 of Enjoy Life Forever! says that before the apostle Paul became a Christian he was pursuing a prominent career, having studied Jewish law with a famous teacher, but he left that behind. He called those former advantages “a lot of refuse,” or garbage, compared with the value of knowing Christ Jesus his Lord (Philippians 3:8).',
+      scriptures: ['Philippians 3:8']
+    },
+    {
+      id: 'worship-lff46-saving', topic: 'worship', src: 'lff-46',
+      stem: 'What does the Bible say about baptism at 1 Peter 3:21?',
+      options: [
+        'That baptism is also now saving you, as an appeal to God for a good conscience.',
+        'That it washes away all past sins, so that no further repentance is ever needed.',
+        'That it guarantees a place in heaven for everyone who is immersed in water.',
+        'That it replaces the need for faith, since the act itself brings salvation.',
+        'That it is a public ceremony that has no effect on a person’s standing with God.'
+      ],
+      answer: 0,
+      why: 'Lesson 46 of Enjoy Life Forever! says that if you learn about Jehovah, love him, put faith in his Son, and dedicate your life to him, and then get baptized, you will be on the path to enjoying life forever, for God’s Word says: “Baptism . . . is also now saving you” (1 Peter 3:21).',
+      scriptures: ['1 Peter 3:21']
     }
   ];
 
