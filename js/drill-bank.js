@@ -1553,6 +1553,21 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 29', title: 'What Happens When We Die?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021229',
       summary: 'Explains that the dead are unconscious, that no immortal soul survives death, and that Bible truth frees us from fear of the dead and from customs that honor them.'
+    },
+    'lff-30': {
+      pub: 'lff', ref: 'Lesson 30', title: 'Your Loved Ones Can Live Again!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021230',
+      summary: 'Shows from the resurrections Jesus performed that Jehovah longs to bring the dead back to life, that billions will be raised to live on a paradise earth, and how that hope comforts the grieving.'
+    },
+    'lff-31': {
+      pub: 'lff', ref: 'Lesson 31', title: 'What Is God’s Kingdom?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021231',
+      summary: 'Explains that God’s Kingdom is a real government in heaven with Jesus as King, that 144,000 rule with him, and why its Ruler, laws, and subjects make it superior to human governments.'
+    },
+    'lff-32': {
+      pub: 'lff', ref: 'Lesson 32', title: 'God’s Kingdom Now Rules!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021232',
+      summary: 'Shows from the “seven times” of Daniel and the sign Jesus gave that the Kingdom began ruling in 1914, and explains why conditions worsened when Satan was hurled to the earth.'
     }
   };
 
@@ -8784,6 +8799,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Lesson 29 of Enjoy Life Forever! tells about the death of Lazarus, a close friend of Jesus, and asks readers to notice how Jesus referred to his condition in John 11:11-14. Jesus spoke of Lazarus as having fallen asleep, and Lesson 29 of Enjoy Life Forever! explains that this comparison shows death to be a sleep in which the dead are unaware of anything.',
       scriptures: ['John 11:11-14']
+    },
+    {
+      id: 'life-lff30-job-hope', topic: 'life', src: 'lff-30',
+      stem: 'What confidence did the faithful man Job express about dying?',
+      options: [
+        'That he would be reborn as one of his own children in a later generation.',
+        'That the Grave would hold him forever, since a man who dies can never rise again at any time.',
+        'That he would go straight to heaven and live there with the angels of God.',
+        'That God would one day call him, and that he would answer him from the Grave.',
+        'That his memory would fade away and no one would ever speak of him again.'
+      ],
+      answer: 3,
+      why: 'Lesson 30 of Enjoy Life Forever! says that Jehovah longs to bring people who have died back to life, and that Job was confident God would not forget him when he died. Job said to God: “You will call, and I will answer you” (Job 14:13-15).',
+      scriptures: ['Job 14:13-15']
+    },
+    {
+      id: 'life-lff30-two-raised', topic: 'life', src: 'lff-30',
+      stem: 'Which resurrections did Jesus perform besides raising Lazarus?',
+      options: [
+        'Two brothers from Bethany and a Roman army officer’s servant in Capernaum.',
+        'A twelve-year-old girl and the only son of a widow in the town of Nain, both restored.',
+        'A blind beggar and a man who had been unable to walk for thirty-eight years.',
+        'A leper from Galilee and the young daughter of a Canaanite woman in Tyre.',
+        'Three of the prophets of old, whom Jesus called out of their tombs during his ministry in Galilee.'
+      ],
+      answer: 1,
+      why: 'Lesson 30 of Enjoy Life Forever! says that when Jesus was on earth, God gave him the power to resurrect people. Jesus raised a twelve-year-old girl and a widow’s son back to life (Mark 5:41, 42), and later he brought his friend Lazarus back after four days in the tomb (Luke 7:12-15).',
+      scriptures: ['Luke 7:12-15']
+    },
+    {
+      id: 'life-lff30-lazarus-four-days', topic: 'life', src: 'lff-30',
+      stem: 'Why was the resurrection of Lazarus such strong proof that the dead can live again?',
+      options: [
+        'He had been dead only a few hours, so his family had not yet buried him.',
+        'He was a priest in Jerusalem, and his resurrection was seen by the temple rulers.',
+        'He had appeared to his sisters in a dream and told them that he would return.',
+        'He was the first person in the Scriptures ever to be raised, which made the miracle unique.',
+        'He had been dead and buried for four days, yet Jesus called him out alive.'
+      ],
+      answer: 4,
+      why: 'Lesson 30 of Enjoy Life Forever! says that Lazarus had been dead and buried for four days, yet Jesus prayed to God and cried out toward the tomb: “Lazarus, come out!” and “the man who had been dead came out” alive (John 11:43). Lesson 30 of Enjoy Life Forever! adds that those whom Jesus resurrected had not gone to heaven (John 3:13).',
+      scriptures: ['John 11:43', 'John 3:13']
+    },
+    {
+      id: 'bible-lff30-acts-resurrection', topic: 'bible', src: 'lff-30',
+      stem: 'What does the Bible promise at Acts 24:15?',
+      options: [
+        'That the dead will be raised in the same body and at the same age as before.',
+        'That everyone who has died will be restored to life immediately after his funeral is over.',
+        'That there is going to be a resurrection of both the righteous and the unrighteous.',
+        'That only those who died faithful to God will be brought back to life.',
+        'That the resurrection will take place at the end of the Thousand Year Reign.'
+      ],
+      answer: 2,
+      why: 'Lesson 30 of Enjoy Life Forever! quotes the promise: “There is going to be a resurrection” (Acts 24:15). It explains that those whom Jesus resurrected in the past had not gone to heaven, and that Jesus will soon resurrect billions to enjoy life forever on a paradise earth (John 5:28).',
+      scriptures: ['Acts 24:15', 'John 5:28']
+    },
+    {
+      id: 'life-lff30-where-resurrected', topic: 'life', src: 'lff-30',
+      stem: 'Where will the billions who are resurrected live?',
+      options: [
+        'On the earth, which will become a paradise where they can live forever in peace.',
+        'In a renewed garden of Eden that only the faithful of ancient times may enter.',
+        'On a new planet that God will create after the earth has passed away forever.',
+        'In the graves where they now rest, which will be turned into pleasant dwelling places.',
+        'In heaven, as spirit creatures who serve alongside the 144,000 kings and priests.'
+      ],
+      answer: 0,
+      why: 'Lesson 30 of Enjoy Life Forever! points to Psalm 37:29 and asks where the billions who will be resurrected will live. The answer is the earth: those whom Jesus resurrected in the past were brought back to life right here on earth, and the Bible says that “all those in the memorial tombs” will be resurrected (John 5:28).',
+      scriptures: ['Psalm 37:29', 'John 5:28']
+    },
+    {
+      id: 'bible-lff30-memorial-tombs', topic: 'bible', src: 'lff-30',
+      stem: 'What did Jesus mean by “all those in the memorial tombs”?',
+      options: [
+        'Only the people whose graves are marked with a stone bearing their name.',
+        'Only those who died after Jesus opened the way to everlasting life for humans.',
+        'Everyone whose body was buried in the land that God promised to Abraham.',
+        'Those who were given a proper funeral and were mourned by their families and friends.',
+        'Everyone in God’s memory, including those who may seem to be completely forgotten.'
+      ],
+      answer: 4,
+      why: 'Lesson 30 of Enjoy Life Forever! quotes Jesus’ words in John 5:28 about “all those in the memorial tombs” hearing his voice and coming out. It explains that this includes even those who may seem to be forgotten but who are in God’s memory, and it pairs that promise with Acts 24:15.',
+      scriptures: ['John 5:28', 'Acts 24:15']
+    },
+    {
+      id: 'kingdom-lff31-what-is', topic: 'kingdom', src: 'lff-31',
+      stem: 'What is God’s Kingdom, according to lesson 31 of Enjoy Life Forever!?',
+      options: [
+        'A feeling of peace in a person’s heart that comes from believing in God.',
+        'The congregation of believers on earth, which chooses its own leaders by vote.',
+        'A kingdom that Jesus will set up on the earth after he returns to Jerusalem.',
+        'An arrangement of angels who carry out God’s will but have no real government or king.',
+        'A government set up by Jehovah, whose King, Jesus Christ, rules from heaven.'
+      ],
+      answer: 4,
+      why: 'Lesson 31 of Enjoy Life Forever! says that the Kingdom is a government set up by Jehovah God, and that its King, Jesus Christ, rules from heaven (Matthew 4:17; John 18:36). The Bible says of Jesus: “He will rule as King . . . forever” (Luke 1:32).',
+      scriptures: ['Matthew 4:17', 'John 18:36', 'Luke 1:32']
+    },
+    {
+      id: 'kingdom-lff31-144000', topic: 'kingdom', src: 'lff-31',
+      stem: 'How many anointed Christians go to heaven to rule with Jesus?',
+      options: [
+        'A great crowd that no man can number, taken from all the nations of mankind.',
+        'All faithful Christians who have ever lived, since every one of them goes to heaven.',
+        '12,000, one from each tribe of Israel, chosen at the time of the end of the system.',
+        '144,000, taken from every tribe, tongue, people, and nation all over the earth.',
+        '144,000, all of them from the nation of Israel and from the city of Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Lesson 31 of Enjoy Life Forever! says that Jesus does not rule alone: persons from “every tribe and tongue and people and nation . . . are to rule as kings over the earth” (Revelation 5:9). It explains that although millions of Christians have become his followers, only 144,000 of them go to heaven to rule with Jesus (Revelation 14:1-4), while all other Christians become citizens of the Kingdom.',
+      scriptures: ['Revelation 5:9', 'Revelation 14:1-4']
+    },
+    {
+      id: 'kingdom-lff31-never-destroyed', topic: 'kingdom', src: 'lff-31',
+      stem: 'Why is God’s Kingdom superior to human governments?',
+      options: [
+        'It allows each citizen to decide for himself which laws he will obey and which he will not.',
+        'It will last for a thousand years and then hand its authority back to human rulers.',
+        'It is made up of the wisest rulers that men have chosen out of every nation on earth.',
+        'Its Ruler will never be replaced, and it will never be destroyed by any other power.',
+        'It rules over a portion of the earth, as other governments do, but with better laws.'
+      ],
+      answer: 3,
+      why: 'Lesson 31 of Enjoy Life Forever! explains that human rulers do not have the power to do everything they want and are eventually replaced, but the Ruler of God’s Kingdom will never be replaced. God has “set up a kingdom that will never be destroyed” (Daniel 2:44), and Jesus will rule over the whole earth without favoritism, teaching people to treat one another with love, kindness, and justice (Isaiah 11:9).',
+      scriptures: ['Daniel 2:44', 'Isaiah 11:9']
+    },
+    {
+      id: 'kingdom-lff31-citizens', topic: 'kingdom', src: 'lff-31',
+      stem: 'What will the rest of Christ’s followers on earth become?',
+      options: [
+        'Citizens of the Kingdom, who will live forever on the earth as its subjects.',
+        'Angels who will serve in heaven after the Kingdom has finished its work.',
+        'Members of the great crowd, who will rule from heaven during the last days.',
+        'Servants of the 144,000, who will live in heaven but will not sit on thrones.',
+        'Rulers over the nations, who will judge the earth alongside the 144,000.'
+      ],
+      answer: 0,
+      why: 'Lesson 31 of Enjoy Life Forever! says that only 144,000 Christians go to heaven to rule with Jesus, and that all other Christians on earth will become citizens of the Kingdom (Psalm 37:29).',
+      scriptures: ['Psalm 37:29']
+    },
+    {
+      id: 'kingdom-lff31-sympathize', topic: 'jesus', src: 'lff-31',
+      stem: 'Why can Jesus sympathize with our weaknesses?',
+      options: [
+        'Because he lived as a human and knows what it is like to face trials and weaknesses.',
+        'Because he was an angel who watched humans suffer from heaven for many centuries.',
+        'Because he was given the power to read the hearts of everyone who prays to him.',
+        'Because he suffered more than any other person who has ever lived on the earth.',
+        'Because he created humans and therefore understands exactly how their minds and bodies were formed.'
+      ],
+      answer: 0,
+      why: 'Lesson 31 of Enjoy Life Forever! says that because our King, Jesus, lived as a human, he can “sympathize with our weaknesses” (Hebrews 4:15). The 144,000 who rule with him were also chosen by Jehovah “out of every tribe and tongue and people and nation” (Revelation 5:9).',
+      scriptures: ['Hebrews 4:15', 'Revelation 5:9']
+    },
+    {
+      id: 'living-lff31-laws', topic: 'living', src: 'lff-31',
+      stem: 'What does the example of the Corinthians show about people who break God’s laws?',
+      options: [
+        'That God’s laws apply only to the congregation and not to a person’s private life.',
+        'That the rulers of the Kingdom will decide each case without any need for repentance.',
+        'That people who once disobeyed can change and be cleansed, as some of them were.',
+        'That those who sin seriously can never be forgiven, no matter how sorry they are.',
+        'That a person must first obey the laws perfectly before he may be baptized.'
+      ],
+      answer: 2,
+      why: 'Lesson 31 of Enjoy Life Forever! says that God’s Kingdom has laws that its citizens must follow, and it directs readers to 1 Corinthians 6:9-11. After listing wrongdoers who will not inherit the Kingdom, that passage reminds the Corinthians that some of them had been such people but had been washed clean.',
+      scriptures: ['1 Corinthians 6:9-11']
+    },
+    {
+      id: 'kingdom-lff32-seven-times', topic: 'kingdom', src: 'lff-32',
+      stem: 'What did the “seven times” of Daniel’s prophecy point to?',
+      options: [
+        'The final period of a thousand years during which Christ will rule over the earth.',
+        'The period that ended in 1914, when God’s Kingdom began ruling in heaven.',
+        'The seven years that Nebuchadnezzar spent building the city of Babylon.',
+        'The seven days of creation, after which God rested from all of his work.',
+        'The seventy weeks that were foretold to the prophet Daniel by the angel.'
+      ],
+      answer: 1,
+      why: 'Lesson 32 of Enjoy Life Forever! says that the book of Daniel indicated that God’s Kingdom would begin ruling at the end of a period called “seven times” (Daniel 4:16). Centuries later, Jesus referred to that same period as “the appointed times of the nations” and taught that it had not yet ended (Luke 21:24). Lesson 32 of Enjoy Life Forever! shows that the seven times ended in the year 1914.',
+      scriptures: ['Daniel 4:16', 'Luke 21:24']
+    },
+    {
+      id: 'kingdom-lff32-war-in-heaven', topic: 'kingdom', src: 'lff-32',
+      stem: 'Why have world conditions become so bad since God’s Kingdom began ruling?',
+      options: [
+        'Because human rulers have refused to recognize the Kingdom and have joined together against it.',
+        'Because the seven times have not yet ended, so the Kingdom is not able to act in human affairs.',
+        'Because Jesus hurled Satan and the demons down to the earth, and Satan is very angry.',
+        'Because Jehovah has withdrawn his care from the earth until the Kingdom comes.',
+        'Because the angels who remained faithful have been given less power to protect people.'
+      ],
+      answer: 2,
+      why: 'Lesson 32 of Enjoy Life Forever! explains that shortly after Jesus became King, he went to war in heaven against Satan and the demons, and Satan lost. The Bible says that “he was hurled down to the earth, and his angels were hurled down with him” (Revelation 12:9). Satan is very angry because he knows he will be destroyed, so he causes pain and suffering all over the earth.',
+      scriptures: ['Revelation 12:9']
+    },
+    {
+      id: 'kingdom-lff32-sign', topic: 'kingdom', src: 'lff-32',
+      stem: 'What did Jesus foretell as part of the sign of his presence?',
+      options: [
+        'A worldwide famine that would last for seven years, followed by a time of plenty.',
+        'Wars, food shortages, and earthquakes, along with attitudes that are hard to deal with.',
+        'A single great war that would end all wars and bring lasting peace to the earth.',
+        'A long period of peace and prosperity during which the good news would spread.',
+        'The rebuilding of the temple in Jerusalem and the return of the exiles to the land of Israel.'
+      ],
+      answer: 1,
+      why: 'Lesson 32 of Enjoy Life Forever! says that after Jesus began ruling in heaven as King, the things he foretold would become evident: war, food shortages, and earthquakes (Matthew 24:7). The Bible also foretold that people’s attitudes in “the last days” would make life “hard to deal with” (2 Timothy 3:1-5).',
+      scriptures: ['Matthew 24:7', '2 Timothy 3:1-5']
     }
   ];
 
