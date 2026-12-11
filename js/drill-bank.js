@@ -1688,6 +1688,16 @@ const DrillBank = (() => {
       pub: 'lff', ref: 'Lesson 56', title: 'Maintain Unity in the Congregation',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021256',
       summary: 'Explains how to promote unity by loving all brothers, overcoming prejudice, forgiving freely, making peace, and focusing on the good qualities of others.'
+    },
+    'lff-57': {
+      pub: 'lff', ref: 'Lesson 57', title: 'What if You Commit a Serious Sin?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021257',
+      summary: 'Explains repentance and confession, how the elders help a person who sins seriously, why unrepentant sinners are removed, and how Jehovah forgives those who repent.'
+    },
+    'lff-58': {
+      pub: 'lff', ref: 'Lesson 58', title: 'Remain Loyal to Jehovah',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102021258',
+      summary: 'Shows how apostates and false teachers test our loyalty, how to respond when a brother sins, and why Christians must separate themselves from false religion.'
     }
   };
 
@@ -11607,6 +11617,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Lesson 56 of Enjoy Life Forever! answers the claim “Before I forgive someone, he has to earn my forgiveness” by reminding us that Jehovah forgives us freely even though he will never need us to forgive him. Since we have hurt Jehovah countless times and he has forgiven us, he expects us to forgive our brothers, as Colossians 3:13 says.',
       scriptures: ['Colossians 3:13']
+    },
+    {
+      id: 'living-lff57-repent', topic: 'living', src: 'lff-57',
+      stem: 'What must we do to receive Jehovah’s forgiveness?',
+      options: [
+        'Feel sorry for a while and then put the whole matter out of our mind completely.',
+        'Repent sincerely, which means feeling deep regret and stopping the wrong course.',
+        'Confess the sin to Jehovah and then wait patiently for him to take action.',
+        'Promise Jehovah that we will never again make a mistake of any kind and then carry on.',
+        'Ask the elders to pray about the matter and then leave the entire outcome to Jehovah.'
+      ],
+      answer: 1,
+      why: 'Lesson 57 of Enjoy Life Forever! explains that if we sincerely repent, Jehovah will completely forgive us. Repentance means that deep regret moves us to stop doing what is bad and to beg Jehovah to forgive us, and then to work hard to change the wrong thinking or habits that led to our sin, as Isaiah 55:6, 7 urges.',
+      scriptures: ['Isaiah 55:6, 7']
+    },
+    {
+      id: 'living-lff57-scarlet', topic: 'living', src: 'lff-57',
+      stem: 'What comforting promise did Jehovah make about sins that are like scarlet?',
+      options: [
+        'They will be remembered only until the next Memorial celebration comes.',
+        'They will be forgiven only if we have never repeated the same wrong more than once.',
+        'They will be overlooked because Jehovah does not notice small mistakes.',
+        'They will be made as white as snow if we sincerely repent and turn around to serve God.',
+        'They will be blotted out after a period of discipline set by the elders of the congregation.'
+      ],
+      answer: 3,
+      why: 'Lesson 57 of Enjoy Life Forever! quotes Jehovah’s promise: “Though your sins are like scarlet, they will be made as white as snow” (Isaiah 1:18). Those who love Jehovah are filled with sorrow when they realize that they have sinned seriously, but they find comfort in this assurance that he will completely forgive them.',
+      scriptures: ['Isaiah 1:18']
+    },
+    {
+      id: 'org-lff57-elders-call', topic: 'org', src: 'lff-57',
+      stem: 'If we commit a serious sin, whom does Jehovah tell us to call?',
+      options: [
+        'The circuit overseer, since only he can decide whether a sin is serious.',
+        'A close friend in the congregation, since the elders must not be troubled.',
+        'The congregation as a whole, so that everyone can pray for us at the same time.',
+        'No one at all, since a private sin should always remain a secret between us and our Creator Jehovah.',
+        'The elders of the congregation, who are qualified to help us repair our friendship with God.'
+      ],
+      answer: 4,
+      why: 'Lesson 57 of Enjoy Life Forever! says that Jehovah tells us to “call the elders of the congregation,” as James 5:14, 15 directs. These appointed men love Jehovah and his sheep and are qualified to help us repair our relationship with him, which is the spirit of Galatians 6:1.',
+      scriptures: ['James 5:14, 15', 'Galatians 6:1']
+    },
+    {
+      id: 'org-lff57-how-elders-help', topic: 'org', src: 'lff-57',
+      stem: 'How do the elders help a person who has committed a serious sin?',
+      options: [
+        'They impose a fine and require him to apologize at the very next congregation meeting.',
+        'They leave him alone for six months and then review the whole matter with him again.',
+        'They report the matter to the secular authorities and then wait for the outcome to become clear.',
+        'They correct him with Scriptural counsel, give practical suggestions, and encourage him.',
+        'They announce the sin to the congregation so that all can learn from it.'
+      ],
+      answer: 3,
+      why: 'Lesson 57 of Enjoy Life Forever! explains that two or three elders will correct the wrongdoer, using Scriptural counsel, and will also give him practical suggestions and encouragement to help him avoid sinning again. To protect the congregation from harmful influences, the elders remove any who commit serious sins and remain unrepentant. The same spirit is described at Galatians 6:1, which speaks of restoring an erring one in a spirit of mildness.',
+      scriptures: ['Galatians 6:1']
+    },
+    {
+      id: 'living-lff57-confess', topic: 'living', src: 'lff-57',
+      stem: 'Why is it good to confess our sins to Jehovah instead of trying to hide them?',
+      options: [
+        'Because Jehovah learns about our sins only when we tell him about them.',
+        'Because confession guarantees that the sin will never be repeated again.',
+        'Because confession brings relief, while hiding a sin only adds to our inner distress.',
+        'Because the elders cannot help us until we have confessed everything publicly in front of everyone.',
+        'Because hiding a sin is the one wrong that Jehovah finds hardest of all to forgive.'
+      ],
+      answer: 2,
+      why: 'Lesson 57 of Enjoy Life Forever! asks why it is good to confess our sins to Jehovah instead of trying to hide them, and it points to Psalm 32:1-5, where David describes the happiness of the one whose transgression is pardoned and the misery of staying silent about his sin.',
+      scriptures: ['Psalm 32:1-5']
+    },
+    {
+      id: 'living-lff57-honest', topic: 'living', src: 'lff-57',
+      stem: 'Why should we be open and honest with the elders about our sin?',
+      options: [
+        'Because an honest confession moves the elders to pray for us and to restore us fully.',
+        'Because every detail of our sin must be recorded in the congregation files.',
+        'Because the elders must know everything that a person has ever done wrong.',
+        'Because being honest earns us privileges within the congregation quickly.',
+        'Because honesty allows the elders to help us effectively and leads to healing.'
+      ],
+      answer: 4,
+      why: 'Lesson 57 of Enjoy Life Forever! says that we need to be open and honest with the elders, since they are there to help us. It points to James 5:16, which tells us to confess our sins to one another and to pray for one another so that we may be healed.',
+      scriptures: ['James 5:16']
+    },
+    {
+      id: 'worship-lff57-some-people-say', topic: 'worship', src: 'lff-57',
+      stem: 'How would you answer someone who fears that telling the elders will get him removed?',
+      options: [
+        'The elders decide the outcome by majority vote without consulting the Scriptures at all.',
+        'A person who tells the elders loses any hope of regaining a clean conscience.',
+        'The elders want to help him, and removal is only for those who refuse to repent.',
+        'The elders rarely listen patiently, so a person should keep quiet instead.',
+        'Removal is automatic after any serious sin, no matter how sorry a person is.'
+      ],
+      answer: 2,
+      why: 'Lesson 57 of Enjoy Life Forever! answers the fear “I’m afraid that if I tell the elders about my sin, they will remove me from the congregation” by reminding us that Jehovah has not stopped loving us; elders correct with Scriptural counsel and only remove those who refuse to repent. It points to Ezekiel 33:11 and Luke 15:1-7 to show how merciful Jehovah is.',
+      scriptures: ['Ezekiel 33:11', 'Luke 15:1-7']
+    },
+    {
+      id: 'worship-lff58-opposers', topic: 'worship', src: 'lff-58',
+      stem: 'Who may try to destroy our faith and our loyalty to Jehovah?',
+      options: [
+        'Apostates and religious leaders who spread lies and false information about God’s people.',
+        'Brothers and sisters who encourage us to attend all the congregation meetings.',
+        'The elders, when they give us counsel that we would rather not hear at all.',
+        'The Governing Body, when it publishes direction that we personally find inconvenient or hard.',
+        'Publishers who invite us to share in the field ministry with them on the weekends and holidays.'
+      ],
+      answer: 0,
+      why: 'Lesson 58 of Enjoy Life Forever! warns that some who have left the truth tell lies about God’s organization in order to destroy our faith, and these are called apostates. It also notes that some religious leaders spread false information about us to cause unsuspecting ones to leave the truth. Jesus described such opposers as blind guides at Matthew 15:14.',
+      scriptures: ['Matthew 15:14']
+    },
+    {
+      id: 'worship-lff58-blind-guides', topic: 'worship', src: 'lff-58',
+      stem: 'What did Jesus say about those who try to discourage others from loyally serving Jehovah?',
+      options: [
+        'Answer every argument they raise so that everyone will hear the truth.',
+        'Study what they teach so that we can all be prepared to respond to it.',
+        'Warn them once privately and then remain in close contact with them afterward.',
+        'Pray for them publicly by name at the meetings of the congregation each week and month.',
+        'Let them be, since they are blind guides, and a blind man leading another will fall.'
+      ],
+      answer: 4,
+      why: 'Lesson 58 of Enjoy Life Forever! quotes Jesus’ words about those who try to discourage others from serving Jehovah: “Let them be. Blind guides is what they are. If, then, a blind man guides a blind man, both will fall into a pit” (Matthew 15:14).',
+      scriptures: ['Matthew 15:14']
+    },
+    {
+      id: 'worship-lff58-false-religion', topic: 'worship', src: 'lff-58',
+      stem: 'What personal decisions may test our loyalty to Jehovah?',
+      options: [
+        'Any involvement with false religion, whether through our work or our organizations.',
+        'Any decision about the kind of employment that we might take in a foreign country overseas.',
+        'Any choice about the school our children will attend in the area where we live.',
+        'Any decision about which congregation meetings we will attend each week.',
+        'Any choice about how much time we spend in the field ministry each month.'
+      ],
+      answer: 0,
+      why: 'Lesson 58 of Enjoy Life Forever! says that love for Jehovah will move us to avoid any involvement with false religion: neither our job nor the organizations we belong to nor our activities should be connected with it. Jehovah warns us, “Get out of [Babylon the Great], my people” (Revelation 18:2, 4).',
+      scriptures: ['Revelation 18:2, 4']
+    },
+    {
+      id: 'living-lff58-not-every-word', topic: 'living', src: 'lff-58',
+      stem: 'Why are we careful not to believe everything we hear about Jehovah’s organization?',
+      options: [
+        'Because everything negative that is said about us is completely without basis.',
+        'Because the naive believes every word, while the shrewd one considers his steps.',
+        'Because the elders alone can evaluate whether a piece of news is true.',
+        'Because reading any news report distracts a Christian from the field ministry.',
+        'Because only publications printed by the organization can be trusted at all times.'
+      ],
+      answer: 1,
+      why: 'Lesson 58 of Enjoy Life Forever! asks how we should react if we hear negative things about Jehovah’s organization, and it points to Proverbs 14:15, which says that the inexperienced one believes every word, but the shrewd one considers his steps.',
+      scriptures: ['Proverbs 14:15']
+    },
+    {
+      id: 'living-lff58-apostates', topic: 'living', src: 'lff-58',
+      stem: 'How should we treat apostates and their teachings?',
+      options: [
+        'Do not receive them into our homes or greet them, so as not to share in their works.',
+        'Invite them to the Kingdom Hall so that they can hear the truth explained to them again.',
+        'Welcome them into our homes so that we can hear both sides of the matter.',
+        'Greet them warmly but politely refuse to discuss any Bible teaching with them.',
+        'Read their material privately, since it does not really affect our worship.'
+      ],
+      answer: 0,
+      why: 'Lesson 58 of Enjoy Life Forever! asks how we should treat apostates and how we could come into contact with their teachings even without dealing with them directly. It points to 2 John 9-11, which tells Christians not to receive such a person into their homes or to greet him.',
+      scriptures: ['2 John 9-11']
+    },
+    {
+      id: 'org-lff58-brother-sins', topic: 'org', src: 'lff-58',
+      stem: 'If we learn that a brother has committed a serious sin, what should we do?',
+      options: [
+        'Wait until another brother reports the matter before we become involved.',
+        'Urge him to confess to the elders, and if he will not, tell the elders what we know.',
+        'Keep the matter quiet so as to protect his reputation among the congregation and community.',
+        'Announce what we have heard at the next meeting for the good of everyone.',
+        'Speak to his family first and let them decide whether the elders should know.'
+      ],
+      answer: 1,
+      why: 'Lesson 58 of Enjoy Life Forever! considers the principle at Leviticus 5:1 and says that if we learn that a person has committed a serious sin, we should tell the elders what we know. Before doing so, it would be a kindness to urge the wrongdoer himself to go to them and confess.',
+      scriptures: ['Leviticus 5:1']
+    },
+    {
+      id: 'org-lff58-babylon-check', topic: 'org', src: 'lff-58',
+      stem: 'What questions help us determine whether we need to separate from false religion?',
+      options: [
+        'What do my neighbors and workmates think about my religion and all of its teachings?',
+        'How much money would I lose if I were to leave that religion at this time?',
+        'Is my name still on its rolls, do my affiliations support it, and does my work?',
+        'How many of my relatives still belong to that religion at the present time?',
+        'How old was I when my family first became associated with that religion?'
+      ],
+      answer: 2,
+      why: 'Lesson 58 of Enjoy Life Forever! asks whether our name is still on the membership rolls of a false religion, whether we belong to an organization connected with another religion, and whether our work supports false religion in any way. It points to Revelation 18:4, 5 and to Luke 4:8, which says that worship belongs only to Jehovah.',
+      scriptures: ['Revelation 18:4, 5', 'Luke 4:8']
+    },
+    {
+      id: 'worship-lff58-some-people-say', topic: 'worship', src: 'lff-58',
+      stem: 'How would you answer someone who says he must know what apostates teach so as to defend the truth?',
+      options: [
+        'That is wise, since the truth can withstand any amount of close and honest examination by anyone.',
+        'That is wise; knowing both sides helps a Christian to reason with opposers.',
+        'That is wise, but only if the material is read together with the elders.',
+        'That is unwise; their arguments are blind guidance that leads a person away from Jehovah.',
+        'That is unwise, but only because such reading takes time from the ministry.'
+      ],
+      answer: 3,
+      why: 'Lesson 58 of Enjoy Life Forever! answers the claim “I need to know what apostates are saying about Jehovah’s Witnesses so that I can defend the truth” by asking whether that would be wise. It warns that it is dangerous to argue with opposers, to read their books or blogs, or to watch their videos, and it points to Proverbs 14:15 and Jesus’ warning at Matthew 15:14 about blind guides.',
+      scriptures: ['Proverbs 14:15', 'Matthew 15:14']
     }
   ];
 
