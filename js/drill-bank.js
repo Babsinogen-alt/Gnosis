@@ -1889,6 +1889,21 @@ const DrillBank = (() => {
       pub: 'w', ref: 'April 2025, Study Article 15', title: '“Drawing Near to God Is Good” for Us!',
       url: 'https://www.jw.org/en/library/magazines/watchtower-study-april-2025/Drawing-Near-to-God-Is-Good-for-Us/',
       summary: 'Considers the happiness, purpose, and hope that come from drawing close to Jehovah, and how the writer of Psalm 73 recovered his joy.'
+    },
+    'it-atonement': {
+      pub: 'it', ref: 'Vol. 1, pp. 213-214', title: 'Atonement Day',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Atonement-Day/',
+      summary: 'Explains the day of sin covering on Tishri 10, the high priest’s only entry into the Most Holy, and the two goats of the ceremony.'
+    },
+    'it-ark': {
+      pub: 'it', ref: 'Vol. 1, pp. 165-168', title: 'Ark of the Covenant',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ark-of-the-Covenant/',
+      summary: 'Describes the sacred chest of the Most Holy, its design and cover, its contents, and the way it was carried and covered.'
+    },
+    'it-jubilee': {
+      pub: 'it', ref: 'Vol. 1, pp. 121-123', title: 'Jubilee',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jubilee/',
+      summary: 'Explains the fiftieth year of liberty, its sabbatical cycles, the return of hereditary land, and the stability it gave the nation.'
     }
   };
 
@@ -14748,6 +14763,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The Watchtower study article “Drawing Near to God Is Good” for Us! says that drawing near to God is good for us in many other ways, and that Jehovah promises to forgive the sins of repentant ones who are close to him, as Isaiah 1:18 states. As a result, we do not have to carry the weight of a guilty conscience because of past sins, as Psalm 32:1-5 shows.',
       scriptures: ['Isaiah 1:18', 'Psalm 32:1-5']
+    },
+    {
+      id: 'worship-it-atonement-day', topic: 'worship', src: 'it-atonement',
+      stem: 'What was the Day of Atonement, and when was it observed?',
+      options: [
+        'A day of rejoicing on Sivan 6, when the two leavened loaves of wheat were waved before Jehovah.',
+        'A day of dedication on Tishri 15, when the nation dwelt in booths for seven days.',
+        'A day of sin covering on Tishri 10, when the high priest offered sacrifices for the people.',
+        'A day of thanksgiving on Nisan 16, when the firstfruits of the barley were presented.',
+        'A day of memorial on Nisan 14, when the Passover lamb was slaughtered and eaten.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Atonement Day” says that the Day of Atonement, Hebrew yohm hak·kip·pu·rimʹ, meaning “day of the coverings,” was one of propitiation or sin covering, commemorated by Israel on the tenth day of the seventh month of the sacred year, or on Tishri 10, which corresponds approximately to September-October. On that day Israel’s high priest offered sacrifices as a sin covering for himself, for the other Levites, and for the people, and the tabernacle or later temples were cleansed from the polluting effects of sin. The law of the day is set out at Leviticus 16:29-31.',
+      scriptures: ['Leviticus 16:29-31']
+    },
+    {
+      id: 'bible-it-atonement-fast', topic: 'bible', src: 'it-atonement',
+      stem: 'What did the Day of Atonement require of the people, and how was it unique among Israel’s festivals?',
+      options: [
+        'They were to bring a lamb for each household, and it was the only family festival.',
+        'They were to remain in their tents for seven days, and it was the longest festival.',
+        'They were to give a tenth of their produce, and it was the only tithe of the year.',
+        'They were to appear before the high priest, and it was the only day on which he taught publicly.',
+        'They were to afflict their souls and do no work, and it was the only fast the Law enjoined.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Atonement Day” says that the Atonement Day was a time of holy convention and of fasting, as is indicated by the fact that the people were then to “afflict their souls,” as Leviticus 16:29-31, Leviticus 23:26-32, and Numbers 29:7 show. It adds that this was the only fast enjoined under the Mosaic Law and that the day was also a sabbath, a time to abstain from regular labors, as Acts 27:9 alludes to it.',
+      scriptures: ['Leviticus 16:29-31', 'Numbers 29:7']
+    },
+    {
+      id: 'jesus-it-atonement-mostholy', topic: 'jesus', src: 'it-atonement',
+      stem: 'How often could the high priest enter the Most Holy, and what did his entry picture?',
+      options: [
+        'Three times a year, picturing the three annual festivals that the nation had to attend.',
+        'Only when the temple was dedicated, picturing the dedication of the priesthood.',
+        'Whenever he chose, picturing the freedom that the priests had to approach God.',
+        'Only once a year, on Atonement Day, picturing an entry into heaven itself with blood.',
+        'Every Sabbath, picturing the rest that God’s people would enjoy in the land.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Atonement Day” says that on only one day a year, on the Atonement Day, was the high priest permitted to enter the Most Holy compartment of the tabernacle or of the temple, as Hebrews 9:7 and Leviticus 16:2, 12, 14, 15 show. It also notes that the Jubilee year, when due, began with the Day of Atonement, as Leviticus 25:9 states, and that the entire arrangement displayed Jehovah’s abundant mercy in covering the sins of the past year.',
+      scriptures: ['Hebrews 9:7', 'Leviticus 16:2']
+    },
+    {
+      id: 'bible-it-atonement-goats', topic: 'bible', src: 'it-atonement',
+      stem: 'What was done with the two goats chosen on the Day of Atonement?',
+      options: [
+        'One was sacrificed to Jehovah, and the other was sent into the wilderness bearing sins.',
+        'Both were sacrificed on the altar of burnt offering and their blood poured out.',
+        'One was sacrificed and the other was kept alive to be offered the following year.',
+        'Both were released in the wilderness after the sins of the people were confessed.',
+        'One was given to the Levites and the other was eaten by the priests in the temple courtyard.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Atonement Day” says that lots were drawn by the high priest over two goats that were exactly alike in their sound and unblemished condition, as Leviticus 16:5, 7 records, to determine which would be sacrificed to Jehovah as a sin offering and which would be released in the wilderness, bearing the people’s sins as the “goat for Azazel,” as Leviticus 16:8, 9 shows. The high priest laid his hands on the live goat, confessed over it “all the errors of the sons of Israel,” and sent it away by the hand of a ready man into the wilderness.',
+      scriptures: ['Leviticus 16:8, 9']
+    },
+    {
+      id: 'worship-it-atonement-incense', topic: 'worship', src: 'it-atonement',
+      stem: 'What did the high priest do with the incense when he entered the Most Holy?',
+      options: [
+        'He placed it in a golden jar beside the ark as a permanent offering to Jehovah.',
+        'He scattered it on the mercy seat to show that the people’s prayers were answered.',
+        'He gave it to the Levites, who burned it in the courtyard before the people.',
+        'He carried it out of the temple and burned it at the place where the goat was released in the wilderness.',
+        'He burned it so that the cloud overspread the golden cover of the ark in the Most Holy.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Atonement Day” says that the high priest took perfumed incense and the fire holder full of burning coals from off the altar and went inside the curtain, entering the Most Holy, and that the incense was burned in that innermost room, where the ark of the testimony was located, so that the cloud of the burning incense overspread the golden ark cover on which were two cherubs fashioned in gold, as Leviticus 16:12, 13 and Exodus 25:17-22 show. This act paved the way for Aaron afterward to reenter the Most Holy safely.',
+      scriptures: ['Leviticus 16:12, 13']
+    },
+    {
+      id: 'bible-it-ark-names', topic: 'bible', src: 'it-ark',
+      stem: 'What was the ark of the covenant, and by how many designations do Bible writers refer to it?',
+      options: [
+        'The table of showbread in the Holy Place, designated in more than eight different ways by the writers of old.',
+        'The sacred chest of the Most Holy, designated in more than twenty different ways by Bible writers.',
+        'The golden lampstand of the Holy, designated in more than a dozen different ways.',
+        'The altar of incense in the Holy, designated in more than ten different ways.',
+        'The copper basin used by the priests, designated in more than fifteen ways.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Ark of the Covenant” says that the ark was the sacred chest located in the Most Holy of the tabernacle and, later, in the temple built by Solomon, and that it was made at Jehovah’s command and according to his design. It notes that Bible writers designate the ark of the covenant in more than 20 different ways, the more common expressions being “the ark of the covenant,” as Joshua 3:6 and Hebrews 9:4 use it, and “the ark of the testimony,” as Exodus 25:22 has it.',
+      scriptures: ['Joshua 3:6', 'Exodus 25:22']
+    },
+    {
+      id: 'worship-it-ark-design', topic: 'worship', src: 'it-ark',
+      stem: 'How was the ark itself constructed?',
+      options: [
+        'Of acacia wood overlaid inside and out with pure gold, with a gold border around it.',
+        'Of cedar wood overlaid with silver, with a border of bronze around its top edge.',
+        'Of solid gold throughout, with a lid of acacia wood covered with a layer of gold.',
+        'Of acacia wood painted red, with rings of bronze on each of its four corners and feet of wood.',
+        'Of carved olive wood inlaid with ivory, resting on four feet made of silver.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Ark of the Covenant” says that the chest measured 2.5 cubits long, 1.5 cubits wide, and 1.5 cubits high, that it was made of acacia wood overlaid inside and out with pure gold, and that an artistic “border of gold” served as a crowning wreath round about upon it, as Exodus 25:10, 11 and Exodus 37:6-9 show. It explains that the first thing Jehovah gave Moses when instructing him to build the tabernacle was the pattern and design of the ark, since it was the central and paramount object of the tabernacle.',
+      scriptures: ['Exodus 25:10, 11']
+    },
+    {
+      id: 'worship-it-ark-cover', topic: 'worship', src: 'it-ark',
+      stem: 'What was placed on the cover of the ark, and by what other name was that cover known?',
+      options: [
+        'A golden crown with seven lamps, and the cover was called the “light of Israel.”',
+        'Two stone tablets of the Law, and the cover was called the “testimony of Jehovah.”',
+        'A golden jar of manna, and the cover was called the “bread of the presence.”',
+        'Two golden cherubs of hammered work, and the cover was called the “mercy seat.”',
+        'Twelve golden oxen, and the cover was called the “laver of the sanctuary.”'
+      ],
+      answer: 3,
+      why: 'The Insight article “Ark of the Covenant” says that the second section of the ark, its cover, was made of solid gold, not just wood overlaid with gold, and was the full length and breadth of the chest, and that mounted on this cover were two golden cherubs of hammered workmanship, one at each end facing each other, with heads bowed and wings extending upward and overspreading the ark, as Exodus 25:17-22 and Exodus 37:6-9 show. This cover was also known as the “mercy seat” or “propitiatory cover,” as Exodus 25:17 and Hebrews 9:5 indicate.',
+      scriptures: ['Exodus 25:17-22', 'Hebrews 9:5']
+    },
+    {
+      id: 'bible-it-ark-contents', topic: 'bible', src: 'it-ark',
+      stem: 'What was kept inside the ark, and what happened to the additional items?',
+      options: [
+        'The two tablets of the Law only, which remained there until the temple was destroyed.',
+        'The urim and the thummim, which the high priest used to determine Jehovah’s will.',
+        'The golden censer and the blood of the atonement, which were kept for the yearly service in the temple.',
+        'The book of the Law written by Moses, which was read to the people every seventh year.',
+        'The two tablets of the Law, along with a jar of manna and Aaron’s rod that were later removed.'
+      ],
+      answer: 4,
+      why: 'The Insight article “Ark of the Covenant” says that the ark served as a holy archive for the safekeeping of sacred reminders or testimony, the principal contents being the two tablets of the testimony, or the Ten Commandments, as Exodus 25:16 shows. It adds that a “golden jar having the manna and the rod of Aaron that budded” were added to the ark but were later removed sometime before the building of Solomon’s temple, as Hebrews 9:4, Exodus 16:32-34, Numbers 17:10, and 1 Kings 8:9 indicate.',
+      scriptures: ['Hebrews 9:4', '1 Kings 8:9']
+    },
+    {
+      id: 'org-it-ark-carried', topic: 'org', src: 'it-ark',
+      stem: 'How was the ark carried, and what precaution was taken when the camp moved?',
+      options: [
+        'On the shoulders of the high priest alone, and it was anointed with oil at each move.',
+        'On gold-covered poles through gold rings, and it was covered so the people could not look on it.',
+        'On the shoulders of the priests without any covering, so that all could see it clearly.',
+        'On a wagon drawn by oxen, and it was guarded by soldiers armed with spears.',
+        'On a platform carried by four Levites, and it was wrapped in the linen of the sanctuary and covered.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Ark of the Covenant” says that long poles were provided for carrying the ark, made of acacia wood covered with gold and inserted through two rings of gold on each side of the chest, and that these poles were not to be removed from their rings, so that there was never a necessity for the bearers to touch the ark, as Exodus 25:12-16 and Numbers 4:5, 15 show. It adds that when the priests disassembled the tabernacle to move camp, the dividing screen together with sealskins and blue cloth was used to cover the ark to prevent the people from looking upon it, as Numbers 4:19, 20 states.',
+      scriptures: ['Exodus 25:12-16', 'Numbers 4:19, 20']
+    },
+    {
+      id: 'bible-it-jubilee-reckoned', topic: 'bible', src: 'it-jubilee',
+      stem: 'How was the Jubilee year reckoned, and what was the Hebrew word for it?',
+      options: [
+        'The first year of each new king’s reign, from a word meaning “proclamation” throughout the land.',
+        'The year after a famine, from a word meaning “restoration of the harvest.”',
+        'The 50th year after seven sabbatical cycles, from a word meaning “ram’s horn.”',
+        'The 7th year of every cycle, from a word meaning “rest” or “cessation.”',
+        'The 49th year after the Exodus, from a word meaning “release of debtors.”'
+      ],
+      answer: 2,
+      why: 'The Insight article “Jubilee” says that the Jubilee was the year following each cycle of seven 7-year periods, counting from Israel’s entry into the Promised Land, and that the Hebrew word yoh·velʹ, or yo·velʹ, means “ram’s horn,” referring to the sounding of a ram’s horn during that 50th year to proclaim liberty throughout the land, as Leviticus 25:9, 10 shows. It explains that seven of the seven-year periods, 7 × 7 = 49, were counted, and that the following year, the 50th, was a Jubilee year.',
+      scriptures: ['Leviticus 25:9, 10']
+    },
+    {
+      id: 'life-it-jubilee-horn', topic: 'life', src: 'it-jubilee',
+      stem: 'When was the horn sounded for the Jubilee, and what did it proclaim?',
+      options: [
+        'On Tishri 15, the first day of the Festival of Booths, proclaiming the ingathering.',
+        'On Nisan 14, the day of the Passover, proclaiming the exodus from Egypt.',
+        'On Tishri 10, the Day of Atonement, proclaiming liberty throughout the land.',
+        'On Nisan 1, the first day of the sacred year, proclaiming the start of the harvest.',
+        'On Sivan 6, the day of Pentecost, proclaiming the beginning of the wheat harvest.'
+      ],
+      answer: 2,
+      why: 'The Insight article “Jubilee” says that it was on the tenth day of the seventh month, in the month of Tishri, on the Day of Atonement, that the horn, the shoh·pharʹ or curved animal horn, was sounded, proclaiming liberty throughout the land, as Leviticus 25:8-10 shows. It explains that this meant freedom for the Hebrew slaves, many of whom had sold themselves because of debt, and that the Jubilee provided liberty even for those who had not yet served for six years, whereas release normally would not come until the seventh year of servitude, as Exodus 21:2 states.',
+      scriptures: ['Leviticus 25:8-10', 'Exodus 21:2']
+    },
+    {
+      id: 'life-it-jubilee-land', topic: 'life', src: 'it-jubilee',
+      stem: 'What happened to hereditary land at the Jubilee, and why was this fair?',
+      options: [
+        'It was left fallow for two years so that the poor could harvest freely.',
+        'It returned to its original owners at the Jubilee, since the land was really Jehovah’s.',
+        'It became the property of the high priest and of his family permanently.',
+        'It was divided equally among all the tribes of Israel by the elders of the nation at the Jubilee.',
+        'It remained with the buyer, but he had to pay a tenth to the sanctuary.'
+      ],
+      answer: 1,
+      why: 'The Insight article “Jubilee” says that at the Jubilee all hereditary land possessions that had been sold, usually because of financial reverses, were returned, and each man returned to his family and his ancestral possession, as Leviticus 25:8-10 and 25:13 record. It explains that no family was to sink into the depths of perpetual poverty, that even a person who squandered his substance could not forever lose his inheritance for his posterity, since the land was really Jehovah’s and the Israelites themselves were alien residents and settlers from his standpoint, as Leviticus 25:23, 24 shows. The command to return each man to his possession is recorded at Leviticus 25:13.',
+      scriptures: ['Leviticus 25:13', 'Leviticus 25:23, 24']
+    },
+    {
+      id: 'living-it-jubilee-price', topic: 'living', src: 'it-jubilee',
+      stem: 'How was the price of hereditary land determined under the Jubilee law?',
+      options: [
+        'By the size of the family that would inherit the land after the sale was completed.',
+        'By the value set by the priests, who assessed each field at the sanctuary.',
+        'By the number of harvests the buyer could expect before the next sabbath year.',
+        'By the number of years left until the Jubilee, so a sale was really a lease.',
+        'By the quality of the soil and the amount of water available for irrigation.'
+      ],
+      answer: 3,
+      why: 'The Insight article “Jubilee” says that by reason of the Jubilee law, none of the land could be sold in perpetuity, and that God provided that if a man sold any land of his hereditary possession, the sale price was to be gauged according to the number of years left until the Jubilee, as Leviticus 25:15, 16 shows. In effect, a sale of land was actually only the sale of the use of the land and its produce for the number of years left until Jubilee year, as Leviticus 25:23-28 explains, though houses in walled cities were not included in property returned at Jubilee, as Leviticus 25:29-34 states.',
+      scriptures: ['Leviticus 25:15, 16', 'Leviticus 25:29-34']
+    },
+    {
+      id: 'living-it-jubilee-nation', topic: 'living', src: 'it-jubilee',
+      stem: 'What effect did obedience to the Jubilee law have on the nation as a whole?',
+      options: [
+        'It kept the economy stable, prevented crushing debt, and preserved families from poverty.',
+        'It made the nation rich enough to hire soldiers from the surrounding peoples.',
+        'It allowed the Levites to accumulate hereditary land alongside the other tribes of Israel in the land.',
+        'It ensured that every family would receive a share of the temple revenues.',
+        'It required the nation to gather at Jerusalem every fiftieth year for worship.'
+      ],
+      answer: 0,
+      why: 'The Insight article “Jubilee” says that when the Jubilee arrangement was properly observed, the nation was restored in the Jubilee year to the full and proper theocratic state that God purposed and established at the beginning, that government was on a sound basis, that the national economy would always be stable, and that the nation would have no crushing debt, as Deuteronomy 15:6 states. It adds that the Jubilee law, when obeyed, preserved the nation from gravitating to the sad state seen in many lands, where there are virtually only two classes, the extremely rich and the extremely poor. Jehovah’s promise was that no one should come to be poor among them, as Deuteronomy 15:4, 5 states.',
+      scriptures: ['Deuteronomy 15:6', 'Deuteronomy 15:4, 5']
     }
   ];
 
