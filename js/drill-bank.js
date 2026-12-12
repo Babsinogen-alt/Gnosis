@@ -2100,6 +2100,16 @@ const DrillBank = (() => {
       pub: 'ct', ref: 'Chapter 1, pp. 4-9', title: 'What Can Add Meaning to Your Life?',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/What-Can-Add-Meaning-to-Your-Life/',
       summary: 'Opens with Gauguin’s painting and the questions it raises, then asks why so many today dismiss the Creator and what intellectual honesty requires of a searcher.'
+    },
+    'kr-ch08': {
+      pub: 'kr', ref: 'Chapter 8, pp. 78-86', title: 'Tools for Preaching—Producing Literature for the Worldwide Field',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014247',
+      summary: 'Traces the tools the King has provided for the witnessing work, from phonograph records and testimony cards to the study aids, magazines, and translations that carried the message into over 670 languages.'
+    },
+    'kr-ch09': {
+      pub: 'kr', ref: 'Chapter 9, pp. 87-97', title: 'Results of Preaching—“The Fields . . . Are White for Harvesting”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014248',
+      summary: 'Reads Jesus’ words about white fields and John’s vision of the crowned Harvester, then follows the mustard grain and the leaven to the worldwide growth of the harvest.'
     }
   };
 
@@ -18739,6 +18749,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The book “Is There a Creator Who Cares About You?” says that some of Jesus’ countrymen did not accept him despite ample evidence that he had the Creator’s support, and that many, being preoccupied with their position or with political goals, did not find this sincere but humble Messiah to their liking. It quotes his words that Jerusalem was the killer of the prophets and that her house was abandoned to her, as Matthew 23:37, 38 records, and it observes that this changed situation for that nation marked a significant step in the realization of God’s purpose for blessing all nations.',
       scriptures: ['Matthew 23:37, 38']
+    },
+    {
+      id: 'org-kr8-languages', topic: 'org', src: 'kr-ch08',
+      stem: 'In 33 C.E., what miraculous gift helped the good news spread throughout the Roman Empire?',
+      options: [
+        'The disciples received the gift of speaking in various languages at Pentecost.',
+        'The disciples were given the power to heal every sickness wherever they traveled.',
+        'The disciples were carried by angels from city to city to preach to the crowds.',
+        'The disciples wrote letters that were translated by scribes in each province.',
+        'The disciples were granted Roman citizenship, which allowed them to preach freely.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that at Pentecost 33 C.E. the disciples had miraculously received the gift of speaking in various languages, proof that they had God’s backing, as Acts 2:1-8 shows, and that the good news they preached that day reached people of diverse backgrounds and thereafter spread throughout the Roman Empire. It notes that today God’s servants translate the Kingdom message into over 670 languages, far more than in the first century, as they carry out the commission recorded at Matthew 28:19, 20.',
+      scriptures: ['Acts 2:1-8', 'Matthew 28:19, 20']
+    },
+    {
+      id: 'org-kr8-phonograph', topic: 'org', src: 'kr-ch08',
+      stem: 'How were recorded Bible lectures used in the preaching work during the 1930’s and 1940’s?',
+      options: [
+        'They were sold to householders who wished to hear the lectures in their own homes.',
+        'They were played in the Kingdom Halls, and interested people came there to listen.',
+        'They were lent to public libraries so that anyone could borrow them for a week.',
+        'Publishers played them on portable phonographs at the doors of the people they visited.',
+        'They were broadcast from radio stations that the organization owned and operated in every country.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that in the 1930’s and into the 1940’s publishers used recorded Bible lectures played on portable phonographs, each recording lasting less than five minutes, and that a publisher would open the case at a door, set the arm in place, and ask the householder to hear an important message. It adds that by 1940 over 90 different recorded talks were available and over a million records had been made, though the phonograph work still lacked the teaching aspect of the ministry. All these tools helped publishers contact people face-to-face, as the pattern at Acts 5:42 shows.',
+      scriptures: ['Acts 5:42']
+    },
+    {
+      id: 'org-kr8-testimony-cards', topic: 'org', src: 'kr-ch08',
+      stem: 'What was a testimony card, which publishers began using in 1933?',
+      options: [
+        'A printed record of the calls made on each home so that the publisher could return and follow up later.',
+        'A card listing the prices of the books and booklets that the organization had for sale.',
+        'A card about three by five inches with a brief Bible message and a description of literature.',
+        'A small booklet that contained the full text of a public discourse for the householder.',
+        'A letter of introduction that identified the publisher as an ordained minister of God.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that beginning in 1933 publishers were encouraged to use testimony cards in their door-to-door ministry, and that such a card was about three by five inches in size and contained a brief Bible message and a description of Bible-based literature that the householder could obtain. It notes that a publisher would simply hand the card to the householder and ask him to read it, that the tool helped publishers who did not feel able to say the right thing, and that it had limits until Jehovah taught them to use the Scriptures at the door, as Jeremiah 1:6-9 relates.',
+      scriptures: ['Jeremiah 1:6-9']
+    },
+    {
+      id: 'org-kr8-ministry-school', topic: 'org', src: 'kr-ch08',
+      stem: 'What did the Theocratic Ministry School, begun in the 1940’s, accomplish for publishers?',
+      options: [
+        'It trained them to sing in large choirs that performed at the annual conventions of the time in the United States.',
+        'It prepared them to serve as traveling overseers who would visit congregations each year.',
+        'It instructed them in the printing trades so that they could work at the organization’s factories.',
+        'It taught them foreign languages so that they could move to other countries as missionaries.',
+        'It taught them to use the Scriptures at the door, so that Jehovah could ‘put words in their mouth.’'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that brothers who used testimony cards were not always able to speak, but that Jehovah was preparing them to meet the public as his ministers and would soon put words in their mouth by teaching them to use the Scriptures at the door, and that this was accomplished through the Theocratic Ministry School that began in the 1940’s, as Jeremiah 1:6-9 reads. It names the early textbooks, Theocratic Aid to Kingdom Publishers in 1945 and Equipped for Every Good Work in 1946, and it says that the school and related books have helped Jehovah to qualify his servants, as 2 Corinthians 3:5, 6 states.',
+      scriptures: ['Jeremiah 1:6-9', '2 Corinthians 3:5, 6']
+    },
+    {
+      id: 'org-kr8-truth-book', topic: 'org', src: 'kr-ch08',
+      stem: 'What effect did The Truth That Leads to Eternal Life have after its release in 1968?',
+      options: [
+        'By 1982 over 100 million copies had been published, and over a million publishers were added.',
+        'It was the first publication of the organization to be released in more than 50 languages.',
+        'It replaced the Bible in the door-to-door work because householders found it easier to read.',
+        'It was withdrawn after two years because some of its explanations of the Scriptures were found faulty.',
+        'It was printed only in English and was used mainly in the United States and in Canada.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that The Truth That Leads to Eternal Life, first published in 1968, had an immediate impact, and that by 1982 over 100 million copies of the book had been published in 116 languages. It notes that in the 14 years from 1968 to 1982 the Truth book helped to add over one million Kingdom publishers to our ranks, and it attributes such increase to Jehovah, who makes it grow, as 1 Corinthians 3:6, 7 states.',
+      scriptures: ['1 Corinthians 3:6, 7']
+    },
+    {
+      id: 'org-kr8-teach-book', topic: 'org', src: 'kr-ch08',
+      stem: 'What did the release of What Does the Bible Really Teach? in 2005 accomplish?',
+      options: [
+        'It was published in only 12 languages and was used chiefly in Europe and in the Americas.',
+        'Some 200 million copies were published in 256 languages, and about 1.2 million became publishers.',
+        'It was the first study aid to be produced in a digital format for use on tablet computers.',
+        'It was designed for use only by baptized Witnesses and was not offered to the public in the ministry.',
+        'It replaced the New World Translation as the Bible that publishers used in their ministry.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that in 2005 another outstanding Bible study aid, What Does the Bible Really Teach?, was released, and that some 200 million copies have already been published in 256 languages. It relates that in just seven years, from 2005 to 2012, about 1.2 million people became publishers of the good news and that during that same period the number studying the Bible climbed from about 6 million to more than 8.7 million, blessing the efforts to plant and water seeds of Kingdom truth, as 1 Corinthians 3:6, 7 shows.',
+      scriptures: ['1 Corinthians 3:6, 7']
+    },
+    {
+      id: 'bible-kr8-nwt', topic: 'bible', src: 'kr-ch08',
+      stem: 'What is notable about the New World Translation’s treatment of God’s name and its distribution?',
+      options: [
+        'It was translated from the Latin Vulgate rather than from the original Hebrew and Greek.',
+        'It was published first in 1914 and has been printed only by commercial publishing houses.',
+        'It restores the divine name, which appears 237 times in the main text of the Christian Greek Scriptures.',
+        'It omits the divine name entirely and uses the title Lord everywhere that the name appears in the Hebrew.',
+        'It was produced in only one language and has never been revised since its first release.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that 1950 saw the release of the New World Translation of the Christian Greek Scriptures, that the complete New World Translation of the Holy Scriptures was released in one volume in 1961, and that this translation honors Jehovah by restoring his name to the locations where it appeared in the original Hebrew text. It notes that the divine name also appears 237 times in the main text of the Christian Greek Scriptures, that the translation has been revised several times, most recently in 2013, and that as of 2013 more than 201 million copies had been published in whole or in part in 121 languages. It adds that each of us can allow Jehovah to touch our heart by reading his Word every day, as Psalm 1:2 urges.',
+      scriptures: ['Psalm 1:2']
+    },
+    {
+      id: 'org-kr8-bible-promotion', topic: 'org', src: 'kr-ch08',
+      stem: 'How did God’s servants promote the reading and distribution of the Bible in the early decades?',
+      options: [
+        'They printed the Bible in Latin so that it could be read by scholars throughout Europe.',
+        'They waited until the New World Translation was complete in 1961 before distributing any Bible at all.',
+        'They printed The Emphatic Diaglott, 700,000 King James Bibles, then the American Standard Version.',
+        'They distributed only their own publications and left the printing of Bibles to other societies.',
+        'They urged people to buy Bibles from bookshops rather than to accept copies from them.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that in 1926 the organization printed on its own presses The Emphatic Diaglott, a translation of the Christian Greek Scriptures produced by Benjamin Wilson, and that beginning in 1942 it printed and distributed some 700,000 copies of the entire King James Version. It adds that two years later it began printing the American Standard Version, which uses Jehovah’s name in 6,823 places, that by 1950 over 250,000 copies had been distributed, and that the Bible has always been the primary tool for spreading the good news, as Luke 24:27 shows.',
+      scriptures: ['Luke 24:27']
+    },
+    {
+      id: 'kingdom-kr9-white-fields', topic: 'kingdom', src: 'kr-ch09',
+      stem: 'When Jesus said that the fields were “white for harvesting,” what did he mean, and what did he teach?',
+      options: [
+        'He meant that the Samaritans would soon bring him food from the town to eat.',
+        'He meant that the day of judgment had arrived and that the wicked would be cut off.',
+        'He meant that his disciples should leave off preaching for a time and help with the literal harvest.',
+        'He meant a spiritual harvest of people, and he taught that the work is urgent and joyful.',
+        'He meant that the barley in the fields near Sychar was ripe and ready to be gathered.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that Jesus’ conversation occurred at the end of 30 C.E. near the Samaritan town of Sychar, and that when a crowd of Samaritans approached him he stated, “View the fields, that they are white for harvesting,” as John 4:5-30 relates. It explains that he meant, not a literal harvest, but a spiritual one, adding that the reaper is gathering fruit for everlasting life at John 4:36, and it draws two lessons from his words: the work is urgent, and the workers are joyful.',
+      scriptures: ['John 4:5-30', 'John 4:36']
+    },
+    {
+      id: 'kingdom-kr9-harvester', topic: 'kingdom', src: 'kr-ch09',
+      stem: 'In John’s vision at Revelation 14:14-16, what shows that Jesus both rules and harvests?',
+      options: [
+        'He wears a golden crown as ruling King and holds a sharp sickle as the Harvester.',
+        'He sits on a white horse and carries a bow, and a crown is given to him by the nations.',
+        'He stands before the throne with seven stars in his hand and a sharp sword in his mouth.',
+        'He appears as a lamb that was slaughtered, with seven horns and seven eyes upon him.',
+        'He is seen walking among seven golden lampstands and holding the keys of death.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that in a vision given to the apostle John, Jehovah reveals that he assigned Jesus to take the lead in a global harvest of people, as Revelation 14:14-16 shows. It explains that the golden crown on Jesus’ head confirms his position as ruling King and that the sharp sickle in his hand confirms his role as Harvester, and it notes that by stating through an angel that the harvest of the earth is fully ripe, Jehovah emphasizes that the work is urgent, since the hour has come to reap.',
+      scriptures: ['Revelation 14:14-16']
+    },
+    {
+      id: 'kingdom-kr9-mustard', topic: 'kingdom', src: 'kr-ch09',
+      stem: 'What three aspects of growth does the parable of the mustard grain highlight?',
+      options: [
+        'The secrecy of the sowing, the silence of the night, and the suddenness of the harvest.',
+        'The extent of the growth, its assured and unstoppable progress, and the lodging it provides.',
+        'The cost of the seed, the labor of the farmer, and the price that the harvest brings when sold.',
+        'The smallness of the field, the poverty of the farmer, and the hunger of the birds.',
+        'The danger of weeds, the need for watering, and the patience required before reaping.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that in the parable of the mustard grain a man plants a mustard grain that grows into a tree in which birds find shelter, as Matthew 13:31, 32 records. It highlights three aspects: the extent of the growth, since the tiniest of all seeds becomes a tree with great branches, as Mark 4:31, 32 shows; the assurance of growth, since Jesus says that it grows and not merely that it may grow; and the lodging that the tree provides for the birds of heaven, which represent righthearted people who become part of the congregation.',
+      scriptures: ['Matthew 13:31, 32', 'Mark 4:31, 32']
+    },
+    {
+      id: 'kingdom-kr9-leaven', topic: 'kingdom', src: 'kr-ch09',
+      stem: 'What two aspects of growth does the parable of the leaven highlight?',
+      options: [
+        'Growth that is slow and uncertain and that depends entirely on the skill of the woman who does the baking.',
+        'Growth that is limited to a small portion of the flour and leaves the rest unchanged.',
+        'Growth that ends when the leaven is removed and the bread is finally baked in the oven.',
+        'Growth that must be hidden from the householder until the whole loaf has risen fully.',
+        'Growth that causes transformation and growth that is pervasive, spreading through the whole mass.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that in the parable of the leaven a woman adds leaven to a mass of flour and the leaven ferments the whole mass, as Matthew 13:33 records, and that the parable highlights two aspects of growth. Transformation, since the leaven spreads until the whole mass is fermented and the Kingdom message transforms the hearts of those who accept it, as Romans 12:2 shows; and pervasiveness, since the message spreads to the most distant part of the earth, as Acts 1:8 states, even in lands where the work is under ban.',
+      scriptures: ['Matthew 13:33', 'Romans 12:2', 'Acts 1:8']
+    },
+    {
+      id: 'kingdom-kr9-isaiah-scope', topic: 'kingdom', src: 'kr-ch09',
+      stem: 'How did Isaiah foretell the scope of the modern-day spiritual harvest some 800 years before Jesus’ parables?',
+      options: [
+        'The nations would beat their swords into plowshares and would learn war no more in the final part of the days.',
+        'The earth would be filled with the knowledge of Jehovah as the waters cover the very sea.',
+        'A great crowd out of all nations would stand before the throne with palm branches in hand.',
+        'The mountain of the house of Jehovah would be firmly established above all the mountains.',
+        'People from far away would stream to God’s organization, and the small one would become a mighty nation.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that some 800 years before Jesus spoke his parables, Jehovah foretold by means of Isaiah the scope of the modern-day spiritual harvest, describing people from far away streaming toward his organization, as Isaiah 60:5 reads, with the promise that the small one would become a mighty nation, at Isaiah 60:22. It adds that the growth of the Christian congregation has been unstoppable no matter how many layers of rocklike opposition God’s enemies placed upon the tiny seed, as Isaiah 54:17 assures.',
+      scriptures: ['Isaiah 60:5', 'Isaiah 60:22']
+    },
+    {
+      id: 'org-kr9-growth-numbers', topic: 'org', src: 'kr-ch09',
+      stem: 'How did the number of those preaching the Kingdom message change between 1934 and 1953?',
+      options: [
+        'It rose from 41,000 to more than 8 million in that same period of about twenty years.',
+        'It rose from 41,000 in 1934 to 500,000 in 1953, which The Watchtower credited to Jehovah’s spirit.',
+        'It stayed nearly the same, since the work was under ban in most countries during those years.',
+        'It fell sharply after 1934 and recovered only after the end of the second world war.',
+        'It doubled in a single year after the great crowd of other sheep began to respond to the Kingdom message in large numbers.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that during the 1930’s, after the brothers understood that a great crowd of other sheep would respond to the Kingdom message, the preaching work intensified further, as Isaiah 55:5, John 10:16, and Revelation 7:9 indicate. It relates that the number of those preaching rose from 41,000 in 1934 to 500,000 in 1953, and it quotes The Watchtower of December 1, 1954, which concluded that it is Jehovah’s spirit and the power of his Word that accomplished this great world-wide harvest, as Zechariah 4:6 states.',
+      scriptures: ['Isaiah 55:5', 'Zechariah 4:6']
+    },
+    {
+      id: 'org-kr8-publishing-powerhouse', topic: 'org', src: 'kr-ch08',
+      stem: 'Though many consider God’s people to be “uneducated and ordinary,” what has the King caused them to become?',
+      options: [
+        'A political movement that influences the laws of the nations where its members live.',
+        'A small and unnoticed group that keeps its message within its own families and among friends only.',
+        'A scholarly society that publishes its findings only in universities and libraries.',
+        'A publishing powerhouse, producing some of the most widely translated publications in history.',
+        'A wealthy organization that owns printing factories in nearly every country of the world.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that many who are not yet servants of the King might consider God’s people to be uneducated and ordinary, as Acts 4:13 describes the apostles, but that the King has caused his ordinary people to become a publishing powerhouse, producing some of the most widely translated and distributed publications in history. It notes that in the past decade alone Jehovah’s people have produced more than 20 billion Bible-based publications and that the Web site jw.org is available to the more than 2.7 billion people worldwide who access the Internet.',
+      scriptures: ['Acts 4:13']
     }
   ];
 
