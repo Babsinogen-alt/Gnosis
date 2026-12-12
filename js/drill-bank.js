@@ -157,6 +157,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/',
       about: 'A book of 14 chapters that weighs the evidence for a Creator in the universe and in living things, and what the Bible says about him and his care for us.'
+    },
+    cl: {
+      title: 'Draw Close to Jehovah',
+      short: 'Draw Close',
+      kind: 'Book',
+      url: 'https://wol.jw.org/en/wol/publication/r1/lp-e/cl',
+      about: 'A study of Jehovah’s four cardinal attributes — power, justice, wisdom, and love — showing how each one gives us reason to draw close to him.'
     }
   };
 
@@ -2170,6 +2177,16 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 22, pp. 231-240', title: 'The Kingdom Carries Out God’s Will on Earth',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014264',
       summary: 'Shows how Jehovah fulfilled his promises in the past, how he fulfills them in the spiritual paradise today, and how he will fulfill them completely when the earth becomes a global paradise.'
+    },
+    'cl-ch04': {
+      pub: 'cl', ref: 'Chapter 4, pp. 37-46', title: '“Jehovah Is . . . Great in Power”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002026',
+      summary: 'Shows how Jehovah exerts unlimited power through his spirit, his angels, and his word, and why his self-restraint makes him approachable rather than fearsome.'
+    },
+    'cl-ch02': {
+      pub: 'cl', ref: 'Chapter 2, pp. 16-25', title: 'Can You Really “Draw Close to God”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002023',
+      summary: 'Explains that Jehovah invites humans into close friendship with him, that the ransom opened the way, and that he reveals himself through creation and through his Word.'
     }
   };
 
@@ -20489,6 +20506,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'God’s Kingdom Rules! closes its survey of God’s promises by saying that perhaps no words could paint a better picture than the inspired phrase that faithful ones will have the glorious freedom of the children of God, as Romans 8:21 expresses it. Those promises are not based on mere hopes, wishes, or dreams, for Jesus taught his followers to pray that Jehovah’s Kingdom would come and that his will would take place on earth as in heaven, as Matthew 6:9, 10 records. God’s Kingdom is a reality that rules in heaven right now, and it will fulfill every promise when it exerts its full power toward the earth.',
       scriptures: ['Romans 8:21']
+    },
+    {
+      id: 'bible-cl4-elijah-horeb', topic: 'bible', src: 'cl-ch04',
+      stem: 'What three spectacular events did Elijah witness from a cave on Mount Horeb, and what did they demonstrate?',
+      options: [
+        'A flood, a plague of locusts, and a hailstorm, which destroyed the prophets of Baal.',
+        'A pillar of cloud, a pillar of fire, and a voice from the mountain, as at Sinai.',
+        'A whirlwind that carried him to heaven, a chariot of fire, and a company of angels.',
+        'A burning bush, a rod that turned into a serpent, and water turned into blood.',
+        'A wind, an earthquake, and a fire, all demonstrations of Jehovah’s great power.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah describes how Elijah, huddled near the mouth of a cave on Mount Horeb, witnessed a series of spectacular events. First there was a wind so powerful that it sundered mountains and shattered crags, then an earthquake, and then a fire that swept through the region. All these diverse events had one thing in common, for they were demonstrations of Jehovah God’s great power, as 1 Kings 19:8-12 records. The book also notes that Jehovah was not in the wind, the earthquake, or the fire, for his servants do not look for him within the forces of nature.',
+      scriptures: ['1 Kings 19:8-12']
+    },
+    {
+      id: 'bible-cl4-aurochs', topic: 'bible', src: 'cl-ch04',
+      stem: 'Which creature did Jehovah use to symbolize his power, and what did Julius Caesar observe about it?',
+      options: [
+        'The bull, and Caesar noted that wild bulls were scarcely smaller than elephants and had great strength.',
+        'The lion, and Caesar noted that it was the swiftest and most feared animal he had seen in the forests of Gaul.',
+        'The eagle, and Caesar noted that it could carry a lamb in its talons while flying over mountains.',
+        'The horse, and Caesar noted that the Roman cavalry could not overtake it in open country.',
+        'The bear, and Caesar noted that it could break a man’s bones with a single blow of its paw.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that because we could never grasp the full extent of Jehovah’s power, he uses illustrations to help us, and he uses the bull to symbolize his power, as Ezekiel 1:4-10 shows. That choice is apt, for even the domesticated bull is a huge and powerful creature, and people in the Palestine of Bible times rarely faced anything stronger. They did know of a more fearsome sort of bull, the wild bull, or aurochs, which has since become extinct, and the Roman ruler Julius Caesar once observed that these bulls were scarcely smaller than elephants, adding that great was their strength and great their speed.',
+      scriptures: ['Ezekiel 1:4-10']
+    },
+    {
+      id: 'worship-cl4-always', topic: 'worship', src: 'cl-ch04',
+      stem: 'Why is Jehovah alone called “the Almighty,” and what does that title mean?',
+      options: [
+        'Because he alone knows the future, and the title refers to his ability to foretell events.',
+        'Because he is older than all other gods, and the title refers to his great age and wisdom.',
+        'Because his power is unlimited, and the Greek word means Ruler Over All, One Who Has All Power.',
+        'Because he created the angels first, and they gave him the title after their own rebellion in the heavens.',
+        'Because he defeated the nations of Canaan, and the Israelites gave him the title in battle.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that man is puny and powerless when compared with the God of power, Jehovah, to whom even mighty nations are like a mere film of dust on a pair of scales, as Isaiah 40:15 says. Unlike any creature, Jehovah has unlimited power, for he alone is called the Almighty, as Revelation 15:3 addresses him. The book explains in a footnote that the Greek word rendered Almighty literally means Ruler Over All, One Who Has All Power, and Jehovah depends upon no outside source for energy, for strength belongs to God.',
+      scriptures: ['Isaiah 40:15']
+    },
+    {
+      id: 'worship-cl4-spirit-finger', topic: 'spirit', src: 'cl-ch04',
+      stem: 'What figurative expressions does the Bible use for God’s holy spirit, and why are they fitting?',
+      options: [
+        'His seal, his pledge, and his firstfruits, showing that his spirit guarantees the resurrection.',
+        'His finger, his mighty hand, and his outstretched arm, showing that his spirit can do any task.',
+        'His breath, his shadow, and his robe, showing that his spirit protects his people from harm.',
+        'His voice, his trumpet, and his sword, showing that his spirit executes judgment on the nations of the earth.',
+        'His lamp, his fire, and his oil, showing that his spirit enlightens the congregation today.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that holy spirit pours forth from Jehovah in limitless supply, and it is God’s power in action, which the Bible calls God’s active force at Genesis 1:2. God’s spirit is endlessly versatile, for Jehovah can use it to carry out any purpose that he has in mind. Aptly, then, the Bible figuratively calls God’s spirit his finger, his mighty hand, or his outstretched arm, as Luke 11:20 and Deuteronomy 5:15 show, just as a man might apply his hand to a wide range of tasks requiring varying degrees of strength or finesse.',
+      scriptures: ['Genesis 1:2']
+    },
+    {
+      id: 'god-cl4-angel-army', topic: 'god', src: 'cl-ch04',
+      stem: 'What does the Bible record about the power of a single angel in the days of King Hezekiah?',
+      options: [
+        'One angel killed 185,000 Assyrian soldiers in a single night, for God’s angels are mighty in power.',
+        'One angel held back the Assyrian army for forty days until the city could be fortified.',
+        'One angel struck the Assyrian king with leprosy, and he withdrew from Judah in disgrace.',
+        'One angel brought food and water to Jerusalem during the siege, but no soldiers died.',
+        'One angel appeared to Hezekiah in the temple and promised him fifteen more years of life as king of Judah.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah points out that Jehovah wields ruling power and has human servants, in Scripture often likened to an army, but a human is a weak creature compared with an angel. When the Assyrian army attacked God’s people, a single angel killed 185,000 of those soldiers in one night, as 2 Kings 19:35 records. God’s angels are mighty in power, as Psalm 103:19, 20 says, and the prophet Daniel had a vision of heaven in which he saw well over 100 million spirit creatures before Jehovah’s throne.',
+      scriptures: ['2 Kings 19:35']
+    },
+    {
+      id: 'jesus-cl4-archangel', topic: 'jesus', src: 'cl-ch04',
+      stem: 'What position does Jesus hold among Jehovah’s spirit creatures, according to Draw Close to Jehovah?',
+      options: [
+        'He is the commander of only the cherubs, while Michael leads the armies of heaven.',
+        'He is equal to the angels in power, since he was created before them but shares their nature.',
+        'He is higher than the angels only because of his resurrection, not by his original position.',
+        'He is the archangel, chief over all the angels, seraphs, and cherubs, the mightiest of God’s creations.',
+        'He is one of the seraphs, chosen from among them to lead the worship of all the angels in heaven above the earth.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that God is called Jehovah of armies, a title describing his powerful position as Commander of a vast, organized array of mighty angels. Above all these spirit creatures, he has placed one in charge, his own beloved Son, who is the firstborn of all creation, as Colossians 1:15 says. As the archangel, chief over all the angels, seraphs, and cherubs, Jesus is the mightiest of all of Jehovah’s creations, and the book notes that he always acts in harmony with his Father’s power and direction.',
+      scriptures: ['Colossians 1:15']
+    },
+    {
+      id: 'worship-cl4-word-power', topic: 'worship', src: 'cl-ch04',
+      stem: 'What does Hebrews 4:12 say about God’s word, and how was that power seen in the Corinthian congregation?',
+      options: [
+        'It is read aloud each Sabbath; the Corinthians memorized it in their own language.',
+        'It is a hidden wisdom; only the elders of Corinth were allowed to interpret it.',
+        'It is a sword that judges the nations; the Corinthians used it against their enemies.',
+        'It is alive and exerts power; some Corinthians had been immoral but were washed clean.',
+        'It is written on stone and endures forever; the Corinthians kept a copy of it in their synagogue.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that Jehovah has yet another means of exerting power, for Hebrews 4:12 says that the word of God is alive and exerts power. Have you observed the phenomenal power of God’s word, now preserved in the Bible? It can strengthen us, build up our faith, and help us make profound changes in ourselves. The apostle Paul warned fellow believers against people engaged in grossly immoral lifestyles and then added that this is what some of you were, as 1 Corinthians 6:9-11 records, showing that the word of God had exerted its power in them and helped them to change.',
+      scriptures: ['Hebrews 4:12']
+    },
+    {
+      id: 'living-cl4-acton', topic: 'living', src: 'cl-ch04',
+      stem: 'How does Draw Close to Jehovah answer the saying of Lord Acton that “absolute power corrupts absolutely”?',
+      options: [
+        'Jehovah avoids the problem by sharing power equally with the angels who serve him.',
+        'Jehovah’s power is not absolute, since his justice and love restrain him from acting.',
+        'Jehovah has been corrupted by power only once, when he allowed the Flood to destroy the world in Noah’s day.',
+        'Jehovah has absolute power but has never abused it, for he is holy and utterly incorruptible.',
+        'Jehovah limits his own power by delegating all judgment to Jesus and to the 144,000.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah quotes the English nobleman Lord Acton, who wrote in 1887 that power tends to corrupt and absolute power corrupts absolutely, a statement people see as undeniably true because imperfect humans often abuse power, as history has confirmed again and again and as Ecclesiastes 4:1 shows. Jehovah, however, has absolute power, yet it has not corrupted him in any way, for he is holy and utterly incorruptible. He is unlike the imperfect men and women of power in this corrupt world, for he has never abused his power and never will.',
+      scriptures: ['Ecclesiastes 4:1']
+    },
+    {
+      id: 'worship-cl4-slow-to-anger', topic: 'worship', src: 'cl-ch04',
+      stem: 'What is the full statement about Jehovah’s power found at Nahum 1:3, and why is it reassuring?',
+      options: [
+        'Jehovah is great in power and holds back his anger until the day of Armageddon arrives.',
+        'Jehovah is slow to anger and great in power, so he is not quick to use his power against people.',
+        'Jehovah is swift to anger and great in power, so all his enemies tremble at the sound of his mighty voice.',
+        'Jehovah is slow to anger and weak in power, so his servants must defend his name on earth.',
+        'Jehovah is great in anger and slow in mercy, so his people must plead for his forgiveness.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah draws attention to the full sentence that supplies its title, which says that Jehovah is slow to anger and great in power, as Nahum 1:3 reads. Jehovah is not quick to use his power against people, not even the wicked, for he is mild-tempered and kind. He has proved to be slow to anger in the face of many provocations, as Psalm 78:37-41 shows, and that self-restraint draws his worshippers closer to him rather than frightening them away.',
+      scriptures: ['Nahum 1:3']
+    },
+    {
+      id: 'living-cl4-choice', topic: 'living', src: 'cl-ch04',
+      stem: 'Since Jehovah has unlimited power, why does he not force people to serve him?',
+      options: [
+        'He cannot force anyone, because he gave humans a free will that even he is unable to override at any time.',
+        'He waits until the resurrection, when all will be compelled to acknowledge his rulership.',
+        'He knows that forced service would still be acceptable, but he prefers to test his people.',
+        'He leaves the matter to the angels, who decide which humans will be allowed to serve.',
+        'He dignifies each person with freedom to choose, and he seeks service given willingly out of love.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah asks us to consider Jehovah’s self-restraint from another angle, for if we had unlimited power we might be tempted to make people do things our way. Jehovah, with all his power, does not coerce people to serve him, even though serving God is the only way to everlasting life. Rather, he kindly dignifies each individual with freedom to choose, warns of the consequences of bad choices, and tells of the rewards of good choices, but the choice itself he leaves to us, as Deuteronomy 30:19, 20 shows. He simply has no interest in service performed out of coercion, and he seeks those who will serve him willingly, out of love.',
+      scriptures: ['Deuteronomy 30:19, 20']
+    },
+    {
+      id: 'living-cl4-power-beyond-normal', topic: 'living', src: 'cl-ch04',
+      stem: 'What does the Bible promise about the strength Jehovah gives to those who serve him?',
+      options: [
+        'He gives strength in proportion to a person’s position, so elders receive far more than the publishers do.',
+        'He imparts power beyond what is normal to those who want to serve him, as 2 Corinthians 4:7 says.',
+        'He gives strength only to the anointed, while the other sheep must rely on their own ability.',
+        'He gives strength only during persecution, and at other times his servants rely on themselves.',
+        'He gives strength through the angels, who carry out every assignment in place of his servants.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that powerful humans tend to be fearful of sharing power with others, but Jehovah delights in empowering his loyal worshippers and delegates considerable authority to others, such as his Son, as Matthew 28:18 shows. The Bible explains that in Jehovah’s hand there are power and mightiness and that his hand is able to make great and to give strength to all, as 1 Chronicles 29:11, 12 says. Yes, Jehovah will be pleased to give us strength, and he even imparts power beyond what is normal to those who want to serve him, as 2 Corinthians 4:7 states.',
+      scriptures: ['2 Corinthians 4:7']
+    },
+    {
+      id: 'bible-cl4-2chron-eyes', topic: 'bible', src: 'cl-ch04',
+      stem: 'What does 2 Chronicles 16:9 say about why Jehovah’s eyes rove about through all the earth?',
+      options: [
+        'To choose which nations will receive rain and which will suffer famine that year.',
+        'To select the men who will serve as elders and judges among his people.',
+        'To show his strength in behalf of those whose heart is complete toward him.',
+        'To find those who are breaking his laws so that they can be punished without delay.',
+        'To count the number of his worshippers so that none of them is lost or forgotten.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that Jehovah also uses his power to benefit us as individuals, for 2 Chronicles 16:9 says that the eyes of Jehovah are roving about through all the earth to show his strength in behalf of those whose heart is complete toward him. Elijah’s experience is a case in point, for wicked Queen Jezebel had vowed to have him executed, and the prophet was on the run, feeling alone, frightened, and discouraged. To comfort the troubled man, Jehovah vividly reminded him of divine power through the wind, the earthquake, and the fire, showing that the most powerful Being in the universe was there with him.',
+      scriptures: ['2 Chronicles 16:9']
+    },
+    {
+      id: 'bible-cl4-daniel-prayer', topic: 'bible', src: 'cl-ch04',
+      stem: 'What detail about Daniel’s prayer shows how close Jehovah is to those who call on him?',
+      options: [
+        'Daniel prayed for three days before an angel finally came with the answer to his request from Jehovah.',
+        'Daniel received his answer in a dream that night, after he had fasted and mourned.',
+        'An angel came to Daniel only after the seventy years of exile had come to their end.',
+        'Daniel was told that his prayer had been heard years before he began to pray to Jehovah.',
+        'An angel appeared before Daniel had even finished praying, so distance is no barrier to Jehovah.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah observes that although Jehovah dwells in a lofty spirit realm, he is not far off from us, and his power is limitless, so distance is no barrier. Rather, Jehovah is near to all those calling on him, as Psalm 145:18 says. Once when the prophet Daniel called on Jehovah for help, an angel appeared before he had even finished praying, as Daniel 9:20-23 records, which shows that nothing can prevent Jehovah from helping and strengthening those whom he loves.',
+      scriptures: ['Psalm 145:18']
+    },
+    {
+      id: 'worship-cl2-abraham-friend', topic: 'worship', src: 'cl-ch02',
+      stem: 'What relationship did Abraham enjoy with Jehovah, and on what basis?',
+      options: [
+        'Jehovah called him my king, and Abraham ruled over the cities of Canaan in righteousness.',
+        'Jehovah called him my judge, and Abraham settled disputes among the tribes of Canaan.',
+        'Jehovah called him my friend, and Abraham was granted that closeness because he put faith in Jehovah.',
+        'Jehovah called him my servant, and Abraham earned that title by keeping the Law of Moses faithfully in Canaan.',
+        'Jehovah called him my prophet, and Abraham received visions about the distant future.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah opens by asking how you would feel if the Creator of heaven and earth said of you that this is my friend, a thought that might sound farfetched to many. Yet the Bible assures us that we really can be close to God, for Abraham of old enjoyed such closeness and Jehovah identified that patriarch as my friend, as Isaiah 41:8 records. Abraham was granted that close relationship because he put faith in Jehovah, as James 2:23 says, and today Jehovah looks for opportunities to form a close friendship with those who serve him.',
+      scriptures: ['Isaiah 41:8', 'James 2:23']
+    },
+    {
+      id: 'bible-cl2-james-4-8', topic: 'bible', src: 'cl-ch02',
+      stem: 'What does James 4:8 contain, and what does the expression “close friendship” convey?',
+      options: [
+        'An invitation and a promise; close friendship conveys the idea of confidential talk with a special friend.',
+        'A command and a warning; close friendship conveys the idea of a formal covenant between God and man.',
+        'A prayer and a blessing; close friendship conveys the idea of a son speaking to a loving father.',
+        'A question and an answer; close friendship conveys the idea of a servant obeying a kind master.',
+        'A prophecy and a fulfillment; close friendship conveys the idea of a nation living at peace with its God and King.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that Jehovah’s Word urges us to draw close to God, and he will draw close to us, as James 4:8 says, and in those words we find both an invitation and a promise. Jehovah invites us to draw near to him, and he promises that if we take steps to draw close to him, he will take corresponding action. Thus we may enter into something truly precious, close friendship with Jehovah, as Psalm 25:14 puts it, and that expression conveys the idea of confidential talk with a special friend.',
+      scriptures: ['James 4:8', 'Psalm 25:14']
     }
   ];
 
