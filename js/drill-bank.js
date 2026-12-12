@@ -2095,6 +2095,11 @@ const DrillBank = (() => {
       pub: 'ct', ref: 'Chapter 11, pp. 184-191', title: 'Add Meaning to Your Life Permanently',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/Add-Meaning-to-Your-Life-Permanently/',
       summary: 'Argues that knowledge of the universe is not enough for a meaningful life, then follows Elihu, Moses and Paul in showing where lasting meaning is found.'
+    },
+    'ct-invite': {
+      pub: 'ct', ref: 'Chapter 1, pp. 4-9', title: 'What Can Add Meaning to Your Life?',
+      url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/What-Can-Add-Meaning-to-Your-Life/',
+      summary: 'Opens with Gauguin’s painting and the questions it raises, then asks why so many today dismiss the Creator and what intellectual honesty requires of a searcher.'
     }
   };
 
@@ -18524,6 +18529,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The book “Is There a Creator Who Cares About You?” says that even though Jehovah is not now producing new earthly creations, he is still creating in another way, since he actively and productively helps humans who seek his guidance. It notes that after sinning, David asked God to create in him a pure heart and to put within him a new spirit, a steadfast one, at Psalm 51:10, and it says that Jehovah can create a new figurative heart in people, helping them to put on the new personality that is created according to God’s will, as Ephesians 4:22-24 states.',
       scriptures: ['Psalm 51:10', 'Ephesians 4:22-24']
+    },
+    {
+      id: 'living-ct-gauguin-questions', topic: 'living', src: 'ct-invite',
+      stem: 'What questions did Paul Gauguin use as the title of the painting he made as he felt death approaching?',
+      options: [
+        'Why do we suffer, why is the world so unjust, and what is the purpose of pain?',
+        'What is truth, what is beauty, and how can a person find lasting happiness in this life?',
+        'Where do we come from? What are we? Where are we going? — questions many people ask.',
+        'Who made the world, why is there evil, and what happens to us after we die?',
+        'How did life begin, how old is the earth, and how will the universe finally come to an end?'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” relates that in 1891 the French artist Paul Gauguin went to French Polynesia in search of a better life, and that as he felt death approaching he painted a work described as a final affirmation of artistic force. It says that he named the painting “Where Do We Come From? What Are We? Where Are We Going?” and that those questions may sound familiar, since many thinking people ask them. The Bible too asks what mortal man is that the Creator keeps him in mind, at Psalm 8:4.',
+      scriptures: ['Psalm 8:4']
+    },
+    {
+      id: 'god-ct-why-reject-creator', topic: 'god', src: 'ct-invite',
+      stem: 'What reason does the book give for why many people today reject belief in a Creator?',
+      options: [
+        'They were never taught about a Creator by their parents or by any religious teacher.',
+        'They have proved by experiment that life can arise from nonliving matter without help.',
+        'They live in lands where no copy of the Bible or of any scripture has ever reached.',
+        'They do not want to believe, since admitting his authority would conflict with their life-style.',
+        'They have examined all the evidence carefully and found it insufficient to convince them of his existence.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that many cannot understand why a Creator, given that one exists, does not change things for the better, yet it observes that we must admit that the reason many reject the existence of a Creator is that they do not want to believe. It quotes a European industrialist who told an employee that even if God were to tell him personally that he had to change his life, he still would not do it, and it notes that some feel that admitting the authority of a Creator would conflict with their freedom or with the life-style they prefer, much as John 3:19, 20 describes.',
+      scriptures: ['John 3:19, 20']
+    },
+    {
+      id: 'bible-ct-intellectual-honesty', topic: 'bible', src: 'ct-invite',
+      stem: 'According to the book, what characterizes a person who has “intellectual honesty”?',
+      options: [
+        'A readiness to scrutinize what one believes and to pay attention to other evidence available.',
+        'A willingness to accept without question whatever he was taught in childhood by others around him.',
+        'A confidence that modern science has already answered every important question of life.',
+        'A determination to hold to his own opinions no matter what evidence may be presented.',
+        'A habit of reading only the publications that agree with the views he already holds.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” quotes the work Belief in God and Intellectual Honesty, which notes that one who possesses intellectual honesty is characterized by a readiness to scrutinize what one believes to be true and to pay sufficient attention to other evidence available. It invites all who have an open mind to consider the evidence for a Creator, and it shows that the noble-minded Beroeans set that pattern by carefully examining the Scriptures daily, as Acts 17:11 states.',
+      scriptures: ['Acts 17:11']
+    },
+    {
+      id: 'god-ct-israel-pained', topic: 'god', src: 'ct-reveals',
+      stem: 'What does the Bible’s account of Israel’s repeated wrongdoing show about the Creator’s feelings?',
+      options: [
+        'Their wrongdoing left him untouched, since a Creator cannot be affected by what humans do.',
+        'Their conduct changed his purpose, so he had to choose another nation to fulfill his promise.',
+        'He felt no emotion but simply applied the penalties that the Law had set out for them.',
+        'He was angered only when they worshiped idols and not when they complained about their provisions in the desert.',
+        'The people made him feel hurt and pained, so the Creator truly has feelings and cares what we do.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that the Bible accounts about Israel’s ungrateful actions and God’s response show that he truly cares, and it notes that the Bible says the Israelites put Jehovah to the test again and again, making him feel hurt and pained, as Psalm 78:40, 41 states. Hence, it concludes, we can be sure that the Creator has feelings and that he cares what humans do, and it observes that despite their wrongdoing he remained loyal to his promise to his friend Abraham.',
+      scriptures: ['Psalm 78:40, 41']
+    },
+    {
+      id: 'god-ct-canaan-patience', topic: 'god', src: 'ct-reveals',
+      stem: 'Why did Jehovah wait some 400 years before he turned the land of Canaan over to ancient Israel?',
+      options: [
+        'He had promised the land to another people and had to wait until that promise was canceled.',
+        'He did not know how deeply the Canaanites had sunk into child sacrifice until the time came.',
+        'He was occupied with the Israelites in Egypt and could not attend to other nations meanwhile.',
+        'He was showing patience, allowing the Canaanites ample time to change their detestable ways.',
+        'He was waiting for the Israelites to grow strong enough to conquer the land by their own power.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” explains that the Creator had allowed 400 years to pass without interfering with the Canaanites, but that he then justly chose to turn the land over to ancient Israel, as Genesis 15:16 shows. It observes that although God noted the error of the Canaanites in Abraham’s day, he showed patience toward them for 400 years, allowing them ample time to change, even though they possessed conscience as a basis for morality, as Romans 2:12-15 states.',
+      scriptures: ['Genesis 15:16', 'Romans 2:12-15']
+    },
+    {
+      id: 'bible-ct-rahab-gibeonites', topic: 'bible', src: 'ct-reveals',
+      stem: 'What shows that the conquest of Canaan was not a genocide of every Canaanite?',
+      options: [
+        'The Canaanites had already left the land before Israel crossed the Jordan River.',
+        'Only the Canaanite priests were executed, while the common people were left alone.',
+        'Rahab and the Gibeonites were spared, and both came to have a place in God’s arrangement.',
+        'The Canaanites were merely driven out of the land and were allowed to keep their cities.',
+        'The Israelites made a treaty with all the Canaanite kings and shared the whole land with them.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Jehovah in his balanced justice determined that the land needed to be cleansed, but that this was not genocide, since Canaanites both as individuals, such as Rahab, and as whole groups, such as the Gibeonites, who voluntarily accepted God’s high moral standards were spared, as Joshua 6:25 and Joshua 9:3-15 relate. It adds that Rahab became a link in the royal genealogy leading to the Messiah and that descendants of the Gibeonites were privileged to minister at Jehovah’s temple, as Joshua 9:27 shows.',
+      scriptures: ['Joshua 6:25', 'Joshua 9:27']
+    },
+    {
+      id: 'bible-ct-judges-12', topic: 'bible', src: 'ct-reveals',
+      stem: 'During the period before Israel had a human king, how did Jehovah rescue the nation when it called to him?',
+      options: [
+        'He appointed a high priest in Shiloh who ruled the tribes as a king for forty years.',
+        'He allowed the nations around them to oppress them until they had learned the lesson of obedience.',
+        'He spoke directly to the older men at the city gates and told them how to judge cases.',
+        'He raised up judges to lead them, and the book of Judges presents the exploits of 12 of them.',
+        'He sent prophets who wrote down new laws for each generation of the nation to follow.'
+      ],
+      answer: 3,
+      why: 'The book “Is There a Creator Who Cares About You?” says that over the years the nation often incurred God’s disfavor, yet when they came to be in sore straits and called to Jehovah for help, he remembered them and raised up judges to take the lead in freeing Israel, as Judges 2:11-19 reports. It notes that the book named Judges vividly presents the exploits of 12 of these courageous judges, and it quotes the record that in those days there was no king in Israel and each one did what was right in his own eyes, at Judges 21:25.',
+      scriptures: ['Judges 2:11-19', 'Judges 21:25']
+    },
+    {
+      id: 'bible-ct-saul-obedience', topic: 'bible', src: 'ct-reveals',
+      stem: 'What lesson does the account of King Saul teach about what the Creator values?',
+      options: [
+        'That he values outward sacrifice above every other form of obedience that a person can offer.',
+        'That he chooses kings on the basis of their height, their armor, and their impressive appearance before men.',
+        'That he allows a king to keep his throne as long as the nation enjoys peace and prosperity.',
+        'That he prefers a king who consults prophets rather than one who acts on his own judgment.',
+        'That he values obedience from the heart, since Saul overstepped God’s commands and lost the kingship.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Jehovah designated as king over Israel a modest man named Saul, and that despite his promising start, after becoming king, Saul showed wayward tendencies and overstepped God’s commands. It relates that God’s prophet announced that the kingship would be given to a man agreeable to Jehovah, and it observes that this should underscore for us how much the Creator values obedience from the heart, as 1 Samuel 15:22, 23 shows.',
+      scriptures: ['1 Samuel 15:22, 23']
+    },
+    {
+      id: 'kingdom-ct-david-covenant', topic: 'kingdom', src: 'ct-reveals',
+      stem: 'What did the special covenant that Jehovah concluded with David point forward to?',
+      options: [
+        'That the promised Seed would come in David’s line and rule in an everlasting kingdom.',
+        'That David’s son Solomon would build a temple that would stand forever in Jerusalem.',
+        'That the tribe of Judah would supply every king over the whole nation of Israel.',
+        'That the kingship would pass from David’s house to the priests of the tribe of Levi.',
+        'That David himself would be raised up to rule the nations from heaven in the last days.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Jehovah concluded a special covenant with David for an everlasting kingdom, and that although David probably did not understand the full import of that covenant, the later details recorded in the Bible show that God was indicating that the promised Seed would come in David’s line, as 2 Samuel 7:16 states. It adds that the Jews were still looking forward to a Messiah the Leader who would establish a theocratic kingdom, as Daniel 9:24, 25 mentions.',
+      scriptures: ['2 Samuel 7:16', 'Daniel 9:24, 25']
+    },
+    {
+      id: 'worship-ct-ecclesiastes-conclusion', topic: 'worship', src: 'ct-reveals',
+      stem: 'What conclusion did King Solomon reach after examining all the works his hands had done?',
+      options: [
+        'Build a house for God, for only the temple can bring peace to a troubled heart.',
+        'Avoid riches and honor, for they bring only sorrow and leave the soul empty.',
+        'Fear the true God and keep his commandments, for this is the whole obligation of man.',
+        'Enjoy the work of your hands while you can, for death ends every human hope.',
+        'Seek wisdom above all things, for wisdom alone gives a man lasting satisfaction and honor among men.'
+      ],
+      answer: 2,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Solomon enjoyed vast possibilities, majestic building projects, foods of impressive variety, and music, yet he wrote that everything was vanity, as Ecclesiastes 2:3-9, 11 states. It shows that he concluded that the whole obligation of man is to fear the true God and keep his commandments, since God will bring every sort of work into judgment, as Ecclesiastes 12:13, 14 reads, and it notes that Solomon then engaged in a seven-year project of building a glorious temple.',
+      scriptures: ['Ecclesiastes 2:3-9, 11', 'Ecclesiastes 12:13, 14']
+    },
+    {
+      id: 'jesus-ct-mother-in-law', topic: 'jesus', src: 'ct-teacher',
+      stem: 'What did Jesus do when Peter’s mother-in-law was sick with a fever?',
+      options: [
+        'He anointed her head with oil and told her that her faith had made her well that day.',
+        'He took her by the hand, and the fever left, showing his pity for the sick and afflicted.',
+        'He sent Peter to fetch a physician from the nearby town, and the man healed her.',
+        'He told her to rise and prepare a meal for the crowd, and she was at once strengthened to do it.',
+        'He waited until the Sabbath had ended and then spoke a word of healing from a distance.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that soon after Peter joined Jesus in the ministry, his mother-in-law fell sick with fever, and that when Jesus came to Peter’s house he took her by the hand and the fever left, as Mark 1:29-31 records. It observes that by curing the sick and afflicted, Jesus evidenced his pity for them, that he truly wanted to help people, and that so does his Father.',
+      scriptures: ['Mark 1:29-31']
+    },
+    {
+      id: 'god-ct-peter-patience', topic: 'god', src: 'ct-teacher',
+      stem: 'How did the apostle Peter explain why the day of Jehovah had not yet come?',
+      options: [
+        'Jehovah has forgotten his promise, and the delay shows that the apostles were mistaken.',
+        'Jehovah is patient, not desiring any to be destroyed but desiring all to attain to repentance.',
+        'Jehovah has postponed the day because the number of the 144,000 has not yet been completed.',
+        'Jehovah is waiting for the nations to disarm themselves before he brings the great tribulation upon them.',
+        'Jehovah does not keep time as men do, since a single day with him is as a thousand years.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that Peter, who saw other things fulfilling Jesus’ prophecy, wrote that Christians should keep close in mind the presence of the day of Jehovah, and that Jehovah is not slow respecting his promise, as some people consider slowness, but is patient because he does not desire any to be destroyed but desires all to attain to repentance, as 2 Peter 3:3-13 states. It adds that Peter offered words of encouragement about new heavens and a new earth in which righteousness will dwell.',
+      scriptures: ['2 Peter 3:3-13']
+    },
+    {
+      id: 'jesus-ct-foot-washing', topic: 'jesus', src: 'ct-teacher',
+      stem: 'What did Jesus teach his apostles by washing their feet on his last night with them?',
+      options: [
+        'He set a pattern of humble service, which his followers were to imitate rather than repeat as a ritual.',
+        'He showed that a host must always provide water and a basin for the guests who visit his home in the East.',
+        'He demonstrated that the Law’s requirements about ceremonial washings still applied to his disciples.',
+        'He indicated that the apostles should wash one another’s feet literally at every memorial meal.',
+        'He proved that the office of apostle was higher than that of the elders who would later serve.'
+      ],
+      answer: 0,
+      why: 'The book “Is There a Creator Who Cares About You?” explains that at a Jewish meal a host would show hospitality by washing the feet of guests, that no one offered to do this for Jesus, and that he therefore rose and washed the apostles’ feet, telling them that if he, although Lord and Teacher, washed their feet, they also ought to wash the feet of one another, as John 13:5-17 records. It notes that decades later Peter urged Christians to imitate Jesus, not in a foot-washing ritual, but in humbly serving others rather than lording it over them, as 1 Peter 5:1-5 shows.',
+      scriptures: ['John 13:5-17', '1 Peter 5:1-5']
+    },
+    {
+      id: 'living-ct-sword-ear', topic: 'living', src: 'ct-teacher',
+      stem: 'When Peter drew a sword to defend Jesus at his arrest, how did Jesus respond?',
+      options: [
+        'He praised Peter for his loyalty and told the other apostles to arm themselves in the same way.',
+        'He rebuked Peter and warned that the Father could send twelve legions of angels to rescue him at once.',
+        'He said nothing to Peter but allowed the soldiers to take him away without any resistance.',
+        'He told Peter to flee to Galilee, where the apostles would meet him after the resurrection.',
+        'He told Peter to return the sword to its place and then healed the man whom Peter had wounded.'
+      ],
+      answer: 4,
+      why: 'The book “Is There a Creator Who Cares About You?” says that after the final meal Judas Iscariot led a band of armed men to arrest Jesus, that Peter drew a sword and wounded a man in the mob, and that Jesus corrected him, saying that all those who take the sword will perish by the sword, as Matthew 26:47-52 records. It adds that Jesus then touched the man and healed him, as Luke 22:49-51 relates, living up to his teaching to continue to love your enemies.',
+      scriptures: ['Matthew 26:47-52', 'Luke 22:49-51']
+    },
+    {
+      id: 'bible-ct-house-abandoned', topic: 'bible', src: 'ct-teacher',
+      stem: 'What did Jesus announce about the nation that had rejected him, and what did it mean?',
+      options: [
+        'That the Romans would withdraw from Judea once the Messiah had been publicly recognized.',
+        'That their house was abandoned to them, a significant step in God’s purpose to bless all nations.',
+        'That the temple would be rebuilt in three days, and that the whole nation would be restored at once.',
+        'That the kingdom would be taken from them and given to the Gentile nations immediately.',
+        'That their city would enjoy peace for a generation because they had kept the Law faithfully.'
+      ],
+      answer: 1,
+      why: 'The book “Is There a Creator Who Cares About You?” says that some of Jesus’ countrymen did not accept him despite ample evidence that he had the Creator’s support, and that many, being preoccupied with their position or with political goals, did not find this sincere but humble Messiah to their liking. It quotes his words that Jerusalem was the killer of the prophets and that her house was abandoned to her, as Matthew 23:37, 38 records, and it observes that this changed situation for that nation marked a significant step in the realization of God’s purpose for blessing all nations.',
+      scriptures: ['Matthew 23:37, 38']
     }
   ];
 
