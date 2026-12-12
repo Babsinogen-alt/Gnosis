@@ -2115,6 +2115,16 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 10, pp. 100-107', title: 'The King Refines His People Spiritually',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014249',
       summary: 'Shows how the King cleansed the temple of pure worship, taught his followers to keep free of false religion, and separates the unsuitable from the fine fish of the dragnet.'
+    },
+    'kr-ch12': {
+      pub: 'kr', ref: 'Chapter 12, pp. 118-131', title: 'Organized to Serve “the God of Peace”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014251',
+      summary: 'Follows the step-by-step improvements in oversight, from the first elder arrangement of 1895 to the body of elders of 1972, and shows how peace and righteousness keep the congregations united.'
+    },
+    'kr-ch13': {
+      pub: 'kr', ref: 'Chapter 13, pp. 134-147', title: 'Kingdom Preachers Take Their Case to Court',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014252',
+      summary: 'Recounts the legal battles over whether the Witnesses are troublemakers, seditionists, or peddlers, from the Cantwell case in Connecticut to the Boucher case in Quebec.'
     }
   };
 
@@ -19174,6 +19184,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The book God’s Kingdom Rules! says that in 1979 some elders began to visit hospitals in order to help doctors understand better our position, the Scriptural reasons for it, and the availability of alternatives to blood, and that in 1980 elders in 39 cities in the United States received specialized training in this work. It relates that in time the Governing Body gave approval for the establishment of Hospital Liaison Committees all over the world, that today many tens of thousands of medical professionals are cooperating with Witness patients and showing respect for nonblood management, and that some hospitals even regard it as the highest standard of medical care, as Christ continues to cleanse his congregation, at Ephesians 5:25-27.',
       scriptures: ['Ephesians 5:25-27']
+    },
+    {
+      id: 'org-kr12-1895-elders', topic: 'org', src: 'kr-ch12',
+      stem: 'What far-reaching change did the Watch Tower announce in its issue of November 15, 1895?',
+      options: [
+        'That all congregations should build their own meeting places rather than rent public halls.',
+        'That the Lord’s Evening Meal should be observed each week instead of only once a year by every congregation.',
+        'That brothers should stop using phonographs and begin preaching without any recorded talks.',
+        'That elders be chosen in every company to take the oversight of the flock, instead of one man ruling.',
+        'That the magazine would no longer carry the cross-and-crown emblem on the front of its cover.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that an extensive article in the Watch Tower of November 15, 1895, laid bare a problem, for brothers were increasingly arguing about who should be the leader in the local congregation. It relates that the same issue compared the organization to a ship whose captain must prepare the crew for a storm and then announced a far-reaching change, directing that starting immediately in every company elders be chosen to take the oversight of the flock, as Acts 20:28 describes that responsibility.',
+      scriptures: ['Acts 20:28']
+    },
+    {
+      id: 'bible-kr12-isaiah-60-17', topic: 'bible', src: 'kr-ch12',
+      stem: 'What did Jehovah foretell with the words “I will appoint peace as your overseers and righteousness as your task assigners”?',
+      options: [
+        'The end of all organizational arrangements, since every worshipper would be taught directly by God.',
+        'A time when the nations would bring their wealth to Jerusalem and serve as task assigners for the temple.',
+        'Gradual improvements in the way his people are cared for and organized, changes from good to better.',
+        'The rebuilding of Jerusalem’s walls with gold and silver in place of copper, wood, and iron.',
+        'A single overseer in each congregation who would rule with unquestioned authority from God.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! explains that Isaiah 60:17 states that one material would be replaced by another, but that the replacements are changes, not from bad to good, but from good to better, since replacing copper with gold is an improvement. It says that with this word picture Jehovah foretold that the condition of his people would improve step-by-step, and that by mentioning overseers and task assigners he indicated that gradual improvements would come in the way his people were cared for and organized, and that he himself would bring them about, resulting in peace and righteousness among his people.',
+      scriptures: ['Isaiah 60:17']
+    },
+    {
+      id: 'living-kr12-peacemakers', topic: 'living', src: 'kr-ch12',
+      stem: 'Why does the book say that peace, rather than order, is the proper foundation for unity in the congregation?',
+      options: [
+        'Peace means that no schedules or arrangements are needed, since each Christian decides for himself.',
+        'Order belongs to the nations, while peace belongs to the congregation, and the two can never be mixed.',
+        'Peace is a feeling that cannot be organized, so the congregation must rely on order in its place.',
+        'Order alone does not produce peace, since soldiers may march in order toward war; godly peace makes order last.',
+        'Order is impossible to maintain among imperfect people, so peace is the only arrangement that can truly work at all.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! notes that Paul wrote that God is a God not of disorder but of peace, at 1 Corinthians 14:33, and it observes that he did not contrast disorder with order but with peace. It explains why: order in itself does not invariably result in peaceful conditions, since a group of soldiers may march in an orderly way toward the front lines, but their orderly advance results in war, not peace, whereas any structure of order that does not have peace as its foundation will sooner or later collapse. It adds that our King wants us not only to enjoy peace but also to be peacemakers, as Matthew 5:9 says, so we pursue the things making for peace, at Romans 14:19.',
+      scriptures: ['1 Corinthians 14:33', 'Matthew 5:9', 'Romans 14:19']
+    },
+    {
+      id: 'org-kr12-gb-1971', topic: 'org', src: 'kr-ch12',
+      stem: 'What adjustment did the governing body itself make in 1971, after an extensive Bible study project?',
+      options: [
+        'It handed all authority over doctrine to the board of directors of the Pennsylvania society.',
+        'It began to appoint one man as permanent chairman instead of rotating the chairmanship.',
+        'It was enlarged from 7 to 11 members and was no longer identified with the board of directors.',
+        'It was reduced from 11 to 7 members so that decisions could be reached more quickly each year.',
+        'It moved its offices from Brooklyn to a new headquarters in upstate New York in that same year of 1971.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that from 1964 to 1971 the governing body supervised an extensive Bible study project that examined how the first-century Christian congregation functioned, and that it was learned that oversight was carried out by a body of elders instead of just by one overseer, as Philippians 1:1 and 1 Timothy 4:14 indicate. It relates that in 1971 the governing body was enlarged from 7 to 11 members and was no longer identified with the board of directors of the Watch Tower Bible and Tract Society of Pennsylvania, and that its members considered themselves equals and started an annual rotation of the chairmanship in alphabetical order.',
+      scriptures: ['Philippians 1:1', '1 Timothy 4:14']
+    },
+    {
+      id: 'org-kr12-body-elders-1972', topic: 'org', src: 'kr-ch12',
+      stem: 'What historic change in congregation oversight went into effect on October 1, 1972?',
+      options: [
+        'Elders were replaced by ministerial servants, who took the lead in the field ministry.',
+        'A body of elders began to oversee each congregation instead of one congregation overseer.',
+        'Each congregation was assigned a traveling overseer who visited it every week of the year.',
+        'The congregation overseer was given authority to appoint the other elders without help.',
+        'All congregations were grouped into circuits of about twenty, each with its own committee.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that from 1932 to 1972 congregation oversight had been carried out mainly by one brother, who was called the service director until 1936 and thereafter the company servant, then the congregation servant, and finally the congregation overseer, and that such a brother usually made decisions without consulting the other servants. It relates that during 1972 the Governing Body prepared the way for a historic change, so that other Scripturally qualified brothers were also appointed as Christian elders, forming a body of elders that would oversee the local congregation, and that this arrangement went into effect on October 1, 1972. It notes that the coordinator views himself, not as a first among equals, but as a lesser one, as Luke 9:48 shows, and that Philippians 2:3 tells us to consider others superior to ourselves.',
+      scriptures: ['Luke 9:48', 'Philippians 2:3']
+    },
+    {
+      id: 'org-kr12-growth-numbers', topic: 'org', src: 'kr-ch12',
+      stem: 'What shows that the King acted with foresight in arranging for bodies of elders?',
+      options: [
+        'The number of elders was reduced as the work came to rely on printed literature and on larger meetings.',
+        'Congregations were merged into larger units so that fewer shepherds would be needed each year.',
+        'The arrangement allowed the governing body to stop training elders after the year 1972.',
+        'The number of congregations remained steady, which proved that the arrangement was sufficient.',
+        'Congregations grew from over 27,000 in 1971 to more than 113,000 in 2013, and elders kept pace.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that the arrangement of sharing congregation responsibility among members of bodies of elders has proved to be a great improvement, and it lists three benefits: it helps all elders to be conscious that Jesus is the Head of the congregation, as Ephesians 5:23 states; it brings success through many advisers, as Proverbs 11:14 says; and it has allowed the organization to keep up with the growing need for oversight, as Isaiah 60:3-5 foretold. It then notes that the number of congregations worldwide increased from over 27,000 in 1971 to more than 113,000 in 2013, showing that with foresight the King has provided the needed shepherds at the right time.',
+      scriptures: ['Ephesians 5:23', 'Proverbs 11:14']
+    },
+    {
+      id: 'living-kr12-lost-sheep', topic: 'living', src: 'kr-ch12',
+      stem: 'How do Christian elders today imitate the shepherd in Jesus’ parable of the lost sheep?',
+      options: [
+        'They report the inactive one to the authorities so that the congregation’s record stays accurate.',
+        'They send a letter once a year inviting the person to the Memorial and then close the matter.',
+        'They ask the family to avoid the inactive one completely until he proves that he has repented of his unchristian course.',
+        'They view a spiritually weak person as a lost sheep and not a lost cause, and they take the initiative to help.',
+        'They wait for the weak one to return on his own, since pressuring him might drive him further away.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that Jehovah’s organization has trained elders to show concern for those who have lost contact with the congregation, and that Jesus’ parable about a shepherd and a lost sheep provides the answers, as Luke 15:4-7 records. It explains that just as the lost sheep remains precious in the eyes of the shepherd, so those who have lost contact with God’s people remain precious in the eyes of the elders, who view a spiritually weak individual as a lost sheep and not a lost cause, and who take the initiative to find and help such a one, gently lifting him up as the shepherd lifted the sheep onto his shoulders.',
+      scriptures: ['Luke 15:4-7']
+    },
+    {
+      id: 'worship-kr13-obey-god', topic: 'worship', src: 'kr-ch13',
+      stem: 'When the rulers ordered the apostles to stop preaching, how did the apostles answer?',
+      options: [
+        'They appealed to the Roman emperor, asking him to overrule the Jewish religious leaders.',
+        '“We must obey God as ruler rather than men,” and they kept on teaching without letup.',
+        'They agreed to be silent in public but kept preaching quietly from house to house.',
+        'They asked the rulers for a written permit so that their work would be legal in the city.',
+        'They fled Jerusalem and preached only in the surrounding villages until the opposition cooled.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that shortly after Pentecost 33 C.E. the religious leaders banned the Kingdom-preaching work, and that when the apostles were arrested and accused of breaking the decree, they boldly declared that they must obey God as ruler rather than men, as Acts 5:27-42 records. It relates that the esteemed Law teacher Gamaliel warned the rulers not to meddle with these men, that the rulers took his advice and released them, and that the apostles continued without letup teaching and declaring the good news about the Christ, even rejoicing that they had been counted worthy to be dishonored in behalf of his name, at Acts 5:14.',
+      scriptures: ['Acts 5:27-42']
+    },
+    {
+      id: 'org-kr13-cantwell', topic: 'org', src: 'kr-ch13',
+      stem: 'What happened to the Cantwell family in New Haven, Connecticut, on April 26, 1938?',
+      options: [
+        'They were welcomed by the mayor, who praised them for their work in the community that day.',
+        'They won their case immediately, and the city changed its law about religious literature.',
+        'They were arrested for selling Bibles, and the charge was dropped when they showed receipts for the books.',
+        'Their sound car broke down, so they cancelled the day of preaching and returned home early.',
+        'All five special pioneers were arrested while preaching, and Jesse was charged with breach of peace.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that in the late 1930’s cities and states throughout the United States sought to force Jehovah’s Witnesses to obtain some form of legal permit to preach, that the brothers did not apply for licenses because a license can be revoked, and that as a result hundreds of Kingdom preachers were arrested, even though Jesus had commanded that the good news be preached to all the nations, as Mark 13:10 shows. It relates that on April 26, 1938, Newton Cantwell, aged 60, his wife, Esther, and their sons Henry, Russell, and Jesse, all five of them special pioneers, went preaching in New Haven, Connecticut, and were stopped by the police within hours, and that Jesse was later found guilty of inciting a breach of peace because two men said a recorded lecture insulted their religion.',
+      scriptures: ['Mark 13:10']
+    },
+    {
+      id: 'org-kr13-cantwell-ruling', topic: 'org', src: 'kr-ch13',
+      stem: 'How did the United States Supreme Court rule in the Cantwell case, and why did it matter?',
+      options: [
+        'It ruled that each state could decide for itself whether to permit the preaching work to continue.',
+        'It ruled unanimously for the Witnesses in 1940, finding no menace to public peace and order in their conduct.',
+        'It ruled against the Witnesses in 1940 but reduced the fines that the family had been required to pay in full.',
+        'It refused to hear the case, leaving the decision of the Connecticut courts in force for decades.',
+        'It ruled that the Witnesses were peddlers and therefore needed licenses to distribute literature.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that starting on March 29, 1940, Chief Justice Charles E. Hughes and eight associate judges listened to the arguments presented by Brother Hayden Covington, a lawyer for Jehovah’s Witnesses, and that on May 20, 1940, the Court unanimously ruled in favor of the Witnesses. It explains that the ruling expanded protection of the right to the free exercise of religion so that no federal, state, or local government could lawfully limit religious freedom, and that the Court found in Jesse’s conduct no menace to public peace and order, clearly establishing that Jehovah’s Witnesses are not disturbers of public order, so that the commission to preach to all the nations could be carried out freely, as Mark 13:10 states.',
+      scriptures: ['Mark 13:10']
+    },
+    {
+      id: 'org-kr13-quebec-tract', topic: 'org', src: 'kr-ch13',
+      stem: 'What did the brothers in Quebec do in 1946, and how did the authorities respond?',
+      options: [
+        'They distributed a 16-day campaign tract exposing persecution, so prosecutions doubled to 1,600.',
+        'They held a public debate with the clergy, who then withdrew their opposition to the work.',
+        'They appealed directly to the Pope, who ordered the Catholic clergy in Quebec to stop the attacks.',
+        'They moved their headquarters out of the province and stopped distributing any literature there.',
+        'They printed their literature in English only, since the French-speaking clergy objected to it.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that during the 1940’s Jehovah’s Witnesses in Canada faced fierce opposition, so in 1946 the brothers held a 16-day campaign in which they distributed a four-page tract entitled Quebec’s Burning Hate for God and Christ and Freedom Is the Shame of All Canada, which exposed the clergy-instigated riots, police brutality, and mob violence committed against them. It relates that Quebec’s Premier Maurice Duplessis declared a war without mercy against the Witnesses, that the number of prosecutions quickly doubled from 800 to 1,600, and that Witnesses caught distributing that publication were charged with the crime of publishing seditious libel, even though a throne of destruction cannot be allied with God, as Psalm 94:20 asks.',
+      scriptures: ['Psalm 94:20']
+    },
+    {
+      id: 'org-kr13-boucher', topic: 'org', src: 'kr-ch13',
+      stem: 'How did the Supreme Court of Canada rule in 1950 in the case of Aimé Boucher and his daughters?',
+      options: [
+        'It upheld the convictions, and the Bouchers were required to pay a heavy fine to the province.',
+        'It ruled that the tract was lawful but that the Witnesses must still obtain a printing license from the province.',
+        'It sent the case back to the lower court, which again convicted Aimé and Gisèle of sedition.',
+        'It declined to hear the case because the matter had already been settled by the lower courts.',
+        'It ruled for the Bouchers, since sedition requires incitement to violence, and 122 pending cases fell.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that in 1947 Brother Aimé Boucher and his daughters Gisèle, aged 18, and Lucille, aged 11, were the first to be tried on charges of sedition, that a trial court judge who hated Witnesses refused to admit evidence proving their innocence, and that Aimé and Gisèle were convicted while young Lucille spent two days locked in jail. It relates that the case went to the Supreme Court of Canada, which on December 18, 1950, ruled in our favor, agreeing that sedition requires incitement to violence or insurrection against government and that the writing contained no such incitements; the decision eliminated the basis for 122 other pending cases, showing that no weapon formed against God’s people can have any success, as Isaiah 54:17 promises.',
+      scriptures: ['Isaiah 54:17']
+    },
+    {
+      id: 'org-kr13-denmark-lehmann', topic: 'org', src: 'kr-ch13',
+      stem: 'How did a Danish court rule in 1932 when a publisher was charged with selling literature without a license?',
+      options: [
+        'The court agreed that August Lehmann was not peddling, since he was a minister of the good news.',
+        'The court fined him and ordered that all of his literature be confiscated and destroyed.',
+        'The court ruled that the law applied to all religious groups and upheld the license requirement for everyone.',
+        'The court postponed the case indefinitely, so the issue was never actually decided there.',
+        'The court ordered the brothers to register with the police before preaching in any town.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that like the early Christians, Jehovah’s servants today are not peddlers of the word of God, as 2 Corinthians 2:17 states, yet some governments try to control their ministerial activities by means of laws that regulate commerce. It relates that on October 1, 1932, a Danish law took effect that made it illegal to sell printed material without a peddler’s license, that the next day five publishers preached in Roskilde and one of them, August Lehmann, was arrested, and that when he appeared in court on December 19, 1932, the trial court agreed with him that he was not peddling.',
+      scriptures: ['2 Corinthians 2:17']
+    },
+    {
+      id: 'bible-kr13-not-peddlers', topic: 'bible', src: 'kr-ch13',
+      stem: 'What does the book say about the charge that Jehovah’s Witnesses are commercial salesmen or peddlers?',
+      options: [
+        'The charge is false, for like the early Christians they are not peddlers of the word of God.',
+        'The charge is true in part, since literature is sold to cover the cost of printing it.',
+        'The charge was true until 1932, when the organization stopped asking for any donations.',
+        'The charge applies only in lands where the work is under ban and literature must be smuggled.',
+        'The charge is a matter of indifference, since the courts have never taken it seriously.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that opposers have leveled a variety of charges against God’s people, one of them being that they are commercial salesmen or peddlers, and that at the appropriate times our brothers have gone to court to prove such accusations false. It states that like the early Christians, Jehovah’s servants today are not peddlers of the word of God, as 2 Corinthians 2:17 reads, and it shows that when governments tried to control the ministry by laws regulating commerce, the courts in case after case agreed that the Witnesses were ministers rather than sellers of goods.',
+      scriptures: ['2 Corinthians 2:17']
+    },
+    {
+      id: 'org-kr12-ministry-school', topic: 'org', src: 'kr-ch12',
+      stem: 'How has Jehovah’s organization trained elders to become capable shepherds of the flock?',
+      options: [
+        'It asked elders to learn shepherding by observing the circuit overseer during his visits only.',
+        'It limited such training to members of the Governing Body and to the headquarters staff.',
+        'It held the first Kingdom Ministry School for overseers in 1959 and an updated school in 1966.',
+        'It required every elder to serve a year as a pioneer before he could be appointed to the role of elder.',
+        'It replaced schools for elders with printed instructions that are mailed to each congregation.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that Jehovah’s organization has helped elders to turn their shepherding skills from iron into silver by providing training, and that in 1959 the first Kingdom Ministry School for overseers was held, with a class session on Giving Personal Attention that encouraged responsible brothers to work out a schedule for visiting publishers in their homes. It adds that in 1966 an updated Kingdom Ministry School began and considered the subject Importance of the Shepherding Work, reminding those taking the lead to share in providing loving care for the flock while not failing to give due attention to their own households and to the field ministry, in line with 1 Peter 5:2, 3.',
+      scriptures: ['1 Peter 5:2, 3']
     }
   ];
 
