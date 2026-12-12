@@ -2197,6 +2197,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 6, pp. 57-66', title: 'Destructive Power—“Jehovah Is a Powerful Warrior”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002028',
       summary: 'Shows why the God of peace sometimes fights, how his warfare differs from human conflicts, and why his deliverance at the Red Sea should deepen our trust.'
+    },
+    'cl-ch07': {
+      pub: 'cl', ref: 'Chapter 7, pp. 67-76', title: 'Protective Power—“God Is Our Refuge”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002029',
+      summary: 'Uses the eagle, the shepherd, and the strong tower to show how Jehovah protects his people, and explains what divine protection does and does not mean today.'
+    },
+    'cl-ch08': {
+      pub: 'cl', ref: 'Chapter 8, pp. 77-86', title: 'Restorative Power—Jehovah Is “Making All Things New”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002030',
+      summary: 'Traces Jehovah’s restoring work from the return of the Jews to the spiritual paradise, the coming Paradise, and the resurrection of the dead.'
     }
   };
 
@@ -20936,6 +20946,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Draw Close to Jehovah acknowledges that war has brought much pain and misery to humankind, and it asks whether God’s use of destructive power might seem more like a deterrent than an incentive to draw close to him. To answer, the book offers an illustration: suppose a man’s family was being attacked by a vicious animal and the man jumped into the fray and killed the violent beast, would you expect his wife and children to be repelled by that act? On the contrary, you would expect them to be moved by his selfless love. In a similar way, God’s willingness to fight to protect us should increase our love for him and deepen our respect for his power, so that we offer sacred service with godly fear and awe, as Hebrews 12:28 says.',
       scriptures: ['Hebrews 12:28']
+    },
+    {
+      id: 'bible-cl7-eagle-wings', topic: 'bible', src: 'cl-ch07',
+      stem: 'How does a mother eagle use her wings, and what does this illustrate about Jehovah?',
+      options: [
+        'She spreads them to dry her feathers in the sun, as Jehovah refreshes his weary servants.',
+        'She folds them to keep her nest warm at night, as Jehovah comforts his people in distress.',
+        'She uses them to carry her young on her back, as Jehovah carries his people to safety through the wilderness.',
+        'She arches them as a sunshade and wraps them around her young, as Jehovah shields his people.',
+        'She beats them to drive away predators, as Jehovah scatters the enemies of his people.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that the eagle uses its broad, strong wings for more than soaring aloft, for in the heat of the day a mother eagle will arch her wings, which may span over seven feet, to form a protective umbrella that shields her tender nestlings from the scorching sun. At other times she wraps her wings around her offspring to protect them from the cold wind. Just as the eagle safeguards its young, so Jehovah had shielded the fledgling nation of Israel, as Deuteronomy 32:9-11 shows, and his people would continue to find refuge in the shadow of his mighty wings as long as they remained faithful, as Psalm 36:7 says.',
+      scriptures: ['Psalm 36:7']
+    },
+    {
+      id: 'worship-cl7-strong-tower', topic: 'worship', src: 'cl-ch07',
+      stem: 'What does Proverbs 18:10 say about Jehovah’s name, and what is involved in finding refuge in it?',
+      options: [
+        'It is a high wall; refuge requires fleeing to Jerusalem, the city Jehovah chose for his name.',
+        'It is a shield of light; refuge requires offering sacrifices at the temple in Jerusalem.',
+        'It is a strong tower; refuge requires knowing and trusting Jehovah and living by his standards.',
+        'It is a strong tower; refuge requires only repeating the name with faith when danger threatens the righteous.',
+        'It is a hidden fortress; refuge requires membership in the congregation of his people.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah quotes Proverbs 18:10, which states that the name of Jehovah is a strong tower and that into it the righteous one runs and receives protection. In Bible times, towers were sometimes built in the wilderness as safe places of refuge, but it was up to the one in danger to flee to such a tower to find safety. It is similar with finding refuge in God’s name: this involves more than just repeating God’s name, for the divine name itself is no magic charm. Rather, we need to know and trust the Bearer of that name and live in harmony with his righteous standards, and the book notes that God’s promise of protection is realized only by those who draw close to him.',
+      scriptures: ['Proverbs 18:10']
+    },
+    {
+      id: 'bible-cl7-fiery-furnace', topic: 'bible', src: 'cl-ch07',
+      stem: 'What did Shadrach, Meshach, and Abednego say to Nebuchadnezzar, and what did the king later admit?',
+      options: [
+        'That they trusted in the king’s mercy; later he admitted that he had judged them too harshly.',
+        'That their God was able to rescue them; later he admitted no other god could rescue like this one.',
+        'That they would bow down if the king relented; later he admitted they had served their god well.',
+        'That they feared the furnace more than their God; later he admitted they had spoken rashly.',
+        'That their God would certainly rescue them; later he admitted he had seen four men walking in the fire.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah describes how three young Hebrews, Shadrach, Meshach, and Abednego, refused to bow down to King Nebuchadnezzar’s image of gold, and the furious king threatened to throw them into a superheated furnace, taunting them with the question of who the god was who could rescue them out of his hands, as Daniel 3:15 records. The three young men had complete confidence in the power of their God but did not presume that he would protect them, so they answered that if it must be, their God whom they served was able to rescue them, as Daniel 3:17 shows. The furnace, even heated seven times hotter than normal, presented no challenge to Jehovah, and the king had to acknowledge that there is no other god who is able to rescue like this one, as Daniel 3:29 says.',
+      scriptures: ['Daniel 3:17']
+    },
+    {
+      id: 'jesus-cl7-mary-wall', topic: 'jesus', src: 'cl-ch07',
+      stem: 'How did Jehovah protect his Son during the months before his birth, according to Draw Close to Jehovah?',
+      options: [
+        'He formed a protective wall around Mary, so that no imperfection or murderous force could harm the embryo.',
+        'He sent a company of angels to guard Mary night and day until the child was born safely in Bethlehem of Judea.',
+        'He moved Mary to Egypt before the birth, so that Herod could not reach the child she carried.',
+        'He caused the Roman census to be delayed, so that Mary could give birth in her own home town.',
+        'He gave Mary perfect health, so that no sickness could affect the child she was carrying.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah describes the transfer of the life of Jehovah’s only-begotten Son to the womb of the Jewish virgin Mary as a remarkable demonstration of protective power, for an angel told Mary that holy spirit would come upon her and that power of the Most High would overshadow her, as Luke 1:31, 35 records. Seemingly, God’s Son had never been so vulnerable, and someone might ask whether the sin and imperfection of the human mother would blemish the embryo or whether Satan could injure or kill that Son before he was born. Impossible, for Jehovah formed in effect a protective wall around Mary so that nothing could damage the growing embryo from the moment of conception on, and he continued to protect Jesus during his youth, as Matthew 2:1-15 shows.',
+      scriptures: ['Luke 1:31, 35']
+    },
+    {
+      id: 'living-cl7-not-identical', topic: 'living', src: 'cl-ch07',
+      stem: 'What examples show that Jehovah does not protect all his servants in identical ways?',
+      options: [
+        'The apostle Paul was executed in Rome, yet Silas was released from prison by an earthquake.',
+        'The apostle John was exiled to Patmos, yet Stephen was rescued from the mob in Jerusalem.',
+        'The apostle James was executed by Herod, and every one of the apostles died a martyr’s death.',
+        'The apostle James was executed by Herod, yet Peter was rescued from Herod’s hand soon afterward.',
+        'The apostle Peter was executed by Herod, yet James was rescued from Herod’s hand soon afterward in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah acknowledges that the promise of divine protection does not mean that Jehovah is obligated to work miracles in our behalf, for our God does not guarantee us a problem-free life in this old system. Even in Bible times, Jehovah did not use his protective power to shield each of his servants from untimely death, for the apostle James was executed by Herod in about 44 C.E., yet shortly afterward Peter was rescued from Herod’s hand, as Acts 12:1-11 records, and John, the brother of James, outlived both Peter and James. Clearly, we cannot expect our God to protect all his servants in identical ways, especially since time and unexpected events overtake us all, as Ecclesiastes 9:11 says.',
+      scriptures: ['Acts 12:1-11']
+    },
+    {
+      id: 'org-cl7-spiritual-food', topic: 'org', src: 'cl-ch07',
+      stem: 'Which provisions does Draw Close to Jehovah list as spiritual food from “the faithful and discreet slave”?',
+      options: [
+        'The Bible alone, read privately each day, together with the guidance of a mature Christian elder.',
+        'The Watchtower and Awake!, the jw.org website, and the public talks given at assemblies.',
+        'Printed publications, the jw.org website, and the counsel of the governing body in private letters.',
+        'Printed publications, The Watchtower and Awake!, the jw.org website, meetings, assemblies, and conventions.',
+        'Printed publications, The Watchtower and Awake!, the jw.org website, and the annual yearbook only in printed form.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that Jehovah provides timely spiritual food to protect us, for to help us draw strength from his Word, Jehovah has commissioned the faithful and discreet slave to dispense spiritual food. That faithful slave uses printed publications, including the journals The Watchtower and Awake! as well as the jw.org website, meetings, assemblies, and conventions to provide us with food at the proper time, as Matthew 24:45 describes. The book then asks whether you have ever heard something at a Christian meeting, in a comment, in a talk, or even in a prayer, that provided just the needed strength and encouragement, reminding us that Jehovah makes all such provisions in order to protect us spiritually.',
+      scriptures: ['Matthew 24:45']
+    },
+    {
+      id: 'worship-cl7-prayer-spirit', topic: 'worship', src: 'cl-ch07',
+      stem: 'What does Jehovah give in answer to the prayers of his servants, and what can that gift do?',
+      options: [
+        'He gives holy spirit to those asking him, and it can make them equal to any trial they face.',
+        'He gives perfect health to those asking him, and it can remove every sickness they face.',
+        'He gives material relief to those asking him, and it can supply every need they have in this system.',
+        'He gives angelic protection to those asking him, and it can shield them from every danger.',
+        'He gives wisdom to those asking him, and it can solve every mystery they encounter.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that Jehovah is the Hearer of prayer, as Psalm 65:2 calls him, and that when life’s pressures seem overwhelming, pouring out our heart to him can bring much relief, as Philippians 4:6, 7 encourages. He may not miraculously remove our trials, but in response to our heartfelt prayers he can grant us the wisdom to deal with them, as James 1:5, 6 says. More than that, Jehovah gives holy spirit to those asking him, as Luke 11:13 promises, and that powerful spirit can make us equal to any trial or problem we may face, infusing us with power beyond what is normal to endure until Jehovah removes all painful problems in the new world so near at hand.',
+      scriptures: ['Luke 11:13']
+    },
+    {
+      id: 'bible-cl8-restoration-all-things', topic: 'bible', src: 'cl-ch08',
+      stem: 'What does the Bible say about Jehovah’s purpose to restore, and by what means will he fulfill it?',
+      options: [
+        'He purposes the restoration of Israel, and he will use the earthly nation descended from Abraham.',
+        'He purposes the restoration of Eden, and he will use the angels to replant the garden of God.',
+        'He purposes the restoration of the dead, and he will use the prophets to call them from the grave at the last day.',
+        'He purposes the restoration of the earth, and he will use the survivors to rebuild every city.',
+        'He purposes the restoration of all things, and he will use the Messianic Kingdom ruled by his Son.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah explains that there is an amazing scope to what God can and will restore to his earthly children, for the Bible shows that Jehovah purposes the restoration of all things, as Acts 3:21 states. To accomplish this, Jehovah will use the Messianic Kingdom, ruled by his Son, Jesus Christ, and the evidence shows that this Kingdom began ruling in heaven in 1914, as the sign of the times recorded at Matthew 24:3-14 indicates. The book then asks what will be restored, and it answers by considering grand acts of restoration, one of which we can already see and experience and others of which will occur on a large scale in the future.',
+      scriptures: ['Acts 3:21']
+    },
+    {
+      id: 'bible-cl8-607-bce', topic: 'bible', src: 'cl-ch08',
+      stem: 'What happened to Jerusalem in 607 B.C.E., and how did Jehovah provide hope for the exiles?',
+      options: [
+        'It was destroyed and the temple left in ruins; the prophets promised a restored land and rebuilt temple.',
+        'It was destroyed and the temple left in ruins; the prophets promised a new temple in Babylon itself.',
+        'It was besieged but not taken; the prophets promised that the temple would never be destroyed.',
+        'It was destroyed by the Assyrians; the prophets promised that the exiles would return within seven years.',
+        'It was destroyed and the ark was taken; the prophets promised that a new ark would be made in heaven.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah describes how faithful Jews felt in 607 B.C.E. when Jerusalem was destroyed, for their beloved city was shattered, its walls torn down, and worse still, the glorious temple that Solomon had built, the one center for pure worship of Jehovah in all the earth, was left in ruins, as Psalm 79:1 laments. The survivors were taken into exile in Babylon, leaving their homeland a desolate haunt of wild animals, and from a human standpoint all seemed lost. But restoration was a recurring theme in the writings of the Hebrew prophets, through whom Jehovah promised a land restored and repopulated and a temple rebuilt, as Micah 4:1-5 foretold, and those prophecies helped the Jews endure their 70-year captivity.',
+      scriptures: ['Psalm 79:1']
+    },
+    {
+      id: 'worship-cl8-spiritual-paradise', topic: 'worship', src: 'cl-ch08',
+      stem: 'Which two elements make up the spiritual paradise that true Christians enjoy today?',
+      options: [
+        'The pure worship of Jehovah, with its spiritual food, and the rebuilt temple in Jerusalem today.',
+        'The pure worship of Jehovah, with its spiritual food, and the new earthly government of the Kingdom.',
+        'The pure worship of Jehovah, with its spiritual food, and the resurrection of the faithful prophets.',
+        'The pure worship of Jehovah, with its spiritual food, and the peaceful conditions among the nations.',
+        'The pure worship of Jehovah, with its spiritual food, and the people who love him and love peace.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah explains that true Christians today enjoy a spiritual paradise that is ever improving and ever developing, and it identifies two elements. The first is the pure worship of the true God, Jehovah, who has blessed us with a way of worship free of lies and distortions and with spiritual food that enables us to learn about our heavenly Father and draw close to him, as John 4:24 shows. The second aspect involves people, for as Isaiah foretold, in the final part of the days Jehovah has taught his worshippers the ways of peace and has abolished warfare among us, helping us to put on the new personality, as Ephesians 4:22-24 and Galatians 5:22, 23 describe. He has gathered into this paradise those conscious of their spiritual need, as Matthew 5:3 says.',
+      scriptures: ['Matthew 5:3']
+    },
+    {
+      id: 'kingdom-cl8-new-heavens', topic: 'kingdom', src: 'cl-ch08',
+      stem: 'What does Jehovah mean by the promise “Look! I am making all things new,” and what will it involve?',
+      options: [
+        'New heavens and a new earth, with the literal planet rebuilt by the angels after the great tribulation.',
+        'A new Jerusalem descending to the earth, where the resurrected will reign with Christ for a thousand years.',
+        'A new covenant with Israel, in which the temple will be rebuilt and sacrifices offered once more.',
+        'A new system of things in heaven only, where the faithful will live as spirit creatures forever.',
+        'New heavens and a new earth, with a new government ruling over a new earthly society that loves Jehovah.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah asks us to imagine seeing the whole earth turned into Paradise, and it quotes Jehovah’s words at Revelation 21:5, that he is making all things new. When Jehovah has finished wielding his destructive power against this wicked old system, there will remain new heavens and a new earth, which means that a new government will reign from heaven over a new earthly society composed of those who love Jehovah and do his will, as 2 Peter 3:13 says. Satan along with his demons will be put out of commission, as Revelation 20:3 shows, so that for the first time in thousands of years mankind will be free of that corrupt, hateful, negative influence, and the sense of relief will no doubt be overwhelming.',
+      scriptures: ['Revelation 21:5']
+    },
+    {
+      id: 'bible-cl8-sadducees', topic: 'bible', src: 'cl-ch08',
+      stem: 'Why did Jesus reprimand the Sadducees, and what did he say they did not know?',
+      options: [
+        'They denied the prophets; he said they knew neither the psalms nor the promises of the Messiah.',
+        'They denied the angels; he said they knew neither the heavenly visions nor the spirit realm.',
+        'They denied the resurrection; he said they knew neither the Scriptures nor the power of God.',
+        'They denied the Law; he said they knew neither the prophets nor the writings of Moses.',
+        'They denied the temple; he said they knew neither the sacrifices nor the priesthood of Aaron.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that in the first century C.E., some religious leaders, called Sadducees, did not believe in the resurrection, and Jesus reprimanded them with the words that they were mistaken because they knew neither the Scriptures nor the power of God, as Matthew 22:29 records. Yes, the Scriptures reveal that Jehovah has such restorative power, and the book points to the raising of the widow’s son in Elijah’s day as the first time in the Bible record that Jehovah used his power to restore a human life, and to the resurrection of Jesus as the greatest of all demonstrations of that power, for the resurrected Jesus appeared to hundreds of eyewitnesses, as 1 Corinthians 15:5, 6 says.',
+      scriptures: ['Matthew 22:29']
+    },
+    {
+      id: 'bible-cl8-elijah-widow', topic: 'bible', src: 'cl-ch08',
+      stem: 'What happened when Elijah asked Jehovah to restore the life of a widow’s only son?',
+      options: [
+        'Jehovah resurrected the child, and the mother left the country to serve Elijah as his disciple.',
+        'Jehovah resurrected the child, and Elijah handed him to his mother, saying that her son was alive.',
+        'Jehovah resurrected the child, and Elijah gave him to the prophets, who raised him as their own.',
+        'Jehovah revived the child only long enough for the mother to say farewell to him in peace.',
+        'Jehovah told Elijah that the resurrection of the dead must wait for the coming of the Messiah and his kingdom.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah describes a widow holding the limp body of her only child, a boy whom Elijah had earlier helped rescue from starvation during the famine, and the prophet could not bear to see the tragedy thus compounded. He gently took the corpse from the mother’s bosom, carried it up to his room, and asked Jehovah God to restore the child’s life, as 1 Kings 17:8-21 records. In Elijah’s case the widow’s son was already dead, but not for long, for Jehovah rewarded the prophet’s faith by resurrecting the child, and Elijah then handed the boy over to his mother with the unforgettable words, see, your son is alive, as 1 Kings 17:22-24 says.',
+      scriptures: ['1 Kings 17:8-21']
+    },
+    {
+      id: 'bible-cl8-abraham-faith', topic: 'bible', src: 'cl-ch08',
+      stem: 'How did Abraham show that he had faith in Jehovah’s power to restore the dead?',
+      options: [
+        'He reckoned that the dead would rise at the end of days, and he offered Isaac as a sign of that great hope.',
+        'He reckoned that Jehovah could restore Isaac to life, and he told his servants that both would return.',
+        'He reckoned that Jehovah would raise up another son in place of Isaac from the dust of the earth.',
+        'He reckoned that the promise would pass to Ishmael, and he asked Jehovah to bless that son instead.',
+        'He reckoned that Sarah would bear another son, and he waited for the birth of Jacob in his old age.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah observes that Elijah was not the first person to believe in the resurrection, for centuries earlier Abraham believed that Jehovah has such restorative power and for good reason. When Abraham was 100 years old and Sarah was 90, Jehovah restored their deadened reproductive powers, miraculously enabling Sarah to bear a son, as Genesis 17:17 and 21:2, 3 show. Later, when the boy was fully grown, Jehovah asked Abraham to sacrifice his son, and Abraham showed faith, reckoning that Jehovah could restore his beloved Isaac to life, as Hebrews 11:17-19 says. Such intense faith may explain why Abraham, before ascending the mountain, assured his servants that he and Isaac would return together, as Genesis 22:5 records.',
+      scriptures: ['Hebrews 11:17-19']
+    },
+    {
+      id: 'worship-cl8-job-longs', topic: 'worship', src: 'cl-ch08',
+      stem: 'According to the book of Job, what is Jehovah’s attitude toward bringing the dead back to life?',
+      options: [
+        'He has set the dead aside until the new world, so his power is matched by a wise timetable.',
+        'He counts the dead as sleeping until they earn the right to live again, so his power is matched by great mercy.',
+        'He actually longs to bring back the dead, so his power is matched by a heartfelt desire to restore life.',
+        'He waits for the dead to call upon him, so his power is matched by respect for human free will.',
+        'He remembers the dead only in the day of judgment, so his power is matched by patient justice.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah points out that Jehovah not only has the power to restore the dead but also has the desire to do so, for the faithful man Job was inspired to say that Jehovah actually longs to bring back the dead, as Job 14:15 shows. The book asks whether we are not drawn to our God, who is eager to use his restorative power in such a loving way, and it reminds us that the resurrection is but one aspect of Jehovah’s great restoration work ahead. A further guarantee is the greatest of all demonstrations of his power, when he resurrected his Son, Jesus, as a mighty spirit creature and made him second only to Jehovah, as 1 Corinthians 15:5, 6 states.',
+      scriptures: ['Job 14:15']
     }
   ];
 
