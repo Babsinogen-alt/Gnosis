@@ -2110,6 +2110,11 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 9, pp. 87-97', title: 'Results of Preaching—“The Fields . . . Are White for Harvesting”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014248',
       summary: 'Reads Jesus’ words about white fields and John’s vision of the crowned Harvester, then follows the mustard grain and the leaven to the worldwide growth of the harvest.'
+    },
+    'kr-ch10': {
+      pub: 'kr', ref: 'Chapter 10, pp. 100-107', title: 'The King Refines His People Spiritually',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014249',
+      summary: 'Shows how the King cleansed the temple of pure worship, taught his followers to keep free of false religion, and separates the unsuitable from the fine fish of the dragnet.'
     }
   };
 
@@ -18959,6 +18964,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The book God’s Kingdom Rules! says that many who are not yet servants of the King might consider God’s people to be uneducated and ordinary, as Acts 4:13 describes the apostles, but that the King has caused his ordinary people to become a publishing powerhouse, producing some of the most widely translated and distributed publications in history. It notes that in the past decade alone Jehovah’s people have produced more than 20 billion Bible-based publications and that the Web site jw.org is available to the more than 2.7 billion people worldwide who access the Internet.',
       scriptures: ['Acts 4:13']
+    },
+    {
+      id: 'worship-kr10-nisan-temple', topic: 'worship', src: 'kr-ch10',
+      stem: 'What did Jesus find at the temple on Nisan 10, 33 C.E., and what did he do about it?',
+      options: [
+        'Priests teaching that the temple no longer mattered, so he corrected them publicly.',
+        'A leper begging at the gate, whom he healed before entering the temple courts.',
+        'Greedy merchants and money changers in the Court of the Gentiles, whom he drove out.',
+        'A crowd of pilgrims who had no offerings, so he provided animals for them to sacrifice.',
+        'Roman soldiers stationed in the temple courtyard, whom he told to leave the holy place.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that when Jesus came to the temple on Nisan 10, 33 C.E., he found that it was being polluted, for in the Court of the Gentiles greedy merchants and money changers were taking unfair advantage of the worshippers who came to present offerings to Jehovah. It relates that he threw out all those selling and buying in the temple and overturned the tables of the money changers, denouncing those selfish men for turning his Father’s house into a cave of robbers, as Matthew 21:12, 13 records, and it compares his zeal with that of Nehemiah at Nehemiah 13:7-9.',
+      scriptures: ['Matthew 21:12, 13', 'Nehemiah 13:7-9']
+    },
+    {
+      id: 'worship-kr10-keep-clean', topic: 'worship', src: 'kr-ch10',
+      stem: 'What did Jehovah command the Jewish exiles as they were about to leave Babylon, and what does it teach us?',
+      options: [
+        'Pay a tithe to the priests before departing, which shows that giving is the foundation of pure worship.',
+        'Destroy every house in Babylon before you go, which shows that false worship must be attacked.',
+        'Touch nothing unclean and keep yourselves clean, which shows that spiritual cleanness means avoiding false religion.',
+        'Take the temple vessels with you and rebuild the altar first, which shows that sacrifice must always come before doctrine.',
+        'Leave your wives and children behind until the temple is finished, which shows that worship comes first.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that Jehovah spoke to Jewish exiles as they were about to leave Babylon in the sixth century B.C.E., telling them to touch nothing unclean, to get out from the midst of her, and to keep themselves clean, as Isaiah 52:11 reads. It explains that those exiles were returning home to Jerusalem primarily to rebuild the temple and restore true worship, as Ezra 1:2-4 relates, and that Jehovah wanted his people to leave behind all traces of Babylon’s religion, so spiritual cleanness involves keeping free of the teachings and practices of false religion.',
+      scriptures: ['Isaiah 52:11', 'Ezra 1:2-4']
+    },
+    {
+      id: 'living-kr10-willing-obedience', topic: 'living', src: 'kr-ch10',
+      stem: 'How did faithful Bible Students react when the organization pointed out practices that had to be abandoned?',
+      options: [
+        'They left the organization, since they felt that such direction limited their freedom.',
+        'They gave them up willingly, seeing such obedience as support for the Messianic King.',
+        'They waited until the matter had been settled by the courts before making any change.',
+        'They continued the practices privately while avoiding them at the Kingdom Hall.',
+        'They demanded proof from the Scriptures but refused to change while others still did it.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that Christ’s loyal followers were willing to make the needed changes and have no part in celebrations that stemmed from unclean worship, and it quotes a brother who said that putting those pagan things away was like taking a soiled garment off and throwing it away. It explains that our willing obedience shows our support for the Messianic King, who is using the faithful slave to dispense timely spiritual food, and it points to the example of the congregations that kept increasing in number as they obeyed the direction they received, as Acts 16:4, 5 states.',
+      scriptures: ['Acts 16:4, 5']
+    },
+    {
+      id: 'kingdom-kr10-dragnet', topic: 'kingdom', src: 'kr-ch10',
+      stem: 'In the illustration of the dragnet, what does each part of the picture represent?',
+      options: [
+        'The net is false religion, the containers are the churches, and the fish are its deceived members.',
+        'The net is the Kingdom preaching, the containers are congregations, and the unsuitable fish are thrown away.',
+        'The net is the world of mankind, the containers are the nations, and the fish are their rulers.',
+        'The net is the Law covenant, the containers are the twelve tribes of Israel, and the fish are the Gentile proselytes.',
+        'The net is death, the containers are the graves, and the fish are those awaiting a resurrection.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! explains Jesus’ illustration of the dragnet at Matthew 13:47-50, saying that letting the dragnet down into the sea represents the Kingdom preaching that is taking place throughout the sea of humanity. Gathering fish of every kind means that the good news attracts people of all kinds, while collecting the fine ones into containers means that honesthearted ones are gathered into containerlike congregations where they can render clean worship. Throwing away the unsuitable fish means that throughout the last days Christ and the angels have been separating the wicked from among the righteous.',
+      scriptures: ['Matthew 13:47-50']
+    },
+    {
+      id: 'bible-kr10-sons-of-levi', topic: 'bible', src: 'kr-ch10',
+      stem: 'Whom do “the sons of Levi” picture in the prophecy of Malachi, and what refining did they undergo?',
+      options: [
+        'The Levites of Jesus’ day, who were refined when he cleansed the literal temple in 33 C.E.',
+        'The elders of the congregation, who are refined by the training they receive for judicial cases.',
+        'All true Christians, who are refined by persecution in every generation since the first century.',
+        'Anointed Christians, who were refined by trials from 1914 to early 1919 and emerged cleaner.',
+        'The priests of Israel, who were refined when the temple was rebuilt after the exile in Babylon.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that after being enthroned in 1914, Jesus came with his Father to inspect the spiritual temple, the arrangement for pure worship, and that as a result of that inspection the King saw that anointed Christians, the sons of Levi, needed some refining and cleansing, as Malachi 3:1-3 foretold. It relates that from 1914 to early 1919 the Refiner, Jehovah, allowed his people to go through various trials and hardships that served to refine and cleanse them, and that those anointed ones emerged from the fiery tests in a cleaner condition, eager to support the Messianic King.',
+      scriptures: ['Malachi 3:1-3']
+    },
+    {
+      id: 'worship-kr10-1928-radio', topic: 'worship', src: 'kr-ch10',
+      stem: 'What did a headquarters brother do on December 12, 1928, and how did God’s people respond?',
+      options: [
+        'He announced a new translation of the Bible, and the brothers began using it at every meeting.',
+        'He opened a school to train missionaries, and hundreds of brothers volunteered at once.',
+        'He explained the meaning of the dragon of Revelation, and the brothers rejoiced greatly at the clarity of it.',
+        'He called for a worldwide campaign of house-to-house preaching, and the brothers obeyed.',
+        'He gave a radio discourse exposing a holiday’s unclean origins, and the brothers gladly gave it up.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that on December 12, 1928, Brother Richard H. Barber, a member of the headquarters staff, gave a radio discourse that laid bare the unclean origins of a popular holiday, and it records how one brother said that putting those pagan things away was like taking a soiled garment off and throwing it away, while another said that they were pleased to be able to give up something to prove their love for Jehovah. It explains that Christ’s loyal followers were willing to make the needed changes, since they were no part of the world that hated him, as John 15:19 and John 17:14 show.',
+      scriptures: ['John 15:19', 'John 17:14']
+    },
+    {
+      id: 'worship-kr11-ezekiel-temple', topic: 'worship', src: 'kr-moral-refinements',
+      stem: 'What do the lofty gates, the palm-tree carvings, and the guard chambers of Ezekiel’s visionary temple teach us?',
+      options: [
+        'That the temple was to be a literal building in Jerusalem, rebuilt with gates of great height and thick walls.',
+        'That the priests alone could enter, while the people were to worship outside the outer wall.',
+        'That the temple pictured the heavenly Jerusalem, where the angels serve as guards forever.',
+        'That the palm trees stood for the nations, which would one day be brought inside the gates.',
+        'That those who enter pure worship must live by God’s lofty standards, and others are refused entrance.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that Ezekiel described a visionary spiritual temple in chapters 40 through 48 of his prophecy, and that the lofty gates remind us that those who enter Jehovah’s arrangement for pure worship must live by God’s lofty and upright standards. It notes that the carvings of palm trees make a similar point, since palms are sometimes used in the Bible to stand for uprightness, as Psalm 92:12 shows, and that the guard chambers indicate that those who fail to respect divine standards are refused entrance into that way of pure worship, as Ezekiel 44:9 states.',
+      scriptures: ['Psalm 92:12', 'Ezekiel 44:9']
+    },
+    {
+      id: 'worship-kr11-1908-vow', topic: 'worship', src: 'kr-moral-refinements',
+      stem: 'What vow did the Watch Tower publish on June 15, 1908, and why did it later fall into disuse?',
+      options: [
+        'A promise to preach in a foreign land, which was dropped when the doors of those lands closed.',
+        'A promise to give a fixed share of one’s income, which was later replaced by purely voluntary donations alone.',
+        'A promise to abstain from alcoholic drinks entirely, which was later left to personal conscience.',
+        'A promise to conduct oneself toward the opposite sex in private as in public, which became a mere ritual.',
+        'A promise to serve at Bethel for life, which was later set aside when the headquarters moved.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that to counteract Satan’s efforts, the June 15, 1908, Watch Tower published a vow that included the commitment to conduct oneself toward those of the opposite sex in private exactly as one would in public, and that although the vow was not a requirement, many took it and submitted their names to be published. It relates that years later this vow, while helpful to many in its time, was rightly seen to be becoming a mere ritual, so it fell into disuse, though the high moral principles it represented were always upheld, such as Paul’s counsel to treat younger women as sisters with all chasteness, at 1 Timothy 5:2.',
+      scriptures: ['1 Timothy 5:2']
+    },
+    {
+      id: 'living-kr11-ministry-not-enough', topic: 'living', src: 'kr-moral-refinements',
+      stem: 'What point did The Watchtower make in its issue of March 1, 1935, about sharing in the ministry?',
+      options: [
+        'That merely engaging in the witness work is not all that is required of Jehovah’s representatives.',
+        'That publishers should devote more hours to the ministry than to the care of their own families at home.',
+        'That only baptized men could represent the congregation in the field ministry from then on.',
+        'That the ministry had become the chief way of proving one’s love for God, above all else.',
+        'That the witness work would soon end, so every publisher should hasten to have a share.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that The Watchtower of March 1, 1935, squarely addressed a growing problem among God’s people, for some evidently thought that sharing in the ministry somehow exempted them from holding to Jehovah’s moral standards in their private life. It quotes the statement that merely engaging in the witness work is not all that is required, since Jehovah’s Witnesses are his representatives and are obliged to represent him and his Kingdom properly, and it notes that the same issue then gave clear counsel about marriage and sexual morals, helping God’s people to flee from sexual immorality, as 1 Corinthians 6:18 urges.',
+      scriptures: ['1 Corinthians 6:18']
+    },
+    {
+      id: 'worship-kr11-aaron-alcohol', topic: 'worship', src: 'kr-moral-refinements',
+      stem: 'What account does the book use to show that God’s servants should avoid alcohol while engaged in sacred service?',
+      options: [
+        'The death of Aaron’s sons for offering illegitimate fire, after which priests were barred from alcohol on duty.',
+        'The drunkenness of Noah after the Flood, which brought lasting shame upon his household and upon all his sons after him.',
+        'The feast that Belshazzar held, during which a hand wrote a message of doom on the wall.',
+        'The wedding at Cana, where Jesus turned water into wine for the guests at the feast.',
+        'The complaint of the Rechabites, who refused wine and were commended for their obedience.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that as to taking part in sacred service while under the influence of alcohol, God’s servants have long been reminded of the account about Aaron’s sons, whom God put to death for offering illegitimate fire upon his altar, as Leviticus 10:1, 2 relates. It notes that shortly thereafter God gave a law forbidding all the priests to use alcohol while engaged in their sacred duties, at Leviticus 10:8-11, and that applying that underlying principle today, Christ’s followers are careful to avoid being under the influence of alcohol while taking part in their sacred service.',
+      scriptures: ['Leviticus 10:1, 2', 'Leviticus 10:8-11']
+    },
+    {
+      id: 'org-kr11-judicial-history', topic: 'org', src: 'kr-moral-refinements',
+      stem: 'How has the handling of serious wrongdoing in the congregation been refined over the years?',
+      options: [
+        'A committee of sisters handled cases until 1944, when brothers were first given that responsibility.',
+        'Each publisher decided for himself whether to associate with a wrongdoer until the 1970’s.',
+        'The whole congregation once held “church trials,” but since 1944 only responsible brothers handle such matters.',
+        'Elders have always handled such matters privately, and the congregation has never been involved.',
+        'The matter was left entirely to the civil courts until 1952, when the elders first became involved in the handling of such cases.'
+      ],
+      answer: 2,
+      why: 'The book God’s Kingdom Rules! says that back in 1892 the Watch Tower commented that it is our duty to disfellowship those who deny that Christ gave himself a ransom, as 2 John 10 indicates, and that in 1904 the book The New Creation acknowledged that those who persist in wrong conduct pose a real danger of demoralizing the congregation. It relates that back then the entire congregation would participate in church trials, though such occasions were rare, that in 1944 The Watchtower showed that only responsible brothers should handle such matters, and that in 1952 a Bible-based procedure was published, highlighting a key reason for disfellowshipping unrepentant ones, namely to keep the congregation clean.',
+      scriptures: ['2 John 10']
+    },
+    {
+      id: 'org-kr11-three-reasons', topic: 'org', src: 'kr-moral-refinements',
+      stem: 'What three reasons does the book give for disfellowshipping an unrepentant wrongdoer?',
+      options: [
+        'To punish the sinner publicly, to restore the congregation’s numbers, and to satisfy the elders.',
+        'To keep the congregation’s meetings orderly, to avoid legal trouble, and to preserve the property of the congregation.',
+        'To shame the family of the sinner, to prevent gossip, and to keep the congregation separate.',
+        'To keep Jehovah’s name free from reproach, to protect the congregation, and to move the sinner to repent.',
+        'To satisfy the Law of Moses, to silence critics of the congregation, and to warn the nations.'
+      ],
+      answer: 3,
+      why: 'The book God’s Kingdom Rules! says that today we see clearly at least three reasons for taking the action of disfellowshipping an unrepentant wrongdoer from the congregation: to keep Jehovah’s name free from reproach, to protect the congregation from the contaminating effects of serious sin, and to move a wrongdoer to repentance if that is possible. It observes that in ancient Israel wrongdoers often became a corrupting influence on the nation, bringing reproach on Jehovah’s name, as Jeremiah 7:23-28 shows, whereas today hardened wrongdoers are removed so that their influence is kept to a minimum, and it cites Jehovah’s promise that no weapon formed against his people will have any success, at Isaiah 54:17.',
+      scriptures: ['Jeremiah 7:23-28', 'Isaiah 54:17']
+    },
+    {
+      id: 'living-kr11-family-balance', topic: 'living', src: 'kr-moral-refinements',
+      stem: 'What more balanced view of marriage and family has Christ helped his followers to gain?',
+      options: [
+        'Marriage is a distraction from the Kingdom work and should be delayed until the worldwide preaching work is finished.',
+        'The family is a private matter that the congregation should never address in its publications.',
+        'A brother who accepts a traveling assignment should leave his family behind without provision.',
+        'The needs of children are secondary to the demands of the congregation and of the field ministry.',
+        'Theocratic assignments are not to be pursued at the expense of family obligations, and marriage is honored.'
+      ],
+      answer: 4,
+      why: 'The book God’s Kingdom Rules! says that in the early part of the 20th century brothers would undertake assignments in the ministry or the traveling work that took them far from home for many months at a time, that marriage was at times discouraged with more force than the Scriptures warrant, and that relatively little was said about how to build strong Christian marriages. It explains that today theocratic assignments are not to be pursued at the expense of family obligations, as 1 Timothy 5:8 shows, that Christ has ensured a steady stream of balanced counsel, with the books Making Your Family Life Happy in 1978 and The Secret of Family Happiness some 18 years later, and that families owe their name to the Father in heaven, as Ephesians 3:14, 15 states.',
+      scriptures: ['1 Timothy 5:8', 'Ephesians 3:14, 15']
+    },
+    {
+      id: 'living-kr11-children', topic: 'living', src: 'kr-moral-refinements',
+      stem: 'How have the needs of children received ever greater attention in the organization’s publications?',
+      options: [
+        'Books and brochures for young ones multiplied, from Children in 1941 to the Young People Ask volumes.',
+        'Children’s material has always been limited to a single page in The Watchtower each year.',
+        'The organization has deliberately left the teaching of children to their parents alone.',
+        'Children’s books were produced only after 1989, when the first such book was released.',
+        'Young ones are expected to use the adult publications, since no special material of their own is needed at any age.'
+      ],
+      answer: 0,
+      why: 'The book God’s Kingdom Rules! says that through the years the needs of young ones have received more and more attention, and that what was once a trickle has become a full, steady stream. It mentions the Juvenile Bible Study feature in The Golden Age from 1919 to 1921, The Golden Age ABC brochure in 1920, the book Children in 1941, the books Listening to the Great Teacher, Your Youth, and My Book of Bible Stories in the 1970’s, the Awake! series Young People Ask that began in 1982 and led to Questions Young People Ask in 1989. It adds that Christ’s view of young ones has not changed since he gathered the children into his arms, as Mark 10:13-16 records.',
+      scriptures: ['Mark 10:13-16']
+    },
+    {
+      id: 'org-kr11-hospital-liaison', topic: 'org', src: 'kr-moral-refinements',
+      stem: 'What provision did the organization make so that doctors would understand the Witness position on blood?',
+      options: [
+        'A single brochure was printed in 1951, and no further provision has been made since then.',
+        'Elders began visiting hospitals in 1979, and Hospital Liaison Committees were later established worldwide.',
+        'Publishers were told to avoid hospitals altogether and to rely on natural remedies at home.',
+        'The organization built its own hospitals in every country where the preaching work was legally recognized at the time.',
+        'Doctors were invited to the Governing Body meetings so that they could help write the policy.'
+      ],
+      answer: 1,
+      why: 'The book God’s Kingdom Rules! says that in 1979 some elders began to visit hospitals in order to help doctors understand better our position, the Scriptural reasons for it, and the availability of alternatives to blood, and that in 1980 elders in 39 cities in the United States received specialized training in this work. It relates that in time the Governing Body gave approval for the establishment of Hospital Liaison Committees all over the world, that today many tens of thousands of medical professionals are cooperating with Witness patients and showing respect for nonblood management, and that some hospitals even regard it as the highest standard of medical care, as Christ continues to cleanse his congregation, at Ephesians 5:25-27.',
+      scriptures: ['Ephesians 5:25-27']
     }
   ];
 
