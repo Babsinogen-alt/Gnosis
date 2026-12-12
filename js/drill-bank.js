@@ -2217,6 +2217,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 10, pp. 97-106', title: '“Become Imitators of God” in Your Use of Power',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002032',
       summary: 'Explains how love and godly fear keep our own measure of power in check at home, in the congregation, and in the way we use the tongue and our strength.'
+    },
+    'cl-ch11': {
+      pub: 'cl', ref: 'Chapter 11, pp. 108-117', title: '“All His Ways Are Justice”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002034',
+      summary: 'Defines Jehovah’s justice from the original languages and shows it to be merciful, impartial, protective of the vulnerable, and firm against willful sin.'
+    },
+    'cl-ch12': {
+      pub: 'cl', ref: 'Chapter 12, pp. 118-127', title: '“Is There Injustice With God?”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002035',
+      summary: 'Explains why a just God permits injustice, tracing the issue of sovereignty and human integrity back to Eden and showing why his judgments are always fair.'
     }
   };
 
@@ -21376,6 +21386,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Draw Close to Jehovah acknowledges that wives too have a measure of power in the family, and it notes that the Bible tells of godly women who, within the framework of proper headship, took the initiative to influence their husbands in a positive way or to help them avoid errors in judgment, as Genesis 21:9-12 and 27:46–28:2 show. A wife may have a keener mind than her husband or other abilities that he does not have, yet she is to have deep respect for him and to be in subjection to him as to the Lord, as Ephesians 5:22, 33 says. Thinking in terms of pleasing God can help a wife to use her abilities to support her husband rather than belittle him or try to dominate him, and such a truly wise woman cooperates closely with her husband to build up the family, as Proverbs 14:1 pictures.',
       scriptures: ['Ephesians 5:22, 33']
+    },
+    {
+      id: 'bible-cl11-joseph-injustice', topic: 'bible', src: 'cl-ch11',
+      stem: 'What injustices did Joseph suffer, and how did Jehovah eventually correct them?',
+      options: [
+        'He was left for dead by his brothers, sold to Midianites, and imprisoned twice; Jehovah later made him king.',
+        'He was enslaved in Egypt, beaten by his master, and sentenced to death; Jehovah later spared him at the border.',
+        'He was betrayed by his brothers, enslaved, and falsely accused; Jehovah later elevated him to high office.',
+        'He was betrayed by his brothers, blinded, and thrown into a dungeon; Jehovah later restored his sight.',
+        'He was sold by his father, accused of theft, and forgotten in prison; Jehovah later made him a priest.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah opens with a gross injustice, for a handsome young man who had committed no crime found himself confined in a dungeon, falsely accused of attempted rape. Years earlier, at the age of 17, Joseph had been betrayed by his own brothers, who had nearly murdered him, and he was then sold into slavery in a foreign land, where he refused the advances of his master’s wife and was framed by the spurned woman, as Genesis 40:15 and Psalm 105:17, 18 indicate. However, the God who loves righteousness and justice was watching, as Psalm 33:5 says, and Jehovah acted to correct the injustices, maneuvering events so that Joseph was released and eventually placed in a position of great responsibility and extraordinary honor, as Genesis 41:41-43 records, so that he could use that position to further God’s purpose, as Genesis 45:5-8 shows.',
+      scriptures: ['Genesis 41:41-43']
+    },
+    {
+      id: 'worship-cl11-justice-words', topic: 'worship', src: 'cl-ch11',
+      stem: 'What do the original-language words for “justice” and “righteousness” show about Jehovah’s justice?',
+      options: [
+        'The Hebrew word may also mean “what is wise,” and righteousness is the fruit of that wisdom.',
+        'The Hebrew word may also mean “what is right,” and righteousness is closely related to justice.',
+        'The Hebrew word may also mean “what is lawful,” and righteousness is a separate, stricter standard.',
+        'The Hebrew word may also mean “what is fair,” and righteousness applies only to God’s judgments.',
+        'The Hebrew word may also mean “what is pure,” and righteousness applies only to his holiness.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that from a human standpoint justice is often understood as nothing more than the fair application of the rules of law, but Jehovah’s justice involves more than the cold application of regulations out of a sense of duty or obligation. The breadth and depth of his justice can better be understood by considering the original-language words, for in the Hebrew Scriptures three principal words are involved and the word most often rendered justice may also be rendered what is right, as at Genesis 18:25. The other two words are usually rendered righteousness, and in the Christian Greek Scriptures the word translated righteousness is defined as the quality of being right or just, so righteousness and justice are closely related, as Amos 5:24 associates them.',
+      scriptures: ['Genesis 18:25']
+    },
+    {
+      id: 'god-cl11-holy-and-love', topic: 'god', src: 'cl-ch11',
+      stem: 'What two qualities make it impossible for Jehovah to act unjustly?',
+      options: [
+        'He is sovereign, and he is impartial, so no nation or individual can influence his decisions.',
+        'He is holy, and unselfish love is intrinsic to his very nature, so injustice is unthinkable for him.',
+        'He is almighty, and he is omniscient, so no wrong can escape his notice or resist his correction.',
+        'He is eternal, and he is unchanging, so his standards have remained fixed since the creation of man and woman.',
+        'He is wise, and he is patient, so he always waits for all the facts before rendering any judgment.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah asks why it is impossible for Jehovah to act unjustly and gives two important reasons. First, he is holy, for he is infinitely pure and upright, and therefore incapable of acting unrighteously, so his holiness gives us every reason to trust that he will never mistreat his children, as Jesus showed by addressing him as Holy Father at John 17:11. Second, unselfish love is intrinsic to God’s very nature, and such love moves him to be righteous in his dealings with others, whereas injustice in its many forms often springs from greed and selfishness, the opposites of love. The book therefore cites Jehovah’s own words that he loves justice, as Isaiah 61:8 records, along with Psalm 11:7.',
+      scriptures: ['Isaiah 61:8']
+    },
+    {
+      id: 'worship-cl11-mercy-ransom', topic: 'worship', src: 'cl-ch11',
+      stem: 'How does Draw Close to Jehovah describe the relationship between Jehovah’s justice and his mercy?',
+      options: [
+        'They are not at odds, for he often expresses both at the same time, even in the same act.',
+        'They take turns, for his justice must be satisfied before his mercy can be shown to anyone.',
+        'They conflict, so his mercy temporarily suspends the demands of his justice toward sinners.',
+        'They are balanced, for every act of mercy requires a matching act of judgment elsewhere.',
+        'They are one quality, for in the Hebrew Scriptures mercy and justice share a single word.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah observes that Jehovah’s justice, like every other facet of his personality, is perfect, never too lenient and never too harsh, as Moses wrote at Deuteronomy 32:3, 4. There is a close connection between his justice and his mercy, for Psalm 116:5 says that Jehovah is compassionate and righteous and that our God is merciful. The two traits are not at odds, and his exercising of mercy is not a watering down of his justice, as if his justice would otherwise be too severe; rather, the two qualities are often expressed by him at the same time, even in the same act. The supreme example is the ransom, which is at once profoundly just and supremely merciful, as Romans 3:21-26 shows, letting Jehovah extend mercy to repentant sinners while maintaining perfect justice.',
+      scriptures: ['Psalm 116:5']
+    },
+    {
+      id: 'bible-cl11-widows-law', topic: 'bible', src: 'cl-ch11',
+      stem: 'How did Jehovah’s Law show his concern for orphans and widows, and how did he describe his reaction to their abuse?',
+      options: [
+        'The Law gave them the first share of every harvest, and he warned that he would withhold rain from the land.',
+        'The Law appointed elders to judge their cases, and he warned that such elders would lose their position.',
+        'The Law required a yearly gift for them at the temple, and he warned that neglect would bring a plague.',
+        'The Law let them glean in any field they chose, and he warned that greedy farmers would be stoned.',
+        'The Law made special provisions for them, and he warned that his anger would blaze if they were victimized.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah says that divine justice is sensitive to the needs of the afflicted, and that Jehovah’s concern for disadvantaged ones is evident in the Law he gave to Israel. For example, the Law made special provisions to ensure that orphans and widows were cared for, as Deuteronomy 24:17-21 shows, and Jehovah himself became their fatherly Judge and Protector, the one who executes justice for the fatherless child and the widow, as Deuteronomy 10:18 and Psalm 68:5 say. He warned the Israelites that if they victimized defenseless women and children, he would unfailingly hear the outcry of such ones, and he stated that his anger would blaze, as Exodus 22:22-24 records, for he is provoked to righteous indignation by deliberate acts of injustice, especially when the victims are lowly and helpless, as Psalm 103:6 shows.',
+      scriptures: ['Exodus 22:22-24']
+    },
+    {
+      id: 'worship-cl11-impartial', topic: 'worship', src: 'cl-ch11',
+      stem: 'What does the Bible say about Jehovah’s impartiality, and what is a remarkable evidence of it?',
+      options: [
+        'He weighs each heart by its works and shows no favor; only the anointed can approach him.',
+        'He rewards each nation by its record and shows no favor; only Israel remains his witness.',
+        'He treats none with partiality and accepts no bribe; anyone fearing him is acceptable to him.',
+        'He treats none with partiality and accepts no bribe; only the wealthy can build his temple and its courts.',
+        'He judges all by the same Law and shows no favor; only the learned can understand his Word.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that Jehovah assures us that he treats none with partiality and does not accept a bribe, as Deuteronomy 10:17 says, and that unlike many humans with power or influence, he is not swayed by material wealth or outward appearance, for he is completely free from bias or favoritism. The book then points to a truly remarkable evidence of that impartiality, namely that the opportunity of becoming his true worshippers, with endless life in view, is not restricted to an elite few. Rather, in every nation the man who fears him and does what is right is acceptable to him, as Acts 10:34, 35 states, so this marvelous prospect is open to all regardless of social standing, skin color, or country of residence.',
+      scriptures: ['Acts 10:34, 35']
+    },
+    {
+      id: 'bible-cl11-lion-justice', topic: 'bible', src: 'cl-ch11',
+      stem: 'Why is the lion associated with God’s throne, and how does the book sum up Jehovah’s way of judging?',
+      options: [
+        'The lion symbolizes royal majesty; his way is patience where possible, judgment when required.',
+        'The lion symbolizes fierce wrath; his way is warning first, destruction only after many centuries of patience.',
+        'The lion symbolizes strength in battle; his way is defense of his people, conquest of his enemies.',
+        'The lion symbolizes the Messiah’s rule; his way is law for Israel, grace for the nations.',
+        'The lion symbolizes courageous justice; his way is firmness where necessary, mercy wherever possible.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah observes that Jehovah’s dealings with Israel teach us that his justice is never hasty, and because of his patience many people wrongly conclude that he will never execute judgment against the wicked, but divine patience has limits. Jehovah is firm for righteousness, and unlike humans who often shrink back from exercising justice, he never lacks the courage to stand up for what is right. Fittingly, the lion as a symbol of courageous justice is associated with God’s presence and throne, as Ezekiel 1:10 and Revelation 4:7 show, and his way of judging can be summed up as firmness where necessary and mercy wherever possible, as 2 Peter 3:9 indicates.',
+      scriptures: ['Ezekiel 1:10']
+    },
+    {
+      id: 'living-cl11-guilty-unpunished', topic: 'living', src: 'cl-ch11',
+      stem: 'What did Jehovah say of himself at Exodus 34:6, 7, and how did he deal with unfaithful Israel?',
+      options: [
+        'He is just and swift to anger and punishes every sin at once, so he cast Israel off without warning.',
+        'He is compassionate but forgetful of sin, so he allowed Israel to remain in the land despite their idolatry and pride.',
+        'He is patient but unable to forgive, so he sent Israel into exile without offering them any return.',
+        'He is merciful and slow to anger but will by no means leave the guilty unpunished, yet he pleaded with Israel.',
+        'He is merciful and slow to anger and overlooks all wrongdoing, so he spared Israel despite their idolatry.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that while Jehovah shows great mercy toward those who draw near to him in sincerity, he will not forever tolerate a situation that brings reproach upon his holy name, for the God of justice is not one to be mocked. He describes himself as a God merciful and compassionate, slow to anger and abundant in loyal love and truth, but one who will by no means leave the guilty unpunished, as Exodus 34:6, 7 reads. Even when the Israelites repeatedly lapsed into unfaithfulness, though their corrupt ways made Jehovah feel hurt, he did not immediately cast them off, as Psalm 78:38-41 says, but mercifully extended opportunities for them to change, pleading with them through Ezekiel that he takes no pleasure in the death of the wicked, as Ezekiel 33:11 records.',
+      scriptures: ['Exodus 34:6, 7']
+    },
+    {
+      id: 'worship-cl12-habakkuk', topic: 'worship', src: 'cl-ch12',
+      stem: 'How did Habakkuk react to the injustice around him, and how did Jehovah respond to his candid inquiry?',
+      options: [
+        'He asked why God had abandoned Israel, and Jehovah rebuked him for questioning divine wisdom.',
+        'He asked why the wicked prosper, and Jehovah told him to wait until the next generation.',
+        'He asked why judgment was delayed, and Jehovah showed him a vision of the end of the age.',
+        'He asked why he alone was faithful, and Jehovah sent an angel to strengthen him in his work.',
+        'He asked why God allowed injustice to spread, and Jehovah did not censure him for asking.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that throughout history faithful servants of Jehovah have asked why he permits injustice, and it cites the prophet Habakkuk, who prayed to God asking why he made the prophet watch such terrible injustice and why he allowed violence, lawlessness, crime, and cruelty to spread everywhere, as Habakkuk 1:3 records. Jehovah did not censure Habakkuk for his candid inquiry, for He is the one who instilled in humans the very concept of justice, and he has blessed us with a small measure of his profound sense of justice. The book explains that when we are puzzled by accounts or prophecies where details are lacking, we can display the loyalty of the prophet Micah, who said that he would show a waiting attitude for the God of his salvation, as Micah 7:7 says.',
+      scriptures: ['Habakkuk 1:3']
+    },
+    {
+      id: 'bible-cl12-satan-challenge', topic: 'bible', src: 'cl-ch12',
+      stem: 'What did Satan challenge when he spoke to Eve, and what did he not question?',
+      options: [
+        'He challenged the rightfulness of Jehovah’s rule, not the fact that Jehovah is the Sovereign.',
+        'He challenged the fact of Jehovah’s rule, not the rightfulness of the way Jehovah governs the universe.',
+        'He challenged Jehovah’s power to enforce his law, not his right to make that law for Adam.',
+        'He challenged Jehovah’s wisdom in creating mankind, not his authority over the garden.',
+        'He challenged Jehovah’s ownership of the earth, not his right to place Adam in Eden.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that early in human history Jehovah’s good name was slandered and his way of ruling was challenged, for Satan convinced Eve that God was being unduly restrictive and told her that she certainly would not die, adding that God knew her eyes would be opened and she would be like God, knowing good and bad, as Genesis 3:1-5 records. In that statement Satan implied not only that Jehovah had withheld crucial information from Eve but also that He had lied to her, and the Tempter got Eve to question the kind of Person represented by the name Jehovah. Satan was careful not to question the fact of God’s sovereignty, but he did challenge its rightfulness, deservedness, and righteousness, maintaining that Jehovah was not exercising his rulership in a righteous way and in the best interests of his subjects.',
+      scriptures: ['Genesis 3:1-5']
+    },
+    {
+      id: 'kingdom-cl12-why-not-destroy', topic: 'kingdom', src: 'cl-ch12',
+      stem: 'Why did Jehovah not simply destroy Adam, Eve, and Satan after their rebellion?',
+      options: [
+        'He was testing whether humans could rule themselves successfully before he intervened.',
+        'The questions raised concerned his name and way of ruling, so only the passage of time could settle them.',
+        'He could not destroy them without also destroying the earth, so he waited for a suitable opportunity to act.',
+        'He had promised the angels that he would never use his power against his intelligent creatures.',
+        'He wished to give the demons a chance to repent, so he postponed judgment for their sakes.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that Jehovah could have used his almighty power to destroy the rebels right then and there, but the questions raised pertained not to God’s power but to his name, which involves his way of ruling. Eliminating Adam, Eve, and Satan would not have affirmed the righteousness of God’s rule, and if anything it might have called his rulership into question even further, for the only way to determine whether humans could successfully rule themselves, independent of God, was to let time pass. The book compares this to a parent who allows a child to undergo needed surgery, knowing it will cause some suffering, because lasting relief would be possible only if all mankind saw the bad fruitage produced by rebellion, and it observes that human rule has proved the point, since man has dominated man to his harm, as Ecclesiastes 8:9 says.',
+      scriptures: ['Ecclesiastes 8:9']
+    },
+    {
+      id: 'kingdom-cl12-human-rule', topic: 'kingdom', src: 'cl-ch12',
+      stem: 'What has the passing of time revealed about human rule, and which scripture sums it up?',
+      options: [
+        'People have tried theocracy, oligarchy, anarchy, and confederacy, yet only Israel enjoyed true peace.',
+        'People have tried city-states, kingdoms, leagues, and unions, yet each one eventually collapsed in war.',
+        'People have tried tribal rule, law codes, parliaments, and councils, yet none has abolished poverty.',
+        'People have tried autocracy, democracy, socialism, and communism, yet man has dominated man to his harm.',
+        'People have tried monarchy, republic, federation, and empire, yet no nation has ever kept its promises to its people.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah asks what the passing of time has revealed, and it answers that throughout the millenniums people have experimented with many forms of government, including autocracy, democracy, socialism, and communism. The sum total of them all is epitomized in the Bible’s frank comment that man has dominated man to his harm, as Ecclesiastes 8:9 says. With good reason, the prophet Jeremiah stated that man’s way does not belong to him and that it does not belong to man who is walking even to direct his step, as Jeremiah 10:23 records, which confirms that independence from God could never bring lasting relief.',
+      scriptures: ['Jeremiah 10:23']
+    },
+    {
+      id: 'living-cl12-surgery-illustration', topic: 'living', src: 'cl-ch12',
+      stem: 'What illustration does Draw Close to Jehovah use to explain why Jehovah allowed the human race to suffer?',
+      options: [
+        'A builder allows a foundation to settle, though it causes cracks, because the house will then stand firm.',
+        'A physician allows a fever to run its course, though it weakens the patient, because medicine would be worse.',
+        'A parent allows a child to undergo needed surgery, though it causes suffering, because it brings lasting health.',
+        'A farmer allows weeds to grow among the wheat, though it hinders growth, because uprooting would ruin both crops.',
+        'A teacher allows a pupil to fail an examination, though it causes shame, because failure teaches humility.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah acknowledges that Jehovah knew from the beginning that mankind’s independence, or self-rule, would result in much suffering, and it asks whether it was unjust of him to allow the inevitable to run its course. To illustrate, the book asks us to suppose that we have a child who needs surgery to cure a life-threatening ailment, and though the operation will cause a degree of suffering and grieve us deeply, we know it will enable the child to enjoy better health later in life. Similarly, God knew and even foretold that his allowance of human rule would bring a measure of pain and suffering, as Genesis 3:16-19 shows, but he also knew that lasting and meaningful relief would be possible only if he allowed all mankind to see the bad fruitage produced by rebellion, so that the issue could be settled permanently.',
+      scriptures: ['Genesis 3:16-19']
+    },
+    {
+      id: 'living-cl12-job-integrity', topic: 'living', src: 'cl-ch12',
+      stem: 'What accusation did Satan bring against Job, and why does it involve all humans?',
+      options: [
+        'He claimed Job served God only for blessings, implying that all who worship God are loyal for selfish reasons.',
+        'He claimed Job had hidden sins, implying that every worshipper of God is guilty of secret wrongdoing in his life.',
+        'He claimed Job feared death, implying that no human would serve God if he faced eternal punishment.',
+        'He claimed Job was proud, implying that the most upright humans serve God only to be praised by men.',
+        'He claimed Job was ignorant, implying that humans worship God only because they do not know better.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that in challenging the righteousness of God’s rule, Satan not only slandered Jehovah but also slandered God’s servants concerning their integrity, for he said to Jehovah that God had put a protective hedge around Job and had blessed the work of his hands, and he asserted that if God stretched out his hand and struck everything Job had, Job would surely curse God to his very face, as Job 1:10, 11 records. Satan contended that Jehovah was using His protective power to buy Job’s devotion, which implied that Job’s integrity was a mere sham and that he worshipped God only for what he could get in return. Since Job was outstanding as an upright man of integrity, Satan was really calling into question the loyalty of all who want to serve God, broadening the issue with the claim that a man will give everything that he has for his life, as Job 2:4 says.',
+      scriptures: ['Job 2:4']
+    },
+    {
+      id: 'bible-cl12-sodom-lot', topic: 'bible', src: 'cl-ch12',
+      stem: 'What contrast does Draw Close to Jehovah draw between Abraham’s plea about Sodom and Jonah’s reaction to Nineveh?',
+      options: [
+        'Abraham pleaded for more time for Sodom to repent, while Jonah warned Nineveh and then left the city.',
+        'Abraham pleaded that Lot be rescued before judgment fell, while Jonah refused to enter Nineveh at all.',
+        'Abraham pleaded that the city be spared entirely, while Jonah begged God to destroy it without warning.',
+        'Abraham pleaded that the righteous not be swept away with the wicked, while Jonah was angry that mercy was shown.',
+        'Abraham pleaded that the wicked be spared for the righteous, while Jonah rejoiced at Nineveh’s fall and destruction.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that none of us can claim that all our ways are justice, for our limited perspective often clouds our perception of what is right, as Deuteronomy 32:4 implies of Jehovah alone. Abraham pleaded with Jehovah concerning the destruction of Sodom despite the rampant wickedness there, asking whether God would really sweep away the righteous with the wicked, as Genesis 18:23-33 records, and the answer was no, for it was only when righteous Lot and his daughters arrived safely at Zoar that Jehovah made it rain sulfur and fire on Sodom, as Genesis 19:22-24 says. In contrast, Jonah became hot with anger when God extended mercy to the people of Nineveh, since he had already announced their destruction and would have been content to see them exterminated regardless of their heartfelt repentance, as Jonah 3:10–4:1 shows.',
+      scriptures: ['Genesis 18:23-33']
     }
   ];
 
