@@ -2125,6 +2125,16 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 13, pp. 134-147', title: 'Kingdom Preachers Take Their Case to Court',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014252',
       summary: 'Recounts the legal battles over whether the Witnesses are troublemakers, seditionists, or peddlers, from the Cantwell case in Connecticut to the Boucher case in Quebec.'
+    },
+    'kr-ch14': {
+      pub: 'kr', ref: 'Chapter 14, pp. 148-156', title: 'Loyally Supporting God’s Government and No Other',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014253',
+      summary: 'Traces how Jehovah’s people came to understand Christian neutrality and how courts in America, Greece, Bulgaria, Armenia, Argentina, and the Philippines protected their refusal of military service and nationalistic ceremonies.'
+    },
+    'kr-ch15': {
+      pub: 'kr', ref: 'Chapter 15, pp. 157-167', title: 'Fighting for Freedom to Worship',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014254',
+      summary: 'Shows how Christ has helped his followers win legal recognition and the right to obey God’s laws, in Australia, Russia, Greece, and France, and in cases involving medical treatment and the custody of children.'
     }
   };
 
@@ -19394,6 +19404,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The book God’s Kingdom Rules! says that Jehovah’s organization has helped elders to turn their shepherding skills from iron into silver by providing training, and that in 1959 the first Kingdom Ministry School for overseers was held, with a class session on Giving Personal Attention that encouraged responsible brothers to work out a schedule for visiting publishers in their homes. It adds that in 1966 an updated Kingdom Ministry School began and considered the subject Importance of the Shepherding Work, reminding those taking the lead to share in providing loving care for the flock while not failing to give due attention to their own households and to the field ministry, in line with 1 Peter 5:2, 3.',
       scriptures: ['1 Peter 5:2, 3']
+    },
+    {
+      id: 'worship-kr14-1904-compromise', topic: 'worship', src: 'kr-ch14',
+      stem: 'What counsel did Volume VI of the Millennial Dawn series, published in 1904, give to a Christian who was conscripted for military service?',
+      options: [
+        'He should refuse every order at once and accept imprisonment as the only honest course that was then open to a Christian.',
+        'He should serve as a chaplain so that he could preach to the soldiers in the camps and trenches.',
+        'He should pay a substitute to take his place, since fighting was forbidden only to baptized men.',
+        'He should flee to another country where conscription was not required of ministers of religion.',
+        'He should strive to obtain noncombatant service and, failing that, make sure he did not commit murder.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! explains that Volume VI of the Millennial Dawn series, also called The New Creation, appeared in 1904 and encouraged Christians to avoid participation in war. It reasoned, though, that a conscripted Christian should strive to obtain some form of noncombatant service and, if that failed and he was sent into combat, he should ensure that he did not commit murder. Herbert Senior later noted that there was a lot of confusion among the brothers, with no clear advice about joining the army for noncombatant work, and Matthew 26:52 shows that Jesus told Peter to put his sword back in its place.',
+      scriptures: ['Matthew 26:52']
+    },
+    {
+      id: 'org-kr14-richmond-16', topic: 'org', src: 'kr-ch14',
+      stem: 'What happened to Herbert Senior and four other brothers who became known as the Richmond 16?',
+      options: [
+        'They were released after a few weeks when a British court ruled that their objection was lawful and could not be punished.',
+        'They were sent to a prison in Canada, where they remained until the war ended in 1918.',
+        'They were offered noncombatant work in a hospital but refused it and were returned to prison.',
+        'They were deported to Germany and exchanged for German prisoners of war held in Britain.',
+        'They were shipped to the front lines in France, sentenced to be shot, and then had their sentence commuted to ten years.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! relates that Herbert Senior, who was baptized in 1905, saw no difference in principle between unloading shells from a ship and putting those shells into a gun to be fired, and Luke 16:10 shows that faithfulness in small things matters. Because of his conscientious objection to military service he was sent to prison, and he and four other brothers were among a group of 16 objectors who spent some of their time at Richmond prison in Britain. At one point they were secretly shipped to the front lines in France and sentenced to be shot, but after being lined up before a firing squad their sentence was commuted to ten years in prison.',
+      scriptures: ['Luke 16:10']
+    },
+    {
+      id: 'worship-kr14-neutrality-1939', topic: 'worship', src: 'kr-ch14',
+      stem: 'What did the November 1, 1939, issue of The Watchtower state in its landmark treatment entitled Neutrality?',
+      options: [
+        'Brothers who joined the armed forces would be disfellowshipped only if they actually shed blood.',
+        'Jehovah’s covenant people must be governed by strict neutrality between the nations that are at war.',
+        'Christians may serve in the army of a democratic nation because such a government protects religious freedom and peace.',
+        'Each publisher should decide for himself whether to buy war bonds or to work in a munitions factory.',
+        'The Society would ask the courts of every land to exempt all baptized men from military service.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! reports that the November 1, 1939, issue of The Watchtower carried a landmark treatment entitled Neutrality, which stated that the rule by which Jehovah’s covenant people must now be governed is that of strict neutrality between the nations at war. Simon Kraker, who later served at headquarters in Brooklyn, New York, said that he learned to appreciate that God’s people were to be at peace with everyone, even amid threats of war. That spiritual food helped to brace God’s people for an unprecedented assault on their loyalty, in harmony with John 17:14, which says that his followers are no part of the world.',
+      scriptures: ['John 17:14']
+    },
+    {
+      id: 'org-kr14-germany-camps', topic: 'org', src: 'kr-ch14',
+      stem: 'Under what pressure did Jehovah’s people in Germany stand during the Nazi era, and what did their stand cost them?',
+      options: [
+        'They were drafted into the army; about 1,600 were detained and about 6,000 died in the camps.',
+        'They were banned from meeting in private homes; about 16,000 brothers were detained and most of them were soon released.',
+        'They refused to heil Hitler or join the war effort; about 6,000 were detained in camps and over 1,600 died.',
+        'They were forbidden to own Bibles; about 600 were detained and fewer than 100 lost their lives.',
+        'They were forced to close their branch office; about 60,000 were detained but nearly all survived.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! relates that in Germany God’s people faced enormous pressure because they refused to heil Hitler or join the war effort, and Mark 8:34, 35 shows that following Christ means denying oneself even under threat. An estimated 6,000 were detained in prison camps during the Nazi era, and more than 1,600 German and non-German Witnesses died at the hands of their tormentors. Even so, the Devil was unable to inflict any permanent harm on God’s people.',
+      scriptures: ['Mark 8:34, 35']
+    },
+    {
+      id: 'org-kr14-sicurella', topic: 'org', src: 'kr-ch14',
+      stem: 'What did the U.S. Supreme Court decide in the case of Anthony Sicurella, who had registered with the draft board as a minister of religion?',
+      options: [
+        'It reversed the lower court and ruled in his favor, setting a precedent for other conscientious objectors.',
+        'It upheld the Department of Justice and ordered him to report for noncombatant service in the army.',
+        'It sent the case back to the draft board, which then granted him an exemption as a minister.',
+        'It ruled that only men who had been baptized before 1940 could claim an exemption from military service in wartime.',
+        'It dismissed the case because he had waited two years before applying for a reclassification.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! recounts that Anthony Sicurella was one of six children raised by Witness parents and was baptized at the age of 15. When he turned 21, he registered with the draft board as a minister of religion, and two years later, in 1950, he applied for a reclassification as a conscientious objector. Although a report by the Federal Bureau of Investigation found nothing unfavorable, the Department of Justice denied his claim, but after several court proceedings the U.S. Supreme Court reversed the lower court and ruled in his favor. That decision helped to set a precedent for other citizens who objected to military service, and Acts 5:29 shows why obedience to God comes before obedience to men.',
+      scriptures: ['Acts 5:29']
+    },
+    {
+      id: 'worship-kr14-thlimmenos', topic: 'worship', src: 'kr-ch14',
+      stem: 'Why did Iakovos Thlimmenos take his case to the European Court of Human Rights, and how did the matter end?',
+      options: [
+        'Greece refused to license him as an accountant because of his criminal record; the Grand Chamber ruled for him in 2000.',
+        'Greece had imprisoned him twice for the same offense; the Court ordered his release and a new trial.',
+        'He was denied a pension after thirty years of service; the Court ordered Greece to pay him damages.',
+        'He was barred from leaving the country for ten years; the Court held that his passport had been withdrawn unlawfully by the state.',
+        'He was dismissed from the army without a hearing; the Court required Greece to reinstate him.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! relates that in 1983 Iakovos Thlimmenos was convicted of insubordination for refusing to wear a military uniform and was sentenced to prison. After his release, he applied to become an accountant, but his application was rejected because he had a criminal record, so after losing his case in the Greek courts he applied to the European Court of Human Rights. In 2000 the Grand Chamber, a panel consisting of 17 judges, ruled in his favor and set a precedent against discrimination, and Greece then passed a law to clear the records of over 3,500 brothers, in line with Isaiah 54:17, which promises that no weapon formed against God’s servants will succeed.',
+      scriptures: ['Isaiah 54:17']
+    },
+    {
+      id: 'worship-kr14-bayatyan', topic: 'worship', src: 'kr-ch14',
+      stem: 'What was significant about the European Court’s July 7, 2011, ruling in the case of Vahan Bayatyan?',
+      options: [
+        'It overturned the Court’s own 1996 decision that Jehovah’s Witnesses are a known religion in Greece.',
+        'It required Armenia to abolish compulsory military service and to adopt a law providing alternative civilian service to objectors.',
+        'It established that only baptized ministers, and not other believers, may refuse military service.',
+        'It was the first time the Court held that objection based on religion is protected by freedom of thought and conscience.',
+        'It was the first time the Court ordered a government to release a prisoner of war within thirty days.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! recounts that Vahan Bayatyan became eligible for compulsory military service in 2001, lost every appeal in the domestic courts, and began a two-and-a-half-year sentence in September 2002. On October 27, 2009, the European Court of Human Rights ruled against him, which seemed to be a crushing blow to the brothers in Armenia, but the Grand Chamber reviewed the ruling and on July 7, 2011, decided in his favor. It was the first time that the Court recognized that conscientious objection to military service based on religious beliefs should be protected under the right of freedom of thought, conscience, and religion. That ruling protects hundreds of millions of people in countries that belong to the Council of Europe, and Matthew 5:9 blesses those who make peace.',
+      scriptures: ['Matthew 5:9']
+    },
+    {
+      id: 'org-kr14-gobitis-barnette', topic: 'org', src: 'kr-ch14',
+      stem: 'How did the U.S. Supreme Court’s treatment of the flag-salute issue change between 1940 and 1943?',
+      options: [
+        'It refused to hear either case, leaving the matter to the state courts until the 1950s.',
+        'It decided both cases by the same 5-to-4 margin, so the second ruling changed nothing in practice.',
+        'It ruled that flag salutes were voluntary for adults but required of children in public schools.',
+        'It ruled 8 to 1 against the Witnesses in the Gobitis case, then reversed itself in the Barnette case three years later.',
+        'It ruled for the Witnesses in 1940, and then upheld the expulsion of the Witness schoolchildren in the Barnette case of 1943.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! relates that in 1940 the U.S. Supreme Court ruled 8 to 1 against Jehovah’s Witnesses in Minersville School District v. Gobitis, a case involving Lillian Gobitas, aged 12, and her brother William, aged 10, who refused to salute the flag and were expelled from school. The Court concluded that the school’s actions were constitutional because they served what it called national unity, and that ruling ignited a firestorm of persecution. In 1943 the Court considered a similar case, West Virginia State Board of Education v. Barnette, and granted victory to the Witnesses; it was the first time in U.S. history that the Supreme Court had reversed itself in such a short period, and the rights of all citizens were strengthened. Exodus 20:4, 5 explains why God’s people give exclusive devotion to Jehovah.',
+      scriptures: ['Exodus 20:4, 5']
+    },
+    {
+      id: 'org-kr14-embralinag', topic: 'org', src: 'kr-ch14',
+      stem: 'In 1990 in the Philippines, who represented Roel and Emily Embralinag when their case reached the Supreme Court?',
+      options: [
+        'An American attorney who had won the Barnette case before the U.S. Supreme Court.',
+        'Felino Ganal, an attorney who had left a reputable law firm and had become one of Jehovah’s Witnesses.',
+        'Leonardo, their father, who argued the case himself without money or legal training.',
+        'A public defender assigned by the court after the family petitioned for legal aid.',
+        'Two lawyers from the Watch Tower Society’s branch office who specialized in defending schoolchildren in such cases.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! recounts that in 1990 Roel Embralinag, aged 9, and his sister Emily, aged 10, along with about 66 other Witness students, were expelled from school for not saluting the flag. Their father Leonardo tried to reason with the school authorities but to no avail, and he filed a petition to the Supreme Court even though he had no money and no lawyer. The family was represented by Felino Ganal, an attorney who had previously been employed by one of the most reputable law firms in the country and who had since left his corporate work and become one of Jehovah’s Witnesses. The Court unanimously decided in favor of the Witnesses and annulled the expulsion orders, and Psalm 3:8 credits salvation to Jehovah.',
+      scriptures: ['Psalm 3:8']
+    },
+    {
+      id: 'org-kr15-australia-1943', topic: 'org', src: 'kr-ch15',
+      stem: 'What happened to Jehovah’s Witnesses in Australia after the governor-general deemed their beliefs prejudicial to the war effort?',
+      options: [
+        'They were deported to internment camps on an island and released only after the war in 1945.',
+        'They were fined for each piece of literature found in their homes, but no ban was ever imposed.',
+        'A ban closed Bethel, seized Kingdom Halls, and forbade possessing literature until the High Court reversed it.',
+        'A ban lasted only a few weeks, until the governor-general withdrew it after meeting with the brothers and hearing their case.',
+        'Their literature was allowed but their meetings were banned, and the ban was never lifted.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! relates that in the early 1940’s the governor-general of Australia deemed the beliefs of Jehovah’s Witnesses prejudicial to the war effort, and a ban was imposed. Witnesses were unable to meet or preach openly, Bethel operations were closed down, Kingdom Halls were seized, and merely possessing Bible literature was prohibited. After operating in secret for several years, the Australian Witnesses found relief at last, for on June 14, 1943, the High Court of Australia reversed the ban, and Acts 4:29 records the prayer that God’s servants be granted boldness to keep speaking his word.',
+      scriptures: ['Acts 4:29']
+    },
+    {
+      id: 'worship-kr15-manoussakis', topic: 'worship', src: 'kr-ch15',
+      stem: 'What was the outcome of the case that began when Titos Manoussakis rented a room in Crete for worship in 1983?',
+      options: [
+        'The European Court ruled against them because the room had not been registered as a church.',
+        'An Orthodox priest complained, the Witnesses were fined and jailed, and the European Court ruled for them in 1996.',
+        'The landlord evicted them, and the whole case ended quietly when the congregation found another suitable room to rent nearby.',
+        'A local court ruled that the room could be used, and the matter was never appealed further.',
+        'The Witnesses were ordered to build a Kingdom Hall, which they did within two years.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! recounts that in 1983 Titos Manoussakis rented a room in Heraklion, Crete, so that a small group could meet for worship, and Hebrews 10:24, 25 encourages Christians not to forsake gathering together. Soon an Orthodox priest filed a complaint, and authorities began criminal proceedings against Titos and three other local Witnesses, who were fined and sentenced to two months’ imprisonment. They pursued the case through the domestic courts and applied to the European Court of Human Rights, which in 1996 found that Jehovah’s Witnesses come within the definition of a known religion under Greek law and that the sentences against them had to be overturned.',
+      scriptures: ['Hebrews 10:24, 25']
+    },
+    {
+      id: 'org-kr15-france-tax', topic: 'org', src: 'kr-ch15',
+      stem: 'What did the European Court of Human Rights decide on June 30, 2011, about the crippling tax levied on the French association?',
+      options: [
+        'It unanimously ruled for the Witnesses, finding that the tax cut off the association’s vital resources.',
+        'It upheld the tax but allowed the association twenty years to pay it in yearly installments without any interest.',
+        'It dismissed the application because the association had not exhausted domestic remedies.',
+        'It ruled that religious groups must pay tax on donations received from their own members.',
+        'It referred the case back to a French court, which then reduced the amount of the tax.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! relates that in the mid-1990’s tax authorities in France began an audit of the finances of the Association Les Témoins de Jéhovah, and the minister of the budget revealed that the audit could lead to judicial liquidation or force the association to cease its activities. The audit turned up no irregularities, yet a crippling tax was levied, and Psalm 94:20 asks whether a throne of destruction can be allied with God. The Court handed down its judgment on June 30, 2011, reasoning that the taxation had the effect of cutting off the association’s vital resources, and it unanimously decided in favor of the Witnesses; France returned the tax with interest and removed the liens on the branch property.',
+      scriptures: ['Psalm 94:20']
+    },
+    {
+      id: 'living-kr15-takeda', topic: 'living', src: 'kr-ch15',
+      stem: 'What did the Supreme Court of Japan decide about the blood transfusion given to Misae Takeda against her wishes?',
+      options: [
+        'It ordered a new trial, which ended only after the hospital agreed to settle out of court.',
+        'It held that a patient’s wishes bind the hospital only if they are written on a hospital form.',
+        'It ruled that close relatives, not the patients themselves, must consent to transfusions whenever a patient is over sixty.',
+        'It ruled in her favor three years after her death, saying the right to decide must be respected as personal rights.',
+        'It dismissed her suit because the doctors had acted to save her life in an emergency.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! recounts that Misae Takeda, a 63-year-old housewife in Japan, told her doctor that she wanted to be treated without blood, and months later she was shocked to learn that she had been given a transfusion during her surgery. Feeling violated and deceived, she filed a lawsuit in June 1993 and gave bold testimony before a full courtroom, and she appeared in court for the last time just a month before she died. Three years after her death, the Supreme Court of Japan ruled in her favor, agreeing that it was wrong to give her a transfusion against her express wishes, and its February 29, 2000, decision stated that the right to decide must be respected as personal rights. Acts 15:28, 29 records the command to abstain from blood.',
+      scriptures: ['Acts 15:28, 29']
+    },
+    {
+      id: 'living-kr15-cadoreth', topic: 'living', src: 'kr-ch15',
+      stem: 'What did the Supreme Court of Canada establish in the case of April Cadoreth, who was transfused at the age of 14?',
+      options: [
+        'A medical directive signed by a minor has no legal force at all until that minor reaches the age of majority.',
+        'Hospitals must obtain the consent of two doctors before transfusing a patient under 16 years old.',
+        'Young people under 16 must be allowed to show that their views reflect enough maturity to be respected.',
+        'A court may always order treatment for a minor if the doctors believe it is in the child’s interest.',
+        'Parents alone may decide about treatment for a child under 16, regardless of the child’s wishes.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! relates that April Cadoreth, at the age of 14, was admitted to a hospital with severe internal bleeding, and a few months earlier she had completed an Advance Medical Directive card stating that blood transfusions should not be administered to her. The attending physician ignored her clearly expressed wishes and sought a court order, and she was forcibly transfused with three units of packed red blood cells. After two years the case came before the Supreme Court of Canada, which ruled in favor of her and other mature minors, stating that young people under 16 should be permitted to try to demonstrate that their views reflect a sufficient degree of independence of thought and maturity. Matthew 21:16 shows that young ones can render praise to God.',
+      scriptures: ['Matthew 21:16']
+    },
+    {
+      id: 'bible-kr15-esther-laws', topic: 'bible', src: 'kr-ch15',
+      stem: 'What accusation did Haman make to King Ahasuerus about the Jews, as the book of Esther records the matter?',
+      options: [
+        'They had refused to pay the king’s taxes for three years and had hidden their wealth.',
+        'They were planning to overthrow the king and set Mordecai on the throne in his place.',
+        'They had built an altar outside Jerusalem and were sacrificing to a foreign god.',
+        'They had torn down the walls of the city and were arming the people against the armies of the Medes and Persians.',
+        'Their laws are different from those of all other peoples, so they should not be tolerated in the realm.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! notes that in the days of Queen Esther God’s people had to fight for their very existence, because the wicked Prime Minister Haman suggested to Persian King Ahasuerus that all the Jews living in the realm be killed since their laws are different from those of all other peoples, as Esther 3:8, 9, 13 records. Jehovah did not abandon his servants; he blessed the efforts of Esther and Mordecai as they appealed to the king to protect God’s people. Later the Jews who rebuilt Jerusalem’s walls were urged to fight for their brothers, their sons and daughters, their wives and their homes, just as Nehemiah 4:14 says.',
+      scriptures: ['Esther 3:8, 9, 13', 'Nehemiah 4:14']
     }
   ];
 
