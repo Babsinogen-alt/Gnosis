@@ -2207,6 +2207,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 8, pp. 77-86', title: 'Restorative Power—Jehovah Is “Making All Things New”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002030',
       summary: 'Traces Jehovah’s restoring work from the return of the Jews to the spiritual paradise, the coming Paradise, and the resurrection of the dead.'
+    },
+    'cl-ch09': {
+      pub: 'cl', ref: 'Chapter 9, pp. 87-96', title: '“Christ Is the Power of God”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002031',
+      summary: 'Shows how Jehovah’s power was displayed through Jesus — in creation, in his teaching and miracles, and in the way he refused to misuse the power entrusted to him.'
+    },
+    'cl-ch10': {
+      pub: 'cl', ref: 'Chapter 10, pp. 97-106', title: '“Become Imitators of God” in Your Use of Power',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002032',
+      summary: 'Explains how love and godly fear keep our own measure of power in check at home, in the congregation, and in the way we use the tongue and our strength.'
     }
   };
 
@@ -21156,6 +21166,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Draw Close to Jehovah points out that Jehovah not only has the power to restore the dead but also has the desire to do so, for the faithful man Job was inspired to say that Jehovah actually longs to bring back the dead, as Job 14:15 shows. The book asks whether we are not drawn to our God, who is eager to use his restorative power in such a loving way, and it reminds us that the resurrection is but one aspect of Jehovah’s great restoration work ahead. A further guarantee is the greatest of all demonstrations of his power, when he resurrected his Son, Jesus, as a mighty spirit creature and made him second only to Jehovah, as 1 Corinthians 15:5, 6 states.',
       scriptures: ['Job 14:15']
+    },
+    {
+      id: 'jesus-cl9-storm', topic: 'jesus', src: 'cl-ch09',
+      stem: 'What did Jesus say to the storm on the Sea of Galilee, and how did the disciples react?',
+      options: [
+        '“Why are you afraid?” and the waves grew still, so they argued about who had woken him.',
+        '“Be still!” and the sea became glass, so they rowed for the shore in silence.',
+        '“Do not fear!” and the storm passed over, so they praised God for sparing their lives.',
+        '“Hush! Be quiet!” and a great calm set in, so they asked who really this man was.',
+        '“Peace to you!” and the wind died down, so they fell to their knees and worshipped him.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah describes how the disciples were sailing across the Sea of Galilee when a great violent windstorm descended, and surging waves kept crashing into the boat, which began filling with water, as the account at Mark 4:35-41 records. Jesus was fast asleep in the stern, exhausted after a day of teaching, and the frightened men woke him pleading that he save them. Jesus was not afraid, and with complete confidence he rebuked the wind and the sea with the words hush and be quiet, whereupon the tempest ceased and a great calm set in. An unusual fear then gripped the disciples, and they murmured to one another, who really is this, for no ordinary man could rebuke wind and sea as if correcting an unruly child.',
+      scriptures: ['Mark 4:35-41']
+    },
+    {
+      id: 'jesus-cl9-master-worker', topic: 'jesus', src: 'cl-ch09',
+      stem: 'What assignment and resources did Jehovah give his only-begotten Son during creation?',
+      options: [
+        'He was the source of all life, creating without help from Jehovah or from the holy spirit.',
+        'He was the designer of the earth only, while Jehovah himself formed all the heavenly bodies.',
+        'He was the Master Worker through whom all things came into existence, using holy spirit.',
+        'He was the chief angel who organized the heavens, using the assistance of the seraphs.',
+        'He was a witness to creation who recorded the events, so that Moses could write them down.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that Jehovah exercised his own eternal power when he created his only-begotten Son, and thereafter he delegated tremendous power and authority to this Son, assigning him to carry out His creative purposes, as Romans 1:20 and Colossians 1:15 indicate. Concerning the Son, the Bible says that all things came into existence through him and that apart from him not even one thing came into existence, as John 1:3 states. Imagine the power needed to bring into existence millions of mighty angels, the physical universe with its billions of galaxies, and the earth with its abundant variety of life, and to accomplish those tasks the Son had at his disposal the most powerful force in the universe, God’s holy spirit, for he found great pleasure in being the Master Worker, as Proverbs 8:22-31 shows.',
+      scriptures: ['John 1:3']
+    },
+    {
+      id: 'kingdom-cl9-all-authority', topic: 'kingdom', src: 'cl-ch09',
+      stem: 'What authority was Jesus granted after his death and resurrection, and what is the one exception?',
+      options: [
+        'All authority for a thousand years, after which he hands the Kingdom back to the angels.',
+        'All authority in heaven and on earth, with nothing left not subject to him except Jehovah himself.',
+        'Authority over the earth alone, while all the angels in heaven remain subject to Jehovah himself forever.',
+        'All authority in heaven and on earth, with nothing at all left outside his jurisdiction.',
+        'Authority over the congregation, while the nations remain subject to the angels until Armageddon.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah observes that following Jesus’ death on earth and his resurrection, he said that all authority had been given him in heaven and on the earth, as Matthew 28:18 records, so he has been granted the ability and the right to exercise power universally. As King of kings and Lord of lords, he has been authorized to bring to nothing all government and all authority and power, visible and invisible, that stand in opposition to his Father, as Revelation 19:16 and 1 Corinthians 15:24-26 show. God has left nothing that is not subject to Jesus, that is, with the exception of Jehovah himself, as Hebrews 2:8 and 1 Corinthians 15:27 clarify.',
+      scriptures: ['Matthew 28:18']
+    },
+    {
+      id: 'jesus-cl9-sermon-authority', topic: 'jesus', src: 'cl-ch09',
+      stem: 'Where did Jesus do much of his teaching, and how did the crowds respond to the Sermon on the Mount?',
+      options: [
+        'In the open air, on lakeshores and hillsides; they were astounded, for he taught as one having authority.',
+        'In the synagogues, on the Sabbath; they were offended, for he taught as one without credentials.',
+        'In the temple courtyard, at festival time; they were puzzled, for he taught as one quoting the rabbis and scribes.',
+        'In private homes, after the evening meal; they were comforted, for he taught as one of their own.',
+        'Along the roadsides, at harvest time; they were amused, for he taught as one telling riddles.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that Jesus often taught in the open air, on lakeshores and hillsides as well as on the streets and in marketplaces, as Mark 6:53-56 and Luke 5:1-3 show, and his listeners could simply walk away if his words did not hold their interest. One morning early in 31 C.E., a crowd gathered on a hillside near the Sea of Galilee, some having come from Judea and Jerusalem, 60 to 70 miles away, and others from the seacoast area of Tyre and Sidon, and after healing all their sick he began to teach, as Luke 6:17-19 records. Years later one who had heard that sermon wrote that the crowds were astounded at his way of teaching, for he was teaching them as a person having authority, as Matthew 7:28, 29 says.',
+      scriptures: ['Matthew 7:28, 29']
+    },
+    {
+      id: 'bible-cl9-three-resurrections', topic: 'bible', src: 'cl-ch09',
+      stem: 'What three resurrections does Draw Close to Jehovah cite, and what circumstances made each remarkable?',
+      options: [
+        'A 12-year-old girl on her deathbed, a widow’s only son on the bier, and Lazarus after one day.',
+        'A young man at his own funeral, a widow’s son in the tomb, and Lazarus after three days.',
+        'A 12-year-old boy on his deathbed, a widow’s daughter on the bier, and Lazarus after four days in the tomb.',
+        'A ruler’s daughter in the tomb, a widow’s son at the gate, and Lazarus after seven days.',
+        'A 12-year-old girl on her deathbed, a widow’s only son on the bier, and Lazarus after four days.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah observes that outstandingly, Jesus had the power to undo death, and on three recorded occasions he raised the dead: giving a 12-year-old daughter back to her parents, an only child to his widowed mother, and a beloved brother to his sisters, as Luke 7:11-15, 8:49-56, and John 11:38-44 record. No circumstance proved too formidable, for he raised the 12-year-old girl from her deathbed shortly after she died, he resurrected the widow’s son from the funeral bier, no doubt on the day of his death, and he raised Lazarus from the burial tomb after he had been dead for four days. Such accounts were a portent of the resurrection that Jesus will carry out as King, as John 5:28, 29 promises.',
+      scriptures: ['John 11:38-44']
+    },
+    {
+      id: 'living-cl9-unselfish-power', topic: 'living', src: 'cl-ch09',
+      stem: 'What evidence does Draw Close to Jehovah give that Jesus never used his power for personal gain?',
+      options: [
+        'He refused to speak about his miracles, and he forbade the apostles to heal anyone for free.',
+        'He refused to turn stones into bread for himself, and power went out of him when he healed.',
+        'He refused to accept gifts from those he healed, and he fasted forty days before each miracle.',
+        'He refused to own a house, and he gave all his possessions to the twelve apostles at once.',
+        'He refused to travel by boat, and he walked everywhere so as not to burden his followers.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that Jesus was sinless, as 1 Peter 2:22 says, and never let himself be tainted by the selfishness, ambition, and greed that drive imperfect men to use their power to hurt others. Jesus was unselfish in the use of his power, never employing it for personal gain, for when he was hungry he refused to turn stones into bread for himself, as Matthew 4:1-4 records, and his meager possessions were evidence that he did not profit materially, as Matthew 8:20 shows. There is further proof that his powerful works sprang from unselfish motives, for when he performed miracles he did so at some cost to himself, and when he cured the sick, power went out of him, as the account of the woman with the flow of blood at Mark 5:25-34 indicates.',
+      scriptures: ['Matthew 8:20']
+    },
+    {
+      id: 'jesus-cl9-deaf-man', topic: 'jesus', src: 'cl-ch09',
+      stem: 'How did Jesus heal the deaf man, and what does the account reveal about him?',
+      options: [
+        'He took him into a house, anointed his ears with oil, and told him to return the following Sabbath.',
+        'He spoke to him from a distance, and the man’s hearing returned gradually over the next three days.',
+        'He took him aside privately, touched his ears and tongue, looked up to heaven, and said, “Be opened.”',
+        'He called him out of the crowd, laid both hands on his head, and said loudly, “Your faith has healed you today.”',
+        'He touched his ears as the crowd watched, then sent him to wash in the pool of Siloam and be healed.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah says that Jesus cared about people, and the mere sight of the afflicted touched him so deeply that he was moved to relieve their suffering, as Matthew 14:14 shows. On one occasion great crowds brought many sick people to him and he cured them all, yet he singled out one man for special consideration, a man who was deaf and hardly able to talk. Jesus may have sensed this man’s particular nervousness or embarrassment, so he thoughtfully took him aside, away from the crowd, to a private place, then put his fingers into the man’s ears and touched his tongue, looked up to heaven with a prayerful sigh, and said, be opened, as Mark 7:31-37 records, and the man’s hearing was restored.',
+      scriptures: ['Mark 7:31-37']
+    },
+    {
+      id: 'living-cl10-love-key', topic: 'living', src: 'cl-ch10',
+      stem: 'What is the key to using power aright, and how does love affect the way we treat those under our authority?',
+      options: [
+        'Justice, for it demands fairness, so we give each person exactly what he deserves from God.',
+        'Patience, for it endures provocation, so we overlook the faults of those we lead.',
+        'Humility, for it avoids pride, so we refuse positions of authority over others.',
+        'Love, for it is kind and does not look for its own interests, so we put others first.',
+        'Wisdom, for it knows when to be firm, so we correct others before they cause harm.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah asks what power we puny humans possess and answers that man was created in God’s image, so we too have power, whether the capacity to accomplish things, control or authority over others, influence, physical strength, or material resources, and God is the Source of any legitimate power we might have, as Psalm 36:9 implies. The key to using power aright is love, for of God’s four cardinal attributes, love predominates, and God is love, as 1 John 4:8 says, so every expression of his power is motivated by love. Love will help us to use our power aright because the Bible tells us that love is kind and does not look for its own interests, as 1 Corinthians 13:4, 5 says, so love will not let us act harshly toward those over whom we have authority.',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'worship-cl10-godly-fear', topic: 'worship', src: 'cl-ch10',
+      stem: 'What is godly fear, and why does it restrain us from misusing power?',
+      options: [
+        'A reverence for the Bible and a dread of error, which keeps our teaching free from falsehood.',
+        'A fear of the judgment day and a hope of reward, which motivates us to keep working hard.',
+        'A profound reverence for God and a dread of saddening him, because we love him and are accountable.',
+        'A terror of God’s power and a fear of punishment, which keeps imperfect humans from open sin and shame.',
+        'A respect for elders and a fear of losing privileges, which keeps the congregation orderly.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that love is related to another quality that helps us avoid misusing power, namely godly fear, for Proverbs 16:6 says that by fearing Jehovah one turns away from bad. Fear of God restrains us from mistreating those over whom we have power, partly because we know that we are accountable to God for the way we treat such ones, as Nehemiah 5:1-7, 15 shows. But godly fear involves more, for the original-language terms often refer to profound reverence and awe of God, and the Bible associates fear with love for God, as Deuteronomy 10:12, 13 does. A little boy who loves his father dreads doing anything that would sadden him, and so we dread doing anything that would sadden Jehovah’s heart, as Genesis 6:6 suggests.',
+      scriptures: ['Proverbs 16:6']
+    },
+    {
+      id: 'living-cl10-husband-honor', topic: 'living', src: 'cl-ch10',
+      stem: 'What does it mean for a husband to “assign honor” to his wife, according to Draw Close to Jehovah?',
+      options: [
+        'He provides for her material needs and shields her from hard work and from difficult decisions.',
+        'He consults her on family matters but makes the final decision without explaining his reasons.',
+        'He praises her in public but corrects her privately, so that the congregation always sees a good example.',
+        'He gives her gifts on special occasions and speaks kindly of her to relatives and to friends.',
+        'He recognizes her value as something precious and treats her with respect in private and in public.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that a husband is head of his wife, as Ephesians 5:23 says, and it asks how he is to exercise this God-given authority, answering that the Bible tells husbands to dwell with their wives according to knowledge and to assign them honor as to a weaker vessel, as 1 Peter 3:7 reads. The Greek noun rendered honor means price, value, respect, and forms of the word are translated gifts and precious, as at Acts 28:10 and 1 Peter 2:7. A husband who honors his wife would never assault her physically, nor would he humiliate or disparage her, causing her to feel worthless; rather, he recognizes her value and shows by his words and deeds, in private and in public, that she is precious to him, as Proverbs 31:28 pictures.',
+      scriptures: ['1 Peter 3:7']
+    },
+    {
+      id: 'org-cl10-elders-sheep', topic: 'org', src: 'cl-ch10',
+      stem: 'What reason does Draw Close to Jehovah give for elders to treat the flock with tenderness?',
+      options: [
+        'The angels observe how elders treat the flock, so elders must give an account of every decision.',
+        'The congregation is young and inexperienced, so elders must shield its members from hard counsel.',
+        'The congregation belongs to the elders, so they must care for it as they would care for their own home.',
+        'Jehovah purchased the congregation with the blood of his own Son, so its members are precious to him.',
+        'The congregation elects its elders, so elders must please the majority in order to keep their position.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that Jehovah has provided overseers to take the lead in the Christian congregation, as Hebrews 13:17 says, and that these qualified men are to use their God-given authority to provide needed assistance and to contribute to the welfare of the flock. Does their position entitle elders to lord it over their fellow believers? Not at all, for elders need a balanced, humble view of their role, as 1 Peter 5:2, 3 shows, and the Bible tells overseers to shepherd the congregation of God, which he purchased with the blood of his own Son, as Acts 20:28 says. The book illustrates the point with a cherished possession that a friend paid a high price to obtain, and it observes that Jehovah could not have paid a higher price for his sheep than the blood of Jesus Christ.',
+      scriptures: ['Acts 20:28']
+    },
+    {
+      id: 'worship-cl10-tongue-healing', topic: 'worship', src: 'cl-ch10',
+      stem: 'What does the Bible say about the power of the tongue, and how can we use it to heal?',
+      options: [
+        'Death and life are in its power, yet only elders should speak when a member of the flock is depressed.',
+        'It is a fire that no man can tame, so the wise keep silent rather than risk a wrong word.',
+        'It can move mountains when used in prayer, so we should spend our speech chiefly in petition to God.',
+        'It reveals what is in the heart, so we should guard it carefully and speak only when asked to do so.',
+        'Death and life are in its power, yet the tongue of the wise is a healing when it consoles others.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah observes that death and life are in the power of the tongue, as Proverbs 18:21 says, for the tongue can do much damage and all of us have felt the sting of a thoughtless or disparaging remark. But the tongue also has the power to mend, for the tongue of the wise is a healing, as Proverbs 12:18 states, and positive, wholesome words can be like soothing balm to the heart. The book urges us to speak consolingly to those who are depressed, as 1 Thessalonians 5:14 says, offering specific, genuine commendation and sharing Bible texts that show Jehovah cares for those brokenhearted and crushed in spirit, as Psalm 34:18 describes, so that the power of speech may be good for building up, as Ephesians 4:29 puts it.',
+      scriptures: ['Proverbs 18:21']
+    },
+    {
+      id: 'worship-cl10-whole-souled', topic: 'worship', src: 'cl-ch10',
+      stem: 'What does it mean to serve Jehovah whole-souled, and why did Jesus mention heart, mind, and strength?',
+      options: [
+        'It means obeying the elders fully, so that heart, mind, and strength are guided by their counsel.',
+        'It means holding nothing back, so that heart, mind, and strength are all used fully in God’s service.',
+        'It means attending every meeting, so that heart, mind, and strength are trained by regular instruction.',
+        'It means preaching full-time, so that heart, mind, and strength are given to the ministry alone.',
+        'It means giving one’s material resources, so that heart, mind, and strength are proved by generosity.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that love for Jehovah moves us to have a full share in the Christian ministry, and it asks what Jehovah expects of us, answering that he asks for something all of us can give, namely that whatever we are doing, we work at it whole-souled as for Jehovah and not for men, as Colossians 3:23 says. In stating the greatest commandment, Jesus said that we must love Jehovah our God with our whole heart, whole soul, whole mind, and whole strength, as Mark 12:30 records. Since the soul embraces the heart, the mind, and the strength, Jesus evidently mentioned these other faculties to emphasize that we must not hold anything back, and the book illustrates this with a slave who might not serve his master wholeheartedly, as Colossians 3:22 suggests.',
+      scriptures: ['Mark 12:30']
+    },
+    {
+      id: 'life-cl10-discipline', topic: 'life', src: 'cl-ch10',
+      stem: 'What does the Bible word “discipline” mean, and how should parents administer it?',
+      options: [
+        'It means upbringing, training, and instruction, and it should never be abusive emotionally or physically.',
+        'It means punishment, correction, and rebuke, and it should be applied firmly and without delay by both parents.',
+        'It means teaching, example, and patience, and it should be left to the mother in the home.',
+        'It means correction, restraint, and warning, and it should be given publicly as a deterrent.',
+        'It means training, guidance, and oversight, and it should end when a child begins school.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that parents have authority granted them by God, and it quotes the admonition that fathers should not be irritating their children but should go on bringing them up in the discipline and admonition of Jehovah, as Ephesians 6:4 reads. In the Bible, the word discipline can mean upbringing, training, instruction, and children need such discipline, for they thrive under clear-cut guidelines, boundaries, and limits, and the Bible associates this instruction with love, as Proverbs 13:24 shows. Therefore the rod of discipline should never be abusive, emotionally or physically, as Proverbs 22:15 and 29:15 indicate, for discipline that is rigid or harsh with no sense of love is an abuse of parental authority and can crush a child’s spirit, as Colossians 3:21 warns.',
+      scriptures: ['Ephesians 6:4']
+    },
+    {
+      id: 'living-cl10-wife-power', topic: 'living', src: 'cl-ch10',
+      stem: 'How may a wife use her abilities to support her husband, and with what result?',
+      options: [
+        'By showing deep respect and cooperating closely with him, she builds up the family and keeps peace with God.',
+        'By taking the lead in family decisions when her abilities are greater, she keeps the household stable and peaceful.',
+        'By deferring every decision to him without comment, she avoids conflict and shows true submission.',
+        'By working outside the home to add income, she relieves her husband of the burden of providing.',
+        'By training the children in his absence, she fulfills her role without needing to consult him.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah acknowledges that wives too have a measure of power in the family, and it notes that the Bible tells of godly women who, within the framework of proper headship, took the initiative to influence their husbands in a positive way or to help them avoid errors in judgment, as Genesis 21:9-12 and 27:46–28:2 show. A wife may have a keener mind than her husband or other abilities that he does not have, yet she is to have deep respect for him and to be in subjection to him as to the Lord, as Ephesians 5:22, 33 says. Thinking in terms of pleasing God can help a wife to use her abilities to support her husband rather than belittle him or try to dominate him, and such a truly wise woman cooperates closely with her husband to build up the family, as Proverbs 14:1 pictures.',
+      scriptures: ['Ephesians 5:22, 33']
     }
   ];
 
