@@ -2165,6 +2165,11 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 21, pp. 222-230', title: 'God’s Kingdom Removes Its Enemies',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014263',
       summary: 'Follows the prophetic events leading to Armageddon, from the cry of peace and security and the attack on false religion to the gathering of the anointed and the final victory of the King.'
+    },
+    'kr-ch22': {
+      pub: 'kr', ref: 'Chapter 22, pp. 231-240', title: 'The Kingdom Carries Out God’s Will on Earth',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014264',
+      summary: 'Shows how Jehovah fulfilled his promises in the past, how he fulfills them in the spiritual paradise today, and how he will fulfill them completely when the earth becomes a global paradise.'
     }
   };
 
@@ -20274,6 +20279,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'God’s Kingdom Rules! explains that the timing of the gathering of the anointed indicates that all anointed ones will be in heaven before God’s war of Armageddon begins. In heaven, the 144,000 corulers with Christ will receive authority to share with Jesus in wielding an iron rod of destruction against all enemies of God’s Kingdom, as Revelation 2:26, 27 says. Then, together with powerful angels, the resurrected anointed ones will follow Christ, the Warrior-King, as he sets out to confront the vast army of enemies closing in on Jehovah’s people.',
       scriptures: ['Revelation 2:26, 27']
+    },
+    {
+      id: 'bible-kr22-isaiah-51-3', topic: 'bible', src: 'kr-ch22',
+      stem: 'To what did Jehovah compare the restored land of Judah when he promised to gather his people back from Babylon?',
+      options: [
+        'To the temple that Solomon built, which had been destroyed by the Babylonians.',
+        'To the city of Babylon itself, which would be rebuilt by the returning exiles.',
+        'To the garden of Eden, a paradise, so that the exiles had a bright hope to cling to.',
+        'To the land of Egypt, where the Israelites had once lived in slavery and hardship.',
+        'To the mountains of Moab, where Moses had viewed the Promised Land from a distance before he died.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! describes how the Jews lived in exile in Babylon in the sixth century B.C.E., and many grew up in exile while the Babylonians ridiculed them for their faith in Jehovah. Through the decades, loyal Jews kept clinging to one bright hope, that Jehovah promised to gather his people back to their homeland, and he said that conditions would be wonderful there. He even compared the restored land of Judah to the garden of Eden, a paradise, as Isaiah 51:3 records, and such promises were designed to reassure God’s people and to address doubts that might trouble their hearts.',
+      scriptures: ['Isaiah 51:3']
+    },
+    {
+      id: 'kingdom-kr22-security-predators', topic: 'kingdom', src: 'kr-ch22',
+      stem: 'How did the promise at Isaiah 11:6-9 comfort the exiles who worried about predators in the restored land of Judah?',
+      options: [
+        'It showed that the exiles would be permitted to hunt lions and wolves without any limit.',
+        'It guaranteed that the predators would serve as guards for the flocks and herds at night.',
+        'It indicated that only the priests would be able to travel safely through the wilderness.',
+        'It assured them that the lion would eat straw in the sense that it would not devour their cattle.',
+        'It promised that all the wild animals would be removed from the land before the exiles arrived there.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! explains that the exiles would return to a distant land that had lain desolate for 70 years, a land that few of them had ever seen. Lions were common in Bible lands back then, as were wolves, leopards, and other predators, so a family man might wonder how he would keep his wife and children safe and how he would protect the sheep and cattle. With the lovely poetic words of Isaiah 11:6-9, Jehovah assured the exiles that they and their livestock would be safe, and the lion would eat straw in the sense that it would not devour the Jews’ cattle, as Ezekiel 34:25 also promises.',
+      scriptures: ['Isaiah 11:6-9']
+    },
+    {
+      id: 'kingdom-kr22-abundance-rain', topic: 'kingdom', src: 'kr-ch22',
+      stem: 'What did Jehovah promise about the rains and the produce of the restored homeland?',
+      options: [
+        'That the exiles would have to dig irrigation canals, since rain would fall only in the mountains and the hills of Judah.',
+        'That the land would produce food only every other year, because the soil needed rest.',
+        'That grain would have to be imported from Babylon until the vineyards were replanted.',
+        'That the priests would store the harvest in the temple and distribute it to each family.',
+        'That his obedient people would find the rains reliable, so the ground would produce abundant and rich bread.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! relates that other concerns might arise among the returning exiles, such as whether a man would be able to feed his family in the restored homeland, where they would live, and whether there would be work for them. Through inspired prophecies, Jehovah considerately addressed those questions too, promising that his obedient people would find the rains reliable, so that the ground would produce abundant and rich bread, as Isaiah 30:23 says. Yes, in many ways life would be wonderful compared with their exile in pagan Babylon.',
+      scriptures: ['Isaiah 30:23']
+    },
+    {
+      id: 'life-kr22-build-houses', topic: 'life', src: 'kr-ch22',
+      stem: 'What did Jehovah promise about houses and vineyards for his returning people?',
+      options: [
+        'They would share all houses and vineyards in common, as the early Christians did later.',
+        'They would build houses and live in them, plant vineyards and eat the fruitage, not building for others.',
+        'They would live in the houses the Babylonians left behind and tend the fields and vineyards of their neighbors.',
+        'They would receive a house and a vineyard by lot at the Feast of Tabernacles each year.',
+        'They would dwell in tents until Solomon’s temple was rebuilt in the restored city.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! shows that as to shelter and meaningful work, Jehovah promised concerning his people that they would build houses and live in them, and they would plant vineyards and eat their fruitage, for they would not build for someone else to inhabit, nor plant for others to eat, as Isaiah 65:21, 22 records. In many ways life would be wonderful compared with the exile in pagan Babylon, for the returning Jews would have shelter and work of their own instead of serving under the thumb of conquerors.',
+      scriptures: ['Isaiah 65:21, 22']
+    },
+    {
+      id: 'bible-kr22-spiritual-health', topic: 'bible', src: 'kr-ch22',
+      stem: 'How did Jehovah describe the spiritual condition of his people before the exile, and what did he promise the returning exiles?',
+      options: [
+        'They were wealthy but proud; he promised to humble them by means of a foreign nation.',
+        'They were ignorant of the Law; he promised to send prophets to read it to them daily.',
+        'They were few in number; he promised to multiply them like the stars of the heavens.',
+        'They were spiritually sick, blind, and deaf; he promised that the deaf would hear and the blind would see.',
+        'They were faithful but weak; he promised to give them new priests who would teach them the Law in every city.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! notes that long before their exile, God’s people had grown spiritually sick, and through Isaiah Jehovah said that the whole head is sick and the whole heart is diseased, as Isaiah 1:5 records. Spiritually, they were blind and deaf, for they kept stopping up their ears to Jehovah’s counsel and closing their eyes to the enlightenment he offered. How reassuring, then, was Jehovah’s promise that in that day the deaf would hear the words of the book and that out of the gloom and darkness the eyes of the blind would see, as Isaiah 29:18 states.',
+      scriptures: ['Isaiah 1:5']
+    },
+    {
+      id: 'kingdom-kr22-israel-of-god', topic: 'kingdom', src: 'kr-ch22',
+      stem: 'What is the “land” that Jehovah’s people occupy today, according to God’s Kingdom Rules!?',
+      options: [
+        'The Kingdom Halls and Assembly Halls that the organization owns around the world.',
+        'A future inheritance on the earth, which no one can enter until Armageddon is over.',
+        'The heavenly realm, where the anointed already serve alongside the angels.',
+        'A spiritual land, a realm of activity in which the Israel of God and the other sheep worship Jehovah.',
+        'The literal land of Israel, which was restored to the Jewish people in 1948 after many centuries of exile.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! explains that Jehovah’s people do not now form a literal nation, nor do they occupy a single physical land. Rather, anointed Christians make up a spiritual nation, the Israel of God, as Galatians 6:16 calls them, and their companions of the other sheep join them in a spiritual land, a realm of activity in which they worship Jehovah God unitedly. That worship is their way of life, as Jesus shows at John 10:16, and the spiritual paradise they enjoy is where God’s promises about Edenic conditions have seen a wonderful spiritual fulfillment.',
+      scriptures: ['Galatians 6:16']
+    },
+    {
+      id: 'kingdom-kr22-amos-famine', topic: 'kingdom', src: 'kr-ch22',
+      stem: 'What kind of famine did Jehovah foretell for the world, and how does it contrast with his servants?',
+      options: [
+        'A famine for hearing the words of Jehovah, while his servants eat and drink and rejoice.',
+        'A famine for bread and water, while his servants enjoy plenty in their own land and share it with others.',
+        'A famine for righteous rulers, while his servants are governed by the Kingdom.',
+        'A famine for true worship, while his servants continue to build Kingdom Halls.',
+        'A famine for honest workers, while his servants are given employment at Bethel.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! warns that the world suffers from spiritual famine, and the Bible foretold a time when Jehovah would send a famine into the land, not a famine for bread or a thirst for water, but for hearing the words of Jehovah, as Amos 8:11 says. Citizens of God’s Kingdom do not suffer that famine, for Jehovah foretold the contrast between his people and his enemies, saying that his servants will eat while others go hungry and that his servants will rejoice while others suffer shame, as Isaiah 65:13 records.',
+      scriptures: ['Amos 8:11']
+    },
+    {
+      id: 'worship-kr22-river-provisions', topic: 'worship', src: 'kr-ch22',
+      stem: 'To what does God’s Kingdom Rules! compare the flow of spiritual provisions to Jehovah’s people today?',
+      options: [
+        'To an ever-broadening and ever-deepening river of spiritual sustenance.',
+        'To a spring that flows only during the rainy season and dries up in the summer.',
+        'To a reservoir of truth that is carefully rationed by the elders each month.',
+        'To a deep well that only the anointed may draw from for the congregation.',
+        'To a stream that flows from the branch office to each country in turn.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! observes that spiritual provisions flow to us like an ever-broadening and ever-deepening river. Our Bible-based publications, as well as recordings and videos, our meetings and conventions, and the material published on our Web site, together amount to an ongoing flood tide of spiritual sustenance in this spiritually starving world, in harmony with Ezekiel 47:1-12 and Joel 3:18. The book asks whether we are thrilled to see the fulfillment of Jehovah’s promises of abundance in daily life and whether we make sure to feed regularly at Jehovah’s table.',
+      scriptures: ['Ezekiel 47:1-12']
+    },
+    {
+      id: 'bible-kr22-edenic-purpose', topic: 'bible', src: 'kr-ch22',
+      stem: 'Why can we be sure that the earth will yet become a global paradise?',
+      options: [
+        'The 144,000 will rule from heaven and gradually repair the damage caused by sin.',
+        'The great crowd will transform the earth during the thousand-year reign of Christ.',
+        'Jehovah’s purpose never changed, and his words always find complete fulfillment, as Isaiah 55:10, 11 says.',
+        'The earth is gradually improving as governments learn to care for the environment.',
+        'Scientists have shown that the planet is well able to support a perfect human society forever and without any difficulty.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! explains that Jehovah’s purpose has long been to make the earth a global paradise, for he placed Adam and Eve in a paradise garden and gave them the command to fill the earth with their offspring and to take care of all its creatures, as Genesis 1:28 records. Instead, Adam and Eve followed Satan into rebellion and plunged all their offspring into imperfection, sin, and death, yet God’s purpose never changed. Once spoken, his words always find complete fulfillment, as Isaiah 55:10, 11 assures us, so the descendants of Adam and Eve will fill this earth and subdue it in a global paradise.',
+      scriptures: ['Genesis 1:28']
+    },
+    {
+      id: 'life-kr22-sleep-in-forests', topic: 'life', src: 'kr-ch22',
+      stem: 'What will it mean for God’s people to “dwell securely in the wilderness and sleep in the forests”?',
+      options: [
+        'No creature, human or animal, will pose any threat, so the whole planet will be a safe home.',
+        'The wilderness will be cleared of its trees so that no wild animals can hide near the towns and villages.',
+        'Only the anointed will live in the forests, while the other sheep remain in the cities.',
+        'Wild animals will be confined to remote regions until the end of the thousand years.',
+        'Families will camp in the forests only during the annual festivals of the new world.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! describes the security of the coming Paradise, when men, women, and children will be safe and secure wherever they go on earth and no creature, whether human or animal, will pose any threat. At that time the words of Ezekiel 34:25 will come true, so that it will even be possible for God’s people to dwell securely in the wilderness and sleep in the forests. Imagine seeing the entire planet as your home, swimming in the rivers, lakes, and seas, traversing the mountain ranges, and roaming the grasslands in complete safety.',
+      scriptures: ['Ezekiel 34:25']
+    },
+    {
+      id: 'life-kr22-days-of-tree', topic: 'life', src: 'kr-ch22',
+      stem: 'What does it mean that “the days of my people will be like the days of a tree”?',
+      options: [
+        'Their days will be fruitful, producing many children who will fill the whole earth during the thousand years.',
+        'Their days will be sheltered, like a tree that protects those who rest beneath its branches.',
+        'Their days will be long and peaceful, so that even long-lived trees will seem transient by comparison.',
+        'Their days will be numbered like the rings of a tree, and each year will be counted carefully.',
+        'Their days will be rooted in one place, since no one will travel far from his own home.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! explains that when you stand at the base of a massive tree, you may feel a sense of awe at how long that living thing has been there, perhaps since long before your great-grandparents were born. It might occur to you that such a tree would likely outlive you if you remained in your imperfect state. How kind of Jehovah, then, to assure us that in the Paradise to come our own days will be long and peaceful, as Isaiah 65:20-22 promises and as Psalm 37:11, 29 also shows, until even long-lived trees seem to us as transient as the grass.',
+      scriptures: ['Isaiah 65:20-22']
+    },
+    {
+      id: 'bible-kr22-no-resident-sick', topic: 'bible', src: 'kr-ch22',
+      stem: 'What does Isaiah’s prophecy “No resident will say: ‘I am sick’” point forward to?',
+      options: [
+        'A time when hospitals will be built in every town so that the sick can be treated quickly.',
+        'A time when all the sick will be resurrected with perfect health at the very beginning of the Millennium.',
+        'A time when only those who are healthy will be allowed to enter the earthly Paradise.',
+        'A time when sickness will be limited to the wicked, who will be destroyed at Armageddon.',
+        'A time when Christ and his corulers fully apply the ransom, eradicating sin and all sickness.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! points out that today sickness and death cast their grim shadows over every aspect of this world, and in a sense we are all sick, infected with a terminal illness called sin, for which the only cure is Christ’s ransom sacrifice, as Romans 3:23 and Romans 6:23 show. During the Millennial Reign, Jesus and his corulers will fully apply the benefits of that sacrifice, gradually eradicating all traces of sin from faithful humans. Then Isaiah’s prophecy will come true in the fullest sense, that no resident will say I am sick, as Isaiah 33:24 foretells, and no illness will prove beyond Jesus’ ability to heal.',
+      scriptures: ['Isaiah 33:24']
+    },
+    {
+      id: 'bible-kr22-death-swallowed', topic: 'bible', src: 'kr-ch22',
+      stem: 'How does the Bible describe the end of death, our “last enemy”?',
+      options: [
+        'Death will be confined in the abyss with Satan for the thousand years of Christ’s reign over the earth.',
+        'Death will remain for the wicked but will no longer touch the great crowd of sheep.',
+        'Death will be gone only at the end of the Millennium, after the final test.',
+        'Death will slowly weaken as more people are resurrected and learn righteousness.',
+        'Jehovah will swallow up death forever and wipe away the tears from all faces.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! describes death as our last enemy, the one foe against which all imperfect humans sooner or later prove powerless, as 1 Corinthians 15:26 calls it. But death is not a daunting adversary to Jehovah, for Isaiah foretold that he will swallow up death forever, and the Sovereign Lord Jehovah will wipe away the tears from all faces, as Isaiah 25:8 declares. Can you picture that time, with no more funerals, no more cemeteries, and no more tears of grief, but rather tears of joy as Jehovah fulfills his promise to bring back the dead, which Isaiah 26:19 also foretells?',
+      scriptures: ['Isaiah 25:8']
+    },
+    {
+      id: 'kingdom-kr22-handover', topic: 'kingdom', src: 'kr-ch22',
+      stem: 'What will happen when the Messianic Kingdom has finished carrying out God’s will on earth?',
+      options: [
+        'Satan will be released first, and only after his defeat will Christ hand over the Kingdom.',
+        'Christ will hand the rulership over to his Father, and perfected mankind will face a final test.',
+        'Christ will continue to rule from Jerusalem on earth, with the 144,000 as his princes.',
+        'The Kingdom will be dissolved, and the earth will then be governed by the resurrected patriarchs of old.',
+        'The great crowd will be taken to heaven to join the 144,000 in ruling over the earth.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! explains that by the end of the Millennium, the Kingdom will have finished carrying out God’s will on earth, and Christ will hand the rulership over to his Father, as 1 Corinthians 15:25-28 states. Humankind, perfected at last, will be ready to face a final test when Satan is released from his abyss of inactivity, as Revelation 20:3, 7-10 describes. Thereafter, Christ will finally crush that vile serpent and all his supporters, and all who loyally love Jehovah will enjoy the bright prospect described at Genesis 3:15.',
+      scriptures: ['1 Corinthians 15:25-28']
+    },
+    {
+      id: 'kingdom-kr22-glorious-freedom', topic: 'kingdom', src: 'kr-ch22',
+      stem: 'What prospect does the Bible hold out for faithful ones as “the glorious freedom of the children of God”?',
+      options: [
+        'Freedom to choose which laws of the Kingdom each family will obey in the new world.',
+        'Freedom from sin and death, when the Kingdom has removed every trace of Adam’s rebellion.',
+        'Freedom to rule as kings and priests beside Christ over the whole earth for a thousand years of peace.',
+        'Freedom to travel anywhere in the universe, since the earth will no longer be man’s home.',
+        'Freedom from the obligation to preach, since the witness work will have been completed.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! closes its survey of God’s promises by saying that perhaps no words could paint a better picture than the inspired phrase that faithful ones will have the glorious freedom of the children of God, as Romans 8:21 expresses it. Those promises are not based on mere hopes, wishes, or dreams, for Jesus taught his followers to pray that Jehovah’s Kingdom would come and that his will would take place on earth as in heaven, as Matthew 6:9, 10 records. God’s Kingdom is a reality that rules in heaven right now, and it will fulfill every promise when it exerts its full power toward the earth.',
+      scriptures: ['Romans 8:21']
     }
   ];
 
