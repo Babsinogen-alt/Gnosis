@@ -2145,6 +2145,16 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 17, pp. 182-191', title: 'Training Ministers of the Kingdom',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014256',
       summary: 'Shows how Jehovah trained his Son, how the Son trained his apostles, and how theocratic schools such as Gilead and the Kingdom Ministry School equip Kingdom ministers today.'
+    },
+    'kr-ch18': {
+      pub: 'kr', ref: 'Chapter 18, pp. 194-201', title: 'How Kingdom Activities Are Financed',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014257',
+      summary: 'Explains why Jehovah’s people give voluntarily, why they never beg or hold fund-raisers, how the donation arrangement for literature began in 1990, and where the funds are used.'
+    },
+    'kr-ch19': {
+      pub: 'kr', ref: 'Chapter 19, pp. 202-208', title: 'Building Work That Honors Jehovah',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014258',
+      summary: 'Reviews the naming of Kingdom Halls, the quickly built halls and Regional Building Committees, and the program that raised thousands of halls in lands with limited resources.'
     }
   };
 
@@ -19834,6 +19844,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'God’s Kingdom Rules! explains that Jehovah awakened his Son morning by morning, and that word picture conveys the idea of a teacher who wakes his pupil up early in the morning in order to teach him. One Bible reference work states that Jehovah takes him as it were into the school after the manner of a pupil and teaches him what and how he is to preach. In that heavenly school, Jehovah taught his Son what to say and what to speak, as John 12:49 also shows, and the Son later trained his followers to fulfill their ministry.',
       scriptures: ['John 12:49']
+    },
+    {
+      id: 'org-kr18-no-collection', topic: 'org', src: 'kr-ch18',
+      stem: 'What did Brother Russell tell a minister of the Reformed Church who asked how the activities of the Bible Students were managed?',
+      options: [
+        'We depend on the sale of our books and magazines, which are priced to cover all of our printing costs.',
+        'We receive a subsidy from the Bible societies that print and distribute our literature.',
+        'We never take up a collection; interested people simply ask how they can put money into the cause.',
+        'We ask each member to pledge a fixed portion of his income at the start of every year.',
+        'We take up a collection at every meeting, but only from those who are baptized members.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! recounts that on one occasion a minister of the Reformed Church asked Brother Charles T. Russell how the activities of the Bible Students were managed, and Russell explained that they never take up a collection. When the minister asked how they get the money, Russell replied that interested people find no basket placed under their nose, but they see that there are expenses and ask how they can get a little money into this cause. He added that when a person gets a blessing and has any means, he wants to use it for the Lord, and if he has none, there is no reason to prod him, which reflects the spirit of 2 Corinthians 9:7.',
+      scriptures: ['2 Corinthians 9:7']
+    },
+    {
+      id: 'org-kr18-never-beg', topic: 'org', src: 'kr-ch18',
+      stem: 'What did the second issue of Zion’s Watch Tower state about how the magazine would be supported?',
+      options: [
+        'It would accept advertising from businesses so that the price of the magazine could remain low.',
+        'It would ask every reader to send a fixed amount each year to cover the cost of printing.',
+        'It would be financed by the sale of bound volumes of the studies in the Scriptures.',
+        'It has Jehovah for its backer and will therefore never beg or petition men for support of any kind.',
+        'It would be supported by a society of wealthy subscribers who pledged annual gifts to the work in advance.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! relates that Brother Russell and his associates refused to imitate the money-raising schemes so common in the churches of Christendom. In the second issue of the Watch Tower, under the heading Do You Want Zion’s Watch Tower, Russell stated that the magazine has Jehovah for its backer and that while this is the case it will never beg nor petition men for support. He added that when He who says that all the gold and silver of the mountains are his fails to provide necessary funds, it would be time to suspend its printing, and Haggai 2:7-9 records Jehovah’s promise that the desirable things of all the nations will come in.',
+      scriptures: ['Haggai 2:7-9']
+    },
+    {
+      id: 'worship-kr18-no-bingo', topic: 'worship', src: 'kr-ch18',
+      stem: 'What methods of raising money do Jehovah’s people refuse to use, according to God’s Kingdom Rules!?',
+      options: [
+        'Collection plates, letters of solicitation, bingo, bazaars, and raffles, which they consider offensive.',
+        'Voluntary contribution boxes, which they consider far too impersonal to be used in a house of worship in any land.',
+        'Donations sent directly to the branch office, which they prefer to handle locally.',
+        'Contributions from unbaptized publishers, which they accept only from baptized members.',
+        'Fund-raising concerts and auctions, which they hold only at circuit assemblies.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! explains that Jehovah’s people do not beg for money, do not pass collection plates, and do not send out letters of solicitation. Neither do they use bingo, bazaars, or raffles to raise money, and the Watch Tower of August 1, 1899, said that money raised by the various begging devices in the name of our Lord is offensive and unacceptable to him. Instead, support comes from voluntary contributions given from the heart, as 2 Corinthians 9:7 shows.',
+      scriptures: ['2 Corinthians 9:7']
+    },
+    {
+      id: 'worship-kr18-three-reasons', topic: 'worship', src: 'kr-ch18',
+      stem: 'What three reasons move Jehovah’s Witnesses to make voluntary contributions for Kingdom work?',
+      options: [
+        'Obedience to the Law of Moses, fear of judgment, and a desire for material prosperity.',
+        'A pledge made at baptism, the example of the elders, and pressure from the congregation.',
+        'The hope of a reward in heaven, the fear of losing one’s salvation, and respect for the traditions handed down by the elders.',
+        'Gratitude to the branch office, loyalty to the Governing Body, and love for the elders.',
+        'Love for Jehovah, gratitude for his many blessings, and love for the King, Jesus Christ, who directs the work.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! gives three reasons why Kingdom subjects gladly use their money and resources to support Kingdom activities. First, they make voluntary contributions because they love Jehovah and want to do what is pleasing in his eyes, as 1 John 3:22 says. Second, they give as a way of thanking Jehovah for many blessings, for under the Mosaic Law each man was to give in proportion to the blessing that Jehovah had given him. Third, they show their love for the King Jesus Christ, who said that anyone who loves him will observe his word, and that word includes the command to preach the Kingdom good news.',
+      scriptures: ['1 John 3:22']
+    },
+    {
+      id: 'worship-kr18-proportion', topic: 'worship', src: 'kr-ch18',
+      stem: 'Under the Mosaic Law, how was the gift that each Israelite man brought to the three annual festivals determined?',
+      options: [
+        'According to the distance he had traveled, since longer journeys cost more.',
+        'According to the number of sacrifices he had already offered during the year.',
+        'In proportion to the blessing that Jehovah had given him, after he counted his blessings.',
+        'According to a fixed schedule based on the size of his household, his flocks, and his fields.',
+        'According to the decision of the priests, who assessed the wealth of each family.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! points to a heart-searching principle in the Mosaic Law, recorded at Deuteronomy 16:16, 17. When attending the three annual festivals, each Israelite man was to give a gift in proportion to the blessing that Jehovah had given him. Hence, before attending a festival, each man had to count his blessings and search his heart, deciding on the best possible gift he could bring. In a similar way, when we contemplate the many ways that Jehovah has blessed us, we feel moved to give him our best possible gift, which is also the spirit of 2 Corinthians 8:12-15.',
+      scriptures: ['Deuteronomy 16:16, 17']
+    },
+    {
+      id: 'bible-kr18-widow-coins', topic: 'bible', src: 'kr-ch18',
+      stem: 'What comfort does the account of the widow’s two small coins give to believers who have few material things?',
+      options: [
+        'Jehovah and his Son value even small contributions that are made from a willing heart.',
+        'Those who give little will receive a smaller reward in the resurrection than wealthy givers.',
+        'The poor are excused from giving anything, since their contribution would be insignificant.',
+        'Only contributions above a certain value are recorded in the congregation’s accounts.',
+        'The widow’s gift was counted as equal to the gifts of all the rich men combined.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! observes that many of our fellow believers have few of this world’s goods, as Matthew 19:23, 24 and James 2:5 acknowledge. Such ones can take comfort in knowing that Jehovah and his Son value even small contributions made from a willing heart, which is what Mark 12:41-44 teaches, where Jesus watched people drop money into the treasury chests and commended a poor widow who put in two small coins of very little value, saying that she had put in more than all the others.',
+      scriptures: ['Mark 12:41-44']
+    },
+    {
+      id: 'org-kr18-1990-donation', topic: 'org', src: 'kr-ch18',
+      stem: 'What adjustment did the Governing Body begin to make in 1990 in the way Bible literature was offered?',
+      options: [
+        'Literature was given only to those who had completed a Bible study with the Witnesses and had begun attending meetings.',
+        'Literature was sold at a profit so that the funds could support the worldwide work.',
+        'Literature was offered free, and publishers were forbidden to accept any donation at all.',
+        'Literature began to be offered completely on a donation basis, with no specific contribution suggested.',
+        'Literature was priced at cost, with the price printed on the back of each publication.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! relates that in 1990 the Governing Body began to adjust the way the literature was offered. Starting that year in the United States, all literature began to be offered completely on a donation basis, and a letter to all congregations explained that magazines and literature would be provided without asking or even suggesting that a specific contribution be made as a precondition to receiving an item. That arrangement clarified the voluntary and religious nature of the work and made clear that we are not peddlers of the word of God, as 2 Corinthians 2:17 says.',
+      scriptures: ['2 Corinthians 2:17']
+    },
+    {
+      id: 'org-kr18-funds-use', topic: 'org', src: 'kr-ch18',
+      stem: 'For what purposes are donated funds used in the worldwide work?',
+      options: [
+        'Producing literature, building branch offices and Bethel homes, operating theocratic schools, and providing relief.',
+        'Paying salaries to all elders and traveling overseers and providing luxurious accommodations for missionaries in every land.',
+        'Purchasing shares in printing companies so that the organization can control the market.',
+        'Funding political campaigns in lands where the preaching work is under restriction.',
+        'Building luxury accommodations for missionaries serving in developing countries.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! explains that donated funds are used to cover the expenses incurred in carrying out the worldwide preaching work. Those expenses include the cost of producing literature for global distribution, constructing and maintaining branch offices and Bethel homes, and operating various theocratic schools. In addition, funds care for missionaries, traveling overseers, and special pioneers, and they provide emergency relief aid to fellow believers in times of disaster, which is a practical expression of the love described at 1 John 3:17, 18.',
+      scriptures: ['1 John 3:17, 18']
+    },
+    {
+      id: 'bible-kr18-david-temple', topic: 'bible', src: 'kr-ch18',
+      stem: 'How did King David acknowledge the true source of the contributions given for building the temple?',
+      options: [
+        'He ordered that the names of the largest donors be inscribed on the temple gates.',
+        'He taught that the temple would be built only if every family gave an equal amount.',
+        'He prayed that everything comes from Jehovah, and that the people had given what came from his own hand.',
+        'He said that the gold and silver belonged to Israel because the nation had won it in war.',
+        'He promised that those who gave would receive a double portion of land in the inheritance in the new world.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! relates that David contributed out of his private treasure to finance the building of the temple, the first permanent center of true worship on earth, and then gave his fellow Israelites the opportunity to give. In response, the people made voluntary offerings to Jehovah with a complete heart, and David prayed in recognition of the true source of the contributions, saying that everything is from Jehovah and that the people had given to him what comes from his own hand. That spirit matches the words of 1 Chronicles 29:14 and of Psalm 24:1, which says that the earth and its fullness belong to Jehovah.',
+      scriptures: ['1 Chronicles 29:14', 'Psalm 24:1']
+    },
+    {
+      id: 'org-kr19-kingdom-hall-name', topic: 'org', src: 'kr-ch19',
+      stem: 'How did the name Kingdom Hall come to be used for the meeting places of Jehovah’s people?',
+      options: [
+        'In 1999, the name was introduced with the program for building in developing lands.',
+        'In 1935, Brother Rutherford suggested it in Hawaii, since they were preaching the good news of the Kingdom.',
+        'In 1890, the brothers in West Virginia chose the name when they built their first hall.',
+        'In 1986, the Governing Body adopted the name when it formalized the building committees in the United States.',
+        'In 1919, the name was given to the halls used during the first service meetings.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! explains that early in the modern history of Jehovah’s people the Bible Students began to see the need for their own meeting places, and one of the first places of worship constructed was in West Virginia in 1890. By the 1930’s a number of halls had been built or renovated, but those meeting places had not yet been given a distinctive name. In 1935, though, Brother Rutherford visited Hawaii, where a hall was being constructed in conjunction with a new branch office, and when asked what the building should be called he replied that they should call it Kingdom Hall, since that is what they were doing, preaching the good news of the Kingdom, as Matthew 24:14 describes.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'org-kr19-first-hall', topic: 'org', src: 'kr-ch19',
+      stem: 'Where does it appear that one of the first meeting places built by the Bible Students was constructed, and when?',
+      options: [
+        'In Brooklyn, New York, in 1909, next to the new headquarters building.',
+        'In Hawaii, in 1935, at the same time as the new branch office was built.',
+        'In Allegheny, Pennsylvania, in 1889, where the Memorial was first recorded.',
+        'In West Virginia, U.S.A., in 1890, as the brothers began to see the need for their own halls.',
+        'In Pittsburgh, Pennsylvania, in 1879, in the very year that the Watch Tower began to be published.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! notes that early in the modern history of Jehovah’s people, the Bible Students began to see the need for their own meeting places, and it appears that one of the first places of worship constructed was in West Virginia, U.S.A., in 1890. By the 1930’s, God’s people had built or renovated a number of halls, but those meeting places had not yet been given a distinctive name, and Psalm 127:1 reminds us that unless Jehovah builds the house, the builders labor in vain.',
+      scriptures: ['Psalm 127:1']
+    },
+    {
+      id: 'org-kr19-quick-build', topic: 'org', src: 'kr-ch19',
+      stem: 'How did the quickly built Kingdom Hall arrangement develop in the 1970’s and 1980’s?',
+      options: [
+        'The organization hired commercial contractors who completed each hall within six months and then sold it to the congregation.',
+        'Congregations rented halls until 1992, when building committees were first appointed in Europe.',
+        'Volunteers rebuilt old theaters and warehouses, one hall at a time, over a period of years.',
+        'The work was done by missionaries who had trained as builders at Gilead School.',
+        'Brothers developed an efficient method that raised a hall in days; by 1987 there were 60 Regional Building Committees.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! relates that by the 1970’s the need for Kingdom Halls was rapidly increasing, so brothers in the United States developed an efficient method of building attractive, functional structures in just a few days. By 1983 some 200 of such Kingdom Halls had been erected in the United States and Canada, and the brothers began forming regional building committees. This method worked so well that in 1986 the Governing Body formalized the arrangement, and by 1987 there were 60 Regional Building Committees in the United States, showing the truth of Isaiah 60:22, that the little one will become a thousand.',
+      scriptures: ['Isaiah 60:22']
+    },
+    {
+      id: 'org-kr19-1999-program', topic: 'org', src: 'kr-ch19',
+      stem: 'What did the Governing Body approve in 1999 for lands with limited resources, and what did it accomplish?',
+      options: [
+        'A program of circuit assemblies; by 2013 each circuit was holding two assemblies a year.',
+        'A program to accelerate Kingdom Hall construction; from 1999 to 2013, 26,849 halls were built.',
+        'A program to send missionaries; by 2013 more than 8,500 had been trained and sent abroad.',
+        'A program to translate literature; by 2013 the literature was available in more than 700 languages worldwide.',
+        'A program of disaster relief; by 2013 the organization had helped in over 200 disasters.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! explains that as the 20th century drew to a close, people streamed into Jehovah’s organization in lands where the brothers have limited resources, and in some countries the local Kingdom Halls were very primitive compared with other places of worship. Starting in 1999, the Governing Body approved a program to accelerate the construction of Kingdom Halls in developing lands, and funds from more prosperous lands made an equalizing possible, as 2 Corinthians 8:13-15 describes. At first a report in 2001 revealed that more than 18,300 Kingdom Halls were needed in 88 developing countries, yet within about 15 years God’s people had built 26,849 Kingdom Halls as part of this program.',
+      scriptures: ['2 Corinthians 8:13-15']
+    },
+    {
+      id: 'kingdom-kr19-zimbabwe', topic: 'kingdom', src: 'kr-ch19',
+      stem: 'According to a report from the branch office in Zimbabwe, what effect did a newly built Kingdom Hall have on the congregation?',
+      options: [
+        'Attendance doubled only in lands where the brothers had plenty of material resources.',
+        'Within one month of building a new Kingdom Hall, attendance at the meetings usually doubles.',
+        'Attendance stayed about the same, but the congregation was able to hold larger circuit assemblies there.',
+        'Attendance rose gradually over five years, until the hall was full on Sunday mornings.',
+        'Attendance fell at first, because the new building frightened interested ones away.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! records that a report from the branch office in Zimbabwe said that within one month of building a new Kingdom Hall, attendance at the meetings usually doubles. In many countries it seems that people are reluctant to associate with us until a suitable place of worship is available, but once a Kingdom Hall is built it soon fills up and another is required. However, it is more than the appearance of the structures that draws people to Jehovah, for the genuine Christian love displayed by those building the halls also affects the way people view his organization, in line with John 13:34, 35.',
+      scriptures: ['John 13:34, 35']
+    },
+    {
+      id: 'bible-kr19-psalm-110', topic: 'bible', src: 'kr-ch19',
+      stem: 'How is the prophecy of Psalm 110:1-3 being fulfilled by those who build and support Kingdom interests?',
+      options: [
+        'The nations bring their wealth to the King, and the building work is financed by the governments of the earth.',
+        'A chosen few from every land are compelled by oath to serve on building committees.',
+        'Angels direct the construction of each hall, so that no human planning is needed.',
+        'The King sends his enemies to build the halls, and they become his footstool.',
+        'Subjects of the Kingdom offer themselves willingly, despite challenges, to serve Kingdom interests.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! shows that King David prophesied that even though subjects of God’s Kingdom would face challenges, they would offer themselves willingly to serve Kingdom interests. All who are involved in work that supports the Kingdom are having a share in fulfilling those prophetic words, as 1 Corinthians 3:9 says when it calls us God’s fellow workers. The scores of branch office buildings, hundreds of Assembly Halls, and tens of thousands of Kingdom Halls around the world provide tangible proof that God’s Kingdom is real and is now ruling.',
+      scriptures: ['1 Corinthians 3:9']
     }
   ];
 
