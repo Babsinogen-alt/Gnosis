@@ -2187,6 +2187,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 2, pp. 16-25', title: 'Can You Really “Draw Close to God”?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002023',
       summary: 'Explains that Jehovah invites humans into close friendship with him, that the ransom opened the way, and that he reveals himself through creation and through his Word.'
+    },
+    'cl-ch05': {
+      pub: 'cl', ref: 'Chapter 5, pp. 47-56', title: 'Creative Power—“The Maker of Heaven and Earth”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002027',
+      summary: 'Invites us to lift up our eyes to the sun, the stars, the earth, and its living things, and to see in them the measureless creative power of Jehovah.'
+    },
+    'cl-ch06': {
+      pub: 'cl', ref: 'Chapter 6, pp. 57-66', title: 'Destructive Power—“Jehovah Is a Powerful Warrior”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002028',
+      summary: 'Shows why the God of peace sometimes fights, how his warfare differs from human conflicts, and why his deliverance at the Red Sea should deepen our trust.'
     }
   };
 
@@ -20716,6 +20726,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Draw Close to Jehovah notes that Jehovah’s Word urges us to draw close to God, and he will draw close to us, as James 4:8 says, and in those words we find both an invitation and a promise. Jehovah invites us to draw near to him, and he promises that if we take steps to draw close to him, he will take corresponding action. Thus we may enter into something truly precious, close friendship with Jehovah, as Psalm 25:14 puts it, and that expression conveys the idea of confidential talk with a special friend.',
       scriptures: ['James 4:8', 'Psalm 25:14']
+    },
+    {
+      id: 'bible-cl5-sun-core', topic: 'bible', src: 'cl-ch05',
+      stem: 'How hot is the sun’s core, and what comparison does Draw Close to Jehovah use to convey its heat?',
+      options: [
+        'About 1,300,000 degrees Fahrenheit, so a thimble of it would light a city for 90 days.',
+        'About 5,000 degrees Fahrenheit, so a spoonful of it would heat a large house for 90 years.',
+        'About 27,000,000 degrees Fahrenheit, so a pinhead of it would be unsafe even 90 miles away.',
+        'About 27,000 degrees Fahrenheit, so a pinhead of it would melt steel plates from as far as 90 feet away.',
+        'About 270,000 degrees Fahrenheit, so a cupful of it would boil a lake from 90 miles away.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah begins by asking whether you have ever warmed your hands at a fire on a cold night, then points to a fire that warms our skin by day from some 93 million miles away. At its core the sun is about 27,000,000 degrees Fahrenheit, and the book makes that figure vivid by noting that a pinhead-sized piece of the sun’s core placed here on the earth would make it unsafe to stand within 90 miles of it. Every second, the sun emits energy equivalent to the explosion of many hundreds of millions of nuclear bombs, and yet the earth orbits that furnace at just the right distance, as Ecclesiastes 11:7 implies when it calls light sweet.',
+      scriptures: ['Ecclesiastes 11:7']
+    },
+    {
+      id: 'bible-cl5-star-count', topic: 'bible', src: 'cl-ch05',
+      stem: 'What does the Bible compare the number of the stars to, and about how many can the unaided eye see?',
+      options: [
+        'The dust of the earth; on a clear night the unaided eye can detect only about 30,000 stars.',
+        'The drops of rain; on a clear night the unaided eye can detect only about 300 stars.',
+        'The blades of grass; on a clear night the unaided eye can detect only about 13,000 stars.',
+        'The fish of the sea; on a clear night the unaided eye can detect only about 300,000 stars.',
+        'The sand of the sea; on a clear night the unaided eye can detect only about 3,000 stars.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah observes that even more awesome than the size of the stars is their number, for the Bible suggests that the stars are virtually innumerable, as difficult to count as the sand of the sea, as Jeremiah 33:22 says. That statement implies far more stars than the naked eye can see, for if a Bible writer had simply counted the visible stars, he would have reached only about three thousand, which is how many the unaided human eye can detect on a clear night. That number is comparable to the grains in a mere handful of sand, while the reality is overwhelming, and Psalm 147:4 adds that Jehovah counts the number of the stars and calls them all by name.',
+      scriptures: ['Jeremiah 33:22']
+    },
+    {
+      id: 'bible-cl5-milky-way', topic: 'bible', src: 'cl-ch05',
+      stem: 'How wide is the Milky Way, and how long would a beam of light take to cross it?',
+      options: [
+        'About 500,000 light-years, so light traveling 186,000 miles a second would need 500,000 years.',
+        'About one million light-years, so light traveling 186,000 miles a second would need a million years.',
+        'About 100,000 light-years, so light traveling 186,000 miles a second would need 100,000 years.',
+        'About 1,000 light-years, so light traveling 186,000 miles a second would need 1,000 years.',
+        'About 10,000 light-years, so light traveling 186,000 miles a second would need 10,000 years.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that our awe can only increase when we contemplate the size of galaxies, for the Milky Way has been estimated to measure some 100,000 light-years across. Picture a beam of light traveling at the tremendous speed of 186,000 miles each second: it would take that beam 100,000 years to traverse our galaxy, and some galaxies are many times the size of ours. The Bible says that Jehovah stretches out the heavens as if they were mere cloth, as Psalm 104:2 reads, and he orders the movements of these creations from the smallest speck of interstellar dust to the mightiest galaxy, as Job 38:31-33 shows, so that scientists have likened their precise motions to the choreography of an elaborate ballet.',
+      scriptures: ['Psalm 104:2']
+    },
+    {
+      id: 'god-cl5-jupiter', topic: 'god', src: 'cl-ch05',
+      stem: 'How does the planet Jupiter serve as a protector of the earth, according to Draw Close to Jehovah?',
+      options: [
+        'It holds the earth at a steady tilt; without it, the seasons would shift by 10,000 days each year.',
+        'It shields the earth from solar flares; without it, radiation would be 10,000 times stronger here.',
+        'It pulls meteorites into the sun; without it, the earth would be struck 10,000 times each year.',
+        'It absorbs or deflects speeding objects; without it, massive impacts would be 10,000 times more severe.',
+        'It reflects the sun’s rays onto earth; without it, the planet would be 10,000 times colder at night than now.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that Jehovah’s creative power is evident in our home, the earth, which he has placed very carefully in this vast universe, for much of our Milky Way galaxy was evidently not designed to accommodate life. Earth also benefits from a distant but giant protector, the planet Jupiter, which is more than a thousand times the size of Earth and exerts a tremendous gravitational influence. The result is that Jupiter absorbs or deflects objects that speed through space, and scientists figure that if not for Jupiter, the rain of massive projectiles striking the earth would be 10,000 times more severe than at present. Such design moves us to agree with Psalm 19:1 that the heavens declare the glory of God.',
+      scriptures: ['Psalm 19:1']
+    },
+    {
+      id: 'bible-cl5-moon-tilt', topic: 'bible', src: 'cl-ch05',
+      stem: 'What important service does the moon perform for the earth, besides lighting the night sky?',
+      options: [
+        'It stirs the ocean tides, which keep the seas from becoming stagnant and lifeless over time.',
+        'It blocks most meteors, which would otherwise strike the earth with great force every night.',
+        'It slows the earth’s rotation, which keeps the days from becoming too short for life to exist.',
+        'It holds the earth at a constant, steady tilt, which gives the earth stable, predictable seasons.',
+        'It keeps the earth’s orbit circular, which prevents extremes of heat and cold during the whole year.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that closer to home, our earth is blessed with an unusual satellite, the moon. More than an object of beauty and a night-light, the moon holds the earth at a constant, steady tilt, and that tilt gives the earth its stable, predictable seasons, another important boon to life here. The book places this alongside the protective ozone layer and the water cycle as evidence that Jehovah’s creative power is evident in every facet of the earth’s design, moving the reader to praise the Maker of heaven and earth, as Psalm 19:1 invites us to do.',
+      scriptures: ['Psalm 19:1']
+    },
+    {
+      id: 'life-cl5-ozone', topic: 'life', src: 'cl-ch05',
+      stem: 'How does the earth’s atmosphere act as a protective shield against the sun’s lethal rays?',
+      options: [
+        'Lethal rays are bent toward the poles by the earth’s magnetic field and never reach us.',
+        'Lethal rays turn ordinary oxygen into ozone, and the ozone layer absorbs most of those rays.',
+        'Lethal rays are reflected back into space by thick clouds of water vapor high in the atmosphere.',
+        'Lethal rays are converted into harmless heat by nitrogen in the upper atmosphere.',
+        'Lethal rays are absorbed by fine dust particles that drift in the upper atmosphere.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that Jehovah’s creative power is evident in every facet of the earth’s design, including the atmosphere, which serves as a protective shield. The sun emits healthful rays and deadly ones, and when the lethal rays strike the earth’s upper atmosphere, they cause ordinary oxygen to turn into ozone. The resulting ozone layer, in turn, absorbs most of those rays, so that in effect our planet is designed with its own protective umbrella, a detail that led the psalmist to exclaim at Psalm 104:24 that the earth is full of what Jehovah has made.',
+      scriptures: ['Psalm 104:24']
+    },
+    {
+      id: 'life-cl5-water-cycle', topic: 'life', src: 'cl-ch05',
+      stem: 'How much water does the sun lift from the oceans each year, and what does the Bible say of this cycle?',
+      options: [
+        'Over 100,000 cubic miles; the streams return to the place from which they flow, as Ecclesiastes 1:7 says.',
+        'Over 10,000 cubic miles; the streams return to the place from which they flow, as Ecclesiastes 1:7 says.',
+        'Over 1,000 cubic miles; the streams return to the place from which they flow, as Ecclesiastes 1:7 says.',
+        'Over 100 cubic miles; the streams return to the place from which they flow, as Ecclesiastes 1:7 says.',
+        'Over 400,000 cubic miles; the streams return to the place from which they flow again and again, as Ecclesiastes 1:7 says.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah describes the water cycle as one of the wonders of the atmosphere, for every year the sun lifts up by evaporation over 100,000 cubic miles of water from the earth’s oceans and seas. The water forms clouds, which are circulated far and wide by atmospheric winds, and then it falls as rain, snow, and ice, filtered and purified, replenishing water supplies. It is just as Ecclesiastes 1:7 says, that all the streams flow into the sea yet the sea is not full, and that to the place from which the streams flow, there they return so as to flow again. Only Jehovah could set such a cycle in motion.',
+      scriptures: ['Ecclesiastes 1:7']
+    },
+    {
+      id: 'bible-cl5-ostrich', topic: 'bible', src: 'cl-ch05',
+      stem: 'What does the Bible say about the ostrich, and what surprising abilities does it have?',
+      options: [
+        'It “defies the hunter and his dogs,” for it can run 40 miles per hour and hide in the sand.',
+        'It “laughs at the horse and at its rider,” for it can run 40 miles per hour with 15-foot strides.',
+        'It “mocks the lion and its prey,” for it can run 40 miles per hour with 15-foot strides across the plains.',
+        'It “scorns the eagle and its wings,” for it can run 30 miles per hour with 10-foot strides.',
+        'It “laughs at the serpent and its venom,” for it can run 50 miles per hour and leap 15 feet.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah turns to the abundance of animal life on the earth as another vivid proof of Jehovah’s creative power, and Psalm 148:10 includes wild animals and winged birds among the things that praise Jehovah. Jehovah told Job of the ostrich, which laughs at the horse and at its rider, for though the bird is flightless it can run 40 miles per hour and cover up to 15 feet in a single stride, as Job 39:13, 18 records. The book sets beside it the albatross, whose wingspan of some 11 feet lets it soar for hours without flapping, and the bee hummingbird, only two inches long yet able to flap its wings up to 80 times a second and even fly backward.',
+      scriptures: ['Job 39:13, 18', 'Psalm 148:10']
+    },
+    {
+      id: 'god-cl5-hummingbird-whale', topic: 'god', src: 'cl-ch05',
+      stem: 'What contrast does Draw Close to Jehovah draw between the blue whale and the bee hummingbird?',
+      options: [
+        'The whale’s heart beats only 90 times a minute, while the tiny hummingbird’s may beat 120 times each minute.',
+        'The whale’s heart beats only 9 times a minute, while the tiny hummingbird’s may beat 120 times.',
+        'The whale’s heart beats only 20 times a minute, while the tiny hummingbird’s may beat 800 times.',
+        'The whale’s heart beats only 5 times a minute, while the tiny hummingbird’s may beat 2,000 times.',
+        'The whale’s heart beats only 9 times a minute, while the tiny hummingbird’s may beat 1,200 times.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah says that even the sea creatures praise Jehovah, as Psalm 148:7 states, and it considers what is often thought to be the largest animal ever to live on this planet, the blue whale. That creature may reach a length of 100 feet or more and weigh as much as a herd of 30 adult elephants, its tongue alone weighing as much as one elephant and its heart being the size of a small car. This huge organ beats only nine times per minute, in contrast with the hummingbird’s heart, which may beat some 1,200 times per minute, and the book concludes by echoing Psalm 150:6, that every breathing thing should praise Jah.',
+      scriptures: ['Psalm 148:7']
+    },
+    {
+      id: 'worship-cl5-creator-title', topic: 'worship', src: 'cl-ch05',
+      stem: 'Why does the title “Creator” belong to Jehovah alone, even though his Son shared in the work?',
+      options: [
+        'The Son served as a master worker but is never called Creator or co-Creator in the Bible.',
+        'The Son created only the angels, while Jehovah himself made the heavens and the earth.',
+        'The Son received the title Creator after his resurrection, when all authority was given him.',
+        'The Son is called Creator in the Hebrew Scriptures but not in the Christian Greek Scriptures.',
+        'The Son refused the title because he wished all praise to go the Father from the beginning.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that Jehovah’s use of his creative power teaches us about his sovereignty, for the very word Creator separates Jehovah from everything else in the universe, all of which is creation. Even Jehovah’s only-begotten Son, who served as a master worker during creation, as Proverbs 8:30 and Matthew 19:4 indicate, is never called Creator or co-Creator in the Bible. Rather, he is the firstborn of all creation, as Colossians 1:15 says, and Jehovah’s position as the Creator gives him the intrinsic right to wield exclusive sovereign power over all the universe, as Romans 1:20 and Revelation 4:11 show.',
+      scriptures: ['Colossians 1:15']
+    },
+    {
+      id: 'worship-cl5-rest-day', topic: 'worship', src: 'cl-ch05',
+      stem: 'What does it mean that Jehovah has been resting since the seventh creative day?',
+      options: [
+        'He handed all creative work to his Son and now devotes himself to judging mankind.',
+        'He rested only from the creation of humans, but he still creates new animal species today.',
+        'He has rested from all work since creation, and his Son now sustains the universe alone.',
+        'He ceased his work of physical creation, but he never stops working to fulfill his purposes.',
+        'He paused all activity for a day of rest that will end when the thousand years of Christ’s reign are over.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah asks whether Jehovah has stopped exercising his creative power, noting that the Bible does say he began to rest on the seventh day from all his work, as Genesis 2:2 reads, and that Paul indicated this seventh day is thousands of years long, for it was still ongoing in his day, as Hebrews 4:3-6 shows. But rest does not mean that Jehovah has stopped working altogether, for he never stops working, as Psalm 92:4 and John 5:17 testify. His rest must simply refer to the cessation of his work of physical creation respecting the earth, while his work of bringing his purposes to fulfillment has continued uninterrupted, including the bringing forth of a new creation.',
+      scriptures: ['Genesis 2:2', 'Hebrews 4:3-6']
+    },
+    {
+      id: 'bible-cl6-red-sea', topic: 'bible', src: 'cl-ch06',
+      stem: 'What did Jehovah prove to be at the Red Sea, and how did he protect Israel from the Egyptian army?',
+      options: [
+        'A mighty king; the pillar of fire moved to Israel’s front, and the sea dried up before them as they watched.',
+        'A faithful judge; the wind blew all night, and the Egyptian chariots were buried in sand.',
+        'A great shepherd; the waters parted only after Moses struck the rock with his rod.',
+        'A strong tower; the cloud became a wall of fire that burned the Egyptian army entirely.',
+        'A powerful warrior; the pillar of cloud moved to Israel’s rear, and the sea split apart before them.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah describes the Israelites trapped between forbidding mountain cliffs and an impassable sea, with the Egyptian army in hot pursuit, and Moses urging them not to lose hope because Jehovah himself would fight for them, as Exodus 14:14 says. Jehovah commanded his angel, and the pillar of cloud moved to Israel’s rear, perhaps spreading out like a wall and blocking the Egyptian line of attack, as Exodus 14:19, 20 and Psalm 105:39 show. Then Moses stretched out his hand, the sea split apart under a strong wind, and the waters stood up like walls, so that there Jehovah proved himself to be a powerful warrior, as Exodus 15:3 declares.',
+      scriptures: ['Exodus 14:14', 'Exodus 15:3']
+    },
+    {
+      id: 'god-cl6-jehovah-of-armies', topic: 'god', src: 'cl-ch06',
+      stem: 'How often is God given the title “Jehovah of armies,” and why is the title fitting?',
+      options: [
+        'Some 560 times in the Hebrew Scriptures and twice in the Greek; he commands vast angelic forces.',
+        'Some 260 times in the Hebrew Scriptures and twice in the Greek; he commands vast angelic forces.',
+        'Some 26 times in the Hebrew Scriptures and twice in the Greek; he commands vast angelic forces.',
+        'Some 260 times in the Greek Scriptures and twice in the Hebrew; he commands vast angelic forces in heaven above.',
+        'Some 260 times in the Hebrew Scriptures; he commands the armies of the nation of Israel alone.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah observes that some two hundred and sixty times in the Hebrew Scriptures and twice in the Christian Greek Scriptures, God is given the title Jehovah of armies, as at 1 Samuel 1:11. As Sovereign Ruler, Jehovah commands a vast army of angelic forces, as Joshua 5:13-15 and 1 Kings 22:19 show, and the destructive potential of this army is awesome, as Isaiah 37:36 illustrates. Yet the book is careful to add that God’s wars are unlike petty human conflicts, for human war invariably involves greed and selfishness, whereas Jehovah is not driven by blind emotion and never acts without reason, as Deuteronomy 32:4 declares.',
+      scriptures: ['1 Samuel 1:11']
+    },
+    {
+      id: 'living-cl6-job-elihu', topic: 'living', src: 'cl-ch06',
+      stem: 'What mistake did Job make about his suffering, and how did Elihu correct him?',
+      options: [
+        'Job thought his friends were right; Elihu said that their comfort had come from Jehovah.',
+        'Job thought he would die soon; Elihu said that he would live to see his children again.',
+        'Job thought God was punishing him unjustly; Elihu said it is unthinkable for God to act wickedly.',
+        'Job thought God had forgotten him; Elihu said that God remembers the righteous in due time and rewards them.',
+        'Job thought Satan had won; Elihu said that Satan has no power over faithful men at all.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah recalls that Satan challenged whether Job would keep his integrity, and Jehovah allowed the test, so Job suffered illness, loss of wealth, and loss of his children, as Job 1:1–2:8 records. Unaware of the issues involved, Job mistakenly concluded that his suffering was unjust punishment from God, asking why God had made him a target and an enemy, as Job 7:20 and 13:24 show. A young man named Elihu exposed the flaw in that reasoning, asking whether Job was so convinced of his own righteousness that he would say he was more righteous than God, as Job 35:2 says, and declaring that it is unthinkable for the true God to act wickedly or for the Almighty to do wrong, as Job 34:10 says.',
+      scriptures: ['Job 35:2', 'Job 34:10']
+    },
+    {
+      id: 'living-cl6-warrior-illustration', topic: 'living', src: 'cl-ch06',
+      stem: 'What illustration does Draw Close to Jehovah use to show why God’s destructive power should not repel us?',
+      options: [
+        'A father kills a vicious animal attacking his family, and their love for him grows, not shrinks.',
+        'A shepherd drives off wolves with his staff, and the sheep learn to follow him more closely afterward.',
+        'A judge sentences a criminal to death, and the townspeople praise him for his fairness.',
+        'A soldier defends his country in war, and his neighbors honor him for his courage in battle.',
+        'A doctor amputates a diseased limb, and the patient thanks him for saving his life.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah acknowledges that war has brought much pain and misery to humankind, and it asks whether God’s use of destructive power might seem more like a deterrent than an incentive to draw close to him. To answer, the book offers an illustration: suppose a man’s family was being attacked by a vicious animal and the man jumped into the fray and killed the violent beast, would you expect his wife and children to be repelled by that act? On the contrary, you would expect them to be moved by his selfless love. In a similar way, God’s willingness to fight to protect us should increase our love for him and deepen our respect for his power, so that we offer sacred service with godly fear and awe, as Hebrews 12:28 says.',
+      scriptures: ['Hebrews 12:28']
     }
   ];
 
