@@ -2135,6 +2135,16 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 15, pp. 157-167', title: 'Fighting for Freedom to Worship',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014254',
       summary: 'Shows how Christ has helped his followers win legal recognition and the right to obey God’s laws, in Australia, Russia, Greece, and France, and in cases involving medical treatment and the custody of children.'
+    },
+    'kr-ch16': {
+      pub: 'kr', ref: 'Chapter 16, pp. 170-181', title: 'Meeting Together for Worship',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014255',
+      summary: 'Traces the development of our meetings from Russell’s Pittsburgh Bible class and the Dawn Circles to the Public Meeting, the Watchtower Study, the Theocratic Ministry School, and the annual Memorial.'
+    },
+    'kr-ch17': {
+      pub: 'kr', ref: 'Chapter 17, pp. 182-191', title: 'Training Ministers of the Kingdom',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014256',
+      summary: 'Shows how Jehovah trained his Son, how the Son trained his apostles, and how theocratic schools such as Gilead and the Kingdom Ministry School equip Kingdom ministers today.'
     }
   };
 
@@ -19614,6 +19624,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'God’s Kingdom Rules! notes that in the days of Queen Esther God’s people had to fight for their very existence, because the wicked Prime Minister Haman suggested to Persian King Ahasuerus that all the Jews living in the realm be killed since their laws are different from those of all other peoples, as Esther 3:8, 9, 13 records. Jehovah did not abandon his servants; he blessed the efforts of Esther and Mordecai as they appealed to the king to protect God’s people. Later the Jews who rebuilt Jerusalem’s walls were urged to fight for their brothers, their sons and daughters, their wives and their homes, just as Nehemiah 4:14 says.',
       scriptures: ['Esther 3:8, 9, 13', 'Nehemiah 4:14']
+    },
+    {
+      id: 'org-kr16-1881-schedule', topic: 'org', src: 'kr-ch16',
+      stem: 'By 1881, how often were meetings being held in Pittsburgh, where Brother Russell had organized a Bible class?',
+      options: [
+        'Every Sunday and Wednesday, as readers of Zion’s Watch Tower were encouraged to meet together.',
+        'Only once a month, because the brothers had to travel long distances by horse and buggy.',
+        'Every evening, since the class met in a rented hall that was available only after dark.',
+        'Three times a week, on Tuesday, Thursday, and Saturday, following the custom of the Jewish synagogue services.',
+        'Once a year at a general convention, with local families studying the Bible on their own.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! relates that when Brother Charles Taze Russell began searching for the truth from God’s Word, he saw the need to meet with others who had the same goal, and in 1879 he wrote that he, in company with others in Pittsburgh, had organized and maintained a bible class for the searching of the Scriptures, meeting every Sunday. Readers of Zion’s Watch Tower were encouraged to meet together, and by 1881 meetings were being held in Pittsburgh every Sunday and Wednesday, for Hebrews 10:24, 25 urges Christians not to forsake gathering together.',
+      scriptures: ['Hebrews 10:24, 25']
+    },
+    {
+      id: 'worship-kr16-1895-fellowship', topic: 'worship', src: 'kr-ch16',
+      stem: 'According to the November 1895 Watch Tower, what was the purpose of the meetings held by the Bible Students?',
+      options: [
+        'To announce the number of books placed in the field service during the previous week and to commend the colporteurs.',
+        'To cultivate Christian fellowship, love and communion and to let those attending encourage one another.',
+        'To raise funds for the printing of the Watch Tower and for the support of traveling pilgrims.',
+        'To give the brothers practice in public speaking so that they could become capable elders.',
+        'To settle disputes between brothers before they were brought to the attention of the elders.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! reports that the November 1895 issue of the Watch Tower said that the purpose of those meetings was to cultivate Christian fellowship, love and communion and to give the opportunity to those attending to encourage one another. That purpose agrees with Hebrews 10:24, 25, which tells Christians to consider one another so as to incite to love and fine works, and with the example of the disciples, who gathered after Jesus’ resurrection and received holy spirit.',
+      scriptures: ['Hebrews 10:24, 25']
+    },
+    {
+      id: 'org-kr16-1911-five-meetings', topic: 'org', src: 'kr-ch16',
+      stem: 'How did the number of meetings differ among groups of Bible Students in the early 1900’s?',
+      options: [
+        'Groups in the United States met daily, while groups in Europe met only on Sundays.',
+        'A group in Africa met every day without fail, while a group in the United States met together only twice each month of the year.',
+        'Meetings were held only at conventions until the 1930’s, when weekly meetings began.',
+        'A group in the United States held at least five each week, while a group in Africa held meetings twice a month.',
+        'Every group held exactly the same number, since the Watch Tower set a uniform schedule.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! explains that for many years the structure and frequency of the meetings varied from one group of Bible Students to another. A letter from a group in the United States, published in 1911, said that they held at least five meetings each week, on Monday, Wednesday, Friday, and twice on Sunday, while a letter from a group in Africa, published in 1914, told of meetings held twice a month, beginning on Friday and lasting over Sunday. In time the current format of our meetings emerged, and Colossians 3:16 shows that Christians teach and encourage one another with songs and words of truth.',
+      scriptures: ['Colossians 3:16']
+    },
+    {
+      id: 'org-kr16-1945-eight-lectures', topic: 'org', src: 'kr-ch16',
+      stem: 'What did The Watchtower announce in 1945 regarding the Public Meeting?',
+      options: [
+        'A global campaign involving a series of eight Bible lectures that dealt with urgent problems of the times.',
+        'That the Public Meeting would be discontinued so that more time could be given to the house-to-house field service each week.',
+        'That every congregation should hold two public talks each week instead of only one.',
+        'A series of twelve lectures on the tabernacle, to be delivered only at circuit assemblies.',
+        'That public talks would be given only by graduates of the Watchtower Bible School of Gilead.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! relates that in 1945 The Watchtower announced the beginning of a global Public Meeting campaign involving a series of eight Bible lectures that dealt with urgent problems of the times. For many decades assigned speakers not only used the topics supplied by the faithful slave but also delivered talks that they had developed themselves, and 1 Timothy 4:13, 16 urges Timothy to apply himself to public reading, exhortation, and teaching, paying constant attention to himself and to his teaching.',
+      scriptures: ['1 Timothy 4:13, 16']
+    },
+    {
+      id: 'org-kr16-1981-outlines', topic: 'org', src: 'kr-ch16',
+      stem: 'What direction did public speakers receive in 1981, and what had been the practice before that?',
+      options: [
+        'They were limited to twenty minutes, instead of the forty-five minutes that had been allowed.',
+        'They were asked to speak without notes, instead of reading their talks from a prepared manuscript.',
+        'They were directed to base their talks on outlines supplied to the congregations, not on talks they developed themselves.',
+        'They were told to use only the King James Version of the Bible in their talks, instead of any other translation available then.',
+        'They were required to submit each talk to the branch office for approval, instead of to the local body of elders.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! explains that for many decades assigned speakers not only used the topics supplied by the faithful slave but also delivered talks that they had developed themselves. In 1981, however, all speakers were directed to base their talks on the outlines supplied to the congregations, and by 2013 more than 180 outlines for public talks were available. Until 1990 some outlines called for audience participation or demonstrations, but in that year the instructions were amended so that public discourses were delivered only as talks, and 2 Timothy 4:2 shows why such well-prepared teaching matters.',
+      scriptures: ['2 Timothy 4:2']
+    },
+    {
+      id: 'org-kr16-2008-thirty-minutes', topic: 'org', src: 'kr-ch16',
+      stem: 'What adjustment to the Public Meeting took effect in January 2008?',
+      options: [
+        'Public talks were moved from Sunday to the midweek meeting, where they have remained ever since in most lands.',
+        'Public talks were limited to visiting speakers from the circuit, not local elders.',
+        'Public talks were shortened from 45 minutes to 30 minutes, allowing more time for other parts.',
+        'Public talks were lengthened from 30 minutes to 45 minutes to allow for deeper coverage.',
+        'Public talks were replaced by a question-and-answer discussion of the daily text.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! notes that a further adjustment came in January 2008, when public talks were reduced from 45 minutes to 30 minutes. Even though changes to the format have been made, well-prepared public talks continue to build faith in God’s Word and to educate us about various aspects of the Kingdom of God. Whether a discourse is long or short, the principle of 1 Corinthians 10:31 remains, that all things be done for the glory of God.',
+      scriptures: ['1 Corinthians 10:31']
+    },
+    {
+      id: 'org-kr16-1932-bethel-model', topic: 'org', src: 'kr-ch16',
+      stem: 'How was the Watchtower Study conducted after the direction given in the June 15, 1932, Watchtower?',
+      options: [
+        'One brother read the entire article aloud while the audience followed along silently in their own copies of the magazine.',
+        'The audience read the paragraphs in turn, and the conductor answered any questions that were raised.',
+        'The study was conducted in small groups in private homes, with no conductor appointed.',
+        'The conductor asked the printed questions and read the answers from the Watchtower aloud.',
+        'Three brothers at the front took turns reading the paragraphs, and the audience was asked to raise questions.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! relates that the June 15, 1932, Watchtower provided further direction on how this meeting should be conducted, using as a model the study that was conducted in the Bethel Home. A brother was to lead the meeting, and three brothers could sit at the front of the meeting place and take turns reading the paragraphs. Articles at that time did not include printed questions, so the conductor was told to ask the audience to raise questions on the material, after which he would call on people to give answers; if further clarification was needed, he was to offer a brief and succinct explanation, in the spirit of 1 Corinthians 14:40.',
+      scriptures: ['1 Corinthians 14:40']
+    },
+    {
+      id: 'org-kr16-1942-print-questions', topic: 'org', src: 'kr-ch16',
+      stem: 'What changes to the Watchtower Study were announced in the October 1, 1942, Watchtower?',
+      options: [
+        'The conductor would read the paragraphs aloud, and the audience would answer only the printed questions.',
+        'Questions would appear at the foot of each page, the meeting would last an hour, and answers would be in one’s own words.',
+        'The study would be replaced by a public lecture by a visiting speaker, and the audience would no longer be expected to comment.',
+        'Only baptized brothers could comment, and sisters were to remain silent throughout the study.',
+        'The study would be held on Saturday evening, and each congregation could choose its own article.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! explains that further refinements that restructured the meeting into the form we know today were published in the October 1, 1942, Watchtower. First, the magazine announced that questions would appear at the bottom of each page of the study articles and that those questions should be used. Then it stated that the meeting should be one hour long, and it encouraged those who answered to express themselves in their own words instead of reading portions of the paragraph; the Watchtower Study continues to be the primary meeting through which the faithful slave provides spiritual food, as Matthew 24:45 describes.',
+      scriptures: ['Matthew 24:45']
+    },
+    {
+      id: 'org-kr16-dawn-circles', topic: 'org', src: 'kr-ch16',
+      stem: 'What were the Dawn Circles that Brother H. N. Rahn suggested holding in the mid-1890’s?',
+      options: [
+        'Bible study meetings, often in private homes, where a good reader read a sentence and then waited for comments.',
+        'Early-morning prayer meetings held before work, at which the brothers sang hymns without any musical instruments.',
+        'Classes that trained brothers to give public lectures on the subject of judgment and the ransom.',
+        'Circles of sisters who met to sew clothing for the colporteurs and for the families at Bethel.',
+        'Study groups that circulated books among themselves by mail instead of meeting in person.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! recounts that in the mid-1890’s, after a number of volumes of Millennial Dawn had been released, Brother H. N. Rahn, a Bible Student living in Baltimore, Maryland, suggested holding Dawn Circles for Bible study. At first these meetings, which were often held in private homes, were an experiment, but by September 1895 they were being conducted with success in a score of cities in the United States, so the Watch Tower suggested that all students of the truth hold them. The one conducting was to be a good reader, who was to read a sentence and then wait for those present to comment, and Psalm 119:97 expresses the love of God’s law that such study builds.',
+      scriptures: ['Psalm 119:97']
+    },
+    {
+      id: 'bible-kr16-berean-circles', topic: 'bible', src: 'kr-ch16',
+      stem: 'To whom did the name Berean Circles for Bible Study point, and what example did they set?',
+      options: [
+        'To a Bible Student class in Berea, Ohio, that pioneered the home study arrangement.',
+        'To the first-century Beroeans, who carefully examined the Scriptures daily to check what they were taught.',
+        'To the city of Berea in Macedonia, where Paul first preached to a Jewish synagogue congregation on the Sabbath.',
+        'To a family in Berea who opened their home so that Paul could teach the congregation there.',
+        'To the Berean brethren in Britain who printed the first Dawn Circles study aids for students.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! relates that the name of the congregation study changed several times; it became known as Berean Circles for Bible Study, a reference to the first-century Beroeans who carefully examined the Scriptures, just as Acts 17:11 describes them as noble-minded and says that they were daily examining the Scriptures to see whether the things they heard were so. In time the name was changed to Congregation Book Study, and now it is called Congregation Bible Study, with the entire congregation meeting together at the Kingdom Hall.',
+      scriptures: ['Acts 17:11']
+    },
+    {
+      id: 'worship-kr16-1889-memorial', topic: 'worship', src: 'kr-ch16',
+      stem: 'What do the records show about the Memorial in 1889, the first time such records were kept?',
+      options: [
+        'Some 22 attended, and 225 were baptized, since the convention followed a large preaching campaign.',
+        'Some 500 attended, and 50 were baptized, at a convention held in Allegheny, Pennsylvania, during the summer months.',
+        'No records were kept, because the brothers considered counting those present to be prideful.',
+        'Some 225 attended, but no baptisms were held because the weather was too cold for immersion.',
+        'Some 225 attended, and 22 were baptized, as conventions began to be held in conjunction with the Memorial.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! notes that Brother Russell and his associates recognized the importance of commemorating the Lord’s Evening Meal and knew that it should be observed only once each year, and the April 1880 issue of the Watch Tower said that it had for several years been the custom of many in Pittsburgh to remember the Passover and eat the emblems of the Lord’s body and blood. Conventions were soon being held in conjunction with the Memorial, and the first time records were kept for such an occasion was in 1889, when 225 attended and 22 were baptized, in obedience to 1 Corinthians 11:23-26.',
+      scriptures: ['1 Corinthians 11:23-26']
+    },
+    {
+      id: 'org-kr17-gilead-1943', topic: 'org', src: 'kr-ch17',
+      stem: 'What was the Watchtower Bible School of Gilead originally designed to do when it began on February 1, 1943?',
+      options: [
+        'To prepare sisters to serve as special pioneers in lands where the work was banned.',
+        'To instruct Bethel family members in the printing trades so that they could build new factories in other countries.',
+        'To teach traveling overseers how to organize circuit assemblies and regional conventions.',
+        'To train pioneers and other full-time servants for missionary service somewhere in the world field.',
+        'To train congregation elders to conduct judicial hearings and to shepherd the flock kindly.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! relates that what is now called the Watchtower Bible School of Gilead began on Monday, February 1, 1943, and was originally designed to train pioneers and other full-time servants for missionary service somewhere in the world field. One longtime instructor explained that the objective of the curriculum is to strengthen the faith of the students by means of a thorough study of God’s Word and to help them develop the spiritual qualities needed to meet the challenges of their assignments, besides instilling a more intense desire to share in the evangelizing work, in harmony with Ephesians 4:11.',
+      scriptures: ['Ephesians 4:11']
+    },
+    {
+      id: 'org-kr17-gilead-2011', topic: 'org', src: 'kr-ch17',
+      stem: 'Since October 2011, who may be enrolled in the Watchtower Bible School of Gilead?',
+      options: [
+        'Only graduates of the Bible School for Single Brothers or the Bible School for Christian Couples.',
+        'All elders who have served for ten years, whether or not they are in full-time service at Bethel or elsewhere.',
+        'Only those already in some form of special full-time service, such as special pioneers and Bethelites.',
+        'Any baptized brother between the ages of 20 and 35 who is willing to serve in a foreign land.',
+        'Any pioneer who has served for at least two years and who speaks a second language fluently.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! explains that since October 2011, enrollment in the Watchtower Bible School of Gilead is limited to those who are already in some form of special full-time service, namely special pioneers, traveling overseers and their wives, Bethelites, and field missionaries who have not yet attended the school. Since 1943, over 8,500 individuals have been trained at the school, and Gilead-trained missionaries have served in over 170 lands worldwide, in line with the commission of Matthew 24:14 to preach this good news of the Kingdom in all the inhabited earth.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'kingdom-kr17-japan-growth', topic: 'kingdom', src: 'kr-ch17',
+      stem: 'What did Gilead-trained missionaries accomplish in Japan after World War II?',
+      options: [
+        'They concentrated on rural villages first, and only later did they begin to work in the large cities.',
+        'They trained local brothers to print literature, and within a year a branch office was operating.',
+        'They worked for a decade without any results at all, until a change in the law allowed preaching to resume.',
+        'They limited their work to teaching English, since public preaching was still banned at the time.',
+        'By the end of 1949, 13 missionaries were preaching, and Kingdom proclaimers later rose to over 216,000.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! recounts that organized public preaching all but stopped in Japan during World War II, and by August 1949 there were fewer than ten local publishers there. By the end of that year, however, 13 Gilead-trained missionaries were busy preaching in Japan, and many more followed; at first they concentrated their efforts on larger cities and later moved on to other cities, heartily encouraging their students to join the pioneer ministry. Their zealous efforts bore rich results, for now there are over 216,000 Kingdom proclaimers in Japan and nearly 40 percent of them serve as pioneers, which shows that the King has equipped his followers to accomplish their ministry, as 2 Timothy 4:5 says.',
+      scriptures: ['2 Timothy 4:5']
+    },
+    {
+      id: 'bible-kr17-isaiah-50-4', topic: 'bible', src: 'kr-ch17',
+      stem: 'How does Isaiah 50:4, 5 picture the training that Jehovah gave his firstborn Son?',
+      options: [
+        'As a king who summons his heir to court and instructs him in the laws of the realm.',
+        'As a shepherd who leads his flock to green pastures and teaches the sheep to follow.',
+        'As a prophet who receives visions at night and writes them down for the people to read.',
+        'As a teacher who wakes his pupil morning by morning to teach him what and how he is to preach.',
+        'As a father who sends his son into a distant land to learn a trade from a master craftsman for many years.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! explains that Jehovah awakened his Son morning by morning, and that word picture conveys the idea of a teacher who wakes his pupil up early in the morning in order to teach him. One Bible reference work states that Jehovah takes him as it were into the school after the manner of a pupil and teaches him what and how he is to preach. In that heavenly school, Jehovah taught his Son what to say and what to speak, as John 12:49 also shows, and the Son later trained his followers to fulfill their ministry.',
+      scriptures: ['John 12:49']
     }
   ];
 
