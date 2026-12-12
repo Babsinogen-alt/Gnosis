@@ -2155,6 +2155,16 @@ const DrillBank = (() => {
       pub: 'kr', ref: 'Chapter 19, pp. 202-208', title: 'Building Work That Honors Jehovah',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014258',
       summary: 'Reviews the naming of Kingdom Halls, the quickly built halls and Regional Building Committees, and the program that raised thousands of halls in lands with limited resources.'
+    },
+    'kr-ch20': {
+      pub: 'kr', ref: 'Chapter 20, pp. 209-219', title: 'The Ministry of Relief',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014262',
+      summary: 'Shows why relief work is a form of sacred service, what its three objectives are, and how Christian love has been shown in disasters from the famine in Judea to the tsunami in Japan.'
+    },
+    'kr-ch21': {
+      pub: 'kr', ref: 'Chapter 21, pp. 222-230', title: 'God’s Kingdom Removes Its Enemies',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102014263',
+      summary: 'Follows the prophetic events leading to Armageddon, from the cry of peace and security and the attack on false religion to the gathering of the anointed and the final victory of the King.'
     }
   };
 
@@ -20054,6 +20064,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'God’s Kingdom Rules! shows that King David prophesied that even though subjects of God’s Kingdom would face challenges, they would offer themselves willingly to serve Kingdom interests. All who are involved in work that supports the Kingdom are having a share in fulfilling those prophetic words, as 1 Corinthians 3:9 says when it calls us God’s fellow workers. The scores of branch office buildings, hundreds of Assembly Halls, and tens of thousands of Kingdom Halls around the world provide tangible proof that God’s Kingdom is real and is now ruling.',
       scriptures: ['1 Corinthians 3:9']
+    },
+    {
+      id: 'bible-kr20-antioch-famine', topic: 'bible', src: 'kr-ch20',
+      stem: 'What did the Christians in Antioch do when famine struck Judea about 46 C.E.?',
+      options: [
+        'They collected funds and sent Barnabas and Saul to deliver the relief aid to the elders in Jerusalem.',
+        'They wrote letters of encouragement but could send no material help because of the great distance involved.',
+        'They asked the Roman authorities to distribute grain from the imperial storehouses in Syria.',
+        'They sent Peter and John to organize a famine-relief committee in the congregations of Judea.',
+        'They sold their properties in Antioch and moved to Jerusalem to care for the hungry there.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! describes how about 46 C.E. Judea was in the grip of famine, and the Jewish disciples there lacked the means to pay the sky-high prices demanded for the meager supply of grain available. Moved by the suffering of the Jewish Christians in Jerusalem and Judea, Jewish and Gentile Christians in Antioch, Syria, collected funds for their fellow believers and selected two responsible brothers, Barnabas and Saul, to deliver the relief aid to the congregation elders in Jerusalem, as Acts 11:27-30 and Acts 12:25 record. That event is the first recorded instance of Christians living in one part of the world sending relief aid to Christians living in another part.',
+      scriptures: ['Acts 11:27-30']
+    },
+    {
+      id: 'bible-kr20-relief-ministry', topic: 'bible', src: 'kr-ch20',
+      stem: 'Why is it significant that Paul used the same Greek word for the “ministry of the reconciliation” and the “relief ministry”?',
+      options: [
+        'It proves that only elders could preach, while all publishers were limited to relief work.',
+        'It indicates that relief work replaced the preaching work after the apostles died late in the first century.',
+        'It means that the two activities were performed by different groups within the congregation.',
+        'It suggests that the Greek word had no fixed meaning and was used loosely by the apostle Paul.',
+        'It shows that relief work belongs with other congregational ministries and is part of sacred service.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! explains that in his second letter to the Corinthians, Paul described a twofold ministry. One part is the ministry of the reconciliation, that is, the preaching and teaching work, and the other is a relief ministry, as 2 Corinthians 8:4 calls it. In both expressions the word ministry translates a form of the Greek word di·a·ko·niʹa, and by using the same word for both activities Paul grouped relief work with other forms of ministry carried out in the congregation, which he linked with sacred service, as Romans 12:1 shows.',
+      scriptures: ['2 Corinthians 8:4']
+    },
+    {
+      id: 'worship-kr20-three-objectives', topic: 'worship', src: 'kr-ch20',
+      stem: 'What three objectives does our relief ministry attain, according to Paul’s words in 2 Corinthians 9:11-15?',
+      options: [
+        'It satisfies the Law of Moses, earns merit before God, and guarantees a resurrection.',
+        'It provides steady employment for volunteers, improves the reputation of the organization, and raises needed funds.',
+        'It settles disputes between congregations, trains future missionaries, and supports the branch office.',
+        'It brings glory to Jehovah, provides for believers, and helps the afflicted resume spiritual activities.',
+        'It replaces the preaching work, unites the congregation, and increases the number of elders.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! points out that in 2 Corinthians 9:11-15 Paul highlights three main objectives that we attain by sharing in the ministry of this public service, that is, relief work. First, our relief ministry brings glory to Jehovah, for the apostle speaks of many expressions of thanks to God and of Christians glorifying God. Second, we provide well for the needs of fellow believers, since the members of the congregation form one body. Third, we help afflicted ones get back into their spiritual routine, which includes the preaching work and the meetings.',
+      scriptures: ['2 Corinthians 9:11-15']
+    },
+    {
+      id: 'worship-kr20-sign-down', topic: 'worship', src: 'kr-ch20',
+      stem: 'What happened when a woman who had a sign reading “Jehovah’s Witnesses—Do Not Call” watched relief workers restore a house?',
+      options: [
+        'She called the police, accusing the volunteers of working without a permit in her neighborhood.',
+        'She complained to the local newspaper, which printed a critical report about the relief work.',
+        'She joined the volunteers the next day and later became a regular pioneer in that area.',
+        'She moved to another street, because she did not want the noise of the building work nearby.',
+        'She learned who the volunteers were, said she had misjudged them, and took the sign down.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! relates that relief work often plays a considerable part in removing negative notions that some people have about Jehovah and his Witnesses. A woman living in an area struck by a hurricane had a sign on her door that read Jehovah’s Witnesses, Do Not Call. One day she saw relief workers restoring a damaged house across the street, and for days she observed the friendly workers before going over to find out who they were. On learning that the volunteers were Jehovah’s Witnesses, she was impressed and said that she had misjudged them, and she took the sign down, which agrees with 1 Corinthians 10:31 and Titus 2:10.',
+      scriptures: ['1 Corinthians 10:31']
+    },
+    {
+      id: 'org-kr20-japan-600', topic: 'org', src: 'kr-ch20',
+      stem: 'How did brothers in the United States respond when the branch office asked for volunteers to rebuild Kingdom Halls in Japan after the 2011 tsunami?',
+      options: [
+        'No volunteers were available, so the work was delayed until the following year began.',
+        'A few qualified brothers went, but only after the Japanese government requested help.',
+        'Volunteers were recruited from Japan only, since foreigners could not obtain the necessary work permits.',
+        'Within weeks, nearly 600 volunteers applied and agreed to fly to Japan at their own expense.',
+        'About 60 volunteers were sent, and the Society paid all their travel and living expenses.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! relates that after a tsunami struck Japan in 2011, the United States branch office sent a letter to Regional Building Committees in the United States, asking whether a few qualified brothers would be available to help with rebuilding Kingdom Halls there. Within weeks, nearly 600 volunteers applied to help, and they agreed to fly to Japan at their own expense, so that the branch office noted that it had been overwhelmed with the response. When a brother in Japan asked a relief worker from abroad why he had come, he was told that the brothers in Japan are part of our body and that their pain and suffering are felt, in line with James 2:15, 16.',
+      scriptures: ['James 2:15, 16']
+    },
+    {
+      id: 'living-kr20-kiyoko', topic: 'living', src: 'kr-ch20',
+      stem: 'What helped Kiyoko, a sister who lost everything in a tsunami, to find peace of mind soon afterward?',
+      options: [
+        'A simple Christian meeting held with an elder, his wife, and another sister in an elder’s car.',
+        'A large relief distribution center where she was given food, warm clothing, and a new place to live nearby.',
+        'A letter from the branch office assuring her that her Kingdom Hall would soon be rebuilt.',
+        'A visit from her non-Witness relatives, who traveled a long distance to comfort her.',
+        'A radio broadcast of the meetings, which she listened to while staying in a shelter.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! tells of Kiyoko, a sister then in her late 50’s, who lost everything in a tsunami except the clothes and sandals she was wearing and was at a loss as to how she would survive. An elder told her that they would have their regular Christian meeting in his car, so an elder and his wife, another sister, and Kiyoko sat in the car. The meeting was simple, but like a miracle the memory of the tsunami just slipped away from her and she felt peace of mind, which showed her the power of Christian association and agrees with Romans 1:11, 12.',
+      scriptures: ['Romans 1:11, 12']
+    },
+    {
+      id: 'org-kr20-disaster-committee', topic: 'org', src: 'kr-ch20',
+      stem: 'What does God’s Kingdom Rules! advise a brother who would like to share in relief work?',
+      options: [
+        'Apply to the local government agency that coordinates disaster response in your country.',
+        'Tell the elders that you want to apply, and travel to a disaster area only after an official invitation.',
+        'Travel to the disaster area immediately, since the need is urgent and organized help is far too slow to meet it.',
+        'Send money directly to the affected congregations rather than volunteering in person.',
+        'Wait until the branch office announces in the newspapers that volunteers are needed.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! explains that relief workers are often selected from those who work on Kingdom Hall construction projects, so a brother who would like to share in relief work should mention to his elders that he would like to fill out an application form. An elder with much experience in relief work reminds us to travel to a disaster area only after receiving an official invitation from a Disaster Relief Committee, so that the work will proceed in an orderly manner, which reflects the principle of 1 Corinthians 14:40.',
+      scriptures: ['1 Corinthians 14:40']
+    },
+    {
+      id: 'living-kr20-arkansas-2013', topic: 'living', src: 'kr-ch20',
+      stem: 'What did a newspaper in Arkansas say in 2013 about the Witnesses’ response to a disaster?',
+      options: [
+        'It noted that the relief work was slow because the volunteers lacked building skills.',
+        'It claimed that the organization charged victims for the materials used in repairs.',
+        'It said the organization has developed the disaster response volunteer service to a fine art.',
+        'It criticized the volunteers for arriving without first coordinating with the local authorities.',
+        'It reported that the Witnesses had refused to help anyone who was not a member.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! notes that non-Witnesses also express appreciation for our relief work. After a disaster struck the state of Arkansas, U.S.A., in 2013, a newspaper reported on the rapid response of Witness volunteers, stating that the organizational structure of Jehovah’s Witnesses has developed the disaster response volunteer service to a fine art. Indeed, as the apostle Paul noted, we provide well for our brothers in need, which honors Jehovah, as Proverbs 3:27 shows.',
+      scriptures: ['Proverbs 3:27']
+    },
+    {
+      id: 'bible-kr20-isaiah-41-13', topic: 'bible', src: 'kr-ch20',
+      stem: 'How do the words of Isaiah 41:13 apply when relief workers arrive at the scene of a disaster?',
+      options: [
+        'The elders announce that no one should expect help, since each family must cope alone.',
+        'Afflicted brothers experience Jehovah grasping their right hand and saying, “Do not be afraid.”',
+        'The workers rebuild the Kingdom Hall first, so that meetings can resume within a week.',
+        'The government usually takes charge of the distribution, and the brothers assist quietly behind the scenes.',
+        'Insurance payments cover the losses, and the brothers help with the paperwork involved.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! shows that when relief workers arrive at the scene of a disaster, our afflicted brothers experience in a special way the truth of God’s promise at Isaiah 41:13, where Jehovah says that he is grasping your right hand and telling you not to be afraid because he will help you. After surviving a disaster, a sister said that she felt hopeless seeing the damage, but Jehovah extended his hand and the help she received from the brothers was indescribable. Two elders wrote that the earthquake caused great pain, but they experienced the help that Jehovah provides through our brothers.',
+      scriptures: ['Isaiah 41:13']
+    },
+    {
+      id: 'kingdom-kr21-ten-horns', topic: 'kingdom', src: 'kr-ch21',
+      stem: 'According to Revelation, what does the “wild beast” with “ten horns” represent, and what will it do to Babylon the Great?',
+      options: [
+        'The military alliance of the king of the north, which will attack God’s people at the end.',
+        'The commercial system, which will ruin the religions by taking away their financial support.',
+        'The United Nations and the political powers supporting it, which will plunder and burn the prostitute.',
+        'The Roman Empire and its successors, which destroyed Jerusalem in the year 70 C.E.',
+        'A coalition of apostate religions that will turn against the political governments and destroy them first.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! explains that the wild beast with ten horns refers to the United Nations, and the ten horns represent all the present political powers that support this scarlet-colored wild beast. The book of Revelation shows how devastating the attack will be, for the nations of the UN will plunder the prostitute’s wealth, devour her, and completely burn her, as Revelation 17:16 describes. That destruction of Babylon the Great, the world empire of false religion, forms the opening phase of the great tribulation.',
+      scriptures: ['Revelation 17:16']
+    },
+    {
+      id: 'bible-kr21-66ce', topic: 'bible', src: 'kr-ch21',
+      stem: 'How were Jesus’ words about the days being cut short fulfilled on a small scale in 66 C.E.?',
+      options: [
+        'The Jewish leaders ordered the Christians to leave the city before the siege began.',
+        'A famine in Judea forced the Romans to withdraw their troops for lack of supplies.',
+        'An earthquake destroyed the Roman siege engines, so the attack could not continue.',
+        'The emperor died suddenly, and his successor called off the entire military campaign against Jerusalem that year.',
+        'Jehovah cut short the Roman army’s attack on Jerusalem, allowing Christians there to be saved.'
+      ],
+      answer: 4,
+      why: 'God’s Kingdom Rules! relates that Jesus stated that on account of the chosen ones those days would be cut short, as Matthew 24:21, 22 records. His words were fulfilled on a small scale in 66 C.E. when Jehovah cut short the Roman army’s attack on Jerusalem, as Mark 13:20 also shows. That action allowed Christians in Jerusalem and Judea to be saved, and during the coming great tribulation Jehovah, by means of our King, will cut short the United Nations’ attack on religion so that true religion will survive.',
+      scriptures: ['Matthew 24:21, 22']
+    },
+    {
+      id: 'kingdom-kr21-celestial', topic: 'kingdom', src: 'kr-ch21',
+      stem: 'What did Jesus foretell about celestial phenomena, and how will people react to them?',
+      options: [
+        'The sun will be darkened and the stars will fall, and people will grow faint out of fear.',
+        'The moon will turn to blood, and the nations will repent and seek Jehovah’s favor.',
+        'A great light will appear in the sky, and people will welcome the King with joy.',
+        'The heavens will be silent for a thousand years, and no one will notice any change.',
+        'The stars will shine more brightly, and people will marvel at the glory of God’s creation.'
+      ],
+      answer: 0,
+      why: 'God’s Kingdom Rules! explains that Jesus foretold that the sun will be darkened, the moon will not give its light, and the stars will fall from heaven. Certainly the religious leaders will not be looked to for light, since they will no longer be identified as such, and Jesus may also have been referring to a supernatural manifestation in the heavens. People will be in anguish because of not knowing the way out, and enemies of God’s Kingdom from kings to slaves will grow faint out of fear and expectation of the things coming, as Luke 21:25, 26 describes.',
+      scriptures: ['Luke 21:25, 26']
+    },
+    {
+      id: 'kingdom-kr21-gathering-anointed', topic: 'kingdom', src: 'kr-ch21',
+      stem: 'When will the angels gather together the remaining ones of the anointed, according to Jesus’ prophecy?',
+      options: [
+        'At the Memorial each year, when the anointed partake of the emblems of bread and wine.',
+        'After Armageddon ends, when the thousand-year reign of Christ begins over the earth.',
+        'At the time of their baptism, when each one receives the heavenly calling from God.',
+        'During the coming great tribulation, apparently after Satan’s all-out attack on God’s people begins.',
+        'Just before the great tribulation begins, when the final sealing of the entire remnant of anointed ones takes place.'
+      ],
+      answer: 3,
+      why: 'God’s Kingdom Rules! explains that both Matthew and Mark recorded Jesus’ statement about the chosen ones, spirit-anointed Christians, as part of a series of events that will occur before the outbreak of Armageddon. Jesus prophesied that he would send out the angels and gather his chosen ones together from the four winds, as Mark 13:27 states. He is not speaking about the final sealing of the remnant, which will occur just before the great tribulation begins, as Revelation 7:1-3 shows, but about an event during the coming great tribulation, so that all anointed ones will be in heaven before the war of Armageddon begins.',
+      scriptures: ['Mark 13:27', 'Revelation 7:1-3']
+    },
+    {
+      id: 'bible-kr21-isaiah-26-20', topic: 'bible', src: 'kr-ch21',
+      stem: 'What does the wording of Isaiah 26:20 teach us about surviving the coming events?',
+      options: [
+        'The verse indicates that only those who live in Judea will be protected during the end.',
+        'The verbs go, enter, shut, and hide are commands, so survival depends on obedience.',
+        'The verse is a prophecy about the rebuilding of Jerusalem after the Babylonian exile.',
+        'The verse promises that the Jews would be spared if they offered sacrifices at the temple in Jerusalem.',
+        'The verse shows that God’s people should flee to the hills when the Romans come.'
+      ],
+      answer: 1,
+      why: 'God’s Kingdom Rules! points out that Jehovah foretold that Babylon would be conquered, but he also told his people what to do to prepare, saying at Isaiah 26:20 that they should go, enter their inner rooms, shut their doors behind them, and hide themselves for a brief moment until the wrath has passed by. Note the verbs in that verse, for go, enter, shut, and hide are all in the imperative mood; they are commands, and the Jews who heeded them stayed in their houses away from the conquering soldiers. Hence, our survival of coming events will depend on our obedience to Jehovah’s instructions, which come through the congregation arrangement.',
+      scriptures: ['Isaiah 26:20']
+    },
+    {
+      id: 'kingdom-kr21-iron-rod', topic: 'kingdom', src: 'kr-ch21',
+      stem: 'What authority will the 144,000 corulers with Christ receive before the war of Armageddon begins?',
+      options: [
+        'Authority to direct the preaching work from heaven during the great tribulation.',
+        'Authority to choose which nations will be spared when the King executes judgment.',
+        'Authority to share with Jesus in wielding an iron rod of destruction against the Kingdom’s enemies.',
+        'Authority to judge the resurrected dead during the thousand years of Christ’s reign that follow Armageddon.',
+        'Authority to appoint the elders and traveling overseers in every congregation on earth.'
+      ],
+      answer: 2,
+      why: 'God’s Kingdom Rules! explains that the timing of the gathering of the anointed indicates that all anointed ones will be in heaven before God’s war of Armageddon begins. In heaven, the 144,000 corulers with Christ will receive authority to share with Jesus in wielding an iron rod of destruction against all enemies of God’s Kingdom, as Revelation 2:26, 27 says. Then, together with powerful angels, the resurrected anointed ones will follow Christ, the Warrior-King, as he sets out to confront the vast army of enemies closing in on Jehovah’s people.',
+      scriptures: ['Revelation 2:26, 27']
     }
   ];
 
