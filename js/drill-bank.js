@@ -2237,6 +2237,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 14, pp. 138-147', title: 'Jehovah Provides “a Ransom in Exchange for Many”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002037',
       summary: 'Explains why a ransom was needed, why it had to be a perfect human corresponding to Adam, and what benefits it brings to the heavenly and earthly groups.'
+    },
+    'cl-ch15': {
+      pub: 'cl', ref: 'Chapter 15, pp. 148-157', title: 'Jesus “Establishes Justice in the Earth”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002038',
+      summary: 'Shows how Jesus reflected his Father’s justice — cleansing the temple, exposing Pharisaic traditions, and treating the powerless with dignity — and how he will establish justice earth wide.'
+    },
+    'cl-ch16': {
+      pub: 'cl', ref: 'Chapter 16, pp. 158-167', title: '“Exercise Justice” in Walking With God',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002039',
+      summary: 'Explains how we imitate Jehovah’s justice by pursuing righteousness, preaching impartially, refusing to judge others harshly, and supporting those who shepherd the flock.'
     }
   };
 
@@ -21816,6 +21826,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Draw Close to Jehovah describes how, in the spring of 33 C.E., Jesus Christ willingly submitted to an ordeal that led to the payment of the ransom, allowing himself to be arrested on false charges, judged guilty, and nailed to a stake of execution. Was it really necessary for Jesus to suffer so much? Yes, the book answers, because the issue of the integrity of God’s servants had to be settled, and significantly God did not allow the infant Jesus to be killed by Herod, as Matthew 2:13-18 records, but when Jesus was an adult he was able to withstand the brunt of Satan’s attacks with full comprehension of the issues. By remaining loyal, innocent, undefiled, and separated from the sinners in spite of horrific treatment, as Hebrews 7:26 describes him, Jesus proved with dramatic finality that Jehovah does have servants who remain faithful under trial, so at the moment before his death he cried out triumphantly that it had been accomplished, as John 19:30 says.',
       scriptures: ['John 19:30']
+    },
+    {
+      id: 'jesus-cl15-temple-cleansing', topic: 'jesus', src: 'cl-ch15',
+      stem: 'What injustice did Jesus find at the temple, and how did he correct it?',
+      options: [
+        'Guards were charging Gentiles a fee to enter the courtyard, so he ordered the gates opened.',
+        'Scribes were demanding payment for teaching the Law, so he condemned them publicly in the courtyard.',
+        'Traders were selling sacrificial animals outside the city, so he led the animals into the temple.',
+        'Merchants and money changers were exploiting worshippers, so he made a whip and drove them out.',
+        'Priests were selling priestly offices to the highest bidder, so he overturned the tables of the buyers.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah describes how Jesus entered the temple area early in his ministry and met with an appalling sight, for the place was more like a market than a house of worship, crowded with merchants and money brokers who treated God’s temple as a place to exploit people, even rob them, as John 2:14 indicates. The religious leaders had ruled that only one specific type of coin could be used to pay the temple tax, so money changers set up their tables inside the temple and charged a fee, while offerings bought right there were sure to be accepted, so with the people at their mercy the merchants at times charged exorbitant prices. Jesus could not tolerate such injustice in his own Father’s house, so he made a whip of ropes, drove the herds of cattle and sheep from the temple, overturned the money changers’ tables, and sternly ordered the men selling doves to take those things away from there, as John 2:14-16 records.',
+      scriptures: ['John 2:14-16']
+    },
+    {
+      id: 'jesus-cl15-like-father', topic: 'jesus', src: 'cl-ch15',
+      stem: 'Why did Jesus feel just as his Father did about the injustice at the temple?',
+      options: [
+        'He had observed the judgments of Israel’s kings and modeled his own sense of justice on theirs.',
+        'He was born with a perfect conscience, which guided him in every decision he made as a man.',
+        'He received a direct vision of Jehovah’s throne at his baptism, which shaped his sense of justice.',
+        'For countless millions of years he had been taught by his Father and was imbued with his sense of justice.',
+        'He had studied the Hebrew Scriptures diligently and learned justice from the writings of the prophets and the Law.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that when Jesus saw the greedy exploitation of the people and the defilement of God’s temple, he felt just as his Father did, and no wonder, for countless millions of years Jesus had been taught by his heavenly Father. As a result, he was imbued with Jehovah’s sense of justice, and he became a living illustration of the saying, like father, like son, so if we want a clear picture of Jehovah’s quality of justice, we can do no better than ponder the example of Jesus Christ, who could say that whoever has seen him has seen the Father, as John 14:9, 10 records. The book adds that the Son was present when Satan unjustly called Jehovah a liar and questioned the righteousness of His rule, and he was thrilled to learn that he would play the key role in setting the record straight, as 2 Corinthians 1:20 indicates.',
+      scriptures: ['John 14:9, 10']
+    },
+    {
+      id: 'bible-cl15-pharisees-weightier', topic: 'bible', src: 'cl-ch15',
+      stem: 'What did Jesus say the scribes and Pharisees had disregarded, and what did their traditions do?',
+      options: [
+        'The weightier matters of the Law, namely sacrifice, offering, and incense, while their traditions replaced God’s word for all.',
+        'The weightier matters of the Law, namely Sabbath and festival and new moon, while their traditions softened God’s word.',
+        'The weightier matters of the Law, namely tithing and fasting and prayer, while their traditions explained God’s word.',
+        'The weightier matters of the Law, namely holiness and purity and cleansing, while their traditions fulfilled God’s word.',
+        'The weightier matters of the Law, namely justice and mercy and faithfulness, while their traditions invalidated God’s word.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that Jesus loved Jehovah’s Law and lived by it, but the religious leaders of his day twisted and misapplied that Law, so Jesus pronounced woe upon the scribes and Pharisees as hypocrites because they had disregarded the weightier matters of the Law, namely justice and mercy and faithfulness, as Matthew 23:23 records. Decidedly those teachers of God’s Law were not making clear what justice is but were obscuring divine justice, for the religious leaders buried God’s Law under a mass of man-made rules and regulations, and Jesus directly condemned their myriad rules, saying that they made the word of God invalid by their tradition that they had handed down, as Mark 7:13 says. The book illustrates this with the Mishnah’s blanket prejudice against non-Jews and with oral laws that demeaned women.',
+      scriptures: ['Matthew 23:23']
+    },
+    {
+      id: 'bible-cl15-sabbath-39', topic: 'bible', src: 'cl-ch15',
+      stem: 'How did the Pharisees burden the Sabbath law, and how did Jesus answer them?',
+      options: [
+        'They labeled 39 activities as work and forbade all healing, while Jesus told them the Sabbath had ended.',
+        'They labeled 12 activities as work and required a sacrifice each week, while Jesus told them mercy was unlawful.',
+        'They labeled 39 activities as work and forbade travel, while Jesus said the Sabbath was made for the angels.',
+        'They labeled 39 activities as work and made endless rules, while Jesus called himself Lord of the Sabbath.',
+        'They labeled 613 activities as work and made endless rules, while Jesus called himself the Sabbath rest.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that the Sabbath law simply forbade work on the Sabbath, setting that day aside for worship, spiritual refreshment, and rest, but the Pharisees made a burden of that law, taking it upon themselves to decide just what work meant and labeling 39 different activities as work, such as reaping or hunting. These categories gave rise to endless questions, such as whether killing a flea was hunting or plucking grain to eat was reaping, and such questions were answered with rigid, detailed rules. Jesus powerfully taught that the Pharisees had missed the whole point of that law, explaining that the Messiah is Lord of the Sabbath and therefore entitled to cure people on the Sabbath, as Matthew 12:8 records, and he openly performed miraculous cures on that day, as Luke 6:7-10 shows.',
+      scriptures: ['Matthew 12:8']
+    },
+    {
+      id: 'worship-cl15-law-of-christ', topic: 'worship', src: 'cl-ch15',
+      stem: 'What is “the law of the Christ,” and what is its hallmark?',
+      options: [
+        'A law that applies only to the anointed, with faithfulness until death as its hallmark for that little flock.',
+        'A law that will govern the Millennium, with perfect justice administered from Jerusalem as its hallmark.',
+        'A law that largely depends on principle rather than written commands, with self-sacrificing love as its hallmark.',
+        'A law that repeats the Ten Commandments in greater detail, with careful obedience to each precept as its hallmark.',
+        'A law that replaces the Mosaic Law with oral traditions, with respect for the elders as its hallmark.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah observes that a new law, the law of the Christ, came into being after Jesus completed his earthly ministry, as Galatians 6:2 calls it. Unlike its predecessor, the Mosaic Law, this new law largely depended not on a series of written commands but on principle, though it did include some direct commands. One of these Jesus called a new commandment, for he taught all his followers to love one another just as he had loved them, as John 13:34, 35 records, so self-sacrificing love was to be the hallmark of all those who live by the law of the Christ. The book then shows how Jesus embodied that law, avoiding any injustice, preaching without bias, and showing profound mercy.',
+      scriptures: ['Galatians 6:2']
+    },
+    {
+      id: 'living-cl15-modest-authority', topic: 'living', src: 'cl-ch15',
+      stem: 'How did Jesus show that he recognized the limits of his own authority?',
+      options: [
+        'He refused to read from the Isaiah scroll, asking the synagogue attendant to read it aloud for him.',
+        'He refused to settle an inheritance dispute, asking who had appointed him judge or arbitrator.',
+        'He refused to heal a Roman officer’s servant, saying that his mission was only to the Jews.',
+        'He refused to answer Pilate’s questions, saying that his Kingdom was no part of this world.',
+        'He refused to choose the twelve apostles, asking his Father to make the selection instead.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that many injustices come about when imperfect humans grow arrogant and overstep the proper bounds of their authority, but Jesus did not do that, and the book offers a striking example. On one occasion a man approached Jesus and asked him to tell his brother to divide the inheritance with him, and Jesus responded by asking who had appointed him judge or arbitrator between the two of them, as Luke 12:13, 14 records. That is remarkable, for Jesus’ intellect, his judgment, and even his level of God-given authority exceeded that of anyone on earth, yet he refused to involve himself in this matter since he had not been granted the particular authority to do so. The book adds that Jesus has always been modest in this way, even during the millenniums of his prehuman existence, as Jude 9 implies.',
+      scriptures: ['Luke 12:13, 14']
+    },
+    {
+      id: 'jesus-cl15-women-dignity', topic: 'jesus', src: 'cl-ch15',
+      stem: 'How did Jesus promote the dignity of women, contrary to the prevailing views of his day?',
+      options: [
+        'He healed women on the Sabbath, and he allowed them to serve as witnesses in the Jewish courts.',
+        'He traveled with women who supported his ministry, and he named one to replace Judas.',
+        'He preached to a Samaritan woman and first plainly identified himself as the Messiah to her.',
+        'He appointed women as apostles alongside the twelve, and they were the first to preach after his resurrection.',
+        'He taught women privately in the temple, and he chose a woman to announce his birth to the shepherds.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah observes that Jesus did not support the prevailing views toward women but courageously did what was just. Samaritan women were held to be as unclean as Gentiles, yet Jesus did not hesitate to preach to the Samaritan woman at the well of Sychar, and in fact it was to this woman that he first plainly identified himself as the promised Messiah, as John 4:25, 26 records, after first meeting her at the well described at John 4:6. The Pharisees said that women should not be taught God’s Law, but Jesus spent much time and energy teaching women, as Luke 10:38-42 shows, and whereas tradition held that women could not be trusted to give reliable testimony, Jesus dignified several women with the privilege of being the first to see him after his resurrection and told them to go tell his male disciples, as Matthew 28:1-10 says.',
+      scriptures: ['John 4:25, 26']
+    },
+    {
+      id: 'worship-cl16-micah-6-8', topic: 'worship', src: 'cl-ch16',
+      stem: 'What does Jehovah require of us, according to Micah 6:8?',
+      options: [
+        'To exercise justice, to cherish loyalty, and to walk in modesty with our God.',
+        'To offer sacrifices, to keep the festivals, and to pay the tithes of the land.',
+        'To study the Law, to teach our children, and to guard the Sabbath day.',
+        'To serve the congregation, to support the elders, and to preach from house to house.',
+        'To love our neighbor, to forgive our enemies, and to pray without ceasing.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah opens with the illustration of being trapped on a sinking ship and then pulled to safety by a rescuer, and it observes that in a very real sense we owe our lives to Jehovah, who has provided the ransom and made it possible for us to be rescued from the clutches of sin and death, as 1 John 1:7 and 4:9 show. It is therefore fitting to consider what our loving Rescuer himself asks back from us, and Jehovah says by means of the prophet Micah that he has told us what is good: only to exercise justice, to cherish loyalty, and to walk in modesty with our God, as Micah 6:8 reads. Notice, the book says, that one of the things Jehovah asks back from us is that we exercise justice, and it then explains several ways in which we can do so.',
+      scriptures: ['Micah 6:8']
+    },
+    {
+      id: 'living-cl16-new-personality', topic: 'living', src: 'cl-ch16',
+      stem: 'Why does the Bible speak of the new personality as “being made new,” and how should we view setbacks?',
+      options: [
+        'Putting it on is a single decision, and setbacks prove that we never truly put on the new personality.',
+        'Putting it on is a gradual process, and setbacks mean we must begin the process all over again from the start.',
+        'Putting it on is a gift given at baptism, and setbacks simply show that the gift must be renewed.',
+        'Putting it on is a requirement for elders, and setbacks disqualify a man from serving in that role.',
+        'Putting it on is a continuing process, and setbacks should never make us give up, since Jesus is our helper.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah acknowledges that it is not easy for imperfect humans to pursue righteousness, for we must strip off the old personality with its sinful practices and put on the new one. The Bible says that the new personality is being made new through accurate knowledge, as Colossians 3:9, 10 states, and those words indicate that putting on the new personality is a continuing process that requires diligent effort, for no matter how hard we try, our sinful nature sometimes causes us to stumble in thought, word, or deed, as Romans 7:14-20 and James 3:2 show. How, then, should we view setbacks? We would not minimize the seriousness of sin, but we must never give up, for Jehovah has provided Jesus’ ransom sacrifice so that we might acceptably serve Him in spite of our sinful nature, and John wrote that if anyone does commit a sin, we have a helper with the Father, as 1 John 2:1 says.',
+      scriptures: ['Colossians 3:9, 10']
+    },
+    {
+      id: 'worship-cl16-preaching-first', topic: 'worship', src: 'cl-ch16',
+      stem: 'Why does the worldwide preaching work come before the end, and what does that show about Jehovah’s justice?',
+      options: [
+        'The good news must be preached first so that the wicked have ample opportunity to change and escape destruction.',
+        'The good news must be preached first so that the angels can record the names of all who respond favorably.',
+        'The good news must be preached first so that the congregation can be refined and cleansed before the great tribulation.',
+        'The good news must be preached first so that the anointed can be gathered before the heavenly harvest.',
+        'The good news must be preached first so that the governments of the world can be given a formal warning.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that we can exercise justice, and in fact imitate divine justice, by having a full share in preaching the good news of God’s Kingdom, and it shows the connection between that work and Jehovah’s justice. Jehovah will not bring an end to this wicked system without first having the warning sounded, for in his prophecy about the time of the end Jesus said that in all the nations the good news has to be preached first, as Mark 13:10 and Matthew 24:3 show, and the use of the word first implies that other events will follow, including the great tribulation that will mean destruction for the wicked, as Matthew 24:14, 21, 22 indicates. Certainly no one can rightly charge Jehovah with being unjust toward the wicked, for by having the warning sounded he gives them ample opportunity to change their ways and escape destruction, as the response of Nineveh at Jonah 3:1-10 illustrates.',
+      scriptures: ['Mark 13:10']
+    },
+    {
+      id: 'living-cl16-stop-judging', topic: 'living', src: 'cl-ch16',
+      stem: 'Why must we “stop judging” others, according to Draw Close to Jehovah?',
+      options: [
+        'Our mercy is limited, for imperfect humans naturally forgive only those who have wronged them personally.',
+        'Our wisdom is limited, for only the anointed have received the spirit needed to evaluate another’s course.',
+        'Our authority is limited, for Jehovah alone is Lawgiver and Judge, and our sinful nature can make judgments unfair.',
+        'Our knowledge is limited, for only the elders have been given the ability to discern a person’s true motives.',
+        'Our time is limited, for the great tribulation is near and there is no opportunity to correct a wrong judgment later on.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that it is all too easy to sit in judgment of others, criticizing their faults and questioning their motives, but who of us would want Jehovah to scrutinize our motives and shortcomings in a merciless manner, as Psalm 130:3 implies. If we appreciate the merciful nature of God’s justice, we will not be quick to judge others in matters that really do not concern us, and Jesus warned in his Sermon on the Mount to stop judging so that we may not be judged, as Matthew 7:1 says, adding according to Luke that we should stop condemning, as Luke 6:37 records. Why must we stop judging? For one thing, our authority is limited, for James reminds us that there is only one who is Lawgiver and Judge and pointedly asks who we are to be judging our neighbor, as James 4:12 says, and in addition our sinful nature can easily render our judgments unfair, since we cannot read hearts or know all the circumstances of others.',
+      scriptures: ['James 4:12']
+    },
+    {
+      id: 'org-cl16-elders-justice', topic: 'org', src: 'cl-ch16',
+      stem: 'How does Isaiah describe the elders’ role, and what does that require of them when making decisions?',
+      options: [
+        'As stewards who rule for the Master, they must act without personal ambition, letting experience guide them.',
+        'As princes who rule for justice, they must act without prejudice or partiality, letting God’s requirements guide them.',
+        'As princes who rule for righteousness, they must act without fear or favor, letting the majority of the congregation decide.',
+        'As judges who rule for the people, they must act without delay or hesitation, letting precedent guide them.',
+        'As shepherds who rule for the flock, they must act without harshness or severity, letting mercy decide each case.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that all of us have a responsibility to exercise justice, but elders in the Christian congregation especially have a responsibility in this regard, and it cites Isaiah’s prophetic description of princes, or elders, that a king will reign for righteousness and princes will rule for justice, as Isaiah 32:1 reads. Jehovah therefore expects elders to serve in the interests of justice, and the book shows how they do so: they protect the cleanness of the congregation, offer Bible-based counsel in a spirit of mildness, make impartial decisions, and encourage downhearted ones. Elders are often called upon to decide whether other brothers qualify to be recommended as elders or ministerial servants, and they know the importance of being impartial, letting God’s requirements guide them rather than mere personal feelings, so that they act without any prejudice or partiality, as 1 Timothy 5:21 says.',
+      scriptures: ['1 Timothy 5:21']
+    },
+    {
+      id: 'org-cl16-remove-wicked', topic: 'org', src: 'cl-ch16',
+      stem: 'What must elders do when a sinner fails to show genuine repentance, and why?',
+      options: [
+        'They must remove the wicked person from the congregation to protect its moral and spiritual cleanness.',
+        'They must suspend the sinner from the ministry until the circuit overseer has reviewed the case and decided.',
+        'They must report the sinner to the local authorities and let them decide what action to take.',
+        'They must announce the sinner’s wrongdoing to the congregation and let the members decide.',
+        'They must bar the sinner from the Kingdom Hall until he has publicly confessed his sin.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that these spiritually qualified men are well aware that justice, or righteousness, requires that the congregation be kept clean, and at times elders are obliged to judge cases of serious wrongdoing. When doing so, they remember that divine justice seeks to extend mercy if at all possible, so they try to lead the sinner to repentance, as Galatians 6:1 directs them to readjust such a man in a spirit of mildness. But if the sinner fails to manifest genuine repentance despite such efforts, in perfect justice Jehovah’s Word directs that a firm step be taken, namely to remove the wicked person from among yourselves, which means expelling him from the congregation, as 1 Corinthians 5:11-13 and 2 John 9-11 show. It saddens the elders to take such action, but they recognize that it is necessary in order to protect the moral and spiritual cleanness of the congregation, even while hoping that the sinner will someday come to his senses and return, as Luke 15:17, 18 pictures.',
+      scriptures: ['1 Corinthians 5:11-13']
+    },
+    {
+      id: 'life-cl16-home-abuse', topic: 'life', src: 'cl-ch16',
+      stem: 'What has no place among God’s worshippers, especially in the home, and what example does Jehovah set?',
+      options: [
+        'Hasty decisions, broken promises, and changing plans have no place, for Jehovah is very faithful.',
+        'Vicious words, bitter sarcasm, and abusive treatment have no place, for Jehovah is very tender in affection.',
+        'Loud voices, sudden anger, and long silences have no place, for Jehovah is very patient with all his people today.',
+        'Harsh criticism, constant correction, and strict rules have no place, for Jehovah is very reasonable.',
+        'Idle talk, foolish joking, and heated debate have no place, for Jehovah is very dignified in speech.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah observes that sadly, in today’s world some of the harshest judgments are handed down in what should be a haven of peace, the home, and it is not uncommon to hear about abusive husbands, wives, or parents who sentence their family members to a constant barrage of verbal or physical abuse. But vicious words, bitter sarcasm, and abusive treatment have no place among God’s worshippers, as Ephesians 4:29, 31 and 5:33 show, and Jesus’ counsel to stop judging and stop condemning does not cease to apply when we are at home. Exercising justice involves treating others the way Jehovah treats us, and our God is never harsh or cruel in dealing with us; rather, he is very tender in affection toward those who love him, as James 5:11 says, which is a marvelous example for us to imitate.',
+      scriptures: ['James 5:11']
+    },
+    {
+      id: 'org-cl16-depressed', topic: 'org', src: 'cl-ch16',
+      stem: 'What practical help does Draw Close to Jehovah recommend for elders who want to assist “those who are depressed”?',
+      options: [
+        'Counsel them firmly, remind them of their obligations, and assign them additional work in the ministry.',
+        'Refer them to a physician, recommend a change of employment, and encourage them to rest more.',
+        'Send them to the circuit overseer, arrange for a special meeting, and await his direction.',
+        'Ask the family to watch them closely and report any change in behavior to the elders.',
+        'Listen with empathy, reassure them that they are loved, and pray with them and for them.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that today, with all the problems that tend to dishearten, many need encouragement, and it asks elders what they can do to help those who are depressed, as 1 Thessalonians 5:14 describes them. The book answers with practical steps: listen to them with empathy, as James 1:19 urges, since they may need to share the anxiety in their heart with someone they trust, as Proverbs 12:25 shows; reassure them that they are wanted, valued, and loved, both by Jehovah and by their brothers and sisters, as 1 Peter 1:22 and 5:6, 7 say; and pray with them and for them, for hearing an elder say a heartfelt prayer in their behalf can be most comforting, as James 5:14, 15 indicates. Such loving efforts will not go unnoticed by the God of justice.',
+      scriptures: ['1 Thessalonians 5:14']
     }
   ];
 
