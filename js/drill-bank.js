@@ -2257,6 +2257,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 18, pp. 179-188', title: 'Wisdom in “the Word of God”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002042',
       summary: 'Explains why Jehovah put his message in writing, why he used imperfect human penmen, how real-life accounts and even the Bible’s silences teach us, and how its “practical wisdom” helps us to let go of anger and resentment.'
+    },
+    'cl-ch19': {
+      pub: 'cl', ref: 'Chapter 19, pp. 189-198', title: '“God’s Wisdom in a Sacred Secret”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002043',
+      summary: 'Traces how Jehovah progressively unveiled “the sacred secret” through the covenants with Abraham, Israel, and David, then through the arrival of the offspring, the new covenant, and the opening of the heavenly hope to Gentiles.'
+    },
+    'cl-ch20': {
+      pub: 'cl', ref: 'Chapter 20, pp. 199-208', title: '“Wise in Heart”—Yet Humble',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002044',
+      summary: 'Shows that the all-wise God is also humble — willing to bow low, to delegate, to listen, and to yield — and that his reasonableness, far from weakening his standards, proves the depth of his humility.'
     }
   };
 
@@ -22256,6 +22266,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Draw Close to Jehovah explains that the counsel to continue putting up with one another, found at Colossians 3:13, suggests being patient with others and tolerating the traits we may find irritating, and such forbearance can help us to avoid nursing petty grudges. The expression forgiving conveys the idea of letting go of resentment, and our wise God knows that we need to forgive others when there is sound basis for doing so, as Luke 17:3, 4 indicates. This is not only for their benefit but also for our own peace of mind and heart.',
       scriptures: ['Colossians 3:13']
+    },
+    {
+      id: 'bible-cl19-progressive', topic: 'bible', src: 'cl-ch19',
+      stem: 'How did Jehovah reveal “the sacred secret” to his people?',
+      options: [
+        'Gradually through a series of covenants, giving his people only as much as they could grasp at the time.',
+        'All at once through Moses, so that the whole nation understood the full meaning of the promised offspring.',
+        'Through visions given to every Israelite, so that no one would need a prophet or a priest at all.',
+        'By keeping the secret hidden until the apostles, who then revealed it in a single generation.',
+        'Through the oral traditions of the scribes, which preserved the secret for later generations.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that the Bible says it is the glory of God to keep a matter secret, as Proverbs 25:2 states, yet Jehovah is also the Revealer of secrets, as Daniel 2:28 calls him. He unveiled pertinent details about the sacred secret gradually and progressively, much as a wise father answers a little boy’s question by giving him only as much information as he can grasp and telling him more as he grows older. In a similar way Jehovah determines when his people are ready for revelations of his will and purpose, for the path of the righteous is like the bright light that grows brighter and brighter, as Proverbs 4:18 says, and Daniel was told that true knowledge would abound in the time of the end, as Daniel 12:4 indicates.',
+      scriptures: ['Daniel 2:28']
+    },
+    {
+      id: 'bible-cl19-abrahamic-covenant', topic: 'bible', src: 'cl-ch19',
+      stem: 'What did the covenant with Abraham reveal about the promised offspring?',
+      options: [
+        'That he would be a king from the tribe of Benjamin, ruling the nation from its capital city.',
+        'That he would come from the line of Ishmael, since Abraham pleaded that Ishmael might live.',
+        'That he would be a human descendant of Abraham, and the line was later narrowed to Isaac, Jacob, and Judah.',
+        'That he would be an angel sent from heaven, appearing to Abraham under the big trees of Mamre.',
+        'That he would be a priest from the tribe of Levi, offering sacrifices for the nation in the temple at Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that over two thousand years after man’s expulsion from Paradise, Jehovah told Abraham that he would multiply his offspring like the stars of the heavens and that by means of that offspring all nations of the earth would obtain a blessing, as Genesis 22:17, 18 records. This was more than a promise, for Jehovah framed it as a legal covenant and backed it with his unbreakable oath, as Genesis 17:1, 2 and Hebrews 6:13-15 show, and it revealed that the offspring would come as a human descendant of Abraham. In time Jehovah narrowed the line down: of Abraham’s sons Isaac was chosen, as Genesis 21:12 says, of Isaac’s two sons Jacob was selected, as Genesis 28:13, 14 shows, and Jacob foretold that the scepter would not depart from Judah until Shiloh, or He to Whom It Belongs, came, as Genesis 49:10 states.',
+      scriptures: ['Genesis 49:10']
+    },
+    {
+      id: 'bible-cl19-law-three-ways', topic: 'bible', src: 'cl-ch19',
+      stem: 'In what three ways was the Law covenant essential to Jehovah’s purpose?',
+      options: [
+        'It sanctified the temple, it forgave all sin permanently, and it appointed the line of faithful high priests.',
+        'It was a protective wall, it made transgressions manifest, and it offered Israel a kingdom of priests.',
+        'It abolished animal sacrifices, it united Jew and Gentile, and it made Israel a nation of kings.',
+        'It replaced the Abrahamic covenant, it ended the need for a ransom, and it crowned David as king.',
+        'It preserved the Greek Scriptures, it explained the sacred secret, and it produced the great crowd.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah identifies three ways in which the Mosaic Law covenant served Jehovah’s purpose. First, the Law was like a protective wall, as Ephesians 2:14 describes it, for its righteous statutes acted as a barrier between Jew and Gentile and so helped to preserve the line of the promised offspring. Second, the Law thoroughly demonstrated mankind’s need for a ransom, for it served to make transgressions manifest until the offspring should arrive, as Galatians 3:19 says, and its animal sacrifices could never take sins away, as Hebrews 10:1-4 admits, so for faithful Jews it became a guardian leading to Christ, as Galatians 3:24 puts it. Third, that covenant offered Israel a glorious prospect, for Jehovah said that if they proved faithful they would become a kingdom of priests and a holy nation, as Exodus 19:5, 6 records, though the nation as a whole rebelled and lost out.',
+      scriptures: ['Galatians 3:24']
+    },
+    {
+      id: 'kingdom-cl19-davidic-covenant', topic: 'kingdom', src: 'cl-ch19',
+      stem: 'What did the covenant with David add to the revelation of the sacred secret?',
+      options: [
+        'The offspring would rebuild the temple in Jerusalem and reign there as a human king forever.',
+        'The offspring would serve as high priest in the earthly temple, offering sacrificial gifts.',
+        'The offspring would judge the twelve tribes from the land of Israel during his thousand-year reign of peace.',
+        'The offspring would be a prophet like Moses, leading the people out of bondage a second time.',
+        'The offspring would rule forever from heaven as both King and Priest, in the manner of Melchizedek.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that in the 11th century B.C.E. Jehovah shed further light on the sacred secret by promising David that he would raise up his offspring and firmly establish the throne of his kingdom forever, as 2 Samuel 7:12, 13 and Psalm 89:3 say, so the lineage of the promised offspring was narrowed to the house of David. Under inspiration David later wrote that Jehovah declared to his Lord, Sit at my right hand, and swore that he would be a priest forever in the manner of Melchizedek, as Psalm 110:1, 4 records, and those words applied directly to the Messiah, as Acts 2:35, 36 shows. So this King would rule not from Jerusalem but from heaven at Jehovah’s right hand, with authority over the whole earth, as Psalm 2:6-8 indicates, and like Melchizedek he would be both King and Priest by direct appointment from God, as Genesis 14:17-20 relates.',
+      scriptures: ['Psalm 110:1, 4']
+    },
+    {
+      id: 'jesus-cl19-born-of-woman', topic: 'jesus', src: 'cl-ch19',
+      stem: 'How did the promised offspring finally arrive, and what did he inherit from his human parents?',
+      options: [
+        'Jesus was born in Nazareth to Elizabeth, and he inherited the priesthood of the tribe of Levi.',
+        'Jesus appeared on earth as a grown man, and he inherited nothing from any human parent at all.',
+        'Jehovah transferred his Son’s life to Mary, and Jesus inherited the legal rights of David’s heir.',
+        'Mary conceived by an angel, and Jesus inherited a sinful nature that he later overcame by perfect obedience.',
+        'Jehovah adopted a human baby as his Son at birth, and Jesus inherited the throne of Saul.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that how the prophecies would be fulfilled remained a mystery until the offspring actually appeared, for when the full limit of the time arrived God sent his Son, who was born of a woman, as Galatians 4:4 says. In the year 2 B.C.E. an angel told the Jewish virgin Mary that she would give birth to a son named Jesus, that Jehovah would give him the throne of David his father, and that the one born would be called holy, God’s Son, as Luke 1:31, 32, 35 records. Later Jehovah transferred the life of his Son from heaven to Mary’s womb, and although Mary was imperfect, Jesus did not inherit imperfection from her, for he was God’s Son, while his human parents as descendants of David provided him with both the natural and the legal rights of an heir of David, as Acts 13:22, 23 shows. At his baptism in 29 C.E. Jehovah anointed him with holy spirit and said, This is my Son, the beloved, as Matthew 3:16, 17 records.',
+      scriptures: ['Galatians 4:4']
+    },
+    {
+      id: 'kingdom-cl19-new-covenant', topic: 'kingdom', src: 'cl-ch19',
+      stem: 'Why does the new covenant succeed in producing “a kingdom of priests”?',
+      options: [
+        'It cancels the Abrahamic covenant, so that only anointed Christians can receive any blessing.',
+        'It provides forgiveness of sins through Christ’s sacrifice, so those taken into it become a new creation.',
+        'It replaces the Law with a list of new statutes that the anointed must keep perfectly in order to be saved.',
+        'It applies to every Christian, so all of God’s servants will rule with Christ as king-priests.',
+        'It guarantees that fleshly Israel will finally receive the blessings promised to their forefathers.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that on the night before his death Jesus told his disciples about the new covenant, as Luke 22:20 records, and that like the Law covenant it was to produce a kingdom of priests, as Exodus 19:6 and 1 Peter 2:9 show, except that it would establish not a fleshly nation but a spiritual one, the Israel of God, made up of Christ’s faithful anointed followers, as Galatians 6:16 says. It succeeds because instead of condemning Christ’s disciples as sinners it provides for the forgiveness of their sins through his sacrifice, as Jeremiah 31:31-34 foretold. Once they receive a clean standing before Jehovah, he adopts them into his heavenly family and anoints them with holy spirit, as Romans 8:15-17 and 2 Corinthians 1:21 indicate, so that they experience a new birth to a living hope reserved in the heavens, as 1 Peter 1:3, 4 puts it, and since such an elevated status is entirely new to humans they are called a new creation, as 2 Corinthians 5:17 says. The Bible reveals that 144,000 will share in ruling redeemed mankind from heaven, as Revelation 14:1-4 shows.',
+      scriptures: ['Jeremiah 31:31-34']
+    },
+    {
+      id: 'worship-cl19-share-secret', topic: 'worship', src: 'cl-ch19',
+      stem: 'What privilege do Christians have regarding Jehovah’s sacred secret?',
+      options: [
+        'It is reserved for the clergy, who alone are authorized to explain it to their flocks.',
+        'It was fully understood by the prophets, who recorded every detail for later generations.',
+        'It can be grasped by anyone through diligent study, without any help from Jehovah’s spirit.',
+        'It has been revealed to his holy ones, and we can share it with others who seek the truth.',
+        'It remains sealed until the great tribulation, when all mankind will finally understand it.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah quotes the apostle Paul, who wrote that the sacred secret hidden from the past systems of things and from the past generations has been revealed to his holy ones, as Colossians 1:26 states. Jehovah’s anointed holy ones have come to understand much about that secret and have shared such knowledge with millions, so all of us have the privilege of knowing what Jehovah has made known to us, the sacred secret of his will, as Ephesians 1:9 says. The book describes the sacred secret as an astonishing display of the greatly diversified wisdom of God, as Ephesians 3:8-10 calls it, and it urges us to share this marvelous secret with others, helping them likewise to peer into the unfathomable wisdom of Jehovah.',
+      scriptures: ['Colossians 1:26']
+    },
+    {
+      id: 'god-cl20-humility-not-weakness', topic: 'god', src: 'cl-ch20',
+      stem: 'What is godly humility, and why is it not a sign of weakness?',
+      options: [
+        'It is a lack of grandeur that makes Jehovah approachable, and it shows that he is limited in power.',
+        'It is the willingness to compromise his standards, and it shows that he is reasonable with sinners.',
+        'It is a form of timidity that keeps Jehovah from expressing anger, and it shows his great patience.',
+        'It is an awareness of one’s own limitations, and it shows that Jehovah depends on his creatures for counsel and help.',
+        'It is lowliness of mind shown in mildness and patience, and it proves Jehovah’s perfect self-control.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah defines humility as lowliness of mind, absence of arrogance and pride, and notes that as an inner quality of the heart it is manifest in such traits as mildness, patience, and reasonableness, which are part of the fruitage of the spirit at Galatians 5:22, 23. Never should these godly qualities be mistaken for weakness or timidity, for they are not incompatible with Jehovah’s righteous anger or his use of destructive power, and by his humility and mildness he demonstrates his immense strength and his power to control himself perfectly, as Isaiah 42:14 implies. The book also observes that knowledge and intelligence do not necessarily make people humble, for knowledge puffs up, as 1 Corinthians 8:1 says, and it quotes a reference work stating that humility is an essential root of all wisdom, so genuine wisdom cannot exist apart from it.',
+      scriptures: ['Isaiah 42:14']
+    },
+    {
+      id: 'god-cl20-bow-low', topic: 'god', src: 'cl-ch20',
+      stem: 'How did Jehovah show humility in his dealings with the prophet Jeremiah?',
+      options: [
+        'He gave Jeremiah a vision of his throne, so that the prophet could see how great his God is.',
+        'He excused Jeremiah from the difficult assignment, since the prophet was too young to speak.',
+        'He was willing to bow low, coming down to Jeremiah’s level to give him favorable attention.',
+        'He sent an angel to speak for him, so that Jeremiah would not be overwhelmed by his glory.',
+        'He allowed Jeremiah to correct his pronouncements, so that the prophet’s words became his own.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes what the prophet Jeremiah said to Jehovah, You will surely remember and bow low over me, as Lamentations 3:20 reads, and it marvels that Jehovah, the Sovereign Lord of the universe, was willing to bow low, or come down to Jeremiah’s level, in order to give that imperfect human favorable attention, just as he is described as stooping down from his height to look on heaven and earth, as Psalm 113:7 suggests. A footnote explains that the ancient scribes, or Sopherim, changed that verse to say that Jeremiah, not Jehovah, is the one bowing low, since they thought it unfitting to attribute such a humble act to God, and many translations therefore miss the point of this beautiful verse. David similarly sang that Jehovah’s humility makes him great, as Psalm 18:35 says, and the book asks who of us would have any hope of salvation if Jehovah were not humble enough to deal with us as a mild and loving Father.',
+      scriptures: ['Lamentations 3:20']
+    },
+    {
+      id: 'god-cl20-humility-vs-modesty', topic: 'god', src: 'cl-ch20',
+      stem: 'Why does the Bible never describe Jehovah as modest?',
+      options: [
+        'Modesty implies awareness of one’s limitations, but the Almighty has none except those he imposes.',
+        'Modesty is a quality of the heart that only imperfect humans can display toward one another.',
+        'Modesty belongs to the Law covenant, which ended when the Christian congregation began.',
+        'Modesty would require Jehovah to submit to the judgments of his own Son, the appointed King.',
+        'Modesty is the same as humility, and the Bible simply prefers to describe Jehovah as humble instead.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah draws a distinction between humility and modesty, noting that modesty is a beautiful quality for faithful humans to cultivate and is associated with wisdom, for Proverbs 11:2 says that wisdom is with the modest ones. However, the Bible never speaks of Jehovah as being modest, because modesty as used in the Scriptures suggests a proper awareness of one’s own limitations, and the Almighty has no limitations except for those he imposes upon himself because of his own righteous standards, as Mark 10:27 and Titus 1:2 imply. Furthermore, as the Most High he is subject to no one, so the concept of modesty simply does not apply to him. Jehovah is, though, humble and mild, and his Word speaks of the mildness that comes from wisdom, as James 3:13 says.',
+      scriptures: ['Proverbs 11:2']
+    },
+    {
+      id: 'org-cl20-delegates-listens', topic: 'org', src: 'cl-ch20',
+      stem: 'What example does Jehovah set for those who carry authority among his people?',
+      options: [
+        'He listens to complaints but never changes his course, so counsel has no real effect on his decisions.',
+        'He delegates responsibility and listens to suggestions, even though he needs no counsel at all.',
+        'He decides every matter personally, so that his creatures never share in the outcome at all.',
+        'He consults only the most intelligent angels, since their advice is closest to his own.',
+        'He delegates only to his Son, keeping all other creatures out of his purposes entirely.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah finds heartwarming proof of Jehovah’s humility in his willingness to delegate responsibility and to listen, and it observes that he does so even though he has no need for assistance or counsel, as Isaiah 40:13, 14 and Romans 11:34, 35 show. For example, Jehovah told Abraham that he would go down to see whether Sodom and Gomorrah were acting according to the outcry that had reached him, and though the all-seeing God could learn their condition on his own, he humbly gave angels the assignment to investigate, as Genesis 18:20, 21 and 19:1 relate. Jehovah also asked his angels to suggest ways to bring about the downfall of wicked King Ahab, and he accepted the suggestion of one angel and commissioned him to follow through on it, as 1 Kings 22:19-22 records.',
+      scriptures: ['Isaiah 40:13, 14']
+    },
+    {
+      id: 'worship-cl20-abraham-persists', topic: 'worship', src: 'cl-ch20',
+      stem: 'How did Jehovah respond when Abraham kept pleading about Sodom?',
+      options: [
+        'He agreed to spare the cities only if 50 righteous men could be found in them.',
+        'He told Abraham that the fate of Sodom had already been sealed and could not possibly be changed.',
+        'He ignored Abraham’s questions until the patriarch stopped speaking and returned home.',
+        'He patiently let his friend lower the number from 50 to ten, never becoming hot with anger.',
+        'He rebuked Abraham for questioning the Judge of all the earth and ended the conversation.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah describes how Abraham was puzzled when Jehovah first told him of his intention to destroy Sodom and Gomorrah, and the faithful man said, It is unthinkable of you, adding, Will the Judge of all the earth not do what is right? as Genesis 18:23-33 records. He asked whether Jehovah would spare the cities if 50 righteous men could be found there, and Jehovah assured him that he would; Abraham asked again, lowering the number to 45, then 40, and so on, persisting until the number was as low as ten, and Jehovah patiently and humbly allowed his friend and servant to express his concerns in this way. During the same interchange Abraham also came to see that Jehovah is slow to anger, as Exodus 34:6 says, for he twice begged, Jehovah, please, do not become hot with anger, and Jehovah truly does have the mildness that comes from wisdom.',
+      scriptures: ['Genesis 18:23-33']
+    },
+    {
+      id: 'living-cl20-reasonable-meaning', topic: 'living', src: 'cl-ch20',
+      stem: 'What does it mean that Jehovah is reasonable, and how did Ezekiel’s vision illustrate it?',
+      options: [
+        'It means yielding and adaptable, like the chariot whose wheels could change direction instantly.',
+        'It means predictable, like the chariot that always travelled in a straight line through the heavens.',
+        'It means indecisive, like a driver who cannot choose which of the four directions to take.',
+        'It means gradual, like a heavy freight train that needs a mile to stop after the brakes are applied.',
+        'It means cautious, like a supertanker that plows on for two miles even with its engines reversed.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that as used in the Bible the word reasonable literally means yielding, and that this quality too is a hallmark of divine wisdom, for the wisdom from above is reasonable, as James 3:17 says. Jehovah is adaptable, and his very name teaches us that he becomes whatever is needed in order to fulfill his purposes, as Exodus 3:14 implies. Ezekiel was given a vision of the heavenly part of Jehovah’s organization, a chariot of awe-inspiring proportions whose four-sided wheels were full of eyes so that they could see everywhere and change direction instantly, moving at the speed of lightning and even making right-angled turns, as Ezekiel 1:14-28 describes. By contrast, humans and their organizations are often as rigid as a freight train that needs over a mile to stop or a supertanker that coasts onward for five miles after its engines are shut off, and such pride-driven rigidity has bankrupted corporations and toppled governments, as Proverbs 16:18 warns.',
+      scriptures: ['James 3:17']
+    },
+    {
+      id: 'god-cl20-lot-nineveh', topic: 'god', src: 'cl-ch20',
+      stem: 'How did Jehovah show reasonableness in the cases of Lot and of Nineveh?',
+      options: [
+        'He refused Lot’s plea to flee to Zoar but relented only after Abraham interceded for the city.',
+        'He destroyed Zoar along with Sodom and Gomorrah, even though Lot had begged him to spare it.',
+        'He gave Nineveh 40 more years to repent, though Jonah had announced only 40 days of warning to that city.',
+        'He accepted Nineveh’s repentance but still carried out the destruction that he had announced.',
+        'He spared Zoar at Lot’s request and turned back from destroying Nineveh when its people repented.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah recalls that Lot and his family were told to escape to the mountainous region, but Lot begged, Not there, please, Jehovah, and pleaded that he and his family be allowed to flee to the nearby city of Zoar, which Jehovah had intended to destroy. Although Lot’s fears had no real basis, Jehovah yielded to his pleas, and the angel told him, Very well, I will also show you consideration by not overthrowing the town you speak of, as Genesis 19:17-22 records. Later, when Jonah proclaimed that Nineveh would be destroyed in 40 days, the Ninevites repented, and Jehovah adapted, causing himself to become a Forgiver of sins instead of a powerful warrior, as Exodus 15:3 describes him. Jonah, by contrast, was inflexible and far less merciful, more like the freight train or the supertanker, so Jehovah patiently taught his impatient prophet a memorable lesson, as Jonah chapter 4 shows.',
+      scriptures: ['Genesis 19:17-22']
+    },
+    {
+      id: 'worship-cl20-reasonable-expectations', topic: 'worship', src: 'cl-ch20',
+      stem: 'Why can we be sure that Jehovah is reasonable in what he expects of us?',
+      options: [
+        'He adjusts his righteous standards to the times, so that his servants are never overburdened.',
+        'He compares our efforts with those of the angels, so that we strive to reach their standard.',
+        'He asks only for outward obedience, since he knows that the heart is beyond our control.',
+        'He knows how we are formed and remembers that we are dust, never asking more than we can do.',
+        'He accepts whatever we are able to give, since he measures our devotion by our good intentions.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah observes that Jehovah understands our limitations and imperfections better than we ourselves do, for David said that he well knows how we are formed, remembering that we are dust, as Psalm 103:14 records, and he never expects of us more than we can do. The Bible contrasts human masters who are good and reasonable with those who are hard to please, as 1 Peter 2:18 says, and Proverbs 19:17 shows which type of Master Jehovah is, for the one showing favor to the lowly is lending to Jehovah, so that the Creator views himself as indebted to mere humans who perform deeds of mercy. Jehovah also listens to our prayers, and they may actually move him to do what he might not have done otherwise, as James 5:16 says. None of this means that he compromises his righteous principles, for he is holy and will never pollute his standards, as Leviticus 11:44 states.',
+      scriptures: ['Psalm 103:14']
     }
   ];
 
