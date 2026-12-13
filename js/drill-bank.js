@@ -2337,6 +2337,21 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 2, pp. 1017-1027', title: '“Spirit”',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Spirit/',
       summary: 'The Insight article on spirit: ruʹach and pneuʹma as breath, wind, vital force, spirit persons, and God’s active force; how the holy spirit helped, guided, gifted, anointed, and unified the first-century congregation; and how it is gained, retained, or grieved.'
+    },
+    'it-sheol': {
+      pub: 'it', ref: 'Vol. 2, pp. 922-923', title: '“Sheol”',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Sheol/',
+      summary: 'Sheol is mankind’s common grave, derived from a verb meaning “ask” because of the grave’s insatiability; the article traces its 65 occurrences, the confusion caused by translating it “hell,” its silence and lack of consciousness, Jonah’s use of the word, and its being emptied in the resurrection.'
+    },
+    'it-hades': {
+      pub: 'it', ref: 'Vol. 2, pp. 1015-1016', title: '“Hades”',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hades/',
+      summary: 'Hades is the Greek equivalent of Sheol and perhaps means “the unseen place”; its ten occurrences, the Septuagint’s use of it for sheʼohlʹ, the gates of Hades at Matthew 16:18, and its being emptied and destroyed at Revelation 20:13, 14.'
+    },
+    'it-gehenna': {
+      pub: 'it', ref: 'Vol. 1, pp. 905-906', title: '“Gehenna”',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gehenna/',
+      summary: 'Gehenna is the Greek form of “Valley of Hinnom,” Jerusalem’s rubbish and refuse valley; the article shows why Jesus’ use of it symbolizes complete destruction rather than everlasting torment, and how James applied it to the tongue.'
     }
   };
 
@@ -24226,6 +24241,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Insight on the Scriptures explains that as living stones, spirit-anointed Christians were formed into a spiritual Temple based on Christ, one through which spiritual sacrifices would be made and in which God would reside by spirit, as 1 Peter 2:4-6, Romans 15:15, 16, 1 Corinthians 3:16, 6:19, 20, and Ephesians 2:20-22 show. God’s spirit is a unifying force of enormous strength, and as long as such Christians allowed it free course among them, it joined them peacefully together in bonds of love and devotion to God, his Son, and one another, as Ephesians 4:3-6 and 1 John 4:12, 13 indicate. This was the basic and primary factor producing good order and effective guidance among them, and their confidence was in God’s spirit operating on them, not in fleshly abilities or background, as 1 Corinthians 2:1-5 and Philippians 3:1-8 say.',
       scriptures: ['Ephesians 4:3-6']
+    },
+    {
+      id: 'life-clsheol-common-grave', topic: 'life', src: 'it-sheol',
+      stem: 'What is Sheol, and from what is the Hebrew word apparently derived?',
+      options: [
+        'It is an individual burial plot, and it is derived from a word meaning “dig” or “excavate” in Hebrew.',
+        'It is a place of fiery torment, and it is derived from a word meaning “burn” or “consume.”',
+        'It is the abode of the faithful angels, and it comes from a root meaning “serve” or “minister.”',
+        'It is the Hebrew name for the Promised Land, and it is related to a word meaning “inherit.”',
+        'It is the common grave of mankind, and it is apparently derived from a verb meaning “ask; request.”'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures defines Sheol as the common grave of mankind, gravedom, and notes that it is neither an individual burial place or grave, for which Hebrew uses qeʹver or qevu·rahʹ, nor an individual tomb, for which it uses ga·dhishʹ, as Genesis 35:20 shows. While several derivations have been offered, the word is apparently derived from the Hebrew verb sha·ʼalʹ, meaning ask or request, and in A Compendious Hebrew Lexicon Samuel Pike described Sheol as the common receptacle or region of the dead, so called from the insatiability of the grave, which is as it were always asking or craving more. The entry adds that Sheol is located somewhere under the earth and that the state of the dead there is one of neither pain nor pleasure, as the Encyclopædia Britannica noted.',
+      scriptures: ['Genesis 35:20']
+    },
+    {
+      id: 'bible-clsheol-kjv-translation', topic: 'bible', src: 'it-sheol',
+      stem: 'How have Bible translations handled the Hebrew word sheʼohlʹ, and why is that a problem?',
+      options: [
+        'The King James Version renders it “hell” 31 times, “grave” 31 times, and “pit” 3 times, blurring its meaning.',
+        'Every major translation simply transliterates it as “Sheol,” so readers meet an unfamiliar Hebrew word.',
+        'Translations consistently render it “hell,” which accurately conveys the Bible’s teaching about the condition of the dead.',
+        'Most translations leave the word untranslated in the text and explain it only in a footnote or glossary.',
+        'The King James Version avoids the word entirely, substituting “the underworld” in all 65 occurrences.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that the Hebrew word sheʼohlʹ occurs 65 times in the Masoretic text, and that in the King James Version it is translated 31 times as hell, 31 times as grave, and 3 times as pit, while the Catholic Douay Version rendered the word 63 times as hell, once as pit, and once as death. The entry observes that there is no English word that conveys the precise sense of sheʼohlʹ, and it quotes Collier’s Encyclopedia, which said that since Sheol in Old Testament times referred simply to the abode of the dead and suggested no moral distinctions, the word hell, as understood today, is not a happy translation. More recent versions therefore transliterate the word into English as Sheol, as the Revised Standard Version, the American Translation, and the New World Translation do; at Isaiah 7:11 the Hebrew text originally read sheʼohlʹ and was rendered Hades in the ancient Greek versions of Aquila, Symmachus, and Theodotion.',
+      scriptures: ['Isaiah 7:11']
+    },
+    {
+      id: 'life-clsheol-no-consciousness', topic: 'life', src: 'it-sheol',
+      stem: 'What is the condition of those in Sheol?',
+      options: [
+        'They experience reward or punishment according to the life they lived on earth.',
+        'They are unconscious and inactive, neither praising God nor mentioning him.',
+        'They are conscious and can observe the affairs of the living from a distance.',
+        'They are conscious but unable to communicate with the living in any way.',
+        'They rest in a state of peaceful awareness until the resurrection awakens them.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures points out that while the Greek teaching of the immortality of the human soul infiltrated Jewish religious thinking in later centuries, the Bible record shows that Sheol refers to mankind’s common grave as a place where there is no consciousness, as Ecclesiastes 9:4-6, 10 states, and that those in Sheol neither praise God nor mention him, as Psalm 6:4, 5 and Isaiah 38:17-19 say. Yet it cannot be said that Sheol simply represents a condition of being separated from God, since the Scriptures show that Sheol is in front of him and that God is in effect there, as Proverbs 15:11, Psalm 139:7, 8, and Amos 9:1, 2 indicate. For this reason Job, longing to be relieved of his suffering, prayed that he might go to Sheol and later be remembered by Jehovah and called out from it, as Job 14:12-15 records.',
+      scriptures: ['Ecclesiastes 9:4-6, 10']
+    },
+    {
+      id: 'jesus-clsheol-jonah', topic: 'jesus', src: 'it-sheol',
+      stem: 'How did Jonah’s reference to “the belly of Sheol” apply to Jesus?',
+      options: [
+        'Jonah meant that he had actually died and been resurrected, and Jesus said the same would happen to him.',
+        'Jonah was describing the fish as a place of torment, and Jesus warned that the wicked would go to such a place.',
+        'Jonah spoke of the sea as Sheol, and Jesus said his disciples would be preserved through a great storm.',
+        'Jonah used the expression to describe Jerusalem, and Jesus applied it to the city that rejected him.',
+        'Jonah compared the fish’s interior to Sheol, and Jesus likened it to his three days in the heart of the earth.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that in the account about Jonah, the prophet prayed to Jehovah from the inward parts of the fish, saying, Out of the belly of Sheol I cried for help, as Jonah 2:1, 2 records, so Jonah was comparing the inside of the fish to Sheol. He was as good as dead inside the fish, but Jehovah brought up his life from the pit, or Sheol, by preserving him alive and having him disgorged, as Jonah 2:6 and Psalm 30:3 show. Jesus compared Jonah’s being in the belly of the fish with what would happen in his own case, saying that just as Jonah was in the belly of the huge fish three days and three nights, so the Son of man would be in the heart of the earth three days and three nights, as Matthew 12:40 records, and although Jesus did not use the word Sheol here, the apostle Peter used the word Hades when referring to Jesus’ death and resurrection, as Acts 2:27 shows.',
+      scriptures: ['Jonah 2:1, 2']
+    },
+    {
+      id: 'life-clsheol-emptied', topic: 'life', src: 'it-sheol',
+      stem: 'What will finally happen to Sheol, or Hades?',
+      options: [
+        'It will continue to receive the dead throughout the Thousand Year Reign.',
+        'It will be sealed forever once the last of the faithful are raised to heaven.',
+        'It will be emptied by a resurrection of all those in it and then destroyed.',
+        'It will be enlarged to hold the wicked, who remain there forever after judgment.',
+        'It will be moved to a new location when the earth is cleansed and renewed.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures notes that on the day of Pentecost 33 C.E., the apostle Peter quoted from Psalm 16:10 and applied it to Christ Jesus, and that Luke, in quoting Peter’s words, used the Greek word haiʹdes, thereby showing that Sheol and Hades refer to the same thing, mankind’s common grave, as Acts 2:25-27, 29-32 indicates. The entry adds that during the Thousand Year Reign of Jesus Christ, Sheol, or Hades, is emptied and destroyed through a resurrection of all of those in it, as Revelation 20:13, 14 says. Abel apparently was the first one to go to Sheol, and since then countless millions of human dead have joined him in the dust of the ground, and Sheol is spoken of as the land of darkness and a place of silence, as Job 10:21 and Psalm 115:17 say.',
+      scriptures: ['Revelation 20:13, 14']
+    },
+    {
+      id: 'bible-clhades-unseen-place', topic: 'bible', src: 'it-hades',
+      stem: 'What does the Greek word haiʹdes, or Hades, mean, and how often does it occur?',
+      options: [
+        'It means “the fiery place,” and it occurs twelve times in the Christian Greek Scriptures and their footnotes.',
+        'It means “the lowest place,” and it occurs seventy-three times in the Greek Scriptures.',
+        'It means “the dark region,” and it occurs sixty-five times in the earliest manuscripts.',
+        'It means “the place of judgment,” and it occurs forty times in the book of Revelation.',
+        'It perhaps means “the unseen place,” and it occurs ten times in the earliest Greek manuscripts.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures states that Hades is the common transliteration into English of the corresponding Greek word haiʹdes, which perhaps means the unseen place, and that the word Hades occurs ten times in the earliest manuscripts of the Christian Greek Scriptures, at Matthew 11:23; 16:18; Luke 10:15; 16:23; Acts 2:27, 31; Revelation 1:18; 6:8; and 20:13, 14. The King James Version translates haiʹdes as hell in these texts, but the Revised Standard Version renders it Hades, with the exception of Matthew 16:18, where powers of death is used, though the footnote reads gates of Hades, and Hades rather than hell is used in many modern translations.',
+      scriptures: ['Matthew 11:23']
+    },
+    {
+      id: 'bible-clhades-septuagint', topic: 'bible', src: 'it-hades',
+      stem: 'How does the Septuagint show the relationship between Sheol and Hades?',
+      options: [
+        'It uses “Hades” only in the Psalms, where the word appears ten times in all.',
+        'It translates sheʼohlʹ always as “grave,” never using a Greek term for the underworld.',
+        'It uses “Hades” interchangeably with “Gehenna,” treating the two words as synonyms.',
+        'It uses “Hades” 73 times, employing it 60 times to translate the Hebrew word sheʼohlʹ.',
+        'It avoids the word “Hades” entirely, since that term belonged only to Greek mythology and its gods.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that the Greek Septuagint translation of the Hebrew Scriptures, from Genesis to Malachi, uses the word Hades 73 times, employing it 60 times to translate the Hebrew word sheʼohlʹ, commonly rendered Sheol. Luke, the divinely inspired writer of Acts, definitely showed Hades to be the Greek equivalent of Sheol when he translated Peter’s quotation from Psalm 16:10, as Acts 2:27 shows, and inversely nine modern Hebrew translations of the Christian Greek Scriptures use the word Sheol to translate Hades at Revelation 20:13, 14, while the Syriac translation uses the related word Shiul.',
+      scriptures: ['Acts 2:27']
+    },
+    {
+      id: 'life-clhades-common-grave', topic: 'life', src: 'it-hades',
+      stem: 'What kind of place is Hades, according to the Scriptures?',
+      options: [
+        'It is the common grave of mankind, where the dead and buried ones are unseen.',
+        'It is a single memorial tomb, such as the one in which Jesus was laid.',
+        'It is an individual grave, purchased by a family for its own dead and marked with a stone.',
+        'It is a subterranean prison where the demons are kept in darkness until the judgment day.',
+        'It is the heavenly court where the resurrected are judged before the throne.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that Hades does not refer to a single grave, for which Greek uses taʹphos, or to a single tomb, for which it uses mneʹma, or to a single memorial tomb, for which it uses mne·meiʹon, but to the common grave of mankind, where the dead and buried ones are unseen. It thus signifies the same as the corresponding word Sheol, and an examination of its use in all its ten occurrences, including Matthew 16:18 and Revelation 20:13, 14, bears this out. In all but two cases in which the word Hades is used in the Christian Greek Scriptures it is related to death, either in the verse itself or in the immediate context, and the entry notes that the Bible Hades is not the imagined place that the ancient non-Christian Greeks described in their mythologies as a dark, sunless region within the earth, for there was no resurrection from such a mythological underworld.',
+      scriptures: ['Matthew 16:18']
+    },
+    {
+      id: 'life-clhades-gates', topic: 'life', src: 'it-hades',
+      stem: 'What did Jesus mean when he said that “the gates of Hades” would not overpower the congregation?',
+      options: [
+        'The keys of Hades would be given to the apostles, who could lock its gates against the wicked.',
+        'The congregation would be protected from martyrdom, since its enemies could not put it to death.',
+        'Its gates would open to release the dead by means of a resurrection, as happened with Christ himself.',
+        'The congregation would never be buried, since its members would all be taken to heaven alive.',
+        'Hades would lose its power over the nations once the Roman Empire adopted Christianity as its religion.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures notes that concerning the Christian congregation, Jesus said at Matthew 16:18 that the gates of Hades, or powers of death, will not overpower it, and that King Hezekiah, when on the verge of death, similarly said, In the midst of my days I will go into the gates of Sheol, as Isaiah 38:10 records. It therefore becomes apparent that Jesus’ promise of victory over Hades means that its gates will open to release the dead by means of a resurrection, even as was the case with Christ Jesus himself, who entered within the gates of Hades when buried by Joseph of Arimathea. Whereas those gates were still holding David within their domain in Peter’s day, as Acts 2:29 says, they had swung open for Christ Jesus when his Father resurrected him, and thereafter Jesus is the Holder of the keys of death and of Hades, as Revelation 1:17, 18 says.',
+      scriptures: ['Matthew 16:18']
+    },
+    {
+      id: 'life-clhades-rev20', topic: 'life', src: 'it-hades',
+      stem: 'What does Revelation show about the final end of Hades?',
+      options: [
+        'Hades gives up the dead in it and is then cast into the lake of fire, the second death.',
+        'Hades is emptied at the beginning of the Thousand Year Reign and then left vacant forever.',
+        'Hades receives the resurrected wicked after judgment and holds them for a thousand years.',
+        'Hades is merged with Gehenna, so that the two become one place of eternal torment.',
+        'Hades is destroyed at Armageddon, before the resurrection of the unrighteous begins.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures observes that at Revelation 6:8 Hades is figuratively pictured as closely following after the rider of the pale horse, personalized Death, to receive the victims of the death-dealing agencies of war, famine, plagues, and wild beasts. The sea, which at times serves as a watery grave, is mentioned in addition to Hades, the common earthen grave, in order to stress the inclusiveness of all such dead ones when Revelation 20:13, 14 says that the sea, death, and Hades are to give up the dead in them. Thereafter death and Hades are cast into the lake of fire, the second death, and they thereby figuratively die out of existence, which signifies the end of Hades, or Sheol, the common grave of mankind, as well as of death inherited through Adam.',
+      scriptures: ['Revelation 20:13, 14']
+    },
+    {
+      id: 'bible-clgehenna-name', topic: 'bible', src: 'it-gehenna',
+      stem: 'What does the name Gehenna mean, and how often does it appear in the Christian Greek Scriptures?',
+      options: [
+        'It is the Hebrew word for “rubbish heap,” and it appears 31 times in the Greek Scriptures and their footnotes.',
+        'It is the Greek form of “Valley of Hinnom,” and it appears 12 times in the Christian Greek Scriptures.',
+        'It is the Greek form of “Valley of Kidron,” and it appears 10 times in the Greek Scriptures.',
+        'It is the Hebrew form of “Valley of Hinnom,” and it appears 65 times in the Hebrew Scriptures.',
+        'It is the Greek name for the lake of fire, and it appears only in the book of Revelation.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures explains that Gehenna is the Greek form of the Hebrew Geh Hin·nomʹ, Valley of Hinnom, and that this name appears 12 times in the Christian Greek Scriptures, where many translators take the liberty to render it by the word hell, while a number of modern translations transliterate the word from the Greek geʹen·na, as Matthew 5:22 shows in several versions. The deep, narrow Valley of Hinnom, later known by this Greek name, lay to the south and southwest of ancient Jerusalem and is the modern-day Wadi er-Rababi, as Joshua 15:8 and 18:16 indicate.',
+      scriptures: ['Matthew 5:22']
+    },
+    {
+      id: 'life-clgehenna-valley', topic: 'life', src: 'it-gehenna',
+      stem: 'What happened in the Valley of Hinnom in Bible times?',
+      options: [
+        'It was the place where the tabernacle stood before Solomon built the temple on Mount Moriah.',
+        'It was a garden where the kings of Judah were buried, and later a market for the city’s traders.',
+        'Kings Ahaz and Manasseh offered human sacrifices by fire to Baal there, until Josiah polluted the site.',
+        'The Israelites assembled there each year to celebrate the Festival of Booths in booths of branches.',
+        'It served as the camp of the Philistine armies whenever they besieged the city of Jerusalem in ancient times.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures records that Judean Kings Ahaz and Manasseh engaged in idolatrous worship in the Valley of Hinnom, which included the making of human sacrifices by fire to Baal, as 2 Chronicles 28:1, 3 and 33:1, 6 and Jeremiah 7:31, 32 and 32:35 show. Later, to prevent such activities there in the future, faithful King Josiah had the place of idolatrous worship polluted, particularly the section called Topheth, as 2 Kings 23:10 records. The entry also notes that God prophetically decreed that the Valley of Hinnom would serve as a place for mass disposal of dead bodies rather than for the torture of live victims, as Jeremiah 7:32, 33 and 19:2, 6, 7, 10, 11 indicate, and that Jeremiah 31:40 refers to the low plain of the carcasses and of the fatty ashes.',
+      scriptures: ['2 Kings 23:10']
+    },
+    {
+      id: 'life-clgehenna-not-torment', topic: 'life', src: 'it-gehenna',
+      stem: 'Why is Gehenna not a symbol of everlasting torment?',
+      options: [
+        'The valley was never used for anything at all after the days of King Josiah of Judah.',
+        'Gehenna lay outside the land of Israel, so Jesus’ Jewish audience would not have known it.',
+        'The word Gehenna refers to a Greek myth about the underworld rather than to a real place.',
+        'Jehovah expressed repugnance for the fiery sacrifices, and he decreed the valley for dead bodies, not torture.',
+        'Gehenna was a place of worship for the faithful, so Jesus could hardly use it to picture an adverse judgment from God.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures acknowledges that some commentators endeavor to link the fiery characteristic of Gehenna with the burning of human sacrifices carried on before Josiah’s reign and on that basis hold that Gehenna was used by Jesus as a symbol of everlasting torment. However, since Jehovah God expressed repugnance for that practice, saying that it was a thing that he had not commanded and that had not come up into his heart, as Jeremiah 7:31 and 32:35 say, it seems most unlikely that God’s Son, in discussing divine judgment, would make such idolatrous practice the basis for the symbolic meaning of Gehenna. God prophetically decreed that the Valley of Hinnom would serve as a place for mass disposal of dead bodies rather than for the torture of live victims, as Jeremiah 7:32, 33 and 19:2, 6, 7, 10, 11 show, and the Jewish commentator David Kimhi described it as a loathsome place where they throw unclean things and carcasses and where a continual fire burned.',
+      scriptures: ['Jeremiah 7:31']
+    },
+    {
+      id: 'life-clgehenna-destruction', topic: 'life', src: 'it-gehenna',
+      stem: 'What does Gehenna symbolize when Jesus uses it?',
+      options: [
+        'A place of weeping and gnashing of teeth where the wicked remain conscious forever.',
+        'Utter destruction resulting from adverse judgment, with no resurrection to life possible.',
+        'A period of purification after death, after which the sinner is restored to God’s favor.',
+        'The temporary holding place of the wicked until they are judged at the great white throne.',
+        'The destruction of the Devil and the demons, but never of human beings who reject God.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures states that it is evident Jesus used Gehenna as representative of utter destruction resulting from adverse judgment by God, hence with no resurrection to life as a soul being possible, as Matthew 10:28 and Luke 12:4, 5 show. The scribes and Pharisees as a wicked class were denounced as subjects for Gehenna, as Matthew 23:13-15, 33 records, and to avoid such destruction Jesus’ followers were to get rid of anything causing spiritual stumbling, the cutting off of a hand or foot and the tearing out of an eye figuratively representing their deadening of these body members with reference to sin. Jesus also apparently alluded to Isaiah 66:24 in describing Gehenna as a place where their maggot does not die and the fire is not put out, as Mark 9:47, 48 says, and that picture is not of torture but of complete destruction, for the Isaiah text dealt with the carcasses of the men who were transgressing against God, and the Biblical use of Gehenna corresponds to that of the lake of fire at Revelation 20:14, 15.',
+      scriptures: ['Matthew 10:28']
+    },
+    {
+      id: 'living-clgehenna-tongue', topic: 'living', src: 'it-gehenna',
+      stem: 'How did the disciple James apply the word “Gehenna”?',
+      options: [
+        'A lying tongue will be cut out, since Gehenna was the place where criminals were executed.',
+        'The tongue of the wise brings healing, and Gehenna is the reward of those who refuse to listen.',
+        'A gossip’s tongue defiles the congregation, and Gehenna is the fire that purifies it.',
+        'An unruly tongue is a world of unrighteousness and can cause the user to be sentenced to symbolic Gehenna.',
+        'The tongue of a teacher must be trained, since teachers will receive a heavier judgment than other Christians do.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that the disciple James’ use of the word Gehenna shows that an unruly tongue is itself a world of unrighteousness and that one’s whole round of living can be affected by fiery words that defile the speaker’s body. The tongue of such a one, full of death-dealing poison and so giving evidence of a bad heart condition, can cause the user to be sentenced by God to go to the symbolic Gehenna, as James 3:6, 8 says, and Jesus likewise warned that by our words we will be declared righteous or condemned, as Matthew 12:37 records. James was the only Biblical writer besides Matthew, Mark, and Luke to use the word Gehenna.',
+      scriptures: ['James 3:6, 8']
     }
   ];
 
