@@ -2227,6 +2227,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 12, pp. 118-127', title: '“Is There Injustice With God?”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002035',
       summary: 'Explains why a just God permits injustice, tracing the issue of sovereignty and human integrity back to Eden and showing why his judgments are always fair.'
+    },
+    'cl-ch13': {
+      pub: 'cl', ref: 'Chapter 13, pp. 128-137', title: '“The Law of Jehovah Is Perfect”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002036',
+      summary: 'Surveys the Mosaic Law — its exaltation of Jehovah’s sovereignty, its holiness code, its balanced justice, and its provisions of mercy for the vulnerable.'
+    },
+    'cl-ch14': {
+      pub: 'cl', ref: 'Chapter 14, pp. 138-147', title: 'Jehovah Provides “a Ransom in Exchange for Many”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002037',
+      summary: 'Explains why a ransom was needed, why it had to be a perfect human corresponding to Adam, and what benefits it brings to the heavenly and earthly groups.'
     }
   };
 
@@ -21596,6 +21606,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Draw Close to Jehovah notes that none of us can claim that all our ways are justice, for our limited perspective often clouds our perception of what is right, as Deuteronomy 32:4 implies of Jehovah alone. Abraham pleaded with Jehovah concerning the destruction of Sodom despite the rampant wickedness there, asking whether God would really sweep away the righteous with the wicked, as Genesis 18:23-33 records, and the answer was no, for it was only when righteous Lot and his daughters arrived safely at Zoar that Jehovah made it rain sulfur and fire on Sodom, as Genesis 19:22-24 says. In contrast, Jonah became hot with anger when God extended mercy to the people of Nineveh, since he had already announced their destruction and would have been content to see them exterminated regardless of their heartfelt repentance, as Jonah 3:10–4:1 shows.',
       scriptures: ['Genesis 18:23-33']
+    },
+    {
+      id: 'bible-cl13-lawgiver', topic: 'bible', src: 'cl-ch13',
+      stem: 'In what ways has Jehovah proved to be the only true Lawgiver?',
+      options: [
+        'He governs the stars and the seasons, and he has left the moral law to each person’s conscience.',
+        'He governs the movements of heavenly bodies and the ranks of angels, and he gave law to mankind.',
+        'He gave the Law to Israel alone, and all other nations received their laws from human kings and councils.',
+        'He governs the angels only, and he has left the affairs of mankind to human governments.',
+        'He gave laws to Noah and Moses, and since then he has added no further requirements for man.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah cites the words that there is only one who is Lawgiver and Judge, as James 4:12 says, and it observes that Jehovah is the only true Lawgiver. Even the movements of the heavenly bodies are governed by his celestial laws, as Job 38:33 indicates, and Jehovah’s myriads of holy angels are likewise governed by divine law, for they are organized into definite ranks and serve under Jehovah’s command as his ministers, as Psalm 104:4 and Hebrews 1:7, 14 show. Jehovah has given laws to mankind as well, for each of us has a conscience, a reflection of his sense of justice and a kind of internal law that helps us distinguish right from wrong, as Romans 2:14 explains, and our first parents, blessed with a perfect conscience, needed but a few laws, as Genesis 2:15-17 records.',
+      scriptures: ['James 4:12']
+    },
+    {
+      id: 'bible-cl13-mosaic-volume', topic: 'bible', src: 'cl-ch13',
+      stem: 'How large was the Mosaic Law compared with modern legal codes, according to Draw Close to Jehovah?',
+      options: [
+        'It contained over 300 laws, while by the end of the 20th century United States federal laws filled over 50,000 pages.',
+        'It contained over 1,600 laws, while by the end of the 20th century United States federal laws filled over 100,000 pages.',
+        'It contained over 600 laws, while by the end of the 20th century United States federal laws filled over 150,000 pages.',
+        'It contained over 6,000 laws, while by the end of the 20th century United States federal laws filled over 15,000 pages.',
+        'It contained over 600 laws, while by the end of the 20th century United States federal laws filled over 15,000 pages.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that many seem to think the Mosaic Law was an unwieldy, complex set of laws, but that notion is far from the truth, for there are over 600 laws in the entire code. That may sound like a lot, but the book puts it in perspective: by the end of the 20th century, the federal laws of the United States filled over 150,000 pages of legal books, and every two years some 600 more laws are added. So in terms of sheer volume the mountain of human laws dwarfs the Mosaic Law, yet God’s Law governed the Israelites in areas of life that modern laws do not even begin to touch, and the Hebrew word for law, toh·rahʹ, means instruction, as the book notes in a footnote. No wonder David could write that the law of Jehovah is perfect, as Psalm 19:7 says.',
+      scriptures: ['Psalm 19:7']
+    },
+    {
+      id: 'worship-cl13-greatest-command', topic: 'worship', src: 'cl-ch13',
+      stem: 'What was the greatest commandment of the Mosaic Law, and how were the Israelites to express that love?',
+      options: [
+        'To love Jehovah with all the heart, soul, and strength, which they did by serving him.',
+        'To love Jehovah with all the heart, soul, and strength, which they did by offering sacrifices at his temple each year.',
+        'To love their fellow man as themselves, which they did by caring for widows, orphans, and foreign residents.',
+        'To obey the Ten Commandments and keep the Sabbath and the three festivals.',
+        'To teach the Law to their children each day, which they did by writing it on the doorposts of their homes.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that the Law exalted Jehovah’s sovereignty, and this is what makes the Mosaic Law beyond comparison with any other law code. The greatest of its laws was the Shema, which called on Israel to listen because Jehovah their God is one Jehovah and to love Jehovah their God with all their heart, all their soul, and all their strength, as Deuteronomy 6:4, 5 records. How were God’s people to express love for him? They were to serve him, submitting to his sovereignty, as Deuteronomy 11:13 shows, and each Israelite showed his acceptance of that sovereignty by submitting to those placed in authority over him, whether parents, chieftains, judges, priests, or eventually the king, for Jehovah viewed any rebellion against those in authority as rebellion against him.',
+      scriptures: ['Deuteronomy 6:4, 5']
+    },
+    {
+      id: 'living-cl13-cities-refuge', topic: 'living', src: 'cl-ch13',
+      stem: 'How did the Law provide both mercy and justice for a man who killed someone by accident?',
+      options: [
+        'He could present a sin offering at the temple, and the priest would absolve him of all guilt.',
+        'He could flee to a city of refuge and live there until the death of the high priest, and then he was free.',
+        'He could flee to the altar in Jerusalem and remain there for a year, after which his guilt was removed by the priests.',
+        'He could pay a ransom to the dead man’s family, and the judges would then declare him innocent.',
+        'He could serve the high priest for seven years, and then he could return to his own inheritance.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that the Law mercifully acknowledged that not all wrongs are deliberate, and it explains how a man who killed someone by accident did not have to pay life for life if he took the right action by fleeing to one of the cities of refuge scattered throughout Israel. After qualified judges examined his case, he had to reside in the city of refuge until the death of the high priest, and then he would be free to live wherever he chose, as Numbers 35:12-25 records. Thus he benefited from divine mercy, while at the same time this law emphasized the great value of human life, which is why the Law also stated that no ransom could be taken for the life of a willful murderer, as Numbers 35:31 shows.',
+      scriptures: ['Numbers 35:12-25']
+    },
+    {
+      id: 'bible-cl13-thief-compensation', topic: 'bible', src: 'cl-ch13',
+      stem: 'How did the Mosaic Law deal with a thief, and how did that differ from modern practice?',
+      options: [
+        'There were no prisons; the thief was sold into slavery for seven years, and the price went to the victim’s family and the priests.',
+        'There were prisons; the thief served a fixed term, and the victim was reimbursed from the public treasury.',
+        'There were no prisons; the thief was beaten with a fixed number of strokes, and the victim received no payment.',
+        'There were prisons; the thief remained there until the victim agreed to release him, without any payment.',
+        'There were no prisons; the thief had to compensate the victim and make a further payment that varied with the case.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah observes that in some lands today the law seems to show more leniency and favor to criminals than concern for victims, for thieves may spend time in prison while their victims remain without their goods and even pay the taxes that house and feed such criminals. In ancient Israel, there were no prisons as we know them today, and there were strict limits regarding the severity of punishments, as Deuteronomy 25:1-3 shows. A thief had to compensate the victim for what had been stolen, and in addition he had to make further payment, the amount varying because judges were evidently given latitude to weigh factors such as the sinner’s repentance, which explains why the compensation required at Leviticus 6:1-7 is far less than that specified at Exodus 22:7.',
+      scriptures: ['Deuteronomy 25:1-3']
+    },
+    {
+      id: 'org-cl13-warfare-rules', topic: 'org', src: 'cl-ch13',
+      stem: 'Which restrictions did the Law place on Israel’s warfare, and how did these differ from other armies?',
+      options: [
+        'Terms of surrender came first, rape and wanton slaughter were banned, and no one under 20 was drafted.',
+        'Terms of surrender came first, prisoners were taken as slaves, fruit trees were spared, and no one under 30 served.',
+        'Surprise attacks were required, rape and wanton slaughter were banned, fruit trees were spared, and no one under 20 served.',
+        'All males were killed in every city, the fruit trees were spared, and no one under 25 served.',
+        'Terms of surrender came first, rape and wanton slaughter were banned, cities were burned, and no one under 20 served.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that even warfare was regulated under the Law, for God’s people were to wage war not to satisfy a mere lust for power or conquest but to act as God’s agents in Wars of Jehovah, as Numbers 21:14 calls them. In many cases the Israelites had to offer terms of surrender first, and if a city rejected the offer, Israel could besiege it but only according to God’s rules, for men in Israel’s army were not allowed to rape women or engage in wanton slaughter, and they were even to respect the environment by not felling the enemy’s fruit trees, as Deuteronomy 20:19, 20 shows, with the terms of surrender set out at Deuteronomy 20:10-15. The book adds that no man under 20 years of age was inducted into the army, as Numbers 1:2, 3 says, that an adult male was exempt if he suffered from undue fear, and that a newly married man was exempt for a full year, as Deuteronomy 24:5 records.',
+      scriptures: ['Deuteronomy 20:19, 20']
+    },
+    {
+      id: 'living-cl13-polygamy', topic: 'living', src: 'cl-ch13',
+      stem: 'Why did the Mosaic Law allow polygamy and relatively broad grounds for divorce?',
+      options: [
+        'Jehovah regulated practices already entrenched for centuries, and Jesus later restored the original standard.',
+        'Jehovah instituted polygamy so that Israel could grow quickly into a great nation, and Jesus ended the practice later.',
+        'Jehovah permitted polygamy as a reward for faithfulness, and Jesus abolished the practice for Christians.',
+        'Jehovah tolerated polygamy only among the kings, and Jesus extended the same tolerance to his followers.',
+        'Jehovah commanded polygamy for the patriarchs, and Jesus limited marriage to one wife for elders only.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that some might wonder why the Law allowed for polygamy, as Deuteronomy 21:15-17 implies, and it answers that such laws must be considered within the context of the times, since those who judge the Mosaic Law from the perspective of modern times and cultures are bound to misunderstand it. Jehovah’s standard, set way back in Eden, made marriage a lasting union between one husband and one wife, as Genesis 2:18, 20-24 shows, but by the time Jehovah gave the Law to Israel, polygamy had been entrenched for centuries, and he knew that his obstinate people, as Exodus 32:9 describes them, would fail even in basic commands. Wisely, then, he did not choose that era to reform all their marital practices, so he did not institute polygamy but used the Law to regulate it, and Jesus later called the broad grounds for divorce a concession made out of regard for their hard-heartedness, as Matthew 19:8 says.',
+      scriptures: ['Matthew 19:8']
+    },
+    {
+      id: 'jesus-cl14-ransom-definition', topic: 'jesus', src: 'cl-ch14',
+      stem: 'What do the Biblical terms for “ransom” mean, and what does a ransom always involve?',
+      options: [
+        'The Greek word means to rescue, the Hebrew word means to cleanse, and a ransom denotes a payment without limit.',
+        'The Greek word means to set free, the Hebrew word means to atone, and a ransom denotes a substitute of any kind.',
+        'The Greek word means to release, the Hebrew word means to blot out, and a ransom denotes a token of goodwill.',
+        'The Greek word means to let loose or release, the Hebrew word means to cover, and a ransom denotes an equivalent.',
+        'The Greek word means to purchase, the Hebrew word means to redeem, and a ransom denotes a gift without any condition attached.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that Jehovah’s solution to mankind’s plight is variously referred to as a purchase, a reconciliation, a redemption, a propitiation, and an atonement, but the expression that perhaps best describes matters is the one Jesus used when he said that the Son of man came to give his life as a ransom in exchange for many, as Matthew 20:28 reads. The Greek word used there comes from a verb meaning to let loose or to release, and it was used to describe money paid in exchange for the release of prisoners of war, so a ransom can be defined as something paid to buy something back. In the Hebrew Scriptures the word for ransom comes from a verb meaning to cover, as when God told Noah to cover the ark with tar at Genesis 6:14, and the Theological Dictionary of the New Testament observes that this word always denotes an equivalent.',
+      scriptures: ['Matthew 20:28']
+    },
+    {
+      id: 'jesus-cl14-corresponding-ransom', topic: 'jesus', src: 'cl-ch14',
+      stem: 'Why did the ransom have to be a perfect human, and why was only one sacrifice necessary?',
+      options: [
+        'It had to correspond to the angels, and since sin began with a spirit creature, release required a spirit creature.',
+        'It had to correspond to Abraham, and since the promise came through him, release required one of his descendants.',
+        'It had to correspond exactly to Adam, and since sin and death came through one man, release came through one man.',
+        'It had to correspond exactly to Adam, and since sin came through Eve, release had to come through a woman’s offspring.',
+        'It had to be greater than Adam, and since sin multiplied through many men, release required many sacrifices.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that in Adam all are dying, as 1 Corinthians 15:22 says, so the ransom had to involve the death of the exact equal of Adam, a perfect human, as Romans 5:14 indicates, and no other kind of creature could balance the scales of justice. Only a perfect human, someone not under the Adamic death sentence, could offer a corresponding ransom for all, one corresponding perfectly to Adam, as 1 Timothy 2:6 puts it. It would not be necessary for untold millions of individual humans to be sacrificed so as to correspond to each descendant of Adam, for the apostle Paul explained that through one man sin entered into the world and death through sin, as Romans 5:12 says, and since death came through a man, God provided for the redemption of mankind through a man, as 1 Corinthians 15:21 declares.',
+      scriptures: ['1 Timothy 2:6']
+    },
+    {
+      id: 'kingdom-cl14-two-groups', topic: 'kingdom', src: 'cl-ch14',
+      stem: 'Which two groups does the reconciliation through Christ’s blood involve, and what is each group’s hope?',
+      options: [
+        'The things in the heavens, Christ and his apostles, and the things on the earth, the survivors of Armageddon only.',
+        'The things in the heavens, 144,000 heavenly priests and kings, and the things on the earth, a great crowd in Paradise.',
+        'The things in the heavens, the angels who remained faithful, and the things on the earth, the 144,000 anointed.',
+        'The things in the heavens, the 144,000 who reign for a thousand years, and the things on the earth, all Israel.',
+        'The things in the heavens, the great crowd taken to heaven, and the things on the earth, the resurrected patriarchs of old.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that in his letter to the Colossians, Paul explains that God saw good through Christ to reconcile to Himself all other things by making peace through the blood Jesus shed on the torture stake, as Colossians 1:19, 20 says, and that this reconciliation involves two distinct groups, the things in the heavens and the things on the earth, as Ephesians 1:10 also indicates. The first group consists of 144,000 Christians who are given the hope of serving as heavenly priests and ruling as kings over the earth with Christ Jesus, as Revelation 7:4 and 14:1-3 show, and through them the benefits of the ransom will gradually be applied to obedient mankind over a period of a thousand years, as Revelation 20:6 says. The things on the earth are those in line to enjoy perfect life in Paradise, described at Revelation 7:9-17 as a great crowd who survive the coming great tribulation.',
+      scriptures: ['Colossians 1:19, 20']
+    },
+    {
+      id: 'worship-cl14-ransom-gift', topic: 'worship', src: 'cl-ch14',
+      stem: 'How does Draw Close to Jehovah describe the ransom, and what does it make possible?',
+      options: [
+        'It is Jehovah’s greatest act of wisdom, making possible the healing of the nations and the restoration of the earth.',
+        'It is Jehovah’s greatest expression of mercy, making possible the forgiveness of angels who sinned and returned.',
+        'It is Jehovah’s greatest provision for Israel, making possible the rebuilding of the temple and the city of Jerusalem.',
+        'It is Jehovah’s greatest gift to mankind, making possible deliverance from sin and death and the hope of everlasting life.',
+        'It is Jehovah’s greatest demonstration of power, making possible the destruction of Satan and the final vindication of his name.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah opens by quoting Paul’s description of the pitiful state in which we find ourselves, that all creation keeps on groaning together and being in pain together, as Romans 8:22 says, and it observes that from a human standpoint there seems to be no way out of suffering, sin, and death, but Jehovah does not have human limitations, as Numbers 23:19 reminds us. The God of justice has provided us with a way out of our distress, and it is called the ransom, which the book describes as Jehovah’s greatest gift to mankind, for it makes possible our deliverance from sin and death, as Ephesians 1:7 says. It is the foundation of the hope of everlasting life, whether in heaven or on a paradise earth, as Luke 23:43, John 3:16, and 1 Peter 1:4 show.',
+      scriptures: ['Ephesians 1:7']
+    },
+    {
+      id: 'bible-cl14-animal-sacrifices', topic: 'bible', src: 'cl-ch14',
+      stem: 'Why were animal sacrifices offered, and why could they not actually remove sin?',
+      options: [
+        'They showed love for God, but animals were costly, so only the wealthy could offer them acceptably at the temple in Jerusalem.',
+        'They showed gratitude for harvests, but animals were not perfect, so they had to be offered by priests alone.',
+        'They showed faith in God’s promised liberation, but animals are inferior to humans, so they were only symbolic.',
+        'They showed obedience to the Law, but animals were unclean, so they had to be repeated every single day.',
+        'They showed repentance for sin, but animals lacked blood, so they could only cover ceremonial defilement.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah observes that men of faith from Abel onward offered animal sacrifices to God and in so doing demonstrated their awareness of sin and of the need for redemption, showing their faith in God’s promised liberation through his offspring, as Genesis 3:15, 4:1-4, and Hebrews 11:4 indicate. Jehovah looked upon such sacrifices with favor and granted those worshippers a good standing, but animal offerings were at best a mere token, for animals could not really cover man’s sin since they are inferior to humans, as Psalm 8:4-8 shows. Hence the Bible says that it is not possible for the blood of bulls and of goats to take sins away, as Hebrews 10:1-4 states, so such sacrifices were only pictorial, or symbolic, of the true ransom sacrifice that was to come.',
+      scriptures: ['Hebrews 10:1-4']
+    },
+    {
+      id: 'jesus-cl14-paid-to-god', topic: 'jesus', src: 'cl-ch14',
+      stem: 'To whom is the ransom paid, and how does Draw Close to Jehovah describe that payment?',
+      options: [
+        'It is paid to Satan, and it is a legal release from his custody rather than a payment of any real value.',
+        'It is paid to the Law, and it is a fulfillment of its demands rather than a cancellation of any debt.',
+        'It is paid to Adam’s descendants, and it is a restitution for Eden rather than a purchase of life.',
+        'It is paid to the angels, and it is a settlement of their claim rather than a gift of undeserved kindness.',
+        'It is paid to God, and it is a legal transaction rather than a mechanical exchange between two pockets.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah asks to whom the ransom would be paid and answers that Psalm 49:7 specifically says the ransom is paid to God. But is not Jehovah the one who arranges for the ransom in the first place? Yes, the book acknowledges, but this does not reduce the ransom to a pointless, mechanical exchange, like taking money out of one pocket and putting it into another. It must be appreciated that the ransom is not a physical exchange but a legal transaction, and by providing for the payment of the ransom, even at enormous cost to himself, Jehovah affirmed his unwavering adherence to his own perfect justice, a point the book links to the account of Abraham and Isaac at Genesis 22:7, 8, 11-13.',
+      scriptures: ['Psalm 49:7']
+    },
+    {
+      id: 'living-cl14-factory-illustration', topic: 'living', src: 'cl-ch14',
+      stem: 'What illustration does Draw Close to Jehovah use to show how paying one debt can benefit many people?',
+      options: [
+        'A careless farmer loses his harvest, and a generous neighbor shares his own grain until the next season comes around.',
+        'A dishonest treasurer empties the city treasury, and the king repays the loss from his own household.',
+        'A foolish captain wrecks his ship, and the shipowner builds a new vessel for the same crew to sail.',
+        'A harsh landlord evicts his tenants, and a kind stranger buys the land and gives it back to them.',
+        'A corrupt factory manager bankrupts the business, and a wealthy benefactor pays the debt and reopens it.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah asks us to imagine living in a town where most residents are employed at a large factory and lead comfortable lives, until the day the factory closes because the manager turned corrupt and forced the business into bankruptcy. Suddenly out of work, the employees and their neighbors cannot pay their bills, and marriage mates, children, and creditors suffer because of that one man’s corruption. Is there a way out? Yes, for a wealthy benefactor decides to intervene, appreciating the value of the company and feeling for its many employees, so he arranges to pay off the company’s debt and reopen the factory. The cancellation of that one debt brings relief to the many employees, their families, and the creditors, and similarly the cancellation of Adam’s debt benefits untold millions, as Romans 5:16 implies.',
+      scriptures: ['Romans 5:16']
+    },
+    {
+      id: 'worship-cl14-accomplished', topic: 'worship', src: 'cl-ch14',
+      stem: 'Why did Jesus have to suffer, and what did he cry out just before his death?',
+      options: [
+        'The prophecy of Isaiah had to be realized, and he cried out that the temple was now forsaken.',
+        'The kingdom had to be inaugurated, and he cried out that all authority had been given to him.',
+        'The ransom had to be presented in heaven, and he cried out that he was returning to his Father.',
+        'The issue of his servants’ integrity had to be settled, and he cried out that it had been accomplished.',
+        'The demands of the Law had to be fulfilled, and he cried out that the Scriptures had been completely fulfilled.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah describes how, in the spring of 33 C.E., Jesus Christ willingly submitted to an ordeal that led to the payment of the ransom, allowing himself to be arrested on false charges, judged guilty, and nailed to a stake of execution. Was it really necessary for Jesus to suffer so much? Yes, the book answers, because the issue of the integrity of God’s servants had to be settled, and significantly God did not allow the infant Jesus to be killed by Herod, as Matthew 2:13-18 records, but when Jesus was an adult he was able to withstand the brunt of Satan’s attacks with full comprehension of the issues. By remaining loyal, innocent, undefiled, and separated from the sinners in spite of horrific treatment, as Hebrews 7:26 describes him, Jesus proved with dramatic finality that Jehovah does have servants who remain faithful under trial, so at the moment before his death he cried out triumphantly that it had been accomplished, as John 19:30 says.',
+      scriptures: ['John 19:30']
     }
   ];
 
