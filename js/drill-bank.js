@@ -2322,6 +2322,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 31, pp. 310-319', title: '“Draw Close to God, and He Will Draw Close to You”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002056',
       summary: 'The concluding chapter: our response to Jehovah’s love, shown by observing his commandments, by communicating with him through the Bible, the faithful slave, and prayer, by worshiping him with spirit and truth and with our whole life, and by imitating him — a journey into eternity.'
+    },
+    'cl-ch1': {
+      pub: 'cl', ref: 'Chapter 1, pp. 7-15', title: '“Look! This Is Our God!”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002022',
+      summary: 'Opens with Moses at the burning bush asking God’s name; explains the meaning of “Jehovah” (“He Causes to Become”), the titles Sovereign Lord and King of eternity, why God is invisible yet more real than what we see, and the four cardinal attributes shown by the faces of Ezekiel’s living creatures.'
+    },
+    'cl-ch3': {
+      pub: 'cl', ref: 'Chapter 3, pp. 26-35', title: '“Holy, Holy, Holy Is Jehovah”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002024',
+      summary: 'Isaiah’s vision of the seraphs; holiness means separation, cleanness, and purity; Israel’s relative holiness and the golden plate “Holiness belongs to Jehovah”; the holy name, holy spirit, and why Jehovah’s holiness attracts rather than repels.'
     }
   };
 
@@ -23791,6 +23801,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Draw Close to Jehovah asks whether it is realistic to think that mere imperfect humans can imitate Jehovah, and answers that we are made in God’s image, as Genesis 1:26 says, and have been given the gift of free will, so we are free to choose what we will become. Remembering that God’s name also means that he can cause his worshippers to become whatever he chooses, the book asks whether we want to become a loving, wise, just person who uses power aright, and answers that thanks to the help of Jehovah’s spirit we can become exactly that. We should think of the good we will thereby accomplish, for we will please our heavenly Father and make his heart rejoice, as Proverbs 27:11 says.',
       scriptures: ['Genesis 1:26']
+    },
+    {
+      id: 'god-cl1-name-question', topic: 'god', src: 'cl-ch1',
+      stem: 'What question did Moses ask God at the burning bush, and why was it significant?',
+      options: [
+        'He asked God to excuse him from the assignment, since he was slow of speech and unqualified.',
+        'He asked God’s name, not for himself but so that he could tell the Israelites about the God who sent him.',
+        'He asked God to reveal the exact date and the manner in which the Israelites would finally be freed from Egyptian slavery.',
+        'He asked God to show him a sign that would convince Pharaoh to release the people immediately.',
+        'He asked God which of the Egyptian gods had sent him to speak to the Israelites in bondage.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah describes how Moses, then 80 years old and four decades into his exile, saw a thornbush that kept burning without being consumed, and God conversed with him at length through an angelic spokesman, commissioning him to return to Egypt and deliver the Israelites, as Exodus 3:1-12 records. Moses could have asked God any question whatsoever, but he asked, Suppose I go to the Israelites and say to them, The God of your forefathers has sent me to you, and they say to me, What is his name? What should I say to them? as Exodus 3:13 says. Moses already knew God’s personal name, so his question must have had deeper meaning, and it teaches us first of all that God has a name. God’s personal name has been removed from countless Bible translations and replaced with titles such as Lord and God, which the book calls one of the saddest and most reprehensible things done in the name of religion, for Jehovah is not a nameless, distant entity but a real Person who invites us to come to know him.',
+      scriptures: ['Exodus 3:13']
+    },
+    {
+      id: 'god-cl1-name-meaning', topic: 'god', src: 'cl-ch1',
+      stem: 'What is the meaning of the divine name Jehovah?',
+      options: [
+        'It means “The Eternal One,” teaching only that Jehovah has existed forever, without any beginning or end at all.',
+        'It means “The Almighty,” emphasizing that his power is greater than that of all other gods.',
+        'It means “The Most High,” indicating his position above the angels and above all mankind.',
+        'It means “The Creator,” describing his role in bringing the physical universe into existence.',
+        'It means “He Causes to Become,” for he fulfills his purposes and can make his servants whatever he chooses.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah explains that Jehovah chose his own name, one rich in meaning, and that Jehovah is understood to mean He Causes to Become, for he is unique in all the universe, having brought all things into existence, causing all his purposes to be fulfilled, and even causing his imperfect human servants to become whatever he chooses. When Moses asked about the name, he was really asking about the Person represented by the name, and Jehovah answered, I Will Become What I Choose to Become, as Exodus 3:14 says. Many translations read I am that I am, but careful renderings show that God was not merely affirming his own existence; J. B. Rotherham’s translation renders it I Will Become whatsoever I please, and one authority on Biblical Hebrew explains that whatever the situation or need, God will become the solution to that need. No matter what obstacle loomed before the Israelites, Jehovah would become whatever was needed to deliver them, and that name can inspire confidence in him today, as Psalm 9:10 implies.',
+      scriptures: ['Exodus 3:14']
+    },
+    {
+      id: 'god-cl1-versatile-father', topic: 'god', src: 'cl-ch1',
+      stem: 'How does Jehovah’s name invite us to think of him as the best Father imaginable?',
+      options: [
+        'He provides for his children only through the congregation, and never by direct personal care for individuals.',
+        'He cares for his children as a distant ruler cares for subjects he has never met personally.',
+        'He promises that faithful parents will never feel overwhelmed by the needs of their children.',
+        'Within his perfect standards, there is nothing he cannot become in order to care for his earthly children.',
+        'He fills every role perfectly because he has assigned each one to a different angelic deputy.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah uses the illustration of parents, who in the course of a single day may be called upon to act as a nurse, a cook, a teacher, a disciplinarian, a judge, and much more, and whose little ones never doubt that Daddy or Mommy can make the hurt better, settle all disputes, fix any broken toy, and answer whatever question pops into their minds. Jehovah too is a loving parent, yet within the framework of his own perfect standards there is nothing he cannot become in order to care for his earthly children in the best possible way, as James 1:17 implies when it calls him the Father of heavenly lights. Moses and all other faithful Israelites soon learned that Jehovah is true to his name, watching as he caused himself to become an unbeatable Military Commander, the Master of all natural elements, a peerless Lawgiver, Judge, Architect, Provider of food and water, and Preserver of clothing and footgear.',
+      scriptures: ['James 1:17']
+    },
+    {
+      id: 'living-cl1-pharaoh-attitude', topic: 'living', src: 'cl-ch1',
+      stem: 'How did Pharaoh’s attitude toward Jehovah differ from that of Moses?',
+      options: [
+        'Moses wanted to know God, but Pharaoh cynically dismissed him, asking, “Who is Jehovah?”',
+        'Moses feared Jehovah, but Pharaoh respected him as one of Egypt’s many powerful gods and goddesses.',
+        'Moses doubted Jehovah’s power, but Pharaoh had heard of him and wanted to learn more.',
+        'Moses served Jehovah for reward, but Pharaoh served him out of genuine devotion.',
+        'Moses had never heard Jehovah’s name, but Pharaoh knew it and used it in his decrees.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah contrasts Moses, whose intense desire to know God shaped his life course and led him to draw very close to his heavenly Father, as Numbers 12:6-8 and Hebrews 11:27 show, with the haughty Egyptian monarch. When Moses mentioned Jehovah by name to Pharaoh, that ruler retorted, Who is Jehovah? as Exodus 5:2 records. Pharaoh did not want to learn more about Jehovah but cynically dismissed the God of Israel as unimportant or irrelevant, and the book notes that this outlook is all too common today, for it blinds people to one of the most important of all truths: Jehovah is the Sovereign Lord.',
+      scriptures: ['Exodus 5:2']
+    },
+    {
+      id: 'god-cl1-sovereign-creator', topic: 'god', src: 'cl-ch1',
+      stem: 'Why is Jehovah uniquely qualified to be called the “Sovereign Lord” and “King of eternity”?',
+      options: [
+        'He created all things, and he is eternal in both directions — from everlasting to everlasting.',
+        'He was appointed to that position by the unanimous vote of the angelic hosts in heaven.',
+        'He gained the title by defeating the other gods worshipped by the nations of Canaan.',
+        'He received the title at creation, though he himself had a beginning before the universe existed at all.',
+        'He shares the title with his Son, who rules at his side as co-sovereign over creation.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that Jehovah bears a wide array of titles that do not compete with his personal name but teach us more about what it represents, and he is called the Sovereign Lord Jehovah, as 2 Samuel 7:22 says, a lofty title occurring hundreds of times in the Bible that tells us he alone has the right to be Ruler of all the universe. He is unique as the Creator, for Revelation 4:11 says, You are worthy, Jehovah our God, to receive the glory and the honor and the power, because you created all things. Another title applied exclusively to him is King of eternity, as 1 Timothy 1:17 and Revelation 15:3 show, for Jehovah is eternal in both directions, past and future, as Psalm 90:2 says: From everlasting to everlasting, you are God. He is rightly called the Ancient of Days, as Daniel 7:9, 13, 22 records, having existed for an eternity before anyone or anything else came into being.',
+      scriptures: ['Revelation 4:11']
+    },
+    {
+      id: 'bible-cl1-four-faces', topic: 'bible', src: 'cl-ch1',
+      stem: 'What do the four faces of the “living creatures” in Ezekiel’s vision represent?',
+      options: [
+        'The four quarters of the earth, from which the faithful of all nations will be gathered.',
+        'The four covenants Jehovah has made with mankind, beginning with the one made in Eden.',
+        'Power, justice, wisdom, and love — the four attributes forming the foundation of Jehovah’s personality.',
+        'The four archangels who stand closest to Jehovah’s throne and carry out all his judgments upon the earth.',
+        'The four periods of human history during which Jehovah has dealt with mankind on earth.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that Ezekiel was given a vision of the heavenly part of Jehovah’s universal organization, which he saw as a vast celestial chariot, and that the mighty spirit creatures around Jehovah are especially impressive, as Ezekiel 1:4-10 describes. These living creatures each have four faces, that of a bull, a lion, an eagle, and a man, and these evidently stand for four attributes that form the foundation of Jehovah’s personality, as Revelation 4:6-8, 10 also suggests. A bull often represents power; a lion often pictures justice, for true justice requires courage; an eagle’s keen eyesight pictures God’s farsighted wisdom; and the man’s face reflects God’s dominant quality, love, for man was made in God’s image, as Genesis 1:26 says. These facets of Jehovah’s personality are so frequently highlighted in Scripture that they may be referred to as God’s cardinal attributes.',
+      scriptures: ['Ezekiel 1:4-10']
+    },
+    {
+      id: 'god-cl1-god-is-love-unchanging', topic: 'god', src: 'cl-ch1',
+      stem: 'Why do we not need to worry that Jehovah’s personality has changed since Bible times?',
+      options: [
+        'He has delegated his authority to his Son, who now decides what is right and what is wrong.',
+        'He has withdrawn from human affairs, so his personality no longer affects mankind directly.',
+        'He revealed himself fully in the past, so no further knowledge of him is possible.',
+        'He says, “I am Jehovah; I do not change,” and love still permeates everything he does.',
+        'He has adjusted his standards gradually, so that what he requires today differs from the past.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah answers that God’s personality does not alter, for he tells us, I am Jehovah; I do not change, as Malachi 3:6 says. Rather than arbitrarily changing, Jehovah proves himself an ideal Father in the way he responds to each situation, bringing to the fore those aspects of his personality that are most appropriate. Of all of God’s qualities the one that predominates is love, for it permeates everything God does, and the Bible says something extraordinary about this quality: God is love, as 1 John 4:8 states, not merely that God has love or is loving, for love is his very essence and motivates him in all that he does. The book also shows that our Father is not cold or aloof but is the happy God, as 1 Timothy 1:11 says, and that he has feelings both strong and tender, for his heart was saddened at human rebellion, as Genesis 6:6 and Psalm 78:41 show, while our wise course makes his heart rejoice, as Proverbs 27:11 says.',
+      scriptures: ['Malachi 3:6']
+    },
+    {
+      id: 'god-cl3-holy-thrice', topic: 'god', src: 'cl-ch3',
+      stem: 'What did Isaiah see and hear in his vision of Jehovah’s throne?',
+      options: [
+        'Seraphs sang, “Holy, holy, holy is Jehovah of armies,” emphasizing his holiness to the superlative degree.',
+        'Angels sang, “Righteous, righteous, righteous is Jehovah,” stressing his perfect justice in all his judgments.',
+        'Cherubs sang, “Mighty, mighty, mighty is Jehovah,” stressing his unmatched power over creation.',
+        'Seraphs sang, “Wise, wise, wise is Jehovah,” stressing his farsighted wisdom and knowledge.',
+        'Angels sang, “Faithful, faithful, faithful is Jehovah,” stressing his loyalty to his servants.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah describes how Isaiah was overcome with awe at a vision from God that seemed so real, for he saw Jehovah on His lofty throne with flowing raiment filling the huge temple in Jerusalem, as Isaiah 6:1, 2 says. Isaiah was also awed by what he heard, singing so powerful that it shook the temple to its very foundations, coming from seraphs, spirit creatures of very high rank, whose mighty harmony rang out: Holy, holy, holy is Jehovah of armies. The whole earth is filled with his glory, as Isaiah 6:3, 4 records. Singing the word holy three times gave it special emphasis, and rightly so, for Jehovah is holy to the superlative degree, as Revelation 4:8 also shows, and hundreds of verses associate his name with the words holy and holiness.',
+      scriptures: ['Isaiah 6:3, 4']
+    },
+    {
+      id: 'bible-cl3-holiness-defined', topic: 'bible', src: 'cl-ch3',
+      stem: 'What does the word “holy” mean when applied to Jehovah?',
+      options: [
+        'It means “mysterious” — his ways cannot be understood by any of his intelligent creatures.',
+        'It means “ancient” — he has existed longer than any other being in the whole universe.',
+        'It means “separate” — he alone is the Most High and he is entirely separated from all sinfulness.',
+        'It means “distant” — he keeps himself apart from imperfect humans and from all their problems and failures.',
+        'It means “strict” — he demands perfection and rejects any worship that falls short of it.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that in Biblical Hebrew the word holy is derived from a term meaning separate, and in worship it applies to that which is separated from common use, or held sacred, while it also strongly conveys the idea of cleanness and purity. That God is holy does not mean he is smug, haughty, or disdainful of others, for he hates such qualities, as Proverbs 16:5 and James 4:6 show. Nor does his holiness make him distant, for as the Holy One of Israel he reassured his people that he was dwelling in their midst, as Isaiah 12:6 and Hosea 11:9 say. He is separate in two ways: he alone is the Most High, with absolute and infinite purity, as Psalm 40:5 and 83:18 indicate, and he is entirely separated from all sinfulness, so that he will never be tainted by the slightest trace of sin and will never turn corrupt or abusive, which is why he has even sworn oaths by his own holiness, as Amos 4:2 records.',
+      scriptures: ['Isaiah 12:6']
+    },
+    {
+      id: 'worship-cl3-holy-nation', topic: 'worship', src: 'cl-ch3',
+      stem: 'How did Jehovah help imperfect Israelites to become holy in a relative sense?',
+      options: [
+        'He declared them holy at birth, so that their conduct did not affect their standing with him.',
+        'He removed all sin from them at Mount Sinai, so that they no longer needed any sacrifices.',
+        'He required them to live apart from all other nations and to have no dealings with foreigners.',
+        'He gave the high priest authority to pronounce any Israelite holy regardless of his deeds.',
+        'He gave them a holy system of worship and told them, “You should be holy, because I am holy.”'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that Jehovah does not selfishly hoard his precious quality of holiness but imparts it generously, for when God spoke to Moses through an angel at the burning bush, even the surrounding ground became holy because of its connection with Jehovah, as Exodus 3:5 says. Imperfect humans can become holy with Jehovah’s help in a relative sense, for God gave his people Israel the prospect of becoming a holy nation, as Exodus 19:6 says, and blessed them with a system of worship that was holy, clean, and pure, so that holiness became a recurring theme of the Mosaic Law. The high priest wore a golden plate across the front of his turban engraved with the words Holiness belongs to Jehovah, as Exodus 28:36 records, and Jehovah told them, You should be holy, because I, Jehovah your God, am holy, as Leviticus 19:2 says. That emphasis stood in stark contrast with the worship of the surrounding nations, whose gods were portrayed as violent, greedy, and promiscuous, so Jehovah warned his servants to keep separate from pagan practices, as Leviticus 18:24-28 and 1 Kings 11:1, 2 show.',
+      scriptures: ['Leviticus 19:2']
+    },
+    {
+      id: 'jesus-cl3-holy-one', topic: 'jesus', src: 'cl-ch3',
+      stem: 'Who is the highest reflection of Jehovah’s holiness among all his creatures?',
+      options: [
+        'The faithful angels, described in Scripture as Jehovah’s “holy myriads.”',
+        'The 24 elders, who cast their crowns before Jehovah’s throne in the vision of Revelation.',
+        'Jesus, the only-begotten Son, who is rightly known as “the Holy One of God.”',
+        'The seraphs, who sing of Jehovah’s holiness before his throne day and night without ceasing.',
+        'The archangel Michael, who commands the armies of heaven in Jehovah’s name.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah observes that at its best, Jehovah’s chosen nation of ancient Israel could provide only a dim reflection of the holiness of the heavenly part of God’s organization. The millions of spirit creatures who loyally serve God are referred to as his holy myriads, as Deuteronomy 33:2 and Jude 14 say, and they perfectly reflect the bright, pure beauty of God’s holiness, while the seraphs Isaiah saw evidently play an important role in making that holiness known throughout the universe. One spirit creature, though, is above all of these: the only-begotten Son of God, for Jesus is the highest reflection of Jehovah’s holiness, and rightly he is known as the Holy One of God, as John 6:68, 69 records.',
+      scriptures: ['John 6:68, 69']
+    },
+    {
+      id: 'god-cl3-name-sanctified', topic: 'god', src: 'cl-ch3',
+      stem: 'Why does Jehovah’s holy name need to be sanctified?',
+      options: [
+        'It became unholy when the religious leaders of Christendom began using it in their wars.',
+        'It has been dishonored by lies and slander from Eden onward, and its glory must be restored.',
+        'It lost its holiness when the Israelites profaned it by worshipping the golden calf at Sinai.',
+        'It was forgotten for centuries, so the exact pronunciation must be recovered by careful modern scholars.',
+        'It is sanctified only when his servants pronounce it correctly in public worship.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that God’s name is no mere title or label but represents Jehovah himself, embracing all his qualities, and hence the Bible says his name is holy, as Isaiah 57:15 states; the Mosaic Law even made it a capital offense to profane God’s name, as Leviticus 24:16 shows. Jesus made the sanctifying of that name the first priority in prayer, saying, Our Father in the heavens, let your name be sanctified, as Matthew 6:9 records, and to sanctify something means to set it apart as sacred, to revere it, to uphold it as holy. Yet God’s holy name has been dishonored and tarnished with lies and slander, beginning in Eden where Satan lied about Jehovah and implied that he is an unjust Sovereign, as Genesis 3:1-5 shows, and since then that ruler of this unholy world has made sure that lies about God proliferated, as John 8:44, 12:31, and Revelation 12:9 indicate; religions have painted God as arbitrary, remote, or cruel, and the credit for his acts of creation has often been given to blind chance. His name must be sanctified, and Jehovah will forever clear it of all reproach by means of the Kingdom ruled by his Son.',
+      scriptures: ['Matthew 6:9']
+    },
+    {
+      id: 'spirit-cl3-holy-spirit-blasphemy', topic: 'spirit', src: 'cl-ch3',
+      stem: 'Why is God’s spirit called holy, and why is blaspheming it so serious?',
+      options: [
+        'It is a spirit given only to the 144,000, and blaspheming it disqualifies a person from that hope.',
+        'It is an impersonal force like electricity, and blaspheming it merely wastes its power.',
+        'It is the spirit that inspired the Bible, and blaspheming it prevents a person from understanding the Scriptures.',
+        'It is Jehovah’s pure active force, and deliberately working against his purposes is an unforgivable sin.',
+        'It is the spirit of the angels, and blaspheming it offends them and causes them to withdraw.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah points out that something intimately associated with Jehovah is almost invariably called holy: his spirit, or active force, as Genesis 1:2 shows. Jehovah uses this irresistible force to accomplish his purposes, and all that God does he carries out in a holy, pure, and clean way, so his active force is well named holy spirit, or spirit of holiness, as Luke 11:13 and Romans 1:4 indicate. Blaspheming the holy spirit, which involves deliberately working against Jehovah’s purposes, constitutes an unforgivable sin, as Mark 3:29 says.',
+      scriptures: ['Mark 3:29']
+    },
+    {
+      id: 'living-cl3-isaiah-coal', topic: 'living', src: 'cl-ch3',
+      stem: 'How did Jehovah comfort Isaiah after the prophet cried out that he was a man of “unclean lips”?',
+      options: [
+        'A seraph covered his eyes with its wings so that he would not see Jehovah’s overwhelming glory and splendor.',
+        'Jehovah told him that holiness was not required of imperfect men and that he need not worry.',
+        'Jehovah sent him home to purify himself for forty days before he could serve as a prophet.',
+        'Jehovah assured him that the vision had been only a dream and had no bearing on his standing.',
+        'A seraph touched his lips with a coal from the altar, showing that his sins had been atoned for.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah shows that Jehovah’s infinite holiness reminded Isaiah of how sinful and imperfect he was, so that he cried out, Woe to me! I am as good as dead, for I am a man of unclean lips, as Isaiah 6:5 records. Jehovah did not leave him in that state, for a seraph promptly consoled the prophet by flying to the altar, taking a coal from it, and touching the coal to Isaiah’s lips, and although that may sound more painful than comforting, it was a vision rich in symbolic meaning. Isaiah knew that sacrifices were offered daily at the temple altar to make atonement for sins, and the seraph lovingly reminded him that although he was imperfect he could still come into a clean standing before God, as Isaiah 6:6, 7 shows. A footnote notes that the expression of unclean lips is apt, for lips often represent speech, and a high proportion of human sins can be traced to the way we use that faculty, as Proverbs 10:19 and James 3:2, 6 indicate. Once Isaiah understood that his sins had been atoned for, he promptly volunteered, saying, Here I am! Send me, as Isaiah 6:5-8 records.',
+      scriptures: ['Isaiah 6:6, 7']
+    },
+    {
+      id: 'worship-cl3-holy-relative', topic: 'worship', src: 'cl-ch3',
+      stem: 'How can imperfect Christians be holy in a relative sense today?',
+      options: [
+        'By attending meetings regularly, we are counted holy regardless of our private conduct.',
+        'By repenting, correcting our course, and exercising faith in Christ’s sacrifice, we gain a clean standing.',
+        'By abstaining from all contact with sinners, we keep ourselves completely free from every trace of imperfection and sin.',
+        'By keeping the Mosaic Law, we become holy in the same sense that ancient Israel was holy.',
+        'By being declared holy at baptism, we no longer need to work at perfecting holiness.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that all the sacrifices offered on the altar in Jerusalem were only shadows of something greater, the one perfect sacrifice offered up by Jesus Christ in 33 C.E., as Hebrews 9:11-14 says. If we truly repent of our sins, correct our wrong course, and exercise faith in that sacrifice, we are forgiven, as 1 John 2:2 shows, and we too can enjoy a clean standing before God, which is why the apostle Peter reminds us, You must be holy, because I am holy, as 1 Peter 1:16 records. Note that Jehovah did not say we must be as holy as he is, for he never expects the impossible from us, as Psalm 103:13, 14 says; rather, as beloved children we seek to imitate him to the best of our ability, as Ephesians 5:1 urges, so achieving holiness is an ongoing process of perfecting holiness day by day, as 2 Corinthians 7:1 says. We have good reason for confidence, for we are made in the image of the holy God, endowed with moral qualities and the capacity for spirituality, as Genesis 1:26 indicates.',
+      scriptures: ['1 Peter 1:16']
     }
   ];
 
