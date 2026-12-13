@@ -2267,6 +2267,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 20, pp. 199-208', title: '“Wise in Heart”—Yet Humble',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002044',
       summary: 'Shows that the all-wise God is also humble — willing to bow low, to delegate, to listen, and to yield — and that his reasonableness, far from weakening his standards, proves the depth of his humility.'
+    },
+    'cl-ch21': {
+      pub: 'cl', ref: 'Chapter 21, pp. 209-218', title: 'Jesus Reveals the “Wisdom From God”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002045',
+      summary: 'Examines three areas in which Jesus displayed Jehovah’s wisdom — what he taught, how he taught with illustrations and questions, and how he lived with balance, trust, humility, and reasonableness.'
+    },
+    'cl-ch22': {
+      pub: 'cl', ref: 'Chapter 22, pp. 219-228', title: 'Is “the Wisdom From Above” at Work in Your Life?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002046',
+      summary: 'Shows how to acquire godly wisdom and then walks through James 3:17 — pure, peaceable, reasonable, ready to obey, full of mercy, impartial, not hypocritical — urging us to safeguard it by applying it.'
     }
   };
 
@@ -22476,6 +22486,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Draw Close to Jehovah observes that Jehovah understands our limitations and imperfections better than we ourselves do, for David said that he well knows how we are formed, remembering that we are dust, as Psalm 103:14 records, and he never expects of us more than we can do. The Bible contrasts human masters who are good and reasonable with those who are hard to please, as 1 Peter 2:18 says, and Proverbs 19:17 shows which type of Master Jehovah is, for the one showing favor to the lowly is lending to Jehovah, so that the Creator views himself as indebted to mere humans who perform deeds of mercy. Jehovah also listens to our prayers, and they may actually move him to do what he might not have done otherwise, as James 5:16 says. None of this means that he compromises his righteous principles, for he is holy and will never pollute his standards, as Leviticus 11:44 states.',
       scriptures: ['Psalm 103:14']
+    },
+    {
+      id: 'jesus-cl21-wisdom-from-god', topic: 'jesus', src: 'cl-ch21',
+      stem: 'Where did Jesus get the wisdom that astounded his former neighbors?',
+      options: [
+        'He gained it by traveling through Greece and Egypt during the years before his ministry began.',
+        'It came to him through the prophets Elijah and Moses, who appeared to him in visions at night.',
+        'It belonged to the One who sent him, for Jesus had become to us wisdom from God.',
+        'He had studied for years in the schools of Jerusalem and learned from its most respected rabbis.',
+        'He inherited it from Mary and Joseph, who were known for their learning.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah describes how the young man Jesus stood up in the synagogue of his hometown and taught, and most of those listening were astounded, asking, Where did this man get this wisdom? even while they remarked, This is the carpenter, the son of Mary, as Matthew 13:54-58 and Mark 6:1-3 record. They reasoned that this carpenter was just a local man like them, and despite the wisdom in his words they rejected him, little knowing that the wisdom he shared was not his own. Jesus explained, What I teach is not mine, but belongs to him who sent me, as John 7:16 says, and the apostle Paul wrote that Jesus has become to us wisdom from God, as 1 Corinthians 1:30 states. Jehovah’s own wisdom is revealed through his Son to such an extent that Jesus could say, I and the Father are one, as John 10:30 records.',
+      scriptures: ['John 7:16']
+    },
+    {
+      id: 'kingdom-cl21-kingdom-theme', topic: 'kingdom', src: 'cl-ch21',
+      stem: 'What was the theme of Jesus’ message, and why was it so important?',
+      options: [
+        'The restoration of Israel’s earthly throne, which would free the nation from Roman rule forever.',
+        'The destruction of Jerusalem, which would prove that Jehovah had finally rejected his people.',
+        'The necessity of keeping the Law of Moses, which would earn salvation for the whole nation.',
+        'The coming of Elijah, who would prepare the way for the Messiah’s reign over the nations.',
+        'The good news of the Kingdom, which would sanctify Jehovah’s name and bring lasting blessings.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah states that the theme of Jesus’ message was the good news of the Kingdom, as Luke 4:43 shows, and that this was highly important because of the role the Kingdom would play in sanctifying Jehovah’s name, which includes his reputation as a righteous Ruler, and in bringing lasting blessings to mankind. In his teaching Jesus also offered wise counsel for everyday living, proving himself to be the foretold Wonderful Counselor, as Isaiah 9:6 calls him. His counsel could hardly be anything but wonderful, for he had a profound knowledge of God’s Word and will, a keen understanding of human nature, and a deep love for humankind, and he uttered sayings of everlasting life, as John 6:68 says, because he spoke the sayings of God, as John 3:34 notes.',
+      scriptures: ['Luke 4:43']
+    },
+    {
+      id: 'bible-cl21-sermon-mount', topic: 'bible', src: 'cl-ch21',
+      stem: 'What makes the Sermon on the Mount such an outstanding example of Jesus’ wisdom?',
+      options: [
+        'It was delivered over three days and required his listeners to fast for the entire period of teaching.',
+        'It quotes the rabbis of his day, showing that he respected their traditional interpretations of Law.',
+        'It was written down by Jesus himself, so that later generations could read his exact words today.',
+        'It takes about 20 minutes to deliver yet covers timeless counsel on relationships, morals, and life.',
+        'It contains 613 laws that summarized the entire Mosaic Law for his Jewish listeners of that day.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah points to the Sermon on the Mount, recorded at Matthew 5:3-7:27, as an outstanding example of the unparalleled wisdom found in the teachings of Jesus. That sermon would likely take only 20 minutes to deliver, yet its counsel is timeless, as relevant today as when it was first given. Jesus covered a wide range of subjects, including how to improve relations with others, how to keep morally clean, and how to live a meaningful life. But he did more than tell his listeners what the course of wisdom is, for he showed them by explaining, reasoning, and offering proof, and even the best advice from human counselors tends to become outdated, whereas his teachings have stood the test of time because he spoke the sayings of God, as John 3:34 says.',
+      scriptures: ['Matthew 5:3-7:27']
+    },
+    {
+      id: 'life-cl21-anxiety', topic: 'life', src: 'cl-ch21',
+      stem: 'What reasons did Jesus give for not being anxious about material things?',
+      options: [
+        'Riches are a sign of God’s favor, so the anxious should work harder to store up treasures on earth while they can.',
+        'Anxiety is a sin that disqualifies a person from the Kingdom, so it must be eliminated completely.',
+        'Material things are evil in themselves, so his followers should refuse food, clothing, and shelter.',
+        'Worry about the future is useful, since it moves a person to prepare for coming disasters.',
+        'God feeds birds and clothes flowers, anxiety adds nothing, and each day has enough of its own trouble.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah reviews Jesus’ counsel at Matthew 6:25-34, where he says, Stop being anxious about your lives as to what you will eat or what you will drink, or about your bodies as to what you will wear, and a footnote explains that the Greek verb means to have the mind distracted, referring to worried fear that divides the mind and takes the joy out of life. Jesus reasons convincingly: since Jehovah has given us life and a body, can he not provide food and clothing? If God feeds the birds and clothes the flowers, how much more will he care for his human worshippers! Undue anxiety is pointless anyway, for it cannot extend our life even by a fraction, and one footnote notes that research links excessive worry and stress to cardiovascular disease and other ailments that can shorten life. So Jesus counsels us to keep worship of God in first place, confident that daily needs will be added, and to take one day at a time, since each day has enough of its own trouble.',
+      scriptures: ['Matthew 6:25-34']
+    },
+    {
+      id: 'jesus-cl21-illustrations', topic: 'jesus', src: 'cl-ch21',
+      stem: 'Why were Jesus’ illustrations so effective?',
+      options: [
+        'He tied profound truths to everyday things like seeds, nets, and lost sheep, so they stuck in the mind.',
+        'He used only quotations from the Law and the Prophets, so his listeners could check every word he spoke.',
+        'He explained every detail in advance, so that no one in his audience would misunderstand him.',
+        'He spoke in a sacred language that only the priests and scribes were trained to interpret.',
+        'He told stories about angels and heavenly scenes, which his listeners had never imagined before.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah observes that Jesus spoke to the crowds by illustrations, and indeed without an illustration he would not speak to them, as Matthew 13:34 says. We cannot help but marvel at his matchless ability to teach profound truths through everyday things: farmers planting seeds, women preparing to bake bread, children playing in the marketplace, fishermen hauling in nets, shepherds searching for lost sheep, all of which his listeners had seen many times, as Matthew 13:3-8, 33, 47-50 and 18:12-14 show. When important truths are tied in with familiar things, such truths are etched quickly and deeply on the mind and heart. Jesus often used parables, short stories from which moral or spiritual truths are drawn, and since stories are easier to grasp and remember than abstract ideas, the parables helped to preserve his teaching, as the parable of the lost son at Luke 15:11-32 illustrates.',
+      scriptures: ['Matthew 13:34']
+    },
+    {
+      id: 'jesus-cl21-samaritan-neighbor', topic: 'jesus', src: 'cl-ch21',
+      stem: 'How did Jesus’ parable of the neighborly Samaritan reflect his wisdom?',
+      options: [
+        'He described a Samaritan victim and a Jewish helper, so that the lawyer would feel flattered.',
+        'He quoted the Law about loving one’s neighbor and left the definition of neighbor unchanged.',
+        'He made a Samaritan the merciful helper and shifted the question to who proved to be a neighbor.',
+        'He made a Jewish priest the merciful helper, showing that the clergy cared for the injured man.',
+        'He ended the story without asking a question, leaving the lawyer to draw his own conclusion later on.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that in Jesus’ day the Jews applied the term neighbor only to those who kept their traditions, certainly not to Samaritans, as John 4:9 implies, so had Jesus told the story with a Samaritan victim and a Jewish helper, it would hardly have overturned the prejudice. Jesus wisely framed the story so that a Samaritan tenderly cared for a Jew, as Luke 10:25-37 records. Notice too the question he asked at the end: the lawyer had in effect asked who should be the object of his neighborly love, but Jesus asked who of the three made himself neighbor, focusing not on the one who received the kindness but on the one who showed it. A true neighbor takes the initiative to show love to others regardless of their ethnic background, and Jesus could hardly have made his point more effectively.',
+      scriptures: ['Luke 10:25-37']
+    },
+    {
+      id: 'living-cl21-balance', topic: 'living', src: 'cl-ch21',
+      stem: 'How did Jesus show perfect balance in his way of life?',
+      options: [
+        'He put spiritual things first and owned little, yet he was joyful and added to the joy of others.',
+        'He avoided all social occasions, so that nothing would distract him from the preaching work.',
+        'He accumulated wealth so that he could support his disciples and relieve the poor among them.',
+        'He worked long hours as a carpenter, leaving the preaching to his disciples and to the crowds around him.',
+        'He fasted constantly and dressed in rough clothing, so that his austerity would impress people.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah observes that people who lack good judgment often go to extremes, and that reflecting godly wisdom Jesus had perfect balance. Above all else he gave spiritual things first place, being intensely occupied with declaring the good news, for he said, This is why I have come, as Mark 1:38 records, and material things were not of primary importance to him, for he seems to have had very little, as Matthew 8:20 implies. However, he was not an ascetic; like his Father, the happy God, as 1 Timothy 1:11 calls him, Jesus was a joyful person who added to the joy of others. When he attended a wedding feast he was not there to cast a pall over the occasion, and when the wine ran out he turned water into fine wine, a beverage that makes man’s heart rejoice, as Psalm 104:15 and John 2:1-11 show, and he accepted many invitations to meals and often used such occasions to teach, as Luke 14:1-6 indicates.',
+      scriptures: ['Mark 1:38']
+    },
+    {
+      id: 'jesus-cl21-gentile-woman', topic: 'jesus', src: 'cl-ch21',
+      stem: 'How did Jesus show humility in dealing with the Gentile woman whose daughter was demonized?',
+      options: [
+        'He refused her request outright, since his commission was exclusively to the nation of Israel.',
+        'He healed her daughter at once, so that no one could say that he was showing partiality toward the Jews.',
+        'He asked his disciples to send her away, because she was disturbing the crowd with her loud cries.',
+        'He told her to come back after his resurrection, when the good news would go to the Gentiles.',
+        'After three indications that he would not help her, he yielded to her faith and cured her daughter.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah recalls the time when a Gentile woman begged Jesus to cure her badly demonized daughter. In three different ways Jesus initially indicated that he was not going to help her: first by refraining from answering her, second by stating directly that he had been sent not to the Gentiles but to the Jews, and third by giving an illustration that kindly made the same point. However, the woman persisted, giving evidence of extraordinary faith, and in the light of that exceptional circumstance Jesus did exactly what he had indicated he would not do and cured her daughter, as Matthew 15:21-28 records. The book calls this remarkable humility and reminds us that humility is at the root of genuine wisdom.',
+      scriptures: ['Matthew 15:21-28']
+    },
+    {
+      id: 'bible-cl22-acquire-wisdom', topic: 'bible', src: 'cl-ch22',
+      stem: 'What are four requirements for acquiring godly wisdom?',
+      options: [
+        'Fear God, be humble and modest, study his written Word, and pray for his spirit.',
+        'Be highly educated, memorize the Scriptures, attend every meeting, and teach others regularly.',
+        'Fast often, give generously to the poor, and consult the elders each week.',
+        'Read the prophets daily, keep the Sabbath strictly, avoid all contact with Gentiles, and pray.',
+        'Ask the elders for guidance, obey their direction without question, and read their publications.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that we do not need great intelligence or a fine education to receive godly wisdom, for Jehovah is willing to share it regardless of our background, as 1 Corinthians 1:26-29 shows, but we must take the initiative to acquire wisdom, as Proverbs 4:7 urges. Four requirements stand out. First, we need to fear God, for the fear of Jehovah is the beginning of wisdom, as Proverbs 9:10 says, meaning not cowering terror but awe, respect, and trust that move us to harmonize our life with his will. Second, we must be humble and modest, for wisdom cannot exist without these, as Proverbs 11:2 indicates, and Jehovah opposes the haughty ones but grants wisdom to the humble at heart, as James 4:6 says. Third, we must study God’s written Word, digging for its wisdom as for hidden treasures, as Proverbs 2:1-5 puts it, and fourth, we must pray, for Jehovah gives generously to those who ask, as James 1:5 says, and his spirit answers our requests, as Luke 11:13 shows.',
+      scriptures: ['Proverbs 2:1-5']
+    },
+    {
+      id: 'worship-cl22-pure', topic: 'worship', src: 'cl-ch22',
+      stem: 'Why is purity the first quality of the wisdom from above?',
+      options: [
+        'Purity refers to ceremonial washing, which had to precede every act of worship in Israel.',
+        'Purity means avoiding all contact with sinners, which protects a Christian from contamination.',
+        'Purity is a quality of the body rather than the heart, so it concerns only our outward conduct.',
+        'Heavenly wisdom cannot enter a heart defiled by wicked thoughts, so the heart must be clean first.',
+        'Purity was the easiest quality to develop, so James listed it first to encourage new disciples of his day.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that the wisdom from above is first of all pure, as James 3:17 lists it, and that to be pure means to be undefiled not just outwardly but inwardly. The Bible associates wisdom with the heart, as Proverbs 2:10 implies, but heavenly wisdom cannot enter into a heart that is defiled by wicked thoughts, desires, and motives, for it is from within the heart that defilements come, as Matthew 15:19, 20 says. If our heart is pure, as far as is possible for imperfect humans, we will turn away from what is bad and do what is good, as Psalm 37:27 and Proverbs 3:7 urge. It is fitting that purity comes first, for if we are not morally and spiritually clean, how can we truly reflect the other qualities of the wisdom from above?',
+      scriptures: ['James 3:17']
+    },
+    {
+      id: 'living-cl22-peaceable', topic: 'living', src: 'cl-ch22',
+      stem: 'How can you prove yourself a peacemaker if you sense that you have offended a fellow worshipper?',
+      options: [
+        'Explain to the elders that the offense was unintentional and let them settle the matter for you.',
+        'Avoid your brother until the feelings subside, so that no further heated words are exchanged.',
+        'Send him a gift in place of an apology, since actions matter more than acknowledgments do.',
+        'Take the initiative to go to your brother, acknowledge his hurt feelings, and make your peace.',
+        'Wait until he approaches you, since time usually heals such misunderstandings on its own.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that heavenly wisdom moves us to pursue peace, which is an aspect of the fruitage of God’s spirit, as Galatians 5:22 says, and we strive to avoid disrupting the bond of peace that unites Jehovah’s people, as Ephesians 4:3 describes it. The Bible says, Continue to live peaceably, and the God of love and of peace will be with you, as 2 Corinthians 13:11 states, so the way we treat fellow worshippers has a direct bearing on our relationship with Jehovah. If you sense that you have offended a brother, apply Jesus’ counsel at Matthew 5:23, 24 by leaving your gift at the altar and first making your peace with him. A footnote explains that this expression means to change from enmity to friendship, to become reconciled, so you may need to acknowledge rather than deny his hurt feelings, clearing up misunderstandings, making appropriate apologies, and extending forgiveness.',
+      scriptures: ['Matthew 5:23, 24']
+    },
+    {
+      id: 'org-cl22-reasonable-obedient', topic: 'org', src: 'cl-ch22',
+      stem: 'What does it mean for a Christian to be “reasonable” and “ready to obey”?',
+      options: [
+        'Being silent in discussions, so that disagreements among brothers are never brought into view.',
+        'Being strict about the letter of the law, so that no one can accuse him of favoring anyone.',
+        'Being yielding and gentle in reputation, and quick to change when the Scriptures show he was wrong.',
+        'Being firm in every decision, so that others always know exactly where he stands on any issue.',
+        'Being generous with money, so that the congregation never lacks the funds it needs for its preaching work.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that the original Greek word rendered reasonable at James 3:17 is difficult to translate, for it conveys the idea of being yielding, and translators have used such terms as gentle, forbearing, and considerate. Paul wrote, Let your reasonableness become known to all men, as Philippians 4:5 says, and another translation reads, Have a reputation for being reasonable, for it is a question of how others see us. A reasonable person does not always insist on the letter of the law or on having his own way but is willing to listen and, when appropriate, to yield, and he is gentle rather than rough, which is especially important for elders, whose gentleness makes them approachable, as 1 Thessalonians 2:7, 8 implies. The Greek word for ready to obey is often used of military discipline and conveys the idea of being easy to be persuaded and submissive, so one governed by wisdom from above readily submits to what the Scriptures say and is quick to change when clear Scriptural evidence shows that he has taken a wrong stand.',
+      scriptures: ['Philippians 4:5']
+    },
+    {
+      id: 'worship-cl22-mercy', topic: 'worship', src: 'cl-ch22',
+      stem: 'What does it mean that the wisdom from above is “full of mercy and good fruits”?',
+      options: [
+        'Mercy is the same as forgiveness, and it ends once a wrong has been pardoned by the offender.',
+        'Mercy is active compassion that produces kindly deeds, such as preaching and practical help.',
+        'Mercy means excusing wrongdoing, so that no one ever feels judged by the congregation.',
+        'Mercy is a feeling of pity that stays private, since outward deeds are the business of elders.',
+        'Mercy applies only to those outside the congregation, since brothers should manage their affairs.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah observes that mercy is an important part of the wisdom from above, for such wisdom is said at James 3:17 to be full of mercy, and that mercy and good fruits are mentioned together because in the Bible mercy most often refers to an active concern for others, a compassion that produces a rich crop of kindly deeds. One reference work defines mercy as a feeling of sorrow over someone’s bad situation and trying to do something about it, so godly wisdom is not dry, heartless, or merely intellectual but warm, heartfelt, and sensitive, as the footnote rendering full of compassion and good deeds suggests. An important way to show mercy is by sharing the good news, moved by compassion for people who are skinned and thrown about like sheep without a shepherd, as Matthew 9:36 describes them, and mercy also involves practical help, as the Samaritan acted mercifully at Luke 10:29-37, and as Galatians 6:10 and James 1:27 urge us to work what is good toward all, especially widows and the needy.',
+      scriptures: ['James 3:17']
+    },
+    {
+      id: 'living-cl22-impartial-sincere', topic: 'living', src: 'cl-ch22',
+      stem: 'What two traits does godly wisdom require in our dealings with fellow believers?',
+      options: [
+        'Hospitality to strangers, and generosity to those whose means are smaller than our own.',
+        'Impartiality that rejects favoritism, and unhypocritical affection that wears no mask.',
+        'Impartiality that treats all alike, and secrecy that keeps personal feelings out of view.',
+        'Loyalty to the congregation, and frankness that tells others exactly what we think of them.',
+        'Respect for the elders, and deference to those who carry greater responsibility.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that godly wisdom rises above racial prejudice and national pride, so if we are guided by it we endeavor to root out of our hearts any tendency to show favoritism, as James 2:9 warns. We do not give preferential treatment on the basis of educational background, financial standing, or congregational responsibility, nor do we look down on any fellow worshipper, for if Jehovah has made such ones recipients of his love, we should deem them worthy of our love. The wisdom from above is also not hypocritical, and the Greek word for hypocrite can refer to an actor who played a role, since Greek and Roman actors wore large masks. The apostle Peter noted that our obedience to the truth should result in unhypocritical brotherly affection, as 1 Peter 1:22 says, so our affection must be genuine rather than put on for show, and such sincerity earns the trust of fellow believers and creates a trusting atmosphere in the congregation.',
+      scriptures: ['1 Peter 1:22']
+    },
+    {
+      id: 'life-cl22-safeguard', topic: 'life', src: 'cl-ch22',
+      stem: 'How did Solomon fail to safeguard wisdom, and how can we succeed?',
+      options: [
+        'He neglected to pray in public; we safeguard it by commenting at every Christian meeting.',
+        'His foreign wives turned his heart from pure worship; we safeguard it by applying what we learn.',
+        'He grew old and lost his memory; we safeguard it by writing down all the counsel that we receive from elders.',
+        'He trusted his own wisdom too much; we safeguard it by relying on the elders’ decisions.',
+        'He stopped building the temple; we safeguard it by supporting the congregation’s construction.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah reminds us that godly wisdom is a gift from Jehovah that we should safeguard, for Solomon himself said, Safeguard practical wisdom and thinking ability, as Proverbs 3:21 records. Sadly, Solomon failed to do that, for he remained wise only as long as he kept an obedient heart, and in the end his many foreign wives turned his heart away from the pure worship of Jehovah, as 1 Kings 11:1-8 relates, so his outcome illustrates that knowledge is of little value if we do not put it to good use. How can we safeguard practical wisdom? Not only must we regularly read the Bible and the Bible-based publications provided by the faithful and discreet slave, as Matthew 24:45 describes that channel, but we must also endeavor to apply what we learn, for divine wisdom means a better way of life now and enables us to get a firm hold on the real life, as 1 Timothy 6:19 says.',
+      scriptures: ['Proverbs 3:21']
     }
   ];
 
