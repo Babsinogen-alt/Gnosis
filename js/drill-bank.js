@@ -2332,6 +2332,11 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 3, pp. 26-35', title: '“Holy, Holy, Holy Is Jehovah”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002024',
       summary: 'Isaiah’s vision of the seraphs; holiness means separation, cleanness, and purity; Israel’s relative holiness and the golden plate “Holiness belongs to Jehovah”; the holy name, holy spirit, and why Jehovah’s holiness attracts rather than repels.'
+    },
+    'it-spirit': {
+      pub: 'it', ref: 'Vol. 2, pp. 1017-1027', title: '“Spirit”',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Spirit/',
+      summary: 'The Insight article on spirit: ruʹach and pneuʹma as breath, wind, vital force, spirit persons, and God’s active force; how the holy spirit helped, guided, gifted, anointed, and unified the first-century congregation; and how it is gained, retained, or grieved.'
     }
   };
 
@@ -24011,6 +24016,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Draw Close to Jehovah explains that all the sacrifices offered on the altar in Jerusalem were only shadows of something greater, the one perfect sacrifice offered up by Jesus Christ in 33 C.E., as Hebrews 9:11-14 says. If we truly repent of our sins, correct our wrong course, and exercise faith in that sacrifice, we are forgiven, as 1 John 2:2 shows, and we too can enjoy a clean standing before God, which is why the apostle Peter reminds us, You must be holy, because I am holy, as 1 Peter 1:16 records. Note that Jehovah did not say we must be as holy as he is, for he never expects the impossible from us, as Psalm 103:13, 14 says; rather, as beloved children we seek to imitate him to the best of our ability, as Ephesians 5:1 urges, so achieving holiness is an ongoing process of perfecting holiness day by day, as 2 Corinthians 7:1 says. We have good reason for confidence, for we are made in the image of the holy God, endowed with moral qualities and the capacity for spirituality, as Genesis 1:26 indicates.',
       scriptures: ['1 Peter 1:16']
+    },
+    {
+      id: 'bible-spirit-word-meaning', topic: 'bible', src: 'it-spirit',
+      stem: 'What do the Hebrew word ruʹach and the Greek word pneuʹma basically mean?',
+      options: [
+        'Mind, with extended meanings such as wisdom, understanding, counsel, and the fear of Jehovah God.',
+        'Power, with extended meanings such as strength, might, authority, and dominion over the whole earth.',
+        'Light, with extended meanings such as truth, purity, glory, and the dazzling splendor of Jehovah’s throne above.',
+        'Breath, with extended meanings such as wind, vital force, one’s spirit, spirit persons, and God’s active force.',
+        'Soul, with extended meanings such as life, blood, the grave, and the future hope of a resurrection.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that the Greek pneuʹma (spirit) comes from pneʹo, meaning breathe or blow, and that the Hebrew ruʹach (spirit) is believed to come from a root having the same meaning, so both basically mean breath but have extended meanings beyond that basic sense. They can also mean wind; the vital force in living creatures; one’s spirit; spirit persons, including God and his angelic creatures; and God’s active force, or holy spirit. All these meanings have something in common, for they all refer to that which is invisible to human sight and which gives evidence of force in motion, capable of producing visible effects. Another Hebrew word, nesha·mahʹ, also means breath but is more limited in range of meaning, as Genesis 2:7 shows, and the Greek pno·eʹ has a similarly limited sense, as Acts 17:25 indicates.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'bible-spirit-wind', topic: 'bible', src: 'it-spirit',
+      stem: 'Where is pneuʹma used in the sense of “wind” in the Christian Greek Scriptures?',
+      options: [
+        'Only at Revelation 7:1, where four angels hold back the four winds of the whole earth.',
+        'Only at John 3:8, where Jesus compares the wind to those who are born of the spirit.',
+        'Only at Acts 2:2, where a rushing wind announced the outpouring of the holy spirit.',
+        'Only at John 20:22, where Jesus blew upon his disciples and said, Receive holy spirit.',
+        'Only at Hebrews 1:7, where the angels are described as winds and as flames of fire.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that in the Hebrew Scriptures the context in many cases shows ruʹach to mean wind, as with the east wind at Exodus 10:13 or the four winds at Zechariah 2:6, and that mention of clouds, storm, or blowing chaff often makes this sense evident, as Numbers 11:31 and 1 Kings 18:45, 19:11 show. Job 41:15, 16 even says of Leviathan’s scales that not even air can come in between them, where ruʹach represents air in motion rather than air in a quiescent state, so the thought of an invisible force is present. Evidently the only case in the Christian Greek Scriptures in which pneuʹma is used in the sense of wind is at John 3:8. Since man cannot guide, direct, restrain, or possess the wind, ruʹach frequently stands for that which is uncontrollable or unattainable by man, elusive, transitory, or in vain, as Job 7:7 and Ecclesiastes 1:14 illustrate.',
+      scriptures: ['John 3:8']
+    },
+    {
+      id: 'god-spirit-god-is-spirit', topic: 'god', src: 'it-spirit',
+      stem: 'Why does the Bible call God a Spirit, and what does that not mean?',
+      options: [
+        'He is a spirit creature much like the angels, though he is far more powerful than any of them are.',
+        'He is present only in the heavens above, so he cannot observe what happens on the earth below.',
+        'He is a Spirit because he no longer takes any interest in the material creation that he himself made.',
+        'He is invisible and alive with unsurpassed force, but he is not an impersonal, bodiless force like the wind.',
+        'He is a force without any personality or location, so he cannot properly be called a Father, a King, or a Judge.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures observes that God is invisible to human eyes, as Exodus 33:20, John 1:18, and 1 Timothy 1:17 show, and that he is alive and exercises unsurpassed force throughout the universe, as 2 Corinthians 3:3 and Isaiah 40:25-31 indicate. Christ Jesus states, God is a Spirit, as John 4:24 says, and the apostle writes, Now Jehovah is the Spirit, as 2 Corinthians 3:17, 18 puts it, while the temple built on Christ is a place for God to inhabit by spirit, as Ephesians 2:22 says. This does not mean that God is an impersonal, bodiless force like the wind, for the Scriptures unmistakably testify to his personality, and he also has location, so that Christ could speak of going to his Father in order to appear before the person of God for us, as John 16:28 and Hebrews 9:24 show.',
+      scriptures: ['John 4:24']
+    },
+    {
+      id: 'spirit-spirit-helper', topic: 'spirit', src: 'it-spirit',
+      stem: 'How did the holy spirit serve as a “helper” for the early congregation?',
+      options: [
+        'It was given only to the twelve apostles and came to an end when they finished their course.',
+        'It served mainly to heal the sick, since all teaching was left to the appointed older men.',
+        'Jesus requested it from his Father and poured it out at Pentecost, baptizing his disciples into one body.',
+        'It replaced the apostles as the congregation’s teachers once the last of the twelve had finished his course.',
+        'It appeared visibly at each congregation meeting, guiding the elders by audible instructions.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that as he promised, Jesus upon ascending to heaven requested of his Father the holy spirit, or active force of God, and was granted the authority to employ this spirit, as John 14:16, 17, 26; 15:26; and 16:7 record. He poured it out on his faithful disciples on the day of Pentecost, as Acts 2:1-4 records, and continued to do so thereafter for those turning to God through his Son, as Acts 2:14-18, 32, 33, 38 show. As they had been baptized in water, now they were all baptized into one body by that one spirit, immersed in it somewhat like a piece of iron can be immersed in a magnetic field and thereby be imbued with magnetic force, as 1 Corinthians 12:12, 13 illustrates. Though God’s spirit had operated on the disciples before, as their casting out demons showed, it now operated in a heightened and more extensive manner and in new ways not previously experienced, as John 7:39 implies.',
+      scriptures: ['Acts 2:1-4']
+    },
+    {
+      id: 'spirit-spirit-gifts', topic: 'spirit', src: 'it-spirit',
+      stem: 'What purpose did the miraculous “gifts of the spirit” serve in the first century?',
+      options: [
+        'They proved that such gifts would continue in the Christian congregation down to the present day.',
+        'They were given so that every Christian could heal the sick and raise the dead whenever he wished.',
+        'They replaced the need for the Scriptures, since the spirit revealed all truth directly to each individual Christian.',
+        'They marked the recipients as future kings, regardless of how those individuals later behaved.',
+        'They facilitated the preaching and served as evidence of the disciples’ divine commission and backing.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures shows that as a helper the holy spirit gave the early disciples increased understanding of God’s will and purpose and opened up God’s prophetic Word to them, as 1 Corinthians 2:10-16, Colossians 1:9, 10, and Hebrews 9:8-10 indicate. They were energized to serve as witnesses in all the earth, as Luke 24:49, Acts 1:8, and Ephesians 3:5, 6 say, and they were granted miraculous gifts of the spirit, enabling them to speak in foreign languages, prophesy, heal, and perform other activities that would both facilitate their proclamation of the good news and serve as evidence of their divine commission and backing, as Romans 15:18, 19 and 1 Corinthians 12:4-11 show. As the Messianic King, Christ Jesus has the spirit of wisdom and of understanding, the spirit of counsel and of mightiness, the spirit of knowledge and of the fear of Jehovah, as Isaiah 11:1, 2 says, and he directs the congregation as its Head, Owner, and Lord, as Colossians 1:18 and Jude 4 state.',
+      scriptures: ['1 Corinthians 12:4-11']
+    },
+    {
+      id: 'org-spirit-guidance', topic: 'org', src: 'it-spirit',
+      stem: 'How did the holy spirit guide the early congregation in its decisions and activity?',
+      options: [
+        'It required that every decision be confirmed by a miraculous sign, such as speaking in tongues.',
+        'It directed the selection of men, moved and restricted their efforts, and guided the Jerusalem council.',
+        'It left every decision to the apostles, who relied solely on their years of personal training with Jesus.',
+        'It spoke through the Roman authorities, who protected the congregation from its many enemies.',
+        'It guided only matters of doctrine, leaving organization and travel to purely human judgment.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that as the congregation’s Overseer, Jesus used the spirit in a governmental way, guiding in the selection of men for special missions and for serving in the oversight, teaching, and readjustment of the congregation, as Acts 13:2-4, Acts 20:28, and Ephesians 4:11, 12 show. He moved them as well as restricted them, indicating where to concentrate their ministerial efforts, as Acts 16:6-10 and 20:22 record, refreshed their memories, stimulated their mental powers, and emboldened them in bearing witness even before rulers, as John 14:26 and Acts 4:5-8, 13, 31 indicate. When the question of circumcision arose, the holy spirit was a helper in arriving at a decision, as the account at Acts 15:1-29 shows, for Peter told of the spirit’s being granted to uncircumcised people of the nations, Paul and Barnabas related the spirit’s operations in their ministry, and James called attention to the prophecy of Amos, so the council wrote that the holy spirit and they themselves had favored adding no further burden, as Acts 15:28 records.',
+      scriptures: ['Acts 15:28']
+    },
+    {
+      id: 'living-spirit-fruitage', topic: 'living', src: 'it-spirit',
+      stem: 'What is the proof that God’s spirit is operating in a Christian?',
+      options: [
+        'The ability to perform miracles, which every spirit-filled Christian was expected to display.',
+        'A confident and outspoken personality, which the spirit produced even in naturally shy believers.',
+        'Material prosperity, which the spirit granted as a reward for faithful attendance at meetings.',
+        'A deep knowledge of Hebrew and Greek, which the spirit gave to all mature Christians freely.',
+        'The fruitage of the spirit — love, joy, peace, long-suffering, kindness, goodness, and faith.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that the spiritual temple formed by spirit-anointed Christians was to be adorned with the beautiful fruits of God’s spirit, and that the fruitage of love, joy, peace, long-suffering, kindness, goodness, faith, and similar qualities was proof positive that God’s spirit was operating in and among them, as Galatians 5:22, 23 shows. This was the basic and primary factor producing good order and effective guidance among them, as Galatians 5:24-26 and 6:1 also suggest. The gift of the spirit did not equip them for mechanical types of activity, as it had equipped Bezalel and others who manufactured material structures and equipment, but it fitted them for spiritual works of teaching, guiding, shepherding, and counseling, and as long as they allowed it free course it joined them peacefully together in bonds of love and devotion to God, his Son, and one another, as Ephesians 4:3-6 and 1 John 3:23, 24 indicate.',
+      scriptures: ['Galatians 5:22, 23']
+    },
+    {
+      id: 'spirit-spirit-anointing', topic: 'spirit', src: 'it-spirit',
+      stem: 'What did the anointing with holy spirit mean for Jesus’ followers?',
+      options: [
+        'It was a token of the heavenly inheritance and a witness that they were begotten as God’s sons.',
+        'It was a guarantee that they would never commit a sin again after their baptism in water and in spirit.',
+        'It marked them as the only Christians who could understand the Hebrew Scriptures correctly.',
+        'It replaced water baptism, which was no longer required once the spirit had been poured out.',
+        'It appointed them automatically to positions of oversight in the Christian congregation.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that as God had anointed Jesus with his holy spirit at the time of Jesus’ baptism, as Mark 1:10, Luke 3:22, 4:18, and Acts 10:38 show, so he now anointed Jesus’ disciples. This anointing with the spirit was a token to them of the heavenly inheritance to which they were now called, as 2 Corinthians 1:21, 22; 5:1, 5 and Ephesians 1:13, 14 say, and it bore witness to them that they had been begotten, or brought forth, by God to be his sons with the promise of spirit life in the heavens, as John 3:5-8, Romans 8:14-17, 23, and Titus 3:5 indicate. They were made clean, sanctified, and declared righteous in the name of our Lord Jesus Christ and with the spirit of our God, as 1 Corinthians 6:11 and Hebrews 9:14 say, and because of this heavenly calling they had a spiritual life even while living as imperfect, fleshly creatures, as Hebrews 12:9 implies.',
+      scriptures: ['2 Corinthians 1:21, 22']
+    },
+    {
+      id: 'spirit-spirit-free-gift', topic: 'spirit', src: 'it-spirit',
+      stem: 'What is required to receive God’s holy spirit?',
+      options: [
+        'It is earned by faithful attendance at meetings and by generous financial contributions.',
+        'It is reserved for men, since only men may receive the spirit and teach in the Christian congregation today.',
+        'It is a free gift to those who sincerely seek it, with a right heart and conformity to God’s requirements.',
+        'It is given automatically at birth to everyone who is a physical descendant of Abraham.',
+        'It is granted only after a person has completed a set number of years of preaching work.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that the holy spirit is God’s free gift, which he gladly grants to those who sincerely seek and request it, as Acts 2:38 and Luke 11:9-13 show. A right heart is the key factor, as Acts 15:8 says, but knowledge and conformity to God’s requirements are also essential factors, as Acts 5:32 and 19:2-6 imply. Once received, the Christian should not grieve God’s spirit by disregarding it, as Ephesians 4:30 and Isaiah 63:10 warn, taking a course contrary to its leading, fixing the heart on goals other than that to which it points and impels, or rejecting the inspired Word of God and its counsel, as Acts 7:51-53 and 1 Thessalonians 4:8 indicate.',
+      scriptures: ['Luke 11:9-13']
+    },
+    {
+      id: 'living-spirit-grieve', topic: 'living', src: 'it-spirit',
+      stem: 'How might a Christian grieve God’s holy spirit?',
+      options: [
+        'By committing an unintentional error and then repenting of it with tears and earnest prayer.',
+        'By failing to attend a meeting because of genuine illness or a serious family emergency.',
+        'By reading the Bible in an older translation that uses unfamiliar English.',
+        'By disregarding its leading, rejecting God’s Word, and playing false through hypocrisy.',
+        'By expressing doubts about a congregation decision and asking the elders for clarification.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures warns that once received, the Christian should not grieve God’s spirit by disregarding it, as Ephesians 4:30 and Isaiah 63:10 say, taking a course contrary to its leading, fixing the heart on goals other than that to which it points and impels, and rejecting the inspired Word of God and its counsel and application to oneself, as Acts 7:51-53 and 1 Thessalonians 4:8 indicate. By hypocrisy one can play false to that holy spirit by which Christ directs the congregation, and those who make a test of its power in this way follow a disastrous course, as the account of Ananias and Sapphira at Acts 5:1-11 shows, in contrast with a clear conscience, as Romans 9:1 implies.',
+      scriptures: ['Ephesians 4:30']
+    },
+    {
+      id: 'spirit-spirit-blasphemy', topic: 'spirit', src: 'it-spirit',
+      stem: 'What does blasphemy against the holy spirit involve, and why is it unforgivable?',
+      options: [
+        'Deliberate opposition and rebellion against the evident manifestation of God’s spirit, which cannot be forgiven.',
+        'Any careless word spoken about Jehovah in a moment of anger, frustration, or deep personal discouragement or grief.',
+        'A single doubt about a Bible teaching, even when the person later repents and seeks help.',
+        'Disagreeing with an elder’s counsel, which is treated as opposition to the spirit itself.',
+        'Failing to speak in tongues, which shows that a person does not have the spirit at all.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that deliberate opposition to and rebellion against the evident manifestation of God’s spirit can mean blasphemy against that spirit, a sin that is unforgivable, as Matthew 12:31, 32 and Mark 3:29, 30 state. The same article shows that by hypocrisy one can play false to the holy spirit by which Christ directs the congregation, and that those who make a test of its power follow a disastrous course, as Acts 5:1-11 records, while Hebrews 10:26-31 warns of the grim prospect facing those who sin deliberately after receiving the knowledge of the truth.',
+      scriptures: ['Matthew 12:31, 32']
+    },
+    {
+      id: 'spirit-spirit-judgment', topic: 'spirit', src: 'it-spirit',
+      stem: 'How does Jehovah use his spirit when executing judgment?',
+      options: [
+        'By it he exercises judgment on men and nations and carries out his decrees, like a blast of windstorms.',
+        'By it he warns the nations only once, after which he leaves them entirely to their own devices.',
+        'By it he entrusts all judgment to the angels, who report the conduct of every nation to him in specific detail.',
+        'By it he delays judgment indefinitely, since his spirit is described as a force for mercy alone.',
+        'By it he judges only individuals, and never the nations that oppose his people on the earth.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that by his spirit God exercises judgment on men and nations, and he also carries out his judgment decrees by punishing or destroying, as Isaiah 30:27, 28 and 59:18, 19 show. In such cases ruʹach may fittingly be rendered blast, as when Jehovah speaks of causing a blast of windstorms to burst forth in his rage, as Ezekiel 13:11, 13 says, and God’s spirit can reach everywhere, acting for or against those who receive his attention, as Psalm 139:7-12 indicates. At Revelation 1:4 the seven spirits of God are mentioned as before his throne, and they are spoken of as seven lamps of fire and as seven eyes of the Lamb, which eyes mean the seven spirits of God sent forth into the whole earth, as Revelation 4:5 and 5:6 say, seven being used as representative of completeness. Christ Jesus declares the divine judgment messages and is authorized to order their execution, doing away with God’s enemies by the spirit of his mouth, as 2 Thessalonians 2:8, Isaiah 11:3, 4, and Revelation 19:13-16, 21 indicate.',
+      scriptures: ['Isaiah 30:27, 28']
+    },
+    {
+      id: 'bible-spirit-word-sword', topic: 'bible', src: 'it-spirit',
+      stem: 'Why is God’s Word called the spirit’s “sword”?',
+      options: [
+        'It is sharp enough to settle disputes between elders without any need for counsel from others.',
+        'It reveals what a person really is, exposing hidden qualities and heart attitudes.',
+        'It was the weapon used by the angels to drive Adam and Eve out of the garden.',
+        'It will be used literally in the final war, when the nations are destroyed by that sword.',
+        'It cuts the congregation free from any obligation to obey the laws of human governments.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that God’s Word is the spirit’s sword, as Ephesians 6:17 says, revealing what a person really is, exposing hidden qualities or heart attitudes and causing him either to soften his heart and conform to God’s will expressed by that Word or to harden his heart in rebellion, as Hebrews 4:11-13 and Isaiah 6:9, 10 imply. God’s Word therefore plays a forceful part in predicting adverse judgment, and since God’s word or message must be carried out, the fulfillment of that word produces an action like that of fire on straw and like that of a forge hammer in smashing the crag, as Jeremiah 23:28, 29 says. Christ Jesus, as God’s principal Spokesman and The Word of God, declares the divine judgment messages and is authorized to order the execution of such judgments upon those judged, as Revelation 19:13-16, 21 shows.',
+      scriptures: ['Ephesians 6:17']
+    },
+    {
+      id: 'spirit-spirit-empowers-fighters', topic: 'spirit', src: 'it-spirit',
+      stem: 'How did Jehovah’s spirit work on men such as Joshua, Othniel, Gideon, and Samson?',
+      options: [
+        'It gave them the ability to prophesy about the distant future, though they were not allowed to fight.',
+        'It made them kings over Israel, since only an anointed king could receive the spirit of God.',
+        'It granted them wealth and long life as a reward for their faithfulness in the battles they fought.',
+        'It removed their free will, so that they had no choice but to obey every command Jehovah gave.',
+        'It enveloped and impelled them as fighters on behalf of God’s people and gave them wisdom to lead.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures notes that Joshua became full of the spirit of wisdom as Moses’ successor, but that the spirit did not produce in him the ability to prophesy and perform miraculous works to the extent that it had in Moses, as Deuteronomy 34:9-12 shows; however, it enabled him to lead Israel in the military campaign that brought about the conquest of Canaan. Similarly, Jehovah’s spirit enveloped other men, impelling them as fighters on behalf of God’s people, fighters such as Othniel, Gideon, Jephthah, and Samson, as Judges 3:9, 10; 6:34; 11:29; and 13:24, 25, 14:5, 6, 19, 15:14 record. The spirit of God also energized men to speak his message of truth boldly and courageously before opposers and at the risk of their lives, as Micah 3:8 says.',
+      scriptures: ['Deuteronomy 34:9-12']
+    },
+    {
+      id: 'org-spirit-unifying-force', topic: 'org', src: 'it-spirit',
+      stem: 'What does holy spirit accomplish among Jehovah’s people?',
+      options: [
+        'It makes every member equally able to teach, so that no appointments of men are necessary.',
+        'It keeps the congregation separate from the world by giving its members a secret language.',
+        'It is a unifying force that joins them peacefully in bonds of love and devotion to God and one another.',
+        'It replaces the need for organization, since each Christian is guided entirely on his own by the spirit of God.',
+        'It guarantees that no disagreements will ever arise among the elders of a congregation.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that as living stones, spirit-anointed Christians were formed into a spiritual Temple based on Christ, one through which spiritual sacrifices would be made and in which God would reside by spirit, as 1 Peter 2:4-6, Romans 15:15, 16, 1 Corinthians 3:16, 6:19, 20, and Ephesians 2:20-22 show. God’s spirit is a unifying force of enormous strength, and as long as such Christians allowed it free course among them, it joined them peacefully together in bonds of love and devotion to God, his Son, and one another, as Ephesians 4:3-6 and 1 John 4:12, 13 indicate. This was the basic and primary factor producing good order and effective guidance among them, and their confidence was in God’s spirit operating on them, not in fleshly abilities or background, as 1 Corinthians 2:1-5 and Philippians 3:1-8 say.',
+      scriptures: ['Ephesians 4:3-6']
     }
   ];
 
