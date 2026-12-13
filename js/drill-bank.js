@@ -2317,6 +2317,11 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 30, pp. 300-309', title: '“Go On Walking in Love”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002055',
       summary: 'Walks through Paul’s description of love at 1 Corinthians 13 — what love is (patient, kind, rejoicing with the truth, bearing, believing, hoping, enduring) and what it is not (jealous, bragging, indecent, self-seeking, provoked, gloating) — and why love never fails.'
+    },
+    'cl-ch31': {
+      pub: 'cl', ref: 'Chapter 31, pp. 310-319', title: '“Draw Close to God, and He Will Draw Close to You”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002056',
+      summary: 'The concluding chapter: our response to Jehovah’s love, shown by observing his commandments, by communicating with him through the Bible, the faithful slave, and prayer, by worshiping him with spirit and truth and with our whole life, and by imitating him — a journey into eternity.'
     }
   };
 
@@ -23576,6 +23581,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Draw Close to Jehovah observes that love is not easily provoked by what others say or do, and while it is only natural to become upset when others offend us, even if we get justifiably angry love does not let us remain provoked, as Ephesians 4:26, 27 counsels. Nor would love keep a record of hurtful words or deeds, as if writing them in a ledger so that they will not be forgotten. Instead, love moves us to imitate our loving God, and as Draw Close to Jehovah showed when discussing his forgiveness, Jehovah forgives when there is sound reason for doing so, and when he forgives us he forgets, that is, he does not hold those sins against us at some future time, as Psalm 86:5 implies. We should therefore be thankful that Jehovah does not keep account of the injury.',
       scriptures: ['Ephesians 4:26, 27']
+    },
+    {
+      id: 'god-cl31-response-to-love', topic: 'god', src: 'cl-ch31',
+      stem: 'What does a baby’s smile teach us about human nature and our relationship with Jehovah?',
+      options: [
+        'Our natural response to love is love, and we love because he first loved us.',
+        'Affection is learned only through instruction, so love must be taught by parents and elders.',
+        'Love is an instinct that fades with maturity, so adults must rely on duty.',
+        'A baby’s affection shows that humans are born with love for God already fully developed.',
+        'Love is expressed mainly in words, since inner feelings cannot be seen by other people.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah opens with parents who love to see their newborn baby smile, putting their faces close to the infant, cooing and smiling expressively, and before long the baby’s cheeks dimple and a delightful smile appears. That smile reminds us of something important about human nature: our natural response to love is love, which is simply the way we are made, as Psalm 22:9 implies. As we grow we mature in our ability to respond to love, and the Bible says, We love, because he first loved us, as 1 John 4:19 puts it. Since Jehovah has exercised his power, justice, and wisdom in loving ways and has expressed his love for mankind and for each of us personally, the book asks the most important question we can ask ourselves: How will I respond to Jehovah’s love?',
+      scriptures: ['1 John 4:19']
+    },
+    {
+      id: 'bible-cl31-love-defined', topic: 'bible', src: 'cl-ch31',
+      stem: 'How does the Bible define what it means to love God?',
+      options: [
+        'It means feeling deep emotion for God, which is expressed mainly through words and songs of praise.',
+        'It means attending religious services faithfully, whatever a person believes privately.',
+        'It means giving generously to the poor, since obedience is less important than charity.',
+        'It means keeping the Law of Moses, which was given as the permanent expression of love.',
+        'It means observing his commandments, which are not burdensome, so love is expressed in action.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that the religions of this corrupt world have left people confused about what it means to love God, for countless people say that they love God but seem to think such love is merely a feeling expressed in words. Jehovah himself defines what it means to love him, for his Word says, This is what the love of God means, that we observe his commandments, as 1 John 5:3 records, so love of God needs to be expressed in action. Many do not find the thought of obedience appealing, but the same verse kindly adds that God’s commandments are not burdensome, for Jehovah’s laws and principles are designed to benefit us, not to oppress us, as Isaiah 48:17, 18 shows. The book then reviews three aspects of our relationship with God: communication, worship, and imitation.',
+      scriptures: ['1 John 5:3']
+    },
+    {
+      id: 'worship-cl31-listen-read', topic: 'worship', src: 'cl-ch31',
+      stem: 'How can we listen to Jehovah and make the Scriptures “live” when we read them?',
+      options: [
+        'By reading the Bible quickly each year so that every verse is covered at least once.',
+        'By memorizing the names of the Bible books and the order in which they appear in the canon of Scripture.',
+        'By relying on others to explain the Scriptures, since personal reading is not required.',
+        'By reading only the passages that are quoted at congregation meetings each week.',
+        'By visualizing the accounts as real people and meditating on what they teach about Jehovah.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah explains that because all Scripture is inspired of God, we listen to Jehovah by reading his Word, as 2 Timothy 3:16 says, and the psalmist urged servants of Jehovah to do such reading day and night, as Psalm 1:1, 2 shows. Doing so requires considerable effort, but all efforts of that kind are well spent, for the Bible is like a precious letter to us from our heavenly Father, so reading it should not be a chore. We must make the Scriptures live when we read them by visualizing the accounts, trying to see the characters as real people, grasping their background, circumstances, and motives, and then thinking deeply by asking what the account teaches about Jehovah, which qualities it reveals, and what principle we should apply, as Psalm 77:12 and James 1:23-25 suggest. Read, meditate, and apply, and God’s Word will come alive.',
+      scriptures: ['2 Timothy 3:16']
+    },
+    {
+      id: 'org-cl31-faithful-slave', topic: 'org', src: 'cl-ch31',
+      stem: 'How does Jehovah speak to us today by means of “the faithful and discreet slave”?',
+      options: [
+        'Through direct personal revelation to each reader, so that no organized teaching or literature is needed at all.',
+        'Through spiritual food at the proper time, provided by anointed Christians in publications and meetings.',
+        'Through angels who appear to individual Christians and explain the Scriptures to them.',
+        'Through dreams and visions given to any member of the congregation who asks for them.',
+        'Through the writings of the early church fathers, which replaced the apostolic writings.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that Jehovah also speaks to us by means of the faithful and discreet slave, for as Jesus foretold, a small group of anointed Christian men has been appointed to provide spiritual food at the proper time during these troublesome last days, as Matthew 24:45-47 records. When we read literature prepared to help us acquire accurate knowledge of the Bible and when we attend Christian meetings and conventions, we are being fed spiritually by that slave. Because it is Christ’s slave, we wisely apply Jesus’ words, Pay attention to how you listen, as Luke 8:18 says, and we listen attentively because we recognize the faithful slave as one of Jehovah’s means of communicating with us.',
+      scriptures: ['Matthew 24:45-47']
+    },
+    {
+      id: 'worship-cl31-prayer-gift', topic: 'worship', src: 'cl-ch31',
+      stem: 'Why is prayer a wonderful gift, and how should we pray?',
+      options: [
+        'It should be offered only at fixed times, since constant prayer quickly becomes repetitive.',
+        'It must be addressed through angels, since sinful humans may not approach Jehovah directly.',
+        'It is an open approach to the Sovereign Lord, so we may pray often and simply, without flowery speech.',
+        'It is a privilege reserved for appointed men, who pray on behalf of the whole congregation.',
+        'It requires careful preparation and eloquent words, since Jehovah expects polished, well-composed prayers.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah observes that in the days of Esther and Mordecai a person could be put to death for approaching the Persian monarch without a royal invitation, as Esther 4:10, 11 shows, and that even the most powerful humans are like grasshoppers compared to the Sovereign Lord of the universe, as Isaiah 40:22 says. Yet Jehovah has provided an open, yet simple, means of approach to him: prayer. Even a very young child can pray in faith in the name of Jesus, as John 14:6 and Hebrews 11:6 indicate, and prayer also lets us transmit our most complex and intimate thoughts, even the painful ones we find difficult to put into words, as Romans 8:26 says. It does no good to try to impress Jehovah with eloquent, flowery speech or lengthy, wordy prayers, as Matthew 6:7, 8 warns, but he puts no limits on how long or how often we speak to him, and his Word even invites us to pray constantly, as 1 Thessalonians 5:17 says.',
+      scriptures: ['1 Thessalonians 5:17']
+    },
+    {
+      id: 'god-cl31-hearer-of-prayer', topic: 'god', src: 'cl-ch31',
+      stem: 'How does Jehovah regard the prayers of his faithful servants?',
+      options: [
+        'He answers only those prayers that are spoken in public, not those offered in private by individuals.',
+        'He accepts them as a duty owed to him, though he takes no interest in the details.',
+        'He requires that they be repeated in a set form before he will consider them.',
+        'He is the Hearer of prayer, listens with empathy, and finds pleasure in prayers compared to incense.',
+        'He hears them but merely tolerates them, since human concerns are trivial to him.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah reminds us that Jehovah alone is called the Hearer of prayer and that he listens with genuine empathy, as Psalm 65:2 says. Does he merely tolerate the prayers of his faithful servants? No, he actually finds pleasure in them, for his Word compares such prayers to incense, the burning of which sends sweet-smelling, restful smoke upward, as Psalm 141:2, Revelation 5:8, and Revelation 8:4 show. It is comforting to think that our sincere prayers likewise ascend and please the Sovereign Lord, so if we want to draw close to Jehovah we should humbly pray to him often, every day, and pour out our heart to him, holding nothing back, as Psalm 62:8 urges, sharing our concerns, joys, thanks, and praise with our heavenly Father.',
+      scriptures: ['Psalm 65:2']
+    },
+    {
+      id: 'worship-cl31-whole-life', topic: 'worship', src: 'cl-ch31',
+      stem: 'What does it mean to worship Jehovah?',
+      options: [
+        'It means offering material sacrifices, as Israel did at the temple in Jerusalem for many centuries.',
+        'It means giving him reverent honor with our whole life, not just at congregation meetings.',
+        'It means attending meetings and singing, which are the only acts counted as worship.',
+        'It means serving him only in private, since public worship easily leads to pride.',
+        'It means obeying the elders, who worship on behalf of the whole congregation.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that when we communicate with Jehovah we are not simply listening and speaking as with a friend or relative but are actually worshipping him, according him the reverent honor that he so richly deserves. True worship is our whole life, for it is how we express to Jehovah our whole-souled love and devotion, and it unites all of Jehovah’s faithful creatures, whether in heaven or on earth, for in a vision the apostle John heard an angel proclaim, Worship the One who made the heaven and the earth and the sea and the springs of water, as Revelation 14:7 records. We should worship Jehovah because he represents the very pinnacle of every precious attribute, such as holiness, power, justice, mercy, wisdom, love, compassion, loyalty, and goodness, and he is immeasurably higher than we are, as Isaiah 55:9 says.',
+      scriptures: ['Revelation 14:7']
+    },
+    {
+      id: 'worship-cl31-spirit-truth', topic: 'worship', src: 'cl-ch31',
+      stem: 'How may we worship Jehovah “with spirit and truth”?',
+      options: [
+        'By worshiping silently in our hearts alone, since God is a Spirit and needs no outward expression at all.',
+        'By following whatever form of worship our culture considers sincere and traditional.',
+        'By worshiping only in the heavenly realm, since earthly worship is merely symbolic.',
+        'By depending on the spirit to reveal new truths that are not found in the Bible.',
+        'By having his spirit and being guided by it, and by worshiping in harmony with the truth of his Word.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah recalls Jesus’ words that God is a Spirit and those worshipping him must worship with spirit and truth, as John 4:24 records. To worship God with spirit we must have his spirit and be guided by it, and our worship must also be in harmony with the truth, the accurate knowledge found in God’s Word. We have a precious opportunity to worship Jehovah with spirit and truth whenever we gather with fellow worshippers, as Hebrews 10:24, 25 urges, for when we sing praises to Jehovah, unite in prayer to him, and listen to and take part in discussions of his Word, we express love for him in pure worship.',
+      scriptures: ['John 4:24']
+    },
+    {
+      id: 'kingdom-cl31-preaching', topic: 'kingdom', src: 'cl-ch31',
+      stem: 'Why do we preach the good news of Jehovah’s Kingdom?',
+      options: [
+        'It proves that we are better informed than the religious leaders of Christendom.',
+        'It is a way to gain new friends, since the congregation grows mainly through preaching.',
+        'It replaces the command to love one another, which applied only during the first century and not afterwards.',
+        'It is one of the greatest commandments for Christians, and we obey eagerly because we love Jehovah.',
+        'It earns merit that offsets our sins, so preaching is required for salvation.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that we worship Jehovah when we speak about him to others, publicly praising him, as Hebrews 13:15 says, and that to preach the good news of Jehovah’s Kingdom is one of the greatest commandments laid upon true Christians, as Matthew 24:14 records. We obey eagerly because we love Jehovah, for when we think of how the god of this system of things, Satan the Devil, has blinded the minds of the unbelievers and promoted vicious lies about Jehovah, as 2 Corinthians 4:4 says, we yearn to serve as Witnesses on behalf of our God and to set straight such slander, as Isaiah 43:10-12 describes. Really, there can be no greater privilege than helping others come to know and love our heavenly Father as we do.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'living-cl31-integrity', topic: 'living', src: 'cl-ch31',
+      stem: 'Why must we worship Jehovah with integrity?',
+      options: [
+        'Integrity is required only of elders and pioneers, who represent the congregation before others.',
+        'Integrity means never associating with those who have been reproved for wrongdoing.',
+        'Integrity is a matter of appearances, since Jehovah judges only our public conduct.',
+        'Worship touches every aspect of life, so a divided heart and a double life are excluded.',
+        'Integrity guarantees that we will never commit a serious sin from that point onward.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that our worship of Jehovah embraces even more, for it touches every aspect of our life, as Colossians 3:23 says. If we truly accept Jehovah as our Sovereign Lord, we will seek to do his will in everything — our family life, our secular work, our dealings with others, and our private time — and we will seek to serve him with a complete heart, with integrity, as 1 Chronicles 28:9 urges. Such worship leaves no room for a divided heart or a double life, the hypocritical course of appearing to serve Jehovah while carrying on serious sins in secret, for integrity makes such hypocrisy impossible and love makes it repulsive. Godly fear will help too, for the Bible links such reverence with our continued close friendship with Jehovah, as Psalm 25:14 indicates.',
+      scriptures: ['1 Chronicles 28:9']
+    },
+    {
+      id: 'god-cl31-image-free-will', topic: 'god', src: 'cl-ch31',
+      stem: 'Why is it realistic for imperfect humans to imitate Jehovah?',
+      options: [
+        'We are made in God’s image with free will, and his spirit can help us become what he chooses.',
+        'We possess the same abilities as Jehovah, though we use them on a much smaller scale.',
+        'We inherit his qualities automatically at birth, so imitation requires no effort or training from us.',
+        'We can imitate him because angels assist each person in developing his qualities.',
+        'We will imitate him perfectly only after the resurrection, so effort now is useless.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah reminds us that each section of the book concluded with a chapter on how to become imitators of God, as beloved children, as Ephesians 5:1 says, and that imperfect though we are, we can truly imitate Jehovah’s perfect way of using power, exercising justice, acting in wisdom, and showing love. We know this is possible because the meaning of Jehovah’s name teaches that he can become whatever he chooses in order to fulfill his purposes, and we are made in God’s image, as Genesis 1:26 says. Thus humans are unlike any other creatures on earth, for we are not driven merely by instinct, genetics, or factors in our environment, but Jehovah has given us the precious gift of free will, so despite our limitations we are free to choose what we will become, and his name also means that he can cause his worshippers to become whatever he chooses.',
+      scriptures: ['Genesis 1:26']
+    },
+    {
+      id: 'living-cl31-light-bearer', topic: 'living', src: 'cl-ch31',
+      stem: 'What good do we accomplish when we imitate Jehovah?',
+      options: [
+        'We prove that imperfect humans can equal Jehovah in the use of power and justice.',
+        'We secure our own salvation, since imitation is the price of everlasting life.',
+        'We make his heart rejoice, please him fully, and become light bearers in a darkened world.',
+        'We earn a position of authority in the congregation and the respect of the angels in heaven.',
+        'We guarantee that our families will never experience hardship or opposition.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that when we imitate Jehovah we please our heavenly Father, making his heart rejoice, as Proverbs 27:11 says, and we can even please him fully, for he understands our limitations, as Colossians 1:9, 10 shows. As we continue to build good qualities in imitation of our beloved Father, we are blessed with a great privilege: in a bedarkened world alienated from God, we become light bearers, as Jesus described his disciples at Matthew 5:14, and we help to spread abroad in the earth some reflections of Jehovah’s glorious personality. What an honor!',
+      scriptures: ['Matthew 5:14']
+    },
+    {
+      id: 'bible-cl31-endless-journey', topic: 'bible', src: 'cl-ch31',
+      stem: 'Why is drawing close to God a journey that will never end?',
+      options: [
+        'It ends at death, because knowledge of God cannot continue after we die.',
+        'It requires that we read the Bible once completely, after which it is finished.',
+        'There will always be more to learn about him, even throughout all eternity.',
+        'It ends when a person is baptized, since that completes the knowledge required.',
+        'It lasts only until the Great Tribulation, when learning will no longer be needed.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that the simple exhortation to draw close to God, as James 4:8 says, is more than a goal; it is a journey, and as long as we remain faithful that journey will never end, for we will never stop drawing closer and closer to Jehovah. After all, there will always be more to learn about him, and we should not imagine that the book has taught us all there is to know, for even the Bible itself does not tell us all there is to know about Jehovah. The apostle John supposed that if everything Jesus did were put in writing, the world itself could not contain the scrolls written, as John 21:25 says, and if such a thing could be said of the Son, how much more so of the Father. Even eternal life will not bring us to the end of learning about Jehovah, as Ecclesiastes 3:11 implies, and we will always have reason to feel as did the psalmist who sang, Drawing near to God is good for me, as Psalm 73:28 records.',
+      scriptures: ['James 4:8']
+    },
+    {
+      id: 'jesus-cl31-greatest-commandment', topic: 'jesus', src: 'cl-ch31',
+      stem: 'With what are we encouraged to love Jehovah?',
+      options: [
+        'With our whole heart, soul, mind, and strength, choosing always the path that draws us closer to him.',
+        'With our words alone, since Jehovah looks at the sincerity of our speech rather than at our actions and deeds.',
+        'With our strength alone, since deeds matter far more to Jehovah than feelings do.',
+        'With our mind alone, since love for God is primarily a matter of knowledge.',
+        'With whatever ability we have, since wholehearted love is beyond imperfect humans.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah closes by urging each reader to respond to Jehovah’s love now by loving him with whole heart, soul, mind, and strength, as Mark 12:29, 30 records. It expresses the hope that our love will be loyal and steadfast, and that the decisions we make every day, from the smallest to the greatest, will all reflect the same guiding principle: that we will always choose the path that leads us to a stronger relationship with our heavenly Father. Above all, may we draw ever closer to Jehovah, and may he draw ever closer to us, throughout all eternity.',
+      scriptures: ['Mark 12:29, 30']
+    },
+    {
+      id: 'spirit-cl31-spirit-helps', topic: 'spirit', src: 'cl-ch31',
+      stem: 'What does Jehovah’s spirit enable imperfect humans to do?',
+      options: [
+        'It removes our limitations, so that we can become equal to Jehovah himself.',
+        'It helps us become loving, wise, and just people who use power aright in daily life.',
+        'It makes us incapable of sinning from the moment we first receive it from God in faith.',
+        'It gives us miraculous gifts, which are the sure sign of God’s approval on his people today.',
+        'It reveals new truths that are not recorded anywhere in the Bible or its publications today.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah asks whether it is realistic to think that mere imperfect humans can imitate Jehovah, and answers that we are made in God’s image, as Genesis 1:26 says, and have been given the gift of free will, so we are free to choose what we will become. Remembering that God’s name also means that he can cause his worshippers to become whatever he chooses, the book asks whether we want to become a loving, wise, just person who uses power aright, and answers that thanks to the help of Jehovah’s spirit we can become exactly that. We should think of the good we will thereby accomplish, for we will please our heavenly Father and make his heart rejoice, as Proverbs 27:11 says.',
+      scriptures: ['Genesis 1:26']
     }
   ];
 
