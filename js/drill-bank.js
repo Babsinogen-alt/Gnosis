@@ -2277,6 +2277,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 22, pp. 219-228', title: 'Is “the Wisdom From Above” at Work in Your Life?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002046',
       summary: 'Shows how to acquire godly wisdom and then walks through James 3:17 — pure, peaceable, reasonable, ready to obey, full of mercy, impartial, not hypocritical — urging us to safeguard it by applying it.'
+    },
+    'cl-ch23': {
+      pub: 'cl', ref: 'Chapter 23, pp. 231-239', title: '“He First Loved Us”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002048',
+      summary: 'Begins the section on love: the Father’s sacrifice of his Son as the greatest act of love, the meaning of a·gaʹpe, why “God is love” in a way no other quality is described, and how Jehovah loved mankind first — in creation and after the rebellion in Eden.'
+    },
+    'cl-ch24': {
+      pub: 'cl', ref: 'Chapter 24, pp. 240-249', title: 'Nothing Can “Separate Us From God’s Love”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002049',
+      summary: 'Answers the doubt “Could God love me?” with four lines of evidence — he values us (sparrows, numbered hairs), he sees the good in us (Abijah, Jehoshaphat, the restored painting), he draws us personally, and he listens with empathy.'
     }
   };
 
@@ -22696,6 +22706,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Draw Close to Jehovah reminds us that godly wisdom is a gift from Jehovah that we should safeguard, for Solomon himself said, Safeguard practical wisdom and thinking ability, as Proverbs 3:21 records. Sadly, Solomon failed to do that, for he remained wise only as long as he kept an obedient heart, and in the end his many foreign wives turned his heart away from the pure worship of Jehovah, as 1 Kings 11:1-8 relates, so his outcome illustrates that knowledge is of little value if we do not put it to good use. How can we safeguard practical wisdom? Not only must we regularly read the Bible and the Bible-based publications provided by the faithful and discreet slave, as Matthew 24:45 describes that channel, but we must also endeavor to apply what we learn, for divine wisdom means a better way of life now and enables us to get a firm hold on the real life, as 1 Timothy 6:19 says.',
       scriptures: ['Proverbs 3:21']
+    },
+    {
+      id: 'jesus-cl23-greatest-act', topic: 'jesus', src: 'cl-ch23',
+      stem: 'Why was Jehovah’s sacrifice on Nisan 14, 33 C.E. the greatest act of love ever performed?',
+      options: [
+        'He allowed the temple curtain to be torn in two, showing that the Law covenant had ended.',
+        'He gave his only-begotten Son, suffering the loss of one who had been with him for countless ages.',
+        'He permitted wicked men to kill his Son, though he could have sent angels to rescue him from the stake.',
+        'He forgave the Roman soldiers who executed his Son, though they never asked him for mercy.',
+        'He opened the way for the Gentiles to be saved, though Israel as a nation had rejected him.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah observes that Jesus’ suffering and death on that dark day, Nisan 14, 33 C.E., are well-known, yet an important fact has often been ignored: though Jesus suffered intensely, someone else suffered even more and made an even greater sacrifice. Heaven itself marked the significance of the event, for though it was the middle of the day darkness suddenly descended and the sunlight failed, as Luke 23:44, 45 records, and just before Jesus breathed his last he said, It has been accomplished, as John 19:30 says, laying down his life in the greatest act of love ever performed by any human, as John 15:13 implies. But the Father’s gift of his only-begotten Son was the greatest act of love ever performed by anyone in the universe, for it meant that for the first time since the dawn of all creation his dear Son was not in existence, and Jehovah reveals his motive at John 3:16: God loved the world so much that he gave his only-begotten Son.',
+      scriptures: ['John 3:16']
+    },
+    {
+      id: 'jesus-cl23-firstborn', topic: 'jesus', src: 'cl-ch23',
+      stem: 'What does the Bible reveal about the time Jehovah and his Son spent together before Jesus came to earth?',
+      options: [
+        'He was the firstborn of all creation and served as his Father’s master worker in making all things.',
+        'He was created at the same time as the angels and served as their spokesman in the heavens.',
+        'He came into existence when he was born to Mary and had no prehuman life in the heavens at any time.',
+        'He was the first of many sons created after the physical universe had already been formed.',
+        'He was appointed as God’s chief representative only after the rebellion in the garden of Eden.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that the Bible calls Jesus the firstborn of all creation, as Colossians 1:15 says, so Jehovah’s Son was in existence before the physical universe. To grasp how long Father and Son were together, the book cites a planetarium whose time line is 360 feet long, where each step represents about 75 million years and all human history is a single mark the thickness of a human hair, and yet even that entire time line would not be long enough to represent the life span of Jehovah’s Son. During those ages the Son happily served as his Father’s master worker, as Proverbs 8:30 calls him, and apart from him not even one thing came into existence, as John 1:3 says, so they shared thrilling, happy times of creating together. Love is a perfect bond of union, as Colossians 3:14 puts it, and no one can fathom the power of a bond that has existed over such an immense span of time. When Jesus was baptized the Father spoke from heaven, This is my Son, the beloved, whom I have approved, as Matthew 3:17 records.',
+      scriptures: ['Colossians 1:15']
+    },
+    {
+      id: 'god-cl23-john-3-16', topic: 'god', src: 'cl-ch23',
+      stem: 'Why is John 3:16 called the Gospel in miniature?',
+      options: [
+        'It summarizes the Law and the Prophets, which Jesus said hang on love of God and of neighbor.',
+        'It was written by the apostle John above the torture stake as a testimony to those passing by.',
+        'It states that God loved the world so much that he gave his only-begotten Son for those exercising faith.',
+        'It contains the entire Sermon on the Mount in a single verse that even a small child can memorize by heart today.',
+        'It was the first verse that Jesus quoted when he began preaching in the synagogue at Nazareth.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah points to John 3:16 as a Bible verse so important that it has been called the Gospel in miniature, for it says that God loved the world so much that he gave his only-begotten Son, so that everyone exercising faith in him might not be destroyed but have everlasting life. The book explains that Jehovah’s motive amounted to this: love, and that Jehovah’s gift of sending his Son to suffer and die for us was the greatest act of love ever. That love is not merely a feeling, for it moved him to give at great cost to himself, as 1 John 4:10 shows, and it extends to a world of redeemable mankind, including many who are still pursuing a sinful course.',
+      scriptures: ['John 3:16']
+    },
+    {
+      id: 'bible-cl23-agape', topic: 'bible', src: 'cl-ch23',
+      stem: 'What does the Greek word a·gaʹpe, the word most often used for love in the Christian Greek Scriptures, convey?',
+      options: [
+        'Romantic affection between the sexes, such as that described in the Song of Solomon.',
+        'Close familial love, which the Bible says would be sorely lacking during the last days.',
+        'Warm friendship toward a close companion, the kind of love Jesus had for Lazarus.',
+        'A cold, intellectual esteem that has no feeling and asks nothing of the one who shows it.',
+        'Love guided by principle, unselfish and thoughtful, known from the actions it prompts.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that in the ancient Greek tongue there were four words for love, and that the one used most often in the Christian Greek Scriptures is a·gaʹpe, which one Bible dictionary calls the most powerful word imaginable for love. As used in the Bible, a·gaʹpe often conveys the idea of love that is guided by principle, so it is more than just an emotional response to another person, being broader in scope and more thoughtful and deliberate in its basis, and above all Christian love is utterly unselfish. A footnote adds that phi·leʹo means to have affection for a close friend, that a form of stor·geʹ appears at 2 Timothy 3:3 to show that natural family affection would be lacking in the last days, and that eʹros is not used in the Christian Greek Scriptures. Vine’s dictionary notes that love can be known only from the actions it prompts.',
+      scriptures: ['2 Timothy 3:3']
+    },
+    {
+      id: 'god-cl23-god-is-love', topic: 'god', src: 'cl-ch23',
+      stem: 'What does it mean that “God is love”?',
+      options: [
+        'It means that humans invented the word love to describe what they observed in the creation.',
+        'Love is his very essence, motivating him to act, while power enables and justice and wisdom guide.',
+        'It means that love is God, so that every expression of human love is an act of worship to him.',
+        'It means that Jehovah possesses love as one attribute among others, though justice is greater.',
+        'It means that Jehovah cannot express anger, since perfect love excludes any destructive action whatsoever.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah observes that the Bible says something about love that it never says about Jehovah’s other cardinal attributes, for the Scriptures never say that God is power or justice or wisdom, but they do say that God is love, as 1 John 4:8 states. That is not a simple equation, as if to say God equals love, and we cannot reverse it to say that love is God, for Jehovah is a Person with a wide array of feelings and characteristics besides love; one reference work says that God’s essence or nature is love. The book puts it this way: Jehovah’s power enables him to act, his justice and his wisdom guide the way he acts, but his love motivates him to act, and his love is always present in the way he uses his other attributes. Of all creatures on earth, only men and women can choose to love and thus imitate their heavenly Father, as Genesis 1:26 implies, so Jehovah chose his highest earthly creation as the symbol of his dominant quality, and we love because he first loved us, as 1 John 4:19 says.',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'god-cl23-love-in-creation', topic: 'god', src: 'cl-ch23',
+      stem: 'How did love move Jehovah to begin creating?',
+      options: [
+        'He created out of duty, since his power demanded an outlet for expression in all the living things around him.',
+        'He created in order to prove to the angels that he could produce beings who would love him freely.',
+        'Not from loneliness, for he lacks nothing, but to share life’s joys with creatures who could appreciate it.',
+        'He needed companions to help him care for the universe, which was too large for one person to manage.',
+        'He was lonely in the vast emptiness and desired intelligent beings with whom he could converse every day.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah asks what moved Jehovah to begin creating, and answers that it was not that he was lonely and needed companionship, for Jehovah is complete and self-contained, lacking nothing that someone else might supply, but his love, an active quality, naturally moved him to want to share the joys of life with intelligent creatures who could appreciate such a gift. The beginning of the creation by God was his only-begotten Son, as Revelation 3:14 says, and then Jehovah used this Master Worker to bring all other things into existence, starting with the angels, as Job 38:4, 7 and Colossians 1:16 show, so that these mighty spirits could form loving attachments with one another and above all with Jehovah. Adam and Eve were virtually bathed in love, for Jehovah himself planted a garden in Eden, as Genesis 2:8 records, and even after their rebellion his loyal love endured forever, as Psalm 136:1 says, so that he is rightly called the happy God, as 1 Timothy 1:11 puts it.',
+      scriptures: ['Psalm 136:1']
+    },
+    {
+      id: 'god-cl24-values-you', topic: 'god', src: 'cl-ch24',
+      stem: 'How did Jesus use sparrows to show that we have value in Jehovah’s eyes?',
+      options: [
+        'Sparrows were precious because they were used in temple sacrifices, and God cares for each one.',
+        'A single sparrow cost two coins, showing that even the smallest creatures are of great value to God.',
+        'Sparrows migrate thousands of miles, and God guides each one, just as he guides his servants.',
+        'Sparrows sing at dawn, and God hears their songs, just as he hears the prayers of his people.',
+        'Two sparrows sold for a small coin, yet not one is forgotten by God; we are worth more than many.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that Jesus said two sparrows sell for a coin of small value, yet not one of them falls to the ground without the Father’s knowledge, and even the hairs of our head are all numbered, so we should have no fear because we are worth more than many sparrows, as Matthew 10:29-31 records. In Jesus’ day the sparrow was the cheapest of the birds sold as food, and while one coin bought two sparrows, two coins bought not four but five, the extra bird being added as though it had no value at all. Perhaps such creatures were worthless in the eyes of men, but not one of them, not even the one added in, is forgotten by God, as Luke 12:6, 7 says. If Jehovah places such value on a single sparrow, how much greater is the worth of a human, and he knows every detail about us, even numbering our hairs, which average about 100,000, a simple feat for the One who will remember us in the resurrection.',
+      scriptures: ['Matthew 10:29-31']
+    },
+    {
+      id: 'god-cl24-sees-good', topic: 'god', src: 'cl-ch24',
+      stem: 'What does Jehovah value in his servants, and what does he never do?',
+      options: [
+        'He treasures our donations, our attendance, and our obedience, and he never forgives repeat sins.',
+        'He treasures our talents, our education, and our influence, and he never notices small efforts.',
+        'He treasures our sacrifices, our fasting, and our vows, and he never accepts imperfect worship.',
+        'He treasures our zeal, our knowledge, and our organization, and he never tests our motives.',
+        'He treasures our love, our preaching, and our endurance, and he never compares us with others.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah says that Jehovah delights in our good qualities and in the efforts we put forth, for he searches through all hearts and discerns every inclination of the thoughts, as 1 Chronicles 28:9 says, and he takes note of those who tell others about him, even keeping a book of remembrance for those fearing Jehovah and meditating on his name, as Malachi 3:16 records. One vital work that he values is the spreading of the good news, for how beautiful are the feet of those who declare good news of good things, as Romans 10:15 says. He also values our endurance, as Matthew 24:13 shows, and each day that we remain loyal furnishes a reply to Satan’s taunts, as Proverbs 27:11 implies, and he treasures up all the tears we shed, as David asked him to store them in a skin bottle at Psalm 56:8. When the self-condemning heart whispers that others are more exemplary, we should remember that Jehovah does not compare, nor is he rigid or harsh in his thinking, as Galatians 6:4 indicates.',
+      scriptures: ['Malachi 3:16']
+    },
+    {
+      id: 'bible-cl24-abijah', topic: 'bible', src: 'cl-ch24',
+      stem: 'What do the cases of Abijah and Jehoshaphat teach us about how Jehovah views us?',
+      options: [
+        'He overlooks all wrongdoing when a person has some good quality, so repentance is not needed.',
+        'He remembers only the sins of an apostate house and blots out whatever good was done there.',
+        'He requires a full measure of good before he shows mercy, since partial obedience is worthless.',
+        'He sifts for the good, even a small measure, and his anger does not blind him to good in a sinner.',
+        'He judges kings more strictly than ordinary worshippers, since they carry greater responsibility before him.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah shows that as Jehovah searches through us he carefully sifts, looking for the good. When he decreed that the entire apostate dynasty of King Jeroboam was to be executed, he ordered that one of the king’s sons, Abijah, be given a decent burial because Jehovah the God of Israel had found something good in him, as 1 Kings 14:1, 10-13 records, and however small that bit of good may have been, Jehovah found it worth noting in his Word and even rewarded it with mercy. Good King Jehoshaphat committed a foolish act, and Jehovah’s prophet said that his indignation was against him, yet the message went on to say, Nevertheless, there are good things that have been found in you, as 2 Chronicles 19:1-3 shows. So Jehovah’s righteous anger did not blind him to the good, and as he sifts us he discards our repented sins the way a prospector panning for gold discards worthless gravel while keeping the nuggets, and he would view it as unrighteous to forget our good works, as Hebrews 6:10 says.',
+      scriptures: ['1 Kings 14:1, 10-13']
+    },
+    {
+      id: 'god-cl24-restores', topic: 'god', src: 'cl-ch24',
+      stem: 'How does the restoring of a damaged masterpiece illustrate Jehovah’s view of us?',
+      options: [
+        'As a copied painting replaces an original, Jehovah replaces imperfect humans with new ones.',
+        'As art lovers pay any price for a masterpiece, Jehovah rewards his faithful servants with material riches today.',
+        'As art lovers restored a damaged da Vinci drawing, Jehovah will restore faithful ones to perfection.',
+        'As a damaged painting loses all its value, so an imperfect person can never be useful to God.',
+        'As museums hide damaged works from public view, Jehovah keeps imperfect servants out of sight.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that Jehovah looks beyond our imperfections and sees our potential, and it illustrates this with what happened in the National Gallery in London, England, when someone with a shotgun damaged a Leonardo da Vinci drawing worth some 30 million dollars. No one suggested that the drawing should be discarded because it was now damaged, and work to restore the nearly 500-year-old masterpiece began immediately, because it was precious in the eyes of art lovers. The book asks whether we are not worth more than a chalk and charcoal drawing, and answers that in God’s eyes we certainly are, however damaged we may be by inherited imperfection, as Psalm 72:12-14 implies, for Jehovah will do what is necessary to restore to perfection all those who respond to his loving care, as Acts 3:21 and Romans 8:20-22 indicate, and he values his faithful servants as precious, as Haggai 2:7 says.',
+      scriptures: ['Psalm 72:12-14']
+    },
+    {
+      id: 'jesus-cl24-ransom-personal', topic: 'jesus', src: 'cl-ch24',
+      stem: 'How do we know that Christ’s ransom is meant for us personally?',
+      options: [
+        'The ransom covers only those who lived after Jesus’ death, since earlier servants had the Law.',
+        'The ransom applies to the anointed only, while the great crowd must earn God’s approval.',
+        'The ransom is offered to all nations collectively, but not to any individual in particular.',
+        'Paul had persecuted the congregation, yet he wrote that the Son of God loved him and gave himself for him.',
+        'The ransom was offered for the twelve apostles only, and through those men for the rest of mankind everywhere.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah observes that Christ’s ransom sacrifice is the most potent answer to the satanic lie that we are worthless or unlovable, for the agonizing death Jesus suffered on the torture stake and the even greater agony Jehovah endured in watching his beloved Son die are proof of their love for us. Sadly, many find it hard to believe that this gift could be meant for them personally, feeling unworthy, but the apostle Paul had been a persecutor of Christ’s followers, as Galatians 1:13 says, yet he wrote that the Son of God loved me and handed himself over for me, as Galatians 2:20 records. Jehovah also draws us individually, for Jesus said that no man can come to him unless the Father draws him, as John 6:44 says, and Jehovah says of his people, I have loved you with an everlasting love, which is why I have drawn you to me with loyal love, as Jeremiah 31:3 puts it.',
+      scriptures: ['Galatians 2:20']
+    },
+    {
+      id: 'worship-cl24-draws', topic: 'worship', src: 'cl-ch24',
+      stem: 'By what means does Jehovah draw individuals to himself and to his Son?',
+      options: [
+        'Through the preaching work that reaches us personally and through his spirit that helps us grasp truth.',
+        'Through angelic messengers who appear to honesthearted people in visions and dreams today.',
+        'Through natural disasters that humble people and make them realize their great need for God and his Kingdom.',
+        'Through inherited faith, since children of believers are drawn to God automatically at birth.',
+        'Through human philosophers whose reasoning prepares the way for the good news to be heard.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that Jehovah proves his love for us by helping us individually to take advantage of the benefits of Christ’s sacrifice, for Jesus said that no man can come to him unless the Father, who sent him, draws him, as John 6:44 records. Jehovah personally draws us toward his Son and the hope of eternal life by means of the preaching work, which reaches us individually, and by means of his holy spirit, which he uses to help us grasp and apply spiritual truths despite our limitations and imperfections. He can therefore say of us what he said of Israel, I have loved you with an everlasting love, which is why I have drawn you to me with loyal love, as Jeremiah 31:3 states.',
+      scriptures: ['John 6:44']
+    },
+    {
+      id: 'worship-cl24-prayer-empathy', topic: 'worship', src: 'cl-ch24',
+      stem: 'What shows that Jehovah is an empathetic listener when we pray?',
+      options: [
+        'He answers prayer by sending angels to speak to us, so that we know our requests are heard.',
+        'He has not delegated prayer to anyone, and he feels our pain as the pupil of his own eye.',
+        'He has assigned his Son to hear our prayers, since he is too busy to listen each day.',
+        'He hears our prayers but remains unmoved by them, since feelings would compromise his justice.',
+        'He listens only to the prayers of the anointed, and the great crowd must pray through them.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah says that perhaps it is through the privilege of prayer that we experience Jehovah’s love in the most intimate way, for the Bible invites each of us to pray constantly, as 1 Thessalonians 5:17 says, and he is even called the Hearer of prayer, as Psalm 65:2 states. He has not delegated this office to anyone else, not even to his own Son, and he is not cold, impassive, or uncaring, for he is empathetic, and one faithful elderly Christian described empathy as your pain in my heart. Jehovah is really affected by our pain, for regarding the sufferings of his people Israel we read that during all their distress it was distressing to him, as Isaiah 63:9 records, and he said that whoever touches his servants touches the pupil of his eye, as Zechariah 2:8 says, a reading that some scribes emended because they viewed the passage as irreverent, thereby obscuring the intensity of Jehovah’s personal empathy.',
+      scriptures: ['Zechariah 2:8']
+    },
+    {
+      id: 'living-cl24-sound-mind', topic: 'living', src: 'cl-ch24',
+      stem: 'What balanced view must a Christian keep about Jehovah’s love and esteem?',
+      options: [
+        'We should doubt God’s love, since an imperfect person can never please him fully at all.',
+        'We should compare ourselves with others, so that we know whether we are doing enough.',
+        'We should avoid prayer, since approaching God boldly might lead to presumptuousness.',
+        'We should think so as to have a sound mind, for we neither earn nor deserve God’s love.',
+        'We should take pride in being chosen, since God’s love shows that we are better than others.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah warns that no balanced Christian would use the evidence of God’s love and esteem as an excuse for pride or egotism, and it quotes Paul’s counsel not to think more of himself than it is necessary to think, but to think so as to have a sound mind, as Romans 12:3 says, which one translation renders as not estimating himself above his real value but making a sober rating of himself. So while we bask in the warmth of our heavenly Father’s love, we should be sound in mind and remember that we neither earn nor deserve God’s love, as Luke 17:10 implies. Instead of doubting, we can assure our hearts with Paul’s inspired words that neither death nor life nor angels nor governments nor things now here nor things to come nor any other creation will be able to separate us from God’s love that is in Christ Jesus our Lord, as Romans 8:38, 39 says.',
+      scriptures: ['Romans 12:3']
+    },
+    {
+      id: 'life-cl24-assure-hearts', topic: 'life', src: 'cl-ch24',
+      stem: 'What can help a Christian whose heart condemns him as worthless or unlovable?',
+      options: [
+        'God’s Word can assure our hearts, for God is greater than our hearts and knows all things.',
+        'Time alone heals such feelings, so the discouraged should simply wait for them to pass away.',
+        'Comparing ourselves with more exemplary Christians shows us how far short we really fall.',
+        'Avoiding prayer until we feel worthy keeps us from approaching God presumptuously.',
+        'Isolating ourselves from the congregation prevents others from seeing our weakness.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah acknowledges that many of us are unreasonably hard on ourselves from time to time, and that years of ill-treatment, racism, or hatred may have convinced some that they are worthless or unlovable, especially in these critical last days when many grow up in families where there is no natural affection, as 2 Timothy 3:1-5 describes. If we sense such negative feelings, we should not despair, for God’s Word is designed for setting things straight and for overturning strongly entrenched things, as 2 Timothy 3:16 and 2 Corinthians 10:4 say. The Bible says, We will assure our hearts before him regarding whatever our hearts may condemn us in, because God is greater than our hearts and knows all things, as 1 John 3:19, 20 records, so we can reject Satan’s lie that we are worthless or unlovable and continue to assure our hearts with the truth.',
+      scriptures: ['1 John 3:19, 20']
     }
   ];
 
