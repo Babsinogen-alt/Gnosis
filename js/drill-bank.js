@@ -2307,6 +2307,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 28, pp. 280-289', title: '“You Alone Are Loyal”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002053',
       summary: 'Defines loyalty as love that attaches itself and will not let go, then traces Jehovah’s matchless loyalty — to his standards, his promises, his persecuted servants whom he will resurrect, and the vessels of mercy.'
+    },
+    'cl-ch29': {
+      pub: 'cl', ref: 'Chapter 29, pp. 290-299', title: '“To Know the Love of the Christ”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002054',
+      summary: 'Examines three facets of Jesus’ love — his self-sacrifice (from heaven to the stake, and care for Mary), his tender compassion (the crowds, the leper, the widow of Nain), and his willingness to forgive (his executioners and Peter).'
+    },
+    'cl-ch30': {
+      pub: 'cl', ref: 'Chapter 30, pp. 300-309', title: '“Go On Walking in Love”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002055',
+      summary: 'Walks through Paul’s description of love at 1 Corinthians 13 — what love is (patient, kind, rejoicing with the truth, bearing, believing, hoping, enduring) and what it is not (jealous, bragging, indecent, self-seeking, provoked, gloating) — and why love never fails.'
     }
   };
 
@@ -23356,6 +23366,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Draw Close to Jehovah explains that for thousands of years Jehovah has tolerated with much patience vessels of wrath made fit for destruction, and this was done to make known the riches of his glory on vessels of mercy, which he prepared beforehand for glory, as Romans 9:22, 23 says. These vessels of mercy are rightly disposed ones who are anointed by holy spirit to be joint heirs with Christ in his Kingdom, as Matthew 19:28 indicates, and by opening up the way of salvation for them Jehovah remained loyal to Abraham, to whom he had promised that by means of his offspring all nations of the earth would obtain a blessing, as Genesis 22:18 records. He shows similar loyalty to a great crowd who have the prospect of coming out of the great tribulation, as Revelation 7:9, 10, 14 describes, extending to them the opportunity of everlasting life by means of the ransom, the greatest demonstration of his loyalty, as John 3:16 and Romans 5:8 show.',
       scriptures: ['Romans 9:22, 23']
+    },
+    {
+      id: 'jesus-cl29-self-sacrifice', topic: 'jesus', src: 'cl-ch29',
+      stem: 'How did Jesus set the greatest human example of self-sacrificing love?',
+      options: [
+        'He allowed his disciples to be persecuted while he remained safely in the wilderness.',
+        'He asked his Father to remove the cup of suffering, but then fled from Jerusalem.',
+        'He willingly surrendered his perfect life in behalf of his friends, as he himself explained.',
+        'He gave away all his possessions to the poor before he began his ministry in Galilee, keeping nothing.',
+        'He refused to marry or have children, so that nothing would distract him from preaching.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that self-sacrifice involves unselfishly putting the needs and concerns of others ahead of our own, and that Jesus set an outstanding example of it when he said, No one has love greater than this, that someone should surrender his life in behalf of his friends, as John 15:13 records. Jesus willingly gave his perfect life for us, and that was the greatest expression of love ever made by any human. He showed self-sacrificing love in other ways as well, for in his prehuman existence he had a privileged and exalted position in the heavens with intimate association with Jehovah and with multitudes of spirit creatures, yet he emptied himself and took a slave’s form and became human, as Philippians 2:7 says, coming to live among sinful humans in a world lying in the power of the wicked one, as 1 John 5:19 describes it.',
+      scriptures: ['John 15:13']
+    },
+    {
+      id: 'jesus-cl29-mary-care', topic: 'jesus', src: 'cl-ch29',
+      stem: 'What touching example of unselfish love did Jesus show while he was dying on the stake?',
+      options: [
+        'He asked the Roman soldiers to release his mother’s relatives from their obligations to Rome.',
+        'He promised his mother that she would see him again on the third day after his death.',
+        'He asked the crowds to stop mourning for him and to comfort one another instead.',
+        'He arranged for his mother to be taken to Nazareth, where she had relatives living.',
+        'He asked the apostle John to care for his mother Mary as if she were John’s own mother.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah calls attention to a truly touching example of Jesus’ self-sacrificing love recorded at John 19:25-27. Imagine the many things that must have occupied the mind and heart of Jesus on the afternoon of his death, for as he suffered on the stake he was concerned about his disciples, the preaching work, and especially his integrity and how it would reflect on his Father’s name, and really the entire future of mankind rested on his shoulders. Yet just moments before he died Jesus also showed concern for his mother, Mary, who was apparently a widow by then, asking the apostle John to look after her as if she were John’s own mother, and the apostle thereafter took Mary to his home. Jesus thus arranged for both the physical and the spiritual care of his mother.',
+      scriptures: ['John 19:25-27']
+    },
+    {
+      id: 'jesus-cl29-moved-with-pity', topic: 'jesus', src: 'cl-ch29',
+      stem: 'What does the Greek word rendered “moved with pity” tell us about Jesus’ compassion?',
+      options: [
+        'It describes an emotion that moves a person to the very depths of his being, the strongest word for compassion.',
+        'It describes a calm, deliberate decision to help others, made without any emotional involvement or personal feeling at all.',
+        'It describes the pity that a superior feels for those who are beneath his notice.',
+        'It describes a temporary feeling that passes quickly and rarely leads to action.',
+        'It describes the relief that comes when suffering finally ends for those who endure it.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah observes that like his Father, Jesus was compassionate, and that the Scriptures describe him as one who reached out to those in distress because he was deeply moved. To describe the compassion of Jesus the Bible uses a Greek word rendered moved with pity, and one scholar says that it describes an emotion which moves a man to the very depths of his being, adding that it is the strongest word in Greek for the feeling of compassion. The account at Mark 6:30-34 shows what principally moved Jesus to express his pity, for when a large crowd disturbed the rest he and his apostles had sought, he saw them as sheep without a shepherd and was moved with pity, and Luke 9:11 adds that he began teaching them about the Kingdom of God. Notice that Jesus was moved with pity before seeing their reaction, so tender compassion was not the result of his teaching but the motive for it.',
+      scriptures: ['Mark 6:30-34']
+    },
+    {
+      id: 'jesus-cl29-leper', topic: 'jesus', src: 'cl-ch29',
+      stem: 'Why was Jesus’ touching a man “full of leprosy” so remarkable?',
+      options: [
+        'Leprosy was considered a sign of God’s special favor, so touching the man was thought entirely unnecessary.',
+        'The man was a Roman officer, and Jews were forbidden to touch any Gentile at that time.',
+        'The man had been dead for three days, and Jesus restored him to life by touching him.',
+        'Lepers were quarantined and kept at a distance by rabbinic rules, yet Jesus touched him and healed him.',
+        'The Law commanded that lepers be stoned, so Jesus was risking his own life by touching him.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that in Bible times lepers were quarantined so as to protect others from contamination, as Numbers 5:1-4 shows, and that in time rabbinic leaders fostered a heartless view of leprosy and imposed their own oppressive rules, for a footnote explains that no one was to come within four cubits of a leper, or a hundred cubits if the wind was blowing, and the Midrash Rabbah tells of rabbis who hid from lepers or threw stones at them. Notice, then, how Jesus responded when a man full of leprosy pleaded with him on bended knee, as Luke 5:12 records: he was moved with pity, stretched out his hand, touched him, and said, I want to! Be made clean, and immediately the leprosy vanished, as Mark 1:40-42 says. Jesus knew it was unlawful for the leper even to be there, yet instead of turning him away he did something unthinkable. The book adds the experience of Dr. Paul Brand, whose leprosy patient in India wept simply because the doctor had put a hand on his shoulder, since no one had touched him for many years.',
+      scriptures: ['Mark 1:40-42']
+    },
+    {
+      id: 'jesus-cl29-nain', topic: 'jesus', src: 'cl-ch29',
+      stem: 'What did Jesus do when he met the funeral procession at Nain?',
+      options: [
+        'He rebuked the crowd for their lack of faith and told them to return to their homes.',
+        'He followed the procession to the burial site and prayed for the young man there.',
+        'He sent his disciples ahead to prepare a meal for the grieving family in the city.',
+        'Moved with pity for the widow, he stopped the bier, raised her only son, and gave him to her.',
+        'He joined the mourners and comforted the widow with the sure hope of a future resurrection of her son.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah describes how, about halfway through his ministry, Jesus approached the outskirts of Nain and met a funeral procession, and the circumstances were especially tragic, for a young man who had been an only son had died and the mother was a widow, as Luke 7:11-15 records. The crowd accompanying her may have included mourners chanting lamentations and musicians playing mournful tunes, as Jeremiah 9:17, 18 and Matthew 9:23 indicate, but Jesus’ gaze became fixed on the grief-stricken mother. He was moved with pity for her, said, Stop weeping, approached and touched the bier, and with the voice of authority told the lifeless body, Young man, I say to you, get up, whereupon the dead man sat up and started to speak. Then follows a most touching statement: And Jesus gave him to his mother.',
+      scriptures: ['Luke 7:11-15']
+    },
+    {
+      id: 'jesus-cl29-forgive-executioners', topic: 'jesus', src: 'cl-ch29',
+      stem: 'What did Jesus say about his executioners while he was on the torture stake?',
+      options: [
+        'He said nothing at all, since his strength had left him after the scourging.',
+        'He asked his Father to forgive them, for they did not know what they were doing.',
+        'He warned them that they would be destroyed when Jerusalem fell at the hands of Rome.',
+        'He asked Jehovah to send fire from heaven to consume those who had mocked him.',
+        'He told them that their sins could never be forgiven, since they had rejected the Messiah.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that Jesus perfectly reflected his Father’s love in being ready to forgive, as Psalm 86:5 says, and that this willingness was evident even on the torture stake, for subjected to a shameful death with nails piercing his hands and feet, Jesus did not call out to Jehovah to punish his executioners but said, Father, forgive them, for they do not know what they are doing, as Luke 23:34 records. A footnote explains that although the first part of that verse is omitted from certain ancient manuscripts, it is found in many other authoritative manuscripts and so appears in the New World Translation and numerous other translations, and that Jesus was likely referring to the Roman soldiers, who were ignorant of who he really was, and perhaps also to Jews who later put faith in him, as Acts 2:36-38 shows. The religious leaders who instigated the execution were far more reprehensible, for they acted knowingly and maliciously, as John 11:45-53 indicates.',
+      scriptures: ['Luke 23:34']
+    },
+    {
+      id: 'jesus-cl29-peter', topic: 'jesus', src: 'cl-ch29',
+      stem: 'How did Jesus reassure Peter after Peter denied him three times?',
+      options: [
+        'He appeared to him personally, then later let him affirm his love three times and gave him sheep to feed.',
+        'He rebuked Peter before the other apostles, then restored him after a public confession.',
+        'He told Peter that his denial would be remembered by the congregation, but that he could still preach to Jews.',
+        'He assigned Peter to a lesser role, since the denial had disqualified him from leadership.',
+        'He waited a full year before speaking to Peter, so that the lesson would not be forgotten.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah recalls that Peter had promised to go with Jesus both to prison and to death, yet within hours he three times denied even knowing him, and when he uttered the third denial the Lord turned and looked straight at Peter, so that Peter went outside and wept bitterly, as Luke 22:33, 61, 62 records. Peter did not have to wait long for an answer, for Jesus was resurrected on the morning of Nisan 16 and evidently appeared personally to Peter that same day, as Luke 24:34 and 1 Corinthians 15:4-8 show. Some time later, at the Sea of Galilee, Jesus three times questioned Peter, who had three times denied him, about his love, and after the third reply he commissioned him to feed and shepherd his little sheep, as John 21:15-17 says. In a remarkable demonstration of trust Jesus thus gave Peter a further weighty responsibility, and shortly afterward a prominent role in the activity of the disciples, as Acts 2:1-41 relates.',
+      scriptures: ['John 21:15-17']
+    },
+    {
+      id: 'worship-cl29-know-by-experience', topic: 'worship', src: 'cl-ch29',
+      stem: 'What does it mean “to know the love of the Christ, which surpasses knowledge”?',
+      options: [
+        'We know it only after the resurrection, when we will see him face to face.',
+        'We know it by studying the original Greek text of the Christian Greek Scriptures.',
+        'We know it practically, through experience, by showing love the way Jesus did.',
+        'We know it by reading the Gospel accounts until we have memorized every detail.',
+        'We know it through visions in which Christ appears and reveals his feelings to us.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that the Bible urges us to know the love of the Christ, which surpasses knowledge, as Ephesians 3:19 says, and that the Gospel accounts of Jesus’ life and ministry teach us much about that love. However, fully coming to know the love of the Christ involves more than learning what the Bible says about him, for the Greek term rendered to know means to know practically, through experience. When we show love the way Jesus did, unselfishly giving of ourselves in behalf of others, compassionately responding to their needs, and forgiving them from our hearts, then we can genuinely appreciate his feelings, and in this way by experience we come to know the love of the Christ, which surpasses knowledge. Let us never forget that the more we become like Christ, the closer we will draw to the one whom Jesus perfectly imitated, our loving God, Jehovah.',
+      scriptures: ['Ephesians 3:19']
+    },
+    {
+      id: 'worship-cl30-new-commandment', topic: 'worship', src: 'cl-ch30',
+      stem: 'What is the “new commandment” Jesus gave his followers, and how would others recognize them?',
+      options: [
+        'That they share their possessions equally, which would show that they had left all things.',
+        'That they memorize his teachings, which would preserve them for later generations.',
+        'That they love one another just as he loved them, which would identify them as his disciples.',
+        'That they keep the Sabbath strictly, which would distinguish them from the Gentile nations around them.',
+        'That they avoid all contact with outsiders, which would keep the congregation pure.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah recalls that on the final night of his earthly life Jesus told his followers, I am giving you a new commandment, that you love one another; just as I have loved you, you also love one another, and he added that by this all would know that they were his disciples, as John 13:34, 35 records. We are commanded to show the kind of love Jesus displayed, the self-sacrificing love that puts the needs and interests of others ahead of self, and we are to do it so plainly that our love is evident even to those outside the congregation. The book also notes that unselfish love brings its own reward, for Jesus said that there is more happiness in giving than in receiving, as Acts 20:35 puts it, which is why Jehovah is called the happy God, as 1 Timothy 1:11 says, and why his Word urges us to become imitators of God and go on walking in love, as Ephesians 5:1, 2 says.',
+      scriptures: ['John 13:34, 35']
+    },
+    {
+      id: 'org-cl30-no-love-nothing', topic: 'org', src: 'cl-ch30',
+      stem: 'How did Paul show that love is essential to a Christian?',
+      options: [
+        'Without love he would lose the gifts of the spirit but keep his hope of everlasting life.',
+        'Without love he would be disciplined by the elders but remain a member of the congregation in good standing.',
+        'Without love he would be forgiven, since love is desirable but not required of Christians.',
+        'Without love he would be a clanging gong, and even with mountain-moving faith he would be nothing.',
+        'Without love he could still heal the sick, though his reward in heaven would be smaller.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that love is the essence of true Christianity, for without love we cannot have a close bond with fellow Christians and, more important, we amount to nothing in Jehovah’s sight. The apostle Paul said that if he did not have love he had become a clanging gong or a clashing cymbal, as 1 Corinthians 13:1 records, and a clashing cymbal produces a harsh noise, so a loveless person is like a musical instrument making a loud, jarring noise that repels rather than attracts. Paul also said that if he had all the faith so as to move mountains but did not have love, he was nothing, as 1 Corinthians 13:2 says, and one translation calls such a person a useless nobody despite any works he might perform. Clearly Jehovah’s Word places a high value on showing love.',
+      scriptures: ['1 Corinthians 13:1']
+    },
+    {
+      id: 'spirit-cl30-gifts-cease', topic: 'spirit', src: 'cl-ch30',
+      stem: 'Why did Paul say that love “never fails,” while the miraculous gifts of the spirit would cease?',
+      options: [
+        'The gifts were given only to the apostles, and love was given only to the anointed remnant.',
+        'The gifts could be lost through serious sin, while love could never be lost by any Christian under any circumstances.',
+        'The gifts were condemned by Paul, and love replaced them at the council in Jerusalem.',
+        'The gifts were harmful to the congregation, so Jehovah withdrew them in the first century.',
+        'The gifts were temporary signs of God’s favor, but love is the surpassing way every Christian can cultivate forever.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah explains that when Paul said love never fails, as 1 Corinthians 13:8 says, he was discussing the gifts of the spirit that were present among early Christians, which served as signs that God’s favor was on the newly formed congregation. Not all Christians could heal, prophesy, or speak in tongues, but that did not matter, for the miraculous gifts would eventually cease anyway; yet something else would remain, something every Christian could cultivate, more outstanding and more enduring than any miraculous gift. In fact, Paul called it a surpassing way, as 1 Corinthians 12:31 says, and that surpassing way is the way of love. To this day self-sacrificing brotherly love identifies Jesus’ true followers, and that love will last forever, for Jehovah promises everlasting life to his faithful servants, as Psalm 37:9-11, 29 shows.',
+      scriptures: ['1 Corinthians 12:31']
+    },
+    {
+      id: 'living-cl30-love-is-patient-kind', topic: 'living', src: 'cl-ch30',
+      stem: 'What does it mean that “love is patient” and “love is kind”?',
+      options: [
+        'It means patiently putting up with others and showing kindness through helpful acts and considerate words.',
+        'It means quietly tolerating others while privately keeping a record of their irritating habits and repeated faults.',
+        'It means being kind to strangers only, since familiarity with brothers breeds contempt.',
+        'It means avoiding all conflict, even when serious wrongdoing must be addressed.',
+        'It means giving gifts to those who can return the favor, so that kindness is rewarded.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that love is patient, which means patiently putting up with others, as Colossians 3:13 also urges, and do we not need such patience? Because we are imperfect creatures serving shoulder to shoulder, it is only realistic to expect that from time to time our Christian brothers may irritate us and we may do the same to them, but patience and forbearance help us to cope with the minor scrapes and scratches we sustain without disrupting the peace of the congregation. Love is also kind, and kindness is shown by helpful acts and considerate words, so love moves us to look for ways to show kindness, especially toward those most in need: an older fellow believer who is lonely, a single mother or a sister in a religiously divided home, or one who is ill and needs kind words from a loyal friend, as Proverbs 12:25 and 17:17 suggest. When we take the initiative to show kindness in such ways, we demonstrate the genuineness of our love, as 2 Corinthians 8:8 says.',
+      scriptures: ['Colossians 3:13']
+    },
+    {
+      id: 'living-cl30-truth-covers', topic: 'living', src: 'cl-ch30',
+      stem: 'What does it mean that love “rejoices with the truth” and “bears all things”?',
+      options: [
+        'Love speaks the truth only to outsiders, and it bears all things among the brothers.',
+        'Love upholds the truth even when it hurts, and it covers minor faults instead of exposing them.',
+        'Love hides the truth when it would embarrass a loved one, and it bears all things silently without complaint.',
+        'Love delights in exposing wrongdoing, and it bears the faults of others as a burden.',
+        'Love rejoices when a sinner is exposed, and it covers the sins of the congregation.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that love rejoices with the truth, which another version renders love joyfully sides with the truth, and love moves us to uphold truth and to speak the truth with one another, as Zechariah 8:16 says. If a loved one has been involved in serious sin, love for Jehovah and for the erring one will help us hold to God’s standards rather than trying to conceal, rationalize, or even lie about the wrongdoing, and we would want him to receive and respond to an expression of God’s loving discipline, as Proverbs 3:11, 12 indicates. Love also bears all things, an expression that literally means all things it is covering, as the Kingdom Interlinear renders it, and 1 Peter 4:8 states that love covers a multitude of sins. So a Christian governed by love is not eager to drag into the light of day all the imperfections of his brothers, for in many cases their mistakes are minor and can be covered by the cloak of love, as Proverbs 10:12 and 17:9 imply.',
+      scriptures: ['1 Peter 4:8']
+    },
+    {
+      id: 'living-cl30-believes-hopes-endures', topic: 'living', src: 'cl-ch30',
+      stem: 'How does love help us to “believe all things” and “hope all things” about our brothers?',
+      options: [
+        'It hopes for the best in public but privately doubts the sincerity of fellow believers.',
+        'It is eager to believe the best and keeps hoping that an erring one will recover and return.',
+        'It believes whatever a brother says without question, even when the evidence proves otherwise.',
+        'It hopes that brothers will be punished for their faults so that the congregation stays clean.',
+        'It believes that brothers cannot change, so it accepts their faults without expecting better.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that love believes all things, for Moffatt’s translation says that love is always eager to believe the best, and we are not unduly suspicious of fellow believers, questioning their every motive, but love helps us to believe the best about our brothers and to trust them. Paul illustrated this in his letter to Philemon, where instead of coercing Philemon he expressed confidence that he would do the right thing, saying, I am confident that you will comply, so I am writing you, knowing that you will do even more than what I say, as Philemon 21 records, and when love moves us to express such confidence we bring out the best in our brothers. Love also hopes all things, so if a brother takes a false step before he is aware of it, we hope that he will respond to loving efforts to readjust him, as Galatians 6:1 says, and even if a loved one goes astray we do not give up hope that someday he will come to his senses and return, like the lost son in Jesus’ illustration at Luke 15:17, 18.',
+      scriptures: ['Philemon 21']
+    },
+    {
+      id: 'living-cl30-not-provoked-ledger', topic: 'living', src: 'cl-ch30',
+      stem: 'What does it mean that love “does not become provoked” and “does not keep account of the injury”?',
+      options: [
+        'Love never feels anger at all, since any anger, however brief, is a sin against a fellow believer.',
+        'Love records offenses so that elders can review them when a pattern develops.',
+        'Love avoids the company of those who offend, so that provocation cannot occur again.',
+        'Love becomes provoked only by serious sins, and it keeps account of those alone.',
+        'Love does not remain provoked and does not keep a ledger of hurtful words and deeds.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah observes that love is not easily provoked by what others say or do, and while it is only natural to become upset when others offend us, even if we get justifiably angry love does not let us remain provoked, as Ephesians 4:26, 27 counsels. Nor would love keep a record of hurtful words or deeds, as if writing them in a ledger so that they will not be forgotten. Instead, love moves us to imitate our loving God, and as Draw Close to Jehovah showed when discussing his forgiveness, Jehovah forgives when there is sound reason for doing so, and when he forgives us he forgets, that is, he does not hold those sins against us at some future time, as Psalm 86:5 implies. We should therefore be thankful that Jehovah does not keep account of the injury.',
+      scriptures: ['Ephesians 4:26, 27']
     }
   ];
 
