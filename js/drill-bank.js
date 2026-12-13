@@ -2287,6 +2287,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 24, pp. 240-249', title: 'Nothing Can “Separate Us From God’s Love”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002049',
       summary: 'Answers the doubt “Could God love me?” with four lines of evidence — he values us (sparrows, numbered hairs), he sees the good in us (Abijah, Jehoshaphat, the restored painting), he draws us personally, and he listens with empathy.'
+    },
+    'cl-ch25': {
+      pub: 'cl', ref: 'Chapter 25, pp. 250-259', title: '“The Tender Compassion of Our God”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002050',
+      summary: 'Defines biblical compassion with the Hebrew ra·chamʹ (“motherly compassion”), shows Jehovah feeling for Israel in Egypt and in the days of the judges, his care for individuals such as the poor and the brokenhearted, and the point at which he rightly withholds compassion.'
+    },
+    'cl-ch26': {
+      pub: 'cl', ref: 'Chapter 26, pp. 260-269', title: 'A God Who Is “Ready to Forgive”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002051',
+      summary: 'Explores why Jehovah forgives — he knows we are dust and understands sin’s grip — and the Bible’s word pictures for forgiveness: pardoning, east from west, scarlet made white, sins behind his back, into the depths of the sea, canceled debts, blotted-out handwriting, and forgetting.'
     }
   };
 
@@ -22916,6 +22926,216 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Draw Close to Jehovah acknowledges that many of us are unreasonably hard on ourselves from time to time, and that years of ill-treatment, racism, or hatred may have convinced some that they are worthless or unlovable, especially in these critical last days when many grow up in families where there is no natural affection, as 2 Timothy 3:1-5 describes. If we sense such negative feelings, we should not despair, for God’s Word is designed for setting things straight and for overturning strongly entrenched things, as 2 Timothy 3:16 and 2 Corinthians 10:4 say. The Bible says, We will assure our hearts before him regarding whatever our hearts may condemn us in, because God is greater than our hearts and knows all things, as 1 John 3:19, 20 records, so we can reject Satan’s lie that we are worthless or unlovable and continue to assure our hearts with the truth.',
       scriptures: ['1 John 3:19, 20']
+    },
+    {
+      id: 'god-cl25-ra-cham', topic: 'god', src: 'cl-ch25',
+      stem: 'What does the Hebrew verb ra·chamʹ, often rendered “show mercy” or “have pity,” convey?',
+      options: [
+        'A quiet acceptance of suffering, related to the Stoic ideal of calmness without emotion or pity of any kind.',
+        'A deep and tender feeling of compassion, related to the word for “womb” and called motherly compassion.',
+        'A legal decision to cancel a debt, related to the word for “release” in the year of Jubilee.',
+        'A solemn promise made by oath, related to the word for “covenant” between God and man.',
+        'A strong feeling of anger against wrongdoing, related to the word for “zeal” or jealousy.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that in the Bible there is a close relationship between compassion and mercy, and that a number of Hebrew and Greek words convey the sense of tender compassion. One of these is the Hebrew verb ra·chamʹ, often rendered show mercy or have pity, which one reference work says expresses a deep and tender feeling of compassion, such as is aroused by the sight of weakness or suffering in those that are dear to us or need our help. This Hebrew term, which Jehovah applies to himself, as Exodus 33:19 and Jeremiah 33:26 show, is related to the word for womb and can be described as motherly compassion. A footnote adds that at Psalm 103:13 the same verb connotes the mercy or compassion that a father shows to his children.',
+      scriptures: ['Exodus 33:19']
+    },
+    {
+      id: 'god-cl25-isaiah-49-15', topic: 'god', src: 'cl-ch25',
+      stem: 'How does Isaiah 49:15 use a mother’s feelings to teach us about Jehovah’s compassion?',
+      options: [
+        'A mother’s compassion lasts only while her child is young, but Jehovah’s lasts a lifetime.',
+        'Even if a mother could forget her nursing child, Jehovah says he would never forget his servants.',
+        'Just as a mother must sometimes leave her child for a time, Jehovah may withdraw his care from us.',
+        'A mother’s love is the highest form of love, so Jehovah compares himself to a nursing child.',
+        'Mothers in Israel were commanded to nurse their children, and Jehovah rewards that obedience.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah uses the feelings that a mother has for her baby to teach the meaning of Jehovah’s compassion, quoting Isaiah 49:15: Can a woman forget her nursing child or have no compassion for the son of her womb? Even if these women forget, I would never forget you. It is difficult to imagine that a mother would forget to nourish and care for her nursing child, since an infant is helpless and needs its mother’s attention night and day, yet sad to say maternal neglect is not unheard of in these critical times characterized by a lack of natural affection, as 2 Timothy 3:1, 3 describes. Jehovah, though, declares, I would never forget you, so his tender compassion for his servants is unfailing and immeasurably stronger than the most tender natural feeling we can imagine, which moved one commentator to call this one of the strongest expressions of God’s love in the Old Testament.',
+      scriptures: ['Isaiah 49:15']
+    },
+    {
+      id: 'worship-cl25-seneca', topic: 'worship', src: 'cl-ch25',
+      stem: 'How does the Bible’s view of tender compassion differ from that of the Roman philosopher Seneca?',
+      options: [
+        'Seneca urged Romans to show pity to slaves, and the Law of Moses commanded the same.',
+        'Seneca said that compassion strengthens the mind, but Jehovah says it is a sign of weakness.',
+        'Seneca called pity a weakness of the mind, but Jehovah is very compassionate and merciful.',
+        'Seneca taught that pity must be expressed freely, and Jehovah agrees with that teaching.',
+        'Seneca believed that compassion was a gift from God, and Jehovah approves of that belief.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah asks whether tender compassion is a sign of weakness, noting that many imperfect humans have held that view. For instance, the Roman philosopher Seneca, a contemporary of Jesus and a leading intellectual figure in Rome, taught that pity is a weakness of the mind, for he was an advocate of Stoicism, a philosophy stressing calmness that is devoid of feeling, and he said that a wise person may help those in distress but must not allow himself to feel pity, since such a feeling would deprive him of serenity. That self-centered view of life allowed no room for heartfelt compassion, but that is not at all what Jehovah is like, for his Word assures us that he is very compassionate and merciful, as James 5:11 shows. The book concludes that compassion is not a weakness but a strong, vital quality.',
+      scriptures: ['James 5:11']
+    },
+    {
+      id: 'god-cl25-egypt', topic: 'god', src: 'cl-ch25',
+      stem: 'How did Jehovah respond to the sufferings of Israel in Egypt?',
+      options: [
+        'He sent Moses to negotiate a gradual reduction of their labor over a period of many years.',
+        'He allowed their suffering to continue for a time so that they might learn to endure hardship patiently.',
+        'His heart was touched by their outcry, and in his love and compassion he repurchased them.',
+        'He waited until their slavery ended naturally, then rewarded them for their patience.',
+        'He felt sorrow but could not act, since the Egyptians were too powerful at that time.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah recalls that by the end of the 16th century B.C.E. millions of Israelites were enslaved in Egypt, where the Egyptians made their life bitter with hard labor as they worked with clay mortar and bricks, as Exodus 1:11, 14 records, and in their distress the Israelites cried out to Jehovah. Jehovah’s heart was touched, and he said, I have certainly seen the affliction of my people who are in Egypt, and I have heard their outcry, and I well know the pains they suffer, as Exodus 3:7 reads, for he could not see their sufferings or hear their outcries without feeling for them. Empathy, the ability to identify with the pain of others, is akin to compassion, but Jehovah did not just feel for his people, for in his love and compassion he repurchased them, as Isaiah 63:9 says, rescuing them with a mighty hand, as Deuteronomy 4:34 shows, and thereafter providing miraculous food and a fruitful land of their own.',
+      scriptures: ['Exodus 3:7']
+    },
+    {
+      id: 'bible-cl25-judges-jephthah', topic: 'bible', src: 'cl-ch25',
+      stem: 'What moved Jehovah to deliver Israel from the Ammonites in the days of Jephthah?',
+      options: [
+        'Jephthah made a vow that pleased Jehovah, and the deliverance was a reward for that vow.',
+        'The high priest interceded for the nation, and Jehovah answered because of that priest.',
+        'Jehovah had promised their forefathers that the land would never be taken from them.',
+        'The people repented and removed their foreign gods, and he could no longer tolerate their suffering.',
+        'The Ammonites grew weak after 18 years of war, so Jehovah sent Jephthah to finish them off completely.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that when Israel was settled in the Promised Land the people repeatedly lapsed into unfaithfulness and suffered as a result, but when they came to their senses and called out to Jehovah he delivered them again and again, because he felt compassion for his people, as 2 Chronicles 36:15 and Judges 2:11-16 show. In the days of Jephthah the Israelites had turned to serving false gods, so Jehovah allowed them to be oppressed by the Ammonites for 18 years, and finally the people repented, removing the foreign gods from their midst and serving Jehovah, so that he could no longer tolerate Israel’s suffering, as Judges 10:6-16 records. A footnote explains that this expression literally means that his soul was shortened and his patience exhausted, and once his people manifested genuine repentance the God of tender compassion empowered Jephthah to deliver them, as Judges 11:30-33 relates.',
+      scriptures: ['Judges 10:6-16']
+    },
+    {
+      id: 'life-cl25-brokenhearted', topic: 'life', src: 'cl-ch25',
+      stem: 'What assurance does Psalm 34:18 give to those who feel crushed in spirit?',
+      options: [
+        'Jehovah comforts the brokenhearted in the resurrection, but not during their present trials.',
+        'Jehovah is close to the brokenhearted and saves those crushed in spirit, for he does not abandon the lowly.',
+        'Jehovah distances himself from the brokenhearted until they recover their joy and strength and serve him again.',
+        'Jehovah expects the crushed in spirit to seek help from elders before he draws near to them.',
+        'Jehovah saves only those who never feel discouraged, since doubt shows a lack of real faith.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah says that our loving God is deeply concerned about us as individuals, and it quotes David: The eyes of Jehovah are on the righteous, and his ears listen to their cry for help; Jehovah is close to the brokenhearted, and he saves those who are crushed in spirit, as Psalm 34:15, 18 records. One commentator notes that such ones are of a broken heart and a contrite spirit, humbled for sin and emptied of self, low in their own eyes and having no confidence in their own merit, and they may feel that Jehovah is far away and that they are too insignificant for him to care. But David’s words assure us that Jehovah does not abandon those who are low in their own eyes, and the book illustrates this with a mother who spent the night in a chair beside her two-year-old son’s hospital bed, for surely we can expect even more from our heavenly Father, in whose image we are made, as Genesis 1:26 says.',
+      scriptures: ['Psalm 34:15, 18']
+    },
+    {
+      id: 'god-cl25-limits', topic: 'god', src: 'cl-ch25',
+      stem: 'When does Jehovah withhold his compassion?',
+      options: [
+        'When individuals set themselves against his righteous ways, as Israel did by mocking his prophets.',
+        'When his servants commit a serious sin, since compassion cannot cover willful wrongdoing at all.',
+        'When a nation becomes poor, since poverty shows that Jehovah has withdrawn his blessing from that nation.',
+        'When too many people pray for mercy at once, since his compassion has a fixed measure.',
+        'When his people fail to attend the festivals, since these are the basis for his pity.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah makes clear that Jehovah’s tender compassion is not without limits, for in the case of individuals who set themselves against his righteous ways he rightly withholds compassion, as Hebrews 10:28 implies. Although he repeatedly delivered the Israelites, his compassion eventually reached its limit, for this stubborn people practiced idolatry, even bringing their disgusting idols right into Jehovah’s temple, as Ezekiel 5:11 and 8:17, 18 show, and they kept ridiculing the messengers of the true God, despising his words and mocking his prophets, until the rage of Jehovah came up against his people until they were beyond healing, as 2 Chronicles 36:16 says. He therefore proclaimed that he would not show compassion or feel any sorrow or have mercy on them, as Jeremiah 13:14 records, so Jerusalem and its temple were destroyed and the people were taken captive to Babylon, as Lamentations 2:21 laments.',
+      scriptures: ['2 Chronicles 36:16']
+    },
+    {
+      id: 'god-cl26-ready-to-forgive', topic: 'god', src: 'cl-ch26',
+      stem: 'Why is Jehovah “ready to forgive” a repentant sinner?',
+      options: [
+        'He knows we are dust, understands the power of sin, and never rejects a broken and crushed heart.',
+        'He overlooks sin entirely, since a loving God would never hold anyone accountable for their mistakes at all.',
+        'He forgives because our good works outweigh our sins when he weighs them on his scales.',
+        'He forgives only after we have suffered enough to pay for the wrongs that we committed.',
+        'He forgives because the angels plead for us each time we sin against his righteous laws.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah quotes David, who said that his errors loomed over his head like a heavy burden too much to bear, as Psalm 38:4, 8 describes, yet who declared that Jehovah is ready to forgive, as Psalm 86:5 says. Jehovah is aware of our limitations, for he well knows how we are formed and remembers that we are dust, as Psalm 103:14 states, and he likens himself to a potter and us to the clay vessels he forms, as Jeremiah 18:2-6 shows, so the Great Potter tempers his dealings with us according to the frailty of our sinful nature. He also understands how powerful sin is, for we are under sin as soldiers under their commander, as Romans 3:9 says, it has ruled over mankind like a king, as Romans 5:21 puts it, and its law is continually at work in us, as Romans 7:23, 25 explains. Yet he assures us that the sacrifices pleasing to God are a broken spirit, and that a heart broken and crushed he will not reject, as Psalm 51:17 records.',
+      scriptures: ['Psalm 86:5']
+    },
+    {
+      id: 'god-cl26-dust-potter', topic: 'god', src: 'cl-ch26',
+      stem: 'How does the book of Romans describe sin’s powerful grip on imperfect humans?',
+      options: [
+        'Sin is a habit that can be broken by education, and its effects disappear with enough effort and time.',
+        'Sin affects only the body, while the mind and heart remain completely free from its influence.',
+        'Sin entered the world through Adam but ended with the Law, so it no longer affects anyone.',
+        'Sin is a weakness of the weak, and the strong can live without ever committing a wrong.',
+        'We are under sin as soldiers under a commander, it rules like a king, and its law fights within us.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah explains that Jehovah understands how powerful sin is, for his Word describes sin as a potent force that has man in its deadly grip. In the book of Romans the apostle Paul explains that we are under sin, as soldiers are under their commander, as Romans 3:9 says; that sin has ruled over mankind like a king, as Romans 5:21 puts it; that it resides, or is dwelling, within us, as Romans 7:17, 20 says; and that its law is continually at work in us, in effect trying to control our course, as Romans 7:23, 25 indicates. What a powerful hold sin has on our fallen flesh, as Romans 7:21, 24 exclaims, which is why Jehovah knows that perfect obedience is not possible for us, no matter how earnestly we may yearn to give it, and lovingly assures us that he will extend forgiveness when we seek his mercy with a contrite heart.',
+      scriptures: ['Romans 7:23']
+    },
+    {
+      id: 'bible-cl26-pardoned', topic: 'bible', src: 'cl-ch26',
+      stem: 'What does the Hebrew word translated “pardoned” at Psalm 32:5 indicate about Jehovah’s forgiveness?',
+      options: [
+        'He postpones the penalty until a later time, when payment for the wrong becomes due and must be made.',
+        'He transfers our guilt to the altar, where it remains until the next annual festival.',
+        'He exchanges our guilt for a lighter burden, which we must then carry for the rest of life.',
+        'He lifts up our guilt and carries it away, easing the burden that a guilty conscience imposes.',
+        'He records our guilt in a book, so that it can be reviewed when we appear before him.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that a repentant David said, Finally I confessed my sin to you; I did not cover my error, and you pardoned the error of my sins, as Psalm 32:5 records. The term pardoned translates a Hebrew word that basically means lift up or carry, and its use here signifies to take away guilt, iniquity, and transgression, so Jehovah in effect lifted up David’s sins and carried them away, which no doubt eased the feelings of guilt that David had been carrying, as Psalm 32:3 implies. We too can have full confidence in the God who carries away the sins of those who seek his forgiveness on the basis of their faith in Jesus’ ransom sacrifice, as Matthew 20:28 shows.',
+      scriptures: ['Psalm 32:5']
+    },
+    {
+      id: 'bible-cl26-east-west', topic: 'bible', src: 'cl-ch26',
+      stem: 'How far away from us does Jehovah put our transgressions?',
+      options: [
+        'As far as the temple is from Babylon, the place to which Israel’s captives were taken.',
+        'As far as the heavens are above the earth, which is roughly four thousand miles away.',
+        'As far as Eden was from Israel, a distance that no one has been able to measure.',
+        'As far as the sea is deep, a depth that ancient sailors could never explore or measure in any way.',
+        'As far as the sunrise is from the sunset, which is the utmost distance we can imagine.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah cites David’s vivid expression that as far off as the sunrise is from the sunset, so far off from us he has put our transgressions, as Psalm 103:12 says. The sun rises in the east and sets in the west, and in a sense east is always at the utmost distance imaginable from west, for the two points can never meet, so one scholar notes that the expression means as far as possible, as far as we can imagine. David’s inspired words therefore tell us that when Jehovah forgives, he puts our sins as far away from us as we can imagine. The prophet Micah adds a similar picture, saying that Jehovah will throw all the sins of his repentant people into the depths of the sea, as Micah 7:18, 19 records, indicating that when he forgives he removes our sins permanently.',
+      scriptures: ['Psalm 103:12']
+    },
+    {
+      id: 'worship-cl26-scarlet', topic: 'worship', src: 'cl-ch26',
+      stem: 'What do the words “though your sins are like scarlet” teach about Jehovah’s forgiveness?',
+      options: [
+        'Scarlet was a fast colour that no washing could remove, yet Jehovah can make such sins white as snow.',
+        'Scarlet was the colour of the temple curtain, showing that sins were forgiven only at the temple in Jerusalem.',
+        'Scarlet was worn by the priests, so the verse means that sins were transferred to them.',
+        'Scarlet dye was cheap and common, so the verse means that sins are ordinary and harmless.',
+        'Scarlet was the colour of mourning, so the verse means that sins should be mourned forever.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah quotes Jehovah’s words at Isaiah 1:18: Though your sins are like scarlet, they will be made as white as snow; though they are as red as crimson cloth, they will become like wool. Scarlet denotes a bright red colour, and a footnote notes that one scholar says it was a fast, or fixed, colour that neither dew, nor rain, nor washing, nor long usage would remove, while crimson was one of the deep colours of dyed material, as Nahum 2:3 illustrates. We can never through our own efforts remove the stain of sin, but Jehovah can take sins that are like scarlet and crimson and make them white like snow or undyed wool, so when he forgives our sins we need not feel that we bear the stain of such sins for the rest of our life. Hezekiah similarly said that Jehovah had thrown all his sins behind his back, as Isaiah 38:17 records, as though they had not happened.',
+      scriptures: ['Isaiah 1:18']
+    },
+    {
+      id: 'bible-cl26-debts', topic: 'bible', src: 'cl-ch26',
+      stem: 'Why did Jesus liken our sins to debts?',
+      options: [
+        'Sins must be repaid with money, and the amount is set by the seriousness of the wrong.',
+        'Debts were the only illustration available, since his listeners were mostly moneylenders in that region.',
+        'Sins create a debt that passes to our children, who must pay it after we die.',
+        'The debt is paid by the angels, who present our good works as payment at the judgment.',
+        'When we sin we owe Jehovah, and when he forgives he cancels the debt and never demands payment.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah explains that Jesus drew on the relationship between creditors and debtors to illustrate Jehovah’s forgiveness, urging us to pray, Forgive us our debts, as Matthew 6:12 says, and thus likening sins to debts, as Luke 11:4 confirms. When we sin we become debtors to Jehovah, and regarding the meaning of the Greek verb translated forgive, one reference work says that it means to let go, give up a debt, by not demanding it, so when Jehovah forgives he cancels the debt that would otherwise be charged against our account, and repentant sinners can thus take comfort that Jehovah will never demand payment for a debt he has canceled, as Psalm 32:1, 2 implies. Another word picture appears at Acts 3:19, where we are told to get our sins blotted out, a Greek verb that can mean to wipe out or destroy, and since ancient ink was made of carbon, gum, and water, a wet sponge could wipe the writing away, which is a beautiful picture of Jehovah’s mercy.',
+      scriptures: ['Matthew 6:12']
+    },
+    {
+      id: 'god-cl26-forgets', topic: 'god', src: 'cl-ch26',
+      stem: 'What does it mean when Jehovah says of forgiven sins, “I will no longer remember”?',
+      options: [
+        'He remembers the sins but keeps them secret from the angels, who would otherwise act.',
+        'He remembers them only until the sinner dies, when the record is finally destroyed.',
+        'He forgets the sins of the anointed but keeps a record of the sins of the great crowd.',
+        'He will not act against the repentant sinner for those sins at some future time or accuse him again.',
+        'He is unable to recall the sins at all, since forgiveness erases them from his memory entirely and forever.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that Jehovah promised regarding those in the new covenant, I will forgive their error, and I will no longer remember their sin, as Jeremiah 31:34 says, but that this hardly means he becomes unable to recall sins, for the Bible tells us of the sins of many individuals whom Jehovah forgave, including David, as 2 Samuel 11:1-17 and 12:13 relate, and the record of their sins, repentance, and forgiveness has been preserved for our benefit, as Romans 15:4 says. The Hebrew verb rendered I will no longer remember implies more than simply to recall the past, for the Theological Wordbook of the Old Testament notes that it includes the additional implication of taking appropriate action, and in this sense to remember sin involves taking action against sinners, as Hosea 9:9 shows. So when God says he will no longer remember their sin, he assures us that once he forgives repentant sinners he will not at some future time act against them because of those sins, as Ezekiel 18:21, 22 indicates.',
+      scriptures: ['Jeremiah 31:34']
+    },
+    {
+      id: 'living-cl26-restitution', topic: 'living', src: 'cl-ch26',
+      stem: 'What did the Law require of a repentant thief, and what does that teach us?',
+      options: [
+        'He paid double the value to the sanctuary, and the victim was compensated by the priests.',
+        'He served the victim as a slave for six years, after which he was released freely.',
+        'He restored what he took, added 20 percent, and offered a ram; we too should right the wrong.',
+        'He offered a sin offering at the temple, and the victim received nothing in return at all.',
+        'He confessed to the priest alone, and the matter remained confidential between the two of them.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah considers the law at Leviticus 6:1-7, which addresses a person who seizes a fellow Israelite’s goods through robbery, extortion, or fraud and then denies his guilt, even swearing falsely, but who later becomes stricken in conscience and confesses. To gain God’s forgiveness he had to do three things: restore what he had taken, pay the victim a fine totaling 20 percent of the value of the stolen items, and provide a ram as a guilt offering, after which the priest would make atonement for him and he would be forgiven. That law was a merciful provision that benefited the victim, whose property was returned, and also the offender, whose conscience at last moved him to admit his guilt and correct his wrong. Although we are not under the Mosaic Law, it gives us insight into Jehovah’s mind, as Colossians 2:13, 14 implies, so if others have been hurt by our sins, God is pleased when we do what we can to right the wrong, as Matthew 5:23, 24 urges.',
+      scriptures: ['Leviticus 6:1-7']
     }
   ];
 
