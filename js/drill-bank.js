@@ -2297,6 +2297,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 26, pp. 260-269', title: 'A God Who Is “Ready to Forgive”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002051',
       summary: 'Explores why Jehovah forgives — he knows we are dust and understands sin’s grip — and the Bible’s word pictures for forgiveness: pardoning, east from west, scarlet made white, sins behind his back, into the depths of the sea, canceled debts, blotted-out handwriting, and forgetting.'
+    },
+    'cl-ch27': {
+      pub: 'cl', ref: 'Chapter 27, pp. 270-279', title: '“How Great His Goodness Is!”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002052',
+      summary: 'Shows that Jehovah’s goodness is an active, outgoing expression of his love — seen in rain and fruitful seasons, in the apple and the senses, in the spiritual food of the restoration, and in his graciousness and truth.'
+    },
+    'cl-ch28': {
+      pub: 'cl', ref: 'Chapter 28, pp. 280-289', title: '“You Alone Are Loyal”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002053',
+      summary: 'Defines loyalty as love that attaches itself and will not let go, then traces Jehovah’s matchless loyalty — to his standards, his promises, his persecuted servants whom he will resurrect, and the vessels of mercy.'
     }
   };
 
@@ -23136,6 +23146,216 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Draw Close to Jehovah considers the law at Leviticus 6:1-7, which addresses a person who seizes a fellow Israelite’s goods through robbery, extortion, or fraud and then denies his guilt, even swearing falsely, but who later becomes stricken in conscience and confesses. To gain God’s forgiveness he had to do three things: restore what he had taken, pay the victim a fine totaling 20 percent of the value of the stolen items, and provide a ram as a guilt offering, after which the priest would make atonement for him and he would be forgiven. That law was a merciful provision that benefited the victim, whose property was returned, and also the offender, whose conscience at last moved him to admit his guilt and correct his wrong. Although we are not under the Mosaic Law, it gives us insight into Jehovah’s mind, as Colossians 2:13, 14 implies, so if others have been hurt by our sins, God is pleased when we do what we can to right the wrong, as Matthew 5:23, 24 urges.',
       scriptures: ['Leviticus 6:1-7']
+    },
+    {
+      id: 'god-cl27-goodness-defined', topic: 'god', src: 'cl-ch27',
+      stem: 'What is goodness as revealed in the Bible, and why is it an expression of Jehovah’s love?',
+      options: [
+        'It is the quality of being agreeable, which makes a person pleasant in the eyes of others.',
+        'It is a gift given only to the faithful, since the wicked receive nothing good from Jehovah.',
+        'It is virtue and moral excellence, an active quality that takes the initiative to benefit others.',
+        'It is a passive kindness that avoids harm, shown mainly by keeping the requirements of the Law.',
+        'It is a form of justice that rewards the righteous and punishes the wicked without any mercy at all.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah observes that in many modern languages goodness is a somewhat bland word, but as revealed in the Bible it is far from bland, for primarily it refers to virtue and moral excellence, so that goodness permeates Jehovah and all his attributes, including power, justice, and wisdom, are good through and through. Goodness might best be described as an expression of Jehovah’s love because it is an active, outgoing quality. The apostle Paul indicated that in humans it is even more appealing than righteousness, as Romans 5:7 shows, for the righteous man can be counted on to adhere faithfully to the requirements of the law, but a good man does more, taking the initiative and actively seeking ways to benefit others, and Jehovah is certainly good in that sense.',
+      scriptures: ['Romans 5:7']
+    },
+    {
+      id: 'jesus-cl27-good-teacher', topic: 'jesus', src: 'cl-ch27',
+      stem: 'Why did Jesus refuse to be called “Good Teacher”?',
+      options: [
+        'He knew that the man was a hypocrite who had no real interest in everlasting life.',
+        'He did not consider himself a teacher, since he had never studied in the rabbinic schools.',
+        'He wanted the man to address him as Lord, since that title better reflected his authority.',
+        'He was aware that his teachings were not yet complete and would change after his death.',
+        'He modestly directed the glory to his Father, who alone is the standard for what is good.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah recalls that not long before Jesus died a man approached him with a question, addressing him as Good Teacher, and Jesus replied, Why do you call me good? Nobody is good except one, God, as Mark 10:17, 18 records. Evidently the man was using those words as a flattering title, so Jesus modestly directed such glory to his heavenly Father, who is good in the supreme sense, as Proverbs 11:2 implies, but he was also affirming a profound truth: Jehovah alone is the standard for what is good, and only he has the sovereign right to determine what is good and what is bad. Adam and Eve, by rebelliously partaking of the tree of the knowledge of good and bad, sought to assume that right themselves, as Genesis 2:9, 16 and 3:1 relate, but unlike them Jesus humbly leaves the setting of standards to his Father, knowing that Jehovah is the Giver of every good gift and every perfect present, as James 1:17 says.',
+      scriptures: ['Mark 10:17, 18']
+    },
+    {
+      id: 'god-cl27-all-mankind', topic: 'god', src: 'cl-ch27',
+      stem: 'How has Jehovah shown goodness toward all mankind, including the wicked?',
+      options: [
+        'He gives every person an equal measure of spiritual truth, whether they seek it or not.',
+        'He protects the wicked from harm until they repent, but allows the righteous to be tested.',
+        'He gives rains from heaven and fruitful seasons, and makes his sun rise on the wicked and the good.',
+        'He gives material prosperity only to those who worship him, and the wicked are left in want.',
+        'He sends rain only on the lands of the righteous, while the wicked suffer continual drought and famine.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah notes that everyone who has ever lived has benefited from Jehovah’s goodness, for Psalm 145:9 says that Jehovah is good to all. The Bible shows that he did not leave himself without witness in that he did good, giving rains from heaven and fruitful seasons, satisfying people with food and filling their hearts with gladness, as Acts 14:17 records, and were it not for his goodness in designing this earth with its ever-recycling fresh water supply and fruitful seasons, there would be no meals at all. Jesus said that Jehovah makes his sun rise on both the wicked and the good and makes it rain on both the righteous and the unrighteous, as Matthew 5:45 says, so his goodness is directed not just to those who love him but to everyone.',
+      scriptures: ['Matthew 5:45']
+    },
+    {
+      id: 'life-cl27-apple', topic: 'life', src: 'cl-ch27',
+      stem: 'How does the apple illustrate Jehovah’s generous goodness?',
+      options: [
+        'It grows wild only in the Middle East, showing that God blessed the land of Israel alone.',
+        'It is the only fruit that can be stored without spoiling, so it fed ancient Israel in the desert.',
+        'It produces blossoms yearly but fruit only once in seven, so orchards must wait.',
+        'It is the most nutritious food known, so eating it removes the need for other kinds of food.',
+        'It comes in some 7,500 varieties, and a single tree may yield fruit for up to 75 years.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah uses the apple to illustrate the sheer generosity heaped upon mankind through the continued action of the sun, the rain, and the fruitful seasons. Throughout the temperate regions of the earth the apple is a common fruit, yet it is beautiful, delicious to eat, and full of refreshing water and vital nutrients, and worldwide there are some 7,500 different varieties, ranging in colour from red to gold to yellow to green and in size from slightly larger than a cherry to the size of a grapefruit. From a tiny, insignificant-looking seed grows one of the loveliest of trees, as Song of Solomon 2:3 implies, crowned each spring with a halo of blossoms, and each year, for up to 75 years, the average apple tree yields enough fruit to fill 20 cartons weighing 42 pounds each.',
+      scriptures: ['Song of Solomon 2:3']
+    },
+    {
+      id: 'life-cl27-senses', topic: 'life', src: 'cl-ch27',
+      stem: 'What do our senses reveal about Jehovah’s goodness?',
+      options: [
+        'He designed eyes that detect vast numbers of colours, plus ears, nose, touch, and taste for our delight.',
+        'He gave humans senses so that they could work more efficiently and produce more food.',
+        'He gave senses to animals first, and humans inherited them through a long process of evolution over the ages.',
+        'He designed the senses to warn of danger only, not to bring pleasure or enjoyment.',
+        'He gave each person only one dominant sense, so that no one would be overwhelmed by pleasure.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah says that in his infinite goodness Jehovah has given us a body that is wonderfully made, with senses designed to help us perceive his works and delight in them, as Psalm 139:14 says. The Bible states that the hearing ear and the seeing eye, Jehovah has made both of them, as Proverbs 20:12 records, and the human eye is designed to detect hundreds of thousands, perhaps even millions, of different colours, while the nose can distinguish vast numbers of odors, with estimates ranging from the thousands up to one trillion. Our sense of touch lets us feel the caress of the breeze and the reassuring embrace of a loved one, and taste brings a symphony of flavour from a piece of fruit, so we have every reason to exclaim that Jehovah’s goodness is abundant and stored up for those who fear him, as Psalm 31:19 puts it.',
+      scriptures: ['Proverbs 20:12']
+    },
+    {
+      id: 'worship-cl27-spiritual-food', topic: 'worship', src: 'cl-ch27',
+      stem: 'What did Ezekiel’s vision of the river flowing from the temple mean for God’s people today?',
+      options: [
+        'Jehovah would bring his people back to the land of Israel and make the Dead Sea fresh again.',
+        'Jehovah would send a great flood of truth that would destroy the wicked and spare the righteous.',
+        'Jehovah would open the temple treasures so that his people would never lack material wealth.',
+        'Jehovah would restore pure worship and make his life-giving provisions flow out in ever-greater abundance.',
+        'Jehovah would rebuild the literal temple in Jerusalem and restore the animal sacrifices that had been offered there.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah describes Ezekiel’s vision of a restored and glorified temple from which flowed a stream of water, widening and deepening until it became a torrent, bringing blessings wherever it went, with trees on its banks providing food and healing and even the salty Dead Sea receiving life, as Ezekiel 47:1-12 records. The vision meant that Jehovah would restore pure worship, that it would again meet his righteous standards, and that his provisions for life would flow out to his people in ever-greater abundance. Since the restoration of pure worship in 1919 Jehovah has blessed his people with life-giving provisions, for Bibles, Bible literature, meetings, and conventions have brought vital truths to millions and taught them about Christ’s ransom sacrifice, so while the world has suffered a spiritual famine his people have enjoyed a spiritual feast, as Isaiah 65:13 says, and that river will flow even more abundantly during Christ’s Millennial Reign.',
+      scriptures: ['Ezekiel 47:1-12']
+    },
+    {
+      id: 'god-cl27-gracious-please', topic: 'god', src: 'cl-ch27',
+      stem: 'How has Jehovah shown graciousness in dealing with imperfect humans?',
+      options: [
+        'He says “please” to them, using a Hebrew particle that turns a command into a polite request.',
+        'He avoids giving direct commands, so that his servants may decide for themselves what to do.',
+        'He grants every request they make, since a gracious God never denies his servants anything they ask.',
+        'He speaks through angels rather than directly, so that his glory does not overwhelm them.',
+        'He allows them to choose their own standards, since graciousness means avoiding rules.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that Jehovah’s goodness embraces a number of fine qualities, for when he made all his goodness pass before Moses he declared himself to be a God merciful and gracious, slow to anger and abundant in loyal love and truth, as Exodus 33:19 and 34:6 show. The quality gracious, from a word also rendered compassionate, tells us much about Jehovah’s manner of dealing with his creatures, for instead of being brusque, cold, or tyrannical, as is often true of the powerful, he is gentle and kind. For example, Jehovah said to Abram, Raise your eyes, please, and look from the place where you are, to the north and south, east and west, as Genesis 13:14 records, and though many translations omit the word please, Bible scholars note that the Hebrew includes a particle that changes the statement from a command to a polite request, with similar instances at Genesis 31:12 and Ezekiel 8:5. Imagine, the Sovereign of the universe says please to mere humans!',
+      scriptures: ['Genesis 13:14']
+    },
+    {
+      id: 'living-cl27-satan-doubt', topic: 'living', src: 'cl-ch27',
+      stem: 'How did Satan undermine Eve’s confidence in Jehovah’s goodness, and what should we learn from it?',
+      options: [
+        'He claimed that Jehovah had already forgiven her, so eating the fruit would do no harm.',
+        'He implied that God was holding back something good, and that doubt led her to sin and misery.',
+        'He convinced her that the forbidden fruit was poisonous, so she avoided it until Adam ate.',
+        'He told her that Jehovah had created other humans who were already wiser than she was.',
+        'He showed her a vision of the future, in which her descendants would suffer under God’s Law for ages.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah notes that when Satan tempted Eve in the garden of Eden he began by subtly undermining her trust in Jehovah’s goodness. Jehovah had told Adam that from every tree of the garden he might eat to satisfaction, and of the thousands of trees that must have graced that garden only one was placed off-limits, as Genesis 2:9, 16 shows, yet Satan worded his first question to Eve, Did God really say that you must not eat from every tree of the garden? as Genesis 3:1 records, twisting Jehovah’s words to make Eve think that he was holding back something good. Sadly, the tactic worked, and Eve began to doubt the goodness of God, who had given her everything she had. So we should take to heart the words of Jeremiah 31:12 that God’s people will become radiant over the goodness of Jehovah, and Psalm 145:7 says they will bubble over as they recall his abundant goodness.',
+      scriptures: ['Genesis 3:1']
+    },
+    {
+      id: 'bible-cl28-loyalty-defined', topic: 'bible', src: 'cl-ch28',
+      stem: 'How does the Bible define loyalty, and how does it differ from faithfulness?',
+      options: [
+        'It is the dependable regularity of a created thing, such as the moon in the night sky.',
+        'It is a promise made under oath, which binds a person even if circumstances change.',
+        'It is kindness that lovingly attaches itself and does not let go until its purpose is realized.',
+        'It is the quality of keeping a duty faithfully, even when no affection whatsoever is felt for that person.',
+        'It is obedience to a superior, such as a soldier shows to a commander in time of war.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that loyalty as used in the Hebrew Scriptures is kindness that lovingly attaches itself to an object and does not let go until its purpose in connection with that object is realized, so more is involved than faithfulness. After all, a person might be faithful merely out of a sense of duty, whereas loyalty is rooted in love, and the word faithful can even be applied to inanimate things, for the psalmist called the moon a faithful witness in the skies because of its regular nightly appearance, as Psalm 89:37 says, but the moon cannot be described as loyal because loyalty is an expression of love, something inanimate things cannot display. A footnote adds that the word rendered loyalty at 2 Samuel 22:26 is elsewhere translated loyal love, and in its Scriptural sense loyalty is warm, not fickle, and has the stability to overcome the most daunting obstacles.',
+      scriptures: ['2 Samuel 22:26']
+    },
+    {
+      id: 'god-cl28-alone-loyal', topic: 'god', src: 'cl-ch28',
+      stem: 'How can the Bible say of Jehovah, “You alone are loyal”?',
+      options: [
+        'Angels and humans may reflect his loyalty, but only Jehovah is loyal to the superlative degree.',
+        'No angel or human has ever shown loyalty, so Jehovah is the only example in the universe.',
+        'Jehovah is the only being who never made a promise, so his loyalty cannot be tested.',
+        'Jehovah alone possesses the quality of love, and loyalty is simply another name for love.',
+        'Jehovah alone created the angels, so their loyalty belongs to him rather than to themselves alone.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah acknowledges that humans and angels have at times displayed remarkable loyalty, as Job 1:1 and Revelation 4:8 show, and that Jesus Christ is God’s chief loyal one, as Psalm 16:10 calls him, yet the Bible says of Jehovah, You alone are loyal, as Revelation 15:4 states. First, loyalty is a facet of love, and since God is love, being the very personification of that quality, as 1 John 4:8 says, no one could display loyalty more completely than he does. Angels and humans may reflect God’s attributes, but only Jehovah is loyal to the superlative degree, and as the Ancient of Days, as Daniel 7:9 calls him, he has been displaying loyalty longer than any creature, earthly or heavenly, so he is the very epitome of loyalty.',
+      scriptures: ['Revelation 15:4']
+    },
+    {
+      id: 'god-cl28-loyal-in-all', topic: 'god', src: 'cl-ch28',
+      stem: 'How is Jehovah “loyal in all that he does”?',
+      options: [
+        'He protects his servants from all suffering, so that no harm ever comes to the righteous.',
+        'He grants his servants whatever they request, since loyalty means never disappointing them.',
+        'He keeps his servants in the land of Israel, where his loyal love is displayed most clearly.',
+        'He hears his servants’ cries, acts at the appointed time, and his loyal love endures forever.',
+        'He rewards every act of worship immediately, so that his servants never wait long for a blessing.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah notes that Jehovah is loyal in all that he does, as Psalm 145:17 says, and that Psalm 136:1 provides an answer as to how, for it cites a number of Jehovah’s saving acts, including the dramatic deliverance of the Israelites through the Red Sea, and each verse is punctuated with the phrase, His loyal love endures forever. As you read those verses you cannot help but be struck by the many ways in which Jehovah demonstrated loyal love toward his people. Yes, Jehovah displays loyalty to his faithful servants by hearing their cries for help and by taking action at the appointed time, as Psalm 34:6 shows, and his loyal love for his servants does not waver as long as they remain loyal to him.',
+      scriptures: ['Psalm 136:1']
+    },
+    {
+      id: 'god-cl28-standards-word', topic: 'god', src: 'cl-ch28',
+      stem: 'How does Jehovah demonstrate loyalty regarding his standards and his promises?',
+      options: [
+        'He allows each nation to decide what is right, since loyalty respects local customs.',
+        'His view of right and wrong never changes, and his word always accomplishes what he sends it to do.',
+        'He adjusts his standards to each generation, so that his servants are never overburdened.',
+        'He keeps his promises only when his people remain faithful, and cancels them whenever they sin against him.',
+        'He reveals his standards gradually, so that what was wrong in one era is right in the next.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah explains that Jehovah demonstrates loyalty to his servants by remaining true to his standards, for unlike some erratic humans who are guided by mere whim and sentiment, he does not vacillate in his view of what is right and what is wrong, and throughout the millenniums his view of such things as spiritism, idolatry, and murder has remained unchanged. Until you grow old I will be the same, he stated through Isaiah, as Isaiah 46:4 says, so we can have confidence that we will benefit by following the clear moral direction found in God’s Word, as Isaiah 48:17-19 indicates. Jehovah also shows loyalty by remaining faithful to his word of promise, for his word will not return to him without results but will certainly accomplish whatever is his delight, as Isaiah 55:11 says, and Joshua could testify that not a promise failed out of all the good promises Jehovah had made, as Joshua 21:45 records.',
+      scriptures: ['Isaiah 46:4']
+    },
+    {
+      id: 'org-cl28-not-abandon', topic: 'org', src: 'cl-ch28',
+      stem: 'What assurance does Jehovah give about his loyal ones?',
+      options: [
+        'He will abandon those who sin seriously, since loyalty requires perfect obedience from everyone.',
+        'He will remember them only if their children remain faithful after they die.',
+        'He will test them with hardship until they prove that their loyalty is genuine.',
+        'He will reward them with wealth now, since loyalty guarantees material prosperity.',
+        'He will not abandon them, and he treasures their faithful acts in a book of remembrance.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that since Jehovah is perfectly consistent, the loyalty he shows toward his faithful servants never wanes, and it quotes the psalmist: I was once young and now I am old, but I have not seen anyone righteous abandoned, nor his children looking for bread, for Jehovah loves justice and he will not abandon his loyal ones, as Psalm 37:25, 28 records. True, as the Creator Jehovah deserves our worship, as Revelation 4:11 says, but because he is loyal he treasures our faithful acts, keeping a book of remembrance for those fearing Jehovah and meditating on his name, as Malachi 3:16, 17 shows. In his loyal love he repeatedly comes to the aid of his people when they are in distress, guarding the lives of his loyal ones and rescuing them from the hand of the wicked, as Psalm 97:10 says.',
+      scriptures: ['Psalm 37:25, 28']
+    },
+    {
+      id: 'bible-cl28-adverse-judgment', topic: 'bible', src: 'cl-ch28',
+      stem: 'Why is Jehovah’s punishment of the wicked in itself an act of loyalty?',
+      options: [
+        'Because it warns the angels, who otherwise might also rebel against Jehovah’s rule.',
+        'Because he thereby shows loyalty to his servants, many of whom were persecuted to the point of death.',
+        'Because punishment proves that Jehovah’s power is greater than that of any human ruler.',
+        'Because the wicked asked to be destroyed when they rejected the offer of everlasting life that God had lovingly extended to them.',
+        'Because punishment cancels the sins of the wicked, allowing them to be resurrected later.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah shows that Jehovah’s loyalty is neither blind nor gullible, for although he is abundant in loyal love and delights to show mercy when there is a basis for it, when a wrongdoer proves incorrigibly wicked he adheres to his own righteous standards and renders adverse judgment, as Exodus 34:6, 7 says in stating that he will by no means leave the guilty unpunished. An indication of how punishment is itself an act of loyalty is found in Revelation, where the third angel pours out his bowl on the rivers and springs and then says to Jehovah, You, the One who is and who was, the loyal One, are righteous, for you have issued these judgments, as Revelation 16:1-6 records. By destroying the wicked Jehovah displays loyalty to his servants, many of whom have been persecuted to the point of death, and he keeps such ones very much alive in his memory, for his purpose is to reward them with a resurrection, as Job 14:14, 15 says, since they are all living to him, as Luke 20:37, 38 puts it.',
+      scriptures: ['Revelation 16:1-6']
+    },
+    {
+      id: 'worship-cl28-vessels-mercy', topic: 'worship', src: 'cl-ch28',
+      stem: 'How has Jehovah shown loyalty toward the “vessels of mercy”?',
+      options: [
+        'He has kept them hidden from Satan until the time of the great tribulation arrives.',
+        'He has given them a heavenly hope because they were the first to hear the good news.',
+        'He has preserved them from all trial, so that they might rule with Christ without blemish.',
+        'He has opened the way of salvation for them, keeping his covenant promise to Abraham.',
+        'He chose them because of their great faith, which he foresaw before they were born.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that for thousands of years Jehovah has tolerated with much patience vessels of wrath made fit for destruction, and this was done to make known the riches of his glory on vessels of mercy, which he prepared beforehand for glory, as Romans 9:22, 23 says. These vessels of mercy are rightly disposed ones who are anointed by holy spirit to be joint heirs with Christ in his Kingdom, as Matthew 19:28 indicates, and by opening up the way of salvation for them Jehovah remained loyal to Abraham, to whom he had promised that by means of his offspring all nations of the earth would obtain a blessing, as Genesis 22:18 records. He shows similar loyalty to a great crowd who have the prospect of coming out of the great tribulation, as Revelation 7:9, 10, 14 describes, extending to them the opportunity of everlasting life by means of the ransom, the greatest demonstration of his loyalty, as John 3:16 and Romans 5:8 show.',
+      scriptures: ['Romans 9:22, 23']
     }
   ];
 
