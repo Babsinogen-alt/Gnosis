@@ -2247,6 +2247,16 @@ const DrillBank = (() => {
       pub: 'cl', ref: 'Chapter 16, pp. 158-167', title: '“Exercise Justice” in Walking With God',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002039',
       summary: 'Explains how we imitate Jehovah’s justice by pursuing righteousness, preaching impartially, refusing to judge others harshly, and supporting those who shepherd the flock.'
+    },
+    'cl-ch17': {
+      pub: 'cl', ref: 'Chapter 17, pp. 169-178', title: '“O the Depth of God’s . . . Wisdom!”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002041',
+      summary: 'Defines divine wisdom as practical and effective, then surveys its evidence — the design of the cell and the brain, the instincts of earth’s creatures, the order of the heavens, and Jehovah’s unique ability to see the future without canceling human free will.'
+    },
+    'cl-ch18': {
+      pub: 'cl', ref: 'Chapter 18, pp. 179-188', title: 'Wisdom in “the Word of God”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102002042',
+      summary: 'Explains why Jehovah put his message in writing, why he used imperfect human penmen, how real-life accounts and even the Bible’s silences teach us, and how its “practical wisdom” helps us to let go of anger and resentment.'
     }
   };
 
@@ -22036,6 +22046,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Draw Close to Jehovah notes that today, with all the problems that tend to dishearten, many need encouragement, and it asks elders what they can do to help those who are depressed, as 1 Thessalonians 5:14 describes them. The book answers with practical steps: listen to them with empathy, as James 1:19 urges, since they may need to share the anxiety in their heart with someone they trust, as Proverbs 12:25 shows; reassure them that they are wanted, valued, and loved, both by Jehovah and by their brothers and sisters, as 1 Peter 1:22 and 5:6, 7 say; and pray with them and for them, for hearing an elder say a heartfelt prayer in their behalf can be most comforting, as James 5:14, 15 indicates. Such loving efforts will not go unnoticed by the God of justice.',
       scriptures: ['1 Thessalonians 5:14']
+    },
+    {
+      id: 'kingdom-cl17-eden-purpose', topic: 'kingdom', src: 'cl-ch17',
+      stem: 'What was Jehovah’s purpose for the seventh day, and how was it tested at the start of that day?',
+      options: [
+        'The seventh day was to be a time of judgment on the nations, and the rebellion in Eden delayed that judgment.',
+        'The seventh day was to be a period of angelic instruction for mankind, and the rebellion ended that instruction.',
+        'The seventh day was to be a thousand-year reign, and the rebellion postponed that reign.',
+        'The earth was to become a paradise for a perfect family, and the rebellion in Eden tested that purpose.',
+        'The seventh day was to be a literal 24-hour rest, and the rebellion in Eden shortened it by many centuries.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah explains that the seventh day, like the six that preceded it, was to be thousands of years long. Jehovah had pronounced it sacred, and it would ultimately see the whole earth made into a paradise filled with a perfect family of mankind, as Genesis 1:28 and 2:3 show. But at the start of that day Adam and Eve chose to follow Satan into rebellion, plunging into sin, imperfection, and death, so it might have appeared that God’s purpose for the seventh day had been thrown hopelessly off track. Jehovah responded immediately, pronouncing sentence on the rebels and at the same time providing a glimpse of his purpose to remedy the ills they had just set in motion, as Genesis 3:15 records, and that purpose is absolutely sure of success.',
+      scriptures: ['Genesis 3:15']
+    },
+    {
+      id: 'bible-cl17-wisdom-vs-knowledge', topic: 'bible', src: 'cl-ch17',
+      stem: 'How does divine wisdom differ from knowledge and from understanding?',
+      options: [
+        'Wisdom is the gift of foretelling the future, while knowledge is the record of what Jehovah has already done.',
+        'Wisdom is perfect memory of all past events, while understanding is the ability to judge between good and bad.',
+        'Wisdom brings knowledge, discernment, and understanding together and puts them to work in the best course of action.',
+        'Wisdom is the ability to store vast amounts of facts, as a computer does, and to recall them instantly when needed.',
+        'Wisdom is the quality of seeing how facts interrelate, while knowledge is the even higher ability to apply those facts well.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah warns that wisdom is not the same as knowledge, for computers can store enormous amounts of knowledge, yet no one calls such machines wise, although accurate knowledge is essential to true wisdom, as Proverbs 10:14 implies. Jehovah also has understanding and discernment, seeing how facts interrelate and peering right into the heart, as 1 Samuel 16:7 shows, but wisdom is of a still higher order. Wisdom brings knowledge, discernment, and understanding together and puts them to work, and some of the original Bible words translated wisdom literally mean effectual working or practical wisdom. So Jehovah’s wisdom is not merely theoretical but practical, and it works, proving true the statement that wisdom is proved righteous by its works, as Matthew 11:19 says.',
+      scriptures: ['Matthew 11:19']
+    },
+    {
+      id: 'god-cl17-cell-design', topic: 'god', src: 'cl-ch17',
+      stem: 'What does the human cell reveal about the wisdom of the Creator?',
+      options: [
+        'Each cell performs a single function, and the human body contains only a few thousand of them in total.',
+        'Each cell can copy itself only once, so the body must continually receive new cells from the bloodstream.',
+        'Each cell carries no instructions of its own, for all its programming is stored in the surrounding tissue.',
+        'Each cell is more intricate than any man-made factory, and about 10,000 average cells would fit on a pinhead.',
+        'Each cell is simple enough for scientists to build from chemicals, though no one has yet succeeded in doing so.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah observes that you started as a single cell and are now made of some 100 trillion cells, which are so tiny that about 10,000 average-sized cells would fit on the head of a pin, yet each one is a creation of mind-boggling complexity. Scientists say that a cell is like a walled city, one with controlled entrances and exits, a transportation system, a communications network, power plants, production plants, waste disposal and recycling facilities, defense agencies, and even a sort of central government in its nucleus. Furthermore, the cell can make a complete replica of itself within just a few hours, and all such differentiation is programmed into its library of genetic blueprints, the DNA, which harmonizes with David’s words that all the parts of an embryo were written in God’s book, as Psalm 139:16 records.',
+      scriptures: ['Psalm 139:16']
+    },
+    {
+      id: 'god-cl17-instinct', topic: 'god', src: 'cl-ch17',
+      stem: 'How do earth’s creatures show that they were programmed by a wise Creator?',
+      options: [
+        'Ants build nests that stay cool in summer, and spiders spin webs that dissolve harmlessly after a single day.',
+        'Birds learn their migration routes from older birds, and ants teach younger ants their skills.',
+        'Flies avoid predators by copying the flight patterns of birds, and spiders rebuild their webs each morning.',
+        'Ants store grain for the winter exactly as farmers do, and spiders weave webs only where insects are plentiful.',
+        'Ants tend aphids like livestock and farm fungus, and a spiderweb scaled up could catch a passenger plane.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah cites Psalm 104:24, which says that Jehovah has made all his works in wisdom, and adds that the ant is instinctively wise, as Proverbs 30:24 notes. Ant colonies are superbly organized, for some tend, shelter, and draw nourishment from insects called aphids as if these were livestock, while others act as farmers raising and cultivating crops of fungus. A common fly performs aerobatic feats that the most advanced of man’s aircraft cannot duplicate, and migrating birds navigate by the stars, by the orientation of the earth’s magnetic field, or by some form of internal map. The book adds that a field of engineering called biomimetics seeks to mimic designs found in nature, and the frail-looking strands of a spiderweb are proportionately stronger than steel, so that a web enlarged to the size of a fishing net could catch a passenger plane in mid-flight.',
+      scriptures: ['Psalm 104:24']
+    },
+    {
+      id: 'god-cl17-stars-angels', topic: 'god', src: 'cl-ch17',
+      stem: 'Besides the starry heavens, what “army” even more vividly demonstrates Jehovah’s wisdom?',
+      options: [
+        'The vast herds of migrating animals that cross the plains each year in an orderly procession.',
+        'The seasonal winds and ocean currents that circulate heat around the globe in regular patterns.',
+        'The swarm of living creatures seen in Ezekiel’s vision, each one having four faces and four wings.',
+        'The numberless stars of the Milky Way, which travel in ordered circuits around a common center.',
+        'Hundreds of millions of angels, kept happily busy carrying out God’s word for billions of years.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that the starry heavens are not scattered haphazardly through space but are beautifully organized into structured galaxies that are grouped into clusters and superclusters by Jehovah’s celestial laws, as Job 38:33 indicates, which is why he refers to the heavenly bodies as an army. Yet the book points to another army that even more vividly demonstrates his wisdom, for God bears the title Jehovah of armies because of his position as Supreme Commander of hundreds of millions of spirit creatures. Since Jehovah and Jesus are never idle, as John 5:17 shows, it stands to reason that the angelic ministers of the Most High are likewise always busy, and Psalm 103:20, 21 describes them as carrying out his word and doing his will. Keeping such superintelligent and superpowerful creatures happily engaged in fulfilling work for billions of years is awesome proof of the wisdom of this Administrator.',
+      scriptures: ['Psalm 103:20, 21']
+    },
+    {
+      id: 'jesus-cl17-father-directed', topic: 'jesus', src: 'cl-ch17',
+      stem: 'Why did Jesus, though the wisest of Jehovah’s creatures, not rely on his own wisdom?',
+      options: [
+        'He deliberately limited his knowledge so that he could learn from Israel’s prophets.',
+        'He chose to repeat only the traditional teachings of the scribes and Pharisees that he had memorized.',
+        'He was careful to credit all his wisdom to the angels who instructed him from heaven each morning.',
+        'He spoke as his Father directed him, for Jehovah alone possesses wisdom in the absolute sense.',
+        'He had not yet received the full measure of wisdom that would be given to him at his resurrection.'
+      ],
+      answer: 3,
+      why: 'Draw Close to Jehovah states that the Bible shows Jehovah’s wisdom to be superlative, saying that he alone is wise, as Romans 16:27 declares, and that he is the Source of all true wisdom, as Proverbs 2:6 says. That is why Jesus, though the wisest of Jehovah’s creatures, did not rely on his own wisdom but spoke as his Father directed him, as John 12:48-50 records. The book also observes that Jehovah’s wisdom is perfectly trustworthy and so far above our own that God’s Word urges us to trust in Jehovah with all our heart and not to rely on our own understanding, as Proverbs 3:5, 6 says.',
+      scriptures: ['Romans 16:27']
+    },
+    {
+      id: 'god-cl17-eagle-prophecy', topic: 'god', src: 'cl-ch17',
+      stem: 'How has Jehovah shown that he can look “far into the distance” of time?',
+      options: [
+        'He foretold wars, the rise and fall of world powers, and even the strategies of commanders centuries ahead.',
+        'He revealed the future only to his faithful angels, who then passed selected details on to the prophets of old.',
+        'He showed his prophets visions of the end but kept the outcome of specific wars hidden from them.',
+        'He has recorded the whole future in the stars, which skilled astronomers can read and interpret today.',
+        'He determines each person’s future in advance, so that prophecy and predestination work together.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that Jehovah uses the farseeing eagle to symbolize divine wisdom, for a golden eagle may weigh a mere ten pounds yet have eyes larger than those of a full-grown man, enabling it to spot tiny prey from thousands of feet aloft, and Jehovah himself said of the eagle that its eyes look far into the distance, as Job 39:29 records. In a similar sense, Jehovah can look far into the distance of time, the future. The Bible contains hundreds of prophecies, or history written in advance, for the outcome of wars, the rise and fall of world powers, and even the specific battle strategies of military commanders were all foretold, in some cases hundreds of years in advance, as Isaiah 44:25–45:4 and Daniel 8:2-8, 20-22 show.',
+      scriptures: ['Job 39:29']
+    },
+    {
+      id: 'living-cl17-free-will', topic: 'living', src: 'cl-ch17',
+      stem: 'Why is there no basis for concluding that Jehovah has foreseen every choice you will make?',
+      options: [
+        'He foreknows only the choices of the wicked, leaving the decisions of the righteous entirely open.',
+        'He has the ability to foreknow the future but does not use it all the time, lest he infringe on free will.',
+        'He chose long ago not to look at the future at all, so that his own purposes might remain a surprise to him.',
+        'He grants free will only to angels, while humans make their choices according to inherited tendencies.',
+        'He knows every choice in advance but keeps that knowledge from us so that we do not lose our hope.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah answers that although some who preach the doctrine of predestination insist that God has foreseen every choice we will make, that notion actually undermines Jehovah’s wisdom, for it implies that he cannot control his ability to look into the future. To illustrate, if you had a singing voice of unparalleled beauty, would you then have no choice but to sing all the time? Jehovah has the ability to foreknow the future, but he does not use it all the time, for to do so might infringe upon our free will, a precious gift that he will never revoke, as Deuteronomy 30:19, 20 shows. The book adds that predestination would also suggest that Jehovah’s wisdom is cold and devoid of feeling, whereas the Bible says that he is wise in heart, as Job 9:4 states, so his wisdom, like his other qualities, is governed by love, as 1 John 4:8 says.',
+      scriptures: ['Deuteronomy 30:19, 20']
+    },
+    {
+      id: 'bible-cl18-written-word', topic: 'bible', src: 'cl-ch18',
+      stem: 'Why did Jehovah choose to have his words put in writing rather than handed down by word of mouth?',
+      options: [
+        'Word of mouth would not reliably preserve his laws, so he had Moses write them down, beginning in 1513 B.C.E.',
+        'Writing was the only means available, since the Israelites had forgotten how to listen to the voice of angels.',
+        'He wanted the Law to remain secret, so he entrusted it to scribes who alone could read and explain it.',
+        'He intended the Law for later generations only, so he waited until Moses’ death to have it recorded.',
+        'He wished to replace the spoken word entirely, so no prophet after Moses spoke in Jehovah’s name.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah notes that Jehovah did at times speak from heaven by means of angelic representatives, as he did when giving the Law to Israel, but the terrified Israelites asked that he communicate through Moses instead, as Exodus 20:18-20 relates. The book points out that if that detailed code had never been put in writing, later generations could hardly have relied on word of mouth, just as a story relayed down a long line of people would likely differ considerably from the original. So Jehovah wisely chose to have his words put in writing, instructing Moses to write down the words of the covenant, as Exodus 34:27 records. Thus began the era of Bible writing in 1513 B.C.E., and over the next 1,610 years Jehovah spoke on many occasions and in many ways to some 40 human writers, as Hebrews 1:1 says, while devoted copyists took meticulous care to produce accurate copies, as Ezra 7:6 and Psalm 45:1 show.',
+      scriptures: ['Exodus 34:27', 'Hebrews 1:1']
+    },
+    {
+      id: 'bible-cl18-human-writers', topic: 'bible', src: 'cl-ch18',
+      stem: 'How did Jehovah’s use of human penmen make the Bible more appealing?',
+      options: [
+        'He had angels compose the text, and humans served merely as secretaries who copied what they heard.',
+        'He allowed the writers to use their own mental faculties, so the record reflects their background and personality.',
+        'He dictated every word to them, so the record has a uniform style that makes its message easy to memorize and to teach others.',
+        'He let the writers add their own opinions, so the Bible contains some counsel that is now out of date.',
+        'He chose only the most educated men, so the record reflects the finest scholarship of the ancient world.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah reasons that if Jehovah had used angels to record the Bible, we could hardly identify with the perspective of perfect spirit creatures whose knowledge, experience, and strength are far superior to our own, as Hebrews 2:6, 7 indicates. Instead, he provided a record that is inspired of God yet retains the human element, as 2 Timothy 3:16 says, for in many cases he evidently allowed the writers to use their own mental faculties in selecting the delightful words and recording accurate words of truth, as Ecclesiastes 12:10, 11 puts it. That explains the Bible’s diversity of style, for the writings reflect the background and personality of the individual writers: David the shepherd uses examples drawn from pastoral life, Matthew the former tax collector refers to numbers and money values, and Luke the physician uses words that reflect his medical background. Yet these men spoke from God as they were moved by holy spirit, as 2 Peter 1:21 states.',
+      scriptures: ['Ecclesiastes 12:10, 11', '2 Peter 1:21']
+    },
+    {
+      id: 'spirit-cl18-moved-by-spirit', topic: 'spirit', src: 'cl-ch18',
+      stem: 'What role did holy spirit play in producing the Bible?',
+      options: [
+        'Holy spirit translated the writers’ words into Hebrew after they had composed them in other tongues.',
+        'Holy spirit inspired only the Law and the Prophets, leaving the Christian Greek Scriptures uninspired.',
+        'Men spoke from God as they were moved by holy spirit, so the end product truly is God’s word.',
+        'Holy spirit selected the writers but then left them to compose the text without any further guidance.',
+        'Holy spirit erased the writers’ personalities so that all books read alike.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah explains that although Jehovah allowed the Bible writers to use their own mental faculties, these men spoke from God as they were moved by holy spirit, as 2 Peter 1:21 records, and hence the end product truly is the word of God, as 1 Thessalonians 2:13 says. The whole record is inspired of God, as 2 Timothy 3:16 states. In some cases Jehovah’s spirit inspired the writers to write about their own feelings and struggles, as 2 Corinthians 12:7-10 shows, so they penned words in the first person, words that no angel could have expressed.',
+      scriptures: ['2 Peter 1:21']
+    },
+    {
+      id: 'bible-cl18-widow-coins', topic: 'bible', src: 'cl-ch18',
+      stem: 'What did Jesus say about the widow’s two small coins, and what does the account teach us about Jehovah?',
+      options: [
+        'She gave reluctantly, teaching us that Jehovah overlooks the motive behind a person’s giving.',
+        'She put in more than all the others combined, teaching us that Jehovah appreciates whole-souled gifts.',
+        'She gave less than the rich, teaching us that Jehovah measures our gifts by their monetary value.',
+        'She gave out of her surplus, teaching us that Jehovah expects the poor to give far beyond their means today.',
+        'She gave anonymously, teaching us that Jehovah accepts only gifts that no one else can see.'
+      ],
+      answer: 1,
+      why: 'Draw Close to Jehovah describes how Jesus, seated near the treasury chests, watched as many rich ones came giving out of their surplus, but his gaze became fixed on a lowly widow whose gift consisted of two small coins of very little value. Each coin was a lepton, the smallest Jewish coin in circulation, and two lepta were the equivalent of 1/64 of a day’s wage, not even enough to buy a single sparrow, the cheapest bird used for food by the poor. Jesus noted that this poor widow put in more than all the others, more than all of them combined, as Mark 12:41-44 and Luke 21:1-4 record. Of all the people who came to the temple that day, she was singled out in the Bible to teach us that Jehovah is an appreciative God who is pleased to accept our whole-souled gifts, no matter how they compare with what others are able to give.',
+      scriptures: ['Mark 12:41-44']
+    },
+    {
+      id: 'worship-cl18-sincere-heart', topic: 'worship', src: 'cl-ch18',
+      stem: 'Why does understanding the Bible require a sincere heart and an open mind?',
+      options: [
+        'Its counsel is arranged as a code, so readers must use a special key to unlock its hidden meaning.',
+        'Its teaching changes with each generation, so readers must rely on the current understanding of experts.',
+        'Its message tests what is in our heart, and it can be grasped only by those with the right heart motivation.',
+        'Its language is so ancient that only trained scholars can grasp the meaning of its Hebrew and Greek terms today.',
+        'Its accounts are deliberately incomplete, so readers must supply the missing details from other sources.'
+      ],
+      answer: 2,
+      why: 'Draw Close to Jehovah observes that the Bible does not always spell out all the details in its descriptive accounts, as John 21:25 acknowledges, and that Jehovah’s wisdom is seen even in what he chose to leave out of his Word. The way the Bible is written serves to test what is in our heart, for the word of God is alive and exerts power and is able to discern thoughts and intentions of the heart, as Hebrews 4:12 says. Those who read with a critical heart are often stumbled by accounts that do not contain enough information to satisfy them, whereas a careful study with a sincere heart reveals Jehovah in the context in which the Bible as a whole presents him, much as assembling a puzzle gradually discloses the complete picture. Clever humans can write books that only wise and intellectual ones can grasp, but to author a book understood only by those having the right heart motivation takes the wisdom of God, as Matthew 11:25 shows.',
+      scriptures: ['Hebrews 4:12']
+    },
+    {
+      id: 'life-cl18-anger-health', topic: 'life', src: 'cl-ch18',
+      stem: 'What does the Bible say about harboring anger, and how does modern research agree with it?',
+      options: [
+        'It says that anger is always sinful, and research shows that even brief irritation permanently damages memory.',
+        'It says to suppress anger quietly, and research shows that suppressed anger actually strengthens the immune system.',
+        'It says that rage is a sign of zeal for God, and research shows that such zeal improves physical health.',
+        'It says to express anger freely, and research shows that venting it reduces stress over the long term.',
+        'It says to let go of anger and abandon rage, and research links resentment to heart disease and other illness.'
+      ],
+      answer: 4,
+      why: 'Draw Close to Jehovah notes that people who nurse grudges and harbor resentment often end up hurting themselves, for resentment is a heavy burden that consumes our thoughts, robs us of peace, and stifles our joy. Scientific studies suggest that harboring anger can increase our risk of heart disease and a host of other chronic illnesses, yet long before such studies the Bible wisely said, Let go of anger and abandon rage, as Psalm 37:8 records. God’s Word also says that the insight of a man certainly slows down his anger and that it is beauty on his part to overlook an offense, as Proverbs 19:11 puts it, since insight helps us to discern why another person spoke or acted in a certain way. And it counsels us to continue putting up with one another and to forgive one another freely, as Colossians 3:13 says.',
+      scriptures: ['Psalm 37:8']
+    },
+    {
+      id: 'living-cl18-forgive-freely', topic: 'living', src: 'cl-ch18',
+      stem: 'What does “forgiving one another freely” involve, and whom does it benefit?',
+      options: [
+        'It means letting go of resentment, and it benefits not only the offender but also our own peace of mind.',
+        'It means overlooking every wrong without exception, since Jehovah never requires us to approach an offender.',
+        'It means waiting for the offender to apologize first, and it benefits the unity of the whole congregation.',
+        'It means forgetting that the wrong ever happened, and it benefits the elders who must handle the matter.',
+        'It means forgiving only when the offender is a fellow believer, and it benefits our standing with God.'
+      ],
+      answer: 0,
+      why: 'Draw Close to Jehovah explains that the counsel to continue putting up with one another, found at Colossians 3:13, suggests being patient with others and tolerating the traits we may find irritating, and such forbearance can help us to avoid nursing petty grudges. The expression forgiving conveys the idea of letting go of resentment, and our wise God knows that we need to forgive others when there is sound basis for doing so, as Luke 17:3, 4 indicates. This is not only for their benefit but also for our own peace of mind and heart.',
+      scriptures: ['Colossians 3:13']
     }
   ];
 
