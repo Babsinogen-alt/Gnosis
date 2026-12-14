@@ -2377,6 +2377,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 5, pp. 52-61', title: '“See the Evil, Detestable Things That They Are Doing”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017165',
       summary: 'In 612 B.C.E. Jehovah brought Ezekiel in vision to the temple in Jerusalem and showed him four detestable scenes — the symbol of jealousy, 70 elders offering incense to carved idols, women weeping over Tammuz, and 25 men bowing to the sun — followed by a survey of Judah’s moral collapse, all of it a warning about exclusive devotion for Christendom and for us.'
+    },
+    'rr-ch06': {
+      pub: 'rr', ref: 'Chapter 6, pp. 62-70', title: '“The End Is Now Upon You”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017166',
+      summary: 'Ezekiel acted out Jerusalem’s siege, starvation, and destruction, then lay on his side 390 days and 40 days to point to the exact year of the city’s fall. The prophecy also foretells the coming attack on false religion, the silence of the good news, and the need to store up treasures in heaven now.'
     }
   };
 
@@ -25638,6 +25643,244 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Pure Worship of Jehovah—Restored At Last! concludes that at the end of Ezekiel’s temple tour, Jehovah plainly told his prophet, “I will act in rage,” as Ezekiel 8:17, 18 records. Reviewing Jehovah’s exposé of the spiritual and moral decline of ancient Judah strengthens our resolve to give Jehovah the exclusive devotion that he so richly deserves, guarding against all forms of idolatry and keeping morally clean. What Jehovah did about his unfaithful people matters to us because a similar judgment will be executed on this wicked world.',
       scriptures: ['Ezekiel 8:17, 18']
+    },
+    {
+      id: 'worship-rr6-three-aspects', topic: 'worship', src: 'rr-ch06',
+      stem: 'What three aspects of God’s judgment did Ezekiel demonstrate by signs?',
+      options: [
+        'The rebuilding of the temple, the return of the exiles, and the full restoration of the priesthood.',
+        'The crowning of a new king, the making of a covenant, and the cleansing of the land.',
+        'The flight of the prophets, the silence of the priests, and the closing of the temple gates.',
+        'The spoiling of the temple treasures, the burning of the city gates, and the exile of the king.',
+        'The siege of Jerusalem, the suffering of its inhabitants, and the destruction of city and people.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that in about 613 B.C.E., Jehovah instructed Ezekiel to demonstrate by signs three aspects of God’s coming judgment against Jerusalem: the siege of the city, the suffering of its inhabitants, and the destruction of the city and its people. It is reasonable to conclude that Ezekiel acted out all these signs before onlookers, for regarding some of the enactments, such as baking bread and carrying luggage, Jehovah commanded him specifically to do these things before their eyes, as Ezekiel 4:12 and 12:7 note.',
+      scriptures: ['Ezekiel 4:12']
+    },
+    {
+      id: 'bible-rr6-brick-jerusalem', topic: 'bible', src: 'rr-ch06',
+      stem: 'In the first sign, what did the brick and the prophet himself represent?',
+      options: [
+        'The brick represented the temple, while Ezekiel portrayed the priests who served in it.',
+        'The brick represented the exile, while Ezekiel portrayed the Jews who would return home.',
+        'The brick represented the altar, while Ezekiel portrayed the priests who offered the sacrifices.',
+        'The brick represented Jerusalem, while Ezekiel portrayed the Babylonian army used by Jehovah.',
+        'The brick represented Babylon, while Ezekiel portrayed the angel who would defend Jerusalem from attack.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah told Ezekiel, “Take a brick and put it in front of you . . . Lay siege to it,” as Ezekiel 4:1-3 records. The brick represented the city of Jerusalem, while Ezekiel himself portrayed the Babylonian army as used by Jehovah. Ezekiel was also instructed to build a miniature wall and a siege rampart and to make battering rams, and to place these around the brick; they represented the instruments of war that Jerusalem’s enemies would use when surrounding the city and attacking it.',
+      scriptures: ['Ezekiel 4:1-3']
+    },
+    {
+      id: 'bible-rr6-iron-griddle', topic: 'bible', src: 'rr-ch06',
+      stem: 'What did the iron griddle between Ezekiel and the brick indicate?',
+      options: [
+        'The protection that Jehovah would give the city, shielding it from every enemy attack.',
+        'The hardness of the people’s hearts, which had refused to listen to the prophets sent to them.',
+        'The altar of God, which stood between the city and the army that had come to destroy it.',
+        'The courage of the prophets, who stood between the people and the anger of the Babylonians.',
+        'The ironlike strength of the enemy soldiers, as the prophet set his face against the city.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that to indicate the ironlike strength of the enemy soldiers, Ezekiel was to put “an iron griddle,” or plate, between himself and the city, and he then set his “face against” the city, as Ezekiel 4:1-3 describes. Those confrontational actions served as “a sign to the house of Israel” that the unthinkable was about to happen: Jehovah would use an enemy army to lay siege to Jerusalem, the chief city of God’s people and the location of God’s temple.',
+      scriptures: ['Ezekiel 4:1-3']
+    },
+    {
+      id: 'bible-rr6-bread-mixture', topic: 'bible', src: 'rr-ch06',
+      stem: 'What did Jehovah command Ezekiel to eat during the sign of the siege?',
+      options: [
+        'The produce of his own field, brought as firstfruits to the elders of the exile community.',
+        'Only bread baked from pure wheat flour, which the priests supplied from the temple storehouses.',
+        'Bread made from wheat, barley, broad beans, lentils, millet, and spelt, weighed out by the day.',
+        'Unleavened bread baked from fine wheat flour, together with roasted grain and olive oil.',
+        'Only the meat of clean animals, sacrificed on an altar that the prophet had built in his own house.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! records Jehovah’s order to Ezekiel: “Take wheat, barley, broad beans, lentils, millet, and spelt . . . and make them into bread,” and “weigh out and eat 20 shekels of food per day,” after which Jehovah explained, “I am cutting off the food supply,” as Ezekiel 4:9-16 reads. In this scene Ezekiel no longer represented the Babylonian army; rather, he took on the role of the inhabitants of Jerusalem, and his actions foretold that the coming siege would cause the food supplies in the city to dwindle until bread was made from an odd mixture of whatever the people could find.',
+      scriptures: ['Ezekiel 4:9-16']
+    },
+    {
+      id: 'living-rr6-famine-severity', topic: 'living', src: 'rr-ch06',
+      stem: 'How severe would the starvation in besieged Jerusalem become?',
+      options: [
+        'Gradual, since the people could still buy grain from the merchants who traveled with the army.',
+        'So severe that fathers would eat their sons and sons their fathers, and people would waste away.',
+        'Serious but brief, since the city had stored enough grain in its granaries to last for several years.',
+        'Limited to the poorest families, while the wealthy continued to eat and drink as before.',
+        'Light, because the Babylonians allowed food to be brought in each week to the city gates.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks how severe the starvation would become and answers with Ezekiel’s own words, as if directly addressing the inhabitants of Jerusalem: “Fathers among you will eat their sons, and sons will eat their fathers.” In the end, many would suffer because of “the deadly arrows of famine,” and the people would “waste away,” as Ezekiel 5:10 says and as Ezekiel 4:17 and 5:16 also record. The sign of the mixed bread thus foretold a siege in which food would run out entirely.',
+      scriptures: ['Ezekiel 5:10']
+    },
+    {
+      id: 'bible-rr6-barber-razor', topic: 'bible', src: 'rr-ch06',
+      stem: 'What did Ezekiel’s use of a sharp sword as a barber’s razor portray?',
+      options: [
+        'His hand portrayed the repentance of the exiles, and the shaving their cleansing from sin.',
+        'His hand portrayed the work of the priests, and the shaving the complete end of their temple service.',
+        'His hand portrayed the angels of God, and the shaving the gathering of the faithful remnant.',
+        'His hand portrayed the elders of Judah, and the shaving the loss of their authority in the city.',
+        'His hand portrayed Jehovah’s judgment through Babylon’s army, and the shaving the fate of the Jews.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that in this part of the prophetic enactment Ezekiel acted out two roles at the same time. Jehovah told him, “Take a sharp sword for yourself to use as a barber’s razor,” as Ezekiel 5:1, 2 records. Ezekiel’s hand that wielded the sword portrayed the hand of Jehovah — his judgment — as expressed through Babylon’s army, while the command “Shave your head and your beard” showed that the Jews would be attacked and wiped out.',
+      scriptures: ['Ezekiel 5:1, 2']
+    },
+    {
+      id: 'god-rr6-scales-hair', topic: 'god', src: 'rr-ch06',
+      stem: 'What did the command to “take scales to weigh and divide the hair” imply?',
+      options: [
+        'That the judgment would fall only on the leaders, while the common people would be spared.',
+        'That Jehovah’s judgment against Jerusalem would be carried out deliberately and thoroughly.',
+        'That the hairs of the exiles were numbered and that each one of them would be preserved alive in the end.',
+        'That the priests would weigh the offerings brought by the people before accepting them.',
+        'That the years of the siege would be measured out exactly, day by day, by the prophet.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the command to “take scales to weigh and divide the hair into portions” implied that Jehovah’s judgment against Jerusalem would be carried out, not haphazardly, but deliberately and thoroughly. Ezekiel had been told to shave his head and beard, and the shaving of his head represented how the Jews would be attacked and wiped out, while his hand that held the sword portrayed the hand of Jehovah as expressed through Babylon’s army, as Ezekiel 5:1, 2 shows.',
+      scriptures: ['Ezekiel 5:1, 2']
+    },
+    {
+      id: 'bible-rr6-three-portions', topic: 'bible', src: 'rr-ch06',
+      stem: 'How was the shaved hair divided, and what did each portion mean?',
+      options: [
+        'One portion given to the priests, one given to the elders of the city, and one given to the poor of the land.',
+        'One portion burned on the altar, one poured out as a drink offering, and one waved before Jehovah.',
+        'One portion hidden in a cave, one carried to Babylon, and one left at the gate of the temple.',
+        'One portion burned inside the city, one struck with the sword around it, and one scattered to the wind.',
+        'One portion kept in the temple, one buried in the open field, and one thrown into the river Chebar.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Ezekiel burned one portion of hair inside the city to demonstrate that some inhabitants of Jerusalem would die in the city. He struck a portion of hair with the sword all around the city to indicate that other inhabitants would be killed outside the city, as Ezekiel 5:7-12 shows. He scattered the last portion of hair to the wind to illustrate that still other inhabitants would be scattered among the nations, but a sword would chase after them, so that wherever those survivors might end up living, they would find no peace.',
+      scriptures: ['Ezekiel 5:7-12']
+    },
+    {
+      id: 'worship-rr6-few-strands', topic: 'worship', src: 'rr-ch06',
+      stem: 'What hint of hope did the command about the “few strands” of hair contain?',
+      options: [
+        'A few of the temple singers would be taken to Babylon to perform for the king of that land.',
+        'A few of the Jews scattered among the nations would be preserved and would return to Jerusalem.',
+        'A few of the Babylonian soldiers would repent and join the exiled worshippers of Jehovah in Babylon.',
+        'A few of the temple utensils would survive the fire and be restored to their proper use.',
+        'A few of the prophets would escape to Egypt, where they would keep on prophesying.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Ezekiel’s prophetic enactment also contained a hint of hope. Regarding the hair that Ezekiel had shaved off, Jehovah told the prophet, “Take a few strands . . . and wrap them up in the folds of your garment,” as Ezekiel 5:3 says. That command indicated that a few of the Jews who would be scattered among the nations would be preserved, and some of those “few strands” would be among the exiles who returned to Jerusalem after the 70-year-long captivity in Babylon, as Ezekiel 6:8, 9 and 11:17 indicate.',
+      scriptures: ['Ezekiel 5:3']
+    },
+    {
+      id: 'kingdom-rr6-secular-forces', topic: 'kingdom', src: 'rr-ch06',
+      stem: 'What future event do Ezekiel’s enactments of Jerusalem’s fall bring to mind?',
+      options: [
+        'Jehovah will send the Babylonian army once more to punish the nations that oppose him.',
+        'Jehovah will bring the exiles home, and the temple will be restored exactly as before.',
+        'Jehovah will use the angels to destroy every government, and no human army will take part.',
+        'Jehovah will use secular forces to attack all false religious organizations on earth.',
+        'Jehovah will use the United Nations to rebuild a literal temple in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the events Ezekiel acted out bring to mind the significant events that God’s Word foretells for our future. As happened with the ancient city of Jerusalem, Jehovah will use secular forces to do the unthinkable and attack all false religious organizations on earth, as Revelation 17:16-18 foretells. Just as Jerusalem’s destruction was “a unique calamity,” so the “great tribulation” with its war of Armageddon will be an event that “has not occurred” before, as Ezekiel 5:9 and 7:5 and Matthew 24:21 show.',
+      scriptures: ['Revelation 17:16-18']
+    },
+    {
+      id: 'living-rr6-hiding-places', topic: 'living', src: 'rr-ch06',
+      stem: 'What will become of individuals of false religion who survive the attack on religious institutions?',
+      options: [
+        'They will be given a thousand years to change, during which the resurrected will teach them.',
+        'They will be welcomed into the congregation, since their fear shows that they are repentant.',
+        'Their hiding places will not shield them; at Armageddon they will be put to death with the goatlike ones.',
+        'They will be spared at Armageddon if they have sincerely attended a church and given generously to charity.',
+        'They will be taken to heaven to serve as priests, since they had no opportunity to learn the truth.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that God’s Word indicates individual supporters of false religion will survive the coming destruction of religious institutions. Fearful, these survivors will join other individuals of all ranks who will be searching for a hiding place, as Zechariah 13:4-6 and Revelation 6:15-17 describe. Their situation makes us think of the inhabitants of ancient Jerusalem who survived its destruction and were scattered to the wind, after whom Jehovah drew a sword to chase, as Ezekiel 5:2 says. Similarly, any hiding places into which those survivors may run will not shield them from Jehovah’s sword; at Armageddon they will be put to death, together with all other goatlike ones, as Ezekiel 7:4 and Matthew 25:33, 41, 46 and Revelation 19:15, 18 show.',
+      scriptures: ['Revelation 6:15-17']
+    },
+    {
+      id: 'org-rr6-mute', topic: 'org', src: 'rr-ch06',
+      stem: 'What change will come over our preaching when the attack on religion begins?',
+      options: [
+        'As to the good news we will become “mute,” and later we may proclaim a judgment message like hail.',
+        'We will stop preaching entirely and wait in our homes until the great tribulation has passed.',
+        'We will preach more openly than ever, since the destruction of false religion will prove us completely right.',
+        'We will begin to preach to the resurrected dead, who will then be judged by their response.',
+        'We will join with the churches in one final effort to warn the nations before the end comes.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that when the attack of “the rod,” the secular forces, against religion begins, we will no longer preach a message of salvation, as Ezekiel 7:10 implies. As far as sharing good news is concerned, we will become “mute,” just as Ezekiel became mute, or stopped proclaiming his messages, during part of his ministry, as Ezekiel 3:26, 27 and 33:21, 22 record. However, our work as preachers will not cease, for during the great tribulation we may well begin proclaiming a message of judgment that will be like a plague of hail, as Revelation 16:21 describes.',
+      scriptures: ['Revelation 16:21']
+    },
+    {
+      id: 'bible-rr6-390-40-days', topic: 'bible', src: 'rr-ch06',
+      stem: 'How did Ezekiel act out when Jerusalem would be destroyed?',
+      options: [
+        'He measured the walls of a model city each morning for 430 days, each measure a year.',
+        'He lay on his left side 390 days and his right side 40 days, each day standing for a year.',
+        'He walked around a model of the city once a day for 430 days, each circuit a year.',
+        'He fasted for 70 days, one for each year that the captivity in Babylon would last.',
+        'He slept in the open field for 40 nights, one for each year of Judah’s sin against Jehovah.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that besides foretelling how Jerusalem would be destroyed, Ezekiel also acted out when that would happen. Ezekiel was told by Jehovah to lie on his left side for 390 days and on his right side for 40 days, each day representing a year, as Ezekiel 4:4-6 and Numbers 14:34 show. That enactment, which Ezekiel must have performed for only a part of each day, pointed to the exact year of Jerusalem’s destruction, and the prophet had no doubt that Jehovah would prove to be an exact timekeeper.',
+      scriptures: ['Ezekiel 4:4-6']
+    },
+    {
+      id: 'bible-rr6-997-647', topic: 'bible', src: 'rr-ch06',
+      stem: 'When did the 390 years and the 40 years of error begin?',
+      options: [
+        'The 390 years evidently began in 997 B.C.E. with the divided kingdom, the 40 years in 647 B.C.E.',
+        'The 390 years began in 607 B.C.E. with the fall of Jerusalem, and the 40 years in 587 B.C.E. after it.',
+        'The 390 years began in 1513 B.C.E. with the Law covenant, the 40 years in 609 B.C.E.',
+        'The 390 years began in 647 B.C.E. with Jeremiah’s commission, the 40 years in 997 B.C.E.',
+        'The 390 years began in 647 B.C.E. with Jeremiah’s commission, and the 40 years in 609 B.C.E.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the 390 years of Israel’s error evidently began in 997 B.C.E., the year that the 12-tribe kingdom was divided into two parts, as 1 Kings 12:12-20 records. The 40 years of Judah’s sin likely began in 647 B.C.E., the year Jeremiah was commissioned as a prophet to warn the kingdom of Judah in clear-cut terms about its coming destruction, as Jeremiah 1:1, 2, 17-19 and 19:3, 4 show. Thus both time periods would end in 607 B.C.E., the exact year in which Jerusalem fell and was destroyed, just as Jehovah had foretold.',
+      scriptures: ['1 Kings 12:12-20']
+    },
+    {
+      id: 'god-rr6-exact-timekeeper', topic: 'god', src: 'rr-ch06',
+      stem: 'What did Ezekiel foretell would precede Jerusalem’s destruction, and what happened in 609 B.C.E.?',
+      options: [
+        'A famine would come, and in 609 B.C.E. the Egyptians brought grain to the besieged city.',
+        'A plague would come, and in 609 B.C.E. the priests fled from the temple into the wilderness.',
+        '“Disaster upon disaster” would come, and in 609 B.C.E. the trumpet summoned defenders but no one went.',
+        'A period of peace would come, and in 609 B.C.E. the Babylonians withdrew their entire army from the city.',
+        'A great revival would come, and in 609 B.C.E. the people tore down the idols in the temple.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel foretold that “there will come disaster upon disaster,” events that would lead up to the breakdown of social, religious, and governmental structures, as Ezekiel 7:11-13 and 7:25-27 show. A few years after Ezekiel proclaimed Jerusalem’s fall, the prophecy began to be fulfilled: in 609 B.C.E. Ezekiel learned that the attack against Jerusalem had begun, and the sound of the trumpet summoned the inhabitants to defend their city, but as Ezekiel had foretold, “no one” was “going to the battle,” as Ezekiel 7:14 records. No angelic help arrived this time, and after an agonizing siege that lasted 18 months, Jerusalem was destroyed.',
+      scriptures: ['Ezekiel 7:14']
+    },
+    {
+      id: 'living-rr6-treasures-in-heaven', topic: 'living', src: 'rr-ch06',
+      stem: 'What lesson about priorities does Ezekiel’s prophecy teach us?',
+      options: [
+        'Store up spiritual riches now, for the people of Jerusalem changed their priorities too late.',
+        'Store up material goods while there is time, since the faithful will need them in the tribulation.',
+        'Delay decisions about worship until the great tribulation makes the right course obvious.',
+        'Trust in the wealth of the congregation, which Jehovah will protect during the tribulation.',
+        'Rely on the merchants of the land, who will trade food for silver during the tribulation.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! draws a lesson about the need to set the right priorities. Only after the inhabitants of Jerusalem understood that the end of their city and their life was upon them, and that material goods could not save them, did they drastically change their priorities; they threw their possessions away and began to “seek a vision from a prophet,” but their change came too late, as Ezekiel 7:26 shows. In contrast, we are already fully aware that the end of this wicked world is upon us, so we pursue spiritual riches, which have lasting value and will never be thrown into the streets, as Matthew 6:19-21 and 6:24 say.',
+      scriptures: ['Matthew 6:19-21']
+    },
+    {
+      id: 'worship-rr6-silver-in-streets', topic: 'worship', src: 'rr-ch06',
+      stem: 'What will people realize during the great tribulation, as pictured by Jerusalem’s inhabitants?',
+      options: [
+        'That money cannot save them from the coming calamity, so they will throw their silver away.',
+        'That the churches will finally unite and defend religion against the attacking nations of the earth.',
+        'That the nations will accept Jehovah’s sovereignty once they see the temple restored.',
+        'That the angels will rescue everyone who calls on the name of the Lord at that time.',
+        'That Jehovah will accept the worship of anyone who calls on him, whatever religion they follow.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel’s prophecy reminds us that when the coming attack against religious organizations occurs, members of the churches will not be going to the battle to defend religion. Instead, as they realize that their cry for help, “Lord, Lord,” is going unanswered, their hands will hang limp and they will be shuddering, as Ezekiel 7:3, 14, 17, 18 and Matthew 7:21-23 show. Jehovah says, “They will throw their silver into the streets,” a statement that vividly illustrates what will take place during the great tribulation, when people realize that money cannot save them from the coming calamity, as Ezekiel 7:19-21 records.',
+      scriptures: ['Ezekiel 7:19-21']
     }
   ];
 
