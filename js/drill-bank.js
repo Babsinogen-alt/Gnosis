@@ -2482,6 +2482,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 11, pp. 130-141', title: 'Woe to the Rebels!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000031',
       summary: 'Isaiah 9:8–10:4 presents four strophes that each end with the refrain “his anger has not turned back, but his hand is stretched out still.” Jeroboam’s golden calves led the northern kingdom into apostasy, political chaos, and Assyrian conquest. The people answered their losses with insolence, rebuilding with hewn stone and cedars. Jehovah would cut off head and tail, the aged leaders and the false prophets, and even widows and fatherless boys had become apostates. False worship bred violence until the tribes devoured one another, and corrupt judges who plundered widows would face the day of reckoning.'
+    },
+    'ip-1-ch12': {
+      pub: 'ip', ref: 'Chapter 12, pp. 144-156', title: 'Do Not Be Afraid of the Assyrian',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000032',
+      summary: 'Isaiah 10:5-34 shows Jehovah using the Assyrian as “the rod” for his anger against apostate Israel, yet the Assyrian goes beyond his commission by scheming to annihilate nations and boasting against Jerusalem. Samaria fell in 740 B.C.E., but Jerusalem survived because Hezekiah restored pure worship. Sennacherib’s boasts are answered: the ax cannot magnify itself over the one chopping with it. Jehovah promised that the yoke would be wrecked “because of the oil,” and in one night an angel killed 185,000 Assyrians. Today Christendom resembles Samaria, the United Nations is the modern Assyrian, and Jehovah’s people need not be afraid.'
     }
   };
 
@@ -31861,6 +31866,272 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says may all of us never cease to worship Jehovah “with spirit and truth,” as John 4:24 records. In that case, his outstretched hand will not strike his worshipers as it did rebellious Ephraim; his arms will warmly embrace them, and he will help them along the road to everlasting life on a paradise earth, as James 4:8 shows.',
       scriptures: ['John 4:24', 'James 4:8']
+    },
+    {
+      id: 'ip1-ch12-jonah', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'How did the Ninevites respond to Jonah’s message, in contrast with the Israelites?',
+      options: [
+        'They mocked the prophet and drove him out of the city before he finished speaking.',
+        'They repented for a few days but soon returned to the worship of their idols.',
+        'They asked Jonah to remain as their king and to teach them the Law of Moses.',
+        'They repented of their sins, and Jehovah spared their city from destruction then.',
+        'They killed the prophet and continued in the cruelty for which they were famous.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that when Jonah finally delivered Jehovah’s message, the Ninevites repented of their sins and Jehovah spared the city at that time, as Jonah 3:3-10 and Matthew 12:41 record. Unlike the Ninevites, Israel does not respond when Jehovah sends prophets to warn them, as 2 Kings 17:16, 17 shows, so Jehovah determines to take stronger measures.',
+      scriptures: ['Jonah 3:3-10', '2 Kings 17:16, 17']
+    },
+    {
+      id: 'ip1-ch12-israel-refuse', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'What did the Israelites do when Jehovah sent his prophets to warn them?',
+      options: [
+        'They sent messengers to Nineveh to ask how the Assyrians had found favor with God above them.',
+        'They asked the prophets to intercede for them but refused to give up their calves.',
+        'They turned their backs on pure worship, bowing to Baal and the army of the heavens.',
+        'They repented whenever a prophet spoke, but returned to idolatry after his death.',
+        'They listened to the prophets but claimed that the warning applied to Judah only.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the Israelites do not respond to the warnings delivered by Jehovah’s prophets. They turn their backs on pure worship and go so far as “to bow down to all the army of the heavens and to serve Baal,” and they continued to make their sons and their daughters pass through the fire, as 2 Kings 17:16, 17 records.',
+      scriptures: ['2 Kings 17:16, 17']
+    },
+    {
+      id: 'ip1-ch12-rod', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'How does Jehovah describe the Assyrian in Isaiah 10:5, 6?',
+      options: [
+        'As the harp of his praise and the trumpet that announces the day of his wrath.',
+        'As the sword of his justice and the shield that protects his covenant people.',
+        'As the lion that devours the nations and the bear that guards the mountain paths.',
+        'As the flood that cleanses the land and the fire that refines the sons of Levi.',
+        'As the rod for his anger and the stick in their hand for his own denunciation.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:5, 6: “Aha, the Assyrian, the rod for my anger, and the stick that is in their hand for my denunciation! Against an apostate nation I shall send him, and against the people of my fury I shall issue a command to him, to take much spoil and to take much plunder and to make it a trampling place like the clay of the streets.” What a humiliation for the Israelites, for God uses a pagan nation as a rod to punish them.',
+      scriptures: ['Isaiah 10:5, 6']
+    },
+    {
+      id: 'ip1-ch12-samaria-fall', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'When did Samaria, the capital of the apostate northern kingdom, finally fall?',
+      options: [
+        'In 732 B.C.E., when Sennacherib marched against Jerusalem with his army.',
+        'In 607 B.C.E., when the Babylonians destroyed the city of Jerusalem and its temple.',
+        'In 778 B.C.E., in the year that King Uzziah of Judah died a leper in isolation.',
+        'In 740 B.C.E., after a siege of almost three years by the Assyrian army.',
+        'In 537 B.C.E., when the returning exiles rebuilt the walls of the city.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in 742 B.C.E. Assyrian King Shalmaneser V laid siege to Samaria, capital of the apostate nation of Israel, and from its strategic location on a hill some 300 feet high, Samaria warded off the enemy for almost three years. But no human strategy can block God’s purpose, and in 740 B.C.E. Samaria fell, trampled under Assyrian feet, as 2 Kings 18:10 records.',
+      scriptures: ['2 Kings 18:10']
+    },
+    {
+      id: 'ip1-ch12-assyrian-overreach', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'In what way did the Assyrian go beyond what Jehovah had in mind for him?',
+      options: [
+        'He allowed the worship of Jehovah to continue in the cities that he took.',
+        'He schemed to annihilate many nations and to conquer the then-known world.',
+        'He spared the cities that he conquered and made treaties with their kings.',
+        'He refused to accept the tribute that the king of Judah offered him in silver.',
+        'He withdrew his army before the time that Jehovah had appointed for him.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:7, which says that though the Assyrian may not be that way, he will feel inclined, and though his heart may not be that way, he will scheme, because to annihilate is in his heart, and to cut off nations not a few. Jehovah means the Assyrian to be an instrument in the divine hand, but the Assyrian feels inclined to be something else and urges himself to scheme for something grander, the conquest of the then-known world.',
+      scriptures: ['Isaiah 10:7']
+    },
+    {
+      id: 'ip1-ch12-princes-kings', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'What did the Assyrian mean by boasting, “Are not my princes at the same time kings?”',
+      options: [
+        'The gods of the nations had crowned him as king over all of their kingdoms.',
+        'His own sons had been appointed as kings over every province of Assyria.',
+        'His officers were of royal birth and therefore worthy to rule the conquered lands.',
+        'He had made a league with the kings of Egypt and of Syria as equal partners.',
+        'The kings whom he had conquered now had to submit to him as vassal princes.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that many of the non-Israelite cities conquered by the Assyrian were previously ruled by kings, and these former kings now have to submit to the king of Assyria as vassal princes, so he can truly boast at Isaiah 10:8. The false gods of prominent cities could not save their worshipers from destruction, and the gods worshiped in Samaria, such as Baal, Molech, and the golden calves, will not protect that city.',
+      scriptures: ['Isaiah 10:8']
+    },
+    {
+      id: 'ip1-ch12-jerusalem-spared', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'Why would Jehovah not allow the Assyrian to take Jerusalem as he had taken Samaria?',
+      options: [
+        'The walls of Jerusalem were far stronger than those of Samaria and could not be breached.',
+        'The inhabitants of Jerusalem had all repented and turned away from every idol.',
+        'Hezekiah had restored pure worship, so Jerusalem had become a bastion of true worship.',
+        'Judah had made a treaty with Egypt that guaranteed military help against Assyria.',
+        'Jehovah had promised that no foreign army would ever enter the Promised Land.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the braggart Assyrian will not be allowed to take Jerusalem. Jehovah has warned that because of her unfaithfulness Judah will suffer much during the Assyrian invasion, as Isaiah 1:7, 8 records, but Jerusalem will survive. When the invasion occurs, Hezekiah is king in Jerusalem, and he is not like his father Ahaz, for in the very first month of his reign he reopens the temple doors and restores pure worship, as 2 Chronicles 29:3-5 shows.',
+      scriptures: ['Isaiah 1:7, 8', '2 Chronicles 29:3-5']
+    },
+    {
+      id: 'ip1-ch12-accounting', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'What does Jehovah promise concerning the king of Assyria after his work in Zion is finished?',
+      options: [
+        'He will give the king a sign, as he gave one to Ahaz in the days of the siege.',
+        'He will turn the king’s heart so that he will worship Jehovah in the temple.',
+        'He will make an accounting for the fruitage of the insolence of the king’s heart.',
+        'He will send the king home in peace because he unknowingly did Jehovah’s will.',
+        'He will allow the king to rule over Jerusalem as a vassal of the Assyrian empire for a time.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:12, which says that when Jehovah terminates all his work in Mount Zion and in Jerusalem, he will make an accounting for the fruitage of the insolence of the heart of the king of Assyria and for the self-importance of his loftiness of eyes. Assyria’s proposed attack on Jerusalem does not have Jehovah’s approval, and Jehovah promises an accounting with that insolent world power.',
+      scriptures: ['Isaiah 10:12']
+    },
+    {
+      id: 'ip1-ch12-nest-eggs', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'To what did Sennacherib compare the gathering of the nations and their resources?',
+      options: [
+        'To plucking grapes from a vine that has already been stripped by the harvesters.',
+        'To gathering eggs that have been left in an abandoned nest, with nothing to fear.',
+        'To harvesting grain from a field that the owner has left unguarded for the season.',
+        'To shearing sheep that have been left without a shepherd in the open pasture.',
+        'To catching fish in a net that is spread across a river swollen by the rains.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:13, 14, where Sennacherib boasts that just as if a nest, his hand will reach the resources of the peoples, and just as when one gathers eggs that have been left, he will gather up even all the earth, with no one fluttering his wings or opening his mouth or chirping. He reasons that other cities have fallen and Samaria is no more, so Jerusalem will be easy prey, its resources plucked up like eggs from an abandoned nest.',
+      scriptures: ['Isaiah 10:13, 14']
+    },
+    {
+      id: 'ip1-ch12-ax-saw', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'What pointed question does Isaiah ask about the Assyrian’s boasts?',
+      options: [
+        'Will the ax enhance itself over the one chopping with it, or the saw over him?',
+        'Will the branches of the vine boast that they support the gardener who tends them?',
+        'Will the lion roar at the hunter who has caught it in a pit that he has dug?',
+        'Will the servant demand that his master serve him at the table in his own house?',
+        'Will the clay say to the potter that his hands have made the vessel crooked?'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:15: “Will the ax enhance itself over the one chopping with it, or the saw magnify itself over the one moving it back and forth, as though the staff moved back and forth the ones raising it on high, as though the rod raised on high the one who is not wood?” The Assyrian Empire is a mere tool in Jehovah’s hand, much as an ax, a saw, a staff, or a rod might be used by a woodsman, a sawyer, or a shepherd, so how dare the rod magnify itself over the one who uses it?',
+      scriptures: ['Isaiah 10:15']
+    },
+    {
+      id: 'ip1-ch12-fat-ones', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'What will happen to the “fat ones” and to “the glory of his forest”?',
+      options: [
+        'His stout soldiers will be spared, but his officers will be put to death by the sword.',
+        'A plague will strike his horses, and his officers will be forced to flee on foot.',
+        'A wasting disease will strike his stout soldiers, and his officers will perish too.',
+        'His fat ones will be taken captive, and his officers will be made to serve in Judah.',
+        'A famine will weaken his army, and his officers will desert to the side of the enemy.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:16-19, which says Jehovah of armies will keep sending upon his fat ones a wasting disease, and Israel’s Light must become a fire that eats up his weeds and thornbushes in one day, and the glory of his forest and of his orchard he will bring to an end. The “fat ones” are the stout soldiers of the Assyrian army, and “the glory of his forest” refers to his military officers, of whom so few will remain that a mere boy will be able to number them on his fingers, as Isaiah 10:33, 34 also shows.',
+      scriptures: ['Isaiah 10:16-19', 'Isaiah 10:33, 34']
+    },
+    {
+      id: 'ip1-ch12-cities', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'How far did the Assyrian army advance into Judah before it threatened Jerusalem?',
+      options: [
+        'It advanced only as far as Samaria, where its army was turned back by disease.',
+        'It was stopped at the border of Judah and never entered the hill country.',
+        'It took the coastal cities but could not enter the highlands of the hill country.',
+        'It took city after city until it reached Lachish, some 30 miles from Jerusalem.',
+        'It captured Jerusalem itself and set up its own governor in the royal palace.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I lists the cities in Judah that had fallen, from Aiath and Migron to Michmash, Geba, Ramah, Gibeah of Saul, Gallim, Laishah, Anathoth, Madmenah, Gebim, and Nob, as Isaiah 10:28-32a records. Finally the invaders reach Lachish, just 30 miles from Jerusalem, and soon a large Assyrian army is threatening the city, so that the Assyrian waves his hand threateningly at the mountain of the daughter of Zion, the hill of Jerusalem.',
+      scriptures: ['Isaiah 10:28-32']
+    },
+    {
+      id: 'ip1-ch12-hezekiah-faith', topic: 'living', src: 'ip-1-ch12',
+      stem: 'What did King Hezekiah need in order to face the Assyrian threat, and on what is it based?',
+      options: [
+        'Faith is the evident demonstration of realities though not beheld, based on knowledge.',
+        'The counsel of his princes, who advised him to surrender before the city was destroyed.',
+        'Chariots from Egypt, since no city could hope to stand against Assyria without them.',
+        'The prayers of the priests alone, since the king was not permitted to pray in public.',
+        'A large tribute of gold, which he took from the temple treasury to buy off the king.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says faith is what will carry King Hezekiah through this crisis, for faith is “the evident demonstration of realities though not beheld,” as Hebrews 11:1 records. It involves looking beyond the obvious, but faith is based on knowledge, and Hezekiah likely remembers that ahead of time Jehovah spoke these comforting words at Isaiah 10:24-26: “Do not be afraid, O my people who are dwelling in Zion, because of the Assyrian.”',
+      scriptures: ['Hebrews 11:1', 'Isaiah 10:24-26']
+    },
+    {
+      id: 'ip1-ch12-midian-ored', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'What past deliverances did Jehovah cite to strengthen the faith of his people?',
+      options: [
+        'The victory over the Amalekites at Rephidim and the fall of Jericho’s walls.',
+        'The defeat of Pharaoh at the Red Sea and the conquest of Canaan under Joshua.',
+        'The routing of the Philistines by Samson and the victory of David over Goliath.',
+        'The destruction of Sodom and Gomorrah and the deliverance of Lot from the cities.',
+        'The defeat of Midian by the rock Oreb and the deliverance from Egypt at the sea.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:24-26, which says Jehovah of armies will certainly brandish against him a whip as at the defeat of Midian by the rock Oreb, and his staff will be upon the sea, and he will certainly lift it up in the way that he did with Egypt. Hezekiah’s ancestors seemed hopelessly outclassed by the Egyptian army at the Red Sea, and his forefather Gideon faced staggering odds when Midian and Amalek invaded Israel, yet Jehovah delivered his people on both occasions, as Exodus 14:13, 28 and Judges 6:33 show.',
+      scriptures: ['Isaiah 10:24-26', 'Exodus 14:13, 28']
+    },
+    {
+      id: 'ip1-ch12-yoke-wrecked', topic: 'bible', src: 'ip-1-ch12',
+      stem: 'How was the Assyrian yoke wrecked, and why?',
+      options: [
+        'The Assyrian army withdrew when it heard that Egypt was marching against it in force.',
+        'A plague broke out in the Assyrian camp and the army left the land in disorder.',
+        'Hezekiah paid a large tribute and the Assyrians lifted the siege of the city.',
+        'An earthquake destroyed the Assyrian camp, and the survivors fled to Nineveh.',
+        'In one night Jehovah’s angel killed 185,000 of the Assyrians, because of the oil.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:27, which says that in that day his load will depart from upon your shoulder and his yoke from upon your neck, and the yoke will certainly be wrecked because of the oil. In one night the angel of Jehovah kills 185,000 of the Assyrians, as 2 Kings 19:35, 36 records, and “because of the oil” may refer to the oil used to anoint Hezekiah as king in the line of David, so that Jehovah fulfills his promise at 2 Kings 19:34: “I shall certainly defend this city to save it for my own sake and for the sake of David my servant.”',
+      scriptures: ['Isaiah 10:27', '2 Kings 19:35, 36']
+    },
+    {
+      id: 'ip1-ch12-christendom', topic: 'org', src: 'ip-1-ch12',
+      stem: 'What organization today is like ancient Samaria, and why?',
+      options: [
+        'Christendom, which claims to worship Jehovah but is apostate and paganized.',
+        'The Jews who returned to the land, since they rebuilt the temple in Jerusalem.',
+        'The false religions of the east, since they also bow down to images of wood.',
+        'The nations of the earth, which have made alliances against God’s people.',
+        'The United Nations, which has set itself up as the protector of all religions.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that like idolatrous Samaria, Christendom claims to worship Jehovah, but she is apostate to the core. Roman Catholic John Henry Cardinal Newman admits that items Christendom has used for centuries, such as incense, candles, holy water, priestly garb, and images, “are all of pagan origin.” Jehovah is no more pleased with Christendom’s paganized worship than he was with Samaria’s idolatry, and she leaves Jehovah no choice but to discipline her with a “rod,” as Romans 15:4 illustrates.',
+      scriptures: ['Romans 15:4']
+    },
+    {
+      id: 'ip1-ch12-un', topic: 'org', src: 'ip-1-ch12',
+      stem: 'What is the modern-day Assyrian, and what will it do to Christendom?',
+      options: [
+        'The wealthy nations of the west, which will cut off aid to poorer countries.',
+        'The military powers of the east, which will invade the lands of Christendom.',
+        'The Roman Catholic Church, which will take control of all of the other religions on earth.',
+        'The United Nations, pictured as a scarlet wild beast that will devastate the harlot.',
+        'The apostate churches themselves, which will turn on one another in civil war.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Revelation 17 introduces a harlot, “Babylon the Great,” representing all the world’s false religions, including Christendom, riding a scarlet-colored wild beast that has seven heads and ten horns, as Revelation 17:3, 5, 7-12 records. The wild beast represents the United Nations organization, and just as the ancient Assyrian destroyed Samaria, the scarlet-colored wild beast “will hate the harlot and will make her devastated and naked,” as Revelation 17:16 shows, so the modern-day Assyrian will crush Christendom out of existence.',
+      scriptures: ['Revelation 17:3, 5', 'Revelation 17:16']
+    },
+    {
+      id: 'ip1-ch12-satan', topic: 'kingdom', src: 'ip-1-ch12',
+      stem: 'Why will the modern-day Assyrian be unable to destroy Jehovah’s people?',
+      options: [
+        'The wild beast will be destroyed by Christendom before it can turn on true worshipers.',
+        'Satan incites the attack, but Jehovah fights for his people and the Lamb conquers.',
+        'Jehovah’s people will make a political alliance that shields them from attack.',
+        'The anointed will be taken to heaven before the nations can reach them on earth.',
+        'The United Nations has promised by charter to protect all religious minorities.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the wild beast that destroys Babylon the Great also casts a greedy eye in the direction of Jehovah’s people, carrying out the thought of Satan the Devil, who schemes to “come in upon those having no disturbance, dwelling in security,” as Ezekiel 38:10-12 records. But if the nations touch Jehovah’s people, they will have to reckon with God himself, and “the Lamb will conquer them, because he is Lord of lords and King of kings,” as Revelation 17:14 shows, and like the Assyrian of old, the wild beast will go off into destruction, as Revelation 17:11 indicates.',
+      scriptures: ['Ezekiel 38:10-12', 'Revelation 17:14']
+    },
+    {
+      id: 'ip1-ch12-fear-nothing', topic: 'living', src: 'ip-1-ch12',
+      stem: 'How can true Christians face the future without fear?',
+      options: [
+        'By keeping their relationship with Jehovah strong and making his will their main aim.',
+        'By trusting in the protection that the governments of the nations can provide.',
+        'By leaving the preaching work to others until the time of the end draws closer.',
+        'By storing up food and supplies in hidden places far away from the cities of the land.',
+        'By avoiding all contact with their neighbors who do not share their beliefs.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says true Christians can face the future without fear if they keep their relationship with Jehovah strong and if they make the doing of his will their primary concern in life, as Matthew 6:33 shows. Then they need “fear nothing bad,” as Psalm 23:4 records, and with their eyes of faith they will see God’s mighty arm raised high, not to punish them, but to shield them from his enemies, hearing the reassuring words at Isaiah 10:24: “Do not be afraid.”',
+      scriptures: ['Matthew 6:33', 'Psalm 23:4']
     }
   ];
 
