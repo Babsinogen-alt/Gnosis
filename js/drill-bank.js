@@ -2617,6 +2617,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 9, pp. 120-135', title: 'Jehovah Teaches Us for Our Good',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001029',
       summary: 'Isaiah 48 speaks to the Jews who would be exiles in Babylon. Jehovah exposes the hypocrisy of a worship that swears by his name but is “not in truth and not in righteousness,” reminds the people that he foretold “the first things” and now declares “new things” before they occur, and explains that for the sake of his own name he checks his anger instead of cutting them off. He refines them in a “furnace of affliction,” calls Cyrus by name, and appeals: “O if only you would actually pay attention to my commandments! Then your peace would become just like a river.”'
+    },
+    'ip-2-ch10': {
+      pub: 'ip', ref: 'Volume II, chapter 10, pp. 136-151', title: '“A Time of Goodwill”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001030',
+      summary: 'Isaiah 49 is prophetically addressed to the seed of Abraham: the nation of Israel first, then the promised Messiah, and then his spiritual brothers. Jehovah calls his Servant from the belly, makes his mouth “like a sharp sword,” and conceals him like “a polished arrow” in his quiver. The Servant is given “for a light of the nations,” and Jehovah promises: “In a time of goodwill I have answered you.” That acceptable time is limited, so Paul urges Christians not to “miss its purpose.” Jehovah answers Zion’s fear of being forgotten: “Look! Upon my palms I have engraved you.”'
     }
   };
 
@@ -40480,6 +40485,314 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that statements such as “I shall check my anger… I shall restrain myself,” recorded at Isaiah 48:9, help us see that God sets a perfect example in never abusing power, for no one has greater power than God, and he rightly applies the title “Almighty” to himself, as Genesis 17:1 shows. God is slow to anger even when there is a need to express his power against his enemies, as Nahum 1:3 says, for love, not anger, is his dominant quality, as Exodus 34:6 and 1 John 4:8 indicate.',
       scriptures: ['Isaiah 48:9']
+    },
+    {
+      id: 'ip2-ch10-goodwill-qualify', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'Does Jehovah extend his goodwill to everyone, and what does a person need in order to receive it?',
+      options: [
+        'He extends it to every human without exception, since his mercy is over all his works.',
+        'He extends it only to the nation of Israel, since they alone are his covenant people.',
+        'He extends it to all who perform the works of the Law, whatever their motive may be.',
+        'He does not extend it indiscriminately, for a person must qualify for that blessing.',
+        'He extends it only to those who have died faithful, since they will be resurrected.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that although all faithful humans have long enjoyed God’s approval and protection, Jehovah does not extend his goodwill indiscriminately, for a person must qualify for such an incomparable blessing. Isaiah was one who did, for he enjoyed God’s favor and was used by Jehovah as an instrument to make known His will to others, and an example of this is recorded at Isaiah 49:1, in the first half of chapter 49 of Isaiah’s prophecy.',
+      scriptures: ['Isaiah 49:1']
+    },
+    {
+      id: 'ip2-ch10-listen-islands', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What does the Messiah say about himself at Isaiah 49:1?',
+      options: [
+        'That Jehovah chose him from among the sons of Jesse and anointed him with his holy spirit.',
+        'That Jehovah hid him in the shadow of his hand and made him a covenant for the people.',
+        'That Jehovah gave him a tongue of the taught ones so that he might know how to answer.',
+        'That Jehovah sent him to the lost sheep of the house of Israel and to the cities of Judah.',
+        'That Jehovah called him from the belly and made mention of his name before his own birth.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Messiah enjoys God’s goodwill, or approval, and that Jehovah gives him the authority and credentials needed to fulfill his mission, so the future Messiah says at Isaiah 49:1: “Listen to me, O you islands, and pay attention, you national groups far away. Jehovah himself has called me even from the belly. From the inward parts of my mother he has made mention of my name.”',
+      scriptures: ['Isaiah 49:1']
+    },
+    {
+      id: 'ip2-ch10-far-away', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'To whom does the Messiah direct his remarks, and what does that show about his ministry?',
+      options: [
+        'To peoples far away, showing that his ministry would bless all the nations, not just the Jews.',
+        'To the exiles in Babylon, showing that his ministry would begin after the captivity ended.',
+        'To the kings of Judah, showing that his ministry would restore the throne of David forever.',
+        'To the angels of heaven, showing that his ministry would be directed from the sanctuary above.',
+        'To the priests of the temple, showing that his ministry would purify the entire Levitical priesthood.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that at Isaiah 49:1 the Messiah directs his remarks to peoples from “far away,” and that although the Messiah is promised to the Jewish people, his ministry will serve to bless all the nations, as Matthew 25:31-33 indicates. The “islands” and the “national groups,” even though not in a covenant with Jehovah, should heed Israel’s Messiah because he is sent to bring salvation to all humankind.',
+      scriptures: ['Isaiah 49:1']
+    },
+    {
+      id: 'ip2-ch10-named-before-birth', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'How is the Messiah named even before he is born as a human?',
+      options: [
+        'He is called the Child of Bethlehem, the Son of Man, and the Heir, and the name of the Holy One.',
+        'He is called Wonderful Counselor, Mighty God, Prince of Peace, Immanuel, and the name Jesus.',
+        'He is called the Son of David, the Branch, and the Root of Jesse, and the name Emmanuel.',
+        'He is called the Lamb of God, the Shepherd, and the Door, and the name of the Word.',
+        'He is called the Prophet like Moses, the Judge, and the King, and the name of the Anointed.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prophecy shows Jehovah will name the Messiah before he is born as a human, as Matthew 1:21 and Luke 1:31 record. Long before his birth Jesus is named “Wonderful Counselor, Mighty God, Eternal Father, Prince of Peace,” as Isaiah 9:6 says; Immanuel, likely the name of a son of Isaiah, also turns out to be a prophetic name of the Messiah, as Isaiah 7:14 and Matthew 1:21-23 show. Even the name Jesus, which comes from the Hebrew word meaning “Jehovah Is Salvation,” is foretold before his birth.',
+      scriptures: ['Isaiah 9:6', 'Isaiah 7:14']
+    },
+    {
+      id: 'ip2-ch10-sharp-sword', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'In what way is the Messiah’s mouth like a sharp sword, and what does it later represent?',
+      options: [
+        'His words were few and brief, and later they represent the silence of the Lamb before his foes.',
+        'His words were spoken in parables, and later they represent the hidden things of the Kingdom.',
+        'His words caused his enemies to stumble, and later they represent the stone of stumbling.',
+        'His words penetrated the hearts of his hearers, and later they mean his authority to judge.',
+        'His words were written down by his disciples, and later they represent the books of the Law.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 49:2 the Messiah declares that Jehovah made his mouth like a sharp sword, and when the time came for Jehovah’s Messiah to begin his earthly ministry in 29 C.E., Jesus’ words and actions did indeed prove to be like sharp, polished weapons, able to penetrate the hearts of his listeners, as Luke 4:31, 32 shows. At the appointed time Jesus gave his life for mankind, but the time will come when he will go forth as a heavenly warrior with a sharp sword proceeding out of his mouth, which represents his authority to pronounce and execute judgments, as Revelation 1:16 says.',
+      scriptures: ['Isaiah 49:2', 'Revelation 1:16']
+    },
+    {
+      id: 'ip2-ch10-concealed-quiver', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What is meant by the words that Jehovah concealed the Messiah like an arrow in his own quiver?',
+      options: [
+        'The Messiah was hidden from the prophets of Israel until the time came for him to appear.',
+        'The Messiah was kept in Egypt until the king who sought his life had died in his palace.',
+        'The Messiah kept his identity secret from his disciples until after his resurrection.',
+        'Satan tried to take his life at birth, but Jehovah safeguarded him until the time came.',
+        'The Messiah was protected from the Romans by the governors who admired his teaching.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that from the time of Jesus’ birth Satan tried to take his life, but as Isaiah 49:2 says, Jesus was like an arrow concealed in Jehovah’s own quiver, so he could confidently count on his Father’s protection, as Psalm 91:1 and Luke 1:35 show. The book quotes Insight on the Scriptures, which notes that the efforts to destroy Jesus when an infant were unsuccessful, for Jehovah safeguarded his Son.',
+      scriptures: ['Isaiah 49:2']
+    },
+    {
+      id: 'ip2-ch10-servant-israel', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'To whom is the title “my servant, O Israel” ultimately applied, and why?',
+      options: [
+        'To the faithful remnant of Israel, who returned from exile and rebuilt the temple at Jerusalem.',
+        'To the nation of Israel as a whole, who alone carried God’s name among the nations of the earth.',
+        'To the anointed brothers of Christ, who together make up the Israel of God in our day.',
+        'To the prophet Isaiah, who served as God’s spokesman to the kings of Judah for many years.',
+        'To Jesus Christ, God’s preeminent Servant, who reflects Jehovah’s beauty better than anyone.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 49:3 Jehovah refers to the nation of Israel as his servant, as Isaiah 41:8 shows, but that Jesus Christ is God’s preeminent Servant, as Acts 3:13 states, and none of God’s creatures can reflect Jehovah’s “beauty” better than Jesus. Hence, while nominally addressed to Israel, these words have their real application to Jesus, as John 14:9 and Colossians 1:15 indicate.',
+      scriptures: ['Isaiah 49:3', 'Acts 3:13']
+    },
+    {
+      id: 'ip2-ch10-toiled-for-nothing', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'How does the Messiah describe his labors when his own people reject him, and where does he look for his reward?',
+      options: [
+        'He says he will wait for Elijah to come first, for the people are not yet ready to listen.',
+        'He says his labor has been blessed, for the whole nation has turned to him in faith.',
+        'He says he has toiled in vain, yet his judgment is with Jehovah and his wages with God.',
+        'He says he will call on the angels to avenge him, for the nation has despised his message.',
+        'He says he will go to the Gentiles at once, for the Jews have forfeited the Kingdom.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by and large the nation of Israel did not accept Jesus as God’s anointed Servant, as John 1:11 shows, and that this apparent failure is alluded to at Isaiah 49:4a: “It is for nothing that I have toiled. For unreality and vanity I have used up my own power.” Yet these statements are not made because the Messiah is discouraged, for he adds at Isaiah 49:4b: “Truly my judgment is with Jehovah, and my wages with my God.” The Messiah’s success is to be judged, not by men, but by God.',
+      scriptures: ['Isaiah 49:4']
+    },
+    {
+      id: 'ip2-ch10-not-in-vain', topic: 'living', src: 'ip-2-ch10',
+      stem: 'How can Christians today be encouraged when the results of their ministry seem insignificant?',
+      options: [
+        'They remember Jesus’ example and Paul’s words that the labor is not in vain with him.',
+        'They leave the territory where there is no response and move to a more fruitful one.',
+        'They wait for a sign from heaven to show that their preaching has been accepted.',
+        'They compare their results with those of the first-century congregation and try harder.',
+        'They entrust the preaching to the elders, since the flock must not be left unprotected.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today Jesus’ followers may at times feel as if they are toiling for nothing, for in some places the results of their ministry may seem insignificant when compared with the amount of work and effort expended. Still, they endure, encouraged by the example of Jesus, and they are strengthened by the words of the apostle Paul at 1 Corinthians 15:58: “Become steadfast, unmovable, always having plenty to do in the work of the Lord, knowing that your labor is not in vain in connection with the Lord.”',
+      scriptures: ['1 Corinthians 15:58']
+    },
+    {
+      id: 'ip2-ch10-light-of-nations', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'How has the Messiah been “a light of the nations” even though his earthly ministry was limited to Israel?',
+      options: [
+        'The prophets of the nations foretold his coming, so their writings prepared the way for him.',
+        'The Roman governors carried reports of his teaching to every province of the empire.',
+        'The angels announced his birth to the shepherds, who then traveled to the east with the news.',
+        'The Jewish exiles who returned to Babylon spread the news of his teaching among the nations.',
+        'Paul and Barnabas applied the prophecy to Jesus’ disciples, and today it reaches the earth.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God’s “light of the nations” was not extinguished with Jesus’ departure from the earthly scene, for about 15 years after Jesus’ death the missionaries Paul and Barnabas quoted the prophecy of Isaiah 49:6 and applied it to Jesus’ disciples, his spiritual brothers, explaining at Acts 13:47: “I have appointed you as a light of nations, for you to be a salvation to the extremity of the earth.” Today the remaining ones of Christ’s anointed brothers, supported by a great crowd, serve as a light of the nations in more than 230 lands, as Revelation 7:9 shows.',
+      scriptures: ['Isaiah 49:6', 'Acts 13:47']
+    },
+    {
+      id: 'ip2-ch10-despised-detested', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What reversal of circumstances does Jehovah promise for the Messiah, who is “despised in soul”?',
+      options: [
+        'The Romans will set up his image in the provinces, and the peoples will bow before it.',
+        'The angels will carry him to heaven, and his enemies will be scattered at the sound of a trumpet.',
+        'Kings and princes will see him and rise up and bow down because of Jehovah, who is faithful.',
+        'The temple will be rebuilt in his name, and the priesthood will serve him in the new order.',
+        'The nations will forget him, but his own people will build a monument in his honor at Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in his due time Jehovah always causes a reversal of circumstances in order to rescue and reward his loyal servants, and regarding the Messiah, who is “despised in soul” and “detested by the nation,” Jehovah promises at Isaiah 49:7: “Kings themselves will see and certainly rise up, and princes, and they will bow down, by reason of Jehovah, who is faithful, the Holy One of Israel, who chooses you.” The apostle Paul described this reversal at Philippians 2:8-11, for at Philippians 2:9 God kindly gave Jesus the name that is above every other name.',
+      scriptures: ['Isaiah 49:7', 'Philippians 2:9']
+    },
+    {
+      id: 'ip2-ch10-time-of-goodwill', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What do the expressions “a time of goodwill” and “an acceptable time” imply?',
+      options: [
+        'That the Messiah would serve only during the years of his earthly ministry in Israel.',
+        'That the nations would enjoy favor after the Jews had been rejected and cast off.',
+        'That Jehovah’s goodwill and protection are extended in a special way but only for a time.',
+        'That the day of salvation would begin only after the fall of Babylon the Great.',
+        'That Jehovah’s goodwill is offered to all men at all times, without any limit or condition.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 49:8a Jehovah tells the Messiah, “In a time of goodwill I have answered you, and in a day of salvation I have helped you; and I kept safeguarding you that I might give you as a covenant for the people.” A similar prophecy is recorded at Psalm 69:13-18, where the psalmist refers to “a time of goodwill,” using the expression “an acceptable time.” These terms imply that Jehovah’s goodwill and protection are extended in a special manner but only during a specific and temporary period.',
+      scriptures: ['Isaiah 49:8']
+    },
+    {
+      id: 'ip2-ch10-israel-goodwill', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'When did the nation of Israel experience “a time of goodwill” in the original setting of the prophecy?',
+      options: [
+        'When Cyrus issued his decree and the temple vessels were returned to the house of Jehovah.',
+        'When Hezekiah cleansed the temple and the Passover was kept by all the tribes of Israel together.',
+        'When Joshua led the people across the Jordan and they took possession of the promised land.',
+        'When they returned from exile, rehabilitated the land, and were no longer captives in Babylon.',
+        'When Solomon built the temple in Jerusalem and the nations came to hear his wisdom.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the original setting the words were part of a restoration prophecy and foretold the Jews’ return from exile, and that the nation of Israel experienced a time of goodwill when they were able to “rehabilitate the land” and repossess their “desolated hereditary possessions,” as Isaiah 49:8b says; they were no longer “prisoners” in Babylon. During their journey home Jehovah made sure that they did not go “hungry” or “thirsty,” nor did any “parching heat or sun strike them,” and they flocked back from far away, as Isaiah 49:9-12 records.',
+      scriptures: ['Isaiah 49:8']
+    },
+    {
+      id: 'ip2-ch10-corinthians-now', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What did the apostle Paul say about the acceptable time 22 years after Jesus’ death?',
+      options: [
+        '“Now is the judgment of this world; now the ruler of this world will be cast out.”',
+        '“Look! Now is the especially acceptable time. Look! Now is the day of salvation.”',
+        '“The appointed times are fulfilled, so repent and believe the good news of the Kingdom.”',
+        '“The night is well along, and the day has drawn near, so let us walk decently.”',
+        '“The time is short, so let those who have wives be as though they had none.”'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after quoting the words of Isaiah regarding the time of goodwill, Paul went on to say at 2 Corinthians 6:2: “Look! Now is the especially acceptable time. Look! Now is the day of salvation.” Paul wrote these words 22 years after Jesus’ death, and evidently, with the birth of the Christian congregation at Pentecost of 33 C.E., Jehovah extended his year of goodwill so as to include Christ’s anointed followers.',
+      scriptures: ['2 Corinthians 6:2']
+    },
+    {
+      id: 'ip2-ch10-great-crowd-goodwill', topic: 'living', src: 'ip-2-ch10',
+      stem: 'Can those with an earthly hope benefit from Jehovah’s acceptable time today?',
+      options: [
+        'Yes, for Revelation shows a time of goodwill toward the great crowd of other sheep.',
+        'No, for the acceptable time applies only to the anointed heirs of the heavenly kingdom.',
+        'Yes, but only if they have already proved faithful through a period of severe persecution.',
+        'Yes, but their goodwill will end when the great tribulation begins on the earth.',
+        'No, for those with an earthly hope must wait until the end of the thousand years for favor.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Bible book of Revelation shows that this is a time of goodwill on the part of Jehovah toward the great crowd that will come “out of the great tribulation” to enjoy life on a paradise earth, as Revelation 7:13-17 records. Hence, all Christians can take advantage of this limited period during which Jehovah offers his goodwill to imperfect humans, for Paul entreated Christians not to accept God’s undeserved kindness and miss its purpose, as 2 Corinthians 6:1 says.',
+      scriptures: ['Revelation 7:13']
+    },
+    {
+      id: 'ip2-ch10-heavens-glad-cry', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What joyful statement concludes the first part of Isaiah chapter 49?',
+      options: [
+        '“Sing to Jehovah a new song, for he has done wonderful things in all the earth.”',
+        '“Let the sea roar and all that is in it, for Jehovah has become King in Zion.”',
+        '“Give a glad cry, you heavens, and be joyful, you earth, for Jehovah comforts his people.”',
+        '“Shout for joy, you nations, with his people, for he will avenge the blood of his servants.”',
+        '“Bless Jehovah, all you his works, in all places of his dominion, forever and ever.”'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that as the prophetic expressions between Jehovah and his Messiah come to an end, Isaiah utters the joyful statement recorded at Isaiah 49:13: “Give a glad cry, you heavens, and be joyful, you earth. Let the mountains become cheerful with a glad outcry. For Jehovah has comforted his people, and he shows pity upon his own afflicted ones.” Those are beautiful words of comfort for the Israelites of old and for Jehovah’s great Servant, Jesus Christ, as well as for Jehovah’s anointed servants and their “other sheep” companions today, as John 10:16 shows.',
+      scriptures: ['Isaiah 49:13']
+    },
+    {
+      id: 'ip2-ch10-mother-forget', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'How does Jehovah answer Zion’s complaint that he has forgotten her?',
+      options: [
+        'He says that he has forgotten her for a time but will restore her for the sake of Abraham.',
+        'He says that even if a mother forgets her child, yet he will not forget his own people.',
+        'He says that her name has been written in a book and will be read out at the last day.',
+        'He says that Zion will be remembered only when the seventy years of exile have ended.',
+        'He says that her sins have separated her from him until she returns to the land of Judah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah foretold how the exiled Israelites would tend to tire out and lose hope, for at Isaiah 49:14 Zion kept saying, “Jehovah has left me, and Jehovah himself has forgotten me.” Jehovah answers at Isaiah 49:15: “Can a wife forget her suckling so that she should not pity the son of her belly? Even these women can forget, yet I myself shall not forget you.” God’s love for his people is greater than that of a mother for her child, and he remembers them as if their names were engraved on his hands, as Isaiah 49:16 says.',
+      scriptures: ['Isaiah 49:15']
+    },
+    {
+      id: 'ip2-ch10-spiritual-paradise', topic: 'living', src: 'ip-2-ch10',
+      stem: 'What restoration did spiritual Israel experience in modern times?',
+      options: [
+        'After the great tribulation, she will be restored to the paradise that Adam lost.',
+        'After the fall of Babylon, she returned to the city of Jerusalem and rebuilt its walls.',
+        'After the destruction of the temple in 70 C.E., she was restored to the land of her fathers.',
+        'After the gathering of the great crowd, she will be taken to heaven to rule with Christ.',
+        'After desolation and captivity in World War I, she was restored to spiritual paradise.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the words of Isaiah 49:19-21 have a modern fulfillment, for in the difficult years of the first world war spiritual Israel experienced a period of desolation and captivity, but she was restored and came to be in a spiritual paradise, as Isaiah 35:1-10 foretold. Like the once devastated city described by Isaiah, she was delighted, as it were, to find herself teeming with joyful, active worshipers of Jehovah.',
+      scriptures: ['Isaiah 35:1']
+    },
+    {
+      id: 'ip2-ch10-signal-nations', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What direction does Jehovah provide for his liberated people at Isaiah 49:22?',
+      options: [
+        'He sends his angel before them to smite the nations that occupy the land of their fathers.',
+        'He sends a pillar of cloud by day and a pillar of fire by night to lead them on the road.',
+        'He commands the rivers to dry up so that the people may cross over on dry ground.',
+        'He lifts up his signal to the nations, who bring the sons and the daughters to him.',
+        'He appoints judges over the tribes to divide the land among them by lot as an inheritance.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in a prophetic way Jehovah takes Isaiah to the time when his people will be released from Babylon, and Jehovah answers at Isaiah 49:22: “Look! I shall raise up my hand even to the nations, and to the peoples I shall lift up my signal. And they will bring your sons in the bosom, and upon the shoulder they will carry your own daughters.” In the original fulfillment Jerusalem became Jehovah’s “signal,” and even kings and princesses assisted the Israelites, as Isaiah 49:23a says; Persian kings Cyrus and Artaxerxes Longimanus were among these helpers, as Ezra 5:13 and 7:11-26 show.',
+      scriptures: ['Isaiah 49:22']
+    },
+    {
+      id: 'ip2-ch10-captives-escape', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What assurance does Jehovah give to exiles who wonder whether release from Babylon is really possible?',
+      options: [
+        'The captives will be released when the seventy years are fulfilled by the decree of Cyrus.',
+        'The captives will escape by night through a gate that Jehovah will open in the city wall.',
+        'The captives will be ransomed with silver and gold paid to the king of the Chaldeans.',
+        'The captives will be exchanged for the people of other lands who are held by the Medes.',
+        'The captives of the mighty man will be taken away, and he will contend against enemies.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some of those in exile may wonder whether it is really possible that Israel will be released, and Jehovah takes that question into account at Isaiah 49:24: “Can those already taken be taken from a mighty man himself, or can the body of captives of the tyrant make their escape?” The reply is yes, for at Isaiah 49:25 he assures them that the captives will be taken away and that he himself will contend against anyone contending against them and will save their sons.',
+      scriptures: ['Isaiah 49:24']
+    },
+    {
+      id: 'ip2-ch10-grim-prospect', topic: 'bible', src: 'ip-2-ch10',
+      stem: 'What grim prospect awaits those who stubbornly refuse to obey Jehovah and persecute his worshipers?',
+      options: [
+        'They will be driven out of the land and forced to serve the people whom they once oppressed.',
+        'They will be destroyed, and all flesh will know that Jehovah is the Savior of his people.',
+        'They will be forgotten, and their names will not be remembered among the nations.',
+        'They will be held in the grave until the end of the thousand years and then released.',
+        'They will see their cities rebuilt by the exiles and will beg for bread at the gates.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 49:26a Jehovah describes a grim prospect for those who stubbornly refuse to obey him and who even persecute his worshipers: “I will make those maltreating you eat their own flesh; and as with the sweet wine they will become drunk with their own blood.” Such stubborn opponents have no long-term future, for they will be destroyed, and thus both by saving his people and by destroying their enemies Jehovah will be seen as a Savior, as Isaiah 49:26b says.',
+      scriptures: ['Isaiah 49:26']
+    },
+    {
+      id: 'ip2-ch10-saving-acts', topic: 'living', src: 'ip-2-ch10',
+      stem: 'What saving acts has Jehovah performed in behalf of his people, and what will he yet do?',
+      options: [
+        'He freed them by Cyrus and in 1919, frees righthearted ones by the good news, and saves a great crowd.',
+        'He freed them from Egypt and from Babylon, and he will free them from the Roman Empire at the end.',
+        'He raised up judges to deliver them from their enemies, and he will raise up prophets in the last days.',
+        'He sent his Son to teach them, and he will send the angels to gather them to the heavenly kingdom.',
+        'He gave them the Law through Moses and the temple through Solomon, and he will give them a new earth.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the words of Isaiah 49:26 first applied when Jehovah used Cyrus to free his people from Babylonian bondage, and that they applied equally in 1919 when Jehovah used his enthroned Son, Jesus Christ, to release his people from spiritual enslavement. As Titus 2:11 says, by means of the good news Jehovah frees righthearted ones from bondage to false religion, through the ransom sacrifice he delivers them from bondage to sin and death, and in the fast-approaching war of Armageddon he will deliver a great crowd of faithful humans from the destruction that will come upon sinners.',
+      scriptures: ['Isaiah 49:26', 'Titus 2:11']
     }
   ];
 
