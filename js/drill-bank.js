@@ -28754,6 +28754,230 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Pure Worship of Jehovah—Restored At Last! says that the coming attack by Gog of Magog will affect all true worshippers in the God-given spiritual land, and how thankful we are that Jehovah has warned us about what is just ahead! Meanwhile, as we await the great tribulation, may we be determined to uphold pure worship, giving it priority in our lives. By so doing, we will contribute to the beauty of the restored land now, and we will put ourselves in line to witness something truly spectacular in the near future: how Jehovah will stand up for his people and his holy name at Armageddon, as Ezekiel 38:23 records.',
       scriptures: ['Ezekiel 38:23']
+    },
+    {
+      id: 'bible-rr18-cain-david', topic: 'bible', src: 'rr-ch18',
+      stem: 'Which examples show how uncontrolled human anger leads to terrible acts?',
+      options: [
+        'Cain, who murdered Abel, and David, who nearly killed all of Nabal’s household.',
+        'Peter, who denied his Master, and Thomas, who doubted the resurrection report.',
+        'Saul, who spared Agag, and Ahab, who coveted the vineyard of Naboth the Jezreelite.',
+        'Absalom, who rebelled against his father, and Jeroboam, who split the kingdom in two.',
+        'Gehazi, who ran after Naaman, and Judas, who sold his Master for thirty pieces of silver.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says we first need to recognize that Jehovah’s anger is not like that of imperfect humans, for when man’s anger boils over into rage and spills over into action, the results are often uncontrolled and are seldom good. Cain, the first son of Adam, became “hot with anger” because Jehovah rejected his sacrifice but approved of Abel’s gift, and the outcome was that Cain murdered his righteous brother, as Genesis 4:3-8 and Hebrews 11:4 record. Think, too, of David, a man agreeable to Jehovah’s heart, as Acts 13:22 says, who almost committed a terrible crime when he heard that the rich landowner Nabal had screamed insults at him and his men, for boiling with rage David and his soldiers “strapped on their swords,” intending to kill every male in Nabal’s household, until Abigail convinced them not to take revenge, as 1 Samuel 25:9-14, 32, 33 records. With good reason, Jehovah inspired James to write: “Man’s anger does not bring about God’s righteousness,” as James 1:20 says.',
+      scriptures: ['James 1:20']
+    },
+    {
+      id: 'god-rr18-red-sea', topic: 'god', src: 'rr-ch18',
+      stem: 'How did Jehovah respond when Pharaoh’s army threatened his people at the Red Sea?',
+      options: [
+        'He blinded the Egyptian army until the Israelites had crossed to the other side.',
+        'He spoke to Pharaoh in a dream and persuaded him to withdraw his armies peacefully.',
+        'He caused the sea to remain parted for many days while the Egyptians gave up the chase.',
+        'He took the wheels off their war chariots and shook the Egyptians off into the sea.',
+        'He sent a strong wind that pushed the Egyptian chariots back onto the shore.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah is provoked to anger when enemies attack those who loyally seek shelter under his protective care. For example, after the Israelites left Egypt, Pharaoh and his mighty army descended on the seemingly helpless people huddled on the shore of the Red Sea, but when that powerful military force chased the Israelites across the dry seabed, Jehovah took the wheels off the war chariots and shook the Egyptians off into the sea, and “not so much as one among them was allowed to survive,” as Exodus 14:25-28 records. Jehovah’s anger blazed against the Egyptians because of his “loyal love” for his people, as Exodus 15:9-13 shows.',
+      scriptures: ['Exodus 14:25-28']
+    },
+    {
+      id: 'god-rr18-hezekiah', topic: 'god', src: 'rr-ch18',
+      stem: 'What did Jehovah do when the Assyrian army besieged Jerusalem in Hezekiah’s day?',
+      options: [
+        'He sent the prophet Isaiah to bargain with the Assyrian king for peace.',
+        'He caused the Assyrians to be surrounded by the Egyptians and destroyed.',
+        'He gave Hezekiah a dream that told him to surrender and trust in Jehovah later.',
+        'He sent one angel, who killed 185,000 enemy soldiers in a single night.',
+        'He sent a plague that swept through the Assyrian camp over many weeks.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah’s love for his people prompted him to act in the days of King Hezekiah. The Assyrians, the most powerful and brutal military force of the day, had marched on the city of Jerusalem, and Jehovah’s loyal servants were threatened with a siege that would lead to a slow, horrible death, as 2 Kings 18:27 shows. In response, Jehovah sent just one angel; he killed 185,000 enemy soldiers in a single night, as 2 Kings 19:34, 35 records. Imagine the scene in the Assyrian camp the following morning, with spears, shields, and swords lying untouched and an eerie silence hanging over an encampment strewn with corpses.',
+      scriptures: ['2 Kings 19:34, 35']
+    },
+    {
+      id: 'living-rr18-courage-from-examples', topic: 'living', src: 'rr-ch18',
+      stem: 'What do these examples of Jehovah’s protection give his people today?',
+      options: [
+        'Comfort and courage, since no power can stop us from doing God’s will at any time or place.',
+        'An assurance that the great tribulation will begin within our own lifetime or soon after.',
+        'A promise that no individual worshipper will ever face persecution again during the last days.',
+        'A reason to avoid preaching in countries where the work is strongly opposed by the authorities.',
+        'A warning that we must defend ourselves when the nations attack us in the last days.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says those examples of how Jehovah reacts when his people are threatened provide a graphic warning to our enemies: “It is a fearful thing to fall into the hands of the living God” when his wrath is provoked, as Hebrews 10:31 says. For us, those same examples bring comfort and foster courage, for we gain comfort from knowing that our main enemy, Satan, will not succeed, since soon his “short period” of dominance will end, as Revelation 12:12 shows. Until then, we can serve Jehovah with courage, confident that no individual, organization, or government can prevent us from doing God’s will, as Psalm 118:6-9 and Romans 8:31 indicate.',
+      scriptures: ['Romans 8:31']
+    },
+    {
+      id: 'kingdom-rr18-pupil-of-eye', topic: 'kingdom', src: 'rr-ch18',
+      stem: 'What will move Jehovah to act swiftly during the great tribulation?',
+      options: [
+        'The outpouring of the seven bowls of wrath, which will have finished by then.',
+        'The prayers of the anointed, which will finally reach a complete number.',
+        'The completion of the preaching work in every nation, tribe, and language.',
+        'The end of the 1,000 years, when Satan will be released for a short time.',
+        'Enemies who attack his people will be touching the pupil of Jehovah’s eye.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that during the coming great tribulation Jehovah will act to protect us, just as he did the Israelites trapped by the Egyptians and the Jews in Jerusalem besieged by the Assyrians. When our enemies try to destroy us, Jehovah’s deep love for us will cause his rage to flare up, and those who are foolish enough to attack us will, in effect, be touching the pupil of Jehovah’s eye, so his response will be swift and decisive, as Zechariah 2:8, 9 shows. The resulting carnage will be unprecedented, yet God’s enemies will have no valid cause to be surprised.',
+      scriptures: ['Zechariah 2:8, 9']
+    },
+    {
+      id: 'org-rr18-warnings-given', topic: 'org', src: 'rr-ch18',
+      stem: 'What has Jehovah done to warn people about the coming great battle?',
+      options: [
+        'He has kept the date of the battle secret so that no one could prepare for it.',
+        'He has left the nations to discover the outcome of the battle by their own wisdom.',
+        'He has given ample warnings through the prophets, Christ, and the apostles, and through his Word.',
+        'He has warned only the anointed, since the great crowd will be protected automatically without any warning.',
+        'He has announced the date through the secular news media in the last days.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah is “slow to anger” and has given ample warnings that he will destroy those who oppose him and threaten his people, as Exodus 34:6, 7 says. Jehovah used such prophets as Jeremiah, Ezekiel, Daniel, Christ Jesus, and the apostles Peter, Paul, and John to warn of a great climactic battle. He had these warnings recorded in his Word and ensured that the Bible would become the most widely translated and distributed book in history, and throughout the earth he has raised an army of volunteers who help others learn how to make peace with God and who warn of the coming “great day of Jehovah,” as Zephaniah 1:14 and Psalm 2:10-12 and 110:3 show.',
+      scriptures: ['Zephaniah 1:14']
+    },
+    {
+      id: 'god-rr18-desires-repentance', topic: 'god', src: 'rr-ch18',
+      stem: 'Why has Jehovah had the warning work done so extensively?',
+      options: [
+        'Because he wants to demonstrate the strength of the organization he has built.',
+        'Because the anointed must gather a fixed number before the Kingdom can begin its rule.',
+        'Because he needs the support of very many people before he can act against the nations of the earth.',
+        'Because the preaching work must continue until every person on earth has responded.',
+        'Because he does not desire anyone to be destroyed but desires all to attain to repentance.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah has had all this work done “because he does not desire anyone to be destroyed but desires all to attain to repentance,” as 2 Peter 3:9 records. What a privilege we have to represent our loving, patient God and to play a small part in spreading his message! Soon, however, time will run out for those who do not pay attention to the warnings.',
+      scriptures: ['2 Peter 3:9']
+    },
+    {
+      id: 'kingdom-rr18-day-set', topic: 'kingdom', src: 'rr-ch18',
+      stem: 'What has Jehovah done about the timing of the final war?',
+      options: [
+        'He has left the timing to the nations, who will attack when they feel ready.',
+        'He will decide the timing only after false religion has been removed from the earth.',
+        'He has arranged the timing so that it remains unknown even to his Son, Jesus Christ.',
+        'He has tied the timing to the completion of the 144,000, a number that no one on earth can calculate.',
+        'He has set a day for it and knows in advance when the attack on his people will take place.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah has set a day for the final war, and he knows in advance when the attack on his people will take place, as Matthew 24:36 shows. Jehovah told Gog, “I will . . . put hooks in your jaws,” and he will lead the nations into a decisive conflict, as Ezekiel 38:4 records, yet this does not mean that Jehovah is the aggressor in this fight, for it indicates that he can read hearts and knows how his enemies will respond to a given set of circumstances, as Psalm 94:11 and Isaiah 46:9, 10 and Jeremiah 17:10 indicate.',
+      scriptures: ['Matthew 24:36']
+    },
+    {
+      id: 'god-rr18-free-will', topic: 'god', src: 'rr-ch18',
+      stem: 'What does Jehovah’s promise to “put hooks in your jaws” not mean?',
+      options: [
+        'It does not mean that angels will have any share in the coming conflict.',
+        'It does not mean that Jehovah is the aggressor or that he takes away free will.',
+        'It does not mean that Jehovah knows what the nations will do in advance.',
+        'It does not mean that the attack will come after the destruction of false religion.',
+        'It does not mean that the nations will be gathered in the land of Israel.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that because Jehovah tells Gog, “I will . . . put hooks in your jaws,” he will lead the nations into a decisive conflict, as Ezekiel 38:4 records, but this does not mean that Jehovah is the aggressor in this fight; nor does it mean that he takes away the free will of those who oppose him. Rather, it indicates that Jehovah can read hearts and knows how his enemies will respond to a given set of circumstances, as Psalm 94:11 and Isaiah 46:9, 10 and Jeremiah 17:10 show.',
+      scriptures: ['Jeremiah 17:10']
+    },
+    {
+      id: 'kingdom-rr18-why-attack', topic: 'kingdom', src: 'rr-ch18',
+      stem: 'Why will mere humans be willing to fight against the Almighty himself?',
+      options: [
+        'Because the Bible will have been banned and no one will know what it foretold.',
+        'Because they will convince themselves that God does not exist or will not intervene.',
+        'Because the angels will have already withdrawn from the earth before the attack begins.',
+        'Because they will believe that a coalition of nations can overcome any power in heaven.',
+        'Because the anointed will have publicly challenged them to a fight at Armageddon.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks why mere humans would put themselves in a position where they will be fighting against the Almighty himself. One reason is that by this time in history, they will likely have convinced themselves either that God does not exist or that he will not intervene in human affairs. Perhaps they will think this way because they will have just wiped out all false religious organizations on earth, reasoning that if God existed, surely he would defend the institutions that claim to represent him, not realizing that it was actually God who put the thought into their hearts to get rid of religions that have so grossly misrepresented him, as Revelation 17:16, 17 shows.',
+      scriptures: ['Revelation 17:16, 17']
+    },
+    {
+      id: 'kingdom-rr18-hailstorm', topic: 'kingdom', src: 'rr-ch18',
+      stem: 'What may provoke the nations to make an all-out assault on God’s people?',
+      options: [
+        'The sudden disappearance of the anointed, which will terrify the nations.',
+        'The preaching of the great crowd in the streets of every capital city on earth.',
+        'The destruction of Babylon the Great, which the nations will blame on the Witnesses.',
+        'The appearance of the heavenly armies, which will drive the nations into a panic.',
+        'A hard-hitting message from God’s people, likened to a devastating hailstorm.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that sometime after false religion is devastated, Jehovah may well have his people deliver a hard-hitting message, one that the book of Revelation likens to a hailstorm in which each hailstone weighs about 45 pounds (20 kg), as Revelation 16:21 shows. This message, possibly a declaration that the political and commercial system is about to end, torments the hearers to such a degree that they blaspheme God. Likely it is this message that provokes the nations into making an all-out assault on God’s people, to silence us once and for all, for they will think that we are defenseless, an easy target to destroy.',
+      scriptures: ['Revelation 16:21']
+    },
+    {
+      id: 'kingdom-rr18-sword-brother', topic: 'kingdom', src: 'rr-ch18',
+      stem: 'How will Jehovah turn the coalition of nations against itself?',
+      options: [
+        'By giving the anointed the power to control the minds of the enemy commanders.',
+        'By turning the sword of each one against his own brother, beneath their veneer of cooperation.',
+        'By removing the food and water supplies of the nations so that they cannot fight.',
+        'By sending angels to disarm the armies before they can fire a single shot.',
+        'By causing a great earthquake that will swallow up the armies gathered against his people all over the earth.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel uses the prophetic title “Gog of the land of Magog” to identify the coalition of nations that attack us, as Ezekiel 38:2 shows, but the members of this coalition will be tethered to one another only by a thread. Beneath a veneer of cooperation, the spirit of rivalry, pride, and nationalistic ambition will continue to exist, and it will be an easy thing for Jehovah to turn the sword of each one “against his own brother,” as Ezekiel 38:21 records. But the nations’ destruction will not be a man-made calamity.',
+      scriptures: ['Ezekiel 38:21']
+    },
+    {
+      id: 'jesus-rr18-sign-son-of-man', topic: 'jesus', src: 'rr-ch18',
+      stem: 'What will the enemies of God’s people see just before they are destroyed?',
+      options: [
+        'The sign of the Son of man, a supernatural manifestation of Jehovah’s almighty power.',
+        'The resurrection of the prophets of old, who will rise to testify against them.',
+        'The sealing of the 144,000, which will be visible to the whole earth at that time.',
+        'The city of Jerusalem being rebuilt in fulfillment of all the prophets of old.',
+        'The river flowing from the sanctuary, which will heal the waters of the sea for all time.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that before they are destroyed, our enemies will see the sign of the Son of man, likely a supernatural manifestation of the power of Jehovah and Jesus. The opposers will see things that cause them extreme anxiety, and as Jesus foretold, “people will become faint out of fear and expectation of the things coming upon the inhabited earth,” as Luke 21:25-27 records. To their horror, they will realize that they miscalculated when they attacked Jehovah’s people, and they will be forced to know the Creator in his role as military commander, Jehovah of armies, as Psalm 46:6-11 and Ezekiel 38:23 show.',
+      scriptures: ['Luke 21:25-27']
+    },
+    {
+      id: 'org-rr18-144000-army', topic: 'org', src: 'rr-ch18',
+      stem: 'What will the anointed do during the war of Armageddon?',
+      options: [
+        'They will direct the angels from the temple sanctuary in the restored land.',
+        'They will serve as judges over the nations after the battle has ended.',
+        'Raised to heaven before the battle, all 144,000 will accompany Jesus into it.',
+        'They will remain on earth to comfort the great crowd during the battle.',
+        'They will be sent to the four corners of the earth to gather the survivors of the great tribulation.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that at some point before Armageddon begins, the last of the anointed remaining on earth will be raised to heavenly life so that all of the 144,000 can accompany Jesus into battle, as Revelation 17:12-14 shows. Many of the anointed will no doubt have developed close personal friendships with members of the other sheep as they worked together during the last days, and now the anointed will have both the authority and the power to defend those who supported them so loyally during their trials, as Matthew 25:31-40 indicates.',
+      scriptures: ['Revelation 17:12-14']
+    },
+    {
+      id: 'org-rr18-angels-army', topic: 'org', src: 'rr-ch18',
+      stem: 'What role have the angels had, and what will they do at Armageddon?',
+      options: [
+        'They have recorded the names of the faithful, and they will read them aloud at the judgment.',
+        'They have closely observed the worldwide preaching work, and they will remain neutral in the final war.',
+        'They have guarded the temple in heaven, and they will open its gates for the anointed.',
+        'They helped remove Satan from heaven and gather worshippers, and they will protect God’s people.',
+        'They have restrained the winds of destruction, and they will release them at the end.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says angels will also be part of Jesus’ heavenly army, as 2 Thessalonians 1:7 and Revelation 19:14 show. They already helped him remove Satan and the demons from heaven, as Revelation 12:7-9 records, and they have been involved in gathering those on earth who want to worship Jehovah, as Revelation 14:6, 7 indicates. How appropriate it is that Jehovah will allow the angels to protect these loyal ones! Most important, all in Jehovah’s army will feel honored to sanctify and vindicate his name by helping to destroy his enemies, as Matthew 6:9, 10 says.',
+      scriptures: ['Revelation 19:14']
+    },
+    {
+      id: 'living-rr18-lift-up-heads', topic: 'living', src: 'rr-ch18',
+      stem: 'How will the great crowd react during Armageddon?',
+      options: [
+        'They will be taken to a place of safety in the wilderness for the entire duration of the battle.',
+        'They will flee to the mountains and hide there until the whole battle is over.',
+        'They will stand up straight and lift up their heads, knowing their deliverance is near.',
+        'They will remain indoors and wait for the elders to tell them that it is finished.',
+        'They will join the angels in fighting against the nations that attack them.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that with such a powerful, highly motivated army protecting them, those of the great crowd of other sheep will have no reason to cringe in fear. In fact, they will “stand up straight and lift up [their] heads, because [their] deliverance is getting near,” as Luke 21:28 records. How important that before Jehovah’s day comes, we help as many as possible to come to know and love our merciful, protective Father, as Zephaniah 2:2, 3 encourages us to do.',
+      scriptures: ['Luke 21:28']
     }
   ];
 
