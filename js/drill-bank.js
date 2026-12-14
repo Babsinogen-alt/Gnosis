@@ -2392,6 +2392,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 8, pp. 84-94', title: '“I Will Raise Up One Shepherd”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017168',
       summary: 'Four Messianic prophecies in Ezekiel — the tender shoot that becomes a majestic cedar, the one who has the legal right, the one shepherd called “my servant David,” and the everlasting chieftain of a united people — and how each one is fulfilled in Jesus Christ.'
+    },
+    'rr-ch09': {
+      pub: 'rr', ref: 'Chapter 9, pp. 95-111', title: '“I Will Give Them a Unified Heart”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017169',
+      summary: 'Jehovah’s five restoration promises to the exiles — an end to idolatry, a return to the land, offerings at his altar, good shepherds, and a unified heart — fulfilled first in 537 B.C.E., then far greater from 1919 onward, and finally in the coming Paradise.'
     }
   };
 
@@ -26409,6 +26414,328 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Pure Worship of Jehovah—Restored At Last! says we are privileged to be united in a worldwide brotherhood engaged in the pure worship of Jehovah, but that privilege brings a responsibility: we must contribute to the unity. Hence all of us need to do our part to maintain harmony of belief and of action, as 1 Corinthians 1:10 says. We eagerly feed on the same spiritual food, hold to the same Scriptural standards of conduct, and share in the same vital work of Kingdom-preaching and disciple-making. The real key to our unity, however, is love: as we strive to cultivate and display love in its many facets, including empathy, compassion, and forgiveness, we contribute to our unity, for “love is a perfect bond of union,” as Colossians 3:12-14 and 1 Corinthians 13:4-7 say.',
       scriptures: ['Colossians 3:12-14']
+    },
+    {
+      id: 'worship-rr9-mockery', topic: 'worship', src: 'rr-ch09',
+      stem: 'Why did the Babylonians ridicule Jehovah and his people?',
+      options: [
+        'They credited their god Marduk with Babylon’s victories and saw Jerusalem’s ruin as proof he was stronger.',
+        'They believed that the Jews had stolen the treasures of their temple and wanted them returned.',
+        'They resented the exiles because the Jews refused to work in the fields around the city of Babylon.',
+        'They thought the Jews were spies sent by Egypt to stir up rebellion among the conquered peoples.',
+        'They believed that the Jews had stolen the sacred treasures of their temple and wanted them returned at once.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Babylon had a long record of winning wars, and the people attributed the city’s strength to their false gods. To the Babylonians, the utter destruction of Jerusalem proved that their god Marduk was stronger than Jehovah, so they ridiculed God and his people and sometimes mockingly demanded, “Sing for us one of the songs of Zion,” as Psalm 137:3 records. One psalm speaks of the Babylonians themselves, saying, “They have turned Jerusalem into a heap of ruins . . . Those around us ridicule and jeer us,” as Psalm 79:1, 3, 4 reads.',
+      scriptures: ['Psalm 137:3']
+    },
+    {
+      id: 'bible-rr9-exile-warnings', topic: 'bible', src: 'rr-ch09',
+      stem: 'How had Jehovah repeatedly warned his people about exile?',
+      options: [
+        'Since the days of Moses he had warned that a rebellious course would bring exile, and prophets repeated it.',
+        'Only Ezekiel had ever mentioned exile, and the people had no way of knowing what was coming.',
+        'He had warned them through the priests alone, and the prophets were not permitted to speak of it.',
+        'He had spoken of exile only to the ten-tribe kingdom, never to the kingdom of Judah in the south.',
+        'Only Ezekiel had ever mentioned exile, and the people had no way of knowing what was coming upon them in Babylon.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that through Ezekiel, Jehovah communicated clearly how he would punish his people for their rebellious course, saying, “They will go into exile, into captivity,” as Ezekiel 12:11 records. But his was not the first such warning: since the days of Moses, nearly a millennium earlier, Jehovah had warned his people that if they persisted in a rebellious course they would suffer exile, as Deuteronomy 28:36, 37 says. Such prophets as Isaiah and Jeremiah had given similar warnings, as Isaiah 39:5-7 and Jeremiah 20:3-6 show.',
+      scriptures: ['Deuteronomy 28:36, 37']
+    },
+    {
+      id: 'bible-rr9-fall-607', topic: 'bible', src: 'rr-ch09',
+      stem: 'How did Jehovah finally punish his people with exile?',
+      options: [
+        'In 587 B.C.E. the Medes and Persians destroyed the temple, and the survivors fled to the mountains.',
+        'In 537 B.C.E. the Babylonians returned to the land and carried off those who had rebuilt the city.',
+        'In 617 B.C.E. Pharaoh of Egypt conquered Jerusalem and took the people down to Egypt to serve as slaves there.',
+        'In 607 B.C.E. Nebuchadnezzar destroyed Jerusalem and her temple, and thousands were carried off to Babylon.',
+        'In 617 B.C.E. Pharaoh of Egypt conquered Jerusalem and took the people to Egypt as slaves.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah came to feel brokenhearted over his people’s rebellion, their idolatry, their unfaithfulness, and their corruption under the influence of bad shepherds. He allowed them to suffer famine, which was a disaster and a disgrace considering that their land had been “one flowing with milk and honey,” as Ezekiel 20:6, 7 describes it. Then, as he had long foretold, he allowed his wayward people to be punished with exile: in 607 B.C.E., Nebuchadnezzar of Babylon struck the final blow, destroying Jerusalem and her temple, and many thousands of the surviving Jews were carried off into exile in Babylon.',
+      scriptures: ['Ezekiel 20:6, 7']
+    },
+    {
+      id: 'org-rr9-apostasy-warnings', topic: 'org', src: 'rr-ch09',
+      stem: 'How did Jesus and the apostles warn the congregation about apostasy?',
+      options: [
+        'Jesus warned that the congregation would remain completely protected from all error until the death of the last apostle.',
+        'Jesus warned of false prophets in sheep’s covering, and Paul foretold oppressive wolves who would speak twisted things.',
+        'Jesus warned that the congregation would be protected from all error until the death of the last apostle.',
+        'Paul foretold that apostasy would come only after the resurrection, and so it did not affect the first century.',
+        'The apostles taught that elders should tolerate false teachers so that the wheat and weeds could grow together.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Christ’s followers were warned ahead of time about apostasy. Early in his ministry, Jesus said, “Be on the watch for the false prophets who come to you in sheep’s covering, but inside they are ravenous wolves,” as Matthew 7:15 records. Years later the apostle Paul was inspired to issue a similar warning: “I know that after my going away oppressive wolves will enter in among you and will not treat the flock with tenderness, and from among you yourselves men will rise and speak twisted things to draw away the disciples after themselves,” as Acts 20:29, 30 says. Christian elders were instructed to remove apostates from the congregation, as 1 Timothy 1:19, 2 Timothy 2:16-19, 2 Peter 2:1-3, and 2 John 10 show.',
+      scriptures: ['Acts 20:29, 30']
+    },
+    {
+      id: 'bible-rr9-wheat-and-weeds', topic: 'bible', src: 'rr-ch09',
+      stem: 'How did Jesus’ parable of the wheat and the weeds see fulfillment after the apostles died?',
+      options: [
+        'The parable applied only to Israel of old and had no fulfillment in the Christian congregation.',
+        'The wheat grew in a separate field from the weeds, so true Christians were never mixed with any impostors.',
+        'Satan oversowed the congregation with imitation Christians, and the wheatlike ones were lost among them.',
+        'The weeds were burned at the end of the first century, and only genuine Christians remained on earth.',
+        'The wheat grew in a separate field from the weeds, so true Christians were never mixed with impostors.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that after John’s death, Jesus’ parable of the wheat and the weeds began to see fulfillment, as Matthew 13:24-30 records. As Jesus had foreseen, Satan oversowed the congregation with “weeds,” or imitation Christians, and the corruption of the congregation sped up; Jehovah was heartbroken to see the congregation his Son had founded become polluted with idolatry, pagan holidays and practices, and false doctrines adopted from godless philosophers and satanic religions. From sometime in the second century C.E. onward, the wheatlike ones were lost among the imitation Christians, and as the imitation Christians flourished, Christendom came into being.',
+      scriptures: ['Matthew 13:24-30']
+    },
+    {
+      id: 'org-rr9-exile-in-babylon-the-great', topic: 'org', src: 'rr-ch09',
+      stem: 'In what sense was the true Christian congregation “in exile” during the centuries of Christendom’s dominance?',
+      options: [
+        'The wheatlike ones were lost among imitation Christians and were, in effect, in exile in Babylon the Great.',
+        'The congregation had been completely destroyed, and no genuine Christian remained anywhere on earth.',
+        'The congregation moved its headquarters to the wilderness, where it remained hidden from all people.',
+        'The congregation continued openly but without any organization, elders, or meetings for worship.',
+        'The congregation had been completely destroyed, and no genuine Christian remained anywhere on the face of the earth.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that as he had done with unfaithful Israel, Jehovah let his people be taken into exile. From sometime in the second century C.E. onward, the wheatlike ones were lost among the imitation Christians, so the true Christian congregation was, in effect, in exile in Babylon the Great, the world empire of false religion, whereas the imitation Christians were absorbed by that corrupt empire. Throughout the dark centuries of Christendom’s dominance there were some genuine Christians, the “wheat” of Jesus’ parable, and like the Jewish exiles described at Ezekiel 6:9, they remembered the true God and some courageously opposed the false doctrines of Christendom, facing mockery and persecution.',
+      scriptures: ['Ezekiel 6:9']
+    },
+    {
+      id: 'god-rr9-anger-ends', topic: 'god', src: 'rr-ch09',
+      stem: 'What did Jehovah assure his people about his anger toward them?',
+      options: [
+        'That his anger would be transferred to the Babylonians, who would then become his people and serve him.',
+        'That his anger would come to an end and his wrath would subside, and he would be satisfied.',
+        'That his anger would continue against their descendants for a thousand generations without relief.',
+        'That his anger would end only when the temple was rebuilt and the sacrifices were resumed.',
+        'That his anger would be transferred to the Babylonians, who would then become his people.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah was forthright about his anger toward his people, but he also reassured them that his righteous indignation would not last forever. Note these words: “My anger will come to an end, and my wrath against them will subside, and I will be satisfied. And they will have to know that I, Jehovah, have spoken in my insistence on exclusive devotion, when I have finished unleashing my wrath against them,” as Ezekiel 5:13 reads.',
+      scriptures: ['Ezekiel 5:13']
+    },
+    {
+      id: 'living-rr9-repentant-exiles', topic: 'living', src: 'rr-ch09',
+      stem: 'What did Jehovah foretell about some of the exiles, and who among them proved faithful?',
+      options: [
+        'Only the priests would repent, while the rest of the people continued in the sins of their fathers.',
+        'The exiles would repent only after the temple was rebuilt, and none of them repented in Babylon.',
+        'All of the exiles would remain hardened, and Jehovah would have to raise up a whole new nation from the stones.',
+        'Some would repent and recount their shame, and Ezekiel, Daniel, and his three companions proved faithful.',
+        'All of the exiles would remain hardened, and Jehovah would have to raise up a new nation from stones.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that among the captives were faithful Jews who were taken into exile along with their unfaithful counterparts, and through Ezekiel God foretold that some of his people would repent while in exile. Those remorseful Jews would recount the shameful things they had done in rebellion against their God, and they would implore Jehovah for forgiveness and favor, as Ezekiel 6:8-10 and 12:16 show. Ezekiel was among the faithful ones, as were the prophet Daniel and his three companions; Daniel lived long enough to see both the beginning and the end of the exile, and his heartfelt prayer of repentance over the sins of Israel is recorded in Daniel chapter 9.',
+      scriptures: ['Ezekiel 6:8-10']
+    },
+    {
+      id: 'god-rr9-sanctify-name', topic: 'god', src: 'rr-ch09',
+      stem: 'What was the more important reason for Jehovah to restore his people?',
+      options: [
+        'It was because the priests in Babylon had offered acceptable sacrifices on behalf of the nation.',
+        'It was because the people had faithfully completed the full term of their captivity and had earned their release.',
+        'It was again his time to sanctify his own name before all the nations, not that they deserved liberation.',
+        'It was because the people had faithfully completed the full term of their captivity and earned release.',
+        'It was because the Babylonians had grown weak and could no longer hold their Jewish captives.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that there was a more important factor in the release and restoration of Jehovah’s people: their long exile would end, not because they deserved liberation, but because it was again Jehovah’s time to sanctify his own name before all the nations, as Ezekiel 36:22 says. Those Babylonians would know once and for all that their demonic gods, such as Marduk, were no match for the Sovereign Lord Jehovah.',
+      scriptures: ['Ezekiel 36:22']
+    },
+    {
+      id: 'worship-rr9-promise-idolatry', topic: 'worship', src: 'rr-ch09',
+      stem: 'What was the first restoration promise, and why was it primary?',
+      options: [
+        'No more idolatry or disgusting practices, for every other blessing depended on restoring pure worship.',
+        'A rebuilt temple with larger dimensions, for the old one had been too small for the returning people.',
+        'A new priesthood drawn from every tribe, for the Levites had proved unfaithful during the exile.',
+        'A king from the line of David to rule in Jerusalem, for the people had long been without a ruler.',
+        'A rebuilt temple with larger dimensions, for the old one had been too small for the returning people of God.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! presents the first promise as an end to idolatry and other disgusting practices associated with false religion, as Ezekiel 11:18 and 12:24 indicate. Jerusalem and her temple had been polluted with false religious practices, such as idolatry, so the people were corrupt and alienated from Jehovah. Through Ezekiel, Jehovah foretold that the exiles could look forward to a time when they would once again take part in worship that was clean and undefiled. All other blessings of the restoration would depend on this primary matter: the restoration of God’s arrangement for pure worship.',
+      scriptures: ['Ezekiel 11:18']
+    },
+    {
+      id: 'bible-rr9-promise-homeland', topic: 'bible', src: 'rr-ch09',
+      stem: 'What did Jehovah promise about the exiles’ homeland?',
+      options: [
+        '“I will give you a new land across the sea,” where no enemy could ever threaten your worship.',
+        '“I will give you the land of Egypt,” and there you will dwell as a powerful nation once again.',
+        '“I will give you the land of Babylon,” and there the exiles would build houses and plant vineyards for their families.',
+        '“I will give you the land of Israel,” and the land would prove fertile and productive for the faithful.',
+        '“I will give you the land of Babylon,” and there the exiles would build houses and plant vineyards.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! gives the second promise as a return to their homeland: “I will give you the land of Israel,” Jehovah told the exiles, as Ezekiel 11:17 records. This was a remarkable promise, for the Babylonians, who taunted God’s captive people, surely never gave them any hope of returning to their beloved homeland, as Isaiah 14:4, 17 shows. Moreover, as long as the returnees remained faithful, the land would prove fertile and productive, supporting them and providing useful work, and the disgrace and misery of famine would remain a thing of the past, as Ezekiel 36:30 says.',
+      scriptures: ['Ezekiel 11:17']
+    },
+    {
+      id: 'worship-rr9-promise-offerings', topic: 'worship', src: 'rr-ch09',
+      stem: 'What did Jehovah promise about offerings at his altar?',
+      options: [
+        'The people would offer their gifts only in Babylon, since the temple in Jerusalem would remain in ruins forever.',
+        'The people would serve him in the land, and he would take pleasure in their contributions and firstfruits.',
+        'The people would offer their gifts only in Babylon, since the temple in Jerusalem would stay in ruins.',
+        'The people would bring no more offerings, since the Law with its sacrifices had been set aside.',
+        'The people would offer sacrifices only once a year, on the Day of Atonement, in the rebuilt temple.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! gives the third promise as the resuming of gift offerings at Jehovah’s altar, for under the Law sacrifices and offerings formed a vital part of pure worship. Jehovah promised, “The whole house of Israel, all of them, will serve me in the land. I will take pleasure in them there, and I will require your contributions and the firstfruits of your offerings, all your holy things,” as Ezekiel 20:40 reads. As long as the returning exiles remained obedient and spiritually clean, their offerings would be acceptable to Jehovah, and the people could find atonement for their sins and remain close to their God.',
+      scriptures: ['Ezekiel 20:40']
+    },
+    {
+      id: 'org-rr9-promise-shepherds', topic: 'org', src: 'rr-ch09',
+      stem: 'What did Jehovah promise about the bad shepherds of his people?',
+      options: [
+        'He would leave them in place until the Messiah came, so that the sheep could learn to rely on him alone.',
+        'He would turn them into good shepherds by giving them a new heart and a new spirit.',
+        'He would allow them to keep their positions but would remove their authority over the flock.',
+        'He would leave them in place until the Messiah came, so that the sheep could learn to rely on him alone for all their care.',
+        'He would dismiss them from feeding his sheep and rescue the sheep from their mouth, caring for them himself.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that a key reason why God’s people went so wrong was the influence of corrupt men who took the lead, and Jehovah promised to change that. Regarding such bad shepherds he promised, “I will dismiss them from feeding my sheep . . . I will rescue my sheep from their mouth,” and in contrast he assured his faithful people, “I will care for my sheep,” as Ezekiel 34:10 and 34:12 record. How would he do so? He would use faithful, loyal men as shepherds.',
+      scriptures: ['Ezekiel 34:10']
+    },
+    {
+      id: 'worship-rr9-promise-unity', topic: 'worship', src: 'rr-ch09',
+      stem: 'What did Jehovah promise about unity among his worshippers?',
+      options: [
+        '“I will give them a new temple, and its courts will be the only place of unity.”',
+        '“I will give them a single ruler, and he will force them to obey my laws whether they wish to or not at all.”',
+        '“I will give them a unified heart, and I will put a new spirit in them,” so that they may serve him united.',
+        '“I will give them one language, and they will all speak the speech of the Chaldeans.”',
+        '“I will give them a single ruler, and he will force them to obey my laws.”'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says it was distressing for faithful worshippers to see disunity among God’s people before the exile: influenced by false prophets and corrupt shepherds, the people rebelled against the faithful prophets who represented Jehovah, and they even broke into opposing factions. Thus one of the most appealing features of the restoration was this promise through Ezekiel: “I will give them a unified heart, and I will put a new spirit in them,” as Ezekiel 11:19 records. As long as the returning Jews remained at unity with Jehovah and with one another, no opposer could defeat them.',
+      scriptures: ['Ezekiel 11:19']
+    },
+    {
+      id: 'bible-rr9-joshua-promise', topic: 'bible', src: 'rr-ch09',
+      stem: 'What did faithful Joshua say that assured the exiles of fulfillment?',
+      options: [
+        '“The promises of Jehovah are conditional, and none of them can ever be relied upon with any certainty at all.”',
+        '“Not one word out of all the good promises that Jehovah your God has spoken to you has failed you.”',
+        '“Jehovah will remember you in the land of your captivity and will bring you back in his own time.”',
+        '“The promises of Jehovah are conditional, and none of them can ever be relied upon with certainty.”',
+        '“Only the priests may claim the promises, since the people have broken the covenant with Jehovah.”'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks whether the five promises were fulfilled on the Jews who returned from exile and answers by pointing to the words of faithful Joshua of old: “Not one word out of all the good promises that Jehovah your God has spoken to you has failed. They have all come true for you. Not one word of them has failed,” as Joshua 23:14 records. So it was in Joshua’s day, and so it had to be in the days of the exiles who returned to their homeland.',
+      scriptures: ['Joshua 23:14']
+    },
+    {
+      id: 'bible-rr9-returned-fulfillment', topic: 'bible', src: 'rr-ch09',
+      stem: 'How were the promises fulfilled on the Jews who returned from Babylon?',
+      options: [
+        'They rebuilt the temple before the altar, and they appointed priests from every tribe of Israel to serve there.',
+        'They remained in Babylon for another generation, and the promises were fulfilled on their grandchildren.',
+        'They restored the monarchy under Zerubbabel, and he reigned in Jerusalem for forty years of peace.',
+        'They rebuilt the temple before the altar, and they appointed priests from every one of the tribes of Israel to serve in it.',
+        'They gave up idolatry, restored Jehovah’s altar first, and were blessed with shepherds such as Ezra and Nehemiah.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the Jews gave up idolatry and the other disgusting practices of false religion that had alienated them from Jehovah. Against all likelihood they resumed living in their homeland, cultivating it and enjoying productive lives there, and one of the first things they did was to restore Jehovah’s altar in Jerusalem and make acceptable offerings there, as Ezra 3:2-6 records. Jehovah blessed them with fine spiritual shepherds, such men as the faithful priest and copyist Ezra, governors Nehemiah and Zerubbabel, High Priest Joshua, and the courageous prophets Haggai, Zechariah, and Malachi, and as long as the people remained responsive they enjoyed a unity unlike any they had known in a long time, as Isaiah 61:1-4 and Jeremiah 3:15 show.',
+      scriptures: ['Ezra 3:2-6']
+    },
+    {
+      id: 'kingdom-rr9-times-of-restoration', topic: 'kingdom', src: 'rr-ch09',
+      stem: 'When did “the times of restoration of all things” begin, and why?',
+      options: [
+        'In 1919, when the faithful slave was appointed and the preaching work was reorganized.',
+        'In 33 C.E., when Jesus was resurrected and ascended to the right hand of his Father in heaven.',
+        'In 607 B.C.E., when the exiles returned to their land and the Davidic line resumed its rule in Jerusalem.',
+        'In 1914, when Jesus was enthroned as King and the interrupted Davidic kingship was restored in him.',
+        'In 607 B.C.E., when the exiles returned and the Davidic line resumed its rule in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that this wicked system of things entered its last days in 1914, and for servants of Jehovah that year saw the beginning of a thrilling period, “the times of restoration of all things,” as Acts 3:21 calls it. What happened in heaven in 1914? Jesus Christ was enthroned as the Messianic King, and that event was a restoration because Jehovah had promised King David that kingship in his family line would endure forever, as 1 Chronicles 17:11-14 says; that kingship was interrupted in 607 B.C.E. when the Babylonians destroyed Jerusalem and ended the rule of the Davidic kings.',
+      scriptures: ['Acts 3:21']
+    },
+    {
+      id: 'kingdom-rr9-harvest-1919', topic: 'kingdom', src: 'rr-ch09',
+      stem: 'What happened in 1919, and how do we know the long exile had ended?',
+      options: [
+        'The last of the anointed were resurrected to heaven, and the great crowd became the only class on earth.',
+        'The League of Nations was formed, and God’s people were granted legal recognition in every country.',
+        'The temple was restored in Jerusalem, and the sacrifices were offered there for the first time since 607 B.C.E.',
+        'The last of the anointed were resurrected to heaven, and the great crowd became the only class of worshippers remaining on earth.',
+        'God’s people were set completely free from captivity in Babylon the Great, just a few years into the harvest season.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that one of Christ’s early actions as King was to join his Father in an inspection of the arrangement for pure worship on the earth, as Malachi 3:1-5 foretold. As Jesus had said in his illustration of the wheat and the weeds, it had long been impossible to distinguish genuine anointed Christians from impostors, but now the harvest season arrived in 1914 and the distinction was clear. For decades leading up to 1914, faithful Bible Students had been exposing the gross errors of Christendom, and so in early 1919, just a few years into “the harvest season,” God’s people were set completely free from captivity in Babylon the Great, as Matthew 13:30 indicates.',
+      scriptures: ['Malachi 3:1-5']
+    },
+    {
+      id: 'org-rr9-modern-praise', topic: 'org', src: 'rr-ch09',
+      stem: 'How was the promise about offerings at Jehovah’s altar fulfilled in modern times?',
+      options: [
+        'From 1935 on only the great crowd was allowed to share in the preaching work publicly.',
+        'From 1919 on the brothers began to offer literal animal sacrifices in a restored temple in Jerusalem again.',
+        'From 1919 on the faithful slave emphasized the preaching work, and the sacrifices of praise multiplied.',
+        'From 1919 on the brothers began to offer literal animal sacrifices in a restored earthly temple.',
+        'From 1914 on the anointed offered their praises in heaven, while the great crowd remained silent.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that back in the first century C.E., Christians were taught that they were to offer to God, not literal animal sacrifices, but far more valuable gifts: the words that they spoke in praising Jehovah and preaching to others about him, as Hebrews 13:15 says. During the centuries of exile there was no organized arrangement to make such offerings, but at the close of the exile God’s people were already making such sacrifices of praise, and from 1919 on “the faithful and discreet slave” put greater emphasis on the preaching work and organized it more thoroughly, as Matthew 24:45-47 shows. Jehovah’s altar was thus overflowing with the sacrifices of an ever-growing army of praisers of his holy name.',
+      scriptures: ['Hebrews 13:15']
+    },
+    {
+      id: 'god-rr9-take-pleasure', topic: 'god', src: 'rr-ch09',
+      stem: 'What did Jehovah foretell about his attitude toward his restored people?',
+      options: [
+        '“I will test you again,” for the restoration would be followed by another exile.',
+        '“I will remain silent,” for the people would have to prove themselves without his help.',
+        '“I will hide my face,” for their sins had not yet been fully forgiven by him.',
+        '“I will test you again,” for the restoration would be followed by another exile among the surrounding nations.',
+        '“I will take pleasure in you,” for he now looks on his people with favor and blesses their worship.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! closes the section on modern fulfillment by asking whether we are delighted to live during this thrilling time of restoration. We see the fulfillment of Ezekiel’s prophecies in every facet of our worship today, and we can be confident that Jehovah now looks on his people with favor, just as he foretold through Ezekiel: “I will take pleasure in you,” as Ezekiel 20:41 says. It is a privilege to be part of the unified, well-fed people who are offering praise to Jehovah around the world, a people freed after centuries of spiritual exile.',
+      scriptures: ['Ezekiel 20:41']
+    },
+    {
+      id: 'kingdom-rr9-eden-future', topic: 'kingdom', src: 'rr-ch09',
+      stem: 'What will happen after Armageddon during Christ’s Thousand Year Reign?',
+      options: [
+        'The earth will be left exactly as it is, and faithful mankind will live in the deserts until the end of the reign.',
+        'Jesus will expand his restoration work to the physical earth, turning the planet into a global garden of Eden.',
+        'The earth will be left as it is, and faithful mankind will live in the deserts until the end of the reign.',
+        'The anointed will return to the earth to rule, and the great crowd will be taken to heaven in their place.',
+        'The earth will be destroyed by fire and replaced by a new planet, on which the meek will be settled.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that after the great war of Armageddon, Jesus will expand his restoration work to cover even the physical earth. During his Thousand Year Reign, he will direct mankind to turn this planet into a global garden of Eden, a paradise, just as Jehovah always intended it to be, as Luke 23:43 indicates. Then all humans will be in harmony with one another and with their earthly home, and even this promise will be fulfilled: “I will make a covenant of peace with them, and I will rid the land of vicious wild beasts, so that they may dwell securely in the wilderness and sleep in the forests,” as Ezekiel 34:25 promises.',
+      scriptures: ['Luke 23:43']
+    },
+    {
+      id: 'kingdom-rr9-eden-promise', topic: 'kingdom', src: 'rr-ch09',
+      stem: 'How did the promise that the desolate land would become “like the garden of Eden” apply to the exiles?',
+      options: [
+        'They expected the land to become the literal garden of Eden, with its cherubs and its tree of life.',
+        'They believed the promise referred only to the temple, which would be as beautiful as the garden.',
+        'They thought it meant that the Babylonians would be driven out and their own gardens destroyed.',
+        'They expected the land to become the literal garden of Eden, with its cherubs and its tree of life standing again.',
+        'They understood that Jehovah was reassuring them that their restored land would be beautiful and fruitful.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! considers these inspired words: “People will say: ‘The desolate land has become like the garden of Eden,’” as Ezekiel 36:35 reads. What did that promise mean to Ezekiel and his fellow exiles? They surely did not expect a full, literal fulfillment, as if the restored land might actually be mistaken for the original garden, or Paradise, the one planted by Jehovah himself, as Genesis 2:8 describes. Rather, they no doubt understood that Jehovah was reassuring them that their restored land would be beautiful and fruitful. Today the words have a spiritual fulfillment, for we inhabit a restored spiritual land, a condition wherein we serve productively and make his sacred service the center of our lives.',
+      scriptures: ['Ezekiel 36:35']
+    },
+    {
+      id: 'kingdom-rr9-security-promise', topic: 'kingdom', src: 'rr-ch09',
+      stem: 'What does the promise at Ezekiel 28:26 mean for the future?',
+      options: [
+        'God’s people will build houses and plant vineyards and dwell in security when Jehovah judges their scorners.',
+        'God’s people will live in tents for a thousand years, moving from place to place as the earth is restored.',
+        'God’s people will rebuild the ancient city of Jerusalem and make it the capital of the whole earth.',
+        'God’s people will return to the land of Israel and restore its borders exactly as they were in David’s day.',
+        'God’s people will live in tents for a thousand years, moving from place to place as the earth is being restored.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says we will see this promise fulfilled as well: “They will dwell on the land in security and build houses and plant vineyards, and they will dwell in security when I execute judgment on all those around them who treat them with scorn; and they will have to know that I am Jehovah their God,” as Ezekiel 28:26 reads. After all of Jehovah’s enemies are gone, we will enjoy peace and security earth wide, and as we care for the earth we will also be able to take care of ourselves and our loved ones, building comfortable houses to live in and planting vineyards to cultivate.',
+      scriptures: ['Ezekiel 28:26']
     }
   ];
 
