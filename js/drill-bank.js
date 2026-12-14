@@ -2567,6 +2567,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 28, pp. 366-379', title: 'Paradise Restored!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000048',
       summary: 'Isaiah 35 describes the transformation of wilderness into garden: the desert blossoms as the saffron, Lebanon’s glory and Carmel’s splendor are given, and the blind, deaf, lame, and speechless are healed. For the Jews released from Babylon in 537 B.C.E., the prophecy meant both a restored land and restored spiritual health, and they walked home on “the Way of Holiness,” a highway no lion would cross. The fulfillment was limited, for the nation later fell away, so a greater fulfillment came with spiritual Israel and, since 1919, in the spiritual paradise of Jehovah’s people. It will have a physical fulfillment in the Paradise earth, where “grief and sighing must flee away.”'
+    },
+    'ip-1-ch29': {
+      pub: 'ip', ref: 'Chapter 29, pp. 380-393', title: 'A King’s Faith Is Rewarded',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000049',
+      summary: 'Isaiah 36:1–39:8 follows Hezekiah, who repaired Jehovah’s temple, kept a grand Passover, and trusted in Jehovah when Sennacherib’s army threatened Jerusalem. Rabshakeh taunts the city in Hebrew, calling Egypt a crushed reed and arguing that Jehovah had abandoned his people, but Hezekiah spreads the Assyrian letters before Jehovah and prays for God’s name. Isaiah answers that Sennacherib will not enter the city; an angel strikes down 185,000, and Sennacherib is later assassinated by his own sons. Hezekiah’s illness brings a fifteen-year extension and the sign of the shadow going back ten steps. His one lapse—showing his treasures to Babylonian envoys—is prophetically linked to the coming exile.'
     }
   };
 
@@ -36972,6 +36977,440 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind I explains that the Scriptures describe ancient Lebanon as a fruitful land with luxuriant forests and majestic cedars, comparable to the Garden of Eden, as Psalm 29:5, Psalm 72:16, and Ezekiel 28:11-13 show. Sharon was known for its streams and oak forests, and Carmel was famous for its vineyards, orchards, and flower-carpeted slopes, so Isaiah’s promise that the glory of Lebanon and the splendor of Carmel and of Sharon would be given to the restored land pictured a return to Edenic fruitfulness, as Isaiah 35:2 states.',
       scriptures: ['Psalm 29:5', 'Ezekiel 28:11-13', 'Isaiah 35:2']
+    },
+    {
+      id: 'ip1-ch29-hezekiah-start', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Hezekiah show early that he would be a better king than his father Ahaz?',
+      options: [
+        'He ordered Jehovah’s temple repaired and its services resumed, then held a grand Passover.',
+        'He built new high places throughout Judah so that the people could worship more freely.',
+        'He removed the priests who served the calves and appointed his own sons to serve them.',
+        'He made peace with Assyria and paid the tribute that his father had refused to pay.',
+        'He formed an alliance with Egypt and borrowed gold to decorate the temple in Jerusalem richly.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Hezekiah was 25 years old when he became king of Judah, and soon after he came to the throne it became clear that he intended to do what was right in Jehovah’s eyes, as 2 Kings 18:2, 3 records, unlike his father Ahaz, as 2 Kings 16:2 shows. In his first year he ordered Jehovah’s temple repaired and temple services resumed, as 2 Chronicles 29:3, 7, 11 indicates, and then he organized a grand Passover celebration to which the entire nation was invited, including the ten northern tribes, and there had been none like it since the days of King Solomon, as 2 Chronicles 30:1, 25, 26 states.',
+      scriptures: ['2 Kings 18:2, 3', '2 Chronicles 29:3, 7, 11', '2 Chronicles 30:1, 25, 26']
+    },
+    {
+      id: 'ip1-ch29-passover-action', topic: 'living', src: 'ip-1-ch29',
+      stem: 'What did those attending Hezekiah’s Passover do afterward, and what do Christians learn from it?',
+      options: [
+        'They returned home quietly and resumed their former worship, and we learn to be tolerant.',
+        'They collected money for the temple treasury, and we learn to give generously to the work.',
+        'They cut down sacred poles and broke sacred pillars, and we learn not to forsake gathering.',
+        'They demanded that the king appoint new priests, and we learn to respect authority in all things.',
+        'They wrote down the words of the Law, and we learn the value of copying the Scriptures.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that at the conclusion of the Passover celebration those in attendance were moved to cut down the sacred poles, break up the sacred pillars, and pull down the high places and the altars of their false gods, after which they returned to their cities, determined to serve the true God, as 2 Chronicles 31:1 records. True Christians today can learn from this the importance of not forsaking the gathering of themselves together, for such gatherings, whether in local congregations or at assemblies and conventions, play a vital role in their receiving encouragement and being moved to incite one another to love and fine works, as Hebrews 10:23-25 urges.',
+      scriptures: ['2 Chronicles 31:1', 'Hebrews 10:23-25']
+    },
+    {
+      id: 'ip1-ch29-tribute', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Hezekiah try to spare Jerusalem an immediate Assyrian assault?',
+      options: [
+        'He appealed to the king of Egypt to send chariots to defend the walls of the city.',
+        'He surrendered the fortified cities of Judah and withdrew his army into Jerusalem.',
+        'He offered Sennacherib the service of the Judean army in the Assyrian campaign.',
+        'He sent his son as a hostage to Nineveh to guarantee the peace treaty with Assyria for years.',
+        'He agreed to pay an enormous tribute of 300 silver talents and 30 gold talents to Assyria.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Hezekiah had broken the alliance his faithless father Ahaz had concluded with the Assyrians and had even subdued the Philistines, who were allies of Assyria, as 2 Kings 18:7, 8 shows, and this angered the king of Assyria, so that in the fourteenth year of King Hezekiah, Sennacherib came up against all the fortified cities of Judah and seized them, as Isaiah 36:1 records. Perhaps hoping to protect Jerusalem from an immediate assault, Hezekiah agreed to pay Sennacherib an enormous tribute of 300 silver talents and 30 gold talents, as 2 Kings 18:14 states, worth more than $9.5 million at current values.',
+      scriptures: ['2 Kings 18:7, 8', 'Isaiah 36:1', '2 Kings 18:14']
+    },
+    {
+      id: 'ip1-ch29-preparations', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What did Hezekiah and the people of Jerusalem do to prepare for a siege?',
+      options: [
+        'They bought grain from Egypt, dug new cisterns, and stored food for a long siege.',
+        'They sent the women and children to the mountains and burned the houses outside the walls.',
+        'They blocked up water sources outside the city, strengthened the walls, and made weapons.',
+        'They removed the gold from the temple and sent it to Nineveh as a further payment.',
+        'They hired mercenary soldiers from Philistia and stationed them on the northern wall.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that since there was not enough gold and silver in the royal treasury to pay the tribute, Hezekiah retrieved what precious metals he could from the temple and cut down the temple doors, which had been overlaid with gold, and sent them to Sennacherib, as 2 Kings 18:15, 16 records, which satisfied the Assyrian but only for a while. Evidently Hezekiah realized the Assyrians would not leave Jerusalem alone for long, so the people blocked up water sources that could supply water to invading Assyrians, and Hezekiah strengthened the fortifications of Jerusalem and built an arsenal of weapons, including missiles in abundance and shields, as 2 Chronicles 32:4, 5 shows.',
+      scriptures: ['2 Kings 18:15, 16', '2 Chronicles 32:4, 5']
+    },
+    {
+      id: 'ip1-ch29-arm-of-flesh', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'In whom did Hezekiah put his trust when the Assyrian threat grew?',
+      options: [
+        'In the wisdom of his counselors, who advised him to wait for the siege to be lifted by Egypt.',
+        'In the strength of the city walls, which he had raised higher than ever before.',
+        'In Jehovah of armies, for with the Jews there were more than there were with the Assyrian.',
+        'In the bravery of his soldiers, who had defeated the Philistines in recent battles.',
+        'In the Egyptian chariots, which were the finest in the whole of the ancient world.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Hezekiah put his trust, not in clever war strategies or in fortifications, but in Jehovah of armies, for he admonished his military chiefs: “Be courageous and strong. Do not be afraid nor be terrified because of the king of Assyria and on account of all the crowd that is with him; for with us there are more than there are with him. With him there is an arm of flesh, but with us there is Jehovah our God to help us and to fight our battles,” as 2 Chronicles 32:7, 8 records, and the people began to brace themselves upon the words of Hezekiah the king of Judah.',
+      scriptures: ['2 Chronicles 32:7, 8']
+    },
+    {
+      id: 'ip1-ch29-rabshakeh', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'Who was Rabshakeh, and whom did he meet outside Jerusalem’s wall?',
+      options: [
+        'A merchant of Nineveh sent with two servants, met by the watchmen on the city wall.',
+        'A priest of Nisroch sent with two scribes, met by the elders of the city at the gate.',
+        'A prophet of Ashur sent with two officers, met by Isaiah at the upper pool of the city of Jerusalem.',
+        'A brother of Sennacherib sent alone, met by King Hezekiah himself in the temple court.',
+        'A military officer sent with two other dignitaries, met by Eliakim, Shebna, and Joah the recorder.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Sennacherib dispatched Rabshakeh, a military title rather than a personal name, along with two other dignitaries to Jerusalem to demand the city’s surrender, as 2 Kings 18:17 shows. These were met outside the city wall by three of Hezekiah’s representatives, Eliakim the overseer of Hezekiah’s household, Shebna the secretary, and Joah the son of Asaph the recorder, as Isaiah 36:2, 3 records.',
+      scriptures: ['2 Kings 18:17', 'Isaiah 36:2, 3']
+    },
+    {
+      id: 'ip1-ch29-confidence', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What was Rabshakeh’s aim, and with what question did he open his appeal?',
+      options: [
+        'To arrange a treaty, he asked: “On what terms will the king of Judah make peace with Assyria?”',
+        'To summon the king, he asked: “Why has Hezekiah shut himself up in the house of Jehovah?”',
+        'To persuade Jerusalem to surrender, he asked: “What is this confidence in which you trust?”',
+        'To demand the temple treasures, he asked: “What is this wealth that your God has given you?”',
+        'To collect the tribute, he asked: “Where is the gold that your king promised to our lord?”'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Rabshakeh’s aim was simple, to convince Jerusalem to surrender without a fight, and speaking in Hebrew he first cried out: “What is this confidence in which you have trusted? In whom have you put trust, that you have rebelled against me?” at Isaiah 36:4, 5. He then taunted the frightened Jews, reminding them that they were completely isolated and had no one to turn to for support.',
+      scriptures: ['Isaiah 36:4, 5']
+    },
+    {
+      id: 'ip1-ch29-crushed-reed', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'Why was Egypt “a crushed reed” that could not help Judah?',
+      options: [
+        'Egypt had been struck by a plague that killed a large part of its army and its horses.',
+        'Egypt had divided into two kingdoms and was fighting a civil war along the Nile delta.',
+        'Egypt had lost its chariots in a flood of the Nile and could not rebuild them.',
+        'Egypt had been conquered by Ethiopia, and its Pharaoh Tirhakah was an Ethiopian.',
+        'Egypt had signed a treaty with Assyria and had promised not to aid the Judean rebels.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Rabshakeh taunted the Jews by asking whether they would turn to that “crushed reed,” Egypt, at Isaiah 36:6. At this time Egypt did resemble a crushed reed, for that former world power had been temporarily conquered by Ethiopia, and Egypt’s present Pharaoh, King Tirhakah, was not an Egyptian but an Ethiopian, and he was about to be defeated by Assyria, as 2 Kings 19:8, 9 shows, so since Egypt could not save itself it would be of little help to Judah.',
+      scriptures: ['Isaiah 36:6', '2 Kings 19:8, 9']
+    },
+    {
+      id: 'ip1-ch29-high-places', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'Why did Rabshakeh argue that Jehovah would not fight for his people, and what are the facts?',
+      options: [
+        'He said Hezekiah had removed Jehovah’s high places, but the Jews had returned to Jehovah.',
+        'He said Jehovah was only a local god, but the Jews knew that he ruled all the earth.',
+        'He said Jehovah had died in the temple, but the Jews knew that he had spoken through Isaiah.',
+        'He said Jehovah had made a covenant with Assyria, but the Jews knew that no such covenant existed.',
+        'He said Jehovah was angry with the priests, but the Jews knew that the priests were faithful.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Rabshakeh argued that Jehovah would not fight for his people because he was displeased with them, asking at Isaiah 36:7: “In case you should say to me, ‘It is Jehovah our God in whom we have trusted,’ is he not the one whose high places and whose altars Hezekiah has removed?” Of course, far from rejecting Jehovah by tearing down the high places and the altars in the land, the Jews had actually returned to Jehovah, so Rabshakeh’s reasoning was completely mistaken.',
+      scriptures: ['Isaiah 36:7']
+    },
+    {
+      id: 'ip1-ch29-two-thousand-horses', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What arrogant challenge did Rabshakeh issue, and what does Proverbs 21:31 say?',
+      options: [
+        'He offered 2,000 swords, but “the victory belongs to Jehovah,” not to the swordsmen.',
+        'He offered 2,000 shields, but “the defense belongs to Jehovah,” not to the shields.',
+        'He offered 2,000 chariots, but “the shield belongs to Jehovah,” not to the chariots of war.',
+        'He offered 2,000 spears, but “the battle belongs to Jehovah,” not to the spearmen.',
+        'He offered 2,000 horses, but “salvation belongs to Jehovah,” not to the cavalry riders.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Rabshakeh reminded the Jews that militarily they were hopelessly outclassed, issuing the arrogant challenge at Isaiah 36:8: “Let me give you two thousand horses to see whether you are able, on your part, to put riders upon them.” In reality it did not matter whether Judah’s trained cavalry were many or few, for salvation does not depend upon superior military strength, as Proverbs 21:31 explains: “The horse is something prepared for the day of battle, but salvation belongs to Jehovah.”',
+      scriptures: ['Isaiah 36:8', 'Proverbs 21:31']
+    },
+    {
+      id: 'ip1-ch29-jews-language', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'Why did Rabshakeh insist on speaking in “the Jews’ language”?',
+      options: [
+        'He hoped the officials would repeat his words to Hezekiah exactly as he had spoken them.',
+        'He did not understand the Syrian language and had no interpreter available that day.',
+        'He was instructed by Sennacherib to insult the Judean officials in their own tongue.',
+        'He wanted to sow doubt and fear in the men on the wall so the city would surrender.',
+        'He wanted the common people to learn the Assyrian terms for surrender and tribute.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Hezekiah’s representatives were concerned about the effect Rabshakeh’s arguments would have on the men who could hear him from the top of the city wall, so they requested at Isaiah 36:11 that he speak to them in the Syrian language and not in the Jews’ language in the ears of the people on the wall. But Rabshakeh had no intention of doing that, for he wanted to sow seeds of doubt and fear in the Jews so that they would surrender and Jerusalem could be conquered without a fight, as Isaiah 36:12 shows.',
+      scriptures: ['Isaiah 36:11', 'Isaiah 36:12']
+    },
+    {
+      id: 'ip1-ch29-temptation', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Rabshakeh try to tempt the listening Jews to surrender?',
+      options: [
+        'He promised that the exiles could return within a year and rebuild their ruined cities.',
+        'He promised each one his own vine and fig tree and water, then a land like their own.',
+        'He promised that no one would be killed and that the temple would be left standing.',
+        'He promised that the tribute would be cancelled and that the taxes would be reduced.',
+        'He promised that the Assyrian king would worship Jehovah in the temple at Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 36:13-17, where Rabshakeh warns the inhabitants not to let Hezekiah deceive them and then tries to tempt those listening by painting a picture of life under Assyrian rule: “Make a capitulation to me and come out to me and eat each one from his own vine and each one from his own fig tree and drink each one the water of his own cistern, until I come and actually take you to a land like your own land, a land of grain and new wine, a land of bread and vineyards.” There would be no harvest for the Jews that year, so the prospect of grapes and cool water was very appealing.',
+      scriptures: ['Isaiah 36:13-17']
+    },
+    {
+      id: 'ip1-ch29-gods-of-nations', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Rabshakeh use the fall of Samaria and other nations against Judah?',
+      options: [
+        'He said the gods of the Philistines had made a treaty with Assyria to spare their cities.',
+        'He said the gods of Assyria were stronger than the gods of Egypt and of Ethiopia.',
+        'He said the gods of Hamath, Arpad, and Sepharvaim had not delivered their worshipers.',
+        'He said the gods of Babylon would soon destroy Assyria if the siege were not lifted.',
+        'He said the gods of Judah had already fled from the temple and were hiding in the hills.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 36:18-20, where Rabshakeh warns the Jews against believing Hezekiah should he say that Jehovah would deliver them, and reminds them that the gods of Samaria were unable to prevent the ten tribes from being overcome by the Assyrians, demanding: “Where are the gods of Hamath and Arpad? Where are the gods of Sepharvaim? And have they delivered Samaria out of my hand?” Of course, Rabshakeh, a worshiper of false gods, did not understand the big difference between apostate Samaria, whose false gods had no power to save, as 2 Kings 17:7, 17, 18 shows, and Jerusalem under Hezekiah, which had turned its back on false gods.',
+      scriptures: ['Isaiah 36:18-20', '2 Kings 17:7, 17, 18']
+    },
+    {
+      id: 'ip1-ch29-silence', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Hezekiah’s representatives answer Rabshakeh, and why?',
+      options: [
+        'They tore their garments and threw dust on their heads in front of the Assyrian officers.',
+        'They kept silent and said not a word, because the king had commanded them not to answer.',
+        'They promised to bring his terms to the king and asked him to wait at the wall.',
+        'They answered him boldly in Hebrew and told him that Jehovah would defend the city.',
+        'They invited him into the city to present his case before the king in the palace.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the three Judean representatives did not try to explain the difference between Samaria and Jerusalem to Rabshakeh, but they continued to keep silent and did not answer him a word, for the commandment of the king was: “You must not answer him,” as Isaiah 36:21 records. Eliakim, Shebna, and Joah then returned to Hezekiah and made an official report of the words of Rabshakeh, as Isaiah 36:22 shows.',
+      scriptures: ['Isaiah 36:21', 'Isaiah 36:22']
+    },
+    {
+      id: 'ip1-ch29-day-of-distress', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What did Hezekiah do when he heard Rabshakeh’s report?',
+      options: [
+        'He ordered the gates closed and forbade anyone to speak of the Assyrian demands.',
+        'He went to Jehovah’s temple and sent emissaries in sackcloth to inquire of Isaiah.',
+        'He went up on the wall and answered Rabshakeh himself in the hearing of the people.',
+        'He sent messengers to Egypt asking Pharaoh to send chariots without delay.',
+        'He called a council of war and ordered the army to prepare for a night attack.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says King Hezekiah now had a decision to make, whether Jerusalem would surrender to the Assyrians, join forces with Egypt, or stand her ground and fight, and under great pressure he went to Jehovah’s temple while dispatching Eliakim and Shebna, along with the older men of the priests, to inquire of Jehovah through the prophet Isaiah, as Isaiah 37:1, 2 records. Dressed in sackcloth, the king’s emissaries approach Isaiah, saying that the day was a day of distress and of rebuke and of scornful insolence, as Isaiah 37:3-5 shows.',
+      scriptures: ['Isaiah 37:1, 2', 'Isaiah 37:3-5']
+    },
+    {
+      id: 'ip1-ch29-do-not-be-afraid', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Jehovah reassure the Jews through Isaiah after Rabshakeh’s taunts?',
+      options: [
+        '“Pay the tribute,” for the Assyrian would then withdraw and leave the city in peace.',
+        '“Wait patiently,” for the siege would be lifted when the Egyptians arrived with many chariots.',
+        '“Be strong,” for he would send the angel to destroy the Assyrian camp that very night.',
+        '“Do not be afraid,” for he would put a spirit in the Assyrian to return home and fall there.',
+        '“Open the gates,” for the Assyrian would show mercy to those who surrendered quickly.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that yes, the Assyrians were challenging the living God, and through Isaiah Jehovah reassured the Jews at Isaiah 37:6, 7: “Do not be afraid because of the words that you have heard with which the attendants of the king of Assyria spoke abusively of me. Here I am putting a spirit in him, and he must hear a report and return to his own land; and I shall certainly cause him to fall by the sword in his own land.”',
+      scriptures: ['Isaiah 37:6, 7']
+    },
+    {
+      id: 'ip1-ch29-letters', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What did Sennacherib send to Hezekiah after Rabshakeh was called away?',
+      options: [
+        'A demand that Hezekiah come to Libnah in person to bow before the king of Assyria.',
+        'A gift of horses and chariots as a reward for the tribute that Hezekiah had already paid.',
+        'A peace treaty offering to withdraw in exchange for the surrender of the temple treasures.',
+        'Threatening letters describing what the inhabitants could expect if they refused to surrender.',
+        'A copy of the Assyrian records listing all the nations that his forefathers had brought to ruin.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Rabshakeh was called away to be at Sennacherib’s side while the king waged war at Libnah, as Isaiah 37:8 shows, but his departure brought no letup of pressure on Hezekiah, for Sennacherib sent threatening letters describing what the inhabitants of Jerusalem could expect if they refused to surrender. At Isaiah 37:9-13 the Assyrian asks whether the gods of the nations his forefathers brought to ruin delivered them, and where the king of Hamath and the king of Arpad and the king of the city of Sepharvaim were, basically saying that resistance would only bring more trouble.',
+      scriptures: ['Isaiah 37:8', 'Isaiah 37:9-13']
+    },
+    {
+      id: 'ip1-ch29-prayer-motive', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What was Hezekiah’s primary concern in his prayer at the temple?',
+      options: [
+        'That all the kingdoms of the earth might know that Jehovah alone is the true God.',
+        'That the army of Judah might be strengthened to defeat the Assyrians in battle.',
+        'That the people might be spared the famine that the siege would surely bring.',
+        'That the temple treasures might be recovered from the hand of the Assyrian king.',
+        'That his own life might be spared so that he could raise a son to rule after him in peace.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Hezekiah spread Sennacherib’s letters out before Jehovah in the temple, as Isaiah 37:14 records, and in heartfelt prayer he implored Jehovah to give ear to the Assyrian’s threats, concluding with the words: “And now, O Jehovah our God, save us out of his hand, that all the kingdoms of the earth may know that you, O Jehovah, are God alone,” as Isaiah 37:15-20 states. From this it is clear that Hezekiah was primarily concerned, not with his own deliverance, but with the reproach that would be heaped upon Jehovah’s name if Assyria defeated Jerusalem.',
+      scriptures: ['Isaiah 37:14', 'Isaiah 37:15-20']
+    },
+    {
+      id: 'ip1-ch29-virgin-daughter', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Jehovah answer the Assyrian’s boasts through Isaiah?',
+      options: [
+        '“The virgin daughter of Zion has despised you,” and a hook would lead him back home.',
+        '“The mountain of Jehovah has swallowed you,” and the earth would open beneath him.',
+        '“The king of Egypt has outlasted you,” and the chariots would drive him from the land.',
+        '“The angel of Jehovah has marked you,” and a plague would strike his whole household.',
+        '“The daughter of Babylon has defeated you,” and a sword would fall upon his army.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah’s answer to Hezekiah’s prayer came through Isaiah: Jerusalem must not surrender but must stand her ground, and speaking as to Sennacherib, Isaiah boldly stated at Isaiah 37:21, 22: “The virgin daughter of Zion has despised you, she has held you in derision. Behind you the daughter of Jerusalem has wagged her head mockingly.” Jehovah then added, in effect, that Sennacherib was not invincible, that his plans would be frustrated, and that Jehovah would put a hook in his nose and lead him back to Assyria, as Isaiah 37:23-29 shows.',
+      scriptures: ['Isaiah 37:21, 22', 'Isaiah 37:23-29']
+    },
+    {
+      id: 'ip1-ch29-sign', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What sign did Jehovah give Hezekiah that his promise would be fulfilled?',
+      options: [
+        'They would see a pillar of cloud by day and a pillar of fire by night above the temple.',
+        'They would watch the shadow go forward ten steps on the stairway of the palace of Ahaz.',
+        'They would eat the growth from spilled kernels, then self-sown grain, and then sow and reap.',
+        'They would find the Assyrian camp deserted and take its provisions for their own food.',
+        'They would receive grain from Egypt until the Assyrian army had left the land for good and all.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 37:30: “This will be the sign for you: There will be an eating this year of the growth from spilled kernels, and in the second year grain that shoots up of itself; but in the third year sow seed, you people, and reap, and plant vineyards and eat their fruitage.” Jehovah would provide food for the trapped Jews, who could eat from the gleanings of the preceding year’s harvest, and though the following year was a sabbath year in which they must let their fields lie fallow, as Exodus 23:11 shows, enough grain would sprout to sustain them.',
+      scriptures: ['Isaiah 37:30', 'Exodus 23:11']
+    },
+    {
+      id: 'ip1-ch29-take-root', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How does Jehovah compare the survivors of the house of Judah to a plant?',
+      options: [
+        'They will wither like grass in the summer heat, but their seed will remain in the ground.',
+        'They will be watered by the rains of heaven and will yield fruit only after many years.',
+        'They will be cut down like a tree, but a shoot will spring from the stump in later years.',
+        'They will be transplanted to a distant land, where they will flourish among the surrounding nations.',
+        'They will take root downward and produce fruitage upward, firmly established in the land.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah now compared his people to a plant that cannot easily be uprooted, promising at Isaiah 37:31, 32 that those who escape of the house of Judah will certainly take root downward and produce fruitage upward. Yes, those who trust in Jehovah have nothing to fear, and they and their offspring will remain firmly established in the land.',
+      scriptures: ['Isaiah 37:31, 32']
+    },
+    {
+      id: 'ip1-ch29-city-spared', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What did Jehovah foretell about Sennacherib’s attack on Jerusalem?',
+      options: [
+        'He would take the city and carry the treasures to Nineveh, but the temple would be spared.',
+        'He would enter the city, but the angel of Jehovah would strike him at the temple gate.',
+        'He would surround the city for three years, but the famine would not affect the people.',
+        'He would not enter the city, shoot an arrow there, or cast up a siege rampart against it.',
+        'He would demand the surrender of the city, but Hezekiah would refuse and fight a battle.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 37:33, 34: “He will not come into this city, nor will he shoot an arrow there, nor confront it with a shield, nor cast up a siege rampart against it. By the way by which he came he will return, and into this city he will not come.” There would be no battle between Assyria and Jerusalem after all, and surprisingly it would be the Assyrians, not the Jews, who were defeated without a fight.',
+      scriptures: ['Isaiah 37:33, 34']
+    },
+    {
+      id: 'ip1-ch29-185000', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How were Jehovah’s words about Sennacherib fulfilled?',
+      options: [
+        'The Babylonians besieged Nineveh, and Sennacherib was forced to make peace with Judah.',
+        'An angel struck down 185,000 troops, and Sennacherib fled home and was later assassinated.',
+        'The Egyptian army attacked the Assyrians, and Sennacherib was killed in the battle.',
+        'A plague spread through the Assyrian army, and Sennacherib returned home in disgrace.',
+        'An earthquake destroyed the Assyrian camp, and Sennacherib himself died in the ruins of his own tent.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that true to his word, Jehovah sent an angel who struck down the cream of Sennacherib’s troops, 185,000 men, apparently at Libnah, and Sennacherib himself woke up to find the leaders, chiefs, and mighty men of his army dead. Shamefaced, he returned to Nineveh, but despite his resounding defeat he stubbornly remained devoted to his false god Nisroch, and some years later, while worshiping in the temple of Nisroch, he was assassinated by two of his sons, so that lifeless Nisroch again proved powerless to save, as Isaiah 37:35-38 records.',
+      scriptures: ['Isaiah 37:35-38']
+    },
+    {
+      id: 'ip1-ch29-illness', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What crisis did Hezekiah face about the time Sennacherib came against Judah?',
+      options: [
+        'He learned that the ten tribes had made an alliance with Assyria against Jerusalem.',
+        'He fell gravely ill and was told by Isaiah that he would die, and he had no son yet.',
+        'He was accused of treason by his own officials and was almost removed from the throne.',
+        'He was wounded by an arrow from the wall and could not lead the defense of the city.',
+        'He received a demand from Egypt that he surrender the temple treasures immediately.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that about the time Sennacherib first came up against Judah, Hezekiah fell gravely ill and Isaiah told him that he was going to die, as Isaiah 38:1 records. The 39-year-old king was devastated, for his concern was not only for his own well-being but also for the future of the people, since Jerusalem and Judah were in danger of being invaded by the Assyrians, and if Hezekiah died, who would lead the fight? At that time Hezekiah had no son to assume the rulership, so in fervent prayer he begged Jehovah to show him mercy, as Isaiah 38:2, 3 shows.',
+      scriptures: ['Isaiah 38:1', 'Isaiah 38:2, 3']
+    },
+    {
+      id: 'ip1-ch29-fifteen-years', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Jehovah answer Hezekiah’s prayer for mercy?',
+      options: [
+        'He added fifteen years to his days and promised to deliver him and the city from Assyria.',
+        'He added seven years to his days and promised to give him a son to rule after him.',
+        'He healed him at once but told him that he would still die before the siege had ended.',
+        'He healed him and told him that he would live to see the temple rebuilt in his day.',
+        'He healed him and told him that the Assyrians would withdraw without a single battle at all.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah had not yet left the palace courtyards when Jehovah sent him back to the stricken king’s bedside with another message at Isaiah 38:4-6: “I have heard your prayer. I have seen your tears. Here I am adding onto your days fifteen years; and out of the palm of the king of Assyria I shall deliver you and this city, and I will defend this city,” as 2 Kings 20:4, 5 also records. Jehovah confirmed his promise with the unusual sign that the shadow on the steps of Ahaz would retrace backward ten steps, as Isaiah 38:7, 8 states.',
+      scriptures: ['Isaiah 38:4-6', 'Isaiah 38:7, 8']
+    },
+    {
+      id: 'ip1-ch29-shadow-back', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What miracle involving the shadow did Jehovah perform as a sign to Hezekiah?',
+      options: [
+        'The shadow of the Mount of Olives stretched across the Kidron Valley at sunset.',
+        'The shadow on the stairway of Ahaz retraced its path backward ten steps in the sight of all.',
+        'The shadow of the sundial disappeared completely for three hours at noon.',
+        'The shadow on the wall of the palace grew to cover the whole city of Jerusalem in a single hour.',
+        'The shadow of the temple filled the courtyard for a whole day and night.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah confirmed his promise with an unusual sign at Isaiah 38:7, 8a: “Here I am making the shadow of the steps that had gone down on the steps of the stairs of Ahaz by the sun retrace backward ten steps.” According to the Jewish historian Josephus, there was a staircase inside the royal palace, probably with a column near it, and when the sun’s rays hit the column they cast a shadow on the stairs by which one could measure the time of day, and now after the shadow drifted down the steps in the usual way, it retraced its path backward ten steps, as Isaiah 38:8b records.',
+      scriptures: ['Isaiah 38:7, 8a', 'Isaiah 38:8b']
+    },
+    {
+      id: 'ip1-ch29-manasseh', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What was one result of the lengthening of Hezekiah’s life?',
+      options: [
+        'His first son, Josiah, was born about three years later and did what was right.',
+        'His first son, Ahaz, was born about three years later and followed the calves of Dan and Bethel.',
+        'His daughter, Hephzibah, was born later and became the mother of a faithful king.',
+        'He had no children at all, so the throne passed to a distant relative of David.',
+        'His first son, Manasseh, was born about three years later and grew up to do what was bad.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that about three years after Hezekiah’s miraculous recovery his first son, Manasseh, was born, as 2 Chronicles 32:24 and 2 Chronicles 33:1-6 indicate. When Manasseh grew up he did not show appreciation for God’s compassion, without which he would not have been born, but instead during most of his lifetime he did on a large scale what was bad in Jehovah’s eyes.',
+      scriptures: ['2 Chronicles 32:24', '2 Chronicles 33:1-6']
+    },
+    {
+      id: 'ip1-ch29-proverbs', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'How did Hezekiah show that he treasured God’s Word?',
+      options: [
+        'He commissioned the priests to translate the Scriptures into the Syrian language.',
+        'He wrote out the whole of the Law and placed a copy beside the ark of the covenant.',
+        'He gathered the prophets into a school where they could study the writings of Moses and the Law.',
+        'He ordered that the Psalms be sung every morning and evening in the temple courts.',
+        'He arranged for the compiling of the material now found in Proverbs chapters 25 to 29.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that like his forefather David, Hezekiah was a man of faith who treasured God’s Word, and according to Proverbs 25:1 he arranged for the compiling of the material now found in Proverbs chapters 25 to 29. Some believe that he also composed the 119th Psalm, and the moving song of gratitude that Hezekiah composed after recovering from his illness shows him to be a man of deep feeling, for he concluded that the most important thing in life is to be able to praise Jehovah at his temple all the days of our life, as Isaiah 38:9-20 shows.',
+      scriptures: ['Proverbs 25:1', 'Isaiah 38:9-20']
+    },
+    {
+      id: 'ip1-ch29-lapse', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What serious error in judgment did Hezekiah make after being healed?',
+      options: [
+        'He ordered the high places rebuilt so that the people of the land could worship there.',
+        'He showed the Babylonian envoys all his treasures, his armory, and all his dominion.',
+        'He dismissed Isaiah from the palace and refused to consult him about the future.',
+        'He refused to pay the tribute to Assyria and provoked another attack on the city.',
+        'He agreed to marry a princess of Babylon and brought her idols into the palace.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although faithful, Hezekiah was imperfect and made a serious error in judgment sometime after Jehovah healed him, for at Isaiah 39:1, 2 Merodachbaladan the son of Baladan the king of Babylon sent letters and a gift to Hezekiah, and Hezekiah began to rejoice over them and showed them his treasure-house, the silver and the gold and the balsam oil and the good oil and all his armory and all that was found in his treasures, so that there proved to be nothing he did not show them.',
+      scriptures: ['Isaiah 39:1, 2']
+    },
+    {
+      id: 'ip1-ch29-consequences', topic: 'bible', src: 'ip-1-ch29',
+      stem: 'What did Isaiah foretell as a consequence of Hezekiah’s mistake?',
+      options: [
+        'The Babylonians would spare the treasures but carry the king himself into exile at once.',
+        'The Assyrians would return and take the city, and the temple would be burned to the ground.',
+        'The Philistines would recover their cities and rule over Judah for many generations.',
+        'All that was in his house would be carried to Babylon, and some of his sons would serve there.',
+        'A famine would come upon the land, and the people would eat bread by weight for seven long years.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that even after the stinging defeat by Jehovah’s angel, Assyria continued to pose a threat to many nations, including Babylon, and Hezekiah may have wanted to impress the king of Babylon as a possible future ally, but Jehovah did not want the inhabitants of Judah to consort with their enemies; he wanted them to trust in him. Through Isaiah, Jehovah disclosed the future at Isaiah 39:3-7, saying that days were coming when all that was in Hezekiah’s own house and that his forefathers had stored up would be carried to Babylon, nothing being left, and some of his own sons would become court officials in the palace of the king of Babylon.',
+      scriptures: ['Isaiah 39:3-7']
+    },
+    {
+      id: 'ip1-ch29-humbled', topic: 'living', src: 'ip-1-ch29',
+      stem: 'How did Hezekiah respond to Isaiah’s sentence, and what does his example teach us?',
+      options: [
+        'He humbled himself for the haughtiness of his heart, and Jehovah’s indignation was withheld.',
+        'He ordered the Babylonians to be killed, but Jehovah prevented the messengers from leaving.',
+        'He argued with Isaiah and tried to justify himself, but Jehovah sent a famine upon the whole land.',
+        'He tore his garments and went into exile, but Jehovah brought him back after seven years.',
+        'He asked Isaiah to reverse the sentence, but Jehovah refused to change his decision.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that apparently referring to the incident in which Hezekiah showed his treasure to the Babylonians, 2 Chronicles 32:26 states that Hezekiah humbled himself for the haughtiness of his heart, he and the inhabitants of Jerusalem, and Jehovah’s indignation did not come upon them in the days of Hezekiah. Despite his imperfection Hezekiah was a man of faith who knew that Jehovah is a real person who has feelings, and when under pressure he prayed fervently, and Jehovah answered him, granting him peace for the rest of his days, as Isaiah 39:8 shows; when problems arise, may we, like Hezekiah, look to Jehovah for wisdom, as James 1:5 and Hebrews 11:6 urge.',
+      scriptures: ['2 Chronicles 32:26', 'Isaiah 39:8', 'James 1:5']
     }
   ];
 
