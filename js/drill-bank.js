@@ -2557,6 +2557,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 26, pp. 342-353', title: '“No Resident Will Say: ‘I Am Sick’”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000046',
       summary: 'Isaiah 33 answers the spiritually sick nation’s need for healing. Assyria, Jehovah’s “rod,” despoils without being despoiled—until Jehovah says, “You will be despoiled.” The despoiler’s spoil is gathered like locust swarms, for Jehovah rises up. The faithless heroes cry out and the messengers of peace weep, but the one “walking in continual righteousness” resides on the heights with bread given and water unfailing. Exiles are promised a King in his handsomeness, Zion as an undisturbed abiding place with rivers and canals, and Jehovah as Judge, Statute-giver, and King. Finally, “No resident will say: ‘I am sick’”—first a spiritual healing and then, in the new world, a physical one.'
+    },
+    'ip-1-ch27': {
+      pub: 'ip', ref: 'Chapter 27, pp. 354-365', title: 'Jehovah Pours Out Indignation Upon the Nations',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000047',
+      summary: 'Isaiah 34 summons the nations to hear Jehovah’s controversy. His indignation is against all the nations and their armies, and their bloodguilt is repaid, for Jehovah always demands an accounting. The symbolic “heavens,” human governments, will be rolled up like a book scroll and their armies will shrivel like leaves. Edom, descendants of Esau who hated Jacob, is singled out: its sword-drenched judgment comes in “a year of retributions for the legal case over Zion,” and its land becomes burning pitch and a haunt of pelicans, porcupines, owls, and jackals. Christendom is the modern Edom. The “book of Jehovah” guarantees that not one of these creatures is missing—“each one her mate.”'
     }
   };
 
@@ -36346,6 +36351,286 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says there will be a grander fulfillment of Isaiah 33:24 after Armageddon, in God’s new world. Under the rulership of the Messianic Kingdom, humans will experience a great physical healing along with their spiritual healing, as Revelation 21:3, 4 shows, and miracles like those Jesus performed will no doubt take place on a global scale, so that the blind will see, the deaf will hear, and the lame will walk, as Isaiah 35:5, 6 promises, allowing survivors to share in bringing the earth to a paradisaic condition. Later, when the resurrection begins, those coming back to life will be raised with good health, as Revelation 20:5, 6 indicates.',
       scriptures: ['Revelation 21:3, 4', 'Isaiah 35:5, 6', 'Revelation 20:5, 6']
+    },
+    {
+      id: 'ip1-ch27-patient-with-enemies', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'Of what can we be certain regarding Jehovah’s patience with his enemies?',
+      options: [
+        'His patience applies only to his servants, never to the nations that oppose him.',
+        'His patience means that the wicked will be given a second chance after the great Armageddon.',
+        'Because he is patient, he will never bring destruction upon any of his enemies.',
+        'Though he is patient for a time, he always demands an accounting from his enemies.',
+        'His patience is a sign of weakness, so his enemies no longer fear his judgments.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah God is patient not only with his faithful servants but also, when his purpose warrants it, with his enemies, as 1 Peter 3:19, 20 and 2 Peter 3:15 show. Jehovah’s adversaries may view his patience as an inability or an unwillingness to act, but as the 34th chapter of Isaiah shows, in the end Jehovah always demands an accounting from his enemies, as Zephaniah 3:8 likewise states, and he had his own due time for retribution, as Deuteronomy 32:35 indicates.',
+      scriptures: ['1 Peter 3:19, 20', '2 Peter 3:15', 'Zephaniah 3:8']
+    },
+    {
+      id: 'ip1-ch27-purpose-vengeance', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What is the primary purpose of God’s executing vengeance?',
+      options: [
+        'To give the earth to the meek and to remove every trace of human government forever.',
+        'To satisfy his anger against mankind and to show that he is stronger than the nations.',
+        'To teach the nations a lesson so that they will repent and worship him before it ends.',
+        'To demonstrate his own sovereignty, glorify his name, and to vindicate his servants.',
+        'To prove to the angels that his judgments are right and that Satan has been a liar.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the primary purpose of God’s executing vengeance is to demonstrate his sovereignty and glorify his name, as Psalm 83:13-18 shows. His retribution also vindicates his servants as being truly his representatives and delivers them from undesirable circumstances, and moreover Jehovah’s vengeance is always in full harmony with his justice, as Psalm 58:10, 11 indicates.',
+      scriptures: ['Psalm 83:13-18', 'Psalm 58:10, 11']
+    },
+    {
+      id: 'ip1-ch27-invitation-nations', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What invitation does Jehovah extend to the nations through Isaiah?',
+      options: [
+        '“Come up close, you nations, to hear; and you national groups, pay attention to me.”',
+        '“Come up here, you nations, and see; and you national groups, behold the King.”',
+        '“Bow down, you nations, and worship; and you national groups, bring your gifts.”',
+        '“Flee, you nations, to the mountains; and you national groups, hide from his great anger.”',
+        '“Listen, you nations, and repent; and you national groups, turn from your idols.”'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 34:1: “Come up close, you nations, to hear; and you national groups, pay attention. Let the earth and that which fills it listen, the productive land and all its produce.” The prophet had repeatedly spoken against ungodly nations, and now he was about to summarize the divine denunciations against them, in language reminiscent of Psalm 24:1, and Isaiah says that all the earth will be covered with this message, a prophecy that has come true as Jehovah’s Witnesses preach to the most distant part of the earth, as Acts 1:8 shows.',
+      scriptures: ['Isaiah 34:1', 'Psalm 24:1', 'Acts 1:8']
+    },
+    {
+      id: 'ip1-ch27-bloodguilt', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'For what are the nations called to account, and what does “the mountains must melt” mean?',
+      options: [
+        'For idolatry; the mountains melt because the idols are thrown into the valleys below.',
+        'For bloodguilt; the mountains melt because the blood demanded back dissolves them all.',
+        'For pride; the mountains melt because the nations have lifted up their towers against him.',
+        'For greed; the mountains melt because the nations have stripped them of their forests.',
+        'For blasphemy; the mountains melt because the nations have cursed the name of Jehovah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says attention is drawn to the bloodguilt of the nations, and today the nations of Christendom have the most bloodguilt of all, for in two world wars and in many smaller conflicts they have soaked the earth with human blood. The Creator is the great Life-Giver, as Psalm 36:9 shows, and his law sets the standard, “You must give soul for soul,” as Exodus 21:23-25 and Genesis 9:4-6 state, so he will cause the blood of the nations to flow to their death. The blood asked back will be enough to melt, or dissolve, as it were, the mountains, and with the destruction of their military forces the nations will see the fall of their governments, which are pictured as mountains, as Daniel 2:35, 44, 45 and Revelation 17:9 show.',
+      scriptures: ['Psalm 36:9', 'Genesis 9:4-6', 'Daniel 2:35, 44, 45']
+    },
+    {
+      id: 'ip1-ch27-army-heavens', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What is meant by “the army of the heavens” that must rot away?',
+      options: [
+        'The demons who rule over the nations and who will be bound for a thousand years.',
+        'The angels who rebelled with Satan and who will be destroyed along with him.',
+        'The literal stars and planets, which will fall from their places in the last days.',
+        'The priests and prophets of false religion, who will be exposed before all mankind at last.',
+        'The combined armies of human governments, which are likened to heavens ruling over men.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the expression “all those of the army of the heavens” does not mean the literal stars and planets, for Isaiah 34:5, 6 speak of a sword of execution being drenched with blood in those heavens, so this must be a symbol of something in the human realm, as 1 Corinthians 15:50 suggests, for at Isaiah 34:4 the heavens are rolled up like a scroll. Because of their loftiness as superior authorities, the governments of mankind are likened to heavens ruling over earthly human society, as Romans 13:1-4 shows, so the army of the heavens represents the combined armies of those governments.',
+      scriptures: ['Isaiah 34:4', '1 Corinthians 15:50', 'Romans 13:1-4']
+    },
+    {
+      id: 'ip1-ch27-book-scroll', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'In what way do the symbolic heavens prove to be “just like a book scroll”?',
+      options: [
+        'When the writing fades, the laws of the nations are forgotten by their own subjects.',
+        'When the scroll is opened, the secrets of every government are read aloud before all mankind.',
+        'When the seal is broken, the seven plagues are poured out upon the throne of the beast.',
+        'When the final page of their history is reached, human governments are rolled up and ended.',
+        'When the book is closed, the names of the wicked are blotted out of the book of life.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that to the naked eye the literal heavens appear curved, like an ancient book scroll, the writing of which was generally on the inner side, and when the material written on the inner side has passed before the eyes of the reader, the finished scroll is rolled up and put away. Similarly, the heavens must be rolled up just like a book scroll, at Isaiah 34:4, in that human governments must come to their end, and reaching the final page of their history they must be brought to their finish at Armageddon, while their armies fall like withered leaves, as Psalm 102:26, Isaiah 51:6, and Revelation 6:12-14 also show.',
+      scriptures: ['Isaiah 34:4', 'Psalm 102:26', 'Revelation 6:12-14']
+    },
+    {
+      id: 'ip1-ch27-esau-birthright', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What is the origin of Edom, and why did it become Israel’s enemy?',
+      options: [
+        'Edom descends from Amalek, who attacked the Israelites on their way out of Egypt.',
+        'Edom descends from Canaan, who was cursed by Noah and whose sons served Shem.',
+        'Edom descends from Esau, who sold his birthright to Jacob and then hated his brother.',
+        'Edom descends from Lot, who settled near Sodom and whose sons became two nations.',
+        'Edom descends from Ishmael, who was sent away from Abraham’s household with his mother Hagar.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the Edomites are descendants of Esau, or Edom, who sold his birthright to his twin brother Jacob for bread and lentil stew, as Genesis 25:24-34 records. Because Jacob supplanted him in the birthright, Esau became filled with hatred for his brother, and later the nation of Edom and the nation of Israel became enemies even though they descended from twin brothers, so for this hostility Edom incurred the wrath of Jehovah, whose sword would be drenched and descend upon Edom, as Isaiah 34:5, 6 declares.',
+      scriptures: ['Genesis 25:24-34', 'Isaiah 34:5, 6']
+    },
+    {
+      id: 'ip1-ch27-edom-conduct', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'How did Edom act when Judah was attacked by Babylon?',
+      options: [
+        'It opened its cities to the refugees and gave them food until the siege had ended.',
+        'It remained strictly neutral and refused to speak either for Judah or for the Babylonians.',
+        'It sent its army to defend Jerusalem and fought alongside the soldiers of Judah.',
+        'It appealed to Egypt for help and tried to arrange a treaty to save Jerusalem.',
+        'It rejoiced at Judah’s fall, urged the conquerors on, and handed over fleeing Jews.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although Edom occupied a high, mountainous region, as Jeremiah 49:16 and Obadiah 8, 9, 19, 21 show, and was heavily militarized, powerful Edom furnished no assistance when Judah was attacked by the armies of Babylon. Rather, Edom was overjoyed to see the tumbling of the kingdom of Judah and urged her conquerors on, as Psalm 137:7 records, and it even chased down Jews running for their lives and handed them over to the Babylonians, as Obadiah 11-14 shows, while the Edomites planned to take over the abandoned country and spoke boastfully against Jehovah, as Ezekiel 35:10-15 indicates.',
+      scriptures: ['Psalm 137:7', 'Obadiah 11-14', 'Ezekiel 35:10-15']
+    },
+    {
+      id: 'ip1-ch27-year-retributions', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What did Jehovah decree concerning Edom, and whom did he use to punish it?',
+      options: [
+        '“A day of reckoning for the blood of Jacob,” executed by the kings of the Medes.',
+        '“A year of retributions for the legal case over Zion,” executed by Nebuchadnezzar.',
+        '“A day of vengeance for the sale of the birthright,” executed by the Philistines.',
+        '“A year of desolation for the mountains of Esau,” executed by the Assyrian army.',
+        '“A year of darkness for the land of Bozrah,” executed by the Egyptians at the Nile.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 34:8: “Jehovah has a day of vengeance, a year of retributions for the legal case over Zion.” Not long after the destruction of Jerusalem in 607 B.C.E., Jehovah began to express his righteous vengeance upon the Edomites by means of the king of Babylon, Nebuchadnezzar, as Jeremiah 25:15-17, 21 shows, and when Babylon’s armies moved against Edom nothing could save the Edomites. Jehovah foretold through Obadiah that shame would cover Edom and that in the way it had done, it would be done to it, as Obadiah 10, 15 and Ezekiel 25:12-14 record.',
+      scriptures: ['Isaiah 34:8', 'Jeremiah 25:15-17, 21', 'Obadiah 10, 15']
+    },
+    {
+      id: 'ip1-ch27-modern-edom', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'Who today is like Edom, and why?',
+      options: [
+        'Christendom, whose clergy have taken the lead in reviling and persecuting Jehovah’s servants.',
+        'The commercial empire, whose merchants have taken the lead in buying and selling souls.',
+        'The atheistic states, whose scientists have taken the lead in denying the Creator’s name.',
+        'The political powers, whose rulers have taken the lead in banning all forms of religion.',
+        'The United Nations, whose armies have taken the lead in destroying the great cities of the earth.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in modern times there exists an organization with a record like that of Edom, for Christendom through its clergy class has taken the lead in reviling and persecuting Jehovah’s servants. Christendom has elevated herself to mountainlike heights in the affairs of this world and claims a lofty position in mankind’s system of things, and her religions form the dominant part of Babylon the Great, but Jehovah has decreed a year of retributions, as at Isaiah 34:8, against this modern-day Edom for outrageous misconduct toward his people, his Witnesses.',
+      scriptures: ['Isaiah 34:8']
+    },
+    {
+      id: 'ip1-ch27-burning-pitch', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'How does Isaiah describe the desolation of Edom’s land?',
+      options: [
+        'Her rivers become blood and her fields salt, and her land becomes as a desert of thorns.',
+        'Her torrents become pitch and her dust sulphur, and all her land becomes burning pitch.',
+        'Her houses become ruins and her towers dust, and her land becomes as a heap of rubble.',
+        'Her gardens become wilderness and her vineyards briars, and her land becomes as a grave.',
+        'Her wells become dry and her springs bitter, and her land becomes as a floor of stone.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 34:9, 10a, which says that her torrents must be changed into pitch and her dust into sulphur, and her land must become as burning pitch, so that by night or by day it will not be extinguished and to time indefinite its smoke will keep ascending. The land of Edom becomes so parched that it is as if the dust were sulfur and the torrent valleys were filled, not with water, but with pitch, and then these highly combustible substances are set afire, as Revelation 17:16 similarly depicts.',
+      scriptures: ['Isaiah 34:9, 10a', 'Revelation 17:16']
+    },
+    {
+      id: 'ip1-ch27-not-hellfire', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What do the references to burning pitch and smoke prove, and what do they not prove?',
+      options: [
+        'They show Edom’s total destruction, not everlasting torment in a burning hell somewhere.',
+        'They show that the wicked will be tormented forever in a lake of fire and sulphur.',
+        'They show that the land of Edom will be purified and then restored to its owners.',
+        'They show that the smoke of Edom’s burning will hide the land from the eyes of all mankind.',
+        'They show that the fire of God’s anger refines the nations as silver is refined.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says some have viewed the mention of fire, pitch, and sulfur as evidence of the existence of a burning hell, but Edom is not hurled into some mythical hellfire to burn forever. Rather, it is destroyed, disappearing from the world scene as if totally consumed with fire and sulfur, and as the prophecy goes on to show at Isaiah 34:11, 12, the final result is not everlasting torment but emptiness, wasteness, and nothing. The smoke ascending to time indefinite vividly illustrates the conflagration, just as smoke keeps coming from the ashes of a burned house, and since Christians today learn lessons from Edom’s destruction, that smoke is still, in a sense, ascending.',
+      scriptures: ['Isaiah 34:11, 12']
+    },
+    {
+      id: 'ip1-ch27-wild-animals', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What will Edom become after its people are gone?',
+      options: [
+        'A marketplace for the merchants of Arabia, where caravans will trade their goods.',
+        'A garden of pomegranates and vines, where the returning captives will settle down.',
+        'A wasteland of wild animals and birds, where no one at all will pass forever and ever.',
+        'A stronghold for the remnant of Israel, where the returning exiles will gather once more.',
+        'A pasture for the flocks of the nations, where shepherds will camp each season.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 34:10b-15, which foretells that from generation to generation Edom will be parched and forever and ever no one will be passing across her, that the pelican and the porcupine must take possession of her and long-eared owls and ravens will reside in her, and that thorns, nettles, and thorny weeds will come up on her dwelling towers, so that she becomes an abiding place of jackals and the courtyard for the ostriches. By Malachi’s time this prophecy had been fulfilled, as Malachi 1:3, 4 shows, and Edom will become an empty land with only wild beasts, birds, and snakes in it, with no restoration, as Obadiah 18 indicates.',
+      scriptures: ['Isaiah 34:10b-15', 'Malachi 1:3, 4', 'Obadiah 18']
+    },
+    {
+      id: 'ip1-ch27-book-of-jehovah', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What is “the book of Jehovah,” and what does Isaiah tell future students to do?',
+      options: [
+        'It contains the songs of Zion, and readers are told to sing them at the festivals each year.',
+        'It lists the names of the faithful, and readers are told to make sure their names are in it.',
+        'It holds the laws of the King, and readers are told to copy them for the congregations.',
+        'It describes the new world, and readers are told to study its dimensions for the temple.',
+        'It records Jehovah’s settled accounts, and readers are told to search it and read out loud.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah addressed future students of Bible prophecy, saying at Isaiah 34:16, 17: “Search for yourselves in the book of Jehovah and read out loud: not one has been missing of them; they actually do not fail to have each one her mate, for it is the mouth of Jehovah that has given the command, and it is his spirit that has collected them together.” The destruction of Christendom has been foretold in the book of Jehovah, which details the accounts Jehovah will settle with those who are his implacable enemies and who are unrepentant oppressors of his people.',
+      scriptures: ['Isaiah 34:16, 17']
+    },
+    {
+      id: 'ip1-ch27-measuring-line', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What does “the measuring line” guarantee concerning Christendom?',
+      options: [
+        'That the land of Edom will be restored to the descendants of Esau in the end.',
+        'That this spiritually moribund organization will become a desolate wasteland.',
+        'That the city of God will be rebuilt to its former size within a short time.',
+        'That the nations will be divided among the faithful according to their deeds.',
+        'That the temple courtyard will be measured and given to the worshipers of God.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the book of Jehovah details the accounts that Jehovah will settle with those who are his implacable enemies and who are unrepentant oppressors of his people. What was written concerning ancient Edom came true, and this strengthens our confidence that the prophecy applying to Christendom, the modern-day parallel of Edom, will likewise come true, for the measuring line, Jehovah’s rule of action, guarantees that this spiritually moribund organization will become a desolate wasteland, as Isaiah 34:16, 17 shows.',
+      scriptures: ['Isaiah 34:16, 17']
+    },
+    {
+      id: 'ip1-ch27-cleared-away', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What will be Christendom’s end, according to Revelation chapters 17 and 18?',
+      options: [
+        'God will use her to preach to the nations during the thousand-year reign of Christ.',
+        'God will restore her to her former glory when the King begins his reign over the earth.',
+        'God will put it into the nations’ hearts to act against her, and she will be cleared.',
+        'God will allow her to flee into the wilderness, where she will be nourished for a time.',
+        'God will protect her during the great tribulation because of her many charitable works.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Christendom does all she can to pacify her political friends, but to no avail, for according to Revelation chapters 17 and 18 Almighty God Jehovah will put it into the hearts of the nations to act against all of Babylon the Great, including Christendom, and this will rid the whole earth of fake Christianity. Christendom’s situation will become like the bleak condition described in Isaiah chapter 34, and she will not even be on hand during the all-decisive war of the great day of God the Almighty, as Revelation 16:14 shows, so like ancient Edom she will be totally cleared from the surface of the earth, forever and ever, as Isaiah 34:11, 12 shows.',
+      scriptures: ['Revelation 16:14', 'Isaiah 34:11, 12']
+    },
+    {
+      id: 'ip1-ch27-angry-god', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'Why is Jehovah’s anger never evidence that he is a cruel God?',
+      options: [
+        'His anger is always justified, based on principle and governed by love of righteousness.',
+        'His anger is only a figure of speech and never results in any action against anyone.',
+        'His anger lasts for a moment only and is always replaced by immediate forgiveness.',
+        'His anger is directed only at the angels who sinned and never at human beings at all.',
+        'His anger is the same as that of the pagan gods, who are described as cruel and wrathful.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that while God does at times express his anger, such anger is always justified, always based on principle rather than on uncontrolled emotion, and always dictated by the Creator’s right to receive exclusive devotion and his constancy in upholding truth. Jehovah sees all the issues involved and has complete knowledge of a situation, as Hebrews 4:13 shows, and he reads the heart and acts with impartiality, as Deuteronomy 10:17, 18, 1 Samuel 16:7, and Acts 10:34, 35 indicate. He is “slow to anger and abundant in loving-kindness,” as Exodus 34:6 states, and shows mercy on the basis of Jesus’ sacrifice, as Psalm 103:13, 14 shows.',
+      scriptures: ['Hebrews 4:13', 'Deuteronomy 10:17, 18', 'Exodus 34:6']
+    },
+    {
+      id: 'ip1-ch27-happy-god', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'What is Jehovah fundamentally like toward those who approach him properly?',
+      options: [
+        'He is a God of mystery, whose ways cannot be understood by ordinary human beings.',
+        'He is a God of strict judgment, who requires perfection before he will accept anyone.',
+        'He is a God of war, who delights in the destruction of the nations that oppose him.',
+        'He is a distant God, who leaves his worshipers to find their own way in the world.',
+        'He is not an angry God but a happy God, welcoming, peaceable, and calm toward them.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that at the proper time Jehovah’s anger is removed from those who acknowledge their sin, repent, and truly serve him, as Isaiah 12:1 shows. Fundamentally, Jehovah is not an angry God but a happy God, not unapproachable but welcoming, peaceable, and calm toward those who properly approach him, as 1 Timothy 1:11 describes. This is in sharp contrast to the merciless, cruel characteristics ascribed to the false gods of the pagans and portrayed in images of those gods.',
+      scriptures: ['Isaiah 12:1', '1 Timothy 1:11']
+    },
+    {
+      id: 'ip1-ch27-sword-drenched', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'Where does Jehovah say his sword will be drenched, and what is prepared there?',
+      options: [
+        'Upon Assyria it will descend, for Jehovah has a sacrifice in Nineveh and a great feast.',
+        'Upon Egypt it will descend, for Jehovah has a sacrifice in Memphis and a great plague.',
+        'Upon Moab it will descend, for Jehovah has a sacrifice in Kir-hareseth and a great fall.',
+        'Upon Edom it will descend, for Jehovah has a sacrifice in Bozrah and a great slaughtering.',
+        'Upon Babylon it will descend, for Jehovah has a sacrifice in Shinar and a great burning there.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 34:5, 6, where Jehovah says: “In the heavens my sword will certainly be drenched. Look! Upon Edom it will descend, and upon the people devoted by me to destruction in justice. Jehovah has a sword; it must be filled with blood; it must be made greasy with the fat,” for Jehovah has a sacrifice in Bozrah and a great slaughtering in the land of Edom, as Isaiah 34:5, 6 records. Even Edom’s natural fortifications in its high, mountainous region would be of no help when Jehovah wielded his sword of judgment in the heavens, abasing Edom’s rulers from their elevated position.',
+      scriptures: ['Isaiah 34:5, 6']
+    },
+    {
+      id: 'ip1-ch27-wild-bulls', topic: 'bible', src: 'ip-1-ch27',
+      stem: 'Whom do the “wild bulls” and “young bulls” of Isaiah 34:7 represent?',
+      options: [
+        'The priests of Edom and the soothsayers who advised its kings in battle.',
+        'The armies of Babylon and the mercenary soldiers who fought alongside them in battle.',
+        'The greater and the lesser ones in the bloodguilty nation of Edom that hated Jacob.',
+        'The kings of Assyria and the princes who marched with him against Judah.',
+        'The angels who rebelled and the demons who followed them in their fall.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 34:7, which says that the wild bulls must come down with them and young bulls with the powerful ones, and that their land must be drenched with blood and their very dust made greasy with the fat. Jehovah speaks of the greater ones and the lesser ones in the nation as symbolic wild bulls and young bulls, as young rams and he-goats, so the land of this bloodguilty nation would be drenched with the people’s own blood by means of the executional sword of Jehovah, for he does not overlook unbrotherly conduct.',
+      scriptures: ['Isaiah 34:7']
     }
   ];
 
