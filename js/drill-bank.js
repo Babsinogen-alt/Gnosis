@@ -2527,6 +2527,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 20, pp. 261-273', title: 'Jehovah Is King',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000040',
       summary: 'Isaiah 24:1-23 foretells the desolation of Judah. Jehovah empties the land and scatters its inhabitants, and no one is exempt—priest and people, master and servant, buyer and seller alike go into exile, because the people bypassed God’s laws and broke the lasting covenant. Joy departs: the vine withers, tambourines and harps fall silent, and the gate is crushed to rubble. Yet a remnant survives, like olives left on the tree and grapes left for gleaning, and they cry out joyfully, “Decoration to the Righteous One!” After the shaking of the land, Jehovah turns his attention to the army of the height and the kings of the ground, and he becomes King in Zion, while sun and moon are abashed before his glory.'
+    },
+    'ip-1-ch21': {
+      pub: 'ip', ref: 'Chapter 21, pp. 274-287', title: 'Jehovah’s Hand Becomes High',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000041',
+      summary: 'Isaiah 25:1–27:13 blends songs of praise with pronouncements of judgment. Jehovah makes a fortified city a crumbling ruin, yet he is a refuge to the meek and spreads a banquet of well-oiled dishes for all peoples on his mountain, where he swallows up death forever and wipes tears from every face. Haughty Moab is trodden down like straw, while Judah sings of a strong city whose walls are salvation. The prophet longs for Jehovah’s name and memorial, the wicked refuse to see his high hand, and a chastened people are freed from “other masters.” Isaiah 26:19 promises, “Your dead ones will live,” and the chapter closes with the killing of Leviathan, the sea monster, and a vineyard that Jehovah waters night and day.'
     }
   };
 
@@ -34384,6 +34389,356 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that after Jehovah brings an end to Babylon the Great and the rest of this wicked system of things, his Kingdom rule will be so magnificent that neither the gleaming full moon at night nor the glowing sun at high noon will match it in glory, as Isaiah 24:23 and Revelation 22:5 suggest. They will be ashamed, so to speak, to compare themselves to the glorious Jehovah of armies, and the call of Psalm 97:1 will resound in its grandest fulfillment.',
       scriptures: ['Isaiah 24:23', 'Psalm 97:1']
+    },
+    {
+      id: 'ip1-ch21-name-lauded', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'Why does Isaiah exalt Jehovah and laud his name?',
+      options: [
+        'Because Jehovah has given him riches and a long life in the land of Judea.',
+        'Because Jehovah has spared his family from the Assyrian army that invaded the land of Judah.',
+        'Because Jehovah has promised him a place in the heavenly Kingdom with the angels.',
+        'Because Jehovah has done wonderful things, counsels from early times, in faithfulness.',
+        'Because Jehovah has made him a prophet greater than Moses and Aaron before him.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah has deep love for Jehovah and delights in praising him, crying out: “O Jehovah, you are my God. I exalt you, I laud your name.” A major factor in such appreciation is his knowledge of Jehovah and of his activities, for the prophet adds: “For you have done wonderful things, counsels from early times, in faithfulness, in trustworthiness,” at Isaiah 25:1. Like Joshua before him, Isaiah knows that Jehovah is faithful and trustworthy and that all his counsels come true, as Joshua 23:14 states.',
+      scriptures: ['Isaiah 25:1', 'Joshua 23:14']
+    },
+    {
+      id: 'ip1-ch21-city-pile', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'Which city may Isaiah mean when he says it is made “a pile of stones”?',
+      options: [
+        'Perhaps Damascus, whose ruin was foretold in the pronouncement about Syria.',
+        'Certainly Nineveh, since the prophet Nahum later described its complete destruction.',
+        'Certainly Samaria, which the Assyrians took after a siege of three long years.',
+        'Perhaps Ashdod, which Sargon the king of Assyria besieged and captured in war.',
+        'Perhaps Ar of Moab, or perhaps a stronger city, Babylon, which was later ruined.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I asks what this unnamed city is at Isaiah 25:2, where Jehovah is said to have made a city a pile of stones, a fortified town a crumbling ruin, a dwelling tower of strangers to be no city, which will not be rebuilt even to time indefinite. Isaiah may be referring to Ar of Moab, whose name probably means “City,” since Moab had long been at enmity with God’s people, as Isaiah 15:1 and Zephaniah 2:8, 9 show, or he may mean the stronger city Babylon.',
+      scriptures: ['Isaiah 25:2', 'Isaiah 15:1', 'Zephaniah 2:8, 9']
+    },
+    {
+      id: 'ip1-ch21-enemies-glorify', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'How do Jehovah’s enemies “glorify” him when his judgments come true?',
+      options: [
+        'They make a covenant of peace with God’s people and keep it for many years.',
+        'They send gifts to the temple in Jerusalem and ask the priests to pray for them.',
+        'They abandon their false gods and adopt the pure worship of Jehovah at last.',
+        'They are compelled to recognize his overwhelming superiority, as Pharaoh did.',
+        'They confess their sins openly and join themselves to the nation of Israel.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says it is understandable that the enemies of the almighty God will fear him, but that they do not abandon their false gods and adopt pure worship, for at Isaiah 25:3 they are described as a strong people who will glorify Jehovah and a town of tyrannical nations that will fear him. Rather, like Pharaoh and Nebuchadnezzar, they glorify Jehovah when they are compelled to recognize his overwhelming superiority, as Exodus 10:16, 17; 12:30-33 and Daniel 4:37 record.',
+      scriptures: ['Isaiah 25:3', 'Exodus 10:16, 17', 'Daniel 4:37']
+    },
+    {
+      id: 'ip1-ch21-christendom-glory', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'How has modern “Babylon the Great” been forced to glorify Jehovah?',
+      options: [
+        'Her leaders disbanded their churches and urged their members to study the Bible.',
+        'Her leaders conceded what God did for his Witnesses when they were restored in 1919.',
+        'Her leaders confessed that they had misled the nations and asked for forgiveness.',
+        'Her leaders gave their riches to the Watch Tower Society to buy its printing presses.',
+        'Her leaders joined the Witnesses in the preaching work after the world war ended.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that today “the town of the tyrannical nations” is “the great city that has a kingdom over the kings of the earth,” namely “Babylon the Great,” the world empire of false religion, whose principal part is Christendom, as Revelation 17:5, 18 describes. Her religious leaders glorify Jehovah by bitterly conceding the wonderful things he has accomplished for his Witnesses, particularly in 1919 when he restored them to dynamic activity, when these leaders “became frightened and gave glory to the God of heaven,” as Revelation 11:13 states.',
+      scriptures: ['Revelation 17:5, 18', 'Revelation 11:13']
+    },
+    {
+      id: 'ip1-ch21-refuge-meek', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'How does Jehovah treat the meek who put absolute confidence in him?',
+      options: [
+        'He sends angels to fight their battles while they remain behind the city walls.',
+        'He removes them from the earth and hides them in the heavens during the trouble.',
+        'He tests them with trials until they prove worthy of his protection and favor.',
+        'He gives them wealth so they can buy safety from the kings of the earth.',
+        'He is a refuge to them, silencing opposers as a cloud covers the burning sun.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although fearsome when viewed by his enemies, Jehovah is a refuge to the meek and humble who want to serve him. Religious and political tyrants may try everything to break the faith of true worshipers, but they fail because these have absolute confidence in Jehovah, and eventually he easily silences his opposers, doing so as if he were covering the burning desert sun with a cloud or blocking the force of a rainstorm with a wall, as Isaiah 25:4, 5 shows.',
+      scriptures: ['Isaiah 25:4, 5']
+    },
+    {
+      id: 'ip1-ch21-banquet', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What kind of banquet does Jehovah of armies spread for all the peoples?',
+      options: [
+        'A banquet of unleavened cakes and bitter herbs, like the Passover meal in Egypt.',
+        'A banquet of bread and water only, since the peoples must learn to be content.',
+        'A banquet of figs and raisins, such as the ones sent to David by the men of Moab.',
+        'A banquet of grain and oil, such as the priests ate in the courtyard of the temple in Jerusalem.',
+        'A banquet of well-oiled dishes filled with marrow and of filtered wine on the dregs.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 25:6: “Jehovah of armies will certainly make for all the peoples, in this mountain, a banquet of well-oiled dishes, a banquet of wine kept on the dregs, of well-oiled dishes filled with marrow, of wine kept on the dregs, filtered.” Like a loving father, Jehovah not only protects but also feeds his children, especially in a spiritual way, and after liberating his people in 1919 he set before them a victory banquet, an abundant supply of spiritual food.',
+      scriptures: ['Isaiah 25:6']
+    },
+    {
+      id: 'ip1-ch21-swallow-death', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What does Jehovah promise concerning the “envelopment” and “woven work” over the peoples?',
+      options: [
+        'He will send his angel to bind the nations and shut them in the abyss.',
+        'He will swallow up death forever and wipe the tears from all faces of his people.',
+        'He will restore the temple and gather all the exiles from every land back to Zion.',
+        'He will roll up the heavens like a garment and create a new earth quickly.',
+        'He will pour out his spirit on all flesh and the old men will dream dreams.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that Isaiah compares sin and death to a suffocating “woven work,” or “envelopment,” and says at Isaiah 25:7, 8a that Jehovah will swallow up the face of the envelopment over all the peoples and the woven work interwoven upon all the nations, that he will actually swallow up death forever, and that the Sovereign Lord Jehovah will certainly wipe the tears from all faces. Yes, no more sin and death, as Revelation 21:3, 4 also promises.',
+      scriptures: ['Isaiah 25:7, 8a', 'Revelation 21:3, 4']
+    },
+    {
+      id: 'ip1-ch21-reproach', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'How will Jehovah take away “the reproach of his people”?',
+      options: [
+        'He will give his people a new name that no one will ever be able to reproach.',
+        'He will silence the nations by a great earthquake that will shake the whole earth.',
+        'He will hide his people in the wilderness until the reproach is forgotten by all.',
+        'He will bring the nations to judgment and make them apologize to his people.',
+        'He will remove the source of the reproach, Satan and his seed, from the earth.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the lying reproach Jehovah’s servants have endured for thousands of years will also be done away with, for at Isaiah 25:8b “the reproach of his people he will take away from all the earth, for Jehovah himself has spoken it.” How will this happen? Jehovah will remove the source of that reproach, Satan and his seed, as Revelation 20:1-3 shows, and God’s people will exclaim: “Look! This is our God,” as Isaiah 25:9 records.',
+      scriptures: ['Isaiah 25:8b', 'Revelation 20:1-3']
+    },
+    {
+      id: 'ip1-ch21-moab-haughty', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What does Jehovah say will happen to haughty Moab?',
+      options: [
+        'Moab must be burned with fire and its cities left without any inhabitant.',
+        'Moab must be carried away captive and resettled in the land of the Chaldeans.',
+        'Moab must be trodden down like a straw heap trampled down in a manure place.',
+        'Moab must be given to the Assyrians as a reward for their service in war.',
+        'Moab must be scattered among the nations and lose its name forever in the earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Israel’s neighbor Moab is proud, and Jehovah detests pride, as Proverbs 16:18 states, so Moab is slated for humiliation. At Isaiah 25:10-12 the prophet says that the hand of Jehovah will settle down on this mountain and Moab must be trodden down in its place as when a straw heap is trodden down in a manure place, and that the fortified city with its high walls of security must be laid low and brought into contact with the dust.',
+      scriptures: ['Isaiah 25:10-12', 'Proverbs 16:18']
+    },
+    {
+      id: 'ip1-ch21-strong-city', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What song will be sung in the land of Judah?',
+      options: [
+        '“We have a strong city. He sets salvation itself for walls and rampart.”',
+        '“We have a rich land. He gives us grain and oil and wine in abundance.”',
+        '“We have a great king. He sets his throne in the midst of the temple.”',
+        '“We have a lasting covenant. He gives us priests to teach us his laws.”',
+        '“We have a mighty army. He gives us horses and chariots for the battle against Babylon.”'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes the song of Isaiah 26:1, 2: “In that day this song will be sung in the land of Judah: ‘We have a strong city. He sets salvation itself for walls and rampart. Open the gates, you men, that the righteous nation that is keeping faithful conduct may enter.’” While these words no doubt had a fulfillment in ancient times, they also have a clear fulfillment today, for Jehovah’s “righteous nation,” spiritual Israel, is endowed with a strong, citylike organization.',
+      scriptures: ['Isaiah 26:1, 2']
+    },
+    {
+      id: 'ip1-ch21-inclination-peace', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What “inclination” will Jehovah safeguard in continuous peace?',
+      options: [
+        'The wish to build fine houses and to plant vineyards in the land of promise.',
+        'The plan to make alliances with the nations that surround the land of Judah.',
+        'The desire to obey his righteous principles and to trust in him, not in men.',
+        'The hope of restoring David’s kingdom by force of arms against Babylon.',
+        'The intention to keep the festivals of the Law in the city of Jerusalem only.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 26:3, 4: “The inclination that is well supported you will safeguard in continuous peace, because it is in you that one is made to trust. Trust in Jehovah, you people, for all times, for in Jah Jehovah is the Rock of times indefinite.” The inclination Jehovah supports is the desire to obey his righteous principles and to trust in him, not in the floundering commercial, political, and religious systems of the world, as Proverbs 3:5, 6 and Philippians 4:6, 7 counsel.',
+      scriptures: ['Isaiah 26:3, 4', 'Proverbs 3:5, 6', 'Philippians 4:6, 7']
+    },
+    {
+      id: 'ip1-ch21-elevated-town', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'How has “the elevated town” been abased in modern times?',
+      options: [
+        'In 1919 Babylon the Great was forced to release God’s people, who now trample her.',
+        'In 1918 the Watch Tower Society’s officers were imprisoned and their work stopped.',
+        'In 1950 the New World Translation was released for the English reader.',
+        'In 1914 the kings of the earth were overthrown and their kingdoms given to Christ.',
+        'In 1935 the great crowd was identified and the preaching work was greatly expanded.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 26:5, 6, which says that Jehovah has laid low those inhabiting the height, the elevated town, abasing it to the earth and bringing it in touch with the dust, so that the foot will trample it down, the feet of the afflicted one, the steps of the lowly ones. Today this prophecy aptly fits Babylon the Great, particularly Christendom, for in 1919 this “elevated town” was forced to release Jehovah’s people, and they have taken to trampling upon their old captor, as Revelation 14:8 and Revelation 8:7-12 indicate.',
+      scriptures: ['Isaiah 26:5, 6', 'Revelation 14:8']
+    },
+    {
+      id: 'ip1-ch21-memorial', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What is Jehovah’s “memorial,” which Isaiah cherished?',
+      options: [
+        'The temple in Jerusalem, where the priests offered sacrifices day and night.',
+        'The Sabbath day, which was given as a sign between Jehovah and his people.',
+        'His name, which is to time indefinite and to generation after generation.',
+        'The Passover, which commemorated the deliverance of Israel from Egypt.',
+        'The ark of the covenant, which was kept in the Most Holy of the sanctuary.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the prophet provides a fine example of hoping in Jehovah and of having a deep desire for Jehovah’s “name” and “memorial,” as Isaiah 26:7-9 shows. What is Jehovah’s memorial? Exodus 3:15 says: “Jehovah . . . is my name to time indefinite, and this is the memorial of me to generation after generation.” Isaiah cherishes Jehovah’s name and all that it stands for, including his righteous standards and ways, as Psalm 135:13 and Hosea 12:5 also emphasize.',
+      scriptures: ['Isaiah 26:7-9', 'Exodus 3:15', 'Psalm 135:13']
+    },
+    {
+      id: 'ip1-ch21-wicked-not-learn', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What will be withheld from the wicked, even in the “land of straightforwardness”?',
+      options: [
+        'They will not see the eminence of Jehovah, and their names will not be in the book of life.',
+        'They will not be allowed to enter the temple or to bring any offering to the altar.',
+        'They will not receive any inheritance of land among the tribes of the nation of Israel in the land.',
+        'They will not be taught the Law, since they have rejected the words of the prophets.',
+        'They will not be raised in the resurrection, since they have died in their sins.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the wicked, even when invited, stubbornly refuse to learn righteousness in order to enter “the land of straightforwardness,” the land occupied by Jehovah’s morally and spiritually straightforward servants. Consequently, as Isaiah 26:10 states, they “will not see the eminence of Jehovah” and will not live to enjoy the blessings that flow to mankind after Jehovah’s name has been sanctified. Even in the new world some may fail to respond, and their names will not be written in the book of life, as Isaiah 65:20 and Revelation 20:12, 15 show.',
+      scriptures: ['Isaiah 26:10', 'Isaiah 65:20', 'Revelation 20:12, 15']
+    },
+    {
+      id: 'ip1-ch21-hand-high', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What does Isaiah say about those who do not behold Jehovah’s high hand?',
+      options: [
+        'They will see the hand of Jehovah and turn to him with fasting and with weeping.',
+        'They will behold and be ashamed, and the fire for his adversaries will eat them up.',
+        'They will be forgiven because they did not know that his hand was high above them.',
+        'They will be given another opportunity to repent after the destruction of the wicked.',
+        'They will flee to the mountains and hide until the indignation has passed over.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 26:11: “O Jehovah, your hand has become high, but they do not behold it. They will behold and be ashamed at the zeal for your people. Yes, the very fire for your own adversaries will eat them up.” In Isaiah’s day the hand of Jehovah had shown itself exalted when he protected his people by acting against their enemies, but most did not recognize this, and such ones, spiritually blind by choice, will eventually be forced to acknowledge Jehovah, as Zephaniah 1:18 and Ezekiel 38:23 show.',
+      scriptures: ['Isaiah 26:11', 'Zephaniah 1:18', 'Ezekiel 38:23']
+    },
+    {
+      id: 'ip1-ch21-discipline', topic: 'living', src: 'ip-1-ch21',
+      stem: 'Why has Jehovah disciplined his people, and what does such discipline prove?',
+      options: [
+        'They built high places, and the discipline proves that he punishes every error.',
+        'They neglected the festivals, and the discipline shows that he is a strict judge.',
+        'They married foreigners, and the discipline shows that he favors one nation only.',
+        'They turned to false gods, and the discipline is evidence that Jehovah loves them.',
+        'They refused to pay the tithes, and the discipline proves that he requires exactness.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although Jehovah set before his people the opportunity to become “a kingdom of priests and a holy nation,” as Exodus 19:6 states, Judah had a checkered history, and repeatedly her people turned to the worship of false gods and were disciplined. Such discipline, however, is evidence of Jehovah’s love, because “whom Jehovah loves he disciplines,” as Hebrews 12:6 says, and at Isaiah 26:12 the prophet acknowledges: “O Jehovah, you will adjudge peace to us, because even all our works you have performed for us.”',
+      scriptures: ['Isaiah 26:12', 'Hebrews 12:6']
+    },
+    {
+      id: 'ip1-ch21-other-masters', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'How did Jehovah discipline his people by means of “other masters,” and with what result?',
+      options: [
+        'He let Assyria take them into exile in 740 B.C.E., and after that they kept the Law perfectly for a time.',
+        'He let the Greeks oppress them in the days of the Maccabees, and afterward they rebelled.',
+        'He let the Philistines rule them in the days of Samson, and afterward they chose a king.',
+        'He let Egypt enslave them for four hundred years, and afterward they possessed the land.',
+        'He let Babylon take them into exile in 607 B.C.E., and after 537 they never worshiped stone gods.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that often Jehovah disciplines his people by allowing other nations, “other masters,” to dominate them, as Isaiah 26:13 shows, and that in 607 B.C.E. he allowed the Babylonians to take them into exile. Suffering in itself does not benefit a person, but if the sufferer learns from what happens, repents, and gives Jehovah exclusive devotion, then he benefits, as Deuteronomy 4:25-31 indicates. After their return from exile in 537 B.C.E., the Jews often needed discipline, but they never again worshiped gods of stone.',
+      scriptures: ['Isaiah 26:13', 'Deuteronomy 4:25-31']
+    },
+    {
+      id: 'ip1-ch21-impotent-death', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What did Jehovah say would become of Judah’s captors?',
+      options: [
+        'They would be allowed to keep their power if they released the Jews peacefully.',
+        'They would be converted and would join the returning exiles in rebuilding the temple.',
+        'They would be scattered among the nations but would keep their city and its walls.',
+        'Impotent in death, they would not rise up, and all mention of them would be destroyed.',
+        'They would be sold as slaves to the Medes and Persians in the marketplace of the city of Babylon.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 26:14: “Impotent in death, they will not rise up. Therefore you have turned your attention that you might annihilate them and destroy all mention of them.” Babylon would suffer for the cruelties visited upon Jehovah’s chosen nation, and by means of the Medes and the Persians Jehovah would overturn proud Babylon and free his exiled people, so that great city would be rendered impotent, as good as dead, and would eventually cease to exist.',
+      scriptures: ['Isaiah 26:14']
+    },
+    {
+      id: 'ip1-ch21-dead-live', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What thrilling promise does Isaiah record about those in the dust?',
+      options: [
+        '“Your dead ones will sleep until the morning. They will rest from all their labor.”',
+        '“Your dead ones will return to the dust. They will not see the glory of the Kingdom of God.”',
+        '“Your dead ones will live. A corpse of mine—they will rise up. Awake and cry out joyfully.”',
+        '“Your dead ones are forgotten. No one will remember them in the land of the living.”',
+        '“Your dead ones will be judged. They will receive according to the deeds they did.”'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 26:19: “Your dead ones will live. A corpse of mine—they will rise up. Awake and cry out joyfully, you residents in the dust! For your dew is as the dew of mallows, and the earth itself will let even those impotent in death drop in birth.” In 537 B.C.E. the nation was in effect raised from the dead, these words were fulfilled in a spiritual sense in 1919, as Revelation 11:7-11 shows, and we look forward to their literal fulfillment in the new world, as John 5:28, 29 promises.',
+      scriptures: ['Isaiah 26:19', 'Revelation 11:7-11', 'John 5:28, 29']
+    },
+    {
+      id: 'ip1-ch21-interior-rooms', topic: 'living', src: 'ip-1-ch21',
+      stem: 'What may the “interior rooms” of Isaiah 26:20 point to today?',
+      options: [
+        'The tens of thousands of congregations of Jehovah’s people around the world.',
+        'The cellars and caves where believers will hide during the great tribulation.',
+        'The kingdom halls that will be built in the new world for the instruction of all.',
+        'The branch offices of the Watch Tower Society in the various countries of the earth.',
+        'The private homes of the anointed, where they study the Bible in secret.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that this passage may have an initial fulfillment when the Medes and the Persians, led by King Cyrus, conquered Babylon in 539 B.C.E., for according to the Greek historian Xenophon, Cyrus commanded everyone to stay in their homes because his cavalry had orders to cut down all whom they found out of doors. Today the “interior rooms” of Isaiah 26:20, 21 could be closely linked with the tens of thousands of congregations of Jehovah’s people, which will play a key role even through “the great tribulation,” as Revelation 7:14 and Hebrews 10:24, 25 show.',
+      scriptures: ['Isaiah 26:20, 21', 'Revelation 7:14', 'Hebrews 10:24, 25']
+    },
+    {
+      id: 'ip1-ch21-leviathan', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What is “Leviathan,” and what will Jehovah do to this “sea monster”?',
+      options: [
+        'It is the Nile River, which Jehovah will dry up to let his people return from Egypt.',
+        'In our day it is Satan the original serpent, and Jehovah will certainly kill it.',
+        'It is the Babylonian fleet, which Jehovah will sink in the waters of the Euphrates.',
+        'It is the Assyrian army, which Jehovah will destroy by an angel in a single night.',
+        'It is the Roman Empire, which Jehovah will break with an iron rod of his anger.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the initial fulfillment “Leviathan” refers to the countries to which Israel had been scattered, such as Babylon, Egypt, and Assyria, which would be unable to prevent the return of Jehovah’s people to their homeland, as Isaiah 27:1 foretells. In our day, however, the modern-day Leviathan appears to be Satan—“the original serpent”—and his wicked system of things, his tool for warring against spiritual Israel, as Revelation 12:9, 10 and Revelation 13:14, 16, 17 show. He lost his hold on God’s people in 1919, and soon Jehovah will “certainly kill the sea monster,” as Isaiah 54:17 also assures.',
+      scriptures: ['Isaiah 27:1', 'Revelation 12:9, 10', 'Isaiah 54:17']
+    },
+    {
+      id: 'ip1-ch21-vineyard', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'How does Jehovah care for his “vineyard of foaming wine”?',
+      options: [
+        'He lets her grow without any attention, since the vines are strong and deep-rooted.',
+        'He prunes her branches only once a year, at the time of the festival of ingathering.',
+        'He waters her every moment and safeguards her night and day so none can harm her.',
+        'He fences her with a wall of fire and stations angels at every corner of the field.',
+        'He gives her to the care of the priests, who gather the grapes for the temple.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 27:2, 3: “In that day sing to her, you people: ‘A vineyard of foaming wine! I, Jehovah, am safeguarding her. Every moment I shall water her. In order that no one may turn his attention against her, I shall safeguard her even night and day.’” The remnant of spiritual Israel and their hardworking associates have indeed filled the entire earth with spiritual produce, and all credit goes to Jehovah, the one lovingly attending to his vineyard, as John 15:1-8 illustrates.',
+      scriptures: ['Isaiah 27:2, 3', 'John 15:1-8']
+    },
+    {
+      id: 'ip1-ch21-no-rage', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What does Jehovah say about rage and about those who make peace with him?',
+      options: [
+        'There is rage in him only against the angels that sinned, not against mankind.',
+        'There is rage in him against every sinner, and no one can escape his burning anger forever.',
+        'There is no rage in him, for he has decided to save every person who ever lived.',
+        'There is no rage in him; he burns the weeds, but let one take hold of his stronghold.',
+        'There is no rage in him, because he has forgotten the sins of all the nations.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah’s earlier anger has been replaced by joy, for at Isaiah 27:4, 5 he says: “There is no rage that I have. Who will give me thornbushes and weeds in the battle? I will step on such. I will set such on fire at the same time. Otherwise let him take hold of my stronghold, let him make peace with me; peace let him make with me.” To ensure that his vines keep producing, Jehovah crushes any weedlike influence, and he invites all to take hold of his stronghold and make peace with him.',
+      scriptures: ['Isaiah 27:4, 5']
+    },
+    {
+      id: 'ip1-ch21-jacob-root', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What does Jehovah promise about Jacob and Israel in the coming days?',
+      options: [
+        'Jacob will take root, Israel will blossom and sprout, and they will fill the land with produce.',
+        'Jacob will be judged, Israel will be refined, and only a small tenth of the people will survive the fire.',
+        'Jacob will build a wall, Israel will forge weapons, and the nations will serve them.',
+        'Jacob will return to Egypt, Israel will dwell in tents, and the land will be forgotten.',
+        'Jacob will be scattered, Israel will be carried away, and the land will lie desolate.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 27:6: “In the coming days Jacob will take root, Israel will put forth blossoms and actually sprout; and they will simply fill the surface of the productive land with produce.” Since 1919 anointed Christians have filled the earth with “produce,” nourishing spiritual food, and as a result they have been joined by millions of loyal other sheep, who together with them “are rendering God sacred service day and night,” as Revelation 7:15 states.',
+      scriptures: ['Isaiah 27:6', 'Revelation 7:15']
+    },
+    {
+      id: 'ip1-ch21-great-horn', topic: 'bible', src: 'ip-1-ch21',
+      stem: 'What did the blowing on “a great horn” signal for scattered Israelites?',
+      options: [
+        'The priests would blow the trumpets and the walls of Jericho would fall before Israel’s army.',
+        'Those perishing in Assyria and dispersed in Egypt would come and bow down in Jerusalem.',
+        'The festival of trumpets would open and the people would come up to the temple.',
+        'The nation would gather for war against Babylon and would march out under its banner.',
+        'The year of jubilee would begin and all debts would be canceled throughout the land.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 27:12, 13, which says that Jehovah will beat off the fruit from the flowing stream of the River Euphrates to the torrent valley of Egypt, so that the sons of Israel will be picked up one after the other, and that there will be a blowing on a great horn, so that those perishing in the land of Assyria and those dispersed in the land of Egypt will come and bow down to Jehovah in the holy mountain in Jerusalem. Following his victory in 539 B.C.E., Cyrus issued a decree freeing all the Jews in his empire, as Ezra 1:1-4 records.',
+      scriptures: ['Isaiah 27:12, 13', 'Ezra 1:1-4']
     }
   ];
 
