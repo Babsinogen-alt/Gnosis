@@ -2622,6 +2622,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 10, pp. 136-151', title: '“A Time of Goodwill”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001030',
       summary: 'Isaiah 49 is prophetically addressed to the seed of Abraham: the nation of Israel first, then the promised Messiah, and then his spiritual brothers. Jehovah calls his Servant from the belly, makes his mouth “like a sharp sword,” and conceals him like “a polished arrow” in his quiver. The Servant is given “for a light of the nations,” and Jehovah promises: “In a time of goodwill I have answered you.” That acceptable time is limited, so Paul urges Christians not to “miss its purpose.” Jehovah answers Zion’s fear of being forgotten: “Look! Upon my palms I have engraved you.”'
+    },
+    'ip-2-ch11': {
+      pub: 'ip', ref: 'Volume II, chapter 11, pp. 152-163', title: '“Do Not Put Your Trust in Nobles”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001031',
+      summary: 'Isaiah 50 opens with Jehovah asking Judah where the divorce certificate is and which creditor he sold them to, for they were sold “because of your own errors.” He has not lost the power to save: with his rebuke he dried up the sea and made rivers a wilderness. The chapter then turns to Shiloh, the Messiah, who is given “the tongue of the taught ones,” who says, “I was not rebellious,” who gives his back to the strikers, and who sets his face like a flint because Jehovah helps him. It closes with the warning not to walk in the light of one’s own fire.'
     }
   };
 
@@ -40793,6 +40798,300 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that the words of Isaiah 49:26 first applied when Jehovah used Cyrus to free his people from Babylonian bondage, and that they applied equally in 1919 when Jehovah used his enthroned Son, Jesus Christ, to release his people from spiritual enslavement. As Titus 2:11 says, by means of the good news Jehovah frees righthearted ones from bondage to false religion, through the ransom sacrifice he delivers them from bondage to sin and death, and in the fast-approaching war of Armageddon he will deliver a great crowd of faithful humans from the destruction that will come upon sinners.',
       scriptures: ['Isaiah 49:26', 'Titus 2:11']
+    },
+    {
+      id: 'ip2-ch11-psalm-146', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'What inspired counsel does Psalm 146 give, counsel that the Jews of Isaiah’s day failed to heed?',
+      options: [
+        'Do not put your trust in chariots, but be happy if the horses of Egypt are your strength.',
+        'Do not put your trust in the temple, but be happy if the priests of Levi offer your gift.',
+        'Do not put your trust in the prophets, but be happy if the elders of the city approve you.',
+        'Do not put your trust in the army, but be happy if the walls of Jerusalem protect you.',
+        'Do not put your trust in nobles, but be happy if the God of Jacob is your help and hope.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes the counsel at Psalm 146:3-6: “Do not put your trust in nobles, nor in the son of earthling man, to whom no salvation belongs… Happy is the one who has the God of Jacob for his help, whose hope is in Jehovah his God, the Maker of heaven and earth.” The book says that if only the Jews living in Isaiah’s day would do as the psalmist counseled and place their confidence, not in Egypt or in any other pagan nation, but in “the God of Jacob,” then Jehovah would act to protect her when Judah’s enemies came up against her.',
+      scriptures: ['Psalm 146:3']
+    },
+    {
+      id: 'ip2-ch11-divorce-certificate', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'Why does Jehovah ask the Jews, “Where, then, is the divorce certificate of the mother of you people”?',
+      options: [
+        'He never issued such a certificate to any nation, and he asks why the Jews expect one.',
+        'He issued such a certificate to the priests, and he asks why they have hidden it from him.',
+        'He issued such a certificate to the ten tribes, and he asks why Judah has not returned it.',
+        'He issued such a certificate to Judah’s sister Israel, but he has not done so to Judah.',
+        'He issued such a certificate to Judah, and he now asks where the document has been kept.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Judah has no one to blame but herself, for she cannot rightfully claim that her destruction comes about because Jehovah has dealt treacherously with her or has neglected his covenant with the nation, since the Creator is no covenant breaker, as Jeremiah 31:32 and Daniel 9:27 show. Jehovah therefore asks at Isaiah 50:1a: “Where, then, is the divorce certificate of the mother of you people, whom I sent away?” Under the Mosaic Law a man who divorces his wife must give her a certificate of divorce, as Deuteronomy 24:1, 2 says, and in a figurative sense Jehovah issued such a certificate to Judah’s sister kingdom Israel, but he has not done so to Judah, for he is still her “husbandly owner,” as Jeremiah 3:8, 14 shows.',
+      scriptures: ['Isaiah 50:1']
+    },
+    {
+      id: 'ip2-ch11-sold-errors', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'For what reason does Jehovah say his people have been “sold” into slavery?',
+      options: [
+        'Because of a debt that Jehovah owed to the king of Babylon, who demanded payment in captives.',
+        'Because of the sins of the surrounding nations, which Jehovah punished through the Jews.',
+        'Because of their own errors they were sold, and for their own transgressions sent away.',
+        'Because of a famine in the land that forced fathers to sell their children into servitude.',
+        'Because of a treaty that the kings of Judah made with Assyria and then failed to keep.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jews would not be sent into Babylonian captivity to cover some supposed debt that Jehovah had incurred, for Jehovah is not like a poor Israelite who must sell his children to a creditor in order to settle accounts, as Exodus 21:7 shows. Rather, Jehovah points to the real reason at Isaiah 50:1c: “Look! Because of your own errors you have been sold, and because of your own transgressions your mother has been sent away.” It is the Jews who have forsaken Jehovah; he has not forsaken them.',
+      scriptures: ['Isaiah 50:1']
+    },
+    {
+      id: 'ip2-ch11-no-one-answering', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'What does Jehovah ask at Isaiah 50:2, and how did the people of Judah respond to him?',
+      options: [
+        'He asks why no one kept the Sabbath, and the answer is that the priests had changed the Law.',
+        'He asks why no one brought him offerings, and the answer is that the temple had fallen into ruin.',
+        'He asks why no one believed the prophets, and the answer is that the prophets had fallen silent.',
+        'He asks why no one answered when he called, and the answer is silence, for they looked to Egypt.',
+        'He asks why no one feared him, and the answer is that the kings had turned to other gods.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that through his servants the prophets Jehovah came in, as it were, to his people’s home to plead with them to return to him with all their hearts, yet at Isaiah 50:2a he asks: “Why is it that, when I came in, there was no one? When I called, there was nobody answering?” The answer is silence, for the Jews preferred to look to earthling man for support, at times even turning to Egypt, as Isaiah 30:2 and Jeremiah 37:5-7 show.',
+      scriptures: ['Isaiah 50:2']
+    },
+    {
+      id: 'ip2-ch11-short-hand', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'How does Jehovah show at Isaiah 50:2b, 3 that his hand has not become too short to redeem?',
+      options: [
+        'With his word he sends the rain, makes the desert to blossom, and fills the rivers with fish.',
+        'With his arm he scatters the nations, makes their chariots to burn, and leads their kings away.',
+        'With his spirit he raises up Cyrus, makes the gates of Babylon open, and brings down her walls.',
+        'With his voice he shakes the mountains, makes the hills to melt, and covers the valleys with dust.',
+        'With his rebuke he dries up the sea, makes rivers a wilderness, and clothes the heavens darkly.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that those unfaithful Jews had apparently forgotten the events that led up to the birth of their nation centuries earlier, so at Isaiah 50:2b, 3 Jehovah asks them: “Has my hand become in fact so short that it cannot redeem, or is there in me no power to deliver? Look! With my rebuke I dry up the sea; I make rivers a wilderness. Their fish stink due to there being no water, and they die because of thirst. I clothe the heavens with obscurity, and I make sackcloth itself their covering.”',
+      scriptures: ['Isaiah 50:2']
+    },
+    {
+      id: 'ip2-ch11-red-sea', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'How did Jehovah deliver the Israelites when they were trapped between the Egyptian army and the Red Sea?',
+      options: [
+        'He caused a great darkness to fall on Egypt for three days while the Israelites slipped away by night.',
+        'He put a pillar of cloud between them, drove the sea back with an east wind, and then released the waters.',
+        'He divided the sea with the rod of Moses and held the waters back until the last Egyptian had crossed over.',
+        'He sent a strong west wind that piled the waters up in a heap while the people crossed over on the sand.',
+        'He sent hornets before the people to drive the Egyptians back, and the sea closed over their chariots.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that with a host of Egyptian soldiers behind them and the Red Sea ahead of them, the Israelites were trapped, but Jehovah was there to fight for them. He stopped the Egyptians by positioning a pillar of cloud between them and the Israelites, as Exodus 14:20 says, and then he began making the sea go back by a strong east wind all night long and converting the sea basin into dry ground, as Exodus 14:21 records. Once the waters were parted, all the people were able to cross to safety, and when they were on the shore Jehovah released the waters, drowning Pharaoh and his armies, as Exodus 14:23-28 shows.',
+      scriptures: ['Exodus 14:21']
+    },
+    {
+      id: 'ip2-ch11-nobles-untrusted', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'Why could the leaders of pagan nations such as Assyria and Egypt not be trusted by Judah?',
+      options: [
+        'They would always put self-interest ahead of any covenants they made with Judah.',
+        'They demanded that Judah worship their gods before any alliance could be concluded.',
+        'They had already been conquered by Babylon and could make no treaties of their own.',
+        'They had no armies large enough to defend Judah against the Babylonians.',
+        'They were bound by the laws of their own gods, which forbade them to help Judah.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by Isaiah’s time seven hundred years had passed since the divine victory at the Red Sea, and Judah had at times entered into diplomatic negotiations with foreign governments, such as Assyria and Egypt, but the leaders of these pagan nations could not be trusted, for they would always put self-interest ahead of any covenants they made with Judah. Speaking in the name of Jehovah, the prophets warned the people not to put their trust in such men, but the prophets’ words fell on deaf ears, as the question recorded at Isaiah 50:2 shows.',
+      scriptures: ['Isaiah 50:2']
+    },
+    {
+      id: 'ip2-ch11-seventy-years', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'What was the result of Judah’s refusal to heed the prophets’ warnings about trusting in men?',
+      options: [
+        'The Jews were exiled to Babylon to spend 70 years in servitude, but Jehovah did not forget them.',
+        'The Jews were taken to Assyria, where the ten tribes had already been settled by their kings.',
+        'The Jews were scattered among the nations and never returned to the land of their fathers again.',
+        'The Jews were spared captivity but lost the ark of the covenant when the temple was plundered by the king.',
+        'The Jews were delivered from Babylon because of the prayers of the faithful remnant among them.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prophets warned the people not to put their trust in such men, but their words fell on deaf ears, and finally the Jews would be exiled to Babylon to spend 70 years in servitude, as Jeremiah 25:11 foretold. However, Jehovah would not forget his people nor cast them off indefinitely; at the appointed time he would remember them and open the way for their return to their homeland to restore pure worship, to prepare for the coming of Shiloh, the one to whom the obedience of all the people will belong.',
+      scriptures: ['Jeremiah 25:11']
+    },
+    {
+      id: 'ip2-ch11-shiloh-who', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'Who is Shiloh, and what kind of spokesman did he turn out to be?',
+      options: [
+        'The prophet Isaiah, who spoke in Jehovah’s name to the kings of Judah.',
+        'Ezra the priest, who read the Law aloud to the returned exiles in Jerusalem.',
+        'The Lord Jesus Christ, a Master Teacher who was taught by Jehovah himself.',
+        'Zerubbabel the governor, who rebuilt the temple after the Babylonian captivity.',
+        'Cyrus the Persian, whom Jehovah anointed to release the Jewish exiles.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that centuries passed, “the full limit of the time” arrived, and the one called Shiloh, the Lord Jesus Christ, appeared on the earthly scene, as Galatians 4:4 and Hebrews 1:1, 2 show. The fact that Jehovah designated his closest companion as his Spokesman to the Jews shows how much he loves his people, and Jesus turned out to be a spokesman of the highest order and more than that, a Master Teacher, for he had a marvelous Instructor, Jehovah God himself, as John 5:30 and John 6:45 indicate.',
+      scriptures: ['Galatians 4:4', 'John 6:45']
+    },
+    {
+      id: 'ip2-ch11-tongue-taught-ones', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'What does the Messiah say about the tongue Jehovah gave him, at Isaiah 50:4?',
+      options: [
+        'Jehovah gave him a tongue of wisdom, so that the kings might come to him for counsel.',
+        'Jehovah gave him a tongue of the law, so that the priests might learn the statutes anew.',
+        'Jehovah gave him the tongue of the taught ones, so as to answer the tired one with a word.',
+        'Jehovah gave him a tongue of fire, so that the nations might hear his judgment and tremble.',
+        'Jehovah gave him the tongue of an angel, so that he might speak to the prophets of old.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus is more than a spokesman, he is a Master Teacher, and that this is confirmed by what Jesus prophetically says through Isaiah at Isaiah 50:4: “The Sovereign Lord Jehovah himself has given me the tongue of the taught ones, that I may know how to answer the tired one with a word. He awakens morning by morning; he awakens my ear to hear like the taught ones.” Jesus answers “the tired one with a word,” for he began his ministry by reading the comforting passage at Luke 4:18 and Isaiah 61:1.',
+      scriptures: ['Isaiah 50:4']
+    },
+    {
+      id: 'ip2-ch11-yoke-refreshment', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'Who get under the yoke with Jesus, and what do they experience?',
+      options: [
+        'The angels of heaven, who serve him as messengers to the congregations of the earth.',
+        'The great crowd of the last days, who will take up his yoke only after Armageddon.',
+        'The scribes and Pharisees, who find that his yoke is heavier than the traditions of the elders.',
+        'His apostles and other disciples, who find refreshment for their souls in the preaching work.',
+        'The Roman soldiers, who are obliged to carry his message to the ends of the empire.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some wanted to hear more and responded gladly to Jesus’ invitation at Matthew 11:28, 29: “Come to me, all you who are toiling and loaded down, and I will refresh you. Take my yoke upon you and learn from me, for I am mild-tempered and lowly in heart, and you will find refreshment for your souls.” Among those who drew near were the men who became his apostles, and they knew that to get under the yoke meant hard work, including preaching the good news of the Kingdom to the ends of the earth, as Matthew 24:14 says; yet they found that it brought refreshment to their souls.',
+      scriptures: ['Matthew 11:28']
+    },
+    {
+      id: 'ip2-ch11-not-rebellious', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'How does Jesus show his obedience to his heavenly Father, according to Isaiah 50:5?',
+      options: [
+        'Jehovah opened his ear, and he was not rebellious; he did not turn aside from it.',
+        'Jehovah wrote his law on his heart, and he kept it from his youth without failing.',
+        'Jehovah sent his angel before him, and he followed wherever the angel led him.',
+        'Jehovah gave him a share of his spirit, and he poured it out on his disciples.',
+        'Jehovah set a watchman over him, and he obeyed the voice of that watchman.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus never lost sight of his purpose in coming to earth, to do God’s will, and that his view of matters is foretold at Isaiah 50:5: “The Sovereign Lord Jehovah himself has opened my ear, and I, for my part, was not rebellious. I did not turn in the opposite direction.” Jesus is always obedient to God, for he said at John 5:19: “The Son cannot do a single thing of his own initiative, but only what he beholds the Father doing.” The book asks how much more should we, Christ’s imperfect followers, take care to do as Jehovah directs.',
+      scriptures: ['Isaiah 50:5', 'John 5:19']
+    },
+    {
+      id: 'ip2-ch11-back-to-strikers', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'What does Isaiah 50:6 foretell about the treatment the Messiah would receive?',
+      options: [
+        'He would be taken to Egypt as a child, and the king there would seek his life in vain.',
+        'He would give his back to the strikers and his cheeks to those plucking off the hair.',
+        'He would be scourged in the temple courts by the priests who envied his teaching.',
+        'He would be sold for thirty pieces of silver and handed over to the men of the nations.',
+        'He would be stoned outside the city and left there until the sun went down over the hills.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 50:6: “My back I gave to the strikers, and my cheeks to those plucking off the hair. My face I did not conceal from humiliating things and spit.” According to the prophecy the Messiah would suffer pain and humiliation at the hands of opposers, and Jesus knew how far this persecution would go, yet he showed no fear but with flintlike determination set out for Jerusalem, telling his disciples what would happen to him, as Mark 10:33, 34 records.',
+      scriptures: ['Isaiah 50:6']
+    },
+    {
+      id: 'ip2-ch11-face-like-flint', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'Why could Jesus say that he had set his face like a flint and would not be ashamed?',
+      options: [
+        'Because he knew that the crowd in Jerusalem would call for his release instead of Barabbas.',
+        'Because Jehovah himself would help him, so his enemies could not make him feel humiliated.',
+        'Because he knew that his disciples would defend him with swords in the garden that night.',
+        'Because he knew that the angels would carry him away before the soldiers could seize him.',
+        'Because he knew that Pilate would find no fault in him and would set him free at the feast.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Jesus stood before Pilate he did not beg for his life to be spared but maintained quiet dignity, and that Pilate’s soldiers subjected him to inhuman treatment but failed to shame him, for he was being persecuted for righteousness’ sake. In this respect the words of Isaiah 50:7 were fulfilled: “The Sovereign Lord Jehovah himself will help me. That is why I shall not have to feel humiliated. That is why I have set my face like a flint, and I know that I shall not be ashamed.”',
+      scriptures: ['Isaiah 50:7']
+    },
+    {
+      id: 'ip2-ch11-declaring-righteous', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'In what ways did Jehovah show that he was near to declare Jesus righteous?',
+      options: [
+        'He gave Jesus the power to perform miracles, and later he seated him at his right hand.',
+        'He silenced the Pharisees who questioned Jesus, and later he silenced the chief priests.',
+        'He sent the prophet John to announce Jesus as the Lamb, and later he raised him from the dead.',
+        'He spoke from heaven at Jesus’ baptism, and later he sent an angel to strengthen him there.',
+        'He blinded the soldiers who came to arrest Jesus, and later he opened the eyes of the apostles.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus’ courage was rooted in his complete confidence in Jehovah, and his comportment showed him to be in full harmony with Isaiah 50:8, 9: “The One declaring me righteous is near. Who can contend with me?… Look! The Sovereign Lord Jehovah himself will help me. Who is there that can pronounce me wicked?” On the day of Jesus’ baptism Jehovah declared him righteous as a spiritual son of God, and God’s own voice was heard saying, “This is my Son, the beloved, whom I have approved,” as Matthew 3:17 records; near the end of his earthly life an angel from heaven appeared to him and strengthened him, as Luke 22:41-43 says.',
+      scriptures: ['Isaiah 50:8', 'Matthew 3:17']
+    },
+    {
+      id: 'ip2-ch11-moth-eaten', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'What does Jehovah say will happen to those who oppose his Servant?',
+      options: [
+        'They will wear out like a garment, and a mere moth will eat them up completely.',
+        'They will be scattered like chaff, and the wind will drive them from the threshing floor.',
+        'They will dry up like grass, and the heat of the sun will wither their roots.',
+        'They will be broken like pottery, and the pieces will be thrown into the potter’s field.',
+        'They will sink like lead, and the waters will close over them as over the Egyptians.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes the words at Isaiah 50:8, 9, where Jehovah says: “The One declaring me righteous is near. Who can contend with me?… Look! All of them, like a garment, will wear out. A mere moth will eat them up.” Jesus’ enemies falsely accused him of being a Sabbath breaker, a drunkard, and a demonized person, as Luke 7:34 and John 7:20 show, but Jesus was not dishonored by their lies, for God was with him, as Isaiah 50:9 and Romans 8:31 say.',
+      scriptures: ['Isaiah 50:9']
+    },
+    {
+      id: 'ip2-ch11-persecute-you', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'What did Jesus warn his disciples about the treatment they would receive from his enemies?',
+      options: [
+        '“If they have persecuted me, they will persecute you also,” and they would face lying propaganda.',
+        '“If they have praised me, they will praise you,” and the nations would seek your teaching.',
+        '“If they have forgotten me, they will forget you,” and their names would be left out of the record.',
+        '“If they have hated me, they will honor you,” and they would be welcomed in every city.',
+        '“If they have judged me, they will judge you,” and they would be tried before the Sanhedrin.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus warned his disciples at John 15:20: “If they have persecuted me, they will persecute you also.” Events soon proved this true, for at Pentecost 33 C.E. holy spirit came upon Jesus’ faithful disciples and the Christian congregation was born, and almost immediately religious leaders tried to suppress the preaching work of these faithful men and women who were now part of “Abraham’s seed,” as Galatians 3:26, 29 shows. From the first century until now, anointed Christians have had to contend with lying propaganda and bitter persecution from Jesus’ enemies.',
+      scriptures: ['John 15:20']
+    },
+    {
+      id: 'ip2-ch11-great-crowd-support', topic: 'living', src: 'ip-2-ch11',
+      stem: 'Who support anointed Christians in modern times, and what have those supporters experienced?',
+      options: [
+        'The elders of the congregations, who have been appointed to judge the flock in his name.',
+        'The governments of the nations, which have granted them freedom of worship in these last days.',
+        'A great crowd of other sheep, who have suffered with their brothers and washed their robes.',
+        'The angels of heaven, who have been sent to guard them from the attacks of the wicked one.',
+        'The faithful men of old, who have been resurrected to serve alongside them in the preaching.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in modern times anointed Christians are supported by “a great crowd” of “other sheep,” who also take a stand for righteousness and consequently have suffered along with their anointed brothers and have “washed their robes and made them white in the blood of the Lamb,” as Revelation 7:9, 14, 15 and John 10:16 show. Jehovah has declared them righteous with a view to survival of “the great tribulation,” as James 2:23 indicates.',
+      scriptures: ['Revelation 7:9', 'John 10:16']
+    },
+    {
+      id: 'ip2-ch11-tongue-how', topic: 'living', src: 'ip-2-ch11',
+      stem: 'How do anointed Christians and the “other sheep” come to have the tongue of the taught ones?',
+      options: [
+        'Through the study of the ancient languages, so that the Scriptures may be read in them.',
+        'Through regular prayer, study of God’s Word, and attendance at meetings for worship.',
+        'Through the testing that comes during persecution, which teaches them what to say.',
+        'Through the counsel of the faithful and discreet slave, which is read once a year.',
+        'Through the laying on of hands by the elders, who pass on the gift of the spirit.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that even if their opponents seem strong right now, Isaiah’s prophecy says that in God’s due time those opponents will prove to be like a moth-eaten garment, fit only to be discarded. Meanwhile, both anointed Christians and “other sheep” keep strong through regular prayer, study of God’s Word, and attendance at meetings for worship, and thus they are taught by Jehovah and learn to speak with the tongue of the taught ones, as Isaiah 50:4 describes.',
+      scriptures: ['Isaiah 50:4']
+    },
+    {
+      id: 'ip2-ch11-pilate-fear', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'Why did Pontius Pilate fail to release Jesus, even though he knew Jesus was innocent?',
+      options: [
+        'He hoped that Herod would take responsibility, since Jesus came from Herod’s territory.',
+        'He believed that Jesus claimed to be a king and so was guilty of rebellion against Rome.',
+        'He was bound by a vow to Caesar, which forbade him to release anyone at the Passover.',
+        'He had been bribed by the chief priests, who promised him a share of the temple treasure.',
+        'Fear of man gripped him, for he was walking in darkness rather than trusting in Jehovah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that those who persist in walking in darkness are gripped by the fear of man, and such was the case with Pontius Pilate, for although he knew that Jesus was innocent of the false charges brought against him, fear prevented that Roman official from releasing Jesus. At Isaiah 50:10 those who fear Jehovah are told: “Let him trust in the name of Jehovah and support himself upon his God,” and there is no bright light for those who prefer the darkness, as John 3:19 says.',
+      scriptures: ['Isaiah 50:10', 'John 3:19']
+    },
+    {
+      id: 'ip2-ch11-fire-sparks', topic: 'bible', src: 'ip-2-ch11',
+      stem: 'Why is it the height of folly to look to human leaders for salvation, according to Isaiah 50:11?',
+      options: [
+        'Human leaders are wiser than the prophets, since they have seen the empires rise and fall.',
+        'Human leaders will be replaced by the Messiah, who will rule through them in the new world.',
+        'Human leaders are appointed by Jehovah and must be obeyed, since all authority comes from him.',
+        'Human leaders can save their people if the people support them with taxes and with soldiers.',
+        'Human leaders come and go and light only sparks that soon die out, but trust in Shiloh lasts.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that to look to men for salvation is the height of folly, and it quotes Isaiah 50:11: “Look! All you who are igniting a fire, making sparks light up, walk in the light of your fire, and amid the sparks that you have set ablaze. From my hand you will certainly come to have this: In sheer pain you will lie down.” Human leaders come and go, and even the most sincere human is limited in what he can accomplish, for instead of lighting a roaring fire he may succeed only in igniting a few sparks that soon die out; but those who put their trust in Shiloh, God’s promised Messiah, will never be disappointed.',
+      scriptures: ['Isaiah 50:11']
     }
   ];
 
