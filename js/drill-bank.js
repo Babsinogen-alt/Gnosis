@@ -2367,6 +2367,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 3, pp. 30-41', title: '“I Began to See Visions of God”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017163',
       summary: 'Ezekiel’s first vision in 613 B.C.E. by the river Chebar: the celestial chariot with its four cherubs, four-way wheels full of eyes, the expanse like ice, and Jehovah enthroned above it all — a picture of the heavenly part of his universal organization, ever on the move and always within reach of his people.'
+    },
+    'rr-ch04': {
+      pub: 'rr', ref: 'Chapter 4, pp. 42-49', title: 'Who Are “the Living Creatures With Four Faces”?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017164',
+      summary: 'The four living creatures Ezekiel saw are later identified as cherubs. Their four faces — lion, eagle, bull, and man — picture justice, wisdom, power, and love, and together they embrace all of Jehovah’s attributes, which belong to him and to his heavenly family and are never beyond the reach of his loyal servants.'
     }
   };
 
@@ -25166,6 +25171,244 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Pure Worship of Jehovah—Restored At Last! reminds us that Jehovah’s organization has an earthly component. Granted, the earthly part is composed of imperfect humans, but all over the world Jehovah has moved mere humans to do what they could never have done on their own, as John 14:12 says. Just leafing through the pages of the book God’s Kingdom Rules! may remind us of the amazing scope of the preaching work over the course of the past century, and we may call to mind the strides made in educating true Christians, in securing legal victories, and even in using the latest technology to carry out God’s will. It is an awesome privilege to be associated with this organization and to serve such a Sovereign, as Psalm 84:10 expresses it.',
       scriptures: ['Psalm 84:10']
+    },
+    {
+      id: 'worship-rr4-visual-aids', topic: 'worship', src: 'rr-ch04',
+      stem: 'Why has Jehovah at times used visual aids when teaching his servants?',
+      options: [
+        'To keep the deepest truths hidden from ordinary worshippers who lacked any education.',
+        'To replace the spoken word entirely, since visions carry an authority words do not have.',
+        'To satisfy the idle curiosity of the prophets about events far in the future.',
+        'To make worship more entertaining for the weary exiles, who had grown tired of reading long scrolls.',
+        'To help his human children grasp unseen realities that they could not otherwise understand.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! compares Jehovah to a father at a kitchen table who shows his small children simple drawings so that they can grasp teachings that would otherwise be beyond their level of understanding. Similarly, Jehovah has used visual aids to help his human children gain insight into unseen realities that they would not grasp otherwise, and to explain profound truths about himself he showed Ezekiel a vision filled with striking images, as Ezekiel 1:1 records.',
+      scriptures: ['Ezekiel 1:1']
+    },
+    {
+      id: 'bible-rr4-looked-like', topic: 'bible', src: 'rr-ch04',
+      stem: 'Why did Ezekiel repeatedly write “what looked like” and “resembled”?',
+      options: [
+        'He was copying the careful style of Babylonian scribes, who never described anything directly.',
+        'He wanted later readers to understand that the chariot was a literal machine of some kind, not a symbol.',
+        'He had forgotten the exact details of the vision and was only guessing at its true appearance.',
+        'He knew he was seeing mere likenesses, or images, of invisible realities that exist in heaven.',
+        'He was uncertain whether the vision had come from Jehovah or from a deceptive spirit.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! draws attention to how precisely Ezekiel recorded his impression, stating that he saw “what looked like” living creatures. Throughout the vision the prophet repeatedly used such expressions as “looked like,” “was like,” and “resembled,” as Ezekiel 1:13, 24, and 26 show. Clearly, Ezekiel realized that he saw mere likenesses, or images, of invisible realities that exist in heaven.',
+      scriptures: ['Ezekiel 1:13']
+    },
+    {
+      id: 'bible-rr4-cherubs-identified', topic: 'bible', src: 'rr-ch04',
+      stem: 'How do we know that the four living creatures were cherubs?',
+      options: [
+        'Moses had described the very same four creatures when he wrote about the tabernacle curtain.',
+        'The Babylonians called such creatures cherubs in their own ancient religious writings.',
+        'Ezekiel’s companions recognized them from the carvings on the temple doors in Jerusalem.',
+        'The book of Revelation names them as cherubs when describing the throne of God in heaven.',
+        'In a later vision Ezekiel identified them as cherubs, mighty angels tied to God’s presence.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that in a later vision Ezekiel identified these four living creatures as “cherubs,” or mighty angelic creatures, as Ezekiel 10:2 records. Having been raised in a priestly family, Ezekiel no doubt knew that cherubs are closely associated with God’s presence and serve as his attendants, as 1 Chronicles 28:18 and Psalm 18:10 indicate. Their appearance was like burning coals of fire, their movements resembled flashes of lightning, and their wings sounded like rushing waters.',
+      scriptures: ['Ezekiel 10:2']
+    },
+    {
+      id: 'god-rr4-four-faces', topic: 'god', src: 'rr-ch04',
+      stem: 'What did the four faces of each cherub impress on Ezekiel?',
+      options: [
+        'That each cherub had once lived on earth as a lion, an eagle, a bull, or a human being.',
+        'That Jehovah shared his throne equally with the four most powerful of all his angels.',
+        'That Jehovah’s might and glory surpass every majestic, strong, and mighty creature he had made.',
+        'That the cherubs themselves were the supreme rulers over the four quarters of the whole earth below.',
+        'That the animal creation would one day be resurrected along with faithful mankind on earth.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that seeing the four faces must have made a deep impression on Ezekiel about the surpassing greatness of Jehovah’s might and glory. Each face belonged to a creature that embodies majesty, strength, and mightiness: the lion is a majestic wild animal, the bull an impressive domestic animal, the eagle a mighty bird, and man the crowning achievement of God’s earthly creation, as Psalm 8:4-6 describes him. Yet all four mighty representatives of creation were situated below the throne of Jehovah, the Supreme Sovereign over all, whose majesty is above earth and heaven, as Psalm 148:13 declares.',
+      scriptures: ['Psalm 148:13']
+    },
+    {
+      id: 'bible-rr4-lion-justice', topic: 'bible', src: 'rr-ch04',
+      stem: 'What does the lion’s face of the cherubs picture?',
+      options: [
+        'Royal rulership, since the lion is often called the king of all the beasts of the field.',
+        'Watchful alertness, since a lion sleeps lightly and guards its wide territory at night.',
+        'Unrelenting vengeance, since a lion pursues its prey until it has finally caught it.',
+        'Courageous justice, since the Bible speaks of a man whose heart is like that of a lion.',
+        'Fierce anger, since the lion is the animal that devours the enemies of God in battle.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! points to Bible phrases that show how writers who lived before Ezekiel’s time associated the lion with courage: “The courageous man whose heart is like that of a lion,” as 2 Samuel 17:10 and Proverbs 28:1 put it. Based on such scriptures, the lion’s face pictures courageous justice, while the eagle’s face pictures far-seeing wisdom and the bull’s face pictures irresistible power, as has often been stated in our publications.',
+      scriptures: ['2 Samuel 17:10']
+    },
+    {
+      id: 'bible-rr4-eagle-wisdom', topic: 'bible', src: 'rr-ch04',
+      stem: 'What does the eagle’s face of the cherubs picture?',
+      options: [
+        'High position, since the eagle nests in the loftiest cliffs high above the valleys below.',
+        'Care for the young, since an eagle carries its chicks safely on its outstretched wings.',
+        'Far-seeing wisdom, since an eagle flies upward and its eyes look far into the distance.',
+        'Swift destruction, since an eagle swoops down suddenly on its prey without any warning.',
+        'Long life, since the eagle is said to renew its youth and live for a great many years.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! cites the Bible phrases “An eagle flies upward,” and “its eyes look far into the distance,” as Job 39:27 and 39:29 read. Based on such scriptures, the eagle’s face pictures far-seeing wisdom. The lion’s face pictures courageous justice and the bull’s face pictures irresistible power, and all of those attributes belong to Jehovah, whose wisdom is beyond human reach.',
+      scriptures: ['Job 39:27']
+    },
+    {
+      id: 'bible-rr4-bull-power', topic: 'bible', src: 'rr-ch04',
+      stem: 'What does the bull’s face of the cherubs picture?',
+      options: [
+        'Fertility, since the bull was honored by the surrounding nations as a god of the harvest.',
+        'Irresistible power, since the power of a bull yields a truly abundant harvest of good grain.',
+        'Patient endurance, since a bull patiently pulls the heavy plough through the field each day.',
+        'Generosity, since a bull freely gives its great strength to the farmer who happens to own it.',
+        'Cleanliness, since only unblemished animals could ever be offered to Jehovah at his altar.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! quotes the proverb “The power of a bull yields an abundant harvest,” as Proverbs 14:4 states. Based on such scriptures, the bull’s face pictures irresistible power. The lion’s face pictures courageous justice and the eagle’s face pictures far-seeing wisdom, and together with the face of a man these faces picture attributes that belong to Jehovah himself.',
+      scriptures: ['Proverbs 14:4']
+    },
+    {
+      id: 'god-rr4-man-love', topic: 'god', src: 'rr-ch04',
+      stem: 'Why does “the face of a man” represent love?',
+      options: [
+        'Love is unique to humans made in God’s image, and obeying the commands to love reflects Jehovah.',
+        'Because a man is stronger than an eagle, wiser than a bull, and far braver than a lion.',
+        'Because Adam was the first creature to offer worship, and love is the very heart of worship.',
+        'Because the face of a man was the only one of the four faces that Ezekiel could recognize at all.',
+        'Because Jehovah appeared to Ezekiel in human form, so his own face must represent himself.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that “the face of a man” must refer to a quality that could be portrayed, not by any animal, but by humans, who are made in God’s image, as Genesis 1:27 says. That quality — on earth, unique to humans — is highlighted by God’s commands, “You must love Jehovah your God with all your heart” and “you must love your fellow man as yourself,” as Deuteronomy 6:5 and Leviticus 19:18 read. When we obey those commands by showing unselfish love, we reflect Jehovah’s own love, for “we love, because he first loved us,” as 1 John 4:8 and 4:19 put it.',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'god-rr4-attributes-source', topic: 'god', src: 'rr-ch04',
+      stem: 'To whom do the attributes pictured by the four faces belong?',
+      options: [
+        'To the nation of Israel, which alone among all the nations had been given God’s law.',
+        'To the angels who remained neutral when Satan rebelled, and to absolutely no one else besides.',
+        'To all the loyal spirit creatures the cherubs represent, and above all to Jehovah, their Source.',
+        'To the four cherubs exclusively, since only they were shown with faces in the whole vision.',
+        'To the faithful exiles in Babylon, who were being trained to rule as kings together with Christ Jesus.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! reasons that since the faces belong to the cherubs, the attributes belong to all whom the visionary cherubs represent — Jehovah’s heavenly family of loyal spirit creatures, as Revelation 5:11 describes them. Moreover, as Jehovah is the Source of the cherubs’ life, he is also the Source of their attributes, as Psalm 36:9 says. Thus, the cherubs’ faces picture attributes belonging to Jehovah himself, as Job 37:23, Psalm 99:4, Proverbs 2:6, and Micah 7:18 show.',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'living-rr4-justice-impartial', topic: 'living', src: 'rr-ch04',
+      stem: 'How does Jehovah’s justice benefit us personally?',
+      options: [
+        'He grants a longer trial period to those who were raised in Christian families from birth.',
+        'He reserves the finest privileges of service for those who have been faithful for the longest.',
+        'He treats none with partiality, so anyone may become his servant regardless of his background.',
+        'He rewards each person according to the size of the gift that the person brings to him in worship.',
+        'He judges only outward actions, so inner struggles never count against a worshipper at all.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that as the God who “loves justice,” Jehovah “treats none with partiality,” as Psalm 37:28 and Deuteronomy 10:17 state. Thus the opportunity to become and remain his servants and to receive eternal blessings is open to all of us regardless of our social standing or background. His wisdom, power, and love likewise benefit us already and will continue to benefit us in times to come.',
+      scriptures: ['Deuteronomy 10:17']
+    },
+    {
+      id: 'living-rr4-wisdom-power', topic: 'living', src: 'rr-ch04',
+      stem: 'What has Jehovah provided through his wisdom and his power?',
+      options: [
+        'Through wisdom, a detailed schedule of future events; through power, protection from all illness.',
+        'Through wisdom, earthly riches for the faithful; through power, victory over every enemy.',
+        'Through wisdom, the ability to interpret dreams; through power, the gift of speaking in tongues.',
+        'Through wisdom, a system of laws for Israel; through power, the conquest of Canaan.',
+        'Through wisdom, practical counsel for daily life; through power, strength beyond what is normal.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that as the God who “is wise in heart,” Jehovah has provided a book full of “practical wisdom,” as Job 9:4 and Proverbs 2:7 say, and applying the Bible’s wise counsel helps us to deal with life’s day-to-day challenges and to live meaningful lives. As the God who is “great in power,” he uses his holy spirit to give us “power beyond what is normal,” which strengthens us to cope with whatever severe and painful trials we may face, as Nahum 1:3, 2 Corinthians 4:7, and Psalm 46:1 indicate.',
+      scriptures: ['2 Corinthians 4:7']
+    },
+    {
+      id: 'god-rr4-love-never-abandons', topic: 'god', src: 'rr-ch04',
+      stem: 'How does Jehovah’s love show itself toward his faithful worshippers?',
+      options: [
+        'He keeps them on earth forever without the need for any further resurrection hope at all.',
+        'He is abundant in loyal love and never abandons them, remembering the love they have shown.',
+        'He shields them from every hardship, so that faithful Christians never face any trials at all.',
+        'He grants them wealth and health as visible proof of his approval of their daily conduct.',
+        'He allows them to decide for themselves which of his laws still apply in their own day.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! describes Jehovah as the God “abundant in loyal love,” who never abandons his faithful worshippers, as Psalm 103:8 and 2 Samuel 22:26 say. Even if we are saddened because ill health or advanced age prevents us from doing as much in Jehovah’s service as before, we draw comfort from knowing that Jehovah remembers the labors of love we have rendered to him in the past, as Hebrews 6:10 assures us.',
+      scriptures: ['Hebrews 6:10']
+    },
+    {
+      id: 'god-rr4-fringes-of-his-ways', topic: 'god', src: 'rr-ch04',
+      stem: 'What should we keep in mind about our ability to understand Jehovah’s qualities?',
+      options: [
+        'What we can understand is “just the fringes of his ways,” for his greatness is unsearchable.',
+        'With enough patient study, a faithful Christian can eventually grasp every quality that Jehovah has.',
+        'Only the 144,000 can understand Jehovah’s qualities, since they alone see him in heaven right now.',
+        'Jehovah’s qualities are strictly limited to the four pictured by the faces of the cherubs.',
+        'Understanding Jehovah’s qualities depends on the amount of education a person has received.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! cautions that what we as humans are able to understand about Jehovah’s qualities amounts to “just the fringes of his ways,” as Job 26:14 says, for “understanding the Almighty is beyond our reach,” and “his greatness is unsearchable,” as Job 37:23 and Psalm 145:3 add. Jehovah’s qualities cannot be numbered or put into categories, as Romans 11:33, 34 shows, and Ezekiel’s vision itself reveals that God’s attributes are not limited in number or in scope.',
+      scriptures: ['Job 26:14']
+    },
+    {
+      id: 'bible-rr4-four-times-eleven', topic: 'bible', src: 'rr-ch04',
+      stem: 'What does the number four indicate in Ezekiel’s vision?',
+      options: [
+        'That which is fully rounded out and complete, so the four faces embrace all of Jehovah’s attributes.',
+        'That the vision concerns only the four directions from which the exiles would one day return to their home.',
+        'That four years would pass before Jerusalem fell to the Babylonians under King Nebuchadnezzar.',
+        'That four angels would be sent to gather the exiles from the ends of the earth.',
+        'That the chariot was limited to four movements, one for each of the cherubs.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! recalls that in God’s Word the number four is often used to represent that which is fully rounded out, all embracing, or complete, as Isaiah 11:12, Matthew 24:31, and Revelation 7:1 illustrate. Significantly, in this particular vision Ezekiel mentions the number four no less than 11 times, as Ezekiel 1:5-18 shows. So just as the four cherubs represent all other loyal spirit creatures, the four faces of the cherubs when viewed together stand for all the attributes that Jehovah possesses.',
+      scriptures: ['Ezekiel 1:5-18']
+    },
+    {
+      id: 'worship-rr4-faces-foundation', topic: 'worship', src: 'rr-ch04',
+      stem: 'How does the comparison with the four wheels help us understand the four faces?',
+      options: [
+        'The wheels support the faces, showing that all of Jehovah’s attributes rest upon his visible creation.',
+        'The wheels turn in four directions, showing that Jehovah can be worshipped in any way we choose.',
+        'The wheels were made of chrysolite, showing that the faces are precious but also fragile and easily broken.',
+        'Together the four wheels form the chariot’s foundation; the four faces, the foundation of Jehovah’s personality.',
+        'Viewed separately each wheel has its own meaning, and each face therefore must be studied entirely on its own terms.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks us to consider as a comparison what takes place with the four wheels in this vision: each wheel is impressive, but when the four wheels are viewed together, they form more than four impressive individual wheels — they are the foundation on which the chariot rests, as Ezekiel 1:16 shows. In a similar way, when the four faces are viewed together, they form more than four impressive individual attributes — they are the foundation of Jehovah’s awe-inspiring personality.',
+      scriptures: ['Ezekiel 1:16']
+    },
+    {
+      id: 'worship-rr4-there-in-babylon', topic: 'worship', src: 'rr-ch04',
+      stem: 'What did Ezekiel learn from the fact that Jehovah appeared to him in Babylon?',
+      options: [
+        'That Ezekiel’s priestly training had been wasted once the temple fell into ruin.',
+        'That pure worship does not depend on location or position but on the heart of the worshipper.',
+        'That Jehovah had finally abandoned Jerusalem and chosen Babylon as the new center of true worship.',
+        'That the exiles would soon be released and could return to the temple in Jerusalem once more.',
+        'That the visions were given only to priests, who alone could understand their true meaning.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! observes that Ezekiel stated he received the vision, not in Jerusalem, but there — in Babylon, saying, “There the hand of Jehovah came upon him,” as Ezekiel 1:3 records. Although he was a lowly exile separated from Jerusalem and its temple, he had not been separated from Jehovah and his worship. Jehovah’s appearing to Ezekiel in Babylon demonstrated that rendering pure worship to God did not depend on location or position; instead, it depended on Ezekiel’s heart condition and his desire to serve Jehovah, as Psalm 25:14 and Acts 17:27 also indicate.',
+      scriptures: ['Ezekiel 1:3']
+    },
+    {
+      id: 'org-rr4-never-beyond', topic: 'org', src: 'rr-ch04',
+      stem: 'What comforting assurance does Ezekiel’s vision give us today?',
+      options: [
+        'When we are separated from the congregation, Jehovah will send angels to visit us personally.',
+        'When we grow old, Jehovah will restore our health so that we can serve him just as before.',
+        'When we move to a new country, Jehovah will raise up a prophet to guide us there personally.',
+        'When we serve Jehovah wholeheartedly, he stays close no matter where we live or how we feel.',
+        'When we face severe trials, Jehovah will remove them as soon as we ask him to do so in prayer.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the truth Ezekiel learned is of great comfort to us today, for it assures us that when we serve Jehovah wholeheartedly, he remains close to us no matter where we may live, how distressed we may feel, or under what circumstances in life we may find ourselves, as Psalm 25:14 and Acts 17:27 show. Jehovah, moved by his abundant loyal love for each of his servants, does not quickly give up on us, as Exodus 34:6 says, so we are never beyond the reach of his loyal love, as Psalm 100:5 and Romans 8:35-39 assure us.',
+      scriptures: ['Romans 8:35-39']
     }
   ];
 
