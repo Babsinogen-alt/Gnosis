@@ -2477,6 +2477,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 10, pp. 118-127', title: 'The Promise of a Prince of Peace',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000030',
       summary: 'Isaiah 8:19–9:7 shows Judah rejecting Jehovah’s law and turning to spirit mediums while a spiritual famine grips the land. Those who seek direction must go “to the law and to the attestation.” The gloom of Galilee of the nations gives way to a great light when Jesus begins his ministry in Capernaum, and the yoke is shattered “as in the day of Midian.” Isaiah foretells the child whose prophetic name is Wonderful Counselor, Mighty God, Eternal Father, Prince of Peace, whose rule of justice and righteousness will have no end, accomplished by the zeal of Jehovah of armies.'
+    },
+    'ip-1-ch11': {
+      pub: 'ip', ref: 'Chapter 11, pp. 130-141', title: 'Woe to the Rebels!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000031',
+      summary: 'Isaiah 9:8–10:4 presents four strophes that each end with the refrain “his anger has not turned back, but his hand is stretched out still.” Jeroboam’s golden calves led the northern kingdom into apostasy, political chaos, and Assyrian conquest. The people answered their losses with insolence, rebuilding with hewn stone and cedars. Jehovah would cut off head and tail, the aged leaders and the false prophets, and even widows and fatherless boys had become apostates. False worship bred violence until the tribes devoured one another, and corrupt judges who plundered widows would face the day of reckoning.'
     }
   };
 
@@ -31590,6 +31595,272 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah acts with zeal and does nothing in a halfhearted way, so we can be sure that whatever he promises, he will fully accomplish, as Isaiah 9:7b records. If anyone longs to enjoy everlasting peace, let him serve Jehovah wholeheartedly, and like Jehovah God and Jesus, the Prince of Peace, may all servants of God be “zealous for fine works,” as Titus 2:14 shows.',
       scriptures: ['Isaiah 9:7', 'Titus 2:14']
+    },
+    {
+      id: 'ip1-ch11-jeroboam', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'What terrible error did King Jeroboam make after the kingdom was divided?',
+      options: [
+        'He commanded the people to travel to Jerusalem three times each year to worship.',
+        'He made a treaty with Egypt and brought its chariots into the land of Israel.',
+        'He abolished the priesthood and appointed the Levites to serve as his officers.',
+        'He made two golden calves and set them up in Bethel and in Dan for worship.',
+        'He moved the capital of his kingdom from Samaria to the city of Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the new king was an able, energetic ruler, but he lacked real faith in Jehovah, and because of this he made a terrible error that blighted the whole history of the northern kingdom. Afraid that regular journeys to Jerusalem would make his subjects think about reunification, Jeroboam made two golden calves, as 1 Kings 12:28, 29 records, saying: “Here is your God, O Israel, that brought you up out of the land of Egypt,” and he placed the one in Bethel and the other in Dan.',
+      scriptures: ['1 Kings 12:28, 29']
+    },
+    {
+      id: 'ip1-ch11-calves-effect', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'What did Jeroboam’s golden calves lead the nation of Israel to do?',
+      options: [
+        'The people drove Jeroboam from the throne and made Rehoboam their king.',
+        'The people demanded that the Levites be allowed to serve in Bethel and Dan.',
+        'The people returned to Jerusalem in greater numbers than ever before in their history.',
+        'The people left off going to Jerusalem and worshiped before the two calves.',
+        'The people sent gifts to the temple in Jerusalem to atone for their idolatry.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the short term Jeroboam’s plan seemed to work, for the people gradually left off going to Jerusalem and took up worshiping before the two calves, as 1 Kings 12:30 shows. This apostate religious practice corrupted the ten-tribe kingdom, and in later years even Jehu, who had shown such commendable zeal in clearing Baal worship out of Israel, continued to bow down to the golden calves, as 2 Kings 10:28, 29 records.',
+      scriptures: ['1 Kings 12:30', '2 Kings 10:28, 29']
+    },
+    {
+      id: 'ip1-ch11-instability', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'What did Jeroboam’s apostasy bring upon the northern kingdom politically?',
+      options: [
+        'A single dynasty that ruled in Samaria for more than two hundred years without a break.',
+        'A series of judges who delivered Israel from all of its surrounding enemies.',
+        'Political instability, with seven kings ruling two years or less and many slain.',
+        'A long period of peace, during which the kingdom prospered as never before.',
+        'A union with Judah that ended the division of the kingdom for all time.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that because Jeroboam had become apostate, Jehovah said that his seed would not reign over the land, as 1 Kings 14:14, 15 records. Jehovah’s word proved true: seven of Israel’s kings ruled for two years or less, some for only a few days, one king committed suicide, and six were assassinated by ambitious men who usurped the throne, so that Israel was plagued with unrest, violence, and assassinations.',
+      scriptures: ['1 Kings 14:14, 15']
+    },
+    {
+      id: 'ip1-ch11-word', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'Why did Jehovah send a word against Jacob, that is, against the northern kingdom of Israel?',
+      options: [
+        'Because they had adopted the Greek language and had forgotten the Hebrew tongue entirely.',
+        'Because of the people’s haughtiness and because of the insolence of their heart.',
+        'Because they had neglected to bring their tithes to the temple in Jerusalem.',
+        'Because they had refused to go to war alongside Judah against the Assyrians.',
+        'Because they had failed to observe the festivals that Moses had commanded.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:8, 9, which says a word was sent against Jacob and it fell upon Israel, and “the people will certainly know it, even all of them, Ephraim and the inhabitant of Samaria, because of their haughtiness and because of their insolence of heart.” Jehovah’s word against that kingdom is a strong judicial statement, for Ephraim has become hardened in apostasy and is brazenly insolent toward Jehovah, and God will not protect the people from the consequences of their wicked ways, as Galatians 6:7 shows.',
+      scriptures: ['Isaiah 9:8, 9', 'Galatians 6:7']
+    },
+    {
+      id: 'ip1-ch11-bricks', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'How did the Israelites respond to the losses Jehovah allowed them to suffer?',
+      options: [
+        'Insolently, saying they would rebuild with hewn stone and cedar instead of bricks.',
+        'Angrily, stoning the prophets whom Jehovah had sent to correct them in his own name.',
+        'Fearfully, fleeing to the mountains and abandoning their cities altogether.',
+        'Humbly, confessing their sins and asking the priests to intercede for them.',
+        'Gratefully, rebuilding the temple in Jerusalem with the stones they had left.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:10, where the people say: “Bricks are what have fallen, but with hewn stone we shall build. Sycamore trees are what have been cut down, but with cedars we shall make replacement.” In effect the people say that they may lose houses made of perishable mud bricks and inexpensive wood, but they will do more than make good for these losses by rebuilding with superior materials, as the comparison at Job 4:19 suggests, and they leave Jehovah no choice but to discipline them further.',
+      scriptures: ['Isaiah 9:10', 'Job 4:19']
+    },
+    {
+      id: 'ip1-ch11-rezin-enemies', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'What did Jehovah say he would do to the Syro-Israelite scheme against Judah?',
+      options: [
+        'He would set the adversaries of Rezin on high against him and break the alliance.',
+        'He would raise up the prophets of Samaria to warn Pekah of his coming destruction.',
+        'He would turn the heart of Rezin so that he would make peace with King Ahaz.',
+        'He would allow the alliance to conquer Judah and to place the son of Tabeel on the throne.',
+        'He would send his angel to destroy the armies of Syria and Israel in a single night.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:11a: “Jehovah will set the adversaries of Rezin on high against him.” King Pekah of Israel and King Rezin of Syria are allies scheming to conquer Judah and place on Jehovah’s throne a puppet king, a certain “son of Tabeel,” as Isaiah 7:6 shows, but the conspiracy is doomed. The term “set on high” means to allow them to wage effective warfare that will bring about the destruction of the alliance and its objectives.',
+      scriptures: ['Isaiah 9:11', 'Isaiah 7:6']
+    },
+    {
+      id: 'ip1-ch11-damascus', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'How did Assyria’s conquest of Syria affect the alliance against Judah?',
+      options: [
+        'Damascus was spared, but Rezin was forced to pay a very heavy tribute to Assyria.',
+        'Damascus fell, its people were exiled to Kir, and King Rezin was put to death.',
+        'Damascus fell to Egypt, and Rezin fled to Jerusalem to seek help from Ahaz.',
+        'Damascus joined Assyria, and together they marched against Samaria at once.',
+        'Damascus made peace with Judah, and Pekah abandoned his claim to the throne.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes 2 Kings 16:9, which says the king of Assyria went up to Damascus and captured it and led its people into exile at Kir, and Rezin he put to death. Having lost his powerful ally, Pekah finds that his designs on Judah are thwarted, and shortly after Rezin’s death Pekah himself is assassinated by Hoshea, who thereafter usurps the throne of Samaria, as 2 Kings 15:23-25, 30 records.',
+      scriptures: ['2 Kings 16:9', '2 Kings 15:23-25']
+    },
+    {
+      id: 'ip1-ch11-syria-philistines', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'Whom would Jehovah goad on against Israel, and from which directions would they come?',
+      options: [
+        'Moab from the east and Edom from the south, who would take the cities of refuge.',
+        'The Arameans from the north and the Ammonites from the east, who would enslave Israel.',
+        'Assyria from the north and Egypt from the south, who would divide the land.',
+        'Syria from the east and the Philistines from behind, who would eat Israel up.',
+        'Judah from the south and Phoenicia from the coast, who would tax the trade routes.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:11, 12, where Jehovah says the enemies of Israel Jehovah will goad on, Syria from the east and the Philistines from behind, and they will eat up Israel with open mouth. Syria is now Israel’s enemy, and Israel must prepare for attack from Assyria and Syria, and the invasion succeeds, for Assyria makes the usurper Hoshea his servant, exacting a hefty tribute, as Hosea 7:9 and 2 Kings 17:1-3 indicate.',
+      scriptures: ['Isaiah 9:11, 12', '2 Kings 17:1-3']
+    },
+    {
+      id: 'ip1-ch11-behind', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'Why does Isaiah speak of the Philistines attacking “from behind”?',
+      options: [
+        'Because the Philistines attacked after the Assyrians had already withdrawn their army.',
+        'Because the Philistines had secretly made an alliance with the kings of Assyria.',
+        'Because the Philistines lived in the hill country above the coastal plain of Israel.',
+        'Because the Hebrews indicated direction from the viewpoint of a person facing east.',
+        'Because the Philistine army advanced at night while the Israelites were sleeping.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that prior to the days of magnetic compasses, the Hebrews indicated direction from the viewpoint of a person facing the sunrising, so that “the east” was the front, while the west, the coastal home of the Philistines, was “behind,” as Isaiah 9:12 mentions. The Philistines invaded Judah during the reign of Pekah’s contemporary, Ahaz, capturing and occupying a number of Judean cities and strongholds, as 2 Chronicles 28:18, 19 records.',
+      scriptures: ['Isaiah 9:12', '2 Chronicles 28:18, 19']
+    },
+    {
+      id: 'ip1-ch11-head-tail', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'Whom do the “head” and the “tail” represent in Jehovah’s judgment on Israel?',
+      options: [
+        'The aged and highly respected leaders are the head, and false prophets are the tail.',
+        'The priests of Bethel are the head, and the Levites who fled south are the tail.',
+        'The tribe of Ephraim is the head, and the tribe of Manasseh is the tail of the whole nation.',
+        'The king of Assyria is the head, and the king of Israel is the tail of the nation.',
+        'The city of Samaria is the head, and the villages that surround it are the tail.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:14-16, which says Jehovah will cut off from Israel head and tail, shoot and rush, in one day; the aged and highly respected one is the head, and the prophet giving false instruction is the tail. A Bible scholar notes that the false prophets are called the tail because they were morally the basest of the people and the servile adherents and supporters of wicked rulers, flattering and fawning, as the comparison at 2 Timothy 4:3 suggests.',
+      scriptures: ['Isaiah 9:14-16', '2 Timothy 4:3']
+    },
+    {
+      id: 'ip1-ch11-widows', topic: 'god', src: 'ip-1-ch11',
+      stem: 'What does Isaiah 9:17 show about how deeply apostasy had penetrated Israelite society?',
+      options: [
+        'The widows and fatherless boys were the only ones whom Jehovah would still spare.',
+        'Even the widows and fatherless boys were apostates, so Jehovah would show no mercy.',
+        'Apostasy had reached the court but had not yet touched the common people of the land.',
+        'Jehovah would spare the young men but would judge the aged leaders of the nation.',
+        'Only the priests and prophets had become apostate, while the poor remained faithful.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah is the Champion of widows and fatherless boys, as Exodus 22:22, 23 shows, yet Isaiah 9:17 records that Jehovah will not rejoice even over their young men, and upon their fatherless boys and upon their widows he will have no mercy, because all of them are apostates and evildoers. Apostasy had corrupted all levels of society, and how it must pain the Champion of widows and fatherless boys to have to execute judgment against even them!',
+      scriptures: ['Isaiah 9:17', 'Exodus 22:22, 23']
+    },
+    {
+      id: 'ip1-ch11-clean', topic: 'living', src: 'ip-1-ch11',
+      stem: 'What does the situation in Isaiah’s day teach Christians living in critical times?',
+      options: [
+        'Christians may share in the sins of Babylon the Great if they later repent of them.',
+        'The faithful may relax their conduct, since Jehovah’s mercy covers all their errors.',
+        'Each one must guard his relationship with Jehovah and remain spiritually clean.',
+        'Christians should withdraw from their employment and wait for the end to come.',
+        'Only the elders need to remain morally clean, since they judge the congregation.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that like Isaiah, we are living in critical times prior to Jehovah’s day of judgment against the wicked, as 2 Timothy 3:1-5 shows. How important, then, that true Christians, regardless of their situation in life, remain spiritually, morally, and mentally clean in order to retain God’s favor! Let each one jealously guard his relationship with Jehovah, and let none who have escaped from “Babylon the Great” ever again “share with her in her sins,” as Revelation 18:2, 4 records.',
+      scriptures: ['2 Timothy 3:1-5', 'Revelation 18:2, 4']
+    },
+    {
+      id: 'ip1-ch11-violence', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'What does demon worship produce, as the history of Israel shows?',
+      options: [
+        'Prosperity and peace, since the demons reward those who serve them faithfully.',
+        'A stable government, because demon worship unites the people behind their king.',
+        'A rich harvest, because the demons control the rain and the fertility of the soil.',
+        'A strong army, because the demons give victory to the nations that worship them.',
+        'Violence and wickedness that spread like a fire through thornbushes and forest.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says false worship is, in effect, the worship of demons, as 1 Corinthians 10:20 shows, and as demonstrated before the Flood, demon influence leads to violence, as Genesis 6:11, 12 records. It is no surprise, then, that when Israel turns apostate and begins worshiping the demons, violence and wickedness fill the land, as Deuteronomy 32:17 and Psalm 106:35-38 indicate, and Isaiah 9:18 describes wickedness aflame just like a fire.',
+      scriptures: ['1 Corinthians 10:20', 'Isaiah 9:18']
+    },
+    {
+      id: 'ip1-ch11-eat-arm', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'How does Isaiah picture the civil strife that tore the northern kingdom apart?',
+      options: [
+        'The tribes flee to Judah and ask Ahaz to rule over them as Jehovah’s anointed.',
+        'The tribes abandon their cities and live as nomads in the desert east of Jordan.',
+        'The tribes unite under one king and drive the Assyrians out of the land.',
+        'The tribes make peace with Syria so that they can attack Jerusalem together.',
+        'They devour one another, each one eating the flesh of his own arm in the fury.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:18-21, which says no one will show compassion even on his brother, and they will each one eat the flesh of his own arm, Manasseh Ephraim, and Ephraim Manasseh, and together they will be against Judah. Like a flame that spreads from thornbush to thornbush, violence races out of control, and the tribes interrupt their fratricidal violence only when they war against Judah to the south, as 2 Chronicles 28:1-8 records.',
+      scriptures: ['Isaiah 9:18-21', '2 Chronicles 28:1-8']
+    },
+    {
+      id: 'ip1-ch11-judges', topic: 'org', src: 'ip-1-ch11',
+      stem: 'What corruption existed among Israel’s judges and officials?',
+      options: [
+        'They enacted harmful regulations to plunder the lowly, widows, and fatherless boys.',
+        'They applied the Law of Moses so strictly that they showed no mercy to the poor at all.',
+        'They refused to hear any case that did not involve a person of great wealth.',
+        'They accepted bribes only in cases that involved disputes over parcels of land.',
+        'They judged righteously but were prevented from acting by the king’s officers.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:1, 2, which pronounces woe on those enacting harmful regulations and writing out sheer trouble, in order to push away the lowly ones from a legal case and to wrest away justice from the afflicted ones, for the widows to become their spoil and that they may plunder even the fatherless boys. Jehovah’s Law forbids all forms of injustice, as Leviticus 19:15 shows, but these officials drew up their own regulations so as to legitimize what amounted to outright theft.',
+      scriptures: ['Isaiah 10:1, 2', 'Leviticus 19:15']
+    },
+    {
+      id: 'ip1-ch11-day-attention', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'What question does Jehovah ask the corrupt judges about the coming day of reckoning?',
+      options: [
+        'What will you do when the widows and fatherless boys appeal to the king for justice?',
+        'What will you do when the Assyrian king offers to make peace with your nation?',
+        'What will you do when the prophets of Jehovah return from their hiding places?',
+        'What will you do when the temple is rebuilt and the sacrificial system is fully restored?',
+        'What will you do at the day of being given attention, and where leave your glory?'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 10:3, 4a: “What will you men do at the day of being given attention and at the ruin, when it comes from far away? Toward whom will you flee for assistance, and where will you leave your glory?” The widows and fatherless boys have no honest judges to whom to appeal, and how appropriate that Jehovah asks those corrupt judges whom they will turn to now that he is holding them to account, as Hebrews 10:31 shows.',
+      scriptures: ['Isaiah 10:3, 4', 'Hebrews 10:31']
+    },
+    {
+      id: 'ip1-ch11-hand-still', topic: 'bible', src: 'ip-1-ch11',
+      stem: 'What does the refrain “his hand is stretched out still” mean at the end of Isaiah 10:4?',
+      options: [
+        'Jehovah’s hand is stretched out to bless the northern kingdom with peace and plenty.',
+        'Jehovah’s hand is stretched out to welcome the repentant back into his favor at once.',
+        'Jehovah’s hand is stretched out toward Assyria, to turn its army back from the land.',
+        'Jehovah’s hand is stretched out to shield the widows and fatherless boys from harm.',
+        'Jehovah’s hand is stretched out to judge, not to reconcile, and more is coming soon.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah concludes this final strophe with a grim warning at Isaiah 10:4b, and yes, Jehovah has more to say to Israel. A footnote notes that Isaiah 9:8–10:4 is made up of four strophes, each ending with the ominous refrain at Isaiah 9:12, 17, 21 and 10:4, and that Jehovah’s “hand is stretched out still,” not to offer reconciliation, but to judge, as Isaiah 9:13 shows.',
+      scriptures: ['Isaiah 10:4', 'Isaiah 9:13']
+    },
+    {
+      id: 'ip1-ch11-lesson', topic: 'living', src: 'ip-1-ch11',
+      stem: 'What lesson should Christians draw from the tragic end of the northern kingdom of Israel?',
+      options: [
+        'They should wait for the elders to explain every prophecy before taking any action.',
+        'They should give no ear to lying, anti-God propaganda, by which Satan misleads people.',
+        'They should expect that God’s word will return to him without having any effect.',
+        'They should assume that ancient prophecies apply only to the people of Israel.',
+        'They should rely on political alliances to protect themselves from hostile governments.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah’s word through Isaiah fell heavily upon Israel and “did not return to him without results,” as Isaiah 55:10, 11 records. Just as surely, God’s word will be fulfilled on the present system of things, especially on apostate Christendom, so how important that Christians give no ear to lying, anti-God propaganda! Thanks to God’s Word, Satan’s clever strategies have long been exposed, so that we need not be overreached by them as were the people of ancient Israel, as 2 Corinthians 2:11 shows.',
+      scriptures: ['Isaiah 55:10, 11', '2 Corinthians 2:11']
+    },
+    {
+      id: 'ip1-ch11-worship-truth', topic: 'org', src: 'ip-1-ch11',
+      stem: 'What outcome awaits those who keep worshiping Jehovah “with spirit and truth”?',
+      options: [
+        'They will be taken to heaven to rule with Christ over the earth during the Millennium.',
+        'They will receive a mansion in the restored city of Jerusalem here upon the earth.',
+        'His outstretched hand will not strike them, and he will help them on the road to life.',
+        'They will be given authority to judge the nations alongside the 144,000 anointed ones.',
+        'They will be spared all hardship, since faithfulness removes every trial in this present life.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says may all of us never cease to worship Jehovah “with spirit and truth,” as John 4:24 records. In that case, his outstretched hand will not strike his worshipers as it did rebellious Ephraim; his arms will warmly embrace them, and he will help them along the road to everlasting life on a paradise earth, as James 4:8 shows.',
+      scriptures: ['John 4:24', 'James 4:8']
     }
   ];
 
