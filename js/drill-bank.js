@@ -2597,6 +2597,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 5, pp. 57-75', title: 'The True God Foretells Deliverance',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001025',
       summary: 'Isaiah 44 has Jehovah himself raise the question of who is the true God and then settle it. He calls Israel “Jeshurun,” pours out water on the thirsty one, and identifies himself as the first and the last with no Rock besides him. The chapter exposes the absurdity of idol making: a man warms himself by half a log and asks the other half to deliver him, feeding on ashes with a deceived heart. Idolatry began when Satan coveted worship, so we must safeguard the heart. Jehovah ends by naming Cyrus as “my shepherd,” foretelling that the Euphrates will be dried up so Jerusalem and its temple can be rebuilt—a prophecy fulfilled in Cyrus’ own proclamation, and one that foreshadows the release of anointed Christians in 1919.'
+    },
+    'ip-2-ch06': {
+      pub: 'ip', ref: 'Volume II, chapter 6, pp. 76-91', title: 'Jehovah—“A Righteous God and a Savior”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001026',
+      summary: 'Isaiah 45 speaks to Cyrus as Jehovah’s “anointed one,” whose right hand God takes hold of to subdue nations, breaking copper doors and cutting iron bars and giving him treasures hidden in darkness. Babylon falls in 539 B.C.E. exactly as foretold, and the chapter gives three reasons for it: that Cyrus may know Jehovah’s name, that Jacob may be freed, and that people from sunrise to sunset may know there is no other God. Clay has no right to question the potter. Egypt and Ethiopia will come over to worship, and “turn to me and be saved, all you at the ends of the earth” goes out to every nation, with every knee bending and every tongue swearing allegiance.'
     }
   };
 
@@ -39088,6 +39093,356 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Jehovah provides his life-giving waters of truth and pours out his holy spirit, Israel will flourish mightily, like trees alongside irrigation canals, as Isaiah 44:3, 4 and Psalm 1:3 indicate. The book explains that Jehovah will give his people the strength to carry out their role as witnesses to his Godship, and one result of that outpouring of holy spirit will be a renewed appreciation by some individuals of Israel’s relationship with Jehovah.',
       scriptures: ['Isaiah 44:3, 4', 'Psalm 1:3']
+    },
+    {
+      id: 'ip2-ch06-reliable-promises', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What heartwarming assurances about Jehovah are found at the start of Isaiah chapter 45?',
+      options: [
+        'That he is the God of Israel and of Judah and has proved to be a patient and long-suffering Teacher of his people.',
+        'That he is the God of Abraham and of David and has proved to be a mighty King over nations.',
+        'That he is the God of the patriarchs and of the prophets and has proved to be a faithful Judge.',
+        'That he is the God of revelation and of creation and has proved to be a righteous God and a Savior.',
+        'That he is the God of the heavens and of the earth and has proved to be a generous Provider.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s promises are reliable, that he is the God of revelation and the God of creation, and that time and again he has proved to be a righteous God and a Savior of people of all nations, and it notes that these are some of the heartwarming assurances found in Isaiah 45:1 and Isaiah 45:21. That chapter also contains a remarkable example of Jehovah’s prophetic ability, for God’s spirit enabled Isaiah to survey events in centuries to come.',
+      scriptures: ['Isaiah 45:1', 'Isaiah 45:21']
+    },
+    {
+      id: 'ip2-ch06-anointed-cyrus', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'How does Isaiah 45:1 describe Jehovah’s commission to Cyrus?',
+      options: [
+        'Jehovah sends an angel before him to clear the roads and to level the mountains in his path.',
+        'Jehovah takes hold of his right hand to subdue nations and opens doors that will not be shut.',
+        'Jehovah gives him a sword of fire and commands him to judge the nations that worship idols.',
+        'Jehovah places a crown on his head and gives him a throne high above all the other kings of the whole earth.',
+        'Jehovah sets a seal on his arm and promises that his dynasty will rule for a thousand years.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:1: “This is what Jehovah has said to his anointed one, to Cyrus, whose right hand I have taken hold of, to subdue before him nations, so that I may ungird even the hips of kings; to open before him the two-leaved doors, so that even the gates will not be shut.” At Isaiah 45:1-3 Jehovah adds that he will go before Cyrus and straighten out the swells of land, break the copper doors in pieces, and cut down the iron bars.',
+      scriptures: ['Isaiah 45:1-3']
+    },
+    {
+      id: 'ip2-ch06-treasures-darkness', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What does Jehovah promise Cyrus regarding the wealth of Babylon?',
+      options: [
+        'That he will give him the treasures in the darkness and the hidden treasures in concealment places.',
+        'That he will give him the tribute of Egypt and the merchandise that came from Ethiopia by ship.',
+        'That he will give him the vessels of Jehovah’s house so that he may return them to Jerusalem.',
+        'That he will give him the flocks of Kedar and the rams of Nebaioth as a reward for his service.',
+        'That he will give him the gold of Ophir and the silver that Solomon had stored in the temple at Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:3a, where Jehovah says to Cyrus: “And I will give you the treasures in the darkness and the hidden treasures in the concealment places.” The book explains that with God leading him Cyrus would subdue nations and render kings weak, and that when Cyrus attacked Babylon, Jehovah would see to it that the doors of the city were left open, making them as useless as gates that have been shattered, so that his troops would conquer the city and take possession of its hidden treasures stored in dark vaults.',
+      scriptures: ['Isaiah 45:3']
+    },
+    {
+      id: 'ip2-ch06-anointed-why', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'Why can Cyrus be called Jehovah’s “anointed one” though he was not an Israelite?',
+      options: [
+        'Because his mother dedicated him at birth to the God of the Hebrews in the land of Persia.',
+        'Because Jehovah appoints him in advance to accomplish a specific task for the nation.',
+        'Because he married a Jewish woman and adopted the worship of Jehovah before his campaign.',
+        'Because he was descended from Shem and therefore shared in the blessing given to Abraham.',
+        'Because a priest anointed him with oil at the command of the prophet in Babylon.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah, through Isaiah, speaks to Cyrus as if he were alive, although in Isaiah’s day Cyrus had not yet been born, as Romans 4:17 shows. Since Jehovah appoints Cyrus in advance to accomplish a specific task, Cyrus can be said to be God’s anointed one, and with God leading him he would subdue nations, rendering kings weak and incapable of resistance, for it is not God’s purpose that his chosen people languish forever on foreign soil.',
+      scriptures: ['Romans 4:17']
+    },
+    {
+      id: 'ip2-ch06-539-fall', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'How did Babylon fall in 539 B.C.E., some 200 years after Isaiah recorded the prophecy?',
+      options: [
+        'Cyrus’ army scaled the walls at night, and his troops overwhelmed the guards on the ramparts.',
+        'Cyrus’ fleet sailed up the Euphrates, and his sailors opened the gates from the river side.',
+        'Cyrus’ troops tunneled under the moats, and his men emerged inside the temple of Marduk.',
+        'Cyrus’ engineers diverted the Euphrates upstream, and his troops entered through open gates.',
+        'Cyrus’ allies within the city poisoned the water supply, and the defenders opened the gates.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 539 B.C.E., some 200 years after Isaiah recorded the prophecy, Cyrus arrived at the walls of Babylon, as Jeremiah 51:11, 12 shows, but the Babylonians were not concerned, for their city had towering walls and deep moats filled with water from the Euphrates. Belshazzar felt so secure that he feasted with his court, as Daniel 5:1 records, but that night Cyrus’ engineers cut through the bank of the Euphrates upstream and diverted its waters, so that his troops could slosh along the riverbed into the city, where the gates stood open, and the king was put to death, as Daniel 5:30 shows.',
+      scriptures: ['Jeremiah 51:11, 12', 'Daniel 5:1', 'Daniel 5:30']
+    },
+    {
+      id: 'ip2-ch06-prophecy-faith', topic: 'living', src: 'ip-2-ch06',
+      stem: 'How does the precise fulfillment of the prophecy about Cyrus strengthen Christians today?',
+      options: [
+        'It gives them strong reason to believe that prophecies not yet fulfilled are also reliable.',
+        'It proves that the Babylonians were more powerful than the Assyrians who preceded them.',
+        'It confirms that the Jews returned to their land in the very year that Cyrus began to rule.',
+        'It demonstrates that the prophets understood the politics of the nations better than their kings.',
+        'It shows that Isaiah copied the account from records kept in the archives of the Persian court.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the precise fulfillment of this prophecy strengthens the faith of Christians today and gives them strong reason to believe that Bible prophecies not yet fulfilled are also completely reliable, as 2 Peter 1:20, 21 shows. Jehovah’s worshipers know that the event foreshadowed by the fall of Babylon in 539 B.C.E., the fall of Babylon the Great, already occurred in 1919, and they look forward to the destruction of that modern-day religious organization, as Revelation 18:2, 21 and 19:19-21 indicate.',
+      scriptures: ['2 Peter 1:20, 21', 'Revelation 18:2, 21']
+    },
+    {
+      id: 'ip2-ch06-know-name', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What is the first reason Jehovah gives for granting Cyrus victory over Babylon?',
+      options: [
+        'So that Cyrus may know that Jehovah is the One calling him by his name, the God of Israel.',
+        'So that the temple treasures may be returned before the seventy years have been completed in full.',
+        'So that the Jews may learn to trust in chariots and horses, as their neighbors have done.',
+        'So that the nations may fear the army of the Medes and submit to them without any battle.',
+        'So that the prophets of Babylon may be proved false in the sight of all the Chaldeans.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:3b, where Jehovah tells Cyrus that he will do these things “in order that you may know that I am Jehovah, the One calling you by your name, the God of Israel.” The book notes that it is fitting that the ruler of the fourth world power of Bible history recognizes that his greatest victory comes as a result of the support of one who is greater than he is, and the Bible record shows that Cyrus did acknowledge that his victory came from Jehovah, as Ezra 1:2, 3 shows.',
+      scriptures: ['Isaiah 45:3', 'Ezra 1:2, 3']
+    },
+    {
+      id: 'ip2-ch06-for-jacob', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What is the second reason Jehovah gives for bringing Cyrus against Babylon?',
+      options: [
+        'For the sake of the Medes and Persians, who had long served the gods of the Chaldeans.',
+        'For the sake of his servant Jacob and of Israel his chosen one, though Cyrus did not know him.',
+        'For the sake of the covenant with David, which required that a king rule in Jerusalem always.',
+        'For the sake of the temple vessels, which had been dedicated to the worship of Marduk.',
+        'For the sake of the nations round about, who would learn the art of siege warfare from the campaigns of Cyrus.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:4: “For the sake of my servant Jacob and of Israel my chosen one, I even proceeded to call you by your name; I proceeded to give you a name of honor, although you did not know me.” The book explains that those of the nations watching events would be astounded to know that it all happened for the sake of a few thousand insignificant exiles in Babylon, yet in Jehovah’s eyes these survivors were far from insignificant, for they were his servant and his chosen one.',
+      scriptures: ['Isaiah 45:4']
+    },
+    {
+      id: 'ip2-ch06-sunrise-sunset', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What is the third and most important reason Jehovah uses Cyrus to overthrow Babylon?',
+      options: [
+        'So that the Jews may rebuild the temple and restore the sacrifices that had been neglected for seventy years.',
+        'So that the prophets may record the event for the benefit of generations that would follow.',
+        'So that people from the rising of the sun to its setting may know that there is no other God.',
+        'So that the Medes may replace the Babylonians as the dominant power of the ancient world.',
+        'So that the trade routes through Babylon may be opened again for the merchants of Tyre.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:5, 6, where Jehovah says: “I am Jehovah, and there is no one else. With the exception of me there is no God. I shall closely gird you, although you have not known me, in order that people may know from the rising of the sun and from its setting that there is none besides me.” The book explains that the fall of the Babylonian World Power is a demonstration of Jehovah’s Godship and proof to everyone that he alone is worthy of worship, as Malachi 1:11 also shows.',
+      scriptures: ['Isaiah 45:5, 6', 'Malachi 1:11']
+    },
+    {
+      id: 'ip2-ch06-light-darkness', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'How does Jehovah illustrate that he has the power to fulfill his purpose regarding Babylon?',
+      options: [
+        'He rides on a cherub and comes swiftly on the wings of the wind to rescue those who serve him.',
+        'He counts the stars and calls them by name, and not one of them is ever missing from its place.',
+        'He forms light and creates darkness, makes peace and creates calamity, and does all these things.',
+        'He measures the waters in the hollow of his hand and weighs the mountains in a pair of scales.',
+        'He speaks and the heavens melt, and the mountains flow down like wax before the One of Sinai in the day of his anger.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:7: “Forming light and creating darkness, making peace and creating calamity, I, Jehovah, am doing all these things.” The book explains that everything in creation, from light to darkness, and everything in history, from peace to calamity, is subject to Jehovah’s control, so just as he creates the light of day and the darkness of night, he would make peace for Israel and calamity for Babylon, and since he has the power to create the universe, he also has the power to fulfill his prophecies.',
+      scriptures: ['Isaiah 45:7']
+    },
+    {
+      id: 'ip2-ch06-heavens-drip', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What does Jehovah call on the figurative heavens and earth to produce at Isaiah 45:8?',
+      options: [
+        'He calls on the heavens to send rain in its season and on the earth to yield grain and new wine.',
+        'He calls on the heavens to rejoice and on the earth to break forth into joyful singing together before him.',
+        'He calls on the heavens to declare his glory and on the earth to show forth the work of his hands.',
+        'He calls on the heavens to be rolled up like a scroll and on the earth to be shaken from its place.',
+        'He calls on the heavens to trickle with righteousness and on the earth to be fruitful with salvation.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:8: “O you heavens, cause a dripping from above; and let the cloudy skies themselves trickle with righteousness. Let the earth open up, and let it be fruitful with salvation, and let it cause righteousness itself to spring up at the same time. I myself, Jehovah, have created it.” Just as the literal heavens cause life-giving rain to fall, Jehovah would cause righteous influences to shower upon his people, and in 1919 he caused heaven and earth to produce events in a similar way, as 2 Peter 3:13 and Revelation 21:1 indicate.',
+      scriptures: ['Isaiah 45:8', '2 Peter 3:13', 'Revelation 21:1']
+    },
+    {
+      id: 'ip2-ch06-clay-woe', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'Why is it ridiculous for humans to challenge Jehovah’s purposes, according to Isaiah 45:9, 10?',
+      options: [
+        'It is like a child demanding an inheritance, or a younger brother taking the firstborn’s share.',
+        'It is like a servant questioning his master, or a soldier refusing orders in wartime.',
+        'It is like a tenant disputing the rent, or a laborer complaining about the heat of the day.',
+        'It is like a guest criticizing a feast, or a traveler complaining about the road he chose.',
+        'It is like clay asking its potter what he is making, or pottery claiming he has no hands.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:9, 10: “Woe to the one that has contended with his Former, as an earthenware fragment with the other earthenware fragments of the ground! Should the clay say to its former: ‘What do you make?’ And your achievement say: ‘He has no hands?’” To portray the absurdity of such objections, Isaiah compares objectors to discarded lumps of clay and scraps of pottery that would dare to question the wisdom of their maker, for the very thing the potter has formed is stating that the potter has no hands or power to form it.',
+      scriptures: ['Isaiah 45:9, 10']
+    },
+    {
+      id: 'ip2-ch06-ask-me', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What does Jehovah tell the objectors about his right to direct events at Isaiah 45:11-13?',
+      options: [
+        'He founded the earth on its pillars and set the stars in their courses, and he will send his angel before them.',
+        'He chose Israel from among the nations and gave them the Law through Moses at the mountain.',
+        'He made the earth and created man, and he will raise up Cyrus to build his city and release exiles.',
+        'He drove out the Canaanites before his people and gave them a land flowing with milk and honey.',
+        'He established the throne of David forever and will set his anointed upon it in Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:11-13, where Jehovah says: “I myself have made the earth and have created even man upon it. I—my own hands have stretched out the heavens, and all the army of them I have commanded. I myself have roused up someone in righteousness, and all his ways I shall straighten out. He is the one that will build my city, and those of mine in exile he will let go, not for a price nor for bribery.” The book notes that calling Jehovah the Former emphasizes his right as the Creator to decide how things will work out.',
+      scriptures: ['Isaiah 45:11-13']
+    },
+    {
+      id: 'ip2-ch06-holy-one-former', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What do the expressions “the Holy One” and “the Former” reveal about Jehovah?',
+      options: [
+        '“The Holy One” stresses his purity, and “the Former” his power to punish all those who break his Law.',
+        '“The Holy One” stresses his glory, and “the Former” his wisdom in choosing Cyrus as deliverer.',
+        '“The Holy One” stresses his sanctity, and “the Former” his right as Creator to decide all things.',
+        '“The Holy One” stresses his separateness, and “the Former” his promise to restore the temple.',
+        '“The Holy One” stresses his devotion, and “the Former” his covenant with the house of David.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that describing Jehovah as the Holy One stresses his sanctity, and calling him the Former emphasizes his right as the Creator to decide how things will work out, for Jehovah is able to inform the sons of Israel about things to come and to take care of his handiwork, that is, his people. As the Creator of the entire universe, Jehovah has the right to guide events in the way he decides, as 1 Chronicles 29:11, 12 shows, and in this case he decided to raise up Cyrus as liberator of Israel.',
+      scriptures: ['1 Chronicles 29:11, 12']
+    },
+    {
+      id: 'ip2-ch06-subject-to-him', topic: 'living', src: 'ip-2-ch06',
+      stem: 'Why should Jehovah’s servants subject themselves to him?',
+      options: [
+        'Because his decisions are always in the best interests of his servants, and his laws benefit them.',
+        'Because the elders require it, and they speak for God in every matter of daily life.',
+        'Because he rewards obedience with material prosperity and punishes every mistake immediately without delay.',
+        'Because subjection guarantees that a person will survive the destruction of the nations.',
+        'Because the angels record every act of obedience and report it at the annual assembly.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that these verses of Isaiah contain yet another reason why God’s servants should subject themselves to him, for his decisions are always in the best interests of his servants, as Job 36:3 shows, and he made laws to help his people benefit themselves, as Isaiah 48:17 indicates. The Jews in Cyrus’ day who accepted Jehovah’s sovereignty found this to be true, and blessings are experienced today by those who apply God’s laws in their daily lives, as Psalm 1:1-3, Psalm 19:7, Psalm 119:105 and John 8:31, 32 show.',
+      scriptures: ['Job 36:3', 'Isaiah 48:17', 'Psalm 119:105']
+    },
+    {
+      id: 'ip2-ch06-egypt-merchants', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'Who besides Israel will benefit from Jehovah’s saving acts, according to Isaiah 45:14?',
+      options: [
+        'The priests of Egypt, the wise men of Babylon, and the astronomers of Chaldea will believe.',
+        'The sailors of Tyre, the craftsmen of Sidon, and the merchants of the isles of the sea will come.',
+        'The sons of Ishmael, the tents of Kedar, and the sheikhs of the desert will come to Jerusalem.',
+        'The unpaid laborers of Egypt, the merchants of Ethiopia, and the tall Sabeans will come over.',
+        'The kings of the coastlands, the princes of the Philistines, and the elders of Edom will submit.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:14: “The unpaid laborers of Egypt and the merchants of Ethiopia and the Sabeans, tall men, will themselves come over even to you, and yours they will become. Behind you they will walk; in fetters they will come over, and to you they will bow down. To you they will pray, saying, ‘Indeed God is in union with you, and there is no one else; there is no other God.’” Just as a vast mixed company accompanied Israel out of Egypt, as Exodus 12:37, 38 shows, foreigners would accompany the returning exiles, and they would worship Jehovah as proselytes, as Isaiah 56:6 indicates.',
+      scriptures: ['Isaiah 45:14', 'Exodus 12:37, 38', 'Isaiah 56:6']
+    },
+    {
+      id: 'ip2-ch06-greater-fulfillment', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'Who today have benefited from Jehovah’s liberating “the Israel of God,” and how?',
+      options: [
+        'The great tribulation has been delayed so that every honesthearted person may hear the truth.',
+        'The nations have opened their borders to the preaching work and have granted it legal protection.',
+        'The governments of the earth have returned the properties that were taken away from God’s people long ago.',
+        'Thousands have joined the anointed remnant in the heavenly hope since the year 1919.',
+        'Millions support true worship with their strength and resources and proclaim there is no other God.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since 1919, when the Israel of God was released from spiritual captivity, Isaiah’s words have had a greater fulfillment than in Cyrus’ day, for millions earth wide show a willingness to serve Jehovah, as Galatians 6:16 and Zechariah 8:23 show. Like the laborers and merchants mentioned by Isaiah, they cheerfully offer their physical strength and financial resources to support true worship, as Matthew 25:34-40 and Mark 12:30 indicate, and they worship only Jehovah, enjoying the benefits of associating with the faithful and discreet slave, as Matthew 24:45-47 and Hebrews 8:8-13 show.',
+      scriptures: ['Zechariah 8:23', 'Matthew 25:34-40', 'Hebrews 8:8-13']
+    },
+    {
+      id: 'ip2-ch06-concealed-god', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What does Isaiah 45:15, 16 say about Jehovah and about those who trust in idols?',
+      options: [
+        'Jehovah is a God who reveals all his purposes, and idol makers will be spared.',
+        'Jehovah is a God who hides his face from sinners, and idol makers will be spared in the end.',
+        'Jehovah is a God who keeps his promises, and idol makers will be taught the truth by angels.',
+        'Jehovah is a God who dwells in light, and idol makers will be brought to the temple for trial.',
+        'Jehovah is a God keeping himself concealed and a Savior, but idol makers will be humiliated.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:15, 16: “Truly you are a God keeping yourself concealed, the God of Israel, a Savior!” and “They will certainly be ashamed and even be humiliated, all of them. Together in humiliation the manufacturers of idol forms will have to walk.” Although Jehovah refrains from showing his power at present, the book explains that in the future he will no longer hide himself, but he will not be the Savior of those who trust in idols, whose humiliation will mean death, the opposite of what Jehovah next promises Israel.',
+      scriptures: ['Isaiah 45:15, 16']
+    },
+    {
+      id: 'ip2-ch06-salvation-indefinite', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'On what condition does Israel experience “a salvation for times indefinite,” according to Isaiah 45:17?',
+      options: [
+        'Israel must remain in union with Jehovah, and breaking that union by rejecting Jesus cost the nation.',
+        'Israel must remain in the land, and leaving it to dwell among the nations would end the promise.',
+        'Israel must obey the priests, and rejecting their instruction would bring the nation under curse.',
+        'Israel must keep the Sabbath, and any violation of it would end the prospect of eternal life.',
+        'Israel must rebuild the temple, and failing to complete it would cancel the promise of salvation for the nation.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:17: “As for Israel, he will certainly be saved in union with Jehovah with a salvation for times indefinite. You people will not be ashamed, nor will you be humiliated for the indefinite times of eternity.” The book explains that this promise was conditional, for Israel must remain in union with Jehovah, and when the nation broke that union by rejecting Jesus as the Messiah, it lost that prospect, though some exercised faith and became the nucleus of the Israel of God, as Matthew 21:43 and Galatians 3:28, 29 show.',
+      scriptures: ['Isaiah 45:17', 'Matthew 21:43', 'Galatians 3:28, 29']
+    },
+    {
+      id: 'ip2-ch06-not-for-nothing', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'How does Jehovah show that he is reliable both in creation and in revelation at Isaiah 45:18, 19?',
+      options: [
+        'He created the earth in six days and rested, and he gave his Law to Israel on the third day.',
+        'He did not create the earth simply for nothing, nor ask his people to seek him for nothing.',
+        'He spoke in a place of concealment and gave secret knowledge to the prophets alone, not to all.',
+        'He created the heavens and the earth and then withdrew, leaving them to the care of the angels.',
+        'He formed the earth to be a garden and gave it to Adam, and he renewed that gift to Noah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:18, 19, where Jehovah describes himself as the Creator of the heavens, the Former of the earth and the Maker of it, who did not create it simply for nothing, who formed it even to be inhabited, and who says: “In a place of concealment I spoke not, in a dark place of the earth; nor said I to the seed of Jacob, ‘Seek me simply for nothing, you people.’ I am Jehovah, speaking what is righteous, telling what is upright.”',
+      scriptures: ['Isaiah 45:18, 19']
+    },
+    {
+      id: 'ip2-ch06-earth-remains', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What assurance do Isaiah’s words at Isaiah 45:18 give God’s people today about the earth?',
+      options: [
+        'The earth will be moved from its place and set down again after the wicked have been removed.',
+        'The earth will not become a desolate ruin but will remain forever, filled with righteous people.',
+        'The earth will be burned up after the great tribulation and replaced by a new spiritual creation.',
+        'The earth will be emptied of all life during the thousand years and then restored by the angels.',
+        'The earth will be preserved as a memorial of the Flood, with no one dwelling on it ever again.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s words are an assurance to God’s people today that the earth will not become a desolate ruin, charred by fire as some believe or destroyed by nuclear bombs as others fear, for God purposes that the earth will remain forever, robed in paradisaic beauty and populated by righteous inhabitants, as Psalm 37:11, 29, 115:16, Matthew 6:9, 10 and Revelation 21:3, 4 indicate.',
+      scriptures: ['Psalm 37:11, 29', 'Matthew 6:9, 10', 'Revelation 21:3, 4']
+    },
+    {
+      id: 'ip2-ch06-escapees', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What comparison does Jehovah invite the “escapees from the nations” to make at Isaiah 45:20, 21?',
+      options: [
+        'Those who trust in armies are protected, but Jehovah defends his people with chariots of fire.',
+        'Those who serve idols enjoy long life, but Jehovah promises his servants a heavenly reward.',
+        'Those who escaped from Babylon have greater wealth, but Jehovah gives riches to the humble.',
+        'Those who worship in temples have peace of mind, but Jehovah requires sacrifice from his people.',
+        'Those carrying the wood of a carved image have no knowledge, but Jehovah is a righteous Savior.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:20, 21: “Collect yourselves and come. Bring yourselves up close together, you escapees from the nations. Those carrying the wood of their carved image have not come to any knowledge, neither have those praying to a god that cannot save.” Jehovah then asks who has caused this to be heard from a long time ago and declares himself to be “a righteous God and a Savior, there being none excepting me,” for idolaters pray to powerless gods, while those who worship Jehovah find that he has power to fulfill what he foretold.',
+      scriptures: ['Isaiah 45:20, 21']
+    },
+    {
+      id: 'ip2-ch06-turn-to-me', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'What invitation and oath does Jehovah give at Isaiah 45:22-25?',
+      options: [
+        '“Seek me and be found, all you who are humble,” and every nation will bring tribute to Zion.',
+        '“Listen to me and be wise, all you rulers of the earth,” and every king will serve his purpose.',
+        '“Return to me and be healed, all you who are sick,” and every tongue will praise his name.',
+        '“Turn to me and be saved, all you at the ends of the earth,” and every knee will bend to him.',
+        '“Come to me and be blessed, all you in the land of Israel,” and every tribe will bow before him.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 45:22-25, where Jehovah says: “Turn to me and be saved, all you at the ends of the earth; for I am God, and there is no one else. By my own self I have sworn—out of my own mouth in righteousness the word has gone forth, so that it will not return—that to me every knee will bend down, every tongue will swear.” The book notes that his words are reliable in themselves and all the more so when he adds his oath to confirm them, as Hebrews 6:13 and Isaiah 55:11 show.',
+      scriptures: ['Isaiah 45:22-25', 'Hebrews 6:13', 'Isaiah 55:11']
+    },
+    {
+      id: 'ip2-ch06-great-crowd', topic: 'bible', src: 'ip-2-ch06',
+      stem: 'How is “a great crowd” from all nations responding to Jehovah’s invitation to turn to him?',
+      options: [
+        'They await the resurrection of the prophets, who will teach them the way of salvation.',
+        'They build temples in every nation and dedicate them to the name of Jehovah their God.',
+        'They proclaim, “Salvation we owe to our God and to the Lamb,” and loyally support spiritual Israel.',
+        'They gather in Jerusalem each year to keep the Festival of Booths and to offer sacrifices there.',
+        'They send representatives to the Governing Body to learn the Law and to carry it back to their own lands.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God’s invitation to turn to him is not limited to the exiles in ancient Babylon, as Acts 14:14, 15 and 1 Timothy 2:3, 4 show, and a great crowd out of all nations respond and proclaim: “Salvation we owe to our God and to the Lamb,” as Revelation 7:9, 10 and 15:4 record. Every year hundreds of thousands of new ones swell the great crowd by turning to God, and they loyally support spiritual Israel, the seed of Abraham, as Galatians 3:29 indicates, and they proclaim that in Jehovah there are full righteousness and strength, as Romans 14:11 and Philippians 2:9-11 show.',
+      scriptures: ['Revelation 7:9, 10', 'Galatians 3:29', 'Philippians 2:9-11']
+    },
+    {
+      id: 'ip2-ch06-absolute-trust', topic: 'living', src: 'ip-2-ch06',
+      stem: 'Why can Christians today have absolute trust in Jehovah’s promises?',
+      options: [
+        'The angels have confirmed the promises to each generation since the days of the apostles.',
+        'The promises were written by prophets who were eye witnesses of the events they described.',
+        'The Scriptures have been preserved without any copying errors through the work of the scribes.',
+        'The God who had power and wisdom to create has power to fulfill prophecy, as Cyrus proved.',
+        'The fulfillment of the promises depends on the faithfulness of those who obey the Law today.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that members of the great crowd can trust that turning to God means salvation because Jehovah’s promises are reliable, as the prophetic words at Isaiah 45:22-25 so clearly show. Just as Jehovah had the power and wisdom to create the heavens and the earth, so he has the power and wisdom to cause his prophecies to come true, and just as he saw to it that the prophecy concerning Cyrus came true, so he will fulfill any other Bible prophecy that still awaits fulfillment.',
+      scriptures: ['Isaiah 45:22-25']
     }
   ];
 
