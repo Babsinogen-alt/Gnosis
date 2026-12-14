@@ -2372,6 +2372,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 4, pp. 42-49', title: 'Who Are “the Living Creatures With Four Faces”?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017164',
       summary: 'The four living creatures Ezekiel saw are later identified as cherubs. Their four faces — lion, eagle, bull, and man — picture justice, wisdom, power, and love, and together they embrace all of Jehovah’s attributes, which belong to him and to his heavenly family and are never beyond the reach of his loyal servants.'
+    },
+    'rr-ch05': {
+      pub: 'rr', ref: 'Chapter 5, pp. 52-61', title: '“See the Evil, Detestable Things That They Are Doing”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017165',
+      summary: 'In 612 B.C.E. Jehovah brought Ezekiel in vision to the temple in Jerusalem and showed him four detestable scenes — the symbol of jealousy, 70 elders offering incense to carved idols, women weeping over Tammuz, and 25 men bowing to the sun — followed by a survey of Judah’s moral collapse, all of it a warning about exclusive devotion for Christendom and for us.'
     }
   };
 
@@ -25409,6 +25414,230 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Pure Worship of Jehovah—Restored At Last! says the truth Ezekiel learned is of great comfort to us today, for it assures us that when we serve Jehovah wholeheartedly, he remains close to us no matter where we may live, how distressed we may feel, or under what circumstances in life we may find ourselves, as Psalm 25:14 and Acts 17:27 show. Jehovah, moved by his abundant loyal love for each of his servants, does not quickly give up on us, as Exodus 34:6 says, so we are never beyond the reach of his loyal love, as Psalm 100:5 and Romans 8:35-39 assure us.',
       scriptures: ['Romans 8:35-39']
+    },
+    {
+      id: 'worship-rr5-exclusive-devotion', topic: 'worship', src: 'rr-ch05',
+      stem: 'What did Jehovah state about himself in the second of the Ten Commandments?',
+      options: [
+        '“I, Jehovah your God, am a God who rewards only those born among the Israelites.”',
+        '“I, Jehovah your God, am a God who forgets the sins of those who bring him gifts.”',
+        '“I, Jehovah your God, am a God who requires exclusive devotion from all my worshippers.”',
+        '“I, Jehovah your God, am a God who tolerates the worship of other gods beside me.”',
+        '“I, Jehovah your God, am a God who dwells in the temple and nowhere else on the whole earth.”'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that some nine centuries before Ezekiel’s day, Jehovah clearly stated what he requires of his worshippers. In the second of the Ten Commandments he told the Israelites, “I, Jehovah your God, am a God who requires exclusive devotion,” as Exodus 20:5 reads. By that expression Jehovah indicated that he would not tolerate the worship of any other gods, and his worshippers have to give him the first place in their lives, as Exodus 20:3 shows. Put simply, Jehovah expects his worshippers to keep spiritually clean by not mixing true worship with false.',
+      scriptures: ['Exodus 20:5']
+    },
+    {
+      id: 'bible-rr5-law-covenant', topic: 'bible', src: 'rr-ch05',
+      stem: 'How did the Israelites agree to give Jehovah exclusive devotion?',
+      options: [
+        'In 539 B.C.E. the returning exiles signed a written pledge in the rebuilt temple.',
+        'In 1513 B.C.E. they willingly entered into the Law covenant and agreed to its terms.',
+        'In 1443 B.C.E. they marched around Jericho and pledged themselves to Jehovah there.',
+        'In 1513 B.C.E. they accepted a covenant that allowed them to honor the gods of Egypt.',
+        'In 607 B.C.E. the elders in Babylon renewed a covenant that their fathers had broken.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that in 1513 B.C.E. the Israelites willingly entered into the Law covenant and by so doing agreed to give exclusive devotion to Jehovah, as Exodus 24:3-8 records. Jehovah is loyal to his covenants, and he expected similar loyalty from his covenant people, as Deuteronomy 7:9, 10 and 2 Samuel 22:26 show. He is Almighty God, the Universal Sovereign, and the Source and Sustainer of life, as Psalm 36:9 and Acts 17:28 say, so he deserved the exclusive place in their hearts.',
+      scriptures: ['Exodus 24:3-8']
+    },
+    {
+      id: 'bible-rr5-vision-to-jerusalem', topic: 'bible', src: 'rr-ch05',
+      stem: 'How did Ezekiel come to be at the temple in Jerusalem in 612 B.C.E.?',
+      options: [
+        'He never actually left Babylon; the whole account is a parable with no vision at all.',
+        'By holy spirit Jehovah transported him in vision from his house in Tel-abib near the river Chebar.',
+        'He traveled with a caravan of exiles who were allowed to visit the city for one of the annual festivals.',
+        'He was carried there by an angel who set him down in the inner courtyard of the temple in Jerusalem.',
+        'He saw the temple in a dream while he slept beside the river Chebar in Babylon.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that by means of holy spirit, Jehovah transported Ezekiel in vision from his house in Tel-abib, near the river Chebar in Babylon, hundreds of miles west to Jerusalem, as Ezekiel 8:1-4 and 11:24, 25 indicate. Jehovah set the prophet down in the temple, at the north gate of the inner courtyard, and from there took him on a tour of the temple, showing him the deplorable conditions that he was to report to the elders of Judah, as Ezekiel 20:1-3 adds.',
+      scriptures: ['Ezekiel 8:1-4']
+    },
+    {
+      id: 'worship-rr5-symbol-of-jealousy', topic: 'worship', src: 'rr-ch05',
+      stem: 'What did Ezekiel see in the first scene at the temple, and how did Jehovah react?',
+      options: [
+        'Apostate Jews worshipping an idolatrous symbol, which incited Jehovah to righteous jealousy.',
+        'Priests offering the daily sacrifice on the altar while the people stood silently in the crowded courtyard.',
+        'A crowd of worshippers singing psalms of praise at the northern gate of the outer wall.',
+        'Levites carrying the ark of the covenant back into the temple after a long absence.',
+        'Babylonian soldiers setting up a siege tower against the eastern wall of the city.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel must have been shocked: at the northern gate of the temple, apostate Jews were worshipping an idolatrous symbol, or image, perhaps a sacred pole representing Asherah, the false goddess that the Canaanites viewed as the wife of Baal. By giving to an image the devotion that rightfully and exclusively belonged to Jehovah, they incited God to jealousy and provoked him to righteous anger, as Deuteronomy 32:16 and Ezekiel 5:13 show. For over 400 years the temple sanctuary had been associated with Jehovah’s presence, as 1 Kings 8:10-13 records, but now those idolaters made Jehovah “go far away from his sanctuary.”',
+      scriptures: ['Deuteronomy 32:16']
+    },
+    {
+      id: 'worship-rr5-christendom-parallel', topic: 'worship', src: 'rr-ch05',
+      stem: 'What does apostate Judah remind us of today?',
+      options: [
+        'The exiles who returned from Babylon and rebuilt the altar under Zerubbabel.',
+        'The churches of Asia Minor that received the letters recorded in Revelation.',
+        'Christendom, whose widespread idolatry makes invalid the devotion its people claim to give God.',
+        'The first-century congregation, which kept pure worship intact despite persecution from every side.',
+        'The nation of Israel in the days of Solomon, when the temple was newly dedicated to Jehovah.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! states that apostate Judah certainly reminds us of Christendom. Idolatry is widespread in the churches of Christendom, which makes invalid any devotion that the people claim to give to God. Since Jehovah does not change, as James 1:17 says, we can be sure that Christendom, like apostate Judah, has provoked his righteous anger, and surely Jehovah is far away from this distorted form of Christianity.',
+      scriptures: ['James 1:17']
+    },
+    {
+      id: 'living-rr5-idolatry-forms', topic: 'living', src: 'rr-ch05',
+      stem: 'In what forms can idolatry appear today?',
+      options: [
+        'Only in the use of carved images and statues, which true Christians must destroy wherever they find them.',
+        'Only in the worship of literal idols in lands where the good news has not yet reached.',
+        'In the study of science, which replaces the Bible as the authority for a Christian.',
+        'In attendance at any social gathering where unbelieving relatives are also present.',
+        'In anything that takes first place in our lives, such as possessions, money, sex, or entertainment.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! warns that to render exclusive devotion to Jehovah, we must “flee from idolatry,” as 1 Corinthians 10:14 says. We might think we would never use images or symbols in our worship, but idolatry comes in various forms, some more subtle than others. One reference work calls idolatry a metaphor for anything of value, worth, or power that becomes our ultimate concern to the exclusion of God, and the book adds that idolatry can include material possessions, money, sex, and entertainment — anything that could take first place in our lives and replace the exclusive devotion due Jehovah, as Matthew 6:19-21 and 6:24, Ephesians 5:5, and Colossians 3:5 indicate. We must guard against every form of idolatry because Jehovah has exclusive claim to our hearts and our worship, as 1 John 5:21 says.',
+      scriptures: ['1 Corinthians 10:14']
+    },
+    {
+      id: 'bible-rr5-seventy-elders', topic: 'bible', src: 'rr-ch05',
+      stem: 'What did the 70 elders of Israel do in the second scene?',
+      options: [
+        'Walking in procession, they carried the sacred utensils through the temple gates.',
+        'Kneeling before the ark, they prayed for the restoration of pure worship in the land.',
+        'Standing in the darkness, they offered incense to false gods carved on the temple wall.',
+        'Standing at the altar, they offered the prescribed morning and evening sacrifices for the nation.',
+        'Sitting in the courtyard, they read the Law aloud to the assembled people of Judah each morning.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! describes how, after boring through a wall and entering the inner courtyard near the temple altar, Ezekiel saw disturbing wall carvings of “creeping things and loathsome beasts and all the disgusting idols,” as Ezekiel 8:7-12 records. Those carvings represented false gods, and even more disturbing was the sight of “70 of the elders of the house of Israel” standing in the darkness and offering incense to them. Under the Law the burning of sweet-smelling incense represented the acceptable prayers of faithful worshippers, as Psalm 141:2 says, but that incense offered to false gods was an unholy stench to Jehovah, as Proverbs 15:8 indicates.',
+      scriptures: ['Ezekiel 8:7-12']
+    },
+    {
+      id: 'living-rr5-faithful-in-darkness', topic: 'living', src: 'rr-ch05',
+      stem: 'What lesson do the 70 elders teach about conduct when no one is watching?',
+      options: [
+        'Private sins are forgiven automatically when a person attends the meetings regularly.',
+        'We must remain faithful even “in the darkness,” since Jehovah’s eyes see everything we do.',
+        'We may relax our conduct in private as long as our public worship remains pure.',
+        'Only elders need to be careful in private, since others are not held to the same high standard.',
+        'Jehovah judges only the things that are done openly before the congregation.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! draws a vital point: that for our prayers to be heard by God, and to keep our worship pure in his eyes, we must remain faithful even “in the darkness,” as Proverbs 15:29 says. Jehovah’s all-seeing eyes are ever upon us, as Hebrews 4:13 states; if Jehovah is real to us, we will not do anything in private that we know is displeasing to him. Especially must congregation elders set a good example in Christian living, as 1 Peter 5:2, 3 says, and those in the congregation rightly expect an elder to live by godly principles even when others may not see him, as Psalm 101:2, 3 indicates.',
+      scriptures: ['Hebrews 4:13']
+    },
+    {
+      id: 'bible-rr5-tammuz', topic: 'bible', src: 'rr-ch05',
+      stem: 'Who was Tammuz, over whom the apostate women were weeping?',
+      options: [
+        'A deity of Mesopotamia, called Dumuzi in Sumerian texts and thought to be Ishtar’s consort.',
+        'An Israelite king who had recently died and was being mourned by the women of Jerusalem in the temple.',
+        'A Babylonian general whose army had destroyed the temple and taken the people captive.',
+        'A false prophetess who had led the women of Judah into the worship of the sun.',
+        'Another name for Nimrod, the mighty hunter who founded the city of Babylon.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that at “the entrance of the north gate of the house of Jehovah,” Ezekiel saw women sitting and weeping over the god Tammuz, as Ezekiel 8:13, 14 records. A deity of Mesopotamia, Tammuz is called Dumuzi in Sumerian texts and is thought to have been the consort of the fertility goddess Ishtar. The Israelite women were evidently weeping as part of some religious ritual connected with the death of Tammuz. The book’s footnote adds that there is no factual basis for the claim that Tammuz is another name for Nimrod.',
+      scriptures: ['Ezekiel 8:13, 14']
+    },
+    {
+      id: 'worship-rr5-pagan-origins', topic: 'worship', src: 'rr-ch05',
+      stem: 'What does the third scene teach about observances that have pagan religious origins?',
+      options: [
+        'We may adopt them as long as the congregation gives them a completely new Christian meaning.',
+        'They are acceptable when they are carried out inside a place of worship.',
+        'Only the ones that involve images or statues are off-limits to Christians.',
+        'We must avoid them, for pagan practices do not become less detestable with the passage of time.',
+        'We may adopt them if enough centuries have passed since their pagan origin has been completely forgotten.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that to keep our worship pure, we must never mix it with unclean pagan practices, and hence we must have nothing to do with observances that have pagan religious origins. Today the practices associated with certain observances, such as Christmas and Easter, may seem harmless, but Jehovah saw firsthand the pagan religious practices that eventually became modern-day observances. In Jehovah’s view, pagan practices do not become less detestable with the passage of time or through efforts to mix them with pure worship, as 2 Corinthians 6:17 and Revelation 18:2, 4 indicate.',
+      scriptures: ['2 Corinthians 6:17']
+    },
+    {
+      id: 'bible-rr5-sun-worshippers', topic: 'bible', src: 'rr-ch05',
+      stem: 'Why did the 25 men bowing down to the sun deeply offend Jehovah?',
+      options: [
+        'They offered the sun the incense that the Law reserved for the morning sacrifice.',
+        'They worshipped the sun on the Sabbath, when all work and travel were forbidden.',
+        'They were priests who had abandoned their assigned duties in the inner courtyard.',
+        'They turned their backs on the temple and thus on Jehovah to face the rising sun in the east.',
+        'They bowed toward the temple, giving to a building the honor that belongs to Jehovah alone in heaven.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! pictures the scene: God’s temple was built with the entrance facing east, so worshippers entering it would face west, with their backs to the rising sun. But the 25 men in the vision turned their backs to the temple and faced east so that they could worship the sun, as Ezekiel 8:15-18 describes. In so doing they turned their backs on Jehovah, for that temple was “the house of Jehovah,” as 1 Kings 8:10-13 calls it, and they violated the command recorded at Deuteronomy 4:15-19.',
+      scriptures: ['Deuteronomy 4:15-19']
+    },
+    {
+      id: 'worship-rr5-look-to-jehovah', topic: 'worship', src: 'rr-ch05',
+      stem: 'Where should we look for spiritual enlightenment?',
+      options: [
+        'To the world’s scholars, who have studied the religious traditions of many nations.',
+        'To our own conscience, which tells each person what is right without any outside help.',
+        'To the customs of the community in which we happen to have been raised.',
+        'To the counsel of prominent men who have prospered in business and in politics.',
+        'To Jehovah, who is like a sun, and to his Word, which is a light for our path.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! reminds us that to keep our worship pure, we must look to Jehovah for spiritual enlightenment, for “Jehovah God is a sun,” and his Word is “a light” for our path, as Psalm 84:11 and 119:105 say. Through his Word and Bible-based publications from his organization, he illuminates our hearts and minds, showing us how to follow a course that leads to a satisfying life now and to everlasting life in the future. If we were to look instead to this world for enlightenment on how to live, we would be turning our backs on Jehovah, and such a course would deeply offend him.',
+      scriptures: ['Psalm 84:11']
+    },
+    {
+      id: 'org-rr5-avoid-apostates', topic: 'org', src: 'rr-ch05',
+      stem: 'What warning does Ezekiel’s vision give about apostates?',
+      options: [
+        'It warns us to avoid anyone who has ever questioned the conduct of a congregation elder.',
+        'It warns us to avoid studying the Scriptures with people who were raised in other religions.',
+        'It warns us to avoid the company of family members who have not yet accepted the truth.',
+        'It warns us to avoid those who deliberately turn their backs on the truth, just as apostates do today.',
+        'It warns us to avoid all contact with believers who happen to hold a different opinion on minor matters.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Ezekiel’s vision is also a warning for us to avoid those who turn their backs on the truth, namely, apostates, as Proverbs 11:9 indicates. The 25 men who faced east toward the sun had turned their backs on Jehovah and on his temple, and the book applies that picture to any who abandon the truth today. Instead we look to Jehovah for enlightenment, since he illuminates our hearts and minds through his Word and through Bible-based publications from his organization.',
+      scriptures: ['Proverbs 11:9']
+    },
+    {
+      id: 'bible-rr5-moral-decay', topic: 'bible', src: 'rr-ch05',
+      stem: 'How did Ezekiel describe the moral bankruptcy of Jehovah’s covenant people?',
+      options: [
+        'The people neglected the daily sacrifices but otherwise kept the moral law of Moses.',
+        'Only a few foreign residents broke the Law, while the Israelites themselves stayed clean.',
+        'The nation had grown poor through drought and famine, and many had turned to thieving.',
+        'The priests had taken over the duties of the king, and the king had in turn usurped the priesthood.',
+        'Leaders shed innocent blood, families were torn by incest, and bribery and usury were everywhere.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! reviews Ezekiel 22:3-12, which shows that the nation was morally corrupt from the rulers on down. The chieftains used their authority to shed innocent blood, children treated parents with contempt, incest was commonplace, the foreign resident was defrauded, and the fatherless child and the widow were mistreated. Israelite men violated their neighbors’ wives, and the people gave way to unrestrained greed by practicing bribery, extortion, and usury. Jehovah took their moral bankruptcy personally and directed Ezekiel to tell them, “You have entirely forgotten me.”',
+      scriptures: ['Ezekiel 22:3-12']
+    },
+    {
+      id: 'living-rr5-clean-conduct', topic: 'living', src: 'rr-ch05',
+      stem: 'Why do we obey Jehovah’s moral standards?',
+      options: [
+        'Because the congregation removes anyone who commits a serious sin, and we fear that loss very much indeed.',
+        'Because obeying them guarantees health, wealth, and the respect of our neighbors.',
+        'Because the laws of the land require the same standards that the Bible sets out.',
+        'Because the angels record every deed and will report it at the great judgment day.',
+        'Because we love Jehovah and his laws, and we would never want to give him cause to say we forgot him.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that to worship Jehovah acceptably, we must keep our conduct clean in all respects, which is no small challenge in this morally corrupt world, as 2 Timothy 3:1-5 describes it. We know how Jehovah feels about moral corruption in all its ugly forms, as 1 Corinthians 6:9, 10 states, and we obey Jehovah’s moral standards because we love him and his laws, as Psalm 119:97 and 1 John 5:3 say. To become morally unclean would be unloving toward our holy and clean God, and we would never want to give Jehovah just cause to say to us, “You have entirely forgotten me.”',
+      scriptures: ['1 John 5:3']
+    },
+    {
+      id: 'god-rr5-act-in-rage', topic: 'god', src: 'rr-ch05',
+      stem: 'What did Jehovah plainly tell Ezekiel at the end of the temple tour?',
+      options: [
+        '“I will act in rage,” for a similar judgment will be executed on this wicked world.',
+        '“I will wait patiently,” for the people would yet repent and return to pure worship.',
+        '“I will rebuild the temple,” for its ruins would be restored in Ezekiel’s own lifetime.',
+        '“I will leave the city,” for Jehovah had decided to abandon his name there forever.',
+        '“I will forgive the elders,” for their incense had been offered out of ignorance.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! concludes that at the end of Ezekiel’s temple tour, Jehovah plainly told his prophet, “I will act in rage,” as Ezekiel 8:17, 18 records. Reviewing Jehovah’s exposé of the spiritual and moral decline of ancient Judah strengthens our resolve to give Jehovah the exclusive devotion that he so richly deserves, guarding against all forms of idolatry and keeping morally clean. What Jehovah did about his unfaithful people matters to us because a similar judgment will be executed on this wicked world.',
+      scriptures: ['Ezekiel 8:17, 18']
     }
   ];
 
