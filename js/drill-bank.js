@@ -2607,6 +2607,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 7, pp. 92-103', title: 'Return to the Worship of Jehovah',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001027',
       summary: 'Isaiah 46 sets Babylon’s gods Bel and Nebo beside Jehovah. They “bend down” and “stoop over,” loaded onto tired animals like luggage, unable even to save themselves. Jehovah, by contrast, has carried his people from the womb and will keep bearing them up to their old age. Idol makers lavish out gold and hire a metalworker, then carry the finished god on their shoulder and cry to it, but it cannot answer. Jehovah tells the finale from the beginning, calls Cyrus “a bird of prey” from the sunrising, and promises that his salvation “will not be late.”'
+    },
+    'ip-2-ch08': {
+      pub: 'ip', ref: 'Volume II, chapter 8, pp. 104-119', title: 'False Religion—Its Dramatic End Foreseen',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001028',
+      summary: 'Isaiah 47 foretells the fall of Babylon: the “virgin daughter of Babylon” is told to come down and sit in the dust, take a hand mill and grind flour, and cross the rivers like a slave. Her sorceries and astrologers cannot save her; her counselors become stubble and flee, each one to his own region. The chapter ends, “There will be no one to save you.” Because false religion began in Babylon, the prophecy also depicts the dramatic end of Babylon the Great, the world empire of false religion.'
     }
   };
 
@@ -39488,7 +39493,7 @@ const DrillBank = (() => {
         'They must be buried in the ground so that the invaders will not find them in the temples.'
       ],
       answer: 0,
-      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Jehovah brings his judgment acts against Babylon, these gods will be unable to come to the aid of their worshipers, nor will they even be able to save themselves. at Isaiah 46:1, 2 Bel and Nebo will no longer be carried in the honored place in processions, such as during the Babylonian New Year’s Day festival, but instead they will have to be carted off like common luggage by those who worship them, and praise and adoration of them will give way to derision and contempt.',
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Jehovah brings his judgment acts against Babylon, these gods will be unable to come to the aid of their worshipers, nor will they even be able to save themselves. As foretold at Isaiah 46:1, 2, Bel and Nebo will no longer be carried in the honored place in processions, such as during the Babylonian New Year’s Day festival, but instead they will have to be carted off like common luggage by those who worship them, and praise and adoration of them will give way to derision and contempt.',
       scriptures: ['Isaiah 46:1, 2']
     },
     {
@@ -39756,6 +39761,370 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that following their release from captivity the Israelites would become a spectacle to the nations round about, for Jehovah’s deliverance of his nation would be a testimony to his saving power. The uselessness of Babylon’s gods Bel and Nebo would be exposed for all to see and their impotence revealed, as Isaiah 46:13 foretold and the account at 1 Kings 18:39, 40 illustrates when the people fell upon their faces and cried, “Jehovah is the true God!”',
       scriptures: ['Isaiah 46:13', '1 Kings 18:39, 40']
+    },
+    {
+      id: 'ip2-ch08-radical-change', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Why might it be hard for some to believe that a radical change in the world’s religious climate is near?',
+      options: [
+        'Because the world’s religions have recently gained many new members in the East.',
+        'Because every previous prediction about the end of religion has proved to be mistaken.',
+        'Because religion still seems to have a tenacious grip on the hearts of many millions.',
+        'Because the nations have signed treaties guaranteeing the freedom of all religions.',
+        'Because the Bible says that false religion will keep growing until the end of time.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II opens by noting that an article in The New York Times Magazine carried the message “Religion Makes a Comeback,” indicating that religion still seems to have a tenacious grip on the hearts and minds of millions of people. For that reason it may be difficult to believe that a radical change in the world’s religious climate is about to take place. Yet such a change is indicated in the 47th chapter of Isaiah, where Isaiah 47:1 foretells that Babylon will come down and sit in the dust.',
+      scriptures: ['Isaiah 47:1']
+    },
+    {
+      id: 'ip2-ch08-future-application', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'How do we know that Isaiah chapter 47 has a future application beyond the fall of ancient Babylon?',
+      options: [
+        'Jesus read the chapter aloud in the synagogue at Nazareth and applied it to himself.',
+        'The book of Isaiah says plainly that the prophecy would be sealed until the last days.',
+        'The prophecy was only partly fulfilled in 539 B.C.E., as the dates in Daniel show.',
+        'The apostles quoted the chapter when they warned the Corinthians about idolatry.',
+        'The words of Isaiah 47:8 are quoted in Revelation and applied to Babylon the Great.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s words were fulfilled 2,500 years ago, but Isaiah’s Prophecy—Light for All Mankind II points out that the words recorded at Isaiah 47:8 are quoted in the book of Revelation and given a future application. There the Bible foretells the end of the harlotlike organization called “Babylon the Great,” the world empire of false religion, as Revelation 16:19 shows.',
+      scriptures: ['Isaiah 47:8']
+    },
+    {
+      id: 'ip2-ch08-babylon-great-name', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Why is “Babylon the Great” an appropriate designation for the world empire of false religion?',
+      options: [
+        'Because the city of Babylon will be rebuilt as the headquarters of all religion.',
+        'Because most of the world’s religions have their largest temples in that ancient land.',
+        'Because the Babylonians were the first people to write down the Bible’s teachings.',
+        'Because false religion got its start in ancient Babylon and spread to all the earth.',
+        'Because Isaiah foretold that all false worship would be centered in that one city.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that the designation “Babylon” for the false religions of the world is appropriate, since it was in ancient Babylon that false religion got its start and from there it spread to the four corners of the earth, as the account at Genesis 11:1-9 describes. Religious doctrines that originated in Babylon, such as the immortality of the soul, hellfire, and the worship of triune gods, are shared by virtually all religions, including Christendom.',
+      scriptures: ['Genesis 11:1-9']
+    },
+    {
+      id: 'ip2-ch08-babylonian-doctrines', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Which doctrines that began in ancient Babylon are shared by virtually all religions today?',
+      options: [
+        'Teachings such as the promised land, the temple, and the priesthood of the tribe of Levi.',
+        'Teachings such as the immortality of the soul, hellfire, and the worship of triune gods.',
+        'Teachings such as baptism by immersion, the Lord’s Supper, and the laying on of hands.',
+        'Teachings such as the resurrection of the body, the Sabbath day, and the giving of tithes.',
+        'Teachings such as the creation of the earth in six days and the flood in Noah’s day.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that religious doctrines that originated in Babylon, such as the immortality of the soul, hellfire, and the worship of triune gods, are shared by virtually all religions, including Christendom. Such doctrines spread from Babylon, where false religion had its start, as the account at Genesis 11:1-9 describes, and the book refers the reader to Mankind’s Search for God for detailed information on their development.',
+      scriptures: ['Genesis 11:1-9']
+    },
+    {
+      id: 'ip2-ch08-virgin-daughter', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Why is Babylon called a “virgin daughter,” and what would she never again experience?',
+      options: [
+        'She had been faithful to Jehovah, and she would never again be called the daughter of Babylon.',
+        'She had made a treaty with Judah, and she would never again be called the city of the Chaldeans.',
+        'She had never worshiped idols, and she would never again be called the mistress of the nations.',
+        'She had never known war, and she would never again be called the decoration of the kingdoms.',
+        'She had never been despoiled by a conqueror, and she would never again be called so delicate.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that in Hebrew “virgin daughter of Babylon” is an idiom referring to Babylon or its inhabitants, and she is “virgin” because she had not been despoiled by a conqueror since she became a world power. So she sees herself as one who will never suffer a foreign invasion. At Isaiah 47:1, however, Jehovah says that she will come down and sit in the dust, for she “will not experience again that people call you delicate and dainty.”',
+      scriptures: ['Isaiah 47:1']
+    },
+    {
+      id: 'ip2-ch08-hand-mill', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'What humiliating commands does Jehovah give to Babylon at Isaiah 47:2?',
+      options: [
+        'Take a sickle and reap the field, uncover your face, remove your sandals, and serve the Medes.',
+        'Take a basket and carry water, uncover your head, put on sackcloth, and live in the wilderness.',
+        'Take a hand mill and grind out flour, uncover your veil, strip off your skirt, and cross rivers.',
+        'Take a lamp and search the city, uncover the altars, break down the gates, and flee to the hills.',
+        'Take a millstone and cast it away, uncover your arms, tear your garments, and sit in the streets.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 47:2, where Jehovah commands Babylon: “Take a hand mill and grind out flour. Uncover your veil. Strip off the flowing skirt. Uncover the leg. Cross over the rivers.” After having enslaved the entire nation of Judah, Babylon will now be treated as a slave herself, for the Medes and the Persians who unseat her from her position of power will force her to do humiliating labor in their behalf.',
+      scriptures: ['Isaiah 47:2']
+    },
+    {
+      id: 'ip2-ch08-cross-rivers', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'What may the command for Babylon to “cross over the rivers” indicate?',
+      options: [
+        'That Babylon’s merchants would carry their goods across the rivers to the cities of the Medes.',
+        'That the river Euphrates would be diverted so that the city could be entered by its bed.',
+        'That the Medes and Persians would bring their armies across the rivers on bridges of boats.',
+        'That some Babylonians would be dragged into exile or made to wade across rivers like slaves.',
+        'That the Jewish exiles would cross the rivers on their way back to the land of Judah.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that perhaps some Babylonians would actually be ordered to perform slavish outdoor labor, or the prophecy may mean that some would literally be dragged across rivers as they are taken into exile. In any event, at Isaiah 47:2 Babylon would no longer travel in the grand style of a queen who is transported across a stream in a chair or by carriage; instead, she would be like a slave who has to raise her skirt and expose her legs in order to wade across a river.',
+      scriptures: ['Isaiah 47:2']
+    },
+    {
+      id: 'ip2-ch08-no-man-kindly', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'What does the expression “I shall not meet any man kindly” convey about Babylon’s fall?',
+      options: [
+        'That no outsider would be allowed to come to Babylon’s rescue, since her shame would be seen.',
+        'That the king of Babylon would not greet the envoys who came to offer him their help.',
+        'That the conquerors would treat the Babylonians kindly and leave the city undamaged.',
+        'That Jehovah would spare the Babylonians who were kind to the Jewish exiles living in the city.',
+        'That the Babylonians would refuse to be kind to the old men who were left in the city.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II notes that the Hebrew expression rendered “I shall not meet any man kindly” has been described by scholars as “an extremely difficult phrase” to translate, and the New World Translation inserts the word “kindly” so as to convey the thought that no outsiders would be allowed to come to Babylon’s rescue; a translation by the Jewish Publication Society renders the clause, “I will let no man intercede.” At Isaiah 47:3 Babylon’s nakedness is uncovered and her reproach is seen, for no human can head off God’s vengeance.',
+      scriptures: ['Isaiah 47:3']
+    },
+    {
+      id: 'ip2-ch08-repurchaser', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'What do the exiles cry out when Babylon falls, according to Isaiah 47:4?',
+      options: [
+        '“We are free at last. The God of Abraham is his name, the One who keeps his covenant.”',
+        '“There is One repurchasing us. Jehovah of armies is his name, the Holy One of Israel.”',
+        '“Jehovah has remembered us. The God of our fathers is his name, the King of the nations.”',
+        '“Babylon has fallen. Cyrus the Mede is his name, the one whom Jehovah has anointed.”',
+        '“Let us go up to Zion. The Redeemer of Jacob is his name, the Holy One of the heavens.”'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after having been held captive in mighty Babylon for 70 years, God’s people would rejoice greatly at her fall and cry out the words of Isaiah 47:4: “There is One repurchasing us. Jehovah of armies is his name, the Holy One of Israel.” Since the Jews had been sold into slavery to Babylon, they needed to be repurchased, or set free, and Jehovah would move conquering King Cyrus to release them.',
+      scriptures: ['Isaiah 47:4']
+    },
+    {
+      id: 'ip2-ch08-leviticus-repurchase', topic: 'living', src: 'ip-2-ch08',
+      stem: 'What arrangement under the Mosaic Law lies behind the word “repurchaser” in Isaiah 47:4?',
+      options: [
+        'A blood relative could buy back an Israelite who had sold himself into slavery for debt.',
+        'A wealthy landowner could hire a poor Israelite and give him a share of the harvest.',
+        'A priest could cancel the debts of any Israelite who brought an offering to the sanctuary.',
+        'A kinsman could marry the widow of a slave and so restore the family inheritance.',
+        'A judge could order the release of a slave every seventh year without any payment.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that under the Mosaic Law, if an Israelite sold himself into slavery in order to pay off his debts, a repurchaser, a blood relative, could buy him, or repurchase him, out of slavery, as the law at Leviticus 25:47-54 provided. Since the Jews would have been sold into slavery to Babylon, they would need to be repurchased, or set free, and for slaves conquest normally means little more than a change of masters.',
+      scriptures: ['Leviticus 25:47-54']
+    },
+    {
+      id: 'ip2-ch08-ransom-nations', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Which lands would be given to Cyrus as “a ransom” in place of the Jewish exiles?',
+      options: [
+        'Media, Persia, and Elam, which Cyrus would conquer before he marched on Babylon.',
+        'Assyria, Moab, and Ammon, which had helped Babylon to conquer the city of Jerusalem.',
+        'Egypt, Ethiopia, and Seba, which Jehovah would give in exchange for his people.',
+        'Tarshish, Sheba, and Dedan, whose merchants had grown rich on Babylon’s trade.',
+        'Egypt, Libya, and Cush, which had sent armies to help the Babylonians at Carchemish.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah would move conquering King Cyrus to release the Jews from slavery, and Egypt, Ethiopia, and Seba would be given to Cyrus as “a ransom” in place of the Jews, as stated at Isaiah 43:3. Appropriately, Israel’s Redeemer is called “Jehovah of armies,” for Babylon’s seemingly powerful military force is puny when compared with Jehovah’s invisible, angelic hosts.',
+      scriptures: ['Isaiah 43:3']
+    },
+    {
+      id: 'ip2-ch08-why-indignant', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Why did Jehovah become indignant at his own people and give them into Babylon’s hand?',
+      options: [
+        'They had adopted the Babylonian calendar and had begun to keep the festivals of Marduk.',
+        'They fell into idolatry and sexual immorality and mocked the prophets Jehovah sent to them.',
+        'They had refused to pay the tribute that the king of Babylon demanded of all his vassals.',
+        'They had neglected to rebuild the temple and had left the city walls in ruins for years.',
+        'They had made an alliance with Egypt and relied on its mighty chariots instead of upon Jehovah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah had good reason to be indignant at the Jews, for formerly he warned them that disobedience to his Law would result in their expulsion from the land, as Deuteronomy 28:64 states. When they fell into idolatry and sexual immorality, Jehovah lovingly sent prophets to help restore them to pure worship, but “they were continually making jest at the messengers of the true God and despising his words and mocking at his prophets,” as 2 Chronicles 36:16 records. At Isaiah 47:6a Jehovah says, “I grew indignant at my people. I profaned my inheritance, and I proceeded to give them into your hand.”',
+      scriptures: ['Isaiah 47:6', '2 Chronicles 36:16']
+    },
+    {
+      id: 'ip2-ch08-no-mercy', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Why was Jehovah angry at Babylon even though it was his will that she conquer his people?',
+      options: [
+        'She showed them no mercies, made her yoke heavy on the old man, and expected to rule forever.',
+        'She demanded a ransom for the exiles, although Jehovah had told her to release them freely.',
+        'She worshiped Marduk instead of Jehovah, and she forced the Jews to bow before his image.',
+        'She destroyed the temple in Jerusalem, although Jehovah had told her to spare the sanctuary.',
+        'She carried the Jews to Babylon, although Jehovah had told her to leave them in their own land.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that God had not commanded Babylon to act with excessive cruelty, showing no favor “even to the old men,” as Lamentations 4:16 and 5:12 show, nor had he urged the Babylonians to take sadistic pleasure in mocking their Jewish captives, as Psalm 137:3 records. At Isaiah 47:6b, 7 Jehovah therefore says: “You showed them no mercies. Upon the old man you made your yoke very heavy. And you kept saying: ‘To time indefinite I shall prove to be Mistress, forever.’ You did not take these things to your heart; you did not remember the finale of the matter.”',
+      scriptures: ['Isaiah 47:6', 'Psalm 137:3']
+    },
+    {
+      id: 'ip2-ch08-pleasure-given', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Why is Babylon called “you pleasure-given woman” at Isaiah 47:8?',
+      options: [
+        'Her citizens were excused from military service so that they could enjoy the city’s baths.',
+        'Her kings held a great festival each year in honor of the goddess of love and of war.',
+        'Her reputation for pleasure-seeking was well known, and her worship involved ritual prostitution.',
+        'Her merchants sold costly perfumes and jewels to the women who came to the temples.',
+        'Her queens and princesses spent their days in the gardens of the royal palace outside the city walls.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Babylon’s reputation for pleasure-seeking is well-known, for the fifth century B.C.E. historian Herodotus tells of a “most shameful custom” of the Babylonians, namely, that all women were required to prostitute themselves in homage to their goddess of love, and the ancient historian Curtius likewise said that no contamination could surpass the manners of the city. Isaiah 47:8 pictures her as one “sitting in security” and saying in her heart, “I am, and there is nobody else.”',
+      scriptures: ['Isaiah 47:8']
+    },
+    {
+      id: 'ip2-ch08-feast-fall', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'What were Babylon’s king and his grandees doing on the very eve of the city’s fall?',
+      options: [
+        'They were inspecting the walls and the moat, confident that the city could not be taken.',
+        'They were consulting the astrologers about the meaning of a strange writing on the wall.',
+        'They were reviewing the troops at the gates and preparing to meet the Medes in battle.',
+        'They were offering sacrifices in the temple of Marduk and praying for the safety of the city.',
+        'They were feasting and drinking themselves into a stupor and ignoring the invading armies.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Babylon’s penchant for pleasure-seeking would hasten her fall, for on the eve of her fall her king and his grandees would feast, drinking themselves into a stupor, and thus they would pay no heed to the Medo-Persian armies invading the city, as the account at Daniel 5:1-4 shows. “Sitting in security,” Babylon would imagine that her seemingly impregnable walls and moat would protect her from invasion.',
+      scriptures: ['Daniel 5:1-4']
+    },
+    {
+      id: 'ip2-ch08-two-things', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'What two calamities does Jehovah say will come upon Babylon suddenly, in one day?',
+      options: [
+        'Captivity and tribute, which will be imposed on her by the kings of the Medes.',
+        'Loss of children and widowhood, which will come upon her in their complete measure.',
+        'Famine and plague, which will strike the city while its enemies are still far away.',
+        'Darkness and silence, which will settle on the city when its people are carried away.',
+        'Fire and sword, which will consume the temples and the palaces of the Chaldeans.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 47:9: “But to you these two things will come suddenly, in one day: loss of children and widowhood. In their complete measure they must come upon you, for the abundance of your sorceries, for the full might of your spells—exceedingly.” In the ancient Eastern lands, becoming a widow and losing children were the most calamitous experiences that a woman could undergo, and in due time that city would be abandoned entirely.',
+      scriptures: ['Isaiah 47:9']
+    },
+    {
+      id: 'ip2-ch08-sorceries', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'Besides her cruelty to the Jews, for what further reason was Jehovah wrathful with Babylon?',
+      options: [
+        'Because of the idolatry of her priests, who had made images of every beast of the field.',
+        'Because of the pride of her kings, who had set their thrones above the stars of heaven.',
+        'Because of the wealth of her temples, which she had taken from the nations she conquered.',
+        'Because of the cruelty of her armies, which had burned the cities of the Ammonites.',
+        'Because of the abundance of her sorceries, for she avidly and openly pursued the occult.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II notes that, as stated at Isaiah 47:9, Babylon’s mistreatment of the Jews was not the only reason for Jehovah’s rage, for “the abundance of her sorceries” also incited him to anger. God’s Law to Israel condemned the practice of spiritism, as Deuteronomy 18:10-12 and Ezekiel 21:21 show, yet Babylon avidly pursued the occult, and the book Social Life Among the Assyrians and Babylonians says that the Babylonians’ lives “were passed in perpetual fear of the multitudinous demons by which they believed themselves to be surrounded.”',
+      scriptures: ['Isaiah 47:9', 'Deuteronomy 18:10-12']
+    },
+    {
+      id: 'ip2-ch08-trusting-badness', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'How did Babylon “keep trusting in her badness,” according to Isaiah 47:10?',
+      options: [
+        'She said, “My gods are greater than the God of the Jews,” and trusted in her idols.',
+        'She said, “The Medes are my allies,” and trusted in the treaties she had made with them.',
+        'She said, “My walls are impregnable,” and trusted in the depth of her moat and her gates.',
+        'She said, “My army is numberless,” and trusted in the chariots that she had gathered.',
+        'She said, “There is no one seeing me,” and relied on her wisdom, knowledge, and might.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Babylon reckoned that by means of her secular and religious wisdom, her military might, and her cunning ruthlessness, she could maintain her position as world power, and she felt that no one could “see” her, that is, hold her accountable for her wicked actions. At Isaiah 47:10 she says in her heart, “I am, and there is nobody else.” Yet Jehovah warns at Jeremiah 23:24, “Can any man be concealed in places of concealment and I myself not see him?”',
+      scriptures: ['Isaiah 47:10', 'Jeremiah 23:24']
+    },
+    {
+      id: 'ip2-ch08-counselors-fail', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'What becomes of Babylon’s counselors and astrologers when the calamity comes?',
+      options: [
+        'They flee to Egypt, where they teach the priests of Memphis the art of reading the stars.',
+        'They are spared by Cyrus, who admires their learning and asks them to interpret his dreams.',
+        'They hide in the tower of Marduk, where the Medes find them and put them all to death.',
+        'They become like stubble that a fire burns up, and they wander, each one to his own region.',
+        'They are carried off to the temples of the Medes, where they serve the gods of the conquerors.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 47:13 and then the words of Isaiah 47:14, 15, where Jehovah says of Babylon’s counselors: “Look! They have become like stubble. A fire itself will certainly burn them up. They will not deliver their soul from the power of the flame… They will actually wander, each one to his own region. There will be no one to save you.” It would be, not a cozy fire around which people could warm themselves, but a destructive, consuming fire that would expose the false counselors as useless stubble.',
+      scriptures: ['Isaiah 47:13']
+    },
+    {
+      id: 'ip2-ch08-fulfilled-539', topic: 'bible', src: 'ip-2-ch08',
+      stem: 'When did Isaiah’s prophetic words about Babylon begin to be fulfilled, and how?',
+      options: [
+        'In 455 B.C.E., when Artaxerxes gave Nehemiah the command to rebuild the walls of the city.',
+        'In 537 B.C.E., when the exiles returned to Jerusalem and laid the foundation of the temple.',
+        'In 607 B.C.E., when Nebuchadnezzar destroyed Jerusalem and carried the Jews into exile.',
+        'In 539 B.C.E., when the Medes and Persians led by Cyrus took the city and slew Belshazzar.',
+        'In 331 B.C.E., when Alexander the Great entered the city and put its priests to the sword.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the year 539 B.C.E. these inspired words started to be fulfilled, for the armies of the Medes and the Persians under the leadership of Cyrus captured the city, killing its resident king, Belshazzar, as Daniel 5:30 records. In one night Babylon was toppled from her position of world dominance, and by the fourth century C.E. it was nothing more than “piles of stones,” as Jeremiah 51:37 foretold.',
+      scriptures: ['Daniel 5:30', 'Jeremiah 51:37']
+    },
+    {
+      id: 'ip2-ch08-pride-lesson', topic: 'living', src: 'ip-2-ch08',
+      stem: 'What lesson about pride does the fall of Babylon teach Christians today?',
+      options: [
+        'Pride is shown only by kings, so ordinary worshipers have no reason to examine themselves.',
+        'Pride is before a crash, so we should humble ourselves in the eyes of Jehovah and be exalted.',
+        'Pride is a small fault, so we need not worry about it if we are otherwise faithful in worship.',
+        'Pride is the mark of a strong ruler, so we should imitate the confidence of Babylon’s kings.',
+        'Pride is cured by knowledge, so we should study the history of the ancient empires carefully.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s prophecy underscores the dangers of pride and haughtiness, and that proud Babylon’s fall illustrates the Bible proverb at Proverbs 16:18: “Pride is before a crash, and a haughty spirit before stumbling.” Pride sometimes dominates our imperfect natures, but being “puffed up with pride” can lead to coming “into reproach and a snare of the Devil,” as 1 Timothy 3:6, 7 warns, so we do well to heed James’ counsel at James 4:10: “Humble yourselves in the eyes of Jehovah, and he will exalt you.”',
+      scriptures: ['Proverbs 16:18', 'James 4:10']
+    },
+    {
+      id: 'ip2-ch08-astrology-illogical', topic: 'living', src: 'ip-2-ch08',
+      stem: 'Why is astrology illogical, and why do many people still turn to it?',
+      options: [
+        'The Bible forbids the study of the heavens, and people are drawn to whatever is forbidden.',
+        'The stars are too far away to be seen clearly, and curiosity about them is natural to man.',
+        'The constellations have shifted from their ancient positions, so the idea is sheer nonsense.',
+        'The horoscopes in newspapers are written by experts, and people trust what is in print.',
+        'The astrologers of Babylon were put to death, and people admire those who suffer for a cause.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II notes that the book Great Cities of the Ancient World observes that the constellations mapped out by the Babylonians have “shifted” from their ancient positions, “making nonsense of the whole idea” of astrology, yet astrology continues to thrive. The World Book Encyclopedia says that superstitions will probably have a part in life as long as people fear each other and have uncertainties about the future, but Christians shun superstition, for Jehovah is their support, as Psalm 6:4-10 shows, and they know that “to time indefinite the very counsel of Jehovah will stand,” as Psalm 33:11 says.',
+      scriptures: ['Psalm 33:11']
+    },
+    {
+      id: 'ip2-ch08-futurology', topic: 'living', src: 'ip-2-ch08',
+      stem: 'What did the Club of Rome predict in 1972, and how did that prediction turn out?',
+      options: [
+        'That food production would fall by half by 1992, and the forecast was proved accurate.',
+        'That all nations would adopt one currency by 1992, and the plan was abandoned by the banks.',
+        'That gold, mercury, zinc, and petroleum would be exhausted by 1992, and that was wrong.',
+        'That the world’s population would double by 1992, and it was right about the total number.',
+        'That a third world war would break out before 1992, and it failed to allow for diplomacy.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II relates that back in 1972 a group of academics and businessmen known as the Club of Rome predicted that by 1992 all the world’s reserves of gold, mercury, zinc, and petroleum would be exhausted, but that prediction was wrong on all counts, for the earth still has reserves of those resources. Indeed, man has worn himself out trying to predict the future, but his guesses are always unreliable, so truly “the reasonings of the wise men are futile,” as 1 Corinthians 3:20 says.',
+      scriptures: ['1 Corinthians 3:20']
+    },
+    {
+      id: 'ip2-ch08-1919-fall', topic: 'living', src: 'ip-2-ch08',
+      stem: 'When did Babylon the Great undergo a fall like that of ancient Babylon in 539 B.C.E.?',
+      options: [
+        'In 1919, when the remnant of Christ’s brothers came out of spiritual captivity and departed.',
+        'In 1931, when Jehovah’s servants adopted the Scriptural name Jehovah’s Witnesses at a convention.',
+        'In 1918, when the work of Jehovah’s servants was brought almost to a complete halt by opposition.',
+        'In 1914, when the Gentile Times ended and Christ began to rule in the midst of his enemies.',
+        'In 1935, when the great crowd was identified and its members cried out with a loud voice.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that modern-day religions have perpetuated many of ancient Babylon’s doctrines, so the world empire of false religion is well named Babylon the Great, as Revelation 17:5 shows, and that international religious conglomerate has already suffered a fall similar to that of ancient Babylon in 539 B.C.E., as Revelation 14:8 and Revelation 18:2 foretell. In 1919 the remnant of Christ’s brothers came out of spiritual captivity and shook off the religious influence of Christendom, a dominant part of Babylon the Great.',
+      scriptures: ['Revelation 17:5', 'Revelation 18:2']
+    },
+    {
+      id: 'ip2-ch08-get-out-of-her', topic: 'living', src: 'ip-2-ch08',
+      stem: 'What inspired command stands as a warning to those still affiliated with false religion?',
+      options: [
+        '“Come to the waters,” so that they may drink freely of the spirit before the door is shut.',
+        '“Keep on the watch,” so that they are not found asleep when the bridegroom arrives.',
+        '“Flee to the mountains,” so that they are not caught in the city when the armies surround it.',
+        '“Get out of her, my people,” so that they do not share in her sins or in her plagues.',
+        '“Remember Lot’s wife,” so that they do not look back at the things they have left behind.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prophetic words recorded in Isaiah chapter 47 stand as a warning to those who are still affiliated with false religion, and that if they are to avoid sharing in her destruction, they must heed the inspired command at Revelation 18:4: “Get out of her, my people,” as Revelation 18:7, 8 adds that in one day her plagues will come, death and mourning and famine, and she will be completely burned with fire.',
+      scriptures: ['Revelation 18:4']
+    },
+    {
+      id: 'ip2-ch08-queen-no-widow', topic: 'living', src: 'ip-2-ch08',
+      stem: 'What boast does Babylon the Great make today, and what awaits her?',
+      options: [
+        'She says, “I sit a queen, and I am no widow,” but in one day her plagues will surely come.',
+        'She says, “I am rich and have need of nothing,” but her wealth will be divided among kings.',
+        'She says, “I have no sin,” but her sins will be exposed before all the nations of the earth.',
+        'She says, “The nations are mine,” but her leaders will be taken captive by the Medes.',
+        'She says, “I will never mourn,” but her children will be scattered to the four winds.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II points out that Revelation’s prophecy of the destruction of Babylon the Great reminds us of the prophetic words recorded at Isaiah 47:8, 9, for like ancient Babylon, modern-day Babylon the Great says: “I sit a queen, and I am no widow, and I shall never see mourning.” But “in one day her plagues will come, death and mourning and famine, and she will be completely burned with fire, because Jehovah God, who judged her, is strong,” as Revelation 18:7, 8 states.',
+      scriptures: ['Isaiah 47:8', 'Revelation 18:7, 8']
     }
   ];
 
