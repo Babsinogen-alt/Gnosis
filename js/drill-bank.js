@@ -2412,6 +2412,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 12, pp. 129-136', title: '“I Will Make Them One Nation”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017172',
       summary: 'Ezekiel acts out the joining of two sticks — one “for Judah,” one “for Joseph, the stick of Ephraim” — to show that Jehovah himself would collect his people and make them one nation under “my servant David,” a promise fulfilled from 537 B.C.E. and, since 1919, among the anointed and the other sheep.'
+    },
+    'rr-ch13': {
+      pub: 'rr', ref: 'Chapter 13, pp. 137-147', title: '“Describe the Temple”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017173',
+      summary: 'Ezekiel’s vision of a glorious temple fills the last nine chapters of his book. It is not the great spiritual temple Paul described but a picture of Jehovah’s standards for pure worship, given to comfort the exiles, to move them to shame over their errors, and to assure them that pure worship would be restored and exalted.'
     }
   };
 
@@ -27493,6 +27498,286 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Pure Worship of Jehovah—Restored At Last! asks what our resolve should be: to continue to work hard to do our share in contributing to the precious unity we now enjoy. In what important way can each one of us do so? By regularly engaging in pure worship at Jehovah’s spiritual temple. The outstanding unity clearly evident earth wide among Jehovah’s Witnesses today proves that Jehovah answered Jesus’ petition, “Watch over them because of the wicked one,” as John 17:14, 15 records, and in Ezekiel’s prophecy Jehovah stated that the two sticks became one in his hand, so Jehovah himself has miraculously united his people under his protective hand, beyond the reach of Satan.',
       scriptures: ['John 17:14, 15']
+    },
+    {
+      id: 'bible-rr13-zekes-age', topic: 'bible', src: 'rr-ch13',
+      stem: 'Why might Ezekiel have needed comfort when Jehovah gave him the temple vision?',
+      options: [
+        'He had been promised that he would personally rebuild the temple before he died in Babylon.',
+        'He was 50 and had spent 25 years in exile, with some 56 years still to pass before the exile ended.',
+        'He had been told that the exile would end within a few months and that he would serve as the high priest in the rebuilt temple.',
+        'He was 30 and had just arrived in Babylon, and the temple in Jerusalem was still standing.',
+        'He was 70 and had spent 40 years in exile, and the end of the exile was already in sight.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! pictures Ezekiel at 50 years of age, able to look back on a quarter of a century spent in exile. The temple in Jerusalem had long since been in ruins, and if Ezekiel had ever cherished hopes of serving there as a priest, those dreams lay in ruins too, for some 56 years must yet pass before the exile would end, as Jeremiah 25:11 had foretold. How kind of Jehovah, then, to choose that time to give Ezekiel a most extensive vision, one that would surely bring that faithful man a great deal of comfort and hope.',
+      scriptures: ['Jeremiah 25:11']
+    },
+    {
+      id: 'bible-rr13-copper-man', topic: 'bible', src: 'rr-ch13',
+      stem: 'Whom did Ezekiel meet in the vision, and what was the guide holding?',
+      options: [
+        'A man whose appearance was like copper, carrying a flax cord and a measuring reed in his hand.',
+        'A priest in linen robes, carrying a golden censer and a jar of manna from the wilderness.',
+        'An angel with a drawn sword, carrying a scroll of lamentations and woe for the city.',
+        'A cherub with four faces, carrying a fiery sword and a great wheel full of eyes within it, such as Daniel saw in a vision.',
+        'A prophet like Moses, carrying the two stone tablets of the Law and a staff of almond wood.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in the vision the prophet is transported back to his homeland and set down on a very high mountain, where he is met by “a man whose appearance was like that of copper,” as Ezekiel 40:1-4 records with its picture of the flax cord and the measuring reed. That angelic guide takes Ezekiel on a thorough tour of an imposing temple complex, and it all seems so real that for Ezekiel the experience must have been faith-strengthening, overwhelming, and perhaps a bit puzzling.',
+      scriptures: ['Ezekiel 40:1-4']
+    },
+    {
+      id: 'org-rr13-adjusted-view', topic: 'org', src: 'rr-ch13',
+      stem: 'What adjustment has been made in explaining Ezekiel’s temple vision?',
+      options: [
+        'It pictures the temple that Herod later rebuilt in Jerusalem during Jesus’ ministry.',
+        'It is not the great spiritual temple, and not every feature carries a symbolic meaning.',
+        'It is the great spiritual temple that Paul described in his letter to the Hebrews.',
+        'It is a prophecy of the temple that will be built during the thousand-year rule of Christ.',
+        'It was a literal temple that the exiles were commanded to build in Babylon.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that in the past our publications stated that Ezekiel saw Jehovah’s great spiritual temple, the one the apostle Paul wrote about in his letter to the Hebrews, and it seemed to follow logically that many features of the visionary temple could be given symbolic meanings. However, further prayerful study and meditation suggest that a simpler approach is called for in explaining Ezekiel’s temple vision. It seems wise that we do not look for a prophetic or symbolic meaning in every feature, and further study leads us to conclude that Ezekiel could not have seen the great spiritual temple. Jehovah’s command to “describe the temple to the house of Israel” still stands at Ezekiel 43:10 as the key to the vision’s purpose.',
+      scriptures: ['Ezekiel 43:10']
+    },
+    {
+      id: 'worship-rr13-paul-humility', topic: 'worship', src: 'rr-ch13',
+      stem: 'How did the apostle Paul show humility when discussing the tabernacle?',
+      options: [
+        'He admitted that he had never understood the Law and that his letters were hard to grasp.',
+        'He declined to explain every detail, saying, “Now is not the time to speak of these things in detail.”',
+        'He told the Hebrews to stop studying the tabernacle and to focus only on the new covenant.',
+        'He promised that he would explain every single feature of the tabernacle in a later letter to the congregation.',
+        'He said that the tabernacle was of no interest to Christians and should be forgotten.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that when Paul discussed the tabernacle and the spiritual temple, he mentioned details of the tabernacle, such as the golden censer, the cover of the ark, and the golden jar that contained the manna, yet he did not assign some prophetic meaning to those details. Evidently the holy spirit did not move him to do so, and instead Paul wrote, “Now is not the time to speak of these things in detail,” as Hebrews 9:4, 5 records. Paul was willing to yield to the leading of the holy spirit and to wait humbly on Jehovah, as Hebrews 9:8 shows, and a similar point might be made in principle about Ezekiel’s temple vision, for it seems best to wait on Jehovah to clarify matters if further clarification is needed, as Micah 7:7 encourages us to do.',
+      scriptures: ['Hebrews 9:4, 5']
+    },
+    {
+      id: 'bible-rr13-not-heaven', topic: 'bible', src: 'rr-ch13',
+      stem: 'Why could Ezekiel not have seen the great spiritual temple?',
+      options: [
+        'Because Paul wrote his letter to the Hebrews long after Ezekiel had died in Babylon.',
+        'Because the vision was given to the exiles in Babylon, where no temple could ever stand.',
+        'Paul said the Most Holy was a copy of the reality, heaven itself, and Ezekiel saw no heavenly things.',
+        'Because Ezekiel was not a priest and was therefore not allowed to enter any temple.',
+        'Because the temple Ezekiel saw had no Most Holy compartment, no altar of incense, and no high priest serving in it.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that first, the temple that Ezekiel saw does not fit Paul’s inspired explanation. Paul made it clear that the tabernacle of Moses’ day was a shadow and a pattern of something greater, and he called its Most Holy compartment “a holy place made with hands,” explaining that it was “a copy of the reality,” as Hebrews 9:3, 24 records. What was the reality? Paul explained that it is “heaven itself.” But Ezekiel’s vision contains no suggestion that he was beholding heavenly things, as a comparison with Daniel 7:9, 10, 13, 14 helps us to see.',
+      scriptures: ['Hebrews 9:3, 24']
+    },
+    {
+      id: 'jesus-rr13-sacrifices-differ', topic: 'jesus', src: 'rr-ch13',
+      stem: 'What difference in sacrifices shows that Ezekiel’s temple was not the spiritual temple?',
+      options: [
+        'Ezekiel saw the high priest offer a goat for himself each year, while in the spiritual temple Christ offered no sacrifice at all.',
+        'Ezekiel saw no altar at all, while the spiritual temple has a great altar of sacrifice.',
+        'Ezekiel heard of repeated sacrifices for sin, but Christ offered his own blood once for all time.',
+        'Ezekiel saw only grain offerings, while the spiritual temple has only animal sacrifices.',
+        'Ezekiel saw sacrifices offered by angels, while the spiritual temple has human priests.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says an even more convincing difference between Ezekiel’s vision and Paul’s description involves sacrifices. Ezekiel heard extensive directions being given to the people, to the chieftains, and to the priesthood about offering sacrifices for their own sins and communion sacrifices that they could likely share in eating in the temple’s dining rooms, as Ezekiel 43:18, 19 and 44:11, 15, 27 show. Are such repeated sacrifices offered up in the great spiritual temple? No, for Paul explained that Christ entered the holy place “with his own blood, once for all time,” and obtained an everlasting deliverance for us, as Hebrews 9:11, 12 says.',
+      scriptures: ['Hebrews 9:11, 12']
+    },
+    {
+      id: 'worship-rr13-right-time', topic: 'worship', src: 'rr-ch13',
+      stem: 'Why was it not God’s time to reveal truths about the spiritual temple in Ezekiel’s day?',
+      options: [
+        'Because the exiles were under the Mosaic Law and would offer sacrifices for nearly six centuries after returning.',
+        'Because the spiritual temple did not begin to exist until the apostle Paul wrote Hebrews.',
+        'Because the exiles had already rejected the Law and were worshipping the gods of Babylon instead of Jehovah their God.',
+        'Because the time had not yet come for the ransom sacrifice to be offered and for the Mosaic Law to end at last.',
+        'Because the Jews of that time were not interested in the details of temple worship.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! gives a second reason why Ezekiel could not have seen the great spiritual temple: it was not God’s time to reveal such truths. Ezekiel’s vision was addressed first to the Jewish exiles in Babylon, who were under the Mosaic Law; once the exile ended, they were to return to Jerusalem, rebuild the temple with its altar, and continue to offer sacrifices there, as it turned out, for nearly six centuries. Imagine how the Jews would have been affected if Ezekiel’s vision had shown them a temple in which the high priest offered up his own life as a sacrifice, after which all other sacrifices were abolished! As always, Jehovah reveals truths only at the right time and when his people are ready, and the command recorded at Ezekiel 43:10 was given to exiles who were still under that Law.',
+      scriptures: ['Ezekiel 43:10']
+    },
+    {
+      id: 'bible-rr13-paul-vs-ezekiel', topic: 'bible', src: 'rr-ch13',
+      stem: 'How do Paul’s explanation and Ezekiel’s vision complement each other?',
+      options: [
+        'Paul quotes Ezekiel’s vision directly, while Ezekiel quotes the tabernacle regulations.',
+        'Paul explains the standards for worship, while Ezekiel explains the arrangement in great detail.',
+        'Paul teaches Jehovah’s arrangement for worship; Ezekiel teaches his standards for worship.',
+        'Paul writes mainly for Jewish Christians, while Ezekiel writes for the Gentiles who later joined them.',
+        'Paul describes the temple in heaven, while Ezekiel describes the temple on the high mountain.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Paul did not base his discussion on Ezekiel’s temple vision; rather, he based it on the tabernacle of Moses’ day, and in general Ezekiel and Paul covered different ground in their writings. Rather than echo one another, their writings complement one another, and we might think of the relationship in this way: from Paul we learn about Jehovah’s arrangement for worship, but from Ezekiel we learn about Jehovah’s standards for worship. To teach us about the arrangement, Paul reveals the meanings of such features of the spiritual temple as the high priest, the sacrifices, the altar, and the Most Holy, while Ezekiel’s temple vision gives us a detailed picture that impresses on our mind many lessons about Jehovah’s standards, as Hebrews 9:11, 12 and Hebrews 10:1-10 help us to appreciate.',
+      scriptures: ['Hebrews 9:11, 12']
+    },
+    {
+      id: 'worship-rr13-message-restored', topic: 'worship', src: 'rr-ch13',
+      stem: 'What was the overall prophetic message of Ezekiel’s temple vision?',
+      options: [
+        'The temple in Jerusalem would be rebuilt exactly as Solomon had designed it.',
+        'The Babylonians would be punished for destroying the temple of Jehovah.',
+        'The exiles would soon return and would outnumber those who had been taken away.',
+        'The priesthood would be abolished and replaced by a new order of spiritual priests who would serve in heaven.',
+        'Pure worship would be restored and exalted, in stark contrast with the corruption of chapter 8.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that, simply put, the overall message of the vision was that pure worship would be restored! This was surely clear to Ezekiel, who had already written what is now chapter 8 of Ezekiel, in which Jehovah graphically illustrated the deplorable condition of the temple in Jerusalem, and he must have been delighted to write in detail about a stunning contrast, as now found in Ezekiel chapters 40 to 48, where we see not pure worship corrupted but pure worship as it should have been, a glorious ideal of worshipping Jehovah according to the Mosaic Law, exactly what Jehovah had in mind when he said, “Describe the temple to the house of Israel,” as Ezekiel 43:10-12 records.',
+      scriptures: ['Ezekiel 43:10-12']
+    },
+    {
+      id: 'bible-rr13-isaiah-mountain', topic: 'bible', src: 'rr-ch13',
+      stem: 'How did Ezekiel’s vision confirm what Isaiah had foretold a century earlier?',
+      options: [
+        'Isaiah foretold that the temple would be moved to Egypt, and Ezekiel saw it in that land.',
+        'Isaiah foretold that the mountain would sink down into a deep valley, and Ezekiel saw the temple in a broad plain.',
+        'Isaiah foretold that the temple would be built in Babylon, and Ezekiel saw it there.',
+        'Isaiah foretold it would be raised above the hills, and Ezekiel saw it on “a very high mountain.”',
+        'Isaiah foretold that the temple would be destroyed, and Ezekiel saw the ruins in vision.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that to restore the worship of Jehovah to its rightful state, it would have to be elevated. Over a century earlier, the prophet Isaiah was inspired to write, “In the final part of the days, the mountain of the house of Jehovah will become firmly established above the top of the mountains, and it will be raised up above the hills,” as Isaiah 2:2 records. Isaiah clearly foresaw that Jehovah’s pure worship would be restored and elevated, as if placed on the loftiest of mountains, and now Ezekiel found himself in the divine vision “on a very high mountain,” looking at the house of Jehovah, as Ezekiel 40:2 says.',
+      scriptures: ['Isaiah 2:2']
+    },
+    {
+      id: 'bible-rr13-vision-overview', topic: 'bible', src: 'rr-ch13',
+      stem: 'Which summary fits what Ezekiel saw and heard in chapters 40 to 48?',
+      options: [
+        'An angel measuring the temple, Jehovah’s arrival, counsel to the people, and a lifegiving river.',
+        'A great image with a head of gold and feet of iron and clay, and a stone that crushed it and became a mountain.',
+        'A valley of dry bones, two sticks joined together, and a promise of a new shepherd.',
+        'A fiery chariot, four living creatures, and the glory of Jehovah leaving the temple.',
+        'An army of locusts, a scroll of woes, and a command to preach to the nations of the earth.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! gives a brief overview of what Ezekiel saw and heard. He watched as the angel measured the gates, the wall, the courtyards, and the sanctuary of the temple, as Ezekiel 40 to 42 shows. Then came a thrilling event: Jehovah’s glorious arrival at the temple, followed by counsel to his wayward people, to the priests, and to the chieftains, as Ezekiel 43:1-12 and 44:10-31 indicate. Ezekiel also saw a river flowing from the sanctuary, bringing life and blessings as it emptied into the Dead Sea, as Ezekiel 47:1-12 records, and he saw the land divided into precise parcels with pure worship near its center, as Ezekiel 45:1-8 and 47:13 to 48:35 show.',
+      scriptures: ['Ezekiel 47:1-12']
+    },
+    {
+      id: 'bible-rr13-not-literal', topic: 'bible', src: 'rr-ch13',
+      stem: 'Why was Ezekiel’s temple vision not meant to be taken literally?',
+      options: [
+        'The site, size, river, and straight tribal borders do not fit the real land of Israel.',
+        'Because Jehovah had forbidden the building of another temple after Solomon’s temple was ruined.',
+        'Because the Babylonians would have destroyed any temple the exiles managed to build.',
+        'Because the exiles had no skilled craftsmen left among them who could carry out such a building work.',
+        'Because the vision was given only to the priests, who were told to keep it secret from the people.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Ezekiel and his fellow exiles likely saw immediately that the vision was not meant to be taken literally. Ezekiel saw this temple on “a very high mountain,” as Ezekiel 40:2 records, which did not fit the physical location of the temple, for Solomon’s temple had been situated on Mount Moriah, a site ringed by other summits of equal or greater height. The temple complex he saw was also huge, too large to fit on top of Mount Moriah or even within the city limits of the Jerusalem of Solomon’s day, and the exiles surely did not expect that a literal river would flow from the temple sanctuary and heal the Dead Sea. Finally, the mountainous terrain of the Promised Land did not allow for straight, parallel borders between the tribes, as described in the vision.',
+      scriptures: ['Ezekiel 40:2']
+    },
+    {
+      id: 'worship-rr13-shame', topic: 'worship', src: 'rr-ch13',
+      stem: 'What effect was the temple vision meant to have on Ezekiel’s people?',
+      options: [
+        'It moved them to begin building a new temple in Babylon without delay.',
+        'It moved them to organize a return to Jerusalem before the 70 years had ended.',
+        'It moved them to send gifts to Jerusalem so that the ruined temple and its walls could be repaired quickly.',
+        'It moved them to feel ashamed because of their errors, as they studied Jehovah’s standards.',
+        'It moved them to demand that the priests be removed from their positions.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that when contemplating Jehovah’s lofty standards for pure worship, the people should have been moved to shame. Jehovah told Ezekiel to “describe the temple to the house of Israel,” and his description was to be so thorough that the Israelites could, in effect, “study its plan,” not in order to build it, but, as Jehovah said, “so that they will feel ashamed because of their errors,” as Ezekiel 43:10-12 records.',
+      scriptures: ['Ezekiel 43:10-12']
+    },
+    {
+      id: 'worship-rr13-standards', topic: 'worship', src: 'rr-ch13',
+      stem: 'What did the many measurements, weights, and laws in the vision teach the people?',
+      options: [
+        'Jehovah was showing that the temple would be larger than any building in Babylon.',
+        'Jehovah wanted the people to become skilled builders and surveyors of the land.',
+        'Jehovah was proving that the priests had been dishonest in weighing the offerings.',
+        'Jehovah wanted the exiles to copy the design of the Babylonian temples when they rebuilt their own.',
+        'Jehovah alone sets the standards for pure worship, and departing from them is shameful.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that again and again Ezekiel heard about statutes and laws, as Ezekiel 43:11, 12 and Ezekiel 44:5, 24 show, and he was often reminded about Jehovah’s standards, even the standard for the length of a cubit and the standard for accurate weights, as Ezekiel 40:5 and 45:10-12 indicate. Why, over 50 times in this one vision, Ezekiel records the original-language words for “measure” and “measurement”! Measurements, weights, laws, statutes — what was Jehovah telling his people? It seems that he was reminding them, in powerful language, of this vital truth: Jehovah alone sets the standards for pure worship, and those who had departed from those standards needed to feel ashamed, as Proverbs 16:11 also implies.',
+      scriptures: ['Ezekiel 44:5']
+    },
+    {
+      id: 'bible-rr13-spiritual-temple-29', topic: 'bible', src: 'rr-ch13',
+      stem: 'What is the great spiritual temple, and when did it come into existence?',
+      options: [
+        'The vision that Ezekiel saw, which came into existence when the first exiles returned to Jerusalem in 537 B.C.E.',
+        'Jehovah’s arrangement for pure worship based on the ransom, which came into existence in 29 C.E.',
+        'The tabernacle that Moses built in the wilderness, which came into existence in 1513 B.C.E.',
+        'The temple that Herod rebuilt in Jerusalem, which came into existence in 20 B.C.E.',
+        'The heavenly Jerusalem described in Revelation, which came into existence after 1914.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains in a footnote that the spiritual temple is Jehovah’s arrangement for pure worship based on the ransom sacrifice of Jesus Christ, and that we understand it came into existence in 29 C.E. Paul discussed that temple at length in his letter to the Hebrews, focusing on the high priest and his role on the annual Atonement Day, as Hebrews 2:17 and Hebrews 9:6-28 show, but Ezekiel’s vision is a different matter, for it contains no suggestion that the prophet was beholding heavenly things.',
+      scriptures: ['Hebrews 9:6-28']
+    },
+    {
+      id: 'org-rr13-no-high-priest', topic: 'org', src: 'rr-ch13',
+      stem: 'What detail of Ezekiel’s vision shows that it is not the temple Paul described?',
+      options: [
+        'Ezekiel’s vision says that the high priest offered his own life as a sacrifice for the people.',
+        'Ezekiel’s vision was given to a man who had long hoped to serve as a high priest in the temple at Jerusalem.',
+        'Ezekiel’s vision never mentions the high priest or Atonement Day, which Paul discussed at length.',
+        'Ezekiel’s vision mentions the high priest more often than any other person in the temple.',
+        'Ezekiel’s vision describes the Day of Atonement in greater detail than the book of Hebrews.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! points out in a footnote that Paul focused on the high priest and his role on the annual Atonement Day, as Hebrews 2:17, 3:1, and 4:14-16 show, but in Ezekiel’s vision no mention is made either of the high priest or of Atonement Day. That silence fits the conclusion that Ezekiel did not see the great spiritual temple, for the high priest and his once-for-all sacrifice are the very heart of what Paul explained about Jehovah’s arrangement for pure worship.',
+      scriptures: ['Hebrews 2:17']
+    },
+    {
+      id: 'living-rr13-study-plan', topic: 'living', src: 'rr-ch13',
+      stem: 'Why were the Israelites told to “study its plan”?',
+      options: [
+        'So that they could build a copy of the temple in Babylon for the exiles to use.',
+        'So that they would be able to rebuild the temple without the help of the priests.',
+        'So that future generations of Jews would know exactly what the first temple had looked like in Solomon’s day.',
+        'So that they could sell copies of the plan to the surrounding nations for silver.',
+        'So that they would feel ashamed because of their errors and return to Jehovah’s standards.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel’s description of the temple was to be so thorough that the Israelites could, in effect, “study its plan.” Why were the people to ponder over that temple? As we have seen, it was not in order to build it; rather, it was, as Jehovah said, “so that they will feel ashamed because of their errors,” as Ezekiel 43:10-12 records. The vision still works that way today: pondering Jehovah’s standards for pure worship should move righthearted people to examine themselves honestly.',
+      scriptures: ['Ezekiel 43:10-12']
+    },
+    {
+      id: 'living-rr13-our-standards', topic: 'living', src: 'rr-ch13',
+      stem: 'What does the temple vision mean for us today?',
+      options: [
+        'We must study the measurements so that we can calculate the date of the end.',
+        'We must keep the Mosaic Law, including its sacrifices, as the exiles were told to do.',
+        'We must build a literal temple before the Kingdom can bring blessings to the earth.',
+        'We must avoid reading the vision in detail, since it was meant only for the Jewish exiles of that time.',
+        'We must worship Jehovah according to his standards, not according to our own preferences.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the adjusted understanding certainly does not mean that Ezekiel’s vision conveys less meaning for us today. The vision impresses on our mind and heart many lessons about Jehovah’s standards, and the point of the measurements, weights, laws, and statutes remains vital: Jehovah alone sets the standards for pure worship, and those who had departed from those standards needed to feel ashamed. Ezekiel was told to keep the statutes and laws of the temple of Jehovah, as Ezekiel 44:5 records. For us, that means worshipping Jehovah according to his standards rather than according to our own preferences or the customs of the world around us.',
+      scriptures: ['Ezekiel 44:5']
+    },
+    {
+      id: 'kingdom-rr13-river-life', topic: 'kingdom', src: 'rr-ch13',
+      stem: 'What did the river flowing from the sanctuary picture?',
+      options: [
+        'The trade that would bring wealth to Jerusalem from the cities of the Philistines.',
+        'The tears of the repentant exiles, which would water the dry land until it produced abundant crops again.',
+        'The judgment that would flow from the temple and destroy the surrounding nations.',
+        'Blessings flowing from pure worship, bringing healing and life even to the Dead Sea.',
+        'The water supply that the priests needed for washing the sacrifices each day.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel saw a river flowing from the sanctuary, bringing life and blessings as it emptied into the Dead Sea, as Ezekiel 47:1-12 records. What was the overall impression of the vision? Clearly, Jehovah was reassuring his people that pure worship would be restored and exalted, that he would bless his house of worship with his presence, and that he would cause blessings to flow from that temple, bringing healing, life, and order to the restored land.',
+      scriptures: ['Ezekiel 47:1-12']
+    },
+    {
+      id: 'god-rr13-kind-timing', topic: 'god', src: 'rr-ch13',
+      stem: 'What does Jehovah’s choice to give the vision at that moment reveal about him?',
+      options: [
+        'He reveals his purposes to the exiles only when their leaders have been punished.',
+        'He rewards long service by giving the most detailed visions to the oldest prophets.',
+        'He withholds comfort from his servants until they have shown that they will not complain about their trials.',
+        'He is kind and considerate, giving his faithful servant comfort and hope at the right time.',
+        'He gives visions only to men who have asked for them after years of fasting.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! marvels at Jehovah’s kindness in choosing that particular time to give Ezekiel a most extensive vision, one that would surely bring the faithful prophet a great deal of comfort and hope. Ezekiel had spent a quarter of a century in exile, the temple lay in ruins, and some 56 years of captivity still stretched ahead. Rather than leave his servant without hope, Jehovah transported him in vision back to his homeland, as Ezekiel 40:1-4 records and showed him a glorious temple, assurance that pure worship would be restored, and the timing of that gift reveals a God who is kind and considerate of his faithful servants.',
+      scriptures: ['Ezekiel 40:1-4']
     }
   ];
 
