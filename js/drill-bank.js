@@ -2462,6 +2462,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 7, pp. 73-86', title: 'Woe to the Unfaithful Vineyard!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000027',
       summary: 'Isaiah 5 compares Jehovah to a vineyard owner who did everything for his vineyard, only to see it produce wild grapes. The vineyard is the house of Israel. Jesus took up the same picture in his parable of the murderous cultivators, and the condemnation now applies to Christendom. Six woes expose greed, drunken revelry, mocking, twisted values, self-conceit, and corrupt judges, and the chapter ends with a signal raised to a distant nation that carries the people into captivity.'
+    },
+    'ip-1-ch08': {
+      pub: 'ip', ref: 'Chapter 8, pp. 87-97', title: 'Jehovah God Is in His Holy Temple',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000028',
+      summary: 'In the year that King Uzziah died, Isaiah sees Jehovah enthroned in a lofty temple, his skirts filling the house, and hears seraphs cry, “Holy, holy, holy is Jehovah of armies.” A seraph touches his unclean lips with a glowing coal from the altar, and Isaiah answers Jehovah’s call: “Here I am! Send me.” He is told the people will hear without understanding until the land lies desolate, yet a tenth, a holy seed, will remain like the stump of a felled tree. The prophecy was fulfilled in Isaiah’s day, in the first century, and again in modern times.'
     }
   };
 
@@ -30777,6 +30782,272 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah himself will rally this unnamed great nation to execute his judgment, and he will whistle to it, that is, draw its attention to his wayward people as an object worthy of conquest. The prophet next describes the swift and terrifying onslaught of these lionlike conquerors who will grab hold of the prey, that is, God’s nation, and bring it safely away into captivity, as Isaiah 5:27-30a records. And what a sad result for the land, for one will gaze at it and see distressing darkness, as Isaiah 5:30b shows.',
       scriptures: ['Isaiah 5:27-30']
+    },
+    {
+      id: 'ip1-ch8-vision-year', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'In what year did Isaiah receive his vision of Jehovah in the temple?',
+      options: [
+        'In the year 607 B.C.E., when Jerusalem was destroyed by the Babylonian armies.',
+        'In the year 740 B.C.E., shortly after the death of King Jotham of Judah.',
+        'In the year 778 B.C.E., the year in which King Uzziah of Judah died a leper.',
+        'In the year 70 C.E., when the Roman armies destroyed the city of Jerusalem entirely.',
+        'In the year 539 B.C.E., when Babylon fell to the Medes and the Persians in one night.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that with the words of Isaiah 6:1 the sixth chapter of the book of Isaiah begins, and it is the year 778 B.C.E. That is the year in which King Uzziah died, for he had acted unfaithfully by entering the temple of Jehovah to burn incense and died a leper.',
+      scriptures: ['Isaiah 6:1']
+    },
+    {
+      id: 'ip1-ch8-uzziah-fail', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'Why did King Uzziah of Judah lose Jehovah’s favor after a long and successful reign?',
+      options: [
+        'He commanded the priests to offer sacrifices on the high places of the land.',
+        'His heart became haughty, and he presumptuously burned incense in the temple.',
+        'He married a foreign woman who turned his heart to the worship of Baal.',
+        'He made an alliance with Assyria and brought its false worship into Jerusalem.',
+        'He refused to build the defenses of Jerusalem and left the city unprotected.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Uzziah’s reign of 52 years was for the most part a brilliant success, but his success came to be his undoing. Eventually his heart became haughty, “so that he acted unfaithfully against Jehovah his God and came into the temple of Jehovah to burn incense.” Because of this presumptuous act and his rage against the priests who censured him, Uzziah died a leper, as 2 Chronicles 26:3-22 records.',
+      scriptures: ['2 Chronicles 26:3-22']
+    },
+    {
+      id: 'ip1-ch8-sees-god', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'Does Isaiah actually see Jehovah himself, and what does the account show?',
+      options: [
+        'No, what he sees is a vision, for no man has ever seen God at any time at all.',
+        'No, he sees only the high priest, whom he mistakes for Jehovah in the gloom.',
+        'Yes, but only after the seraph had covered his eyes with a pair of its wings.',
+        'Yes, he sees Jehovah through the smoke, though the throne itself is entirely hidden.',
+        'Yes, he sees Jehovah face-to-face, and this proves that God has a human form.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says we are not told where Isaiah is stationed, but what he sees with his physical eyes is clearly a vision, not an actual sighting of the Almighty, as John 1:18 and Exodus 33:20 show. Still, to see the Creator, Jehovah, even in vision, is an awesome sight, and Isaiah is being called to a prophetic service that will magnify Jehovah’s sovereign power and justice.',
+      scriptures: ['John 1:18', 'Exodus 33:20']
+    },
+    {
+      id: 'ip1-ch8-throne', topic: 'god', src: 'ip-1-ch08',
+      stem: 'What does the lofty throne on which Jehovah sits in Isaiah’s vision symbolize?',
+      options: [
+        'It symbolizes Jehovah’s victory over the gods of the surrounding heathen nations.',
+        'It symbolizes the temple in Jerusalem itself, where the priests served him day and night.',
+        'It symbolizes his role as everlasting King and Judge, the Source of all government.',
+        'It symbolizes the covenant that Jehovah had made with the nation of Israel at Mount Sinai.',
+        'It symbolizes the future rule of the Messiah over the whole inhabited earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that sitting on a lofty throne, which symbolizes his role as everlasting King and Judge, is the Universal Ruler and Source of all rightful government. The skirts of his long, flowing robe fill the temple, as Isaiah 6:1 shows, as Isaiah 6:1 shows, and in preparation for his commission Isaiah is given a vision of God’s holiness.',
+      scriptures: ['Isaiah 6:1']
+    },
+    {
+      id: 'ip1-ch8-seraphs', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'Who are the seraphs, and what does the term “seraphs” mean?',
+      options: [
+        'They are the spirits of the faithful prophets of old, and the term means “witnesses.”',
+        'They are heavenly priests who serve at the holy altar, and the term means “offerers of incense.”',
+        'They are angelic creatures of high rank, and the term means “fiery ones,” or “burning ones.”',
+        'They are resurrected judges of Israel, and the term means “mighty rulers” of men.',
+        'They are the cherubs who guarded Eden, and the term means “sword bearers” of God.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah chapter 6 is the only place in the Bible where we find mention of seraphs. Obviously they are angelic creatures in Jehovah’s service who rank very highly in privileges and in honor, being stationed about Jehovah’s heavenly throne, and the term “seraphs” means “fiery ones” or “burning ones,” suggesting that they radiate brightness, as Isaiah 6:2 shows.',
+      scriptures: ['Isaiah 6:2']
+    },
+    {
+      id: 'ip1-ch8-six-wings', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'How do the seraphs use each of their six wings?',
+      options: [
+        'Four are spread out in rapid flight, and two are folded over their shining breasts.',
+        'Two cover the face, two hold the golden lampstands, and two carry the burning coals.',
+        'Two cover the throne, two hold the altar fire, and two are used for singing praise.',
+        'All six are used for flying, and they never rest in the presence of Jehovah God.',
+        'Two cover the face, two cover the feet, and the remaining two are used for flying.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 6:2, which says each seraph had six wings: with two he kept his face covered, with two he kept his feet covered, and with two he would fly about. Because of being in the presence of the heavenly Sovereign they cover their faces, and with reverence for the holy location they cover their feet, occupying their position in all humility and modesty.',
+      scriptures: ['Isaiah 6:2']
+    },
+    {
+      id: 'ip1-ch8-humility', topic: 'living', src: 'ip-1-ch08',
+      stem: 'What lesson in humility do the seraphs teach by covering their faces and feet?',
+      options: [
+        'They hide their faces from the smoke that fills the whole temple during the vision of God.',
+        'Close to the Universal Sovereign they are self-effacing, so as not to distract anyone.',
+        'They cover themselves because they are ashamed of having once rebelled against God.',
+        'They are afraid of Jehovah and tremble whenever they come near to his lofty throne.',
+        'They are required to keep silent until Jehovah gives them permission to speak once more.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that unlike proud King Uzziah, the seraphs occupy their position in all humility and modesty. As Isaiah 6:2 shows, because of being in the presence of the heavenly Sovereign they cover their faces with one set of wings, and close to the Universal Sovereign they are all the more self-effacing, so as not to distract from God’s personal glory.',
+      scriptures: ['Isaiah 6:2']
+    },
+    {
+      id: 'ip1-ch8-holy-holy-holy', topic: 'worship', src: 'ip-1-ch08',
+      stem: 'What does the seraphs’ threefold declaration “Holy, holy, holy is Jehovah of armies” mean?',
+      options: [
+        'It is spoken once each by the Father, the Son, and the holy spirit together.',
+        'It is repeated three times because three groups of angels sing it in turn.',
+        'It is a prophecy that Jehovah would be declared holy in three world empires.',
+        'It is a threefold emphasizing of God’s holiness, not evidence of a Trinity.',
+        'It is addressed to three persons of a godhead who share one throne in heaven.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the threefold declaration “holy, holy, holy” is no evidence of a Trinity. Rather, it is a threefold emphasizing of God’s holiness, as a comparison with Revelation 4:8 suggests and as Isaiah 6:3 records. Jehovah is holy to the superlative degree, and the seraphs are assigned to see that Jehovah’s holiness is declared and that his glory is acknowledged throughout the universe.',
+      scriptures: ['Isaiah 6:3', 'Revelation 4:8']
+    },
+    {
+      id: 'ip1-ch8-smoke', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'What does the smoke that fills the house in Isaiah’s vision indicate?',
+      options: [
+        'It is the cloud that hid the ark of the covenant from the eyes of the people.',
+        'It is a symbol of the prayers of the faithful rising from the altar of incense.',
+        'It is visible evidence of God’s presence, a glory that humans cannot approach.',
+        'It is a sign that Jehovah was angry with Isaiah and was about to destroy him.',
+        'It is the smoke of the sacrifices that the priests were offering in the temple.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 6:4, which says the pivots of the thresholds began to quiver and the house itself gradually filled with smoke. In the Bible, smoke or a cloud often provides visible evidence of God’s presence, as Exodus 19:18 and 1 Kings 8:10, 11 show, and it denotes a glory to which we human creatures cannot approach.',
+      scriptures: ['Isaiah 6:4', 'Exodus 19:18']
+    },
+    {
+      id: 'ip1-ch8-woe-me', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'Why does Isaiah cry out, “Woe to me! For I am as good as brought to silence”?',
+      options: [
+        'He feels unclean in his lips and fears he will die for seeing the King.',
+        'He fears that King Uzziah will punish him for entering the holy temple.',
+        'He is disappointed that the vision gave him no message for the nation.',
+        'He is grieved because the seraphs refused to speak a single word to him.',
+        'He believes that the temple has been defiled and the priests have fled away.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the contrast that Isaiah sees between God’s holiness and his own sinfulness makes him feel most unclean. Filled with fear, he reasons that he will die, as Exodus 33:20 shows. He hears the seraphs praise God with clean lips, but his own lips are unclean, and his servant commission requires lips that befit a spokesman of the glorious and holy King, as Isaiah 6:5 shows.',
+      scriptures: ['Isaiah 6:5']
+    },
+    {
+      id: 'ip1-ch8-glowing-coal', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'What did one of the seraphs do with the glowing coal, and what did it mean for Isaiah?',
+      options: [
+        'He placed the coal on the altar, and the smoke hid Isaiah from Jehovah’s sight.',
+        'He held the coal before Isaiah’s eyes so that the prophet could see the holy fire.',
+        'He laid the coal on Isaiah’s hand, and the burn marked him as Jehovah’s servant.',
+        'He touched Isaiah’s mouth, and Isaiah’s error departed and his sin was atoned for.',
+        'He threw the coal at Isaiah’s feet, and the fire drove the prophet from the temple.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 6:6, 7, which says one of the seraphs flew to Isaiah with a glowing coal taken with tongs off the altar, touched his mouth, and said: “Look! This has touched your lips, and your error has departed and your sin itself is atoned for.” In a symbolic sense, fire has purifying power, and the coal assured Isaiah of God’s favor and commission.',
+      scriptures: ['Isaiah 6:6, 7']
+    },
+    {
+      id: 'ip1-ch8-ransom', topic: 'jesus', src: 'ip-1-ch08',
+      stem: 'How does the cleansing of Isaiah’s lips reassure imperfect worshippers today?',
+      options: [
+        'They must first perform some act of penance and of fasting before God will hear them.',
+        'They need the intercession of the angels in the heavens before they may address Jehovah in prayer.',
+        'They are cleansed by their own good works and by their regular attendance at meetings.',
+        'They are redeemed by the merit of Jesus’ ransom sacrifice and can approach God in prayer.',
+        'They can approach God only through the mediation of the priests in the congregation.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says how reassuring it is to us that we too are sinful and unworthy to approach God, but we have been redeemed by the merit of Jesus’ ransom sacrifice and can receive God’s favor and approach him in prayer, as 2 Corinthians 5:18, 21 and 1 John 4:10 show.',
+      scriptures: ['2 Corinthians 5:18, 21', '1 John 4:10']
+    },
+    {
+      id: 'ip1-ch8-us', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'Whom does Jehovah include when he asks, “Whom shall I send, and who will go for us?”',
+      options: [
+        'He includes the seraphs, who were standing ready to carry out any errand.',
+        'He includes his only-begotten Son, the one who later became the man Jesus Christ.',
+        'He includes the nation of Israel, which was to carry his message to the surrounding nations.',
+        'He includes the angels of the heavenly courts, who serve as his messengers.',
+        'He includes the faithful prophets of Israel who had gone before Isaiah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that by switching from the singular pronoun “I” to the plural pronoun “us,” Jehovah now includes at least one other person with himself, namely his only-begotten Son, who later became the man Jesus Christ. It was this same Son to whom God said, “Let us make man in our image,” as Genesis 1:26 and Proverbs 8:30, 31 show, and as Isaiah 6:8 records.',
+      scriptures: ['Isaiah 6:8', 'Genesis 1:26']
+    },
+    {
+      id: 'ip1-ch8-here-i-am', topic: 'living', src: 'ip-1-ch08',
+      stem: 'What example does Isaiah set by answering, “Here I am! Send me”?',
+      options: [
+        'He shows that only men of great learning were chosen to serve as prophets.',
+        'He shows that a servant of God should wait for a second invitation to serve.',
+        'He shows that the prophetic office was inherited from father to son in Israel.',
+        'He shows that a prophet may bargain with God before accepting a mission.',
+        'He shows a willing spirit, not asking what he might gain from the assignment.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah does not hesitate to respond. Regardless of what the message might be, he immediately replies: “Here I am! Send me,” and he does not ask what he might gain by accepting the assignment. His willing spirit is a fine example for all of God’s servants today, who have the commission to preach the good news of the kingdom in all the inhabited earth, as Matthew 24:14 records, which echoes Isaiah 6:8.',
+      scriptures: ['Isaiah 6:8', 'Matthew 24:14']
+    },
+    {
+      id: 'ip1-ch8-how-long', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'What is Isaiah asking when he says, “How long, O Jehovah?”',
+      options: [
+        'He asks how long he personally will have to keep on preaching to these people.',
+        'He asks how long the people’s bad spiritual state will continue before God acts.',
+        'He asks how long he must wait before he is given another vision of the future.',
+        'He asks how long the temple will stand before it is destroyed by the enemy army.',
+        'He asks how many years of his life remain before he finishes his prophetic service.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that by asking, “How long?” Isaiah is not asking how long he will have to continue preaching to an unresponsive people. Rather, he is concerned about the people and asks how long their bad spiritual state will continue and how long Jehovah’s name will be dishonored on earth, as Psalm 74:9-11 shows, and the question itself appears at Isaiah 6:11.',
+      scriptures: ['Isaiah 6:11', 'Psalm 74:9-11']
+    },
+    {
+      id: 'ip1-ch8-tenth', topic: 'bible', src: 'ip-1-ch08',
+      stem: 'What assurance did Jehovah give Isaiah although the nation would be felled like a tree?',
+      options: [
+        'The Babylonians would spare the city because of the righteousness of all its people.',
+        'A tenth of the people would be carried away to Assyria so as to learn the true worship.',
+        'The land would be restored to its former beauty after only seven years of total desolation.',
+        'A new king from the line of David would at once restore the temple worship in all Judah.',
+        'A tenth, a holy seed, would remain, just like the stump of a massive tree that is felled.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 6:13, which says there will still be in it a tenth, and it must again become something for burning down, like a big tree and like a massive tree in which there is a stump; a holy seed will be the stump of it. That assurance comforted Isaiah, for a holy remnant would be found, and in time the tree would sprout again and regrow, as Job 14:7-9 indicates.',
+      scriptures: ['Isaiah 6:13', 'Job 14:7-9']
+    },
+    {
+      id: 'ip1-ch8-first-century', topic: 'kingdom', src: 'ip-1-ch08',
+      stem: 'With whom did Isaiah’s prophecy find a fulfillment in the first century?',
+      options: [
+        'With the apostles alone, who received a vision of the heavenly temple at Pentecost.',
+        'With the Roman authorities, who unwittingly carried out God’s judgment on that city.',
+        'With the proselytes from many nations, who flocked into the Christian congregation.',
+        'With the Samaritans, who accepted the Messiah far more readily than the Jews ever did.',
+        'With Jesus and the Jews of his day who made themselves blind and deaf to his message.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah’s prophetic task foreshadowed the work that the Messiah would do some 800 years later. Like Isaiah, Jesus faithfully carried out his assigned work and met with the same reaction, and when he quoted Isaiah he was showing that the prophecy had a fulfillment in his day, as Matthew 13:10, 11, 13-15 and Luke 8:9, 10 record.',
+      scriptures: ['Matthew 13:10, 11, 13-15', 'Luke 8:9, 10']
+    },
+    {
+      id: 'ip1-ch8-70ce', topic: 'org', src: 'ip-1-ch08',
+      stem: 'How was the prophecy’s first-century fulfillment completed in 70 C.E.?',
+      options: [
+        'Roman forces under General Titus demolished the city of Jerusalem and its holy temple.',
+        'The Roman proconsul forbade the preaching of the good news throughout the whole of Judea.',
+        'A famine swept the land and forced many Christians to leave for Syrian Antioch.',
+        'The Jews repented at the preaching of the apostles and the city was spared.',
+        'The sanctuary was cleansed and the daily sacrifice was restored for a time.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the people as a whole had a heart attitude like that of the Jews in Isaiah’s day and likewise met with destruction, as Matthew 23:35-38 and Matthew 24:1, 2 show. This occurred when the Roman forces under General Titus came against Jerusalem in 70 C.E. and demolished the city and its temple.',
+      scriptures: ['Matthew 23:35-38', 'Matthew 24:1, 2']
+    },
+    {
+      id: 'ip1-ch8-modern', topic: 'org', src: 'ip-1-ch08',
+      stem: 'How do Jehovah’s Witnesses today respond to what they discern about Jehovah and his temple?',
+      options: [
+        'They look to the governments of the world to protect true worship in the land.',
+        'They leave the preaching of the warning to the elders and the traveling overseers.',
+        'They wait in their congregations until the angels gather the nations for judgment.',
+        'Like Isaiah, they say, “Here I am! Send me,” and sound the warning message.',
+        'They keep silent about the coming end so as not to offend their neighbors.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah’s Witnesses today discern that Jehovah God is in his holy temple, as Malachi 3:1 shows. Like Isaiah, they say: “Here I am! Send me.” Zealously they sound the warning message about the approaching end of this wicked system of things, though, as Jesus indicated, relatively few people open their eyes and ears to be saved, as Matthew 7:13, 14 records.',
+      scriptures: ['Malachi 3:1', 'Matthew 7:13, 14']
     }
   ];
 
