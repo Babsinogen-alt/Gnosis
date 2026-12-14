@@ -2437,6 +2437,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 20, pp. 211-217', title: '“Allot the Land as an Inheritance”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017180',
       summary: 'The division of the land in Ezekiel’s final vision assured the exiles that every returning worshipper would receive a secure inheritance. The vision finds its greater fulfillment in the spiritual land, the spiritual paradise, where all of Jehovah’s servants — anointed and other sheep alike — have an equal place and are equally precious to him.'
+    },
+    'ip-1-ch02': {
+      pub: 'ip', ref: 'Chapter 2, pp. 11-21', title: 'A Father and His Rebellious Sons',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000022',
+      summary: 'Isaiah 1:2-9 presents Jehovah as a loving father grieved by the revolt of his sons, the people of Judah. Even brute beasts know their owner, yet Judah did not behave understandingly. The prophecy describes the nation as sick from head to foot and its land as desolate, but Jehovah left a few survivors, a pattern that repeats in the return from Babylon, in the first-century “Israel of God,” and in the great crowd who survive Armageddon.'
     }
   };
 
@@ -29548,6 +29553,216 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Pure Worship of Jehovah—Restored At Last! says that similarly today, the spiritual paradise has a place not only for the anointed remnant and for those among the “great crowd” who take the lead but also for all other members of the great crowd, as Revelation 7:9 shows. No matter how modest our role in the organization may be, we have a secure place and a valuable assignment in the spiritual land. What a heartwarming assurance that is to every faithful worshipper of Jehovah.',
       scriptures: ['Revelation 7:9']
+    },
+    {
+      id: 'ip1-ch2-father', topic: 'god', src: 'ip-1-ch02',
+      stem: 'How does Jehovah present himself to the people of Judah in Isaiah 1?',
+      options: [
+        'As a distant king who is utterly indifferent to the conduct of his subjects.',
+        'As a loving parent who is grieving over the sons who have revolted against him.',
+        'As a merchant who is owed a debt and now demands that it be repaid in full at once.',
+        'As a shepherd who is searching for sheep that have wandered far away from the flock.',
+        'As a stern judge who has come to pronounce a final sentence without any further discussion.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says it is noteworthy and heartwarming that Jehovah presents himself to Judah as a loving parent rather than merely the owner who has purchased them. In effect, Jehovah is entreating his people to consider the matter from the standpoint of a father who is in anguish over his wayward sons, and perhaps some parents in Judah could personally relate to such a predicament, as Isaiah 1:2 shows.',
+      scriptures: ['Isaiah 1:2']
+    },
+    {
+      id: 'ip1-ch2-witnesses', topic: 'bible', src: 'ip-1-ch02',
+      stem: 'Why does Jehovah call upon the heavens and the earth to bear witness?',
+      options: [
+        'Because the stars were thought to control the destinies of all the nations of the earth.',
+        'Because the mountains and the hills were the places where the people offered their worship.',
+        'Because the heavens and the earth would be destroyed along with the wicked nation of Judah.',
+        'Because the angels in heaven had carefully recorded every sin that Judah committed.',
+        'Because centuries earlier Moses had called them as witnesses against the nation of Israel.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that with good reason, Jehovah prefaces these words regarding his rebellious sons with the statement: “Hear, O heavens, and give ear, O earth, for Jehovah himself has spoken,” as Isaiah 1:2 records. Centuries earlier the heavens and the earth heard, as it were, the Israelites receive explicit warnings regarding the consequences of disobedience. Moses said: “I do take as witnesses against you today the heavens and the earth, that you will positively perish in a hurry,” as Deuteronomy 4:26 shows.',
+      scriptures: ['Isaiah 1:2']
+    },
+    {
+      id: 'ip1-ch2-bull-ass', topic: 'bible', src: 'ip-1-ch02',
+      stem: 'What point does Isaiah make with the bull and the ass?',
+      options: [
+        'That even brute beasts know their owner, yet Israel had not come to know Jehovah at all.',
+        'That the sacrifices of animals were no longer acceptable at the temple in Jerusalem.',
+        'That clean animals were to be preferred over unclean ones in the daily offerings of Israel.',
+        'That the people should return to farming instead of trusting in foreign alliances.',
+        'That the animals of Judah had suffered far more than the people during the invasions.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that through Isaiah, Jehovah declares: “A bull well knows its buyer, and the ass the manger of its owner; Israel itself has not known, my own people have not behaved understandingly,” as Isaiah 1:3 records. The bull and the ass are draft animals familiar to those in the Middle East, and the Judeans would not deny that even these lowly beasts display a sense of faithfulness, a keen awareness that they belong to a master, so what excuse could the people offer for having left Jehovah?',
+      scriptures: ['Isaiah 1:3']
+    },
+    {
+      id: 'ip1-ch2-understanding', topic: 'living', src: 'ip-1-ch02',
+      stem: 'In what sense had the people of Judah “not behaved understandingly”?',
+      options: [
+        'They had refused to pay the tithes that were required for the support of the priests.',
+        'They had seriously misunderstood the prophecies about the coming of the Messiah.',
+        'They had neglected to study the Law carefully and so had forgotten its many details.',
+        'They had failed to teach their children the long history of the nation of Israel.',
+        'They had no consciousness that their prosperity and existence depended on Jehovah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the point of Jehovah’s message is clear: if even a brute beast recognizes its master and its own manger, what excuse can the people of Judah offer for having left Jehovah? Truly, they have “not behaved understandingly,” as Isaiah 1:3 says. It is as if they have no consciousness of the fact that their prosperity and their very existence depend upon Jehovah, and it is indeed an evidence of mercy that Jehovah still refers to the Judeans as “my own people.”',
+      scriptures: ['Isaiah 1:3']
+    },
+    {
+      id: 'ip1-ch2-appreciation', topic: 'living', src: 'ip-1-ch02',
+      stem: 'How can we show that we appreciate all that Jehovah has done for us?',
+      options: [
+        'By speaking about Jehovah only on the occasions when the congregation assembles.',
+        'By comparing our blessings with those of others and giving thanks accordingly.',
+        'By attending the annual festivals and bringing the offerings required by the Law of Moses.',
+        'By relying on our own wisdom and experience to decide what is best for our families.',
+        'By meditating daily on his blessings and continually taking in knowledge of him.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says never would we want to behave without understanding by failing to show appreciation for all that Jehovah has done for us. Instead, we should imitate the psalmist David, who said: “I will laud you, O Jehovah, with all my heart; I will declare all your wonderful works,” as Psalm 9:1 records. Continually taking in knowledge of Jehovah will encourage us in this regard, for “the knowledge of the Most Holy One is what understanding is,” as Proverbs 9:10 says, and meditating daily on Jehovah’s blessings will help us to be thankful, as Colossians 3:15 indicates.',
+      scriptures: ['Psalm 9:1']
+    },
+    {
+      id: 'ip1-ch2-sinful-nation', topic: 'bible', src: 'ip-1-ch02',
+      stem: 'What does it mean that Judah was “heavy with error”?',
+      options: [
+        'That the priests had burdened the people with traditions that were not found in the Law.',
+        'That the nation had grown large and that its many tribes were difficult to govern.',
+        'That their wicked deeds had accumulated until they became like a truly crushing weight.',
+        'That the nation carried the guilt of the sins of its forefathers and of nothing else.',
+        'That their sins were few but had been repeated over many generations of Israelites.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah continues with strong words: “Woe to the sinful nation, the people heavy with error, an evildoing seed, ruinous sons! They have left Jehovah, they have treated the Holy One of Israel with disrespect, they have turned backwards,” as Isaiah 1:4 records. Wicked deeds can accumulate to the extent that they become like a crushing weight, and in Abraham’s day Jehovah described the sins of Sodom and Gomorrah as “very heavy,” as Genesis 18:20 shows.',
+      scriptures: ['Isaiah 1:4']
+    },
+    {
+      id: 'ip1-ch2-holy-one', topic: 'god', src: 'ip-1-ch02',
+      stem: 'What is significant about the expression “the Holy One of Israel”?',
+      options: [
+        'It describes the promised Messiah rather than Jehovah himself in every single case.',
+        'It is used only once in the whole book, marking a single and very solemn occasion.',
+        'It refers exclusively to the temple in Jerusalem as a holy place of worship.',
+        'It occurs 25 times in Isaiah, stressing the superlative holiness of Jehovah God.',
+        'It was a title that the surrounding nations used for their own gods and idols.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the people of Judah are showing gross disrespect for “the Holy One of Israel,” a phrase found 25 times in the book of Isaiah and used here at Isaiah 1:4. To be holy means to be clean and pure, and Jehovah is holy to the superlative degree, as Revelation 4:8 shows. The Israelites are reminded of this every time they observe the words engraved on the shining gold plate on the high priest’s turban, “Holiness belongs to Jehovah,” as Exodus 39:30 records, so by using this title Isaiah underscores the gravity of Judah’s sin.',
+      scriptures: ['Isaiah 1:4']
+    },
+    {
+      id: 'ip1-ch2-imitate-holiness', topic: 'living', src: 'ip-1-ch02',
+      stem: 'How can Christians today avoid showing disrespect for “the Holy One of Israel”?',
+      options: [
+        'By carefully observing the Sabbath and the new moons as Israel once did.',
+        'By keeping silent when a fellow believer begins to pursue a wrong course of conduct.',
+        'By imitating Jehovah’s holiness and by hating what is bad in every possible way.',
+        'By avoiding all contact with people who are outside of the congregation.',
+        'By leaving the judging of serious wrongs entirely to the elders of the congregation.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Christians today must at all costs avoid following Judah’s example of disrespecting “the Holy One of Israel.” They must imitate Jehovah’s holiness, as 1 Peter 1:15, 16 says, and they need to “hate what is bad,” as Psalm 97:10 urges. Such unclean practices as sexual immorality, idolatry, thievery, and drunkenness can corrupt the Christian congregation, which is why those who refuse to stop practicing these things are disfellowshipped, as 1 Corinthians 5:6-11 and 6:9, 10 show.',
+      scriptures: ['1 Peter 1:15, 16']
+    },
+    {
+      id: 'ip1-ch2-sick', topic: 'bible', src: 'ip-1-ch02',
+      stem: 'How does Isaiah describe Judah’s spiritual condition in Isaiah 1:5, 6?',
+      options: [
+        'As a body sick from the head to the sole of the foot, with no sound spot.',
+        'As a house whose foundation had been destroyed by a violent storm at night.',
+        'As a flock that had been scattered by wolves among the mountains of Israel.',
+        'As a field that had been completely overgrown with thorns and thistles.',
+        'As a vineyard that had produced a poor crop of sour grapes for its owner.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah strives to reason with the people of Judah by pointing out to them their sickly state: “The whole head is in a sick condition, and the whole heart is feeble. From the sole of the foot even to the head there is no sound spot in it,” as Isaiah 1:5, 6a records. Judah is in a loathsome, diseased state, spiritually sick from head to foot, a grim diagnosis indeed. Centuries earlier the nation had been warned of this penalty for disobedience, as Deuteronomy 28:35 says, so all of this could have been avoided if the people had simply obeyed Jehovah.',
+      scriptures: ['Isaiah 1:5, 6']
+    },
+    {
+      id: 'ip1-ch2-injuries', topic: 'bible', src: 'ip-1-ch02',
+      stem: 'What three types of injuries does Isaiah mention, and what is the point?',
+      options: [
+        'Wounds, bruises, and fresh stripes left untreated, showing a man severely punished.',
+        'Bruises, tumors, and boils, showing that the priests could not heal the people.',
+        'Burns, broken bones, and fevers, showing that disease had spread through the whole land.',
+        'Weariness, hunger, and thirst, showing that the land no longer produced any food.',
+        'Cuts, scars, and blindness, showing that the nation could no longer see the truth.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah describes Judah’s state: “Wounds and bruises and fresh stripes, they have not been squeezed out or bound up, nor has there been a softening with oil,” as Isaiah 1:6b records. The prophet refers to three types of injuries: wounds, such as cuts inflicted by a sword; bruises, welts resulting from beating; and fresh stripes, recent open sores that seem beyond healing. The idea is that of a man severely punished in every manner imaginable, with no part of his body escaping harm, and Judah’s miserable condition did not move her to return, as Proverbs 29:1 shows.',
+      scriptures: ['Isaiah 1:6']
+    },
+    {
+      id: 'ip1-ch2-protect-sick', topic: 'living', src: 'ip-1-ch02',
+      stem: 'What helps us to guard against spiritual sickness like Judah’s?',
+      options: [
+        'Trusting that spiritual sickness simply cannot affect those who have been baptized.',
+        'Carefully avoiding any association with those who are physically ill at the time.',
+        'Studying the prophecies of Isaiah only when some serious crisis arises in our own life.',
+        'Abhorring what is wicked, clinging to what is good, and bearing the spirit’s fruit.',
+        'Attending meetings faithfully while leaving personal conduct to private conscience.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that taking a lesson from Judah, we must be on guard against spiritual sickness, for like physical illness it can affect any one of us, since who of us is not susceptible to fleshly desires? Greed and a desire for excessive pleasure can take root in our hearts, so we need to train ourselves to “abhor what is wicked” and “cling to what is good,” as Romans 12:9 says, and we also need to cultivate the fruits of God’s spirit in our everyday lives, as Galatians 5:22, 23 records.',
+      scriptures: ['Romans 12:9']
+    },
+    {
+      id: 'ip1-ch2-desolation', topic: 'bible', src: 'ip-1-ch02',
+      stem: 'How do we best understand Isaiah’s description of the land as a desolation?',
+      options: [
+        'It refers to the drought that struck the land during the reign of King Uzziah.',
+        'It is a picture of the destruction that the Philistines brought upon the lowlands.',
+        'It reflects the damage caused by the great earthquake in the days of King Uzziah.',
+        'It is probably prophetic, describing a future event as if it were already past.',
+        'It describes the condition of the land after the return from Babylon in 537 B.C.E.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says some scholars hold that these words were probably uttered later in Isaiah’s career, perhaps during the reign of wicked King Ahaz, yet Isaiah’s words about desolation are probably prophetic. In uttering the statement at Isaiah 1:7, most likely Isaiah is employing a technique found elsewhere in the Bible, that of describing a future event as if it has already taken place, thus emphasizing the certainty of a prophecy’s fulfillment, as a comparison with Revelation 11:15 suggests. Centuries earlier Jehovah had warned of exactly this, as Leviticus 26:32, 33 shows.',
+      scriptures: ['Isaiah 1:7']
+    },
+    {
+      id: 'ip1-ch2-daughter-zion', topic: 'bible', src: 'ip-1-ch02',
+      stem: 'To what does Isaiah compare Jerusalem after the Assyrian invasions?',
+      options: [
+        'To a lonely widow who had lost her husband and all of her sons in the war.',
+        'To a garden that had been well watered by the rivers and streams of the land.',
+        'To a booth in a vineyard and to a watchman’s hut in a field of cucumbers.',
+        'To a palace that had been stripped of all its treasures by the invaders.',
+        'To a fortress whose thick walls the enemies could never breach at any point.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although Judah is not totally wiped out, Isaiah declares: “The daughter of Zion has been left remaining like a booth in a vineyard, like a lookout hut in a field of cucumbers, like a blockaded city,” as Isaiah 1:8 records. Amid all the devastation, Jerusalem will be left standing, but she will look very vulnerable, like a shanty in a vineyard or a watchman’s booth in a cucumber field, a structure one scholar described as little more than a fence against a north wind. Still, as flimsy as she might appear before Assyria, she will survive.',
+      scriptures: ['Isaiah 1:8']
+    },
+    {
+      id: 'ip1-ch2-few-remaining', topic: 'kingdom', src: 'ip-1-ch02',
+      stem: 'How did Isaiah 1:9 have another fulfillment in the first century?',
+      options: [
+        'The survivors were the Jews who escaped to Egypt before Jerusalem fell.',
+        'The survivors were the anointed Christians, who became “the Israel of God.”',
+        'The survivors were the Pharisees, who preserved the Law for future generations.',
+        'The survivors were the twelve apostles, who alone remained faithful to Jesus.',
+        'The survivors were the earthly class, who will live in the Paradise to come.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the apostle Paul showed that Isaiah 1:9 had yet another fulfillment, quoting from the Septuagint: “Just as Isaiah had said aforetime: ‘Unless Jehovah of armies had left a seed to us, we should have become just like Sodom,’” as Romans 9:29 records. This time the survivors were the anointed Christians who put faith in Jesus Christ, first believing Jews and later believing Gentiles. Together they made up a new Israel, “the Israel of God,” as Galatians 6:16 says, and this seed survived the destruction of the Jewish system in 70 C.E., joined now by a great crowd, as Revelation 7:9 shows.',
+      scriptures: ['Romans 9:29']
+    },
+    {
+      id: 'ip1-ch2-armageddon-survivors', topic: 'kingdom', src: 'ip-1-ch02',
+      stem: 'Why should all take careful notice of Isaiah’s words to Judah today?',
+      options: [
+        'Because they show that the great tribulation began during Isaiah’s own lifetime.',
+        'Because they meant survival for faithful ones back then and can mean survival now.',
+        'Because those words prove that the Assyrian invasion will be repeated literally.',
+        'Because they promise that the land of Judah will be restored before Armageddon.',
+        'Because they identify the modern nations that will make up the final attack on Israel.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that soon this world will face the battle of Armageddon, as Revelation 16:14, 16 shows. While this will be a crisis greater than either the Assyrian or the Babylonian invasion of Judah, greater even than the Roman devastation of Judea in 70 C.E., there will be survivors, as Revelation 7:14 indicates. How vital, then, that all consider carefully Isaiah’s words to Judah! They meant survival for faithful ones back then, and they can mean survival for believing ones today.',
+      scriptures: ['Revelation 7:14']
     }
   ];
 
