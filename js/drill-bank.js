@@ -2422,6 +2422,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 14, pp. 140-159', title: '“This Is the Law of the Temple”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017174',
       summary: 'The temple vision gave the exiles practical lessons about Jehovah’s standards for pure worship — the exalted mountain, the lofty gates, the perimeter wall, the counsel to priests and chieftains — and it reassures us today that pure worship has been restored and that Jehovah blesses those who uphold his standards.'
+    },
+    'rr-ch15': {
+      pub: 'rr', ref: 'Chapter 15, pp. 162-171', title: '“I Will Bring an End to Your Prostitution”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017175',
+      summary: 'Jehovah uses the picture of a prostitute to show how he feels about false religion. Babylon the Great is the world empire of false religion, the “mother” of all her daughters; Ezekiel chapters 16 and 23 describe the unfaithfulness of Jerusalem and Samaria, and Revelation shows that the nations will destroy false religion at the start of the great tribulation.'
     }
   };
 
@@ -28091,6 +28096,272 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Pure Worship of Jehovah—Restored At Last! says that in conclusion we should recall the one great event that takes place in Ezekiel’s vision: Jehovah comes to that visionary temple, and he promises his people that he will remain there for as long as they adhere faithfully to his standards for pure worship, as Ezekiel 43:4-9 records. The vision describes divine blessings by using two reassuring prophetic pictures: (1) a river flows from the temple sanctuary, bringing life and fertility to the land; and (2) the land is divided up in an orderly, precise way, with the temple and its grounds clearly in a central position. Today Jehovah has entered, refined, and approved a far more sacred system of worship, the great spiritual temple, as Malachi 3:1-4 shows.',
       scriptures: ['Ezekiel 43:4-9']
+    },
+    {
+      id: 'worship-rr15-why-prostitute-imagery', topic: 'worship', src: 'rr-ch15',
+      stem: 'Why does Jehovah repeatedly use the image of a prostitute to describe false religion?',
+      options: [
+        'Because Jehovah wanted to shock the surrounding nations into abandoning their fertility rites.',
+        'Because prostitutes were the only people in Israel who were barred from the temple courts.',
+        'Because the revulsion we feel at such a deliberate betrayal mirrors Jehovah’s own feelings.',
+        'Because most of the false religions of Bible times were founded by temple prostitutes.',
+        'Because the Law required that such women be pointed out publicly to the whole city of Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! invites us to picture a woman who deliberately chooses the life of a prostitute, who sees it not as degrading but as empowering, and who had a good, loyal husband but willfully betrayed him in order to pursue that course. It would be difficult to feel anything but revulsion for such a woman and the life she has chosen. That strong reaction is a key reason why Jehovah God repeatedly uses the description of a prostitute to show how he feels about false religion, and he does so in Ezekiel 16:15, where he says, “You became a prostitute because of your fame.”',
+      scriptures: ['Ezekiel 16:15']
+    },
+    {
+      id: 'worship-rr15-jesus-kind-prostitutes', topic: 'worship', src: 'rr-ch15',
+      stem: 'How did Jesus treat prostitutes who repented?',
+      options: [
+        'He treated them kindly and said that those who repented could hope for a better life.',
+        'He refused to speak with them until the elders in Jerusalem had judged their case.',
+        'He told them to bring a guilt offering to the temple before he would help them at all.',
+        'He compared them to the scribes and warned the crowds to keep away from them.',
+        'He said that their sins were too serious to be forgiven under the Law of Moses.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! acknowledges that it is a troubling thing to see a prostitute and that sad stories of abuse and poverty unfold all too often in this wicked world. It is no wonder, then, that Jesus Christ singled out some prostitutes, treating them kindly, and he stressed that those who repented and changed their lifestyle could hope for a better life, as Matthew 21:28-32 and Luke 7:36-50 show.',
+      scriptures: ['Luke 7:36-50']
+    },
+    {
+      id: 'bible-rr15-two-passages', topic: 'bible', src: 'rr-ch15',
+      stem: 'Which two chapters of Ezekiel use prostitution to illustrate Israel’s unfaithfulness?',
+      options: [
+        'Chapters 38 and 39, which describe the attack of Gog and the deliverance of God’s people.',
+        'Chapters 34 and 37, which describe the unfaithful shepherds and the restoration of the flock.',
+        'Chapters 16 and 23, which describe the unfaithfulness of his people in Israel and Judah.',
+        'Chapters 40 and 43, which describe the visionary temple and Jehovah’s return to it.',
+        'Chapters 8 and 9, which describe the idolatry practised in the temple at Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the book of Ezekiel contains two remarkable passages in which prostitution illustrates the terrible unfaithfulness of God’s people in Israel and Judah: Ezekiel chapter 16 and Ezekiel chapter 23, both of which use this vivid picture, as Ezekiel 16:15 and Ezekiel 23:4 show. Before taking a closer look at those passages, though, we do well to take note of another symbolic prostitute, whose form of prostitution appeared long before Ezekiel’s day, even before Israel existed, and is still thriving today, for she is identified in Revelation as Babylon the Great.',
+      scriptures: ['Ezekiel 16:15']
+    },
+    {
+      id: 'org-rr15-babylon-identity', topic: 'org', src: 'rr-ch15',
+      stem: 'Who is “Babylon the Great, the mother of the prostitutes”?',
+      options: [
+        'The Roman Catholic Church, as most Bible scholars have long maintained.',
+        'The world empire of false religion, made up of all corrupt religious organizations.',
+        'The commercial system, which the merchants of the earth mourn when it falls.',
+        'The political system of this world, which rules over the kings of the earth and their armies.',
+        'The ancient city of Babylon, which will be rebuilt as the capital of the world.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that for centuries her true identity has mystified religious leaders and Bible scholars, who have variously said that she represents Babylon, Rome, or the Roman Catholic Church, but for many decades Jehovah’s Witnesses have understood the true identity of this “great prostitute”: she is the world empire of false religion, as Revelation 17:1, 5 indicates. She is condemned for having immoral relations with “the kings of the earth,” so she is not a political power herself, and the merchants of the earth grieve over her demise, as Revelation 18:11, 23, 24 shows, so she cannot represent big business either.',
+      scriptures: ['Revelation 17:1, 5']
+    },
+    {
+      id: 'org-rr15-mother-of-prostitutes', topic: 'org', src: 'rr-ch15',
+      stem: 'In what sense is Babylon the Great “the mother of the prostitutes”?',
+      options: [
+        'She gave birth to the ancient city of Babylon and to all of its kings and its many priests.',
+        'She is the source of every language spoken since the confusion at ancient Babel.',
+        'She is the founder of every political party that has ever ruled over the nations.',
+        'Her countless denominations, sects, and cults are like daughters of one organization.',
+        'She trained the first missionaries who spread the Bible throughout the world.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says false religion has countless divisions, with denominations, sects, and cults without number, and since the time when the languages were confused in ancient Babel, or Babylon, all manner of false religious doctrines have been spread abroad, spawning an endless variety of religions, as Genesis 11:1-9 records. How fitting that “Babylon the Great” derives her name from the city of Babylon, a breeding ground for false religions! Hence all these religions may be seen as “daughters” of one organization, one great prostitute, and God’s people are warned: “Get out of her, my people, if you do not want to share with her in her sins,” as Revelation 18:4, 5 says.',
+      scriptures: ['Genesis 11:1-9']
+    },
+    {
+      id: 'worship-rr15-get-out', topic: 'worship', src: 'rr-ch15',
+      stem: 'Why do Jehovah’s servants heed the command to “get out” of Babylon the Great?',
+      options: [
+        'Because Jehovah created humans with a spiritual need that only pure worship can fill.',
+        'Because the command applies only to those who were once members of Christendom.',
+        'Because they want to be free to form their own independent religious groups.',
+        'Because membership in a false religion would make them liable to Roman taxation and to its penalties.',
+        'Because they want to avoid the political persecution that false religion faces.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says it is Jehovah himself who created humankind to have a “spiritual need,” as Matthew 5:3 shows, and that need can properly be filled only by means of the pure worship of Jehovah, so servants of Jehovah naturally want to keep as far away from spiritual prostitution as possible. But Satan the Devil has a different aim: he loves to lure God’s people into the snare of this form of prostitution, and all too often he has succeeded, as the history of God’s people in Ezekiel’s day shows.',
+      scriptures: ['Matthew 5:3']
+    },
+    {
+      id: 'worship-rr15-exclusive-devotion', topic: 'worship', src: 'rr-ch15',
+      stem: 'What vital requirement of pure worship helps us to understand why Jehovah calls false religion prostitution?',
+      options: [
+        'That worship must be offered at the temple in Jerusalem and nowhere else.',
+        'That we cannot worship Jehovah acceptably unless we worship him exclusively.',
+        'That only the priests may teach the Law to the congregation of Israel.',
+        'That the Sabbath must be observed strictly by every member of the household.',
+        'That sacrifices must be brought by every family at each of the annual festivals.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! recalls a vital requirement of pure worship: in the Law to Israel, Jehovah stated, “You must not have any other gods besides me [or, ‘in defiance of me’]. . . . I, Jehovah your God, am a God who requires exclusive devotion,” as Exodus 20:3, 5 records. He later stressed the same truth in this way: “You must not bow down to another god, for Jehovah is known for requiring exclusive devotion. Yes, he is a God who requires exclusive devotion,” as Exodus 34:14 says. Jehovah could hardly have made the matter any clearer, for we cannot worship Jehovah acceptably unless we worship him exclusively.',
+      scriptures: ['Exodus 20:3, 5']
+    },
+    {
+      id: 'living-rr15-marriage-illustration', topic: 'living', src: 'rr-ch15',
+      stem: 'What everyday relationship helps us to appreciate Jehovah’s feelings about idolatry?',
+      options: [
+        'The relationship between a shepherd and all the sheep of his own flock.',
+        'The relationship between a teacher and his students in the synagogue school.',
+        'Marriage, in which both mates rightly expect a certain kind of exclusivity from the other.',
+        'The relationship between a wealthy master and the many servants who work in his large household.',
+        'The relationship between a king and the many subjects of his kingdom throughout the whole earth.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that for the sake of illustration we might think of a marriage. Both husband and wife have the right to expect a certain kind of exclusivity, and if either mate were to give romantic or sexual attention to someone outside the marriage, the other mate would rightly feel jealous and betrayed, as Hebrews 13:4 shows. Similarly, when it comes to worship, Jehovah properly feels betrayed when his own people, dedicated exclusively to him, turn to false gods, and he expresses this sense of personal betrayal forcefully in Ezekiel chapter 16.',
+      scriptures: ['Hebrews 13:4']
+    },
+    {
+      id: 'bible-rr15-ezekiel16-longest', topic: 'bible', src: 'rr-ch15',
+      stem: 'What is significant about the speech of Jehovah recorded in Ezekiel chapter 16?',
+      options: [
+        'It is the shortest of his speeches, consisting of a single verse about Jerusalem.',
+        'It is the speech that Ezekiel delivered personally in the temple courtyard at Jerusalem.',
+        'It is the only speech in the book that is addressed to the surrounding nations rather than to Israel and to Judah.',
+        'It is the only place in Ezekiel where Jehovah speaks in the first person about the city.',
+        'It is by far his longest speech in the book of Ezekiel, and one of the longest in the Hebrew Scriptures.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Ezekiel chapter 16 contains what is by far Jehovah’s longest speech in the book, and one of his longest prophetic utterances in all of the Hebrew Scriptures. In it Jehovah focuses on the city of Jerusalem as representing unfaithful Judah and relates the sad and shocking story of her origin and betrayal, from helpless foundling to favored wife, as Ezekiel 16:1-14 shows.',
+      scriptures: ['Ezekiel 16:1-14']
+    },
+    {
+      id: 'bible-rr15-jerusalem-origin', topic: 'bible', src: 'rr-ch15',
+      stem: 'What was Jerusalem’s origin, according to Jehovah’s account?',
+      options: [
+        'She was founded by Solomon to be the capital of the united kingdom of Israel.',
+        'She was built by the Israelites after the conquest, on land taken from the Amorites.',
+        'She was originally a Philistine city that David captured and made his own capital.',
+        'She was founded by the priests of Israel as a city dedicated to Jehovah from the start.',
+        'She began as a helpless foundling whose parents were the pagan Canaanites of the land.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah relates the sad and shocking story of Jerusalem’s origin and betrayal. She began as a helpless foundling, unclean and uncared for, and her parents were the pagan Canaanites of the land, for Jerusalem was long under the control of a Canaanite tribe, the Jebusites, until David conquered the city. Jehovah took pity on that foundling, cleaning her up and providing for her, and in time she became like a wife to him, for the Israelites who eventually inhabited the city were in a covenant relationship with Jehovah, one that they had voluntarily entered into back in the days of Moses, as Exodus 24:7, 8 records.',
+      scriptures: ['Exodus 24:7, 8']
+    },
+    {
+      id: 'bible-rr15-trust-in-beauty', topic: 'bible', src: 'rr-ch15',
+      stem: 'How did disloyalty creep into Jerusalem’s history?',
+      options: [
+        'The people grew proud of their wealth and began to trade with the surrounding nations.',
+        'The prophets of Jehovah were driven out and replaced by the priests of Baal.',
+        'The army of Babylon brought its own gods into the city after the first siege.',
+        'Solomon and some of his successors polluted the city with the worship of pagan gods.',
+        'The priests began to demand payment for offering the sacrifices of the people.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! quotes Jehovah’s words: “You began to trust in your beauty, and you became a prostitute because of your fame. You lavished your acts of prostitution on everyone passing by, and your beauty became his,” as Ezekiel 16:15 records. In the days of Solomon, Jehovah so blessed and enriched his people that Jerusalem became a most splendid city, surely outstanding in all the ancient world, as 1 Kings 10:23, 27 shows, but disloyalty began to creep in when Solomon, seeking to please his many foreign wives, began polluting Jerusalem with the worship of pagan gods, as 1 Kings 11:1-8 records.',
+      scriptures: ['Ezekiel 16:15']
+    },
+    {
+      id: 'god-rr15-child-sacrifice', topic: 'god', src: 'rr-ch15',
+      stem: 'What unspeakable wickedness did Jehovah expose among his chosen people?',
+      options: [
+        'They withheld the tithes from the Levites and left them without any support.',
+        'They sacrificed their sons and daughters to idols, making them pass through the fire.',
+        'They broke the Sabbath openly in the gates of the city every single week.',
+        'They sold the sacred temple vessels to the Babylonians in order to pay for their own luxuries.',
+        'They appointed foreigners to serve as priests in the temple of Jehovah.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! invites us to imagine Jehovah’s pain and revulsion as he exposed the wickedness of his chosen people: “You took your sons and your daughters whom you had borne to me, and you sacrificed these to idols to be devoured — have your acts of prostitution not gone far enough? You slaughtered my sons, and you offered them as sacrifices by making them pass through the fire,” as Ezekiel 16:20, 21 records. The unspeakable horror of such deeds shines a light on the wicked heart of Satan, but Jehovah sees all, and he can undo even the worst of satanic atrocities and will exact justice, as Job 34:24 shows.',
+      scriptures: ['Ezekiel 16:20, 21']
+    },
+    {
+      id: 'bible-rr15-two-sisters', topic: 'bible', src: 'rr-ch15',
+      stem: 'Who were Jerusalem’s “sisters” in Jehovah’s illustration, and how did Jerusalem compare with them?',
+      options: [
+        'Samaria and Sodom, and Jerusalem outdid both of those sisters in wickedness.',
+        'Gibeon and Shechem, and Jerusalem was judged more leniently than they were.',
+        'Babylon and Egypt, and Jerusalem was far less guilty than either of them was.',
+        'Tyre and Sidon, and Jerusalem was more faithful than either of those two cities.',
+        'Nineveh and Damascus, and Jerusalem repented while those two cities never did.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jerusalem did not have the sense to be appalled by her own wickedness, for she continued her prostitution and was even more shameless than other prostitutes because she actually paid others to commit immorality with her, as Ezekiel 16:34 shows. God said that Jerusalem was just like her “mother,” the pagan tribes that once dominated the land, as Ezekiel 16:44, 45 records. Continuing the family illustration, he said that Jerusalem’s older sister was Samaria, who preceded her into a life of religious prostitution, and he mentioned a second sister, Sodom, used proverbial because it had long since been destroyed for its arrogance and utter depravity. Jehovah’s point was that Jerusalem outdid both of her sisters, Samaria and even Sodom, in terms of wickedness, as Ezekiel 16:46-50 indicates.',
+      scriptures: ['Ezekiel 16:46-50']
+    },
+    {
+      id: 'god-rr15-purpose-of-judgment', topic: 'god', src: 'rr-ch15',
+      stem: 'What was Jehovah’s purpose in executing judgment on Jerusalem?',
+      options: [
+        'To hand the land over to the Babylonians as a reward for their faithful worship.',
+        'To prove to the surrounding nations that he had abandoned his people for good.',
+        'To satisfy his rage by destroying the city completely and forgetting his covenant forever.',
+        'To exterminate his people completely and start over with a new nation.',
+        'To bring an end to her prostitution, with restoration still his long-term purpose.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah promised Jerusalem that he would collect together all the lovers she had given pleasure to and give her into their hand, and the former pagan allies of his people would destroy her, stripping her of her beauty and valuable things, as Ezekiel 16:37-42 records. What was Jehovah’s purpose in executing this judgment? It was not the extermination of his people; rather, it was this: “I will bring an end to your prostitution,” as Ezekiel 16:41 states. God added: “I will satisfy my rage against you, and my indignation will turn away from you; and I will be calm and no longer feel offended,” and his long-term purpose was to bring about the restoration of his people after their exile, for he said, “I myself will remember the covenant that I made with you in the days of your youth,” as Ezekiel 16:60 says.',
+      scriptures: ['Ezekiel 16:41']
+    },
+    {
+      id: 'worship-rr15-oholah-oholibah', topic: 'worship', src: 'rr-ch15',
+      stem: 'How do we now understand the prostitute sisters Oholah and Oholibah of Ezekiel chapter 23?',
+      options: [
+        'They are prophetic types of Christendom and of its two main branches today.',
+        'They picture the two comings of the Messiah and the two covenants of God.',
+        'They represent the two kingdoms of Judah and Israel in the days of the judges.',
+        'They are not prophetic types of Christendom, though their lessons still apply to us.',
+        'They picture the two witnesses of Revelation and their persecution by the wild beast of Revelation.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that we no longer say that Oholah and Oholibah are prophetic types of Christendom, though the lessons of Ezekiel chapters 16 and 23 still apply to us, and the two sisters are named at Ezekiel 23:4 as Oholah and Oholibah. True Christians today take to heart Jehovah’s unambiguous messages about the prostitution of his people, and never would we risk hurting Jehovah as Judah and Jerusalem did, so we want to recoil from all idolatry, including greed and materialism, which can be forms of idolatry, as Matthew 6:24 and Colossians 3:5 show.',
+      scriptures: ['Ezekiel 23:4']
+    },
+    {
+      id: 'living-rr15-idolatry-greed', topic: 'living', src: 'rr-ch15',
+      stem: 'What forms of idolatry must Christians today guard against?',
+      options: [
+        'Greed and materialism, which can be subtle forms of idolatry that must be avoided.',
+        'The use of money for the support of the family and of the congregation.',
+        'Only the worship of literal images made of wood, stone, or precious metal.',
+        'The customs of the surrounding culture, such as the celebration of birthdays.',
+        'The study of science and worldly history, which can undermine a person’s faith in the Bible.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that true Christians today take to heart Jehovah’s unambiguous messages about the prostitution of his people, and never would we risk hurting Jehovah as Judah and Jerusalem did. So we want to recoil from all idolatry, and this includes greed and materialism, which can be forms of idolatry, as Matthew 6:24 and Colossians 3:5 show. We also want to remain grateful that Jehovah has mercifully restored pure worship in these last days and that he will never again let it be corrupted, for with spiritual Israel he has established “a permanent covenant,” as Ezekiel 16:60 says.',
+      scriptures: ['Colossians 3:5']
+    },
+    {
+      id: 'org-rr15-nations-turn', topic: 'org', src: 'rr-ch15',
+      stem: 'Who will destroy Babylon the Great, and why will they do it?',
+      options: [
+        'The merchants of the earth will withdraw their support and cause her sudden collapse.',
+        'The anointed remnant will call down fire from heaven upon her institutions.',
+        'The political elements that once committed immorality with her will turn on her.',
+        'The false religions themselves will merge and put an end to their divisions.',
+        'Jehovah’s angels will destroy her directly at the command of Jesus Christ.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that the punishment for the prostitutes in Ezekiel’s prophecies came, not from Jehovah directly, but from the very nations with whom God’s disloyal people had committed spiritual immorality. Similarly, the world empire of false religion is condemned for committing such immorality with “the kings of the earth,” and these political elements “will hate the prostitute and will make her devastated and naked, and they will eat up her flesh and completely burn her with fire,” as Revelation 17:1-3 and Revelation 17:15-17 record. Why will the governments of this world make such a surprising move? Because God will “put it into their hearts to carry out his thought.”',
+      scriptures: ['Revelation 17:15-17']
+    },
+    {
+      id: 'kingdom-rr15-great-tribulation', topic: 'kingdom', src: 'rr-ch15',
+      stem: 'What does the destruction of false religion mark, and how will that period end?',
+      options: [
+        'It marks the beginning of the judgment day, which will end with the final resurrection.',
+        'It marks the start of the thousand-year rule, which will end with the resurrection.',
+        'It marks the anointing of the last of the 144,000, which will end at Pentecost.',
+        'It marks the beginning of the great tribulation, which will end at Armageddon itself.',
+        'It marks the fall of Babylon of old, which will end with the return of the exiles.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that when the governments of this world turn against Babylon the Great, they will be carrying out an execution of God’s judgment, a great event in the outworking of Jehovah’s purpose. This will mark the beginning of the great tribulation, a time of unprecedented turmoil, as Matthew 24:21 shows, and the climax of that tribulation will be Armageddon, Jehovah’s war against this wicked system of things, as Revelation 16:14, 16 indicates. Revelation also reveals that Babylon “will never be found again,” and God’s angels rejoice, saying, “Praise Jah! And the smoke from her goes on ascending forever and ever,” as Revelation 18:21 and 19:3 record.',
+      scriptures: ['Matthew 24:21']
+    },
+    {
+      id: 'living-rr15-neutrality', topic: 'living', src: 'rr-ch15',
+      stem: 'Why do Jehovah’s Witnesses remain neutral in the political conflicts of this world?',
+      options: [
+        'Because they hope to avoid the persecution that comes to politically active groups.',
+        'Because they have been instructed to support only the governments that protect them.',
+        'Because they are waiting for a change in the laws of the nations before they act.',
+        'Because they believe that all governments will soon collapse on their own.',
+        'Because they view nationalism as another form of false religion promoted by Satan.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Satan loves to corrupt those practicing pure worship, and nothing would please him more than an opportunity to turn us away from pure worship and toward a course like that of the prostitutes described in the book of Ezekiel. We must remember, then, that Jehovah tolerates no rivalry in worship, no disloyalty, as Numbers 25:11 shows, and we are careful to keep far away from false religion, to “touch nothing unclean” in God’s sight, as Isaiah 52:11 says. For similar reasons, we loyally remain neutral regarding the political conflicts and strife of this divisive world, as John 15:19 indicates, and we view nationalism as just another false religion that Satan promotes, having nothing to do with it.',
+      scriptures: ['John 15:19']
     }
   ];
 
