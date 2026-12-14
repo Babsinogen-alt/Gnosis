@@ -2537,6 +2537,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 22, pp. 288-301', title: 'Isaiah Foretells Jehovah’s ‘Strange Deed’',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000042',
       summary: 'Isaiah 28:1–29:24 exposes the false security of Ephraim and Judah. Samaria trusts in Syria, Jerusalem in Assyria, and both are spiritually drunk. Ephraim’s “eminent crown” is trampled, yet Jehovah becomes a garland of beauty to the remnant. Judah’s leaders make “a covenant with Death,” but Jehovah lays in Zion a tried stone, a sure foundation, and sweeps their refuge of lies away. He rises up to do his “strange deed,” fighting against his own professed people, while discipline is measured like a farmer threshing cumin. Jerusalem, called Ariel, becomes an altar hearth, her enemies scatter like chaff, and those once deaf hear the words of the book.'
+    },
+    'ip-1-ch23': {
+      pub: 'ip', ref: 'Chapter 23, pp. 302-315', title: 'Keep in Expectation of Jehovah',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000043',
+      summary: 'Isaiah 30:1-33 exposes Judah’s “stubborn sons,” who send a caravan through the wilderness to buy Egypt’s help. Egypt is “Rahab—they are for sitting still,” mere vanity. The people demand that prophets speak smooth things, so Jehovah warns that their rebellion will collapse like a bulging wall and shatter like a potter’s jar. Yet he offers salvation “by coming back and resting,” and promises that he will keep in expectation of showing favor. He is the Grand Instructor whose voice says, “This is the way. Walk in it,” and he will bless his people with rain, rich pasture, streams on every hill, and sevenfold light, before his fiery judgment comes on Assyria at Topheth.'
     }
   };
 
@@ -35038,6 +35043,314 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that “deaf ones” will “hear the words of the book,” the message from God’s Word, as Isaiah 29:17-24 shows, and that this is not a healing of physical deafness but a spiritual healing, as the comparison with Luke 7:22 indicates. Isaiah once again points forward to the establishment of the Messianic Kingdom and the restoration of true worship by the Messiah’s rule, which has taken place in our time, and millions of sincere ones are allowing themselves to be corrected by Jehovah and are learning to praise him, as Psalm 150:6 anticipates.',
       scriptures: ['Isaiah 29:17-24', 'Luke 7:22', 'Psalm 150:6']
+    },
+    {
+      id: 'ip1-ch23-stubborn-sons', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What scheme of Judah’s leaders does Jehovah expose?',
+      options: [
+        'They carry out counsel not from him and set out to go down to Egypt for help.',
+        'They scheme to make an alliance with Babylon against the Assyrian Empire.',
+        'They plan to surrender Jerusalem to Assyria and to pay a heavy yearly tribute.',
+        'They intend to flee to the mountains and leave the city without any defense.',
+        'They plot to kill the faithful prophets and to silence all of Jehovah’s witnesses.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that for some time the leaders of Judah had been scheming in secret to find a way to avoid coming under the yoke of Assyria, but Jehovah had been watching and now exposed their scheme, saying at Isaiah 30:1, 2a: “Woe to the stubborn sons, those disposed to carry out counsel, but not that from me; and to pour out a libation, but not with my spirit, in order to add sin to sin; those who are setting out to go down to Egypt.”',
+      scriptures: ['Isaiah 30:1, 2a']
+    },
+    {
+      id: 'ip1-ch23-shadow-egypt', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How had Judah’s leaders put Egypt in the place of God?',
+      options: [
+        'They adopted the Egyptian calendar and celebrated the festivals on Egyptian dates.',
+        'They made the king of Egypt their overlord and swore an oath of loyalty to him.',
+        'They offered sacrifices to the gods of Egypt and built altars in the temple courts.',
+        'They took shelter in the stronghold of Pharaoh and refuge in the shadow of Egypt.',
+        'They asked the Egyptians to send priests to teach the Law in the cities of Judah.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the time of King David the nation looked to Jehovah as a stronghold and took refuge in the shadow of his wings, as Psalm 27:1 and Psalm 36:7 show. Now, however, they “take shelter in the stronghold of Pharaoh” and “take refuge in the shadow of Egypt,” as Isaiah 30:2b states, so that they have put Egypt in the place of God, which was treason against Jehovah, as Isaiah 30:3-5 goes on to show.',
+      scriptures: ['Isaiah 30:2b', 'Psalm 36:7']
+    },
+    {
+      id: 'ip1-ch23-beasts-south', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How does Isaiah describe the envoys’ caravan to Egypt?',
+      options: [
+        'Down the valley of the Nile, in boats provided by the merchants of the delta region.',
+        'By ship from the port of Tyre, carrying gifts of cedar wood and purple cloth to Egypt.',
+        'Along the coast road past the Philistine cities, in chariots lent by the king of Judah’s court.',
+        'Through a land of lions, leopards, vipers, and flying fiery snakes, on asses and camels.',
+        'Through the hill country of Edom, with soldiers guarding the treasure of the temple.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes the pronouncement against the beasts of the south at Isaiah 30:6a, which describes a journey through the land of distress and hard conditions, of the lion and the leopard growling, of the viper and the flying fiery snake, with resources carried on the shoulders of full-grown asses and supplies on the humps of camels. Clearly the journey was well planned, for the envoys loaded a caravan with costly goods and led it through a barren wilderness infested with growling lions and venomous snakes.',
+      scriptures: ['Isaiah 30:6a']
+    },
+    {
+      id: 'ip1-ch23-rahab', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What name did Jehovah give to Egypt, and what does it mean?',
+      options: [
+        '“The broken reed,” for she will pierce the hand of everyone who leans upon her.',
+        '“Rahab—they are for sitting still,” for she promises much but does nothing.',
+        '“The lion of the south,” for she roars at Assyria but will not come out to fight.',
+        '“The shadow of death,” for she will lead Judah into the darkness of captivity.',
+        '“The great sea monster,” for she will arise and swallow the Assyrian host.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the envoys reached Egypt and handed over their treasures, buying protection, or so they thought, but Jehovah says that in behalf of the people they would prove of no benefit, for the Egyptians are mere vanity and will help simply for nothing. Therefore Jehovah called this one “Rahab—they are for sitting still,” at Isaiah 30:6b, 7, and “Rahab,” a “sea monster,” came to symbolize Egypt, as Isaiah 51:9, 10 shows. She promises everything but does nothing, so Judah’s alliance with her was a fatal mistake.',
+      scriptures: ['Isaiah 30:6b, 7', 'Isaiah 51:9, 10']
+    },
+    {
+      id: 'ip1-ch23-moses-contrast', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What earlier journey made the trip to Egypt especially foolish?',
+      options: [
+        'In Joshua’s day the spies went into Canaan and brought back a good report.',
+        'In Solomon’s day the king bought horses and chariots from Egypt for his army.',
+        'In Moses’ day the Israelites traveled away from Egypt and out of cruel bondage.',
+        'In Abraham’s day the patriarch went down to Egypt and was richly rewarded with flocks.',
+        'In Jacob’s day the family of Israel settled in the land of Goshen for food.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that as Isaiah described the journey of the envoys, his listeners may have remembered a similar journey made in the days of Moses, when their forefathers walked through that very same fear-inspiring wilderness, as Deuteronomy 8:14-16 records. In Moses’ day, however, the Israelites were traveling away from Egypt and out of bondage, whereas this time the envoys traveled to Egypt and effectively into subjection, so may we never exchange our spiritual freedom for slavery, as Galatians 5:1 urges.',
+      scriptures: ['Deuteronomy 8:14-16', 'Galatians 5:1']
+    },
+    {
+      id: 'ip1-ch23-write-it-down', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'Why did Jehovah tell Isaiah to write down the warning to Judah?',
+      options: [
+        'So that the king could read it and order the people to repent immediately.',
+        'So that it would serve for a future day and as a witness to time indefinite.',
+        'So that the Assyrians would find it and learn the outcome of their campaign.',
+        'So that the priests could read it aloud in the temple on the festival days.',
+        'So that the exiles in Babylon would have something to read during the captivity.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah told Isaiah to write down the message so that it might serve for a future day and as a witness to time indefinite, as Isaiah 30:8 states, for his disapproval of putting alliances with man above reliance on him must be recorded for future generations, including ours, as 2 Peter 3:1-4 shows. There was also a more immediate need, since the people were rebellious and untruthful sons who were unwilling to hear the law of Jehovah, at Isaiah 30:9, so the warning had to be written down, as Proverbs 28:9 and Isaiah 8:1, 2 indicate.',
+      scriptures: ['Isaiah 30:8', 'Isaiah 30:9', '2 Peter 3:1-4']
+    },
+    {
+      id: 'ip1-ch23-smooth-things', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What did Judah’s leaders demand of the prophets?',
+      options: [
+        'That they ask the priests for permission before speaking in Jehovah’s name.',
+        'That they prophesy only in the temple and never in the streets of the city.',
+        'That they promise the people that Assyria will never enter the land at all.',
+        'That they announce a year of jubilee and cancel all the debts of the poor throughout the land.',
+        'That they speak smooth things and envision deceptive things, not straightforward things.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:10, where the people say to the ones seeing, “You must not see,” and to the ones having visions, “You must not envision for us any straightforward things. Speak to us smooth things; envision deceptive things.” By ordering faithful prophets to stop speaking what is straightforward, or true, and to speak instead what is smooth and deceptive, or false, the leaders of Judah showed that they wanted their ears tickled and that they wanted to be praised rather than condemned.',
+      scriptures: ['Isaiah 30:10']
+    },
+    {
+      id: 'ip1-ch23-not-intimidated', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How did Isaiah respond when his opponents demanded that he stop speaking for God?',
+      options: [
+        'He asked Jehovah for a sign, and fire came down on the altar of the temple.',
+        'He declared: “This is what the Holy One of Israel has said,” refusing to be silenced.',
+        'He called for the elders and asked them to judge between him and the leaders.',
+        'He wrote his message on a scroll and gave it to the king’s secretary to read.',
+        'He left Jerusalem and prophesied in the wilderness until the leaders of the people repented.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah’s opponents insisted: “Cause the Holy One of Israel to cease just on account of us,” at Isaiah 30:11b, for this very title irritated them because Jehovah’s exalted standards showed up their contemptible condition. Isaiah did not hesitate but declared: “This is what the Holy One of Israel has said,” at Isaiah 30:12a, speaking the very words his opposers hated to hear. What a fine example, for when it comes to proclaiming God’s message, Christians must never compromise, as Acts 5:27-29 shows.',
+      scriptures: ['Isaiah 30:11b', 'Isaiah 30:12a', 'Acts 5:27-29']
+    },
+    {
+      id: 'ip1-ch23-swelling-wall', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'To what did Isaiah compare the rebelliousness of the nation?',
+      options: [
+        'To a river that slowly wears away the bank until the land is carried off.',
+        'To a sickness that weakens a man little by little until he finally dies.',
+        'To a fire that starts in a field of thorns and spreads across the countryside.',
+        'To a crack in the foundation of a house, which appears after many years.',
+        'To a swelling out in a highly raised wall, whose breakdown may come suddenly.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that instead of leaving the scene as the nation wished, Jehovah would cause the nation to cease to exist, suddenly and completely, and that Isaiah stressed this with an illustration at Isaiah 30:13, comparing the rebelliousness of the nation to a broken section about to fall down and a swelling out in a highly raised wall, the breakdown of which may come suddenly, in an instant. Just as a growing bulge in a high wall will eventually cause the wall to collapse, so the increasing rebelliousness of Isaiah’s contemporaries would cause the collapse of the nation.',
+      scriptures: ['Isaiah 30:13']
+    },
+    {
+      id: 'ip1-ch23-broken-jar', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How complete would Judah’s destruction be, according to Isaiah’s second illustration?',
+      options: [
+        'Like a potter’s jar crushed so completely that no potsherd remains to rake fire or skim water.',
+        'Like a house burned to the ground by an enemy, so that not one stone remains upon another in the ruins.',
+        'Like a tree cut down at the root, so that no branch will ever grow from the stump.',
+        'Like a field left unplowed, so that thorns and thistles cover all of the ground.',
+        'Like a garment torn in two, so that neither piece can ever be sewn together again.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:14, which says that one will certainly break it as in the breaking of a large jar of the potters, crushed to pieces without one’s sparing it, so that there cannot be found among its crushed pieces a fragment of earthenware with which to rake the fire from the fireplace or to skim water from a marshy place. Judah’s destruction would be so complete that nothing of value would remain, and the coming destruction of those who rebel against true worship today will be equally sudden and complete, as Hebrews 6:4-8 and 2 Peter 2:1 indicate.',
+      scriptures: ['Isaiah 30:14', 'Hebrews 6:4-8']
+    },
+    {
+      id: 'ip1-ch23-returning-resting', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What way out did Jehovah offer his people through Isaiah?',
+      options: [
+        '“By coming back and resting you people will be saved,” but they were not willing.',
+        '“By offering more sacrifices you people will be forgiven,” but the temple was burned.',
+        '“By fleeing to the mountains you people will survive,” but they stayed in the city.',
+        '“By paying the tribute to Assyria you people will be spared,” but they refused.',
+        '“By making the alliance with Egypt you people will be protected,” but it failed.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:15a: “This is what the Sovereign Lord Jehovah, the Holy One of Israel, has said: ‘By coming back and resting you people will be saved. Your mightiness will prove to be simply in keeping undisturbed and in trustfulness.’” Jehovah was ready to save his people if they showed faith by resting, or refraining from trying to secure salvation through human alliances, and by keeping undisturbed, or trusting in God’s protective power, but at Isaiah 30:15b Isaiah tells them: “you were not willing.”',
+      scriptures: ['Isaiah 30:15a', 'Isaiah 30:15b']
+    },
+    {
+      id: 'ip1-ch23-horses-flee', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'In what did the Judeans put their confidence, and what did Isaiah say would result?',
+      options: [
+        'They trusted in swift horses, so those pursuing them would show themselves swift.',
+        'They trusted in the prophets, so Jehovah would silence every one of them.',
+        'They trusted in their high walls, so the enemy would bring scaling ladders against them.',
+        'They trusted in their many soldiers, so the enemy would bring a greater army still.',
+        'They trusted in the temple, so Jehovah would abandon it to the Babylonians.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:16, where the people say, “No, but on horses we shall flee!” and “on swift horses we shall ride!” and Jehovah answers, “That is why you will flee,” and “those pursuing you will show themselves swift,” for the Judeans thought that swift horses rather than Jehovah would mean their salvation, contrary to Deuteronomy 17:16 and Proverbs 21:31. Their trust would be an illusion, for at Isaiah 30:17a a thousand would tremble at the rebuke of one, and only a remnant would remain, like a mast on the top of a mountain, as Jeremiah 25:8-11 shows.',
+      scriptures: ['Isaiah 30:16', 'Isaiah 30:17a', 'Proverbs 21:31']
+    },
+    {
+      id: 'ip1-ch23-keep-expectation', topic: 'living', src: 'ip-1-ch23',
+      stem: 'What heartening promise does Jehovah make at Isaiah 30:18?',
+      options: [
+        'He will establish the throne of David forever and give the nations to his king.',
+        'He will set his king upon Mount Zion and give him all the nations as an inheritance.',
+        'He will keep in expectation of showing favor and will rise up to show his mercy.',
+        'He will send his angel to destroy the Assyrian army before it reaches the city.',
+        'He will bring the exiles home within a year, according to the years of a hired laborer.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:18: “Therefore Jehovah will keep in expectation of showing you favor, and therefore he will rise up to show you mercy. For Jehovah is a God of judgment. Happy are all those keeping in expectation of him.” Jehovah is a compassionate Father who yearns to help his children and delights in showing mercy, as Psalm 103:13 and Isaiah 55:7 show. These words comforted the remnant who survived 607 B.C.E. and returned in 537 B.C.E., and they comfort Christians today, for Jehovah will not allow Satan’s world to exist one day longer than justice requires, as 2 Peter 3:9 indicates.',
+      scriptures: ['Isaiah 30:18', 'Psalm 103:13', '2 Peter 3:9']
+    },
+    {
+      id: 'ip1-ch23-answer-outcry', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What does Jehovah promise about answering the outcry of his people?',
+      options: [
+        'As soon as he hears it he will actually answer, treating each person individually.',
+        'He will answer by sending a prophet to tell them what they must do to be saved.',
+        'He will answer through the priests, who alone may bring the request before him.',
+        'He will answer only when the whole nation assembles at the temple to pray together.',
+        'He will answer after they have fasted and mourned for a appointed number of days.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:19: “When the very people in Zion will dwell in Jerusalem, you will by no means weep. He will without fail show you favor at the sound of your outcry; as soon as he hears it he will actually answer you.” Isaiah conveys tenderness by switching from the plural “you” in verse 18 to the singular “you” in verse 19, showing that when Jehovah comforts distressed ones he treats each person individually, unlike a father who asks a discouraged son why he cannot be strong like his brother, as Galatians 6:4 cautions.',
+      scriptures: ['Isaiah 30:19', 'Galatians 6:4']
+    },
+    {
+      id: 'ip1-ch23-grand-instructor', topic: 'living', src: 'ip-1-ch23',
+      stem: 'What unique title for Jehovah appears at Isaiah 30:20, 21, and what does he provide?',
+      options: [
+        'He is the “Great Shepherd,” whose voice calls the sheep by name in the pasture.',
+        'He is the “Grand Instructor,” whose voice says: “This is the way. Walk in it.”',
+        'He is the “Everlasting Father,” whose voice comforts the fatherless and the widow.',
+        'He is the “Mighty Judge,” whose voice pronounces sentence on the nations of earth.',
+        'He is the “King of Glory,” whose voice shakes the foundations of the earth.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that this is the only place in the Bible where Jehovah is called “Grand Instructor.” Even though the people would receive bread in the form of distress and water in the form of oppression, at Isaiah 30:20, 21 Jehovah promises that their Grand Instructor will no longer hide himself, that their eyes will see him, and that their ears will hear a word behind them saying: “This is the way. Walk in it, you people.” He reveals himself through his prophets, whose words are recorded in the Bible, as Amos 3:6, 7 shows, and today he speaks through his Word and through Bible-based publications provided by “the faithful and discreet slave,” as Matthew 24:45-47 indicates.',
+      scriptures: ['Isaiah 30:20, 21', 'Amos 3:6, 7', 'Matthew 24:45-47']
+    },
+    {
+      id: 'ip1-ch23-graven-images', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What will those who respond to the Grand Instructor do with their graven images?',
+      options: [
+        'They will hide them in caves so that the enemy will not find them in the city.',
+        'They will set them up in the temple as a memorial of their former worship.',
+        'They will scatter them as something disgusting, like a menstrual cloth, saying, “Get out!”',
+        'They will give them to the priests to be stored in the treasury of the temple.',
+        'They will melt them down and make them into tools and implements for farming the restored land.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says those responding to the voice of the Grand Instructor will scatter their graven images, viewing them as something disgusting, as Isaiah 30:22 shows, and then they will enjoy wonderful blessings. These are described at Isaiah 30:23-26, a delightful restoration prophecy that had its initial fulfillment when a Jewish remnant returned from captivity in 537 B.C.E., and today it helps us to see the marvelous blessings the Messiah brings about in the spiritual paradise now and the literal Paradise to come.',
+      scriptures: ['Isaiah 30:22', 'Isaiah 30:23-26']
+    },
+    {
+      id: 'ip1-ch23-fat-oily', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How does Isaiah describe the abundance of food in the restoration prophecy?',
+      options: [
+        'The vines will produce grapes all year long, and the olive trees will never fail.',
+        'Bread will be fat and oily, and even the animals will eat fodder seasoned with sorrel.',
+        'The fish of the sea will be so many that the nets will break under the weight.',
+        'The harvest will be so great that all the storehouses will be too small to hold it all.',
+        'The manna will fall again from heaven, enough for every family in the land.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:23, 24, which promises rain for the seed, bread that must become fat and oily, livestock grazing in a spacious pasture, and cattle and full-grown asses eating fodder seasoned with sorrel, which has been winnowed with the shovel and with the fork. “Fat and oily” bread, food rich in nourishment, would be man’s daily staple, the land would produce so abundantly that even the animals would benefit, and this tasty fodder was normally reserved for rare occasions and had been winnowed as if for human consumption.',
+      scriptures: ['Isaiah 30:23, 24']
+    },
+    {
+      id: 'ip1-ch23-streams-hills', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How does Isaiah emphasize the completeness of Jehovah’s future blessings?',
+      options: [
+        'The sea will be turned to fresh water, and the fish will swim in the rivers.',
+        'The deserts will become gardens, and the gardens will be planted with every tree.',
+        'The rivers will flow uphill, and the springs will rise in the middle of the cities.',
+        'The rain will fall every day, and the dew will cover the ground each night.',
+        'Streams will come to be upon every high mountain and upon every elevated hill.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:25a: “Upon every high mountain and upon every elevated hill there must come to be streams.” Isaiah presents an apt word picture emphasizing the completeness of Jehovah’s blessings, for there would be no shortage of water, a precious commodity that would flow not only in the lowlands but on every mountain, so that hunger would be a thing of the past, as Psalm 72:16 shows. A footnote notes that Isaiah 30:25b speaks of “the day of the big slaughter when the towers fall,” which may refer to the fall of Babylon or to the destruction at Armageddon.',
+      scriptures: ['Isaiah 30:25a', 'Psalm 72:16']
+    },
+    {
+      id: 'ip1-ch23-moon-sun', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How does Isaiah describe the glory of Jehovah’s blessings at their climax?',
+      options: [
+        'The light of the sun will be doubled, and the moon will shine as brightly as it.',
+        'The heavens will be rolled up, and a new heaven and a new earth will appear.',
+        'The light of the full moon will become as the sun, and the sun seven times as much.',
+        'The moon will turn to blood, and the sun will become black as sackcloth of hair.',
+        'The stars will fall from heaven, and the sun will be darkened for a thousand years of night.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:26, which says that the light of the full moon must become as the light of the glowing sun, and the very light of the glowing sun will become seven times as much, like the light of seven days, in the day that Jehovah binds up the breakdown of his people and heals even the severe wound resulting from the stroke by him. What a thrilling climax to this prophecy, for the glory of God will shine forth in all its splendor, and the blessings in store for his faithful worshipers will exceed sevenfold anything they have experienced before.',
+      scriptures: ['Isaiah 30:26']
+    },
+    {
+      id: 'ip1-ch23-sieve-bridle', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'How does Jehovah come to execute judgment on the nations?',
+      options: [
+        'He darkens the sun and the moon, and the nations stumble in the darkness.',
+        'He brings a plague upon the nations, and their flesh rots while they stand.',
+        'He sends his angels with swords of fire to cut down all the armies of the enemy.',
+        'His spirit is like a flooding torrent, and he shakes the nations with a sieve.',
+        'He causes the earth to open and swallow the nations that oppose his people.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:27, 28, where Jehovah’s name comes from far away, burning with his anger and with heavy clouds, his lips full of denunciation and his tongue like a devouring fire, and at Isaiah 30:28 his spirit is like a flooding torrent that reaches clear to the neck, to swing the nations to and fro with a sieve of worthlessness, with a bridle that causes one to wander about in the jaws of the peoples. Enemies of God’s people will be encircled by that flooding torrent, violently shaken to and fro, and reined in, and they will be destroyed, as Ezekiel 38:18-23, 2 Peter 3:7, and Revelation 19:11-21 also foretell.',
+      scriptures: ['Isaiah 30:27', 'Isaiah 30:28', 'Ezekiel 38:18-23']
+    },
+    {
+      id: 'ip1-ch23-song-night', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What song will faithful worshipers have, according to Isaiah 30:29?',
+      options: [
+        'A song of mourning like that of the women who lament for the dead of the city.',
+        'A song of the harvest like that of the reapers who gather the grain into the barn.',
+        'A song of the shepherd like that of the men who lead their flocks to the green pasture.',
+        'A song of war like that of the men who march out to battle against the Assyrians.',
+        'A song like that in the night that one sanctifies oneself for a festival of Jehovah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:29, which says that the people will come to have a song like that in the night that one sanctifies oneself for a festival, and rejoicing of heart like that of one walking with a flute to enter into the mountain of Jehovah, to the Rock of Israel. True Christians today experience a similar rejoicing of heart as they contemplate the judgment of Satan’s world, the protection extended to them by Jehovah, the “Rock of salvation,” and the Kingdom blessings to come, as Psalm 95:1 also encourages.',
+      scriptures: ['Isaiah 30:29', 'Psalm 95:1']
+    },
+    {
+      id: 'ip1-ch23-assyria-topheth', topic: 'bible', src: 'ip-1-ch23',
+      stem: 'What does Isaiah say will be the end of Assyria?',
+      options: [
+        'Assyria will be converted and will join the nations in worshiping Jehovah at Zion.',
+        'Assyria will be given the land of Judah as a reward for having punished the Jews.',
+        'Assyria will be spared because it unknowingly did the will of Jehovah against Judah.',
+        'Assyria will be struck with terror, and its Topheth is prepared with fire and wood.',
+        'Assyria will be divided among the Medes and the Persians after the fall of Nineveh.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:30, 31, where Jehovah makes the dignity of his voice heard and the descending of his arm seen, in the raging of anger and the flame of a devouring fire and cloudburst and rainstorm and hailstones, so that because of the voice of Jehovah Assyria is struck with terror. At Isaiah 30:32, 33 the prophet adds that every swing of the rod will be with tambourines and with harps, and that Topheth is set in order and prepared for the king, with fire and wood in abundance and the breath of Jehovah like a torrent of sulphur burning against it, a figurative place of fire in the Valley of Hinnom, as 2 Kings 23:10 illustrates.',
+      scriptures: ['Isaiah 30:30, 31', 'Isaiah 30:32, 33', '2 Kings 23:10']
     }
   ];
 
