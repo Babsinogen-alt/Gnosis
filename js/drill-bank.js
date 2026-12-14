@@ -2387,6 +2387,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 7, pp. 71-81', title: 'The Nations “Will Have to Know That I Am Jehovah”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017167',
       summary: 'Ezekiel’s prophecies against the nations around Israel — Ammon, Moab, and Edom, the Philistines, Tyre, and Egypt — and the lessons they teach about compromise, family opposition, trust in riches, and trust in political power, along with the promise that the nations will have to know that Jehovah is God.'
+    },
+    'rr-ch08': {
+      pub: 'rr', ref: 'Chapter 8, pp. 84-94', title: '“I Will Raise Up One Shepherd”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017168',
+      summary: 'Four Messianic prophecies in Ezekiel — the tender shoot that becomes a majestic cedar, the one who has the legal right, the one shepherd called “my servant David,” and the everlasting chieftain of a united people — and how each one is fulfilled in Jesus Christ.'
     }
   };
 
@@ -26152,6 +26157,258 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Pure Worship of Jehovah—Restored At Last! notes that several times in the book of Ezekiel, Jehovah states that the nations “will have to know that I am Jehovah,” as Ezekiel 25:17 says. Those words came true in ancient times when Jehovah executed judgment on the enemies of his people, but they will have a greater fulfillment in our day. Like God’s people of old, we are surrounded by nations that consider us as defenseless as a lone sheep, and the nations will soon launch a vicious, all-out attack on God’s people, but when they do, they will be taught the meaning of real power and will be forced to know Jehovah when he destroys them at the battle of Armageddon, as Revelation 16:16 and 19:17-21 show. By contrast, Jehovah will keep us safe and bless us because we have taken the opportunity now to prove that we know Jehovah by trusting in him, by obeying him, and by giving him the pure worship he deserves, as Ezekiel 28:26 says.',
       scriptures: ['Ezekiel 25:17']
+    },
+    {
+      id: 'kingdom-rr8-four-prophecies', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'Why did Jehovah inspire Ezekiel to record prophecies about the Messiah?',
+      options: [
+        'Because Ezekiel wanted to preserve the sayings of the prophets who had lived before the exile began.',
+        'Because the priests in Jerusalem had asked for a written record of the temple’s original measurements and its courts.',
+        'Because Judah’s rulers had failed, and the people needed a Ruler who would restore pure worship permanently.',
+        'Because the exiles had asked for a forecast of the year when Babylon would fall to the Medes and Persians.',
+        'Because the priests in Jerusalem had requested a written record of the temple’s original measurements.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that in the sixth year of Ezekiel’s exile the prophet’s heart was heavy as he reflected on the sad state of rulership in Judah. Ezekiel was born in the middle of the reign of faithful King Josiah and must have been thrilled when he learned about the campaign Josiah conducted to destroy graven images and to restore pure worship in Judah, as 2 Chronicles 34:1-8 records. But Josiah’s efforts did not lead to permanent reform, for he was followed by kings who for the most part continued to practice idolatry. So Jehovah inspired his faithful prophet to record a prophecy — the first of several — about the Messiah, the future Ruler and Shepherd who will permanently restore pure worship and tenderly care for Jehovah’s sheep.',
+      scriptures: ['2 Chronicles 34:1-8']
+    },
+    {
+      id: 'bible-rr8-eagle-riddle', topic: 'bible', src: 'rr-ch08',
+      stem: 'What was the gist of the riddle Jehovah told Ezekiel to relate?',
+      options: [
+        'A vine grew wild in a fertile field until a gardener uprooted it and planted a cedar tree in its place.',
+        'A great eagle built its nest in a cedar of Lebanon and raised its young above a city of traders where ships unloaded their goods.',
+        'A great eagle plucked the topmost shoot of a cedar and planted seed that grew into a vine reaching for a second eagle.',
+        'A great eagle built its nest in a cedar of Lebanon and raised its young above a city of traders by the sea.',
+        'A cedar of Lebanon was cut down by woodcutters and floated down a river to a city where traders bought its timber.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! gives the gist of the riddle recorded at Ezekiel 17:3-10: a “great eagle” plucks off the topmost shoot of a cedar tree and sets it down “in a city of traders.” The eagle then takes “some of the seed of the land” and plants it in a fertile field “by abundant waters,” where the seed flourishes and grows into a “sprawling vine.” Next, a second “great eagle” appears, and the roots of the vine reach “eagerly toward” the second eagle, seeking to be transplanted by it to another well-watered spot. Jehovah condemns the vine’s actions, indicating that its roots would be torn out and that it would “dry up completely.”',
+      scriptures: ['Ezekiel 17:3-10']
+    },
+    {
+      id: 'bible-rr8-eagle-meaning', topic: 'bible', src: 'rr-ch08',
+      stem: 'What did the first “great eagle” and the “topmost shoot” represent?',
+      options: [
+        'The prophet Ezekiel and the exiles who were carried away with him to the land of the Chaldeans and settled by the Chebar.',
+        'King Nebuchadnezzar of Babylon and Judean King Jehoiachin, whom he took from his throne to Babylon.',
+        'Pharaoh of Egypt and King Zedekiah, whom he invited to Jerusalem to be crowned as a vassal.',
+        'The prophet Ezekiel and the exiles who were carried away with him to the land of the Chaldeans.',
+        'The angel of Jehovah and the high priest Joshua, who was brought back from Babylon to the temple.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that in 617 B.C.E., King Nebuchadnezzar of Babylon, the first “great eagle,” besieged Jerusalem. He plucked Judean King Jehoiachin, the “topmost shoot,” from his throne and brought him to Babylon, “a city of traders,” as Ezekiel 17:11-15 records. Nebuchadnezzar put Zedekiah, one of the royal “seed of the land,” on the throne in Jerusalem, and the new Judean king was made to take an oath in God’s name, obligating him to be a loyal vassal king, as 2 Chronicles 36:13 says.',
+      scriptures: ['Ezekiel 17:11-15']
+    },
+    {
+      id: 'living-rr8-zedekiah-oath', topic: 'living', src: 'rr-ch08',
+      stem: 'How did King Zedekiah treat the oath he had taken in God’s name?',
+      options: [
+        'He kept it faithfully to the end, and Jehovah rewarded him by restoring him to his throne in Jerusalem.',
+        'He asked the priests to release him from it, and they declared that an oath to a pagan king was void.',
+        'He kept it until the Babylonians attacked, and then he fled to Egypt, where he ruled as a puppet king.',
+        'He kept it until the Babylonians attacked, and then he fled to Egypt, where he ruled as a puppet king over a small territory.',
+        'He despised it, rebelled against Babylon, and turned to Pharaoh for help, so he was dethroned and died in prison.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Zedekiah despised his oath; he rebelled against Babylon and turned to the Egyptian Pharaoh, the second “great eagle,” for military help, but to no avail. Jehovah condemned the disloyal actions of that oath-breaker, as Ezekiel 17:16-21 shows. In the end Zedekiah was dethroned, and he died in prison in Babylon, as Jeremiah 52:6-11 records.',
+      scriptures: ['Jeremiah 52:6-11']
+    },
+    {
+      id: 'living-rr8-true-to-word', topic: 'living', src: 'rr-ch08',
+      stem: 'What lesson about truthfulness does the prophetic riddle teach?',
+      options: [
+        'We may break a promise made to an unbeliever, since such a person is not part of the congregation.',
+        'We should make promises freely, since Jehovah forgives any promise that becomes inconvenient to keep.',
+        'We should make promises freely, since Jehovah forgives any promise that later becomes inconvenient or dangerous to keep.',
+        'As pure worshippers we must be true to our word, and we treat an oath before God as a serious matter.',
+        'We should never swear an oath under any circumstances, not even when testifying in a court of law.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! draws a practical point: as pure worshippers we need to be true to our word: “Let your word ‘Yes’ mean yes, your ‘No,’ no,” said Jesus, as Matthew 5:37 records. If we find it necessary to swear before God to tell the truth — such as when testifying in a court of law — we view such an oath as a serious matter. Zedekiah’s failure to keep the oath he had taken in God’s name led to his downfall, and the prophecy warns us not to repeat his mistake.',
+      scriptures: ['Matthew 5:37']
+    },
+    {
+      id: 'worship-rr8-trust-not-princes', topic: 'worship', src: 'rr-ch08',
+      stem: 'What second lesson does the riddle about the two eagles teach?',
+      options: [
+        'We must put our confidence in the elders, since they represent Jehovah to the congregation.',
+        'We must avoid all contact with government officials, since they will always oppose pure worship and persecute the brothers.',
+        'We must guard against misplaced confidence, for the Bible says not to trust in princes who cannot bring salvation.',
+        'We must avoid all contact with government officials, since they will always oppose pure worship.',
+        'We must rely on the protection of whatever nation grants us freedom to preach the good news.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the second lesson is that we must guard against misplaced confidence. The Bible warns us: “Do not put your trust in princes nor in a son of man, who cannot bring salvation,” as Psalm 146:3 says. Zedekiah trusted in Pharaoh’s military might rather than in Jehovah, and his confidence proved worthless, which is why the prophecy directs our trust to the righteous Messianic Ruler instead.',
+      scriptures: ['Psalm 146:3']
+    },
+    {
+      id: 'kingdom-rr8-tender-shoot', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'How did Jehovah describe the future Messianic Ruler in the prophecy about the cedar?',
+      options: [
+        'Jehovah himself would plant a tender shoot on a high mountain, and it would become a majestic cedar tree.',
+        'Jehovah would send an eagle to carry a seed across the sea, and it would grow into a vine that covers the whole earth.',
+        'Jehovah would raise up a mighty warrior from the north, and he would break the cedars of Lebanon.',
+        'Jehovah would plant a garden in Eden again, and the trees would bear fruit for all the nations.',
+        'Jehovah would send an eagle to carry a seed across the sea, and it would grow into a vine that covers the whole earth in shade.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that after presenting the prophetic riddle about the transplanted shoot, Jehovah drew on the same poetic imagery to describe the future Messianic Ruler. Now it is not great eagles but Jehovah himself who will take action: he will pluck a tender shoot “from the top of the lofty cedar and plant it . . . on a high and lofty mountain,” as Ezekiel 17:22-24 records. This shoot will flourish, becoming “a majestic cedar” providing lodging for “every kind of bird,” and then “all the trees of the field” will know that it is Jehovah himself who has made this majestic tree flourish.',
+      scriptures: ['Ezekiel 17:22-24']
+    },
+    {
+      id: 'kingdom-rr8-shoot-fulfilled', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'How is the prophecy of the “tender shoot” fulfilled in Jesus?',
+      options: [
+        'Jehovah made his Son the high priest of a restored temple, and he offers sacrifices there for the people.',
+        'Jehovah gave his Son a place among the angels, where he serves as a messenger to the congregations on earth until the end.',
+        'Jehovah plucked his Son from David’s kingly line and exalted him on heavenly Mount Zion with the throne of David.',
+        'Jehovah sent his Son to be born in Bethlehem and to reign on an earthly throne in Jerusalem during his lifetime.',
+        'Jehovah gave his Son a place among the angels, where he serves as a messenger to the congregations on earth.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah plucked his Son, Jesus Christ, from the kingly line of David, “the lofty cedar,” and planted him on heavenly Mount Zion, “a high and lofty mountain,” as Psalm 2:6, Jeremiah 23:5, and Revelation 14:1 indicate. Jehovah thus took his Son, who was considered “the lowliest of men” by his enemies, and exalted him by giving him “the throne of David his father,” as Daniel 4:17 and Luke 1:32, 33 show. Like a majestic cedar, the Messianic King will tower over the entire earth and be a source of blessing for all his subjects, and in the shade of his Kingdom rule obedient humans will “dwell in security and be undisturbed by the dread of calamity,” as Proverbs 1:33 promises.',
+      scriptures: ['Luke 1:32, 33']
+    },
+    {
+      id: 'kingdom-rr8-legal-right', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'What did Jehovah say about the “wicked chieftain” and the one who has “the legal right”?',
+      options: [
+        'The chieftain would keep his crown but lose his authority, and the priests would rule in his place from the temple in Jerusalem.',
+        'The chieftain’s turban and crown would be taken away, and the Kingdom would go to the one who has the legal right.',
+        'The chieftain would be pardoned if he repented, and the Kingdom would remain in his family for a thousand years.',
+        'The chieftain would keep his crown but lose his authority, and the priests would rule in his place.',
+        'The chieftain’s crown would be given to the king of Egypt, who would hold it until the Messiah came.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in no uncertain terms, Jehovah through Ezekiel addresses the “wicked chieftain of Israel,” whose time of punishment has arrived, as Ezekiel 21:25-27 records. Jehovah tells this wicked ruler that his “turban” and “crown,” symbols of royal power, would be taken from him; then ruling powers that had been “low” would be raised up, and those that had been “high” would be brought low. The ruling powers raised up hold sway, but only until “the one who has the legal right comes,” and then Jehovah gives that one the Kingdom.',
+      scriptures: ['Ezekiel 21:25-27']
+    },
+    {
+      id: 'kingdom-rr8-gentile-times', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'How was the prophecy about “the one who has the legal right” fulfilled?',
+      options: [
+        'Judah was brought low in 607 B.C.E., and the Gentile Times ended in 1914 when Jehovah gave Jesus the kingship.',
+        'Judah was brought low in 537 B.C.E., and the Gentile Times ended in 607 B.C.E. when Jerusalem fell.',
+        'Judah was brought low in 617 B.C.E., and the Gentile Times ended in 1919 when the faithful slave was appointed.',
+        'Judah was brought low in 587 B.C.E., and the Gentile Times ended in 33 C.E. at the resurrection of Jesus.',
+        'Judah was brought low in 587 B.C.E., and the Gentile Times ended in 33 C.E. at the resurrection of Jesus from the dead.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that in 607 B.C.E., with the destruction of Jerusalem, the “high” kingdom of Judah centered in Jerusalem was brought low when the Babylonians destroyed that city and took captive the dethroned King Zedekiah. Then, with no king in David’s royal line ruling in Jerusalem, the “low” Gentile powers were raised up, leaving them in control of the earth, but only for a limited period of time. The Gentile Times, or “the appointed times of the nations,” ended in 1914 when Jehovah conferred kingship on Jesus Christ, as Luke 21:24 says, and as a descendant of King David, Jesus indeed had “the legal right” to the Messianic Kingdom, as Genesis 49:10 indicates.',
+      scriptures: ['Luke 21:24']
+    },
+    {
+      id: 'worship-rr8-harsh-shepherds', topic: 'worship', src: 'rr-ch08',
+      stem: 'How were “the shepherds of Israel” treating Jehovah’s flock in Ezekiel’s day?',
+      options: [
+        'They were chosen by the people and answered to them, so they had little authority over the flock and could not lead it.',
+        'They ruled with harshness and tyranny, so the flock suffered and many abandoned pure worship of Jehovah.',
+        'They neglected the temple services but otherwise cared well for the people entrusted to them.',
+        'They were faithful but weak, and they could not stop the people from following the prophets of Baal.',
+        'They were chosen by the people and answered to them, so they had little authority over the flock.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah, the Supreme Shepherd, deeply cares about the welfare of his sheep, his earthly worshippers, as Psalm 100:3 says, and when he entrusts their care to human undershepherds he closely watches how they treat his sheep. Those “shepherds of Israel” in Ezekiel’s day shamelessly ruled “with harshness and tyranny,” as Ezekiel 34:1-6 records. As a result the flock suffered, with many abandoning pure worship, and Jehovah said, “I will demand an accounting,” as Ezekiel 34:10 says.',
+      scriptures: ['Ezekiel 34:1-6']
+    },
+    {
+      id: 'kingdom-rr8-one-shepherd', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'What did Jehovah mean when he promised to raise up “one shepherd,” “my servant David”?',
+      options: [
+        'A long line of kings descended from David would follow one another on an earthly throne in Jerusalem for a thousand years.',
+        'The Ruler would not revive a dynasty of kings but would be the one permanent heir of David, feeding God’s sheep.',
+        'The ancient King David would be resurrected to rule over Israel again during the thousand-year reign.',
+        'A line of kings descended from David would follow one another on an earthly throne in Jerusalem forever.',
+        'The shepherd would be chosen from among the exiles in Babylon and would lead them back to their homeland.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that God “will raise up one shepherd,” whom he calls “my servant David,” as Ezekiel 34:22-24 reads. The words “one shepherd” along with the singular use of “servant” imply that the Ruler would not revive a dynasty of kings in David’s line but would be the one permanent heir of David. The Shepherd-Ruler will feed God’s sheep and become “a chieftain among them,” and Jehovah will “make a covenant of peace” with his sheep, so that “blessings will pour down upon them like the rains,” as Ezekiel 34:25-28 describes.',
+      scriptures: ['Ezekiel 34:22-24']
+    },
+    {
+      id: 'kingdom-rr8-fine-shepherd', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'How is the prophecy about “my servant David” fulfilled in Jesus?',
+      options: [
+        'Jesus appointed the apostles as kings in 33 C.E., and they have shepherded the flock from heaven since then.',
+        'Jesus will begin to shepherd the flock only after Armageddon, when the earth has been cleansed of wickedness.',
+        'Jesus will begin to shepherd the flock only after Armageddon, when the earth has been cleansed of all wickedness.',
+        'Jesus proved to be the fine shepherd who gave his life for the sheep, and in 1914 he was installed as King.',
+        'Jesus served as a prophet like David, and in 33 C.E. he began to rule from an earthly throne in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that by calling this Ruler “my servant David,” God pointed prophetically to Jesus, the descendant of David who has the legal right to rule, as Psalm 89:35, 36 says. When on earth, Jesus proved to be “the fine shepherd,” giving his life “in behalf of the sheep,” as John 10:14, 15 records, and now he is a heavenly Shepherd, as Hebrews 13:20 calls him. In 1914 God installed Jesus as King and entrusted him with the responsibility to shepherd and feed God’s sheep on earth, and shortly afterward, in 1919, the newly enthroned King appointed “the faithful and discreet slave” to feed the “domestics,” as Matthew 24:45-47 says.',
+      scriptures: ['John 10:14, 15']
+    },
+    {
+      id: 'living-rr8-undershepherds', topic: 'living', src: 'rr-ch08',
+      stem: 'How should those serving as undershepherds treat Jehovah’s sheep?',
+      options: [
+        'They should rule firmly and decisively, since the sheep need strong direction in difficult times.',
+        'They should leave the care of the sheep to the faithful slave and concentrate on teaching publicly.',
+        'They should avoid close contact with the sheep so that no accusation of favoritism can arise.',
+        'They should avoid close contact with the sheep so that no accusation of favoritism or partiality can ever arise.',
+        'They should shepherd the flock willingly and eagerly and be good examples that the sheep can imitate.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that like his Father, Jesus deeply cares about the welfare of the sheep, and those serving as undershepherds need to reflect Jesus’ concern for the sheep. Elders are to shepherd the flock “willingly” and “eagerly” and to be examples that the sheep can imitate, as 1 Peter 5:2, 3 says. Never would an elder want to mistreat one of Jehovah’s sheep, for Jehovah said to the harsh shepherds of Israel, “I will demand an accounting,” as Ezekiel 34:10 records, and the Supreme Shepherd keeps a close eye on how his sheep are treated, and so does his Son.',
+      scriptures: ['1 Peter 5:2, 3']
+    },
+    {
+      id: 'bible-rr8-two-sticks', topic: 'bible', src: 'rr-ch08',
+      stem: 'What did Jehovah promise about the two sticks, and when was it first fulfilled?',
+      options: [
+        'He would burn the two sticks as a sign of judgment, and Jerusalem was burned in 607 B.C.E.',
+        'He would give one stick to the priests and one to the kings, and the two offices were united in David.',
+        'He would burn the two sticks as a sign of judgment, and Jerusalem was burned by the Babylonians in the year 607 B.C.E.',
+        'He would unite Judah and Israel as one nation, and he restored a united nation to the land in 537 B.C.E.',
+        'He would make the sticks into a ladder reaching to heaven, and Jacob saw it fulfilled at Bethel.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah wants his worshippers to serve together in unity, and in a prophecy about restoration God promised that he would gather his people, representatives of both the two-tribe kingdom of Judah and the ten-tribe kingdom of Israel, and reunite them as “one nation,” as if causing two “sticks” to “become one” in his hand, as Ezekiel 37:15-23 records. In a fulfillment of the prophecy, God restored a united nation of Israel to the Promised Land in 537 B.C.E., but that unity was only a token of a far grander and more lasting unity to come.',
+      scriptures: ['Ezekiel 37:15-23']
+    },
+    {
+      id: 'kingdom-rr8-forever-chieftain', topic: 'kingdom', src: 'rr-ch08',
+      stem: 'What three features mark the rule of the Messianic King in Ezekiel chapter 37?',
+      options: [
+        'His rule is shared with the elders, it is centered in Jerusalem, and it requires a rebuilt temple.',
+        'His rule is invisible, it is limited to the anointed, and it ends when the thousand years are over.',
+        'His rule is shared with the elders, it is centered in Jerusalem, and it requires a rebuilt temple and a priesthood.',
+        'His rule is permanent, it is marked by unity, and it draws his subjects closer to Jehovah their God.',
+        'His rule is temporary, it is enforced by angels, and it separates his subjects from the nations.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah once again refers to the Messianic Ruler as “my servant David,” “one shepherd,” and “chieftain,” but now he also calls this Promised One a “king,” as Ezekiel 37:24-28 and 37:22 show. His rule will be permanent, for the use of the terms “forever” and “eternal” suggest that there will be no end to the blessings of the King’s rule. His rule will be marked by unity, since under their “one king” loyal subjects will follow the same “judicial decisions” and will dwell on the land together. And his rule will bring the King’s subjects closer to Jehovah God, who will make “a covenant of peace” with them and whose sanctuary will be “in their midst forever.”',
+      scriptures: ['Ezekiel 37:24-28']
+    },
+    {
+      id: 'org-rr8-one-flock', topic: 'org', src: 'rr-ch08',
+      stem: 'How has the prophecy about the Messianic King’s unity been fulfilled in our day?',
+      options: [
+        'In 1919 anointed ones were united under Christ, and later a great crowd from all nations joined them as one flock.',
+        'In 1914 the anointed were gathered to heaven, and since then only the great crowd has remained on earth.',
+        'In 1935 the great crowd replaced the anointed as the faithful slave and took over the preaching work.',
+        'In 537 B.C.E. the returning exiles formed one flock, and that flock has continued without interruption.',
+        'In 1935 the great crowd replaced the anointed as the faithful slave and took over the whole preaching work throughout the earth.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in 1919 faithful anointed ones were united under their “one shepherd,” the Messianic King, Jesus Christ. Later, “a great crowd” from “all nations and tribes and peoples and tongues” became united with their anointed fellow believers, as Revelation 7:9 describes them, and together they have become “one flock” under “one shepherd,” as John 10:16 says. Whether their hope is heavenly or earthly, they all obediently walk in Jehovah’s judicial decisions, and Jehovah has blessed them with peace while his sanctuary, representing pure worship, is among them.',
+      scriptures: ['John 10:16']
+    },
+    {
+      id: 'living-rr8-unity-love', topic: 'living', src: 'rr-ch08',
+      stem: 'What is the real key to the unity of the worldwide brotherhood?',
+      options: [
+        'Uniformity of culture, since brothers who share the same customs find it easiest to remain united.',
+        'Strict oversight by the elders, who settle every difference of opinion among the brothers.',
+        'Regular attendance at large conventions, where the brothers can renew their friendships each year.',
+        'Regular attendance at large conventions, where the brothers can renew their friendships each year and hear good counsel.',
+        'Love, which the Bible calls “a perfect bond of union,” shown through empathy, compassion, and forgiveness.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says we are privileged to be united in a worldwide brotherhood engaged in the pure worship of Jehovah, but that privilege brings a responsibility: we must contribute to the unity. Hence all of us need to do our part to maintain harmony of belief and of action, as 1 Corinthians 1:10 says. We eagerly feed on the same spiritual food, hold to the same Scriptural standards of conduct, and share in the same vital work of Kingdom-preaching and disciple-making. The real key to our unity, however, is love: as we strive to cultivate and display love in its many facets, including empathy, compassion, and forgiveness, we contribute to our unity, for “love is a perfect bond of union,” as Colossians 3:12-14 and 1 Corinthians 13:4-7 say.',
+      scriptures: ['Colossians 3:12-14']
     }
   ];
 
