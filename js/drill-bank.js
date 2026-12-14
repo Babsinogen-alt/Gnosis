@@ -2592,6 +2592,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 4, pp. 43-56', title: '“You Are My Witnesses”!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001024',
       summary: 'Isaiah 43 turns prophecy into a courtroom. Jehovah tells his repurchased people not to fear waters or fire, promises to gather their sons and daughters from north, south, sunrise, and sunset, and offers Egypt, Ethiopia, and Seba as a ransom for them. The nations are summoned to court, and their gods, unable to foretell anything, cannot produce a single witness. “You are my witnesses,” Jehovah declares, and in 1931 that name was taken publicly at Columbus, Ohio. Babylon’s bars will fall, a new thing will spring up with rivers in the desert, and Jehovah will wipe out transgressions for his own sake.'
+    },
+    'ip-2-ch05': {
+      pub: 'ip', ref: 'Volume II, chapter 5, pp. 57-75', title: 'The True God Foretells Deliverance',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001025',
+      summary: 'Isaiah 44 has Jehovah himself raise the question of who is the true God and then settle it. He calls Israel “Jeshurun,” pours out water on the thirsty one, and identifies himself as the first and the last with no Rock besides him. The chapter exposes the absurdity of idol making: a man warms himself by half a log and asks the other half to deliver him, feeding on ashes with a deceived heart. Idolatry began when Satan coveted worship, so we must safeguard the heart. Jehovah ends by naming Cyrus as “my shepherd,” foretelling that the Euphrates will be dried up so Jerusalem and its temple can be rebuilt—a prophecy fulfilled in Cyrus’ own proclamation, and one that foreshadows the release of anointed Christians in 1919.'
     }
   };
 
@@ -38747,6 +38752,342 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that like all the nations of the world, Israel descends from Adam, “the first one,” and hence no Israelite can prove himself to be in the right. Even Israel’s spokesmen, or interpreters of the Law, had sinned against Jehovah and taught falsehoods, and in turn Jehovah would hand his entire nation over to destruction and to words of abuse and would profane all those officiating at his holy place, as Isaiah 43:25-28 shows.',
       scriptures: ['Isaiah 43:25-28']
+    },
+    {
+      id: 'ip2-ch05-who-is-god', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What surprising question does Jehovah himself raise in the book of Isaiah, and how does he settle it?',
+      options: [
+        'He asks where the gods of the nations are and then exposes them as lifeless blocks of wood.',
+        'He asks whether he has been a wilderness to Israel and then invites the nation to return to him.',
+        'He asks who has known his mind and then declares that no creature can ever search it out.',
+        'He asks who is the true God and then provides reasonable criteria for settling the issue of Godship.',
+        'He asks how long his people will waver and then calls the fire to come down on the altar at Mount Carmel.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the question, Who is the true God? has been asked throughout the centuries, and how surprising it is that in the book of Isaiah Jehovah himself raises the question, inviting humans to consider whether Jehovah is the only true God or whether there is another who can challenge his position. After initiating the discussion, Jehovah provides reasonable criteria for settling the issue of Godship, and the reasoning presented at Isaiah 44:6-8 leads honesthearted people to one irresistible conclusion.',
+      scriptures: ['Isaiah 44:6-8']
+    },
+    {
+      id: 'ip2-ch05-why-idols-then', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What situation among the nations, and even among God’s people, makes the discussion of Isaiah 44 timely?',
+      options: [
+        'The temple had been neglected, and the priests had stopped teaching the Law to the people.',
+        'The Assyrians had surrounded Jerusalem, and the people were looking to Egypt for chariots.',
+        'The northern tribes had set up their own kingdom, and they refused to worship in Jerusalem.',
+        'The Babylonians had already carried the nobles away, and the city was nearly deserted by all its leading men.',
+        'Images were widely worshiped, and God’s own people had fallen into the same trap of idol worship.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that during the days of Isaiah images were widely worshiped, and in the frank discussion recorded in Isaiah chapter 44 the futility of image worship is shown to be complete. Yet God’s own people had fallen into the trap of worshiping idols, so as seen in previous chapters they were in line for strong discipline, but Jehovah lovingly offers the nation reassurance, as the prophecy at Isaiah 44:9-11 shows, that although he will allow the Babylonians to take his people into captivity, he will deliver them in his own due time.',
+      scriptures: ['Isaiah 44:9-11']
+    },
+    {
+      id: 'ip2-ch05-jeshurun', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'Why does Jehovah call his people “Jeshurun” at Isaiah 44:2, and what does the title mean?',
+      options: [
+        'It means “Beloved Wife,” a title expressing tenderness and a reminder that they must be faithful.',
+        'It means “Firstborn Son,” a title expressing ownership and a reminder that they belong to him.',
+        'It means “Holy Nation,” a title expressing separateness and a reminder that they must be clean.',
+        'It means “Upright One,” a title expressing affection and a reminder that they must remain upright.',
+        'It means “Chosen Servant,” a title expressing privilege and a reminder that they must obey him always.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:1, 2, where Jehovah says: “Now listen, O Jacob my servant, and you, O Israel, whom I have chosen. This is what Jehovah has said, your Maker and your Former, who kept helping you even from the belly, ‘Do not be afraid, O my servant Jacob, and you, Jeshurun, whom I have chosen.’” The book explains that Jehovah calls his people collectively Jeshurun, meaning Upright One, a title expressing affection and tenderness, and the name is also a reminder that the Israelites must remain upright, which they have often failed to do.',
+      scriptures: ['Isaiah 44:1, 2']
+    },
+    {
+      id: 'ip2-ch05-water-thirsty', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What refreshing provisions does Jehovah promise Israel at Isaiah 44:3, 4?',
+      options: [
+        'He will open the windows of heaven and pour out a blessing that they cannot contain in their storehouses.',
+        'He will bring them into a land of brooks and fountains and give them vineyards they did not plant.',
+        'He will send rain in due season and cause their fields to yield grain, new wine, and fresh oil.',
+        'He will pour out water on the thirsty one and his spirit on their seed, so they spring up like poplars.',
+        'He will lead them beside quiet waters and restore their souls, guiding them in righteous paths.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:3, 4: “I shall pour out water upon the thirsty one, and trickling streams upon the dry place. I shall pour out my spirit upon your seed, and my blessing upon your descendants. And they will certainly spring up as among the green grass, like poplars by the water ditches.” Even in hot, dry country, stands of trees can flourish by water sources, so when Jehovah provides his life-giving waters of truth and pours out his holy spirit, Israel will flourish mightily, as Psalm 1:3 and Jeremiah 17:7, 8 also show.',
+      scriptures: ['Isaiah 44:3, 4', 'Psalm 1:3', 'Jeremiah 17:7, 8']
+    },
+    {
+      id: 'ip2-ch05-i-belong', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What result of the outpouring of holy spirit does Isaiah 44:5 describe?',
+      options: [
+        'Individuals begin to say, “I belong to Jehovah,” and to write on their hand, “Belonging to Jehovah.”',
+        'Individuals begin to fast, and they set aside their wealth to support the rebuilding of the temple.',
+        'Individuals begin to teach, and they travel from city to city instructing the people in the Law.',
+        'Individuals begin to prophesy, and the Spirit moves them to speak in the languages of all the nations.',
+        'Individuals begin to sing, and they compose new psalms for the household of the house of David.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:5: “This one will say, ‘I belong to Jehovah.’ And that one will call himself by the name of Jacob, and another will write upon his hand, ‘Belonging to Jehovah.’ And by the name of Israel one will betitle himself.” The book notes that one result of this outpouring of holy spirit will be a renewed appreciation by some individuals of Israel’s relationship with Jehovah, and there will be honor in carrying the name of Jehovah, for he will be seen to be the only true God.',
+      scriptures: ['Isaiah 44:5']
+    },
+    {
+      id: 'ip2-ch05-repurchaser', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What was a repurchaser under the Mosaic Law, and how does Jehovah apply the role to himself?',
+      options: [
+        'A priest who could atone for sin by sacrifice, and Jehovah forgives Israel as its great High Priest.',
+        'A male next of kin who could buy a person out of bondage, and Jehovah redeems Israel as its Repurchaser.',
+        'A judge who could settle disputes between tribes, and Jehovah rules Israel as its Supreme Judge over all the tribes.',
+        'A king who could pardon a condemned man, and Jehovah spares Israel as its rightful Sovereign.',
+        'A prophet who could reveal God’s purposes, and Jehovah guides Israel as its appointed Spokesman.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that under the Mosaic Law a repurchaser, normally a male next of kin, could buy a person out of bondage, as Leviticus 25:47-54 and Ruth 2:20 show, and Jehovah now identifies himself as Israel’s Repurchaser, the one who will redeem the nation, to the embarrassment of Babylon and all her gods, as Jeremiah 50:34 indicates. He confronts the false gods and their worshipers at Isaiah 44:6-8, declaring: “I am the first and I am the last, and besides me there is no God.”',
+      scriptures: ['Leviticus 25:47-54', 'Ruth 2:20', 'Isaiah 44:6-8']
+    },
+    {
+      id: 'ip2-ch05-no-rock', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What does Jehovah declare about himself at Isaiah 44:6-8 that the gods cannot match?',
+      options: [
+        'That he is the Creator, that all things came into being by his word, and that nothing can resist him.',
+        'That he is the Almighty, that he dwells in unapproachable light, and that no man has seen him.',
+        'That he is the first and the last, that there is no God besides him, and that there is no Rock.',
+        'That he is the Holy One, that his eyes are too pure to look at badness, and that he cannot lie.',
+        'That he is the King of eternity, that his throne is in the heavens, and that his rule is unending.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:6-8, where Jehovah says: “I am the first and I am the last, and besides me there is no God. And who is there like me? Let him call out, that he may tell it and present it to me.” He adds: “Do not be in dread, you people, and do not become stupefied. Have I not from that time on caused you individually to hear and told it out? And you are my witnesses. Does there exist a God besides me? No, there is no Rock. I have recognized none.”',
+      scriptures: ['Isaiah 44:6-8']
+    },
+    {
+      id: 'ip2-ch05-carved-image', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'Did the second of the Ten Commandments forbid the Israelites to make any representation of a living thing?',
+      options: [
+        'No, for the Law permitted images in the home as long as they were not brought into the sanctuary.',
+        'No, for the Law allowed images of animals, though images of men and of angels were forbidden.',
+        'Yes, for the prophets later destroyed every carved figure, including the figures of the cherubs.',
+        'Yes, for the Law forbade every kind of image, including the cherubs that adorned the tabernacle curtain.',
+        'No, for Jehovah directed that cherubs be placed in the tabernacle, but they were not to be venerated.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prohibition at Exodus 20:4, 5 did not mean that the Israelites were not to make decorative representations of things, for Jehovah himself directed that representations of plants and cherubs be placed in the tabernacle, as Exodus 25:18, 33 and 26:31 show. However, these were not to be venerated or worshiped, and no one was to pray to or offer sacrifices to those representations, for the divinely inspired commandment prohibited the making of any kind of image to be used as an object of worship, as 1 John 5:21 also indicates.',
+      scriptures: ['Exodus 20:4, 5', 'Exodus 25:18, 33', '1 John 5:21']
+    },
+    {
+      id: 'ip2-ch05-shameful', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'Why does Jehovah regard images as so shameful?',
+      options: [
+        'The images must be repaired constantly, so their worship takes time away from the harvest.',
+        'The materials cost too much, so the poor are left without food while the rich pay for costly images of gold and silver.',
+        'It is impossible to represent the Almighty with material things, and worshiping a created thing affronts him.',
+        'The images were often stolen from the temples of the nations, so their worship involves theft.',
+        'The craftsmen who make them are usually foreigners, so worshiping their work honors other nations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II asks why God regards these images as so shameful and answers that first, it is impossible to represent the Almighty accurately with material things, as Acts 17:29 shows, and moreover, to worship a created thing rather than the Creator is an affront to Jehovah’s Godship. The book adds that it is really beneath the dignity of man, who was created in God’s image, as Genesis 1:27 and Romans 1:23, 25 indicate.',
+      scriptures: ['Acts 17:29', 'Genesis 1:27', 'Romans 1:23, 25']
+    },
+    {
+      id: 'ip2-ch05-craftsman-tired', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What does Isaiah point out about the craftsman who makes an image?',
+      options: [
+        'He receives his skill from the gods, showing that they guide the hands of their worshipers.',
+        'He is paid by the priests, showing that the temples profit from the labor of poor men.',
+        'He grows hungry and tired and thirsty at his work, showing that he is only a mortal man.',
+        'He works by night and by day, showing that he possesses strength beyond that of other men.',
+        'He fasts before beginning, showing that devotion to the gods requires great self-denial.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:12, 13, which describes the carver of iron busy at his work with the coals and the hammers, forming the image with his powerful arm, until he becomes hungry and without power and, not having drunk water, gets tired. It also describes the wood carver stretching out the measuring line, tracing it with red chalk, working it with a wood scraper, and with a compass making it like the representation of a man, to sit in a house.',
+      scriptures: ['Isaiah 44:12, 13']
+    },
+    {
+      id: 'ip2-ch05-half-burned', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'How does Isaiah expose the absurdity of making a god from a tree at Isaiah 44:14-17?',
+      options: [
+        'A man burns half the wood to bake bread and warm himself, then bows to the rest and says, “Deliver me.”',
+        'A man buys a statue from a merchant, pays him in silver, and then carries it home on his own shoulder.',
+        'A man cuts down a cedar, brings it to the temple, and sets it up as a pillar beside the altar of God.',
+        'A man carves a figure, covers it with gold, and then hides it in a house so that no thief can find it.',
+        'A man plants a tree, waits for it to grow, and then offers its firstfruits to the priests in the temple.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:14-17, which describes a man who cuts down cedars and takes part of the wood to keep a fire burning and warm himself and to bake bread, and then works on a god to which he may bow down. Half of it he burns up in a fire, and upon half of it he roasts the flesh that he eats, but the remainder he makes into a carved image, and he prostrates himself to it and prays to it and says: “Deliver me, for you are my god.”',
+      scriptures: ['Isaiah 44:14-17']
+    },
+    {
+      id: 'ip2-ch05-feeding-ashes', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What does Isaiah say about the understanding of a man who makes and worships an image?',
+      options: [
+        'His eyes are weak from the smoke of the fire, so he mistakes the image for a living person who can hear him.',
+        'His understanding is darkened by the wine of the festivals, so he forgets the Law of his God.',
+        'His eyes are besmeared and his heart has no insight, so he is feeding on ashes and is led astray.',
+        'His heart is proud because of his skill, so he boasts of his work before the elders of the city.',
+        'His eyes are open and his heart is wise, so he understands the deeper meaning of his craft.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that only the true God can provide deliverance, and it quotes Isaiah 44:18-20, which says that such men have not come to know nor do they understand, because their eyes have been besmeared so as not to see and their heart so as to have no insight. The prophecy adds: “He is feeding on ashes. His own heart that has been trifled with has led him astray. And he does not deliver his soul.” Imagining that idolatry can provide anything good spiritually is like eating ashes instead of nutritious food.',
+      scriptures: ['Isaiah 44:18-20']
+    },
+    {
+      id: 'ip2-ch05-idolatry-origin', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'How did idolatry originate, and what makes it possible?',
+      options: [
+        'It began when Solomon married foreign wives, and it becomes possible when kings make political alliances.',
+        'It began when Satan coveted the worship due Jehovah, and it becomes possible when hearts are corrupted.',
+        'It began when Cain built the first city, and it becomes possible when men gather in large numbers.',
+        'It began when the nations were scattered at Babel, and it becomes possible when languages divide men.',
+        'It began when the Israelites made the golden calf, and it becomes possible when leaders are absent.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that idolatry really got its start in the heavens when the powerful spirit creature who became Satan coveted the worship due Jehovah alone, and so strong was that desire that it alienated him from God, as Isaiah 14:12-14 and Ezekiel 28:13-15, 17 indicate. The apostle Paul said that covetousness is the same as idolatry, as Colossians 3:5 shows, and Satan induced the first human couple to entertain selfish thoughts, so idolatry becomes possible when hearts are corrupted, as Genesis 3:5, Mark 7:20-23, Proverbs 4:23 and James 1:14 indicate.',
+      scriptures: ['Colossians 3:5', 'Genesis 3:5', 'Proverbs 4:23']
+    },
+    {
+      id: 'ip2-ch05-wipe-cloud', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What tender assurance does Jehovah give his people at Isaiah 44:21-23?',
+      options: [
+        'He will wipe out their transgressions as with a cloud and will not forget Israel, so they may return.',
+        'He will make them a name among the nations and will set their judges over the whole earth.',
+        'He will remember their sins no more only after they have been punished for a full generation.',
+        'He will send his angel to lead them home and will give them the treasures that were hidden in Egypt.',
+        'He will restore the temple before their eyes and will return the vessels that Babylon had taken away in triumph.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:21-23, where Jehovah says: “Remember these things, O Jacob, and you, O Israel, because you are my servant. I have formed you. You are a servant belonging to me. O Israel, you will not be forgotten on my part. I will wipe out your transgressions just as with a cloud, and your sins just as with a cloud mass. Do return to me, for I will repurchase you.” The prophecy then calls on the heavens to cry out joyfully and on the mountains and forests to shout, for Jehovah has repurchased Jacob.',
+      scriptures: ['Isaiah 44:21-23']
+    },
+    {
+      id: 'ip2-ch05-imitate-mercy', topic: 'living', src: 'ip-2-ch05',
+      stem: 'How can Jehovah’s servants imitate his example of mercy today?',
+      options: [
+        'By referring erring ones to the courts of the land, since serious sins are matters for the state.',
+        'By announcing the errors of erring ones publicly so that the congregation may learn from them.',
+        'By avoiding erring ones completely until they have proved their repentance over many months.',
+        'By seeking to help erring ones and trying to reestablish them spiritually when that is possible.',
+        'By patiently waiting for erring ones to approach the elders on their own initiative and confess.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s example motivates his modern-day servants to imitate his mercy, and they can do so by seeking to help erring ones, trying to reestablish them spiritually if possible, as Galatians 6:1, 2 directs. The prophecy emphasizes that Jehovah addresses his people tenderly, assuring them that if they repent he will completely cover over their sins, hiding their transgressions as if behind impenetrable clouds.',
+      scriptures: ['Galatians 6:1, 2']
+    },
+    {
+      id: 'ip2-ch05-doing-everything', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'How does Jehovah describe his unique position at Isaiah 44:24, 25?',
+      options: [
+        'He created the heavens and the earth in six days and then rested on the seventh from all the work of his hands.',
+        'He stretches out the heavens by himself and frustrates the signs of the empty talkers and diviners.',
+        'He dwells in the high and holy place and looks with favor on the one contrite and lowly in spirit.',
+        'He rides upon the clouds and makes the winds his messengers and the flames his ministers.',
+        'He weighs the mountains in scales and the hills in a balance and measures the dust of the earth.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:24, 25, where Jehovah says: “I, Jehovah, am doing everything, stretching out the heavens by myself, laying out the earth. Who was with me? I am frustrating the signs of the empty talkers, and I am the One that makes diviners themselves act crazily; the One turning wise men backwards, and the One that turns even their knowledge into foolishness.” The book calls this passage a poem of the transcendence of the God of Israel, the one and only Creator and the sole Revealer of the future.',
+      scriptures: ['Isaiah 44:24, 25']
+    },
+    {
+      id: 'ip2-ch05-cyrus-shepherd', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What does Jehovah say of Cyrus at Isaiah 44:28, long before that king was born?',
+      options: [
+        '“He is my warrior, and he will break the gates of bronze and cut the bars of iron.”',
+        '“He is my anointed, and I will hold his right hand to subdue the nations before him.”',
+        '“He is my instrument, and I will give him the treasures of darkness and the hidden things.”',
+        '“He is my shepherd, and everything I delight in he will carry out completely for me.”',
+        '“He is my servant, and he will lead my people out of the land of the Chaldeans.”'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:28, where Jehovah says of Cyrus: “He is my shepherd, and all that I delight in he will completely carry out,” even in his saying of Jerusalem, “She will be rebuilt,” and of the temple, “You will have your foundation laid.” The book notes that through Isaiah, Jehovah reveals the very name of the man he will use to free his people from captivity, and his name is Cyrus, known as Cyrus the Great of Persia.',
+      scriptures: ['Isaiah 44:28']
+    },
+    {
+      id: 'ip2-ch05-euphrates-dry', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'How would the Euphrates “evaporate,” making Babylon vulnerable to Cyrus?',
+      options: [
+        'Cyrus poisoned the river so that the defenders could not reach the water and had to surrender.',
+        'Cyrus built a dam across the river, forcing the water into the canals that ran through the city.',
+        'Cyrus covered the river with a bridge of boats and led his army across it in a single night.',
+        'Cyrus froze the river by digging a channel that carried the cold waters of the mountains north.',
+        'Upstream from the city, Cyrus diverted the river until his soldiers could wade across its bed.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Babylon was protected by high walls and by waterways that ran through and around the city, and Cyrus would turn a main element of that system, the Euphrates River, to his advantage. According to the ancient historians Herodotus and Xenophon, at a location upstream from Babylon Cyrus diverted the waters of the Euphrates until the level of the river dropped low enough for his soldiers to wade through, so as far as its ability to protect Babylon was concerned, the mighty Euphrates evaporated, just as Isaiah 44:27 had foretold.',
+      scriptures: ['Isaiah 44:27']
+    },
+    {
+      id: 'ip2-ch05-cyrus-proclamation', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What did Cyrus himself proclaim in the official decree preserved in the Bible?',
+      options: [
+        'That the Jews might return to their land only after they had paid the tribute that Babylon demanded.',
+        'That Jehovah had given him all the kingdoms of the earth and commissioned him to build his house.',
+        'That the temple would be rebuilt at the king’s expense, but only after his own palace was completed.',
+        'That the exiles must first prove their loyalty by serving in his army for a period of seven years.',
+        'That the gods of Babylon had delivered the city into his hand and he would honor them in Persia.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes the proclamation preserved at Ezra 1:2, 3: “This is what Cyrus the king of Persia has said, ‘All the kingdoms of the earth Jehovah the God of the heavens has given me, and he himself has commissioned me to build him a house in Jerusalem, which is in Judah. Whoever there is among you of all his people, may his God prove to be with him. So let him go up to Jerusalem, which is in Judah, and rebuild the house of Jehovah the God of Israel—he is the true God—which was in Jerusalem.’” Jehovah’s word through Isaiah was completely fulfilled.',
+      scriptures: ['Ezra 1:2, 3']
+    },
+    {
+      id: 'ip2-ch05-artaxerxes-483', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'How did Artaxerxes’ decree lead to the coming of the Messiah on schedule?',
+      options: [
+        'From 607 B.C.E. to Messiah the Leader was 62 weeks of years, ending at Jesus’ entry into the city.',
+        'From 455 B.C.E. to Messiah the Leader was 70 weeks of years, ending at Jesus’ death on the stake.',
+        'From 538 B.C.E. to Messiah the Leader was 69 weeks of years, ending at Jesus’ resurrection from death.',
+        'From 537 B.C.E. to Messiah the Leader was 70 weeks of years, ending at Jesus’ birth in Bethlehem.',
+        'From 455 B.C.E. to Messiah the Leader were 69 weeks of years, ending with Jesus’ baptism in 29 C.E.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Cyrus’ decree to rebuild Jerusalem’s temple, given in 538 or 537 B.C.E., set in motion events that culminated in the fulfillment of another remarkable prophecy, for Cyrus’ decree was followed by that of a later ruler, Artaxerxes, who decreed that the city of Jerusalem should be rebuilt. The book of Daniel revealed that from the going forth of the word to restore and rebuild Jerusalem in 455 B.C.E. until Messiah the Leader there would be 69 weeks of 7 years each, as Daniel 9:24, 25 shows, and right on schedule in the year 29 C.E., 483 years later, Jesus was baptized and began his ministry.',
+      scriptures: ['Daniel 9:24, 25']
+    },
+    {
+      id: 'ip2-ch05-1919-parallel', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What did the fall of Babylon at Cyrus’ hands foreshadow in modern times?',
+      options: [
+        'The release in 1919 of anointed Christians from spiritual exile and the fall of Babylon the Great.',
+        'The establishment of the Kingdom in 1914 and the beginning of Christ’s rule over all the nations of the earth.',
+        'The gathering of the great crowd in 1935 and the opening of the earthly courtyards to them.',
+        'The end of the first world war in 1918 and the restoration of peace among the nations.',
+        'The sealing of the 144,000 and the completion of the heavenly class in the last days.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the release of loyal Jews from exile, made possible by the fall of Babylon, foreshadowed the release in 1919 of anointed Christians from spiritual exile, and that release was evidence that another Babylon, described as a harlot, Babylon the Great, a symbol of all the world’s false religions viewed collectively, had experienced a fall. As recorded in Revelation 14:8, the apostle John foresaw her fall, and just as Babylon’s protective waterways failed to save her from Cyrus, so the waters of mankind that support Babylon the Great will be dried up before she is destroyed, as Revelation 16:12 indicates.',
+      scriptures: ['Revelation 14:8', 'Revelation 16:12']
+    },
+    {
+      id: 'ip2-ch05-faith-strengthened', topic: 'living', src: 'ip-2-ch05',
+      stem: 'Why does the fulfillment of Isaiah’s prophecy strengthen our faith in all the Scriptures?',
+      options: [
+        'Because the Jews preserved the prophecy orally, proving that their traditions are reliable.',
+        'Because Cyrus himself worshiped Jehovah and joined the nation of Israel after the conquest of Babylon.',
+        'Because Isaiah’s scroll was found intact among the Dead Sea Scrolls after two thousand years.',
+        'Because the prophecy names the year of Babylon’s fall, which historians have now confirmed.',
+        'Because God “carries out completely the counsel of his own messengers,” as the record proves.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that from our perspective, more than two and a half millenniums after Isaiah delivered his prophecy, we can see that God indeed “carries out completely the counsel of his own messengers,” as Isaiah 44:26 states. The book adds that the fulfillment of Isaiah’s prophecy is therefore an outstanding example of the trustworthiness of all the prophecies in the Holy Scriptures.',
+      scriptures: ['Isaiah 44:26']
+    },
+    {
+      id: 'ip2-ch05-no-benefit', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What does Jehovah say about the formers of carved images at Isaiah 44:9-11?',
+      options: [
+        'They are all wealthy men, their images are costly, and they will be envied by the poor.',
+        'They are all an unreality, their witnesses see nothing, and they will be ashamed together.',
+        'They are all deceived women, their idols are hidden, and they will be exposed in the daylight.',
+        'They are all wise men, their works are admired, and they will be honored by the nations.',
+        'They are all mighty kings, their statues are tall, and they will be feared by their subjects.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 44:9-11: “The formers of the carved image are all of them an unreality, and their darlings themselves will be of no benefit; and as their witnesses they see nothing and know nothing, in order that they may be ashamed. Who has formed a god or cast a mere molten image? Of no benefit at all has it been. Look! All his partners themselves will be ashamed, and the craftsmen are from earthling men.”',
+      scriptures: ['Isaiah 44:9-11']
+    },
+    {
+      id: 'ip2-ch05-spirit-strength', topic: 'bible', src: 'ip-2-ch05',
+      stem: 'What will the outpouring of Jehovah’s spirit and blessing accomplish for his people?',
+      options: [
+        'It will give them the wisdom to interpret the visions that the prophets had recorded for them.',
+        'It will give them the wealth to buy back the temple vessels that Babylon carried away.',
+        'It will give them the strength to carry out their role as witnesses to Jehovah’s Godship.',
+        'It will give them the authority to judge the nations that had oppressed them during the exile.',
+        'It will give them the power to raise up an army greater than that of the Medes and Persians.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Jehovah provides his life-giving waters of truth and pours out his holy spirit, Israel will flourish mightily, like trees alongside irrigation canals, as Isaiah 44:3, 4 and Psalm 1:3 indicate. The book explains that Jehovah will give his people the strength to carry out their role as witnesses to his Godship, and one result of that outpouring of holy spirit will be a renewed appreciation by some individuals of Israel’s relationship with Jehovah.',
+      scriptures: ['Isaiah 44:3, 4', 'Psalm 1:3']
     }
   ];
 
