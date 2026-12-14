@@ -2542,6 +2542,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 23, pp. 302-315', title: 'Keep in Expectation of Jehovah',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000043',
       summary: 'Isaiah 30:1-33 exposes Judah’s “stubborn sons,” who send a caravan through the wilderness to buy Egypt’s help. Egypt is “Rahab—they are for sitting still,” mere vanity. The people demand that prophets speak smooth things, so Jehovah warns that their rebellion will collapse like a bulging wall and shatter like a potter’s jar. Yet he offers salvation “by coming back and resting,” and promises that he will keep in expectation of showing favor. He is the Grand Instructor whose voice says, “This is the way. Walk in it,” and he will bless his people with rain, rich pasture, streams on every hill, and sevenfold light, before his fiery judgment comes on Assyria at Topheth.'
+    },
+    'ip-1-ch24': {
+      pub: 'ip', ref: 'Chapter 24, pp. 316-329', title: 'No Help From This World',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000044',
+      summary: 'Isaiah 31:1-9 shows why help from this world fails. Israel trusts Egypt’s horses and chariots instead of looking to the Holy One of Israel, so Jehovah warns that the helper and the helped will stumble together. Apostate Samaria falls to Assyria in 740 B.C.E. like a snapped-off twig. Yet Jehovah will defend Jerusalem like a lion over its prey and like a mother bird over her brood, and he appeals: “Return, you people.” Hezekiah humbles himself before Jehovah, the worthless gods of silver and gold are rejected, and the Assyrian falls by a sword not of a man—185,000 warriors die and Sennacherib flees home, only to be assassinated by his own sons.'
     }
   };
 
@@ -35351,6 +35356,342 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 30:30, 31, where Jehovah makes the dignity of his voice heard and the descending of his arm seen, in the raging of anger and the flame of a devouring fire and cloudburst and rainstorm and hailstones, so that because of the voice of Jehovah Assyria is struck with terror. At Isaiah 30:32, 33 the prophet adds that every swing of the rod will be with tambourines and with harps, and that Topheth is set in order and prepared for the king, with fire and wood in abundance and the breath of Jehovah like a torrent of sulphur burning against it, a figurative place of fire in the Valley of Hinnom, as 2 Kings 23:10 illustrates.',
       scriptures: ['Isaiah 30:30, 31', 'Isaiah 30:32, 33', '2 Kings 23:10']
+    },
+    {
+      id: 'ip1-ch24-jerusalem-terrified', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'Why were Jerusalem’s inhabitants terrified in Hezekiah’s day?',
+      options: [
+        'The temple had been defiled by idolatrous priests and the people were rioting.',
+        'Egypt had invaded from the south and had surrounded the city with many chariots.',
+        'A famine had struck the land, and the people were dying of hunger in the streets of the city.',
+        'Babylon had carried the king’s family away and placed a new ruler on the throne.',
+        'Assyria had seized all the fortified cities of Judah and was threatening the capital.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jerusalem’s inhabitants were terrified, and with good reason, for Assyria, the mightiest empire of the day, had attacked “all the fortified cities of Judah and proceeded to seize them,” as 2 Kings 18:13, 17 records, and now Assyria’s military machine was threatening the capital city of Judah. Since the other cities of his land had already fallen, Hezekiah knew that Jerusalem was no match for Assyria’s powerful military force, and that nation’s army was so fear-inspiring that opponents sometimes fled without even a fight.',
+      scriptures: ['2 Kings 18:13, 17']
+    },
+    {
+      id: 'ip1-ch24-two-kingdoms', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'When and how was the nation of Israel divided into two kingdoms?',
+      options: [
+        'In 997 B.C.E., when Jeroboam led the ten northern tribes in rebellion against David’s house.',
+        'In 740 B.C.E., when Assyria carried the ten northern tribes away into captivity in a foreign land.',
+        'In 537 B.C.E., when the Jewish remnant returned from exile and rebuilt the temple.',
+        'In 607 B.C.E., when Nebuchadnezzar destroyed Jerusalem and took the people to Babylon.',
+        'In 997 B.C.E., when Solomon died and the priests chose a new king without consulting God.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that from the time Israel left Egypt until the death of David’s son Solomon, a period of just over 500 years, the 12 tribes of Israel were united as one nation, but after the death of Solomon, Jeroboam led the ten northern tribes in rebellion against the house of David, and from then on the nation was divided into two kingdoms. This took place in the year 997 B.C.E., and Jeroboam became the first king of the northern kingdom of Israel, as 1 Kings 12:25-33 records.',
+      scriptures: ['1 Kings 12:25-33']
+    },
+    {
+      id: 'ip1-ch24-jeroboam-apostasy', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What bad start did Jeroboam give the northern kingdom?',
+      options: [
+        'He killed the sons of David and set himself up as king over the whole of the nation.',
+        'He moved the capital city to Samaria and built a great temple to Baal in the very middle of the city.',
+        'He made an alliance with Egypt and adopted the gods that the Egyptians worshiped.',
+        'He replaced the Aaronic priesthood and lawful worship with calf worship and a false priesthood.',
+        'He forbade the people to celebrate the festivals and abolished the weekly Sabbath.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jeroboam was the first king of the northern kingdom of Israel, and he led his subjects on the path of apostasy by replacing the Aaronic priesthood and the lawful worship of Jehovah with an illegitimate priesthood and a system of calf worship, as 1 Kings 12:25-33 records. This was abhorrent to Jehovah, as Jeremiah 32:30, 35 shows, and for this and other reasons he allowed Assyria to subjugate Israel, as 2 Kings 15:29 indicates, while King Hoshea’s attempt to break the Assyrian yoke by conspiring with Egypt also failed, as 2 Kings 17:4 reports.',
+      scriptures: ['1 Kings 12:25-33', 'Jeremiah 32:30, 35', '2 Kings 17:4']
+    },
+    {
+      id: 'ip1-ch24-egypt-assistance', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'Why did Jehovah pronounce woe on those going down to Egypt for assistance?',
+      options: [
+        'They relied on horses and chariots but had not looked to the Holy One of Israel.',
+        'They had broken the treaty with Assyria without first asking the prophets of God.',
+        'They had stolen the treasure of the temple in order to buy the Egyptian chariots.',
+        'They had sacrificed their children to the gods of Egypt on the high places of Judah.',
+        'They had refused to pay the tithes that supported the priests and the Levites.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:1: “Woe to those going down to Egypt for assistance, those who rely on mere horses, and who put their trust in war chariots, because they are numerous, and in steeds, because they are very mighty, but who have not looked to the Holy One of Israel and have not searched for Jehovah himself.” How tragic, for Israel placed greater trust in horses and in war chariots than in the living God, and the Israelites would soon find that their fleshly alliance with Egypt was futile.',
+      scriptures: ['Isaiah 31:1']
+    },
+    {
+      id: 'ip1-ch24-horses-law', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'Why did multiplying horses betray a lack of faith in Jehovah?',
+      options: [
+        'Only the king of Judah was permitted to own horses, and Israel had stolen many of them.',
+        'The Law forbade the use of horses in war and required fighting on foot instead.',
+        'Horses were considered unclean animals and could not be kept inside the cities.',
+        'The Law said that all horses had to be bought from the priests of the temple.',
+        'Through Moses, Jehovah told future kings not to increase horses for themselves.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that through Moses, the mediator of the Law covenant, Jehovah told future kings of Israel not to increase horses for themselves, as Deuteronomy 17:16 records, and obedience to this regulation would show that these kings looked to “the Holy One of Israel” for protection. Israel, however, looked to visible support from Egypt rather than to the far more powerful support that Jehovah provides, even though Jehovah had promised to protect his people if they rendered exclusive devotion to him, as Leviticus 26:3-8 shows, and had proved to be a fortress in the time of distress.',
+      scriptures: ['Deuteronomy 17:16', 'Leviticus 26:3-8']
+    },
+    {
+      id: 'ip1-ch24-fleshly-security', topic: 'living', src: 'ip-1-ch24',
+      stem: 'What lesson do Christians today draw from Israel’s trust in Egypt?',
+      options: [
+        'We should not put confidence in bank accounts, social position, or worldly connections.',
+        'We should give away all our possessions and live in a community where everything is shared by believers.',
+        'We should avoid all contact with businessmen and keep entirely separate from them.',
+        'We should refuse to work secular jobs and depend on the congregation for support.',
+        'We should leave the country whenever a government threatens the preaching work.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Israel looked to visible support from Egypt rather than to the far more powerful support that Jehovah provides, and likewise today Christians may be tempted to place their confidence in fleshly sources of security, such as bank accounts, social position, or connections in the world, rather than in Jehovah. Granted, Christian family heads take seriously their responsibility to provide materially for their families, as 1 Timothy 5:8 shows, but they do not put their faith in material things and guard against every sort of covetousness, as Luke 12:13-21 cautions, for the only secure height in times of distress is Jehovah, as Psalm 9:9 and Psalm 54:7 indicate.',
+      scriptures: ['1 Timothy 5:8', 'Luke 12:13-21', 'Psalm 9:9']
+    },
+    {
+      id: 'ip1-ch24-wise-calamitous', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What does Isaiah say about the wisdom of the leaders who made the treaty with Egypt?',
+      options: [
+        'Their wisdom will be proved right, because Egypt will defeat the Assyrian armies.',
+        'Jehovah is also wise and will bring in what is calamitous, not calling back his words.',
+        'Their wisdom is from above, because they consulted the priests before making peace with Egypt.',
+        'Their wisdom is like that of the magicians of Egypt, which failed before Moses.',
+        'Their wisdom will be forgotten, because the treaty will be broken within a year.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah in effect mocked the Israelite leaders who crafted the treaty with Egypt, saying at Isaiah 31:2: “He is also wise and will bring in what is calamitous, and he has not called back his own words; and he will certainly rise up against the house of evildoers and against the assistance of those practicing what is hurtful.” Israel’s leaders may have thought they were wise, but the Creator of the universe is supremely wise, and forming such a political alliance constituted spiritual adultery in Jehovah’s sight, as Ezekiel 23:1-10 shows.',
+      scriptures: ['Isaiah 31:2', 'Ezekiel 23:1-10']
+    },
+    {
+      id: 'ip1-ch24-human-promises', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What contrast does the chapter draw between human promises and Jehovah’s promises?',
+      options: [
+        'Human promises are sealed with oaths, but Jehovah’s promises are spoken quietly.',
+        'Human promises are unreliable, but Jehovah never has to call back his own words.',
+        'Human promises are usually kept, but Jehovah sometimes changes his mind about them.',
+        'Human promises last only one generation, but Jehovah’s promises last for a thousand.',
+        'Human promises depend on money, but Jehovah’s promises depend on the priests.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that human promises are notoriously unreliable and human protection is uncertain, but Jehovah, on the other hand, does not need to call back his own words, for he will without fail do what he promises, and his word does not return to him without results, as Isaiah 55:10, 11 and Isaiah 14:24 show. Israel’s leaders may have thought their scheme to seek help from Egypt was strategically sound, but Jehovah would bring in what is calamitous on the house of evildoers and on those practicing what is hurtful.',
+      scriptures: ['Isaiah 55:10, 11', 'Isaiah 14:24']
+    },
+    {
+      id: 'ip1-ch24-earthling-men', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'How does Isaiah describe Egypt’s inability to protect Israel?',
+      options: [
+        'The Egyptians are a lion in the wilderness, which will devour the tribes of Israel.',
+        'The Egyptians are a flooding river, which will sweep away the army of the Assyrians.',
+        'The Egyptians are earthling men, and not God, and their horses are flesh, not spirit.',
+        'The Egyptians are merchants of the sea, whose ships will carry Judah into captivity.',
+        'The Egyptians are a broken reed, which will pierce the hand of everyone who leans on it.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:3: “The Egyptians, though, are earthling men, and not God; and their horses are flesh, and not spirit. And Jehovah himself will stretch out his hand, and he that is offering help will have to stumble, and he that is being helped will have to fall, and at the same time they will all of them come to an end.” Both the helper, Egypt, and the helped, Israel, would stumble, fall, and come to their end when Jehovah stretched out his hand to execute judgment by means of Assyria.',
+      scriptures: ['Isaiah 31:3']
+    },
+    {
+      id: 'ip1-ch24-israel-sins', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What record of sin had apostate Israel amassed?',
+      options: [
+        'Divination, immoral Baal worship, sacred poles, and sacrificing children in the fire.',
+        'Neglecting the temple sacrifices and failing to keep the annual festivals of Jehovah.',
+        'Making images of the cherubs and placing them in the innermost room of the temple.',
+        'Refusing to fight against the Philistines and paying them a yearly sum for peace.',
+        'Withholding the tithes from the Levites and oppressing the widows and fatherless boys.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in his mercy Jehovah repeatedly sent prophets to encourage Israel to repent, as 2 Kings 17:13 records, but despite this Israel added to its sin of calf worship by engaging in divination, immoral Baal worship, and the use of sacred poles and high places, and the Israelites even made their sons and their daughters pass through the fire, sacrificing the fruit of their own flesh to demon gods, as 2 Kings 17:14-17, Psalm 106:36-39, and Amos 2:8 show.',
+      scriptures: ['2 Kings 17:13', '2 Kings 17:14-17', 'Psalm 106:36-39']
+    },
+    {
+      id: 'ip1-ch24-snapped-twig', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'How did Jehovah decree the end of Samaria, and when did it fall?',
+      options: [
+        'Like a tree cut down by the axe; Samaria fell in 537 B.C.E. when the Jewish exiles left Babylon.',
+        'Like a lamp whose oil has run out; Samaria fell in 607 B.C.E. without a siege.',
+        'Like a snapped-off twig on the surface of waters; Samaria fell in 740 B.C.E., after a siege.',
+        'Like a vessel of clay dashed on the ground; Samaria fell in 997 B.C.E. at once.',
+        'Like a boat broken by the waves; Samaria fell in 742 B.C.E. after famine only.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that to bring an end to Israel’s wickedness, Jehovah decreed: “Samaria and her king will certainly be silenced, like a snapped-off twig on the surface of waters,” at Hosea 10:1, 7. In 742 B.C.E. Assyrian forces attacked Samaria, the capital city of Israel, and after a three-year siege Samaria fell, so that in 740 B.C.E. the ten-tribe kingdom ceased to exist.',
+      scriptures: ['Hosea 10:1, 7']
+    },
+    {
+      id: 'ip1-ch24-preaching-warning', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What work has Jehovah commissioned today, and what happens to those who disregard the warning?',
+      options: [
+        'A building program to prepare places of worship for the survivors of the great day.',
+        'A ministry confined to the congregations, where believers strengthen one another only.',
+        'A worldwide preaching work to warn all people to repent; rejecters will be destroyed.',
+        'A work of judging the nations, which the angels carry out without any human help.',
+        'A translation project so that the Bible will be available in every language of earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in our day Jehovah has commissioned a worldwide preaching work to warn “mankind that they should all everywhere repent,” as Acts 17:30 and Matthew 24:14 show. Those who reject God’s means of salvation will become like “a snapped-off twig,” destroyed like the apostate nation of Israel, whereas those hoping in Jehovah “will possess the earth, and they will reside forever upon it,” as Psalm 37:29 promises, so it is wise to avoid the mistakes of the ancient kingdom of Israel and put our whole confidence in Jehovah for salvation.',
+      scriptures: ['Acts 17:30', 'Matthew 24:14', 'Psalm 37:29']
+    },
+    {
+      id: 'ip1-ch24-lion-prey', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'To what does Jehovah compare his defense of Mount Zion against Assyria?',
+      options: [
+        'To a maned young lion that is not terrified by the shouting of many shepherds at all.',
+        'To a farmer who builds a wall of stones around his field to keep out the wild animals.',
+        'To a king who gathers his armies from the surrounding nations to defend his throne.',
+        'To an eagle that carries her young on her wings far above the reach of the hunters below.',
+        'To a shepherd who leaves the flock to search for one lost sheep in the mountains.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:4, where Jehovah says that just as the lion growls, even the maned young lion, over its prey when there is called out against it a full number of shepherds, and in spite of their voice he will not be terrified and in spite of their commotion he will not stoop, in the same way Jehovah of armies will come down to wage war over Mount Zion and over her hill. Like a young lion standing over its prey, Jehovah would jealously protect his holy city, and no boasting or threatening words by Assyrian troops would turn him from his purpose.',
+      scriptures: ['Isaiah 31:4']
+    },
+    {
+      id: 'ip1-ch24-birds-flying', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What tender picture does Jehovah use to describe his care for Jerusalem?',
+      options: [
+        'Like a gardener watering his plants, Jehovah will refresh the dry ground of the city.',
+        'Like birds flying, Jehovah of armies will defend Jerusalem, deliver her, and spare her.',
+        'Like a father teaching his son a trade, Jehovah will instruct the elders of the city.',
+        'Like a physician binding up a wound, Jehovah will heal the injured soldiers of the city of Judah.',
+        'Like a watchman on a wall, Jehovah will call out the hours of the night to the city.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:5: “Like birds flying, Jehovah of armies will in the same way defend Jerusalem. Defending her, he will also certainly deliver her. Sparing her, he must also cause her to escape.” A mother bird is ever vigilant to defend her young, for with outstretched wings she hovers above her brood and with watchful eyes she searches for any sign of danger, and if a predator comes near she quickly swoops down to defend her chicks, so in a similar way Jehovah would tenderly care for the inhabitants of Jerusalem because of the invading Assyrians.',
+      scriptures: ['Isaiah 31:5']
+    },
+    {
+      id: 'ip1-ch24-return-you-people', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What loving appeal does Jehovah make to his people, and how did Judah show deep revolt?',
+      options: [
+        '“Wait, you elders,” for the prophets had spoken falsely about the whole Assyrian threat.',
+        '“Listen, you priests,” for the temple had been defiled by the sons of Aaron only.',
+        '“Repent, you nations,” for Judah had become worse than the surrounding idolaters.',
+        '“Return, you people,” for Judah went deep in revolt, as under King Manasseh later.',
+        '“Flee, you people,” for the army of Assyria would soon surround the whole city.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:6: “Return, you people, to the One against whom the sons of Israel have gone deep in their revolt.” The ten-tribe kingdom was not alone in her rebellion, for the people of Judah, also “sons of Israel,” had gone deep in their revolt, and this became especially evident when Hezekiah’s son Manasseh became king, for “Manasseh kept seducing Judah and the inhabitants of Jerusalem to do worse than the nations that Jehovah had annihilated,” as 2 Chronicles 33:9 records, so that Judah in a covenant relationship with Jehovah became worse than those pagan nations.',
+      scriptures: ['Isaiah 31:6', '2 Chronicles 33:9']
+    },
+    {
+      id: 'ip1-ch24-modern-polarized', topic: 'living', src: 'ip-1-ch24',
+      stem: 'In what way are conditions today comparable to those in Judah under Manasseh?',
+      options: [
+        'The world is united by trade, and the religions have put aside their differences.',
+        'The world has forgotten the Bible, and few people remember the name of Jehovah.',
+        'The world is polarized by hatred and violence, and nations have gone deep in revolt.',
+        'The world is ruled by one single government, which protects the preaching work everywhere.',
+        'The world enjoys unprecedented peace, and the nations are turning to true worship.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that at the dawn of the 21st century conditions are similar in many respects to those in Judah in the days of Manasseh, for the world is increasingly polarized by religious, racial, and ethnic hatreds, and horrific acts of murder, torture, rape, and so-called ethnic cleansing have victimized millions, so that people and nations, especially the nations of Christendom, have gone “deep in their revolt.” We can be certain, however, that Jehovah will not allow wickedness to continue indefinitely, and Isaiah 31:6 calls such a people back to the One against whom they revolted.',
+      scriptures: ['Isaiah 31:6']
+    },
+    {
+      id: 'ip1-ch24-rabshakeh', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What warning did Rabshakeh give Hezekiah on Sennacherib’s behalf?',
+      options: [
+        'He demanded that Hezekiah surrender the temple treasures to the Assyrian army.',
+        'He challenged Hezekiah to send out a champion to fight the Assyrian champion.',
+        'He warned him not to rely on Jehovah, since other nations’ gods had failed them.',
+        'He offered him a treaty in which Assyria would spare Jerusalem for a yearly tribute.',
+        'He urged Hezekiah to flee to Egypt before the siege engines reached the walls.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Assyrian kings gave credit to their gods for victory on the battlefield, and the book Ancient Near Eastern Texts contains writings of Ashurbanipal, an Assyrian monarch who claimed that he was guided “by Ashur, Bel, Nebo, the great gods,” his lords. In Isaiah’s day Rabshakeh, who represented King Sennacherib of Assyria, showed a similar belief in the involvement of gods in human warfare when he addressed King Hezekiah, warning him against relying on Jehovah and pointing out that the gods of other nations had been ineffective in protecting their people against the mighty Assyrian war machine, as 2 Kings 18:33-35 records.',
+      scriptures: ['2 Kings 18:33-35']
+    },
+    {
+      id: 'ip1-ch24-hezekiah-reaction', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'How did Hezekiah react to Rabshakeh’s taunts?',
+      options: [
+        'He ordered the priests to offer a thousand sacrifices on the altar of the temple.',
+        'He sent his army out of the city to meet the Assyrians in the open field of battle.',
+        'He called for the prophets of Baal to ask them what the outcome of the siege would be.',
+        'He wrote a letter to the king of Egypt asking for chariots and horsemen to break the siege at once.',
+        'He ripped his garments apart, covered himself with sackcloth, and entered Jehovah’s house.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that as soon as King Hezekiah heard, he immediately ripped his garments apart and covered himself with sackcloth and came into the house of Jehovah, as 2 Kings 19:1 records. Hezekiah recognized that there was only One who could help him in this frightening situation, so he humbled himself and looked to Jehovah for direction, rather than trusting in his own army or in an alliance with any neighboring nation.',
+      scriptures: ['2 Kings 19:1']
+    },
+    {
+      id: 'ip1-ch24-worthless-gods', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What did Jehovah say the people would do with their gods of silver and gold?',
+      options: [
+        'They would melt them down and give all the metal to the Assyrians as a payment for peace.',
+        'They would hide them in the temple treasury until the Assyrian army had withdrawn.',
+        'They would break them in pieces and scatter the dust over the waters of the Kidron.',
+        'They would reject each one his worthless gods of silver and his valueless gods of gold.',
+        'They would carry them into exile and set them up again in the land of Babylon.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:7: “In that day they will reject each one his worthless gods of silver and his valueless gods of gold, that your hands have made for yourselves as a sin.” When Jehovah fought for his people, Sennacherib’s gods would be exposed for what they were, worthless, and this was a lesson the inhabitants of Judah should take to heart, for despite the faithfulness of King Hezekiah the land of Judah, like Israel, had been filled with idols, as Isaiah 2:5-8 shows, so rebuilding their relationship with Jehovah required repenting and rejecting those gods, as Exodus 34:14 indicates.',
+      scriptures: ['Isaiah 31:7', 'Isaiah 2:5-8', 'Exodus 34:14']
+    },
+    {
+      id: 'ip1-ch24-sword-not-man', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'How did Isaiah foretell the destruction of the Assyrian army?',
+      options: [
+        'The Assyrian would be turned back by a storm of hail that would destroy his siege works.',
+        'The Assyrian would be defeated by the chariots of Egypt in a great battle in the valley.',
+        'The Assyrian would be swallowed by an earthquake that would open beneath his camp.',
+        'The Assyrian would be struck by a deadly plague that would spread through his camp in one night.',
+        'The Assyrian would fall by a sword not of a man, and his young men would be forced labor.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:8: “The Assyrian must fall by the sword, not that of a man; and a sword, not that of earthling man, will devour him. And he must flee because of the sword, and his own young men will come to be for forced labor itself.” When the showdown came, Jerusalem’s inhabitants did not even have to draw their swords, for the cream of Assyria’s troops were devoured by the sword of Jehovah, and Sennacherib fled home after 185,000 of his warriors died at the hand of Jehovah’s angel, as 2 Kings 19:35-37 relates.',
+      scriptures: ['Isaiah 31:8', '2 Kings 19:35-37']
+    },
+    {
+      id: 'ip1-ch24-sennacherib-end', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What became of Sennacherib after his army was destroyed?',
+      options: [
+        'He returned to Nineveh, repented, and became a worshiper of Jehovah until he died.',
+        'He returned home and was later assassinated by his own sons while bowing to Nisroch.',
+        'He fell on his own sword outside the walls of Jerusalem when his army was routed.',
+        'He was killed by the angel of Jehovah in the night along with all of his warriors.',
+        'He was captured by the Babylonians and spent the rest of his life in a prison cell in Babylon.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that as for Assyrian King Sennacherib, he had to flee because of the sword, and after the death of 185,000 of his warriors at the hand of Jehovah’s angel he returned home, and later, while bowing to his god Nisroch, he was assassinated by his own sons, as 2 Kings 19:35-37 records. In the end it was Sennacherib, not Hezekiah, who was left with fearful emotions, for at Isaiah 31:9 Jehovah says: “His own crag will pass away out of sheer fright, and because of the signal his princes must be terrified.”',
+      scriptures: ['2 Kings 19:35-37', 'Isaiah 31:9']
+    },
+    {
+      id: 'ip1-ch24-hezekiah-example', topic: 'living', src: 'ip-1-ch24',
+      stem: 'What example did Hezekiah set for those who face trials today?',
+      options: [
+        'Though he was wise, he sent envoys to Babylon to ask for help against the Assyrians.',
+        'Though he was wealthy, he paid the tribute from his own treasury to buy off the enemy.',
+        'Though he was pious, he refused to listen to the prophet and trusted in the temple treasures only.',
+        'Though he was young, he gathered the army and led it out against the Assyrian camp.',
+        'Though he was afraid, he had faith and sought Jehovah’s guidance rather than that of man.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that no one, including Hezekiah, could foresee how Jehovah would deliver Jerusalem, yet Hezekiah’s way of dealing with the crisis provides an excellent example for those who face trials today, as 2 Corinthians 4:16-18 shows. In view of the terrifying reputation of the Assyrians he understandably was afraid, as 2 Kings 19:3 indicates, but still he had faith in Jehovah and sought his guidance, not man’s, and God-fearing Christians today may also experience intense emotion under stress, yet if we throw all our anxiety upon Jehovah he will care for us, as 1 Peter 5:7 promises.',
+      scriptures: ['2 Corinthians 4:16-18', '2 Kings 19:3', '1 Peter 5:7']
+    },
+    {
+      id: 'ip1-ch24-crag-fright', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What does Isaiah 31:9 say about Sennacherib’s refuge and his princes?',
+      options: [
+        'His own crag will become a strong tower, and his princes will rejoice in the victory.',
+        'His own crag will be forgotten by his sons, and his princes will rule in his place.',
+        'His own crag will be covered with gold, and his princes will bring gifts to Zion.',
+        'His own crag will pass away out of sheer fright, and his princes will be terrified.',
+        'His own crag will be found by his enemies, and his princes will be taken captive.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 31:9: “‘His own crag will pass away out of sheer fright, and because of the signal his princes must be terrified,’ is the utterance of Jehovah, whose light is in Zion and whose furnace is in Jerusalem.” Sennacherib’s gods, his “crag,” the refuge in which he had trusted, failed him and passed away out of sheer fright, as it were, and even Sennacherib’s princes were of little help, for they too were struck with terror.',
+      scriptures: ['Isaiah 31:9']
+    },
+    {
+      id: 'ip1-ch24-only-refuge', topic: 'bible', src: 'ip-1-ch24',
+      stem: 'What clear message comes from the account of the Assyrian’s downfall?',
+      options: [
+        'No nation can survive forever, because every empire eventually falls to another stronger one.',
+        'No prophet should speak of deliverance until the enemy has withdrawn from the land.',
+        'No army should march against a city that trusts in its own gods and its own walls.',
+        'No weapon or power can frustrate Jehovah’s purposes, and he alone is a lasting refuge.',
+        'No king should make a treaty with a weaker nation, because it will surely be broken.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says this part of Isaiah’s prophecy provides a clear message for any would-be opposer of God, namely that there is no weapon, no power, no device that can frustrate Jehovah’s purposes, as Isaiah 41:11, 12 shows. At the same time, those who claim to serve God yet turn away from him to seek security in fleshly things will meet with disappointment, and any who have not looked to the Holy One of Israel will see Jehovah bring in what is calamitous, as Isaiah 31:1, 2 warns, so truly the only real and lasting refuge is Jehovah God, as Psalm 37:5 indicates.',
+      scriptures: ['Isaiah 41:11, 12', 'Isaiah 31:1, 2', 'Psalm 37:5']
     }
   ];
 
