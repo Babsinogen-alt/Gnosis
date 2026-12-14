@@ -2532,6 +2532,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 21, pp. 274-287', title: 'Jehovah’s Hand Becomes High',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000041',
       summary: 'Isaiah 25:1–27:13 blends songs of praise with pronouncements of judgment. Jehovah makes a fortified city a crumbling ruin, yet he is a refuge to the meek and spreads a banquet of well-oiled dishes for all peoples on his mountain, where he swallows up death forever and wipes tears from every face. Haughty Moab is trodden down like straw, while Judah sings of a strong city whose walls are salvation. The prophet longs for Jehovah’s name and memorial, the wicked refuse to see his high hand, and a chastened people are freed from “other masters.” Isaiah 26:19 promises, “Your dead ones will live,” and the chapter closes with the killing of Leviathan, the sea monster, and a vineyard that Jehovah waters night and day.'
+    },
+    'ip-1-ch22': {
+      pub: 'ip', ref: 'Chapter 22, pp. 288-301', title: 'Isaiah Foretells Jehovah’s ‘Strange Deed’',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000042',
+      summary: 'Isaiah 28:1–29:24 exposes the false security of Ephraim and Judah. Samaria trusts in Syria, Jerusalem in Assyria, and both are spiritually drunk. Ephraim’s “eminent crown” is trampled, yet Jehovah becomes a garland of beauty to the remnant. Judah’s leaders make “a covenant with Death,” but Jehovah lays in Zion a tried stone, a sure foundation, and sweeps their refuge of lies away. He rises up to do his “strange deed,” fighting against his own professed people, while discipline is measured like a farmer threshing cumin. Jerusalem, called Ariel, becomes an altar hearth, her enemies scatter like chaff, and those once deaf hear the words of the book.'
     }
   };
 
@@ -34739,6 +34744,300 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 27:12, 13, which says that Jehovah will beat off the fruit from the flowing stream of the River Euphrates to the torrent valley of Egypt, so that the sons of Israel will be picked up one after the other, and that there will be a blowing on a great horn, so that those perishing in the land of Assyria and those dispersed in the land of Egypt will come and bow down to Jehovah in the holy mountain in Jerusalem. Following his victory in 539 B.C.E., Cyrus issued a decree freeing all the Jews in his empire, as Ezra 1:1-4 records.',
       scriptures: ['Isaiah 27:12, 13', 'Ezra 1:1-4']
+    },
+    {
+      id: 'ip1-ch22-alliances', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'In whom did Israel and Judah place their security?',
+      options: [
+        'Samaria looked to Babylon, and Jerusalem rested her hope on the Medes and Persians.',
+        'Samaria looked to Tyre, and Jerusalem looked to the ships of Tarshish.',
+        'Samaria looked to Judah, and Jerusalem rested her hope on the Philistine cities.',
+        'Samaria looked to Assyria, and Jerusalem rested her hope on Egypt and Ethiopia.',
+        'Samaria looked to Syria, and Jerusalem rested her hope on ruthless Assyria.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that for a brief moment Israel and Judah felt secure, for their leaders had forged political alliances with larger, more powerful nations in an effort to find safety in a dangerous world. Samaria, the capital of Israel, had turned to neighboring Syria, while Jerusalem, the capital of Judah, had rested her hope on ruthless Assyria. In addition to trusting in new political allies, some in the northern kingdom may have expected Jehovah to protect them despite their continuing to use golden calves in worship, as Isaiah 28:1-3 implies.',
+      scriptures: ['Isaiah 28:1-3']
+    },
+    {
+      id: 'ip1-ch22-ephraim-crown', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'Of what were the leaders of Ephraim proud, and why were they “drunkards”?',
+      options: [
+        'They were proud of their wealth, but drunk with the trade of the ships of Tarshish.',
+        'They were proud of their crown of independence, but drunk with an alliance against Judah.',
+        'They were proud of their temple, but drunk with the wine of the festival of ingathering at Samaria.',
+        'They were proud of their wisdom, but drunk with the teachings of the Assyrian priests.',
+        'They were proud of their army, but drunk with the spoils taken from the Philistines.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that Ephraim, the most prominent of the ten northern tribes, came to stand for the entire kingdom of Israel, and that its capital Samaria enjoyed a beautiful and commanding location at “the head of the fertile valley.” Ephraim’s leaders were proud of their “eminent crown” of independence from the Davidic kingship in Jerusalem, but they were “drunkards,” spiritually inebriated because of their alliance with Syria against Judah, as the woe at Isaiah 28:1-3 shows.',
+      scriptures: ['Isaiah 28:1-3']
+    },
+    {
+      id: 'ip1-ch22-early-fig', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'To what did Isaiah compare the fading beauty of Ephraim?',
+      options: [
+        'To a vine that is cut down and thrown into the fire before it ever bears any grapes.',
+        'To a blossom of the almond tree, which falls before the fruit has had time to form.',
+        'To a cistern that is cracked and can no longer hold any of the water that is poured into it.',
+        'To a lamp that flickers and goes out when there is no more oil left in it.',
+        'To an early fig before summer, which the seer swallows down while it is in his palm.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:4, which says that the fading flower of Ephraim’s decoration of beauty upon the head of the fertile valley must become like the early fig before summer, that, when the seer sees it, while it is yet in his palm, he swallows it down. Ephraim would fall into the hand of Assyria, a sweet morsel to be consumed in a single bite, yet Isaiah’s judgment prophecies are tempered with hope, for faithful individuals would survive with Jehovah’s help, as Isaiah 28:5, 6 shows.',
+      scriptures: ['Isaiah 28:4', 'Isaiah 28:5, 6']
+    },
+    {
+      id: 'ip1-ch22-crown-remaining', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What would Jehovah of armies become to the ones remaining over of his people?',
+      options: [
+        'A crown of decoration and a garland of beauty, and a spirit of justice to the judge.',
+        'A river of living water and a fountain that never runs dry in the heat of the summer.',
+        'A trumpet of alarm and a voice of warning to those who dwell in the land.',
+        'A pillar of cloud by day and a pillar of fire by night to lead them in the way.',
+        'A wall of fire around the city and a shield before the gates of the temple.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:5, 6: “Jehovah of armies will become as a crown of decoration and as a garland of beauty to the ones remaining over of his people, and as a spirit of justice to the one sitting in the judgment, and as mightiness to those turning away the battle from the gate.” Even though the nation would fall, faithful individuals would survive with Jehovah’s help, so the judgment prophecies are tempered with hope.',
+      scriptures: ['Isaiah 28:5, 6']
+    },
+    {
+      id: 'ip1-ch22-samaria-fall', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'When did Samaria meet her demise, and why should Judah not gloat?',
+      options: [
+        'In 539 B.C.E. the Persians took the city, but Judah would be honored among the nations.',
+        'In 740 B.C.E. the Assyrians devastated the land, but Jehovah would also settle with Judah.',
+        'In 332 B.C.E. the Greeks destroyed the city, but Judah would keep her temple and worship.',
+        'In 70 C.E. the Romans destroyed the city, but Judah would be restored within a single generation.',
+        'In 607 B.C.E. the Babylonians destroyed the city, but Judah would be spared for her sake.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the day of reckoning for Samaria came in 740 B.C.E. when the Assyrians devastated the land and the northern kingdom ceased to exist as an independent nation. Judah’s land would also be invaded by Assyria, and later Babylon would destroy her capital, though during Isaiah’s lifetime her temple and priesthood remained in operation. Judah should certainly not gloat over her northern neighbor, for Jehovah would also settle accounts with Judah and her leaders for their disobedience and lack of faith, as Isaiah 28:7, 8 shows.',
+      scriptures: ['Isaiah 28:7, 8']
+    },
+    {
+      id: 'ip1-ch22-judah-drunk', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'In what way were Judah’s priest and prophet “drunk”?',
+      options: [
+        'They were drunk with the wealth of the temple and neglected the poor of the land.',
+        'They were drunk with the wine of the festivals and could not perform their duties.',
+        'They were spiritually intoxicated by overconfidence in human alliances and lacked faith.',
+        'They were intoxicated by the wisdom of Egypt and taught the people to worship the stars of heaven.',
+        'They were intoxicated by the praises of the people and sought only their own glory.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that literal drunkenness in God’s house would have been bad enough, but these priests and prophets were spiritually intoxicated, their minds beclouded by overconfidence in human alliances, as Isaiah 28:7, 8 describes when it says that priest and prophet have gone astray because of intoxicating liquor and have reeled as to decision. They had deceived themselves into thinking that their course was the only practical one, and in their spiritually inebriated state they spewed out revolting, unclean expressions.',
+      scriptures: ['Isaiah 28:7, 8']
+    },
+    {
+      id: 'ip1-ch22-command-upon-command', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'How did Judah’s leaders mock Isaiah’s message?',
+      options: [
+        'They said he should go to Samaria and preach his message to the drunkards there.',
+        'They said he was a false prophet who had been bought by the king of Assyria.',
+        'They said his words were the words of a madman and drove him from the temple.',
+        'They said he was far too old to understand the politics of the nations that surrounded the land of Judah.',
+        'They said he spoke to them as to infants: “command upon command… here a little, there a little.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Judah’s leaders mocked Isaiah, accusing him of speaking to them as if they were infants, and quotes Isaiah 28:9, 10: “Whom will one instruct in knowledge . . . ? Those who have been weaned from the milk, those moved away from the breasts? For it is ‘command upon command, command upon command, measuring line upon measuring line, measuring line upon measuring line, here a little, there a little.’” In the original Hebrew this verse is a repetitious rhyme, rather like a child’s nursery rhyme, so Isaiah’s message sounded childish to them.',
+      scriptures: ['Isaiah 28:9, 10']
+    },
+    {
+      id: 'ip1-ch22-covenant-death', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What was Judah’s supposed “covenant with Death”?',
+      options: [
+        'A boast that political alliances would keep death and Sheol away from the nation.',
+        'A promise by the priests to offer sacrifices for all who died in the coming siege.',
+        'A treaty with Babylon that promised the safe return of the exiles to their land.',
+        'A pact with the Philistines to buy grain from them in the years of famine.',
+        'An agreement with Egypt to bury the dead of Judah in the valley of the kings.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:14, 15, where the leaders say: “We have concluded a covenant with Death; and with Sheol we have effected a vision; the overflowing flash flood, in case it should pass through, will not come to us, for we have made a lie our refuge and in falsehood we have concealed ourselves.” Judah’s leaders bragged that their political alliances insulated them from defeat, but their hollow refuge would not shield them, and similarly Christendom’s close relationship with world leaders will not protect her, as Revelation 17:16, 17 shows.',
+      scriptures: ['Isaiah 28:14, 15', 'Revelation 17:16, 17']
+    },
+    {
+      id: 'ip1-ch22-tried-stone', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What is the “tried stone” that Jehovah lays as a foundation in Zion?',
+      options: [
+        'Jesus Christ, the precious corner of a sure foundation, as the apostle Peter showed.',
+        'The Law of Moses, which was to remain in force until the Messiah appeared.',
+        'King Hezekiah, whose faith saved Jerusalem from the army of Assyria in his day.',
+        'The temple that Solomon built, which stood as a sure foundation for the worship of Jehovah.',
+        'The city of Jerusalem itself, which Jehovah founded on the holy mountain.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:16, 17, where Jehovah says: “Here I am laying as a foundation in Zion a stone, a tried stone, the precious corner of a sure foundation. No one exercising faith will get panicky.” Not long afterward faithful King Hezekiah was enthroned and his kingdom was saved, but these words are not fulfilled in him, for the apostle Peter, quoting Isaiah, showed that Jesus Christ is the “tried stone,” as 1 Peter 2:6 states, and no one exercising faith in him need have any fear, as Matthew 4:8-10 illustrates.',
+      scriptures: ['Isaiah 28:16, 17', '1 Peter 2:6']
+    },
+    {
+      id: 'ip1-ch22-flood-dissolve', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What would happen to Judah’s covenant with Death?',
+      options: [
+        'It would be transferred to Babylon, and the Babylonians would honor its terms.',
+        'It would be renewed, and the nation would enjoy peace for another seventy years.',
+        'It would be broken by Egypt, and the Egyptians would demand a heavier tribute.',
+        'It would be dissolved, and the overflowing flash flood would make her a trampling place.',
+        'It would be forgotten, because the priests would hide the record of it in the temple treasury.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:18, 19, where Jehovah says: “Your covenant with Death will certainly be dissolved,” and that when the overflowing flash flood passes through, they must also become for it a trampling place, and that as often as it passes through it must become nothing but a reason for quaking. When the armies of Babylon passed through the land, Jehovah exposed Judah’s political refuge as the lie that it was, and there is a powerful lesson in what happens to those who put confidence in alliances with the nations.',
+      scriptures: ['Isaiah 28:18, 19']
+    },
+    {
+      id: 'ip1-ch22-couch-short', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'How did Isaiah illustrate the inadequacy of Judah’s protection?',
+      options: [
+        'The house is too small for the family, and the roof leaks when the rain comes down.',
+        'The well is too deep for drawing water, and the rope is too short to reach the bottom.',
+        'The couch is too short for stretching out, and the woven sheet too narrow for wrapping up.',
+        'The field is too stony for planting, and the seed is too little to fill the storehouse with grain.',
+        'The wall is too low for defense, and the gate is too wide for the guards to hold it.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:20: “The couch has proved too short for stretching oneself on, and the woven sheet itself is too narrow when wrapping oneself up.” It was as if the leaders of Judah were to lie down to take their ease but in vain, for either their feet stuck out in the cold or the cover was too narrow to wrap up in. That was the uncomfortable situation in Isaiah’s day, and it is the situation today for any who put their trust in Christendom’s refuge of a lie.',
+      scriptures: ['Isaiah 28:20']
+    },
+    {
+      id: 'ip1-ch22-strange-deed', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What is Jehovah’s “strange deed,” and why is it unusual?',
+      options: [
+        'He sends hail from heaven to destroy the armies that are gathered against Jerusalem.',
+        'He rises up as at Perazim and Gibeon to fight against those professing to be his people.',
+        'He causes the sun to stand still over Gibeon so that Israel may finish the battle.',
+        'He turns the waters of the Euphrates aside so that the city may be entered by night.',
+        'He raises up a deliverer from among the nations to free his people from their many enemies.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:21, where Jehovah says he will rise up just as at Mount Perazim and be agitated just as in the low plain near Gibeon, that he may do his deed—his deed is strange—and work his work—his work is unusual. In David’s day Jehovah gave notable victories over the Philistines at those places, as 1 Chronicles 14:10-16 records, and in Joshua’s day he caused the sun to stand still over Gibeon, as Joshua 10:8-14 shows. Now, however, he would fight against those who professed to be his people, as Habakkuk 1:5-7 also foretold.',
+      scriptures: ['Isaiah 28:21', '1 Chronicles 14:10-16', 'Joshua 10:8-14']
+    },
+    {
+      id: 'ip1-ch22-scoffers', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What warning did Isaiah give to those inclined to scoff at his message?',
+      options: [
+        'Do not be afraid, so that you may stand firm in the day of the coming invasion of the land.',
+        'Do not be proud, so that you may be exalted when the Kingdom is established.',
+        'Do not be silent, so that the people may hear and turn from their wicked ways.',
+        'Do not be scoffers, so that your bands may not grow strong, for extermination is decided.',
+        'Do not be idle, so that you may have food in the day of the siege of the city.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 28:22: “Do not show yourselves scoffers, in order that your bands may not grow strong, for there is an extermination, even something decided upon, that I have heard of from the Sovereign Lord, Jehovah of armies, for all the land.” Although the leaders scoffed, Isaiah’s message was true, for he had heard it from Jehovah, with whom those leaders were in a covenant relationship, and similarly today Christendom’s leaders scoff when they hear of Jehovah’s “strange deed,” even though the message is found in the Bible they claim to represent.',
+      scriptures: ['Isaiah 28:22']
+    },
+    {
+      id: 'ip1-ch22-farmer-discipline', topic: 'living', src: 'ip-1-ch22',
+      stem: 'How does the farmer illustration show Jehovah’s balance in administering discipline?',
+      options: [
+        'As a farmer threshes delicate cumin gently, Jehovah adjusts discipline to the individual.',
+        'As a farmer threshes all his grain alike, Jehovah punishes all wrongdoers in the same way.',
+        'As a farmer waits for the harvest, Jehovah delays his discipline until the end of the age.',
+        'As a farmer waters his field, Jehovah blesses the righteous without any need of discipline.',
+        'As a farmer burns the chaff, Jehovah destroys the wicked without any hope of mercy.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that as for sincere individuals who do not follow those leaders, Jehovah will readjust them and restore them to his favor, as the illustration at Isaiah 28:23-29 shows. Just as a farmer uses gentler methods to thresh a more delicate grain such as cumin, so Jehovah adjusts his discipline according to the individual and the circumstances, never being arbitrary or heavy-handed but acting with a view to the potential rehabilitation of erring ones, as Jeremiah 30:11 also indicates.',
+      scriptures: ['Isaiah 28:23-29', 'Jeremiah 30:11']
+    },
+    {
+      id: 'ip1-ch22-ariel', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What does “Ariel” mean, and what would Jerusalem become?',
+      options: [
+        'It possibly means “The City of David,” and the city would become his royal capital.',
+        'It possibly means “The House of Bread,” and the city would become a place of plenty.',
+        'It possibly means “The Altar Hearth of God,” and the city would become an altar hearth.',
+        'It possibly means “The Mountain of God,” and the city would become a holy mountain.',
+        'It possibly means “The Gate of God,” and the city would become the gate of all the nations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says “Ariel” possibly means “The Altar Hearth of God,” and that here it evidently refers to Jerusalem, where the temple with its altar of sacrifice was located, as Isaiah 29:1, 2 shows. The Jews followed the routine of holding festivals and offering sacrifices there, but Jehovah took no pleasure in their worship, as Hosea 6:6 indicates, and he decreed that the city itself would become an “altar hearth” in a different sense, running with blood and subjected to fire when the Babylonians besieged it in 607 B.C.E., as Isaiah 29:3, 4 describes.',
+      scriptures: ['Isaiah 29:1, 2', 'Hosea 6:6']
+    },
+    {
+      id: 'ip1-ch22-powder-chaff', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What becomes of the enemies who cover the land of God’s people?',
+      options: [
+        'They become like birds that settle on the fields and eat up the seed that was sown.',
+        'They become like fine powder and chaff, dispersed with thunder, quaking, and fire.',
+        'They become like grasshoppers that devour every green thing in the land.',
+        'They become like lions that roar over their prey and none can take it away.',
+        'They become like a flood that sweeps away everything that is in its path.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that before the fateful time Judah did from time to time have a king who obeyed Jehovah’s Law, and then Jehovah fought for his people, so that even though the enemy might cover the land they became like “fine powder” and “chaff,” and in his own due time Jehovah dispersed them “with thunder and with quaking and with a great sound, storm wind and tempest, and the flame of a devouring fire,” as Isaiah 29:5, 6 records.',
+      scriptures: ['Isaiah 29:5, 6']
+    },
+    {
+      id: 'ip1-ch22-hungry-dream', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'To what did Isaiah compare the frustrated hopes of Jerusalem’s attackers?',
+      options: [
+        'To a farmer who sows his seed but the birds eat it before it can sprout.',
+        'To a thirsty man who finds a well but cannot reach the water with his rope.',
+        'To a hungry man who dreams of eating but wakes up as hungry as he was before.',
+        'To a merchant who loads his ships but a storm sinks them before they can reach port.',
+        'To a traveler who sees the city ahead but finds the gates shut against him.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says hostile armies may eagerly anticipate sacking Jerusalem and gorging themselves on the spoils of war, but they are in for a rude awakening, as Isaiah 29:7, 8 shows: like a starving man who dreams that he is feasting and then wakes up as hungry as ever, the enemies of Judah will not enjoy the feast they so eagerly anticipated. This happened when the Assyrian army under Sennacherib threatened Jerusalem in Hezekiah’s day, for in one night 185,000 of its warriors died without a human hand being raised, and dreams of conquest will again be frustrated when Gog of Magog attacks, as Ezekiel 38:10-12 and Ezekiel 39:6, 7 foretell.',
+      scriptures: ['Isaiah 29:7, 8', 'Ezekiel 38:10-12', 'Ezekiel 39:6, 7']
+    },
+    {
+      id: 'ip1-ch22-sealed-book', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'What did the vision of everything become for the spiritually drunk leaders of Judah?',
+      options: [
+        'Like the sound of a trumpet that no one is able to understand or explain.',
+        'Like a dream that is forgotten as soon as the dreamer wakes in the morning.',
+        'Like a song sung in a foreign language that the hearers cannot translate.',
+        'Like the words of a book that is sealed up, which no one is able to read aloud.',
+        'Like a riddle that only the priests of the temple are allowed to interpret for the people.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 29:9-12, where the prophet says: “Linger, you men, and be amazed; blind yourselves, and be blinded. They have become intoxicated, but not with wine,” and then says that Jehovah has poured a spirit of deep sleep on them, closing the eyes of the prophets, so that for them the vision of everything becomes like the words of the book that has been sealed up, which they give to someone knowing the writing, and he has to say: “I am unable, for it is sealed up.”',
+      scriptures: ['Isaiah 29:9-12']
+    },
+    {
+      id: 'ip1-ch22-lips-heart', topic: 'living', src: 'ip-1-ch22',
+      stem: 'Why would Jehovah call Judah’s religious leaders to account?',
+      options: [
+        'They refused to pay the tithes and withheld the portion of the priests and Levites.',
+        'They offered the wrong sacrifices and neglected the festivals of Jehovah.',
+        'They made an alliance with Assyria without asking counsel of the prophets.',
+        'They honored him with their lips while their hearts were far away from him.',
+        'They built high places and burned incense to the gods of the surrounding nations.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 29:13, 14, where Jehovah says: “For the reason that this people have come near with their mouth, and they have glorified me merely with their lips, and they have removed their heart itself far away from me, and their fear toward me becomes men’s commandment that is being taught, therefore here I am, the One that will act wonderfully again with this people.” Their wisdom would perish, and the same thing happened in the first century after the self-styled wise leaders of the Jews led the nation astray, as Matthew 15:8, 9 and Romans 11:8 show.',
+      scriptures: ['Isaiah 29:13, 14', 'Matthew 15:8, 9']
+    },
+    {
+      id: 'ip1-ch22-potter-clay', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'How did Isaiah expose the leaders who thought their schemes were hidden?',
+      options: [
+        'He showed that the walls of the palace have ears and report all that is said.',
+        'He showed that the prophets are able to read the secret thoughts of every man’s heart.',
+        'He showed that the night has no darkness that can hide a man from his God.',
+        'He showed that the nations will expose the secrets of Judah before the world.',
+        'He showed that the clay cannot say to its Maker, “He did not make me at all.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 29:15, 16, where the prophet says: “Woe to those who are going very deep in concealing counsel from Jehovah himself, and whose deeds have occurred in a dark place, while they say: ‘Who is seeing us, and who is knowing of us?’ The perversity of you men! Should the potter himself be accounted just like the clay?” No matter how well concealed the leaders thought they were, they stood “naked and openly exposed” to the eyes of God, as Hebrews 4:13 states, and true wisdom begins with the fear of Jehovah, as Psalm 111:10 shows.',
+      scriptures: ['Isaiah 29:15, 16', 'Hebrews 4:13']
+    },
+    {
+      id: 'ip1-ch22-deaf-hear', topic: 'bible', src: 'ip-1-ch22',
+      stem: 'In what sense would “deaf ones” hear the words of the book?',
+      options: [
+        'It is a prophecy that the sealed book would be opened by an angel at the end of days.',
+        'It is a picture of the nations listening while the Jews read the Law aloud.',
+        'It is a promise that the book would be read aloud in a language all could understand.',
+        'It is a physical healing: the deaf would be cured when the Messiah walked the earth.',
+        'It is a spiritual healing: the formerly deaf hear God’s message and are corrected.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that “deaf ones” will “hear the words of the book,” the message from God’s Word, as Isaiah 29:17-24 shows, and that this is not a healing of physical deafness but a spiritual healing, as the comparison with Luke 7:22 indicates. Isaiah once again points forward to the establishment of the Messianic Kingdom and the restoration of true worship by the Messiah’s rule, which has taken place in our time, and millions of sincere ones are allowing themselves to be corrected by Jehovah and are learning to praise him, as Psalm 150:6 anticipates.',
+      scriptures: ['Isaiah 29:17-24', 'Luke 7:22', 'Psalm 150:6']
     }
   ];
 
