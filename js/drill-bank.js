@@ -2472,6 +2472,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 9, pp. 98-111', title: 'Trust in Jehovah in the Face of Adversity',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000029',
       summary: 'Isaiah chapters 7 and 8 contrast the prophet, who trusted Jehovah when Syria and Israel besieged Jerusalem, with King Ahaz, who gave way to fear. Jehovah offered Ahaz a sign and gave the sign of Immanuel, meaning “With Us Is God,” which Matthew later applied to Jesus. Because Ahaz turned to Assyria instead of Jehovah, Assyria became Judah’s oppressor, pictured as flies, bees, a hired razor, and a flooding river that reaches to the neck. Those who fear Jehovah rather than a political conspiracy find him a sacred place, and Isaiah and his sons serve as signs and miracles.'
+    },
+    'ip-1-ch10': {
+      pub: 'ip', ref: 'Chapter 10, pp. 118-127', title: 'The Promise of a Prince of Peace',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000030',
+      summary: 'Isaiah 8:19–9:7 shows Judah rejecting Jehovah’s law and turning to spirit mediums while a spiritual famine grips the land. Those who seek direction must go “to the law and to the attestation.” The gloom of Galilee of the nations gives way to a great light when Jesus begins his ministry in Capernaum, and the yoke is shattered “as in the day of Midian.” Isaiah foretells the child whose prophetic name is Wonderful Counselor, Mighty God, Eternal Father, Prince of Peace, whose rule of justice and righteousness will have no end, accomplished by the zeal of Jehovah of armies.'
     }
   };
 
@@ -31319,6 +31324,272 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that when the Assyrians threaten Jerusalem, Jehovah’s angel strikes down 185,000 of them, as Isaiah 37:33-37 records, showing that God is with his people and the royal line of David. During the coming battle of Armageddon, Jehovah will likewise send the Greater Immanuel not only to dash his enemies to pieces but also to rescue all those who trust in him, as Psalm 2:2, 9, 12 shows.',
       scriptures: ['Isaiah 37:33-37', 'Psalm 2:2, 9, 12']
+    },
+    {
+      id: 'ip1-ch10-cain', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'What has mankind experienced since the birth of the first human baby, Cain?',
+      options: [
+        'Cain became a murderer, and mankind has since known countless murders and no peace.',
+        'Cain repented of his anger and was appointed a judge over the early human family.',
+        'Cain brought hope to a condemned race, and his descendants made peace with God.',
+        'Cain built the first city of refuge, and mankind learned to live together in peace and safety.',
+        'Cain offered acceptable sacrifice, and his family line produced the promised Seed.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that some six thousand years ago the first human baby was born, and his name was Cain. Neither his parents, nor the angels, nor even the Creator had seen a human baby before, and this newborn infant could have brought hope to a condemned human race, but he became a murderer, as 1 John 3:12 records. Since then mankind has witnessed countless other murders, and humans, inclined as they are to do bad, are not at peace with one another or with God, as Genesis 6:5 and Isaiah 48:22 show.',
+      scriptures: ['1 John 3:12', 'Genesis 6:5']
+    },
+    {
+      id: 'ip1-ch10-jesus-peace', topic: 'jesus', src: 'ip-1-ch10',
+      stem: 'What did the birth of Jesus make possible for mankind?',
+      options: [
+        'It removed the need for faith, since peace with God now comes by birth rather than belief.',
+        'It restored the kingdom of Israel to its former glory under a descendant of David.',
+        'It ended all warfare among the nations from the first century onward until our day.',
+        'It opened the way for humans to be at peace with God and to gain everlasting life now.',
+        'It guaranteed that every person born thereafter would inherit eternal life automatically.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that far from being a murderer, Jesus opened the way for humans to be at peace with God and to gain everlasting life, as John 3:16 and 1 Corinthians 15:55 show. Isaiah prophesied that Jesus would be called “Prince of Peace,” as Isaiah 9:6 records, and he would offer his own life in behalf of mankind, making possible the forgiveness of sins, as Isaiah 53:11 indicates.',
+      scriptures: ['John 3:16', 'Isaiah 9:6']
+    },
+    {
+      id: 'ip1-ch10-spiritism', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'To whom did many in Judah turn for help instead of Jehovah, and what did this involve?',
+      options: [
+        'They turned to the prophets of Baal, who promised rain for the parched land.',
+        'They turned to the Assyrian king, who demanded that they worship his gods.',
+        'They turned to spiritistic mediums in order to speak with the dead at night.',
+        'They turned to the priests of the temple, asking them to offer more sacrifices.',
+        'They turned to the Egyptian magicians, who claimed to control the river Nile.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that, sadly, many in Judah turned to Satan, not to Jehovah, not invoking Satan by name but engaging in spiritism, looking for answers to their problems by trying to communicate with the dead, as King Saul did, as 1 Samuel 28:1-20 records. Isaiah points to this apostasy at Isaiah 8:19, asking: “Should there be application to dead persons in behalf of living persons?”',
+      scriptures: ['Isaiah 8:19', '1 Samuel 28:1-20']
+    },
+    {
+      id: 'ip1-ch10-law-attestation', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'What are “the law” and “the attestation” to which people should go for direction?',
+      options: [
+        'God’s written Word, the Bible, including his laws and the record of his dealings.',
+        'The words of the kings of Judah, who sat on the throne of David as God’s anointed.',
+        'The inscription on the large tablet that Isaiah wrote before faithful witnesses.',
+        'The oral traditions that the Jewish elders had handed down from generation to generation.',
+        'The counsel of the spirit mediums, whose utterances were tested by the priests.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah’s law banning spiritism, together with his other commands, is not hidden in Judah but is preserved in writing. Today his Word is available in its completed form in writing; it is the Bible, which includes not only a compilation of divine laws and regulations but also an account of God’s dealings with his people, and this account forms an attestation, or testimony. Isaiah answers where the Israelites should go for direction: “To the law and to the attestation!”, as Isaiah 8:20a records.',
+      scriptures: ['Isaiah 8:20']
+    },
+    {
+      id: 'ip1-ch10-light-of-dawn', topic: 'living', src: 'ip-1-ch10',
+      stem: 'Why does merely quoting the Bible not bring a person any “light of dawn”?',
+      options: [
+        'Because the Hebrew Scriptures were not yet completed in the days of the prophet Isaiah.',
+        'Because enlightenment comes solely through the priests, who alone may read the Scriptures.',
+        'Because the Bible can be understood only by those who have studied the original languages.',
+        'Because the light of dawn is reserved for the anointed and not for the great crowd.',
+        'Such quoting is empty unless it comes with doing God’s will and shunning uncleanness.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says some Israelites dabbling in spiritism may profess respect for the written Word of God, but such claims are empty and hypocritical, as Isaiah 8:20b shows. Quoting Scripture will not lead to any “light of dawn,” or enlightenment from Jehovah, if it is not accompanied by a doing of Jehovah’s will and a shunning of unclean practices.',
+      scriptures: ['Isaiah 8:20']
+    },
+    {
+      id: 'ip1-ch10-famine', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'What kind of famine did the prophet Amos foretell would come upon the land?',
+      options: [
+        'A famine that would last seven years because the locusts had devoured every crop.',
+        'A drought that would dry up the Jordan River and leave the temple without water.',
+        'A famine, not for bread, and a thirst, not for water, but for hearing Jehovah’s words.',
+        'A shortage of sacrificial animals that would bring the temple worship in Jerusalem to a halt.',
+        'A siege so severe that parents would eat their own children within the city walls.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that decades earlier Amos prophesied: “Look! There are days coming,” is the utterance of the Sovereign Lord Jehovah, “and I will send a famine into the land, a famine, not for bread, and a thirst, not for water, but for hearing the words of Jehovah,” as Amos 8:11 records. Judah, hard pressed and hungry, is now in the throes of just such a spiritual famine, as Isaiah 8:21 shows.',
+      scriptures: ['Amos 8:11', 'Isaiah 8:21']
+    },
+    {
+      id: 'ip1-ch10-blame', topic: 'living', src: 'ip-1-ch10',
+      stem: 'How did many in Judah react to the hardness of their times, and how do many react today?',
+      options: [
+        'They repented and returned to the law, just as many today respond to the good news.',
+        'They fled to the mountains for safety, just as many today seek refuge far away from the cities.',
+        'They consulted the priests, just as many today look to religious leaders for comfort.',
+        'They blamed their king and even Jehovah, just as many today blame God for human wickedness.',
+        'They humbly confessed their sins, just as many today turn to God in times of distress.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 8:21b, which says that because he is hungry and has made himself feel indignant, he will actually call down evil upon his king and upon his God and will certainly peer upward. Many will blame their human king for leading them into this situation, and some will even foolishly blame Jehovah for their calamities, as Jeremiah 44:15-18 illustrates. Today, many respond in a similar way, blaming God for tragedies caused by human wickedness.',
+      scriptures: ['Isaiah 8:21', 'Jeremiah 44:15-18']
+    },
+    {
+      id: 'ip1-ch10-galilee', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'Why was the northern region called “Galilee of the nations,” and how was it treated with contempt?',
+      options: [
+        'It was given to Hiram of Tyre, who sold its twenty cities back to the king of Israel.',
+        'Many of its cities were inhabited by non-Israelites, and Assyria conquered and resettled it.',
+        'Its people spoke a foreign language, and the priests refused to let them enter the temple.',
+        'It was the site of the golden calf, and the kings of Judah later laid it waste in war.',
+        'It belonged to the Philistines, who had taken it from the Israelites in the days of the judges.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Galilee is a territory in the northern kingdom of Israel, and in Isaiah’s prophecy it includes “the land of Zebulun and the land of Naphtali” and also “the way by the sea,” as Isaiah 9:1 records. In Isaiah’s day the region is called “Galilee of the nations,” likely because many of its cities are inhabited by non-Israelites. The pagan Assyrians conquer it, take the Israelites into exile, and resettle the region with pagans, so that the ten-tribe northern kingdom disappears from history, as 2 Kings 17:5, 6, 18, 23, 24 records.',
+      scriptures: ['Isaiah 9:1', '2 Kings 17:5, 6']
+    },
+    {
+      id: 'ip1-ch10-later-time', topic: 'jesus', src: 'ip-1-ch10',
+      stem: 'What was the “later time” when the land of Zebulun and Naphtali came to be honored?',
+      options: [
+        'The time of the apostles, when the good news was first preached in Galilee.',
+        'The time of Christ’s earthly ministry, when he made his home in Capernaum.',
+        'The time of Ezra, when the returning exiles rebuilt the temple in Jerusalem.',
+        'The time of Hezekiah, when Jehovah’s angel struck down the Assyrian army.',
+        'The time of the Maccabees, when the Jews threw off the yoke of the Syrian kings.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the apostle Matthew answers this question in his record of the earthly ministry of Jesus, showing that Jesus took up residence in Capernaum beside the sea in the districts of Zebulun and Naphtali, that there might be fulfilled what was spoken through Isaiah, as Matthew 4:13-16 records. Yes, “the later time” foretold by Isaiah is the time of Christ’s earthly ministry, when Jesus began to announce: “The kingdom of the heavens has drawn near,” as Matthew 4:17 shows.',
+      scriptures: ['Matthew 4:13-16', 'Matthew 4:17']
+    },
+    {
+      id: 'ip1-ch10-great-light', topic: 'jesus', src: 'ip-1-ch10',
+      stem: 'What is the “great light” that the people walking in darkness saw?',
+      options: [
+        'Jesus’ work while on earth and the blessings resulting from his ransom sacrifice.',
+        'The glory that filled the temple at its inauguration in the days of Solomon.',
+        'The pillar of fire that led Israel out of Egypt and through the wilderness.',
+        'The transfiguration, when Jesus’ face shone as bright as the sun before his disciples.',
+        'The star that guided the astrologers from the east to the child at Bethlehem.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:2: “The people that were walking in the darkness have seen a great light.” By the first century C.E., the light of truth had been hidden by pagan falsehoods, and Jewish religious leaders had compounded the problem by holding to their religious tradition, as Matthew 15:6 shows. When Jesus the Messiah appeared, the eyes of many humble people were opened, and his work while on earth and the blessings resulting from his sacrifice are aptly characterized in Isaiah’s prophecy as “a great light,” as John 8:12 indicates.',
+      scriptures: ['Isaiah 9:2', 'John 8:12']
+    },
+    {
+      id: 'ip1-ch10-rejoicing', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'What reason did those who responded to the light have for great rejoicing?',
+      options: [
+        'The prophets had promised that no one in Israel would ever have to die again.',
+        'The temple had been cleansed and its sacrificial services were restored in full.',
+        'The Assyrian army had withdrawn from the land and left the people in peace.',
+        'The Roman authorities had granted them freedom to worship without any interference.',
+        'Honesthearted ones came forward in great numbers, like rejoicing at a harvest.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that as a result of the preaching activity of Jesus and his followers, honesthearted ones came forward, showing themselves desirous of worshiping Jehovah with spirit and truth, as John 4:24 shows. Isaiah 9:3 compares their joy to the rejoicing in the harvesttime and to those who are joyful when they divide up the spoil. Three thousand were baptized on the day of Pentecost 33 C.E., and shortly afterward “the number of the men became about five thousand,” as Acts 2:41 and 4:4 record.',
+      scriptures: ['Isaiah 9:3', 'Acts 2:41']
+    },
+    {
+      id: 'ip1-ch10-midian', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'What does Isaiah mean when he says the yoke was shattered “as in the day of Midian”?',
+      options: [
+        'The ark of the covenant was carried into battle and the Midianites fled in terror.',
+        'The Midianites repented and became servants of Jehovah in the days of the judges.',
+        'The prophet Elijah called down fire from heaven on the Midianite camp and destroyed it completely.',
+        'Midian and Israel made a treaty that guaranteed peace for the next seventy years.',
+        'Jehovah routed Midian by Gideon’s hand, and the oppression of his people ended for good.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the Midianites conspired with the Moabites to lure Israel into sin, as Numbers 25:1-9 and 31:15, 16 record, and later terrorized the Israelites by raiding their villages and farms for seven years, as Judges 6:1-6 shows. Then Jehovah, through his servant Gideon, routed Midian’s armies, and after that “day of Midian” there is no evidence that Jehovah’s people ever again suffered at the hands of the Midianites, as Judges 8:28 indicates.',
+      scriptures: ['Judges 6:1-6', 'Judges 8:28']
+    },
+    {
+      id: 'ip1-ch10-warfare-end', topic: 'kingdom', src: 'ip-1-ch10',
+      stem: 'What does Isaiah 9:5 indicate about the future of warfare?',
+      options: [
+        'Soldiers will beat their swords into plowshares but will keep their spears for defense.',
+        'Weapons will be stored in the temple as a memorial of Jehovah’s past victories.',
+        'Every boot of the tramping soldier and every bloodstained mantle will be burned.',
+        'The nations will give up warfare voluntarily as they learn the ways of the Prince of Peace.',
+        'Warfare will continue but will be limited to a single final battle at Armageddon.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:5, which says every boot of the one tramping with tremors and the mantle rolled in blood have even come to be for burning as food for fire. The tremors caused by the tramping of the boots of marching soldiers will never again be felt, and the bloody uniforms of combat-hardened warriors will no longer be seen. War will be no more, as Psalm 46:9 also foretells.',
+      scriptures: ['Isaiah 9:5', 'Psalm 46:9']
+    },
+    {
+      id: 'ip1-ch10-wonderful-counselor', topic: 'jesus', src: 'ip-1-ch10',
+      stem: 'In what way is Jesus a “Wonderful Counselor”?',
+      options: [
+        'His counsel is always wise, perfect, and infallible and leads to everlasting life.',
+        'He gives counsel only to the anointed, leaving the great crowd to learn from the elders.',
+        'His counsel consists mainly of reprimands and chastisement for the sins of his people.',
+        'He counsels the angels in heaven but has left no teaching for life on the earth.',
+        'He rarely offers advice, preferring to let his disciples learn from their own mistakes.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that when on earth Jesus Christ provided wonderful counsel, and crowds were astounded at his way of teaching, as Matthew 7:28 records. He is a wise and empathetic Counselor, with an extraordinary understanding of human nature, and his counsel is not restricted to reprimands or chastisement but is more often in the form of instruction and loving advice. Jesus’ counsel is wonderful because it is always wise, perfect, and infallible, and when followed it leads to everlasting life, as John 6:68 shows.',
+      scriptures: ['Matthew 7:28', 'John 6:68']
+    },
+    {
+      id: 'ip1-ch10-mighty-god', topic: 'bible', src: 'ip-1-ch10',
+      stem: 'Why does the title “Mighty God” not make Jesus equal to Jehovah?',
+      options: [
+        'The title was given to him by the nations, who did not understand his true position.',
+        'He is Mighty God, not Almighty God, and he never sought to be equal to his Father.',
+        'He shares the title with the judges of Israel, who were also called Mighty God.',
+        'He was called Mighty God only after his resurrection, when he received that title.',
+        'The title means that he is one of three persons who together make up Jehovah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jesus is also “Mighty God” and “Eternal Father,” but this does not mean that he usurps the authority and position of Jehovah, who is “God our Father,” as 2 Corinthians 1:2 shows. He gave no consideration to a seizure, namely, that he should be equal to God, as Philippians 2:6 records, and he is called Mighty God, not Almighty God. Jesus never thought of himself as God Almighty, for he spoke of his Father as “the only true God,” as John 17:3 indicates.',
+      scriptures: ['Philippians 2:6', 'John 17:3']
+    },
+    {
+      id: 'ip1-ch10-eternal-father', topic: 'kingdom', src: 'ip-1-ch10',
+      stem: 'Why can Jesus be called “Eternal Father”?',
+      options: [
+        'He will adopt every person who ever lived, whether obedient or disobedient.',
+        'He is the father of the angels, whom he created before the founding of the earth.',
+        'He replaced Jehovah as the Father of all who exercise faith in his name.',
+        'He has power and authority to give obedient humans the prospect of eternal life.',
+        'He fathered the human race when he created Adam in the garden of Eden.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the title “Eternal Father” refers to the Messianic King’s power and authority to give humans the prospect of eternal life on earth, as John 11:25, 26 shows. The legacy of our first parent, Adam, was death, but Jesus, the last Adam, “became a life-giving spirit,” as 1 Corinthians 15:22, 45 and Romans 5:12, 18 indicate, and just as he will live forever, so obedient mankind will enjoy the benefits of his fatherhood eternally, as Romans 6:9 shows.',
+      scriptures: ['1 Corinthians 15:22, 45', 'Romans 6:9']
+    },
+    {
+      id: 'ip1-ch10-prince-of-peace', topic: 'worship', src: 'ip-1-ch10',
+      stem: 'How do subjects of the “Prince of Peace” act even now?',
+      options: [
+        'They refuse to pay taxes to governments that maintain standing armies.',
+        'They withdraw from society and live apart in communities of their own making.',
+        'They have beaten their swords into plowshares and do not nurse hatreds.',
+        'They serve as soldiers only in wars that they consider to be defensive.',
+        'They leave the settling of disputes entirely to the elders of their towns.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that even today, those subjecting themselves to the rule of the “Prince of Peace” have ‘beaten their swords into plowshares and their spears into pruning shears,’ as Isaiah 2:2-4 records. They do not nurse hatreds because of political, territorial, racial, or economic differences, and they are united in the worship of the one true God, Jehovah, working to maintain peaceful relations with their neighbors, as Ephesians 4:2, 3 shows.',
+      scriptures: ['Isaiah 2:2-4', 'Ephesians 4:2, 3']
+    },
+    {
+      id: 'ip1-ch10-justice-righteousness', topic: 'kingdom', src: 'ip-1-ch10',
+      stem: 'How will the Prince of Peace exercise his authority over his subjects?',
+      options: [
+        'By means of the priests and elders, who will rule each city under his direction.',
+        'By means of justice and by means of righteousness, not by any tyrannical means.',
+        'By means of force, since imperfect humans cannot be trusted to obey willingly.',
+        'By means of the Law of Moses, which will be restored throughout the whole earth.',
+        'By means of angelic overseers, who will report every wrongdoing to the King.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 9:7a, which says that to the abundance of the princely rule and to peace there will be no end, upon the throne of David and upon his kingdom, in order to establish it firmly and to sustain it by means of justice and by means of righteousness, from now on and to time indefinite. In exercising his authority as the Prince of Peace, Jesus will not resort to tyrannical means, and his subjects will not be stripped of their free will and subjugated by force.',
+      scriptures: ['Isaiah 9:7']
+    },
+    {
+      id: 'ip1-ch10-zeal', topic: 'living', src: 'ip-1-ch10',
+      stem: 'What does Isaiah’s conclusion, “The very zeal of Jehovah of armies will do this,” mean for us?',
+      options: [
+        'Jehovah will wait until all the nations have repented before establishing lasting peace.',
+        'Jehovah’s zeal guarantees that every person will eventually be saved regardless of conduct.',
+        'Jehovah’s zeal is directed against the nations alone and not against unfaithful servants.',
+        'Jehovah will accomplish his purpose only if his people show enough zeal on their own.',
+        'Jehovah acts wholeheartedly, so those who long for peace should serve him wholeheartedly.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah acts with zeal and does nothing in a halfhearted way, so we can be sure that whatever he promises, he will fully accomplish, as Isaiah 9:7b records. If anyone longs to enjoy everlasting peace, let him serve Jehovah wholeheartedly, and like Jehovah God and Jesus, the Prince of Peace, may all servants of God be “zealous for fine works,” as Titus 2:14 shows.',
+      scriptures: ['Isaiah 9:7', 'Titus 2:14']
     }
   ];
 
