@@ -2487,6 +2487,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 12, pp. 144-156', title: 'Do Not Be Afraid of the Assyrian',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000032',
       summary: 'Isaiah 10:5-34 shows Jehovah using the Assyrian as “the rod” for his anger against apostate Israel, yet the Assyrian goes beyond his commission by scheming to annihilate nations and boasting against Jerusalem. Samaria fell in 740 B.C.E., but Jerusalem survived because Hezekiah restored pure worship. Sennacherib’s boasts are answered: the ax cannot magnify itself over the one chopping with it. Jehovah promised that the yoke would be wrecked “because of the oil,” and in one night an angel killed 185,000 Assyrians. Today Christendom resembles Samaria, the United Nations is the modern Assyrian, and Jehovah’s people need not be afraid.'
+    },
+    'ip-1-ch13': {
+      pub: 'ip', ref: 'Chapter 13, pp. 157-170', title: 'Salvation and Rejoicing Under the Messiah’s Reign',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000033',
+      summary: 'Isaiah 11:1–12:6 describes the Messiah as a twig from the stump of Jesse, anointed with Jehovah’s spirit of wisdom, understanding, counsel, mightiness, knowledge, and fear of Jehovah. He judges the lowly with righteousness and does not judge by mere appearance. Under his reign the wolf lies down with the lamb and the earth is filled with the knowledge of Jehovah. The root of Jesse stands as a signal for the peoples, and Jehovah gathers the dispersed remnant, removing every barrier and opening a highway out of Assyria. Isaiah 12 bursts into songs of praise: “God is my salvation,” and “draw water out of the springs of salvation.”'
     }
   };
 
@@ -32132,6 +32137,272 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says true Christians can face the future without fear if they keep their relationship with Jehovah strong and if they make the doing of his will their primary concern in life, as Matthew 6:33 shows. Then they need “fear nothing bad,” as Psalm 23:4 records, and with their eyes of faith they will see God’s mighty arm raised high, not to punish them, but to shield them from his enemies, hearing the reassuring words at Isaiah 10:24: “Do not be afraid.”',
       scriptures: ['Matthew 6:33', 'Psalm 23:4']
+    },
+    {
+      id: 'ip1-ch13-twigs', topic: 'jesus', src: 'ip-1-ch13',
+      stem: 'What do the “twig” and the “sprout” out of the stump of Jesse indicate about the Messiah?',
+      options: [
+        'He would spring up suddenly without any human ancestry or family line at all.',
+        'He would be a foreign ruler whom Jehovah would graft into the nation of Israel.',
+        'He would be a descendant of Jesse through his son David, who was anointed as king.',
+        'He would rebuild the stump of the dynasty of Saul and restore its former glory.',
+        'He would come from the priestly line of Aaron rather than from the tribe of Judah at all.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:1: “There must go forth a twig out of the stump of Jesse; and out of his roots a sprout will be fruitful.” It says “twig” and “sprout” both indicate that the Messiah will be the descendant of Jesse through his son David, who was anointed with oil as king of Israel, as 1 Samuel 16:13 and Jeremiah 23:5 show. When the true Messiah arrives, this “sprout,” from the house of David, is to produce good fruit.',
+      scriptures: ['Isaiah 11:1', '1 Samuel 16:13']
+    },
+    {
+      id: 'ip1-ch13-nazarene', topic: 'jesus', src: 'ip-1-ch13',
+      stem: 'How did Matthew apparently apply Isaiah 11:1 when he wrote that Jesus was called a Nazarene?',
+      options: [
+        'The town of Nazareth was built on the stump of a tree that Jesse had planted.',
+        'The word Nazarene means “anointed one” in the Hebrew language of the prophets.',
+        'The prophets had foretold that the Messiah would be born in the town of Nazareth.',
+        'The Hebrew word for “sprout” is netser, apparently related to the name Nazarene.',
+        'Nazareth was the city of David, where the kings of Judah had always been crowned.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the gospel writer Matthew alluded to the words of Isaiah 11:1 when he said that Jesus’ being called “a Nazarene” fulfilled the words of the prophets, as Matthew 2:23 records. Because he was brought up in the town of Nazareth, Jesus was called a Nazarene, a name apparently related to the Hebrew word used in Isaiah 11:1 for “sprout,” for the Hebrew word for “sprout” is neʹtser and for “Nazarene” is Nots·riʹ, as Luke 2:39, 40 also shows.',
+      scriptures: ['Matthew 2:23', 'Luke 2:39, 40']
+    },
+    {
+      id: 'ip1-ch13-spirit', topic: 'jesus', src: 'ip-1-ch13',
+      stem: 'What qualities of Jehovah’s spirit settle down upon the Messiah?',
+      options: [
+        'The spirit of prophecy and of tongues, of healing and of the working of miracles.',
+        'The spirit of adoption and of sonship, by which he cries out, “Abba, Father!”',
+        'The spirit of life and of immortality, by which he will never see corruption.',
+        'The spirit of wisdom and understanding, of counsel and mightiness, and of knowledge.',
+        'The spirit of judgment and of wrath, of zeal for the Law and of jealousy for Mount Zion.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:2, 3a, which says that upon him the spirit of Jehovah must settle down, the spirit of wisdom and of understanding, the spirit of counsel and of mightiness, the spirit of knowledge and of the fear of Jehovah. The Messiah is anointed, not with oil, but with God’s holy spirit, and this happens at Jesus’ baptism, when John the Baptizer sees God’s holy spirit descending on Jesus in the form of a dove, as Luke 3:22 records.',
+      scriptures: ['Isaiah 11:2, 3', 'Luke 3:22']
+    },
+    {
+      id: 'ip1-ch13-ask-spirit', topic: 'living', src: 'ip-1-ch13',
+      stem: 'What did Jesus promise his followers concerning holy spirit?',
+      options: [
+        'Holy spirit was given only to the apostles and cannot be received by others today.',
+        'The Father will give holy spirit to those asking him, so we should keep asking.',
+        'Holy spirit is received automatically at baptism, so there is no need to ask for it.',
+        'Holy spirit was withdrawn from the earth after the death of the last apostle.',
+        'Holy spirit comes only through the elders, who lay their hands on the members.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Luke 11:13, where Jesus declares: “If you, although being wicked, know how to give good gifts to your children, how much more so will the Father in heaven give holy spirit to those asking him!” Hence we should never hesitate to ask God for holy spirit, nor cease to cultivate its wholesome fruitage of “love, joy, peace, long-suffering, kindness, goodness, faith, mildness, self-control,” as Galatians 5:22, 23 lists, and Jehovah promises to answer the request of Jesus’ followers for “wisdom from above,” as James 1:5 shows.',
+      scriptures: ['Luke 11:13', 'Galatians 5:22, 23']
+    },
+    {
+      id: 'ip1-ch13-fear', topic: 'living', src: 'ip-1-ch13',
+      stem: 'What is the “fear of Jehovah” that the Messiah displays?',
+      options: [
+        'A fear of the nations, which moves him to seek their favor before acting.',
+        'A fear that the angels feel, who tremble whenever they enter God’s presence.',
+        'A respectful awe and loving reverence for God, not a terror of his condemnation.',
+        'A fear that keeps him from drawing close to Jehovah in prayer and worship.',
+        'A constant dread that God might destroy him if he makes the very smallest mistake.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jesus certainly is not terrified by God, fearful of his condemnation, but the Messiah has a respectful awe of God, a loving reverence for him. A God-fearing person desires always to “do the things pleasing to him,” as Jesus does, as John 8:29 records, and by word and example Jesus teaches that there is no greater joy than walking every day in the wholesome fear of Jehovah, as Isaiah 11:3 shows.',
+      scriptures: ['Isaiah 11:3', 'John 8:29']
+    },
+    {
+      id: 'ip1-ch13-judge', topic: 'org', src: 'ip-1-ch13',
+      stem: 'How does the Messiah judge, and what example does he set for those judging in the congregation?',
+      options: [
+        'He judges by the wealth and standing of those who come before his court.',
+        'He leaves all judging to the elders and never renders a decision himself.',
+        'He judges according to the testimony of at least two or three official witnesses only.',
+        'He does not judge by mere appearance or by mere hearsay, but he sees the heart.',
+        'He judges according to the traditions that the religious leaders have handed down.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:3b, which says he will not judge by any mere appearance to his eyes, nor reprove simply according to the thing heard by his ears. In his capacity as Judge of all mankind, the Messiah is not swayed by false arguments, clever courtroom tactics, rumors, or superficial factors such as wealth, but he discerns “the secret person of the heart,” as 1 Peter 3:4 suggests, and his superlative example serves as the model for all who are called upon to judge matters in the Christian congregation, as 1 Corinthians 6:1-4 shows.',
+      scriptures: ['Isaiah 11:3', '1 Corinthians 6:1-4']
+    },
+    {
+      id: 'ip1-ch13-lowly', topic: 'kingdom', src: 'ip-1-ch13',
+      stem: 'How will the Messiah deal with the lowly ones and with the wicked?',
+      options: [
+        'He will judge all people alike, showing no special concern for the lowly ones.',
+        'He will judge the nations by means of angels and never speak to them himself.',
+        'He will delay all judgment until the end of the thousand years of his reign.',
+        'He will punish the lowly for their poverty and reward the rich for their great wealth.',
+        'He will judge the lowly with righteousness and strike the earth with his mouth’s rod.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:4, 5, which says that with righteousness he must judge the lowly ones, and with uprightness he must give reproof in behalf of the meek ones of the earth, and he must strike the earth with the rod of his mouth. When God calls this system of things to account, the Messiah will “strike the earth” with his authoritative voice, issuing a judgment of destruction for all the wicked, as Psalm 2:9 and Revelation 19:15 indicate, and eventually there will be no wicked people left to disturb the peace of mankind, as Psalm 37:10, 11 shows.',
+      scriptures: ['Isaiah 11:4, 5', 'Psalm 37:10, 11']
+    },
+    {
+      id: 'ip1-ch13-peace-animals', topic: 'kingdom', src: 'ip-1-ch13',
+      stem: 'What picture of peace does Isaiah paint for the restored land?',
+      options: [
+        'The lion continues to hunt but is forbidden to harm any of the children.',
+        'The wild animals are driven out of the land and kept in the desert forever.',
+        'The land is cleared of all wild animals so that the people can live without any danger.',
+        'The domestic animals are given to the wild beasts as food to keep the peace.',
+        'The wolf resides with the male lamb and the lion eats straw just like the bull.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:6-9, which says the wolf will actually reside for a while with the male lamb, and with the kid the leopard itself will lie down, and a mere little boy will be leader over them, and even the lion will eat straw just like the bull. Notice that the peace described here results from the knowledge of Jehovah, so more is involved than mere safety from wild animals, for neither on the way home nor in their restored land will the Israelites need to fear wild beasts or beastlike men, as Isaiah 35:8-10 and Isaiah 65:25 indicate.',
+      scriptures: ['Isaiah 11:6-9', 'Isaiah 65:25']
+    },
+    {
+      id: 'ip1-ch13-knowledge', topic: 'bible', src: 'ip-1-ch13',
+      stem: 'What will cause the peace described in Isaiah 11:6-9, and what is its larger fulfillment?',
+      options: [
+        'The fear of punishment, which will force the nations to keep the peace by force.',
+        'The knowledge of Jehovah, which has changed personalities since Jesus was enthroned.',
+        'The rebuilding of Jerusalem, which will become the capital of the whole earth.',
+        'The rule of human kings, who will enforce peace among the nations by treaty.',
+        'The removal of all wild animals, which will make the whole land safe for children again.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the peace described at Isaiah 11:6-9, especially at Isaiah 11:9, results from the knowledge of Jehovah, and the earth will certainly be filled with the knowledge of Jehovah as the waters are covering the very sea. This prophecy has a larger fulfillment, for in 1914 Jesus was enthroned on heavenly Mount Zion, and in 1919 the remaining ones of “the Israel of God” experienced release from Babylonish captivity, as Galatians 6:16 shows. “Accurate knowledge,” the knowledge of Jehovah, has changed personalities, as Colossians 3:9, 10 records, and formerly violent people have become peaceable, as Ephesians 4:17-24 indicates.',
+      scriptures: ['Isaiah 11:9', 'Colossians 3:9, 10']
+    },
+    {
+      id: 'ip1-ch13-1914', topic: 'kingdom', src: 'ip-1-ch13',
+      stem: 'When did “that day” referred to by Isaiah begin in the modern-day fulfillment?',
+      options: [
+        'In 1919, when the remnant was released from Babylonish captivity and restored.',
+        'In 70 C.E., when the Roman armies destroyed the city of Jerusalem and its temple.',
+        'In 33 C.E., when Jesus was resurrected and ascended to the right hand of God.',
+        'In 537 B.C.E., when the Jews returned from Babylon and rebuilt the temple.',
+        'In 1914, when the Messiah was enthroned as King of God’s heavenly Kingdom above.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the modern-day fulfillment, “that day” referred to by Isaiah began when the Messiah was enthroned as King of God’s heavenly Kingdom in 1914, as Luke 21:10, 2 Timothy 3:1-5, and Revelation 12:10 indicate. Since then Jesus Christ has been a clear signal, a rallying point, for spiritual Israel and for people of all nations who long for righteous government, and under the Messiah’s direction the good news of the Kingdom has been carried to all the nations, as Matthew 24:14 and Mark 13:10 foretold.',
+      scriptures: ['Luke 21:10', 'Matthew 24:14']
+    },
+    {
+      id: 'ip1-ch13-paradise', topic: 'kingdom', src: 'ip-1-ch13',
+      stem: 'Can we reasonably expect Isaiah’s words about peace to have a literal fulfillment in the new world?',
+      options: [
+        'Yes, but wild animals will continue to harm humans until the end of the Millennium.',
+        'Yes, all earth’s inhabitants will enjoy peaceful conditions like those in Eden.',
+        'Yes, but only the 144,000 anointed ones will experience it after their resurrection.',
+        'No, the promise of peace was fulfilled only in the first century congregation.',
+        'No, the prophecy applies only to the return from Babylon and to nothing beyond it.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the restored Paradise, it seems reasonable to think that Isaiah’s prophecy will have a further, perhaps more literal, fulfillment. The prophecy gives to all who will live under the Messiah’s rule the same assurance that it gave to the returning Israelites: they and their children will not feel threatened by harm from any source, human or animal. Under the Messiah’s Kingdom rule, all earth’s inhabitants will enjoy peaceful conditions like those that Adam and Eve enjoyed in Eden, and under the wise and loving rule of the King Jesus Christ everything will be just as it should be, as Matthew 6:9, 10 and 2 Peter 3:13 show.',
+      scriptures: ['Matthew 6:9, 10', '2 Peter 3:13']
+    },
+    {
+      id: 'ip1-ch13-signal', topic: 'jesus', src: 'ip-1-ch13',
+      stem: 'What did the “root of Jesse” stand as, and what did it signal in 537 B.C.E.?',
+      options: [
+        'A rallying point for war; it summoned the Jews to fight against their enemies.',
+        'A signal for the peoples; Jerusalem called the dispersed remnant to return and rebuild.',
+        'A warning to the nations; it announced the coming destruction of Babylon by Cyrus.',
+        'A sign of judgment; it showed that Jehovah had forever rejected the house of David and his throne.',
+        'A boundary marker; it showed the tribes where the land of Israel began and ended.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:10, which says there will be the root of Jesse standing up as a signal for the peoples, and to him even the nations will turn inquiringly, and his resting-place must become glorious. Back in 537 B.C.E., Jerusalem, the city that David had made the national capital, served as a signal, calling a faithful remnant of the dispersed Jewish people to return and rebuild the temple, as the decree of Cyrus allowed, as Ezra 1:1-4 records.',
+      scriptures: ['Isaiah 11:10', 'Ezra 1:1-4']
+    },
+    {
+      id: 'ip1-ch13-paul-quote', topic: 'bible', src: 'ip-1-ch13',
+      stem: 'How did the apostle Paul apply Isaiah 11:10 in his letter to the Romans?',
+      options: [
+        'He showed that the Law of Moses had been abolished for the sake of the nations.',
+        'He showed that the Jews alone would rule with Christ in the heavenly Kingdom.',
+        'He showed that people of the nations would rest their hope on the root of Jesse.',
+        'He showed that the Gentiles had to become proselytes before they could be saved.',
+        'He showed that Jerusalem would be rebuilt before the Messianic King could appear.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the apostle Paul quoted Isaiah 11:10 to show that in his day people of the nations would have a place in the Christian congregation. Quoting the Septuagint rendering of this verse, he wrote at Romans 15:12: “Isaiah says: ‘There will be the root of Jesse, and there will be one arising to rule nations; on him nations will rest their hope.’” Moreover, the prophecy reaches even further, down to our day when people of the nations show their love for Jehovah by supporting the anointed brothers of the Messiah, as Matthew 25:31-40 shows.',
+      scriptures: ['Romans 15:12', 'Matthew 25:31-40']
+    },
+    {
+      id: 'ip1-ch13-unity', topic: 'org', src: 'ip-1-ch13',
+      stem: 'What unity will God’s people enjoy, both upon returning from Babylon and today?',
+      options: [
+        'The returning exiles will be organized under the priests, who alone will govern them.',
+        'The northern tribes will rule over Judah, since their kingdom was the larger of the two.',
+        'Judah will punish Ephraim for its apostasy before the temple can be rebuilt.',
+        'Each tribe will return to its own territory and keep apart from the other tribes.',
+        'Ephraim will not be jealous of Judah, and all will serve Jehovah as one united people.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:13, 14, which says the jealousy of Ephraim must depart, and even those showing hostility to Judah will be cut off; Ephraim itself will not be jealous of Judah, nor will Judah show hostility toward Ephraim. When the Jews return from Babylon, they will no longer be divided into two nations, and members from all tribes will return unitedly to their land, as Ezra 6:17 records. Still more impressive is the unity of “the Israel of God,” whose 12 symbolic tribes have for almost 2,000 years enjoyed a unity based on love, as Colossians 3:14 and Revelation 7:4-8 show.',
+      scriptures: ['Isaiah 11:13, 14', 'Colossians 3:14']
+    },
+    {
+      id: 'ip1-ch13-highway', topic: 'bible', src: 'ip-1-ch13',
+      stem: 'How will Jehovah overcome the barriers that hinder his people’s return?',
+      options: [
+        'He will dry up the tongue of the Egyptian sea and open a highway out of Assyria.',
+        'He will give the exiles ships so that they can return by way of the Great Sea.',
+        'He will allow the exiles to remain in Babylon until the way home is made ready.',
+        'He will command the rivers to change their course so that the exiles can cross them.',
+        'He will send the Persian army to escort the exiles safely back to their homeland.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:15, 16, which says Jehovah will certainly cut off the tongue of the Egyptian sea and wave his hand at the River in the glow of his spirit, and he must strike it in its seven torrents, and he will actually cause people to walk in their sandals, and there must come to be a highway out of Assyria for the remnant of his people. It is Jehovah who will remove all impediments to his people’s return, even barriers as formidable as a tongue of the Red Sea or as impassable as the Euphrates, so that a person can cross without having to take off his sandals.',
+      scriptures: ['Isaiah 11:15, 16']
+    },
+    {
+      id: 'ip1-ch13-water', topic: 'worship', src: 'ip-1-ch13',
+      stem: 'What joyful invitation does Isaiah 12:3 extend, and what does the name “Jah Jehovah” convey?',
+      options: [
+        'Pour out water before the altar; the doubled name is used only by the priests.',
+        'Bathe in the pool of Siloam; the doubled name shows that God has two witnesses.',
+        'Draw water out of the springs of salvation; doubling the divine name heightens praise.',
+        'Store water in cisterns for the siege; the doubled name promises a long supply.',
+        'Draw water from the rivers of Babylon; the doubled name marks the end of the long exile.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 12:2, 3: “Look! God is my salvation. I shall trust and be in no dread; for Jah Jehovah is my strength and my might, and he came to be the salvation of me.” With exultation the people will draw water out of the springs of salvation. As an abbreviated form of the name Jehovah, “Jah” is used in the Bible to convey heightened feelings of praise and gratitude, and using the expression “Jah Jehovah,” doubling the divine name, raises the intensity of praise to God to an even higher level.',
+      scriptures: ['Isaiah 12:2, 3']
+    },
+    {
+      id: 'ip1-ch13-declare', topic: 'org', src: 'ip-1-ch13',
+      stem: 'Who today make Jehovah’s dealings known among the nations, and what are they called?',
+      options: [
+        'The kings of the earth, who have been appointed as protectors of true worship.',
+        'The nations of the earth, who have been entrusted with the message of the Kingdom of God.',
+        'The angels, who alone are able to declare Jehovah’s name throughout the earth.',
+        'Anointed Christians with their other sheep companions, a chosen race and holy nation.',
+        'The priests of Christendom, who have been given the keys of the kingdom.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 12:4, 5, which says: “Give thanks to Jehovah, you people! Call upon his name. Make known among the peoples his dealings.” Since 1919, anointed Christians, later with the help of their “other sheep” companions, have ‘declared abroad the excellencies of the one that called them out of darkness into his wonderful light,’ and they are “a chosen race, a holy nation” set apart for this purpose, as John 10:16 and 1 Peter 2:9 show.',
+      scriptures: ['Isaiah 12:4, 5', '1 Peter 2:9']
+    },
+    {
+      id: 'ip1-ch13-cry-out', topic: 'worship', src: 'ip-1-ch13',
+      stem: 'With what exclamation does Isaiah 12 conclude?',
+      options: [
+        'Cry out shrilly and shout for joy, O inhabitress of Zion, for great is the Holy One.',
+        'Weep and wail, O inhabitress of Zion, for the day of Jehovah is close at hand.',
+        'Sing a new song, O inhabitress of Zion, because the temple has been rebuilt.',
+        'Be silent, O inhabitress of Zion, until the Messiah comes to rule in your very midst.',
+        'Flee to the mountains, O inhabitress of Zion, for the Assyrian is coming up.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 12:6: “Cry out shrilly and shout for joy, O you inhabitress of Zion, for great in the midst of you is the Holy One of Israel!” The Holy One of Israel is Jehovah God himself, and anointed ones declare that Jehovah’s holy name is put on high and share in making it known in all the earth, leading all of Jehovah’s worshipers in rejoicing in his provision for their salvation.',
+      scriptures: ['Isaiah 12:6']
+    },
+    {
+      id: 'ip1-ch13-gather', topic: 'bible', src: 'ip-1-ch13',
+      stem: 'How does Jehovah “again offer his hand” to his people who are scattered among the nations?',
+      options: [
+        'He leads a faithful remnant of Israel and Judah home from the nations as if by the hand.',
+        'He gathers only the tribe of Judah, since the northern tribes had been rejected forever.',
+        'He leaves the scattered ones where they are until the Messiah himself comes to gather them.',
+        'He sends the exiles back to Babylon so that they can rebuild the city of Nineveh.',
+        'He asks the nations to send the exiles home as a gesture of goodwill toward Israel.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:11, 12, which says Jehovah will again offer his hand, a second time, to acquire the remnant of his people who will remain over from Assyria and from Egypt and from Pathros and from Cush and from Elam and from Shinar and from Hamath and from the islands of the sea, and he will raise up a signal for the nations and gather the dispersed ones of Israel. As if taking them by the hand, Jehovah will lead a faithful remnant of both Israel and Judah out from the nations to which they have been scattered and will bring them safely home, which happens in a minor way in 537 B.C.E. and more gloriously from 1919 onward, as Revelation 5:9 indicates.',
+      scriptures: ['Isaiah 11:11, 12', 'Revelation 5:9']
     }
   ];
 
