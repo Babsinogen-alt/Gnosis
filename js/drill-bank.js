@@ -2522,6 +2522,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 19, pp. 247-260', title: 'Jehovah Profanes the Pride of Tyre',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000039',
       summary: 'Isaiah 23:1-18 pronounces judgment on Tyre, the wealthy Phoenician port whose ships traded as far as Tarshish. The sailors howl when they learn at Kittim that their home port is despoiled, and Sidon is ashamed because the sea has lost her children. Jehovah of armies gives the counsel to profane the pride of all beauty, for Tyre grew rich by selling his people. The Chaldeans, not the Assyrians, would breach her towers, and the island-city would be forgotten seventy years, then return to her hire. In the end her profit would become something holy, used to feed and clothe Jehovah’s people.'
+    },
+    'ip-1-ch20': {
+      pub: 'ip', ref: 'Chapter 20, pp. 261-273', title: 'Jehovah Is King',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000040',
+      summary: 'Isaiah 24:1-23 foretells the desolation of Judah. Jehovah empties the land and scatters its inhabitants, and no one is exempt—priest and people, master and servant, buyer and seller alike go into exile, because the people bypassed God’s laws and broke the lasting covenant. Joy departs: the vine withers, tambourines and harps fall silent, and the gate is crushed to rubble. Yet a remnant survives, like olives left on the tree and grapes left for gleaning, and they cry out joyfully, “Decoration to the Righteous One!” After the shaking of the land, Jehovah turns his attention to the army of the height and the kings of the ground, and he becomes King in Zion, while sun and moon are abashed before his glory.'
     }
   };
 
@@ -34113,6 +34118,272 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says the trap of putting the pursuit of material things ahead of all else ensnared Tyre, and that her example stands as a warning to nations and individuals today. How much better to follow the admonition of the apostle Paul, who urges Christians “not to be high-minded, and to rest their hope, not on uncertain riches, but on God, who furnishes us all things richly for our enjoyment,” at 1 Timothy 6:17, and John warns against loving the world at 1 John 2:15.',
       scriptures: ['1 Timothy 6:17', '1 John 2:15']
+    },
+    {
+      id: 'ip1-ch20-nations-wrath', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'Which nations are named as experiencing Jehovah’s wrath, and what question arises about Judah?',
+      options: [
+        'The ten tribes of Israel alone, because the two-tribe kingdom had remained faithful.',
+        'The Philistines and the Phoenicians only, because they lived nearest to the land of Judah and knew it well.',
+        'Babylon, Philistia, Moab, Syria, Ethiopia, Egypt, Edom, Tyre, and Assyria, and whether Judah is exempt.',
+        'Babylon and Media only, since they were the powers that would conquer the whole earth.',
+        'Egypt, Ethiopia, and Assyria only, since the other nations had made peace with Judah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I observes that Babylon, Philistia, Moab, Syria, Ethiopia, Egypt, Edom, Tyre, and Assyria will all experience Jehovah’s wrath, since Isaiah has foretold the calamities that would befall these hostile nations and cities. It then asks what of Judah, whether her inhabitants would be exempt from punishment for their sinful ways, and answers that the historical record responds with a resounding no, as the fall of Samaria at 2 Kings 17:9-12, 16-18, 23 demonstrates.',
+      scriptures: ['2 Kings 17:9-12, 16-18, 23']
+    },
+    {
+      id: 'ip1-ch20-samaria-example', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What happened to Samaria, and why does it bode ill for Judah?',
+      options: [
+        'Because she repented at the preaching of Hosea, her people were spared the Assyrian invasion.',
+        'Because she kept offending Jehovah, her people were removed from their soil into exile in Assyria.',
+        'Because she made a treaty with Assyria, her people were allowed to remain in their own land.',
+        'Because she destroyed the golden calves, her people were blessed with peace for many years.',
+        'Because she helped Judah against Babylon, her people were honored among all the surrounding nations of the earth.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I recalls that Samaria, the capital of the ten-tribe kingdom, did not keep its covenant with God nor keep separate from the lewd practices of the nations, but “kept doing bad things to offend Jehovah,” so Jehovah got very incensed and removed them from his sight, and “Israel went off its own soil into exile in Assyria,” as 2 Kings 17:9-12, 16-18, 23 records. What happened to Israel boded ill for her sister kingdom, Judah, as Hosea 4:12-14 also shows.',
+      scriptures: ['2 Kings 17:9-12, 16-18, 23', 'Hosea 4:12-14']
+    },
+    {
+      id: 'ip1-ch20-manasseh', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What climax of wickedness is reached during the reign of King Manasseh?',
+      options: [
+        'According to Jewish tradition, he murders the faithful prophet Isaiah by having him sawed apart.',
+        'He makes a covenant with Assyria and commands the people to worship its gods.',
+        'He kills all his sons and sets up an image of Molech in the courtyard of the temple.',
+        'He forbids the reading of the Law and orders the scrolls to be burned in the streets.',
+        'He burns the temple of Jehovah and carries its vessels to the temple of Dagon in the city of Ashdod.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that a climax in the wickedness of Judah is reached during the reign of bloodthirsty King Manasseh, who according to Jewish tradition murders the faithful prophet Isaiah by commanding that he be sawed apart, as Hebrews 11:37 is compared. This wicked king kept seducing Judah and the inhabitants of Jerusalem to do worse than the nations that Jehovah had annihilated, as 2 Chronicles 33:9 records, so the land became even more polluted than when the Canaanites controlled it.',
+      scriptures: ['2 Chronicles 33:9', 'Hebrews 11:37']
+    },
+    {
+      id: 'ip1-ch20-bowl-clean', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'To what did Jehovah compare his cleansing of Jerusalem?',
+      options: [
+        'To washing a garment in the river until every stain has been removed from it.',
+        'To sweeping a threshing floor until no chaff remains on the hard ground.',
+        'To wiping a handleless bowl clean, wiping it clean and turning it upside down.',
+        'To burning a field of thorns so that no root or seed is left in the soil.',
+        'To breaking a clay jar so that none of its pieces can ever be fitted together again.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Jehovah’s words at 2 Kings 21:11-15: “Here I am bringing a calamity upon Jerusalem and Judah, of which if anyone hears both his ears will tingle. . . . I shall simply wipe Jerusalem clean just as one wipes the handleless bowl clean, wiping it clean and turning it upside down.” Like a bowl turned upside down, allowing all its contents to spill out, the land would be emptied of its human inhabitants, as Isaiah 24:1 also foretold.',
+      scriptures: ['2 Kings 21:11-15', 'Isaiah 24:1']
+    },
+    {
+      id: 'ip1-ch20-empty-land', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'How was Isaiah’s prophecy about the emptied land fulfilled?',
+      options: [
+        'Babylon destroyed Jerusalem and its temple, and most survivors were taken captive to Babylon.',
+        'A plague swept through the land and the few survivors moved to the coast of Philistia and of Tyre.',
+        'The Egyptians carried the people away and settled them in the delta of the Nile.',
+        'The Assyrians took the city and resettled its people in the cities of the Medes.',
+        'An earthquake shook the city and the inhabitants fled to the mountains of Edom.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the prophecy of Isaiah 24:1 was fulfilled when Jerusalem and its temple were destroyed by the invading Babylonian armies under King Nebuchadnezzar and when the inhabitants of Judah were decimated by sword, famine, and pestilence. Most of the Jewish survivors were taken captive to Babylon, and the few left behind fled to Egypt, so the land was wrecked and completely depopulated, with not even domestic animals remaining.',
+      scriptures: ['Isaiah 24:1']
+    },
+    {
+      id: 'ip1-ch20-no-exemptions', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'Who would be exempt from Jehovah’s coming judgment upon Judah?',
+      options: [
+        'The servants of the king, because they had guarded the city and fought in its defense.',
+        'The prophets and their families, because they had warned the people of the coming doom of the city.',
+        'No one: priest and people, master and servant, buyer and seller would all go into exile.',
+        'The priests and Levites, because they served at the temple and offered the sacrifices.',
+        'The wealthy landowners, because they had paid the tithes and the temple dues in full.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 24:2, 3, which says that it must come to be the same for the people as for the priest, the servant as for his master, the maidservant as for her mistress, the buyer as for the seller, the lender as for the borrower, and the interest taker as for the one paying the interest, and that without fail the land would be emptied and plundered. Wealth and privileges of temple service would make no difference, and no exceptions would be made.',
+      scriptures: ['Isaiah 24:2, 3']
+    },
+    {
+      id: 'ip1-ch20-broken-covenant', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'Why did Jehovah withdraw his blessing from the land of Judah?',
+      options: [
+        'The people had refused to pay the taxes that the king of Assyria had imposed on them.',
+        'The people had failed to celebrate the festival of booths for seventy years in a row.',
+        'The people had bypassed the laws, changed the regulation, and broken the lasting covenant.',
+        'The people had neglected to rebuild the walls and had left the gates without any guards at all.',
+        'The people had sold the temple vessels to the Phoenicians in exchange for cedar wood.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 24:4-6, which says that the land has gone to mourning and has faded away, and that the land was polluted under its inhabitants because they bypassed the laws, changed the regulation, and broke the indefinitely lasting covenant. That is why the curse itself has eaten up the land and those inhabiting it are held guilty, so the inhabitants decreased in number and very few mortal men remained over.',
+      scriptures: ['Isaiah 24:4-6']
+    },
+    {
+      id: 'ip1-ch20-law-covenant', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What did the Law covenant given through Moses stipulate?',
+      options: [
+        'Obedience would bring long life, and violation would bring sickness but never captivity among the nations.',
+        'Obedience would bring children, and violation would bring childlessness but not war.',
+        'Obedience would bring wealth, and violation would bring poverty but not foreign rule.',
+        'Obedience would bring peace, and violation would bring drought but never exile.',
+        'Obedience would bring rich blessing, and violation would bring loss of blessing and captivity.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that some 800 years before Isaiah’s day the Israelites willingly entered into a covenant relationship with Jehovah and agreed to abide by it, as Exodus 24:3-8 records. The terms of that Law covenant stipulated that if they obeyed Jehovah’s commandments, they would experience his rich blessing, but if they violated the covenant, they would lose his blessing and be taken captive by their enemies, as Exodus 19:5, 6 and Deuteronomy 28:1-68 show.',
+      scriptures: ['Exodus 24:3-8', 'Exodus 19:5, 6']
+    },
+    {
+      id: 'ip1-ch20-high-ones', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'In what way were “the high ones” the first to wither?',
+      options: [
+        'The nobles were the first to abandon the temple and its services in the time of Manasseh.',
+        'The nobility were first deprived of protection, and the royal family was taken into captivity early.',
+        'The nobles were the first to flee the city, leaving the common people behind the walls.',
+        'The nobles were the first to be taxed heavily by the king of Assyria in the days of King Ahaz of Judah.',
+        'The nobles were the first to be killed by the Babylonians when the walls were breached.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that among the first to “wither” because of Jehovah’s withdrawing his protection and favor would be “the high ones,” the nobility, as Isaiah 24:4 indicates. In fulfillment of this, as the destruction of Jerusalem approached, first the Egyptians and then the Babylonians made Judean kings their vassals, and subsequently King Jehoiachin and other members of the royal family were among the first taken into Babylonian captivity, as 2 Chronicles 36:4, 9, 10 records.',
+      scriptures: ['Isaiah 24:4', '2 Chronicles 36:4, 9, 10']
+    },
+    {
+      id: 'ip1-ch20-sabbath-land', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What place did agriculture and the land’s sabbath rest have in Israel’s law?',
+      options: [
+        'The land was to be left unfenced, so that any traveler could harvest whatever he needed from the fields.',
+        'The land was to rest every fiftieth year, and the festivals were held only in Jerusalem.',
+        'The land was to be worked without rest, since the seventh year was a year of warfare.',
+        'The land was to rest every seventh year, and the three annual festivals followed the harvests.',
+        'The land was divided among the priests, who alone were allowed to cultivate the fields.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that from the time the Israelites entered the Promised Land they settled down to a life of cultivating crops and herding livestock, so agriculture occupied an important place in the legislation given to Israel. A compulsory sabbath rest was commanded for the land every seventh year to allow fertility to be restored to the soil, as Exodus 23:10, 11 and Leviticus 25:3-7 show, and the three annual festivals were timed to coincide with agricultural seasons, as Exodus 23:14-16 indicates.',
+      scriptures: ['Exodus 23:10, 11', 'Leviticus 25:3-7', 'Exodus 23:14-16']
+    },
+    {
+      id: 'ip1-ch20-vine-fig', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What does each one “sitting under his own vine and fig tree” denote?',
+      options: [
+        'Prosperity, peace, and security under God’s righteous rule, and cause for song.',
+        'Old age and retirement, when a man no longer has to work in his fields.',
+        'The beginning of the harvest, when the firstfruits were brought to the temple in Jerusalem.',
+        'Ownership of land, which was given only to the heads of the largest families.',
+        'Seclusion and mourning, when a man withdraws from the assembly of the people.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says vineyards were common throughout the land, and that the Scriptures list wine, a product of the vine, as a gift from God that “makes the heart of mortal man rejoice,” as Psalm 104:15 states. Each one “sitting under his own vine and fig tree” denotes prosperity, peace, and security under God’s righteous rule, as 1 Kings 4:25 and Micah 4:4 show, and a successful vintage season is considered a blessing and a cause for singing and rejoicing, as Judges 9:27 and Jeremiah 25:30 indicate.',
+      scriptures: ['Psalm 104:15', '1 Kings 4:25', 'Micah 4:4']
+    },
+    {
+      id: 'ip1-ch20-no-song', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What conditions did Isaiah say would result from Jehovah’s withdrawing his blessing?',
+      options: [
+        'The grain would multiply, the tambourines would sound, and the gates would be strengthened.',
+        'The wells would overflow, the trumpets would sound, and the walls would be repaired.',
+        'The flocks would increase, the harps would play, and the streets would be filled with dancing.',
+        'The new wine would mourn, the tambourines and harp would cease, and the gate would be rubble.',
+        'The vines would blossom, the singers would return, and the city would be rebuilt quickly.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 24:7-12, which says that the new wine has gone to mourning, the vine has withered, all those glad at heart have gone to sighing, the exultation of the tambourines has ceased, and it is with no song that they drink wine. It adds that the deserted town has been broken down, every house has been shut up from entering, there is an outcry in the streets for want of wine, and the gate has been crushed to a mere rubble heap.',
+      scriptures: ['Isaiah 24:7-12']
+    },
+    {
+      id: 'ip1-ch20-gleaning-law', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What did Jehovah’s Law say about the remnants of the harvest?',
+      options: [
+        'They were to be sold in the market and the money given to the king’s treasury.',
+        'They were to be left for the alien resident, the fatherless boy, and the widow to glean.',
+        'They were to be burned in the field as an offering to Jehovah for his goodness.',
+        'They were to be gathered by the owners and stored for the festival of ingathering in the autumn.',
+        'They were to be given to the priests, who had no inheritance among the tribes.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that in order to harvest olives the Israelites beat the trees with rods so that the fruit would fall, and that according to God’s Law they were forbidden to go over the boughs of the trees to collect the remaining olives, nor should they gather the leftover grapes after harvesting their vineyards. The remnants were to be left for the poor, “for the alien resident, for the fatherless boy and for the widow,” to glean, as Deuteronomy 24:19-21 states.',
+      scriptures: ['Deuteronomy 24:19-21']
+    },
+    {
+      id: 'ip1-ch20-remnant-joy', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'How does Isaiah use the laws on harvesting to show that some would survive Jehovah’s judgment?',
+      options: [
+        'Survivors would be like the corners of the field that are marked off for the priests.',
+        'Survivors would be like the seed that is sown in the field and springs up in the next season.',
+        'Survivors would be like the sheaves that are bound together and carried to the threshing floor.',
+        'Survivors would be like olives left on the tree and grapes left when the gathering ends.',
+        'Survivors would be like the firstfruits that are brought to the temple before the harvest.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that drawing on the well-known laws about gleaning, Isaiah illustrates the comforting fact that there would be survivors of Jehovah’s coming judgment: “Thus it will become in the midst of the land, in among the peoples, like the beating off of the olive tree, like the gleaning when the grape gathering has come to an end,” at Isaiah 24:13-16a. They would raise their voice and cry out joyfully, saying: “Decoration to the Righteous One!” as Isaiah 4:2, 3 and Isaiah 14:1-5 also show.',
+      scriptures: ['Isaiah 24:13-16a', 'Isaiah 4:2, 3']
+    },
+    {
+      id: 'ip1-ch20-isaiah-woe', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'How did Isaiah express his feelings about what would befall his people?',
+      options: [
+        'He argued with Jehovah and asked him to spare the city for the sake of ten righteous men.',
+        'He left Jerusalem and went to live among the exiles in the land of Babylon.',
+        'He fell asleep and saw the whole disaster in a dream that he later wrote down in a scroll.',
+        'He rejoiced that the treacherous dealers would finally receive their due reward.',
+        'He cried out: “For me there is leanness, for me there is leanness! Woe to me!”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that for now rejoicing was premature, and Isaiah brought his contemporaries back to the present, stating: “But I say: ‘For me there is leanness, for me there is leanness! Woe to me! The treacherous dealers have dealt treacherously. Even with treachery the treacherous dealers have dealt treacherously,’” at Isaiah 24:16b. Isaiah was filled with grief over what would befall his people, and the state of affairs around him caused feelings of sickness and woe.',
+      scriptures: ['Isaiah 24:16b']
+    },
+    {
+      id: 'ip1-ch20-dread-hollow-trap', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'What threefold peril did Isaiah say was upon the inhabitant of the land?',
+      options: [
+        'Fire and hail and darkness, so that the land would be ruined in a single night.',
+        'Flood and earthquake and wind, so that the walls would fall in an hour.',
+        'Sword and famine and pestilence, so that the city would be emptied within three short years.',
+        'Locusts and mildew and blight, so that the harvest would fail for seven years.',
+        'Dread and the hollow and the trap, so that no one fleeing could escape the disaster.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 24:17, 18, which says that dread and the hollow and the trap are upon the inhabitant of the land, that anyone fleeing from the sound of the dreaded thing will fall into the hollow, and that anyone coming up from inside the hollow will be caught in the trap. It notes that it would be just as with a hunted animal that escapes falling into a pit only to be caught in a snare, as Amos 5:18, 19 is compared.',
+      scriptures: ['Isaiah 24:17, 18', 'Amos 5:18, 19']
+    },
+    {
+      id: 'ip1-ch20-army-height', topic: 'bible', src: 'ip-1-ch20',
+      stem: 'To what may “the army of the height” refer, and what will be done with it?',
+      options: [
+        'To the demonic wicked spirit forces, who will be gathered and shut up in the dungeon.',
+        'To the Assyrian army, which will be shut up in the cities that it once besieged.',
+        'To the stars of the heavens, which will fall from their places in the day of judgment.',
+        'To the chariots of Babylon, which will be gathered into the valley of decision.',
+        'To the angels who serve Jehovah, who will gather the nations for the final battle.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says “the army of the height” may refer to the demonic “world rulers of this darkness, . . . the wicked spirit forces in the heavenly places,” as Ephesians 6:12 describes, for these have had a powerful influence on the world powers, as Daniel 10:13, 20 and 1 John 5:19 show. Speaking symbolically at Isaiah 24:21, Isaiah says they will be gathered and “shut up in the dungeon,” and after an abundance of days God will bring upon them the final punishment they deserve, as Revelation 20:3, 7-10 indicates.',
+      scriptures: ['Isaiah 24:21', 'Ephesians 6:12', 'Revelation 20:3, 7-10']
+    },
+    {
+      id: 'ip1-ch20-jehovah-king', topic: 'kingdom', src: 'ip-1-ch20',
+      stem: 'In both ancient and modern times, how and when has Jehovah “become king”?',
+      options: [
+        'In 539 B.C.E. he overthrew Babylon, in 1914 he gathered the anointed, and in 1919 he sealed them.',
+        'In 537 B.C.E. he restored the Jews, in 1914 he installed Christ as King, and in 1919 he liberated spiritual Israel.',
+        'In 607 B.C.E. he sent the exiles home, in 1914 he crowned David, and in 1919 he judged the nations.',
+        'In 537 B.C.E. he rebuilt the temple, in 1914 he cleansed the earth, and in 1919 he raised the dead.',
+        'In 607 B.C.E. he destroyed Jerusalem, in 1914 he began the Gentile Times, and in 1919 he brought them to their complete end.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in Jehovah’s due time he would bring about the fall of ancient Babylon and restore the Jews to their homeland, and that in 537 B.C.E., when he demonstrated his power and sovereignty in this way, it could truly be said to them: “Your God has become king!” as Isaiah 52:7 states. In modern times Jehovah ‘became king’ in 1914 when he installed Jesus Christ as King in his heavenly Kingdom, as Psalm 96:10 says, and he also ‘became king’ in 1919 when he liberated spiritual Israel from bondage to Babylon the Great.',
+      scriptures: ['Isaiah 52:7', 'Psalm 96:10']
+    },
+    {
+      id: 'ip1-ch20-moon-sun', topic: 'kingdom', src: 'ip-1-ch20',
+      stem: 'Why will “the full moon become abashed” and “the glowing sun become ashamed”?',
+      options: [
+        'Because the moon will turn to blood and the sun will become black as sackcloth.',
+        'Because the light of the new Jerusalem will replace the light of the sun and of the moon forever.',
+        'Because the nations will worship the sun and the moon no longer but will worship God.',
+        'Because Jehovah’s Kingdom rule will be so glorious that neither will match it in glory.',
+        'Because the moon and the sun will be darkened by the smoke of the burning cities.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that after Jehovah brings an end to Babylon the Great and the rest of this wicked system of things, his Kingdom rule will be so magnificent that neither the gleaming full moon at night nor the glowing sun at high noon will match it in glory, as Isaiah 24:23 and Revelation 22:5 suggest. They will be ashamed, so to speak, to compare themselves to the glorious Jehovah of armies, and the call of Psalm 97:1 will resound in its grandest fulfillment.',
+      scriptures: ['Isaiah 24:23', 'Psalm 97:1']
     }
   ];
 
