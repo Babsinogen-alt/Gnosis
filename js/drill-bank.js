@@ -2357,6 +2357,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 1, pp. 6-14', title: '“It Is Jehovah Your God You Must Worship”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017161',
       summary: 'Opens in the wilderness of Judea in 29 C.E.: Satan’s three temptations of Jesus, the issue of worship behind them, Satan as the original enemy of pure worship since Eden, and Jehovah as the Champion of pure worship, whose purpose will be fulfilled through the promised offspring.'
+    },
+    'rr-ch02': {
+      pub: 'rr', ref: 'Chapter 2, pp. 15-26', title: '“God Approved” Their Gifts',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017162',
+      summary: 'A history of Jehovah’s arrangement for pure worship from Abel to Ezekiel: the four key elements of acceptable worship — recipient, quality, manner, motive — traced through Cain, Abel, Noah, Abraham, Jacob, the Law, the tabernacle, Solomon’s temple, and Ezekiel’s own faithful course.'
     }
   };
 
@@ -24666,6 +24671,230 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Pure Worship of Jehovah—Restored At Last! states that in the book we will examine the thrilling prophecies found in the Bible book of Ezekiel, many of which focus on the restoration of pure worship, and that we will discuss how Ezekiel’s prophecies relate to other prophecies, how they will be fulfilled through Christ, and how they involve us. The restoration of pure worship is a prominent Bible theme, and the book notes that the restoration prophecies are close to our heart because we look forward to the time when all creatures in heaven and on earth will be united in the pure worship of the Sovereign Lord Jehovah. Those prophecies also fill us with hope, for they include the resurrection of our dead loved ones, an earth-wide paradise, and endless life in perfect health, as Isaiah 33:24 and 35:5, 6 and Revelation 21:3, 4 promise.',
       scriptures: ['Revelation 21:3, 4']
+    },
+    {
+      id: 'worship-rr2-four-elements', topic: 'worship', src: 'rr-ch02',
+      stem: 'What four key elements combine to make worship acceptable to God?',
+      options: [
+        'The place must be the temple, the time a festival, the priest a Levite, and the gift an animal.',
+        'The worshipper must be male, the offering unblemished, the altar stone, and the prayer spoken aloud.',
+        'The gift must be costly, the giver sincere, the occasion public, and the elders present as witnesses.',
+        'The recipient must be Jehovah, the gift generous, the ritual traditional, and the family united.',
+        'The recipient must be Jehovah, the quality the best, the manner God-approved, and the motive pure.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! introduces a brief overview of events from the time of Abel to Ezekiel’s day and asks the reader to note four key elements that in combination make worship acceptable to God: the recipient must be Jehovah, the quality must be the best, the manner has to be approved by God, and the motive of the worshipper needs to be pure. The book then traces those four elements through the examples of Cain and Abel, of whom Hebrews 11:4 says that God approved his gifts, and through others mentioned in Hebrews chapter 11, showing that the answers deepen our understanding of what is involved in pure worship.',
+      scriptures: ['Hebrews 11:4']
+    },
+    {
+      id: 'bible-rr2-cain-recipient', topic: 'bible', src: 'rr-ch02',
+      stem: 'How do we know that Cain understood who the recipient of his gift should be?',
+      options: [
+        'His mother Eve instructed him to offer the firstfruits of his harvest to the Creator.',
+        'The Law of Moses, given centuries later, specified that the firstborn son must sacrifice.',
+        'He had seen Abel offer sacrifices and simply copied what his younger brother did.',
+        'He had grown up knowing of Eden and the cherubs, and he had spoken with Jehovah himself.',
+        'An angel appeared to him the night before and told him to build an altar in the field.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Cain knew the recipient of his gift would be Jehovah, for Cain had plenty of time and opportunity to learn about Jehovah, since he and his brother Abel may have been close to 100 years old at the time they offered their gifts. Both boys had grown up knowing of the garden in Eden, maybe even seeing that fertile park from a distance, and certainly they would have seen the cherubs blocking entrance to it, as Genesis 3:24 says. Their parents no doubt told them that Jehovah created all life and that his original purpose for mankind differed from the slow decline into death they were experiencing, as Genesis 1:24-28 implies, and Jehovah even talked with Cain after he offered his sacrifice, as Genesis 4:6 shows. Without doubt, Cain knew that Jehovah is worthy of worship.',
+      scriptures: ['Genesis 4:6']
+    },
+    {
+      id: 'living-rr2-cain-motive', topic: 'living', src: 'rr-ch02',
+      stem: 'Why did Jehovah reject Cain and his offering?',
+      options: [
+        'Cain brought an animal sacrifice, which was not yet permitted at that time.',
+        'Cain lacked faith, and his heart festered with hostility, strife, and jealousy.',
+        'Cain brought the worst of his harvest instead of the firstfruits of the ground, keeping the best for himself.',
+        'Cain offered his gift at the wrong place, far from the garden of Eden.',
+        'Cain refused to answer when Jehovah questioned him about the whereabouts of his brother.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Paul’s inspired words to the Hebrews show that Cain’s motive for making the offering was not pure, for Cain lacked faith, as Hebrews 11:4 and 1 John 3:11, 12 indicate. That is why Jehovah did not look with any favor on Cain, the man himself, not just his offering, as Genesis 4:5-8 shows. Jehovah is a loving Father, so he kindly tried to correct his son, but Cain in effect slapped away Jehovah’s helping hand, and his figurative heart festered with works of the imperfect flesh: hostility, strife, jealousy, as Galatians 5:19, 20 lists them. Cain’s bad heart made any other positive aspects of his worship worthless, teaching us that pure worship requires more than just an outward display of devotion to Jehovah.',
+      scriptures: ['Genesis 4:5']
+    },
+    {
+      id: 'worship-rr2-abel-pattern', topic: 'worship', src: 'rr-ch02',
+      stem: 'How did Abel set the pattern for pure worship?',
+      options: [
+        'He offered Jehovah the firstlings of his flock, acceptably, out of faith and love for right standards.',
+        'He offered his gift at the entrance of Eden, where the cherubs could witness his devotion.',
+        'He sacrificed more animals than Cain, showing that generosity is what God requires most.',
+        'He prayed aloud for hours before offering, so that his devotion would be seen by his family.',
+        'He gave away his entire flock, keeping nothing for himself or for his own household during his lifetime.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! shows that Abel made his offering to Jehovah, knowing that He is the only worthy recipient, and that the quality of the gift was the best, for Abel selected some firstlings of his flock, as Genesis 4:4 says. Although the record does not state whether he sacrificed them on an altar, the manner in which he offered his gift was obviously acceptable, but what stands out about Abel’s gift, the example that still instructs us after some six millenniums, is his motive for giving it: Abel was stirred by faith in God and by a love of Jehovah’s righteous standards. His example teaches us that pure worship can come only from a heart with pure motives, a heart full of faith in Jehovah and in complete agreement with his righteous standards, and that pure worship requires more than a single act of devotion, for it involves our whole life and entire course of conduct.',
+      scriptures: ['Genesis 4:4']
+    },
+    {
+      id: 'jesus-rr2-abel-righteous', topic: 'jesus', src: 'rr-ch02',
+      stem: 'Why could Jesus describe Abel as a righteous man?',
+      options: [
+        'Jesus was alive in heaven when Abel walked the earth, so his was eyewitness testimony.',
+        'Jesus learned about Abel from the prophets, who had recorded his faithful deeds.',
+        'Jesus judged Abel righteous because Abel died a violent death at his brother’s hands.',
+        'Jesus was speaking about Abel’s descendants, who continued to worship Jehovah faithfully.',
+        'Jesus repeated a tradition handed down by the scribes, who kept records of the patriarchs.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Jesus was alive in heaven when Abel walked the earth and was keenly interested in this son of Adam, as Proverbs 8:22, 30, 31; John 8:58; and Colossians 1:15, 16 indicate, so Jesus was providing eyewitness testimony when he described Abel as a righteous man, as Matthew 23:35 records. A righteous person is someone who acknowledges that Jehovah should set the standard of right and wrong, but he does more, for he proves by his speech and actions that he agrees with those standards, as Luke 1:5, 6 illustrates. It takes time to gain a reputation as someone who is righteous, so even before offering his gift to God, Abel must have built up a record of living according to Jehovah’s standards, a difficult path since his older brother’s heart had become wicked, as 1 John 3:12 says.',
+      scriptures: ['Matthew 23:35']
+    },
+    {
+      id: 'bible-rr2-faith-righteousness', topic: 'bible', src: 'rr-ch02',
+      stem: 'How did Paul link faith and righteousness in what he wrote about Abel?',
+      options: [
+        'By faith Abel left the land of his fathers, and through that faith he received a promise.',
+        'By faith Abel refused to offer sacrifice, and through that faith he was spared from death.',
+        'By faith Abel offered a greater sacrifice than Cain’s, and through faith he was witnessed as righteous.',
+        'By faith Abel foresaw the coming Flood, and through that faith he built an altar that survived the waters.',
+        'By faith Abel prophesied about the coming offspring, and through that faith he was called a prophet.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes how the apostle Paul linked the qualities of faith and righteousness, writing that by faith Abel offered God a sacrifice of greater worth than that of Cain, and that through that faith he received the witness that he was righteous, as Hebrews 11:4 records. Paul’s words indicate that unlike Cain, Abel was motivated by lifelong, heartfelt faith in Jehovah and in His way of doing things.',
+      scriptures: ['Hebrews 11:4']
+    },
+    {
+      id: 'worship-rr2-noah', topic: 'worship', src: 'rr-ch02',
+      stem: 'Why did Jehovah accept the sacrifices Noah offered after the Flood?',
+      options: [
+        'He offered the largest number of animals of anyone who had ever built an altar.',
+        'He offered his sacrifices on the mountain where the ark had come to rest.',
+        'He was the only man alive who knew how to perform a sacrifice correctly.',
+        'He offered his sacrifices at the command of an angel, who dictated every detail of the offering to him from heaven.',
+        'He built the first altar mentioned in the Bible and offered clean animals out of strong faith.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that of all the families alive on earth just prior to the Flood, only Noah and his family served Jehovah acceptably, as 2 Peter 2:5 says. After surviving the Flood, Noah felt moved to construct an altar, the first specifically mentioned in the Bible, and to offer sacrifices to Jehovah, sending a clear message to his family and to the rest of the human race that Jehovah is the only worthy recipient of worship. Of all the animals available to him, Noah chose some of all the clean animals and of all the clean flying creatures, as Genesis 8:20 says, and these were the best quality offerings because Jehovah himself had declared them clean, as Genesis 7:2 shows. Jehovah found the aroma pleasing and blessed Noah and his sons, as Genesis 8:21 and 9:1 record, accepting the offering primarily because of Noah’s motive, for the sacrifices expressed his strong faith, and because he consistently obeyed Jehovah the Bible says he walked with the true God, as Genesis 6:9 and Ezekiel 14:14 indicate.',
+      scriptures: ['Genesis 8:20']
+    },
+    {
+      id: 'worship-rr2-abraham', topic: 'worship', src: 'rr-ch02',
+      stem: 'Why did Jehovah accept Abraham’s acts of worship?',
+      options: [
+        'They were offered at the exact place where Noah had built his altar after the Flood.',
+        'They included the sacrifice of his son Isaac, which Jehovah required him to complete on Mount Moriah.',
+        'They were offered after he had destroyed the idols in his father’s house in Ur.',
+        'They were the first sacrifices ever offered by a man who had left his homeland.',
+        'They were offered by a man whose motives were pure and whose faith was counted as righteousness.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Abraham was surrounded by false worship, for the city of Ur, his home, was dominated by a temple honoring the moon-god Nanna, and even his own father at one time worshipped false gods, as Joshua 24:2 says; yet Abraham chose to worship Jehovah, likely learning about the true God from his ancestor Shem, whose life overlapped his by 150 years. Throughout his long life Abraham offered many sacrifices, always directed to the only worthy recipient, Jehovah, as Genesis 12:8, 13:18, and 15:8-10 show, and he was prepared to give the best quality offering when he showed willingness to sacrifice his beloved son Isaac, on which occasion Jehovah spelled out exactly the manner in which the sacrifice should be made, as Genesis 22:1, 2 indicates. Jehovah accepted Abraham’s acts of worship because they were offered by a man whose motives were pure, for Abraham put faith in Jehovah, and it was counted to him as righteousness, as Romans 4:3 says.',
+      scriptures: ['Romans 4:3']
+    },
+    {
+      id: 'living-rr2-jacob', topic: 'living', src: 'rr-ch02',
+      stem: 'What decisive action did Jacob take when Jehovah invited him to build an altar at Bethel?',
+      options: [
+        'He waited until the festival season, so that the whole family could travel together.',
+        'He refused the invitation, since he feared the Canaanites who lived in that region.',
+        'He told his household to get rid of the foreign gods among them and to cleanse themselves.',
+        'He set out at once, leaving his family behind until the altar had been completed.',
+        'He asked his sons to choose which of their gods they would keep and which they would discard.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Jacob spent much of his life in Canaan, a place where people had become engrossed in worship so perverted that Jehovah said the land would vomit its inhabitants out, as Leviticus 18:24, 25 says, and that some of his own family had been influenced by false worship. Even so, when Jehovah invited Jacob to go to Bethel and build an altar, Jacob acted decisively, first telling his family, Get rid of the foreign gods that are in your midst, and cleanse yourselves, as Genesis 35:2 says, and then faithfully following the instructions he had received, as Genesis 35:1-7 records. The recipient of his worship was always Jehovah, as Genesis 35:14 and 46:1 show, and the Bible refers to Jacob as blameless, an expression describing those who are approved by God, as Genesis 25:27 says.',
+      scriptures: ['Genesis 35:2']
+    },
+    {
+      id: 'bible-rr2-law-quality', topic: 'bible', src: 'rr-ch02',
+      stem: 'How did the Law emphasize the quality of Israel’s sacrifices?',
+      options: [
+        'Only the firstborn of every family could offer a sacrifice, and only once in his lifetime.',
+        'Sacrifices had to be accompanied by a monetary payment, which the priests divided among themselves.',
+        'Sacrifices were required only at the three annual festivals, when the nation assembled together.',
+        'Animal sacrifices had to be sound, without any defect, and Levites had to give the very best of their gifts.',
+        'Sacrifices could be of any animal, since the Law stressed the worshipper’s sincerity above everything else in the offering.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah clearly identified who the recipient of the Israelites’ worship should be, saying, You must not have any other gods besides me, as Exodus 20:3-5 records, and that the sacrifices they offered to him had to be of the highest quality, for animal sacrifices were to be sound, without any defect, as Leviticus 1:3 and Deuteronomy 15:21 say, in contrast with the defective offerings that Malachi 1:6-8 condemns. The Levites benefited from the gifts given to Jehovah, but they too made personal offerings, and what they gave had to come from among the very best of all the gifts given to them, as Numbers 18:29 says. Regarding the manner of worship, the Israelites were given specific direction about what, where, and how sacrifices should be made, in total more than 600 laws, and they were told to be careful to do just as Jehovah had commanded, not turning to the right or to the left, as Deuteronomy 5:32 says.',
+      scriptures: ['Leviticus 1:3']
+    },
+    {
+      id: 'worship-rr2-tabernacle', topic: 'worship', src: 'rr-ch02',
+      stem: 'Where did the Israelites have to bring their offerings if they wanted them approved by God?',
+      options: [
+        'To the entrance of the camp, where the elders examined every offering brought forward.',
+        'To any place they chose, since the Law did not specify any location for sacrifices at all.',
+        'To the tabernacle, which Jehovah instructed them to build as the center for pure worship.',
+        'To the highest hill in their territory, since Jehovah was worshipped at high places.',
+        'To the home of the oldest Levite in the camp, who acted as the people’s representative.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! states that Jehovah instructed his people to build a tabernacle, and it became the center for pure worship, as Exodus 40:1-3, 29, 34 shows. At that time, if the Israelites wanted their offerings to be approved by God, they had to bring them to the tabernacle, as Deuteronomy 12:17, 18 says. A footnote adds that after the sacred Ark was removed from the tabernacle, it seems that Jehovah approved of sacrifices being offered at locations other than the tabernacle, as 1 Samuel 4:3, 11; 7:7-9; 10:8; and 1 Chronicles 21:26-30 suggest.',
+      scriptures: ['Deuteronomy 12:17, 18']
+    },
+    {
+      id: 'god-rr2-motive-matters', topic: 'god', src: 'rr-ch02',
+      stem: 'What mattered most about an Israelite’s sacrifice, and how did Jehovah show it?',
+      options: [
+        'The age of the worshipper mattered most, and Jehovah accepted only those of grown men.',
+        'His motive mattered most, and Jehovah rejected sacrifices offered as an empty show of devotion.',
+        'The size of the offering mattered most, and Jehovah blessed those who gave the most animals.',
+        'The rank of the priest mattered most, and Jehovah accepted only those offered by the high priest.',
+        'The day of the year mattered most, and Jehovah accepted only those offered at the festivals.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that what mattered more than anything was an Israelite’s motive for offering his gift, for he had to be motivated by heartfelt love for Jehovah and for his standards, as Deuteronomy 6:4-6 urges. When the Israelites merely went through the motions associated with pure worship, Jehovah rejected their sacrifices, as Isaiah 1:10-13 shows, and through the prophet Isaiah Jehovah revealed that he is not deceived by an empty show of devotion, saying, This people honor me with their lips, but their heart is far removed from me, as Isaiah 29:13 records.',
+      scriptures: ['Isaiah 29:13']
+    },
+    {
+      id: 'worship-rr2-temple-solomon', topic: 'worship', src: 'rr-ch02',
+      stem: 'What made worship at Solomon’s temple acceptable to Jehovah?',
+      options: [
+        'The presence of the Ark in the Most Holy, which guaranteed that every offering brought by the people was accepted.',
+        'The wisdom of Solomon, whose prayers ensured that Jehovah would hear every worshipper.',
+        'The music of the temple singers, which was believed to carry prayers up to Jehovah.',
+        'Not the cost of the building or the number of sacrifices, but the motive of those offering the gifts.',
+        'The temple’s great cost and the enormous number of sacrifices offered at its dedication.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that centuries after Israel settled in the Promised Land, King Solomon built a center for pure worship far grander than the tabernacle, as 1 Kings 7:51 and 2 Chronicles 3:1, 6, 7 show, and that at first Jehovah was the only recipient of the sacrifices offered there, with Solomon and his subjects offering vast quantities of high-quality sacrifices in the manner outlined in God’s Law, as 1 Kings 8:63 says. However, the cost of the building and the number of sacrifices were not what made worship at the temple acceptable to Jehovah; what mattered was the motive of those offering the gifts, a point Solomon emphasized at the dedication when he said, Let your heart be complete with Jehovah our God by walking in his regulations and by keeping his commandments as on this day, as 1 Kings 8:57-61 records.',
+      scriptures: ['1 Kings 8:57-61']
+    },
+    {
+      id: 'org-rr2-ezekiel-life', topic: 'org', src: 'rr-ch02',
+      stem: 'What do we know about Ezekiel’s background and his start as a prophet?',
+      options: [
+        'He was a Babylonian captive who had never known the temple, and he began prophesying only in his old age.',
+        'He was a scribe in Jerusalem, and he began prophesying before the book of the Law was found.',
+        'His father was a priest, he grew up hearing Jeremiah, and he began prophesying in 613 B.C.E. at about 30.',
+        'His father was a king, he was raised in the royal palace, and he began prophesying at the age of 50 in Babylon.',
+        'He was a Levite singer, trained in the temple, and he began prophesying after the temple fell.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Ezekiel was intimately acquainted with worship at the temple built by Solomon, for his father was a priest and would have taken his turn serving at the temple, as Ezekiel 1:3 says, and that Ezekiel’s early years likely were happy, with his father no doubt teaching him about Jehovah and the Law. About the time Ezekiel was born, the book of the Law was found in the temple, and the reigning monarch, good King Josiah, was so moved by what he heard that he increased his efforts to promote pure worship, as 2 Kings 22:8-13 records. Ezekiel had grown up listening to the prophecies of Jeremiah, who began his work in 647 B.C.E., and a footnote notes that Ezekiel seems to have been 30 years old when he began prophesying in 613 B.C.E., so he was apparently born about 643 B.C.E.',
+      scriptures: ['Ezekiel 1:3']
+    },
+    {
+      id: 'bible-rr2-restoration-vision', topic: 'bible', src: 'rr-ch02',
+      stem: 'What do the visions and prophecies recorded by Ezekiel reveal?',
+      options: [
+        'How the world would end at Armageddon, and how the earth would be cleansed by fire.',
+        'How far God’s people had strayed, and how pure worship would be restored for all who love Jehovah.',
+        'How the Babylonian Empire would rise and fall, and how the exiles would return to their land within seventy years.',
+        'How the temple would be rebuilt by Zerubbabel, and how the priesthood would be purified.',
+        'How the Messiah would suffer and die, and how the nations would gather against Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! states that Ezekiel’s inspired writings reveal how far God’s people had strayed from serving Him, as Ezekiel 8:6 shows, and that when Jehovah began to discipline Judah, Ezekiel was among those taken captive to Babylon, as 2 Kings 24:11-17 records. Although taken prisoner, Ezekiel was not being punished, for Jehovah had work for him to do among His exiled people. The stunning visions and prophecies recorded by Ezekiel outline how pure worship would be restored in Jerusalem, but they also do much more, for they give insight into how pure worship will eventually be completely restored for all who love Jehovah.',
+      scriptures: ['Ezekiel 8:6']
+    },
+    {
+      id: 'bible-rr2-abel-age', topic: 'bible', src: 'rr-ch02',
+      stem: 'How old may Abel have been when Cain killed him, and on what is that estimate based?',
+      options: [
+        'About 100, since he was likely conceived soon after Eden and Seth was appointed in his place.',
+        'About 30, since the Bible lists him among the young men who died before their fathers in those days.',
+        'About 600, since the long lifespans before the Flood were common among the patriarchs.',
+        'About 930, since he is listed among those who lived as long as Adam lived.',
+        'About 20, since he was still tending his father’s flocks when the murder occurred.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains in a footnote that Abel likely was conceived shortly after Adam and Eve were put out of Eden, as Genesis 4:1, 2 implies, and that Genesis 4:25 says God appointed Seth in place of Abel, while Genesis 5:3 shows that Adam was 130 when he became father to Seth, after Abel’s violent death. So Abel may have been about 100 years old when Cain killed him, which also explains how Cain and Abel could have had plenty of time and opportunity to learn about Jehovah before they offered their gifts.',
+      scriptures: ['Genesis 4:25']
     }
   ];
 
