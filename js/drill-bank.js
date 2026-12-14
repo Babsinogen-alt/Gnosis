@@ -2397,6 +2397,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 9, pp. 95-111', title: '“I Will Give Them a Unified Heart”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017169',
       summary: 'Jehovah’s five restoration promises to the exiles — an end to idolatry, a return to the land, offerings at his altar, good shepherds, and a unified heart — fulfilled first in 537 B.C.E., then far greater from 1919 onward, and finally in the coming Paradise.'
+    },
+    'rr-ch10': {
+      pub: 'rr', ref: 'Chapter 10, pp. 112-120', title: '“You Will Come to Life”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017170',
+      summary: 'Ezekiel’s vision of the valley of very dry bones — the whole house of Israel in deathlike captivity — and its progressive reviving, fulfilled when the exiles returned in 537 B.C.E. and far greater from 1919 onward, when God’s people came to life and became an extremely large army.'
     }
   };
 
@@ -26736,6 +26741,230 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Pure Worship of Jehovah—Restored At Last! says we will see this promise fulfilled as well: “They will dwell on the land in security and build houses and plant vineyards, and they will dwell in security when I execute judgment on all those around them who treat them with scorn; and they will have to know that I am Jehovah their God,” as Ezekiel 28:26 reads. After all of Jehovah’s enemies are gone, we will enjoy peace and security earth wide, and as we care for the earth we will also be able to take care of ourselves and our loved ones, building comfortable houses to live in and planting vineyards to cultivate.',
       scriptures: ['Ezekiel 28:26']
+    },
+    {
+      id: 'bible-rr10-refugee-report', topic: 'bible', src: 'rr-ch10',
+      stem: 'What news devastated the Jewish exiles in Babylon and changed their mood?',
+      options: [
+        'A trader from Tyre reported that the Babylonians had turned their army against Egypt instead.',
+        'A messenger from Egypt announced that Pharaoh had made peace with Babylon and would not send any help to Jerusalem.',
+        'A refugee from Jerusalem reported, “The city has been struck down!” two years after the siege began.',
+        'A messenger from Egypt announced that Pharaoh had made peace with Babylon and would not send help.',
+        'A letter from the priests in Jerusalem said that the temple treasures had been carried off to Babylon.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! describes how the mood among the Jews in Babylon changed. For some five years Ezekiel had hammered at their armor of false hopes, but his efforts barely made a dent, for no matter what signs he acted out or what messages he proclaimed, the exiles refused to believe that Jehovah would allow Jerusalem to be destroyed. But then, two years after the start of the siege, a refugee from Jerusalem arrived in Babylon bringing the report, “The city has been struck down!” as Ezekiel 33:21 records. That news devastated the exiles: the beloved city, the holy temple, and the cherished land were all gone, and their long-held hope gave way to despair.',
+      scriptures: ['Ezekiel 33:21']
+    },
+    {
+      id: 'bible-rr10-valley-of-bones', topic: 'bible', src: 'rr-ch10',
+      stem: 'What two things especially stood out to Ezekiel about the bones he saw?',
+      options: [
+        'Their smell and their weight: they stank of decay, and they were too heavy for a man to lift.',
+        'Their size and their color: they were enormous bones, and they were white as newly fallen snow on the plain.',
+        'Their number and their condition: there were very many of them, and they were very dry bones lying there.',
+        'Their size and their color: they were enormous, and they were white as newly fallen snow.',
+        'Their arrangement and their sound: they were laid in rows, and they rattled in the wind.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in a vision Ezekiel was set down in a valley plain that was covered with bones, and as if to make sure he felt the full impact of the vision, Jehovah ordered the prophet to pass all around those widely scattered bones, as Ezekiel 37:1-10 records. As Ezekiel walked on the valley plain, two things about the bones especially stood out to him: their number and their condition. “There were very many,” he observed, and “they were very dry,” the dryness indicating that their deathlike condition had continued for a long time.',
+      scriptures: ['Ezekiel 37:1-10']
+    },
+    {
+      id: 'bible-rr10-two-commands', topic: 'bible', src: 'rr-ch10',
+      stem: 'What two commands did Jehovah give Ezekiel in the vision of the bones?',
+      options: [
+        'First “build an altar beside these bones,” then “call the elders of Israel” to witness what Jehovah would do there.',
+        'First “gather the bones into one heap,” then “bury them in the valley” as a sign of the coming judgment.',
+        'First “write down what you see,” then “seal the scroll” until the day when the exiles would return home.',
+        'First “build an altar beside these bones” and wait seven days, then “prophesy to the wind” so that breath may enter.',
+        'First “prophesy over these bones” so that they would come together, then “prophesy to the wind” for breath.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah gave Ezekiel two commands that would set in motion a progressive restoration. The first command was, “Prophesy over these bones,” telling them to “come to life,” and as soon as Ezekiel prophesied, “there was a noise, a rattling sound, and the bones began to come together,” after which “sinews and flesh” came on the bones and “skin covered over them,” as Ezekiel 37:4-8 records. The second command was, “Prophesy to the wind,” telling it to “blow upon” the bodies, and when Ezekiel prophesied, “breath came into them, and they began to live and to stand on their feet, an extremely large army,” as Ezekiel 37:9, 10 describes.',
+      scriptures: ['Ezekiel 37:9, 10']
+    },
+    {
+      id: 'bible-rr10-bones-meaning', topic: 'bible', src: 'rr-ch10',
+      stem: 'How did Jehovah explain the meaning of the bones, and how did the exiles describe themselves?',
+      options: [
+        '“These bones are the whole house of Israel,” and the exiles lamented, “Our bones are dry, and our hope has perished.”',
+        '“These bones are the nations around you,” and the exiles boasted that those nations would soon be destroyed.',
+        '“These bones are the temple stones,” and the exiles mourned that the building could never be rebuilt.',
+        '“These bones are the kings of Judah,” and the exiles wondered which of them would rule after the exile.',
+        '“These bones are the nations around you,” and the exiles boasted that those nations would soon be destroyed by Jehovah.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah next revealed to Ezekiel how the vision was to be understood, saying, “These bones are the whole house of Israel.” Indeed, after the exiles had learned of Jerusalem’s destruction, they felt that they were as good as dead, and therefore they lamented, “Our bones are dry, and our hope has perished. We are completely cut off,” as Ezekiel 37:11 and Jeremiah 34:20 record. Then in response to their lament, Jehovah revealed that this gloomy vision of bones actually contained a bright message of hope for Israel.',
+      scriptures: ['Ezekiel 37:11']
+    },
+    {
+      id: 'god-rr10-promise-life', topic: 'god', src: 'rr-ch10',
+      stem: 'What did Jehovah assure the exiles through the vision, and why could they be certain of it?',
+      options: [
+        'He would bring them to life, lead them back to their land, and settle them there, for he himself had spoken.',
+        'He would raise them from the dead at the last day, and they would see Abraham, Isaac, and Jacob there.',
+        'He would send the Messiah in their own lifetime, and he would rebuild the temple before their eyes.',
+        'He would forgive their sins completely, and no further punishment would ever come upon the nation.',
+        'He would raise them from the dead at the last day, and they would see Abraham, Isaac, and Jacob there in the kingdom.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that through this vision Jehovah assured the exiles that he would bring them to life, lead them back to their land, and let them settle there, as Ezekiel 37:12-14 records. Moreover, Jehovah addressed them again as “my people,” and how uplifting those words must have been for the despondent exiles! They could be certain that this promise of restoration would come true because Jehovah himself stood behind it, for he declared, “I myself, Jehovah, have spoken and I have done it.”',
+      scriptures: ['Ezekiel 37:12-14']
+    },
+    {
+      id: 'bible-rr10-740-exile', topic: 'bible', src: 'rr-ch10',
+      stem: 'How long did the symbolic death of “the whole house of Israel” last?',
+      options: [
+        'Nearly 400 years, from the division of the kingdom in 997 B.C.E. until the return from Babylon.',
+        'Exactly 70 years, from 607 B.C.E., when Jerusalem fell, to 537 B.C.E., when the exiles returned to their own land.',
+        'Over 200 years, from 740 B.C.E., when the ten-tribe kingdom fell, to 537 B.C.E., when the exiles returned.',
+        'Exactly 70 years, from 607 B.C.E., when Jerusalem fell, to 537 B.C.E., when the exiles returned home.',
+        'About 130 years, from 740 B.C.E. until the destruction of Jerusalem and its temple in 607 B.C.E.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the symbolic demise of Israel had already begun in 740 B.C.E. with the fall and exile of the ten-tribe kingdom, and some 130 years later, when the people of Judah were also deported, “the whole house of Israel” was in captivity, as Ezekiel 37:11 says. Symbolically speaking, the whole group of exiles were then as dead as the bones seen in Ezekiel’s vision. Ezekiel saw not just bones but “very dry” bones, which indicated that their deathlike condition continued for a long time, and for Israel and Judah combined it lasted over 200 years, from 740 to 537 B.C.E., as Jeremiah 50:33 indicates.',
+      scriptures: ['Jeremiah 50:33']
+    },
+    {
+      id: 'org-rr10-israel-of-god', topic: 'org', src: 'rr-ch10',
+      stem: 'How do the experiences of natural Israel compare with those of “the Israel of God”?',
+      options: [
+        'The anointed congregation was scattered among the nations literally, as the Jews had been in Babylon for 70 years.',
+        'The anointed congregation was killed symbolically and stayed in deathlike captivity for a long time.',
+        'The anointed congregation never experienced captivity, since Jesus promised that it would always thrive.',
+        'The anointed congregation was scattered among the nations literally, as the Jews had been in Babylon.',
+        'The anointed congregation died out completely and had to be replaced by the great crowd in 1935.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that restoration prophecies concerning Israel, such as the ones spoken by Ezekiel, have a larger fulfillment, as Acts 3:21 indicates. Just as the ancient nation of natural Israel was “killed” and remained symbolically dead for a considerable time, so “the Israel of God,” the anointed Christian congregation, was killed symbolically and experienced deathlike captivity for a long time, as Galatians 6:16 shows. In fact, the captivity of the anointed congregation as a whole continued for so long that their spiritual condition could well be compared to that of bones that “were very dry,” as Ezekiel 37:2 says, and that captivity began in the second century C.E. and lasted for many centuries, just as Jesus indicated in his illustration of the wheat and the weeds, as Matthew 13:24-30 records.',
+      scriptures: ['Galatians 6:16']
+    },
+    {
+      id: 'worship-rr10-progressive', topic: 'worship', src: 'rr-ch10',
+      stem: 'How was the restoration of pure worship progressive rather than instant?',
+      options: [
+        'The bodies stood up first and then received their bones, as the wind carried the bones to them.',
+        'The prophet spoke once, and the entire army appeared at once, fully formed and ready for battle.',
+        'The valley became a garden first, and the bones turned into trees that bore fruit for the exiles.',
+        'The bodies stood up first and then received their bones, as the wind carried the bones to them across the valley floor.',
+        'The bones came together first, then sinews, flesh, and skin, and finally breath came into the bodies.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Jehovah gave Ezekiel two commands that would set in motion a progressive restoration, as Ezekiel 37:7, 8 shows. As soon as Ezekiel prophesied over the bones, “there was a noise, a rattling sound, and the bones began to come together,” after which “sinews and flesh” came on the bones and “skin covered over them,” and only then did the prophet receive the second command, “Prophesy to the wind.” In the same way Jehovah foretold that his people would experience a progressive restoration to life, both in ancient times and in modern times.',
+      scriptures: ['Ezekiel 37:7, 8']
+    },
+    {
+      id: 'living-rr10-hope-factors', topic: 'living', src: 'rr-ch10',
+      stem: 'What factors gradually restored the faith of the God-fearing exiles in Babylon?',
+      options: [
+        'The letters sent by the priests in Jerusalem, the visits of angels, and the dreams given to the elders.',
+        'The preaching of the exiles among the Babylonians, the conversion of many, and the favor of the king.',
+        'The letters sent by the priests in Jerusalem, the visits of angels, and the dreams that were given to the elders in Babylon.',
+        'The statements of earlier prophets, Ezekiel’s restoration prophecies, Daniel’s presence, and Babylon’s fall in 539 B.C.E.',
+        'The rebuilding of the temple, the resumption of sacrifices, and the appointment of a new high priest in Babylon.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks what factors gradually restored to God-fearing exiles the faith that their hope of returning to Israel would be fulfilled. One source of hope must have been the prophetic statements made by earlier prophets, for Isaiah had foretold that a remnant, “a holy seed,” would return to the land, as Isaiah 6:13 and Job 14:7-9 indicate. Also, the many prophecies of restoration that Ezekiel had written down no doubt kept that hope alive. Further, the presence in Babylon of such faithful men as the prophet Daniel, as well as the amazing fall of the city of Babylon in 539 B.C.E., must have bolstered the exiles’ hope of return.',
+      scriptures: ['Isaiah 6:13']
+    },
+    {
+      id: 'org-rr10-tyndale', topic: 'org', src: 'rr-ch10',
+      stem: 'What happened in the 16th century as the “rattling sound” was heard among the anointed?',
+      options: [
+        'The reformers rebuilt the temple in Jerusalem, and pilgrims from Europe began to return to the land.',
+        'The Bible was translated into 200 languages at once, and the clergy welcomed the project warmly.',
+        'The pope authorized a new Latin Bible, and the clergy distributed it freely to the common people of every land.',
+        'William Tyndale prepared an English Bible; the clergy were angered and killed him, but others translated too.',
+        'The pope authorized a new Latin Bible, and the clergy distributed it freely to the common people.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that many centuries into the long period of deathlike captivity, “a noise, a rattling sound,” was heard as God-fearing individuals rose up in behalf of true worship, as Ezekiel 37:7, 8 foretold. For instance, in the 16th century, William Tyndale prepared a Bible translation in English, and the Roman Catholic clergy were angered that the Bible could now be read by the common man. Tyndale was killed, but even so, other courageous individuals continued to produce Bible translations in additional languages, and spiritual light gradually spread throughout the dark world.',
+      scriptures: ['Ezekiel 37:7, 8']
+    },
+    {
+      id: 'org-rr10-russell', topic: 'org', src: 'rr-ch10',
+      stem: 'How did Charles T. Russell and his associates contribute to the restoration?',
+      options: [
+        'They translated the Bible into forty languages and distributed copies to every country of the world in a single decade.',
+        'They worked zealously to restore Bible truths, and Zion’s Watch Tower helped honesthearted ones discover them.',
+        'They translated the Bible into forty languages and distributed copies to every country of the world.',
+        'They reestablished the Jewish priesthood and began offering sacrifices on the temple mount again.',
+        'They founded a political party to defend religious freedom and to lobby governments on behalf of the exiles.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that when Charles T. Russell and his associates began to work zealously to restore Bible truths, it was as if “sinews and flesh” came on the bones. Zion’s Watch Tower and other publications helped honesthearted ones to discover spiritual truths, which moved them to join themselves to God’s anointed servants, and in the early 1900’s God’s anointed people were further energized by such tools as the “Photo-Drama of Creation” and the book The Finished Mystery. Shortly thereafter, God’s time came to make his people “stand on their feet,” as Ezekiel 37:10 says.',
+      scriptures: ['Ezekiel 37:10']
+    },
+    {
+      id: 'bible-rr10-537-return', topic: 'bible', src: 'rr-ch10',
+      stem: 'How did the vision see fulfillment beginning in 537 B.C.E.?',
+      options: [
+        'Only the priests and Levites returned, while the rest of the people chose to remain in Babylon.',
+        'The exiles returned in three groups over 20 years, totaling exactly 42,360 persons including the priests.',
+        'The entire nation returned at once, all twelve tribes together, numbering more than a million people in that great company.',
+        '42,360 Israelites and about 7,000 non-Israelites returned, and about 1,750 more joined Ezra some 70 years later.',
+        'The entire nation returned at once, all twelve tribes together, numbering more than a million people.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that beginning in 537 B.C.E., the Jews in Babylon saw the fulfillment of the vision, for Jehovah brought them to life and made them “stand on their feet” by delivering them from captivity and letting them return to Israel, as Ezekiel 37:10 and 37:14 indicate. A group of 42,360 Israelites and some 7,000 non-Israelites left Babylon to rebuild Jerusalem and its temple and to settle on the soil of Israel, as Ezra 1:1-4 and 2:64, 65 record. Then some 70 years later, about 1,750 exiles joined Ezra when he returned to Jerusalem, as Ezra 8:1-20 says, so in total over 44,000 Jews returned, indeed a “large army.”',
+      scriptures: ['Ezra 8:1-20']
+    },
+    {
+      id: 'org-rr10-1919-life', topic: 'org', src: 'rr-ch10',
+      stem: 'How did the principal fulfillment of the dry-bones prophecy begin in 1919?',
+      options: [
+        'Jehovah sent his angels to gather the wheat into the storehouse, leaving the weeds to be burned later.',
+        'Jehovah raised the anointed from the dead, and they began to rule with Christ from their thrones in heaven above the earth.',
+        'Jehovah put his spirit in his people, they came “to life,” and they were released from captivity to Babylon the Great.',
+        'Jehovah raised the anointed from the dead, and they began to rule with Christ from their thrones in heaven.',
+        'Jehovah brought the Jews back to the land of Israel, and the modern state was established that same year.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the principal fulfillment of this restoration prophecy would occur some time after the Greater David, Jesus Christ, began to rule as King, as Ezekiel 37:24 indicates. Indeed, in 1919 Jehovah put his spirit in his people; as a result they came “to life” and were released from their captivity to Babylon the Great, as Isaiah 66:8 says. After that, Jehovah allowed them to settle on their “land,” that is, in the spiritual paradise.',
+      scriptures: ['Isaiah 66:8']
+    },
+    {
+      id: 'org-rr10-ten-men', topic: 'org', src: 'rr-ch10',
+      stem: 'How does the prophecy of Zechariah describe those who joined Jehovah’s people in modern times?',
+      options: [
+        '“Ten men out of all the languages of the nations” take firm hold of a Jew’s skirt, saying, “We want to go with you.”',
+        '“Twelve princes from the east” bring gold and frankincense to the anointed and bow down before them.',
+        '“A thousand shepherds” leave their flocks and join themselves to the remnant to learn the truth.',
+        '“Three mighty kings” submit to the King of the north and command their peoples to worship Jehovah.',
+        '“Twelve princes from the east” bring gold and frankincense to the anointed and bow down before them there in Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that not long after Christ appointed the faithful slave in 1919, God’s servants began to experience what Zechariah, a prophet serving among the returned exiles, had foretold when he said, “Many peoples and mighty nations will come to seek Jehovah,” as Zechariah 8:20-23 records. The prophet depicted those seekers of Jehovah as “ten men out of all the languages of the nations,” and the men would take firm hold of “a Jew,” spiritual Israel, while saying, “We want to go with you, for we have heard that God is with you people.”',
+      scriptures: ['Zechariah 8:20-23']
+    },
+    {
+      id: 'living-rr10-large-army', topic: 'living', src: 'rr-ch10',
+      stem: 'How have Jehovah’s modern-day people become “an extremely large army”?',
+      options: [
+        'The great crowd has been organized into literal regiments that will fight at Armageddon beside the angels of God.',
+        'The anointed remnant and the “ten men,” the other sheep, together number into the millions and follow Christ.',
+        'Every anointed Christian has been given a place in the heavenly army, which now numbers 144,000 warriors.',
+        'The great crowd has been organized into literal regiments that will fight at Armageddon beside the angels.',
+        'The nations have been compelled by law to support the preaching work, swelling the ranks of the organization.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that today those of spiritual Israel, the anointed remnant, and by extension the “ten men,” the other sheep, together do indeed form “an extremely large army,” numbering into the millions, as Ezekiel 37:10 indicates. As soldiers of Christ in this ever-growing army, we closely follow our King, Jesus, onward to the blessings that lie ahead of us, as Psalm 37:29, Ezekiel 37:24, Philippians 2:25, and 1 Thessalonians 4:16, 17 show.',
+      scriptures: ['Ezekiel 37:10']
+    },
+    {
+      id: 'bible-rr10-bones-killed', topic: 'bible', src: 'rr-ch10',
+      stem: 'To whom did the bones in Ezekiel’s vision belong?',
+      options: [
+        'To the soldiers of Babylon who had fallen outside Jerusalem when the city was finally captured.',
+        'To the Egyptians whose army had been drowned in the Red Sea during the days of Moses.',
+        'To the inhabitants of the earth who will be destroyed at Armageddon and then raised for judgment.',
+        'To the soldiers of Babylon who had fallen outside Jerusalem when the city was finally captured and burned to the ground.',
+        'To people who were killed, not to people who had died from natural causes, as “the whole house of Israel” was killed.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes in its footnote that the bones Ezekiel saw in vision belonged, not to people who had died from natural causes, but to “people who were killed,” as Ezekiel 37:9 states. “The whole house of Israel” was indeed killed symbolically when the inhabitants of the ten-tribe kingdom of Israel and those of the two-tribe kingdom of Judah were successively conquered, taken captive, and deported by the Assyrians and the Babylonians.',
+      scriptures: ['Ezekiel 37:9']
     }
   ];
 
