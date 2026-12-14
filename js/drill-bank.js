@@ -2382,6 +2382,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 6, pp. 62-70', title: '“The End Is Now Upon You”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017166',
       summary: 'Ezekiel acted out Jerusalem’s siege, starvation, and destruction, then lay on his side 390 days and 40 days to point to the exact year of the city’s fall. The prophecy also foretells the coming attack on false religion, the silence of the good news, and the need to store up treasures in heaven now.'
+    },
+    'rr-ch07': {
+      pub: 'rr', ref: 'Chapter 7, pp. 71-81', title: 'The Nations “Will Have to Know That I Am Jehovah”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017167',
+      summary: 'Ezekiel’s prophecies against the nations around Israel — Ammon, Moab, and Edom, the Philistines, Tyre, and Egypt — and the lessons they teach about compromise, family opposition, trust in riches, and trust in political power, along with the promise that the nations will have to know that Jehovah is God.'
     }
   };
 
@@ -25881,6 +25886,272 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel’s prophecy reminds us that when the coming attack against religious organizations occurs, members of the churches will not be going to the battle to defend religion. Instead, as they realize that their cry for help, “Lord, Lord,” is going unanswered, their hands will hang limp and they will be shuddering, as Ezekiel 7:3, 14, 17, 18 and Matthew 7:21-23 show. Jehovah says, “They will throw their silver into the streets,” a statement that vividly illustrates what will take place during the great tribulation, when people realize that money cannot save them from the coming calamity, as Ezekiel 7:19-21 records.',
       scriptures: ['Ezekiel 7:19-21']
+    },
+    {
+      id: 'worship-rr7-surrounded-nations', topic: 'worship', src: 'rr-ch07',
+      stem: 'How had Israel been like “a lone sheep amid a pack of wolves”?',
+      options: [
+        'The ten-tribe kingdom had abandoned the temple in Jerusalem and set up its own rival places of worship.',
+        'The land had been divided among the twelve tribes, and each tribe had to defend its own borders against raiders.',
+        'Hostile nations pressed in on every side: Ammon, Moab, and Edom east, Philistines west, Tyre north, Egypt south.',
+        'The nation had been scattered among many countries, with no land of its own and no temple in which to worship Jehovah.',
+        'Israel had no army at all, so it depended entirely on the angels to defend it against every neighboring nation.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that for hundreds of years, Israel had been like a lone sheep amid a pack of wolves. The Ammonites, Moabites, and Edomites menaced Israel on its eastern border; the Philistines, constant enemies of Israel, maintained a foothold to the west; to the north lay the city of Tyre, the rich and powerful hub of a vast trading empire; and to the south sprawled the ancient nation of Egypt, ruled by its god-king, Pharaoh. When the Israelites relied on Jehovah, he protected them from their enemies, but time and again his people and their kings allowed themselves to be corrupted by the nations that surrounded them, nations that treated Israel with “utter scorn,” as Ezekiel 25:6 says.',
+      scriptures: ['Ezekiel 25:6']
+    },
+    {
+      id: 'bible-rr7-ahab-jezebel', topic: 'bible', src: 'rr-ch07',
+      stem: 'How did King Ahab and Jezebel contaminate pure worship in Israel?',
+      options: [
+        'Ahab married the daughter of the Sidonian king who controlled Tyre, and Jezebel fanatically promoted Baal worship.',
+        'Ahab brought priests from Egypt into Samaria and built for them a temple modeled on the one in Jerusalem.',
+        'Ahab made a treaty with the Philistines and allowed the worship of Dagon in the royal city of Samaria.',
+        'Ahab married a Moabite princess and, at her request, sacrificed his own son to the god Molech.',
+        'Ahab married a princess from Moab and, at her urging, built a high place for Chemosh on the hill above the city of Samaria.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! describes King Ahab as one example of a weak-willed ruler. A contemporary of King Jehoshaphat of Judah, he ruled the ten-tribe kingdom of Israel, and he married a daughter of the Sidonian king who controlled the prosperous city of Tyre. That woman, named Jezebel, fanatically promoted Baal worship in Israel and influenced her husband to contaminate pure worship on an unprecedented scale, as 1 Kings 16:30-33 and 18:4, 19 record.',
+      scriptures: ['1 Kings 16:30-33']
+    },
+    {
+      id: 'bible-rr7-ammon-origin', topic: 'bible', src: 'rr-ch07',
+      stem: 'Who were the Ammonites, and how did Jehovah tell Israel to treat them?',
+      options: [
+        'Descendants of Canaan who had been cursed by Noah, and who therefore were to be driven completely out of the Promised Land.',
+        'Descendants of Lot through his younger daughter; their language was close to Hebrew, so Israel was not to start war.',
+        'Descendants of Esau through his firstborn son, whose land Jehovah gave to Israel when the nation came out of Egypt.',
+        'Descendants of Abraham through Keturah, who had settled east of the Jordan and had become worshippers of Jehovah.',
+        'Descendants of Canaan, who had been cursed by Noah and were therefore to be driven out of the land entirely.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the Ammonites descended from Abraham’s nephew Lot through his younger daughter, as Genesis 19:38 records. Their language was so closely related to Hebrew that God’s people could likely understand it, and because of that family bond Jehovah told the Israelites not to initiate war against Ammon, as Deuteronomy 2:19 says. Yet in the days of the Judges the Ammonites joined Moabite King Eglon in oppressing Israel, as Judges 3:12-15 and 3:27-30 show, and they attacked Israel again when Saul was made king and in the days of King Jehoshaphat, as 1 Samuel 11:1-4 and 2 Chronicles 20:1, 2 record.',
+      scriptures: ['Genesis 19:38']
+    },
+    {
+      id: 'bible-rr7-moab-balaam', topic: 'bible', src: 'rr-ch07',
+      stem: 'How did the Moabites treat their cousins, the descendants of Israel?',
+      options: [
+        'They hired Balaam to curse Israel and then learned from him how to lure the men into immorality and idolatry.',
+        'They welcomed the Israelites warmly and shared their water and pasture during the years of wandering.',
+        'They refused to fight Israel but also refused to help, remaining strictly neutral throughout the conquest.',
+        'They joined Israel in worship at Mount Sinai and later supplied the materials for the tabernacle.',
+        'They welcomed the Israelites with bread and water and allowed them to pass through their land on the way to the Promised Land.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the Moabites too were descendants of Lot but through his older daughter, as Genesis 19:36, 37 records, and Jehovah told the Israelites not to engage in war with Moab, as Deuteronomy 2:9 says. But the Moabites did not return the kindness: instead of helping their cousins who were escaping slavery in Egypt, they tried to prevent them from entering the Promised Land. Moabite King Balak hired Balaam to curse the Israelites, and Balaam taught Balak how to lure the Israelite men into committing immorality and idolatry, as Numbers 22:1-8 shows and as Numbers 25:1-9 and Revelation 2:14 also record. For centuries the Moabites continued to oppress their relatives, right down to Ezekiel’s day, as 2 Kings 24:1, 2 indicates.',
+      scriptures: ['Numbers 25:1-9']
+    },
+    {
+      id: 'bible-rr7-edom-brothers', topic: 'bible', src: 'rr-ch07',
+      stem: 'How did the Edomites behave toward Israel, though Jehovah called them brothers?',
+      options: [
+        'They joined Judah in battle against the Babylonians but deserted when the siege began.',
+        'They joined forces with Ammon and Moab to attack Jerusalem, but they withdrew when the Babylonians approached the city.',
+        'They rejoiced at Jerusalem’s suffering, urged the Babylonians on, and handed fleeing Israelites over to the enemy.',
+        'They sheltered the refugees from Jerusalem and shared their food with them during the siege.',
+        'They remained neutral and refused to take any part in the wars between Judah and Babylon.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the Edomites were descendants of Jacob’s twin brother, Esau, and the bond with Israel was so close that Jehovah referred to the Edomites and the Israelites as brothers, as Deuteronomy 2:1-5 and 23:7, 8 show. Even so, the Edomites opposed Israel from the time of the Exodus to the destruction of Jerusalem in 607 B.C.E., as Numbers 20:14, 18 and Ezekiel 25:12 record. At that time the Edomites not only rejoiced at Israel’s suffering, urging the Babylonians to desolate Jerusalem, but also blocked the escape of any fleeing Israelites and handed them over to the enemy, as Psalm 137:7 and Obadiah 11, 14 state.',
+      scriptures: ['Psalm 137:7']
+    },
+    {
+      id: 'worship-rr7-ammon-moab-judged', topic: 'worship', src: 'rr-ch07',
+      stem: 'What did Jehovah say he would do to Ammon and Moab?',
+      options: [
+        'He would restore the fortunes of both nations after 70 years, just as he restored Judah.',
+        'He would make them tributaries of Jerusalem, serving the temple with wood and water.',
+        'He would send a famine of seven years to both nations, after which the survivors would be taken to Babylon as captives.',
+        'He would give the Ammonites as a possession to the people of the East and execute judgment in Moab.',
+        'He would send prophets to Ammon and Moab so that those nations might repent and be spared.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah called Israel’s extended family to account for the way they treated his people. He said, “I will give . . . the Ammonites as a possession to the people of the East, so that the Ammonites will not be remembered among the nations,” and he also said, “I will execute judgment in Moab, and they will have to know that I am Jehovah,” as Ezekiel 25:10, 11 reads. Some five years after Jerusalem fell, those prophecies began to be fulfilled when the Babylonians conquered Ammon and Moab.',
+      scriptures: ['Ezekiel 25:10, 11']
+    },
+    {
+      id: 'god-rr7-edom-desolate', topic: 'god', src: 'rr-ch07',
+      stem: 'What did Jehovah foretell about Edom, and how did it come true?',
+      options: [
+        'He would turn Edom into a desert for a time, but its people would return after the exile.',
+        'He would scatter the Edomites but preserve a remnant that would rebuild the city of Bozrah.',
+        'He would turn the whole land of Edom into a pastureland for Israel’s flocks for a thousand years and then restore its people.',
+        'He would cut off from it both man and livestock and make it desolate, and Edom eventually ceased to exist.',
+        'He would punish Edom for 70 years and then restore it as a kingdom subject to the Messiah.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! records that regarding Edom, Jehovah said he would “cut off from it both man and livestock” and that he would “make it desolate,” as Ezekiel 25:13 says. As foretold, Ammon, Moab, and Edom eventually ceased to exist, as Jeremiah 9:25, 26 and 48:42 and 49:17, 18 indicate. Those judgments show that the nations that slandered Jehovah’s name and persecuted or corrupted his people did not escape the consequences of their actions.',
+      scriptures: ['Ezekiel 25:13']
+    },
+    {
+      id: 'worship-rr7-zelek-ruth', topic: 'worship', src: 'rr-ch07',
+      stem: 'What shows that not all members of those nations were hostile to God’s people?',
+      options: [
+        'Zelek the Ammonite and Ithmah the Moabite were among David’s mighty warriors, and Ruth became a loyal worshipper.',
+        'The king of Ammon sent gifts to Solomon when the temple was dedicated, and the king of Moab attended the feast.',
+        'The Edomites supplied the timber for Solomon’s temple, and the Ammonites provided the gold for its furnishings.',
+        'A Moabite prophet warned Jerusalem of the Babylonian attack, and an Ammonite scribe preserved the Law.',
+        'The king of Ammon sent rich gifts to Solomon at the dedication of the temple, and the king of Moab attended the feast.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that not all members of those nations were hostile to God’s people. Zelek the Ammonite and Ithmah the Moabite, for example, are named among King David’s mighty warriors, as 1 Chronicles 11:26, 39, 46 and 12:1 record, and Ruth the Moabitess became a loyal worshipper of Jehovah, as Ruth 1:4, 16, 17 shows. That fact gives us hope that some of our own unbelieving relatives might yet join us in pure worship.',
+      scriptures: ['1 Chronicles 11:26, 39, 46']
+    },
+    {
+      id: 'living-rr7-compromise-cliff', topic: 'living', src: 'rr-ch07',
+      stem: 'What can happen when we let down our guard with unbelieving relatives?',
+      options: [
+        'They will usually accept the truth quickly, since family ties make the message easier to explain to them.',
+        'Nothing at all, since our own faith cannot be affected by the beliefs of people we love and respect.',
+        'We will be forced by the congregation to limit all contact with them until they accept the truth.',
+        'They will almost always accept the truth quickly, since family ties make the message much easier to explain and to accept.',
+        'Their false religious practices can creep in, and even one step off the “cliff” of compromise can lead to disaster.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! draws a pointed warning from the fact that when Israel let down her guard, the corrupting false religious practices of her relatives crept in, such as worship of the Moabite Baal of Peor and the Ammonite god Molech, as Numbers 25:1-3 and 1 Kings 11:7 show. Something similar could happen to us, for we may face pressure from unbelieving relatives who encourage us to drop our guard; they may not understand why we do not celebrate Easter, exchange gifts at Christmas, or share in other popular customs associated with false religious beliefs, and with the best of intentions they may try to get us, even briefly, to compromise our standards. How vital it is, then, that we never succumb to such pressure, for even one step off the “cliff” of compromise can lead to disaster.',
+      scriptures: ['Numbers 25:1-3']
+    },
+    {
+      id: 'living-rr7-family-opposition', topic: 'living', src: 'rr-ch07',
+      stem: 'How should we view opposition from unbelieving family members?',
+      options: [
+        'We should not be surprised by it, and we must never let relatives have more influence over us than Jehovah does.',
+        'We should end all association with them at once, since Jesus said that the truth divides households.',
+        'We should soften our stand on matters such as holidays so that peace in the family is preserved.',
+        'We should postpone baptism until every member of the family has accepted the good news.',
+        'We should avoid discussing the truth with them at all, so that family peace is preserved and no quarrels ever arise in the home.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says we may face severe opposition from unbelieving family members, for Jesus warned that at times the message we preach would cause division, with a man against his father and a daughter against her mother, as Matthew 10:35, 36 states. Jehovah instructed the Israelites not to start a quarrel with their relatives, and we do not seek confrontation with our nonbelieving family members, but we should not be surprised when opposition comes, as 2 Timothy 3:12 says. Even if our relatives do not directly oppose our worship, we must not let them have more influence over us than Jehovah does, because Jehovah deserves first place in our heart, as Matthew 10:37 shows, and if we remain loyal, some of our relatives might prove to be like Zelek, Ithmah, and Ruth and join us in pure worship, as 1 Timothy 4:16 says.',
+      scriptures: ['Matthew 10:37']
+    },
+    {
+      id: 'bible-rr7-philistines', topic: 'bible', src: 'rr-ch07',
+      stem: 'Where did the Philistines come from, and what gods did they worship?',
+      options: [
+        'They came from Mesopotamia with Nebuchadnezzar and worshipped Marduk and the goddess Ishtar.',
+        'They came from the coasts of Asia Minor and worshipped the moon god, whose temple stood at the harbor of Gaza.',
+        'They migrated from the island of Crete and worshipped false gods such as Baal-zebub and Dagon.',
+        'They came from Egypt with Pharaoh’s army and worshipped the sun, the moon, and the sacred bull.',
+        'They were Canaanites who had lived in the land since the Flood and worshipped Asherah and Molech.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the Philistines had migrated from the island of Crete to the land that Jehovah later promised to Abraham and his descendants, and both Abraham and Isaac had dealings with these people, as Genesis 21:29-32 and 26:1 record. By the time the Israelites entered the Promised Land, the Philistines had grown into a powerful nation with a formidable military force, and they worshipped false gods such as Baal-zebub and Dagon, as 1 Samuel 5:1-4 and 2 Kings 1:2, 3 show. At times Israel joined in worshipping those gods, as Judges 10:6 says.',
+      scriptures: ['1 Samuel 5:1-4']
+    },
+    {
+      id: 'org-rr7-modern-opposition', topic: 'org', src: 'rr-ch07',
+      stem: 'What opposition did Jehovah’s people face in the 20th century?',
+      options: [
+        'The organization lost its printing facilities in a fire and had to suspend all publishing for a decade.',
+        'A worldwide famine forced the brothers to stop preaching and spend their time growing food instead.',
+        'A worldwide famine forced the brothers to stop preaching for a whole decade and to spend their time growing food.',
+        'Leaders got decades in prison in the United States, Nazis jailed thousands, Soviets sent brothers to camps.',
+        'The work was banned in every country of Europe, and no congregation could meet publicly for 50 years.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah’s modern-day people have faced opposition from some of the most powerful nations ever to dominate mankind, yet, unlike Israel, we have maintained a record of steadfast loyalty to Jehovah. For instance, at the beginning of the 20th century the government of the United States attempted to stop the work of Jehovah’s people by sentencing those who took the lead in the organization to decades in prison; during the second world war the Nazi party in Germany tried to wipe out God’s people, imprisoning thousands and killing hundreds; and after that war the Soviet Union waged a sustained campaign against Jehovah’s Witnesses, sending our brothers to labor camps or exiling them to remote regions of the land, yet Jehovah preserved his loyal people, as Matthew 10:28-31 assures us.',
+      scriptures: ['Matthew 10:28-31']
+    },
+    {
+      id: 'living-rr7-fear-not-governments', topic: 'living', src: 'rr-ch07',
+      stem: 'What should we remember if governments ban the preaching work or imprison God’s people?',
+      options: [
+        'The organization will move its headquarters to another country, where the work can continue freely.',
+        'The brothers should stop preaching quietly until the ban is lifted and the courts reverse the decision.',
+        'Such events show that the great tribulation has begun and that no further preaching is needed.',
+        'The organization will move its headquarters to another country, where the work can continue without any restrictions at all.',
+        'Jehovah will preserve his loyal people, for powerful governments have already disappeared while his work flourishes.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! acknowledges that governments may continue to ban the preaching work, imprison God’s people, and even execute some of us, but it asks whether these events should cause us to give in to fear or to lose faith. The answer is no, for Jehovah will preserve his loyal people, as Matthew 10:28-31 assures us. We have already seen powerful, repressive governments disappear while Jehovah’s people have continued to flourish, and soon all human governments will share an outcome similar to that of the Philistines — they will be forced to know Jehovah and will cease to exist.',
+      scriptures: ['Matthew 10:28-31']
+    },
+    {
+      id: 'bible-rr7-tyre-trade', topic: 'bible', src: 'rr-ch07',
+      stem: 'What kind of empire did ancient Tyre control?',
+      options: [
+        'A military empire whose chariots dominated the coastal plain and exacted tribute from every neighboring kingdom.',
+        'A religious empire whose priests controlled the worship of Baal from a great temple on Mount Carmel.',
+        'An agricultural empire whose grain fed the whole region and made its farmers the wealthiest in the land.',
+        'A military empire whose chariots dominated the whole coastal plain and exacted heavy tribute from every neighboring kingdom.',
+        'A vast commercial empire whose ships crossed the Mediterranean and whose rich merchants viewed themselves as princes.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the ancient city of Tyre sat at the center of one of the great commercial empires in the ancient world. To the west her ships spun a web of trade routes that stretched across the Mediterranean Sea, and to the east Tyre’s web extended along the overland routes that linked her to distant empires. For centuries she added to her vast stockpile of wealth from those far-flung locations, and her merchants and tradesmen became so rich that they viewed themselves as princes, as Isaiah 23:8 says. Under Kings David and Solomon, Israel had close ties with the inhabitants of Tyre, who supplied material and craftsmen to help build David’s palace and later Solomon’s temple, as 2 Chronicles 2:1, 3, 7-16 records.',
+      scriptures: ['Isaiah 23:8']
+    },
+    {
+      id: 'god-rr7-tyre-walls', topic: 'god', src: 'rr-ch07',
+      stem: 'What did the inhabitants of Tyre trust in, and what happened to their city?',
+      options: [
+        'They trusted in their alliance with Egypt, but they were left alone when the Greeks attacked the island from the mainland.',
+        'They trusted in their riches as if these were a protective wall, but Babylon and later Alexander destroyed the city.',
+        'They trusted in their alliance with Egypt, but the Egyptians abandoned them when the Greeks attacked.',
+        'They trusted in their priests, who promised that Baal would defend the island against every enemy.',
+        'They trusted in their high walls alone, which held out against every attack until the Romans took the city.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that for protection the inhabitants of Tyre trusted in their riches, which they felt provided them with the same security as the island-city’s 150-foot-high (46 m) walls, though Solomon had warned that “the wealth of the rich is his fortified city; it is like a protective wall in his imagination,” as Proverbs 18:11 says. Through Ezekiel, Jehovah said, “Here I am against you, O Tyre, and I will bring up many nations against you, just as the sea brings up its waves,” as Ezekiel 26:1-5 records. After destroying Jerusalem, the Babylonians waged a campaign against Tyre for 13 years, as Ezekiel 29:17, 18 says, and then in 332 B.C.E. Alexander the Great scraped together the ruins of the mainland city and built a path to the island, breaching its walls, as Ezekiel 26:4, 12 had foretold.',
+      scriptures: ['Proverbs 18:11']
+    },
+    {
+      id: 'living-rr7-riches-deceptive', topic: 'living', src: 'rr-ch07',
+      stem: 'What lesson do the inhabitants of Tyre teach us about material things?',
+      options: [
+        'We should store up money for the great tribulation, when buying and selling will be impossible.',
+        'We should avoid all trade and business, since commerce inevitably leads a Christian into idolatry and dishonesty.',
+        'We must never let the deceptive power of riches make us trust in material things as a protective wall.',
+        'We should avoid all trade and business, since commerce inevitably leads a Christian into idolatry.',
+        'We may trust in wealth as long as we also attend the meetings and support the congregation.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks what lesson we can learn from the inhabitants of Tyre and answers that never would we want to allow “the deceptive power of riches” to cause us to trust in material things, viewing them as a protective wall, as Matthew 13:22 warns. We cannot slave for God and for Riches, as Matthew 6:24 says, for only those who serve Jehovah whole-souled are truly secure, as Matthew 6:31-33 and John 10:27-29 show. Prophecies about the end of this present system will be fulfilled in every detail, just as surely as the prophecies against Tyre came true.',
+      scriptures: ['Matthew 6:24']
+    },
+    {
+      id: 'bible-rr7-egypt-straw', topic: 'bible', src: 'rr-ch07',
+      stem: 'Why did Jehovah call Egypt “a piece of straw,” and how did Zedekiah ignore that?',
+      options: [
+        'Egypt had no army left after its defeat at Carchemish, yet Zedekiah still surrendered Jerusalem to Pharaoh.',
+        'Egypt was rich but unwilling to fight, so Zedekiah hired Egyptian mercenaries to defend the temple mount.',
+        'Egypt was divided by civil war, and Zedekiah sent envoys there hoping to arrange a marriage alliance.',
+        'Egypt had no army left at all after its defeat at Carchemish, yet Zedekiah still surrendered Jerusalem to Pharaoh.',
+        'Egypt only seemed strong; Zedekiah broke his oath to Nebuchadnezzar and appealed to Egypt, harming himself.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that from before the days of Joseph to the time when the Babylonians marched on Jerusalem, Egypt wielded considerable political influence in the region of the Promised Land, and her ancient roots may have made her appear stable, like an old-growth tree. But when compared with Jehovah she was feeble, no stronger than “a piece of straw,” as Ezekiel 29:6 says. Apostate King Zedekiah did not recognize that: through Jeremiah, Jehovah had urged him to submit to the king of Babylon, as Jeremiah 27:12 records, and Zedekiah even took an oath in Jehovah’s name not to rebel against Nebuchadnezzar, but then he ignored Jehovah’s direction, broke his oath, and appealed to Egypt for help, as 2 Chronicles 36:13 and Ezekiel 17:12-20 show. The Israelites who relied on Egypt’s political might brought great harm to themselves, as Ezekiel 29:7 says.',
+      scriptures: ['Ezekiel 29:6']
+    },
+    {
+      id: 'living-rr7-no-part-of-world', topic: 'living', src: 'rr-ch07',
+      stem: 'What lesson do Israel’s dealings with Egypt teach Jehovah’s people today?',
+      options: [
+        'We should move to countries where the government is friendly toward the preaching work.',
+        'We should trust in the United Nations, since it is the only power able to keep the peace.',
+        'We should vote only for those rulers who promise to protect freedom of religion for Jehovah’s Witnesses everywhere.',
+        'We must avoid putting our trust in political powers and remain “no part of the world,” even in our thoughts.',
+        'We should vote only for rulers who promise to protect freedom of religion for Jehovah’s Witnesses.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! draws a practical point: Jehovah’s people today need to avoid putting their trust in political powers, thinking that such powers will provide lasting security. Even in our thoughts we need to remain “no part of the world,” as John 15:19 and James 4:4 say. The political system may seem strong, but like ancient Egypt it is as fragile as a piece of straw, and it would be shortsighted to invest our hope in mortal humans rather than in the almighty Sovereign of the universe, as Psalm 146:3-6 urges.',
+      scriptures: ['Psalm 146:3-6']
+    },
+    {
+      id: 'kingdom-rr7-have-to-know', topic: 'kingdom', src: 'rr-ch07',
+      stem: 'How will the nations “have to know” Jehovah, and how is that different from the way we know him?',
+      options: [
+        'They will learn about Jehovah during the thousand years, when resurrected teachers instruct them in all of his righteous laws.',
+        'They will be forced to recognize his sovereignty when he destroys them at Armageddon; we know him now by obeying.',
+        'They will learn about Jehovah during the thousand years, when resurrected teachers instruct them in his laws.',
+        'They will come to know him through the preaching work, which will continue throughout the great tribulation.',
+        'They will recognize him when the temple is rebuilt in Jerusalem, and many of them will join in pure worship.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that several times in the book of Ezekiel, Jehovah states that the nations “will have to know that I am Jehovah,” as Ezekiel 25:17 says. Those words came true in ancient times when Jehovah executed judgment on the enemies of his people, but they will have a greater fulfillment in our day. Like God’s people of old, we are surrounded by nations that consider us as defenseless as a lone sheep, and the nations will soon launch a vicious, all-out attack on God’s people, but when they do, they will be taught the meaning of real power and will be forced to know Jehovah when he destroys them at the battle of Armageddon, as Revelation 16:16 and 19:17-21 show. By contrast, Jehovah will keep us safe and bless us because we have taken the opportunity now to prove that we know Jehovah by trusting in him, by obeying him, and by giving him the pure worship he deserves, as Ezekiel 28:26 says.',
+      scriptures: ['Ezekiel 25:17']
     }
   ];
 
