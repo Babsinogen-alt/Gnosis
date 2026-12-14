@@ -2352,6 +2352,11 @@ const DrillBank = (() => {
       pub: 'it', ref: 'Vol. 1, pp. 905-906', title: '“Gehenna”',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Gehenna/',
       summary: 'Gehenna is the Greek form of “Valley of Hinnom,” Jerusalem’s rubbish and refuse valley; the article shows why Jesus’ use of it symbolizes complete destruction rather than everlasting torment, and how James applied it to the tongue.'
+    },
+    'rr-ch01': {
+      pub: 'rr', ref: 'Chapter 1, pp. 6-14', title: '“It Is Jehovah Your God You Must Worship”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017161',
+      summary: 'Opens in the wilderness of Judea in 29 C.E.: Satan’s three temptations of Jesus, the issue of worship behind them, Satan as the original enemy of pure worship since Eden, and Jehovah as the Champion of pure worship, whose purpose will be fulfilled through the promised offspring.'
     }
   };
 
@@ -24451,6 +24456,216 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Insight on the Scriptures explains that the disciple James’ use of the word Gehenna shows that an unruly tongue is itself a world of unrighteousness and that one’s whole round of living can be affected by fiery words that defile the speaker’s body. The tongue of such a one, full of death-dealing poison and so giving evidence of a bad heart condition, can cause the user to be sentenced by God to go to the symbolic Gehenna, as James 3:6, 8 says, and Jesus likewise warned that by our words we will be declared righteous or condemned, as Matthew 12:37 records. James was the only Biblical writer besides Matthew, Mark, and Luke to use the word Gehenna.',
       scriptures: ['James 3:6, 8']
+    },
+    {
+      id: 'worship-rr1-wilderness-setting', topic: 'worship', src: 'rr-ch01',
+      stem: 'Why was Jesus in the wilderness of Judea in the autumn of 29 C.E.?',
+      options: [
+        'He had been driven out of Nazareth by his townspeople and was waiting for a new assignment.',
+        'Holy spirit led him there after his baptism, and he fasted, prayed, and meditated for 40 days.',
+        'He had fled there to escape Herod’s soldiers, who were searching for him in Galilee.',
+        'He went there to prepare a place where his disciples could meet him in secret.',
+        'He was traveling to Jerusalem for the Festival of Booths and took a shortcut through the desert.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! opens in early autumn of 29 C.E., with Jesus in the wilderness of Judea, just north of the Dead Sea. He was led to this place by holy spirit, following his baptism and anointing, for as Matthew 4:1 says, Jesus was led by the spirit into the wilderness, and here, amid a barren landscape of rocks and ravines, Jesus had 40 days for some quiet time to fast, pray, and meditate, during which Jehovah may have communicated with his Son, preparing him for what lay ahead. Now, when Jesus was weakened by hunger, Satan approached him, and what happened next reveals a vital issue that involves all who love pure worship.',
+      scriptures: ['Matthew 4:1']
+    },
+    {
+      id: 'spirit-rr1-if-son-of-god', topic: 'spirit', src: 'rr-ch01',
+      stem: 'What was Satan apparently trying to achieve with the words “If you are a son of God”?',
+      options: [
+        'He was testing whether Jesus knew the Hebrew Scriptures well enough to answer him.',
+        'He wanted Jesus to doubt that his Father was trustworthy and truly cared for him.',
+        'He wanted Jesus to prove his identity by performing a miracle before the crowds.',
+        'He doubted that Jesus was God’s Son, since he had no knowledge of the baptism.',
+        'He hoped Jesus would return to heaven, leaving mankind without a redeemer.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Satan introduced the first two temptations with the subtle words, If you are a son of God, and asks whether Satan doubted that Jesus is God’s Son. No, for that fallen angelic son of God knew full well that Jesus is God’s firstborn Son, as Colossians 1:15 says, and he no doubt also knew the words Jehovah spoke from heaven at Jesus’ baptism, This is my Son, the beloved, whom I have approved, as Matthew 3:17 records. Perhaps Satan wanted to get Jesus to doubt whether his Father was trustworthy and truly cared about him: with the first temptation, to turn stones into bread, Satan in effect asked why his Father did not feed him in that barren wilderness, and with the second, to jump off the battlement of the temple, he asked whether Jesus really trusted his Father to protect him.',
+      scriptures: ['Matthew 3:17']
+    },
+    {
+      id: 'living-rr1-tempter-tactics', topic: 'living', src: 'rr-ch01',
+      stem: 'How does Satan use tactics similar to those he used on Jesus today?',
+      options: [
+        'He appears visibly to faithful Christians and demands that they renounce their faith at once before witnesses.',
+        'He attacks only through government persecution, never through ordinary daily pressures.',
+        'He tempts people mainly with false teachings, since personal discouragement is not his concern.',
+        'He waits until worshippers are weakened or discouraged, then attacks subtly to make them doubt God’s love.',
+        'He approaches only people who have already abandoned true worship and are beyond help.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! observes that Satan uses similar tactics today, as 2 Corinthians 2:11 implies. The Tempter waits until true worshippers are weakened or discouraged, and then he attacks, often in subtle ways, as 2 Corinthians 11:14 suggests, trying to deceive us into believing that Jehovah could never love us or approve of us, and also trying to get us to believe that Jehovah is not trustworthy, that he will not do as he has promised in his Word. But those are vicious lies, as John 8:44 shows.',
+      scriptures: ['2 Corinthians 2:11']
+    },
+    {
+      id: 'jesus-rr1-quoted-name', topic: 'jesus', src: 'rr-ch01',
+      stem: 'How did Jesus answer the first two temptations?',
+      options: [
+        'He quoted his Father’s inspired Word, choosing scriptures that contain the divine name.',
+        'He argued with Satan at length, reasoning from the Law and the Prophets until Satan withdrew.',
+        'He performed a miracle each time, proving that he had power over hunger and over danger.',
+        'He remained silent, refusing to give the Tempter the satisfaction of any reply at all.',
+        'He called on the angels to drive Satan away, since he would not speak to a fallen creature.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Jesus had no doubt about his Father’s love for him and put absolute trust in his Father, so without hesitation he rejected Satan by quoting his Father’s inspired Word, fittingly quoting scriptures that contain the divine name, Jehovah, as Deuteronomy 6:16 records, and as Deuteronomy 8:3 also shows. What better way for God’s Son to show that he trusted in his Father than to use His name, the unique name that stands as a guarantee that Jehovah will fulfill all his promises?',
+      scriptures: ['Deuteronomy 8:3']
+    },
+    {
+      id: 'living-rr1-resist-lies', topic: 'living', src: 'rr-ch01',
+      stem: 'How can we resist Satan’s subtle attacks?',
+      options: [
+        'By avoiding all contact with unbelievers, so that no temptation can reach us.',
+        'By relying on our own strength of will, since the Scriptures are mainly for teaching.',
+        'By waiting for the elders to tell us what to do whenever doubts arise.',
+        'By ignoring the Tempter entirely and never thinking about his methods.',
+        'By drawing on Jehovah’s Word and reflecting on the meaning of the divine name.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that we can resist Satan’s subtle attacks by drawing on Jehovah’s Word and by reflecting on the meaning of the divine name. If we apply to ourselves what the Scriptures say about Jehovah’s love and concern for his worshippers, including the downhearted, we can reject the satanic lie that Jehovah could never love us or approve of us, as Psalm 34:18 and 1 Peter 5:8 indicate. And if we keep in mind that Jehovah always lives up to the meaning of his name, we will not doubt that the Fulfiller of promises is worthy of our complete trust, as Proverbs 3:5, 6 urges.',
+      scriptures: ['Psalm 34:18']
+    },
+    {
+      id: 'worship-rr1-third-temptation', topic: 'worship', src: 'rr-ch01',
+      stem: 'What did the third temptation reveal about Satan’s real goal?',
+      options: [
+        'He wanted to prove that Jesus could be tempted by hunger, just as Adam and Eve had been.',
+        'He wanted Jesus to break the Sabbath law in front of the religious leaders of Jerusalem.',
+        'He wanted Jesus to doubt that the temple was truly his Father’s house of worship.',
+        'He wanted Jesus to fall down and do an act of worship to him, so worship was the real issue.',
+        'He wanted Jesus to gain the kingdoms of the world quickly, so that the preaching could begin sooner.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that with the third temptation Satan abandoned subtlety and revealed what he was after. He showed Jesus, likely in a vision, all the kingdoms of the world and their glory but without their corruption, and then told him, All these things I will give you if you fall down and do an act of worship to me, as Matthew 4:8-11 records. Worship was the real issue, for Satan wanted Jesus to abandon his Father and acknowledge the Tempter as his god, offering what might seem an easy way out: all the power and wealth of the nations without suffering, no crown of thorns, no scourging, and no torture stake.',
+      scriptures: ['Matthew 4:8-11']
+    },
+    {
+      id: 'spirit-rr1-satan-dominion', topic: 'spirit', src: 'rr-ch01',
+      stem: 'What does the account of the third temptation show about Satan’s dominion over worldly governments?',
+      options: [
+        'Jesus questioned it only after his resurrection, when all authority was given to him.',
+        'Jesus explained that Satan’s dominion would end at once when the temple was destroyed.',
+        'Jesus did not question it, and the Bible calls Satan the god of this system of things.',
+        'Jesus disputed it, insisting that all governments receive their authority from Jehovah alone.',
+        'Jesus denied that Satan has any influence over the nations, since they belong to God.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! observes that the temptation was real, and that Jesus did not question Satan’s dominion over worldly governments, as John 12:31 and 1 John 5:19 show. The book also describes Satan as the god of this system of things and as the beneficiary of all the false worship offered up to the religions of Babylon the Great, as 2 Corinthians 4:4 indicates. Surely Satan would have given anything to turn Jesus away from the pure worship of his Father, and he is not content with billions of false worshippers but wants to tempt true worshippers to go contrary to God’s will.',
+      scriptures: ['1 John 5:19']
+    },
+    {
+      id: 'worship-rr1-go-away-satan', topic: 'worship', src: 'rr-ch01',
+      stem: 'How did Jesus respond to the third temptation, and what did his reply show?',
+      options: [
+        'He ignored the offer and walked away, leaving the Tempter standing on the mountain.',
+        'He agreed to accept the kingdoms but refused to bow down before the Tempter.',
+        'He said, “Go away, Satan!” and quoted that it is Jehovah your God you must worship.',
+        'He bargained with Satan, offering to serve him only until the Kingdom was established.',
+        'He rebuked Satan in the name of the angels, without quoting any scripture at all.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! shows that Jesus responded to the third temptation by displaying his undivided loyalty to Jehovah, immediately dismissing the Tempter with the words, Go away, Satan! As he had done before, Jesus then quoted a scripture from Deuteronomy that contains the divine name: It is written, It is Jehovah your God you must worship, and it is to him alone you must render sacred service, as Matthew 4:10 and Deuteronomy 6:13 record. Jesus thus rejected the attraction of a prominent but short-lived worldly career and an easy life without suffering, recognizing that his Father alone deserves to be worshipped and that to perform even a single act of worship to Satan would signify submission to him.',
+      scriptures: ['Matthew 4:10']
+    },
+    {
+      id: 'living-rr1-free-will', topic: 'living', src: 'rr-ch01',
+      stem: 'Why can we resist Satan and the temptations of his wicked world?',
+      options: [
+        'Satan’s power was removed when Jesus rejected him, so he can no longer tempt anyone.',
+        'We are protected automatically from temptation as long as we attend congregation meetings regularly and pray every day.',
+        'The angels shield faithful Christians from every temptation that Satan might present.',
+        'Satan is limited to tempting people who have never learned the truth of the Bible.',
+        'Jehovah has given us free will, so not even the powerful Tempter can force us to abandon pure worship.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that we can resist Satan and the temptations of his wicked world because, like Jesus, we have a choice: Jehovah has given us the precious gift of free will, so no one, not even the powerful, wicked spirit Tempter, can force us to abandon pure worship. When we loyally take our stand against Satan, firm in the faith, we are in effect saying, Go away, Satan, as 1 Peter 5:9 says, and the Bible assures us that if we oppose the Devil, he will flee from us, as James 4:7 promises.',
+      scriptures: ['James 4:7']
+    },
+    {
+      id: 'spirit-rr1-eden-enemy', topic: 'spirit', src: 'rr-ch01',
+      stem: 'How did Satan reveal in Eden that he is the enemy of pure worship?',
+      options: [
+        'By demanding that they bow before him, he openly claimed the worship that belonged to Jehovah.',
+        'By killing their firstborn son, he showed that he would stop at nothing to end true worship.',
+        'By seducing Eve, who persuaded Adam to disobey, he brought them under his control and became their god.',
+        'By destroying the garden’s altar, he showed that he wanted no worship offered to Jehovah at all anywhere.',
+        'By teaching Adam and Eve to worship the sun and moon, he introduced idolatry to mankind.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that with the final temptation Satan confirmed that he is the original enemy of pure worship, for thousands of years earlier, in the garden of Eden, he first revealed his hatred for worship of Jehovah. By seducing Eve who, in turn, persuaded Adam to disobey Jehovah’s command, Satan brought them under his leadership and control, as Genesis 3:1-5, 2 Corinthians 11:3, and Revelation 12:9 show, and in reality he became their god and they became his worshippers, even though they may not have known the real identity of the one misleading them. Furthermore, by instigating that rebellion, Satan not only challenged Jehovah’s sovereignty, or right to rule, but also launched an attack on pure worship.',
+      scriptures: ['Genesis 3:1-5']
+    },
+    {
+      id: 'god-rr1-sovereignty-worship', topic: 'god', src: 'rr-ch01',
+      stem: 'How is the issue of sovereignty involved in pure worship?',
+      options: [
+        'Only the Creator is worthy of worship, and Satan coveted the worship that belongs to Jehovah alone.',
+        'Sovereignty is a political question, while worship is a private matter of personal conscience alone.',
+        'Jehovah’s sovereignty was settled at Sinai, so the question of worship no longer arises.',
+        'Satan challenged Jehovah’s power to create, not his right to receive worship from mankind.',
+        'The issue concerns only angels, since humans are free to worship whomever they choose.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the issue of sovereignty involves pure worship, for only the true Sovereign, the One who created all things, is worthy of worship, as Revelation 4:11 says. When Jehovah created the perfect Adam and Eve and placed them in the garden of Eden, he purposed that eventually the entire earth would be filled with perfect humans who would willingly give him their worship, pure worship from pure hearts, as Genesis 1:28 shows. Satan challenged Jehovah’s sovereignty because he coveted that which rightly belongs only to the Sovereign Lord Jehovah, namely worship, as James 1:14, 15 implies about the course of wrong desire.',
+      scriptures: ['Revelation 4:11']
+    },
+    {
+      id: 'org-rr1-apostasy', topic: 'org', src: 'rr-ch01',
+      stem: 'How did Satan wage war against true worship after the rebellion in Eden?',
+      options: [
+        'He destroyed the temple in Jerusalem, ending true worship until the Messiah arrived.',
+        'He persuaded the prophets to stop writing, so that no further guidance was given.',
+        'He limited his attacks to the angels, leaving imperfect humans free from his influence.',
+        'He stirred up an apostasy that corrupted the congregation, plunging worshippers into spiritual captivity.',
+        'He withdrew from human affairs for centuries, allowing pure worship to flourish undisturbed among mankind.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! observes that after Eden Satan did not let up in his efforts to tempt Jehovah’s worshippers in pre-Christian times, and that in the first century C.E. he wickedly stirred up an apostasy by means of which the Christian congregation became corrupted, so that pure worship eventually seemed lost, as Matthew 13:24-30, 36-43 and Acts 20:29, 30 show. Beginning in the second century C.E., worshippers entered a long period of spiritual captivity to Babylon the Great, the world empire of false religion. But Satan has not succeeded in defeating God’s purpose regarding pure worship, for nothing can stop God from fulfilling his purpose, as Isaiah 46:10 and 55:8-11 say; his name is involved, and he always lives up to his name.',
+      scriptures: ['Acts 20:29, 30']
+    },
+    {
+      id: 'bible-rr1-offspring', topic: 'bible', src: 'rr-ch01',
+      stem: 'What steps did Jehovah take in Eden to deal with the rebels and to ensure that his purpose would succeed?',
+      options: [
+        'He delayed judgment for a thousand years, giving the rebels time to repent.',
+        'He sentenced the three rebels in the order of their sinning and foretold a coming “offspring.”',
+        'He destroyed the garden and drove all three rebels into the land of Nod, far east of Eden, forever.',
+        'He pardoned Adam and Eve on the condition that they offer sacrifices for their sin.',
+        'He appointed angels to guard the tree of life and to teach the couple his requirements.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah took immediate steps in Eden to deal with the rebels and to ensure that his purpose would be fulfilled, as Genesis 3:14-19 records. Even while Adam and Eve were still in the garden, Jehovah sentenced the three rebels, doing so in the order in which they had sinned, first Satan, then Eve, and finally Adam. In words directed to Satan, the unseen instigator, Jehovah foretold at Genesis 3:15 the coming of an offspring who would undo the effects of the rebellion, and that promised offspring would play a vital role in fulfilling Jehovah’s purpose regarding pure worship, turning out to be primarily Jesus Christ, as Galatians 3:16 says.',
+      scriptures: ['Genesis 3:15']
+    },
+    {
+      id: 'jesus-rr1-champion', topic: 'jesus', src: 'rr-ch01',
+      stem: 'Why is Jesus called the Champion of pure worship?',
+      options: [
+        'He was the first human to offer acceptable worship after the rebellion in the garden of Eden had ended.',
+        'He rebuilt the temple in Jerusalem, restoring the worship that had been neglected there.',
+        'He defeated Satan in open combat, ending all false worship at the time of his ministry.',
+        'He appointed the apostles to replace the temple priesthood, which had become corrupt.',
+        'Jehovah chose him to fulfill the restoration prophecies and to deliver his people from captivity.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Jehovah inspired a number of Bible writers, including Isaiah, Jeremiah, and Ezekiel, to record thrilling prophecies about the restoration of pure worship, and that those prophecies would all be fulfilled by the promised offspring, who turned out to be primarily Jesus Christ, as Galatians 3:16 says. Jesus is the Champion of pure worship, as he clearly showed by his reply to the third temptation, and he is the one whom Jehovah chose to fulfill the restoration prophecies, as Revelation 19:10 implies; he would deliver God’s people from spiritual captivity and restore pure worship to its rightful place.',
+      scriptures: ['Galatians 3:16']
+    },
+    {
+      id: 'worship-rr1-ezekiel-focus', topic: 'worship', src: 'rr-ch01',
+      stem: 'Which prophecies does the book Pure Worship of Jehovah—Restored At Last! examine, and why?',
+      options: [
+        'Those in Ezekiel, many of which focus on the restoration of pure worship through Christ.',
+        'Those in Daniel, which focus on the succession of world powers from Babylon down to Rome.',
+        'Those in Revelation, which focus on the final judgment of the nations at Armageddon.',
+        'Those in Isaiah, which focus on the fall of Babylon and the return of the exiles.',
+        'Those in Zechariah, which focus on the rebuilding of the temple after the exile.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! states that in the book we will examine the thrilling prophecies found in the Bible book of Ezekiel, many of which focus on the restoration of pure worship, and that we will discuss how Ezekiel’s prophecies relate to other prophecies, how they will be fulfilled through Christ, and how they involve us. The restoration of pure worship is a prominent Bible theme, and the book notes that the restoration prophecies are close to our heart because we look forward to the time when all creatures in heaven and on earth will be united in the pure worship of the Sovereign Lord Jehovah. Those prophecies also fill us with hope, for they include the resurrection of our dead loved ones, an earth-wide paradise, and endless life in perfect health, as Isaiah 33:24 and 35:5, 6 and Revelation 21:3, 4 promise.',
+      scriptures: ['Revelation 21:3, 4']
     }
   ];
 
