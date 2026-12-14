@@ -2562,6 +2562,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 27, pp. 354-365', title: 'Jehovah Pours Out Indignation Upon the Nations',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000047',
       summary: 'Isaiah 34 summons the nations to hear Jehovah’s controversy. His indignation is against all the nations and their armies, and their bloodguilt is repaid, for Jehovah always demands an accounting. The symbolic “heavens,” human governments, will be rolled up like a book scroll and their armies will shrivel like leaves. Edom, descendants of Esau who hated Jacob, is singled out: its sword-drenched judgment comes in “a year of retributions for the legal case over Zion,” and its land becomes burning pitch and a haunt of pelicans, porcupines, owls, and jackals. Christendom is the modern Edom. The “book of Jehovah” guarantees that not one of these creatures is missing—“each one her mate.”'
+    },
+    'ip-1-ch28': {
+      pub: 'ip', ref: 'Chapter 28, pp. 366-379', title: 'Paradise Restored!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000048',
+      summary: 'Isaiah 35 describes the transformation of wilderness into garden: the desert blossoms as the saffron, Lebanon’s glory and Carmel’s splendor are given, and the blind, deaf, lame, and speechless are healed. For the Jews released from Babylon in 537 B.C.E., the prophecy meant both a restored land and restored spiritual health, and they walked home on “the Way of Holiness,” a highway no lion would cross. The fulfillment was limited, for the nation later fell away, so a greater fulfillment came with spiritual Israel and, since 1919, in the spiritual paradise of Jehovah’s people. It will have a physical fulfillment in the Paradise earth, where “grief and sighing must flee away.”'
     }
   };
 
@@ -36631,6 +36636,342 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 34:7, which says that the wild bulls must come down with them and young bulls with the powerful ones, and that their land must be drenched with blood and their very dust made greasy with the fat. Jehovah speaks of the greater ones and the lesser ones in the nation as symbolic wild bulls and young bulls, as young rams and he-goats, so the land of this bloodguilty nation would be drenched with the people’s own blood by means of the executional sword of Jehovah, for he does not overlook unbrotherly conduct.',
       scriptures: ['Isaiah 34:7']
+    },
+    {
+      id: 'ip1-ch28-nostalgia', topic: 'living', src: 'ip-1-ch28',
+      stem: 'Why do many religions hold out the hope of life in a paradise?',
+      options: [
+        'The Bible says that the hope of Paradise was invented by the prophets of Israel.',
+        'The Bible says human life began in Paradise, a garden free of disease and death.',
+        'The Bible says that the earth was created as a testing place for faithful mankind.',
+        'The Bible says that the garden of Eden was taken up to heaven after the Flood.',
+        'The Bible says that Paradise is a reward reserved only for the martyrs of the faith.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes The Encyclopedia of Religion, which says that nostalgia for paradise is among the powerful nostalgias that seem to haunt human beings, and notes that such longing is only natural since the Bible tells us that human life began in Paradise, a beautiful garden free of disease and death, as Genesis 2:8-15 describes. It is therefore not surprising that many of the world’s religions hold out the hope of future life in a paradise of one kind or another, and the true hope is found in many parts of the Bible, as Isaiah 51:3 shows.',
+      scriptures: ['Genesis 2:8-15', 'Isaiah 51:3']
+    },
+    {
+      id: 'ip1-ch28-chapter-35', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What does Isaiah chapter 35 describe, and what does its lack of sighing imply?',
+      options: [
+        'Wilderness becomes gardenlike, the disabled are healed, and even death is no more.',
+        'The temple is enlarged with courts for the nations, and the priests are multiplied.',
+        'The army of Judah is strengthened with chariots, and Assyria is driven from the land.',
+        'The exiles return with great wealth from Babylon and rebuild the city in one year.',
+        'Jerusalem is rebuilt with walls and gates, and the nations come to pay tribute.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Isaiah 35:1-10 describes the transformation of wilderness regions into gardenlike parks and fruitful fields, that the blind gain sight, the mute can speak, and the deaf can hear, and that in this promised Paradise there is no grief or sighing, which implies that even death is no more. This portion of the prophecy thus holds out the true hope of the future Paradise found in many parts of the Bible, as Isaiah 51:3 shows.',
+      scriptures: ['Isaiah 51:3']
+    },
+    {
+      id: 'ip1-ch28-blossom', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What does Isaiah say the wilderness and the desert plain will do?',
+      options: [
+        'They will flood, and the desert plain will become a sea too deep to cross over.',
+        'They will burn, and the desert plain will be scorched by the fire of God’s anger.',
+        'They will exult, and the desert plain will be joyful and blossom as the saffron.',
+        'They will vanish, and the desert plain will be swallowed by a great earthquake.',
+        'They will mourn, and the desert plain will be covered with thorns and briars.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 35:1, 2, which says: “The wilderness and the waterless region will exult, and the desert plain will be joyful and blossom as the saffron. Without fail it will blossom, and it will really be joyful with joyousness and with glad crying out.” The glory of Lebanon itself must be given to it, the splendor of Carmel and of Sharon, and there will be those who will see the glory of Jehovah, the splendor of our God.',
+      scriptures: ['Isaiah 35:1, 2']
+    },
+    {
+      id: 'ip1-ch28-desolation', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'When and how did the Jews’ homeland take on the appearance of a wilderness?',
+      options: [
+        'In the days of Solomon, the heavy taxation ruined the fields and the vineyards of Judah.',
+        'When the Medes attacked Babylon, the returning exiles found their homeland in ruins.',
+        'Some 125 years after Isaiah wrote, Babylon destroyed Jerusalem and the land lay empty for 70 years.',
+        'In Isaiah’s own day, the Assyrians deported the whole of Judah and left the entire land uncultivated.',
+        'When the Philistines invaded, the farmers fled to the hills and the plains went to waste.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah wrote these words about the year 732 B.C.E., and some 125 years later the Babylonians destroyed Jerusalem and the people of Judah were sent into exile, so that their homeland was left uninhabited and desolated, as 2 Kings 25:8-11, 21-26 records. In this way Jehovah’s warning that the people would go into exile if they proved unfaithful was fulfilled, as Deuteronomy 28:15, 36, 37 and 1 Kings 9:6-8 show, and their well-irrigated fields and orchards were left unattended for 70 years and became like a wilderness, as Isaiah 64:10 and Jeremiah 4:23-27 indicate.',
+      scriptures: ['2 Kings 25:8-11', 'Deuteronomy 28:15, 36, 37', 'Jeremiah 4:23-27']
+    },
+    {
+      id: 'ip1-ch28-see-glory', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'In what sense do people “see the glory of Jehovah” when the land is restored?',
+      options: [
+        'They receive a vision of the heavenly throne room, as the prophet Ezekiel did.',
+        'They see the glory of the king of Persia, who granted them their freedom.',
+        'They watch the heavens open and the angels descend upon the Mount of Olives.',
+        'They acknowledge Jehovah’s hand in the amazing transformation of their land.',
+        'They behold a visible pillar of cloud and fire standing above the rebuilt temple.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that upon their return from exile the Jews were again able to cultivate and irrigate their fields, and their land returned to the rich fruitfulness it had before, and for this credit can go only to Jehovah. It is by his will and with his support and blessing that they enjoyed such paradiselike conditions, and people are able to see the glory of Jehovah, the splendor of their God, when they acknowledge Jehovah’s hand in the amazing transformation of their land, as Isaiah 35:2 states.',
+      scriptures: ['Isaiah 35:2']
+    },
+    {
+      id: 'ip1-ch28-spiritual-desert', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What shows that Israel was in a spiritual desert while in Babylon?',
+      options: [
+        'There was no temple, no altar, and no organized priesthood, and sacrifices were suspended.',
+        'The people had no Scriptures, since the Law had been left behind in the ruined temple.',
+        'The prophets were forbidden to speak, and every copy of the Law was burned by the Babylonians.',
+        'The elders were carried off to the capital, and the young men were made soldiers there.',
+        'The people were forced to worship Marduk, and the Sabbath was abolished throughout the empire.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in a spiritual sense Israel had been in a dry, desertlike state for many years, for while the exiles were in Babylon pure worship was severely restricted: there was no temple, no altar, and no organized priesthood, and daily sacrifices were suspended. Now Isaiah prophesied a reversal, for under the leadership of such men as Zerubbabel, Ezra, and Nehemiah, representatives from all 12 tribes returned to Jerusalem, rebuilt the temple, and worshiped Jehovah freely, as Ezra 2:1, 2 records, and this was indeed a spiritual paradise.',
+      scriptures: ['Ezra 2:1, 2']
+    },
+    {
+      id: 'ip1-ch28-strengthen-hands', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What exhortation does Jehovah give to the anxious exiles at Isaiah 35:3, 4?',
+      options: [
+        '“Build the walls of the city” and set watchmen upon the towers day and night.',
+        '“Prepare the way of the Lord” and make straight a highway in the desert.',
+        '“Blow the trumpet in Zion” and gather the people to the mountain of Jehovah.',
+        '“Lift up your eyes to the hills” and watch for the sign of your deliverance.',
+        '“Strengthen the weak hands, you people” and make firm the knees that wobble.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 35:3, 4: “Strengthen the weak hands, you people, and make the knees that are wobbling firm. Say to those who are anxious at heart: ‘Be strong. Do not be afraid. Look! Your own God will come with vengeance itself, God even with a repayment. He himself will come and save you people.’” For some Jews in Babylon the work ahead may have seemed daunting, but it was no time to be weak or apprehensive, for they were to strengthen one another and have confidence in Jehovah, who assured them that they would be saved.',
+      scriptures: ['Isaiah 35:3, 4']
+    },
+    {
+      id: 'ip1-ch28-cyrus', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'Who was the instrument of Jehovah’s vengeance against Babylon, and what did he decree?',
+      options: [
+        'King Nebuchadnezzar of Babylon, who released the exiles after his dreams terrified him.',
+        'King Darius of Media, who ordered that all the temple treasures be returned to the Jews at once.',
+        'King Artaxerxes of Persia, who sent Ezra to teach the Law throughout the province.',
+        'King Cyrus of Persia, who decreed that Jehovah’s worship be restored again in Jerusalem.',
+        'King Belshazzar of Babylon, who freed the Hebrews on the night his city was taken.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the end of the long exile was a time for action, for King Cyrus of Persia, the instrument of Jehovah’s vengeance against Babylon, had proclaimed that Jehovah’s worship was to be restored in Jerusalem, as 2 Chronicles 36:22, 23 records. Thousands of Hebrew families needed to organize for the hazardous trip from Babylon to Jerusalem, and when they arrived they would have to erect living facilities and prepare for the monumental task of rebuilding the temple and the city.',
+      scriptures: ['2 Chronicles 36:22, 23']
+    },
+    {
+      id: 'ip1-ch28-healings-promise', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What grand promises are held out at Isaiah 35:5, 6a?',
+      options: [
+        'The blind will see, the deaf will hear, the lame will climb like a stag, the mute will cry out.',
+        'The poor will be fed, the naked will be clothed, the orphan will be fathered, the widow kept safe.',
+        'The prisoner will be freed, the debtor forgiven, the slave released, the stranger welcomed.',
+        'The mountain will be lowered, the valley raised, the crooked made straight, the rough smooth.',
+        'The sword will be beaten into a plowshare, the spear into a pruning shears, and war ended.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 35:5, 6a: “At that time the eyes of the blind ones will be opened, and the very ears of the deaf ones will be unstopped. At that time the lame one will climb up just as a stag does, and the tongue of the speechless one will cry out in gladness.” Those released from captivity in Babylon would have good reason to rejoice, for a grand future awaited them upon their return to Jerusalem.',
+      scriptures: ['Isaiah 35:5, 6a']
+    },
+    {
+      id: 'ip1-ch28-spiritual-meaning', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'Why must Isaiah’s words about healing have a spiritual meaning for the returning Jews?',
+      options: [
+        'Jehovah had kept them in perfect health during the exile as a reward for their repentance.',
+        'Jehovah had healed them physically in Babylon, so the prophecy was already fulfilled there.',
+        'Jehovah had not struck them with blindness or lameness, so he was restoring spiritual health.',
+        'Jehovah had sent physicians from Persia to cure every disease among the returning exiles.',
+        'Jehovah had promised that no Jew would ever be sick again after the exile had ended completely.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah evidently had in mind the spiritual condition of his people, for they had been punished with 70 years of exile for their earlier apostasy, yet in administering his discipline Jehovah did not strike his people with blindness, deafness, lameness, and muteness, so restoring the nation did not require the healing of physical disabilities. Jehovah restores that which was lost, namely, spiritual health, and repentant Jews are healed in that they regain their spiritual senses, their spiritual vision and their ability to hear, obey, and speak Jehovah’s word, as Isaiah 35:5, 6a indicates.',
+      scriptures: ['Isaiah 35:5, 6a']
+    },
+    {
+      id: 'ip1-ch28-water-promise', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'How does Isaiah describe the water that will refresh the restored land?',
+      options: [
+        'Springs rise in the mountains and are channeled by aqueducts into the walled cities.',
+        'Wells are dug in every village, and the water is carried in skins up to the high places.',
+        'Rain falls every morning, and the dew covers the ground throughout the dry season.',
+        'Waters burst out in the wilderness, and the heat-parched ground becomes a reedy pool.',
+        'A great river flows out of the temple and heals the waters of the Salt Sea below.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 35:6b, 7, which promises that in the wilderness waters will have burst out and torrents in the desert plain, that the heat-parched ground will have become as a reedy pool and the thirsty ground as springs of water, and that in the abiding place of jackals there will be green grass with reeds and papyrus plants. When the Israelites again cared for the land, the desolate areas where jackals once roamed would be covered with verdant vegetation, and dry dusty ground would be transformed into a swampy place where papyrus and other aquatic reeds could grow, as Job 8:11 mentions. The original Paradise in Eden had an abundance of water, as Genesis 2:10-14 shows.',
+      scriptures: ['Isaiah 35:6b, 7', 'Genesis 2:10-14', 'Job 8:11']
+    },
+    {
+      id: 'ip1-ch28-spiritual-water', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What spiritual water would the restored nation enjoy, and through whom?',
+      options: [
+        'The water of baptism, administered by the priests who returned with Zerubbabel from Babylon.',
+        'The water of truth, provided through faithful older men and princes like streams of water.',
+        'The water of the festivals, poured out at the altar during the Feast of Tabernacles.',
+        'The water of the Law, copied by Ezra and read aloud to the people in the temple courtyard.',
+        'The water of the prophets, whose writings were collected and arranged by Nehemiah the governor.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that more important than the literal water is the spiritual water of truth, which the repatriated Jews would enjoy in abundance, for Jehovah would provide knowledge, encouragement, and comfort through his Word. Moreover, faithful older men and princes would be like streams of water in a waterless country, as Isaiah 32:1, 2 states, and those who promoted pure worship, such as Ezra, Haggai, Jeshua, Nehemiah, Zechariah, and Zerubbabel, were living testimony to the fulfillment of Isaiah’s prophecy, as Ezra 5:1, 2, Ezra 7:6, 10, and Nehemiah 12:47 show.',
+      scriptures: ['Isaiah 32:1, 2', 'Ezra 5:1, 2', 'Nehemiah 12:47']
+    },
+    {
+      id: 'ip1-ch28-journey', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What did the journey from Babylon to Jerusalem involve?',
+      options: [
+        'A journey by night to escape the Babylonians, hiding in caves during the daylight hours.',
+        'A caravan of camels crossing the desert in the cool season, with guides from Babylon.',
+        'A march of six weeks along a Roman road guarded by soldiers of the Persian king.',
+        'Some 500 miles of arid terrain by the direct route, or 1,000 miles by a longer one.',
+        'A sea voyage of two weeks down the Euphrates and then along the coast to Joppa.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that before the exiled Jews could enjoy paradisaic conditions they had to make the long and hazardous journey from Babylon to Jerusalem, for taking a direct route would mean crossing some 500 miles of arid, inhospitable terrain, while a less challenging route would involve traveling 1,000 miles. Either journey would mean spending months exposed to the elements and in danger of meeting both wild beasts and beastlike men, yet those who believed Isaiah’s prophecy were not overly concerned because of Jehovah’s promise of protection at Isaiah 35:8, 9.',
+      scriptures: ['Isaiah 35:8, 9']
+    },
+    {
+      id: 'ip1-ch28-way-holiness', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What does Jehovah promise about the highway home, called “the Way of Holiness”?',
+      options: [
+        'The unclean will not pass over it, no lion will be there, and the repurchased ones will walk it.',
+        'The way will be paved with stones from the ruined temple, and the gates will be of bronze.',
+        'The priests will walk at its head, and the ark of the covenant will be carried before them.',
+        'The angels will guard it by night, and the pillar of cloud will lead the people by day and night.',
+        'The nations will come up on it with chariots, and the kings of the earth will be humbled there.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 35:8, 9, which says that there will certainly come to be a highway there, even a way, and the Way of Holiness it will be called, that the unclean one will not pass over it, that no lion will prove to be there and no rapacious wild beasts will come up on it, and that the repurchased ones must walk there. Jehovah had reclaimed his people, and he guaranteed them safe conduct home, so that his protection was so sure it was as if they were on a literal paved, elevated, and fenced-in road, as Psalm 91:1-16 likewise describes.',
+      scriptures: ['Isaiah 35:8, 9', 'Psalm 91:1-16']
+    },
+    {
+      id: 'ip1-ch28-motive', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What motive should have moved the Jews to return to Jerusalem?',
+      options: [
+        'The hope of recovering the family lands that had been left behind during the exile.',
+        'The opportunity to trade with the caravans that passed through Jerusalem each season.',
+        'The wish to escape the taxes that the Babylonian kings had imposed on the exiles.',
+        'The ambition to rebuild the palace of David and to restore the royal line to the throne.',
+        'The desire to reestablish the pure worship of Jehovah in the land, not national pride.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the figurative highway is the Way of Holiness, and those who disrespect sacred things or are spiritually unclean are not qualified to travel on it, for they are not wanted in the restored land. Approved ones are rightly motivated, not returning to Judah and Jerusalem in a spirit of national pride or in pursuit of personal interests, for spiritually-minded Jews realized that the principal reason for their return was to reestablish the pure worship of Jehovah in that land, as Ezra 1:1-3 shows.',
+      scriptures: ['Ezra 1:1-3']
+    },
+    {
+      id: 'ip1-ch28-joyful-return', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'How does Isaiah chapter 35 end, and how did the return fulfill it?',
+      options: [
+        'The redeemed come to Zion with a joyful cry, and grief and sighing flee away for good.',
+        'The redeemed come to Zion with solemn fasting, and the priests weep over the ruins.',
+        'The redeemed come to Zion with gifts of gold, and the temple is filled with treasure.',
+        'The redeemed come to Zion with songs of war, and their enemies are scattered before them.',
+        'The redeemed come to Zion with a great army, and the city is taken by the returning exiles.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 35:10: “The very ones redeemed by Jehovah will return and certainly come to Zion with a joyful cry; and rejoicing to time indefinite will be upon their head. To exultation and rejoicing they will attain, and grief and sighing must flee away.” In the year 537 B.C.E. some 50,000 men, including more than 7,000 slaves and temple singers, along with women and children, made the four-month journey back to Jerusalem, as Ezra 2:64, 65 records, and just a few months later Jehovah’s altar was rebuilt, setting the stage for the full reconstruction of the temple.',
+      scriptures: ['Isaiah 35:10', 'Ezra 2:64, 65']
+    },
+    {
+      id: 'ip1-ch28-limited-fulfillment', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'Why is the sixth-century fulfillment of Isaiah 35 only a limited one?',
+      options: [
+        'The temple was never rebuilt in that century, since the work was stopped by the Persian kings.',
+        'The promises applied only to the tribe of Judah, since the other tribes had been lost in Assyria.',
+        'The exiles never actually returned, for most of them chose to remain behind in Babylon for trade and comfort.',
+        'The prophecy was fulfilled among the Samaritans, who built their own temple on Mount Gerizim.',
+        'The paradisaic conditions did not last, for false teaching and nationalism again contaminated worship.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the sixth century B.C.E. the fulfillment of Isaiah chapter 35 is limited, for the paradisaic conditions enjoyed by the repatriated Jews did not last. In time false religious teachings and nationalism contaminated pure worship, so that spiritually the Jews again experienced grief and sighing, and Jehovah eventually rejected them as his people, as Matthew 21:43 shows, and because of renewed disobedience their rejoicing was not permanent, which points to a further, greater fulfillment of Isaiah chapter 35.',
+      scriptures: ['Matthew 21:43']
+    },
+    {
+      id: 'ip1-ch28-new-israel', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What new Israel came into existence in the first century C.E.?',
+      options: [
+        'A remnant of the twelve tribes, regathered from Parthia and Media to rebuild the temple.',
+        'A school of scribes, founded by Ezra’s successors to preserve the Hebrew Scriptures.',
+        'A spiritual Israel, the Christian congregation, anointed with holy spirit by Jehovah.',
+        'A restored kingdom of Judah, established by the Romans under a client king from Idumea.',
+        'A company of prophets, raised up to prepare the way for the coming of the Messiah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in Jehovah’s due time another Israel, a spiritual one, came into existence, as Galatians 6:16 shows. Jesus set the stage for its birth during his earthly ministry, restoring pure worship so that waters of truth began to flow and healing the sick both physically and spiritually, and seven weeks after his death and resurrection the glorified Jesus established the Christian congregation, a spiritual Israel made up of Jews and others redeemed by his shed blood, begotten as God’s spiritual sons and anointed by holy spirit, as Acts 2:1-4, Romans 8:16, 17, and 1 Peter 1:18, 19 show.',
+      scriptures: ['Galatians 6:16', 'Acts 2:1-4', '1 Peter 1:18, 19']
+    },
+    {
+      id: 'ip1-ch28-paul-quote', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'How did the apostle Paul apply Isaiah 35:3 when writing to spiritual Israel?',
+      options: [
+        'He wrote: “Rejoice always, and again I say, rejoice, for the Lord is near.”',
+        'He wrote: “Awake, you sleeper, and Christ will shine upon you from the heavens.”',
+        'He wrote: “Lift up your heads, you gates, and the King of glory will come in.”',
+        'He wrote: “Stand firm, therefore, with the belt of truth around your waist.”',
+        'He wrote: “Straighten up the hands that hang down and the enfeebled knees now.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that when writing to the members of spiritual Israel, the apostle Paul referred to the words of Isaiah 35:3 by saying at Hebrews 12:12: “Straighten up the hands that hang down and the enfeebled knees.” Evidently, then, in the first century C.E. there was a fulfillment of the words of Isaiah chapter 35, for in a literal sense Jesus and his disciples miraculously gave sight to blind ones and hearing to deaf ones and enabled lame ones to walk, as Matthew 9:32, Matthew 11:5, and Luke 10:9 record, and more important, righthearted ones escaped from false religion and came to enjoy a spiritual paradise, as Isaiah 52:11 and 2 Corinthians 6:17 show.',
+      scriptures: ['Hebrews 12:12', 'Matthew 11:5', '2 Corinthians 6:17']
+    },
+    {
+      id: 'ip1-ch28-modern-captivity', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'How did sincere truth-seeking Christians in modern times come into Babylonish captivity?',
+      options: [
+        'When the United Nations was formed, it outlawed all religions that refused to support its wars.',
+        'During the Middle Ages the true Christians fled into the wilderness, where they remained hidden for centuries.',
+        'When the Bible was translated into English, the clergy banned it, and the readers were imprisoned.',
+        'When the printing press was invented, false teachings spread faster than the truth could be preached.',
+        'After the apostles died, weeds flourished, and after 1914 the nations conquered them and stifled preaching.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that after the death of the apostles the number of true anointed Christians greatly diminished and false Christians, “weeds,” flourished on the world scene, as Matthew 13:36-43, Acts 20:30, and 2 Peter 2:1-3 show. Even when during the 19th century sincere individuals began to separate themselves from Christendom, their understanding remained tainted with unscriptural teachings, and in 1914 Jesus was enthroned as Messianic King, but soon thereafter the nations made war with these truth seekers and conquered them, so that in effect they went into Babylonish captivity, as Revelation 11:7, 8 describes.',
+      scriptures: ['Matthew 13:36-43', '2 Peter 2:1-3', 'Revelation 11:7, 8']
+    },
+    {
+      id: 'ip1-ch28-since-1919', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What has happened among God’s people since 1919?',
+      options: [
+        'Jehovah gave them a new organization, and they began to build Kingdom Halls in every land.',
+        'Jehovah brought them out of captivity, and they began to enjoy a spreading spiritual paradise.',
+        'Jehovah sent them into all the world to preach, and the number of the anointed ones was completed.',
+        'Jehovah restored the gifts of healing, and the sick among them were cured by the elders.',
+        'Jehovah revealed the date of Armageddon, and they prepared for the great tribulation to begin.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in 1919 things changed, for Jehovah brought his people out of captivity and they began to reject the false teachings that had earlier corrupted their worship, and as a result they enjoyed a healing and came to be in a spiritual paradise that even today continues to spread throughout the earth. In a spiritual sense the blind are learning to see and the deaf to hear, becoming fully alert to the operation of God’s holy spirit, as 1 Thessalonians 5:6 and 2 Timothy 4:5 urge, and no longer mute, true Christians are eager to cry out, declaring Bible truths to others, as Romans 1:15 shows.',
+      scriptures: ['1 Thessalonians 5:6', '2 Timothy 4:5', 'Romans 1:15']
+    },
+    {
+      id: 'ip1-ch28-protected-way', topic: 'living', src: 'ip-1-ch28',
+      stem: 'Who may walk on “the Way of Holiness” today, and what protection do they have?',
+      options: [
+        'Only the anointed, since the other sheep must wait until after Armageddon to walk it.',
+        'Spiritually clean worshipers, protected so that Satan’s attacks cannot end true worship.',
+        'Those who have been baptized for at least a full year, since the way requires proven maturity.',
+        'All who claim to serve God, since the way is open to every person who desires to walk on it.',
+        'The elders and their families, since they lead the congregation along the way of holiness.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says these restored Christians walk on the Way of Holiness, which leads out of Babylon the Great into a spiritual paradise and is open to all spiritually clean worshipers, as 1 Peter 1:13-16 shows. They can count on Jehovah for protection and be confident that Satan will not succeed in his animalistic attacks to eliminate true worship, as 1 Peter 5:8 warns, and disobedient ones and any who behave like rapacious wild beasts are not allowed to corrupt those on God’s highway of holiness, as 1 Corinthians 5:11 indicates. Within this protected environment Jehovah’s redeemed ones, anointed and other sheep, find joy in serving the only true God, as John 10:16 shows.',
+      scriptures: ['1 Peter 1:13-16', '1 Peter 5:8', 'John 10:16']
+    },
+    {
+      id: 'ip1-ch28-physical-fulfillment', topic: 'living', src: 'ip-1-ch28',
+      stem: 'Why can we be sure that Isaiah 35 will have a physical fulfillment?',
+      options: [
+        'The Psalms describe the heavens as the place where the righteous will enjoy perfect health.',
+        'The Law of Moses promised that obedience would bring freedom from sickness to Israel.',
+        'The prophets foretold that the earth would be renovated by a great earthquake in the last days of this system.',
+        'Jesus’ healings demonstrated Jehovah’s desire and ability to heal on a large scale in the future.',
+        'The apostles promised that every believer would receive perfect health during his lifetime.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Isaiah’s prophecy will indeed be fulfilled in a physical way, for the miraculous healings by Jesus and his apostles in the first century demonstrated Jehovah’s desire and ability to perform such healings on a large scale in the future. The inspired Psalms speak of everlasting life in peaceful conditions on earth, as Psalm 37:9, 11, 29 shows, and Jesus promised life in Paradise, as Luke 23:43 records, and down to its very last book the Bible provides hope for a literal paradise, as Revelation 7:9, 16, 17 and Revelation 21:3, 4 indicate.',
+      scriptures: ['Psalm 37:9, 11, 29', 'Luke 23:43', 'Revelation 21:3, 4']
+    },
+    {
+      id: 'ip1-ch28-lebanon-sharon', topic: 'bible', src: 'ip-1-ch28',
+      stem: 'What made the glory of Lebanon and the splendor of Carmel and Sharon proverbial?',
+      options: [
+        'Lebanon had great cities, Sharon had busy harbors, Carmel had a famous school of prophets.',
+        'Lebanon had mines of copper, Sharon had salt flats along the coast, Carmel had quarries of stone.',
+        'Lebanon had luxuriant forests and cedars, Sharon had streams and oaks, Carmel had vineyards.',
+        'Lebanon had snow-capped peaks, Sharon had desert sands, Carmel had caves for the shepherds.',
+        'Lebanon had herds of cattle, Sharon had flocks of sheep, Carmel had camels beyond number.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that the Scriptures describe ancient Lebanon as a fruitful land with luxuriant forests and majestic cedars, comparable to the Garden of Eden, as Psalm 29:5, Psalm 72:16, and Ezekiel 28:11-13 show. Sharon was known for its streams and oak forests, and Carmel was famous for its vineyards, orchards, and flower-carpeted slopes, so Isaiah’s promise that the glory of Lebanon and the splendor of Carmel and of Sharon would be given to the restored land pictured a return to Edenic fruitfulness, as Isaiah 35:2 states.',
+      scriptures: ['Psalm 29:5', 'Ezekiel 28:11-13', 'Isaiah 35:2']
     }
   ];
 
