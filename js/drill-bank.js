@@ -2447,6 +2447,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 3, pp. 22-36', title: '“Let Us Set Matters Straight”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000023',
       summary: 'Isaiah 1:10-31 shows that Jehovah rejected the formalistic worship of Judah — sacrifices, festivals, and prayers offered by hands full of bloodshed. He invited the nation to wash, learn to do good, and set matters straight with him, promising that scarlet sins could become white as snow. The chapter ends with a dirge over Jerusalem, the refining of Jehovah’s people, and a warning that the idolater will be like dry tow in an unquenchable fire.'
+    },
+    'ip-1-ch05': {
+      pub: 'ip', ref: 'Chapter 5, pp. 49-60', title: 'Jehovah Humiliates Self-Exalted Ones',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000025',
+      summary: 'Isaiah 2:6–4:1 describes a people full of foreign practices, trusting in silver, gold, horses, and chariots and bowing to the work of their own hands. On the day of Jehovah, haughty eyes must become low and Jehovah alone must be put on high; idolaters throw their gods to the shrewmice and the bats. The prophecy had a fulfillment in 607 B.C.E., parallels Christendom today, and points to the coming day of Jehovah, when only those who take refuge in Jehovah will hold up.'
     }
   };
 
@@ -30048,6 +30053,244 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah has such warnings written down and delivered by his servants because he is merciful, for after all, “he does not desire any to be destroyed but desires all to attain to repentance,” as 2 Peter 3:9 records. It is the privilege of every true Christian today to proclaim God’s warning messages to mankind so that repentant ones may benefit from his generous forgiveness and live forever, as Isaiah 1:18 shows. How kind it is on Jehovah’s part to give mankind a chance to set matters straight with him before it is too late!',
       scriptures: ['2 Peter 3:9']
+    },
+    {
+      id: 'ip1-ch5-forsaken', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'What provoked Jehovah to forsake the people he had chosen as his special property?',
+      options: [
+        'They had refused to pay the temple tax that financed the worship at the sanctuary.',
+        'They had neglected to rebuild the walls of Jerusalem after the days of King Uzziah.',
+        'They had stopped bringing their sacrifices to the temple during the years of famine.',
+        'They had made a military alliance with Egypt in order to attack Assyria from the south at last.',
+        'They had adopted the abominable practices of surrounding nations instead of trusting him.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that disgusted with the condition of Jerusalem and Judah, the prophet Isaiah turns to Jehovah and declares: “You have forsaken your people, the house of Jacob,” as Isaiah 2:6a records. What provoked God to reject the people whom he himself had chosen as his “special property,” as Deuteronomy 14:2 shows? By Isaiah’s day Jehovah’s chosen ones had adopted the abominable practices of the surrounding nations, for rather than putting faith in Jehovah and his word they were practicing magic like the Philistines, and the land abounded with the children of foreigners.',
+      scriptures: ['Isaiah 2:6']
+    },
+    {
+      id: 'ip1-ch5-east', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'What did Isaiah confess about the people when he said they were “full of what is from the East”?',
+      options: [
+        'They had learned the language of the East so as to trade with the rich caravans of Arabia.',
+        'They had imported grain and oil from the eastern nations during a time of drought.',
+        'They practiced magic like the Philistines and abounded with the children of foreigners.',
+        'They had invited the armies of the East to help them defend Jerusalem from Assyria.',
+        'They had adopted the calendar and the festivals of the Babylonians and the Medes.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that confessing the error of his people, Isaiah declares: “They have become full of what is from the East, and they are practicers of magic like the Philistines, and with the children of foreigners they abound,” as Isaiah 2:6b records. Some 800 years earlier Jehovah had commanded his people not to make themselves unclean by the practices of the nations, as Leviticus 18:24 says, and he had said of them that as a people they keep tabernacling isolated, as Numbers 23:9, 12 shows. Yet by Isaiah’s day they had adopted those abominable practices.',
+      scriptures: ['Isaiah 2:6']
+    },
+    {
+      id: 'ip1-ch5-wealth', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'How did the prosperity and military strength of Judah affect the people spiritually?',
+      options: [
+        'They used their chariots to defend the weak against the Assyrian armies of the north.',
+        'They used their riches to build a new temple that was larger than the one Solomon built.',
+        'They put their trust in the wealth itself and turned away from its Source, Jehovah.',
+        'They shared their wealth with the poor among the nations that surrounded the land.',
+        'They thanked Jehovah for every blessing and brought generous offerings to his temple.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that noting the prosperity and military strength of Judah under King Uzziah, Isaiah states that their land was filled with silver and gold and with horses and chariots, as Isaiah 2:7 records and as 2 Chronicles 26:1, 6-15 shows. Do the people thank Jehovah for such wealth? Far from it! Instead, they put their trust in the wealth itself and turn away from its Source, Jehovah God. The result is that their land is filled with valueless gods, and to the work of their own hands they bow down, as Isaiah 2:8, 9 says.',
+      scriptures: ['Isaiah 2:7']
+    },
+    {
+      id: 'ip1-ch5-idols', topic: 'god', src: 'ip-1-ch05',
+      stem: 'Why is bowing down to lifeless idols not an act of true humility?',
+      options: [
+        'Because the idols were made of precious metals that belonged to the temple.',
+        'Because the people bowed down only on the festivals and not on other days.',
+        'Because the idols had been imported from the nations that opposed Jehovah.',
+        'Because it is futile and actually makes the idol worshiper low and degenerate.',
+        'Because bowing was a gesture that the Law reserved for the priests and Levites alone.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that bowing down can be a sign of humility, but bowing down to lifeless things is futile, making the idol worshiper “low,” degenerate. The prophecy asks how Jehovah can pardon such a sin, and what these idolaters will do when Jehovah calls them to account, as Isaiah 2:8, 9 shows. Their land is filled with valueless gods, and to the work of one’s hands they bow down, to that which one’s fingers have made, so earthling man bows down and man becomes low.',
+      scriptures: ['Isaiah 2:8, 9']
+    },
+    {
+      id: 'ip1-ch5-haughty-low', topic: 'kingdom', src: 'ip-1-ch05',
+      stem: 'What happens to self-exalted ones on the day of Jehovah’s judgment?',
+      options: [
+        'They find safety in the strong towers that they have built on the high places.',
+        'Their haughty eyes must become low, and Jehovah alone must be put on high there.',
+        'They escape the judgment by hiding in the mountains with their silver and gold.',
+        'They are pardoned because of the many sacrifices that they offered at the temple.',
+        'They are given authority over the nations that they once oppressed and crushed.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that no rock will be big enough to protect the haughty, no cover thick enough to conceal them from Jehovah the Almighty. When he comes to execute his judgment, “the haughty eyes of earthling man must become low, and the loftiness of men must bow down; and Jehovah alone must be put on high in that day,” as Isaiah 2:11 records. The same thought is repeated at Isaiah 2:17, so every organization raised up by man as a symbol of his pride will be given attention in the day of Jehovah’s wrath.',
+      scriptures: ['Isaiah 2:11']
+    },
+    {
+      id: 'ip1-ch5-day-targets', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'Upon what does Jehovah express his anger on “the day belonging to Jehovah of armies”?',
+      options: [
+        'Upon the cedars of Lebanon, the mountains, the towers, the walls, and the ships.',
+        'Upon the cities of the Philistines and the Moabites that bordered the land of Israel.',
+        'Upon the temple in Jerusalem, which had been defiled by the priests of the nation.',
+        'Upon the angels who had rebelled against him in the days before the Flood.',
+        'Only upon the foreign nations that had oppressed the people of Judah for centuries.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says “the day belonging to Jehovah of armies” will be a time for God to express his anger upon all the cedars of Lebanon that are lofty and lifted up and upon all the massive trees of Bashan, and upon all the lofty mountains and upon all the hills that are lifted up, and upon every high tower and upon every fortified wall, and upon all the ships of Tarshish and upon all desirable boats, as Isaiah 2:12-16 records. Yes, every organization raised up by man as a symbol of his pride will be given attention in the day of Jehovah’s wrath.',
+      scriptures: ['Isaiah 2:12-16']
+    },
+    {
+      id: 'ip1-ch5-607', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'How did the foretold day of judgment come upon Jerusalem in 607 B.C.E.?',
+      options: [
+        'The Egyptians attacked and burned the temple, carrying its treasures to the Nile.',
+        'The city was besieged by the Assyrians, who demanded tribute and then withdrew.',
+        'A famine and a plague swept through the city and left it almost entirely empty.',
+        'A great earthquake leveled the city, and the survivors fled to the surrounding hills.',
+        'Nebuchadnezzar destroyed the city, and the people were taken to exile in Babylon.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the foretold day of judgment comes upon the Jews in 607 B.C.E. when Babylonian King Nebuchadnezzar destroys Jerusalem, and the inhabitants see their beloved city aflame, its proud buildings demolished, its mighty wall smashed, and the temple of Jehovah reduced to rubble. Neither their treasures nor their chariots amount to anything on “the day belonging to Jehovah of armies,” and it happens just as Isaiah foretells, for “the valueless gods themselves will pass away completely,” as Isaiah 2:18 records. Jerusalem is to lie desolate for 70 years.',
+      scriptures: ['Isaiah 2:18']
+    },
+    {
+      id: 'ip1-ch5-christendom', topic: 'org', src: 'ip-1-ch05',
+      stem: 'In what ways is the condition of Christendom similar to that of Jerusalem in Isaiah’s day?',
+      options: [
+        'She teaches her members to put their confidence in Jehovah rather than in armies.',
+        'She has abandoned the use of religious titles and honors among her own clergy.',
+        'She has removed all images and idols from her places of worship in recent years.',
+        'She has rejected all forms of political involvement and refuses to support any nation.',
+        'She supports the United Nations, is materialistic, and honors her clergy with titles.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says how similar the condition of Christendom is to that of Jerusalem and Judah in Isaiah’s day! Christendom has cultivated a close relationship with the nations of this world, is an enthusiastic supporter of the United Nations, and has filled her house with idols and unscriptural practices. Her adherents are materialistic and put their confidence in military might, and they view their clergy as worthy of great distinction, attributing to them titles and honors. Christendom’s self-exaltation will without fail be brought to nothing, as Isaiah 2:11 shows.',
+      scriptures: ['Isaiah 2:11']
+    },
+    {
+      id: 'ip1-ch5-greater-day', topic: 'kingdom', src: 'ip-1-ch05',
+      stem: 'To what far greater “day of Jehovah” do the apostles Paul and Peter point?',
+      options: [
+        'The day when Jehovah executes judgment on the entire wicked system, including Christendom.',
+        'The day when the Jews returned from Babylon and rebuilt the temple in Jerusalem once more again.',
+        'The day when the Assyrian army was destroyed by an angel outside Jerusalem’s walls.',
+        'The day when the Law was given to Moses at Mount Sinai in the sight of all Israel.',
+        'The day when the faithful are resurrected to life in the Paradise here on earth.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the Scriptures point to a “day of Jehovah” that will be of far greater significance than the day of judgment upon ancient Jerusalem and Judah. The apostle Paul, under inspiration, associated the coming “day of Jehovah” with the presence of the enthroned King Jesus Christ, as 2 Thessalonians 2:1, 2 shows, and Peter spoke of that day in connection with the establishment of new heavens and a new earth in which righteousness is to dwell, as 2 Peter 3:10-13 records. It is the day on which Jehovah will execute his judgment upon the entire wicked system of things, including Christendom.',
+      scriptures: ['2 Peter 3:10-13']
+    },
+    {
+      id: 'ip1-ch5-refuge', topic: 'god', src: 'ip-1-ch05',
+      stem: 'Who will “hold up under” the coming day of Jehovah, and why?',
+      options: [
+        'Those for whom Jehovah is a refuge, and who seek righteousness and meekness today.',
+        'Those who belong to the nations that have supported the people of God in the past.',
+        'Those who have taken refuge in the organizations that man has raised up for protection.',
+        'Those who have kept the festivals and the new moons faithfully from their youth.',
+        'Those who have accumulated the greatest wealth and built the strongest defenses.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in view of the imminence of that day, security during that fear-inspiring time should concern everyone, and the prophet Joel asks, “Who can hold up under it?” He answers: “Jehovah will be a refuge for his people,” as Joel 1:15, 2:11, and Joel 3:16 record. Will Jehovah be a refuge for those who have a haughty spirit and put their confidence in riches, military might, and man-made gods? Impossible! How vital that all of God’s servants “seek righteousness, seek meekness,” as Zephaniah 2:2, 3 urges.',
+      scriptures: ['Joel 3:16']
+    },
+    {
+      id: 'ip1-ch5-bats', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'Why is it fitting that idol worshipers throw their gods “to the shrewmice and to the bats”?',
+      options: [
+        'Because those creatures live in dark, unclean places, which is all that such idols deserve.',
+        'Because those creatures were considered sacred by the nations that made the idols.',
+        'Because the idols were made of materials that those creatures would quickly devour.',
+        'Because the Law had declared those creatures unclean and unfit for the altar of the God of Israel.',
+        'Because the idols were small enough for such creatures to carry away into their holes.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that shrewmice live in holes in the ground and bats roost in dark and desolate caves, and where a large number of bats roost in one place there is a repulsive smell and a buildup of thick layers of droppings. Casting idols into such places is fitting, for a place of darkness and uncleanness is all that they deserve, as Isaiah 2:19-22 records. As for the people, they will seek refuge in caves and clefts in the rock on the day of Jehovah’s judgment, so the fate of the idols and their worshipers will be the same.',
+      scriptures: ['Isaiah 2:19-22']
+    },
+    {
+      id: 'ip1-ch5-un', topic: 'kingdom', src: 'ip-1-ch05',
+      stem: 'In place of their valueless idols, where will worldly-minded people seek refuge?',
+      options: [
+        'In the mountains and the wilderness, where they will wait for the end of the trouble.',
+        'In the armies of the nations, which will promise to defend them from every danger at that time there.',
+        'In earthly organizations, perhaps including the United Nations, the “scarlet-colored wild beast.”',
+        'In the wealth that they have stored up in banks and in secure places of business.',
+        'In the churches of Christendom, which will then enjoy the favor of the nations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that during the coming day of Jehovah’s judgment upon Christendom and other segments of false religion, most will likely come to realize that their idols are valueless. In place of these, they may well seek refuge and protection in nonspiritual, earthly organizations, perhaps including the United Nations, the “scarlet-colored wild beast” of Revelation chapter 17, as Revelation 17:3, 8-12 shows, and as Revelation 17:16, 17 indicates. It is the ten horns of that symbolic wild beast that will destroy Babylon the Great, of which Christendom is a significant part.',
+      scriptures: ['Revelation 17:16, 17']
+    },
+    {
+      id: 'ip1-ch5-support', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'What did Jehovah foretell about the “support and stay” of Jerusalem and Judah?',
+      options: [
+        'He promised to strengthen their leaders so that the nation would become stable again.',
+        'He would send rain in its season so that the crops would never fail again in all of Judah.',
+        'He would give them victory over Assyria, securing the borders of the land for a time.',
+        'He would remove the support of bread and of water and take away their trusted leaders.',
+        'He would increase the number of the priests so that worship would flourish in the land.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that for a human society to be stable it must have its “support and stay,” such necessities as food and water and, more important, trustworthy leaders who are able to guide the people and maintain social order. Concerning ancient Israel, though, Isaiah foretells that Jehovah is removing from Jerusalem and from Judah support and stay, the whole support of bread and the whole support of water, mighty man and warrior, judge and prophet, and elderly man, as Isaiah 3:1-3 records. Mere boys would become princes and rule capriciously, as Isaiah 3:4, 5 shows.',
+      scriptures: ['Isaiah 3:1-3']
+    },
+    {
+      id: 'ip1-ch5-princes-judged', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'What charge does Jehovah bring against the elders and the princes of Judah?',
+      options: [
+        'They had neglected the education of the priests who served at the temple in Jerusalem.',
+        'They had burned down the vineyard and crushed the people, grinding the faces of the afflicted.',
+        'They had permitted the people to offer their sacrifices on the high places throughout the land.',
+        'They had allowed the foreigners in the land to keep their own gods and their customs.',
+        'They had failed to build enough synagogues for the growing population of the land.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that to the elders and the princes in Judah, Jehovah “passes sentence” and “enters into judgment”: “You yourselves have burned down the vineyard. What was taken by robbery from the afflicted one is in your houses. What do you men mean in that you crush my people, and that you grind the very faces of the afflicted ones?” as Isaiah 3:13-15 records. Instead of working for the welfare of the people, leaders engage in deceitful practices, and these leaders must answer to Jehovah of armies for their oppression of the afflicted.',
+      scriptures: ['Isaiah 3:13-15']
+    },
+    {
+      id: 'ip1-ch5-daughters', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'Why does Jehovah denounce “the daughters of Zion” in Isaiah 3:16?',
+      options: [
+        'Because they had neglected their families and the training of their children.',
+        'Because they had become haughty, walking with stretched-out throats and ogling eyes.',
+        'Because they had adopted the clothing of the foreign women who lived in the land.',
+        'Because they had refused to bring their offerings to the temple on the festival days.',
+        'Because they had encouraged their husbands to worship the gods of the surrounding nations.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that after denouncing the wrongs of the leaders, Jehovah turns to the women of Zion, or Jerusalem, who apparently for reasons of fashion wear step chains that make a melodious tinkling sound and who restrict their stride and walk along with tripping steps. What is wrong is the attitude of these women, for Jehovah says: “The daughters of Zion have become haughty and they walk with their throats stretched forth and ogling with their eyes,” as Isaiah 3:16 records. Such haughtiness does not escape retribution, and when the judgment comes they lose even the beauty of which they are so proud.',
+      scriptures: ['Isaiah 3:16']
+    },
+    {
+      id: 'ip1-ch5-seven-women', topic: 'bible', src: 'ip-1-ch05',
+      stem: 'What drastic consequence of the loss of men does Isaiah foretell at Isaiah 4:1?',
+      options: [
+        'The women would marry foreign men and bring their gods into the city of Jerusalem.',
+        'The women would flee to Egypt, where they would find husbands among the Egyptians.',
+        'The women would be forced to serve in the temple as singers and musicians.',
+        'Seven women would actually grab hold of one man, only to be called by his name.',
+        'The women would inherit the land and rule over the few men who remained.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the loss of men by the sword will have drastic consequences for the women of Jerusalem, for Isaiah foretells: “Seven women will actually grab hold of one man in that day, saying: ‘We shall eat our own bread and wear our own mantles; only may we be called by your name to take away our reproach,’” as Isaiah 4:1 records. The Mosaic Law required a husband to provide sustenance and clothing for his wife, as Exodus 21:10 shows, but these women are willing to release the man from those obligations, so desperate is their situation.',
+      scriptures: ['Isaiah 4:1']
+    },
+    {
+      id: 'ip1-ch5-james', topic: 'living', src: 'ip-1-ch05',
+      stem: 'What lesson about haughtiness do true Christians take from Jehovah’s judgment?',
+      options: [
+        'That haughtiness is acceptable as long as it is not expressed in open rebellion.',
+        'That God opposes the haughty ones but gives undeserved kindness to the humble.',
+        'That the humble will be given wealth and honor in the present system of things.',
+        'That haughtiness is a minor weakness that Jehovah overlooks in his servants.',
+        'That humility is required only of those who hold positions of responsibility.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah humiliates self-exalted ones, for in 607 B.C.E. he does indeed make the haughtiness of his chosen people bow down and cause their loftiness to become low. May true Christians never forget that “God opposes the haughty ones, but he gives undeserved kindness to the humble ones,” as James 4:6 records. The prophecy of Isaiah 2:11 thus stands as a warning to everyone who would exalt himself rather than taking refuge in Jehovah.',
+      scriptures: ['James 4:6']
     }
   ];
 
