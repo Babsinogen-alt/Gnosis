@@ -2582,6 +2582,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 2, pp. 16-27', title: 'Prophetic Words of Comfort That Involve You',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001022',
       summary: 'Isaiah 41 continues the comfort of chapter 40 and foretells the rise of Cyrus, the conqueror Jehovah rouses from the sunrise. Frightened nations tell one another “Be strong” and prop up idols fastened with nails, while Israel is told: “Do not be afraid, for I am with you.” Jehovah calls the exiles “my servant” and “the seed of Abraham my friend,” promises to make them a threshing sledge and to open rivers on bare hills. The chapter ends with a courtroom challenge to the gods of the nations, who cannot foretell anything, and with the declaration that their molten images are “wind and unreality.” Its release from Babylon had a parallel in 1919, when the Greater Cyrus freed anointed Christians for restored worship.'
+    },
+    'ip-2-ch03': {
+      pub: 'ip', ref: 'Volume II, chapter 3, pp. 28-42', title: '“My Chosen One, Whom My Soul Has Approved!”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001023',
+      summary: 'Isaiah 42 sets the approved Servant beside a rejected one. Jehovah puts his spirit on his chosen one, who will not break a crushed reed or extinguish a dim flaxen wick but will bring forth justice to the nations—fulfilled in Jesus, approved at his baptism in 29 C.E. He is given as “a light of the nations,” opening blind eyes and freeing prisoners, and his disciples in turn are told: “You are the light of the world.” A new song of praise goes out from the islands and from Kedar. Jehovah keeps quiet for a long time, giving wrongdoers room to turn back, before he goes forth like a mighty warrior. Israel, by contrast, is a servant deaf and blind, plundered for failing to listen.'
     }
   };
 
@@ -38037,6 +38042,384 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:27-29, where Jehovah says: “There is one first, saying to Zion: ‘Look! Here they are!’ and to Jerusalem I shall give a bringer of good news. And I kept seeing, and there was not a man; and out of these there was also no one that was giving counsel.” Jehovah is first, he is supreme, and he is the true God who announces the deliverance of his people, while he denounces those who trust in idol worship, dismissing their idols as “wind and unreality,” so that only his Witnesses proclaim his greatness to the nations.',
       scriptures: ['Isaiah 41:27-29']
+    },
+    {
+      id: 'ip2-ch03-nation-witnesses', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What did Jehovah declare about his ancient people at Isaiah 43:10, and when did anointed Christians apply it to themselves?',
+      options: [
+        '“You are my priests, even a kingdom of priests to me,” applied by them in 1925.',
+        '“You are my witnesses, even my servant whom I have chosen,” applied by them in 1931.',
+        '“You are my people, even the flock of my pasture,” applied by them in 1919.',
+        '“You are my sons, even my firstborn whom I have redeemed,” applied by them in 1914.',
+        '“You are my vineyard, even the planting I have delighted in,” applied by them in 1935.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:10: “‘You are my witnesses,’ is the utterance of Jehovah, ‘even my servant whom I have chosen.’” That declaration, recorded by Isaiah in the eighth century B.C.E., shows that Jehovah’s ancient covenant people were a nation of witnesses and God’s chosen servant, and some 2,600 years later, in 1931, anointed Christians publicly declared that these words applied to them, took the name Jehovah’s Witnesses, and wholeheartedly accepted the responsibilities of being God’s earthly servant.',
+      scriptures: ['Isaiah 43:10']
+    },
+    {
+      id: 'ip2-ch03-two-servants', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'Why is Isaiah chapter 42 of intense interest to Jehovah’s Witnesses?',
+      options: [
+        'It lists the blessings that will come to the nations through Abraham’s offspring in the last days.',
+        'It describes the rebuilding of the temple after the return from exile in detail.',
+        'It explains how the Sabbath should be observed during the years of restoration.',
+        'It provides a portrait of a servant Jehovah approves and another of a servant he rejects.',
+        'It foretells the exact year when the Messiah would begin his public ministry.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s Witnesses earnestly desire to please God, and for this reason the 42nd chapter of the book of Isaiah is of intense interest to each one of them, for it provides a portrait of a servant whom Jehovah approves and another of a servant whom he rejects. Considering this prophecy at Isaiah 42:1-4 and its fulfillment gives insight into what leads to God’s approval and what leads to his disfavor.',
+      scriptures: ['Isaiah 42:1-4']
+    },
+    {
+      id: 'ip2-ch03-approved-servant', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What does Jehovah prophesy about his chosen servant at Isaiah 42:1-4?',
+      options: [
+        'He puts his spirit in him, and he brings forth justice without breaking a crushed reed.',
+        'He appoints him a judge of the priests, and he cleanses the sanctuary of its defilement.',
+        'He sends him to rebuild the temple, and he lays its foundation stones before the exiles.',
+        'He gives him the land of Canaan, and he drives out the nations that dwell there before him.',
+        'He makes him a king over the nations, and he rules them with a rod of iron from Zion.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 42:1-4: “Look! My servant, on whom I keep fast hold! My chosen one, whom my soul has approved! I have put my spirit in him. Justice to the nations is what he will bring forth. He will not cry out or raise his voice, and in the street he will not let his voice be heard. No crushed reed will he break; and as for a dim flaxen wick, he will not extinguish it. In trueness he will bring forth justice. He will not grow dim nor be crushed until he sets justice in the earth itself; and for his law the islands themselves will keep waiting.”',
+      scriptures: ['Isaiah 42:1-4']
+    },
+    {
+      id: 'ip2-ch03-chosen-one-jesus', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'Who is the foretold “chosen one,” and how do we know?',
+      options: [
+        'John the Baptizer, for he was the voice crying out in the wilderness to prepare the way.',
+        'Cyrus the Persian, for he was called in righteousness to subdue kings and free the exiles.',
+        'Zerubbabel, for he laid the foundation of the second temple and finished it by God’s spirit.',
+        'The remnant of Israel, for Isaiah says that they were chosen and not rejected by their God.',
+        'Jesus Christ, for Matthew applied these words to him and Jehovah approved him at baptism.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we are not left in doubt about who the Servant is, for these words are quoted in the Gospel of Matthew and applied to Jesus Christ, as Matthew 12:15-21 shows, so Jesus is the beloved Servant and chosen one. Jehovah put his spirit upon Jesus in 29 C.E. at his baptism, when the holy spirit came down upon him like a dove and a voice came out of heaven saying, “You are my Son, the beloved; I have approved you,” as Luke 3:21, 22 and Matthew 3:16, 17 record, and Jesus’ subsequent ministry proved that Jehovah’s spirit was upon him.',
+      scriptures: ['Matthew 12:15-21', 'Luke 3:21, 22', 'Matthew 3:16, 17']
+    },
+    {
+      id: 'ip2-ch03-distorted-justice', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'Why was clarification of justice needed in the first century C.E.?',
+      options: [
+        'The Roman courts had abolished the Law of Moses, so no standard of justice remained at all in the land.',
+        'The prophets had stopped explaining justice, so the people were left without any guidance.',
+        'The religious leaders taught a distorted justice that was rigid, legalistic, and void of mercy.',
+        'The people had never been taught the Law, since it had been read only to the priests.',
+        'The scribes had lost the scrolls of the Law during the exile, so its standards were unknown.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s Chosen One was to bring forth, or make stand out, true justice, and that what justice is he would make clear to the nations, as Matthew 12:18 states. How this was needed in the first century C.E., for the Jewish religious leaders taught a distorted view of justice and righteousness, seeking to attain righteousness by following a rigid code of laws, many of their own making, and their legalistic justice was void of mercy and compassion.',
+      scriptures: ['Matthew 12:18']
+    },
+    {
+      id: 'ip2-ch03-justice-revealed', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'How did Jesus make God’s view of justice known?',
+      options: [
+        'By his miracles he proved that justice means immediate punishment for every wrongdoer.',
+        'By his teaching and his life he showed that true justice is compassionate and merciful.',
+        'By his death on the stake he demonstrated that justice requires an eye for an eye.',
+        'By his parables he taught that justice is a matter for the courts and not for individuals.',
+        'By his birth in Bethlehem he showed that justice belongs only to the house of David.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in contrast with the legalistic teachers of his day, Jesus revealed God’s view of justice, for by what he taught and how he lived, Jesus showed that true justice is compassionate and merciful. His famous Sermon on the Mount, recorded in Matthew 5-7, is a masterful explanation of how justice and righteousness should be practiced, and the Gospel accounts move us with Jesus’ compassion for the poor and afflicted, as Matthew 20:34, Mark 1:41, Mark 6:34 and Luke 7:13 show.',
+      scriptures: ['Matthew 5-7', 'Matthew 20:34', 'Mark 6:34']
+    },
+    {
+      id: 'ip2-ch03-crushed-reed', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'How did Jesus treat those who were like a bruised reed or a smoldering flaxen wick?',
+      options: [
+        'He sent them away until they had recovered enough strength to follow him on the road.',
+        'He urged them to bring a sacrifice to the temple before they could be helped by him.',
+        'He referred them to the scribes, who could explain the Law and pronounce them clean again.',
+        'He lifted up their hearts with loving words rather than breaking or extinguishing them.',
+        'He warned them that their weakness would disqualify them from entering God’s Kingdom.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus carried his comforting message to many who were like bruised reeds, bent over and knocked about, and who were like a smoldering flaxen wick whose last spark of life was almost smothered, for Jesus neither broke a crushed reed nor extinguished a dim flaxen wick at Isaiah 42:3. Rather, his loving and compassionate words and actions lifted up the hearts of the meek, as his invitation at Matthew 11:28-30 shows.',
+      scriptures: ['Matthew 11:28-30', 'Isaiah 42:3']
+    },
+    {
+      id: 'ip2-ch03-no-crying-out', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'Why could the prophecy say that the Servant would not let his voice be heard in the street?',
+      options: [
+        'Because the crowds were forbidden by the Romans to gather and listen to him publicly.',
+        'Because his voice was too weak to carry, since he had been humbled by many years of poverty and toil.',
+        'Because he spoke in parables that only his closest disciples were ever able to understand.',
+        'Because he taught only inside synagogues, where the streets could not hear what he said.',
+        'Because he did not promote himself, telling a healed leper, “See that you tell nobody a thing.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that the prophecy says Jesus would not cry out or raise his voice and would not let his voice be heard in the street because he did not promote himself, as did many in his day, as Matthew 6:5 shows. When curing a leper, he told the healed man, “See that you tell nobody a thing,” as Mark 1:40-44 records, for rather than seeking publicity and having people reach conclusions on the basis of secondhand reports, Jesus wanted them to discern for themselves on the basis of solid evidence that he was the Christ.',
+      scriptures: ['Matthew 6:5', 'Mark 1:40-44']
+    },
+    {
+      id: 'ip2-ch03-samaritan', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What does Jesus’ illustration of the neighborly Samaritan teach about justice?',
+      options: [
+        'That the priests and Levites were right to avoid defilement by touching a wounded man.',
+        'That justice is served only when the injured man is compensated by the men who robbed him.',
+        'That mercy should be shown only to those who are able to return the kindness that they receive.',
+        'That a neighbor is anyone who lives in the same village and shares the same place of worship.',
+        'That godly justice embraces all people, not just one’s own countrymen and close associates.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that apart from emphasizing the compassionate nature of godly justice, Jesus taught that it should embrace all people, and he did so when a man versed in the Law asked him, “Who really is my neighbor?” as Luke 10:25-37 records. Jesus told of a Samaritan who came to the aid of a man set upon by robbers while a Levite and a priest refused to help, and the questioner had to admit that the despised Samaritan was the neighbor, after which Jesus said, “Be doing the same yourself,” in harmony with Leviticus 19:18.',
+      scriptures: ['Luke 10:25-37', 'Leviticus 19:18']
+    },
+    {
+      id: 'ip2-ch03-accept-standards', topic: 'living', src: 'ip-2-ch03',
+      stem: 'What must we do first if we are to display true justice?',
+      options: [
+        'We must follow the customs of the community, since justice differs from place to place.',
+        'We must wait until the Kingdom rules, since imperfect humans cannot show justice at all.',
+        'We must rely on the elders of the congregation, who alone can judge what is right.',
+        'We must accept God’s standards of good and bad, since he has the right to set them.',
+        'We must study the laws of our own country, since justice is defined by human government.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since Jesus made clear the nature of true justice, his disciples learned to display this quality, and so must we. First of all, we need to accept God’s standards of good and bad, since he has the right to determine what is just and righteous, and as we strive to do things Jehovah’s way, our upright conduct will speak volumes about what true justice is, as 1 Peter 2:12 shows.',
+      scriptures: ['1 Peter 2:12']
+    },
+    {
+      id: 'ip2-ch03-preaching-justice', topic: 'living', src: 'ip-2-ch03',
+      stem: 'Why does displaying true justice entail sharing in the preaching and teaching work?',
+      options: [
+        'Because the number of publishers determines when the great tribulation will begin.',
+        'Because it would never be right to keep lifesaving knowledge of God just to ourselves.',
+        'Because the preaching work earns the congregation the respect of the local authorities.',
+        'Because only those who preach are counted as members of the congregation at the meetings.',
+        'Because preaching replaces the need for personal study of God’s Word and of the meetings.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we also display true justice when we diligently engage in the preaching and teaching activity, for Jehovah has generously provided lifesaving knowledge of himself, his Son, and his purposes, as John 17:3 shows, and it would not be right or just to keep that knowledge to ourselves. Solomon wrote, “Do not hold back good from those to whom it is owing, when it happens to be in the power of your hand to do it,” as Proverbs 3:27 states, so we should share what we know with all people regardless of their racial, ethnic, or national background, as Acts 10:34, 35 shows.',
+      scriptures: ['John 17:3', 'Proverbs 3:27', 'Acts 10:34, 35']
+    },
+    {
+      id: 'ip2-ch03-imitate-jesus', topic: 'living', src: 'ip-2-ch03',
+      stem: 'In imitation of Jesus, how should we treat fellow Christians who are battered by circumstances?',
+      options: [
+        'We should give them time alone, since trials are personal and must be endured privately.',
+        'We should support them with compassion and encouragement, since they may be crushed reeds.',
+        'We should report them to the elders, since such weakness may indicate secret wrongdoing.',
+        'We should counsel them firmly, since weakness in one member endangers the whole flock of God.',
+        'We should avoid them until they recover, so that their discouragement does not spread.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that a genuine Christian treats others as Jesus did, for many today face disheartening problems and are in need of compassion and encouragement. Even some dedicated Christians may be so battered by circumstances that they come to resemble crushed reeds or smoldering wicks, and they surely need our support, as Luke 22:32 and Acts 11:23 indicate, so it is refreshing to be part of an association of true Christians who try to imitate Jesus in exercising justice.',
+      scriptures: ['Luke 22:32', 'Acts 11:23']
+    },
+    {
+      id: 'ip2-ch03-justice-soon', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'Why can we be confident that justice for all will soon become a reality?',
+      options: [
+        'The great tribulation has already begun, so justice will begin to prevail within a few years.',
+        'The nations have agreed to establish a world court that will guarantee justice for everyone.',
+        'Jehovah’s Chosen One will not grow dim or be crushed until he sets justice in the earth.',
+        'The prophecy of Daniel fixed the exact date when human rulership would be replaced.',
+        'The anointed remnant has already begun to rule with Christ over the nations of the earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that there will indeed be justice for all, for Jehovah’s Chosen One “will not grow dim nor be crushed until he sets justice in the earth itself,” as Isaiah 42:4 states. Very soon the enthroned King, the resurrected Christ Jesus, will bring vengeance upon those who do not know God, as 2 Thessalonians 1:6-9 and Revelation 16:14-16 show, and human rulership will be replaced by God’s Kingdom in which justice and righteousness will abound, as Proverbs 2:21, 22, Isaiah 11:3-5, Daniel 2:44 and 2 Peter 3:13 indicate.',
+      scriptures: ['Isaiah 42:4', '2 Thessalonians 1:6-9', 'Daniel 2:44']
+    },
+    {
+      id: 'ip2-ch03-creator-described', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'How does Jehovah describe himself before commissioning his Servant at Isaiah 42:5?',
+      options: [
+        'As the God of Abraham, the One who made a covenant with him and with his offspring.',
+        'As the King of Israel, the One who sits enthroned above the cherubs in the temple.',
+        'As the Creator of the heavens, the One laying out the earth and giving breath to its people.',
+        'As the Judge of all the earth, the One who will repay every man according to his deeds.',
+        'As the Holy One of Israel, the One who brought his people out of the land of Egypt by a mighty hand.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 42:5: “This is what the true God, Jehovah, has said, the Creator of the heavens and the Grand One stretching them out; the One laying out the earth and its produce, the One giving breath to the people on it, and spirit to those walking in it.” This portion calls this a powerful description of Jehovah the Creator, and this reminder of Jehovah’s might gives great weight to his utterance that follows.',
+      scriptures: ['Isaiah 42:5']
+    },
+    {
+      id: 'ip2-ch03-covenant-people', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What does Jehovah promise to do with his Servant at Isaiah 42:6, 7?',
+      options: [
+        'To raise him from the dead on the third day, so that all flesh may see the glory of God revealed.',
+        'To send him to the nations in judgment, so that the islands will tremble at his approach.',
+        'To make his name great among the nations, greater than the name of Abraham or of Moses.',
+        'To give him a throne in Jerusalem and to put all the kings of the earth under his feet.',
+        'To take hold of his hand, to safeguard him, and to give him as a light of the nations now.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 42:6, 7: “I myself, Jehovah, have called you in righteousness, and I proceeded to take hold of your hand. And I shall safeguard you and give you as a covenant of the people, as a light of the nations, for you to open the blind eyes, to bring forth out of the dungeon the prisoner, out of the house of detention those sitting in darkness.” The Grand Creator of the universe takes hold of his Chosen Servant’s hand and promises full and constant support, and he keeps him safe so as to give him as a covenant, a solemn promise, to the people.',
+      scriptures: ['Isaiah 42:6, 7']
+    },
+    {
+      id: 'ip2-ch03-light-nations', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'In what outstanding way did Jesus prove to be “a light of the nations”?',
+      options: [
+        'He traveled to every nation of the earth and taught the Law in each of their languages.',
+        'He offered his perfect human life as a ransom, opening the way to forgiveness and life eternal.',
+        'He wrote his teachings down so that they could be preserved for all future generations.',
+        'He appointed twelve apostles to rule over the twelve tribes of Israel from his glorious throne in Jerusalem.',
+        'He performed signs in the heavens that were seen by all the nations at the same time.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that as a light of the nations, the promised Servant would open the blind eyes and liberate those sitting in darkness, and this Jesus did, for by bearing witness to the truth he glorified the name of his heavenly Father, as John 17:4, 6 shows, and he laid bare religious falsehoods and preached the good news of the Kingdom, as Matthew 15:3-9 and Luke 4:43 indicate. Jesus said, “I am the light of the world,” as John 8:12 records, and he proved to be so in an outstanding way when he offered his perfect human life as a ransom, opening the way to forgiveness of sins and the prospect of eternal life, as Matthew 20:28 and John 3:16 show.',
+      scriptures: ['John 8:12', 'Matthew 20:28', 'John 3:16']
+    },
+    {
+      id: 'ip2-ch03-disciples-light', topic: 'living', src: 'ip-2-ch03',
+      stem: 'In what ways do disciples of Jesus serve as light bearers today?',
+      options: [
+        'By their miracles they prove to the nations that God’s spirit is still active among them.',
+        'By their numbers they show that the great crowd is now complete and ready for the Kingdom.',
+        'By their wisdom they advise the governments of the world on matters of justice and peace.',
+        'By their wealth they support the preaching work in lands where the good news is new.',
+        'By their way of life and preaching they direct others to Jehovah and expose falsehoods.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the Sermon on the Mount, Jesus told his disciples, “You are the light of the world,” as Matthew 5:14 records, and we are also light bearers, for by our way of life and by our preaching work we have the privilege of directing others to Jehovah, the Source of true enlightenment. In imitation of Jesus we make known Jehovah’s name, uphold his sovereignty, and proclaim his Kingdom as mankind’s only hope, and as light bearers we expose religious falsehoods, warn against unclean works that belong to darkness, and expose Satan, as Acts 1:8 and 1 John 5:19 show.',
+      scriptures: ['Matthew 5:14', 'Acts 1:8', '1 John 5:19']
+    },
+    {
+      id: 'ip2-ch03-name-jehovah', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What does Jehovah say about his name and his glory at Isaiah 42:8, 9?',
+      options: [
+        '“I am the Almighty. That is my name,” and to no one else will he give his own Spirit.',
+        '“I am the King. That is my name,” and to no one else will he grant a throne.',
+        '“I am Jehovah. That is my name,” and to no one else will he give his own glory.',
+        '“I am the Holy One. That is my name,” and to no one else will he reveal his purposes.',
+        '“I am the Creator. That is my name,” and to no one else will he give the earth as a gift.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 42:8, 9: “I am Jehovah. That is my name; and to no one else shall I give my own glory, neither my praise to graven images. The first things, here they have come, but new things I am telling out. Before they begin to spring up, I cause you people to hear them.” The prophecy about “my servant” was uttered, not by one of the valueless gods, but by the only living and true God, and it was bound to come true, and it did.',
+      scriptures: ['Isaiah 42:8, 9']
+    },
+    {
+      id: 'ip2-ch03-new-song', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'Who are urged to sing “a new song” of praise to Jehovah at Isaiah 42:10-12?',
+      options: [
+        'The elders of Israel, the judges of the tribes, and the remnant that returned from Babylon.',
+        'The priests in the temple, the Levites in the courtyards, and the singers of the house of David with their harps.',
+        'The angels in the heavens, the cherubs above the ark, and the hosts of the heavenly army.',
+        'Those going down to the sea, to the islands, to the wilderness, and to the settlements of Kedar.',
+        'The kings of the earth, the judges of the nations, and the mighty men who rule over them.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 42:10-12, which calls out: “Sing to Jehovah a new song, his praise from the extremity of the earth, you men that are going down to the sea and to that which fills it, you islands and you inhabiting them. Let the wilderness and its cities raise their voice, the settlements that Kedar inhabits. Let the inhabitants of the crag cry out in joy. From the top of the mountains let people cry aloud. Let them attribute to Jehovah glory, and in the islands let them tell forth even his praise.” In our day millions have responded, singing this song in more than 230 lands.',
+      scriptures: ['Isaiah 42:10-12']
+    },
+    {
+      id: 'ip2-ch03-mighty-warrior', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'How does Jehovah describe himself when he rises to defend his people at Isaiah 42:13?',
+      options: [
+        'Like a bridegroom he goes forth, like a king he will enter the city with a joyful song.',
+        'Like a shepherd he goes forth, like a lamb he will be led to the slaughter without a cry.',
+        'Like a mighty man he goes forth, like a warrior he will awaken zeal and shout a war cry.',
+        'Like a father he goes forth, like a teacher he will instruct his children in the Law.',
+        'Like a judge he goes forth, like a scribe he will open the books and read out the verdict.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 42:13: “Like a mighty man Jehovah himself will go forth. Like a warrior he will awaken zeal. He will shout, yes, he will let out a war cry; over his enemies he will show himself mightier.” This portion of the prophecy asks what power can stand up against him, and it recalls that some 3,500 years earlier Moses and the sons of Israel sang, “Jehovah is a manly person of war. Jehovah is his name,” after Pharaoh’s chariots were cast into the sea, as Exodus 15:3, 4 records.',
+      scriptures: ['Isaiah 42:13', 'Exodus 15:3, 4']
+    },
+    {
+      id: 'ip2-ch03-kept-quiet', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'Why does Jehovah say that he has “kept quiet for a long time”?',
+      options: [
+        'He exercises self-control and allows time for wrongdoers to turn from their bad ways.',
+        'He has been restrained by Satan, who was given authority over the earth for a set period.',
+        'He is testing his own people to see whether they will remain faithful through the delay.',
+        'He is waiting for the angels to gather the nations before he begins to judge them.',
+        'He is waiting for the angels to gather the nations before he begins to execute judgment.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah is fair and just even when executing judgment against his enemies, and at Isaiah 42:14, 15 he says: “I have kept quiet for a long time. I continued silent. I kept exercising self-control. Like a woman giving birth I am going to groan, pant, and gasp at the same time.” Before taking judicial action, Jehovah allows time to pass in order to give wrongdoers an opportunity to turn from their bad ways, as Jeremiah 18:7-10 and 2 Peter 3:9 show.',
+      scriptures: ['Isaiah 42:14, 15', 'Jeremiah 18:7-10', '2 Peter 3:9']
+    },
+    {
+      id: 'ip2-ch03-babylon-excess', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'How did the Babylonians fail to recognize the role they played in Jehovah’s judgment?',
+      options: [
+        'They refused to destroy Jerusalem, so the city had to be burned by the Assyrians instead of them.',
+        'They released the Jews too early, so the seventy years of exile were never completed at all.',
+        'They treated God’s people far more harshly than God’s judgment had really required of them.',
+        'They worshiped Jehovah in the temple, so the city was spared for another generation.',
+        'They carried the temple vessels to Babylon, where they were used in the worship of Marduk.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah permitted the Babylonians to desolate Jerusalem in 607 B.C.E. so as to discipline the Israelites because of their unfaithfulness, but the Babylonians failed to recognize the role that they were playing, and they treated God’s people far more harshly than God’s judgment required, as Isaiah 47:6, 7 and Zechariah 1:15 show. It must have hurt the true God to see his people suffer, yet he withheld action until his due time, and then in 539 B.C.E. he dried up and devastated Babylon and her defenses.',
+      scriptures: ['Isaiah 47:6, 7', 'Zechariah 1:15']
+    },
+    {
+      id: 'ip2-ch03-way-unknown', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What does Jehovah promise the blind ones at Isaiah 42:16?',
+      options: [
+        'He will make them walk in a way they have not known and turn the darkness into light.',
+        'He will give them eyes of flesh so that they may see the road that leads back to Zion.',
+        'He will send angels ahead of them to carry them over the mountains and the rivers.',
+        'He will pardon their sins completely, so that their blindness will no longer be counted.',
+        'He will give them a law written on their hearts, which no enemy will be able to take away.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God’s people must have been thrilled when, after so many years of exile, the way home finally opened up for them, as 2 Chronicles 36:22, 23 shows, and they must have been delighted to experience the fulfillment of Jehovah’s promise at Isaiah 42:16: “I will make the blind ones walk in a way that they have not known; in a roadway that they have not known I shall cause them to tread. I shall turn a dark place before them into light, and rugged terrain into level land. These are the things that I will do for them, and I will not leave them.”',
+      scriptures: ['Isaiah 42:16', '2 Chronicles 36:22, 23']
+    },
+    {
+      id: 'ip2-ch03-idolaters-ashamed', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What does Jehovah say will happen to those who trust in carved and molten images?',
+      options: [
+        'They must be turned back, and they will be very much ashamed of their idols.',
+        'They will be carried into Babylon along with the vessels of the temple.',
+        'They will be given another hundred years to repent before judgment falls.',
+        'They will be forgiven, since they did not know the God whom they were worshiping.',
+        'They will be struck with blindness until they acknowledge Jehovah as God.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah has for a long time let the nations go their own way, but his appointed time for settling matters is close, and he has smoothed the way for his people to worship him with spirit and truth, as John 4:24 shows. Of those who persist in worshiping false gods, Jehovah says at Isaiah 42:17: “They must be turned back, they will be very much ashamed, those who are putting trust in the carved image, those who are saying to a molten image: ‘You are our gods.’”',
+      scriptures: ['Isaiah 42:17', 'John 4:24']
+    },
+    {
+      id: 'ip2-ch03-deaf-blind-servant', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'How did Israel prove to be a servant deaf and blind, and how did Jehovah respond?',
+      options: [
+        'The people made a golden calf in the wilderness, so Jehovah gave the Law to the nations instead.',
+        'The people repeatedly fell away to demon gods and ignored his messengers, so he magnified his law.',
+        'The people rejected the prophets and killed them, so Jehovah stopped sending any messengers at all.',
+        'The people worshiped in the high places, so Jehovah removed the priesthood from the Levites.',
+        'The people refused to build the second temple, so Jehovah sent them back into exile again.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God’s Chosen Servant, Jesus Christ, remained faithful to death, but Jehovah’s people Israel proved to be an unfaithful servant, deaf and blind in a spiritual sense, as Isaiah 42:18-21 shows. Her people repeatedly fell away to worshiping the demon gods of the nations, and again and again Jehovah kept sending his messengers, but his people paid no heed, as 2 Chronicles 36:14-16 records, yet Jehovah himself for the sake of his righteousness took delight in magnifying the law and making it majestic.',
+      scriptures: ['Isaiah 42:18-21', '2 Chronicles 36:14-16']
+    },
+    {
+      id: 'ip2-ch03-plundered', topic: 'bible', src: 'ip-2-ch03',
+      stem: 'What consequence of Israel’s deafness does Isaiah foretell at Isaiah 42:22-25?',
+      options: [
+        'The people would be given over to the Philistines, who would rule over them for a generation.',
+        'The people would be carried to Egypt, where they would serve Pharaoh for four hundred years.',
+        'The people would be destroyed completely, so that no remnant would ever return to the land.',
+        'The people would be plundered and pillaged, trapped in holes and in the houses of detention.',
+        'The people would be scattered among the nations but would never be found by their enemies.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 42:22-25, which foretells: “It is a people plundered and pillaged, all of them being trapped in the holes, and in the houses of detention they have been kept hidden. They have come to be for plunder without a deliverer, for pillage without anyone to say: ‘Bring back!’” Jehovah asks who gave Jacob for mere pillage, and answers that it was he against whom they had sinned, so he kept pouring out upon him rage and the strength of war, and it kept consuming him all around, but he took no note.',
+      scriptures: ['Isaiah 42:22-25']
+    },
+    {
+      id: 'ip2-ch03-warning-example', topic: 'living', src: 'ip-2-ch03',
+      stem: 'What lesson should we draw from the inhabitants of Judah?',
+      options: [
+        'We should never give a deaf ear to Jehovah’s instructions or a blind eye to his written Word.',
+        'We should study the history of Babylon, since its fall proves that prophecy is reliable.',
+        'We should avoid living in cities, since judgment always falls on the inhabitants of cities first.',
+        'We should leave the preaching work to the elders, since they are trained to teach the flock.',
+        'We should rely on the temple arrangement, since sacrifices atone for unintentional sins.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that because of the unfaithfulness of her inhabitants, Jehovah allowed the land of Judah to be plundered and pillaged in 607 B.C.E., and the Babylonians burned Jehovah’s temple, desolated Jerusalem, and took the Jews captive, as 2 Chronicles 36:17-21 records. We should take to heart this warning example and never turn a deaf ear to Jehovah’s instructions or a blind eye to his written Word, but rather seek Jehovah’s approval by imitating Christ Jesus, making true justice known by what we say and do and serving as light bearers who praise the true God.',
+      scriptures: ['2 Chronicles 36:17-21']
     }
   ];
 
