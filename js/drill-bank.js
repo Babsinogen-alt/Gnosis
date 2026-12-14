@@ -2612,6 +2612,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 8, pp. 104-119', title: 'False Religion—Its Dramatic End Foreseen',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001028',
       summary: 'Isaiah 47 foretells the fall of Babylon: the “virgin daughter of Babylon” is told to come down and sit in the dust, take a hand mill and grind flour, and cross the rivers like a slave. Her sorceries and astrologers cannot save her; her counselors become stubble and flee, each one to his own region. The chapter ends, “There will be no one to save you.” Because false religion began in Babylon, the prophecy also depicts the dramatic end of Babylon the Great, the world empire of false religion.'
+    },
+    'ip-2-ch09': {
+      pub: 'ip', ref: 'Volume II, chapter 9, pp. 120-135', title: 'Jehovah Teaches Us for Our Good',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001029',
+      summary: 'Isaiah 48 speaks to the Jews who would be exiles in Babylon. Jehovah exposes the hypocrisy of a worship that swears by his name but is “not in truth and not in righteousness,” reminds the people that he foretold “the first things” and now declares “new things” before they occur, and explains that for the sake of his own name he checks his anger instead of cutting them off. He refines them in a “furnace of affliction,” calls Cyrus by name, and appeals: “O if only you would actually pay attention to my commandments! Then your peace would become just like a river.”'
     }
   };
 
@@ -40125,6 +40130,356 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind II points out that Revelation’s prophecy of the destruction of Babylon the Great reminds us of the prophetic words recorded at Isaiah 47:8, 9, for like ancient Babylon, modern-day Babylon the Great says: “I sit a queen, and I am no widow, and I shall never see mourning.” But “in one day her plagues will come, death and mourning and famine, and she will be completely burned with fire, because Jehovah God, who judged her, is strong,” as Revelation 18:7, 8 states.',
       scriptures: ['Isaiah 47:8', 'Revelation 18:7, 8']
+    },
+    {
+      id: 'ip2-ch09-hear-commandments', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What heartfelt appeal does Jehovah make to his people at Isaiah 48:18?',
+      options: [
+        'The words of Isaiah 48:18: “O if only you would bring me the offerings of your flocks!”',
+        'The words of Isaiah 48:18: “O if only you would keep the festivals I appointed!”',
+        'The words of Isaiah 48:18: “O if only you would put away the foreign wives you took!”',
+        'The words of Isaiah 48:18: “O if only you would rebuild the walls of Jerusalem!”',
+        'The words of Isaiah 48:18: “O if only you would pay attention to my commandments!”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Jehovah speaks, those who are wise listen with great respect and respond to his words, for everything Jehovah says is for our benefit. The book points to the heartwarming way Jehovah addressed his ancient covenant people at Isaiah 48:18: “O if only you would actually pay attention to my commandments! Then your peace would become just like a river, and your righteousness like the waves of the sea.”',
+      scriptures: ['Isaiah 48:18']
+    },
+    {
+      id: 'ip2-ch09-written-for-whom', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'For whom were the words of Isaiah chapter 48 evidently written, and who else can benefit?',
+      options: [
+        'For the inhabitants of Jerusalem in Isaiah’s own day, and for the returning exiles.',
+        'For the priests who served in the temple, and for the kings of the line of David.',
+        'For the Jews who would be exiles in Babylon, and for true Christians living today.',
+        'For the Jews who returned in 537 B.C.E., and for the builders of the second temple.',
+        'For the nations round about Judah, and for the kings who would conquer Babylon.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the words of the 48th chapter of the book of Isaiah were evidently written for the sake of the Jews who would be exiles in Babylon, and that further, these words contain a message that Christians today cannot ignore. In Isaiah chapter 47 the Bible foretold the fall of Babylon, and now at Isaiah 48:1 Jehovah describes what he has in mind for the Jewish exiles in that city, for he is grieved by their hypocrisy and stubborn disbelief, yet he wants to instruct them for their good.',
+      scriptures: ['Isaiah 48:1']
+    },
+    {
+      id: 'ip2-ch09-hypocritical-worship', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What was wrong with the worship of God’s people, according to Isaiah 48:1, 2?',
+      options: [
+        'They had built for themselves a rival sanctuary in the land of the Chaldeans.',
+        'They had neglected to teach the Law of Moses to their children in their own homes.',
+        'They had begun to bow down to the gods of the nations that were round about them.',
+        'They swore by the name of Jehovah, but not in truth and not in righteousness at all.',
+        'They had stopped bringing their sacrifices to the temple in the holy city of Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s opening words at Isaiah 48:1, 2 are sobering, for the people called themselves by the name of Israel, swore by the name of Jehovah, and made mention of the God of Israel, “not in truth and not in righteousness.” How hypocritical! Swearing by the name of Jehovah was clearly no more than using God’s name in a formalistic way, as Zephaniah 1:5 shows. Their hearts were far removed from God, and they did not have the faith of the patriarchs, as Malachi 3:7 indicates.',
+      scriptures: ['Isaiah 48:1']
+    },
+    {
+      id: 'ip2-ch09-heartfelt-worship', topic: 'living', src: 'ip-2-ch09',
+      stem: 'What kind of worship is pleasing to Jehovah?',
+      options: [
+        'Worship that follows the customs handed down by the fathers of the nation.',
+        'Worship that is performed by a priest on behalf of the one who brings an offering.',
+        'Worship that is offered regularly and in the appointed place, whatever the motive.',
+        'Worship that is heartfelt and whole-souled, moved by deep love and appreciation.',
+        'Worship that is accompanied by generous gifts, since giving proves devotion.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s words remind us that worship should not be perfunctory but must be heartfelt, for mere token service, perhaps performed just to please or impress others, does not constitute “deeds of godly devotion,” as 2 Peter 3:11 puts it. A person’s calling himself a Christian does not in itself make his worship acceptable to God, as 2 Timothy 3:5 shows, for Jehovah wants worship that is whole-souled and motivated by deep love and appreciation, as Colossians 3:23 says.',
+      scriptures: ['2 Peter 3:11', 'Colossians 3:23']
+    },
+    {
+      id: 'ip2-ch09-first-things', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What are “the first things” that Jehovah says he told “even from that time”?',
+      options: [
+        'Things that the nations had heard from their fathers concerning the great flood.',
+        'Things God has already done, such as freeing Israel from Egypt and giving them the land.',
+        'Things that were written in the Law of Moses and read aloud on the Sabbath day.',
+        'Things that the prophets foretold concerning the coming of the Messiah in the last days of the system.',
+        'Things that were kept hidden in the temple and revealed only to the high priest.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that “the first things” at Isaiah 48:3 are things that God has already accomplished, such as liberating the Israelites from Egypt and giving them the Promised Land as an inheritance, as Genesis 13:14, 15 and 15:13, 14 relate. Such predictions go out from God’s mouth and are of divine origin; God causes men to hear his decrees, and what they hear should move them to be obedient, as Deuteronomy 28:15 shows, and he acts suddenly to perform what he has foretold.',
+      scriptures: ['Isaiah 48:3']
+    },
+    {
+      id: 'ip2-ch09-iron-sinew', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'With what metals does Jehovah compare the stubbornness of his people at Isaiah 48:4?',
+      options: [
+        'Their neck is an iron sinew and their forehead is copper, so they will not bend.',
+        'Their head is gold and their feet are clay, so their kingdom will be divided in two.',
+        'Their heart is a stone and their hands are bronze, so they cannot be taught.',
+        'Their tongue is a sword and their teeth are iron, so their words cut deeply.',
+        'Their shoulders are lead and their knees are tin, so they cannot carry a load.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s people had become “stubborn and rebellious,” as Psalm 78:8 describes, and he frankly told them at Isaiah 48:4: “You are hard and your neck is an iron sinew and your forehead is copper.” Like metals, the Jews were hard to bend, unyielding. That is one reason why Jehovah revealed things before they occurred, so that his people would not say of the things Jehovah had done, “My own idol has done them.”',
+      scriptures: ['Isaiah 48:4']
+    },
+    {
+      id: 'ip2-ch09-idol-did-it', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'Why did Jehovah reveal things long before they occurred, according to Isaiah 48:5?',
+      options: [
+        'So that the kings of Judah would know which alliances they ought to make.',
+        'So that the surrounding nations would tremble at the God of Israel and his power.',
+        'So that the prophets could write the words down and preserve them for later generations.',
+        'So that the exiles would have something to read while they were living in Babylon.',
+        'So that his people would never credit an idol for the things that Jehovah had done.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that because his people were hard to bend, Jehovah reveals things before they occur; otherwise, they would say of the things Jehovah has done, as recorded at Isaiah 48:5, “My own idol has done them, and my own carved image and my own molten image have commanded them.” The book also notes that the Jews had a tendency to attribute Jehovah’s acts to idols, such as Ishtar and the dragon symbol of Marduk.',
+      scriptures: ['Isaiah 48:5']
+    },
+    {
+      id: 'ip2-ch09-new-things', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What “new things” do Christians today hope for, and what gives them confidence?',
+      options: [
+        'The conversion of the nations, the end of war, and the establishment of a world government.',
+        'The rebuilding of Jerusalem, the restoration of the temple, and the return of the exiles.',
+        'The resurrection of the prophets, the cleansing of the priesthood, and the new covenant.',
+        'The great tribulation, the survival of a great crowd, and the new earth, all promised.',
+        'The outpouring of the spirit, the gift of tongues, and the gathering of the elect.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that fulfilled prophecies prove his Godship not only to the Jews in ancient times but also to Christians today, and that the record of numerous prophecies fulfilled in the past, “the first things,” is an assurance that the new things promised by Jehovah, the coming “great tribulation,” the survival of “a great crowd” through that tribulation, the “new earth,” and much more, will come to pass, as Revelation 7:9, 14, 15 and Revelation 21:4, 5 show.',
+      scriptures: ['Revelation 7:9', 'Revelation 21:4']
+    },
+    {
+      id: 'ip2-ch09-transgressor-belly', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'Why is the nation of Israel called a “transgressor from the belly” at Isaiah 48:8?',
+      options: [
+        'Because the people had forgotten the language of their fathers while in exile.',
+        'From its birth and through its history the nation built up a record of rebellion.',
+        'Because the people had been born in Babylon and had never seen the land of promise.',
+        'Because the priests had been appointed from the tribe of Levi instead of from Judah.',
+        'Because the nation had made a covenant with Egypt in the very year of its birth.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Judah’s ear had been shut to Jehovah’s glad tidings, as Isaiah 29:10 shows, and that the way God’s covenant people had acted showed the nation to be a “transgressor from the belly,” the very expression used at Isaiah 48:8. From its birth and for its entire history the nation had built up a record of rebellion; transgression and treachery were inveterate faults of the people, not mere occasional sins, as Psalm 95:10 and Malachi 2:11 indicate.',
+      scriptures: ['Isaiah 48:8']
+    },
+    {
+      id: 'ip2-ch09-check-anger', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'Why does Jehovah check his anger and restrain himself toward his unfaithful people?',
+      options: [
+        'For the sake of his own name and his praise, so that they would not be cut off.',
+        'Because the Babylonians had shown kindness to the exiles during the captivity.',
+        'Because the seventy years foretold by Jeremiah had not yet come to their end.',
+        'Because the nations would have mocked the temple that stood in Jerusalem.',
+        'Because the prayers of the faithful remnant had moved him to change his purpose.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that even though Judah had been rebellious and treacherous, Jehovah is always true and faithful, and for the honor of his own great name he limits the outpouring of his wrath. At Isaiah 48:9 he says: “For the sake of my name I shall check my anger, and for my praise I shall restrain myself toward you that there may be no cutting you off.” What a contrast, for Jehovah’s people had been unfaithful while Jehovah would sanctify his name, as Joel 2:13, 14 shows.',
+      scriptures: ['Isaiah 48:9']
+    },
+    {
+      id: 'ip2-ch09-furnace', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What is meant by the “smelting furnace of affliction” mentioned at Isaiah 48:10?',
+      options: [
+        'The oven in which the priests baked the showbread for the table of Jehovah.',
+        'The kiln where the bricks were made for the walls of the city of Babylon.',
+        'The fire that destroyed the temple when the armies of Babylon entered the holy city.',
+        'The trialsome ordeals Jehovah allowed, which tested them and revealed their hearts.',
+        'The furnace in which the Babylonians burned the young men who refused to bow to an image.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that at Isaiah 48:10, 11 Jehovah says: “Look! I have refined you, but not in the form of silver. I have made choice of you in the smelting furnace of affliction.” The trialsome ordeals that Jehovah allowed to come upon his people tested and refined them, revealing what was in their hearts, just as centuries earlier Moses said that Jehovah made their ancestors walk forty years in the wilderness to humble them and to know what was in their heart, as Deuteronomy 8:2 records.',
+      scriptures: ['Isaiah 48:10']
+    },
+    {
+      id: 'ip2-ch09-1918-refining', topic: 'living', src: 'ip-2-ch09',
+      stem: 'How were true Christians refined during the first world war?',
+      options: [
+        'They were scattered to the nations and lost contact with one another for many years.',
+        'They were purified by the death of their leaders, who were killed for their faith in 1918.',
+        'They passed through fiery testing that led to the imprisonment of the Society’s officers.',
+        'They were brought before the courts of Babylon the Great and formally condemned as heretics.',
+        'They were forced to take refuge in the mountains, where they held their meetings in secret.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in modern times too Jehovah’s people have needed refining, and that the prophet Malachi foretold a refining work in connection with Jehovah’s coming to his temple, as Malachi 3:1-4 shows. His words were fulfilled in 1918, for true Christians had gone through a period of fiery testing in the heat of the first world war, and that testing culminated in the imprisonment of Joseph F. Rutherford, then president of the Watch Tower Society, and some of its leading officers. Those sincere Christians benefited from the refining process.',
+      scriptures: ['Malachi 3:1-4']
+    },
+    {
+      id: 'ip2-ch09-persecution-test', topic: 'living', src: 'ip-2-ch09',
+      stem: 'What does fiery persecution accomplish for true Christians, according to 1 Peter 1:6, 7?',
+      options: [
+        'It proves that they have been chosen for a heavenly reward before the world began.',
+        'It guarantees that they will not face the great tribulation that is coming.',
+        'It reveals the purity of their motives and adds a tested quality to their faith.',
+        'It shows that they are stronger than the governments that oppose their work.',
+        'It removes the sins they committed before they came to a knowledge of the truth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since the days of the first world war, Jehovah’s Witnesses have time and again faced the most vicious forms of persecution, yet this has not made them doubt the word of their Creator. Rather, they have taken note of the words of the apostle Peter at 1 Peter 1:6, 7: “You have been grieved by various trials, in order that the tested quality of your faith may be found a cause for praise and glory and honor at the revelation of Jesus Christ.” Fiery persecution does not destroy integrity; it reveals the purity of motives.',
+      scriptures: ['1 Peter 1:6, 7']
+    },
+    {
+      id: 'ip2-ch09-first-and-last', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'In what way is Jehovah “the first” and “the last,” as stated at Isaiah 48:12?',
+      options: [
+        'He was the first to be worshiped by men, and he will be the last to receive their worship.',
+        'He is eternal and does not change, and there was no almighty God before him or after him.',
+        'He gave the first covenant to Noah and the last covenant to the congregation of Israel.',
+        'He spoke first through Moses and last through the apostle John on the island of Patmos.',
+        'He created the first man and will judge the last man at the end of the thousand years.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that unlike man, God is eternal and does not change, as Malachi 3:6 states, and at Isaiah 48:12, 13 he says: “I am the same One. I am the first. Moreover, I am the last. Moreover, my own hand laid the foundation of the earth.” In Revelation Jehovah declares, “I am the Alpha and the Omega, the first and the last, the beginning and the end,” as Revelation 22:13 records. Before Jehovah there was no almighty God and after him there will be none.',
+      scriptures: ['Isaiah 48:12', 'Revelation 22:13']
+    },
+    {
+      id: 'ip2-ch09-hand-foundation', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What mighty works did Jehovah accomplish by means of his “hand” and his “right hand”?',
+      options: [
+        'His hand laid the foundation of the earth, and his right hand extended the heavens.',
+        'His hand struck the Nile, and his right hand sent the plagues upon the land of Egypt.',
+        'His hand raised up Cyrus, and his right hand overthrew the city of the Chaldeans.',
+        'His hand wrote the Law on stone, and his right hand guided the ark of the covenant.',
+        'His hand parted the Red Sea, and his right hand brought down the walls of Jericho.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that Jehovah’s “hand” is his applied power, for at Isaiah 48:13 he says: “Moreover, my own hand laid the foundation of the earth, and my own right hand extended out the heavens. I am calling to them, that they may keep standing together.” The book notes that his hand established the earth and stretched out the starry heavens, as Job 38:4 and Psalm 102:25 show, and that when he calls his creations, they stand ready to serve him, as Psalm 147:4 says.',
+      scriptures: ['Isaiah 48:13']
+    },
+    {
+      id: 'ip2-ch09-loved-cyrus', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'In what way had Jehovah “loved” Cyrus, as mentioned at Isaiah 48:14?',
+      options: [
+        'He had forgiven his sins because of the kindness he showed to the Jewish exiles.',
+        'He had chosen him for a special purpose, namely, to do God’s delight upon Babylon.',
+        'He had given him the wisdom to rule over the Medes and the Persians in peace.',
+        'He had protected him in his youth when the armies of Babylon invaded his land.',
+        'He had revealed himself to him in a dream, just as he had done to King Nebuchadnezzar.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that a solemn invitation is addressed to both Jews and non-Jews at Isaiah 48:14, 15, where Jehovah says, “Jehovah himself has loved him. He will do what is his delight upon Babylon, and his own arm will be upon the Chaldeans.” Jehovah, not the idols, has “loved him,” Cyrus, that is, Jehovah has chosen him for a specific purpose, as Isaiah 41:2, Isaiah 44:28 and Isaiah 45:1, 13 also show, and he has singled him out as the future conqueror of Babylon.',
+      scriptures: ['Isaiah 48:14']
+    },
+    {
+      id: 'ip2-ch09-no-secrecy', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'Why can it be said that God has not given his predictions in secrecy?',
+      options: [
+        'His predictions were announced by angels to the rulers of the surrounding nations.',
+        'His predictions were written down and kept in the temple for the priests to read.',
+        'His predictions were preserved in the archives of the kings of Judah and Israel.',
+        'His predictions were sealed until the time of the end, when the wise would understand.',
+        'His prophets were forthright speakers who publicly declared the will of God to all.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that predictions from Jehovah have not been given in secrecy or made known only to a few initiates, for Jehovah’s prophets were forthright speakers on behalf of God, as Isaiah 61:1 shows, and they publicly declared the will of God. Events connected with Cyrus were not new to God or unforeseen by him, for some 200 years in advance God openly foretold them through Isaiah, as he says at Isaiah 48:16: “From the start I have spoken in no place of concealment at all.”',
+      scriptures: ['Isaiah 48:16']
+    },
+    {
+      id: 'ip2-ch09-today-publicized', topic: 'living', src: 'ip-2-ch09',
+      stem: 'How has Jehovah publicized his purposes in our day?',
+      options: [
+        'Millions of people in hundreds of lands proclaim the warning and the good news to all.',
+        'The message is kept within the congregation until the time appointed for it to be told.',
+        'A few scholars have been given understanding and have published it in learned journals.',
+        'Angels have appeared to the rulers of the nations and have warned them of the end.',
+        'The message has been inscribed on monuments so that all who pass by may read it.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the same way today, Jehovah is not secretive about his purposes, for millions of people in hundreds of lands and islands of the sea proclaim from house to house, on the streets, and wherever else they can the warning of the coming end of this system of things and the good news of blessings to come under God’s Kingdom. Truly, Jehovah is a God who communicates his purposes, and his servants share the feelings of the psalmist at Psalm 40:9: “I have told the good news of righteousness in the big congregation.”',
+      scriptures: ['Psalm 40:9']
+    },
+    {
+      id: 'ip2-ch09-teaching-benefit', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'How does Jehovah describe himself at Isaiah 48:17, and what does he say he is doing for his people?',
+      options: [
+        'As their Lawgiver and Prophet, speaking to them through the mouth of Isaiah.',
+        'As their High Priest and Redeemer, making atonement for the sins of the nation.',
+        'As their Repurchaser and God, teaching them to benefit themselves and walk aright.',
+        'As their King and Judge, requiring them to bring all the tithes to the temple storehouse.',
+        'As their Father and Shepherd, leading them back to the land that he promised.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 48:17: “This is what Jehovah has said, your Repurchaser, the Holy One of Israel: ‘I, Jehovah, am your God, the One teaching you to benefit yourself, the One causing you to tread in the way in which you should walk.’” This loving expression of Jehovah’s care should reassure the nation that God is going to deliver them from Babylon, for he is their Repurchaser, as Isaiah 54:5 shows, and he wants them to restore their relationship with him.',
+      scriptures: ['Isaiah 48:17']
+    },
+    {
+      id: 'ip2-ch09-peace-like-river', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What would have happened if the Israelites had paid attention to Jehovah’s commandments?',
+      options: [
+        'Their temple would have stood forever, and the nations would have come to it with gifts.',
+        'Their sons would have sat on the throne of David, and their enemies would have served them.',
+        'Their land would have rested from war, and each man would have sat under his own vine.',
+        'Their kingdom would have stretched from the river of Egypt to the great river Euphrates itself.',
+        'Their peace would have become just like a river, and their righteousness just like the sea.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s desire that his people avoid calamity and enjoy life is beautifully expressed at Isaiah 48:18: “O if only you would actually pay attention to my commandments! Then your peace would become just like a river, and your righteousness like the waves of the sea.” Instead of going into captivity the Israelites could enjoy peace as bountiful as water flowing in a river, as Psalm 119:165 shows, and deeds of righteousness as innumerable as the waves of the sea, as Amos 5:24 says.',
+      scriptures: ['Isaiah 48:18']
+    },
+    {
+      id: 'ip2-ch09-offspring-sand', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What did Jehovah promise about the offspring of Israel if the people would repent?',
+      options: [
+        'Their offspring would rule over the nations, and their name would be great among the peoples.',
+        'Their offspring would return from Babylon, and their name would be written in the register.',
+        'Their offspring would become like the sand of the sea, and their name would not be cut off.',
+        'Their offspring would inherit the land forever, and their name would never be forgotten.',
+        'Their offspring would be priests in the temple, and their name would be holy before Jehovah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 48:19, where Jehovah says: “Your offspring would become just like the sand, and the descendants from your inward parts like the grains of it. One’s name would not be cut off or be annihilated from before me.” Jehovah reminded the people of his promise that Abraham’s seed would become many, “like the stars of the heavens and like the grains of sand that are on the seashore,” as Genesis 22:17 and 32:12 record.',
+      scriptures: ['Isaiah 48:19']
+    },
+    {
+      id: 'ip2-ch09-go-forth', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'What are faithful Jews prophetically urged to do when Babylon falls?',
+      options: [
+        'To take up arms against the Chaldeans and help the armies of the Medes to take the city.',
+        'To gather their gold and silver and buy their freedom from the king of the Chaldeans.',
+        'To remain in Babylon and build houses there, since the seventy years were not yet ended.',
+        'To wait in their houses until the king of Persia gave them a written order to depart.',
+        'To go forth out of Babylon, run away from the Chaldeans, and tell it to all the earth.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 48:20, 21, where Jehovah’s people are prophetically urged: “Go forth, you people, out of Babylon! Run away from the Chaldeans. Tell forth even with the sound of a joyful cry… ‘Jehovah has repurchased his servant Jacob.’” They are urged to depart without delay, as Jeremiah 50:8 says, and their redemption must be made known to the very ends of the earth, as Jeremiah 31:10 shows; Jehovah would provide for them as they made their way home, just as he had done after the Exodus from Egypt.',
+      scriptures: ['Isaiah 48:20']
+    },
+    {
+      id: 'ip2-ch09-no-peace-wicked', topic: 'bible', src: 'ip-2-ch09',
+      stem: 'Who will not enjoy God-given peace, according to the closing words of Isaiah 48?',
+      options: [
+        'The exiles who remained in Babylon, for they had grown fond of that city.',
+        'The wicked ones, since acts of salvation are only for people who have faith.',
+        'The priests who served in the temple, for they had profaned the holy place.',
+        'The nations that never heard the Law, for they did not know the way of Jehovah.',
+        'The kings of Judah, for they had made alliances with the nations round about.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that there is another vital principle the Jews must bear in mind regarding Jehovah’s saving deeds: the righteously inclined may suffer because of their sins, but they will not be destroyed, and it is different for the unrighteous, for at Isaiah 48:22 Jehovah says, “‘There is no peace,’ Jehovah has said, ‘for the wicked ones.’” Unrepentant sinners will not receive the peace that God has reserved for those who love him, as Titus 1:15, 16 and Revelation 22:14, 15 show.',
+      scriptures: ['Isaiah 48:22']
+    },
+    {
+      id: 'ip2-ch09-537-and-1919', topic: 'living', src: 'ip-2-ch09',
+      stem: 'What events in 537 B.C.E. and in 1919 brought rejoicing to God’s people?',
+      options: [
+        'The opportunity to leave Babylon in 537 B.C.E., and release from Babylonish captivity in 1919.',
+        'The last of the prophets in 537 B.C.E., and the beginning of the great crowd in 1919.',
+        'The return of the exiles in 537 B.C.E., and the adoption of the name Jehovah’s Witnesses in 1919.',
+        'The fall of Babylon in 537 B.C.E., and the end of the first world war in 1919.',
+        'The rebuilding of the temple in 537 B.C.E., and the founding of the Watch Tower Society in 1919.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 537 B.C.E. the opportunity to leave Babylon brought great joy to faithful Israelites, and that in 1919 the release of God’s people from Babylonish captivity led to rejoicing on their part, as Revelation 11:11, 12 foretold. They were filled with hope and seized the opportunity to expand their activity; true, it required courage for that little band of Christians to take advantage of the new possibilities of preaching in a hostile world, but with Jehovah’s help they got down to the work, and history testifies that Jehovah blessed them.',
+      scriptures: ['Revelation 11:11']
+    },
+    {
+      id: 'ip2-ch09-restrains-himself', topic: 'living', src: 'ip-2-ch09',
+      stem: 'What does Jehovah’s willingness to “check his anger” teach us about him?',
+      options: [
+        'He postpones judgment only because he is waiting for the number of the elect to be filled.',
+        'He is unable to express anger, for his mercy overrules his justice in every case.',
+        'He shares his authority with the angels, who decide when his anger may be shown.',
+        'He never abuses his power, because love rather than anger is his dominant quality.',
+        'He shows anger only against nations, never against individuals who sin against him.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that statements such as “I shall check my anger… I shall restrain myself,” recorded at Isaiah 48:9, help us see that God sets a perfect example in never abusing power, for no one has greater power than God, and he rightly applies the title “Almighty” to himself, as Genesis 17:1 shows. God is slow to anger even when there is a need to express his power against his enemies, as Nahum 1:3 says, for love, not anger, is his dominant quality, as Exodus 34:6 and 1 John 4:8 indicate.',
+      scriptures: ['Isaiah 48:9']
     }
   ];
 
