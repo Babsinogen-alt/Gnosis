@@ -2457,6 +2457,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 6, pp. 61-72', title: 'Jehovah God Has Mercy on a Remnant',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000026',
       summary: 'Isaiah 4:2-6 shows that the storm of Jehovah’s judgment on Judah would pass and a remnant would survive. “The sprouting of Jehovah” would restore the land to beauty; the escaped ones would be “holy to him” and “written down for life in Jerusalem.” The prophecy had a fulfillment in 537 B.C.E. and again from 1919, when Jehovah cleansed a repentant remnant, took them into his protective care as if under a booth, and blessed their restored spiritual estate.'
+    },
+    'ip-1-ch07': {
+      pub: 'ip', ref: 'Chapter 7, pp. 73-86', title: 'Woe to the Unfaithful Vineyard!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000027',
+      summary: 'Isaiah 5 compares Jehovah to a vineyard owner who did everything for his vineyard, only to see it produce wild grapes. The vineyard is the house of Israel. Jesus took up the same picture in his parable of the murderous cultivators, and the condemnation now applies to Christendom. Six woes expose greed, drunken revelry, mocking, twisted values, self-conceit, and corrupt judges, and the chapter ends with a signal raised to a distant nation that carries the people into captivity.'
     }
   };
 
@@ -30506,6 +30511,272 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that having Jehovah as our Protector does not mean that we have a problem-free life in this system of things, for many faithful Christians face severe adversities, such as poverty, natural disasters, war, sickness, and death. When facing such distresses, let us never forget that our God is with us, for he protects us spiritually, providing what we need, even “power beyond what is normal,” to endure trials faithfully, as 2 Corinthians 4:7 says. Safe in his presence, we need not fear, for nothing will be able to separate us from God’s love, as Romans 8:38, 39 shows.',
       scriptures: ['2 Corinthians 4:7']
+    },
+    {
+      id: 'ip1-ch7-vineyard-care', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What did the owner of the vineyard do for it in Isaiah’s parable?',
+      options: [
+        'He dug it up, rid it of stones, planted a choice red vine, and built a strong tower.',
+        'He surrounded it with a hedge of thorns so that thieves could not enter it at night.',
+        'He cleared a patch of ground and then left it to the care of the men of Judah.',
+        'He planted several kinds of vines so that he could compare the quality of the grapes.',
+        'He bought an already planted vineyard and hired cultivators to tend it for him.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah’s parable begins: “There was a vineyard that my beloved one came to have on a fruitful hillside. And he proceeded to dig it up and to rid it of stones and to plant it with a choice red vine, and to build a tower in the middle of it. And there was also a winepress that he hewed out in it,” as Isaiah 5:1, 2 records, and Jesus later took up a similar picture at Mark 12:1. The owner plants a cutting or shoot from another vine, and the description is vivid and realistic to Isaiah’s listeners.',
+      scriptures: ['Isaiah 5:1, 2']
+    },
+    {
+      id: 'ip1-ch7-vineyard-identity', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'Who is the owner of the vineyard, and what does the vineyard represent?',
+      options: [
+        'The owner is Jehovah, and the vineyard is the house of Israel and the men of Judah.',
+        'The owner is the high priest, and the vineyard is the temple and its courtyards.',
+        'The owner is Isaiah, and the vineyard is the city of Jerusalem that he loved.',
+        'The owner is King Uzziah, and the vineyard is the land that he cultivated in Judea.',
+        'The owner is the Messiah, and the vineyard is the whole inhabited earth of all mankind.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah is the owner of the vineyard, and he has put himself, as it were, in a courtroom, asking for judgment to be rendered between him and his disappointing vineyard. The owner explains: “The vineyard of Jehovah of armies is the house of Israel, and the men of Judah are the plantation of which he was fond,” as Isaiah 5:7a records. So the parable is not about agriculture but about the nation that Jehovah himself had planted and cared for.',
+      scriptures: ['Isaiah 5:7']
+    },
+    {
+      id: 'ip1-ch7-loved-one', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What is significant about Isaiah’s calling Jehovah “my loved one”?',
+      options: [
+        'It suggests that Isaiah had received the vision while he was still a young man.',
+        'It indicates that Isaiah was the only prophet who loved Jehovah sincerely.',
+        'It shows that Isaiah enjoyed a close personal relationship with Jehovah God himself.',
+        'It shows that the prophet was speaking about a human friend rather than about God.',
+        'It proves that the parable was addressed to the surrounding nations rather than to Judah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah calls Jehovah, the owner of the vineyard, “my loved one,” as Isaiah 5:1 records. Isaiah can speak of God in such an intimate way only because he has a close relationship with Him, as a comparison with Job 29:4 and Psalm 25:14 suggests. However, the prophet’s love for God pales in comparison with the love God has shown for his vineyard, the nation that he planted, as Exodus 15:17 and Psalm 80:8, 9 indicate.',
+      scriptures: ['Isaiah 5:1']
+    },
+    {
+      id: 'ip1-ch7-loves-care', topic: 'god', src: 'ip-1-ch07',
+      stem: 'How did Jehovah treat his nation like a valued vineyard?',
+      options: [
+        'He planted them in Canaan, gave them his laws as a wall, and raised up many judges.',
+        'He sent them into Egypt so that they could learn the skills needed to farm the land.',
+        'He gave them the land of Canaan and left them to govern themselves without help.',
+        'He gave them a king like the kings of the surrounding nations to rule over them.',
+        'He allowed them to be oppressed by their neighbors so that they would learn humility.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah planted his nation in the land of Canaan and gave them his laws and regulations, which served as a wall to protect them from being corrupted by other nations, as Exodus 19:5, 6 and Psalm 147:19, 20 and Ephesians 2:14 show. Furthermore, Jehovah gave them judges, priests, and prophets to instruct them, as 2 Kings 17:13 and Malachi 2:7 record, and when Israel was threatened by military aggression, Jehovah raised up deliverers, as Hebrews 11:32, 33 indicates. With reason Jehovah asks what there is yet to do for his vineyard that he has not already done.',
+      scriptures: ['Psalm 147:19, 20']
+    },
+    {
+      id: 'ip1-ch7-hedge-removed', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What did Jehovah say he would do to his unfaithful vineyard?',
+      options: [
+        'He would prune it carefully so that it would produce better fruit the next season.',
+        'He would sell it to the nations that surrounded the land of Judah for a fair price.',
+        'He would flood it with water so that the wild vines would be washed away completely from the land.',
+        'He would hand it over to the priests, who would restore it to its former condition.',
+        'He would remove its hedge and break down its wall, leaving it to be trampled and burned.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the owner invites judgment: “Now, O you inhabitants of Jerusalem and you men of Judah, please judge between me and my vineyard. What is there yet to do for my vineyard that I have not already done in it?” and then he declares what he is doing to it, for there will be a removing of its hedge and it must be destined for burning down, and there must be a breaking down of its stone wall and it must be destined for a place of trampling, as Isaiah 5:3-5 records.',
+      scriptures: ['Isaiah 5:3-5']
+    },
+    {
+      id: 'ip1-ch7-wild-grapes', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What does the expression “wild grapes” literally mean in the Hebrew text?',
+      options: [
+        'Grapes that ripened too early and so were sour when they were pressed for wine.',
+        'Grapes that had grown too small to be used in making wine of good quality.',
+        'Fruit of a vine that had been grafted onto a tree of an entirely different kind.',
+        'Grapes that had been eaten by the birds before they could be harvested by the owner.',
+        '“Stinking things” or “putrid, rotten berries,” which are unfit for any use at all.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that having gone to extraordinary lengths to nurture and cultivate his vineyard, Jehovah rightfully expects it to become “a vineyard of foaming wine,” as Isaiah 27:2 shows, but instead of producing usable fruit it produces “wild grapes,” literally “stinking things” or “putrid (rotten) berries,” as Isaiah 5:2 and Jeremiah 2:21 indicate. Therefore Jehovah declares that he will remove his protective hedge from around the nation, and the nation will be set as a thing destroyed and will experience abandonment and drought, as Isaiah 5:6 records.',
+      scriptures: ['Isaiah 5:2']
+    },
+    {
+      id: 'ip1-ch7-jesus-parable', topic: 'jesus', src: 'ip-1-ch07',
+      stem: 'How did Jesus take up Isaiah’s vineyard picture in his parable of the cultivators?',
+      options: [
+        'He spoke of a vineyard that produced so much wine that the owner could sell the surplus quickly.',
+        'He described a vineyard whose owner rewarded the cultivators for their faithful work.',
+        'He showed that the Kingdom would be taken from fleshly Israel and given to a fruitful nation.',
+        'He compared the vineyard to the earthly Paradise that the meek will inherit in the future.',
+        'He warned that the vineyard would be given to the priests if the people did not quickly repent.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jesus may have had Isaiah’s words in mind when he gave the parable of the murderous cultivators, telling of a householder who planted a vineyard, put a fence around it, dug a winepress in it, erected a tower, and let it out to cultivators. Unhappily, the cultivators betrayed the vineyard owner, even killing his son. Jesus went on to show that this parable involved more than literal Israel when he said: “The kingdom of God will be taken from you and be given to a nation producing its fruits,” as Matthew 21:33-41, 43 records.',
+      scriptures: ['Matthew 21:33-41']
+    },
+    {
+      id: 'ip1-ch7-israel-of-god', topic: 'kingdom', src: 'ip-1-ch07',
+      stem: 'What was the new “nation” that received the Kingdom, and what was expected of it?',
+      options: [
+        'The nation of natural Israel after it returned from the exile in the year 537 B.C.E.',
+        'The great crowd of other sheep, who would inherit the land of Israel in the last days.',
+        'The first-century Jewish proselytes, who were baptized by the disciples of Jesus.',
+        '“The Israel of God,” anointed Christians, who must bear Christlike fruit and preach.',
+        'The twelve tribes of spiritual Israel, who were sealed to serve as priests on earth.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that new “nation” proved to be “the Israel of God,” a spiritual nation of anointed Christians totaling 144,000, as Galatians 6:16 and 1 Peter 2:9, 10 and Revelation 7:3, 4 show. Jesus compared these disciples to “branches” on “the true vine,” namely himself, and naturally these branches are expected to bear fruit, as John 15:1-5 records. They must manifest Christlike qualities and participate in the work of preaching “this good news of the Kingdom,” as Matthew 24:14 and Galatians 5:22, 23 show.',
+      scriptures: ['John 15:1-5']
+    },
+    {
+      id: 'ip1-ch7-counterfeits', topic: 'org', src: 'ip-1-ch07',
+      stem: 'What happened among those who claimed to be branches of “the true vine” after the apostles died?',
+      options: [
+        'All of them remained faithful until the time of the Protestant Reformation.',
+        'They abandoned the preaching work and devoted themselves to building hospitals and schools.',
+        'They separated from one another into exactly twelve groups, one for each apostle.',
+        'They were gathered into the restored nation of Israel and resumed the temple sacrifices.',
+        'The great majority proved to be counterfeits, producing wild grapes instead of good fruit.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that ever since the death of the twelve apostles, the great majority of those who claim to be branches of “the true vine” have proved to be counterfeits, producing wild grapes instead of good fruits, as Jesus’ illustration of the wheat and the weeds shows at Matthew 13:24-30, 38, 39. Therefore Isaiah’s condemnation of Judah applies today to Christendom, for a study of her history, her wars, her crusades, her Inquisitions, reveals just how sour her fruit has been.',
+      scriptures: ['Matthew 13:24-30']
+    },
+    {
+      id: 'ip1-ch7-expected-fruits', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What fruitage did Jehovah expect from his nation, and what did he find instead?',
+      options: [
+        'He hoped for faithful priests, but he found that they had fled to the high places.',
+        'He expected abundant harvests, but he found that the land had been neglected by the farmers.',
+        'He hoped for judgment and righteousness, but he found breaking of law and an outcry.',
+        'He expected the people to rebuild the temple, but he found that its walls were crumbling.',
+        'He expected the people to pay their tithes, but he found that they gave the offerings to idols.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says God expects the nation to produce good fruits, as Micah declares when he asks what Jehovah is requesting back but to exercise justice and to love kindness and to be modest in walking with God, as Micah 6:8 and Zechariah 7:9 record. However, the nation fails to heed the exhortation, for Jehovah kept hoping for judgment but saw the breaking of law, and for righteousness but saw an outcry, as Isaiah 5:7b says. Moses predicted that the unfaithful nation would produce poisonous grapes from the vine of Sodom, as Deuteronomy 32:32 shows.',
+      scriptures: ['Isaiah 5:7']
+    },
+    {
+      id: 'ip1-ch7-partiality', topic: 'living', src: 'ip-1-ch07',
+      stem: 'How do Christians today avoid producing the bad fruit of Israel’s injustice?',
+      options: [
+        'By adhering strictly to the customs of the community in which the congregation is located.',
+        'By ensuring that only brothers with many years of experience make decisions for others.',
+        'By leaving all matters of judgment to the circuit overseer who visits the congregation.',
+        'By shunning partiality, obeying God’s laws, and settling disputes without angry outbursts.',
+        'By requiring that brothers involved in disputes first settle them with the civil authorities.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah is “a lover of righteousness and justice,” as Psalm 33:5 shows, and he commanded the Jews not to do injustice in the judgment, as Leviticus 19:15 records. We must therefore shun partiality in our dealings with one another, never allowing such things as race, age, wealth, or poverty to color our judgment of people, as James 2:1-4 says, and those in positions of oversight must do nothing according to a biased leaning, as 1 Timothy 5:21 and Proverbs 18:13 indicate. Further, true Christians must be ready to obey God’s laws, as James 3:17 says, and should settle disagreements without anger and wrath and screaming and abusive speech, as Ephesians 4:31 urges.',
+      scriptures: ['James 2:1-4']
+    },
+    {
+      id: 'ip1-ch7-greed', topic: 'living', src: 'ip-1-ch07',
+      stem: 'What wicked conduct is condemned in Isaiah’s first woe?',
+      options: [
+        'Selling the produce of the vineyard at prices that only the very wealthy could afford.',
+        'Employing foreigners to work in the fields instead of the poor of the land.',
+        'Insatiable greed in joining house to house and field to field until there is no room.',
+        'Bringing sacrifices to the temple while refusing to forgive a fellow worshipper.',
+        'Charging interest on loans made to the poor of the land of Judah and Israel.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that condemning some of the wild grapes produced in Judah, Isaiah pronounces the first of six woes: “Woe to the ones joining house to house, and those who annex field to field until there is no more room and you men have been made to dwell all by yourselves in the midst of the land!” as Isaiah 5:8-10 records. In ancient Israel all land ultimately belonged to Jehovah, and each family had a God-given inheritance that they could rent or loan out but never sell in perpetuity, as Leviticus 25:23 shows, so some in Judah were greedily breaking God’s laws regarding property, as Micah 2:2 indicates.',
+      scriptures: ['Isaiah 5:8-10']
+    },
+    {
+      id: 'ip1-ch7-greed-result', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What would become of the houses and lands that the greedy ones had extorted?',
+      options: [
+        'They would be inherited by their children and their children’s children forever.',
+        'The houses would stand without an inhabitant, and the land would produce only a fraction.',
+        'They would be taken from them and given to the priests of the temple in Jerusalem.',
+        'They would be sold at a fair price and the proceeds distributed among the poor of the land.',
+        'They would be returned to the families when the year of jubilee arrived.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah of armies has sworn that many houses, though great and good, will become an outright object of astonishment, without an inhabitant, and that even ten acres of vineyard will produce but one bath measure and a homer measure of seed will produce but an ephah measure, as Isaiah 5:8-10 shows. Jehovah promises to strip these greedy ones of their ill-gotten gain, and exactly how and when this curse will be fulfilled is not stated, though it likely refers at least in part to conditions brought on by the future Babylonian exile, as Isaiah 27:10 indicates.',
+      scriptures: ['Isaiah 5:8-10']
+    },
+    {
+      id: 'ip1-ch7-drunkenness', topic: 'living', src: 'ip-1-ch07',
+      stem: 'What lack of restraint did Isaiah expose in his second woe, and what did it lead to?',
+      options: [
+        'He condemned those who sold wine to foreigners and foretold that the vineyards would wither.',
+        'He condemned those who ate the meat of unclean animals and foretold a plague on the land.',
+        'He condemned those who worked on the Sabbath and foretold that they would be enslaved.',
+        'He condemned those who drank from morning until evening, and foretold exile in Babylon.',
+        'He condemned those who danced at the festivals and foretold that the music would cease.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the second woe condemns those who get up early in the morning to seek intoxicating liquor and linger till late in the evening darkness so that wine inflames them, and there proves to be harp and stringed instrument, tambourine and flute and wine at their feasts, but the activity of Jehovah they do not look at, as Isaiah 5:11, 12 records. Jehovah is “the happy God” and does not begrudge reasonable recreation, as 1 Timothy 1:11 says, but these pleasure-seekers go beyond all limits, and Isaiah predicts that the people will have to go into exile for lack of knowledge, as Isaiah 5:13 shows.',
+      scriptures: ['Isaiah 5:11, 12']
+    },
+    {
+      id: 'ip1-ch7-ropes-of-error', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What picture does Isaiah use in his third woe about those who practice sin?',
+      options: [
+        'They are like a vine that has been planted among thorns and cannot grow.',
+        'They are like a lamp that has been hidden under a basket so that no one sees it.',
+        'They are like a house built on sand that collapses when the storm arrives.',
+        'They are attached to sin like draft animals tied with ropes and wagon cords.',
+        'They are like travelers who have lost their way in a dense forest at night.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the third woe reads: “Woe to those drawing error with ropes of untruth, and as with wagon cords sin; those who are saying: ‘Let his work hasten; do let it come quickly, in order that we may see it,’” as Isaiah 5:18, 19 records. What a vivid picture this paints of practicers of sin, for they are attached to sin the way draft animals are tied to wagons. These sinners do not fear any coming day of judgment, and they mockingly ask that God’s work come quickly, as a comparison with 2 Peter 3:3-7 suggests.',
+      scriptures: ['Isaiah 5:18, 19']
+    },
+    {
+      id: 'ip1-ch7-good-bad', topic: 'living', src: 'ip-1-ch07',
+      stem: 'What attitude does Isaiah condemned in his fourth woe, and how do Christians avoid it?',
+      options: [
+        'Refusing to listen to the prophets; Christians read the Bible only with the elders.',
+        'Calling good bad and bad good; Christians refuse the world’s view of immoral conduct.',
+        'Trusting in wealth; Christians refuse to hold any secular employment at all.',
+        'Neglecting the festivals; Christians observe the Memorial each year without fail to the day.',
+        'Judging others harshly; Christians leave every judgment to the appointed elders.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the fourth woe is pronounced on those who say that good is bad and bad is good, who put darkness for light and light for darkness, and bitter for sweet and sweet for bitter, as Isaiah 5:20 records. Christians today must avoid such an attitude at all costs, for example by refusing to embrace the world’s view of fornication and homosexuality as acceptable, as Ephesians 4:18, 19 shows. A Christian might take a false step that could lead to serious sin, but the elders are ready to help those who have fallen, as James 5:14, 15 and Galatians 6:1 indicate.',
+      scriptures: ['Isaiah 5:20']
+    },
+    {
+      id: 'ip1-ch7-elders-woes', topic: 'org', src: 'ip-1-ch07',
+      stem: 'How do congregation elders today apply the lesson of Isaiah’s final woes?',
+      options: [
+        'They refrain from giving counsel unless the person asks for it in writing.',
+        'They avoid seeming wise in their own eyes, drink moderately, and show no favoritism.',
+        'They base their judgments on the customs of the country in which they serve.',
+        'They consult the whole congregation before deciding any matter involving serious wrong.',
+        'They delegate the judging of difficult cases to the circuit overseer each time.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the final woes condemn those wise in their own eyes and those mighty in drinking wine, including those pronouncing the wicked one righteous in consideration of a bribe, as Isaiah 5:21-23 records. These words were evidently addressed to those serving as judges in the land. Congregation elders today avoid seeming wise in their own eyes, for they humbly accept counsel from fellow elders and adhere closely to organizational instructions, as Proverbs 1:5 and 1 Corinthians 14:33 say. They are moderate in their use of alcoholic beverages, as Hosea 4:11 shows, and they avoid giving even the appearance of showing favoritism, as James 2:9 indicates.',
+      scriptures: ['Isaiah 5:21-23']
+    },
+    {
+      id: 'ip1-ch7-signal', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'What did Jehovah say he would raise up against his unfaithful vineyard?',
+      options: [
+        'A signal to a great nation far away, which he would whistle to at earth’s extremity.',
+        'A plague of locusts that would strip the vines and leave the vineyard bare.',
+        'A famine that would last for seven long years until the whole nation repented of its sins.',
+        'A wall of fire around the land to keep the enemy armies away from the cities.',
+        'A prophet greater than Isaiah, who would call the people back to pure worship.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah concludes by describing a calamitous end for those who have rejected the law of Jehovah and have failed to bear righteous fruit, as Isaiah 5:24, 25 and Hosea 9:16 and Malachi 4:1 show. Jehovah declares: “He has raised up a signal to a great nation far away, and he has whistled to it at the extremity of the earth; and, look! in haste it will swiftly come in,” as Isaiah 5:26 and Deuteronomy 28:49 and Jeremiah 5:15 record. In ancient times a pole on an elevated site could serve as a signal, or rallying point, for people or armies, as Isaiah 18:3 and Jeremiah 51:27 indicate.',
+      scriptures: ['Isaiah 5:26']
+    },
+    {
+      id: 'ip1-ch7-lionlike', topic: 'bible', src: 'ip-1-ch07',
+      stem: 'How does Isaiah describe the nation that executes Jehovah’s judgment on Judah?',
+      options: [
+        'As a slow-moving army that would take many years to reach the city walls of Jerusalem.',
+        'As a fire that would burn the vineyards but leave the cities completely untouched.',
+        'As a swarm of locusts that would strip the land bare and then depart again.',
+        'As a flood of water that would cover the whole land and then recede again slowly.',
+        'As lionlike conquerors who grab hold of the prey and carry it away into captivity.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah himself will rally this unnamed great nation to execute his judgment, and he will whistle to it, that is, draw its attention to his wayward people as an object worthy of conquest. The prophet next describes the swift and terrifying onslaught of these lionlike conquerors who will grab hold of the prey, that is, God’s nation, and bring it safely away into captivity, as Isaiah 5:27-30a records. And what a sad result for the land, for one will gaze at it and see distressing darkness, as Isaiah 5:30b shows.',
+      scriptures: ['Isaiah 5:27-30']
     }
   ];
 
