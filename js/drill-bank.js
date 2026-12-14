@@ -2407,6 +2407,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 11, pp. 121-128', title: '“I Have Appointed You as a Watchman”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017171',
       summary: 'Jehovah appoints watchmen — Ezekiel, the prophets before him, John the Baptist, Jesus, the apostles, and the modern-day faithful slave — to warn the wicked and to announce the good news, reflecting his justice and loyal love.'
+    },
+    'rr-ch12': {
+      pub: 'rr', ref: 'Chapter 12, pp. 129-136', title: '“I Will Make Them One Nation”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017172',
+      summary: 'Ezekiel acts out the joining of two sticks — one “for Judah,” one “for Joseph, the stick of Ephraim” — to show that Jehovah himself would collect his people and make them one nation under “my servant David,” a promise fulfilled from 537 B.C.E. and, since 1919, among the anointed and the other sheep.'
     }
   };
 
@@ -27222,6 +27227,272 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Pure Worship of Jehovah—Restored At Last! explains that while the faithful slave takes the lead in the watchman work, Jesus assigned “all” of his followers to “keep on the watch,” as Mark 13:33-37 records. We obey that command by remaining spiritually awake, loyally supporting the modern-day watchman, and proving that we are awake by fulfilling our responsibility to preach, as 2 Timothy 4:2 says. In part our motive is the desire to save lives, as 1 Timothy 4:16 indicates, but our primary motive is that we long to share the best of news: pure worship has been restored, and right now, during “the year of Jehovah’s goodwill,” the door is open for many more to join us, as Matthew 24:14 shows.',
       scriptures: ['Mark 13:33-37']
+    },
+    {
+      id: 'bible-rr12-two-sticks-labels', topic: 'bible', src: 'rr-ch12',
+      stem: 'What names did Jehovah tell Ezekiel to write on the two sticks?',
+      options: [
+        '“For Judah” on one stick, and “for Joseph, the stick of Ephraim” on the other stick of the pair.',
+        '“For the tribe of Ephraim” on one stick and “for the tribe of Manasseh” on the other stick of the pair.',
+        '“For the priest” on one stick and “for the king” on the other stick of the pair.',
+        '“For Jerusalem” on one stick and “for the city of Babylon” on the other stick.',
+        '“For Israel” on one stick and “for all the nations” on the other stick.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah instructed Ezekiel to take two sticks and to write on one “for Judah” and on the other “for Joseph, the stick of Ephraim,” as Ezekiel 37:15, 16 records. These two sticks were not a random pair: one represented the two-tribe kingdom of Judah and Benjamin, and the other represented the ten-tribe kingdom of Israel, which was dominated by Ephraim.',
+      scriptures: ['Ezekiel 37:15, 16']
+    },
+    {
+      id: 'bible-rr12-judah-stick', topic: 'bible', src: 'rr-ch12',
+      stem: 'What did the stick “for Judah” represent, and what did that kingdom possess?',
+      options: [
+        'The northern tribes that broke away under Jeroboam and set up rival places of worship.',
+        'The ten-tribe kingdom of Israel, which held the largest army and the richest farmland.',
+        'The exiles who had already returned from Babylon and had rebuilt the ruined walls and the temple in Jerusalem.',
+        'The priests and Levites who served in the temple and taught the Law to all the people of Judah.',
+        'The two-tribe kingdom of Judah and Benjamin, which held the Davidic kings and the Levitical priesthood.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the stick that was “for Judah” represented the two-tribe kingdom of Judah and Benjamin. Kings in the line of Judah had ruled the two tribes, and the priesthood had been associated with them, for the priests served at the temple in Jerusalem, as 2 Chronicles 11:13, 14 and 34:30 show. Hence, the kingdom of Judah held the Davidic line of kings as well as the Levitical priesthood, a detail that matters later in the prophecy.',
+      scriptures: ['2 Chronicles 11:13, 14']
+    },
+    {
+      id: 'bible-rr12-ephraim-stick', topic: 'bible', src: 'rr-ch12',
+      stem: 'Why was the ten-tribe kingdom called “the stick of Ephraim”?',
+      options: [
+        'Ephraim was the largest tribe by population and supplied all of the kingdom’s priests.',
+        'Ephraim was the only tribe of the ten that remained faithful to the house of David.',
+        'Ephraim alone had received a prophecy that its name would stand for the whole nation of Israel.',
+        'Its first king, Jeroboam, was from Ephraim, and Ephraim in time became the dominant tribe.',
+        'Its capital city stood on the border of Ephraim, and its temple was built there.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says “the stick of Ephraim” represented the ten-tribe kingdom of Israel. That stick was associated with Ephraim because the first king of the ten-tribe kingdom was Jeroboam, who came from the tribe of Ephraim, and in time Ephraim became the dominant tribe in Israel, as Deuteronomy 33:17 and 1 Kings 11:26 indicate. Note that the ten-tribe kingdom of Israel did not include Davidic kings or Levitical priests.',
+      scriptures: ['1 Kings 11:26']
+    },
+    {
+      id: 'bible-rr12-one-in-hand', topic: 'bible', src: 'rr-ch12',
+      stem: 'When Ezekiel joined the two sticks, what did Jehovah say he himself would do?',
+      options: [
+        '“I will keep them apart until the day when my servant David rules over them.”',
+        '“I will break them in pieces and raise up a new nation from among the Gentiles.”',
+        '“I will hand them over to the nations until they learn to obey my laws again.”',
+        '“I will make them one stick, and they will become one in my hand,” says Jehovah.',
+        '“I will write my law upon their hearts and they will become priests in a foreign land forever.”'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel was instructed to bring the two sticks together “so that they become just one stick.” As the exiles anxiously watched, they asked him what these things meant, and he answered that the enactment illustrated what Jehovah himself would do, for Jehovah stated: “I will make them one stick, and they will become one in my hand,” as Ezekiel 37:17-19 records. The unity pictured was not the work of men but of Jehovah.',
+      scriptures: ['Ezekiel 37:17-19']
+    },
+    {
+      id: 'bible-rr12-meaning-of-joining', topic: 'bible', src: 'rr-ch12',
+      stem: 'What did the joining of the two sticks mean for the exiles?',
+      options: [
+        'The returning exiles would rebuild the ten northern cities before they rebuilt Jerusalem.',
+        'The two kingdoms would keep their kings but would sign a treaty of friendship.',
+        'Exiles of both kingdoms would stay in Babylon but would worship together in one temple.',
+        'Exiles of both kingdoms would be brought to the land of Israel and become “one nation.”',
+        'The ten tribes would be absorbed into Judah and would lose their tribal identity entirely, it said.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah next explained the meaning of the joining together of the two sticks: exiles from the two-tribe kingdom of Judah and exiles from the ten-tribe kingdom of Israel, Ephraim, would be brought to the land of Israel, where they would become “one nation,” as Ezekiel 37:21, 22 states, and as Jeremiah 30:1-3 and 31:2-9 had also foretold.',
+      scriptures: ['Ezekiel 37:21, 22']
+    },
+    {
+      id: 'bible-rr12-life-and-unity', topic: 'bible', src: 'rr-ch12',
+      stem: 'What two complementary restoration prophecies are found in Ezekiel chapter 37?',
+      options: [
+        'Jehovah restores the temple in verses 1 to 14 and the monarchy in verses 15 to 28.',
+        'Jehovah restores the nations in verses 1 to 14 and the holy city in verses 15 to 28.',
+        'Jehovah restores the land in verses 1 to 14 and the priesthood in verses 15 to 28.',
+        'Jehovah restores the exiles in verses 1 to 14 and the written Law and the temple in verses 15 to 28.',
+        'Jehovah restores life in verses 1 to 14 and restores unity in verses 15 to 28 of the chapter.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! marvels at the complementary prophecies of restoration recorded in Ezekiel chapter 37. Jehovah will prove to be the God who restores not only life, as Ezekiel 37:1-14 shows, but also unity, as Ezekiel 37:15-28 shows. The heartening message conveyed by these two prophecies is simple: death can be reversed, and so can division.',
+      scriptures: ['Ezekiel 37:15-28']
+    },
+    {
+      id: 'bible-rr12-537-return', topic: 'bible', src: 'rr-ch12',
+      stem: 'How did the return from Babylon confirm that “with God all things are possible”?',
+      options: [
+        'The Babylonians released the exiles after only a few years and gave back the temple vessels.',
+        'Individuals of Judah, Benjamin, Ephraim, and Manasseh settled in Jerusalem after 537 B.C.E.',
+        'The Persian king ordered every Israelite in his empire to return to the land of Israel.',
+        'The returning exiles greatly outnumbered those who had been taken away into Babylon years before.',
+        'The ten tribes returned first and rebuilt the northern kingdom before Judah came back.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that, humanly speaking, the liberation and unification of the exiles seemed totally impossible, but “with God all things are possible,” as Matthew 19:26 says. Jehovah fulfilled his prophecy: the Babylonian captivity ended in 537 B.C.E., and thereafter individuals of both kingdoms arrived in Jerusalem to help restore true worship. The inspired record confirms it: “Some of the descendants of Judah, of Benjamin, of Ephraim, and of Manasseh settled in Jerusalem,” as 1 Chronicles 9:2, 3 and Ezra 6:17 record.',
+      scriptures: ['1 Chronicles 9:2, 3']
+    },
+    {
+      id: 'bible-rr12-isaiah-foretold', topic: 'bible', src: 'rr-ch12',
+      stem: 'What had Isaiah foretold some 200 years before the return?',
+      options: [
+        'Jehovah would gather his people from Babylon alone, since that was the only land of exile in which they had lived.',
+        'Jehovah would gather the dispersed ones of Israel and the scattered ones of Judah from every direction.',
+        'Jehovah would gather the priests first and would leave the common people in the nations.',
+        'Jehovah would gather his people after the Messiah came and would give them a new land.',
+        'Jehovah would bring back only the tribe of Judah, since the ten tribes had been forgotten.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that some 200 years earlier, the prophet Isaiah had foretold what would happen to Israel and Judah after their captivity: Jehovah would begin to gather “the dispersed ones of Israel” and “the scattered ones of Judah from the four corners of the earth,” including “out of Assyria,” as Isaiah 11:12, 13, 16 records. Two details stand out: Jehovah no longer referred to the exiles as “Judah” and “Ephraim” but as “the Israelites,” one group, and they would come, not from one nation, Babylon, but from several nations, in fact “from every direction,” as Ezekiel 37:21 shows.',
+      scriptures: ['Isaiah 11:12, 13, 16']
+    },
+    {
+      id: 'org-rr12-shepherds-unity', topic: 'org', src: 'rr-ch12',
+      stem: 'How did Jehovah help the returned exiles to become united?',
+      options: [
+        'He allowed the people to choose their own leaders from among the tribes so that each one of them would feel a sense of ownership.',
+        'He gave the nation a single king from the line of David who ruled them with an iron rod.',
+        'He sent angels to teach the Law directly to each family in place of the unfaithful priests.',
+        'He removed all the foreigners from the land so that the Israelites could worship without distraction.',
+        'He provided spiritual shepherds such as Zerubbabel, Joshua, Ezra, and Nehemiah, and prophets such as Haggai.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah helped the returned exiles to become united by providing Israel with spiritual shepherds, such as Zerubbabel, High Priest Joshua, Ezra, and Nehemiah, and he also raised up the prophets Haggai, Zechariah, and Malachi. All these faithful men exerted themselves in encouraging the nation to follow God’s instructions, as Nehemiah 8:2, 3 shows. In addition, Jehovah protected the nation of Israel by defeating conspiracies plotted by the enemies of God’s people, as Esther 9:24, 25 and Zechariah 4:6 indicate.',
+      scriptures: ['Nehemiah 8:2, 3']
+    },
+    {
+      id: 'org-rr12-unity-lost', topic: 'org', src: 'rr-ch12',
+      stem: 'What happened to the unity of the returned exiles over time?',
+      options: [
+        'They merged with the Samaritans and formed one mixed religion that lasted for many centuries.',
+        'They abandoned the Law entirely and adopted the worship of the Babylonian gods.',
+        'They soon divided into two kingdoms again, just as they had under King Rehoboam.',
+        'They remained perfectly united until the Romans destroyed Jerusalem in 70 C.E.',
+        'Within a century most had deviated from pure worship, and by Jesus’ day sects had arisen.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that despite all the loving provisions of Jehovah, most Israelites failed to adhere to pure worship, and their actions are recorded in the Bible books written after the return of the exiles, as Ezra 9:1-3 and Nehemiah 13:1, 2, 15 show. Within a century after their return, the Israelites had deviated so far from pure worship that Jehovah had to urge them, “Return to me,” as Malachi 3:7 records. By the time Jesus came to earth, the Jewish religion was divided into several sects that were led by unfaithful shepherds, as Matthew 16:6 and Mark 7:5-8 indicate, so Satan had succeeded in preventing any achievement of full unity.',
+      scriptures: ['Malachi 3:7']
+    },
+    {
+      id: 'kingdom-rr12-1914-fulfillment', topic: 'kingdom', src: 'rr-ch12',
+      stem: 'When would Jehovah’s unification prophecy see its complete fulfillment?',
+      options: [
+        'When the great crowd was gathered from every nation, which began in the first century.',
+        'When the faithful slave was appointed over the Master’s belongings, in 1919.',
+        'After “my servant David,” Jesus, began to rule as King, which happened in 1914.',
+        'When the last of the anointed finished their earthly course and were resurrected to life in heaven above.',
+        'When the exiles returned to Jerusalem and rebuilt the temple, which happened in 537 B.C.E.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah revealed that his unification prophecy would see its complete fulfillment among his people only after his “servant David,” Jesus, would begin to rule as King, which happened in 1914, as 2 Samuel 7:16 and Luke 1:32 show. By that time, natural Israel had been replaced by spiritual Israel, the anointed, as Jeremiah 31:33 and Galatians 3:29 indicate. The words of Ezekiel 37:24, “My servant David will be king over them,” thus apply to Jesus and to the united people under his rule.',
+      scriptures: ['Ezekiel 37:24']
+    },
+    {
+      id: 'org-rr12-satan-divisive', topic: 'org', src: 'rr-ch12',
+      stem: 'How did Satan try to destroy the unity of God’s people after 1914, and why did he fail?',
+      options: [
+        'He persuaded the governments to outlaw the preaching work, so the anointed stopped meeting.',
+        'He raised up false prophets inside the congregation who kept predicting the wrong date for the end of all things.',
+        'He used apostates and the imprisonment of responsible brothers, but the anointed kept their unity.',
+        'He caused the faithful slave to divide into several rival bodies that each claimed authority.',
+        'He stirred up a world war that scattered the anointed into many different countries at once.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Satan, especially after his ouster from heaven, again set out to destroy the unity of God’s people, as Revelation 12:7-10 records. For instance, after Brother Russell’s death in 1916, Satan saw an opportunity to cause division among the anointed by means of the actions of apostates, but before long those apostates left the organization; Satan also succeeded in having the brothers who were taking the lead thrown into prison, yet even that did not bring an end to Jehovah’s people. Spiritual Israel withstood Satan’s divisive schemes because the anointed have done their best to adhere to Jehovah’s standards, and as a result they have the protection of their King, Jesus Christ, who is continuing his conquest against Satan, as Revelation 6:2 shows.',
+      scriptures: ['Revelation 12:7-10']
+    },
+    {
+      id: 'worship-rr12-jehovah-makes-one', topic: 'worship', src: 'rr-ch12',
+      stem: 'What important truth about pure worship does the prophecy of the two sticks highlight?',
+      options: [
+        'Jehovah unites his worshippers by giving them all the same language and culture.',
+        'Jehovah himself, and not any human effort, will cause his worshippers to “become one.”',
+        'Jehovah requires his worshippers to create unity by their own efforts alone.',
+        'Jehovah unites his worshippers by giving them all the same language, culture, and homeland on earth.',
+        'Jehovah accepts divided worship as long as each group follows the Law sincerely.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the point of the prophecy was to illustrate how two groups would become united, and above all the prophecy highlights that this unity is brought about by Jehovah. Put simply, the important truth about pure worship that this prophetic illustration of the joining of the two sticks highlights is this: Jehovah himself will cause his worshippers to “become one,” as Ezekiel 37:19 states.',
+      scriptures: ['Ezekiel 37:19']
+    },
+    {
+      id: 'org-rr12-judah-ephraim-today', topic: 'org', src: 'rr-ch12',
+      stem: 'Since 1919, how has the joining of the sticks seen its greater fulfillment?',
+      options: [
+        'The two sticks picture the Jews who returned from Babylon in 537 B.C.E. and the Gentiles who joined them much later on.',
+        'The anointed, like the stick “for Judah,” were joined by those with an earthly hope, like “Ephraim.”',
+        'The two sticks picture the anointed of the first century and the anointed of our day only.',
+        'The great crowd was joined by the anointed, who were gathered later from among the nations.',
+        'The two sticks picture the Jews who returned in 537 B.C.E. and the Gentiles who came later.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that since 1919, after God’s people had been spiritually cleansed and had begun to enter a spiritual paradise, the prophecy of the joining of the sticks began to see its greater fulfillment. At that time, the majority of those brought together in unity had the hope of becoming kings and priests in heaven, as Revelation 20:6 shows, and symbolically these anointed ones were like the stick “for Judah,” a nation that included Davidic kings and Levitical priests. As time went on, these spiritual Jews were joined by more and more of those with an earthly hope, who were like “the stick of Ephraim,” a nation that did not include Davidic kings and Levitical priests. Together, both groups serve unitedly as Jehovah’s people under their one King, Jesus Christ, as Ezekiel 37:24 says.',
+      scriptures: ['Ezekiel 37:24']
+    },
+    {
+      id: 'org-rr12-tent-great-crowd', topic: 'org', src: 'rr-ch12',
+      stem: 'Which prophecy shows that many would be moved to join the anointed in pure worship?',
+      options: [
+        'Jehovah’s promise to give the anointed a new name that no one else would be able to learn.',
+        'Jehovah’s promise that the priests would outnumber the people and serve in the new city.',
+        'Jehovah’s promise to bring the Gentile nations into the land of Israel before the end came.',
+        'Jehovah’s promise to “make them many” and to spread his “tent” over them, fulfilled in the great crowd.',
+        'Jehovah’s promise that the temple would be filled with the wealth and the gifts of all the surrounding nations of the earth.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel’s prophecy itself suggests that many individuals would be moved to join the anointed in pure worship, for Jehovah stated about his people, “I will . . . make them many,” and, “my tent will be over them,” as Ezekiel 37:26, 27 reads with its footnote. These statements bring to mind what was prophesied to the apostle John some 700 years after Ezekiel’s time, namely, that “the One seated on the throne [would] spread his tent” over “a great crowd,” as Revelation 7:9, 15 records. Today, the anointed and the great crowd dwell as one nation, God’s people, under his protective tent.',
+      scriptures: ['Ezekiel 37:26, 27']
+    },
+    {
+      id: 'bible-rr12-ten-men', topic: 'bible', src: 'rr-ch12',
+      stem: 'What did Zechariah foretell about those with an earthly hope?',
+      options: [
+        '“Ten men out of all the languages of the nations” would take firm hold of the robe of a Jew.',
+        'Ten men would be appointed as judges over all the nations during the thousand-year rule of Christ.',
+        'Ten tribes would return from the nations and take hold of the priesthood of the anointed.',
+        'Ten elders from each of the nations would come to Jerusalem to learn the Hebrew language.',
+        'Ten kings would submit to the King of Israel and would bring him gifts every single year.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the unification of spiritual Jews with those having an earthly hope was also prophesied by Zechariah, himself a returned exile. He stated that “ten men out of . . . the nations” would “take firm hold of the robe of a Jew” and say, “We want to go with you, for we have heard that God is with you people,” as Zechariah 8:23 records. The description “a Jew” refers, not to an individual person, but to a group of people, “you people,” today represented by the anointed remnant, or spiritual Jews, as Romans 2:28, 29 shows, while the “ten men” represent those with an earthly hope, as Isaiah 2:2, 3 and Matthew 25:40 also indicate. The expressions “take firm hold” and “go with you” highlight the complete unification of these two groups.',
+      scriptures: ['Zechariah 8:23']
+    },
+    {
+      id: 'jesus-rr12-one-flock', topic: 'jesus', src: 'rr-ch12',
+      stem: 'How did Jesus describe the unity that his followers enjoy?',
+      options: [
+        'As a family in which the elder sons rule over the younger ones until they mature.',
+        'As a building whose stones are all cut from the same quarry and fit tightly together.',
+        'As a shepherd whose sheep and “other sheep” become “one flock” under one shepherd.',
+        'As an army in which the officers give orders and the soldiers obey them without question.',
+        'As a vine whose branches all draw life from the same root but bear different fruit.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says it may have been Ezekiel’s unification prophecy that Jesus had in mind when he described himself as a shepherd under whose direction his sheep, the anointed, and the “other sheep,” those with an earthly hope, would become “one flock,” as John 10:16 records, and as Ezekiel 34:23 and 37:24, 25 likewise pointed forward. How well these words of Jesus and those of the ancient prophets describe the amazing spiritual unity that we enjoy today, no matter what future hope we may have!',
+      scriptures: ['John 10:16']
+    },
+    {
+      id: 'living-rr12-no-part-of-world', topic: 'living', src: 'rr-ch12',
+      stem: 'According to Ezekiel 37:28, what ensures that our unity will never be broken?',
+      options: [
+        'Jehovah’s King rules from heaven with a rod of iron, forcing all the nations to keep the peace.',
+        'Jehovah’s law is written in our hearts, so no member of the congregation can ever sin.',
+        'Jehovah’s sanctuary remains in our midst as long as we stay separate from Satan’s world.',
+        'Jehovah’s spirit is poured out on all flesh, so everyone receives the same understanding.',
+        'Jehovah’s angels surround the congregations and keep all divided worship out.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the final words of Ezekiel’s unification prophecy highlight what ensures that our unity will never be broken: Jehovah’s people are united because his sanctuary, or pure worship, is “in their midst,” as Ezekiel 37:28 states, and his sanctuary remains among them as long as they keep themselves sanctified, or set apart from Satan’s world, as 1 Corinthians 6:11 and Revelation 7:14 show. Jesus stressed the importance of being no part of the world, praying: “Holy Father, watch over them . . . so that they may be one . . . They are no part of the world . . . Sanctify them by means of the truth,” as John 17:11, 16, 17 reads, and Jehovah had long commanded, “You must be holy, because I am holy,” as Leviticus 11:45 says.',
+      scriptures: ['Ezekiel 37:28']
+    },
+    {
+      id: 'living-rr12-our-resolve', topic: 'living', src: 'rr-ch12',
+      stem: 'What resolve should the unity of God’s people move us to make?',
+      options: [
+        'To work hard at contributing to that unity by regularly engaging in pure worship at Jehovah’s temple.',
+        'To leave the arranging of unity to the elders, since it is their responsibility alone.',
+        'To attend the meetings only when the congregation is small enough to feel like a family and no one is a stranger.',
+        'To wait for the new world before expecting unity, since it cannot be achieved now.',
+        'To attend the meetings only when the congregation is small enough to feel like a family.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks what our resolve should be: to continue to work hard to do our share in contributing to the precious unity we now enjoy. In what important way can each one of us do so? By regularly engaging in pure worship at Jehovah’s spiritual temple. The outstanding unity clearly evident earth wide among Jehovah’s Witnesses today proves that Jehovah answered Jesus’ petition, “Watch over them because of the wicked one,” as John 17:14, 15 records, and in Ezekiel’s prophecy Jehovah stated that the two sticks became one in his hand, so Jehovah himself has miraculously united his people under his protective hand, beyond the reach of Satan.',
+      scriptures: ['John 17:14, 15']
     }
   ];
 
