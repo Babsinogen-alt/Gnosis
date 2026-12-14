@@ -2577,6 +2577,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 30, pp. 394-407', title: '“Comfort My People”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000050',
       summary: 'Isaiah 40 opens with “Comfort, comfort my people,” promising that Jerusalem’s error is paid off. A voice cries in the wilderness to clear the way of Jehovah—fulfilled by John the Baptizer and again when the remnant left Babylon the Great in 1919. All flesh is green grass, but the word of God lasts forever. Jehovah comes “even with strength” yet shepherds his flock like lambs carried in his bosom. He measures the waters in the hollow of his hand, counts the nations as a drop from a bucket, and calls the stars by name. To the exiles who feel forgotten he promises that those hoping in him “will mount up with wings like eagles.”'
+    },
+    'ip-2-ch02': {
+      pub: 'ip', ref: 'Volume II, chapter 2, pp. 16-27', title: 'Prophetic Words of Comfort That Involve You',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001022',
+      summary: 'Isaiah 41 continues the comfort of chapter 40 and foretells the rise of Cyrus, the conqueror Jehovah rouses from the sunrise. Frightened nations tell one another “Be strong” and prop up idols fastened with nails, while Israel is told: “Do not be afraid, for I am with you.” Jehovah calls the exiles “my servant” and “the seed of Abraham my friend,” promises to make them a threshing sledge and to open rivers on bare hills. The chapter ends with a courtroom challenge to the gods of the nations, who cannot foretell anything, and with the declaration that their molten images are “wind and unreality.” Its release from Babylon had a parallel in 1919, when the Greater Cyrus freed anointed Christians for restored worship.'
     }
   };
 
@@ -37724,6 +37729,314 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says these closing verses of Isaiah 40 contain words of comfort for true Christians living in the last days, for with so many pressures and problems that tend to dishearten, it is reassuring to know that the hardships we endure and the injustices we suffer do not go unnoticed by our God. We can be sure that the Creator of all things, the One whose understanding is beyond recounting, will correct all injustices in his own time and way, as Psalm 147:5, 6 shows, so that true Christians can draw comfort from these verses.',
       scriptures: ['Psalm 147:5, 6']
+    },
+    {
+      id: 'ip2-ch02-value', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'Why should we be interested in the prophecy of Isaiah today?',
+      options: [
+        'It lists the names of every prophet who served Jehovah during the period of the monarchy in Judah and Israel.',
+        'It contains the only complete record of the kings of Judah that has survived to our day.',
+        'It explains how the temple was built and how the priests conducted the daily sacrifices in detail.',
+        'It preserves the original Hebrew text from which all later Bible copies were made.',
+        'We can learn vital principles from its history and build faith from prophecies recorded in advance.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah wrote the book that bears his name almost 3,000 years ago, but it has real value for us today, for we can learn vital principles from the historical events that he recorded and we can build our faith through study of the prophecies that he wrote down in Jehovah’s name. Jehovah inspired him to record history in advance, as at Isaiah 41:22, 23, to describe events before they happened, thereby demonstrating that he can both foretell and shape the future, and after studying the book of Isaiah, true Christians are convinced that Jehovah will fulfill all that he has promised.',
+      scriptures: ['Isaiah 41:22, 23']
+    },
+    {
+      id: 'ip2-ch02-situation', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What was the situation in Jerusalem when Isaiah completed his prophecy, and what change was coming?',
+      options: [
+        'The temple had been defiled by Ahaz, and it would take a hundred years to cleanse it completely.',
+        'The nation was divided into two kingdoms, and both would soon be conquered by the Assyrians.',
+        'The city had survived the Assyrian threat, but its wealth and young men would be taken to Babylon.',
+        'The land was enjoying a long peace, and no change of any kind was expected for many generations.',
+        'The city lay in ruins after the Assyrian siege, and its people were already being led away captive.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by the time Isaiah completed the writing of his prophecy, Jerusalem had survived the Assyrian threat, the temple was still standing, and people were going about their day-to-day affairs much as they had for hundreds of years. However, that situation would change, for the time would come when the wealth of the Jewish kings would be carried away to Babylon and young Jews would be court officials in that city, as Isaiah 39:6, 7 foretold, and this would occur more than 100 years later, as 2 Kings 24:12-17 and Daniel 1:19 show.',
+      scriptures: ['Isaiah 39:6, 7', '2 Kings 24:12-17', 'Daniel 1:19']
+    },
+    {
+      id: 'ip2-ch02-chapter-41', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What does Isaiah chapter 41 foretell, continuing the comfort of chapter 40?',
+      options: [
+        'That the Babylonians would repent and release the Jews without the need for any conqueror or battle.',
+        'That the temple would be rebuilt by a descendant of David before the exile had ended.',
+        'That Jehovah would raise up a powerful king to fulfill the divine will, while exposing false gods.',
+        'That the ten tribes would be reunited with Judah and would never again be carried into exile.',
+        'That the Assyrian army would return and be destroyed by an earthquake in the days of Hezekiah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God’s message through Isaiah is not merely a message of doom, for Isaiah chapter 40 begins with the word “Comfort,” and the Jews would be comforted by the assurance that either they or their children would be able to return to their homeland. Isaiah chapter 41 continues that comforting message, as the whole of Isaiah 41:1-29 shows, and foretells that Jehovah would raise up a powerful king to fulfill the divine will, and it contains reassurances, gives encouragement to trust in God, and exposes as powerless the false gods in whom people of the nations put their trust.',
+      scriptures: ['Isaiah 41:1-29']
+    },
+    {
+      id: 'ip2-ch02-challenge', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'With what words does Jehovah challenge the nations at Isaiah 41:1?',
+      options: [
+        '“Attend to me in silence, you islands; and let national groups themselves regain power.”',
+        '“Come now, let us set matters straight together, you nations that oppose my people.”',
+        '“Gather yourselves, you peoples, and be shattered to pieces; gird yourselves and be broken.”',
+        '“Stand still, all flesh, and see the salvation of Jehovah worked before your own eyes.”',
+        '“Hear me, you kings of the earth, and give ear, all you judges of the nations far away.”'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:1, where Jehovah says through his prophet: “Attend to me in silence, you islands; and let national groups themselves regain power. Let them approach. At that time let them speak. Let us come up close together for the judgment itself.” With these words Jehovah challenges the nations who oppose his people, letting them stand before him and gird themselves to speak, for as a judge in a court he demands that these nations furnish proof that their idols are truly gods, and only Jehovah can foretell acts of salvation and then fulfill them.',
+      scriptures: ['Isaiah 41:1']
+    },
+    {
+      id: 'ip2-ch02-fulfillments', topic: 'living', src: 'ip-2-ch02',
+      stem: 'How did the release of the Jews in 537 B.C.E. have a parallel in modern times?',
+      options: [
+        'In 1918 the League of Nations was formed, and it opened the way for the exiles to return home.',
+        'In 1919 the imprisoned officers were freed, and a convention reinvigorated the preaching work anew.',
+        'In 1914 the Kingdom was born in heaven, and the nations at once began to beat their swords into plowshares.',
+        'In 1931 the anointed adopted a new name, and the work of gathering the great crowd began in earnest.',
+        'In 1975 the preaching work reached its peak, and the final gathering of the nations took place.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the release of the Jews from Babylon in 537 B.C.E. had a parallel in the early days of the 20th century, for during the first world war Jehovah’s anointed servants passed through a period of tribulation, and in 1918 pressure from Satan’s world incited by Christendom brought the organized preaching of the good news to a virtual halt, as Revelation 11:5-10 shows, and some leading officers of the Watch Tower Society were sent to prison. Then in 1919 the imprisoned officers were released and the charges were later dropped, and a convention at Cedar Point, Ohio, in September 1919 reinvigorated Jehovah’s servants to pick up the preaching work, as Revelation 11:11, 12 shows.',
+      scriptures: ['Revelation 11:5-10', 'Revelation 11:11, 12']
+    },
+    {
+      id: 'ip2-ch02-cyrus-east', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'Who is the conqueror Jehovah rouses up from the sunrise, and from where does he come?',
+      options: [
+        'Cyrus the Persian, who marches from Medo-Persia and Elam, lands east of Babylon.',
+        'Sennacherib the Assyrian, who marches from Nineveh against the cities of Judah.',
+        'Alexander the Greek, who marches from Macedonia and overthrows the Persian Empire.',
+        'Tirhakah the Ethiopian, who marches from the upper Nile to fight against Assyria.',
+        'Nebuchadnezzar the Babylonian, who marches from the north against the city of Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the one to be roused from the sunrise, from eastern parts, is Cyrus the Persian, for the countries of Medo-Persia and Elam are located east of Babylon, and from there Cyrus marches along with his mighty armies, as Isaiah 41:25, Isaiah 44:28, Isaiah 45:1-4, 13 and Isaiah 46:11 show. Though Cyrus is not a worshiper of Jehovah, he acts in harmony with the will of the righteous God, subduing kings so that they are scattered like dust before him, and by the year 539 B.C.E. he reaches Babylon and overthrows it, so that God’s people are released to return and reestablish pure worship, as Ezra 1:1-7 records.',
+      scriptures: ['Isaiah 41:25', 'Isaiah 44:28', 'Ezra 1:1-7']
+    },
+    {
+      id: 'ip2-ch02-only-god', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What does Jehovah say that shows he has no equal among the gods of the nations?',
+      options: [
+        '“I am holy,” and “there is no one besides me who knows the end from the beginning.”',
+        '“The heavens declare my glory,” and “the earth shows the work of my hands.”',
+        '“I am the God of your fathers,” and “I will be with you wherever you may go.”',
+        '“I have sworn by myself,” and “my word will not return to me without results.”',
+        '“To no one else shall I give my own glory,” and “besides me there is no God.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that through Isaiah, Jehovah foretells the rise of Cyrus long before that king is born, and only the true God can accurately prophesy such a thing, for Jehovah has no equal among the false gods of the nations. With good reason Jehovah states, “To no one else shall I give my own glory,” and only Jehovah can rightfully say, “I am the first and I am the last, and besides me there is no God,” as Isaiah 42:8 and Isaiah 44:6, 7 show.',
+      scriptures: ['Isaiah 42:8', 'Isaiah 44:6, 7']
+    },
+    {
+      id: 'ip2-ch02-idols-nails', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'How do the craftsmen of the nations try to make an idol secure?',
+      options: [
+        'A carpenter frames it, a goldsmith plates it, and it is fastened with nails so it will not totter.',
+        'A mason cuts it from stone, a scribe engraves it, and it is buried in the foundation of a temple.',
+        'A blacksmith forges it from iron, a jeweler sets its eyes, and it is hidden behind a curtain of linen.',
+        'A weaver makes its garments, a silversmith adds its crown, and it is carried on a wagon of cedar.',
+        'A potter shapes it from clay, a baker fires it in an oven, and it is set on a wooden pedestal.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:5-7, where the frightened nations say to one another, “Be strong,” and the craftsman goes strengthening the metalworker, and the one doing the smoothing out with the forge hammer says regarding the soldering, “It is good,” and finally one fastens it with nails that it could not be made to totter. A wooden frame is fashioned by a carpenter, who then encourages the goldsmith to plate it with metal, and perhaps it is with some sarcasm that mention is made of fastening it with nails so that it does not show weakness, as did the idol of Dagon that toppled before the ark of Jehovah, as 1 Samuel 5:4 shows.',
+      scriptures: ['Isaiah 41:5-7', '1 Samuel 5:4']
+    },
+    {
+      id: 'ip2-ch02-abraham-friend', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'How does Jehovah reassure his people at Isaiah 41:8-10?',
+      options: [
+        'He assures them that their sins have been completely forgotten and that no discipline is needed.',
+        'He reminds them that they are the descendants of Moses and that he will soon send a mighty deliverer.',
+        'He promises to bring them back at once, before the seventy years of exile have been completed.',
+        'He tells them that the Babylonians will be destroyed within the lifetime of their own children.',
+        'He calls them the seed of Abraham his friend and tells them not to be afraid, for he is with them.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:8-10, where Jehovah says: “You, O Israel, are my servant, you, O Jacob, whom I have chosen, the seed of Abraham my friend; you, whom I have taken hold of from the extremities of the earth, and you, whom I have called even from the remote parts of it. And so I said to you, ‘You are my servant; I have chosen you, and I have not rejected you. Do not be afraid, for I am with you. Do not gaze about, for I am your God. I will fortify you. I will really help you. I will really keep fast hold of you with my right hand of righteousness.’”',
+      scriptures: ['Isaiah 41:8-10']
+    },
+    {
+      id: 'ip2-ch02-my-servant', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'Why would Jehovah’s words at Isaiah 41:8-10 be especially comforting to the captive Jews?',
+      options: [
+        'He called them “my servant” at the very time when they were servants of the king of Babylon.',
+        'He promised that the king of Babylon would release them in the first year of their captivity.',
+        'He revealed that Cyrus was already born, so that their release was certain to come soon.',
+        'He assured them that they would never again be disciplined for their unfaithfulness to him.',
+        'He told them that the temple had been spared, so that sacrifices could still be offered there.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that these words at Isaiah 41:8-10 would be most comforting to the faithful Jews held captive in a foreign land, for it would be encouraging to hear Jehovah call them “my servant” at the time when they were exiles, servants of the king of Babylon, as 2 Chronicles 36:20 shows. Though Jehovah would discipline them because of their unfaithfulness, he would not reject them, for Israel belonged to Jehovah, not to Babylon, and there would be no reason for God’s servants to tremble at the approach of the conquering Cyrus.',
+      scriptures: ['Isaiah 41:8-10', '2 Chronicles 36:20']
+    },
+    {
+      id: 'ip2-ch02-worm-jacob', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What promise does Jehovah make to “you worm Jacob” at Isaiah 41:11-14?',
+      options: [
+        'That the exiles will be carried to safety on the wings of eagles before the siege begins.',
+        'That a descendant of David will sit on the throne of Babylon and judge the nations there.',
+        'That Israel will become a great empire and rule over the nations from Jerusalem.',
+        'That those heated up against Israel will be ashamed, for he himself will help them.',
+        'That the Babylonians will be forgiven, since they did not know the God whom they opposed.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:11-14, where Jehovah says: “Look! All those getting heated up against you will become ashamed and be humiliated. The men in a quarrel with you will become as nothing and will perish. You will search for them, but you will not find them, those men in a struggle with you. They will become as something nonexistent and as nothing, those men at war with you.” Jehovah adds, “Do not be afraid, you worm Jacob, you men of Israel. I myself will help you, is the utterance of Jehovah, even your Repurchaser, the Holy One of Israel,” so Israel’s enemies will not prevail.',
+      scriptures: ['Isaiah 41:11-14']
+    },
+    {
+      id: 'ip2-ch02-gog', topic: 'living', src: 'ip-2-ch02',
+      stem: 'In view of what impending attack are Jehovah’s words at Isaiah 41:11-14 particularly encouraging today?',
+      options: [
+        'The attack by the wild beast and the false prophet, described in the book of Revelation.',
+        'The attack by the king of the north, foretold in the prophecy of Daniel chapter eleven.',
+        'The attack by the Assyrian, who is called in prophecy the “arm of flesh” of the nations.',
+        'The attack by Satan himself, referred to in prophecy as “Gog of the land of Magog” of Ezekiel.',
+        'The attack by Babylon the Great, who is described as a woman drunk with the blood of the holy ones.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s promise is strengthening in view of the impending attack by Satan, who is referred to in prophecy as “Gog of the land of Magog,” as Ezekiel 38:2, 11, 14-16, 21-23 shows. Under Gog’s ferocious assault, Jehovah’s people will seem as defenseless as a worm, a people dwelling without wall and not having even bar and doors, yet those hoping in Jehovah will not need to quake with fear, for the Almighty himself will fight to deliver them, as 2 Corinthians 1:3 also assures us.',
+      scriptures: ['Ezekiel 38:2, 11, 14-16, 21-23', '2 Corinthians 1:3']
+    },
+    {
+      id: 'ip2-ch02-threshing-sledge', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What does Jehovah say he has made his people, and with what result?',
+      options: [
+        'A wall of fire around the city that will consume every enemy who comes near its gates.',
+        'A trumpet of silver that will call the scattered tribes back from the four corners of the earth.',
+        'A great eagle that will carry the exiles home over the heads of their enemies.',
+        'A lampstand of gold that will give light to the nations through the long years of exile.',
+        'A threshing sledge with double-edged teeth that will crush the mountains and scatter the hills.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:15, 16: “Look! I have made you a threshing sledge, a new threshing instrument having double-edged teeth. You will tread down the mountains and crush them; and the hills you will make just like the chaff. You will winnow them, and a wind itself will carry them away, and a windstorm itself will drive them different ways. And you yourself will be joyful in Jehovah. In the Holy One of Israel you will boast about yourself.” Strength would be given to Israel to subdue her mountainlike enemies, and these words are fulfilled on a grand scale with the “Israel of God,” as Galatians 6:16 shows.',
+      scriptures: ['Isaiah 41:15, 16', 'Galatians 6:16']
+    },
+    {
+      id: 'ip2-ch02-rivers-hills', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What does Jehovah promise the afflicted and poor ones who find no water?',
+      options: [
+        'He will give them the wells that Abraham dug, which the Philistines had filled with earth.',
+        'He will send them rain in due season, so that their fields will produce grain and new wine.',
+        'He will bring them to a land flowing with milk and honey, just as he promised to their faithful forefathers.',
+        'He will answer them and open rivers on bare hills, turning the wilderness into pools of water.',
+        'He will lead them beside quiet waters, where they may rest until the day of deliverance comes.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:17-20, where Jehovah says that the afflicted ones and the poor ones are seeking for water but there is none, and he promises: “I myself, Jehovah, shall answer them. I, the God of Israel, shall not leave them. Upon bare hills I shall open up rivers, and in the midst of the valley plains, springs. I shall make the wilderness into a reedy pool of water, and the waterless land into sources of water.” In the desert plain he would set the juniper tree, the ash and the cypress, so that people may see and know that the very hand of Jehovah has done this.',
+      scriptures: ['Isaiah 41:17-20']
+    },
+    {
+      id: 'ip2-ch02-trees-purpose', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'Why does Jehovah say he will plant cedar, acacia, myrtle, and other trees in the wilderness?',
+      options: [
+        'So that travelers may find fruit along the road and will not perish of hunger in the desert.',
+        'So that the wild animals will have shade when they pass through the desert on their long way home.',
+        'So that the returning exiles will have timber for rebuilding the temple and the city walls.',
+        'So that the nations will come to buy the valuable timber and will pay tribute to Jerusalem.',
+        'So that people may see, know, pay heed, and have insight that Jehovah’s own hand has done it.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:19, 20, where Jehovah says that in the wilderness he will set the cedar tree, the acacia and the myrtle and the oil tree, and in the desert plain the juniper tree, the ash and the cypress at the same time, in order that people may see and know and pay heed and have insight at the same time, that the very hand of Jehovah has done this and the Holy One of Israel has himself created it. This figurative language reinforces the promise to bring succor to his people.',
+      scriptures: ['Isaiah 41:19, 20']
+    },
+    {
+      id: 'ip2-ch02-greater-cyrus', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What restoration occurred in modern times, and what is still ahead?',
+      options: [
+        'The Greater Cyrus, Moses, freed the anointed from Egypt; the Promised Land is soon to be entered.',
+        'The Greater Cyrus, Christ Jesus, freed the anointed into a spiritual paradise; a physical one is coming.',
+        'The Greater Cyrus, Elijah, freed the anointed from Baal worship; the great day of Jehovah is here.',
+        'The Greater Cyrus, Cyrus the Persian, freed the anointed from Babylon; a spiritual temple is being built.',
+        'The Greater Cyrus, David, freed the anointed from the Philistines; the kingdom is being restored now.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that something similar occurred in modern times when the Greater Cyrus, Christ Jesus, liberated his anointed followers from spiritual captivity so that they could work to restore pure worship, and those faithful ones were blessed with a rich spiritual paradise, a figurative garden of Eden, as Isaiah 11:6-9 and Isaiah 35:1-7 indicate. Soon, when God destroys his enemies, the entire earth will be transformed into a physical paradise, just as Jesus promised the evildoer on the stake, as Luke 23:43 shows.',
+      scriptures: ['Isaiah 11:6-9', 'Isaiah 35:1-7', 'Luke 23:43']
+    },
+    {
+      id: 'ip2-ch02-produce-arguments', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What does Jehovah demand of the gods of the nations at Isaiah 41:21-24?',
+      options: [
+        'That they cause the sun to stand still over Gibeon and the moon over the valley of Aijalon.',
+        'That they descend from the heavens in fire and consume the altar that is built before them.',
+        'That they produce their arguments and tell things that are coming, proving they are gods.',
+        'That they silence the prophets of Jehovah and stop their mouths from speaking any further.',
+        'That they raise a man from the dead, so that all may see and believe in their power.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:21-24, where Jehovah says: “Bring your controversial case forward. Produce your arguments, says the King of Jacob. Produce and tell to us the things that are going to happen. The first things, what they were, do tell, that we may apply our heart and know the future of them.” He adds that they should do good or do bad, so that onlookers may gaze about and see it, and concludes: “Look! You are something nonexistent, and your achievement is nothing. A detestable thing is anyone that chooses you.” The idol gods can achieve nothing.',
+      scriptures: ['Isaiah 41:21-24']
+    },
+    {
+      id: 'ip2-ch02-idolatry-condemned', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'Why did Jehovah’s prophets condemn idolatry so persistently?',
+      options: [
+        'The nations that made idols were stronger than Judah, so the prophets feared their armies.',
+        'Idolatry was a brand-new crime in Isaiah’s day and had never before been forbidden to God’s own people.',
+        'Once a false belief is widely accepted, it is hard to root out, so truth must be heard repeatedly.',
+        'The idols were often made of the same gold that should have been used to decorate the temple.',
+        'The idols were costly to make, and the money spent on them left the poor without any food.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some today might wonder why Jehovah, through Isaiah and his fellow prophets, spent so much time condemning the folly of idolatry, for the uselessness of man-made idols may seem obvious to many. However, once a false system of belief has been established and widely accepted, it is hard to root it out of the minds of those who believe it, and many contemporary beliefs are as senseless as the belief that lifeless images are really gods, yet people cling to them, as the prophecy at Isaiah 41:21-24 implies. It is only by hearing the truth again and again that some are moved to see the wisdom of trusting in Jehovah.',
+      scriptures: ['Isaiah 41:21-24']
+    },
+    {
+      id: 'ip2-ch02-north-clay', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'How does Jehovah describe the effect of the one he rouses up from the north?',
+      options: [
+        'He will come upon deputy rulers as if they were clay, like a potter treading moist material.',
+        'He will come upon the islands in ships of Tarshish, and their merchants will weep aloud.',
+        'He will come upon the temple in Jerusalem and carry away all its vessels to the land of Shinar.',
+        'He will come upon the mountains of Lebanon and cut down all their cedars for his palaces.',
+        'He will come upon the rivers of Babylon and dry them up so that the exiles may cross over.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:25: “I have roused up someone from the north, and he will come. From the rising of the sun he will call upon my name. And he will come upon deputy rulers as if they were clay and just as a potter that tramples down the moist material.” In contrast to the gods of the nations, Jehovah can accomplish things, for when he brings Cyrus out of the east, from the rising of the sun, God demonstrates his ability to predict and then fashion the future to fulfill his prediction.',
+      scriptures: ['Isaiah 41:25']
+    },
+    {
+      id: 'ip2-ch02-kings-sunrise', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'Whom do “the kings from the rising of the sun” at Revelation 16:12 picture?',
+      options: [
+        'The kings of the earth who gather at Armageddon to fight against the Lamb and his armies.',
+        'The anointed remnant, who are called kings and priests and who will rule with Christ for a thousand years.',
+        'The Medes and Persians, who dried up the Euphrates and took the city of Babylon by surprise.',
+        'Jehovah God and Jesus Christ, who will shepherd God’s people through the great tribulation.',
+        'The four angels at the four corners of the earth, who hold back the winds until the sealing is done.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s words about Cyrus remind us of the apostle John’s prophetic description of kings who would be roused to action in our time, for at Revelation 16:12 we read that the way will be prepared “for the kings from the rising of the sun,” and these kings are none other than Jehovah God and Jesus Christ. Just as Cyrus delivered God’s people long ago, these far mightier kings will annihilate Jehovah’s enemies and shepherd his people through the great tribulation into a new world of righteousness, as Psalm 2:8, 9, 2 Peter 3:13 and Revelation 7:14-17 show.',
+      scriptures: ['Revelation 16:12', 'Psalm 2:8, 9', 'Revelation 7:14-17']
+    },
+    {
+      id: 'ip2-ch02-no-one-telling', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'What answer does Jehovah’s question at Isaiah 41:26 receive?',
+      options: [
+        'The idols speak through their priests, but their words are proved false within a single year.',
+        'There is no one telling, no one causing anyone to hear, no one hearing any sayings of them.',
+        'The question remains unanswered because the nations refuse to appear before Jehovah’s court.',
+        'The gods of the nations answer plainly, and their priests record the answer in their temples.',
+        'The nations confess that their idols are silent and turn to Jehovah in great numbers.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:26: “Who has told anything from the start, that we may know, or from times past, that we may say, ‘He is right’? Really there is no one telling. Really there is no one causing one to hear. Really there is no one that is hearing any sayings of you men.” No idol god announced the coming of a conqueror to liberate those trusting in it, for all such gods are lifeless and silent, and they are not gods at all.',
+      scriptures: ['Isaiah 41:26']
+    },
+    {
+      id: 'ip2-ch02-wind-unreality', topic: 'bible', src: 'ip-2-ch02',
+      stem: 'How does Isaiah 41 close, and what vital truth does it emphasize?',
+      options: [
+        'Jehovah is exalted above the heavens, while the idols are set up on the high places of Judah.',
+        'Jehovah is first and brings good news to Zion, while the idols are “wind and unreality.”',
+        'Jehovah is the Holy One of Israel, while the idols are buried in the valley of Hinnom.',
+        'Jehovah is the King of eternity, while the idols are carried away to Babylon with the exiles.',
+        'Jehovah is the Creator of the ends of the earth, while the idols are melted down for the temple.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 41:27-29, where Jehovah says: “There is one first, saying to Zion: ‘Look! Here they are!’ and to Jerusalem I shall give a bringer of good news. And I kept seeing, and there was not a man; and out of these there was also no one that was giving counsel.” Jehovah is first, he is supreme, and he is the true God who announces the deliverance of his people, while he denounces those who trust in idol worship, dismissing their idols as “wind and unreality,” so that only his Witnesses proclaim his greatness to the nations.',
+      scriptures: ['Isaiah 41:27-29']
     }
   ];
 
