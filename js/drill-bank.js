@@ -2547,6 +2547,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 24, pp. 316-329', title: 'No Help From This World',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000044',
       summary: 'Isaiah 31:1-9 shows why help from this world fails. Israel trusts Egypt’s horses and chariots instead of looking to the Holy One of Israel, so Jehovah warns that the helper and the helped will stumble together. Apostate Samaria falls to Assyria in 740 B.C.E. like a snapped-off twig. Yet Jehovah will defend Jerusalem like a lion over its prey and like a mother bird over her brood, and he appeals: “Return, you people.” Hezekiah humbles himself before Jehovah, the worthless gods of silver and gold are rejected, and the Assyrian falls by a sword not of a man—185,000 warriors die and Sennacherib flees home, only to be assassinated by his own sons.'
+    },
+    'ip-1-ch25': {
+      pub: 'ip', ref: 'Chapter 25, pp. 330-341', title: 'The King and His Princes',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000045',
+      summary: 'Isaiah 32 opens with a prophecy fulfilled in our day: “A king will reign for righteousness itself; and as respects princes, they will rule as princes for justice itself.” The King is Christ Jesus, enthroned in 1914, and the princes are elders who shelter the flock like a hiding place from the wind and streams of water in a waterless country. The senseless one who says in his heart, “There is no Jehovah,” cannot be called generous, and apostates work what is hurtful, but the generous one rises up in favor of generous things. Careless “daughters” are told to gird sackcloth, for apostate Jerusalem becomes desolate—until the spirit is poured out from on high, the wilderness becomes an orchard, and righteousness brings peace, quietness, and security.'
     }
   };
 
@@ -35692,6 +35697,300 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says this part of Isaiah’s prophecy provides a clear message for any would-be opposer of God, namely that there is no weapon, no power, no device that can frustrate Jehovah’s purposes, as Isaiah 41:11, 12 shows. At the same time, those who claim to serve God yet turn away from him to seek security in fleshly things will meet with disappointment, and any who have not looked to the Holy One of Israel will see Jehovah bring in what is calamitous, as Isaiah 31:1, 2 warns, so truly the only real and lasting refuge is Jehovah God, as Psalm 37:5 indicates.',
       scriptures: ['Isaiah 41:11, 12', 'Isaiah 31:1, 2', 'Psalm 37:5']
+    },
+    {
+      id: 'ip1-ch25-dead-sea-scroll', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does the Dead Sea Scroll of Isaiah demonstrate about the Bible text?',
+      options: [
+        'It was written by the Masoretes themselves and later hidden in the caves near the Dead Sea.',
+        'It contains corrections by Christian scribes that were later adopted by the Masoretes.',
+        'It is a Greek translation that proves the Hebrew text had been lost for many centuries of copying.',
+        'It differs very little from manuscripts copied 1,000 years later, showing accurate transmission.',
+        'It contains only the later chapters of Isaiah and was completed in the second century.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that toward the end of the 1940’s a remarkable collection of scrolls was found in caves near the Dead Sea, believed to have been written sometime between 200 B.C.E. and 70 C.E., and the best known among them is a scroll of Isaiah written in Hebrew on durable leather. That scroll is almost complete, and its text differs very little from that of manuscripts of the Masoretic text dated about 1,000 years later, so the scroll demonstrates the accurate transmission of the Bible text, which is why the Scriptures can be quoted with confidence, as Matthew 5:18 shows.',
+      scriptures: ['Matthew 5:18']
+    },
+    {
+      id: 'ip1-ch25-marked-scroll', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What noteworthy detail marks the Isaiah 32 portion of the Dead Sea Scroll?',
+      options: [
+        'A scribe added musical notation above the words to show how they were to be sung.',
+        'A scribe scrawled an “X” in the margin beside that portion of the Hebrew scroll.',
+        'A scribe wrote the whole chapter in red ink to mark it as especially important.',
+        'A scribe copied the chapter twice, since the first copy had been damaged by damp.',
+        'A scribe inserted a note saying that the chapter was fulfilled in his own day.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that a noteworthy detail about the Dead Sea Scroll of Isaiah is that the portion making up what is today known as Isaiah chapter 32 is marked with an “X” scrawled in the margin by a scribe. We do not know why the scribe made such a mark, but we do know that there is something special about this portion of the Holy Bible, for it opens with a thrilling prophecy about a king who reigns for righteousness itself, as Isaiah 32:1 states.',
+      scriptures: ['Isaiah 32:1']
+    },
+    {
+      id: 'ip1-ch25-king-princes', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What thrilling prophecy opens Isaiah chapter 32?',
+      options: [
+        '“Look! A king will reign for righteousness itself,” and princes will rule for justice.',
+        '“Look! A mountain will be raised up,” and all the nations will stream to it for teaching.',
+        '“Look! A shepherd will gather his flock,” and the lambs will lie down with the wolves.',
+        '“Look! A branch will sprout from Jesse,” and the wolf will dwell with the lamb in peace.',
+        '“Look! A day is coming,” when the sun is darkened and the moon gives no light.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:1: “Look! A king will reign for righteousness itself; and as respects princes, they will rule as princes for justice itself.” Yes, “Look!” This exclamation calls to mind a similar one in the last prophetic book of the Bible at Revelation 21:5, where the One seated on the throne says: “Look! I am making all things new.” The books of Isaiah and Revelation, written some 900 years apart, both present a glowing description of a new administration, made possible by Christ’s ransom sacrifice.',
+      scriptures: ['Isaiah 32:1', 'Revelation 21:5']
+    },
+    {
+      id: 'ip1-ch25-new-heaven', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What makes up the “new heaven” and the “new earth” that Isaiah and Revelation describe?',
+      options: [
+        'The faithful prophets of old, together with all the Christians who died in the faith.',
+        'Christ enthroned with 144,000 corulers, together with a global, united human society.',
+        'The angels of heaven, together with the nations that survive the great tribulation.',
+        'The government of the nations, together with the churches that support the Kingdom.',
+        'A rebuilt Jerusalem with its temple, together with the restored twelve tribes of Israel.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that the books of Isaiah and Revelation both present a glowing description of a new administration, “a new heaven,” composed of the King, Christ Jesus, enthroned in the heavens in 1914, and 144,000 corulers “bought from among mankind,” together with “a new earth,” a global, united human society, as Revelation 14:1-4, Revelation 21:1-4, and Isaiah 65:17-25 show. This entire arrangement is made possible by Christ’s ransom sacrifice.',
+      scriptures: ['Revelation 14:1-4', 'Revelation 21:1-4', 'Isaiah 65:17-25']
+    },
+    {
+      id: 'ip1-ch25-great-crowd', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does the great crowd seen by the apostle John represent?',
+      options: [
+        'The 144,000 who are sealed and who will rule with Christ as kings and priests in heaven.',
+        'The nucleus of the new earth, who survive the great tribulation and welcome resurrected ones.',
+        'The prophets and apostles who will sit on thrones and judge the twelve tribes of Israel.',
+        'The nations that are judged at Armageddon and that are destroyed by the sword of the King of kings.',
+        'The angels who stand before the throne and who carry out the judgments of Jehovah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that after seeing in vision the final sealing of the 144,000 corulers, the apostle John reports that he saw a great crowd which no man was able to number, out of all nations and tribes and peoples and tongues, standing before the throne and before the Lamb, as Revelation 7:4, 9-17 records. Here is the nucleus of the new earth, a great crowd now numbering into the millions, who will survive the fast-approaching great tribulation and will then be joined in the Paradise earth by resurrected faithful ones and billions of others.',
+      scriptures: ['Revelation 7:4, 9-17']
+    },
+    {
+      id: 'ip1-ch25-princes-shelter', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'To what does Isaiah compare the “princes” who rule for justice?',
+      options: [
+        'A father who disciplines his son, a teacher who instructs pupils, and a judge who rules.',
+        'A shepherd with his staff, a watchman on the wall, and a trumpet that warns the people.',
+        'A cedar of Lebanon, a palm tree in the desert, and a vine that gives shade and fruit.',
+        'A hiding place from the wind, streams in a waterless country, and shade of a heavy crag.',
+        'A high tower in a walled city, a strong shield in battle, and a lamp in a dark place at night.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:2, where each prince must prove to be like a hiding place from the wind and a place of concealment from the rainstorm, like streams of water in a waterless country, like the shadow of a heavy crag in an exhausted land. These “princes” are elders who pay attention to all the flock, caring for Jehovah’s sheep and administering justice in harmony with his righteous principles, as Acts 20:28 urges, and they must meet the qualifications set out at 1 Timothy 3:2-7 and Titus 1:6-9.',
+      scriptures: ['Isaiah 32:2', 'Acts 20:28', '1 Timothy 3:2-7']
+    },
+    {
+      id: 'ip1-ch25-chieftain-class', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'How are the “princes” of the other sheep being prepared for the future?',
+      options: [
+        'They are being trained to preach in foreign lands where the work is still under restriction.',
+        'They are being trained as a “chieftain” class for administrative service in the new earth.',
+        'They are being trained to judge the nations during the great tribulation alongside the angels.',
+        'They are being trained to serve as priests in a rebuilt temple in the city of Jerusalem.',
+        'They are being trained to translate the Bible into languages that have no written form yet.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that during the past 50 years the “princes” have come clearly into view, and “princes” who are of the other sheep are being trained as a developing “chieftain” class so that after the great tribulation, qualified ones from among them will be ready for appointment to serve in an administrative capacity in the “new earth,” as Ezekiel 44:2, 3 and 2 Peter 3:13 indicate. By providing spiritual guidance and refreshment as they take the lead in Kingdom service, they prove themselves to be like the shadow of a heavy crag.',
+      scriptures: ['Ezekiel 44:2, 3', '2 Peter 3:13']
+    },
+    {
+      id: 'ip1-ch25-eyes-ears', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does Isaiah 32:3 say about the response of Jehovah’s people to his arrangement?',
+      options: [
+        'The knees of the weak will be strengthened, and the arms of the warriors will be made firm.',
+        'The hearts of the doubtful will be at rest, and the minds of the wise will be at peace within them.',
+        'The eyes of those seeing will be opened wide, and the mouths of the speakers will be stopped.',
+        'The eyes of those seeing will not be pasted together, and their very ears will pay attention.',
+        'The hands of the workers will be strong, and the feet of the messengers will be swift to run.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:3: “The eyes of those seeing will not be pasted together, and the very ears of those hearing will pay attention.” Over the years Jehovah has provided for the instruction and bringing to maturity of his precious servants, through the Theocratic Ministry School and other meetings in the congregations worldwide, through district, national, and international conventions, and through the specialized training of the “princes,” all of which have built up a united, global brotherhood of millions whose ears are open to adjustments in understanding, as Psalm 25:10 shows.',
+      scriptures: ['Isaiah 32:3', 'Psalm 25:10']
+    },
+    {
+      id: 'ip1-ch25-overhasty', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does Isaiah 32:4 say about those who were overhasty and those who stammered?',
+      options: [
+        'The overhasty heart will consider knowledge, and stammering tongues will speak clear things.',
+        'The overhasty heart will be rebuked, and the stammering tongues will confess their errors.',
+        'The overhasty heart will be forgiven, and the stammering tongues will be healed at once.',
+        'The overhasty heart will be silenced, and the stammering tongues will be cut out at the root.',
+        'The overhasty heart will learn patience, and the stammering tongues will sing in the temple.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:4: “The heart itself of those who are overhasty will consider knowledge, and even the tongue of the stammerers will be quick in speaking clear things.” Let no one be overhasty in drawing conclusions about what is right and what is wrong, for the Bible says that there is more hope for someone stupid than for a man hasty with his words, as Proverbs 29:20 and Ecclesiastes 5:2 show. Before 1919 even Jehovah’s people were tainted with Babylonish ideas, but starting in that year Jehovah gave them clearer understanding, so they now speak with the certainty of belief.',
+      scriptures: ['Isaiah 32:4', 'Proverbs 29:20', 'Ecclesiastes 5:2']
+    },
+    {
+      id: 'ip1-ch25-senseless-one', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'Who is “the senseless one,” and why can he not be called generous?',
+      options: [
+        'One who is careless about his business and who loses the money of his partners.',
+        'One who is uneducated and who cannot read the Scriptures for himself in the meetings.',
+        'One who is young and inexperienced and who has not yet learned to shepherd the flock.',
+        'One who speaks too quickly in the congregation and who stumbles over his words in the public meetings.',
+        'One who says in his heart, “There is no Jehovah,” and who shows no generosity to the needy.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:5, 6a, where the senseless one will no longer be called generous and the unprincipled man will not be said to be noble. King David twice supplies the answer as to who the senseless one is: “The senseless one has said in his heart: ‘There is no Jehovah,’” as Psalm 14:1 and Psalm 53:1 record. Confirmed atheists say that, and in effect so do intellectuals and others who act as if there were no God, believing they are accountable to no one, for there is no generosity in their hearts and they are slow to provide for needy ones in distress.',
+      scriptures: ['Isaiah 32:5, 6a', 'Psalm 14:1', 'Psalm 53:1']
+    },
+    {
+      id: 'ip1-ch25-apostates-hurtful', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'How do modern-day apostates work what is hurtful?',
+      options: [
+        'They write scholarly books that question the date of the destruction of Jerusalem in 607 B.C.E.',
+        'They criticize the dress and grooming of fellow believers at the congregation meetings.',
+        'They join other opponents of truth and speak outright lies to authorities to ban the Witnesses.',
+        'They refuse to attend the congregation meetings and quietly drift away without speaking to anyone at all.',
+        'They demand a larger share of the contributions and quarrel with the body of elders.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:6b, which says that the very heart of the senseless one will work at what is hurtful, to work at apostasy and to speak against Jehovah what is wayward. How true this is of modern-day apostates, for in a number of countries in Europe and Asia they have joined forces with other opponents of truth, speaking outright lies to the authorities with a view to having Jehovah’s Witnesses banned or restricted, and they manifest the spirit of the “evil slave” whom Jesus described at Matthew 24:48-51.',
+      scriptures: ['Isaiah 32:6b', 'Matthew 24:48-51']
+    },
+    {
+      id: 'ip1-ch25-hungry-empty', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'Of what do apostates try to deprive the hungry and the thirsty, and what is the outcome?',
+      options: [
+        'They try to deprive them of material relief, but the congregation will supply it secretly.',
+        'They try to deprive them of their employment, but Jehovah will provide other work for them soon.',
+        'They try to deprive them of spiritual food and of Kingdom truth, but they will not prevail.',
+        'They try to deprive them of their families, but the elders will restore every household.',
+        'They try to deprive them of their freedom, but the courts will overturn every restriction.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:6c, which says that the apostate causes the soul of the hungry one to go empty and causes even the thirsty one to go without drink itself. Enemies of truth try to deprive truth-hungry people of spiritual food and try to keep thirsty ones from drinking the refreshing waters of the Kingdom message, but the final outcome will be what Jehovah declares through Jeremiah: “They will be certain to fight against you, but they will not prevail against you, for ‘I am with you,’ is the utterance of Jehovah, ‘to deliver you,’” as Jeremiah 1:19 and Isaiah 54:17 record.',
+      scriptures: ['Isaiah 32:6c', 'Jeremiah 1:19', 'Isaiah 54:17']
+    },
+    {
+      id: 'ip1-ch25-unprincipled', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'How have the clergy in particular proved to be “unprincipled” men?',
+      options: [
+        'They teach that immorality is acceptable and wreck their flocks with their false sayings.',
+        'They have translated the Bible into modern languages and have changed the wording of it.',
+        'They have raised money for their own salaries and have neglected to repair their churches.',
+        'They have entered politics and have urged their members to vote in national elections.',
+        'They have refused to visit the sick and have left the poor members of their flocks alone.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:7, which says that the unprincipled man’s instruments are bad and that he has given counsel for acts of loose conduct, to wreck the afflicted ones with false sayings even when someone poor speaks what is right. In fulfillment of those words, many of the clergy in particular have adopted a permissive attitude toward premarital sex, cohabitation of the unmarried, and homosexuality, indeed fornication and uncleanness of every sort, as Ephesians 5:3 describes, so that they wreck their flocks with their false sayings.',
+      scriptures: ['Isaiah 32:7', 'Ephesians 5:3']
+    },
+    {
+      id: 'ip1-ch25-generous-one', topic: 'living', src: 'ip-1-ch25',
+      stem: 'What makes genuine Christians truly happy, according to this chapter?',
+      options: [
+        'Attending every meeting and answering at each one so that others will imitate them.',
+        'Gaining material wealth through honest work and using it to support their own families.',
+        'Being generous as Jehovah is generous, for happiness lies in giving rather than in getting.',
+        'Earning social prominence in the community and being respected by all of their neighbors and friends.',
+        'Avoiding all contact with unbelievers and keeping their families separate from the world.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that at Isaiah 32:8 the generous one gives counsel for generous things and rises up in favor of generous things, and that Jesus encouraged generosity at Luke 6:38, promising that people would pour into their laps a fine measure, pressed down, shaken together and overflowing. Paul pointed to the same blessings from the words of the Lord Jesus: “There is more happiness in giving than there is in receiving,” at Acts 20:35. Genuine Christians are made happy not by gaining material wealth or social prominence but by being generous, as their God Jehovah is generous, as Matthew 5:44, 45 shows, and their greatest happiness is in making known the good news of the happy God, as 1 Timothy 1:11 says.',
+      scriptures: ['Isaiah 32:8', 'Luke 6:38', 'Acts 20:35', '1 Timothy 1:11']
+    },
+    {
+      id: 'ip1-ch25-careless-daughters', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'Who today are like the “careless daughters” addressed by Isaiah?',
+      options: [
+        'Those who claim to serve God but are complacent and not zealous in his service.',
+        'The women who serve as missionaries in foreign lands and who endure much hardship.',
+        'The widows who have been neglected by their families and who need material help.',
+        'The daughters of the priests who assist their fathers in the work of the temple.',
+        'Young women in the congregation who have not yet married and who need counsel.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:9-11a, which addresses the women who are at ease and the careless daughters, telling them that within a year and some days they would be agitated, and says the attitude of these women may remind us of those today who claim to serve God but who are not zealous in his service. Such ones are found in the religions of “Babylon the Great, the mother of the harlots,” as Revelation 17:5 describes, and members of Christendom’s religions are very much as Isaiah describes them, for they are at ease and complacent as to the judgment and agitation that will soon engulf them.',
+      scriptures: ['Isaiah 32:9-11a', 'Revelation 17:5']
+    },
+    {
+      id: 'ip1-ch25-outer-garment', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does the command to “undress and make yourselves naked” mean for false religion?',
+      options: [
+        'Remove the idols from the churches and strip the altars of all their gold and silver vessels at once.',
+        'Abandon all clothing and live in poverty as a sign of repentance before the judgment.',
+        'Remove the pretended identity as God’s servants and put on sackcloth of mourning instead.',
+        'Take off the outer garment only long enough to wash it in the waters of the river.',
+        'Give away the fine garments of the clergy and dress the poor in them before the end.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the expression “Undress and make yourselves naked” does not appear to mean total disrobing, for the ancient custom was to wear an outer garment over an undergarment, and the outer garment was often a means of identification, as 2 Kings 10:22, 23 and Revelation 7:13, 14 show. The prophecy is thus commanding members of false religions to remove their outer garments, their pretended identity as servants of God, and to put on instead garments of sackcloth, symbols of mourning over their imminent judgment, as Revelation 17:16 also indicates.',
+      scriptures: ['2 Kings 10:22, 23', 'Revelation 7:13, 14', 'Revelation 17:16']
+    },
+    {
+      id: 'ip1-ch25-ophel', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does the prophecy of Ophel becoming a bare field signify?',
+      options: [
+        'The rebuilding of the city walls under the direction of the faithful king Hezekiah.',
+        'A temporary siege that will end when the Assyrian army withdraws from the land.',
+        'A famine that will strike the city because the fields have not been plowed or sown.',
+        'Complete desolation for apostate “Jerusalem,” which is barren and beastlike spiritually.',
+        'The abandonment of the temple by the priests during the festival of the Passover in that year.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:14, which says that the dwelling tower itself has been forsaken, the hubbub of the city abandoned, and Ophel and the watchtower have become bare fields, for time indefinite the exultation of zebras and the pasture of droves. Ophel is an elevated part of Jerusalem that provides a strong defensive position, so to say that Ophel becomes a bare field bespeaks complete desolation, and Isaiah’s words show that apostate “Jerusalem,” Christendom, is not watchful of doing God’s will but is barren spiritually, far removed from truth and justice and beastlike in the extreme.',
+      scriptures: ['Isaiah 32:14']
+    },
+    {
+      id: 'ip1-ch25-spirit-poured', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What happens when the spirit is poured out from on high?',
+      options: [
+        'The desert becomes a sea, and the mountains are leveled before the returning exiles.',
+        'The dead are raised, and they gather with the living to sing the songs of the Kingdom.',
+        'The temple is rebuilt, and the glory of Jehovah fills it as it did in the days of Solomon.',
+        'The nations beat their swords into plowshares and learn war no more under the King.',
+        'The wilderness becomes an orchard, and the orchard itself is accounted as a real forest.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:15, which says that any desolation of God’s own people will last only until upon them the spirit is poured out from on high, and the wilderness will have become an orchard, and the orchard itself is accounted as a real forest. Happily, since 1919 Jehovah’s spirit has been poured out in abundance upon his people, restoring a fruit-bearing orchard of anointed Witnesses and then an expanding forest of other sheep, so that in the restored spiritual paradise “the glory of Jehovah, the splendor of our God,” is reflected by his people, as Isaiah 35:1, 2 describes.',
+      scriptures: ['Isaiah 32:15', 'Isaiah 35:1, 2']
+    },
+    {
+      id: 'ip1-ch25-righteousness-peace', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does Isaiah 32:16, 17 say righteousness produces?',
+      options: [
+        'The work of true righteousness becomes knowledge, and its service understanding of truth.',
+        'The work of true righteousness becomes authority, and its service rule over the earth.',
+        'The work of true righteousness becomes long life, and its service health for the body.',
+        'The work of true righteousness becomes wealth, and its service honor among the nations.',
+        'The work of true righteousness becomes peace, and its service is quietness and security.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:16, 17, which promises that in the wilderness justice will certainly reside and in the orchard righteousness itself will dwell, and that the work of the true righteousness must become peace, and the service of the true righteousness quietness and security to time indefinite. How well this describes the spiritual condition of Jehovah’s people today, for in contrast with the majority of mankind, who are divided by hatred, violence, and abject spiritual poverty, true Christians are globally united though they are out of all nations and tribes and peoples and tongues, as Revelation 7:9, 17 shows.',
+      scriptures: ['Isaiah 32:16, 17', 'Revelation 7:9, 17']
+    },
+    {
+      id: 'ip1-ch25-peaceful-abiding', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What is the difference between the condition of God’s people and that of false religion?',
+      options: [
+        'God’s people dwell behind high walls, but the counterfeit city trusts in its own defenses.',
+        'God’s people dwell in the mountains, but the counterfeit city is built on the coastal plain.',
+        'God’s people dwell among the nations, but the counterfeit city is limited to one empire.',
+        'God’s people dwell in the cities of Judah, but the counterfeit city occupies Samaria.',
+        'God’s people dwell in undisturbed resting-places, but hail will fall on the false city.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the spiritual paradise Isaiah 32:18 is already being fulfilled, for it says: “My people must dwell in a peaceful abiding place and in residences of full confidence and in undisturbed resting-places.” But for the imitation Christians it will certainly hail when the forest goes down and the city becomes low in an abased state, as Isaiah 32:19 states. Yes, like a tempestuous hailstorm, Jehovah’s judgment is poised to strike the counterfeit city of false religion, debasing its forest of supporters and obliterating these for all time.',
+      scriptures: ['Isaiah 32:18', 'Isaiah 32:19']
+    },
+    {
+      id: 'ip1-ch25-sowing-waters', topic: 'bible', src: 'ip-1-ch25',
+      stem: 'What does the concluding verse of Isaiah 32 pronounce happy, and how is it fulfilled?',
+      options: [
+        'Those keeping the annual festivals, fulfilled by the attendance at the memorial each year.',
+        'Those sowing seed alongside all waters, fulfilled by the global sowing of Kingdom truth.',
+        'Those giving their wealth to the poor, fulfilled by the relief work after natural disasters.',
+        'Those dwelling in the fortified cities, fulfilled by the protection of the great crowd.',
+        'Those teaching in the temple courts, fulfilled by the training of the elders and servants.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:20: “Happy are you people who are sowing seed alongside all waters, sending forth the feet of the bull and of the ass.” The bull and the ass were beasts of burden used by God’s ancient people in plowing fields and sowing seed, and today Jehovah’s people use printing equipment, electronic tools, modern buildings and transport, and above all a united theocratic organization to print and distribute billions of Bible publications, sowing seeds of Kingdom truth throughout the earth literally alongside all waters, as Revelation 14:15, 16 shows.',
+      scriptures: ['Isaiah 32:20', 'Revelation 14:15, 16']
     }
   ];
 
