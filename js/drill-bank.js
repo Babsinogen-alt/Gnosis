@@ -2467,6 +2467,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 8, pp. 87-97', title: 'Jehovah God Is in His Holy Temple',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000028',
       summary: 'In the year that King Uzziah died, Isaiah sees Jehovah enthroned in a lofty temple, his skirts filling the house, and hears seraphs cry, “Holy, holy, holy is Jehovah of armies.” A seraph touches his unclean lips with a glowing coal from the altar, and Isaiah answers Jehovah’s call: “Here I am! Send me.” He is told the people will hear without understanding until the land lies desolate, yet a tenth, a holy seed, will remain like the stump of a felled tree. The prophecy was fulfilled in Isaiah’s day, in the first century, and again in modern times.'
+    },
+    'ip-1-ch09': {
+      pub: 'ip', ref: 'Chapter 9, pp. 98-111', title: 'Trust in Jehovah in the Face of Adversity',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000029',
+      summary: 'Isaiah chapters 7 and 8 contrast the prophet, who trusted Jehovah when Syria and Israel besieged Jerusalem, with King Ahaz, who gave way to fear. Jehovah offered Ahaz a sign and gave the sign of Immanuel, meaning “With Us Is God,” which Matthew later applied to Jesus. Because Ahaz turned to Assyria instead of Jehovah, Assyria became Judah’s oppressor, pictured as flies, bees, a hired razor, and a flooding river that reaches to the neck. Those who fear Jehovah rather than a political conspiracy find him a sacred place, and Isaiah and his sons serve as signs and miracles.'
     }
   };
 
@@ -31048,6 +31053,272 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah’s Witnesses today discern that Jehovah God is in his holy temple, as Malachi 3:1 shows. Like Isaiah, they say: “Here I am! Send me.” Zealously they sound the warning message about the approaching end of this wicked system of things, though, as Jesus indicated, relatively few people open their eyes and ears to be saved, as Matthew 7:13, 14 records.',
       scriptures: ['Malachi 3:1', 'Matthew 7:13, 14']
+    },
+    {
+      id: 'ip1-ch9-contrast', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What contrast do Isaiah chapters 7 and 8 draw between the prophet and King Ahaz?',
+      options: [
+        'Both men feared the invaders, but only Ahaz asked Jehovah for a sign of deliverance from them.',
+        'Ahaz trusted Jehovah, but the prophet was afraid because his family was in danger.',
+        'Isaiah urged the king to surrender, while Ahaz wanted to fight the enemy armies.',
+        'Isaiah faced the enemy threat with confidence in Jehovah, while Ahaz gave way to fear.',
+        'Both trusted Jehovah, but the prophet acted more quickly than the king did.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah and Ahaz both belonged to a nation dedicated to Jehovah, both had God-given assignments, and both faced the same threat, the invasion of Judah by superior enemy forces. Isaiah, however, faced the threat with confidence in Jehovah, whereas Ahaz gave way to fear, and Christians today do well to examine these two chapters of Isaiah to discover what lessons they contain, as Isaiah 7:1 records.',
+      scriptures: ['Isaiah 7:1']
+    },
+    {
+      id: 'ip1-ch9-invaders', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'Which two kings came up to Jerusalem for war against it in the days of Ahaz?',
+      options: [
+        'Rezin the king of Syria and Pekah the son of Remaliah, the king of Israel.',
+        'Ben-hadad of Syria and Jotham, the father of Ahaz, who had just recently died.',
+        'Tiglath-pileser of Assyria and Rezin the king of Syria, who had made peace.',
+        'Pekah of Israel and the son of Tabeel, who wanted to rule in Jerusalem.',
+        'Sennacherib of Assyria and Hezekiah, who had rebelled against his overlord.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 7:1, which says it came about in the days of Ahaz that Rezin the king of Syria and Pekah the son of Remaliah, the king of Israel, came up to Jerusalem for war against it, and he proved unable to war against it. Their armies hit hard and would eventually besiege Jerusalem, but the siege would fail, as 2 Kings 16:5, 6 shows.',
+      scriptures: ['Isaiah 7:1', '2 Kings 16:5, 6']
+    },
+    {
+      id: 'ip1-ch9-quiver', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What report caused the heart of Ahaz and the heart of his people to quiver like trees in the wind?',
+      options: [
+        'The report “Syria has leaned upon Ephraim,” meaning the two enemy armies had teamed up.',
+        'The report that the priests had fled the city and taken the ark with them.',
+        'The report that the temple treasures had been taken to buy off the Syrian king.',
+        'The report that Assyria had already crossed the Euphrates and was marching south.',
+        'The report that the city’s water supply had already been cut off by the encircling armies.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 7:2, which says a report was made to the house of David, saying: “Syria has leaned upon Ephraim,” and his heart and the heart of his people began to quiver, like the quivering of the trees of the forest because of a wind. It is frightening to learn that the Syrians and the Israelites have teamed up and are merely a two- or three-day march from Jerusalem.',
+      scriptures: ['Isaiah 7:2']
+    },
+    {
+      id: 'ip1-ch9-smoking-logs', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What did Jehovah mean when he called Rezin and the son of Remaliah “two tail ends of smoking logs”?',
+      options: [
+        'They had once been fierce but were now nearly burned up, so Ahaz need not dread them.',
+        'Their armies were still numerous, though their weapons were old and out of date.',
+        'They were like logs that would soon be used to burn the gates of Jerusalem.',
+        'They had made a covenant of peace that was symbolized by the smoke rising from an altar.',
+        'They were as harmless as the smoke that rises from the sacrifices in the temple.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that when the attackers ravaged Judah earlier, their anger was as hot as flames, but now they are merely “two tail ends of smoking logs,” as Isaiah 7:4 records. Ahaz need not dread Syrian King Rezin or Israelite King Pekah, the son of Remaliah. Today it is similar, for Christendom resembles a log that is nearly burned up and her days are numbered.',
+      scriptures: ['Isaiah 7:4']
+    },
+    {
+      id: 'ip1-ch9-names', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What do the names of Isaiah and his son Shear-jashub mean, and why did they give hope?',
+      options: [
+        '“Servant of Jehovah” and “The Siege Will Fail,” promising victory over Syria.',
+        '“Strength of Jehovah” and “The King Shall Rejoice,” pointing to the royal house.',
+        '“Salvation of Jehovah” and “A Mere Remnant Will Return,” both signaling deliverance.',
+        '“Judge of Jehovah” and “The People Will Repent,” urging Judah to seek peace.',
+        '“Light of Jehovah” and “A Great Nation Will Come,” foretelling the Assyrian attack on Judah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in Ahaz’ day not only Isaiah’s message but also the meaning of Isaiah’s name and that of his son gave hope to those trusting in Jehovah, as Isaiah 7:3 records. The name Isaiah means “Salvation of Jehovah,” and the name Shear-jashub means “A Mere Remnant Will Return,” for even when the kingdom of Judah finally falls, God will mercifully bring a remnant back to the land.',
+      scriptures: ['Isaiah 7:3']
+    },
+    {
+      id: 'ip1-ch9-tabeel', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'Why was the attack on Jerusalem more than a war between nations?',
+      options: [
+        'Because the prophets of Baal had promised the invaders a great victory over Judah.',
+        'Because the enemies planned to make the son of Tabeel king, striking at David’s line.',
+        'Because the attackers were members of the same nation as the people of Judah.',
+        'Because the battle was fought on the Sabbath, when no Israelite might bear arms.',
+        'Because the temple and its treasures were the chief prize that the invading armies really wanted.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 7:5, 6, which shows the Syro-Israelite league scheming to conquer Judah and replace Ahaz, a son of David, with their man, the son of Tabeel. The attack thus became a struggle between Satan and Jehovah, for Jehovah had made a covenant with King David, assuring him that his sons would rule over Jehovah’s people, as 2 Samuel 7:11, 16 records.',
+      scriptures: ['Isaiah 7:5, 6', '2 Samuel 7:11, 16']
+    },
+    {
+      id: 'ip1-ch9-65-years', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What specific timetable did Jehovah give concerning Ephraim?',
+      options: [
+        'Within seventy years Ephraim would be restored to the land along with Judah.',
+        'Within sixty-five years Ephraim would be shattered to pieces so as not to be a people.',
+        'Within one hundred years Ephraim would become the leading tribe of the nation.',
+        'Within forty years Ephraim would be carried away by the Assyrians into exile.',
+        'Within three years Ephraim would make peace with Judah and restore true worship in the land.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 7:8, which says that within just sixty-five years Ephraim will be shattered to pieces so as not to be a people. That assurance, with its specific timetable, should have given Ahaz courage, and in the same way God’s people today are strengthened by knowing that the time left for Satan’s world is running out.',
+      scriptures: ['Isaiah 7:8']
+    },
+    {
+      id: 'ip1-ch9-speak-more', topic: 'living', src: 'ip-1-ch09',
+      stem: 'How can true Christians imitate Jehovah’s patience when people do not respond to the Kingdom message?',
+      options: [
+        'By moving on at once to other territory and never returning to the same house.',
+        'By urging the householder to make a decision before the visit comes to a definite end.',
+        'By leaving the message in printed form and avoiding any further conversation.',
+        'By “speaking some more” as they visit again and again, as Jehovah did with Ahaz.',
+        'By sending the elders to the home rather than calling again in person.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah, in his patience, “went on speaking some more to Ahaz,” as Isaiah 7:9, 10 shows. What a fine example! Today, although many do not readily respond to the Kingdom message, we do well to imitate Jehovah by “speaking some more” as we visit again and again.',
+      scriptures: ['Isaiah 7:9, 10']
+    },
+    {
+      id: 'ip1-ch9-your-god', topic: 'god', src: 'ip-1-ch09',
+      stem: 'What does it assure us that Jehovah still called himself the God of Ahaz when offering the sign?',
+      options: [
+        'Jehovah intended to make Ahaz a prophet in Israel in place of the hesitant Isaiah.',
+        'Jehovah does not reject humans rashly but reaches out to those whose faith is weak.',
+        'Jehovah was bound to bless Ahaz because of the faithfulness of his father King Jotham.',
+        'Jehovah was unaware that Ahaz had already turned to the worship of false gods.',
+        'Jehovah recognized that Ahaz had never really been a member of the house of David.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Ahaz was already reportedly worshiping false gods and following disgusting pagan practices, as 2 Kings 16:3, 4 shows. Despite that and despite Ahaz’ fearful attitude, Jehovah still called himself the God of Ahaz, and this assures us, as Isaiah 7:11 records, that Jehovah does not reject humans rashly and is willing to reach out to those who err or whose faith has grown weak.',
+      scriptures: ['2 Kings 16:3, 4', 'Isaiah 7:11']
+    },
+    {
+      id: 'ip1-ch9-ahaz-refuse', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'How did Ahaz respond to Jehovah’s offer of a sign, and where did he turn for help instead?',
+      options: [
+        'He accepted the sign and immediately made peace with the kings of Syria and Israel.',
+        'He asked for a sign deep as Sheol, but then ignored the answer that was given.',
+        'He asked Isaiah to give the sign to the priests, who would then judge whether it was true.',
+        'He refused the sign and turned to Egypt, whose chariots he had long admired.',
+        'He defiantly refused to ask for a sign and sent a large sum of money to Assyria for help.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 7:12, where Ahaz replies defiantly: “I shall not ask, neither shall I put Jehovah to the test.” Jehovah was inviting him to turn back to true worship and offering to strengthen his faith, but Ahaz preferred to seek protection elsewhere, and it is possibly at this point that the king sent a large sum of money to Assyria, as 2 Kings 16:7, 8 indicates.',
+      scriptures: ['Isaiah 7:12', '2 Kings 16:7, 8']
+    },
+    {
+      id: 'ip1-ch9-my-god', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What ominous change appears at Isaiah 7:13 when the prophet says “my God” rather than “your God”?',
+      options: [
+        'It shows that Ahaz had lost a fine opportunity to restore his relationship with God.',
+        'It shows that Isaiah had begun to speak to the people instead of to the king.',
+        'It indicates that the prophet was now praying for the speedy fall of Jerusalem.',
+        'It shows that the king had finally repented and accepted Jehovah as his own God.',
+        'It indicates that Jehovah had transferred his covenant from David’s house to Assyria.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that with the king’s lack of faith on his mind, Isaiah said: “Listen, please, O house of David. Is it such a little thing for you to tire out men, that you should also tire out my God?” as Isaiah 7:13 records. The prophet now says “my God,” not “your God,” an ominous change, for when Ahaz rejects Jehovah and turns to Assyria, he loses a fine opportunity to restore his relationship with God.',
+      scriptures: ['Isaiah 7:13']
+    },
+    {
+      id: 'ip1-ch9-immanuel-sign', topic: 'jesus', src: 'ip-1-ch09',
+      stem: 'Who is the Greater Immanuel, and what did his birth signify?',
+      options: [
+        'Isaiah’s own son, and his birth showed that a remnant would return from Babylon.',
+        'John the Baptizer, and his birth showed that the Messiah was about to appear.',
+        'Hezekiah, and his birth showed that God would spare Jerusalem from the threat of the Assyrians.',
+        'Jesus, and his birth showed that God had not forsaken mankind or the Kingdom covenant.',
+        'Cyrus of Persia, and his birth showed that Babylon would fall to the Medes.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah inspired Matthew to apply the prophecy of Immanuel’s birth to the birth of Jesus, the rightful Heir to the throne of David, as Matthew 1:18-23 records. The birth of Jesus, the Greater Immanuel, was a sign that God had not forsaken mankind or his Kingdom covenant with David’s house, and today Jesus rules as heavenly King and is with his congregation on earth, as Matthew 28:20 shows.',
+      scriptures: ['Matthew 1:18-23', 'Matthew 28:20']
+    },
+    {
+      id: 'ip1-ch9-immanuel-identity', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'Why may Jehovah have left the identity of Immanuel in Ahaz’ day uncertain?',
+      options: [
+        'Because the child died in infancy and so never served as a sign to the people.',
+        'So that the enemies of Judah could not identify and kill the child in advance.',
+        'Because the name Immanuel was a title given to every son born anywhere in David’s house.',
+        'So as not to distract later generations from the Greater Immanuel, Jesus Christ.',
+        'Because the record of the child’s birth was lost when the temple was destroyed.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the Bible does not reveal whose child Immanuel is, but since the young Immanuel is to serve as a sign and Isaiah later states that he and his children “are as signs,” Immanuel may be a son of the prophet, as Isaiah 8:18 suggests and as the sign at Isaiah 7:14 records. Perhaps Jehovah leaves the identity of Immanuel in Ahaz’ day uncertain so as not to distract later generations from the Greater Immanuel.',
+      scriptures: ['Isaiah 8:18', 'Isaiah 7:14']
+    },
+    {
+      id: 'ip1-ch9-assyria-oppressor', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What shocking turn did Isaiah announce concerning Assyria, the power Ahaz hoped would protect him?',
+      options: [
+        'Assyria would join Syria and Israel in a threefold league against Jerusalem.',
+        'Assyria would be destroyed by Egypt before its army could reach the Promised Land.',
+        'Assyria would become Judah’s oppressor, bringing days unlike any since Ephraim’s revolt.',
+        'Assyria would demand that Judah adopt the worship of its gods as the price for peace with Assyria.',
+        'Assyria would withdraw at once and never again threaten the land of Judah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 7:17, which says Jehovah will bring against Ahaz and against his people and against the house of his father days such as have not come since the day of Ephraim’s turning away from alongside Judah, namely, the king of Assyria. Ahaz reasoned that befriending Assyria would relieve him of Israel and Syria, but Assyria, his hoped-for protector, would become his oppressor, as Proverbs 29:25 illustrates.',
+      scriptures: ['Isaiah 7:17', 'Proverbs 29:25']
+    },
+    {
+      id: 'ip1-ch9-razor', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'How would the Assyrian king be like a hired razor in Jehovah’s hand?',
+      options: [
+        'He would divide the land of Judah among his officers with a measuring line.',
+        'He would shave the head and the hair of the feet, yes, even the beard of Judah.',
+        'He would shave the priests bald so that they could no longer serve at the altar.',
+        'He would cut down the forests of Judah to build siege engines for his army.',
+        'He would strip the temple of its gold and carry the treasure back to Nineveh.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 7:20, which says that by means of a hired razor in the region of the River, even by means of the king of Assyria, Jehovah will shave the head and the hair of the feet, and it will sweep away even the beard itself. Ahaz hires the Assyrian king to shave Syria and Israel, but this razor from the Euphrates region will move against Judah’s head and shave it clean.',
+      scriptures: ['Isaiah 7:20']
+    },
+    {
+      id: 'ip1-ch9-maher', topic: 'bible', src: 'ip-1-ch09',
+      stem: 'What does the name Maher-shalal-hash-baz mean, and what did it foretell?',
+      options: [
+        '“Peace to Judah,” foretelling a treaty between Ahaz and the king of Assyria.',
+        '“With Us Is God,” foretelling that Jehovah would defend the city of Jerusalem.',
+        '“Hasten, O Spoil! He Has Come Quickly to the Plunder,” foretelling Assyrian plunder.',
+        '“The Siege Is Lifted,” foretelling the retreat of the combined Syrian and Israelite armies.',
+        '“A Remnant Will Return,” foretelling the return of the Jews from Babylon.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the name Maher-shalal-hash-baz means “Hasten, O Spoil! He Has Come Quickly to the Plunder.” As Isaiah 8:3, 4 records, before the boy would know how to call out “My father!” and “My mother!” one would carry away the resources of Damascus and the spoil of Samaria before the king of Assyria, so both the tablet and the newborn boy served as signs to Judah.',
+      scriptures: ['Isaiah 8:3, 4']
+    },
+    {
+      id: 'ip1-ch9-conspiracy', topic: 'living', src: 'ip-1-ch09',
+      stem: 'Why do Jehovah’s servants today refuse to join religious councils or political leagues?',
+      options: [
+        'They fear that the governments would demand that they stop preaching altogether.',
+        'They have been commanded to move to another country whenever a war begins.',
+        'They believe that such alliances are forbidden only to the elders of the congregation.',
+        'They regard all treaties as temporary and therefore not worth the effort to join.',
+        'They treat Jehovah as holy and trust his protective power rather than a conspiracy.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah’s “hand” prodded Isaiah to speak against “the way of this people,” and he warned: “Jehovah of armies—he is the One whom you should treat as holy, and he should be the object of your fear,” as Isaiah 8:11-13 records. With this in mind, Jehovah’s servants today guard against conspiring with or putting their trust in religious councils and political leagues, for if Jehovah is on our side, what can earthling man do to us, as Psalm 118:6 shows.',
+      scriptures: ['Isaiah 8:11-13', 'Psalm 118:6']
+    },
+    {
+      id: 'ip1-ch9-signs-miracles', topic: 'org', src: 'ip-1-ch09',
+      stem: 'Who serve “as signs and as miracles” today, and how do Christians fulfill that role?',
+      options: [
+        'The elders of each congregation, who are appointed to judge the flock of God.',
+        'The remnant of natural Israel, who keep the Law of Moses in the land of Israel.',
+        'Jesus and his anointed brothers, who stand out from the world by trusting Jehovah.',
+        'The great crowd of other sheep, who serve alongside them as signs in the book of Isaiah.',
+        'The faithful angels, who carry messages between heaven and the congregations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 8:18, where the prophet says: “Look! I and the children whom Jehovah has given me are as signs and as miracles in Israel.” Today, Jesus and his anointed brothers similarly serve as signs, as Hebrews 2:11-13 shows, and they are joined by a great crowd of other sheep, as Revelation 7:9, 14 and John 10:16 indicate. A sign is valuable only if it stands out, so Christians fulfill their commission as signs only if they stand out as different from this world.',
+      scriptures: ['Isaiah 8:18', 'Hebrews 2:11-13']
+    },
+    {
+      id: 'ip1-ch9-armageddon', topic: 'kingdom', src: 'ip-1-ch09',
+      stem: 'What did Jehovah’s deliverance of Jerusalem in Hezekiah’s day foreshadow for our time?',
+      options: [
+        'Jerusalem will again become the seat of David’s throne during the Millennial Reign.',
+        'The nations will be given a thousand years to prove whether they will serve Jehovah.',
+        'The anointed will flee to the mountains of Perea just before the final attack begins.',
+        'The political powers will destroy false religion and then make peace with God’s people in the land.',
+        'At Armageddon the Greater Immanuel will dash his enemies and rescue those trusting in him.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that when the Assyrians threaten Jerusalem, Jehovah’s angel strikes down 185,000 of them, as Isaiah 37:33-37 records, showing that God is with his people and the royal line of David. During the coming battle of Armageddon, Jehovah will likewise send the Greater Immanuel not only to dash his enemies to pieces but also to rescue all those who trust in him, as Psalm 2:2, 9, 12 shows.',
+      scriptures: ['Isaiah 37:33-37', 'Psalm 2:2, 9, 12']
     }
   ];
 
