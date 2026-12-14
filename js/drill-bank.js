@@ -2602,6 +2602,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 6, pp. 76-91', title: 'Jehovah—“A Righteous God and a Savior”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001026',
       summary: 'Isaiah 45 speaks to Cyrus as Jehovah’s “anointed one,” whose right hand God takes hold of to subdue nations, breaking copper doors and cutting iron bars and giving him treasures hidden in darkness. Babylon falls in 539 B.C.E. exactly as foretold, and the chapter gives three reasons for it: that Cyrus may know Jehovah’s name, that Jacob may be freed, and that people from sunrise to sunset may know there is no other God. Clay has no right to question the potter. Egypt and Ethiopia will come over to worship, and “turn to me and be saved, all you at the ends of the earth” goes out to every nation, with every knee bending and every tongue swearing allegiance.'
+    },
+    'ip-2-ch07': {
+      pub: 'ip', ref: 'Volume II, chapter 7, pp. 92-103', title: 'Return to the Worship of Jehovah',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001027',
+      summary: 'Isaiah 46 sets Babylon’s gods Bel and Nebo beside Jehovah. They “bend down” and “stoop over,” loaded onto tired animals like luggage, unable even to save themselves. Jehovah, by contrast, has carried his people from the womb and will keep bearing them up to their old age. Idol makers lavish out gold and hire a metalworker, then carry the finished god on their shoulder and cry to it, but it cannot answer. Jehovah tells the finale from the beginning, calls Cyrus “a bird of prey” from the sunrising, and promises that his salvation “will not be late.”'
     }
   };
 
@@ -39443,6 +39448,314 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that members of the great crowd can trust that turning to God means salvation because Jehovah’s promises are reliable, as the prophetic words at Isaiah 45:22-25 so clearly show. Just as Jehovah had the power and wisdom to create the heavens and the earth, so he has the power and wisdom to cause his prophecies to come true, and just as he saw to it that the prophecy concerning Cyrus came true, so he will fulfill any other Bible prophecy that still awaits fulfillment.',
       scriptures: ['Isaiah 45:22-25']
+    },
+    {
+      id: 'ip2-ch07-bel-nebo', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'What two Babylonian gods does Isaiah name, and what is foretold about them?',
+      options: [
+        'Bel and Nebo are carried back to Jerusalem and placed in the temple as a sign of victory.',
+        'Bel and Nebo are exalted by the conquerors and set up again in the temples of the Medes.',
+        'Bel and Nebo are worshiped by the returning exiles until the prophets rebuke the people.',
+        'Bel and Nebo are burned by the Babylonians themselves when the city is besieged.',
+        'Bel and Nebo bend down and stoop over, and their idols become burdens for tired animals.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that because Israel would be surrounded by false worship in Babylon, Jehovah prepared them in advance, and speaking prophetically of two of the main Babylonian gods, Isaiah wrote at Isaiah 46:1: “Bel has bent down, Nebo is stooping over; their idols have come to be for the wild beasts and for the domestic animals, their loads, pieces of luggage, a burden for the tired animals.” Bel is the chief idol god among the Chaldeans, and Nebo is venerated as a god of wisdom and learning.',
+      scriptures: ['Isaiah 46:1']
+    },
+    {
+      id: 'ip2-ch07-names-in-names', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'How is the respect that Babylonians had for Bel and Nebo shown in their personal names?',
+      options: [
+        'Their names were forbidden to commoners, who rarely said them out loud.',
+        'Their names appear in such names as Belshazzar, Nabopolassar, and Nebuchadnezzar.',
+        'Their names appear only in the names of priests, never in the names of kings or officials.',
+        'Their names were replaced by the name of Marduk during the reign of Nebuchadnezzar.',
+        'Their names appear in the names of the Jewish exiles, who adopted them after the conquest.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the respect that many had for Bel and Nebo is seen by the fact that their names are incorporated into a number of personal names of Babylonians, such as Belshazzar, Nabopolassar, Nebuchadnezzar, and Nebuzaradan, to mention just a few. Yet at Isaiah 46:1, 2 the prophet says that Bel has bent down and Nebo is stooping over, for these false gods would be laid low and would be unable even to save themselves when Jehovah brought his judgment acts against Babylon.',
+      scriptures: ['Isaiah 46:1, 2']
+    },
+    {
+      id: 'ip2-ch07-idols-luggage', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'How does Isaiah show the helplessness of Babylon’s gods at Isaiah 46:1, 2?',
+      options: [
+        'They must be carted off like common luggage instead of being honored in these processions.',
+        'They must be melted down by the craftsmen so that their gold may pay for the city’s defense.',
+        'They must be carried by the king himself, since no priest dares to approach them in that hour.',
+        'They must be hidden in the temples by the priests, who fear that the Medes will seize them.',
+        'They must be buried in the ground so that the invaders will not find them in the temples.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Jehovah brings his judgment acts against Babylon, these gods will be unable to come to the aid of their worshipers, nor will they even be able to save themselves. at Isaiah 46:1, 2 Bel and Nebo will no longer be carried in the honored place in processions, such as during the Babylonian New Year’s Day festival, but instead they will have to be carted off like common luggage by those who worship them, and praise and adoration of them will give way to derision and contempt.',
+      scriptures: ['Isaiah 46:1, 2']
+    },
+    {
+      id: 'ip2-ch07-modern-gods', topic: 'living', src: 'ip-2-ch07',
+      stem: 'What can be learned today from what happened to Babylon’s gods?',
+      options: [
+        'The world’s gods, such as wealth and armaments, are an illusion that will be laid bare.',
+        'The world’s gods are made by craftsmen, so they cannot be more valuable than a man’s labor.',
+        'The world’s gods always fail their worshipers at the moment of greatest need.',
+        'The world’s gods are carried from place to place, so their worship requires great expense.',
+        'The world’s gods are honored by rulers, so opposing them brings persecution from the state.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that what happened to Babylon’s gods teaches that the world’s gods, meaning the things in which people put their trust and in whose behalf they expend their energy and even give their lives, are an illusion. Wealth, armaments, pleasures, rulers, the fatherland or symbols of it, and many other things have come to be objects of devotion, but the emptiness of such gods will be exposed in Jehovah’s due time, as Daniel 11:38, Matthew 6:24, Philippians 3:19 and Revelation 13:14, 15 indicate.',
+      scriptures: ['Daniel 11:38', 'Matthew 6:24', 'Philippians 3:19']
+    },
+    {
+      id: 'ip2-ch07-no-idols', topic: 'living', src: 'ip-2-ch07',
+      stem: 'How do Christians today avoid repeating the mistakes of the idol-worshiping Babylonians?',
+      options: [
+        'They bow before images only during festivals, since that is a custom rather than worship.',
+        'They do not bow to idols, for images of saints cannot intercede in a person’s behalf.',
+        'They pray through the saints while rejecting the images that represent those saints.',
+        'They keep a crucifix in the home for protection but never bow before it in worship.',
+        'They use prayer beads, since counting prayers helps them to concentrate on their worship.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that true Christians today do not bow down to idols of any kind, as 1 John 5:21 shows, and that crucifixes, prayer beads, and images of saints do not make the Creator more accessible, for they cannot intercede in our behalf. In the first century, Jesus taught his disciples the proper way to worship God when he said at John 14:6, 14: “I am the way and the truth and the life. No one comes to the Father except through me. If you ask anything in my name, I will do it.”',
+      scriptures: ['1 John 5:21', 'John 14:6, 14']
+    },
+    {
+      id: 'ip2-ch07-carried-from-womb', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'How is Jehovah different from the gods of the nations at Isaiah 46:3?',
+      options: [
+        'Jehovah demands sacrifice, while Babylon’s gods are satisfied with the prayers of the poor.',
+        'Jehovah dwells in a temple, while Babylon’s gods dwell in the homes of their worshipers.',
+        'Jehovah carries his people, while Babylon’s gods must be carried by beasts of burden.',
+        'Jehovah rules from Jerusalem, while Babylon’s gods rule only over the city of Babylon.',
+        'Jehovah speaks to his people, while Babylon’s gods speak only through their priests.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:3: “Listen to me, O house of Jacob, and all you remaining ones of the house of Israel, you the ones conveyed by me from the belly, the ones carried from the womb.” The book explains that if Babylon’s gods are to move they have to be carried by some beast of burden, but in contrast Jehovah has been carrying his people and sustaining them from the womb, from the time when the nation was formed, and warm memories of being carried by Jehovah should move the Jews to shun idol worship.',
+      scriptures: ['Isaiah 46:3']
+    },
+    {
+      id: 'ip2-ch07-old-age', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'What does Jehovah promise his people at Isaiah 46:4 about their later years?',
+      options: [
+        'He will appoint younger men to serve the older ones so that no one is neglected.',
+        'He will give them long life and health so that they will never need the help of others.',
+        'He will remember them in death and raise them up during the reign of the Messiah.',
+        'He will reward them in youth and then leave them to the care of their own children.',
+        'He will stay the same into old age and will keep bearing up and carrying his servants.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:4: “Even to one’s old age I am the same One; and to one’s gray-headedness I myself shall keep bearing up. I myself shall certainly act, that I myself may carry and that I myself may bear up and furnish escape.” The book explains that Jehovah never stops caring for his human children, unlike human parents whose responsibilities may lessen as children grow, and he promises to keep bearing up those advanced in years and to give them strength to endure, as Hebrews 6:10 indicates.',
+      scriptures: ['Isaiah 46:4', 'Hebrews 6:10']
+    },
+    {
+      id: 'ip2-ch07-liken-me', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'What question does Jehovah ask at Isaiah 46:5, and why is Israel’s conduct inexcusable?',
+      options: [
+        'He asks who has taught them the Law, yet the priests had failed to instruct the people.',
+        'He asks where their fathers’ God is, yet he had delivered them from Egypt long before.',
+        'He asks whom they would liken to him, yet some Israelites bowed to lifeless statues.',
+        'He asks how long they will test him, yet he had given them manna in the wilderness.',
+        'He asks why they have forgotten the covenant, yet the temple rites were still being kept.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:5: “To whom will you people liken me or make me equal or compare me that we may resemble each other?” The book notes how inexcusable it was that some of Isaiah’s fellow countrymen had turned to the worship of speechless, lifeless, and helpless statues, for to a nation that knows Jehovah, relying on lifeless, defenseless images made by human hands is foolish indeed.',
+      scriptures: ['Isaiah 46:5']
+    },
+    {
+      id: 'ip2-ch07-gold-silver', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'How does Isaiah describe the empty-headed reasoning of idol worshipers at Isaiah 46:6, 7?',
+      options: [
+        'They fast for many days, then bow before the image that their own hands have polished.',
+        'They consult the diviners, then make the image according to the pattern given in a dream.',
+        'They lavish out gold and hire a metalworker, then carry the god and get no answer.',
+        'They buy the image from a merchant, then set it up in a shrine and appoint its priests.',
+        'They offer sacrifices of sheep and cattle, then wait in silence for a word.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:6, 7: “There are those who are lavishing out the gold from the purse, and with the scale beam they weigh out the silver. They hire a metalworker, and he makes it into a god. They prostrate themselves, yes, they bow down. They carry it upon the shoulder, they bear it and deposit it in its place that it may stand still. From its standing place it does not move away. One even cries out to it, but it does not answer; out of one’s distress it does not save one.”',
+      scriptures: ['Isaiah 46:6, 7']
+    },
+    {
+      id: 'ip2-ch07-psalm-115', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'How does the psalmist describe the uselessness of idols, and with what warning?',
+      options: [
+        'They have mouths, eyes, ears, and hands but do nothing at all, and those trusting them become like them.',
+        'They have mouths, eyes, ears, and hands but can do nothing, and those trusting them will be judged in the day of reckoning.',
+        'They have mouths, eyes, ears, and hands but can do nothing, and those trusting them will be taught.',
+        'They have mouths, eyes, ears, and hands but can do nothing, and those trusting them will be spared.',
+        'They have mouths, eyes, ears, and hands but can do nothing, and those trusting them will be healed.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Psalm 115:4-8, which says that the idols of the nations are silver and gold, the work of the hands of earthling man: a mouth they have but they cannot speak, eyes but they cannot see, ears but they cannot hear, a nose but they cannot smell, hands but they cannot feel, feet but they cannot walk, and they utter no sound with their throat. The psalm adds the warning: “Those making them will become just like them, all those who are trusting in them.”',
+      scriptures: ['Psalm 115:4-8']
+    },
+    {
+      id: 'ip2-ch07-muster-courage', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'What will help those who waver to “muster up courage,” according to Isaiah 46:8, 9?',
+      options: [
+        'Reading the Law each day, so that the judgments written in it are kept before the mind.',
+        'Fasting and praying, so that the desires of the flesh are subdued and the heart is cleansed.',
+        'Remembering all the things Jehovah has done, including the first things of a long time ago.',
+        'Gathering at the festivals, so that the examples of the faithful kings may be recalled.',
+        'Listening to the counsel of the elders, who have seen Jehovah’s acts in their own days.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:8, 9: “Remember this, that you people may muster up courage. Lay it to heart, you transgressors. Remember the first things of a long time ago, that I am the Divine One and there is no other God, nor anyone like me.” The book explains that those who waver between true worship and idolatry should remember history and bear in mind the things Jehovah has done, which will help them muster up courage and do the right thing and return to worshiping Jehovah.',
+      scriptures: ['Isaiah 46:8, 9']
+    },
+    {
+      id: 'ip2-ch07-armor', topic: 'living', src: 'ip-2-ch07',
+      stem: 'What does a Christian need in order to wage a successful fight against Satan and his demons?',
+      options: [
+        'The support of the congregation, which removes every trial from a faithful servant’s path.',
+        'The confidence of youth, since strength of body helps a Christian to endure hardship.',
+        'The counsel of the elders, who can decide which temptations a Christian may safely face.',
+        'The knowledge of the Scriptures, which by itself is enough to answer every attack of error.',
+        'The complete suit of armor from God, including the large shield of faith and of prayer.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Satan and his demons will stop at nothing to turn Christians aside from true worship, and to wage a successful fight Christians need to follow Jehovah’s counsel and muster up courage. The apostle Paul explains how at Ephesians 6:11, 16: “Put on the complete suit of armor from God that you may be able to stand firm against the machinations of the Devil,” and their armor includes “the large shield of faith, with which you will be able to quench all the wicked one’s burning missiles.” As Ephesians 6:12 shows, the fight is “against the wicked spirit forces in the heavenly places.”',
+      scriptures: ['Ephesians 6:11, 16', 'Ephesians 6:12']
+    },
+    {
+      id: 'ip2-ch07-counsel-stand', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'To what ability does Jehovah point at Isaiah 46:10 to show that he is the only true God?',
+      options: [
+        'His ability to tell the finale from the beginning and to make his own counsel stand.',
+        'His ability to create the heavens and the earth in six days and then to rest from his work.',
+        'His ability to send rain upon the earth and to make the grass to grow for the cattle.',
+        'His ability to raise up kings and to bring them down again as he pleases.',
+        'His ability to read the hearts of men and to reward each one according to his own deeds.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:10, which describes Jehovah as “the One telling from the beginning the finale, and from long ago the things that have not been done; the One saying, ‘My own counsel will stand, and everything that is my delight I shall do.’” The book explains that the ability to predict the future is an outstanding proof of the Creator’s Godship, and the declaration “my own counsel will stand” stresses the unchangeableness of God’s purpose, as Daniel 4:35 and Isaiah 55:11 show.',
+      scriptures: ['Isaiah 46:10', 'Daniel 4:35', 'Isaiah 55:11']
+    },
+    {
+      id: 'ip2-ch07-bird-of-prey', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'Whom does Jehovah call “a bird of prey” from the sunrising at Isaiah 46:11?',
+      options: [
+        'Darius the Mede, from the mountains, who would enter Babylon on the same night.',
+        'Cyrus, from Persia in the east, who would pounce suddenly and unexpectedly on Babylon.',
+        'Alexander, from Greece in the west, who would overthrow the empire of the Persians.',
+        'Sennacherib, from Assyria in the north, who would come against the fortified cities of Judah.',
+        'Nebuchadnezzar, from Babylon in the south, who would swoop down on Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:11: “The One calling from the sunrising a bird of prey, from a distant land the man to execute my counsel. I have even spoken it; I shall also bring it in. I have formed it, I shall also do it.” The book explains that Jehovah will call Cyrus from the sunrising, or Persia in the east, where Cyrus’ favorite capital, Pasargadae, would be, and that Cyrus would be like a bird of prey, pouncing suddenly and unexpectedly upon Babylon.',
+      scriptures: ['Isaiah 46:11']
+    },
+    {
+      id: 'ip2-ch07-cannot-lie', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'How does Jehovah confirm the certainty of his prediction concerning Babylon?',
+      options: [
+        'By swearing an oath to Abraham, Isaac, and Jacob that his word would not fail.',
+        'By raising up a prophet in Babylon itself to warn the people of their destruction.',
+        'By giving a sign in the heavens that all the nations would see at the same time.',
+        'By saying, “I have even spoken it, and I shall also bring it in without fail.”',
+        'By sending an angel to Babylon to announce the fall of the city in advance.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the certainty of Jehovah’s prediction concerning Babylon is confirmed by the words of Isaiah 46:11, “I have even spoken it; I shall also bring it in.” The book notes that while imperfect man is prone to make impulsive promises, the Creator never fails to fulfill his word, and because Jehovah is the God who cannot lie, we can be certain that if he has formed it, he will also do it, as Titus 1:2 shows.',
+      scriptures: ['Isaiah 46:11', 'Titus 1:2']
+    },
+    {
+      id: 'ip2-ch07-powerful-at-heart', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'Who can be described as “ones powerful at heart,” both in ancient times and today?',
+      options: [
+        'The stubborn who are confirmed in opposing God’s will, such as the Babylonians and skeptics.',
+        'The priests of the nations, who lead the people astray by their traditions and false teaching.',
+        'The kings of the earth, who set themselves against Jehovah and against his anointed one.',
+        'The wealthy merchants, who trust in their riches and forget the God who gives them power.',
+        'The mighty men of war, who trust in their own strength rather than in the God of heaven.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:12: “Listen to me, you the ones powerful at heart, you the ones far away from righteousness.” The book explains that the expression describes those who are stubborn and confirmed in their opposition to the will of God, and without a doubt the Babylonians were far away from God. Today those with skeptical and unbelieving hearts stubbornly refuse to listen to the Kingdom message, as Matthew 24:14 and 2 Timothy 3:1-5 show, for they do not want to acknowledge Jehovah as the rightful Sovereign, as Psalm 83:18 indicates.',
+      scriptures: ['Isaiah 46:12', 'Matthew 24:14', '2 Timothy 3:1-5']
+    },
+    {
+      id: 'ip2-ch07-not-late', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'What does Jehovah say about his righteousness and salvation at Isaiah 46:13?',
+      options: [
+        'His righteousness is perfect and his salvation depends on the obedience of his covenant people.',
+        'His righteousness is near and his salvation will not be late, and he will give Zion salvation.',
+        'His righteousness is great and his salvation will come when the nations have been judged.',
+        'His righteousness is hidden and his salvation is reserved for the day of his own choosing.',
+        'His righteousness is endless and his salvation is offered to every nation that seeks him.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:13: “I have brought near my righteousness. It is not far away, and my own salvation will not be late. And I will give in Zion salvation, to Israel my beauty.” The book explains that God’s liberation of Israel would be an act of righteousness, and he would not allow his people to linger in exile, for Zion’s salvation would come at the appropriate time, and the uselessness of Babylon’s gods Bel and Nebo would be exposed for all to see.',
+      scriptures: ['Isaiah 46:13']
+    },
+    {
+      id: 'ip2-ch07-1919-not-late', topic: 'living', src: 'ip-2-ch07',
+      stem: 'How can Christians be sure today that Jehovah’s “salvation will not be late”?',
+      options: [
+        'The nations have begun to disarm, which proves that the end of the system is very near.',
+        'In 1919 he freed his people from spiritual captivity, and he was not late in that either.',
+        'The signs of the times show that every prophecy except one has already been fulfilled.',
+        'The prophecies of Daniel fix the year when the great tribulation must certainly begin.',
+        'The faithful and discreet slave has calculated the exact day and the hour of Christ’s coming.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 1919 Jehovah brought about the release of his people from spiritual captivity and he was not late, and that event, as well as the fall of Babylon to Cyrus, encourages us today. Jehovah has promised to bring an end to this wicked system of things including its false worship, as Revelation 19:1, 2, 17-21 shows, and his exercise of patience until his due time is really an act of righteousness, for he does not desire any to be destroyed but desires all to attain to repentance, as 2 Peter 3:9 states.',
+      scriptures: ['Revelation 19:1, 2', '2 Peter 3:9']
+    },
+    {
+      id: 'ip2-ch07-invitation', topic: 'living', src: 'ip-2-ch07',
+      stem: 'What invitation does Jehovah continue to extend as the day of salvation draws closer?',
+      options: [
+        '“Bring your sacrifices to my house, and I will bless you in the sight of your enemies.”',
+        '“Return to the land of your fathers, and I will restore the years of your prosperity.”',
+        '“Listen to the voice of my servants, and I will give you peace in your dwellings.”',
+        '“Search for Jehovah while he may be found; let the wicked man leave his way and turn.”',
+        '“Keep the festivals that I commanded, and I will prolong your days in the land.”'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that as the day of salvation draws closer, Jehovah lovingly continues to extend the invitation recorded at Isaiah 55:6, 7: “Search for Jehovah, you people, while he may be found. Call to him while he proves to be near. Let the wicked man leave his way, and the harmful man his thoughts; and let him return to Jehovah, who will have mercy upon him, and to our God, for he will forgive in a large way.”',
+      scriptures: ['Isaiah 55:6, 7']
+    },
+    {
+      id: 'ip2-ch07-trust-gods', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'Why should Jehovah’s covenant people give no honor to Babylon’s gods while in exile?',
+      options: [
+        'Because those gods demanded the sacrifice of children, which Jehovah had always forbidden.',
+        'Because those gods were made by Babylonian hands and are no older than the city itself.',
+        'Because those gods had never been honored by the kings of Judah in the temple at Jerusalem.',
+        'Because those gods were defeated by the gods of the Medes when the city was taken.',
+        'Because those gods cannot furnish escape for the burden and go into captivity themselves.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 46:2: “They must stoop over; they must each alike bend down; they are simply unable to furnish escape for the burden, but into captivity their own soul must go.” The book says Babylon’s gods seem to stoop over and bend down as if wounded in battle or decrepit with age, and they cannot even lighten the load or furnish escape for the lowly beasts that carry them, so Jehovah’s covenant people should give no honor to them, and Jehovah’s anointed servants likewise gave no honor to the gods of Babylon the Great, which could not prevent her fall in 1919, as Revelation 18:2, 21 shows.',
+      scriptures: ['Isaiah 46:2', 'Revelation 18:2, 21']
+    },
+    {
+      id: 'ip2-ch07-struggle', topic: 'living', src: 'ip-2-ch07',
+      stem: 'What struggle do sincere Christians face, and what example should they learn from?',
+      options: [
+        'They fight the pressures of government, and they should learn from the example of Daniel.',
+        'They fight the opposition of their families, and they should learn from the example of Ruth.',
+        'They fight false teachers within the congregation, and they should learn from the apostles of the Lord.',
+        'They fight temptations, imperfections, and wicked spirit forces, and they should learn from Israel.',
+        'They fight poverty and sickness, and they should learn from the patience of Job under trial.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that this encouragement is still needed today, for like the Israelites, sincere Christians have to fight against temptations and their own imperfections, as Romans 7:21-24 shows, and they are also locked in a spiritual battle with an unseen but immensely powerful enemy, as Ephesians 6:12 states. If the Israelites had reflected on the powerful acts Jehovah repeatedly performed in their behalf, they would never have turned to disgusting idol worship, so we should learn from their example, as 1 Corinthians 10:11 directs.',
+      scriptures: ['Romans 7:21-24', 'Ephesians 6:12', '1 Corinthians 10:11']
+    },
+    {
+      id: 'ip2-ch07-salvation-zion', topic: 'bible', src: 'ip-2-ch07',
+      stem: 'How will Jehovah’s deliverance of Israel serve as a testimony to the nations?',
+      options: [
+        'It will confirm that the seventy years of exile were counted from the fall of Samaria.',
+        'It will prove that the Jews were more numerous than the Babylonians who held them captive.',
+        'It will demonstrate that the temple was built according to the pattern that David received.',
+        'It will expose the uselessness of Bel and Nebo and show his saving power to all.',
+        'It will show that the Medes and Persians worshiped Jehovah before the conquest.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that following their release from captivity the Israelites would become a spectacle to the nations round about, for Jehovah’s deliverance of his nation would be a testimony to his saving power. The uselessness of Babylon’s gods Bel and Nebo would be exposed for all to see and their impotence revealed, as Isaiah 46:13 foretold and the account at 1 Kings 18:39, 40 illustrates when the people fell upon their faces and cried, “Jehovah is the true God!”',
+      scriptures: ['Isaiah 46:13', '1 Kings 18:39, 40']
     }
   ];
 
