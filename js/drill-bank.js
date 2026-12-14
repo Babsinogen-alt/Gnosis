@@ -2512,6 +2512,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 17, pp. 217-231', title: '“Babylon Has Fallen!”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000037',
       summary: 'Isaiah 21:1-17 pronounces judgment on Babylon, Dumah, and the desert plain. Babylon, “the wilderness of the sea,” is called a treacherous dealer and despoiler, yet Elam and Media are summoned to besiege her. While Belshazzar feasts, the watchman cries that Babylon has fallen and that her idols are broken to the earth. Edom, named Dumah, “Silence,” is told that morning comes and also the night, and the Arab tribes of Dedan, Tema, and Kedar face a year of terror. The chapter also exalts the watchman, whose courage and endurance picture the faithful and discreet slave today.'
+    },
+    'ip-1-ch18': {
+      pub: 'ip', ref: 'Chapter 18, pp. 233-246', title: 'Lessons About Unfaithfulness',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000038',
+      summary: 'Isaiah 22:1-25 describes Jerusalem under siege, called “the valley of the vision.” Instead of crying to Jehovah, the people appeal to false gods, exult, and trust in their own defenses—the armory, the repaired walls, the pools of water—while ignoring the One who formed the city. They say, “Let there be eating and drinking, for tomorrow we shall die,” so their error will not be atoned for. The chapter then turns to Shebna, the selfish steward who hews out a splendid tomb for himself and is hurled away, and to Eliakim, who receives the key of the house of David and becomes a peg in a lasting place.'
     }
   };
 
@@ -33487,6 +33492,286 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 21:16, 17, where Jehovah says: “Within yet a year, according to the years of a hired laborer, all the glory of Kedar must even come to its end.” Kedar is so prominent a tribe that it is sometimes used to represent all of Arabia, and Jehovah determined that its bowmen and mighty men would dwindle to a mere remnant, just as a hired laborer works no more than the time for which he is paid. Two Assyrian rulers, Sargon II and Sennacherib, claimed credit for subjugating Arabia, and either may have decimated these tribes.',
       scriptures: ['Isaiah 21:16, 17']
+    },
+    {
+      id: 'ip1-ch18-siege-generic', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'How is the siege described in Isaiah chapter 22 best understood?',
+      options: [
+        'As a general warning describing the various sieges that would befall Jerusalem.',
+        'As a description of the Babylonian siege that took place in the days of the prophet Daniel.',
+        'As a prophecy of the attack that the Egyptians would make upon the city.',
+        'As a detailed prediction of the single siege that took place in Hezekiah’s day.',
+        'As a picture of the siege that the Assyrians laid against Samaria and its king.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that in Isaiah chapter 22 we read about a siege against Jerusalem, but that it is difficult to pinpoint any one siege in which all the features described are fulfilled. Evidently, the prophecy is best understood as a generic description of the various sieges that would befall Jerusalem, a general warning of what lies ahead for the unfaithful city, as the pronouncement at Isaiah 22:1 indicates.',
+      scriptures: ['Isaiah 22:1']
+    },
+    {
+      id: 'ip1-ch18-valley-vision', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'Why is Jerusalem called “the valley of the vision”?',
+      options: [
+        'It was named by the Jebusites, who worshiped the god of visions on its highest hill in the land.',
+        'It is elevated yet surrounded by higher mountains, and many divine visions were given there.',
+        'It is a valley where the kings of Judah kept the ark and inquired of Jehovah by lot.',
+        'It lies in a deep valley where the prophets saw visions in the darkness of the night.',
+        'It is the site where Isaiah alone received every vision recorded in his prophetic book.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that “the valley of the vision” at Isaiah 22:1 refers to Jerusalem, which is called the valley because even though elevated it is surrounded by higher mountains. It is associated with “the vision” because many divine visions and revelations were given there, and for this reason the city’s inhabitants should have paid heed to Jehovah’s words, but instead they ignored him and strayed into false worship.',
+      scriptures: ['Isaiah 22:1']
+    },
+    {
+      id: 'ip1-ch18-roofs', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'Why had the inhabitants of Jerusalem gone up “in their entirety to the roofs”?',
+      options: [
+        'Likely to appeal to their false gods, as was the custom before Jerusalem’s fall.',
+        'To sound the alarm with trumpets when the besiegers approached the city gates.',
+        'To store grain and oil in the cool air before the siege cut off all supplies.',
+        'To spread out fleeces and seek a sign from Jehovah concerning the outcome of the siege.',
+        'To watch the enemy armies gathering on the plains outside the walls of the city.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that in ancient times the roofs of Israelite homes were flat and families often congregated there, and that Isaiah does not tell why the people go up on this occasion, but his words indicate disapproval, as the question at Isaiah 22:1 shows. Likely, then, they went to the roofs to appeal to their false gods, which was their custom in the years leading up to the destruction of Jerusalem in 607 B.C.E., as Jeremiah 19:13 and Zephaniah 1:5 indicate.',
+      scriptures: ['Isaiah 22:1', 'Jeremiah 19:13', 'Zephaniah 1:5']
+    },
+    {
+      id: 'ip1-ch18-turmoil-famine', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'Why was it foolish for some in Jerusalem to exult during the siege?',
+      options: [
+        'The king would flee and leave the people without any ruler or commander.',
+        'The enemy would spare the city only if every inhabitant bowed to its gods.',
+        'The Assyrians would carry the people away and settle them in a distant land beyond the river.',
+        'The temple treasures would be taken and the city would lose its wealth.',
+        'Many would die by famine and pestilence, a death more cruel than by the sword.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that some in the city were exulting, perhaps because they felt secure or believed that the danger was passing, but that to exult at this time was foolish, as Isaiah 22:2 shows. A city under siege is cut off from outside sources of food, its stockpiles dwindle, and starving people and crowded conditions lead to epidemics, so many in Jerusalem would die by famine and pestilence, which happened both in 607 B.C.E. and in 70 C.E., as 2 Kings 25:3 and Lamentations 4:9, 10 record.',
+      scriptures: ['Isaiah 22:2', '2 Kings 25:3', 'Lamentations 4:9, 10']
+    },
+    {
+      id: 'ip1-ch18-rulers-flee', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What happened to Jerusalem’s rulers when they fled from the besieging army?',
+      options: [
+        'They made a treaty with the invaders and were allowed to keep their positions.',
+        'They hid in the tunnels beneath the city and were never found by the enemy.',
+        'They escaped to Egypt with their chariots and returned after the enemy army withdrew from the land.',
+        'They rallied the people and drove the besiegers away from the city gates.',
+        'They were captured without a bow bending against them and were led off as prisoners.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:3, which says that all of Jerusalem’s dictators fled at one time and that without need of a bow they were taken prisoner. This happened in 607 B.C.E.: after the wall was breached, King Zedekiah fled by night with his mighty men, but the enemy pursued them and caught them on the plains of Jericho, and Zedekiah was seized, blinded, bound in copper fetters, and dragged off to Babylon, as 2 Kings 25:2-7 relates.',
+      scriptures: ['Isaiah 22:3', '2 Kings 25:2-7']
+    },
+    {
+      id: 'ip1-ch18-isaiah-grief', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'How did Isaiah react to the prophecy of calamity upon his own people?',
+      options: [
+        'He rejoiced that the unfaithful city would finally be punished for its idolatry and rebellion against God.',
+        'He fell silent and refused to speak another word to the people of Jerusalem.',
+        'He pleaded with the king to repent so that the city might be spared destruction.',
+        'He wept bitterly and begged others not to insist on comforting him over their despoiling.',
+        'He fled to the temple and asked Jehovah to remove the vision from his mind.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:4: “Turn your gaze away from me. I will show bitterness in weeping. Do not you people insist on comforting me over the despoiling of the daughter of my people.” Isaiah had grieved over the prophesied fate of Moab and Babylon, as Isaiah 16:11 and Isaiah 21:3 show, but now his dismay and lamentation were even more intense as he contemplated the disaster coming upon his own people, and he was inconsolable.',
+      scriptures: ['Isaiah 22:4', 'Isaiah 16:11']
+    },
+    {
+      id: 'ip1-ch18-day-confusion', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What did Isaiah say the Sovereign Lord had in the valley of the vision?',
+      options: [
+        'A day of mourning for the king, when the whole land would put on sackcloth.',
+        'A day of deliverance and of rejoicing, when the enemy would be scattered before the walls.',
+        'A day of earthquake and of fire, when the mountains would melt before the city.',
+        'A day of fasting and of prayer, when the whole city would turn back to Jehovah.',
+        'A day of confusion and of downtreading and of confounding, with a cry to the mountain.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:5, which says that it is the day of confusion and of downtreading and of confounding that the Sovereign Lord, Jehovah of armies, has in the valley of the vision, where there is the demolisher of the wall and the cry to the mountain. Jerusalem would be filled with wild confusion, people would wander about panic-stricken, and as the enemy broke through the walls their cries of terror would echo in the surrounding mountains.',
+      scriptures: ['Isaiah 22:5']
+    },
+    {
+      id: 'ip1-ch18-elam-kir', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'How does Isaiah describe the army threatening Jerusalem?',
+      options: [
+        'Elam has taken up the quiver in the war chariot with steeds, and Kir has uncovered the shield.',
+        'Egypt has brought up its chariots from the south, and Ethiopia has sent its bowmen on foot.',
+        'Tyre has furnished ships for the siege, and Sidon has supplied the mercenaries for war.',
+        'Assyria has filled the plains with siege towers, and Babylon has brought up its heavy battering rams.',
+        'Moab has sent its raiders, and Damascus has brought horses from beyond the Euphrates.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:6: “Elam itself has taken up the quiver, in the war chariot of earthling man, with steeds; and Kir itself has uncovered the shield.” The foes are fully armed, with quivers filled with arrows, warriors readying shields, and chariots with battle-trained horses. The army includes soldiers from Elam, located north of what is now the Persian Gulf, and from Kir, probably located close to Elam, indicating the great distance from which the invaders came.',
+      scriptures: ['Isaiah 22:6']
+    },
+    {
+      id: 'ip1-ch18-screen-judah', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What is “the screen of Judah” that is removed, and why does this bode ill?',
+      options: [
+        'The veil of the temple, which is torn away by the invaders as they plunder it.',
+        'A wall of shields set up by the priests to protect the temple from the enemy.',
+        'A line of fortresses on the border that guarded the approach to the capital.',
+        'Likely a gate of the city, so that its capture leaves the city open to attackers.',
+        'A screen of cedar wood that hid the king’s palace from the view of the streets of the city.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:7, 8a, which describes the choicest of the low plains becoming full of war chariots and the steeds setting themselves in position at the gate, and then says that one will remove the screen of Judah. Likely, the screen is a gate of the city, the capture of which bodes ill for the defenders, for when this defensive screen is removed the city is open to its attackers, though a footnote notes that it might refer to fortresses where arms are stored and soldiers quartered.',
+      scriptures: ['Isaiah 22:7, 8a']
+    },
+    {
+      id: 'ip1-ch18-armory', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What was “the armory of the house of the forest,” and who built it?',
+      options: [
+        'An armory built by the Assyrians outside the walls to supply their besieging army.',
+        'An armory built by Hezekiah in the temple courtyard to store the shields of his guard.',
+        'An armory built by Solomon of cedars from Lebanon, called the House of the Forest of Lebanon.',
+        'An armory built by David on Mount Zion to hold the weapons taken from the defeated Philistines in battle.',
+        'An armory built by the priests to keep the golden vessels safe during the siege.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that in Isaiah 22:8b the people look toward the armory of the house of the forest, where weapons were stored, and that this armory was built by Solomon. Since it was constructed of cedars from Lebanon, it became known as “the House of the Forest of Lebanon,” as 1 Kings 7:2-5 shows. Notice, though, that nothing is said of the people looking to Jehovah for deliverance, for they relied on their own resources, as Psalm 127:1 warns against.',
+      scriptures: ['Isaiah 22:8b', '1 Kings 7:2-5']
+    },
+    {
+      id: 'ip1-ch18-lower-pool', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What practical measures did the inhabitants of Jerusalem take for their defense?',
+      options: [
+        'They opened the gates and invited the enemy in to negotiate the terms of surrender.',
+        'They examined the breaches, collected the waters of the lower pool, and counted the houses.',
+        'They sent envoys to Egypt and Ethiopia asking for chariots and a great army.',
+        'They sacrificed their children to Molech, hoping that the gods would defend the walls of the city.',
+        'They burned the suburbs outside the walls so that the enemy would have no shelter.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the people’s first thought was weapons, that they looked toward the armory, that they saw the many breaches of the City of David, that they collected the waters of the lower pool, and that they counted the houses of Jerusalem and pulled some down to make the wall unattainable, as Isaiah 22:8b-10 records. Water was an important measure of defense, for without it a city cannot stand, yet nothing is said of their looking to Jehovah for deliverance.',
+      scriptures: ['Isaiah 22:8b-10']
+    },
+    {
+      id: 'ip1-ch18-maker-forgotten', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What did the people fail to do even while making a collecting basin for the waters of the old pool?',
+      options: [
+        'They did not provide water for the poor, who lived outside the walls of the city.',
+        'They did not give thanks to the priests, who had blessed their work on the walls.',
+        'They did not look at the grand Maker of it, nor see the One who formed it long ago.',
+        'They did not repair the temple, which had fallen into disrepair in those years.',
+        'They did not ask the king’s permission before tearing down the houses of the city for materials.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:11, which says that there would be a collecting basin made between the two walls for the waters of the old pool, but that the people would certainly not look at the grand Maker of it, nor see the One forming it long ago. The efforts to collect water remind us of Hezekiah’s action against the invading Assyrians, as 2 Chronicles 32:2-5 shows, yet the people in this prophecy were absolutely faithless and gave no thought to the Creator.',
+      scriptures: ['Isaiah 22:11', '2 Chronicles 32:2-5']
+    },
+    {
+      id: 'ip1-ch18-eat-drink', topic: 'living', src: 'ip-1-ch18',
+      stem: 'Instead of mourning, what attitude did the inhabitants of Jerusalem adopt?',
+      options: [
+        'They repented in sackcloth and begged Jehovah to turn away his anger from the city.',
+        'They divided their goods among the poor and prepared themselves for the life to come.',
+        'They gave themselves to feasting and drinking, saying: “For tomorrow we shall die.”',
+        'They sent their children into the mountains to hide until the siege had ended.',
+        'They appointed a fast and called the whole city to the temple to pray for deliverance.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I shows that Jehovah called for weeping, mourning, baldness, and the girding on of sackcloth at Isaiah 22:12, 13, but the people answered with exultation and rejoicing, the killing of cattle and the slaughtering of sheep, saying: “Let there be eating and drinking, for tomorrow we shall die.” The same attitude exists today among many who do not put faith in God and who, having no hope of a resurrection or of life in the future Paradise earth, pursue self-indulgence, as 1 Corinthians 15:32 shows.',
+      scriptures: ['Isaiah 22:12, 13', '1 Corinthians 15:32']
+    },
+    {
+      id: 'ip1-ch18-no-atonement', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What judgment did Jehovah of armies reveal concerning the error of Jerusalem?',
+      options: [
+        'That the error would be atoned for by the lambs offered in the temple.',
+        'That the error would be pardoned if the king humbled himself before Jehovah.',
+        'That the error would not be atoned for in their behalf until they had died.',
+        'That the error would be forgiven after seventy years of captivity in Babylon.',
+        'That the error would be forgotten when the city was rebuilt by the returning exiles.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:14: “‘This error will not be atoned for in your behalf until you people die,’ the Sovereign Lord, Jehovah of armies, has said.” Because of the hardheartedness of the people there would be no pardon, and calamity came twice upon unfaithful Jerusalem, first by Babylon and later by Rome. So too calamity will come upon unfaithful Christendom, whose members disown God by their works, as Titus 1:16 says and Revelation 18:5, 8, 21 indicates.',
+      scriptures: ['Isaiah 22:14', 'Titus 1:16']
+    },
+    {
+      id: 'ip1-ch18-shebna-tomb', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What was wrong with the steward Shebna, and what was he doing?',
+      options: [
+        'He was collecting the waters of the lower pool for his own household and gardens.',
+        'He was hewing out a splendid burial place for himself instead of attending to the nation.',
+        'He was selling the temple treasures to the Assyrians to buy peace for the city.',
+        'He was plotting with the priests to make himself king in place of Hezekiah.',
+        'He was building a new palace for himself out of the cedars of the house of the forest of Lebanon.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Shebna is ‘steward over the house,’ probably the house of King Hezekiah, and as such he has an influential position second only to the king, so much is expected of him, as 1 Corinthians 4:2 indicates. Yet when he should give first attention to the affairs of the nation, Shebna is pursuing glory for himself, having a luxurious tomb comparable to that of a king carved for himself high on a crag, as Isaiah 22:15, 16 records.',
+      scriptures: ['Isaiah 22:15, 16']
+    },
+    {
+      id: 'ip1-ch18-shebna-hurled', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What did Jehovah say would happen to Shebna because of his self-centeredness?',
+      options: [
+        'He would be struck with leprosy and driven out to live among the unclean outside.',
+        'He would be demoted to a secretary and made to serve the new steward in the palace.',
+        'He would be stoned by the people when they learned of his ambition for the throne.',
+        'He would be hurled away like a ball into a wide land, to die there without a tomb.',
+        'He would be handed over to the Assyrians and put to death before the city walls.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:17-19, where Jehovah says that he is hurling Shebna down with violent hurling and grasping him forcibly, that he will wrap him up tightly like a ball for a wide land, that there he will die, and that the chariots of his glory will become the dishonor of the house of his master. Because of his self-centeredness, Shebna would not have even an ordinary tomb in Jerusalem but would be hurled like a ball to die in a distant land, a warning to all entrusted with authority.',
+      scriptures: ['Isaiah 22:17-19']
+    },
+    {
+      id: 'ip1-ch18-eliakim-key', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'Who replaced Shebna, and what was placed upon his shoulder?',
+      options: [
+        'Eliakim the son of Hilkiah, on whose shoulder the key of the house of David was put.',
+        'Zedekiah the son of Josiah, on whose shoulder the sword of David was hung.',
+        'Isaiah the son of Amoz, on whose shoulder the scroll of judgment was laid.',
+        'Hilkiah the son of Eliakim, on whose shoulder the crown of the house of Judah was set.',
+        'Ahaz the son of Jotham, on whose shoulder the seal of the kingdom was fastened.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 22:20-22, where Jehovah says that he will call his servant Eliakim the son of Hilkiah, clothe him with Shebna’s robe, bind his sash about him, give his dominion into his hand, make him a father to the inhabitant of Jerusalem, and put the key of the house of David upon his shoulder, so that he must open without anyone’s shutting and shut without anyone’s opening. The Bible uses “key” to symbolize authority, government, or power, as Matthew 16:19 and Revelation 3:7, 8 illustrate.',
+      scriptures: ['Isaiah 22:20-22', 'Revelation 3:7, 8']
+    },
+    {
+      id: 'ip1-ch18-two-pegs', topic: 'bible', src: 'ip-1-ch18',
+      stem: 'What do the two symbolic pegs in Isaiah 22:23-25 represent?',
+      options: [
+        'The temple, a peg in a lasting place, and the palace, a peg that soon decays.',
+        'The priests, a peg of gold, and the prophets, a peg of silver that is broken.',
+        'The Davidic line, a lasting peg, and the house of Saul, a peg that has rotted away.',
+        'Judah, a peg driven into the temple, and Assyria, a peg that is pulled out.',
+        'Eliakim, a lasting peg and throne of glory, and Shebna, a peg that is hewn down.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that in Isaiah 22:23-25 the first peg is Eliakim, who will become “a throne of glory” to the house of his father Hilkiah and a lasting support to household vessels, that is, to others in the king’s service, as 2 Timothy 2:20, 21 illustrates. In contrast, the second peg refers to Shebna, and though he may seem secure he will be removed, and any who continue to look to him will fall.',
+      scriptures: ['Isaiah 22:23-25', '2 Timothy 2:20, 21']
+    },
+    {
+      id: 'ip1-ch18-modern-steward', topic: 'org', src: 'ip-1-ch18',
+      stem: 'How has the replacing of Shebna been mirrored in modern times?',
+      options: [
+        'The kings of the earth were replaced in 1919, and Christ began to rule over them.',
+        'The elders of Jerusalem were replaced in 607 B.C.E., and the exiles chose new ones.',
+        'The temple priesthood was restored in 1914, and a new high priest was installed.',
+        'Christendom was removed in 1918, and “the faithful steward, the discreet one” was appointed.',
+        'The scribes and Pharisees were removed in 70 C.E., and the church took their place among the people.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Christendom has long promoted herself as an appointed steward, the earthly representative of Jesus Christ, but just as Shebna brought dishonor on his father by seeking his own glory, Christendom’s leaders have brought dishonor on the Creator by amassing riches and power for themselves. Hence, when the time of judgment “to start with the house of God” came in 1918, Jehovah removed Christendom, and another steward was identified—“the faithful steward, the discreet one”—and appointed over Jesus’ earthly household, as 1 Peter 4:17 and Luke 12:42-44 show.',
+      scriptures: ['1 Peter 4:17', 'Luke 12:42-44']
+    },
+    {
+      id: 'ip1-ch18-shebna-later', topic: 'living', src: 'ip-1-ch18',
+      stem: 'What lesson do we learn from what later happened to Shebna?',
+      options: [
+        'Those who lose positions of service should withdraw from the congregation entirely.',
+        'Those who lose positions of service should keep serving Jehovah rather than be resentful.',
+        'Those who lose positions of service should seek a similar post among other believers elsewhere.',
+        'Those who lose positions of service should demand that the decision be reversed.',
+        'Those who lose positions of service should wait for the new steward to fail.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that we have no record of how the prophecy at Isaiah 22:18 about Shebna was fulfilled, but that when the Assyrian Rabshakeh demanded Jerusalem’s surrender, Hezekiah’s new steward Eliakim led the delegation while Shebna was at his side as secretary to the king, so evidently Shebna was still in the king’s service, as Isaiah 36:2, 22 shows. What a fine lesson for those who lose positions of service in God’s organization: rather than being bitter and resentful, they are wise to continue serving Jehovah in whatever capacity he allows, as Hebrews 12:6 counsels.',
+      scriptures: ['Isaiah 22:18', 'Isaiah 36:2, 22']
     }
   ];
 
