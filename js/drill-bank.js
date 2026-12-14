@@ -2587,6 +2587,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 3, pp. 28-42', title: '“My Chosen One, Whom My Soul Has Approved!”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001023',
       summary: 'Isaiah 42 sets the approved Servant beside a rejected one. Jehovah puts his spirit on his chosen one, who will not break a crushed reed or extinguish a dim flaxen wick but will bring forth justice to the nations—fulfilled in Jesus, approved at his baptism in 29 C.E. He is given as “a light of the nations,” opening blind eyes and freeing prisoners, and his disciples in turn are told: “You are the light of the world.” A new song of praise goes out from the islands and from Kedar. Jehovah keeps quiet for a long time, giving wrongdoers room to turn back, before he goes forth like a mighty warrior. Israel, by contrast, is a servant deaf and blind, plundered for failing to listen.'
+    },
+    'ip-2-ch04': {
+      pub: 'ip', ref: 'Volume II, chapter 4, pp. 43-56', title: '“You Are My Witnesses”!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001024',
+      summary: 'Isaiah 43 turns prophecy into a courtroom. Jehovah tells his repurchased people not to fear waters or fire, promises to gather their sons and daughters from north, south, sunrise, and sunset, and offers Egypt, Ethiopia, and Seba as a ransom for them. The nations are summoned to court, and their gods, unable to foretell anything, cannot produce a single witness. “You are my witnesses,” Jehovah declares, and in 1931 that name was taken publicly at Columbus, Ohio. Babylon’s bars will fall, a new thing will spring up with rivers in the desert, and Jehovah will wipe out transgressions for his own sake.'
     }
   };
 
@@ -38420,6 +38425,328 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that because of the unfaithfulness of her inhabitants, Jehovah allowed the land of Judah to be plundered and pillaged in 607 B.C.E., and the Babylonians burned Jehovah’s temple, desolated Jerusalem, and took the Jews captive, as 2 Chronicles 36:17-21 records. We should take to heart this warning example and never turn a deaf ear to Jehovah’s instructions or a blind eye to his written Word, but rather seek Jehovah’s approval by imitating Christ Jesus, making true justice known by what we say and do and serving as light bearers who praise the true God.',
       scriptures: ['2 Chronicles 36:17-21']
+    },
+    {
+      id: 'ip2-ch04-purpose-prophecy', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What does Jehovah accomplish by means of prophecy, beyond proving his Godship?',
+      options: [
+        'He proves his love for his covenant people, and they respond to him as his witnesses.',
+        'He establishes the line of kings who will rule in Jerusalem until the coming of the Messiah.',
+        'He fixes the exact dates of every world event, so that his servants may plan ahead.',
+        'He silences the nations, so that no one may ever speak against his chosen people.',
+        'He teaches his people the languages of the nations, so that they can preach in every land.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the ability to predict the future is one thing that distinguishes the true God from all false gods, but when Jehovah prophesies, he has more in mind than proving his Godship. As demonstrated in the opening verses of Isaiah 43:1-4, Jehovah makes prophecy a proof both of his Godship and of his love for his covenant people, and his people in turn are not to discern fulfilled prophecy and yet remain mute, for they are to bear testimony to what they have seen and to be Jehovah’s witnesses.',
+      scriptures: ['Isaiah 43:1-4']
+    },
+    {
+      id: 'ip2-ch04-blind-with-eyes', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'How does Jehovah describe Israel’s spiritual condition in Isaiah’s day?',
+      options: [
+        'As a people blind though eyes themselves exist and deaf though they have ears.',
+        'As a people who have forgotten the Law and turned to the gods of Egypt.',
+        'As a people who honor him with their lips while their heart is far from him.',
+        'As a people who are rich and increased with goods but lacking nothing at all.',
+        'As a people who have traded the glory of God for images of beasts and of unclean birds.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by Isaiah’s time Israel was in such a deplorable state that Jehovah considered the people spiritually disabled, and he said at Isaiah 43:8: “Bring forth a people blind though eyes themselves exist, and the ones deaf though they have ears.” Such people could serve Jehovah as his living witnesses only if their eyes and ears were miraculously opened, which Jehovah did by first administering severe discipline, sending the northern kingdom into exile in 740 B.C.E. and Judah in 607 B.C.E., and then liberating a repentant remnant in 537 B.C.E.',
+      scriptures: ['Isaiah 43:8']
+    },
+    {
+      id: 'ip2-ch04-not-afraid-repurchased', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What encouragement does Jehovah give the future exiles at Isaiah 43:1-3?',
+      options: [
+        '“Do not be afraid, for I have repurchased you,” and the waters and fire will not harm them.',
+        '“Do not be afraid, for I have chosen you,” and the temple will be rebuilt in their days.',
+        '“Do not be afraid, for I have taught you,” and their children will see the land of promise.',
+        '“Do not be afraid, for I have forgiven you,” and their enemies will be scattered like the dust.',
+        '“Do not be afraid, for I have remembered you,” and Babylon will fall without any battle.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:1-3a: “This is what Jehovah has said, your Creator, O Jacob, and your Former, O Israel: ‘Do not be afraid, for I have repurchased you. I have called you by your name. You are mine. In case you should pass through the waters, I will be with you; and through the rivers, they will not flood over you. In case you should walk through the fire, you will not be scorched, neither will the flame itself singe you. For I am Jehovah your God, the Holy One of Israel your Savior.’”',
+      scriptures: ['Isaiah 43:1-3']
+    },
+    {
+      id: 'ip2-ch04-creation-covenant', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'How is Jehovah Israel’s Creator, and what does that mean for their return?',
+      options: [
+        'The nation was formed from the dust of the earth, just as the first man Adam was formed.',
+        'The nation was chosen because of its size, and its return will prove that choice correct.',
+        'The nation was created anew at Sinai, and its return will restore the covenant made there.',
+        'The nation is his inheritance by conquest, and he must return it to its former owners.',
+        'The nation is his own creation through the Abrahamic covenant, and he will bring it home.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah has a special interest in Israel because the nation belongs to him, since it is his own personal creation in fulfillment of the Abrahamic covenant, as Genesis 12:1-3 shows. Psalm 100:3 thus says: “Know that Jehovah is God. It is he that has made us, and not we ourselves. We are his people and the sheep of his pasturage.” As Israel’s Creator and Repurchaser, Jehovah would bring his people safely back to their homeland, and impediments such as waters, flooding rivers, and fiery deserts would not hinder or harm them.',
+      scriptures: ['Genesis 12:1-3', 'Psalm 100:3']
+    },
+    {
+      id: 'ip2-ch04-new-creation', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'Who are the companions of spiritual Israel, and by whom were they prefigured?',
+      options: [
+        'The prophets of old, prefigured by the men who spoke in Jehovah’s name to Israel.',
+        'The priests of the temple, prefigured by the Levites in the sanctuary.',
+        'The nations of the earth, prefigured by the peoples who fought against Jerusalem.',
+        'The kings of the earth, prefigured by the rulers who showed favor to the Jews.',
+        'The great crowd of other sheep, prefigured by the mixed company of the Exodus.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s watchcare has extended to the great crowd of other sheep who have joined God’s spiritual nation, as Revelation 7:9 and John 10:16 show, and that these ones were prefigured by the vast mixed company that made the Exodus from Egypt along with the Israelites, as Exodus 12:38 shows, and also by the non-Jews who returned with the freed exiles from Babylon, as Ezra 2:1, 43, 55, 58 indicates.',
+      scriptures: ['Revelation 7:9', 'John 10:16', 'Exodus 12:38']
+    },
+    {
+      id: 'ip2-ch04-ransom-nations', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What ransom does Jehovah give in exchange for his people at Isaiah 43:3, 4?',
+      options: [
+        'Tyre, Sidon, and Philistia, whose merchants mourned when their great cities fell.',
+        'Babylon, Elam, and Media, which the armies of Cyrus laid completely waste.',
+        'Assyria, Arpad, and Hamath, whose gods could not save their cities from ruin.',
+        'Egypt, Ethiopia, and Seba, which the Persian Empire did later conquer in war.',
+        'Edom, Moab, and Ammon, which were taken by the sword of Nebuchadnezzar.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:3b, 4: “I have given Egypt as a ransom for you, Ethiopia and Seba in place of you. Owing to the fact that you have been precious in my eyes, you have been considered honorable, and I myself have loved you. And I shall give men in place of you, and national groups in place of your soul.” Jehovah promised to deliver his people by means of the armies of Media and Persia, and history confirms that the Persian Empire did conquer Egypt, Ethiopia, and nearby Seba, just as God foretold, as Proverbs 21:18 also indicates, and as the record at Isaiah 43:3, 4 states.',
+      scriptures: ['Isaiah 43:3, 4', 'Proverbs 21:18']
+    },
+    {
+      id: 'ip2-ch04-precious-honorable', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'How does Jehovah express his feelings toward the repurchased exiles?',
+      options: [
+        'He calls them humble and contrite and says that he will dwell among them forever.',
+        'He calls them holy and clean and says that he will present them before angels.',
+        'He calls them faithful and true and says that he will richly reward them.',
+        'He calls them wise and understanding and says that he will teach them.',
+        'He calls them precious and honorable and says that he certainly loves them.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah openly expresses his tender feelings toward the repurchased exiles, telling them that they are precious and honorable to him and that he loves them, as Jeremiah 31:3 also shows. He feels the same way, and even more so, toward his loyal servants today, for anointed Christians have been brought into a relationship with God not by birth but by the operation of God’s holy spirit following their personal dedication, as Jeremiah 31:31-34 and John 6:44 indicate.',
+      scriptures: ['Jeremiah 31:3', 'Jeremiah 31:31-34', 'John 6:44']
+    },
+    {
+      id: 'ip2-ch04-gather-four-directions', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'From where does Jehovah promise to gather his sons and daughters at Isaiah 43:5-7?',
+      options: [
+        'From the wilderness and the desert, from the rivers and from the valleys.',
+        'From the sunrising and the sunset, from the north and from the south of the earth below.',
+        'From Babylon and Egypt, from Assyria and from the land of the Chaldeans in the far north.',
+        'From the east and the west, from the mountains and from the sea islands.',
+        'From the nations round about, from the tents of Kedar and the villages of Edom.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:5-7: “Do not be afraid, for I am with you. From the sunrising I shall bring your seed, and from the sunset I shall collect you together. I shall say to the north, ‘Give up!’ and to the south, ‘Do not keep back. Bring my sons from far off, and my daughters from the extremity of the earth, everyone that is called by my name and that I have created for my own glory, that I have formed, yes, that I have made.’” Not even the remotest parts of the earth would be beyond Jehovah’s reach, as Jeremiah 30:10, 11 shows.',
+      scriptures: ['Isaiah 43:5-7', 'Jeremiah 30:10, 11']
+    },
+    {
+      id: 'ip2-ch04-name-attached', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'In what two ways does Jehovah relate his acts of deliverance to his name?',
+      options: [
+        'He gives his name to the city of Jerusalem and to the mountain where the temple stands.',
+        'He hides his name from the nations until the day when he delivers his people openly.',
+        'He writes his name on their foreheads and requires them to swear by it in his temple.',
+        'He reminds his people that they are called by his name and attaches it to his promises.',
+        'He reveals a new name to the prophets and commands the people to use it in worship always.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by reminding his people that they are called by his name, Jehovah confirms his promise to deliver Israel, as Isaiah 54:5, 6 shows, and what is more, Jehovah attaches his name to his promises of liberation. In so doing, he ensures that he will receive the glory when his prophetic word is fulfilled, and not even Babylon’s conqueror will be entitled to the honor due the one and only living God.',
+      scriptures: ['Isaiah 54:5, 6']
+    },
+    {
+      id: 'ip2-ch04-court-case', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What challenge does Jehovah put before the nations and their gods at Isaiah 43:9?',
+      options: [
+        'Let their gods bring gold and silver and lay it before the temple in Jerusalem.',
+        'Let their gods raise up a king who will rule over all the nations of the earth.',
+        'Let their gods defend the city of Babylon when the armies of Cyrus surround it.',
+        'Let their gods foretell the future and furnish witnesses to prove their Godship.',
+        'Let their gods explain the Law that was given to Moses on the mountain of Sinai long ago.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:9: “Let the nations all be collected together at one place, and let national groups be gathered together. Who of their gods is there among them that can tell this? Or can they cause us to hear even the first things? Let them furnish their witnesses, that they may be declared righteous, or let them hear and say, ‘It is the truth!’” In effect Jehovah says, Let your gods prove that they are gods by accurately foretelling the future, and as only the true God can prophesy unerringly, this test exposes all impostors, as Isaiah 48:5 shows.',
+      scriptures: ['Isaiah 43:9', 'Isaiah 48:5']
+    },
+    {
+      id: 'ip2-ch04-witnesses-declaration', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What does Jehovah reveal about himself when he commissions his witnesses at Isaiah 43:10-13?',
+      options: [
+        'That he dwells in a high and lofty place and looks with favor on the lowly one.',
+        'That no God was formed before him and that besides him there is no savior at all.',
+        'That he will make a new covenant with his people and write his law upon their hearts.',
+        'That his thoughts are higher than human thoughts, as the heavens are above the earth.',
+        'That he will send a messenger ahead of him to prepare the way before his face.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:10-13, where Jehovah says: “You are my witnesses, even my servant whom I have chosen, in order that you may know and have faith in me, and that you may understand that I am the same One. Before me there was no God formed, and after me there continued to be none. I—I am Jehovah, and besides me there is no savior.” He adds that there is no one effecting deliverance out of his own hand and asks, “I shall get active, and who can turn my hand back?”',
+      scriptures: ['Isaiah 43:10-13']
+    },
+    {
+      id: 'ip2-ch04-testimony-evidence', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What abundant testimony could Jehovah’s people present in his behalf?',
+      options: [
+        'Angels appeared at the temple to announce Babylon’s fall a century ahead.',
+        'The nations themselves had written down the predictions of their gods and their fulfillments.',
+        'The kings of Judah had recorded the exact dates of every feast in the temple archives.',
+        'The priests had preserved the ark of the covenant through every attack on the city.',
+        'Prophets foretold the exile and the deliverance, and Cyrus was named before birth.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in response to Jehovah’s words, the witness stand soon overflows with a joyful throng of witnesses whose testimony is clear and unassailable, for like Joshua they testify that everything Jehovah has spoken has come true and not one word has failed, as Joshua 23:14 shows. Still ringing in their ears were the words of Isaiah, Jeremiah, Ezekiel, and other prophets who foretold Judah’s exile and their deliverance, as Jeremiah 25:11, 12 records, and Judah’s deliverer, Cyrus, was named well before he was even born, as Isaiah 44:26-45:1 shows.',
+      scriptures: ['Joshua 23:14', 'Jeremiah 25:11, 12', 'Isaiah 44:26-45:1']
+    },
+    {
+      id: 'ip2-ch04-new-name-1931', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'When and how did the modern-day Witnesses take Jehovah’s name publicly?',
+      options: [
+        'In 1922, at a Los Angeles, California, convention, by the call “Advertise the King.”',
+        'In 1935, at a Washington, D.C., convention, by a talk identifying the great crowd of other sheep.',
+        'On July 26, 1931, at a Columbus, Ohio, convention, by the resolution “A New Name.”',
+        'In 1914, at a Pittsburgh assembly, by an announcement about the Kingdom.',
+        'In 1919, at a Cedar Point, Ohio, convention, by a resolution on the preaching work.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the 1920’s the Bible Students became increasingly aware of the deep significance of God’s name, Jehovah, and then on July 26, 1931, at a convention in Columbus, Ohio, the Society’s president, Joseph F. Rutherford, presented a resolution entitled “A New Name.” The words, “We desire to be known as and called by the name, to wit, Jehovah’s witnesses,” thrilled the conventioners, who approved the resolution with a resounding “Aye,” and since then Jehovah’s name has gained worldwide prominence, as Psalm 83:18 shows.',
+      scriptures: ['Psalm 83:18']
+    },
+    {
+      id: 'ip2-ch04-pupil-of-eye', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'How does Jehovah view those who bear his name honorably, and what does he remind Israel of?',
+      options: [
+        'He views them as the apple of his hand and recalls giving them the land of Canaan.',
+        'He views them as the seal on his arm and recalls making a covenant with David.',
+        'He views them as the pupil of his eye and recalls bringing them out of Egypt.',
+        'He views them as the firstfruits of his harvest and recalls the Passover.',
+        'He views them as the cornerstone of his house and recalls building the temple in Zion.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah cares for those who bear his name honorably, viewing them as the pupil of his eye, and he reminds the Israelites of this by telling them how he delivered them from Egypt and led them safely through the wilderness, as Deuteronomy 32:10, 12 shows. At that time there was no strange god among them, for they saw with their own eyes the utter humiliation of all the gods of Egypt, as Exodus 12:12 indicates, and mighty Babylon, whose landscape was dominated by at least 50 temples to false gods, would likewise be unable to check the hand of the Almighty.',
+      scriptures: ['Deuteronomy 32:10, 12', 'Exodus 12:12']
+    },
+    {
+      id: 'ip2-ch04-bars-fall', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What does Jehovah prophesy concerning Babylon at Isaiah 43:14-17?',
+      options: [
+        'That he will send a flood to Babylon and cause its temples to be swept entirely away.',
+        'That he will send a famine to Babylon and cause its merchants to flee the city.',
+        'That he will send to Babylon and cause the very bars of the prisons to come down.',
+        'That he will send an earthquake to Babylon and cause its walls to fall flat.',
+        'That he will send a plague to Babylon and cause its army to die in the streets.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:14-17, where Jehovah says: “For your sakes I will send to Babylon and cause the bars of the prisons to come down, and the Chaldeans in the ships with whining cries on their part.” He also describes himself as the One making a way through the sea itself and a roadway through strong waters, the One bringing forth the war chariot and the horse, of whom he says: “They will lie down. They will not get up. They will certainly be extinguished. Like a flaxen wick they must be put out.”',
+      scriptures: ['Isaiah 43:14-17']
+    },
+    {
+      id: 'ip2-ch04-euphrates-recede', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'How would Babylon’s defenses prove to be no obstacle to the Almighty?',
+      options: [
+        'Cyrus would make the Euphrates recede, allowing his warriors to enter the city.',
+        'Cyrus would divert the Tigris, allowing his warriors to approach from the desert side.',
+        'Cyrus would tunnel under the walls, allowing his warriors to enter without a fight.',
+        'Cyrus would bribe the guards, allowing his warriors to open the gates at night.',
+        'Cyrus would use siege towers, letting his warriors climb over the walls.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Babylon was like a prison to the exiles in that it prevented their return to Jerusalem, but Babylon’s defenses were no obstacle to the Almighty, the One who earlier made a way through the Red Sea itself and a roadway through strong waters, as Exodus 14:16 and Joshua 3:13 show. In a similar way, Jehovah’s agent Cyrus would make the mighty Euphrates recede, allowing his warriors entry into the city, and Chaldean merchants plying Babylon’s canals would whine in grief when their mighty capital fell.',
+      scriptures: ['Exodus 14:16', 'Joshua 3:13']
+    },
+    {
+      id: 'ip2-ch04-something-new', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'What “new” thing does Jehovah prophesy at Isaiah 43:18-21?',
+      options: [
+        'A temple greater than the first, filled with the glory of the God of Israel.',
+        'A king greater than David, who will rule over all the nations from Jerusalem forever.',
+        'A city whose walls are salvation and whose gates will never be shut at all.',
+        'A way through the wilderness and rivers in the desert for his chosen people there.',
+        'A covenant written on hearts of flesh rather than on tablets of stone.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:18-21: “Do not remember the first things, and to the former things do not turn your consideration. Look! I am doing something new. Now it will spring up. You people will know it, will you not? Really, through the wilderness I shall set a way, through the desert rivers. The wild beast of the field will glorify me, the jackals and the ostriches; because I shall have given water even in the wilderness, rivers in the desert, to cause my people, my chosen one, to drink.”',
+      scriptures: ['Isaiah 43:18-21']
+    },
+    {
+      id: 'ip2-ch04-remember-passover', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'Why did Jehovah tell his people not to remember “the first things”?',
+      options: [
+        'He wanted them to glorify him for something new that they would experience firsthand.',
+        'He wanted them to abandon the history of the kings, since it contained no further value.',
+        'He wanted them to ignore the prophets of old, since their words had all been fulfilled.',
+        'He wanted them to forget the sins of their fathers, which had brought on the exile.',
+        'He wanted them to stop observing the Passover, since it had lost its meaning for them.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in saying, “Do not remember the first things,” Jehovah is not suggesting that his servants erase his past acts of salvation from their minds, for many of these acts are part of Israel’s divinely inspired history, and Jehovah commanded that the escape from Egypt be remembered annually at the Passover, as Leviticus 23:5 and Deuteronomy 16:1-4 show. However, Jehovah now wants his people to glorify him on the basis of something new, something they would experience firsthand, including their deliverance from Babylon and their miraculous journey home.',
+      scriptures: ['Leviticus 23:5', 'Deuteronomy 16:1-4']
+    },
+    {
+      id: 'ip2-ch04-way-of-holiness', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'How did the remnant of spiritual Israel walk upon “the Way of Holiness” after 1919?',
+      options: [
+        'They entered the heavenly courts at once, where they serve before the throne of God.',
+        'They were led into a spiritual paradise and remain on that way while in this system.',
+        'They waited in Babylon until the very end, when the Kingdom would be established.',
+        'They settled in the land of Israel and rebuilt the temple according to the old pattern.',
+        'They traveled through the desert from Babylon to Jerusalem in a few months of hardship.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 1919 the remnant of spiritual Israel were freed from Babylonish captivity and set off on a route Jehovah had prepared for them, “the Way of Holiness,” as Isaiah 35:8 shows. Unlike the Israelites, they did not have to move through a burning desert from one geographical location to another, yet that way did lead the remnant of anointed Christians into a spiritual paradise, and they remain on it as long as they observe God’s standards of cleanness and holiness, joined by a great crowd of companions, as Isaiah 25:6 and Isaiah 65:13, 14 indicate.',
+      scriptures: ['Isaiah 35:8', 'Isaiah 25:6', 'Isaiah 65:13, 14']
+    },
+    {
+      id: 'ip2-ch04-weary-of-me', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'How had the Israel of Isaiah’s day failed Jehovah, according to Isaiah 43:22-24?',
+      options: [
+        'They had built too many altars and had neglected the worship at the temple.',
+        'They had turned to the gods of Assyria and had set up an image in the temple court.',
+        'They had stopped bringing sacrifices because the priests demanded too much of them.',
+        'They had refused to pay the tithes and had kept the firstfruits for their own use.',
+        'They had grown weary of him and had made him serve because of their many sins.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:22-24, where Jehovah says: “You have not called even me, O Jacob, because you have grown weary of me, O Israel. You have not brought me the sheep of your whole burnt offerings, and with your sacrifices you have not glorified me. I have not compelled you to serve me with a gift, nor have I made you weary with frankincense.” He concludes: “In reality you have compelled me to serve because of your sins; you have made me weary with your errors.”',
+      scriptures: ['Isaiah 43:22-24']
+    },
+    {
+      id: 'ip2-ch04-requirements-light', topic: 'living', src: 'ip-2-ch04',
+      stem: 'How do Jehovah’s requirements compare with those of the false gods?',
+      options: [
+        'His requirements are heavy, while the gods of the nations asked only for prayers.',
+        'His requirements are light, while Molech demanded the sacrifice of little children.',
+        'His requirements are secret, while the gods of the nations published their laws openly.',
+        'His requirements are for the priests only, while the gods of the nations asked all to serve.',
+        'His requirements are temporary, while the gods of the nations demanded lasting devotion.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s requirements are light when compared with those of false gods, for instance, the false god Molech demanded child sacrifice, something that Jehovah has never required, as Deuteronomy 30:11 and Micah 6:3, 4, 8 show. Sacrifice and frankincense were indeed required under the Law covenant, as was the sweet cane, or aromatic calamus, used in the holy anointing oil, but the Israelites had been neglecting these in temple service, and if they had spiritual perception they would never grow weary of Jehovah but would gladly offer him the fat, the best part of their sacrifices, as Leviticus 3:9-11, 16 indicates.',
+      scriptures: ['Deuteronomy 30:11', 'Micah 6:3, 4, 8', 'Leviticus 3:9-11, 16']
+    },
+    {
+      id: 'ip2-ch04-wiping-out', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'For what primary reason will Jehovah wipe out his people’s transgressions?',
+      options: [
+        'Because the seventy years of exile had been completed just as foretold.',
+        'Because of the merits of Abraham, Isaac, and Jacob, whom he loved long ago.',
+        'Because the nations had interceded for them and had pleaded their cause before him.',
+        'For his own sake, since his name is involved and must never be reproached.',
+        'Because of their deep contrition and their many sacrifices offered in the temple.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 43:25: “I—I am the One that is wiping out your transgressions for my own sake, and your sins I shall not remember.” This portion notes that the resulting divine mercy would not simply be because of Israel’s contrition but would be for Jehovah’s own sake, since his name is involved, for were he to abandon Israel to permanent exile, his own name would be reproached by onlookers, as Psalm 79:9 and Ezekiel 20:8-10 show.',
+      scriptures: ['Isaiah 43:25', 'Psalm 79:9', 'Ezekiel 20:8-10']
+    },
+    {
+      id: 'ip2-ch04-first-one-sinned', topic: 'bible', src: 'ip-2-ch04',
+      stem: 'Why can no Israelite prove himself to be “in the right” before Jehovah?',
+      options: [
+        'The prophets had all been killed, so no one remained to testify in their behalf.',
+        'The records of the nation were lost in the exile, so no one could prove his innocence.',
+        'All descend from Adam, the first one who sinned, and even their teachers erred.',
+        'The temple had been defiled, so no sacrifice could be offered to atone for their guilt.',
+        'The Law was given only to the priests, so the people never learned right.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that like all the nations of the world, Israel descends from Adam, “the first one,” and hence no Israelite can prove himself to be in the right. Even Israel’s spokesmen, or interpreters of the Law, had sinned against Jehovah and taught falsehoods, and in turn Jehovah would hand his entire nation over to destruction and to words of abuse and would profane all those officiating at his holy place, as Isaiah 43:25-28 shows.',
+      scriptures: ['Isaiah 43:25-28']
     }
   ];
 
