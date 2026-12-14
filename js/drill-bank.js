@@ -2452,6 +2452,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 5, pp. 49-60', title: 'Jehovah Humiliates Self-Exalted Ones',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000025',
       summary: 'Isaiah 2:6–4:1 describes a people full of foreign practices, trusting in silver, gold, horses, and chariots and bowing to the work of their own hands. On the day of Jehovah, haughty eyes must become low and Jehovah alone must be put on high; idolaters throw their gods to the shrewmice and the bats. The prophecy had a fulfillment in 607 B.C.E., parallels Christendom today, and points to the coming day of Jehovah, when only those who take refuge in Jehovah will hold up.'
+    },
+    'ip-1-ch06': {
+      pub: 'ip', ref: 'Chapter 6, pp. 61-72', title: 'Jehovah God Has Mercy on a Remnant',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000026',
+      summary: 'Isaiah 4:2-6 shows that the storm of Jehovah’s judgment on Judah would pass and a remnant would survive. “The sprouting of Jehovah” would restore the land to beauty; the escaped ones would be “holy to him” and “written down for life in Jerusalem.” The prophecy had a fulfillment in 537 B.C.E. and again from 1919, when Jehovah cleansed a repentant remnant, took them into his protective care as if under a booth, and blessed their restored spiritual estate.'
     }
   };
 
@@ -30291,6 +30296,216 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that Jehovah humiliates self-exalted ones, for in 607 B.C.E. he does indeed make the haughtiness of his chosen people bow down and cause their loftiness to become low. May true Christians never forget that “God opposes the haughty ones, but he gives undeserved kindness to the humble ones,” as James 4:6 records. The prophecy of Isaiah 2:11 thus stands as a warning to everyone who would exalt himself rather than taking refuge in Jehovah.',
       scriptures: ['James 4:6']
+    },
+    {
+      id: 'ip1-ch6-storm', topic: 'bible', src: 'ip-1-ch06',
+      stem: 'What does Isaiah foretell concerning Judah and Jerusalem after the storm of judgment?',
+      options: [
+        'That the surrounding nations would help Judah to repair its ruined cities.',
+        'That the people would be carried to Egypt rather than to the land of Babylon.',
+        'That the temple would be rebuilt immediately after the city had been destroyed.',
+        'That a remnant would survive, and the judgment would be tempered with mercy.',
+        'That the land would stay desolate forever, since the nation had broken its covenant.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that there is good news, for the storm of Jehovah’s righteous judgment will pass and a remnant will survive, so Jehovah’s judgment of Judah will be tempered with mercy. Isaiah’s inspired message recorded at Isaiah 4:2-6 looks ahead to this blessed time, and it is as if the sun breaks out from behind the clouds, for the scene shifts from the sights and sounds of judgment described at Isaiah 2:6–4:1 to a beautifully renewed land and people, as Isaiah 3:25 shows.',
+      scriptures: ['Isaiah 4:2-6']
+    },
+    {
+      id: 'ip1-ch6-sprout', topic: 'bible', src: 'ip-1-ch06',
+      stem: 'What does the Hebrew noun rendered “sprout” in “the sprouting of Jehovah” convey?',
+      options: [
+        'A shoot or branch, associated with prosperity, increase, and Jehovah’s blessing.',
+        'A thornbush of the desert, associated with the hardships of the exile in Babylon.',
+        'A root hidden underground, associated with the secret sins of the nation of Judah.',
+        'A stump left after a tree is cut, associated with the end of the Davidic line.',
+        'A flower that blooms only once, associated with the brief glory of Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah here speaks of restoration, for the Hebrew noun rendered “sprout” refers to that which springs up, a shoot, a branch, and it is associated with prosperity, increase, and blessings from Jehovah. Isaiah thus paints a picture of hope, since the approaching desolation will not last forever, and with Jehovah’s blessing the once-prosperous land of Judah will again bring forth abundant fruitage, as Isaiah 4:2 and Leviticus 26:3-5 show.',
+      scriptures: ['Isaiah 4:2']
+    },
+    {
+      id: 'ip1-ch6-messiah-sprout', topic: 'jesus', src: 'ip-1-ch06',
+      stem: 'How have some scholars understood the phrase “the sprouting of Jehovah”?',
+      options: [
+        'As a description of the high priest Joshua, who returned with the exiles from Babylon.',
+        'As an allusion to the Messiah, whom the Targums call “the Messiah of Jehovah.”',
+        'As a name for the temple, which would be rebuilt in the days of Zerubbabel.',
+        'As a reference to the city of Jerusalem, which would rise again from its ruins.',
+        'As a title for the remnant, who would sprout again in the land of their forefathers.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says some scholars suggest that the phrase “sprout of Jehovah” is an allusion to the Messiah, who would not appear until after the restoration of Jerusalem. In the Aramaic Targums, the paraphrase of this expression reads: “The Messiah of Jehovah.” Interestingly, the same Hebrew noun is later used by Jeremiah when he speaks of the Messiah as “a righteous sprout” raised up to David, as Jeremiah 23:5 and 33:15 record.',
+      scriptures: ['Jeremiah 23:5']
+    },
+    {
+      id: 'ip1-ch6-decoration', topic: 'bible', src: 'ip-1-ch06',
+      stem: 'What is meant by saying that the sprouting of Jehovah will “be for decoration and for glory”?',
+      options: [
+        'That the city walls would be ornamented with the shields of the returning exiles.',
+        'That the priests would wear embroidered garments at the restored festivals in Judah.',
+        'That the rebuilt temple would be decorated with the gold and silver brought back from Babylon.',
+        'That the land would be restored to former beauty, like a crowning jewel on the earth.',
+        'That the temple gates would be decorated for the dedication in the year 537 B.C.E.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the word “decoration” calls to mind the beauty of the Promised Land when Jehovah gave it to Israel centuries earlier, for it was so beautiful that it was considered “the decoration” or “jewel” of all the lands, as Ezekiel 20:6 shows. Isaiah’s words thus assure the people that the land of Judah will be restored to its former glory and beauty, and indeed it will be like a crowning jewel on the earth, as Isaiah 4:2 indicates.',
+      scriptures: ['Isaiah 4:2']
+    },
+    {
+      id: 'ip1-ch6-537', topic: 'bible', src: 'ip-1-ch06',
+      stem: 'How did Isaiah’s words come true in 607 B.C.E. and then in 537 B.C.E.?',
+      options: [
+        'The city fell to the Egyptians, and later the Greeks allowed the exiles to come home.',
+        'The Babylonians destroyed Jerusalem, and later the God of mercy let escaped ones return.',
+        'A famine emptied the land, and later the rains returned and the crops were abundant again.',
+        'The Romans destroyed the city, and later the apostles gathered the survivors in Galilee.',
+        'The Assyrians destroyed Jerusalem, and later the Persians permitted the people to rebuild.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the storm of judgment arrived in 607 B.C.E. when the Babylonians destroyed Jerusalem, and many Israelites perished, though some survived and were taken into exile; if it had not been for God’s mercy there would have been no survivors at all, as Nehemiah 9:31 says. Judah was left completely desolate, as 2 Chronicles 36:17-21 records, but then in 537 B.C.E. the God of mercy allowed escaped ones to return to Judah in order to restore true worship, as Ezra 1:1-4 and 2:1 show, and the land sprouted like the garden of Eden, as Ezekiel 36:34-36 indicates.',
+      scriptures: ['Ezra 1:1-4']
+    },
+    {
+      id: 'ip1-ch6-1919', topic: 'org', src: 'ip-1-ch06',
+      stem: 'What restoration has taken place in our day, and when?',
+      options: [
+        'In the spring of 1919 Jehovah had mercy on the remnant and released them from captivity.',
+        'In 1935 the great crowd was identified, and the spiritual estate became desolate again.',
+        'In 1975 the preaching work was reorganized, and the land sprouted abundantly once more again.',
+        'In 1879 the Watch Tower was first published, and true worship was fully restored at last.',
+        'In 1914 the Kingdom was established, and the anointed were taken to heaven.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that early in the 20th century the Bible Students, as Jehovah’s Witnesses were then known, came into spiritual captivity to “Babylon the Great,” the world empire of false religion, as Revelation 17:5 shows. But in the spring of 1919, Jehovah had mercy on this remnant of spiritual Israelites, as Galatians 6:16 calls them. He saw their repentance and their desire to worship him in truth, so he brought about their release from literal imprisonment and, more important, from spiritual captivity, and these escaped ones were restored to their God-given spiritual estate.',
+      scriptures: ['Revelation 17:5']
+    },
+    {
+      id: 'ip1-ch6-mercy-repentant', topic: 'god', src: 'ip-1-ch06',
+      stem: 'What comfort do Isaiah’s words about the remnant give to those who have erred seriously?',
+      options: [
+        'That only those who have never committed a serious sin can expect to receive Jehovah’s mercy.',
+        'That the elders alone decide whether a repentant sinner may receive God’s mercy.',
+        'That repentant ones can return to Jehovah, for he does not reject a contrite heart.',
+        'That Jehovah’s mercy is shown only to those who were born in the nation of Israel.',
+        'That a person who sins seriously can never again enjoy Jehovah’s favor and mercy.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although the Israelites as a nation turned against Jehovah, he had mercy on a repentant remnant, and we can draw comfort from knowing that even those who err seriously can return to Jehovah with hope. Repentant ones need not feel that they are beyond Jehovah’s mercy, for he does not reject a contrite heart, as Psalm 51:17 says. The Bible assures us that Jehovah is merciful and gracious, slow to anger and abundant in loving-kindness, and that as a father shows mercy to his sons, Jehovah has shown mercy to those fearing him, as Psalm 103:8, 13 records.',
+      scriptures: ['Psalm 51:17']
+    },
+    {
+      id: 'ip1-ch6-holy', topic: 'worship', src: 'ip-1-ch06',
+      stem: 'What did it mean for the remnant to “be holy to him”?',
+      options: [
+        'That they would be clean and pure in word and action, measuring up to his standard.',
+        'That they would receive a special inheritance of land among the tribes of Israel.',
+        'That they would live apart from all the other peoples in a separate part of the land.',
+        'That they would be exempt from the laws that applied to the rest of the nation of Israel.',
+        'That they would serve as priests in the restored temple in the city of Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah shows why Jehovah will have mercy on the remnant, for they will “be holy to him,” as Isaiah 4:3 records. Holiness means religious cleanness or purity and sacredness, and to be holy involves being clean, or pure, in word and action, to measure up to Jehovah’s standard of what is right and proper. Yes, Jehovah will have mercy on those who are holy to him, and he will allow them to return to the holy city, Jerusalem, as Nehemiah 11:1 indicates.',
+      scriptures: ['Isaiah 4:3']
+    },
+    {
+      id: 'ip1-ch6-written-down', topic: 'bible', src: 'ip-1-ch06',
+      stem: 'What sobering warning do the words “written down for life in Jerusalem” imply?',
+      options: [
+        'That only those whose fathers had served in the temple could return to the city.',
+        'That the names of the exiles had been preserved in Babylon for seventy long years of captivity.',
+        'That the returnees would keep living there only if they remained holy in God’s sight.',
+        'That the registers of the returning families would be kept by the priests alone.',
+        'That the returnees would be required to serve as soldiers for the Persian king.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the expression reminds us of the Jewish custom of keeping careful registers of Israel’s families and tribes, as Nehemiah 7:5 shows, and to be written in a register meant to be alive, for when a person died his name was removed. Other parts of the Bible speak of a figurative book containing the names of those whom Jehovah rewards with life, but this book receives names conditionally, for Jehovah can wipe out names, as Exodus 32:32, 33 and Psalm 69:28 record. Isaiah’s words thus imply a sobering warning, that the returnees may continue living in their restored land only if they remain holy in God’s sight.',
+      scriptures: ['Psalm 69:28']
+    },
+    {
+      id: 'ip1-ch6-book-of-life', topic: 'worship', src: 'ip-1-ch06',
+      stem: 'Whose names does Jehovah write in his “book of life”?',
+      options: [
+        'The names of all who were born into the nation of Israel in the days of Isaiah.',
+        'The names of those who gave generously toward the rebuilding of the walls.',
+        'The names of those who present their bodies holy to God and follow that course.',
+        'The names of the priests and Levites who served faithfully at the temple.',
+        'The names of the kings of Judah who walked faithfully in the ways of their father David.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that today, too, Jehovah notices our endeavors to be clean in mind and body as we present our bodies a sacrifice living, holy, acceptable to God, as Romans 12:1 urges, and all who follow such a life course are recorded by God in his “book of life,” the figurative record containing the names of those who are in line to receive everlasting life, either in heaven or on earth, as Philippians 4:3 and Malachi 3:16 show. Let us do our utmost to remain holy in God’s eyes, for then we may keep our names in that precious book, as Revelation 3:5 indicates.',
+      scriptures: ['Revelation 3:5']
+    },
+    {
+      id: 'ip1-ch6-cleansing', topic: 'god', src: 'ip-1-ch06',
+      stem: 'How would Jehovah cleanse the moral filth and bloodguilt of Jerusalem?',
+      options: [
+        'By allowing the people to fast for forty days and then to return to their homes.',
+        'By the rains that would wash the bloodstains from the streets of the city.',
+        'By means of the sacrifices that would be offered on the altar after the return.',
+        'By sending the priests to wash the courtyards of the temple with pure water.',
+        'By the spirit of judgment and by the spirit of burning down, through the exile.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah looks ahead to the time when God himself will have washed away the excrement, or moral filth, and cleansed the bloodstains, as Isaiah 4:4 records. How will this cleansing be effected? By “the spirit of judgment” and by “the spirit of burning down,” for the coming destruction of Jerusalem and the exile in Babylon will be blasts of God’s judgment and burning anger on an unclean nation. The remnant that survives these calamities and returns home will have been humbled and refined, which is why they will be holy to Jehovah, as Malachi 3:2, 3 shows.',
+      scriptures: ['Isaiah 4:4']
+    },
+    {
+      id: 'ip1-ch6-cloud-fire', topic: 'bible', src: 'ip-1-ch06',
+      stem: 'Of what are the “cloud,” the “smoke,” and the “flaming fire” reminiscent?',
+      options: [
+        'Of the fire that consumed the city when Nebuchadnezzar destroyed Jerusalem.',
+        'Of the smoke that rose from the altar of sacrifice in the courtyard of the temple each day.',
+        'Of the storms that swept across the land of Judah after the return from Babylon.',
+        'Of the pillar of fire and cloud by which Jehovah led and protected Israel from Egypt.',
+        'Of the lamps that burned day and night in the Most Holy of the temple of God.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the expressions “a cloud,” “a smoke,” and “a flaming fire” are reminiscent of how Jehovah cared for the Israelites after they left Egypt. A pillar of fire and cloud protected them from the pursuing Egyptians and led them in the wilderness, as Exodus 13:21, 22 and 14:19, 20, 24 record, and when Jehovah manifested himself at Mount Sinai, the mountain smoked all over, as Exodus 19:18 shows. The cleansed exiles, then, will not need to fear, for Jehovah will be their Protector, as Isaiah 4:5 indicates.',
+      scriptures: ['Exodus 13:21, 22']
+    },
+    {
+      id: 'ip1-ch6-booth', topic: 'god', src: 'ip-1-ch06',
+      stem: 'What did the promise of “a booth” mean for the cleansed remnant?',
+      options: [
+        'That the farmers would rest in the booths during the grain harvest in the restored land of Judah.',
+        'That the returning exiles would live in tents until the temple had been rebuilt.',
+        'That the city would be protected by a wall of fire against all of its enemies.',
+        'That they would build temporary shelters for the Festival of Booths each year.',
+        'That Jehovah would be their refuge from the heat of persecution and the storms of opposition.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says a booth, or hut, was often built in a vineyard or in a field to provide shelter from the burning sun of the dry season and from the cold and storms of the rainy season, as Jonah 4:5 shows. When faced with the scorching heat of persecution and the storms of opposition, the cleansed remnant will find Jehovah to be their Source of protection, security, and refuge, as Psalm 91:1, 2 and 121:5 record. So if they leave behind the unclean beliefs and practices of Babylon, submit to his cleansing, and remain holy, they will stay safe, as if in a booth of divine protection, as Isaiah 4:6 indicates.',
+      scriptures: ['Isaiah 4:6']
+    },
+    {
+      id: 'ip1-ch6-governments', topic: 'org', src: 'ip-1-ch06',
+      stem: 'Why have powerful governments been unable to stop the preaching work of God’s people?',
+      options: [
+        'Because the governments of the world have generally respected the freedom of religion everywhere.',
+        'Because the preaching work is carried out mainly in lands where it is not opposed.',
+        'Because the Witnesses have learned to work quietly and avoid attracting attention.',
+        'Because the number of the Witnesses has grown too large for any government to control.',
+        'Because Jehovah has placed his clean servants in a booth of protection no human can tear down.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that some of the most powerful governments in history have banned the preaching work of Jehovah’s Witnesses or have tried to eliminate them completely, yet the Witnesses have remained firm and have continued to preach without letup. Why have mighty nations been unable to put a stop to the activity of this relatively small and seemingly defenseless group of people? Because Jehovah has placed his clean servants in “a booth” of protection that no human can tear down, as Isaiah 4:6 shows.',
+      scriptures: ['Isaiah 4:6']
+    },
+    {
+      id: 'ip1-ch6-power-beyond-normal', topic: 'living', src: 'ip-1-ch06',
+      stem: 'What does having Jehovah as our Protector mean for us as individuals?',
+      options: [
+        'That our families will be spared the hardships that come upon our neighbors.',
+        'That he protects us spiritually and gives power beyond what is normal to endure trials.',
+        'That we will never experience the loss of a loved one in this system of things.',
+        'That we can expect the angels to remove every obstacle from our path today.',
+        'That we will enjoy a life completely free of poverty, sickness, disaster, and opposition.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that having Jehovah as our Protector does not mean that we have a problem-free life in this system of things, for many faithful Christians face severe adversities, such as poverty, natural disasters, war, sickness, and death. When facing such distresses, let us never forget that our God is with us, for he protects us spiritually, providing what we need, even “power beyond what is normal,” to endure trials faithfully, as 2 Corinthians 4:7 says. Safe in his presence, we need not fear, for nothing will be able to separate us from God’s love, as Romans 8:38, 39 shows.',
+      scriptures: ['2 Corinthians 4:7']
     }
   ];
 
