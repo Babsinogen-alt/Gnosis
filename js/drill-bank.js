@@ -2502,6 +2502,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 15, pp. 187-201', title: 'Jehovah’s Counsel Against the Nations',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000035',
       summary: 'Isaiah 14:24–17:6 records Jehovah’s counsel against the nations around his people. He swears to break the Assyrian and remove his yoke, and his stretched-out hand no one can turn back. Philistia is warned not to rejoice, for out of the root of the serpent comes a poisonous snake and a flying fiery snake, fulfilled when Hezekiah struck the Philistines to Gaza. Moab, descended from Lot yet long an enemy, is silenced: its cities mourn, its waters run with blood, and within three years its glory is disgraced. Yet in loving-kindness a throne is firmly established in the tent of David. Damascus becomes a decaying ruin, and Israel is left like a harvested field and a gleaned olive tree.'
+    },
+    'ip-1-ch16': {
+      pub: 'ip', ref: 'Chapter 16, pp. 205-216', title: 'Trust in Jehovah for Guidance and Protection',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000036',
+      summary: 'Isaiah 20:1-6 shows Judah tempted to look to Egypt and Ethiopia for protection against Assyria. Through a prophetic act, Isaiah walks naked and barefoot for three years as a sign that the king of Assyria would lead the captives of Egypt and the exiles of Ethiopia away stripped. Those who had hoped in those nations would be terrified and ashamed of the hope they had fled to. The lesson stands for today: human schemes and seeming strength cannot save, and the only real hope rests with Jehovah.'
     }
   };
 
@@ -32945,6 +32950,244 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says the grass of the land will dry up while the “waters of Dimon” become full of blood because of the slaughter of the Moabites, and the “waters of Nimrim” will become “sheer desolations,” in either a figurative sense or a literal sense, likely because enemy forces dam up their streams, as Isaiah 15:6-9 records. The prophecy also says that Eglath-shelishiyah, whose name may mean “A Heifer of Three Years Old,” will be like a sturdy young cow uttering pitiful cries of anguish, as Isaiah 15:5 shows.',
       scriptures: ['Isaiah 15:6-9', 'Isaiah 15:5']
+    },
+    {
+      id: 'ip1-ch16-egypt-hope', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'To which two nations were many in Judah inclined to look for protection?',
+      options: [
+        'They were inclined to look to Egypt and to Ethiopia for a bulwark against Assyria.',
+        'They were inclined to look to Philistia and Moab for soldiers to hold Jerusalem.',
+        'They were inclined to look to Damascus and to Hamath for chariots and for horsemen.',
+        'They were inclined to look to Tyre and to Sidon for ships to carry them over the sea.',
+        'They were inclined to look to Babylon and to Media for help against the Assyrian army.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that although the inhabitants of Judah are in a covenant relationship with Jehovah and should rely on him, many in the eighth century B.C.E. are more inclined to look to Egypt and Ethiopia, hoping that these two nations will provide a bulwark against the threatened Assyrian invasion. The prophet’s inspired words show that seeking refuge there will be disastrous, as Isaiah 20:1-6 indicates.',
+      scriptures: ['Isaiah 20:1-6']
+    },
+    {
+      id: 'ip1-ch16-david-crag', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'How did King David describe Jehovah, setting an example of trust?',
+      options: [
+        'He acknowledged: “Jehovah is my shepherd and my host, and he feeds me in the wilderness pasture.”',
+        'He acknowledged: “Jehovah is my light and my salvation, and I shall fear no man of war.”',
+        'He acknowledged: “Jehovah is my crag and my stronghold and the Provider of escape for me.”',
+        'He acknowledged: “Jehovah is my judge and my king, and he will deliver me from Egypt.”',
+        'He acknowledged: “Jehovah is my shield and my portion, and he has given me the land.”'
+      ],
+      answer: 2,
+      why: 'According to Isaiah’s Prophecy—Light for All Mankind I, the inhabitants of Judah should have followed the example of King David, who trusted in Jehovah rather than in the nations. David said: “Jehovah is my crag and my stronghold and the Provider of escape for me,” as recorded at 2 Samuel 22:2. The nation’s covenant relationship with God meant that he was entitled to their reliance, as Exodus 19:5, 6 states.',
+      scriptures: ['2 Samuel 22:2', 'Exodus 19:5, 6']
+    },
+    {
+      id: 'ip1-ch16-nineveh-blood', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'Why did the prophet Nahum describe Nineveh as “the city of bloodshed”?',
+      options: [
+        'Because the Assyrians sacrificed their own children to idols of stone in the gates of the city.',
+        'Because the Assyrians worshiped strength and fighting was regarded as the nation’s business.',
+        'Because the Assyrians had murdered the prophets who were sent to warn them of ruin.',
+        'Because the Assyrians had burned the temple of Jehovah and carried off its treasures.',
+        'Because the Assyrians had enslaved the ten tribes and forced them to build the palace.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I points to the Assyrians being known for their military might. Quoting the book Ancient Cities, it says that they “worshiped strength” and that “fighting was the business of the nation,” while the priests were “incessant fomenters of war.” It is with good reason, then, that the prophet Nahum described Nineveh, Assyria’s capital, as “the city of bloodshed,” as Nahum 3:1 records.',
+      scriptures: ['Nahum 3:1']
+    },
+    {
+      id: 'ip1-ch16-cruel-tactics', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'What cruel tactics did the Assyrians use against conquered peoples?',
+      options: [
+        'They built great walls around each defeated city and starved the people into surrender or flight.',
+        'They took only the priests and princes captive and left the common people undisturbed.',
+        'They sold whole populations into slavery and forbade them to speak their own language.',
+        'They led captives by hooks through noses or lips, blinded some, and raised mounds of heads.',
+        'They demanded a yearly tribute of gold and let each conquered king keep his own throne.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I describes the unusually cruel war tactics of the Assyrians. Carved reliefs show Assyrian warriors leading off captives by means of hooks stuck through the noses or the lips, and with spears they blinded some captives. One inscription tells of a conquest in which the army dismembered its captives and made two mounds outside the city, one of heads and the other of limbs, and the children of the conquered were burned in fire, giving point to the words of Isaiah 20:1-6 about the fate awaiting Egypt and Ethiopia.',
+      scriptures: ['Isaiah 20:1-6']
+    },
+    {
+      id: 'ip1-ch16-sargon', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'How was the Bible’s mention of King Sargon of Assyria vindicated?',
+      options: [
+        'Critics doubted that he existed, but Babylonian records listed him as a governor of Judah.',
+        'Critics doubted that he existed, but archaeologists later uncovered the ruins of his palace.',
+        'Critics doubted that he existed, but a clay tablet bearing his name was later found in Jerusalem.',
+        'Critics doubted that he existed, but the Greek historian Herodotus described his campaigns.',
+        'Critics doubted that he existed, but a statue of him was recovered from the temple of Dagon.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that in Isaiah’s day the Assyrian Empire reached an unprecedented level of power under King Sargon, whom historians refer to as Sargon II. For many years critics doubted the existence of this ruler, since they knew of no mention of him in secular sources. In time, however, archaeologists uncovered the ruins of Sargon’s palace, and the Bible’s account was vindicated, as the reference to Sargon at Isaiah 20:1 shows.',
+      scriptures: ['Isaiah 20:1']
+    },
+    {
+      id: 'ip1-ch16-tartan', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'What is meant by the term “Tartan” in the account of the attack on Ashdod?',
+      options: [
+        'It is the name of the Philistine king who ruled Ashdod when the city was captured.',
+        'It is the name of a month in the Assyrian calendar, when the campaign was launched.',
+        'It is not a name but a title for the commander in chief of the Assyrian army.',
+        'It is the name of the outer garment worn by the Assyrian king in battle.',
+        'It is not a name but a title for the priest who served in the temple of Dagon.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that “Tartan” is not a name but a title designating the commander in chief of the Assyrian army, likely the second most powerful person in the empire. That officer came to Ashdod when Sargon the king of Assyria sent him, and he proceeded to war against Ashdod and to capture it, as Isaiah 20:1 states.',
+      scriptures: ['Isaiah 20:1']
+    },
+    {
+      id: 'ip1-ch16-ashdod', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'For what reasons did Sargon order an attack on the Philistine city of Ashdod?',
+      options: [
+        'Philistia was an ally of Egypt, the city lay on the coastal road, and its king conspired.',
+        'The city had made a treaty with Judah and had sent soldiers to defend Jerusalem.',
+        'The city was the chief seaport of Phoenicia and controlled the trade in cedar wood.',
+        'The city had refused to pay tribute for three years and had killed Assyrian merchants and envoys.',
+        'The city had captured an Assyrian general and had put him to death in the temple.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Philistia was an ally of Egypt and that Ashdod, home to a temple of Dagon, was located on the road that runs along the coast from Egypt through Palestine, making its capture a preliminary step to the conquest of Egypt. In addition, Assyrian records report that Azuri, Ashdod’s king, was conspiring against Assyria, so Sargon had the rebellious king removed, as the brief notice at Isaiah 20:1 reflects.',
+      scriptures: ['Isaiah 20:1']
+    },
+    {
+      id: 'ip1-ch16-ahimiti', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'What happened after Sargon removed Azuri, the rebellious king of Ashdod?',
+      options: [
+        'He placed the city under the rule of Judah, but the people soon expelled the governor.',
+        'He made Ashdod a province of Egypt, but the Egyptian army quickly retook the city.',
+        'He left the throne empty for three years, but the people set up a king of their own.',
+        'He appointed a Philistine council of elders, but the council divided into rival factions.',
+        'He put Azuri’s younger brother Ahimiti on the throne, but another revolt broke out.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I relates that Sargon had the rebellious king Azuri removed and put the king’s younger brother Ahimiti on the throne. Still, that did not settle matters, for another revolt broke out, and this time Sargon took more forceful action and ordered an attack on Ashdod, which was besieged and conquered. Likely, the verse at Isaiah 20:1 alludes to this event.',
+      scriptures: ['Isaiah 20:1']
+    },
+    {
+      id: 'ip1-ch16-sackcloth', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'What prophetic act did Jehovah command Isaiah to perform?',
+      options: [
+        'He was to shave his head and burn his garments in the sight of the people of Jerusalem.',
+        'He was to break a clay jar at the gate of the city and pour its water on the ground.',
+        'He was to wear a wooden yoke and carry a basket of figs through the streets for a year.',
+        'He was to loosen the sackcloth from his hips and walk about naked and barefoot.',
+        'He was to lie on his side for many days and eat bread baked over dung.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I records Jehovah’s command: “Go, and you must loosen the sackcloth from off your hips; and your sandals you should draw from off your feet.” Isaiah complied and “proceeded to do so, walking about naked and barefoot,” as Isaiah 20:2 reports. Sackcloth is a coarse garment often worn by the prophets, sometimes in conjunction with a warning message, and it is also worn in times of crisis or upon hearing calamitous news, as 2 Kings 19:2 and Psalm 35:13 show.',
+      scriptures: ['Isaiah 20:2', '2 Kings 19:2']
+    },
+    {
+      id: 'ip1-ch16-naked-meaning', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'In what sense may Isaiah have walked “naked”?',
+      options: [
+        'The Hebrew word can mean partially clothed, so he may have kept his short tunic on.',
+        'The Hebrew word refers to captivity, so he dressed as a prisoner in chains.',
+        'The Hebrew word means stripped of all clothing, so he went entirely without garments.',
+        'The Hebrew word refers to mourning, so he wore only the sackcloth of a mourner.',
+        'The Hebrew word means barefoot, so he removed only the sandals from his feet.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I asks whether Isaiah really walked around naked in the sense of being without any protective covering at all, and answers that he did not necessarily do so. The Hebrew word translated “naked” can also refer to one’s being partially or scantily clothed, as the footnote at 1 Samuel 19:24 indicates. So Isaiah may have merely taken off his outer garment while retaining the short tunic commonly worn close to the body, a manner in which male captives are often represented in Assyrian sculptures.',
+      scriptures: ['1 Samuel 19:24']
+    },
+    {
+      id: 'ip1-ch16-captives', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'What did Isaiah’s three-year act foretell concerning Egypt and Ethiopia?',
+      options: [
+        'The king of Egypt would conquer Assyria and carry off its people into the desert.',
+        'The king of Assyria would make a treaty with them and leave their cities untouched.',
+        'The two nations would unite and place their armies under the command of Judah.',
+        'The Ethiopians would drive the Assyrians back and take possession of the whole coastal plain of Judah.',
+        'The king of Assyria would lead their captives away naked and barefoot, with buttocks stripped.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the meaning of Isaiah’s unusual action is not left in doubt, for Jehovah declared that just as his servant Isaiah walked about naked and barefoot three years as a sign and a portent against Egypt and against Ethiopia, so the king of Assyria would lead the body of captives of Egypt and the exiles of Ethiopia, boys and old men, naked and barefoot and with buttocks stripped, the nakedness of Egypt, as Isaiah 20:3, 4 states.',
+      scriptures: ['Isaiah 20:3, 4']
+    },
+    {
+      id: 'ip1-ch16-ashamed', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'How would the inhabitants of Judah react when Egypt and Ethiopia proved powerless?',
+      options: [
+        'They would be joyful, because Assyria would turn its weapons against Egypt alone.',
+        'They would be confident, because the Assyrians would spare the holy city of Jerusalem.',
+        'They would be terrified and ashamed of Ethiopia their hope and Egypt their beauty.',
+        'They would be angry and would stone the prophets who had warned them of danger.',
+        'They would be relieved, because they had never really trusted in those nations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I shows Jehovah prophetically describing the response of his people as they realize that Egypt and Ethiopia, their hoped-for refuge, has proved powerless before the Assyrians. They would “certainly be terrified and be ashamed of Ethiopia their looked-for hope and of Egypt their beauty,” and the inhabitant of the coastland would ask, “how shall we ourselves escape?” as Isaiah 20:5, 6 records.',
+      scriptures: ['Isaiah 20:5, 6']
+    },
+    {
+      id: 'ip1-ch16-egypt-beauty', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'What may have impressed the inhabitants of Judah about Egypt and Ethiopia?',
+      options: [
+        'Egypt’s fertile fields and Ethiopia’s gold mines impressed the wealthy merchants and traders of Judah.',
+        'Egypt’s libraries and Ethiopia’s schools of wisdom impressed the elders of Judah.',
+        'Egypt’s iron weapons and Ethiopia’s fleet of ships impressed the men of Judah.',
+        'Egypt’s priests and Ethiopia’s magicians impressed the court officials of Judah.',
+        'Egypt’s pyramids and temples and Ethiopia’s archers, chariots, and horsemen impressed them.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that Judah seemed like a mere strip of coastland compared with the powers of Egypt and Ethiopia, and that some of the inhabitants of “this coastland” were perhaps enamored with Egypt’s beauty, its impressive pyramids, towering temples, and spacious villas with gardens, orchards, and ponds. Its magnificent architecture seemed to be evidence of stability and permanence, and likely the Jews were also impressed by the archers, chariots, and horsemen of Ethiopia, as Isaiah 20:5, 6 indicates.',
+      scriptures: ['Isaiah 20:5, 6']
+    },
+    {
+      id: 'ip1-ch16-holy-seed', topic: 'bible', src: 'ip-1-ch16',
+      stem: 'What hope remained for Judah after her trust in other nations failed?',
+      options: [
+        'A new king from the house of David would drive the Assyrians out of the land.',
+        'A remnant would return from Egypt after seventy years of captivity there.',
+        'The priests would hide the ark and the nation would be restored within a year.',
+        'The whole nation would be preserved because of the faithfulness of King Ahaz.',
+        '“A tenth,” “a holy seed,” would be left, like the stump of a massive tree.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that any of God’s professed people inclined to trust in Egypt and Ethiopia had serious thinking to do, for it is far better to put their trust in Jehovah rather than in earthling man, as Psalm 25:2 and Psalm 40:4 urge. As things worked out, Judah suffered terribly at the hand of the king of Assyria and later saw her temple and capital destroyed by Babylon, yet “a tenth,” “a holy seed,” was left, like the stump of a massive tree, as Isaiah 6:13 foretold.',
+      scriptures: ['Psalm 25:2', 'Isaiah 6:13']
+    },
+    {
+      id: 'ip1-ch16-critical-times', topic: 'living', src: 'ip-1-ch16',
+      stem: 'Why does the warning about trusting in Egypt and Ethiopia have value for our day?',
+      options: [
+        'We live in the last days of the Gentile Times, so the warning applies only to rulers.',
+        'We live in a time of relative peace, so the warning applies only to the nations of the Middle East.',
+        'We live among many religions, so the warning is directed only to false worshippers.',
+        'We live in “critical times hard to deal with,” and calamities strike believers and unbelievers.',
+        'We live under the rule of the United Nations, so the warning has already been fulfilled.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I observes that the warning concerning the futility of trusting in Egypt and Ethiopia is not just dead history but has practical value for our day, for we are living in “critical times hard to deal with,” as 2 Timothy 3:1 says. Financial disasters, widespread poverty, political uncertainty, civil unrest, and small- or large-scale wars have devastating effects not only on those who spurn God’s rulership but also on those who worship Jehovah, so the question facing each one is, ‘To whom will I turn for help?’',
+      scriptures: ['2 Timothy 3:1']
+    },
+    {
+      id: 'ip1-ch16-nobles', topic: 'living', src: 'ip-1-ch16',
+      stem: 'Why is it better to take refuge in Jehovah than to trust in prominent humans?',
+      options: [
+        '“Better to take refuge in Jehovah than to trust in nobles,” for nobles are often unkind.',
+        '“Better to take refuge in Jehovah than to trust in nobles,” for nobles serve other gods.',
+        '“Better to take refuge in Jehovah than to trust in nobles,” for nobles soon forget their favors.',
+        '“Better to take refuge in Jehovah than to trust in nobles,” for man cannot direct his step.',
+        '“Better to take refuge in Jehovah than to trust in nobles,” for nobles demand a reward.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that some might be impressed by today’s financial wizards, politicians, and scientists who talk of solving man’s problems by human ingenuity and technology, but the Bible plainly states: “It is better to take refuge in Jehovah than to trust in nobles,” as Psalm 118:9 says. All man’s schemes for peace and security will come to naught for the reason Jeremiah gave: “It does not belong to man who is walking even to direct his step,” as Jeremiah 10:23 records.',
+      scriptures: ['Psalm 118:9', 'Jeremiah 10:23']
+    },
+    {
+      id: 'ip1-ch16-only-hope', topic: 'worship', src: 'ip-1-ch16',
+      stem: 'Where does the only hope for distressed humankind rest?',
+      options: [
+        'It rests with the scientists, who will soon solve the problems of food, disease, and energy.',
+        'It rests with the Creator, Jehovah, whose will endures after the world passes away.',
+        'It rests with the united nations, which will soon establish lasting peace on earth.',
+        'It rests with the wealthy nations, which will share their resources with the poor.',
+        'It rests with the churches, which will teach mankind to live together in harmony.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says it is imperative that servants of God not be unduly impressed by any seeming strength or wisdom of this world, as Psalm 33:10 and 1 Corinthians 3:19, 20 caution, for the only hope for distressed humankind rests with the Creator, Jehovah. Those who put their trust in him will be saved, as the apostle John wrote: “The world is passing away and so is its desire, but he that does the will of God remains forever,” at 1 John 2:17.',
+      scriptures: ['Psalm 33:10', '1 John 2:17']
     }
   ];
 
