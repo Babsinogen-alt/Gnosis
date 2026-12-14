@@ -2417,6 +2417,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 13, pp. 137-147', title: '“Describe the Temple”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017173',
       summary: 'Ezekiel’s vision of a glorious temple fills the last nine chapters of his book. It is not the great spiritual temple Paul described but a picture of Jehovah’s standards for pure worship, given to comfort the exiles, to move them to shame over their errors, and to assure them that pure worship would be restored and exalted.'
+    },
+    'rr-ch14': {
+      pub: 'rr', ref: 'Chapter 14, pp. 140-159', title: '“This Is the Law of the Temple”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017174',
+      summary: 'The temple vision gave the exiles practical lessons about Jehovah’s standards for pure worship — the exalted mountain, the lofty gates, the perimeter wall, the counsel to priests and chieftains — and it reassures us today that pure worship has been restored and that Jehovah blesses those who uphold his standards.'
     }
   };
 
@@ -27778,6 +27783,314 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Pure Worship of Jehovah—Restored At Last! marvels at Jehovah’s kindness in choosing that particular time to give Ezekiel a most extensive vision, one that would surely bring the faithful prophet a great deal of comfort and hope. Ezekiel had spent a quarter of a century in exile, the temple lay in ruins, and some 56 years of captivity still stretched ahead. Rather than leave his servant without hope, Jehovah transported him in vision back to his homeland, as Ezekiel 40:1-4 records and showed him a glorious temple, assurance that pure worship would be restored, and the timing of that gift reveals a God who is kind and considerate of his faithful servants.',
       scriptures: ['Ezekiel 40:1-4']
+    },
+    {
+      id: 'worship-rr14-law-of-temple', topic: 'worship', src: 'rr-ch14',
+      stem: 'Why did Jehovah twice emphasize in one verse, “This is the law of the temple”?',
+      options: [
+        'To teach that only by following divine standards could the people enjoy a renewed relationship with Jehovah.',
+        'To prove that the temple vision was a literal building plan that the exiles were to carry out.',
+        'To explain why the temple had to be rebuilt before the exiles could return to their homeland and restore the sacrifices.',
+        'To remind the priests that they alone could read the law aloud to the assembled congregation.',
+        'To show that the temple would be governed by the same law as the tabernacle of Moses.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Ezekiel did not see in vision the great spiritual temple that the apostle Paul discussed centuries later, and that the vision was designed to teach God’s people the importance of divine standards for pure worship. Only by following those standards could the people enjoy a renewed relationship with Jehovah. We may thus see why Jehovah twice emphasized this key thought in a single verse: “This is the law of the temple,” as Ezekiel 43:12 records.',
+      scriptures: ['Ezekiel 43:12']
+    },
+    {
+      id: 'worship-rr14-high-mountain', topic: 'worship', src: 'rr-ch14',
+      stem: 'What did the vision’s setting on a high mountain teach the people about pure worship?',
+      options: [
+        'That the mountains around Jerusalem would protect the city from its enemies.',
+        'That the temple would be built on the highest mountain in the land of Israel.',
+        'That pure worship should be exalted, lifted up, and held high above all else.',
+        'That only the priests and the chieftains would be allowed to approach Jehovah there.',
+        'That the exiles would have to climb a mountain to reach Jerusalem from Babylon.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the people would likely have associated the setting of Ezekiel’s vision with Isaiah’s heartwarming restoration prophecy, as Isaiah 2:2 shows, but seeing Jehovah’s house on such a lofty mountain taught them that pure worship should be exalted, lifted up, held high above all else. Of course, pure worship is naturally exalted, for it is an arrangement from the One who is “exalted far above all other gods,” as Psalm 97:9 says. But the people had not been doing their part, for centuries they had repeatedly allowed pure worship to become debased, abandoned, and polluted, so seeing God’s sacred house exalted surely moved righthearted ones to feel ashamed.',
+      scriptures: ['Isaiah 2:2']
+    },
+    {
+      id: 'bible-rr14-lofty-gates', topic: 'bible', src: 'rr-ch14',
+      stem: 'How tall were the gates that Ezekiel’s guide measured?',
+      options: [
+        'About 20 feet (6 m), the same height as the outer wall of the city of Jerusalem.',
+        'About 100 feet (30 m), with guard chambers built within the entryways of the gates.',
+        'About 50 feet (15 m), twice the height of the porch of Solomon’s temple there.',
+        'About 500 feet (150 m), so that they could be seen from every part of the city.',
+        'About 200 feet (60 m), making them the tallest structures anywhere in the whole vision.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that early in the vision Ezekiel watched his angelic guide measuring the gates, and those structures were about 100 feet (30 m) in height, as Ezekiel 40:14 shows. There were guard chambers within those entryways, and this detail was not without meaning for those who studied the plan, for Jehovah told Ezekiel, “Pay close attention to the entryway of the temple,” as Ezekiel 44:5 records.',
+      scriptures: ['Ezekiel 40:14']
+    },
+    {
+      id: 'worship-rr14-entryway', topic: 'worship', src: 'rr-ch14',
+      stem: 'Why did Jehovah tell Ezekiel to pay close attention to the entryway of the temple?',
+      options: [
+        'Because the priests had forgotten which direction the worshippers were to face.',
+        'Because the entryway was the only part of the temple that the exiles would ever see built.',
+        'Because the people had brought “uncircumcised in heart and flesh” into his house and profaned it.',
+        'Because the gates were made of cedars brought from Lebanon at great expense and were carved with cherubs.',
+        'Because a guard of Levites had abandoned the gate during the Babylonian siege.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah told Ezekiel, “Pay close attention to the entryway of the temple,” because the people had been bringing individuals who were “uncircumcised in heart and flesh” right into God’s sacred house of worship, and the result was that “they profane my temple,” as Ezekiel 44:5, 7 records. Jehovah hates hypocrisy, and his people had allowed hypocrisy to flourish in his house, so the gates and guard chambers taught that there must be no more of such abuses! The lofty standards for entry into God’s house must be upheld.',
+      scriptures: ['Ezekiel 44:5, 7']
+    },
+    {
+      id: 'living-rr14-uncircumcised-heart', topic: 'living', src: 'rr-ch14',
+      stem: 'What did it mean to be “uncircumcised in heart”?',
+      options: [
+        'The person had been raised in Babylon and did not know how to speak Hebrew.',
+        'The person was stubbornly rebellious and unresponsive to Jehovah’s direction and guidance.',
+        'The person had simply forgotten to bring the required offering to the temple.',
+        'The person belonged to a priestly family that had lost its official genealogy.',
+        'The person was a foreigner who had never lived in the land of Israel and knew nothing of its customs.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that those who were “uncircumcised in . . . flesh” had failed to obey a clear command from God that went back to the days of Abraham, as Genesis 17:9, 10 and Leviticus 12:1-3 show. But those who were “uncircumcised in heart” had a worse problem, for they were stubbornly rebellious and unresponsive to Jehovah’s direction and guidance. Such people should not have been allowed to enter Jehovah’s sacred house of worship, and the guard chambers in the visionary gates made that plain.',
+      scriptures: ['Genesis 17:9, 10']
+    },
+    {
+      id: 'bible-rr14-perimeter-wall', topic: 'bible', src: 'rr-ch14',
+      stem: 'How large was the perimeter wall around Ezekiel’s visionary temple?',
+      options: [
+        'It measured 5,000 reeds on each side, more than ten miles (16 km) in length.',
+        'It measured 500 reeds on each side, nearly a mile (1.6 km) long on every side.',
+        'It measured 50 reeds on each side, roughly 500 feet (150 m) in length.',
+        'It measured 100 reeds on each side, roughly 1,000 feet (300 m) in length.',
+        'It measured 1,000 reeds on each side, roughly two miles (3 km) along each of the four sides.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that another striking feature of the visionary temple was the wall around the entire temple area. Ezekiel states that the wall on each side was 500 reeds, or 5,100 feet (1,555 m), nearly a mile (1.6 km), as Ezekiel 42:15-20 shows, yet the temple buildings and courtyards formed a square that was only 500 cubits, or 850 feet (259 m), to a side, so there was a wide area surrounding the temple, enclosed by that outer wall.',
+      scriptures: ['Ezekiel 42:15-20']
+    },
+    {
+      id: 'worship-rr14-carcasses-kings', topic: 'worship', src: 'rr-ch14',
+      stem: 'What message did Jehovah convey by means of the wide perimeter around the visionary temple?',
+      options: [
+        'All spiritual prostitution and “the carcasses of their kings” must be kept far away from him.',
+        'The priests would need space to graze their animals between the gates and the altar.',
+        'The chieftains would have their own houses built within the sacred enclosure, close to the sanctuary.',
+        'There would be room for the thousands of worshippers who would come at the festivals.',
+        'The temple would one day be surrounded by a city larger than Jerusalem of Solomon’s day.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah used the wide perimeter in Ezekiel’s visionary temple to say, in effect: “Keep all such filth far away. Do not even let it near.” Jehovah declared: “Now let them put their spiritual prostitution and the carcasses of their kings far away from me, and I will dwell among them forever,” as Ezekiel 43:9 records, and “the carcasses of their kings” likely referred to idolatry. If the people kept their worship pure, Jehovah would bless them with his presence, but in ancient Jerusalem there had been only a wall between Jehovah’s temple and secular housing, as Ezekiel 43:8 shows.',
+      scriptures: ['Ezekiel 43:9']
+    },
+    {
+      id: 'org-rr14-levites-zadok', topic: 'org', src: 'rr-ch14',
+      stem: 'How did Jehovah deal with the Levites who had strayed and with the sons of Zadok?',
+      options: [
+        'He removed the sons of Zadok from office and gave their priestly duties to the Levites who returned from Babylon.',
+        'He forgave both groups without any correction, since the people had led them astray.',
+        'He forcefully corrected the Levites who strayed but commended the sons of Zadok who stayed faithful.',
+        'He deferred the whole matter until the Messiah would come and judge the priesthood himself.',
+        'He punished both groups alike, since all the priests had shared in the same idolatry.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah gave strong but loving counsel to the men who bore great responsibility among the people. He forcefully corrected the Levites who strayed far from him when the people lapsed into idolatry, whereas he commended the sons of Zadok, “who took care of the responsibilities of [his] sanctuary when the Israelites strayed,” dealing justly and mercifully with each group according to their actions, as Ezekiel 44:10, 12-16 records. Similarly, the chieftains of Israel received powerful correction, as Ezekiel 45:9 shows.',
+      scriptures: ['Ezekiel 44:10, 12-16']
+    },
+    {
+      id: 'org-rr14-chieftains-counsel', topic: 'org', src: 'rr-ch14',
+      stem: 'What did Jehovah’s correction of Israel’s chieftains reveal about men in positions of authority?',
+      options: [
+        'They were responsible only for military matters and not for the worship of the nation.',
+        'They were above counsel once they had been appointed by Jehovah himself.',
+        'They were to be judged only by the high priest and never by the prophets.',
+        'They had to answer to Jehovah for the way they handled their responsibilities.',
+        'They could delegate their accountability to the Levites who served under them.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah thus clearly revealed that men in positions of authority and oversight had to answer to him for the way they handled their responsibilities. They were not above counsel, correction, and discipline; on the contrary, they were to take the lead in upholding Jehovah’s standards, and the chieftains of Israel received powerful correction to that end, as Ezekiel 45:9 records.',
+      scriptures: ['Ezekiel 45:9']
+    },
+    {
+      id: 'org-rr14-returning-exiles-applied', topic: 'org', src: 'rr-ch14',
+      stem: 'How did faithful men among the returning exiles apply the lessons of the temple vision?',
+      options: [
+        'They taught that pure worship must be exalted and insisted that its standards be respected.',
+        'They allowed foreigners to serve as priests so that the nations would join them.',
+        'They rebuilt the visionary temple exactly according to Ezekiel’s measurements.',
+        'They abolished the hereditary priesthood and gave its duties to the chieftains of the tribes of Israel.',
+        'They moved the temple to a high mountain outside Jerusalem, as the vision showed.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that such faithful men as the prophets Haggai and Zechariah, the priest and copyist Ezra, and the governor Nehemiah all worked hard to teach the people principles like those conveyed in Ezekiel’s temple vision, as Ezra 5:1, 2 shows. They taught the people that pure worship must be exalted and must take precedence over material concerns and selfish pursuits, as Haggai 1:3, 4 indicates, and they insisted that the standards for participating in pure worship be respected, for Ezra and Nehemiah forcefully counseled the people to put away their foreign wives, as Ezra 10:10, 11 and Nehemiah 13:23-27, 30 record.',
+      scriptures: ['Ezra 5:1, 2']
+    },
+    {
+      id: 'worship-rr14-haggai-priority', topic: 'worship', src: 'rr-ch14',
+      stem: 'What did Haggai teach the returned exiles about priorities?',
+      options: [
+        'That pure worship must take precedence over material concerns and selfish pursuits.',
+        'That the temple could wait until every family had finished building its own house in Jerusalem.',
+        'That the people should store their grain in the temple storerooms for safekeeping.',
+        'That the festivals should be suspended until the city walls had been completed.',
+        'That only the wealthy should contribute to the rebuilding of Jehovah’s house.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the faithful men of the return, including the prophets Haggai and Zechariah, taught the people that pure worship must be exalted and must take precedence over material concerns and selfish pursuits, as Haggai 1:3, 4 records, where Jehovah asked whether it was the time for the people to dwell in their paneled houses while his house lay waste. The exiles who responded to such teaching were blessed for putting Jehovah’s worship first.',
+      scriptures: ['Haggai 1:3, 4']
+    },
+    {
+      id: 'bible-rr14-blessing-return', topic: 'bible', src: 'rr-ch14',
+      stem: 'How did Jehovah bless the exiles who began to follow his standards after the return?',
+      options: [
+        'He extended the borders of Israel to the size they had been under King Solomon.',
+        'He removed the Persian governor from office and made the high priest the ruler of the whole province of Judah.',
+        'He gave them back the wealth that Nebuchadnezzar had taken from the temple.',
+        'He caused the land to enjoy spiritual prosperity, health, and order it had not seen for a long time.',
+        'He kept the surrounding nations from trading with them so that they would stay separate.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in response Jehovah did bless his people, for the land enjoyed a measure of spiritual prosperity, health, and order that it had not seen in a long time, as Ezra 6:19-22 and Nehemiah 8:9-12 and 12:27-30, 43 show. Why? Because the people finally began to follow Jehovah’s righteous standards for pure worship, and the lessons of the visionary temple found their way into many responsive hearts.',
+      scriptures: ['Nehemiah 8:9-12']
+    },
+    {
+      id: 'worship-rr14-two-benefits', topic: 'worship', src: 'rr-ch14',
+      stem: 'In what two ways did Ezekiel’s temple vision benefit the exiles, and us today?',
+      options: [
+        'It gave them a prophecy of the Messiah’s birth and a description of the blessings of the coming Paradise earth.',
+        'It gave them practical lessons about Jehovah’s standards and prophetic reassurance of restoration.',
+        'It gave them a building plan and a calendar of the festivals they were to keep.',
+        'It gave them a promise of political independence and a warning against foreign alliances.',
+        'It gave them the measurements of the temple and the names of the priests who would serve.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! summarizes the matter this way: Ezekiel’s vision of the temple benefited the exiles in two vital ways. (1) It taught them practical lessons about the standards for pure worship and about how they should uphold those standards. (2) It provided prophetic reassurance, foretelling that pure worship would be restored and further foretelling how Jehovah would bless his people as long as they practiced pure worship. Much as it benefited the Jewish exiles, this vision benefits us today in the same two ways, and Jehovah twice stressed the point in the words “This is the law of the temple,” as Ezekiel 43:12 records.',
+      scriptures: ['Ezekiel 43:12']
+    },
+    {
+      id: 'bible-rr14-last-days-1919', topic: 'bible', src: 'rr-ch14',
+      stem: 'How do we know that Ezekiel’s temple vision applies in our time?',
+      options: [
+        'Because the vision mentions the year 1914 in its opening verses about the altar and the sacrifices offered on it.',
+        'Because the vision describes the Kingdom Halls that God’s people would build in the last days.',
+        'Because the vision omits any mention of the Law, which was abolished at Pentecost.',
+        'Because the vision was addressed to the Gentiles, who make up most of the congregation today.',
+        'Because the vision’s high mountain matches Isaiah’s prophecy about “the final part of the days.”'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says we can be sure that the vision applies to us because of the similarity between Ezekiel’s vision of God’s sacred house on “a very high mountain,” as Ezekiel 40:2 shows, and Isaiah’s prophecy that “the mountain of the house of Jehovah” would be “firmly established above the top of the mountains,” as Isaiah 2:2-4 reads. Isaiah specifically tells us that his prophecy would see fulfillment during “the final part of the days,” or “the last days,” as Micah 4:1-4 likewise indicates, and these prophecies apply to the time in the last days ever since 1919 when pure worship is lifted up and restored, as if placed on a lofty mountain.',
+      scriptures: ['Isaiah 2:2-4']
+    },
+    {
+      id: 'worship-rr14-measurements-meaning', topic: 'worship', src: 'rr-ch14',
+      stem: 'Why does the vision contain so many detailed measurements?',
+      options: [
+        'To prove that the writer had been trained as a builder during his years of exile in Babylon.',
+        'To allow future generations to reconstruct the temple exactly as it was shown.',
+        'To indicate that the exiles would need many years and much help from the nations to complete such an ambitious project.',
+        'To show that the temple was larger than any building the Babylonians had ever made.',
+        'To stress that Jehovah sets the standards for worship and that the restoration is certain.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that as Ezekiel watches, the angelic man with a copper appearance takes detailed measurements of the temple, including the walls, the gates, the guard chambers, the courtyards, and the altar, as Ezekiel 40:1 to 42:20 and Ezekiel 43:13, 14 record, and the sheer volume of detail can be overwhelming to the reader. Think, though, of the vital points we can gain from such detail: Jehovah thereby powerfully stresses the importance of his standards, for it is he who sets them, not mere humans, and those who claim that it does not matter how God is worshipped are sadly mistaken. Furthermore, by measuring out the temple in detail, Jehovah provides assurance that the restoration of pure worship is an absolute certainty.',
+      scriptures: ['Ezekiel 43:13, 14']
+    },
+    {
+      id: 'org-rr14-wall-today', topic: 'org', src: 'rr-ch14',
+      stem: 'What does the visionary temple’s perimeter wall remind us of today?',
+      options: [
+        'That only baptized publishers may enter the Kingdom Hall for the meetings.',
+        'That the congregation should avoid any contact with people outside the truth.',
+        'That our places of worship should be built outside the cities, in quiet areas.',
+        'That we should keep all religious uncleanness far away from pure worship at all times.',
+        'That Kingdom Halls should be separated from one another by a wide distance of open ground.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the perimeter wall was a strong reminder that God’s people were to keep all religious uncleanness far away from pure worship, never contaminating God’s house, as Ezekiel 43:7-9 records. How we need the same counsel today! After God’s people were released from the long centuries of spiritual captivity in Babylon the Great, Christ appointed his faithful and discreet slave in 1919, and especially since then God’s people have worked hard to get rid of false doctrines and practices mixed with idolatry and paganism. Further, we do not even conduct secular business in our Kingdom Halls, keeping such mundane matters separate from our worship, as Mark 11:15, 16 indicates.',
+      scriptures: ['Ezekiel 43:7-9']
+    },
+    {
+      id: 'living-rr14-gates-today', topic: 'living', src: 'rr-ch14',
+      stem: 'What do the lofty gates of the visionary temple teach us today?',
+      options: [
+        'That the congregation should be careful to admit only people from the local area.',
+        'That Jehovah’s moral standards are high and no one gains his approval while leading a double life.',
+        'That only those who have reached a certain age may comment at the meetings.',
+        'That the elders should interview every visitor before he enters the Kingdom Hall.',
+        'That our Kingdom Halls should have impressive entrances and grounds so as to honor Jehovah in the community.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the lofty gates taught the Jewish exiles that Jehovah has very high moral standards, and if that was true in ancient times, it is even more important now that we worship in Jehovah’s great spiritual temple, for upright conduct free from hypocrisy is required, as Romans 12:9 and 1 Peter 1:14, 15 show. For example, unrepentant wrongdoers are removed from the congregation, as 1 Corinthians 5:11-13 says, and the guard chambers may remind us that no one is admitted who does not have divine approval, for a person who is leading a double life might enter a Kingdom Hall, but he cannot gain Jehovah’s approval until he makes things right with God, as James 4:8 indicates.',
+      scriptures: ['1 Corinthians 5:11-13']
+    },
+    {
+      id: 'living-rr14-standards-pressured', topic: 'living', src: 'rr-ch14',
+      stem: 'How should we respond when people say that Jehovah’s standards are out-of-date?',
+      options: [
+        'We should leave such questions to the elders and never form a personal conviction.',
+        'We should adjust our view to keep peace with the people of the community.',
+        'We should stop discussing moral matters altogether and speak only about the Kingdom hope and the resurrection.',
+        'We should agree with Jehovah, who does not lower his righteous standards under pressure.',
+        'We should wait until the congregation as a whole has discussed the matter publicly.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the Bible foretold that this world would become debased before the end, for “wicked men and impostors will advance from bad to worse, misleading and being misled,” as 2 Timothy 3:13 reads. More and more people today are being misled into thinking that Jehovah’s high standards are overly strict, out-of-date, or just wrong, and the discussion gives the example of God’s standards regarding homosexual conduct, warning us against approving of immoral conduct, as Romans 1:24-27, 32 shows. When confronted with such issues, we do well to picture Ezekiel’s visionary temple with those lofty gates and remember that Jehovah does not lower his righteous standards, regardless of pressures from this wicked world.',
+      scriptures: ['2 Timothy 3:13']
+    },
+    {
+      id: 'worship-rr14-courtyards', topic: 'worship', src: 'rr-ch14',
+      stem: 'What encouraging reminders do the temple’s courtyards hold for the “great crowd”?',
+      options: [
+        'They picture a joyful gathering where worshippers enjoy peaceful friendship with Jehovah.',
+        'They show that only those with an earthly hope may attend the annual festivals.',
+        'They show that the great crowd will serve as priests in the inner courtyard.',
+        'They prove that the great crowd must remain outside the congregation until the end.',
+        'They indicate that the great crowd will live in the temple buildings during the Millennium.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that when Ezekiel saw the temple’s broad outer courtyard, he must have been thrilled to think of how many happy worshippers of Jehovah could gather there, and those who make up the “great crowd” of worshippers in the outer courtyard of Jehovah’s spiritual temple find encouraging reminders in Ezekiel’s vision, as Revelation 7:9, 10, 14, 15 shows. Ezekiel saw that the courtyards were lined with dining rooms where worshippers could share in the communion sacrifices they had brought, as Ezekiel 40:17 records, so in a sense they could enjoy a meal with Jehovah God, a sign of peaceful friendship. Today we offer up “a sacrifice of praise” when we share in pure worship, as Hebrews 13:15 says, and we feel as did the sons of Korah: “A day in your courtyards is better than a thousand anywhere else!” as Psalm 84:10 reads.',
+      scriptures: ['Ezekiel 40:17']
+    },
+    {
+      id: 'org-rr14-priesthood', topic: 'org', src: 'rr-ch14',
+      stem: 'What can anointed Christians learn from the priesthood in Ezekiel’s vision?',
+      options: [
+        'That they should worship in a separate courtyard from the rest of the congregation.',
+        'That they alone may read the Scriptures aloud at the congregation meetings.',
+        'That they too must meet Jehovah’s standards and remain part of the “one flock.”',
+        'That they are exempt from counsel and discipline because of their heavenly hope.',
+        'That they will replace the elders as the teachers of the congregation in the last days.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel saw that the inner courtyard was accessible to the priests and Levites by means of gates like those that allowed the nonpriestly tribes to enter the outer courtyard, an effective way to remind that priestly class that they too had to meet Jehovah’s standards for pure worship. Today there is no hereditary priesthood among God’s servants, but anointed Christians are told, “You are ‘a chosen race, a royal priesthood,’” as 1 Peter 2:9 records, and they enjoy a special relationship with Jehovah as his adopted children, as Galatians 4:4-6 shows. At the same time, anointed ones note that the priests were subject to counsel and discipline, and all Christians do well to remember that we are part of “one flock” that serves under “one shepherd,” as John 10:16 says.',
+      scriptures: ['1 Peter 2:9']
+    },
+    {
+      id: 'org-rr14-chieftain-elders', topic: 'org', src: 'rr-ch14',
+      stem: 'What example does the chieftain in Ezekiel’s vision set for Christian elders?',
+      options: [
+        'He shows that elders should provide the sacrifices for the people out of their own funds.',
+        'He proves that only men from a particular tribe can serve as overseers among God’s people.',
+        'He shows that elders may decide for themselves which standards of worship to apply in their own congregations.',
+        'He shows that elders should hold authority over the priests in the congregation.',
+        'He was not of the priestly tribe and submitted to the priests while helping the people offer sacrifices.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in Ezekiel’s vision the chieftain is a fairly prominent figure; he is not of the priestly tribe, and in the temple setting he would have submitted to the lead of the priests, yet he clearly acts as an overseer among the people and assists them in providing sacrifices, as Ezekiel 44:2, 3 and 45:16, 17 and 46:2 show. So he is an example for Christian men today who carry a measure of responsibility in the congregation, for Christian elders, including traveling overseers, need to remain submissive to the anointed faithful slave, as Hebrews 13:17 says, and elders work hard to help God’s people offer their sacrifices of praise at Christian meetings and in the ministry, as Ephesians 4:11, 12 indicates. Elders also note the way Jehovah rebuked Israel’s chieftains for abusing their power, as Ezekiel 45:9 shows, and they do not expect to be above counsel and correction, but cherish any opportunity to be refined, as 1 Peter 5:1-3 says.',
+      scriptures: ['Hebrews 13:17']
+    },
+    {
+      id: 'kingdom-rr14-blessings-pictures', topic: 'kingdom', src: 'rr-ch14',
+      stem: 'Which two prophetic pictures does the vision use to portray Jehovah’s blessings?',
+      options: [
+        'A pillar of cloud by day and a pillar of fire by night above the sanctuary.',
+        'A host of angels and a multitude of worshippers from every one of the twelve tribes.',
+        'A flourishing vineyard and a threshing floor full of grain beside the temple.',
+        'A great mountain and a deep valley, with the temple standing between them.',
+        'A river flowing from the sanctuary and a land divided in an orderly, precise way.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in conclusion we should recall the one great event that takes place in Ezekiel’s vision: Jehovah comes to that visionary temple, and he promises his people that he will remain there for as long as they adhere faithfully to his standards for pure worship, as Ezekiel 43:4-9 records. The vision describes divine blessings by using two reassuring prophetic pictures: (1) a river flows from the temple sanctuary, bringing life and fertility to the land; and (2) the land is divided up in an orderly, precise way, with the temple and its grounds clearly in a central position. Today Jehovah has entered, refined, and approved a far more sacred system of worship, the great spiritual temple, as Malachi 3:1-4 shows.',
+      scriptures: ['Ezekiel 43:4-9']
     }
   ];
 
