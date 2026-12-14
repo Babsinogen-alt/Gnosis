@@ -2497,6 +2497,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 14, pp. 171-186', title: 'Jehovah Humbles an Arrogant City',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000034',
       summary: 'Isaiah 13:1–14:23 pronounces judgment on Babylon. Jehovah raises a signal on a mountain of bare rocks and summons “sanctified ones,” pagan armies set apart for his use, to bring the city down. Babylon’s river, walls, and stores cannot save her when the Medes attack and Cyrus diverts the Euphrates on the night of October 5/6, 539 B.C.E. The city becomes a haunt of desert creatures. Isaiah 14 records the proverbial saying against the Babylonian dynasty, whose pride reaches to the heavens but ends in Sheol without an honorable burial. The prophecy also points to Babylon the Great, the world empire of false religion.'
+    },
+    'ip-1-ch15': {
+      pub: 'ip', ref: 'Chapter 15, pp. 187-201', title: 'Jehovah’s Counsel Against the Nations',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000035',
+      summary: 'Isaiah 14:24–17:6 records Jehovah’s counsel against the nations around his people. He swears to break the Assyrian and remove his yoke, and his stretched-out hand no one can turn back. Philistia is warned not to rejoice, for out of the root of the serpent comes a poisonous snake and a flying fiery snake, fulfilled when Hezekiah struck the Philistines to Gaza. Moab, descended from Lot yet long an enemy, is silenced: its cities mourn, its waters run with blood, and within three years its glory is disgraced. Yet in loving-kindness a throne is firmly established in the tent of David. Damascus becomes a decaying ruin, and Israel is left like a harvested field and a gleaned olive tree.'
     }
   };
 
@@ -32674,6 +32679,272 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says in the book of Revelation we read of another Babylon, “Babylon the Great,” as Revelation 18:2 records. This organization, the world empire of false religion, has also shown a prideful, oppressive, and cruel spirit, and as a result she too has to face a “day of Jehovah” and be destroyed in God’s due time, as Isaiah 13:6 shows. Since 1919 the message has sounded around the earth: “Babylon the Great has fallen!,” as Revelation 14:8 records, and Jehovah’s final statement at Isaiah 14:22, 23 says he will sweep her with the broom of annihilation.',
       scriptures: ['Revelation 18:2', 'Isaiah 14:22, 23']
+    },
+    {
+      id: 'ip1-ch15-assyrian-oath', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'What did Jehovah of armies swear concerning the Assyrian?',
+      options: [
+        'He would send the Assyrian home in peace because he had unknowingly done God’s will.',
+        'He would turn the heart of the Assyrian king so that he would worship in the temple.',
+        'He would allow the Assyrian to take Jerusalem as he had taken Samaria.',
+        'He would give the Assyrian the treasures of the temple as a reward for his service.',
+        'He would break the Assyrian in his own land and tread him down on his mountains.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 14:24, 25, which says Jehovah of armies has sworn, saying: “Surely just as I have figured, so it must occur . . . in order to break the Assyrian in my land and that I may tread him down on my own mountains; and that his yoke may actually depart from upon them and that his very load may depart from upon their shoulder.” Not long after Isaiah utters this prophecy, the Assyrian threat is removed from Judah.',
+      scriptures: ['Isaiah 14:24, 25']
+    },
+    {
+      id: 'ip1-ch15-counsel', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'What is Jehovah’s “counsel,” and what is said about his stretched-out hand?',
+      options: [
+        'His promise to the patriarchs, which awaits the repentance of the nations.',
+        'His firm determination, a decree that no one can break up or turn back.',
+        'His loving advice, which the nations may accept or reject as they choose.',
+        'His judgment on Assyria alone, since the other nations will be spared.',
+        'His covenant with David, which he may revise if the king proves unfaithful.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 14:26, 27: “This is the counsel that is counseled against all the earth, and this is the hand that is stretched out against all the nations. For Jehovah of armies himself has counseled, and who can break it up? And his hand is the one stretched out, and who can turn it back?” Jehovah’s “counsel” is more than mere advice; it is his firm determination, his decree, as Jeremiah 49:20, 30 shows, and God’s “hand” is his applied power.',
+      scriptures: ['Isaiah 14:26, 27', 'Jeremiah 49:20']
+    },
+    {
+      id: 'ip1-ch15-time-of-end', topic: 'kingdom', src: 'ip-1-ch15',
+      stem: 'Since Jehovah’s hand is stretched out against “all the nations,” how do these prophecies apply today?',
+      options: [
+        'They applied only to the ancient nations and have no significance for our day.',
+        'They apply to the anointed only, since they alone face opposition from the nations.',
+        'They will apply during the thousand years, when the nations are finally released.',
+        'They apply to the angels, who will carry out the judgments on the nations.',
+        'They apply in principle during the time of the end, when God judges all kingdoms.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that while these prophecies of Isaiah are first fulfilled in ancient times, they also apply in principle during “the time of the end” when Jehovah stretches out his hand against all the kingdoms of the earth, as Daniel 2:44 and Revelation 19:11, 19-21 indicate. Long in advance the almighty God confidently reveals his counsel, and no one can turn back his stretched-out hand, as Psalm 33:11 and Isaiah 46:10 show.',
+      scriptures: ['Daniel 2:44', 'Psalm 33:11']
+    },
+    {
+      id: 'ip1-ch15-philistia-serpent', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'What warning did Jehovah give to Philistia in the year that King Ahaz died?',
+      options: [
+        'Do not mourn for your king, for another ruler will rise from the house of David.',
+        'Do not rejoice that the staff is broken, for from its root comes a fiery snake.',
+        'Do not make an alliance with Judah, for the Assyrians will surely conquer both lands.',
+        'Do not trust in your gods, for they will be carried away to Assyria as spoil.',
+        'Do not rebuild your cities, for an earthquake will throw down their walls again.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 14:28, 29: “In the year that King Ahaz died this pronouncement occurred: ‘Do not rejoice, O Philistia, any one of you, just because the staff of the one striking you has been broken. For out of the root of the serpent there will come forth a poisonous snake, and its fruit will be a flying fiery snake.’” King Uzziah had been like a serpent to the Philistines, and his staff kept striking that unfriendly neighbor, as 2 Chronicles 26:6-8 shows.',
+      scriptures: ['Isaiah 14:28, 29', '2 Chronicles 26:6-8']
+    },
+    {
+      id: 'ip1-ch15-hezekiah-snake', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'How did Hezekiah prove to be like “a flying fiery snake” to the Philistines?',
+      options: [
+        'He struck them down clear to Gaza and its territories, making them all his subjects.',
+        'He offered them a large tribute so that they would withdraw from the cities of Judah.',
+        'He allowed them to raid the lowlands until the Assyrians came and drove them away.',
+        'He sent an army to Egypt to ask for help against them instead of fighting them himself.',
+        'He made a treaty with them that allowed them to keep the cities they had captured.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in 746 B.C.E. King Ahaz dies and the young Hezekiah takes the throne, and if the Philistines feel that things will continue in their favor, they are sadly mistaken. A descendant of Uzziah, Hezekiah is like “a flying fiery snake,” rapidly darting to the attack, and 2 Kings 18:8 says: “It was he that struck down the Philistines clear to Gaza and also its territories.” According to the annals of Assyrian King Sennacherib, the Philistines become subjects of Hezekiah.',
+      scriptures: ['2 Kings 18:8']
+    },
+    {
+      id: 'ip1-ch15-lowly', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'What contrast does Isaiah 14:30 draw between “the lowly ones” and Philistia?',
+      options: [
+        'The lowly ones pay tribute to Philistia, which grows rich from their labor.',
+        'The lowly ones flee to the mountains, while Philistia occupies their cities.',
+        'The lowly ones are destroyed by the sword, while Philistia makes peace with Assyria.',
+        'The lowly ones are carried into exile, while Philistia keeps its fertile fields.',
+        'The lowly ones enjoy security and plenty, while Philistia suffers from famine.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that “the lowly ones,” the weakened kingdom of Judah, get to enjoy security and material plenty, while Philistia suffers famine, as Isaiah 14:30, 31 shows. Like Philistia, some nations today viciously oppose God’s worshipers, but with Jehovah’s support his people enjoy spiritual plenty, while their enemies suffer famine, as Isaiah 65:13, 14 and Amos 8:11 indicate.',
+      scriptures: ['Isaiah 14:30, 31', 'Isaiah 65:13, 14']
+    },
+    {
+      id: 'ip1-ch15-zion-foundation', topic: 'living', src: 'ip-1-ch15',
+      stem: 'What should Hezekiah tell the messengers of the nations who came seeking an alliance?',
+      options: [
+        'That Jehovah has laid the foundation of Zion, where the afflicted take refuge.',
+        'That the city would surely fall, so the messengers should leave before the siege.',
+        'That the gods of the nations were welcome in Jerusalem as a sign of friendship.',
+        'That the king would pay whatever tribute the Assyrians demanded for peace.',
+        'That Judah would join any alliance that could protect it from the Assyrian army.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I asks what anyone should say in answer to the messengers of the nation, as Isaiah 14:32 records, and answers that Hezekiah should not seek security in foreign alliances. He should tell them: “Jehovah himself has laid the foundation of Zion, and in her the afflicted ones of his people will take refuge.” The king must have full trust in Jehovah, for the foundation of Zion is firm and the city will survive as a safe haven from the Assyrian menace, as Psalm 46:1-7 shows.',
+      scriptures: ['Isaiah 14:32', 'Psalm 46:1-7']
+    },
+    {
+      id: 'ip1-ch15-modern-philistia', topic: 'org', src: 'ip-1-ch15',
+      stem: 'How have some nations today been like Philistia, and where are God’s people secure?',
+      options: [
+        'They have ignored religion altogether, so the Witnesses have had no opposition to face.',
+        'They have asked the Witnesses to serve as chaplains in their armies during wartime.',
+        'They have welcomed the Witnesses and given them legal protection in their constitutions.',
+        'They have banned and imprisoned Witnesses, but the lowly find refuge in God’s house.',
+        'They have allowed the Witnesses to preach only in the larger cities of their countries.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that like Philistia, some nations today viciously oppose God’s worshipers. Christian Witnesses of Jehovah have been confined in prisons and concentration camps, they have been banned, and a number have been killed, while opponents continue to “make sharp attacks on the soul of the righteous one,” as Psalm 94:21 records. However, when Jehovah stretches out his hand against the modern-day Philistines, these “lowly ones” will be secure in association with “the household of God,” of which Jesus is the sure foundation cornerstone, as Ephesians 2:19, 20 shows.',
+      scriptures: ['Psalm 94:21', 'Ephesians 2:19, 20']
+    },
+    {
+      id: 'ip1-ch15-moab-enmity', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'Why was Moab a longtime enemy of God’s people, even though the two peoples were related?',
+      options: [
+        'Moab hired Balaam to curse Israel and then used immorality and Baal worship to ensnare them.',
+        'Moab joined with Egypt to enslave Israel before Moses led the people out of bondage.',
+        'Moab built a temple to Jehovah in rivalry with the one that Solomon later built.',
+        'Moab refused to sell food to Israel when the nation passed through its territory in the wilderness.',
+        'Moab seized the ark of the covenant and carried it to the temple of Chemosh.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the Moabites are related to Israel, being descendants of Abraham’s nephew Lot, as Genesis 19:37 records, but despite that relationship Moab has a history of enmity with Israel. Back in the days of Moses, the king of Moab hired the prophet Balaam, hoping that he would curse the Israelites, and when that failed, Moab used immorality and Baal worship to ensnare Israel, as Numbers 22:4-6 and Numbers 25:1-5 show.',
+      scriptures: ['Genesis 19:37', 'Numbers 25:1-5']
+    },
+    {
+      id: 'ip1-ch15-moab-cities', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'Which Moabite cities does Isaiah’s pronouncement name, and what product of Kir-hareseth is mentioned?',
+      options: [
+        'Kir, Zoar, and Dibon are named, and Moab mourns for its jars of olive oil.',
+        'Boaz, Bamoth, and Nebo are named, and the Moabites mourn for their vessels of bronze.',
+        'Heshbon, Arad, and Bezer are named, and the Moabites mourn for their flocks of sheep.',
+        'Ar, Kir, and Dibon are named, and Moabites mourn for Kir-hareseth’s raisin cakes.',
+        'Ar, Rabbah, and Medeba are named, and the Moabites mourn for their stores of grain.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah’s prophecy is directed against numerous cities and locations in Moab, including Ar, Kir (or Kir-hareseth), and Dibon, as Isaiah 15:1b, 2a records. Moabites will mourn for Kir-hareseth’s raisin cakes, perhaps a principal product of the city, as Isaiah 16:6, 7 shows, and Sibmah and Jazer, famous for vine cultivation, will be smitten, as Isaiah 16:8-10 indicates.',
+      scriptures: ['Isaiah 15:1', 'Isaiah 16:6, 7']
+    },
+    {
+      id: 'ip1-ch15-moab-mourning', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'What mourning customs would the Moabites observe when judgment came?',
+      options: [
+        'They would tear down their temples and scatter the stones across the fields.',
+        'They would cry out to their gods night and day and offer their children in sacrifice.',
+        'They would fast for forty days and cover themselves with ashes from the altars.',
+        'They would gird themselves with sackcloth, shave their heads, and clip their beards.',
+        'They would leave their cities and wander in the wilderness as nomads for seven years.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Moabites will gird themselves with sackcloth, the garment of mourning, and they will shave their heads bald to symbolize shame and lamentation. Their beards will be “clipped,” showing extreme grief and humiliation, as Isaiah 15:2-4 records. Isaiah himself, certain of the fulfillment of these judgments, feels deep emotions, and like the vibrating strings of a harp his inward parts are moved with pity because of the message of woe against Moab, as Isaiah 16:11, 12 shows.',
+      scriptures: ['Isaiah 15:2-4', 'Isaiah 16:11, 12']
+    },
+    {
+      id: 'ip1-ch15-three-years', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'What time limit did Jehovah set for the judgment on Moab?',
+      options: [
+        'Within seven years, after the Assyrians had completed their war against Damascus.',
+        'Within seventy years, when the Medes and the Persians would destroy Babylon.',
+        'Within one generation, when the children of the exiles would return to the land.',
+        'Within forty days, after the prophet Jonah had preached in the streets of Dibon.',
+        'Within three years, as the years of a hired laborer, Moab would be disgraced.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 16:13, 14: “This is the word that Jehovah spoke concerning Moab formerly. And now Jehovah has spoken, saying: ‘Within three years, according to the years of a hired laborer, the glory of Moab must also be disgraced with much commotion of every sort, and those who remain over will be a trifling few, not mighty.’” In harmony with this, there is archaeological evidence that during the eighth century B.C.E. Moab suffered grievously and many of its sites were depopulated.',
+      scriptures: ['Isaiah 16:13, 14']
+    },
+    {
+      id: 'ip1-ch15-isaiah-pity', topic: 'worship', src: 'ip-1-ch15',
+      stem: 'How does Isaiah describe his own feelings about the judgment message against Moab?',
+      options: [
+        'He is indifferent, since the Moabites were not part of the covenant nation.',
+        'His inward parts are moved with deep pity, like the vibrating strings of a harp.',
+        'He is angry with Jehovah for showing mercy to a people who worshiped Chemosh.',
+        'He rejoices that the enemies of God’s people will finally receive their due reward.',
+        'He is afraid to deliver the message and asks Jehovah to send another prophet.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Isaiah himself, certain of the fulfillment of these judgments, feels deep emotions. Like the vibrating strings of a harp, his inward parts are moved with pity because of the message of woe against Moab, as Isaiah 16:11, 12 shows. The prophecy against Moab elsewhere includes a call for Moabite fugitives to take refuge, and it is in the midst of prophesying against Moab, at Isaiah 16:5, that Isaiah speaks of a throne firmly established in the tent of David.',
+      scriptures: ['Isaiah 16:11, 12', 'Isaiah 16:5']
+    },
+    {
+      id: 'ip1-ch15-christendom-moab', topic: 'org', src: 'ip-1-ch15',
+      stem: 'What organization today can be compared with ancient Moab, and why?',
+      options: [
+        'The United Nations, which descended from the League of Nations after the war.',
+        'The commercial powers, which trade in the wealth of the nations and grow rich.',
+        'Christendom, which claims first-century roots but promotes spiritual immorality.',
+        'The nations of the east, which have long opposed the preaching of the good news.',
+        'The Jewish nation, which returned to the land and rebuilt the temple in Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says there is today a worldwide organization similar to ancient Moab, namely Christendom, the principal part of “Babylon the Great,” as Revelation 17:5 records. Both Moab and Israel descended from Abraham’s father, Terah, and similarly Christendom, like the congregation of anointed Christians today, claims to have roots in the first-century Christian congregation, as Galatians 6:16 shows. However, Christendom, like Moab, is corrupt, promoting spiritual immorality and the worship of gods other than the one true God, as James 4:4 and 1 John 5:21 indicate.',
+      scriptures: ['Revelation 17:5', 'James 4:4']
+    },
+    {
+      id: 'ip1-ch15-throne', topic: 'kingdom', src: 'ip-1-ch15',
+      stem: 'What hope does Isaiah 16:5 hold out, and when was it fulfilled?',
+      options: [
+        'A son of David would rule in Jerusalem forever, fulfilled when Hezekiah took the throne.',
+        'A temple would be built in Moab, fulfilled when the Moabites turned to Jehovah’s worship.',
+        'In loving-kindness a throne would be established in the tent of David, fulfilled in 1914.',
+        'The throne of Assyria would be overthrown, fulfilled when Nineveh fell to the Medes.',
+        'The Moabites would be restored to their land, fulfilled when the exiles returned from Babylon.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 16:5: “In loving-kindness a throne will certainly be firmly established; and one must sit down upon it in trueness in the tent of David, judging and seeking justice and being prompt in righteousness.” In 1914 Jehovah firmly established the throne of Jesus, a Ruler in the line of King David, and Jesus’ kingship is an expression of Jehovah’s loving-kindness and, in fulfillment of God’s covenant with King David, will last forever, as Psalm 89:3, 4 and Luke 1:32 show.',
+      scriptures: ['Isaiah 16:5', 'Luke 1:32']
+    },
+    {
+      id: 'ip1-ch15-meek-leave', topic: 'living', src: 'ip-1-ch15',
+      stem: 'What have many meek ones done in response to Jehovah’s counsel against the modern-day “Moab”?',
+      options: [
+        'They have left modern-day “Moab” and have submitted themselves to Jesus to gain life.',
+        'They have remained in their churches and tried to reform them from within the membership.',
+        'They have waited for the churches to be destroyed before making any decision at all.',
+        'They have joined political parties that promise to defend religious freedom for all.',
+        'They have moved to remote areas where they can practice their beliefs without notice.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although Moab was eventually silenced and the same will happen to Christendom, there is hope for people in this modern-day “Moab.” Many meek ones have left modern-day “Moab” and have submitted themselves to Jesus in order to gain life, as Revelation 18:4 records, and how comforting for these to know that Jesus will “make clear to the nations what justice is,” as Matthew 12:18 and Jeremiah 33:15 show.',
+      scriptures: ['Revelation 18:4', 'Matthew 12:18']
+    },
+    {
+      id: 'ip1-ch15-damascus', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'How did Damascus cease to be a threat to Judah?',
+      options: [
+        'An earthquake destroyed the walls of Damascus, and its kings fled to the north.',
+        'Egypt attacked Damascus and carried its people into captivity along the Nile.',
+        'At Ahaz’ request Assyria warred against Damascus, conquered it, and exiled its people.',
+        'The Syrians were driven out by the Philistines, who took Damascus for themselves.',
+        'Damascus made peace with Judah and joined the league of nations that guarded the whole city.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Damascus, to the north of Israel, is “the head of Syria,” as Isaiah 7:8 records, and during the reign of King Ahaz of Judah, Rezin of Damascus in league with Pekah of Israel invaded Judah. At Ahaz’ request, however, Assyrian Tiglath-pileser III warred against Damascus, conquering it and exiling many of its inhabitants, and thereafter Damascus ceased to be a threat to Judah, as 2 Kings 16:5-9 and 2 Chronicles 28:5, 16 show.',
+      scriptures: ['Isaiah 7:8', '2 Kings 16:5-9']
+    },
+    {
+      id: 'ip1-ch15-israel-gleaning', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'To what did Jehovah compare the unfaithful northern kingdom in the pronouncement against Damascus?',
+      options: [
+        'To a tent without a shepherd, and to a flock that has been scattered by wild beasts.',
+        'To a field at harvest with little grain and an olive tree with most olives gone.',
+        'To a vineyard that has been twice pruned and yet still bears an abundance of grapes.',
+        'To a well that has been dug deep but that yields no water in the summer heat.',
+        'To a lamp that has run out of oil and that can no longer light the dark house.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that likely because of Israel’s alliance with Damascus, Jehovah’s pronouncement against Damascus also includes expressions of judgment against the unfaithful northern kingdom, as Isaiah 17:3-6 shows. Israel will become like a field at harvesttime with very little grain or like an olive tree from which most of the olives have been shaken from the branches, as Isaiah 17:4-6 indicates.',
+      scriptures: ['Isaiah 17:3-6']
+    },
+    {
+      id: 'ip1-ch15-dimon', topic: 'bible', src: 'ip-1-ch15',
+      stem: 'What does Isaiah say would happen to the waters of Dimon and of Nimrim?',
+      options: [
+        'The waters of Dimon would dry up for three years, and Nimrim would overflow its banks.',
+        'The waters of Dimon would heal the sick, and Nimrim would become a place of refuge.',
+        'The waters of Dimon would become full of blood, and Nimrim would become a desolation.',
+        'The waters of Dimon would be claimed by Assyria, and Nimrim would be given to Judah.',
+        'The waters of Dimon would be turned to wine, and Nimrim would become a fishing pool.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the grass of the land will dry up while the “waters of Dimon” become full of blood because of the slaughter of the Moabites, and the “waters of Nimrim” will become “sheer desolations,” in either a figurative sense or a literal sense, likely because enemy forces dam up their streams, as Isaiah 15:6-9 records. The prophecy also says that Eglath-shelishiyah, whose name may mean “A Heifer of Three Years Old,” will be like a sturdy young cow uttering pitiful cries of anguish, as Isaiah 15:5 shows.',
+      scriptures: ['Isaiah 15:6-9', 'Isaiah 15:5']
     }
   ];
 
