@@ -2442,6 +2442,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 2, pp. 11-21', title: 'A Father and His Rebellious Sons',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000022',
       summary: 'Isaiah 1:2-9 presents Jehovah as a loving father grieved by the revolt of his sons, the people of Judah. Even brute beasts know their owner, yet Judah did not behave understandingly. The prophecy describes the nation as sick from head to foot and its land as desolate, but Jehovah left a few survivors, a pattern that repeats in the return from Babylon, in the first-century “Israel of God,” and in the great crowd who survive Armageddon.'
+    },
+    'ip-1-ch03': {
+      pub: 'ip', ref: 'Chapter 3, pp. 22-36', title: '“Let Us Set Matters Straight”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000023',
+      summary: 'Isaiah 1:10-31 shows that Jehovah rejected the formalistic worship of Judah — sacrifices, festivals, and prayers offered by hands full of bloodshed. He invited the nation to wash, learn to do good, and set matters straight with him, promising that scarlet sins could become white as snow. The chapter ends with a dirge over Jerusalem, the refining of Jehovah’s people, and a warning that the idolater will be like dry tow in an unquenchable fire.'
     }
   };
 
@@ -29763,6 +29768,286 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that soon this world will face the battle of Armageddon, as Revelation 16:14, 16 shows. While this will be a crisis greater than either the Assyrian or the Babylonian invasion of Judah, greater even than the Roman devastation of Judea in 70 C.E., there will be survivors, as Revelation 7:14 indicates. How vital, then, that all consider carefully Isaiah’s words to Judah! They meant survival for faithful ones back then, and they can mean survival for believing ones today.',
       scriptures: ['Revelation 7:14']
+    },
+    {
+      id: 'ip1-ch3-sodom', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'Why does Jehovah address the rulers of Jerusalem as “dictators of Sodom”?',
+      options: [
+        'Because the citizens of Jerusalem had adopted the Canaanite way of dressing and eating.',
+        'Because the two cities had formed a political alliance against the Assyrian empire.',
+        'Because Sodom’s people were haughty and hardhearted as well as sexually perverted too.',
+        'Because the temple in Jerusalem had been built with materials taken from Sodom and Gomorrah.',
+        'Because the rulers of Jerusalem had actually been born and raised in the city of Sodom.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah’s withering reply begins: “Hear the word of Jehovah, you dictators of Sodom. Give ear to the law of our God, you people of Gomorrah,” as Isaiah 1:10 records. Sodom and Gomorrah were destroyed not only for their perverted sex practices but also for their hardhearted, haughty attitudes, as Genesis 18:20, 21 and 19:4, 5 and Ezekiel 16:49, 50 show. Isaiah’s audience must have been shocked to hear themselves compared to the people of those accursed cities, but Jehovah sees his people just as they are.',
+      scriptures: ['Isaiah 1:10']
+    },
+    {
+      id: 'ip1-ch3-sacrifices', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'What does Jehovah mean when he says he has “had enough” of the people’s sacrifices?',
+      options: [
+        'That he does not depend on sacrifices and found their halfhearted offerings repulsive.',
+        'That the Law had been changed so that sacrifices were no longer required of the people.',
+        'That the people had stopped bringing sacrifices altogether during a time of famine.',
+        'That the animals brought to the temple were sickly and unfit for the altar.',
+        'That the priests had begun to offer sacrifices on the high places instead of at the temple.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the people have forgotten that Jehovah does not depend upon their sacrifices, as Psalm 50:8-13 shows, for he does not need anything that humans may offer him. So if the people think they are doing Jehovah a favor by presenting halfhearted offerings, they are mistaken. Jehovah uses a powerful figure of speech at Isaiah 1:11, for the expression “I have had enough” may also be rendered “I am satiated” or “I am glutted,” and Jehovah felt utterly repulsed by those offerings.',
+      scriptures: ['Isaiah 1:11']
+    },
+    {
+      id: 'ip1-ch3-trampling', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'Why does Jehovah describe the people’s visits to his courtyards as “trampling”?',
+      options: [
+        'Because only the priests were authorized to walk in the inner courtyard of the temple.',
+        'Because the courtyards had not been repaired and were covered with rubble and stones.',
+        'Because the people brought their animals into the courts instead of leaving them outside.',
+        'Because they came out of mere formalism, going through the motions without pure motives.',
+        'Because the crowds were so large that many people could not enter the temple gates.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah declares: “When you people keep coming in to see my face, who is it that has required this from your hand, to trample my courtyards?” as Isaiah 1:12 records. Is it not Jehovah’s own law that requires the people to come in to see his face, as Exodus 34:23, 24 shows? Yes, but they come there out of mere formalism, simply going through the motions of pure worship, without pure motives, so to Jehovah their numerous visits amount to mere trampling that accomplishes nothing more than wearing away the floor.',
+      scriptures: ['Isaiah 1:12']
+    },
+    {
+      id: 'ip1-ch3-burden', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'Why did the Jews’ grain offerings, incense, and festivals become “a burden” to Jehovah?',
+      options: [
+        'Because the people brought far more than the Law required and wasted the surplus.',
+        'Because the festivals had been moved from Jerusalem to the cities of Samaria.',
+        'Because the Levites had grown too few to care for the many offerings brought in.',
+        'Because the people performed them for mere show while also resorting to spiritism as well.',
+        'Because the offerings were brought too late in the season to be acceptable to him at the festival.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that grain offerings, incense, Sabbaths, and solemn assemblies are all part of God’s Law to Israel, and the observances themselves are not wrong. The problem lies in doing them for mere show, and moreover the Jews are resorting to “uncanny power,” spiritistic practices, right along with their formal observance of God’s Law, as Isaiah 1:13, 14 records. Thus their acts of worship to Jehovah are “a burden” to him, and he says he has become tired of bearing them.',
+      scriptures: ['Isaiah 1:13, 14']
+    },
+    {
+      id: 'ip1-ch3-tired', topic: 'god', src: 'ip-1-ch03',
+      stem: 'How could Jehovah say that he had become “tired” of bearing his people’s worship?',
+      options: [
+        'He had to rest on the seventh day, as the account in Genesis explains.',
+        'He had grown old, as the long history of his dealings with Israel shows.',
+        'He was tired because the angels had ceased to assist him in his work on earth.',
+        'He had wearied himself by answering the many prayers of the nations of the earth.',
+        'He was using a vivid figure of speech to help us understand how he truly felt.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says how could Jehovah feel tired, after all, since he has an “abundance of dynamic energy” and “does not tire out or grow weary,” as Isaiah 40:26, 28 shows? Jehovah is using a vivid figure of speech to enable us to understand his feelings at Isaiah 1:14. Have you ever borne a heavy burden for so long that you were weary to the very bone and just longed to throw it off? That is how Jehovah feels about his people’s hypocritical acts of worship.',
+      scriptures: ['Isaiah 40:26, 28']
+    },
+    {
+      id: 'ip1-ch3-prayers', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'Why does Jehovah say that he hides his eyes and is not listening to the people’s prayers?',
+      options: [
+        'Because they were praying in the name of the false gods that they had adopted.',
+        'Because their hands were filled with bloodshed, violence, and oppression of the weak.',
+        'Because the priests had stopped offering the sacrifices that accompanied prayer.',
+        'Because the people were praying toward the wrong direction in the temple courts.',
+        'Because they had forgotten the words of the prayers that the Law required them to say.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah addresses the most intimate of all acts of worship: “When you spread out your palms, I hide my eyes from you. Even though you make many prayers, I am not listening; with bloodshed your very hands have become filled,” as Isaiah 1:15 records. Spreading out the palms is a gesture of supplication, but to Jehovah this stance has become meaningless, for violence is rampant in the land and oppression of the weak is commonplace, so for such abusive people to pray and ask for blessings is obscene.',
+      scriptures: ['Isaiah 1:15']
+    },
+    {
+      id: 'ip1-ch3-formalism', topic: 'living', src: 'ip-1-ch03',
+      stem: 'What modern trap does the example of Judah warn us against?',
+      options: [
+        'Attending too many meetings and neglecting the needs of our own families.',
+        'Giving generous donations to the congregation instead of helping the poor and the needy directly.',
+        'Studying the Bible with people who do not intend to become worshippers of Jehovah.',
+        'Accepting responsibilities in the congregation before we are spiritually ready.',
+        'Hiding a serious sin while increasing activity, as if works could counterbalance it.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Christendom has likewise failed to win God’s favor with her ceaseless repetition of vain prayers and her other religious works, as Matthew 7:21-23 shows. It is of vital importance that we do not fall into the same trap, for occasionally a Christian lapses into a practice of serious sin and then reasons that if he just hides what he is doing and increases his activity in the congregation, his deeds will somehow counterbalance his sin. Such formalistic works do not please Jehovah.',
+      scriptures: ['Matthew 7:21-23']
+    },
+    {
+      id: 'ip1-ch3-nine-commands', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'How are the nine commands of Isaiah 1:16, 17 arranged?',
+      options: [
+        'All nine are negative commands that forbid the people to enter the temple.',
+        'They are arranged in pairs, with each pair followed by a promise of reward.',
+        'The first four remove sin, and the last five are positive actions that bring blessing.',
+        'The first three concern the priests, and the remaining six concern the ordinary people.',
+        'All nine are positive commands that describe the work of the coming Messiah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that at Isaiah 1:16, 17 we find a string of nine imperatives, or commands. The first four are negative in the sense that they involve the removal of sin, namely wash yourselves, make yourselves clean, remove the badness of your dealings, and cease to do bad. The last five are positive actions that lead to receiving Jehovah’s blessing, namely learn to do good, search for justice, set right the oppressor, render judgment for the fatherless boy, and plead the cause of the widow.',
+      scriptures: ['Isaiah 1:16, 17']
+    },
+    {
+      id: 'ip1-ch3-hiding-sin', topic: 'living', src: 'ip-1-ch03',
+      stem: 'Why is it useless to conceal a serious sin from Jehovah?',
+      options: [
+        'Because nothing at all can be hidden from him, and covering over sin is itself a sin.',
+        'Because the sin will become evident when we answer at the congregation meetings.',
+        'Because the person who conceals a sin cannot share in the field ministry afterward.',
+        'Because the elders will eventually learn about it from other members of the congregation.',
+        'Because hidden sins are recorded in the congregation’s records for future generations.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says we can hide nothing from Jehovah, as Job 34:22 and Proverbs 15:3 and Hebrews 4:13 show. So his command, “Remove the badness of your dealings from in front of my eyes,” can only mean one thing, to cease doing bad. That means not attempting to conceal serious sins, for doing so is a sin in itself, and Proverbs 28:13 warns: “He that is covering over his transgressions will not succeed, but he that is confessing and leaving them will be shown mercy.”',
+      scriptures: ['Proverbs 28:13']
+    },
+    {
+      id: 'ip1-ch3-learn-good', topic: 'living', src: 'ip-1-ch03',
+      stem: 'Why does Jehovah say “learn to do good” and “search for justice”?',
+      options: [
+        'Because the people had never been told what Jehovah considered to be good.',
+        'Because the Law was too difficult for ordinary people to understand without help.',
+        'Because justice could be found only by consulting the prophets of the nation.',
+        'Because doing good and finding the just course require personal study of his Word.',
+        'Because the priests had failed to teach the people the requirements of the Law of Moses.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says there is much to learn from the positive actions Jehovah commands at Isaiah 1:17, for he does not merely say “do good” but “learn to do good.” It takes personal study of God’s Word to understand what is good in God’s eyes and to want to do it. Further, Jehovah does not merely say “render justice” but “search for justice,” for even experienced elders need to make a thorough search of God’s Word to find the just course in complex matters, and theirs too is the responsibility to “set right the oppressor,” as Acts 20:28-30 shows.',
+      scriptures: ['Isaiah 1:17']
+    },
+    {
+      id: 'ip1-ch3-widow-orphan', topic: 'org', src: 'ip-1-ch03',
+      stem: 'How do loving elders apply the commands about the fatherless boy and the widow?',
+      options: [
+        'They assign the widows to prepare meals for the assemblies and conventions.',
+        'They ask the fatherless boys to serve as ministerial servants at an early age.',
+        'They encourage such ones to bring their problems to the circuit overseer directly.',
+        'They arrange for such ones to be cared for by their nearest relatives only.',
+        'They render judgment for orphans and plead the cause of widows, protecting them.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the final two commands involve some of the more vulnerable of God’s people, orphans and widows, and the world is all too ready to take advantage of such individuals. Loving elders “render judgment” for the fatherless boys and girls in the congregation, helping them to receive justice and protection, and elders “plead the cause” of the widow or, as the Hebrew word can also mean, “strive” in her behalf, as Micah 6:8 and James 1:27 encourage. Really, all Christians want to be a source of refuge and comfort to the needy among us.',
+      scriptures: ['James 1:27']
+    },
+    {
+      id: 'ip1-ch3-set-straight', topic: 'god', src: 'ip-1-ch03',
+      stem: 'What does Jehovah mean by the invitation “let us set matters straight between us”?',
+      options: [
+        'That the sins of the people will be discussed publicly at the city gate.',
+        'That the nation may choose which of Jehovah’s laws it wishes to keep and observe.',
+        'That he challenges Israel to a court trial in which justice will be established.',
+        'That the people may present their case to the priests before the altar of the temple.',
+        'That he and his people will negotiate and each side will make concessions.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the invitation that opens Isaiah 1:18 is often misunderstood, as if both sides must make concessions to reach an accord. Not so! Jehovah bears no fault, least of all in his dealings with this rebellious, hypocritical people, as Deuteronomy 32:4, 5 shows. The verse speaks, not of a give-and-take discussion between equals, but of a forum to establish justice, and it is as if Jehovah here challenges Israel to a court trial.',
+      scriptures: ['Isaiah 1:18']
+    },
+    {
+      id: 'ip1-ch3-scarlet', topic: 'god', src: 'ip-1-ch03',
+      stem: 'What shows that Jehovah is willing to forgive even very serious sins?',
+      options: [
+        'He said that scarlet sins could become white as snow, and he forgave King Manasseh.',
+        'He allowed the people to offer extra sacrifices to atone for the very worst sins they had committed.',
+        'He promised that the temple would cleanse anyone who entered its courtyards.',
+        'He promised that the nation would never again be punished for its sins.',
+        'He announced that the sins of the nation would be transferred to the priests.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah’s capacity for forgiveness is unparalleled, as Psalm 86:5 shows, and he alone can take Israel’s sins that are “as scarlet” and cleanse them away, making them “white just like snow,” as Isaiah 1:18 records. No human effort, no formula of works, sacrifices, or prayers can remove the stain of sin. Those who find it hard to believe this in their own case do well to consider Manasseh, who sinned horribly for years, yet repented and was forgiven, as 2 Chronicles 33:9-16 shows.',
+      scriptures: ['Isaiah 1:18']
+    },
+    {
+      id: 'ip1-ch3-choice', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'What choice does Jehovah put before his rebellious people at Isaiah 1:19, 20?',
+      options: [
+        'To serve in the temple or to serve as soldiers in the army of the king of Judah.',
+        'To show willingness and eat the good of the land, or to be eaten by the sword.',
+        'To listen to the prophets or to consult the priests about the meaning of the Law.',
+        'To rebuild the walls of Jerusalem or to leave the city open to its enemies.',
+        'To remain in the land or to leave it and settle in the territory of their neighbors.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah emphasizes attitudes using another vivid figure of speech, for Judah’s choice is this: eat or be eaten. If they have an attitude of willingness to listen to and obey Jehovah, they will eat the good produce of the land, as Isaiah 1:19, 20 says. However, if they persist in their rebellious attitude, they will be eaten by the sword of their enemies, for the very mouth of Jehovah has spoken it. It seems almost unimaginable that a people would choose the sword over the mercy and abundance of a forgiving God.',
+      scriptures: ['Isaiah 1:19, 20']
+    },
+    {
+      id: 'ip1-ch3-dirge', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'What does Isaiah’s dirge over Jerusalem say about the city’s past?',
+      options: [
+        'That the city had been founded by the Jebusites and had never truly belonged to Israel.',
+        'That righteousness once lodged in her, especially under the rule of David and Solomon.',
+        'That the city had always been unfaithful to Jehovah since the days of the judges.',
+        'That the city had once been the capital of the ten tribes before they broke away.',
+        'That the temple had been built by foreign craftsmen rather than by faithful Israelites.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah begins an inspired poem in the style of a dirge: “O how the faithful town has become a prostitute! She was full of justice; righteousness itself used to lodge in her, but now murderers,” as Isaiah 1:21 records. Even before Israel existed, this city was called Salem, and over it ruled Melchizedek, whose name means “King of Righteousness,” as Hebrews 7:2 and Genesis 14:18-20 show. About 1,000 years later Jerusalem reached a peak under David and Solomon, when righteousness itself used to lodge in her.',
+      scriptures: ['Isaiah 1:21']
+    },
+    {
+      id: 'ip1-ch3-dross', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'Why does Isaiah compare Judah’s leaders to dross and to diluted beer?',
+      options: [
+        'Because they had neglected to collect the taxes that supported the temple worship.',
+        'Because they were worthless like impurities skimmed from silver and flavorless drink.',
+        'Because they had borrowed silver from the nations to pay the heavy tribute to Assyria.',
+        'Because they had allowed the markets of Jerusalem to be open on the Sabbath day.',
+        'Because they had become wealthy by trading in silver and in barley for beer.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says two vivid word pictures set the tone for what follows at Isaiah 1:22, 23. The smith at his forge skims the scummy dross from the molten silver and throws it away, and Israel’s princes and judges are like the dross, not the silver, so they need to be discarded. They have no more use than beer that has been diluted with water and lost its flavor, a beverage fit only to be poured down the drain, for they were lovers of bribes who did not render judgment for the fatherless boy.',
+      scriptures: ['Isaiah 1:22, 23']
+    },
+    {
+      id: 'ip1-ch3-refining', topic: 'kingdom', src: 'ip-1-ch03',
+      stem: 'What refining work did Jehovah foretell, and when did it occur in modern times?',
+      options: [
+        'He foretold the rebuilding of the temple, which occurred in the days of Zerubbabel.',
+        'He foretold the cleansing of the priesthood, which occurred during the Maccabean period.',
+        'He foretold the restoration of the Davidic kingdom, which began in the year 537 B.C.E. in Jerusalem.',
+        'He foretold a refining like smelting with lye, which occurred at the very end of World War I.',
+        'He foretold the destruction of Jerusalem, which occurred in the year 70 C.E.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah will smelt away his people’s scummy dross as with lye and remove all their waste products, as Isaiah 1:25 shows, for a refiner in ancient times often added lye to separate the dross from the precious metal. He does not see his people as completely wicked but will chastise them to the proper degree, as Jeremiah 46:28 says. The prophecy at Malachi 3:1-5 showed that God would again do a refining work, and this evidently happened at the end of World War I, when Jehovah inspected all those claiming to be Christians.',
+      scriptures: ['Isaiah 1:25']
+    },
+    {
+      id: 'ip1-ch3-1919', topic: 'org', src: 'ip-1-ch03',
+      stem: 'How has Isaiah 1:26 been fulfilled since 1919, and what does it mean for elders?',
+      options: [
+        'Jehovah has returned the anointed to the earth so that they can counsel their flocks.',
+        'Jehovah has restored the earthly city of Jerusalem as the center of all true worship.',
+        'Jehovah has raised up judges and counselors, who serve without lording it over the flock.',
+        'Jehovah has given the great crowd the authority to judge the nations at Armageddon.',
+        'Jehovah has appointed a single visible leader to direct the preaching work worldwide today.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in 1919 Jehovah’s modern-day people emerged from the period of testing, delivered from spiritual bondage to Babylon the Great, and God again blessed his people, bringing back for them judges and counselors, as Isaiah 1:26 and 32:1, 2 show. Today among the diminishing “little flock” and their increasing millions of “other sheep” companions there are thousands of such men, as Luke 12:32 and John 10:16 indicate. Elders act as counselors and occasionally as judges, but they never lord it over those who are God’s inheritance, as 1 Peter 5:3 says.',
+      scriptures: ['Isaiah 1:26']
+    },
+    {
+      id: 'ip1-ch3-tow', topic: 'bible', src: 'ip-1-ch03',
+      stem: 'What does Isaiah say will happen to “the vigorous man” who follows false gods?',
+      options: [
+        'He will prosper because of his diligence and his wealth will increase very greatly indeed.',
+        'He will flee to the mountains, where the idols he worships will protect him.',
+        'He will be forgotten by his family, and his name will be blotted out of the land.',
+        'He will be forced to serve as a slave in the temple for the rest of his life.',
+        'He will become like tow, and his works a spark, both burning with no one to extinguish.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the Hebrew expression behind “the vigorous man” conveys strength and wealth and likely refers to the prosperous, self-assured follower of false gods. Yet Jehovah warns that such men will be like “tow,” coarse fibers of flax so frail and dry that they tear apart at the very smell of fire, as Judges 16:8, 9 shows, and the product of the idolater’s activity will be like the igniting spark, as Isaiah 1:31 records. Both will go up in flames at the same time, with no one to do the extinguishing.',
+      scriptures: ['Isaiah 1:31']
+    },
+    {
+      id: 'ip1-ch3-warnings-mercy', topic: 'god', src: 'ip-1-ch03',
+      stem: 'How do Jehovah’s warnings of coming judgment also show his mercy?',
+      options: [
+        'They show that he does not desire any to be destroyed but wants all people to repent.',
+        'They give his people time to build strong defenses against their enemies.',
+        'They prove that he will not judge the nations until the end of the Millennium.',
+        'They allow the righteous to separate themselves completely from the wicked of the earth.',
+        'They warn only the clergy, so that the common people may continue in peace.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah has such warnings written down and delivered by his servants because he is merciful, for after all, “he does not desire any to be destroyed but desires all to attain to repentance,” as 2 Peter 3:9 records. It is the privilege of every true Christian today to proclaim God’s warning messages to mankind so that repentant ones may benefit from his generous forgiveness and live forever, as Isaiah 1:18 shows. How kind it is on Jehovah’s part to give mankind a chance to set matters straight with him before it is too late!',
+      scriptures: ['2 Peter 3:9']
     }
   ];
 
