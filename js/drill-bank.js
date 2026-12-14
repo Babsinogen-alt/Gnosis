@@ -2507,6 +2507,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 16, pp. 205-216', title: 'Trust in Jehovah for Guidance and Protection',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000036',
       summary: 'Isaiah 20:1-6 shows Judah tempted to look to Egypt and Ethiopia for protection against Assyria. Through a prophetic act, Isaiah walks naked and barefoot for three years as a sign that the king of Assyria would lead the captives of Egypt and the exiles of Ethiopia away stripped. Those who had hoped in those nations would be terrified and ashamed of the hope they had fled to. The lesson stands for today: human schemes and seeming strength cannot save, and the only real hope rests with Jehovah.'
+    },
+    'ip-1-ch17': {
+      pub: 'ip', ref: 'Chapter 17, pp. 217-231', title: '“Babylon Has Fallen!”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000037',
+      summary: 'Isaiah 21:1-17 pronounces judgment on Babylon, Dumah, and the desert plain. Babylon, “the wilderness of the sea,” is called a treacherous dealer and despoiler, yet Elam and Media are summoned to besiege her. While Belshazzar feasts, the watchman cries that Babylon has fallen and that her idols are broken to the earth. Edom, named Dumah, “Silence,” is told that morning comes and also the night, and the Arab tribes of Dedan, Tema, and Kedar face a year of terror. The chapter also exalts the watchman, whose courage and endurance picture the faithful and discreet slave today.'
     }
   };
 
@@ -33188,6 +33193,300 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says it is imperative that servants of God not be unduly impressed by any seeming strength or wisdom of this world, as Psalm 33:10 and 1 Corinthians 3:19, 20 caution, for the only hope for distressed humankind rests with the Creator, Jehovah. Those who put their trust in him will be saved, as the apostle John wrote: “The world is passing away and so is its desire, but he that does the will of God remains forever,” at 1 John 2:17.',
       scriptures: ['Psalm 33:10', '1 John 2:17']
+    },
+    {
+      id: 'ip1-ch17-major-theme', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What is the Bible’s major theme, and what subsidiary theme does Isaiah 21 develop?',
+      options: [
+        'The laws given through Moses, and the conquest of the land of Canaan by Joshua and Israel.',
+        'The history of the nation of Israel, and the rebuilding of the temple in Jerusalem after exile.',
+        'The creation of the heavens and the earth, and the flood that came in the days of Noah.',
+        'The vindication of Jehovah’s sovereignty by the Messianic Kingdom, and the fall of Babylon.',
+        'The line of kings from David, and the return of the Jews from their captivity in Babylon.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I likens the Bible to a great piece of music with a dominant theme and with minor themes, saying that the major theme is the vindication of Jehovah’s sovereignty by means of the Messianic Kingdom government, and that one of the recurring subsidiary themes is the fall of Babylon. That theme is introduced in Isaiah chapters 13 and 14, recurs in Isaiah chapter 21 and again in Isaiah chapters 44 and 45, is enlarged on by Jeremiah, and is brought to a thundering conclusion in the book of Revelation, as Jeremiah 51:60-64 and Revelation 18:1-19:4 show.',
+      scriptures: ['Jeremiah 51:60-64', 'Revelation 18:1-19:4']
+    },
+    {
+      id: 'ip1-ch17-sea-wilderness', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'Why is Babylon termed “the wilderness of the sea”?',
+      options: [
+        'Because the Euphrates and Tigris were worshiped there as gods of the waters.',
+        'Because the region of Babylon used to flood annually, creating a vast, marshy sea.',
+        'Because its kings took the title “lords of the sea” after conquering the coast.',
+        'Because a great sea will one day cover the whole plain of Shinar and all its lofty towers.',
+        'Because it was built on an island in the Mediterranean and traded with ships.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that Babylon straddles the Euphrates River and is some distance from the actual sea, yet it is called “the wilderness of the sea” because the region used to flood annually, creating a vast, marshy “sea.” The Babylonians controlled this watery wilderness by creating a complex system of dikes, sluices, and canals, which they ingeniously used as part of the city’s defense system, but no human works would save Babylon from divine judgment, as the pronouncement at Isaiah 21:1 shows.',
+      scriptures: ['Isaiah 21:1']
+    },
+    {
+      id: 'ip1-ch17-many-waters', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What do the “many waters” on which Babylon the Great sits represent?',
+      options: [
+        'The false teachings that flow out from her like rivers to all the earth.',
+        'Peoples and crowds and nations and tongues, whose support she relies on.',
+        'The floods of persecution that she pours out on the faithful witnesses.',
+        'The wealth of the merchants who grow rich through trading in her luxuries.',
+        'The armies of the nations that will destroy her in a single night of war.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that in Revelation, Babylon the Great is likewise portrayed in connection with “a wilderness” and “waters,” for the apostle John is carried away to a wilderness to be shown her and is told that she “sits on many waters” representing “peoples and crowds and nations and tongues,” as Revelation 17:1-3, 5, 15 states. Popular support has always been a key to the survival of false religion, but such “waters” will not protect her in the end, and like her ancient counterpart she will end up empty, neglected, and desolate.',
+      scriptures: ['Revelation 17:1-3, 5, 15']
+    },
+    {
+      id: 'ip1-ch17-treacherous', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'How did ancient Babylon earn the description “treacherous dealer” and “despoiler”?',
+      options: [
+        'She demanded that the kings of Judah send their sons to serve in her army.',
+        'She closed the trade routes to the coast and starved the merchants of Tyre.',
+        'She sacked Jerusalem, pillaged its temple, and took its people captive to Babylon.',
+        'She sold grain to Judah at unfair prices and enslaved debtors who could not pay.',
+        'She broke her treaty with Assyria and seized the city of Nineveh by a surprise attack.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in Isaiah’s day Babylon was not yet the dominant world power, but Jehovah already foresaw that when her time came she would abuse her power, and the prophet declared: “The treacherous dealer is dealing treacherously, and the despoiler is despoiling,” at Isaiah 21:2a. Babylon would indeed despoil and deal treacherously with the nations she conquered, including Judah, sacking Jerusalem, pillaging its temple, and taking its people captive, where they were ridiculed for their faith, as 2 Chronicles 36:17-21 and Psalm 137:1-4 show.',
+      scriptures: ['Isaiah 21:2a', '2 Chronicles 36:17-21', 'Psalm 137:1-4']
+    },
+    {
+      id: 'ip1-ch17-elam-media', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'Which two nations did Jehovah summon to go up and lay siege to Babylon?',
+      options: [
+        'Greece and Macedonia, whose massed phalanxes broke through the city gates.',
+        'Elam and Media, fulfilled when Cyrus led Persians and Medes against the city.',
+        'Tyre and Sidon, whose fleets sailed up the river to blockade the city.',
+        'Assyria and Damascus, which besieged the city and burned its temples to the ground.',
+        'Egypt and Ethiopia, whose armies marched down the valley of the Euphrates.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 21:2b, where Jehovah says: “Go up, O Elam! Lay siege, O Media! All sighing due to her I have caused to cease.” Two centuries later, in 539 B.C.E., Cyrus the Persian led a combined force of Persians and Medes against Babylon, and since Persian monarchs possessed at least part of Elam before that date, the Persian forces included Elamites, as the footnote on Cyrus being designated “King of Anshan” explains.',
+      scriptures: ['Isaiah 21:2b']
+    },
+    {
+      id: 'ip1-ch17-isaiah-distress', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'How did the vision of Babylon’s fall affect the prophet Isaiah?',
+      options: [
+        'His hips became full of severe pains, and convulsions seized him like a woman in labor.',
+        'His feet were set on a high mountain, and he saw the nations gathering for war.',
+        'His hands were strengthened, and he went out to warn the people of the city.',
+        'His mouth was filled with the words of the vision, and he spoke them without any fear at all.',
+        'His eyes were opened so that he saw the whole city and all its many streets and houses.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 21:3, 4, where the prophet says that his hips have become full of severe pains, that convulsions have grabbed hold of him like the convulsions of a woman giving birth, that his heart has wandered about, and that the twilight for which he had an attachment has been made for him a trembling. One scholar renders “my heart has wandered about” as “my heart beats wildly,” referring to a feverish and irregular beating of the pulse, and evidently Isaiah’s feelings are prophetic, for on the night of October 5/6, 539 B.C.E. the Babylonians experienced similar terror.',
+      scriptures: ['Isaiah 21:3, 4']
+    },
+    {
+      id: 'ip1-ch17-belshazzar-feast', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What did the Babylonians do on the night the city fell, as Isaiah foretold?',
+      options: [
+        'They sacrificed to Marduk and asked their priests to read the signs in the stars.',
+        'They set the table in order, arranged seats, and gave themselves to eating and drinking.',
+        'They brought out the temple vessels and mocked the God of the Jews all night long.',
+        'They closed the gates, stationed archers on the walls, and waited anxiously for the dawn.',
+        'They sent messengers to Cyrus offering a tribute of gold if he would withdraw.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 21:5a, where Jehovah foretells: “Let there be a setting of the table in order, an arranging of the location of seats, an eating, a drinking!” The arrogant King Belshazzar was hosting a feast, with seats arranged for a thousand of his grandees as well as many wives and concubines, as Daniel 5:1, 2 records. The revelers knew that an army was outside the walls, but they believed their city impregnable and their many gods able to protect it, so they gave themselves to eating and drinking.',
+      scriptures: ['Isaiah 21:5a', 'Daniel 5:1, 2']
+    },
+    {
+      id: 'ip1-ch17-anoint-shield', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What is likely meant by the command “Get up, you princes, anoint the shield”?',
+      options: [
+        'There was a need to gather the shields of the fallen and carry them to the temple.',
+        'There was a need to crown the queen mother as ruler until a new king returned.',
+        'There was a need to grease the leather shields so that enemy blows would glance off.',
+        'There was a need to appoint a new king, since Belshazzar was killed that night.',
+        'There was a need to anoint the walls with oil so that fire would not take hold.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that the Bible sometimes refers to a nation’s king as its shield because he is the defender and protector of the land, as Psalm 89:18 shows, so the words at Isaiah 21:5b likely foretell the need for a new king. Why? Because Belshazzar was killed that “very night,” as Daniel 5:1-9, 30 relates, so there was a need to “anoint the shield,” or appoint a new king. Many commentators instead think the phrase refers to oiling leather shields before battle, but on that night the Babylonians barely had time to fight.',
+      scriptures: ['Isaiah 21:5b', 'Psalm 89:18', 'Daniel 5:1-9, 30']
+    },
+    {
+      id: 'ip1-ch17-lookout', topic: 'org', src: 'ip-1-ch17',
+      stem: 'What responsibility did Jehovah give the lookout, and who has filled that role today?',
+      options: [
+        'To keep the temple lamps burning; the priests of Christendom claim that task.',
+        'To guard the city gates; the elders of each congregation take up that work.',
+        'To tell just what he sees; the faithful and discreet slave has kept doing so.',
+        'To count the enemy chariots; the nations of the world do that by satellite.',
+        'To sound the trumpet for war; the kings of the earth direct that signal today.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Jehovah’s words at Isaiah 21:6: “Go, post a lookout that he may tell just what he sees.” Those words introduce the theme of the watchman, which interests all true Christians, for Jesus urged his followers to “keep on the watch,” and “the faithful and discreet slave” has never stopped telling what it sees regarding the nearness of God’s day of judgment and the dangers of this corrupt world, as Matthew 24:42, 45-47 shows.',
+      scriptures: ['Isaiah 21:6', 'Matthew 24:42, 45-47']
+    },
+    {
+      id: 'ip1-ch17-chariots', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What did the war chariot of asses and the war chariot of camels represent?',
+      options: [
+        'The two messengers who would bring news of the city’s fall to the anxious people of Jerusalem.',
+        'The two divisions of the Babylonian army that guarded the river gates.',
+        'The two powers, Media and Persia, which would unite to launch the attack on Babylon.',
+        'The two kings of Assyria who would later subdue the Arab tribes of Kedar and Arabia.',
+        'The two horns of the ram that the prophet Daniel saw in his vision of the night.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the single war chariots of Isaiah 21:7 likely represent columns of chariots advancing in battle formation with the speed of trained steeds, and that the war chariot of asses and that of camels fittingly represent the two powers, Media and Persia, that would unite to launch the attack. Furthermore, history confirms that the Persian army used both asses and camels in warfare.',
+      scriptures: ['Isaiah 21:7']
+    },
+    {
+      id: 'ip1-ch17-lion-watchman', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What qualities did Isaiah’s visionary watchman display?',
+      options: [
+        'He counted the days until the end and comforted the people with promises.',
+        'He kept silent until the enemy army had passed by, and then he warned the whole city.',
+        'He called out courageously, like a lion, and stayed at his post day and night.',
+        'He questioned the prophets and compared their words with the Law of Moses.',
+        'He sought the favor of the king and reported only what pleased the court.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that the visionary watchman calls out courageously, “like a lion,” for it takes courage to call out a judgment message against so formidable a nation as Babylon, as Isaiah 21:8, 9a shows. Something else is required as well, namely endurance, for the watchman remains at his post day and night, never letting his vigilance flag. Similarly, the watchman class in these last days has needed courage and endurance, as Revelation 14:12 indicates, and all true Christians need these qualities.',
+      scriptures: ['Isaiah 21:8, 9a', 'Revelation 14:12']
+    },
+    {
+      id: 'ip1-ch17-fallen-idols', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'In what sense were Babylon’s graven images broken to the earth?',
+      options: [
+        'They were smashed by the Medes and Persians who entered the temples of the city.',
+        'They were carried off to Persia and set up in the royal palace of the king there.',
+        'They were melted down and made into weapons for the army of Cyrus the Persian.',
+        'They were exposed as powerless to protect the city from its foreign conquerors.',
+        'They were buried by the priests to keep them from falling into the hands of enemies.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes the watchman’s thrilling report at Isaiah 21:9b: “She has fallen! Babylon has fallen, and all the graven images of her gods he has broken to the earth!” It then explains that the Medo-Persian invaders did not need to march into Babylon’s temples and smash the innumerable idols, for Babylon’s idol gods were broken in that they were exposed as powerless to protect the city, and Babylon experienced a fall when she became unable to continue oppressing God’s people.',
+      scriptures: ['Isaiah 21:9b']
+    },
+    {
+      id: 'ip1-ch17-babylon-great-1919', topic: 'kingdom', src: 'ip-1-ch17',
+      stem: 'How did Babylon the Great experience a fall like that of ancient Babylon?',
+      options: [
+        'In 1919, when her hold on God’s people was broken and the preaching work resumed.',
+        'In 1950, when the New World Translation was released for the English reader.',
+        'In 1914, when the Gentile Times ended and Christ began to rule in the heavens.',
+        'In 1935, when the great crowd was identified and the preaching work was greatly expanded.',
+        'In 1918, when the Watch Tower Society’s officers were imprisoned on false charges.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that by engineering the oppression of God’s people during World War I, Babylon the Great effectively held them in exile for a time, and their preaching work was virtually brought to a halt. But 1919 saw an astounding reversal: the officers were released from prison, the headquarters office was reopened, and the preaching work was recommenced, so Babylon the Great fell in that her hold over God’s people was broken. In Revelation this fall is twice heralded by an angel, as Revelation 14:8 and Revelation 18:2 show.',
+      scriptures: ['Revelation 14:8', 'Revelation 18:2']
+    },
+    {
+      id: 'ip1-ch17-threshed-ones', topic: 'living', src: 'ip-1-ch17',
+      stem: 'Why does Isaiah call his people “threshed ones” and “the son of my threshing floor”?',
+      options: [
+        'Because threshing often pictures the disciplining and refining of God’s people.',
+        'Because they had trampled on God’s laws as men tread grain on a floor.',
+        'Because they would be scattered like chaff before the winds of captivity.',
+        'Because they would be weighed in the balances and found to be lacking.',
+        'Because they would be beaten like grain by the Assyrian army in the days of battle.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I points to Isaiah 21:10, where the prophet says: “O my threshed ones and the son of my threshing floor, what I have heard from Jehovah of armies, the God of Israel, I have reported to you people.” In the Bible, threshing often symbolizes the disciplining and refining of God’s people, who become “sons of the threshing floor,” where wheat is forcibly separated from the chaff. Isaiah does not gloat over this discipline but shows compassion, and Hebrews 12:6 urges us to accept godly discipline as an expression of God’s love.',
+      scriptures: ['Isaiah 21:10', 'Hebrews 12:6']
+    },
+    {
+      id: 'ip1-ch17-dumah', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'Why is Edom appropriately termed “Dumah”?',
+      options: [
+        'Dumah means “Mountain,” and Edom’s capital stood on a rocky height above the plain.',
+        'Dumah means “Watchman,” and Edom would be given a guard to warn her of danger.',
+        'Dumah means “Desert,” and Edom would become a dry and thirsty land of ruins.',
+        'Dumah means “Morning,” and Edom would see only a brief dawn of hope before night fell.',
+        'Dumah means “Silence,” and Edom would end up in the silence of death at the last.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that Dumah is not found in Seir, which is another name for Edom, but that “Dumah” means “Silence,” so it seems the region is given a name suggestive of its future, as the pronouncement at Isaiah 21:11 shows. Edom, long a vindictive enemy of God’s people, would end up in silence, the silence of death, though before that happened some would anxiously inquire about the future.',
+      scriptures: ['Isaiah 21:11']
+    },
+    {
+      id: 'ip1-ch17-morning-night', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'How was the pronouncement “The morning has to come, and also the night” fulfilled on Edom?',
+      options: [
+        'Her morning came when the temple was rebuilt, and night fell when Rome destroyed it.',
+        'Her morning came under David, and night fell when the kingdom was divided.',
+        'Her morning came with the Herods, and night fell when the Romans deposed them.',
+        'Her morning came with the Exodus, and night fell when the Babylonians invaded.',
+        'Her morning was brief and illusory, and darker nights of oppression followed it.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says things did not bode well for Edom, for a glimmer of morning would show on the horizon but would be brief and illusory, and night, another dark time of oppression, would follow quickly, as Isaiah 21:12a records. The Assyrian oppression would end, but Babylon would succeed Assyria as a world power, as Jeremiah 25:17, 21 and 27:2-8 foretold, and this cycle would be repeated with Persian and then Greek oppression, until Edom descended permanently into silence.',
+      scriptures: ['Isaiah 21:12a', 'Jeremiah 25:17, 21']
+    },
+    {
+      id: 'ip1-ch17-inquire-come-again', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What may the watchman mean by the words “If you people would inquire, inquire. Come again!”?',
+      options: [
+        'He directs the inquirers to the priests, who alone may read the signs of the times.',
+        'He promises that the night will end within a year, just as a hired laborer’s term ends.',
+        'He refuses to answer again and tells the inquirers that they will soon see for themselves.',
+        'He warns that any further inquiry will bring a curse on the one who asks him.',
+        'He invites further inquiries, and “return” may mean that Edomites should repent.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that the expression “Come again!” at Isaiah 21:12b may refer to the endless succession of “nights” ahead of Edom, or, because the expression may also be translated “return,” the prophet may be suggesting that any Edomites who want to escape the nation’s doom should repent and “return” to Jehovah. In either case, the watchman invites further inquiries.',
+      scriptures: ['Isaiah 21:12b']
+    },
+    {
+      id: 'ip1-ch17-modern-night', topic: 'living', src: 'ip-1-ch17',
+      stem: 'Why is the pronouncement at Isaiah 21:11, 12 significant to Jehovah’s people today?',
+      options: [
+        'Mankind is ruled by the United Nations, and we must support its peace efforts.',
+        'Mankind has already been judged, and we must announce that the resurrection is near.',
+        'Mankind is divided into many nations, and we must preach only to the anointed.',
+        'Mankind is deep in a night of spiritual blindness, and we must stay alert until the dawn.',
+        'Mankind is entering a golden age of peace, and we must prepare for the great worldwide harvest.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says this short pronouncement has meant a great deal to Jehovah’s people in modern times, for we understand that mankind is deep into the dark night of spiritual blindness and alienation from God that will lead to the destruction of this system of things, as Romans 13:12 and 2 Corinthians 4:4 describe. Any glimmerings of hope that mankind can bring about peace and security are like illusory gleamings of dawn followed by still darker times, so we must stay spiritually alert, as 1 Thessalonians 5:6 urges.',
+      scriptures: ['Romans 13:12', '2 Corinthians 4:4', '1 Thessalonians 5:6']
+    },
+    {
+      id: 'ip1-ch17-dedan', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What is foretold for the caravans of the men of Dedan?',
+      options: [
+        'They would leave their trade routes and spend the night in hiding in the desert plain.',
+        'They would bring gifts of gold to Jerusalem and worship at the temple there.',
+        'They would build a great city in the desert and make it a center of trade.',
+        'They would join the Babylonian army and fight against the combined Medes and Persians.',
+        'They would grow rich by selling their spices and pearls to the kings of Assyria and of Babylon.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the desert plain of Isaiah 21:13 is evidently Arabia, and that the pronouncement opens with a nocturnal scene featuring caravans of men of Dedan, a prominent Arab tribe whose caravans followed trade routes from one desert oasis to the next bearing spices, pearls, and other treasures. Here, however, they are forced to leave their well-traveled tracks to spend the nights in hiding, for the word for “desert plain” is sometimes rendered “evening,” suggesting that a dark evening of trouble was about to fall on the region.',
+      scriptures: ['Isaiah 21:13']
+    },
+    {
+      id: 'ip1-ch17-tema-water', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'What would the inhabitants of the land of Tema do during the war?',
+      options: [
+        'They would send their young men to fight beside the men of Kedar in the desert.',
+        'They would close their oasis and refuse to share any water with the fleeing refugees.',
+        'They would dig new wells and hide their flocks in caves of the mountains.',
+        'They would flee to Egypt and leave their oasis to be taken by the enemy.',
+        'They would bring water to the thirsty and bread to those fleeing before the sword.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 21:14, 15, where the inhabitants of the land of Tema are told to bring water to the thirsty and to confront the one fleeing away with bread, because of the swords the refugees have fled, because of the drawn sword, the bent bow, and the heaviness of the war. Tema, located on one of the most well-watered oases in the region, is thus forced to bring water and bread to the hapless refugees of war.',
+      scriptures: ['Isaiah 21:14, 15']
+    },
+    {
+      id: 'ip1-ch17-kedar', topic: 'bible', src: 'ip-1-ch17',
+      stem: 'How soon was all the glory of Kedar to come to its end?',
+      options: [
+        'Within yet a year, according to the years of a hired laborer, as Jehovah had spoken.',
+        'Within three years, according to the years of a hired laborer, as the prophet said.',
+        'Within a generation, when the bowmen of Kedar would be forced to serve in the Assyrian army.',
+        'Within seventy years, when the Babylonian captivity of Judah would end.',
+        'Within a single night, when the Assyrian army would fall upon the desert.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 21:16, 17, where Jehovah says: “Within yet a year, according to the years of a hired laborer, all the glory of Kedar must even come to its end.” Kedar is so prominent a tribe that it is sometimes used to represent all of Arabia, and Jehovah determined that its bowmen and mighty men would dwindle to a mere remnant, just as a hired laborer works no more than the time for which he is paid. Two Assyrian rulers, Sargon II and Sennacherib, claimed credit for subjugating Arabia, and either may have decimated these tribes.',
+      scriptures: ['Isaiah 21:16, 17']
     }
   ];
 
