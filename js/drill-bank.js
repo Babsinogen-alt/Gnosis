@@ -28558,6 +28558,202 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Pure Worship of Jehovah—Restored At Last! asks how thankful we are for the reassuring lessons we learn from Ezekiel’s vision of the man with the secretary’s inkhorn, and answers that we can have complete confidence that Jehovah will not destroy the righteous with the wicked, as Psalm 97:10 says. We know what we need to do now in order to be marked in the future for survival, and as worshippers of Jehovah we are determined to have the fullest possible share in declaring the good news and in sounding the warning to those who are sighing and groaning over the wickedness in Satan’s world, helping those who are “rightly disposed for everlasting life” to join us in pure worship, as Acts 13:48 shows.',
       scriptures: ['Psalm 97:10']
+    },
+    {
+      id: 'kingdom-rr17-kings-earth', topic: 'kingdom', src: 'rr-ch17',
+      stem: 'How does the attack by “the kings of the entire inhabited earth” resemble Gog’s attack?',
+      options: [
+        'They are destroyed by the king of the north long before Armageddon is fought.',
+        'They attack the heavenly Jerusalem and are defeated before they reach the earth.',
+        'Unable to reach the heavens, they attack the Kingdom’s earthly supporters and then lose at Armageddon.',
+        'They gather at Megiddo to divide the spoil of the nations before the war begins.',
+        'They make a solemn treaty with the King of kings and then break it when the battle of Gog begins in earnest.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the book of Revelation foretold an attack by “the kings of the earth” on the “King of kings,” the heavenly Jesus, as Revelation 16:14, 16 and Revelation 17:14 and Revelation 19:19, 20 show. But unable to reach into the heavens, the rebels attack the earthly supporters of the Kingdom, and the kings of the earth then find themselves on the losing side in the battle at Armageddon. Notice that they come to their end after attacking Jehovah’s people, which is similar to what is said about Gog of Magog.',
+      scriptures: ['Revelation 19:19, 20']
+    },
+    {
+      id: 'org-rr17-coalition', topic: 'org', src: 'rr-ch17',
+      stem: 'What may we conclude about the identity of Gog of Magog?',
+      options: [
+        'Gog is Satan the Devil, the invisible enemy who has always opposed true worship.',
+        'Gog is the Roman Empire, which destroyed Jerusalem in 70 C.E. and persecuted the early Christians severely.',
+        'Gog is the ancient city of Babylon, which will be restored in the last days.',
+        'Gog is a coalition of earthly nations that will attack God’s people, with Satan behind them.',
+        'Gog is the false religion of Christendom, which will lead the nations against the truth.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that for many decades our publications said that Gog is a prophetic name for Satan, the greatest of all enemies of true worship, but a further consideration of Ezekiel’s prophecy led to an adjustment in our understanding. The Watchtower explained that the title Gog of Magog refers, not to an invisible spirit creature, but to a visible human enemy, a coalition of nations that will fight against pure worship. Since God’s people are found earth wide, the nations will need to be united in purpose and action to attack them, as Matthew 24:9 shows, and make no mistake, Satan will be the evil mastermind behind the attack, as 1 John 5:19 and Revelation 12:17 indicate.',
+      scriptures: ['Matthew 24:9']
+    },
+    {
+      id: 'kingdom-rr17-four-attacks', topic: 'kingdom', src: 'rr-ch17',
+      stem: 'What does the book suggest about the four attacks foretold on God’s people?',
+      options: [
+        'They are four judgments that fall on the nations rather than on God’s people.',
+        'They may all refer to the same final attack, described under different names in the Bible.',
+        'They picture four successive empires that will rule over the promised land.',
+        'They were all fulfilled in the first century and have no further application.',
+        'They are four separate wars that will be fought centuries apart from one another in the last days.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes in a footnote that the Bible also speaks of an attack by the modern-day “Assyrian,” who will seek to wipe out God’s people, as Micah 5:5 shows. The four attacks foretold to come upon God’s people, by Gog of Magog, by the king of the north, by the kings of the earth, and by the Assyrian, may refer to the same attack under different names.',
+      scriptures: ['Micah 5:5']
+    },
+    {
+      id: 'bible-rr17-land-identity', topic: 'bible', src: 'rr-ch17',
+      stem: 'What is “the land” that Gog of Magog will invade?',
+      options: [
+        'The territory of the king of the north, which Gog will seize before launching his attack on Israel.',
+        'The city of Jerusalem, which will be rebuilt as the capital of the new world.',
+        'The literal land of Israel, which the Jews reclaimed and settled in 1948.',
+        'The spiritual land, or spiritual paradise, into which Jehovah brought his people by 1919.',
+        'The heavenly realm, where the anointed serve as kings and priests with Christ.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in modern times God’s pure worshippers experienced a restoration like that of ancient Israel. By 1919 God’s people were freed from the long captivity in Babylon the Great, and in that year Jehovah brought his restored worshippers into a spiritual land, which is the spiritual paradise, the secure, spiritually prosperous environment, or realm of activity, in which we worship the true God. In this land we dwell together in security, with peace of mind and heart, as Proverbs 1:33 says, and we experience the truth of the proverb: “It is the blessing of Jehovah that makes one rich, and He adds no pain with it,” as Proverbs 10:22 records.',
+      scriptures: ['Proverbs 1:33']
+    },
+    {
+      id: 'bible-rr17-land-description', topic: 'bible', src: 'rr-ch17',
+      stem: 'How does Ezekiel’s prophecy describe the restored worshippers in that land?',
+      options: [
+        'They live behind high walls and strong gates, and they keep watch over the whole city both day and night.',
+        'They are armed and ready for battle, and they train their young men in the use of weapons.',
+        'They are dependent on the nations for food, and they pay tribute to the surrounding kings.',
+        'They are few in number and live in scattered caves in the mountains for fear of their enemies.',
+        'They dwell in security, their settlements are unprotected by walls, and they are accumulating wealth.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! returns to Ezekiel’s prophecy, which says that Gog will “invade the land whose people have been restored” and “regathered from the nations,” as Ezekiel 38:8-12 records. Note, too, what it says about the restored worshippers who reside in this land: they “dwell in security,” their settlements are “unprotected by walls, bars, or gates,” and they “are accumulating wealth.” This is the land in which Jehovah’s pure worshippers earth wide reside.',
+      scriptures: ['Ezekiel 38:8-12']
+    },
+    {
+      id: 'bible-rr17-537-restoration', topic: 'bible', src: 'rr-ch17',
+      stem: 'What restoration did Jehovah foretell for the ancient land of Israel?',
+      options: [
+        'A repentant remnant would return and the land would flourish “like the garden of Eden.”',
+        'The land would be restored only after the seventy weeks of Daniel had been completed.',
+        'The land would be given to the surrounding nations until the exiles had learned their lesson.',
+        'The ten tribes would return first and would rebuild the temple before Judah came back.',
+        'The land would remain desolate until the Messiah came to restore it himself.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that when the Israelites proved unfaithful, Jehovah through Ezekiel foretold that their land would be devastated and left desolate, as Ezekiel 33:27-29 records. But Jehovah also prophesied that a repentant remnant would later return from exile in Babylon and restore pure worship in the land, and with Jehovah’s blessing the land of Israel would be transformed, flourishing “like the garden of Eden,” as Ezekiel 36:34-36 says. That restoration took place starting in 537 B.C.E. when Jewish exiles returned to Jerusalem to restore true worship in their beloved homeland.',
+      scriptures: ['Ezekiel 36:34-36']
+    },
+    {
+      id: 'worship-rr17-spiritual-paradise', topic: 'worship', src: 'rr-ch17',
+      stem: 'What makes the spiritual land a paradise for Jehovah’s worshippers?',
+      options: [
+        'It is a literal territory that the nations have set aside for true worship.',
+        'It is the earthly estate that will be inherited by the great crowd after Armageddon has ended.',
+        'It is a secure, spiritually prosperous realm with peace, abundant food, and satisfying work.',
+        'It is a place where no sickness or death can ever affect any of its inhabitants.',
+        'It is the congregation’s property, which is protected by law in most countries.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! describes the spiritual land as the secure, spiritually prosperous environment, or realm of activity, in which we worship the true God. In this land we dwell together in security, with peace of mind and heart, as Proverbs 1:33 shows, we receive an abundance of spiritual food, and we have plenty of satisfying work to do in proclaiming God’s Kingdom. No matter where we may live on this earth, we are in this land, the spiritual paradise, as long as we are actively supporting pure worship in word and in deed.',
+      scriptures: ['Proverbs 1:33']
+    },
+    {
+      id: 'worship-rr17-precious-things', topic: 'worship', src: 'rr-ch17',
+      stem: 'Why is the spiritual land precious to Jehovah?',
+      options: [
+        'Because it produces an abundance of material wealth for the congregations.',
+        'Because it is the only place on earth where the Kingdom message may legally be preached.',
+        'Because its buildings and grounds are dedicated exclusively to the worship of Jehovah.',
+        'Because its inhabitants are “the precious things of all the nations,” drawn to pure worship.',
+        'Because it contains the rebuilt temple that the anointed will serve in during the Millennium.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the spiritual land is precious to Jehovah because in his eyes its inhabitants are “the precious things of all the nations,” individuals whom he has drawn to pure worship, as Haggai 2:7 and John 6:44 show. They are earnestly endeavoring to put on a new personality, one that reflects God’s own lofty qualities, as Ephesians 4:23, 24 and 5:1, 2 say, and as pure worshippers they offer themselves fully in his service, doing so in ways that glorify him and prove their love for him, as Romans 12:1, 2 and 1 John 5:3 indicate.',
+      scriptures: ['Haggai 2:7']
+    },
+    {
+      id: 'living-rr17-beautify-land', topic: 'living', src: 'rr-ch17',
+      stem: 'How can you beautify the spiritual land today?',
+      options: [
+        'By traveling to the places where the temple once stood and worshiping there.',
+        'By contributing generously to the construction of new Kingdom Halls in the area.',
+        'By inviting your neighbors to the meetings and then leaving the rest to the elders.',
+        'By learning the Hebrew language so as to read the prophets in their own original tongue.',
+        'By giving pure worship priority in your life, which also makes Jehovah’s heart rejoice.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that we can only imagine the joy that must fill Jehovah’s heart as he sees his worshippers working hard to beautify the spiritual land. Just think: by giving pure worship priority in your life, you not only beautify the spiritual paradise but also make Jehovah’s heart rejoice, as Proverbs 27:11 says.',
+      scriptures: ['Proverbs 27:11']
+    },
+    {
+      id: 'kingdom-rr17-when-invasion', topic: 'kingdom', src: 'rr-ch17',
+      stem: 'When will Gog of Magog invade the restored spiritual land?',
+      options: [
+        'During the thousand-year rule, after Satan has been released from the abyss.',
+        'At the very start of the great tribulation, at the very same moment that Babylon the Great finally falls.',
+        'After false religion is destroyed and before Armageddon begins, in “the final part of the years.”',
+        'During the first world war, as a type of the greater attack that is still to come.',
+        'Before the good news has been preached in all the inhabited earth for a witness.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the prophecy answers the question: “In the final part of the years you will invade the land,” as Ezekiel 38:8 records, which suggests a time close to the end of this system of things. Remember that the great tribulation will begin with the destruction of Babylon the Great, the world empire of false religion; after false religious institutions have been destroyed and before Armageddon begins, Gog will launch a final, all-out attack on true worshippers.',
+      scriptures: ['Ezekiel 38:8']
+    },
+    {
+      id: 'god-rr17-hooks-jaws', topic: 'god', src: 'rr-ch17',
+      stem: 'What does Jehovah mean when he says to Gog, “I will put hooks in your jaws”?',
+      options: [
+        'That he will guide events according to his will and timetable, not force evil on anyone.',
+        'That he will turn the nations against one another so that they destroy each other.',
+        'That he will force the nations to do evil against their own will and desire.',
+        'That he will drag the nations into the abyss and bind them with chains of iron for a thousand years.',
+        'That he will make the nations forget their hatred and leave his people in peace.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah’s words to Gog, “I will . . . put hooks in your jaws” and “I will bring you against my land,” as Ezekiel 38:4, 16 record, do not mean that Jehovah will force the nations to attack his own worshippers, for he would never cause evil to befall his people, as Job 34:12 shows. Jehovah knows his enemies, that they will hate pure worshippers and will not be able to resist an opportunity to try to wipe them out, as 1 John 3:13 says, and as if putting hooks in Gog’s jaws and leading him along, Jehovah will guide matters so that events will unfold according to His will and timetable. Then he will deliver his people, magnify his sovereignty, and sanctify his holy name, as Ezekiel 38:23 records.',
+      scriptures: ['Ezekiel 38:4']
+    },
+    {
+      id: 'living-rr17-gog-motives', topic: 'living', src: 'rr-ch17',
+      stem: 'What will motivate Gog to attack Jehovah’s worshippers?',
+      options: [
+        'Hatred of pure worship and a wish to plunder the spiritual wealth of God’s people.',
+        'A fear that Jehovah’s people will take over the governments of the world.',
+        'A political disagreement among the nations about which of them should rule the whole earth.',
+        'A dispute over the land that the returning exiles were given in ancient times.',
+        'A desire to bring the true religion to the nations that have never heard it.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the nations will “devise an evil plan,” as Ezekiel 38:10-12 records. They will seek to vent their long-standing rage and hatred on Jehovah’s worshippers, who will seem vulnerable, as if “living in settlements unprotected by walls, bars, or gates,” and the nations will also be eager to “take much spoil and plunder” from those “who are accumulating wealth.” What wealth? Jehovah’s people have great spiritual wealth, and our most precious possession is our pure worship, which we give to Jehovah alone, so the nations will seek to plunder pure worship, not because they value it, but because they hate it and all who promote it.',
+      scriptures: ['Ezekiel 38:10-12']
+    },
+    {
+      id: 'kingdom-rr17-how-invade', topic: 'kingdom', src: 'rr-ch17',
+      stem: 'How might Gog try to invade the spiritual land, or paradise?',
+      options: [
+        'By replacing the elders of the congregations with men appointed by the state.',
+        'By trying to cut off spiritual food, stop the meetings, break unity, and silence the preaching.',
+        'By persuading the anointed to accept a different teaching about the heavenly hope.',
+        'By marching armies into the countries where most of Jehovah’s Witnesses live.',
+        'By outlawing the Bible and confiscating all the publications of God’s people everywhere on earth.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the nations may try to disrupt our way of life and stop us from carrying out our worship. To that end, perhaps they will try to interrupt the flow of spiritual food, prevent us from meeting together, break up the unity we enjoy, and stop us from zealously proclaiming God’s message, for all of those are elements of the spiritual paradise. Egged on by Satan, the nations will try to efface true worshippers, and along with them pure worship, from the earth, as Ezekiel 38:16 indicates.',
+      scriptures: ['Ezekiel 38:16']
+    },
+    {
+      id: 'living-rr17-thankful-warning', topic: 'living', src: 'rr-ch17',
+      stem: 'What should we do while we await the coming attack by Gog?',
+      options: [
+        'Leave the country we live in and move to a place where the nations are less hostile.',
+        'Uphold pure worship and give it priority in our lives, contributing to the land’s beauty now.',
+        'Store up food and supplies so that we can survive the great tribulation on our own.',
+        'Study the political news closely so that we can predict the date of the attack.',
+        'Withdraw from the congregation so that we will not be identified with God’s people during the attack.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the coming attack by Gog of Magog will affect all true worshippers in the God-given spiritual land, and how thankful we are that Jehovah has warned us about what is just ahead! Meanwhile, as we await the great tribulation, may we be determined to uphold pure worship, giving it priority in our lives. By so doing, we will contribute to the beauty of the restored land now, and we will put ourselves in line to witness something truly spectacular in the near future: how Jehovah will stand up for his people and his holy name at Armageddon, as Ezekiel 38:23 records.',
+      scriptures: ['Ezekiel 38:23']
     }
   ];
 
