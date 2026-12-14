@@ -2627,6 +2627,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 11, pp. 152-163', title: '“Do Not Put Your Trust in Nobles”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001031',
       summary: 'Isaiah 50 opens with Jehovah asking Judah where the divorce certificate is and which creditor he sold them to, for they were sold “because of your own errors.” He has not lost the power to save: with his rebuke he dried up the sea and made rivers a wilderness. The chapter then turns to Shiloh, the Messiah, who is given “the tongue of the taught ones,” who says, “I was not rebellious,” who gives his back to the strikers, and who sets his face like a flint because Jehovah helps him. It closes with the warning not to walk in the light of one’s own fire.'
+    },
+    'ip-2-ch12': {
+      pub: 'ip', ref: 'Volume II, chapter 12, pp. 164-179', title: 'Comfort for God’s People',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001032',
+      summary: 'Isaiah 51 comforts a people facing 70 years of captivity. Jehovah tells those “pursuing after righteousness” to look to the rock from which they were hewn, Abraham, and to Sarah, the hollow of the pit, for the One who made one man into a nation can bring a remnant home. Zion’s wilderness will become like Eden. Jehovah’s righteousness is near, his salvation goes forth, and though the heavens must be dispersed like smoke and the earth wear out like a garment, his salvation will prove to be “to time indefinite.” The chapter ends with Jerusalem’s cup of rage passed to those who humiliated her.'
     }
   };
 
@@ -41092,6 +41097,314 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that to look to men for salvation is the height of folly, and it quotes Isaiah 50:11: “Look! All you who are igniting a fire, making sparks light up, walk in the light of your fire, and amid the sparks that you have set ablaze. From my hand you will certainly come to have this: In sheer pain you will lie down.” Human leaders come and go, and even the most sincere human is limited in what he can accomplish, for instead of lighting a roaring fire he may succeed only in igniting a few sparks that soon die out; but those who put their trust in Shiloh, God’s promised Messiah, will never be disappointed.',
       scriptures: ['Isaiah 50:11']
+    },
+    {
+      id: 'ip2-ch12-seventy-years', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'How long would the captivity in Babylon last, and to what is that period compared?',
+      options: [
+        'Forty years, which is the time Israel spent wandering in the wilderness.',
+        'Three hundred and ninety years, which is the period foretold to Ezekiel.',
+        'One hundred and twenty years, which is the age of man before the flood.',
+        'Four hundred and thirty years, which is the time the nation lived in Egypt before the Exodus.',
+        'Seventy years, which is about the length of a normal human life span today.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that seventy years, a normal human life span, is how long the nation of Judah would be captive in Babylon, as Psalm 90:10 and Jeremiah 25:11 and 29:10 indicate. Most Israelites taken captive would grow old and die in Babylon, humiliated by the taunts of their enemies, and the city on which Jehovah placed his name would lie desolate for so long. The beloved temple, which was filled with God’s glory when Solomon dedicated it, would be no more, as 2 Chronicles 7:1-3 recalls, yet Jehovah prophesied a restoration.',
+      scriptures: ['Psalm 90:10', 'Jeremiah 25:11']
+    },
+    {
+      id: 'ip2-ch12-pursuing-righteousness', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'To whom does Jehovah address his message of comfort, and what does “pursuing after righteousness” imply?',
+      options: [
+        'To those seeking Jehovah, and it implies action, not a mere claim to be his people.',
+        'To the kings of Judah, and it implies that they must keep the Law without failing.',
+        'To the exiles in Babylon, and it implies that they must return to the land at once.',
+        'To the nations round about, and it implies that they must give up their own gods.',
+        'To the priests of the temple, and it implies that they must offer the daily sacrifice.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that to those in Judah who inclined their hearts toward him, Jehovah said at Isaiah 51:1a: “Listen to me, you people who are pursuing after righteousness, you who are seeking to find Jehovah.” The book explains that “pursuing after righteousness” implies action, for those pursuing righteousness will not merely claim to be God’s people but will zealously strive to be righteous and to live in harmony with God’s will, as Psalm 34:15 and Proverbs 21:21 show.',
+      scriptures: ['Isaiah 51:1']
+    },
+    {
+      id: 'ip2-ch12-rock-abraham', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'Who is “the rock” from which the Jews were hewn, and who is “the hollow of the pit”?',
+      options: [
+        'The rock is Jacob, whose name was changed to Israel, and the pit is Rachel, his beloved and beautiful wife.',
+        'The rock is Abraham, the progenitor of the nation, and the pit is Sarah, from whom Isaac came.',
+        'The rock is David, the king in Zion, and the pit is the city of Jerusalem where he reigned.',
+        'The rock is Moses, the lawgiver of Israel, and the pit is Miriam, who led the women in song.',
+        'The rock is Jehovah himself, and the pit is the land of Egypt out of which they were dug.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that those who truly pursue righteousness were comparatively few in Judah, which may have made them fainthearted, so Jehovah encouraged them with the illustration of a quarry at Isaiah 51:1b, 2: “Look to the rock from which you were hewn out, and to the hollow of the pit from which you were dug out. Look to Abraham your father and to Sarah who gradually brought you forth with childbirth pains.” “The rock” is Abraham, a historical figure in whom the nation took much pride, as Matthew 3:9 and John 8:39 show, and “the hollow of the pit” is Sarah, from whose womb came Isaac.',
+      scriptures: ['Isaiah 51:1']
+    },
+    {
+      id: 'ip2-ch12-greater-abraham', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'Whom do Abraham and Sarah picture in the further application of Isaiah 51:1, 2?',
+      options: [
+        'Abraham pictures the faithful slave, and Sarah pictures the great crowd of other sheep.',
+        'Abraham pictures the nation of Israel, and Sarah pictures the land that was promised to it long ago.',
+        'Abraham pictures Jesus Christ, and Sarah pictures the congregation of anointed Christians.',
+        'Abraham pictures Moses, and Sarah pictures the Law that was given through him to Israel.',
+        'Abraham pictures Jehovah, the Greater Abraham, and Sarah pictures his heavenly organization.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the symbolic quarrying of Isaiah 51:1, 2 likely has a further application, for Deuteronomy 32:18 calls Jehovah “the Rock” who fathered Israel and “the One bringing Israel forth with childbirth pains,” using the same Hebrew verb that appears at Isaiah 51:2 with regard to Sarah giving birth to Israel. Hence Abraham stands as a prophetic type of Jehovah, the Greater Abraham, and Abraham’s wife Sarah well pictures Jehovah’s universal heavenly organization of spirit creatures, represented in the Scriptures as God’s wife, or woman, as Genesis 3:15 and Revelation 12:1, 5 show.',
+      scriptures: ['Isaiah 51:2', 'Deuteronomy 32:18']
+    },
+    {
+      id: 'ip2-ch12-israel-of-god-rock', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'In the final fulfillment, what nation springs from “the rock,” and what happened to it in modern times?',
+      options: [
+        'The kingdom of the Medes and Persians, which conquered Babylon and freed the exiles.',
+        'The great crowd of other sheep, which came out of the great tribulation in 1919.',
+        'The Christian congregation of the first century, which fled to Pella before Jerusalem fell to Rome.',
+        'The restored nation of Israel, which returned to its homeland in 537 B.C.E. under Cyrus.',
+        '“The Israel of God,” which was born at Pentecost 33 C.E. and restored in 1919 after captivity.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the final fulfillment of these words of Isaiah’s prophecy the nation that springs from “the rock” is “the Israel of God,” the congregation of spirit-anointed Christians, which was born at Pentecost 33 C.E., as Galatians 3:26-29 and Galatians 6:16 show, and as Galatians 4:28 says. As discussed in previous chapters of the book, that nation underwent Babylonish captivity in 1918 but was restored in 1919 to a state of spiritual prosperity.',
+      scriptures: ['Galatians 6:16', 'Galatians 4:28']
+    },
+    {
+      id: 'ip2-ch12-zion-eden', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What will Jehovah make of Zion’s wilderness and desert plain, according to Isaiah 51:3?',
+      options: [
+        'Her wilderness like a highway and her desert plain like the road to the holy city.',
+        'Her wilderness like a pasture and her desert plain like a vineyard of choice vines.',
+        'Her wilderness like a fortress and her desert plain like the camp of a mighty army.',
+        'Her wilderness like Eden and her desert plain like the garden of Jehovah, with rejoicing.',
+        'Her wilderness like the land of Goshen and her desert plain like the plains of Moab beyond the Jordan.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s comfort for Zion includes more than a promise to produce a populous nation, for at Isaiah 51:3 he says: “Jehovah will certainly comfort Zion. He will for certain comfort all her devastated places, and he will make her wilderness like Eden and her desert plain like the garden of Jehovah. Exultation and rejoicing themselves will be found in her, thanksgiving and the voice of melody.” During the 70 years of desolation the land would revert to a wilderness, as Isaiah 64:10 and Jeremiah 4:26 show, so the restoration would have to include restoring the land itself.',
+      scriptures: ['Isaiah 51:3']
+    },
+    {
+      id: 'ip2-ch12-give-ear', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What does Jehovah’s call to give ear to him mean for his people?',
+      options: [
+        'It means assembling at the temple three times a year to hear the Law of Moses read aloud.',
+        'It means paying attention with a view to acting on what is heard, not just hearing.',
+        'It means learning the words of the Law by heart so that they can be repeated.',
+        'It means waiting in silence until Jehovah speaks through a dream or a vision.',
+        'It means listening to the elders, who alone are able to explain the prophets.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s call to give ear to him means more than just hearing his message, for it means paying attention with a view to acting on what is heard, as Psalm 49:1 and 78:1 show, and as Isaiah 51:4 does. The nation had to appreciate that Jehovah is the Source of instruction, justice, and salvation, and that he alone is the Source of spiritual enlightenment, as 2 Corinthians 4:6 says; the laws and judicial decisions that emanate from Jehovah are a light to those who allow themselves to be guided by them, as Psalm 119:105 and Proverbs 6:23 indicate.',
+      scriptures: ['Isaiah 51:4', 'Psalm 119:105']
+    },
+    {
+      id: 'ip2-ch12-light-to-peoples', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What does Jehovah say will go forth from him, and how far will it reach?',
+      options: [
+        'A temple will go forth, and its courts will be filled with the gifts of the nations.',
+        'A river will go forth, and its waters will make the desert to blossom like a rose.',
+        'A law will go forth, and his judicial decision will be a light even to the peoples.',
+        'A prophet will go forth, and his words will be heard in the courts of the nations.',
+        'An army will go forth, and its conquests will reach to the ends of the earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 51:4, 5, where Jehovah says: “Pay attention to me, O my people; and you national group of mine, to me give ear. For from me a law itself will go forth, and my judicial decision I shall cause to repose even as a light to the peoples. My righteousness is near. My salvation will certainly go forth, and my own arms will judge even the peoples. In me the islands themselves will hope, and for my arm they will wait.”',
+      scriptures: ['Isaiah 51:4']
+    },
+    {
+      id: 'ip2-ch12-islands-hope', topic: 'living', src: 'ip-2-ch12',
+      stem: 'Besides God’s covenant people, who benefit from Jehovah’s saving acts, and how is that seen today?',
+      options: [
+        'Only the anointed remnant, since the great crowd must wait for the new world.',
+        'Rightly disposed people everywhere, and millions from remote islands have turned to Jehovah.',
+        'Only the kings and rulers who make treaties with God’s people and protect them.',
+        'Only those who live in the land of Israel, since the temple in Jerusalem is the place of salvation.',
+        'Only the natural descendants of Abraham, who were circumcised according to the Law.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that all of this is to be true not only with regard to God’s covenant people but also to rightly disposed people everywhere, even on the most distant isles of the sea, and their confidence in God and in his ability to save will not be disappointed. His might, represented by his arm, cannot be stayed by anyone, as Isaiah 40:10 and Luke 1:51, 52 show, and at Isaiah 51:5 he says that in him the islands themselves will hope. Similarly today, the zealous preaching work of the remaining members of the Israel of God has led millions, many from remote islands of the sea, to turn to Jehovah and put faith in him.',
+      scriptures: ['Isaiah 51:5']
+    },
+    {
+      id: 'ip2-ch12-heavens-dispersed', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What does Jehovah say will happen to the heavens and the earth, and what will remain?',
+      options: [
+        'The heavens will fall like rain and the earth will sink, but the mountains will remain.',
+        'The heavens will grow dark and the earth will be burned, but the righteous will be spared.',
+        'The heavens will be dispersed like smoke and the earth wear out, but his salvation lasts forever.',
+        'The heavens will be rolled up like a scroll and the earth shaken, but the temple will stand forever.',
+        'The heavens will be renewed and the earth restored, but the nations will be destroyed.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah next refers to a truth that King Nebuchadnezzar of Babylon would have to learn, namely that nothing in heaven or on earth can stop Jehovah from carrying out his will, as Daniel 4:34 and Daniel 4:35 show. At Isaiah 51:6 he says: “The very heavens must be dispersed in fragments just like smoke, and like a garment the earth itself will wear out, and its inhabitants themselves will die like a mere gnat. But as for my salvation, it will prove to be even to time indefinite, and my own righteousness will not be shattered.”',
+      scriptures: ['Isaiah 51:6', 'Daniel 4:35']
+    },
+    {
+      id: 'ip2-ch12-babylonian-heavens', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What is pictured by the Babylonian “heavens” and “earth” that would be brought to an end?',
+      options: [
+        'The priests of Marduk, put to death, and the people who had followed their teaching.',
+        'The walls of the city, thrown down by Cyrus, and the moat that was filled with rubble.',
+        'The ruling powers, broken in defeat, and their subjects, who would gradually come to an end.',
+        'The temples of Babylon, demolished by the Medes, and the idols that were carried away in triumph.',
+        'The armies of Babylon, scattered by the Persians, and the chariots that were burned.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 51:6 Jehovah says that the very heavens must be dispersed like smoke and the earth wear out like a garment, and although it was against the policy of the Babylonian monarchs to allow captives to return home, Jehovah’s saving of his people would not be thwarted, as Isaiah 14:16, 17 indicates. The Babylonian “heavens,” or ruling powers, would be broken in defeat, and the Babylonian “earth,” the subjects of those ruling powers, would gradually come to an end, so that even the greatest power of the day could not stand against Jehovah’s might or prevent his acts of salvation.',
+      scriptures: ['Isaiah 51:6']
+    },
+    {
+      id: 'ip2-ch12-new-heavens-peter', topic: 'living', src: 'ip-2-ch12',
+      stem: 'How did the apostle Peter use expressions similar to those at Isaiah 51:6 regarding a future event?',
+      options: [
+        'He spoke of the resurrection of the dead and of the judgment of the nations before the throne.',
+        'He spoke of the day of Jehovah and of new heavens and a new earth in which righteousness dwells.',
+        'He spoke of the outpouring of the spirit and of the signs that would appear in the heavens.',
+        'He spoke of the destruction of Jerusalem and of the gathering of the elect from the four winds of the earth.',
+        'He spoke of the fall of Babylon and of the wedding supper of the Lamb in the kingdom.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the apostle Peter used similar expressions regarding a yet future event, for he spoke of the rapidly approaching day of Jehovah, “through which the heavens being on fire will be dissolved and the elements being intensely hot will melt,” and then said at 2 Peter 3:12, 13: “There are new heavens and a new earth that we are awaiting according to his promise, and in these righteousness is to dwell,” as Isaiah 34:4 and Revelation 6:12-14 also show. Only God’s righteous government will rule forever, over a righteous human society, as Daniel 2:44 and Revelation 21:1-4 say.',
+      scriptures: ['2 Peter 3:12', 'Revelation 21:1']
+    },
+    {
+      id: 'ip2-ch12-moth-eat-reproach', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'Why should God’s servants not be afraid when they are reproached by human opponents?',
+      options: [
+        'The reproachers are mere mortals who will be eaten up as a garment is consumed by a moth.',
+        'The reproachers are appointed by Jehovah to test the faith of those who serve him.',
+        'The reproachers will be shamed when the temple is rebuilt and the exiles return home at last.',
+        'The reproachers will be judged at the end of the thousand years and then released.',
+        'The reproachers are only a few, and the congregation will outnumber them in the end.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that those trusting in Jehovah will be vilified and reproached for their courageous stand, but this is not something to be feared, for at Isaiah 51:7, 8 Jehovah says: “Do not be afraid of the reproach of mortal men, and do not be struck with terror just because of their abusive words. For the moth will eat them up just as if a garment, and the clothes moth will eat them up just as if wool.” The reproachers are mere mortals who will be ‘eaten up,’ just as a woolen garment is consumed by a moth, as Psalm 37:1, 2 also shows.',
+      scriptures: ['Isaiah 51:7']
+    },
+    {
+      id: 'ip2-ch12-rahab-sea-monster', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What do the expressions “Rahab” and “the sea monster” picture in Isaiah 51:9, 10?',
+      options: [
+        'The Philistines, who captured the ark and were smitten with piles until they returned it.',
+        'Babylon under her king, which destroyed Jerusalem and was afterward overthrown by Cyrus.',
+        'Egypt under her Pharaoh, which opposed the Exodus and was cut to pieces by the Ten Plagues.',
+        'The Amalekites, who attacked Israel in the wilderness and were doomed to destruction.',
+        'Assyria under her king, which threatened Jerusalem and was smitten by an angel in one night.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the historical examples Isaiah chose are well chosen, for every Israelite knew of the deliverance from Egypt and the passage through the Red Sea, as Exodus 12:24-27 and 14:26-31 record, and at Isaiah 51:9, 10 the prophet calls on Jehovah’s arm to awake as in the days of long ago. The expressions “Rahab” and “the sea monster” refer to Egypt under her Pharaoh who opposed Israel’s Exodus, as Psalm 74:13 and Isaiah 30:7 show, and with its head at the Nile Delta and its elongated body stretching hundreds of miles up the fertile Nile Valley, ancient Egypt resembled a monstrous serpent, as Ezekiel 29:3 says. But this monster was cut to pieces when Jehovah poured out the Ten Plagues upon it.',
+      scriptures: ['Isaiah 51:9', 'Psalm 74:13']
+    },
+    {
+      id: 'ip2-ch12-grief-flees', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What does Isaiah 51:11 say about the redeemed ones of Jehovah who return to Zion?',
+      options: [
+        'They come in silence and in tears, and their mourning lasts until the temple is rebuilt.',
+        'They come with a joyful outcry, rejoicing to time indefinite, and grief and sighing flee away.',
+        'They come in small companies, and the rest of the nation remains behind in Babylon.',
+        'They come with gifts for the temple, and their offerings are accepted on the new altar.',
+        'They come with songs of war, and their enemies are driven out before them into the desert to perish.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 51:11: “Then the redeemed ones of Jehovah themselves will return and must come to Zion with a joyful outcry, and rejoicing to time indefinite will be upon their head. To exultation and rejoicing they will attain. Grief and sighing will certainly flee away.” However sad their situation in Babylon, those who seek Jehovah’s righteousness have glorious prospects, and in the modern fulfillment the Israel of God was released from Babylonish captivity in 1919 and returned to its spiritual estate with great rejoicing.',
+      scriptures: ['Isaiah 51:11']
+    },
+    {
+      id: 'ip2-ch12-ransom-price', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'According to Isaiah’s prophecy, what price is paid in order to redeem the Jews from Babylon?',
+      options: [
+        'The land of Canaan is exchanged for the freedom of the captives who return home to the land of their fathers.',
+        'The service of the exiles is given to the Medes in place of their own young men.',
+        'Silver and gold from the temple treasury are paid to the king of the Chaldeans.',
+        'Egypt, Ethiopia, and Seba are given in place of them, as a ransom for the righteous.',
+        'The tribute of the surrounding nations is paid each year to the king of Persia.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s prophecy has already revealed at Isaiah 43:3 that Jehovah gives “Egypt as a ransom for you, Ethiopia and Seba in place of you,” as Isaiah 43:1-4 states, and that this will take place later, for after conquering Babylon and releasing the Jewish captives the Persian Empire will conquer Egypt, Ethiopia, and Seba, and those will be given in place of the Israelites’ souls. This is in harmony with the principle at Proverbs 21:18: “The wicked is a ransom for the righteous one; and the one dealing treacherously takes the place of the upright ones.”',
+      scriptures: ['Isaiah 43:3', 'Proverbs 21:18']
+    },
+    {
+      id: 'ip2-ch12-fear-mortal-man', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'Why is it unwise to be in dread of Babylon’s rage, according to Isaiah 51:12, 13?',
+      options: [
+        'A mortal man dies and is like green grass, while Jehovah stretched out the heavens.',
+        'The nations round about have sworn to protect the exiles from the rage of Babylon.',
+        'Babylon’s army is small, and the Medes have already promised to defend the exiles.',
+        'The exile will last only a short time, and the captives will be treated with kindness.',
+        'The king of Babylon is a righteous ruler who fears the God of the Jews in secret.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that although the nation of Babylon would conquer God’s people and seek to hem them in, faithful Jews knew that Jehovah had foretold the fall of Babylon at the hand of Cyrus, as Isaiah 44:24-28 shows. At Isaiah 51:12, 13 Jehovah asks: “Who are you that you should be afraid of a mortal man that will die, and of a son of mankind that will be rendered as mere green grass? And that you should forget Jehovah your Maker, the One stretching out the heavens and laying the foundation of the earth?” In contrast to the Creator, the inhabitants of Babylon will perish as grass that withers under the sun’s intense rays.',
+      scriptures: ['Isaiah 51:12']
+    },
+    {
+      id: 'ip2-ch12-chains-loosened', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What assurance does Jehovah give to his people although they will be prisoners for a time?',
+      options: [
+        'The one stooping in chains will be exchanged for the prisoners held by the Medes.',
+        'The one stooping in chains will be ransomed by his brethren after seventy years.',
+        'The one stooping in chains will be loosened speedily, and his bread will not be lacking.',
+        'The one stooping in chains will die in the pit, but his children will return to the land.',
+        'The one stooping in chains will be carried to Babylon but will be treated as a guest.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that although Jehovah’s people would be captive for a while, “stooping in chains,” as it were, their release would be sudden, and they would not be exterminated in Babylon or die of starvation as prisoners, rendered lifeless in Sheol, the pit, as Psalm 30:3 and 88:3-5 show. Jehovah assured them at Isaiah 51:14: “The one stooping in chains will certainly be loosened speedily, that he may not go in death to the pit and that his bread may not be lacking.”',
+      scriptures: ['Isaiah 51:14']
+    },
+    {
+      id: 'ip2-ch12-stirs-sea', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'How does Jehovah describe his power over the sea at Isaiah 51:15?',
+      options: [
+        'As “the One walking upon the waves of the sea,” the King of the nations and Lord of the earth by name.',
+        'As “the One walking upon the waves,” the King of the nations and Lord by name.',
+        'As “the One stilling the storm with a word,” the Maker of heaven and earth by name.',
+        'As “the One stirring up the sea that its waves may be boisterous,” Jehovah of armies by name.',
+        'As “the One dividing the deep with a rod,” the God of Jacob of old by name.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 51:15, 16, where Jehovah says: “But I, Jehovah, am your God, the One stirring up the sea that its waves may be boisterous. Jehovah of armies is his name. And I shall put my words in your mouth, and with the shadow of my hand I shall certainly cover you.” The book notes that the Bible repeatedly mentions God’s ability to extend his power over the sea and to control it, as Job 26:12 and Psalm 89:9 show, and that he has total control over the forces of nature, as he displayed when he delivered his people from Egypt.',
+      scriptures: ['Isaiah 51:15']
+    },
+    {
+      id: 'ip2-ch12-new-heavens-zion', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What “new heavens” and “new earth” would come into existence when Jehovah restored Zion?',
+      options: [
+        'New heavens, the anointed remnant, and a new earth, the great crowd that supported them.',
+        'New heavens, the city of Jerusalem, and a new earth, the surrounding villages and fields.',
+        'New heavens, the rebuilt temple, and a new earth, the land of Judah cleared of its enemies.',
+        'New heavens, a new governmental system, and a new earth, the repopulated land with its people.',
+        'New heavens, the Persian rulers, and a new earth, the nations that submitted to their rule in those days.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah assured the Jews that they would return to their homeland to live once more under his Law and would rebuild Jerusalem and the temple, and that when the land began to be repopulated with the repatriated Israelites and their domestic animals, “a new earth” would come into existence, and over it would be placed “new heavens,” a new governmental system, as Isaiah 65:17-19 and Haggai 1:1, 14 indicate. Jehovah would again say to Zion: “You are my people,” as Isaiah 51:16 says.',
+      scriptures: ['Isaiah 51:16', 'Isaiah 65:17']
+    },
+    {
+      id: 'ip2-ch12-cup-of-rage', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'What call to action does Jehovah issue to Jerusalem at Isaiah 51:17?',
+      options: [
+        '“Shout for joy, O daughter of Jerusalem,” for the king of Babylon had fallen that night to the Medes.',
+        '“Return to me, O faithless daughter,” for Jehovah would heal her apostasy and love her.',
+        '“Awake, awake, O Zion, put on your beautiful garments,” for her captivity was ended.',
+        '“Arise, go up to the house of Jehovah,” for the temple was to be rebuilt in her midst.',
+        '“Rouse yourself, rouse yourself, rise up, O Jerusalem,” for she had drunk the cup of rage.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that having reassured Zion, Jehovah issues a call to action, speaking as if she had already reached the end of her sufferings: “Rouse yourself, rouse yourself, rise up, O Jerusalem, you who have drunk at the hand of Jehovah his cup of rage. The goblet, the cup causing reeling, you have drunk, you have drained out,” as Isaiah 51:17 records. Jerusalem must rise up from her calamitous condition and recover her former position and splendor, and the time would come when she would have drained the symbolic cup of divine retribution.',
+      scriptures: ['Isaiah 51:17']
+    },
+    {
+      id: 'ip2-ch12-cup-passed', topic: 'bible', src: 'ip-2-ch12',
+      stem: 'After Jerusalem had drunk the cup of Jehovah’s rage, into whose hand would that cup be put?',
+      options: [
+        'Into the hand of those irritating her, who had said, “Bow down that we may cross over.”',
+        'Into the hand of the nations that had helped Jerusalem, and they would share her fate.',
+        'Into the hand of the returning exiles, who would pour it out as an offering of thanks.',
+        'Into the hand of the priests of Jerusalem, who would pour it out at the base of the altar.',
+        'Into the hand of the Medes, who would drink it when they entered the city of Babylon.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes the words of Isaiah 51:22, where Jehovah says: “Look! I will take away from your hand the cup causing reeling. The goblet, my cup of rage—you will not repeat the drinking of it anymore. And I will put it in the hand of the ones irritating you, who have said to your soul, ‘Bow down that we may cross over.’” Jehovah would now turn his anger away from Jerusalem and direct it toward Babylon, which had razed Jerusalem and humiliated her, as Psalm 137:7-9 shows; the cup would be given to those who rejoiced at her disgrace, and Babylon would go down, dead drunk, as Jeremiah 51:6-8 says.',
+      scriptures: ['Isaiah 51:22', 'Jeremiah 51:6']
     }
   ];
 
