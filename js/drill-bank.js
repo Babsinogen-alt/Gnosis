@@ -28362,6 +28362,202 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Pure Worship of Jehovah—Restored At Last! says that Satan loves to corrupt those practicing pure worship, and nothing would please him more than an opportunity to turn us away from pure worship and toward a course like that of the prostitutes described in the book of Ezekiel. We must remember, then, that Jehovah tolerates no rivalry in worship, no disloyalty, as Numbers 25:11 shows, and we are careful to keep far away from false religion, to “touch nothing unclean” in God’s sight, as Isaiah 52:11 says. For similar reasons, we loyally remain neutral regarding the political conflicts and strife of this divisive world, as John 15:19 indicates, and we view nationalism as just another false religion that Satan promotes, having nothing to do with it.',
       scriptures: ['John 15:19']
+    },
+    {
+      id: 'bible-rr16-seven-men', topic: 'bible', src: 'rr-ch16',
+      stem: 'Who approached the copper altar in Ezekiel’s vision, and how were they equipped?',
+      options: [
+        'Seven elders, each holding a scroll of the Law and a trumpet made of a ram’s horn.',
+        'Seven priests, each carrying a golden censer filled with burning incense and a small vessel of oil.',
+        'Seven cherubs with four faces each, standing beside the wheels of the chariot.',
+        'Six angels with drawn swords, and a seventh holding the keys of the temple gates.',
+        'Six men with weapons for smashing, and a seventh dressed in linen with a secretary’s inkhorn.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that seven men approached “from the direction of the upper gate that faces north” and entered the inner courtyard of the temple, standing near the copper altar of sacrifice, as Ezekiel 9:1-3 shows. Those men were not there to bring a sacrifice, for the time for acceptable sacrifices at that temple was past. Six of them stood “each with his weapon for smashing in his hand,” and the seventh man was noticeably different, for he was dressed in linen and had, not a weapon, but “a secretary’s inkhorn,” or “a scribe’s ink holder.”',
+      scriptures: ['Ezekiel 9:1-3']
+    },
+    {
+      id: 'bible-rr16-report', topic: 'bible', src: 'rr-ch16',
+      stem: 'What report did the man with the inkhorn give to Jehovah at the end of the vision?',
+      options: [
+        '“The mark could not be seen,” so the marked ones perished with the rest.',
+        '“The elders have repented,” and the destruction was postponed for a time.',
+        '“There were none found perfectly faithful,” and the whole city was therefore condemned to destruction.',
+        '“The city has been struck down,” and the exiles will hear the news in Babylon.',
+        '“I have done just as you have commanded me,” reporting his completed assignment.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that as Ezekiel continued watching and listening, the man with the inkhorn gave his report to Jehovah: “I have done just as you have commanded me,” as Ezekiel 9:11 records. That report leaves us wondering how matters turned out for Jerusalem’s inhabitants and whether any faithful ones survived the destruction, a question the following portion of the study takes up.',
+      scriptures: ['Ezekiel 9:11']
+    },
+    {
+      id: 'bible-rr16-survivors', topic: 'bible', src: 'rr-ch16',
+      stem: 'Which individuals are named as faithful ones who survived Jerusalem’s destruction?',
+      options: [
+        'Zedekiah the king, his sons, and the princes of the royal court in Jerusalem.',
+        'The sons of Zadok, who were carried away to Babylon with the rest of the exiles.',
+        'The false prophets who had promised that the city would never fall to Babylon.',
+        'The Rechabites, Ebed-melech the Ethiopian, Jeremiah, and Baruch his secretary.',
+        'The 70 elders of Israel, together with the priests who served in the temple.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that a number of faithful individuals survived, including the Rechabites, Ebed-melech the Ethiopian, Jeremiah the prophet, and Baruch, his secretary, as Jeremiah 35:1-19 and Jeremiah 39:15-18 and Jeremiah 45:1-5 record. From Ezekiel’s vision we may conclude that such ones must have been “sighing and groaning over all the detestable things” being done in Jerusalem, as Ezekiel 9:4 says, and before the destruction they undoubtedly showed their heartfelt rejection of wickedness and their devotion to pure worship.',
+      scriptures: ['Jeremiah 39:15-18']
+    },
+    {
+      id: 'org-rr16-angels-represented', topic: 'org', src: 'rr-ch16',
+      stem: 'Whom did the man with the inkhorn and the six men with weapons represent?',
+      options: [
+        'Ezekiel and the other faithful prophets who warned Israel before the destruction came.',
+        'Jehovah’s faithful spirit creatures, who are always ready to carry out his will.',
+        'The returning exiles who would rebuild the temple and restore pure worship.',
+        'The Babylonian commanders whom Jehovah would use as his instruments of judgment.',
+        'The 70 elders of Israel, who were to judge the people in the temple courtyard.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says there is no record that anyone, either Ezekiel or any other prophet, went through Jerusalem and put an actual mark on the foreheads of faithful ones. Evidently, then, Ezekiel’s prophetic vision reveals what was happening in the heavenly realm and what was therefore invisible to human eyes, and the man with the secretary’s inkhorn and the six men with the weapons for smashing were visionary representations of Jehovah’s faithful spirit creatures, who are always ready to carry out his will, as Psalm 103:20, 21 shows. Jehovah no doubt used his angels to direct the execution of judgment on unfaithful Jerusalem, and as if putting a mark on the foreheads of those to be spared, the angels made sure that the judgment would be selective.',
+      scriptures: ['Psalm 103:20, 21']
+    },
+    {
+      id: 'org-rr16-four-reasons', topic: 'org', src: 'rr-ch16',
+      stem: 'What four reasons did Jehovah give for his judgment on Jerusalem?',
+      options: [
+        'Great error, bloodshed, corruption, and the belief that Jehovah was not seeing their deeds.',
+        'The people had stopped attending the festivals, refused to pay tithes, and abandoned the temple.',
+        'The kings had made treaties with Egypt, with Assyria, and with Babylon at the same time.',
+        'The priests had become too numerous, the sacrifices too costly, and the temple too small.',
+        'The prophets had spoken falsely, the elders had grown old, and the young men had gone to war.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! points back to Ezekiel 9:8, 9, where Jehovah cited four reasons for the judgment when Ezekiel feared that the coming destruction might mean the end of “all the remaining ones of Israel.” First, “the error” of the nation was “very, very great.” Second, the land of Judah was “filled with bloodshed.” Third, Jerusalem, the capital of the kingdom of Judah, was “full of corruption.” Fourth, the people excused their wicked ways by convincing themselves that Jehovah was “not seeing” their wicked deeds. Do not those words sound like an indictment of this morally perverse, violent, corrupt, and faithless world today?',
+      scriptures: ['Ezekiel 9:8, 9']
+    },
+    {
+      id: 'god-rr16-does-not-change', topic: 'god', src: 'rr-ch16',
+      stem: 'Why should we expect a judgment like Jerusalem’s in our own day?',
+      options: [
+        'Because the angels who carried out the judgment then are still awaiting their reward.',
+        'Because Jehovah does not vary or change, so what provoked his anger then provokes it now.',
+        'Because the world’s population has grown far beyond what the earth can support.',
+        'Because the Babylonian empire will rise again and repeat its conquest of all the nations of the earth.',
+        'Because the great tribulation was postponed and must now fall on a different city.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that since Jehovah “does not vary or change,” what provoked his righteous anger in Ezekiel’s time would evoke a similar response in our day, as James 1:17 and Malachi 3:6 show. The world today is morally perverse, violent, corrupt, and faithless, just as Judah was, so we should expect that the six men with the smashing weapons and the man with the inkhorn will have a modern-day work to do.',
+      scriptures: ['Malachi 3:6']
+    },
+    {
+      id: 'org-rr16-warning-work', topic: 'org', src: 'rr-ch16',
+      stem: 'How does Jehovah warn people today before the coming destruction?',
+      options: [
+        'Through Christ, who uses a small group of anointed servants to feed and to warn.',
+        'By having the angels proclaim the warning directly to every person on earth.',
+        'Through the secular news media, which report the fulfillment of Bible prophecy.',
+        'By means of the plagues and disasters that have already begun to strike the earth.',
+        'By sending dreams and visions to the leaders of the nations in these last days.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah warns people before a time of destruction, for he commissioned Ezekiel “as a watchman to the house of Israel,” as Ezekiel 3:17-19 records, and starting in 613 B.C.E. Ezekiel clearly warned Israel of the destruction that was approaching, while other prophets, including Isaiah and Jeremiah, also sounded a warning, as Isaiah 39:6, 7 and Jeremiah 25:8, 9, 11 show. In our day, Jehovah, through Christ, has used a small group of anointed servants not only to feed pure worshippers, the domestics, but also to warn others about the fast-approaching great tribulation, as Matthew 24:45 indicates.',
+      scriptures: ['Matthew 24:45']
+    },
+    {
+      id: 'org-rr16-we-do-not-mark', topic: 'org', src: 'rr-ch16',
+      stem: 'What commission do Jehovah’s people have today regarding the marking?',
+      options: [
+        'They are told to identify the worthy ones in each community and mark them for survival.',
+        'They are to announce the date of Armageddon once the marking has been completed.',
+        'They are not commissioned to mark anyone; they are commissioned to preach and warn.',
+        'They are to seal the anointed by laying hands on them in the congregation.',
+        'They are to keep a record of all who attend the meetings so that none are overlooked.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Ezekiel was not told to go through Jerusalem himself and mark others for survival, and similarly Jehovah’s people today are not commissioned to mark worthy ones for survival. Rather, as domestics in Christ’s spiritual household, we are commissioned to preach, and we show that we take this commission seriously by zealously sharing the good news of God’s Kingdom and by eagerly sounding the warning that this wicked world is rapidly nearing its end, as Matthew 24:14 and 28:18-20 indicate. We thus have a share in helping honesthearted ones to embrace pure worship, as 1 Timothy 4:16 shows.',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'living-rr16-prove-faith-before', topic: 'living', src: 'rr-ch16',
+      stem: 'What must individuals do now in order to be in line for survival?',
+      options: [
+        'Wait until the great tribulation begins and then decide whether to serve Jehovah.',
+        'Support the preaching work financially, since that is what the marking chiefly requires of us.',
+        'Rely on the faith of their parents, since the family will be spared as a unit.',
+        'Prove their faith beforehand by their reaction to the preaching and by their conduct.',
+        'Remain neutral in politics and avoid all contact with people of the nations.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that, as in Ezekiel’s day, individuals need to take decisive action before the destruction at Armageddon comes. Millions have shown that they are “sighing and groaning,” deeply grieved at heart, over the wickedness of this world, and rather than hide their feelings, they have demonstrated by words and actions their devotion to pure worship. How have they done so? They have reacted favorably to the preaching work that is being done today, continued putting on a Christlike personality, been baptized in symbol of their dedication to Jehovah, and supported Christ’s brothers loyally, as Matthew 25:34-40 and Ephesians 4:22-24 and 1 Peter 3:21 show.',
+      scriptures: ['Matthew 25:34-40']
+    },
+    {
+      id: 'jesus-rr16-inkhorn-jesus', topic: 'jesus', src: 'rr-ch16',
+      stem: 'Whom does the man with the secretary’s inkhorn represent in the modern-day fulfillment?',
+      options: [
+        'The 144,000, who accompany Jesus when he executes judgment on this system of things.',
+        'The holy angels, who gather the goats out from among the sheep at the end of the age.',
+        'The faithful and discreet slave, which marks the sheep during the great tribulation itself.',
+        'Jesus Christ, when he comes in his glory as the Judge of all the nations of the earth.',
+        'The apostle John, who was given the vision and wrote it down for the congregations.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in Ezekiel’s day angels had a role in marking faithful ones for survival, but in the modern-day fulfillment the man with the secretary’s inkhorn represents Jesus Christ when he “comes in his glory” as Judge of all the nations, as Matthew 25:31-33 shows. That coming of Jesus will take place during the great tribulation, after the destruction of false religion, and at that crucial time, just before Armageddon begins, Jesus will judge people as sheep or goats.',
+      scriptures: ['Matthew 25:31-33']
+    },
+    {
+      id: 'kingdom-rr16-sheep-goats', topic: 'kingdom', src: 'rr-ch16',
+      stem: 'How will the “great crowd” be judged during that time?',
+      options: [
+        'They will be judged as goats and will be destroyed along with the rest of the nations.',
+        'They will be set aside until the thousand years have ended and then judged.',
+        'They will be marked as sheep and will thus depart into everlasting life from God.',
+        'They will be raised to heaven to rule with Christ as kings and as priests.',
+        'They will be sealed with the holy spirit and receive a heavenly inheritance.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that at that crucial time, just before Armageddon begins, Jesus will judge people as sheep or goats, and those of the “great crowd” will be judged, or marked, as sheep, which thus indicates that they will “depart . . . into everlasting life,” as Revelation 7:9-14 and Matthew 25:34-40 and Matthew 25:46 show. What about faithful anointed ones? They do not need to be marked for survival through Armageddon, for they will receive their final sealing either before they die or before the outbreak of the great tribulation.',
+      scriptures: ['Matthew 25:46']
+    },
+    {
+      id: 'org-rr16-anointed-sealing', topic: 'org', src: 'rr-ch16',
+      stem: 'What does the vision indicate about faithful anointed ones and the marking?',
+      options: [
+        'They must wait on earth until Armageddon is over before they receive their reward.',
+        'They are marked first, and the great crowd is marked after they have gone to heaven.',
+        'They are exempt from judgment because they were chosen before the founding of the world.',
+        'They are marked by the elders of their congregation rather than by Jesus Christ himself in his glory.',
+        'They do not need to be marked, since they are sealed and raised to heaven before Armageddon.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that faithful anointed ones do not need to be marked for survival through Armageddon. Rather, they will receive their final sealing either before they die or before the outbreak of the great tribulation, and then, at some point before Armageddon begins, they will be raised to heaven, as Revelation 7:1-3 shows.',
+      scriptures: ['Revelation 7:1-3']
+    },
+    {
+      id: 'kingdom-rr16-armageddon-forces', topic: 'kingdom', src: 'rr-ch16',
+      stem: 'Who will accompany Jesus when he executes judgment at Armageddon?',
+      options: [
+        'The resurrected prophets of old, who will judge the twelve tribes of Israel.',
+        'The holy angels and all his 144,000 corulers, who will destroy this wicked world.',
+        'The four living creatures and the 24 elders, who will pour out the bowls of wrath.',
+        'The great crowd alone, who will fight alongside the angels on horseback.',
+        'The governments of the earth, which will turn their weapons against false religion.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in Ezekiel’s vision the six men with weapons for smashing did not begin the destruction until after the man in linen completed his marking work, as Ezekiel 9:4-7 shows. Likewise, the coming destruction will begin after Jesus judges people of all the nations and marks the sheep for survival. Then, during the war of Armageddon, Jesus will lead the heavenly executional forces, which will include the holy angels and all his 144,000 corulers, against this wicked world, destroying it utterly and delivering pure worshippers into a righteous new world, as Revelation 16:14-16 and Revelation 19:11-21 record.',
+      scriptures: ['Revelation 19:11-21']
+    },
+    {
+      id: 'god-rr16-not-destroy-righteous', topic: 'god', src: 'rr-ch16',
+      stem: 'What reassuring lesson do we learn from the vision of the man with the inkhorn?',
+      options: [
+        'That Jehovah will destroy the righteous together with the wicked and then reward them all later on.',
+        'That the destruction of the wicked will be carried out by human governments alone.',
+        'That Jehovah will not destroy the righteous with the wicked, but marks his own for survival.',
+        'That the faithful will be taken to heaven before the great tribulation begins.',
+        'That the mark will be visible to all so that the angels can recognize the faithful.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks how thankful we are for the reassuring lessons we learn from Ezekiel’s vision of the man with the secretary’s inkhorn, and answers that we can have complete confidence that Jehovah will not destroy the righteous with the wicked, as Psalm 97:10 says. We know what we need to do now in order to be marked in the future for survival, and as worshippers of Jehovah we are determined to have the fullest possible share in declaring the good news and in sounding the warning to those who are sighing and groaning over the wickedness in Satan’s world, helping those who are “rightly disposed for everlasting life” to join us in pure worship, as Acts 13:48 shows.',
+      scriptures: ['Psalm 97:10']
     }
   ];
 
