@@ -2492,6 +2492,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 13, pp. 157-170', title: 'Salvation and Rejoicing Under the Messiah’s Reign',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000033',
       summary: 'Isaiah 11:1–12:6 describes the Messiah as a twig from the stump of Jesse, anointed with Jehovah’s spirit of wisdom, understanding, counsel, mightiness, knowledge, and fear of Jehovah. He judges the lowly with righteousness and does not judge by mere appearance. Under his reign the wolf lies down with the lamb and the earth is filled with the knowledge of Jehovah. The root of Jesse stands as a signal for the peoples, and Jehovah gathers the dispersed remnant, removing every barrier and opening a highway out of Assyria. Isaiah 12 bursts into songs of praise: “God is my salvation,” and “draw water out of the springs of salvation.”'
+    },
+    'ip-1-ch14': {
+      pub: 'ip', ref: 'Chapter 14, pp. 171-186', title: 'Jehovah Humbles an Arrogant City',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000034',
+      summary: 'Isaiah 13:1–14:23 pronounces judgment on Babylon. Jehovah raises a signal on a mountain of bare rocks and summons “sanctified ones,” pagan armies set apart for his use, to bring the city down. Babylon’s river, walls, and stores cannot save her when the Medes attack and Cyrus diverts the Euphrates on the night of October 5/6, 539 B.C.E. The city becomes a haunt of desert creatures. Isaiah 14 records the proverbial saying against the Babylonian dynasty, whose pride reaches to the heavens but ends in Sheol without an honorable burial. The prophecy also points to Babylon the Great, the world empire of false religion.'
     }
   };
 
@@ -32403,6 +32408,272 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 11:11, 12, which says Jehovah will again offer his hand, a second time, to acquire the remnant of his people who will remain over from Assyria and from Egypt and from Pathros and from Cush and from Elam and from Shinar and from Hamath and from the islands of the sea, and he will raise up a signal for the nations and gather the dispersed ones of Israel. As if taking them by the hand, Jehovah will lead a faithful remnant of both Israel and Judah out from the nations to which they have been scattered and will bring them safely home, which happens in a minor way in 537 B.C.E. and more gloriously from 1919 onward, as Revelation 5:9 indicates.',
       scriptures: ['Isaiah 11:11, 12', 'Revelation 5:9']
+    },
+    {
+      id: 'ip1-ch14-pronouncement', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'How does Isaiah introduce the prophecy that opens the way for the exiles to return?',
+      options: [
+        'As a song of victory that the returning exiles would sing on the road to Jerusalem.',
+        'As a prayer that the priests would offer when the temple was rebuilt in Jerusalem.',
+        'As “the pronouncement against Babylon that Isaiah the son of Amoz saw in vision.”',
+        'As a vision of the heavenly throne that Isaiah received in the year Uzziah died.',
+        'As a letter that Hezekiah sent to the king of Assyria after his recovery from illness.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the book looks beyond the time of Assyrian ascendancy and foretells the return of Jehovah’s covenant people from exile in many lands, including Shinar, the location of Babylon, as Isaiah 11:11 shows. In Isaiah chapter 13 we find a remarkable prophecy that upon fulfillment will open the way for such a return, and it is introduced at Isaiah 13:1 with the words: “The pronouncement against Babylon that Isaiah the son of Amoz saw in vision.”',
+      scriptures: ['Isaiah 13:1', 'Isaiah 11:11']
+    },
+    {
+      id: 'ip1-ch14-hezekiah-babylon', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'How did Judah first become involved with Babylon during Isaiah’s lifetime?',
+      options: [
+        'Hezekiah sent an army to Babylon to help it throw off the yoke of Assyria at once.',
+        'Isaiah traveled to Babylon to preach to the Jews who had already been taken there as exiles.',
+        'Judah bought horses and chariots from Babylon for use against the Philistines.',
+        'Hezekiah showed Babylonian envoys all his treasures, which would later be carried off.',
+        'Ahaz made a treaty with Babylon that brought Babylonian priests into the temple.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says King Hezekiah fell seriously ill and then recovered, and ambassadors from Babylon came to congratulate him on his recovery, likely with the secret purpose of enlisting him as an ally in their war against Assyria. Unwisely, Hezekiah showed them all his treasures, and as a result Isaiah told him that after the king’s death all that wealth would be carried off to Babylon, as Isaiah 39:1-7 records. This is fulfilled in 607 B.C.E. when Jerusalem is destroyed and the nation is taken into exile.',
+      scriptures: ['Isaiah 39:1-7']
+    },
+    {
+      id: 'ip1-ch14-signal', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'What is the “signal” that Jehovah says will be raised up on a mountain of bare rocks?',
+      options: [
+        'A banner that the returning exiles will carry with them back to Jerusalem.',
+        'A stone monument that will mark the boundary between Media and Babylonia.',
+        'A fiery pillar like the one that led Israel through the wilderness in Moses’ day.',
+        'A beacon that will guide the armies of Judah to the gates of the city of Babylon.',
+        'A rising world power that will dislodge Babylon from its place of eminence.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 13:2: “Upon a mountain of bare rocks raise up a signal, you men. Lift up the voice to them, wave the hand, that they may come into the entrances of the nobles.” The “signal” is a rising world power that will dislodge Babylon from its place of eminence. It will be raised “upon a mountain of bare rocks,” in plain view from a great distance, and that new world power will force its way through “the entrances of the nobles,” the gates of that great city.',
+      scriptures: ['Isaiah 13:2']
+    },
+    {
+      id: 'ip1-ch14-sanctified', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'Who are the “sanctified ones” whom Jehovah calls to bring down Babylon?',
+      options: [
+        'The prophets of Jehovah, who announced the fall of Babylon centuries in advance.',
+        'The faithful Jews who had remained in Jerusalem and kept the Law of Moses.',
+        'The angels of heaven, who are holy and who carry out Jehovah’s judgments.',
+        'Combined pagan armies, set apart for God’s use although not holy in themselves.',
+        'The priests of the temple, who were anointed with oil for their sacred service.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the “sanctified ones” appointed to bring down haughty Babylon are combined national armies, “nations gathered together,” that descend against Babylon from a distant mountainous region, as Isaiah 13:3-5 records. They are certainly not holy, for they are pagan armies with no interest in serving Jehovah, but in the Hebrew Scriptures “sanctified” means “set apart for use by God,” and Jehovah can sanctify the armies of the nations and use their selfish ambitions to express his anger, as he did with Assyria, as Isaiah 10:5 shows.',
+      scriptures: ['Isaiah 13:3-5', 'Isaiah 10:5']
+    },
+    {
+      id: 'ip1-ch14-defenses', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'What defenses made Babylon appear secure against any invading army?',
+      options: [
+        'A garrison of mercenary soldiers drawn from every nation that Babylon had conquered.',
+        'The Euphrates River, massive double walls, and food stored for about twenty years.',
+        'A desert wilderness on every side and a chain of forts guarding the only approach.',
+        'A network of tunnels that allowed the inhabitants to escape during any siege.',
+        'An alliance with Egypt that guaranteed chariots would come to the city’s defense.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that when Jehovah’s time for Babylon’s despoiling comes, the city will appear to be secure. Invading armies will first have to deal with the natural defenses provided by the Euphrates River, which runs through the center of the city and is tapped to fill a protective moat, and then there will be Babylon’s massive double walls, which are seemingly impregnable. As Isaiah 13:6 shows, moreover, the city will be well stocked with food, for the book Daily Bible Illustrations says Nabonidus had taken immense pains to store the town with provisions, enough to sustain the inhabitants for twenty years.',
+      scriptures: ['Isaiah 13:6']
+    },
+    {
+      id: 'ip1-ch14-birth-pains', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'How does Isaiah describe Babylon’s inhabitants when the assault comes?',
+      options: [
+        'They hide in tunnels beneath the city until the invaders have withdrawn.',
+        'They rally to the walls and drive the invaders back in a long and bitter siege.',
+        'Their hands drop down, their hearts melt, and birth pains grab hold of them.',
+        'They open the gates and welcome the Medes as their deliverers from Assyria.',
+        'They flee to the temples and beg their gods to defend the city from destruction.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 13:7, 8, which says that is why all hands themselves will drop down, and the whole heart itself of mortal man will melt, and convulsions and birth pains themselves grab hold. When the conquering armies invade the city, the ease of its inhabitants will be replaced by pain as sudden and intense as that of a woman giving birth, and their faces will be inflamed with fear and anguish as they look at one another in amazement.',
+      scriptures: ['Isaiah 13:7, 8']
+    },
+    {
+      id: 'ip1-ch14-day-of-jehovah', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'What does Isaiah 13:9, 10 say the day of Jehovah will be like for Babylon?',
+      options: [
+        'Cruel with fury and burning anger, until the stars, sun, and moon give no light.',
+        'A day of feasting and of peace, when the nations will come to worship in Babylon.',
+        'A day when the gods of Babylon will descend to fight for their worshipers.',
+        'A day when the Euphrates will overflow and flood the streets of the great city.',
+        'A day of darkness that will last for exactly forty days and forty nights.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 13:9, 10, which says the day of Jehovah itself is coming, cruel both with fury and with burning anger, in order to make the land an object of astonishment, and that it may annihilate the land’s sinners out of it. Babylon’s prospects are gloomy, for it is as though the sun, moon, and stars all cease giving light, since the very stars of the heavens and their constellations of Kesil will not flash forth their light, and the sun will actually grow dark at its going forth.',
+      scriptures: ['Isaiah 13:9, 10']
+    },
+    {
+      id: 'ip1-ch14-gold', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'What does Jehovah say about the population of Babylon after his judgment?',
+      options: [
+        'He will make mortal man rarer there than refined gold, or than the gold of Ophir.',
+        'He will spare the young men but will put to death all the aged counselors of the city.',
+        'He will exchange the people for gold so that the treasury of the city will be filled.',
+        'He will bring back the exiles so that the city will be rebuilt as a trading center.',
+        'He will multiply the inhabitants so that the city will be filled to overflowing.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 13:12, which says: “I shall make mortal man rarer than refined gold, and earthling man rarer than the gold of Ophir.” Yes, the city will come to be depopulated, waste, and Jehovah continues at Isaiah 13:13 that he will cause heaven itself to become agitated, and the earth will rock out of its place at the fury of Jehovah of armies and at the day of his burning anger.',
+      scriptures: ['Isaiah 13:12']
+    },
+    {
+      id: 'ip1-ch14-medes', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'Which power did Jehovah name, some 200 years in advance, as his instrument against Babylon?',
+      options: [
+        'The Scythians, who would sweep down from the north and plunder the rich city.',
+        'The Medes, who would account silver as nothing and take no delight in gold at all.',
+        'The Greeks, who would come under Alexander to conquer the whole Persian Empire.',
+        'The Assyrians, who would return to destroy the city that had once been their vassal.',
+        'The Egyptians, who would march north with chariots to avenge their ancient defeats.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 13:17-19, which says Jehovah is arousing against them the Medes, who account silver itself as nothing and who, as respects gold, take no delight in it, and their bows will dash even young men to pieces, and Babylon, the decoration of kingdoms, must become as when God overthrew Sodom and Gomorrah. Magnificent Babylon will fall, and Jehovah’s instrument for bringing this about will be armies from the distant, mountainous country of Media, as Genesis 19:13, 24 also illustrates.',
+      scriptures: ['Isaiah 13:17-19', 'Genesis 19:13, 24']
+    },
+    {
+      id: 'ip1-ch14-539', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'How did Cyrus and his armies overcome Babylon’s defenses in 539 B.C.E.?',
+      options: [
+        'They waited until a famine had weakened the city and then demanded its surrender.',
+        'They bribed the guards at the river gate so that the army could enter without a fight.',
+        'They diverted the Euphrates and entered along the riverbed through thigh-deep water.',
+        'They built siege towers taller than the walls and stormed the city in a single night.',
+        'They tunneled under the walls and brought the army up inside the temple precincts.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Cyrus, leader of the Medo-Persian armies, is undeterred by Babylon’s fortifications. On the night of October 5/6, 539 B.C.E., he orders the diverting of the waters of the Euphrates River, and as the water level falls, the invaders stealthily make their way into the city, walking along the riverbed through thigh-deep water. Babylon’s inhabitants are caught unawares, and Babylon falls, as Daniel 5:30 records.',
+      scriptures: ['Daniel 5:30']
+    },
+    {
+      id: 'ip1-ch14-desolation', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'What final condition did Isaiah foretell for the city of Babylon?',
+      options: [
+        'It would never be inhabited again, becoming a haunt of ostriches and jackals.',
+        'It would be rebuilt by the Persians and would serve as their winter capital.',
+        'It would be preserved as a monument to the greatness of the Chaldean kings.',
+        'It would be flooded when the Euphrates changed its course and covered the ruins.',
+        'It would become the center of true worship when the exiles returned to the land.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 13:20-22, which says Babylon will never be inhabited, nor will she reside for generation after generation, and there the Arab will not pitch his tent, and ostriches must reside there, and jackals must howl in her dwelling towers. Babylon is now, and has been for centuries, a scene of wide desolation and a heap of ruins, and it is impossible to behold this scene and not be reminded how exactly the predictions of Isaiah and Jeremiah have been fulfilled, which strengthens our faith in the Bible, as 2 Timothy 3:16 shows.',
+      scriptures: ['Isaiah 13:20-22', '2 Timothy 3:16']
+    },
+    {
+      id: 'ip1-ch14-rest', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'What blessings would Babylon’s fall bring to Israel?',
+      options: [
+        'The right to rebuild the temple without any interference from their neighbors.',
+        'The throne of Babylon itself, which the returning exiles would occupy.',
+        'A share of Babylon’s wealth, which would be divided among the twelve tribes.',
+        'A hundred years of peace with Assyria, sealed by a treaty of friendship.',
+        'Release from captivity and rest from pain, agitation, and hard slavery.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 14:1-3, which says Jehovah will show mercy to Jacob and give them rest upon their soil, and the alien resident must be joined to them, and gone will be the anguish of living in exile. Instead Jehovah will give his people rest from their pain and from their agitation and from the hard slavery in which they were made a slave. Having been freed from the physical burdens of slavery, Israel will no longer suffer the pain and agitation of living among worshipers of false gods, as Ezra 3:1 and Isaiah 32:18 indicate.',
+      scriptures: ['Isaiah 14:1-3', 'Isaiah 32:18']
+    },
+    {
+      id: 'ip1-ch14-confession', topic: 'living', src: 'ip-1-ch14',
+      stem: 'What does Jehovah require of his people if they are to enjoy his forgiveness?',
+      options: [
+        'They must prove their repentance by a long period of fasting and of mourning.',
+        'They must express remorse and openly confess their sins, and then he forgives.',
+        'They must bring a sin offering to the temple and give alms to the poor of the land.',
+        'They must wait until the appointed day of atonement to receive any forgiveness.',
+        'They must be judged by the priests, who alone can pronounce a person forgiven.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah’s mercy is not unconditional, for his people must express remorse for their wickedness, which moved God to punish them so severely, as Jeremiah 3:25 shows. Open, heartfelt confession will bring Jehovah’s forgiveness, as Nehemiah 9:6-37 and Daniel 9:5 illustrate. This same principle holds true today, for since “there is no man that does not sin,” all of us need Jehovah’s mercy, as 2 Chronicles 6:36 records, and Jehovah lovingly invites us to confess our sins, to repent, and to cease any wrong course, as James 5:16 shows.',
+      scriptures: ['Jeremiah 3:25', 'James 5:16']
+    },
+    {
+      id: 'ip1-ch14-proverb', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'Against whom is the “proverbial saying” of Isaiah 14 directed?',
+      options: [
+        'Against the people of Judah, who had turned to Babylon for help against the Assyrian king.',
+        'Against the Medes and the Persians, who destroyed the city and its temples.',
+        'Against the gods of Babylon, who were unable to save their worshipers from ruin.',
+        'Against the king of Babylon, that is, the dynasty that ruled the city in its glory.',
+        'Against the king of Assyria, who had boasted that he would take Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 14:4-6, which says: “You must raise up this proverbial saying against the king of Babylon and say: ‘How has the one driving others to work come to a stop, the oppression come to a stop! Jehovah has broken the rod of the wicked ones.’” How fitting that Babylon’s fall be celebrated with a “proverbial saying” directed primarily at the Babylonian dynasty, starting with Nebuchadnezzar and ending with Nabonidus and Belshazzar, that presided over the glory days of the great city.',
+      scriptures: ['Isaiah 14:4-6']
+    },
+    {
+      id: 'ip1-ch14-sheol', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'How does Isaiah picture Sheol’s reaction to the fall of the Babylonian dynasty?',
+      options: [
+        'Sheol is agitated and wakes the kings of the nations to come and mock him.',
+        'Sheol opens its gates and welcomes the king with songs of praise and honor.',
+        'Sheol refuses to receive the king, and he wanders as a spirit among the ruins.',
+        'Sheol sends the king back to the earth so that he can rebuild his fallen city.',
+        'Sheol is unmoved, since the kings of Babylon had prepared a place there.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 14:9-11, which says even Sheol underneath has become agitated at you in order to meet you on coming in, and it has awakened those impotent in death, all the goatlike leaders of the earth, and they mock the Babylonian ruling power, which is now helpless, lying on a bed of maggots instead of on a costly divan, covered with worms instead of expensive linens.',
+      scriptures: ['Isaiah 14:9-11']
+    },
+    {
+      id: 'ip1-ch14-shining-one', topic: 'bible', src: 'ip-1-ch14',
+      stem: 'To whom does the taunt “How you have fallen from heaven, you shining one, son of the dawn!” apply?',
+      options: [
+        'To Nebuchadnezzar alone, who was driven mad and ate grass like a bull for seven long years.',
+        'To the angel who became the guardian of Babylon and who fell with the city.',
+        'To the last king, Belshazzar, who was slain on the night the city was captured.',
+        'To the proud dynasty of Babylon’s kings, who lifted themselves above the stars of God.',
+        'To Satan the Devil, who was cast out of heaven after the birth of the Kingdom.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 14:12-14 and explains that selfish pride prompts Babylon’s kings to elevate themselves above those around them, and like a star shining brightly in the early morning sky they arrogantly wield power and authority. The proverbial utterance portrays the proud dynasty of Babylon as saying: “To the heavens I shall go up. Above the stars of God I shall lift up my throne.” In the Bible the kings of the royal line of David are likened to stars, as Numbers 24:17 shows, and Nebuchadnezzar is declaring his intention to put himself above those “stars,” in effect putting himself in Jehovah’s place.',
+      scriptures: ['Isaiah 14:12-14', 'Numbers 24:17']
+    },
+    {
+      id: 'ip1-ch14-ambition', topic: 'living', src: 'ip-1-ch14',
+      stem: 'What was the root of the sin of the Babylonian kings, and what warning does it give?',
+      options: [
+        'A refusal to trade with the surrounding nations, which led to widespread famine.',
+        'The building of a tower to the heavens, which showed contempt for Jehovah’s own name.',
+        'Ignorance of Jehovah’s laws, which they had never had an opportunity to learn.',
+        'The worship of idols, which was forced on them by the priests of their temples.',
+        'Endless ambition and selfish pride, which Jehovah will not tolerate in any person.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the root of the Babylonian kings’ sin was their endless ambition, as Daniel 5:23 shows, for their hearts were filled with a desire for power, they wanted to dominate others, as Isaiah 47:5, 6 indicates, and they lusted after glory from men, which rightly belongs to God, as Revelation 4:11 records. This is a warning to any in authority, even in the Christian congregation, for ambition and selfish pride are characteristics that Jehovah will not tolerate, either in individuals or in nations.',
+      scriptures: ['Daniel 5:23', 'Revelation 4:11']
+    },
+    {
+      id: 'ip1-ch14-satan', topic: 'kingdom', src: 'ip-1-ch14',
+      stem: 'Whose spirit was reflected in the pride and ambition of Babylon’s rulers?',
+      options: [
+        'The spirit of the Chaldean priests, who claimed to speak for the gods of the city.',
+        'The spirit of Satan the Devil, “the god of this system of things,” who lusts for power.',
+        'The spirit of the Medes, who were ambitious to take Babylon’s place as world power.',
+        'The spirit of the Judean kings, who had also turned away from Jehovah’s worship.',
+        'The spirit of Nimrod, the mighty hunter who founded the city of Babylon after the Flood.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the pride of the Babylonian rulers was a reflection of the spirit of “the god of this system of things,” Satan the Devil, as 2 Corinthians 4:4 shows. He too lusts for power and longs to place himself above Jehovah God, and as was the case with the king of Babylon and the people he subjugated, Satan’s unholy ambition has resulted in misery and suffering for all mankind.',
+      scriptures: ['2 Corinthians 4:4']
+    },
+    {
+      id: 'ip1-ch14-babylon-great', topic: 'org', src: 'ip-1-ch14',
+      stem: 'What other Babylon does the book of Revelation mention, and what is her destiny?',
+      options: [
+        'The Babylon of the return, which will be rebuilt and become a center of true worship.',
+        'The Babylon of the north, which will gather the nations against Jerusalem at the very end.',
+        'Babylon the Great, the world empire of false religion, which will soon be swept away.',
+        'The Babylon of the Chaldeans, which will rise again to rule over the whole earth.',
+        'The Babylon of the exiles, which will be remembered only in the songs of the Jews.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says in the book of Revelation we read of another Babylon, “Babylon the Great,” as Revelation 18:2 records. This organization, the world empire of false religion, has also shown a prideful, oppressive, and cruel spirit, and as a result she too has to face a “day of Jehovah” and be destroyed in God’s due time, as Isaiah 13:6 shows. Since 1919 the message has sounded around the earth: “Babylon the Great has fallen!,” as Revelation 14:8 records, and Jehovah’s final statement at Isaiah 14:22, 23 says he will sweep her with the broom of annihilation.',
+      scriptures: ['Revelation 18:2', 'Isaiah 14:22, 23']
     }
   ];
 
