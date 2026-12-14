@@ -2427,6 +2427,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 15, pp. 162-171', title: '“I Will Bring an End to Your Prostitution”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017175',
       summary: 'Jehovah uses the picture of a prostitute to show how he feels about false religion. Babylon the Great is the world empire of false religion, the “mother” of all her daughters; Ezekiel chapters 16 and 23 describe the unfaithfulness of Jerusalem and Samaria, and Revelation shows that the nations will destroy false religion at the start of the great tribulation.'
+    },
+    'rr-ch19': {
+      pub: 'rr', ref: 'Chapter 19, pp. 202-210', title: '“Everything Will Live Wherever the Stream Goes”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017179',
+      summary: 'Ezekiel’s vision of a river flowing from the temple shows that Jehovah’s life-giving blessings flow from pure worship. The vision had a limited fulfillment when the exiles returned, it is being fulfilled today in the spiritual paradise, and it will be fulfilled most fully in the coming Paradise, where the river of water of life will become a torrent.'
     }
   };
 
@@ -28978,6 +28983,286 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Pure Worship of Jehovah—Restored At Last! says that with such a powerful, highly motivated army protecting them, those of the great crowd of other sheep will have no reason to cringe in fear. In fact, they will “stand up straight and lift up [their] heads, because [their] deliverance is getting near,” as Luke 21:28 records. How important that before Jehovah’s day comes, we help as many as possible to come to know and love our merciful, protective Father, as Zephaniah 2:2, 3 encourages us to do.',
       scriptures: ['Luke 21:28']
+    },
+    {
+      id: 'bible-rr19-river-source', topic: 'bible', src: 'rr-ch19',
+      stem: 'Where does the visionary river begin, and where does Ezekiel next see it?',
+      options: [
+        'It rises inside the Most Holy and then passes through the northern gate.',
+        'It flows down from the Mount of Olives and then enters the temple courts.',
+        'It begins in the great courtyard of the temple and then flows out past the city gates.',
+        'It trickles from the threshold of the sanctuary and emerges near the eastern gate.',
+        'It springs up beside the altar of sacrifice and then circles the outer wall.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel sees yet another marvel in his temple vision: there is a stream flowing from the sacred structure. It trickles out from the threshold of the sanctuary; then it emerges from the temple complex near the eastern gate, as Ezekiel 47:1-12 records. Ezekiel’s angelic guide leads him away from the temple, measuring the distance as they go, and the angel repeatedly has Ezekiel pass through the water, and the prophet finds that it deepens rapidly, soon becoming a torrent that he could cross only if he were to plunge in and swim.',
+      scriptures: ['Ezekiel 47:1-12']
+    },
+    {
+      id: 'bible-rr19-river-depth', topic: 'bible', src: 'rr-ch19',
+      stem: 'What happened to the water as Ezekiel followed its course?',
+      options: [
+        'It deepened rapidly, becoming a torrent that he could cross only by swimming.',
+        'It split into two branches, one flowing north and the other flowing south.',
+        'It dried up completely before reaching the sea, since the land was parched.',
+        'It stayed ankle deep for a long distance before it finally disappeared underground.',
+        'It turned bitter and undrinkable once it had left the precincts of the temple.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel’s angelic guide leads him away from the temple, measuring the distance as they go. The angel repeatedly has Ezekiel pass through the water, and the prophet finds that it deepens rapidly, soon becoming a torrent that he could cross only if he were to plunge in and swim, as Ezekiel 47:3-5 shows. Would there always be enough blessings for all? The vision soothes any such concerns by showing the miraculous expansion of the waters, increasing from a trickle to a torrent in just over a mile, so the river was a picture of abundance and plenty.',
+      scriptures: ['Ezekiel 47:3-5']
+    },
+    {
+      id: 'bible-rr19-dead-sea', topic: 'bible', src: 'rr-ch19',
+      stem: 'What effect did the river have on the Dead Sea?',
+      options: [
+        'It raised the level of the sea until the surrounding towns were flooded.',
+        'It turned the sea into fresh water that could be used for irrigation only.',
+        'It left the sea unchanged, since its waters were far too salty to be healed at all.',
+        'It healed its salty waters, which then teemed with fish of many kinds from the Great Sea.',
+        'It cooled the sea so that it stopped giving off its harmful and deadly vapors into the air.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the river flows into the Dead Sea and heals its salty, lifeless waters wherever the water of the river comes in contact with them, making the waters teem with fish. The waters gave life to such swarms of fish that the variety was comparable to that found in the Great Sea, or the Mediterranean Sea, and there was even a fishing industry thriving along the shore of the Dead Sea between two towns that evidently lay a considerable distance apart, as Ezekiel 47:8-11 shows. The angel stated: “Everything will live wherever the stream goes.”',
+      scriptures: ['Ezekiel 47:8-11']
+    },
+    {
+      id: 'bible-rr19-marshy-places', topic: 'bible', src: 'rr-ch19',
+      stem: 'What did the angel say about the marshy regions of the Dead Sea?',
+      options: [
+        'They would be healed last of all, after the rest of the sea had been restored.',
+        'They would provide a boundary between the land of Judah and the land of Israel.',
+        'They would be drained and turned into fertile fields for the returning exiles.',
+        'They would be reserved as a place where fishermen could dry their nets.',
+        'They would not be healed but would be left “abandoned to salt” for all time.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the angel explained that some marshy regions remained beyond the reach of the life-giving waters, and those places were “abandoned to salt,” as Ezekiel 47:8-11 records. So the prophetic picture conveyed a reassuring promise that pure worship would revive the people, causing them to thrive, but a warning note was also sounded: not all would accept Jehovah’s blessings; nor would all be healed. The saltiness of those marshes is meant in a negative sense, as Psalm 107:33, 34 and Jeremiah 17:6 indicate.',
+      scriptures: ['Ezekiel 47:8-11']
+    },
+    {
+      id: 'bible-rr19-trees', topic: 'bible', src: 'rr-ch19',
+      stem: 'What did Ezekiel see growing along the riverbanks, and what did they produce?',
+      options: [
+        'Olive trees, which produced the oil needed for the lamps of the temple each season.',
+        'Vines of every sort, which produced a new vintage of sweet wine each year.',
+        'Trees of all sorts, which bore a new crop of fruit each month and healing leaves.',
+        'Flowers of great beauty, which were used in the worship offered at the sanctuary.',
+        'Fields of grain, which ripened every month and fed the workers of the temple.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that along the riverbanks Ezekiel sees many trees of all sorts growing. Each month, they produce a new crop of nourishing fruit, and they sprout leaves that provide healing, as Ezekiel 47:12 records. Seeing all of this must have filled Ezekiel’s heart with peace and hope. That appealing picture further reassured the exiles that Jehovah would feed them spiritually, and note that the leaves of those trees “will serve . . . for healing.”',
+      scriptures: ['Ezekiel 47:12']
+    },
+    {
+      id: 'bible-rr19-joel', topic: 'bible', src: 'rr-ch19',
+      stem: 'Which earlier restoration prophecy did Ezekiel’s vision of a river likely call to mind?',
+      options: [
+        'Isaiah’s prophecy of the mountain of Jehovah’s house being established.',
+        'Joel’s prophecy of mountains dripping sweet wine and a spring from Jehovah’s house.',
+        'Micah’s prophecy of many nations streaming up to the mountain of the house of Jehovah.',
+        'Zechariah’s prophecy of living waters flowing from Jerusalem in summer and winter.',
+        'Malachi’s prophecy of the sun of righteousness rising with healing in its rays.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the Jews of ancient times surely did not understand the visionary river to be literal. Rather, this passage of Scripture likely reminded them of another inspired restoration prophecy, one recorded perhaps more than two centuries earlier by the prophet Joel, as Joel 3:18 shows. When the Jewish exiles read Joel’s inspired words, they did not expect the mountains literally to “drip with sweet wine” or the hills to “flow with milk”; nor did they expect a spring to flow “out of the house of Jehovah.” Similarly, fellow Jews likely understood that the message of Ezekiel’s vision was not about a literal river.',
+      scriptures: ['Joel 3:18']
+    },
+    {
+      id: 'worship-rr19-three-assurances', topic: 'worship', src: 'rr-ch19',
+      stem: 'What three loving assurances may be drawn from the vision of the river?',
+      options: [
+        'A river of truth, a healed sea, and a temple filled with the glory of God.',
+        'A river of blessings, life-giving water, and trees that provide food and healing.',
+        'A river of judgment, cleansing fire, and a rebuilt city with twelve gates.',
+        'A river of pardon, a new priesthood, and a restored kingdom under David.',
+        'A river of peace, a fruitful land, and a lasting covenant made with all the nations.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in general we will consider three clear, loving assurances that may be drawn from this prophetic passage. They are a river of blessings, since in the Bible rivers and water often picture the flow of Jehovah’s life-giving blessings; life-giving water, since the river revives the Dead Sea and everything lives wherever the stream goes; and trees for food and healing, since the trees produce a new crop every month and their leaves serve for healing, as Ezekiel 47:12 records.',
+      scriptures: ['Ezekiel 47:12']
+    },
+    {
+      id: 'worship-rr19-priests-instruction', topic: 'worship', src: 'rr-ch19',
+      stem: 'What blessings would the returning exiles expect from Jehovah’s life-giving river?',
+      options: [
+        'Spiritual instruction from the priests and atonement for their sins through sacrifices.',
+        'A written copy of the Law for every family, so that no one would need a teacher.',
+        'A plentiful harvest of grain, wine, and oil in the restored land of their forefathers forever.',
+        'A king like David who would free them from the yoke of the surrounding nations.',
+        'A new temple built of stone that would never again be defiled by foreign armies.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in the Bible, rivers and water are often used to picture the flow of Jehovah’s life-giving blessings, so the vision would have led God’s people to expect that Jehovah’s life-giving spiritual blessings would flow to them as long as they adhered to pure worship. What blessings? They would again receive spiritual instruction from the priests, as Ezekiel 44:15, 23 shows, and with sacrifices being offered at the temple, they could once more rest assured that atonement would be made for their sins, as Ezekiel 45:17 indicates. Thus, they would be clean again, as if washed in the pure water emanating from the temple.',
+      scriptures: ['Ezekiel 44:15, 23']
+    },
+    {
+      id: 'god-rr19-abundance', topic: 'god', src: 'rr-ch19',
+      stem: 'How did the vision soothe any concern that there might not be enough blessings for all?',
+      options: [
+        'By showing that the river would be shared equally among the tribes of Israel.',
+        'By promising that the number of the returning exiles would be strictly limited.',
+        'By showing the waters expanding from a trickle to a torrent in just over a mile.',
+        'By promising that the land would produce food without any need for cultivation by man.',
+        'By showing that the blessings would be given only to those who asked for them.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks whether there would always be enough blessings for all, and answers that the vision soothes any such concerns by showing the miraculous expansion of the waters, increasing from a trickle to a torrent in just over a mile, as Ezekiel 47:3-5 records. The population in the Jews’ restored homeland might grow in number, yet Jehovah’s blessings would expand to meet their needs, for the river was a picture of abundance and plenty.',
+      scriptures: ['Ezekiel 47:3-5']
+    },
+    {
+      id: 'kingdom-rr19-greater-fulfillment', topic: 'kingdom', src: 'rr-ch19',
+      stem: 'Why would Ezekiel’s vision of the river have a greater fulfillment after the exile?',
+      options: [
+        'Because the rebuilt temple was far too small to contain the river that Ezekiel described.',
+        'Because the prophecy was sealed and could not be understood until the last days.',
+        'Because the prophecy had been spoken to the ten tribes, who never returned from exile.',
+        'Because the returning exiles themselves limited its fulfillment by their disobedience.',
+        'Because the Dead Sea had changed its location since the days when Ezekiel saw it.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the returning exiles experienced only a limited fulfillment of such prophecies, for it was the people themselves who limited that fulfillment, since backsliding, disobedience, and neglect of pure worship so often prevailed among them. Faithful ones were pained and disappointed by the conduct of their fellow Jews, but loyal worshippers of Jehovah knew that his promises never fail and always come true, as Joshua 23:14 states. Hence, one day Ezekiel’s vision would have a greater fulfillment, and it has that fulfillment during “the final part of the days,” as Isaiah 2:2 says.',
+      scriptures: ['Joshua 23:14']
+    },
+    {
+      id: 'worship-rr19-today-blessings', topic: 'worship', src: 'rr-ch19',
+      stem: 'What blessings flow to God’s people like a river today?',
+      options: [
+        'Prosperity in business and freedom from the economic troubles of the nations.',
+        'Relief from all sickness, which the great crowd enjoys even before Armageddon.',
+        'The cleansing power of Christ’s ransom and the pure truths of God’s Word.',
+        'The gift of tongues and other miraculous powers that confirm the truth.',
+        'Political protection from governments that favor the preaching of the Kingdom.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the water flowing from Jehovah’s house reminds us of all that contributes to our spiritual health and nourishment. Foremost is the cleansing power of Christ’s ransom sacrifice, which makes the forgiveness of our sins possible, and the pure truths of God’s Word are also likened to life-giving, cleansing water, as Ephesians 5:25-27 shows.',
+      scriptures: ['Ephesians 5:25-27']
+    },
+    {
+      id: 'org-rr19-growth', topic: 'org', src: 'rr-ch19',
+      stem: 'How has the flow of spiritual blessings expanded in our time?',
+      options: [
+        'From a few thousand in 1919, God’s people now number well over eight million.',
+        'The Bible is studied only in English so that the truth stays undiluted.',
+        'The spiritual food is now given only at large conventions rather than in congregations.',
+        'The number of servants of Jehovah has remained small so that the food stays pure.',
+        'The flow of new publications has slowed since the preaching work is nearly finished.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in 1919 there were only a few thousand servants of Jehovah, and they were thrilled to receive the spiritual food they needed, but in the decades that followed their ranks kept swelling, and today God’s people number well over eight million. Has the flow of the pure waters of truth kept pace? Yes! Literally billions of Bibles, books, magazines, brochures, and tracts have flowed out to God’s people in the past century, and by means of the website jw.org such material is available electronically in over 900 languages. This greater fulfillment comes during “the final part of the days,” as Isaiah 2:2 shows.',
+      scriptures: ['Isaiah 2:2']
+    },
+    {
+      id: 'living-rr19-unreceptive-hearts', topic: 'living', src: 'rr-ch19',
+      stem: 'What timely warning does the life-giving water of the vision convey?',
+      options: [
+        'The waters heal only those who have never committed a serious sin in their life.',
+        'The supply of spiritual food will one day run dry if the work is not supported.',
+        'Not all remain receptive to the truth, and heartless unbelief is like an unhealed marsh.',
+        'Not all who drink the water of truth will remain alive during the great tribulation.',
+        'The truth will flow only to those who were born in lands where the preaching work is still free.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Ezekiel was told, “Everything will live wherever the stream goes,” and think of the way the message of the truth has flowed to all those who have come into our restored spiritual land, for Bible truths have brought life and spiritual health to millions of receptive hearts. However, the vision also conveys a timely warning: not all remain receptive to such truth. Like the marshy and swampy places in the Dead Sea in Ezekiel’s vision, there are hearts that become unreceptive, refusing to accept and apply the truth, so may that never be true of us, as Deuteronomy 10:16-18 urges.',
+      scriptures: ['Deuteronomy 10:16-18']
+    },
+    {
+      id: 'worship-rr19-trees-today', topic: 'worship', src: 'rr-ch19',
+      stem: 'What do the visionary trees teach us about Jehovah today?',
+      options: [
+        'That he will restore the literal forests of the land of Israel in Paradise.',
+        'That he generously feeds us and heals us in the most important way, spiritually.',
+        'That spiritual food will be different for each congregation according to its needs.',
+        'That the fruitage of the spirit will be given only to the anointed in heaven.',
+        'That we must plant trees and cultivate gardens as part of our worship.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the visionary trees along the riverbanks remind us that we serve the God who generously feeds us and heals us in the most important way, spiritually. Those trees produced a new crop of delicious fruit every month, and their leaves provided healing, as Ezekiel 47:12 shows. Today’s world is sick and starving in a spiritual sense, but the wholesome counsel we receive, based solidly on God’s Word, helps us to fight off such spiritual enemies as immorality, greed, and lack of faith, as Isaiah 65:13, 14 says.',
+      scriptures: ['Isaiah 65:13, 14']
+    },
+    {
+      id: 'org-rr19-james-elders', topic: 'org', src: 'rr-ch19',
+      stem: 'What arrangement has Jehovah made to help Christians overcome spiritual sickness?',
+      options: [
+        'He has provided elders, who can help those who are brought low by serious sin.',
+        'He has arranged regular visits from the circuit overseer to every family.',
+        'He has provided doctors and counselors who are paid by the congregation.',
+        'He has assigned the anointed to hear private confessions in the Kingdom Hall itself.',
+        'He has made spiritual healing available only at the annual celebration of the Memorial.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah has also put in place an arrangement to help Christians overcome spiritual sickness brought on by serious sin, as James 5:14 encourages the sick one to call the elders of the congregation, and they pray over him and apply soothing oil in the name of Jehovah. We are indeed blessed, just as suggested by Ezekiel’s vision of the trees, and the guidance we receive from elders trained by the faithful slave is part of that river of blessings.',
+      scriptures: ['James 5:14']
+    },
+    {
+      id: 'living-rr19-never-refuse', topic: 'living', src: 'rr-ch19',
+      stem: 'What lesson should we take from the unhealed marshy places in the vision?',
+      options: [
+        'We should drink only the water that comes from the spring near the temple.',
+        'Never would we want to refuse to let Jehovah’s blessings flow into our life.',
+        'We should not expect that the truth will heal every kind of spiritual illness.',
+        'We should stay away from people whose hearts are hard and completely unreceptive.',
+        'We should avoid living in low-lying areas that may be flooded when the rains come.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that we may take a lesson from those unhealed marshy places, for never would we want to refuse to let Jehovah’s blessings flow into our life. It would be tragic to remain unhealed, like so many in this sick world, as Matthew 13:15 shows. Rather, we are delighted to benefit from the river of blessings, for when we eagerly drink in the pure waters of truth from God’s Word, when we share such truths with others by means of the preaching work, and when we receive loving guidance, comfort, and help from elders who have been trained by the faithful slave, we may think of Ezekiel’s visionary river.',
+      scriptures: ['Matthew 13:15']
+    },
+    {
+      id: 'kingdom-rr19-paradise-physical', topic: 'kingdom', src: 'rr-ch19',
+      stem: 'How will the river of blessings be more expansive in Paradise?',
+      options: [
+        'It will flow only from the heavenly temple and not from any earthly one.',
+        'It will be visible to the human eye, unlike the river that Ezekiel saw in the vision.',
+        'It will flow through every congregation in every land at the same time.',
+        'It will reach the whole earth within one month of the Millennium’s start.',
+        'Its benefits will be not only spiritual but also physical, just as in the vision.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that the symbolic river will, in a sense, be far more expansive in Paradise, for its benefits will be not only spiritual but also physical. During Jesus’ Thousand Year Reign, God’s Kingdom will help faithful ones to benefit from the ransom in a much greater way, and gradually they will be lifted to perfection. That water of life will flow to the millions of Armageddon survivors, “a great crowd” who will emerge from “the great tribulation,” as Revelation 7:9, 14 shows.',
+      scriptures: ['Revelation 7:9, 14']
+    },
+    {
+      id: 'kingdom-rr19-new-scrolls', topic: 'kingdom', src: 'rr-ch19',
+      stem: 'What will the “river of water of life” include during the Millennium?',
+      options: [
+        'A new written law that will replace the councils of the elders in every land.',
+        'Only the truths that have already been published in the present generation.',
+        'The resurrected prophets, who will teach directly in each congregation.',
+        'A different set of instructions for each nation, adapted to its culture.',
+        'Newly revealed truths, since new scrolls will be opened during that time.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that each one must choose, for new scrolls will be opened during that time, so the refreshing waters from Jehovah will include newly revealed truths and new spiritual instructions. Nonetheless, some will refuse that blessing, choosing instead to disobey Jehovah, and some individuals may rebel during the Millennium, but they will not be allowed to disrupt Paradise, as Isaiah 65:20 shows. After the Millennium, a group of rebels will side with Satan, and all who reject Jehovah’s righteous rule will face eternal death, as Revelation 20:7-12 indicates.',
+      scriptures: ['Revelation 20:7-12']
+    },
+    {
+      id: 'org-rr19-144000-priests', topic: 'org', src: 'rr-ch19',
+      stem: 'How will the 144,000 serve during the Millennium, and what does this parallel?',
+      options: [
+        'They will judge the resurrected ones and decide who may enter the earthly Paradise.',
+        'They will serve on earth among the great crowd and teach the Law from house to house for a thousand years.',
+        'They will return to human life on earth so that they can help their former families.',
+        'They will govern the nations as kings only, and the angels will do all the healing.',
+        'As kings and priests, they will administer the ransom’s benefits, like trees whose leaves heal.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Jehovah does not want any of us to lose out on eternal life, so in Paradise the benefits from him will be physical as well as spiritual. In heaven, Jesus Christ and his 144,000 corulers will rule as kings for the Millennium, as Revelation 20:6 shows, and as a priestly class the 144,000 will administer the benefits of Christ’s ransom sacrifice, helping to lift faithful humans to perfection. This arrangement for physical and spiritual healing reminds us of those trees that Ezekiel saw along the riverbanks, and John saw leaves “for the healing of the nations,” as Revelation 22:1, 2 indicates.',
+      scriptures: ['Revelation 22:1, 2']
+    },
+    {
+      id: 'worship-rr19-peace-hope', topic: 'worship', src: 'rr-ch19',
+      stem: 'How may contemplating Ezekiel’s visionary river affect us?',
+      options: [
+        'It convinces us that the great crowd will be raised to heavenly life during the Millennium.',
+        'It gives us confidence that the temple will be rebuilt in Jerusalem soon.',
+        'It assures us that the Dead Sea will become fresh water in our own lifetime.',
+        'It fills our heart with peace and hope, inviting us to be there to see the fulfillment.',
+        'It shows us that the Paradise promises were fulfilled completely in 537 B.C.E.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! asks whether your heart is not filled with peace and hope as you contemplate Ezekiel’s visionary river, and answers that marvelous times lie ahead of us. Jehovah painted striking word pictures of that time thousands of years ago, patiently inviting us to be there to see the great fulfillment, the reality promised in the pictures. Will you be there? “Everything will live wherever the stream goes,” as Ezekiel 47:9 records, and the closing passages of Ezekiel’s prophecy give us reassurance that there will indeed be a place for us.',
+      scriptures: ['Ezekiel 47:9']
     }
   ];
 
