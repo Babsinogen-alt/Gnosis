@@ -2552,6 +2552,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 25, pp. 330-341', title: 'The King and His Princes',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000045',
       summary: 'Isaiah 32 opens with a prophecy fulfilled in our day: “A king will reign for righteousness itself; and as respects princes, they will rule as princes for justice itself.” The King is Christ Jesus, enthroned in 1914, and the princes are elders who shelter the flock like a hiding place from the wind and streams of water in a waterless country. The senseless one who says in his heart, “There is no Jehovah,” cannot be called generous, and apostates work what is hurtful, but the generous one rises up in favor of generous things. Careless “daughters” are told to gird sackcloth, for apostate Jerusalem becomes desolate—until the spirit is poured out from on high, the wilderness becomes an orchard, and righteousness brings peace, quietness, and security.'
+    },
+    'ip-1-ch26': {
+      pub: 'ip', ref: 'Chapter 26, pp. 342-353', title: '“No Resident Will Say: ‘I Am Sick’”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000046',
+      summary: 'Isaiah 33 answers the spiritually sick nation’s need for healing. Assyria, Jehovah’s “rod,” despoils without being despoiled—until Jehovah says, “You will be despoiled.” The despoiler’s spoil is gathered like locust swarms, for Jehovah rises up. The faithless heroes cry out and the messengers of peace weep, but the one “walking in continual righteousness” resides on the heights with bread given and water unfailing. Exiles are promised a King in his handsomeness, Zion as an undisturbed abiding place with rivers and canals, and Jehovah as Judge, Statute-giver, and King. Finally, “No resident will say: ‘I am sick’”—first a spiritual healing and then, in the new world, a physical one.'
     }
   };
 
@@ -35991,6 +35996,356 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 32:20: “Happy are you people who are sowing seed alongside all waters, sending forth the feet of the bull and of the ass.” The bull and the ass were beasts of burden used by God’s ancient people in plowing fields and sowing seed, and today Jehovah’s people use printing equipment, electronic tools, modern buildings and transport, and above all a united theocratic organization to print and distribute billions of Bible publications, sowing seeds of Kingdom truth throughout the earth literally alongside all waters, as Revelation 14:15, 16 shows.',
       scriptures: ['Isaiah 32:20', 'Revelation 14:15, 16']
+    },
+    {
+      id: 'ip1-ch26-creation-groaning', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What does the apostle Paul say about creation’s condition, and what promise answers it?',
+      options: [
+        'All creation keeps waiting for angels, who will heal every sickness of mankind.',
+        'All creation keeps crying out for a king, who will rule the nations with a rod of iron.',
+        'All creation keeps sighing for the mountains, which will be lifted up in the last days.',
+        'All creation keeps rejoicing in hope, and the earth will soon be restored to paradise.',
+        'All creation keeps groaning and in pain, yet “no resident will say: ‘I am sick.’”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I opens with the words of the apostle Paul at Romans 8:22: “All creation keeps on groaning together and being in pain together until now.” Despite advances in medical science, sickness and death continue to plague the human race, yet how wonderful is the promise that climaxes this part of Isaiah’s prophecy at Isaiah 33:24, that “no resident will say: ‘I am sick.’”',
+      scriptures: ['Romans 8:22', 'Isaiah 33:24']
+    },
+    {
+      id: 'ip1-ch26-sick-nation', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'In what way was the nation of Israel sick, and how did Assyria serve Jehovah?',
+      options: [
+        'The people were sick physically, and Assyria brought physicians who healed them.',
+        'The people were sick from idolatry, and Assyria destroyed every idol in the land for them.',
+        'The people were sick with famine, and Assyria sent grain to keep them alive in the siege.',
+        'The people were sick with fear, and Assyria taught them how to build stronger walls.',
+        'The people were sick spiritually, and Assyria served as Jehovah’s “rod” of discipline.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah wrote at a time when God’s covenant people were sick spiritually, as Isaiah 1:5, 6 shows, for they had plunged so deeply into apostasy and immorality that they needed severe discipline from Jehovah God, so Assyria served as Jehovah’s “rod” to administer that discipline, as Isaiah 7:17 and Isaiah 10:5, 15 indicate. First, the northern ten-tribe kingdom fell to the Assyrians in the year 740 B.C.E., as 2 Kings 17:1-18 and 2 Kings 18:9-11 record, and a few years later King Sennacherib launched an all-out attack on Judah, as 2 Kings 18:13 and Isaiah 36:1 show.',
+      scriptures: ['Isaiah 1:5, 6', 'Isaiah 10:5, 15', '2 Kings 17:1-18']
+    },
+    {
+      id: 'ip1-ch26-beyond-mandate', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'How did Assyria go beyond its mandate from Jehovah?',
+      options: [
+        'It refused to attack the northern kingdom and turned instead against Damascus alone.',
+        'It demanded that Judah pay a tribute that was far smaller than the agreed amount.',
+        'It allowed the ten tribes to keep their calves and to continue their worship in peace.',
+        'It pursued its own greedy ambition for world conquest instead of only disciplining.',
+        'It withdrew from the land before Jerusalem was threatened by the Assyrian army.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Assyria, going beyond its mandate to discipline God’s people, was now pursuing its own greedy ambition for world conquest, as Isaiah 10:7-11 shows. The question then arose whether Jehovah would allow its brutal mistreatment of his people to go unpunished and whether there would be a healing of the nation’s spiritual illness, and Isaiah chapter 33 records Jehovah’s answers to these questions.',
+      scriptures: ['Isaiah 10:7-11']
+    },
+    {
+      id: 'ip1-ch26-despoiler', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What reversal did Jehovah announce against the despoiler in Isaiah 33:1?',
+      options: [
+        '“As soon as you have finished as a warrior, you will be made a servant.”',
+        '“As soon as you have finished as a judge, you will be judged in your own gate.”',
+        '“As soon as you have finished as a builder, your city will be torn down.”',
+        '“As soon as you have finished as a shepherd, your flock will be scattered.”',
+        '“As soon as you have finished as a despoiler, you will yourself be despoiled.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:1, where Jehovah says: “Woe to you who are despoiling, without you yourself being despoiled, and to you who are dealing treacherously, without others having dealt treacherously with you! As soon as you have finished as a despoiler, you will be despoiled. As soon as you have done with dealing treacherously, they will deal treacherously with you.” Isaiah directly addressed the despoiler, Assyria, which at the peak of its power had ravaged the cities of Judah and even stripped the house of Jehovah of its wealth with seeming impunity, as 2 Kings 18:14-16 and 2 Chronicles 28:21 record.',
+      scriptures: ['Isaiah 33:1', '2 Kings 18:14-16', '2 Chronicles 28:21']
+    },
+    {
+      id: 'ip1-ch26-isaiah-prayer', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What did Isaiah pray on behalf of Jehovah’s people?',
+      options: [
+        '“O Jehovah, restore the temple. In you we have trusted. Become our glory again.”',
+        '“O Jehovah, send us a king. In him we hope. Become our shield in battle.”',
+        '“O Jehovah, show us favor. In you we have hoped. Become our arm every morning.”',
+        '“O Jehovah, give us bread. In you we have hoped. Become our provider in famine.”',
+        '“O Jehovah, forgive our sin. In you we have trusted. Become our teacher of truth.”'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:2, 3, where Isaiah prays: “O Jehovah, show us favor. In you we have hoped. Become our arm of strength and support every morning, yes, our salvation in the time of distress. At the sound of turmoil peoples have fled. At your arising nations have been dispersed.” Appropriately, Isaiah prayed that Jehovah deliver his people as he had done many times in the past, as Psalm 44:3 and Psalm 68:1 show, and no sooner did he offer this prayer than he foretold Jehovah’s answer to it.',
+      scriptures: ['Isaiah 33:2, 3', 'Psalm 44:3', 'Psalm 68:1']
+    },
+    {
+      id: 'ip1-ch26-spoil-gathered', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'How would Assyria’s spoil be gathered, and why was that fitting?',
+      options: [
+        'Like grain stored in a barn and wine poured into skins, so the generous would be rewarded.',
+        'Like gold refined in a furnace and silver purified, so the faithful would be tested.',
+        'Like fish caught in a net and birds snared in a trap, so the hunters would be hunted.',
+        'Like cockroaches gathered in and locust swarms rushing, so the cruel would be despoiled.',
+        'Like water poured on the ground and dust blown by the wind, so nothing would remain.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:4, which says that the spoil of the Assyrians would actually be gathered like the cockroaches when gathering in, like the onrush of locust swarms that is rushing against one. Judah was familiar with devastating insect invasions, but this time it was Judah’s enemies that would be devastated, for Assyria would suffer a humiliating defeat and its soldiers would flee, leaving behind a great spoil for the inhabitants of Judah to collect, as Isaiah 37:36 shows, and it was only fitting that Assyria, known for its cruelty, would experience being despoiled.',
+      scriptures: ['Isaiah 33:4', 'Isaiah 37:36']
+    },
+    {
+      id: 'ip1-ch26-modern-assyrian', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'Who serves as Jehovah’s “rod” to punish Christendom today?',
+      options: [
+        'The remaining ones of the 144,000, who will judge the nations alongside the King.',
+        'Member nations of the United Nations, pictured as a seven-headed, ten-horned beast.',
+        'The angels of heaven, who will pour out the bowls of God’s anger upon false religion.',
+        'The governments of Christendom, which will turn against their own religious leaders.',
+        'The great crowd, who will call upon the nations to destroy every false religion.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the spiritually sick nation of Israel can be compared to unfaithful Christendom, and just as Jehovah used Assyria as a “rod” to punish Israel, so he will use a “rod” to punish Christendom as well as the rest of the world empire of false religion, “Babylon the Great,” as Isaiah 10:5 and Revelation 18:2-8 show. That “rod” will be member nations of the United Nations, an organization pictured in Revelation as a seven-headed, ten-horned, scarlet-colored wild beast, as Revelation 17:3, 15-17 indicates.',
+      scriptures: ['Isaiah 10:5', 'Revelation 18:2-8', 'Revelation 17:3, 15-17']
+    },
+    {
+      id: 'ip1-ch26-modern-sennacherib', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'Who is the modern-day Sennacherib, and against whom will he strike out?',
+      options: [
+        'The United Nations, which will attack the nations that shelter false religion.',
+        'Satan the Devil, who will attack apostate organizations and also true Christians.',
+        'The kings of the earth, who will attack the anointed remnant and then spare the flock.',
+        'The false prophets, who will attack the faithful and lead many away into apostasy.',
+        'The clergy of Christendom, who will attack the great crowd and drive it into hiding.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that with an attitude like that of Sennacherib, Satan the Devil will be emboldened to strike out, not only against apostate organizations deserving of punishment but also against true Christians. Alongside the remaining ones of Jehovah’s anointed spiritual sons, millions who have come out of Satan’s world take their stand for Jehovah’s Kingdom, and angered at their refusal to pay him homage, “the god of this system of things,” Satan, will launch an all-out attack against them, as 2 Corinthians 4:4 and Ezekiel 38:10-16 show, yet Jehovah’s people will not need to cower in fear, as Isaiah 10:24, 25 assures.',
+      scriptures: ['2 Corinthians 4:4', 'Ezekiel 38:10-16', 'Isaiah 10:24, 25']
+    },
+    {
+      id: 'ip1-ch26-heroes-messengers', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What would happen to Judah’s “heroes” and “messengers of peace”?',
+      options: [
+        'The heroes would rally the army, and the messengers of peace would win a treaty.',
+        'The heroes would flee to Egypt, and the messengers of peace would follow after them.',
+        'The heroes would hide in the temple, and the messengers of peace would bar the gates.',
+        'The heroes would be honored, and the messengers of peace would be praised by the king.',
+        'The heroes would cry out in fear, and the messengers of peace would weep bitterly.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Isaiah painted a grim picture of the impending doom of faithless ones in Judah at the hands of Assyria, as Isaiah 33:7 shows. Judah’s military “heroes” would cry out in fear at the Assyrian advance, and “messengers of peace,” diplomats sent to negotiate peace with the warlike Assyrians, would face mockery and humiliation and would weep bitterly over their failure, as Jeremiah 8:15 similarly describes. The brutal Assyrian would not pity them.',
+      scriptures: ['Isaiah 33:7', 'Jeremiah 8:15']
+    },
+    {
+      id: 'ip1-ch26-land-mourns', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'How does Isaiah describe the devastation the Assyrian would bring to the land?',
+      options: [
+        'He ignores covenants and contemns the cities, so Lebanon, Sharon, Bashan, and Carmel mourn.',
+        'He spares the fruit trees and the springs of water, so the land recovers within a single year.',
+        'He pays for the grain he takes and respects the treaties, so the land is left in peace.',
+        'He brings physicians and teachers, so the people learn the language of the Assyrians.',
+        'He rebuilds the cities and plants vineyards, so the land rejoices under his firm rule.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that the brutal Assyrian would ruthlessly ignore covenants he had made with the inhabitants of Judah, as 2 Kings 18:14-16 shows, and would contemn the cities of Judah, viewing them with contempt and scorn and having no regard for human life. The situation would be so devastating that the land itself would, as it were, mourn, and Lebanon, Sharon, Bashan, and Carmel would likewise mourn over the desolation, as Isaiah 33:8, 9 describes.',
+      scriptures: ['2 Kings 18:14-16', 'Isaiah 33:8, 9']
+    },
+    {
+      id: 'ip1-ch26-christendom-heroes', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'How will Christendom’s “heroes” prove to be ineffective in the day of distress?',
+      options: [
+        'Its missionaries will be recalled to their homelands, and their converts will be scattered.',
+        'Its publishing houses will be seized by the courts, and its Bibles will be destroyed.',
+        'Its politicians and financiers will be unable to aid her, and her agreements will fail.',
+        'Its hospitals will be closed by the authorities, and the sick will be left without care.',
+        'Its seminaries will be occupied by soldiers, and its students will be forced to enlist.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says similar circumstances will develop as the nations begin their assault on religion, and as in Hezekiah’s day physical resistance to these destructive forces will be futile. Christendom’s “heroes,” its politicians, financiers, and other people of influence, will be unable to come to her aid, and political and financial covenants designed to protect her interests will be violated, as Isaiah 28:15-18 shows, while frantic attempts to stave off destruction by diplomacy will fail and commercial activities will halt, as Revelation 18:9-19 describes.',
+      scriptures: ['Isaiah 28:15-18', 'Revelation 18:9-19']
+    },
+    {
+      id: 'ip1-ch26-rise-up', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What assurance does Jehovah give when the Assyrian advances?',
+      options: [
+        '“Now I will open the earth,” says Jehovah, “and it will swallow the Assyrian army.”',
+        '“Now I will send my angel,” says Jehovah, “and he will strike the whole camp in the night.”',
+        '“Now I will bring the rain,” says Jehovah, “and the siege works will be swept away.”',
+        '“Now I will call my king,” says Jehovah, “and he will ride out against the Assyrian.”',
+        '“Now I will rise up,” says Jehovah, “now I will exalt myself; now I will lift myself up.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:10: “‘Now I will rise up,’ says Jehovah, ‘now I will exalt myself; now I will lift myself up.’” Finally, Jehovah would intervene in behalf of faithful ones, like Hezekiah, and halt the Assyrian’s advance, as Psalm 12:5 also shows. Will true Christianity be swept away with the false? No, for Jehovah himself gives this assurance of protection to those who look to him.',
+      scriptures: ['Isaiah 33:10', 'Psalm 12:5']
+    },
+    {
+      id: 'ip1-ch26-stubble', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What did Jehovah say would happen to the schemes of the unfaithful?',
+      options: [
+        'They gather grain into barns, and their stores will feed them through the siege.',
+        'They weave garments of wool, and their clothing will keep them warm through the cold winter months.',
+        'They conceive dried grass and give birth to stubble, and their own spirit eats them up.',
+        'They build with stone and mortar, and their houses will stand through the fire.',
+        'They dig cisterns for water, and their wells will never run dry in the drought.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:11-14, where Jehovah says: “You people conceive dried grass; you will give birth to stubble. Your own spirit, as a fire, will eat you up,” and adds that peoples must become as the burnings of lime and as thorns cut away that are set ablaze. Wicked plans hatched by disobedient ones to avert God’s judgment would prove to be of no more substance than stubble, and the nation’s proud, rebellious spirit would trigger the events leading to its destruction, as Deuteronomy 32:22 and Jeremiah 52:3-11 show.',
+      scriptures: ['Isaiah 33:11-14', 'Deuteronomy 32:22', 'Jeremiah 52:3-11']
+    },
+    {
+      id: 'ip1-ch26-devouring-fire', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What dread question did the sinners in Zion ask?',
+      options: [
+        '“Who of us can flee to the land of Egypt and find shelter in the shadow of Pharaoh’s powerful throne?”',
+        '“Who of us can reside for any time with a devouring fire and long-lasting conflagrations?”',
+        '“Who of us can pay the tribute that the Assyrian demands for our city this year?”',
+        '“Who of us can climb the mountain of Jehovah and bow down at his holy temple?”',
+        '“Who of us can stand in the gate when the king passes by in his chariot of war?”'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:11-14, which says that in Zion the sinners have come to be in dread and shivering has grabbed hold of the apostates: “Who of us can reside for any time with a devouring fire? Who of us can reside for any time with long-lasting conflagrations?” These words evidently apply to the time when Judah faces a new enemy, Babylon, for after the death of Hezekiah Judah reverted to her wicked ways and conditions deteriorated until the entire nation had to suffer the fire of God’s anger.',
+      scriptures: ['Isaiah 33:11-14']
+    },
+    {
+      id: 'ip1-ch26-continual-righteousness', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What is promised to the one “walking in continual righteousness”?',
+      options: [
+        'He will reside on the heights, his bread will be given him, and his water will be unfailing.',
+        'He will dwell in the city, his house will be guarded, and his fields will be fruitful.',
+        'He will sit in the gate, his judgments will be respected, and his name will be honored.',
+        'He will travel among all the nations, his message will be heard, and his converts will multiply.',
+        'He will rest from his labors, his inheritance will be secure, and his sons will serve him.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:15, 16, describing one who walks in continual righteousness and speaks what is upright, who rejects unjust gain from frauds, shakes his hands clear from taking hold on a bribe, stops up his ear from listening to bloodshed, and closes his eyes so as not to see what is bad. Such a one will reside on the heights themselves, his secure height will be craggy places difficult to approach, his own bread will certainly be given him, and his water supply will be unfailing, as 2 Peter 2:9 likewise assures that Jehovah knows how to deliver people of godly devotion out of trial.',
+      scriptures: ['Isaiah 33:15, 16', '2 Peter 2:9']
+    },
+    {
+      id: 'ip1-ch26-jeremiah-delivered', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'How was the promise to the righteous fulfilled in Jeremiah’s case?',
+      options: [
+        'While others ate bread by weight during the siege, Jehovah kept Jeremiah safe.',
+        'While others fled to Egypt, Jeremiah remained in the city and was honored by the king.',
+        'While others were carried to Babylon, Jeremiah was taken up to heaven in a vision.',
+        'While others died of plague, Jeremiah was hidden in a cave and fed by ravens.',
+        'While others lost their property, Jeremiah bought a field and kept it for his sons.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jeremiah experienced such deliverance, for during the Babylonian siege people had to eat bread by weight and in anxious care, as Ezekiel 4:16 shows, and some women even ate the flesh of their own children, as Lamentations 2:20 records, yet Jehovah saw to it that Jeremiah was kept safe. As the apostle Peter later expressed it, “Jehovah knows how to deliver people of godly devotion out of trial, but to reserve unrighteous people for the day of judgment to be cut off,” at 2 Peter 2:9.',
+      scriptures: ['Ezekiel 4:16', 'Lamentations 2:20', '2 Peter 2:9']
+    },
+    {
+      id: 'ip1-ch26-entertainment', topic: 'living', src: 'ip-1-ch26',
+      stem: 'How does one who is “walking in continual righteousness” apply that standard today?',
+      options: [
+        'He listens only to the music that is played at the Kingdom Hall during meetings.',
+        'He avoids all music and entertainment, since they belong to the world.',
+        'He follows the customs of the community, since entertainment is a private matter.',
+        'He is selective in his choice of music and entertainment, avoiding what is bad.',
+        'He lets each family member choose whatever entertainment appeals to him personally.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Christians today must likewise walk in continual righteousness, daily observing Jehovah’s standards, as Psalm 15:1-5 urges, and they must speak what is upright and reject lying, as Proverbs 3:32 shows. Fraud and bribery may be common in many lands, but they are repugnant to one walking in continual righteousness, who keeps an honest conscience in business dealings, as Hebrews 13:18 and 1 Timothy 6:9, 10 indicate. Moreover, one who has stopped up his ear from listening to bloodshed and closed his eyes so as not to see what is bad will be selective in his choice of music and entertainment, as Psalm 119:37 shows.',
+      scriptures: ['Psalm 15:1-5', 'Hebrews 13:18', 'Psalm 119:37']
+    },
+    {
+      id: 'ip1-ch26-king-handsomeness', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What glowing glimpse of the future does Isaiah give the faithful exiles?',
+      options: [
+        '“A temple in its splendor is what your eyes will behold,” and a city rebuilt in peace.',
+        '“A river in the desert is what you will behold,” and waters flowing to the sea.',
+        '“A vineyard on the hillside is what your eyes will behold,” and grapes ready for harvest.',
+        '“A king in his handsomeness is what your eyes will behold,” and a land far away.',
+        '“An army in its order is what your eyes will behold,” and banners lifted against the foe.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:17-19, which says: “A king in his handsomeness is what your eyes will behold; they will see a land far away.” The promise of the future Messianic King and his Kingdom would sustain faithful Jews during the long decades of exile in Babylon, even though they could see that Kingdom only from afar, as Hebrews 11:13 shows. Survivors would happily ask where the tyrant’s officers are, those who taxed them, charged them, and took their tribute, as Isaiah 33:18 is rendered in Moffatt.',
+      scriptures: ['Isaiah 33:17-19', 'Hebrews 11:13', 'Isaiah 33:18']
+    },
+    {
+      id: 'ip1-ch26-behold-king-1914', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'Since when have God’s people been able to “behold” the Messianic King, and with what result?',
+      options: [
+        'Since 537 B.C.E. they have beheld the King’s glory and have rebuilt the temple in Zion city.',
+        'Since 1874 they have recognized the King’s presence and have preached in all the earth.',
+        'Since 1914 they have discerned Jesus Christ in his spiritual beauty and been delivered.',
+        'Since 33 C.E. they have seen the King at his resurrection and have awaited his return.',
+        'Since 1919 they have beheld the King in vision and have been taken to heaven with him.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that although Isaiah’s words guarantee a restoration from Babylonian captivity, individual Jewish exiles would have to await the resurrection to enjoy the complete fulfillment of this part of the prophecy. Since 1914, Jehovah’s people have been able to behold, or discern, the Messianic King, Jesus Christ, in all his spiritual beauty, as Psalm 45:2 and Psalm 118:22-26 show, and as a result they have experienced deliverance from the oppression and control of Satan’s wicked system, enjoying true spiritual security under Zion, the seat of God’s Kingdom.',
+      scriptures: ['Psalm 45:2', 'Psalm 118:22-26']
+    },
+    {
+      id: 'ip1-ch26-zion-tent', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What promises are made regarding Zion in Isaiah 33:20, 21?',
+      options: [
+        'It will be a garden city, a vineyard whose walls are never broken by the enemy.',
+        'It will be a royal city, a palace whose throne is never given to a foreign king.',
+        'It will be an undisturbed abiding place, a tent whose pins are never pulled out.',
+        'It will be a fortified city, a fortress whose gates are never opened to strangers.',
+        'It will be a holy mountain, a sanctuary whose altar is never moved from its place.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:20, 21, which says: “Behold Zion, the town of our festal occasions! Your own eyes will see Jerusalem an undisturbed abiding place, a tent that no one will pack up. Never will its tent pins be pulled out, and none of its ropes will be torn in two.” Jehovah will be a place of rivers and wide canals, on which no galley fleet will go, and Isaiah assures us that God’s Messianic Kingdom cannot be uprooted or destroyed, and that no effort to destroy his people as a congregation can succeed, as Isaiah 54:17 shows.',
+      scriptures: ['Isaiah 33:20, 21', 'Isaiah 54:17']
+    },
+    {
+      id: 'ip1-ch26-judge-king', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'Why can lovers of God’s Kingdom feel confident of divine protection?',
+      options: [
+        '“Jehovah is our Teacher, Jehovah is our Guide, Jehovah is our Light; he will lead us.”',
+        '“Jehovah is our Judge, Jehovah is our Statute-giver, Jehovah is our King; he will save us.”',
+        '“Jehovah is our Tower, Jehovah is our Shield, Jehovah is our Rock; he will hide us.”',
+        '“Jehovah is our Shepherd, Jehovah is our Provider, Jehovah is our Father; he will feed us all.”',
+        '“Jehovah is our Healer, Jehovah is our Physician, Jehovah is our Life; he will restore us.”'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:22: “Jehovah is our Judge, Jehovah is our Statute-giver, Jehovah is our King; he himself will save us.” Jehovah accepts the responsibility of protecting and directing his people, who recognize his position as Supreme Sovereign and willingly submit to his rule through his Messianic King, and because Jehovah is a lover of righteousness and justice his rule is not a burden but a benefit, as Isaiah 48:17 shows. He will never abandon his loyal ones, as Psalm 37:28 assures.',
+      scriptures: ['Isaiah 33:22', 'Isaiah 48:17', 'Psalm 37:28']
+    },
+    {
+      id: 'ip1-ch26-loose-ropes', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'How does Isaiah describe the helplessness of the enemies of Jehovah’s people?',
+      options: [
+        'Like a warship with loose ropes, a wobbling mast, and no sail, they cannot prevail.',
+        'Like a city with dry wells, empty storehouses, and no gates, they cannot endure a siege.',
+        'Like a wall with cracked stones, a leaning gate, and no guards, they cannot defend.',
+        'Like an army with dull swords, weak bows, and no shields, they cannot do battle.',
+        'Like a chariot with broken wheels, a snapped axle, and no driver, they cannot advance.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:23, where Jehovah tells the enemies of his people: “Your ropes must hang loose; their mast they will not hold firmly erect; they have not spread a sail.” Any approaching enemy would prove to be as ineffective and helpless against Jehovah as a warship with loose rigging, a wobbling mast, and no sail, and the destruction of God’s enemies will result in so much spoil that even disabled ones will share in taking plunder, so we can be confident that Jehovah will triumph through the King Jesus Christ in the coming great tribulation, as Revelation 7:14 shows.',
+      scriptures: ['Isaiah 33:23', 'Revelation 7:14']
+    },
+    {
+      id: 'ip1-ch26-spiritual-healing', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What kind of sickness does Isaiah primarily speak of at Isaiah 33:24, and when is it healed?',
+      options: [
+        'A primarily ceremonial sickness of uncleanness, healed by the priests in the rebuilt temple.',
+        'A primarily national sickness of famine, healed when the exiles return with grain from Babylon.',
+        'A primarily physical sickness of the skin, healed by the waters of the pool of Siloam.',
+        'A primarily spiritual sickness tied to sin, healed after the return from Babylonian captivity.',
+        'A primarily mental sickness of fear, healed when the Assyrian army withdraws from Judah.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 33:24: “No resident will say: ‘I am sick.’ The people that are dwelling in the land will be those pardoned for their error.” The sickness Isaiah speaks of is primarily spiritual, for it is connected with sin, or error, and in the first application Jehovah promises that after their release from Babylonian captivity the nation would be healed spiritually, as Isaiah 35:5, 6, Jeremiah 33:6, and Psalm 103:1-5 show, so that having been forgiven, the returning Jews would reestablish pure worship in Jerusalem.',
+      scriptures: ['Isaiah 33:24', 'Isaiah 35:5, 6', 'Jeremiah 33:6']
+    },
+    {
+      id: 'ip1-ch26-false-teachings', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'From what false teachings have Jehovah’s worshipers been liberated today?',
+      options: [
+        'The immortality of the human soul, the Trinity, and the doctrine of hellfire.',
+        'The covenant with Abraham, the law of Moses, and the promises to David the king.',
+        'The inspiration of the Scriptures, the rule of faith, and the moral law of God.',
+        'The resurrection of the dead, the Kingdom hope, and the promise of Paradise.',
+        'The creation of the earth, the flood of Noah’s day, and the tower of Babel.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah’s prophecy has a modern fulfillment, for Jehovah’s people today have also enjoyed a spiritual healing and have been liberated from such false teachings as the immortality of the soul, the Trinity, and hellfire. They receive moral guidance, freeing them from immoral practices and helping them to make good decisions, and thanks to the ransom sacrifice of Jesus Christ they have a clean standing before God and enjoy a clean conscience, as Colossians 1:13, 14, 1 Peter 2:24, and 1 John 4:10 show. This healing has physical benefits too, for avoiding immoral sex and tobacco protects against disease and certain cancers.',
+      scriptures: ['Colossians 1:13, 14', '1 Peter 2:24', '1 John 4:10']
+    },
+    {
+      id: 'ip1-ch26-physical-healing', topic: 'bible', src: 'ip-1-ch26',
+      stem: 'What grander fulfillment will Isaiah 33:24 have in the future?',
+      options: [
+        'During the great tribulation the sick will be healed so that they can flee to the mountains.',
+        'After Armageddon the blind will see, the deaf hear, and the lame walk in God’s new world.',
+        'At the beginning of the thousand years the nations will be healed before they are judged.',
+        'When the King returns the graves will open, and the sick will be raised already perfect.',
+        'When the temple is rebuilt the priests will heal every sickness by the waters of life.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says there will be a grander fulfillment of Isaiah 33:24 after Armageddon, in God’s new world. Under the rulership of the Messianic Kingdom, humans will experience a great physical healing along with their spiritual healing, as Revelation 21:3, 4 shows, and miracles like those Jesus performed will no doubt take place on a global scale, so that the blind will see, the deaf will hear, and the lame will walk, as Isaiah 35:5, 6 promises, allowing survivors to share in bringing the earth to a paradisaic condition. Later, when the resurrection begins, those coming back to life will be raised with good health, as Revelation 20:5, 6 indicates.',
+      scriptures: ['Revelation 21:3, 4', 'Isaiah 35:5, 6', 'Revelation 20:5, 6']
     }
   ];
 
