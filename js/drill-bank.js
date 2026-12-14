@@ -2572,6 +2572,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 29, pp. 380-393', title: 'A King’s Faith Is Rewarded',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000049',
       summary: 'Isaiah 36:1–39:8 follows Hezekiah, who repaired Jehovah’s temple, kept a grand Passover, and trusted in Jehovah when Sennacherib’s army threatened Jerusalem. Rabshakeh taunts the city in Hebrew, calling Egypt a crushed reed and arguing that Jehovah had abandoned his people, but Hezekiah spreads the Assyrian letters before Jehovah and prays for God’s name. Isaiah answers that Sennacherib will not enter the city; an angel strikes down 185,000, and Sennacherib is later assassinated by his own sons. Hezekiah’s illness brings a fifteen-year extension and the sign of the shadow going back ten steps. His one lapse—showing his treasures to Babylonian envoys—is prophetically linked to the coming exile.'
+    },
+    'ip-1-ch30': {
+      pub: 'ip', ref: 'Chapter 30, pp. 394-407', title: '“Comfort My People”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000050',
+      summary: 'Isaiah 40 opens with “Comfort, comfort my people,” promising that Jerusalem’s error is paid off. A voice cries in the wilderness to clear the way of Jehovah—fulfilled by John the Baptizer and again when the remnant left Babylon the Great in 1919. All flesh is green grass, but the word of God lasts forever. Jehovah comes “even with strength” yet shepherds his flock like lambs carried in his bosom. He measures the waters in the hollow of his hand, counts the nations as a drop from a bucket, and calls the stars by name. To the exiles who feel forgotten he promises that those hoping in him “will mount up with wings like eagles.”'
     }
   };
 
@@ -37411,6 +37416,314 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind I says that apparently referring to the incident in which Hezekiah showed his treasure to the Babylonians, 2 Chronicles 32:26 states that Hezekiah humbled himself for the haughtiness of his heart, he and the inhabitants of Jerusalem, and Jehovah’s indignation did not come upon them in the days of Hezekiah. Despite his imperfection Hezekiah was a man of faith who knew that Jehovah is a real person who has feelings, and when under pressure he prayed fervently, and Jehovah answered him, granting him peace for the rest of his days, as Isaiah 39:8 shows; when problems arise, may we, like Hezekiah, look to Jehovah for wisdom, as James 1:5 and Hebrews 11:6 urge.',
       scriptures: ['2 Chronicles 32:26', 'Isaiah 39:8', 'James 1:5']
+    },
+    {
+      id: 'ip1-ch30-god-of-comfort', topic: 'living', src: 'ip-1-ch30',
+      stem: 'How does Jehovah comfort his people, according to the opening of this chapter?',
+      options: [
+        'Through material prosperity, which shows that a person has received God’s approval.',
+        'Through dreams and visions, which he gives to those who are grieving the loss of their dear ones.',
+        'Through the angels, who visit each faithful servant in times of sorrow and loss.',
+        'Through the promises recorded in his Word, such as the resurrection and the coming Paradise.',
+        'Through the elders, who are empowered to heal the sick and to raise the dead today.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah is the God who supplies comfort, and one way that he comforts us is through the promises he has had recorded in his Word, as Romans 15:4, 5 shows. For example, when faced with the death of someone dear, what could be more comforting than the prospect of that loved one’s being resurrected in God’s new world, as John 5:28, 29 promises, and what about his promise that he will soon end wickedness and transform the earth into a paradise, so that we may survive into it and never die, as Psalm 37:9-11, 29 and Revelation 21:3-5 show.',
+      scriptures: ['Romans 15:4, 5', 'John 5:28, 29', 'Psalm 37:9-11, 29']
+    },
+    {
+      id: 'ip1-ch30-trust-promises', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'Why can we trust the promises of God?',
+      options: [
+        'Their Maker is completely reliable and has both the capability and the will to fulfill them.',
+        'They are conditional, so that they can be adjusted if circumstances should change.',
+        'They have been repeated by so many prophets that they must certainly be true.',
+        'They were confirmed by the priests in the temple with an oath that cannot be broken.',
+        'They were written down by men who had proved themselves honest in all their dealings with others.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I asks whether we can really trust the promises of God and answers that indeed we can, for the Maker of those promises is completely reliable, having both the capability and the will to carry out his word, as Isaiah 55:10, 11 shows. This was powerfully demonstrated in connection with Jehovah’s statement through Isaiah that he would restore true worship in Jerusalem, and considering that prophecy can strengthen our faith in Jehovah, the Fulfiller of promises.',
+      scriptures: ['Isaiah 55:10, 11']
+    },
+    {
+      id: 'ip1-ch30-comfort-comfort', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What words of comfort does Jehovah give at the opening of Isaiah 40?',
+      options: [
+        '“Rejoice, rejoice my people,” for the walls of Jerusalem will be rebuilt soon.',
+        '“Listen, listen my people,” for the Assyrian will never enter the gates of the city of Jerusalem.',
+        '“Return, return my people,” for the temple will be restored in your own days.',
+        '“Wait, wait my people,” for the seventy years of exile are only just beginning.',
+        '“Comfort, comfort my people,” for her military service is fulfilled and her error paid.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that in the eighth century B.C.E. Isaiah recorded words of comfort that Jehovah’s people would need at a later time, for immediately after telling King Hezekiah of the approaching destruction of Jerusalem and the deportation of the Jewish people to Babylon, Isaiah set forth Jehovah’s words at Isaiah 40:1, 2: “Comfort, comfort my people, says the God of you men. Speak to the heart of Jerusalem and call out to her that her military service has been fulfilled, that her error has been paid off.”',
+      scriptures: ['Isaiah 40:1, 2']
+    },
+    {
+      id: 'ip1-ch30-seventy-years', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'How long would the servitude of the Jewish exiles last, and how do we know?',
+      options: [
+        'Seventy years, as Jeremiah foretold, until their error was fully paid off.',
+        'Two hundred and thirty years, as Daniel calculated from the prophecy of Jeremiah.',
+        'Forty years, as Moses foretold, until the generation of rebels had died.',
+        'One hundred and twenty years, as in the days of Noah before the Flood.',
+        'Three score and ten weeks of years, as the angel Gabriel explained to Daniel.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that for turning apostate the inhabitants of Judah and Jerusalem would be taken into exile to Babylon in 607 B.C.E., but those captives would not serve the Babylonians forever, for their servitude would last only until their error was paid off, and according to Jeremiah the prophet that would be 70 years, as Jeremiah 25:11, 12 states. After that Jehovah would lead a repentant remnant from Babylon back to Jerusalem, and in the 70th year of Judah’s desolation it would be a comfort for the captives to realize that the time for their promised deliverance was at hand, as Daniel 9:1, 2 shows.',
+      scriptures: ['Jeremiah 25:11, 12', 'Daniel 9:1, 2']
+    },
+    {
+      id: 'ip1-ch30-voice-wilderness', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What does the voice crying out in the wilderness say?',
+      options: [
+        '“Gather the people of Jehovah! Bring the tribes together at the mountain of the Law of God.”',
+        '“Prepare the temple of Jehovah! Lay the foundation stones for the house of our God.”',
+        '“Clear up the way of Jehovah! Make the highway for our God straight through the desert.”',
+        '“Sound the trumpet of Jehovah! Warn the nations that the day of his anger has come.”',
+        '“Open the gates of Zion! Let the righteous nation that keeps faithfulness enter in.”'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 40:3-5, where a voice calls out in the wilderness: “Clear up the way of Jehovah, you people! Make the highway for our God through the desert plain straight. Let every valley be raised up, and every mountain and hill be made low. And the knobby ground must become level land, and the rugged ground a valley plain. And the glory of Jehovah will certainly be revealed, and all flesh must see it together, for the very mouth of Jehovah has spoken it.”',
+      scriptures: ['Isaiah 40:3-5']
+    },
+    {
+      id: 'ip1-ch30-rulevs-prepare', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What custom of Eastern rulers does Isaiah’s imagery of preparing a way reflect?',
+      options: [
+        'They ordered the priests to offer sacrifices at every town along the royal road.',
+        'They sent men ahead to remove big stones, build causeways, and level hills for a journey.',
+        'They demanded that every household along the route provide food for the royal party.',
+        'They arranged for choirs of women to sing at each gate as the ruler approached.',
+        'They closed the roads to all travelers for a full month before the ruler set out on a journey.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that before embarking on a journey, Eastern rulers would often send out men to prepare the way by removing big stones and even building causeways and leveling hills. In the case of the returning Jews, it would be as if God himself were in the forefront, clearing away any obstacles, for these were Jehovah’s name people, and fulfilling his promise to restore them would cause his glory to be manifest before all the nations, so that like it or not, those nations would be forced to see that Jehovah is the Fulfiller of his promises, as Isaiah 40:3-5 indicates.',
+      scriptures: ['Isaiah 40:3-5']
+    },
+    {
+      id: 'ip1-ch30-john-baptizer', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'Who fulfilled the words of Isaiah 40:3 in the first century C.E.?',
+      options: [
+        'The prophetess Anna, who spoke about the child to all those waiting for Jerusalem’s release.',
+        'The Ethiopian eunuch, who carried the good news of the Kingdom back to his own country.',
+        'John the Baptizer, the voice crying out in the wilderness who prepared the way for Jesus.',
+        'The apostle Peter, who preached to the crowds at Pentecost and baptized three thousand people.',
+        'The angel Gabriel, who appeared to Zechariah in the temple to announce the birth of a son.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the restoration in the sixth century B.C.E. was not the only fulfillment of this prophecy, for there was also a fulfillment in the first century C.E., when John the Baptizer was the voice of someone crying out in the wilderness in fulfillment of Isaiah 40:3, as Luke 3:1-6 shows, and under inspiration John applied Isaiah’s words to himself, as John 1:19-23 records. Starting in 29 C.E., John began preparing the way for Jesus Christ, and John’s advance proclamation aroused people to look for the promised Messiah, as Luke 1:13-17, 76 indicates, and through Jesus, Jehovah would lead repentant ones into freedom from bondage to sin and death, as John 1:29 and John 8:32 show.',
+      scriptures: ['Luke 3:1-6', 'John 1:19-23', 'John 8:32']
+    },
+    {
+      id: 'ip1-ch30-1919-fulfillment', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What larger fulfillment did Isaiah 40:3 have in 1919?',
+      options: [
+        'The remnant of spiritual Israel was delivered from Babylon the Great and restored to worship.',
+        'The Kingdom was established in the heavens, and Jesus began to rule in the midst of his enemies.',
+        'The preaching work was extended to every country, and the good news reached the farthest island.',
+        'The faithful remnant was sealed, and the full number of the 144,000 was completed in that year.',
+        'The great crowd was gathered from all nations and began to serve in the earthly courtyards.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that at Isaiah 40:3 Isaiah’s words had a larger fulfillment in the deliverance of the remnant of spiritual Israel from Babylon the Great in 1919 and in their restoration to true worship. In 1914 Jehovah came even with strength and established his Kingdom in the heavens, and in 1919 he delivered his anointed servants on earth from bondage to Babylon the Great and set about completely restoring the pure worship of the living and true God, and this is good news that must be fearlessly proclaimed, as if by shouting from the mountaintops.',
+      scriptures: ['Isaiah 40:3']
+    },
+    {
+      id: 'ip1-ch30-green-grass', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'How does Isaiah contrast human life with the word of God?',
+      options: [
+        'All flesh is a flower that fades, but the word of our God is remembered by the fathers of old.',
+        'All flesh is a breath that ends, but the word of our God is repeated by the prophets.',
+        'All flesh is a vapor that vanishes, but the word of our God is spoken by the angels.',
+        'All flesh is green grass that dries up, but the word of our God lasts to time indefinite.',
+        'All flesh is a shadow that passes away, but the word of our God is written in stone.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 40:6-8: “All flesh is green grass, and all their loving-kindness is like the blossom of the field. The green grass has dried up, the blossom has withered, because the very spirit of Jehovah has blown upon it. Surely the people are green grass. The green grass has dried up, the blossom has withered; but as for the word of our God, it will last to time indefinite.” The Israelites knew that grass does not last forever, for during the dry season the sun’s heat changes it from green to parched brown, and in some respects man’s life is like grass, so temporary in nature, as Psalm 103:15, 16 and James 1:10, 11 show.',
+      scriptures: ['Isaiah 40:6-8', 'Psalm 103:15, 16', 'James 1:10, 11']
+    },
+    {
+      id: 'ip1-ch30-bible-survives', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'Why has the Bible survived despite bitter opposition?',
+      options: [
+        'It survived because the emperors of Rome finally adopted it as the state religion.',
+        'Its survival is due to the courage of the translators, who guarded it at great cost.',
+        'It has lasted because it was copied by monks who kept it hidden in their monasteries.',
+        'All credit must go to Jehovah, the living and enduring God and the Preserver of his Word.',
+        'It endured because its paper and ink were of better quality than those of all other ancient books.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that today we have Jehovah’s statement of purpose in written form in the Bible, which has faced bitter opposition over the centuries, and fearless translators and others risked their lives to preserve it, yet their efforts alone do not explain why it has survived. All credit for its survival must go to Jehovah, the living and enduring God and the Preserver of his Word, as 1 Peter 1:23-25 shows, and since Jehovah has preserved his written Word, we can trust him to fulfill the promises it contains.',
+      scriptures: ['1 Peter 1:23-25']
+    },
+    {
+      id: 'ip1-ch30-herald-zion', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What is the “woman bringing good news for Zion” told to do?',
+      options: [
+        'Travel to the cities of Judah, gather the daughters of the land, and teach them the Law.',
+        'Stand at the gate of the city, take her place among the elders, and judge the nations.',
+        'Make her way up onto a high mountain, raise her voice with power, and say: “Here is your God.”',
+        'Enter the temple courtyard, bring her offering to the altar, and sing the songs of ascent with joy.',
+        'Go down into the valley, cover herself with sackcloth, and cry out for the sins of the people.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 40:9-11, which says: “Make your way up even onto a high mountain, you woman bringing good news for Zion. Raise your voice even with power, you woman bringing good news for Jerusalem. Raise it. Do not be afraid. Say to the cities of Judah: ‘Here is your God.’” In Bible times it was the custom for women to celebrate victories, crying out the good news of battles won or of coming relief, as 1 Samuel 18:6, 7 and Psalm 68:11 show, and Isaiah thereby indicates that Jehovah would lead his people back to Jerusalem.',
+      scriptures: ['Isaiah 40:9-11', '1 Samuel 18:6, 7', 'Psalm 68:11']
+    },
+    {
+      id: 'ip1-ch30-shepherd-bosom', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'How does Isaiah picture the tender way Jehovah leads his people?',
+      options: [
+        'Like a king who sends his soldiers ahead to clear the road of robbers and wild beasts.',
+        'Like a physician who bandages the wounds of the travelers and gives them medicine for the long road.',
+        'Like a shepherd who collects the lambs and carries them in his bosom, leading the suckling ones.',
+        'Like a guide who marks the path with stones so that no traveler will lose his way at night.',
+        'Like a father who carries his sons on his shoulders across the flooded river of Babylon.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says there is a gentle side to this strong God, for Isaiah warmly describes how Jehovah will lead his people back to their homeland as a loving shepherd who collects his lambs together and carries them in his bosom and conducts the suckling ones with care, as Isaiah 40:10, 11 states. The word bosom evidently refers to the upper folds of the garment, where shepherds sometimes carried newborn lambs that could not keep pace with the flock, as 2 Samuel 12:3 illustrates, and such a touching scene reassured the exiles of Jehovah’s loving concern.',
+      scriptures: ['Isaiah 40:10, 11', '2 Samuel 12:3']
+    },
+    {
+      id: 'ip1-ch30-1914-strength', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'When did Jehovah come “even with strength,” and who is the arm that rules for him?',
+      options: [
+        'In 29 C.E. he sent the Messiah, and the arm ruling for him is John the Baptizer.',
+        'In 537 B.C.E. he released the exiles, and the arm ruling for him is King Cyrus of Persia.',
+        'In 1914 he established his Kingdom, and the arm ruling for him is Jesus Christ his Son.',
+        'In 1919 he restored pure worship, and the arm ruling for him is the faithful remnant.',
+        'In 607 B.C.E. he judged Jerusalem, and the arm ruling for him is Nebuchadnezzar.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Isaiah’s words at Isaiah 40:10, 11 are filled with prophetic meaning for our day, for in 1914 Jehovah came even with strength and established his Kingdom in the heavens, and the arm that is ruling for him is his Son, Jesus Christ, whom Jehovah has installed upon his heavenly throne. In 1919 Jehovah delivered his anointed servants on earth from bondage to Babylon the Great and set about completely restoring the pure worship of the living and true God, and this is good news that must be fearlessly proclaimed far and wide.',
+      scriptures: ['Isaiah 40:10, 11']
+    },
+    {
+      id: 'ip1-ch30-elders-pattern', topic: 'living', src: 'ip-1-ch30',
+      stem: 'What pattern does Jehovah’s tender shepherding set for Christian elders?',
+      options: [
+        'They must organize the flock strictly, so that every publisher reports his hours each month.',
+        'They must provide material help first, since spiritual matters can wait until needs are met.',
+        'They must leave the weak ones alone, since trials are what refine a Christian’s faith.',
+        'They must shelter the flock from all outside contact, so that no false teaching can enter.',
+        'They must treat the flock with tenderness, mindful of how Jehovah feels about each member.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the words of Isaiah 40:10, 11 have further practical value for us today, for just as a shepherd understands the needs of individual sheep, including the little lambs that cannot keep up with the rest, Jehovah understands the limitations of each one of his faithful servants. In addition, Jehovah as a tender Shepherd sets a pattern for Christian shepherds, so elders must treat the flock with tenderness, imitating the loving concern shown by Jehovah himself and being ever mindful of the way Jehovah feels about each member of the flock, which he purchased with the blood of his own Son, as Acts 20:28 states.',
+      scriptures: ['Isaiah 40:10, 11', 'Acts 20:28']
+    },
+    {
+      id: 'ip1-ch30-hollow-of-hand', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What awe-inspiring questions does Isaiah raise about Jehovah’s wisdom and power?',
+      options: [
+        'Who has numbered the days of every man and written them in the book of remembrance?',
+        'Who has divided the light from the darkness and set the boundaries of the four winds?',
+        'Who has counted the sands of the sea and numbered the fish that swim in its depths?',
+        'Who has measured the waters in the hollow of his hand and taken the heavens with a span?',
+        'Who has weighed the clouds in a balance and measured the rain that falls on the desert plain?'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 40:12-14, which asks: “Who has measured the waters in the mere hollow of his hand, and taken the proportions of the heavens themselves with a mere span and included in a measure the dust of the earth, or weighed with an indicator the mountains, and the hills in the scales? Who has taken the proportions of the spirit of Jehovah, and who as his man of counsel can make him know anything?” These are awe-inspiring questions for the exiles to ponder, for to Jehovah the seas are like a drop of water in the palm of his hand, and he measures the heavens as easily as a man measures an object with a span.',
+      scriptures: ['Isaiah 40:12-14']
+    },
+    {
+      id: 'ip1-ch30-drop-bucket', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'How does Isaiah describe the nations in comparison with Jehovah?',
+      options: [
+        'As a drop from a bucket and the film of dust on the scales, as nothing in front of him.',
+        'As a roaring lion and a rushing river, as powers that he must subdue with great effort.',
+        'As a field of grain and a vineyard, as harvests that he must gather in their season.',
+        'As a house of clay and a vessel of pottery, as objects that he must shape with his hands.',
+        'As a flock of sheep and a herd of goats, as creatures that he must lead to pasture.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 40:15-17, which says that the nations are as a drop from a bucket and as the film of dust on the scales they have been accounted, that he lifts the islands themselves as mere fine dust, that even Lebanon is not sufficient for keeping a fire burning and its wild animals are not sufficient for a burnt offering, and that all the nations are as something nonexistent in front of him, as nothing and an unreality they have been accounted to him. If someone used all the trees of Lebanon as firewood and all its animals as sacrifices, such an offering would still not be worthy of Jehovah, as Isaiah 40:17 shows.',
+      scriptures: ['Isaiah 40:15-17']
+    },
+    {
+      id: 'ip1-ch30-idols-folly', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'How does Isaiah show the folly of making idols?',
+      options: [
+        'No idol can survive the decay that eventually destroys every work made by human hands.',
+        'No idol of gold or wood can represent the One who is dwelling above the circle of the earth.',
+        'No idol can be made beautiful enough to satisfy the craftsmen who are paid to carve it.',
+        'No idol can be sold for enough money to support the temple where it is displayed for worship.',
+        'No idol can be moved from place to place without the help of many strong men and oxen.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that to emphasize further that Jehovah is beyond compare, Isaiah proceeds to show the folly of those who make idols out of gold, silver, or wood, for how foolish to think that any such idol could be a fitting representation of the One who is dwelling above the circle of the earth and who holds sway over its inhabitants, as Isaiah 40:18-24 shows. All these vivid descriptions lead us to one conclusion, that nothing can prevent the all-powerful, all-wise, and incomparable Jehovah from fulfilling his promise.',
+      scriptures: ['Isaiah 40:18-24']
+    },
+    {
+      id: 'ip1-ch30-army-of-stars', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'How does Jehovah show that he is without equal by pointing to the stars?',
+      options: [
+        'He scatters them across the heavens and gathers them again at the end of the ages.',
+        'He sets them as signs for the seasons and uses them to mark the festivals of his people.',
+        'He gathers them into constellations and gives each constellation a name among the nations.',
+        'He causes them to shine by night and to hide behind the clouds when the day has come.',
+        'He brings forth their army by number and calls each one by name, so none is missing.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 40:25, 26: “To whom can you people liken me so that I should be made his equal? says the Holy One. Raise your eyes high up and see. Who has created these things? It is the One who is bringing forth the army of them even by number, all of whom he calls even by name. Due to the abundance of dynamic energy, he also being vigorous in power, not one of them is missing.” Like a military commander able to marshal his troops, Jehovah is in command of the stars, and though their number is great, he calls each one by name, so the exiles had reason for confidence.',
+      scriptures: ['Isaiah 40:25, 26']
+    },
+    {
+      id: 'ip1-ch30-astronomy', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What do modern astronomers’ estimates add to the impact of Isaiah 40:26?',
+      options: [
+        'The galaxies are arranged in a pattern that matches the camp of Israel in the wilderness.',
+        'The stars are so distant that their light could never have reached the earth in human history.',
+        'The universe is expanding so quickly that the stars will soon be invisible to human telescopes.',
+        'The observable universe is no larger than the ancients believed, containing only a few thousand stars.',
+        'The observable universe may contain 125 billion galaxies, and the Milky Way over 100 billion stars.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that who of us can resist the divine invitation recorded at Isaiah 40:26, “Raise your eyes high up and see”? The discoveries of modern-day astronomers have shown that the starry heavens are even more awe-inspiring than they appeared in Isaiah’s day, for astronomers estimate that the observable universe contains as many as 125 billion galaxies, and just one of these, the Milky Way galaxy, contains according to some estimates over 100 billion stars, and such knowledge should awaken in our hearts reverence for our Creator and complete trust in his word of promise.',
+      scriptures: ['Isaiah 40:26']
+    },
+    {
+      id: 'ip1-ch30-way-concealed', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What complaint of the exiles does Jehovah answer at Isaiah 40:27, 28?',
+      options: [
+        'They say that Jehovah has forgotten the covenant he made with Abraham their forefather.',
+        'They say that the prophets have stopped speaking and that Jehovah gives no more visions.',
+        'They say that the Babylonians are too strong and that no power can deliver them from their exile.',
+        'They say that their way is concealed from Jehovah and that justice to them eludes their God.',
+        'They say that the temple has been destroyed and that no sacrifice can be offered anymore.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that, knowing the years in captivity would dampen the spirits of the exiles, Jehovah inspired Isaiah to record in advance at Isaiah 40:27, 28: “For what reason do you say, O Jacob, and do you speak out, O Israel, ‘My way has been concealed from Jehovah, and justice to me eludes my God himself’? Have you not come to know or have you not heard? Jehovah, the Creator of the extremities of the earth, is a God to time indefinite. He does not tire out or grow weary. There is no searching out of his understanding.” Some exiles thought their hard course of life was unseen by their God, but Jehovah is able and willing to deliver his people.',
+      scriptures: ['Isaiah 40:27, 28']
+    },
+    {
+      id: 'ip1-ch30-wings-like-eagles', topic: 'bible', src: 'ip-1-ch30',
+      stem: 'What does Jehovah promise those who are hoping in him?',
+      options: [
+        'They will see the fall of Babylon, standing on the walls as the city is taken by Cyrus.',
+        'They will regain power, mount up with wings like eagles, run and not grow weary at all.',
+        'They will be carried home on the shoulders of angels, walking and not stumbling.',
+        'They will be given rest from their labors, sleeping without fear of the enemy at night.',
+        'They will receive a double portion of the spirit, speaking in the languages of the nations.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 40:29-31, where Jehovah says: “He is giving to the tired one power; and to the one without dynamic energy he makes full might abound. Boys will both tire out and grow weary, and young men themselves will without fail stumble, but those who are hoping in Jehovah will regain power. They will mount up with wings like eagles. They will run and not grow weary; they will walk and not tire out.” The seemingly effortless flight of the eagle, a powerful bird that can soar for hours, illustrates how Jehovah empowers his servants.',
+      scriptures: ['Isaiah 40:29-31']
+    },
+    {
+      id: 'ip1-ch30-comfort-today', topic: 'living', src: 'ip-1-ch30',
+      stem: 'How do the closing verses of Isaiah 40 comfort Christians today?',
+      options: [
+        'Our hardships prove that we have been approved, since only the faithful suffer persecution.',
+        'Our hardships and injustices do not go unnoticed, and Jehovah will correct all things in his time.',
+        'Our hardships will soon end, since the great tribulation is scheduled to begin within our lifetime.',
+        'Our hardships are a test that earns us a higher position among the angels in the heavens.',
+        'Our hardships will be forgotten completely, since the resurrection will erase all memory of them.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says these closing verses of Isaiah 40 contain words of comfort for true Christians living in the last days, for with so many pressures and problems that tend to dishearten, it is reassuring to know that the hardships we endure and the injustices we suffer do not go unnoticed by our God. We can be sure that the Creator of all things, the One whose understanding is beyond recounting, will correct all injustices in his own time and way, as Psalm 147:5, 6 shows, so that true Christians can draw comfort from these verses.',
+      scriptures: ['Psalm 147:5, 6']
     }
   ];
 
