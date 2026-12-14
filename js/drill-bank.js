@@ -2362,6 +2362,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 2, pp. 15-26', title: '“God Approved” Their Gifts',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017162',
       summary: 'A history of Jehovah’s arrangement for pure worship from Abel to Ezekiel: the four key elements of acceptable worship — recipient, quality, manner, motive — traced through Cain, Abel, Noah, Abraham, Jacob, the Law, the tabernacle, Solomon’s temple, and Ezekiel’s own faithful course.'
+    },
+    'rr-ch03': {
+      pub: 'rr', ref: 'Chapter 3, pp. 30-41', title: '“I Began to See Visions of God”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017163',
+      summary: 'Ezekiel’s first vision in 613 B.C.E. by the river Chebar: the celestial chariot with its four cherubs, four-way wheels full of eyes, the expanse like ice, and Jehovah enthroned above it all — a picture of the heavenly part of his universal organization, ever on the move and always within reach of his people.'
     }
   };
 
@@ -24895,6 +24900,272 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Pure Worship of Jehovah—Restored At Last! explains in a footnote that Abel likely was conceived shortly after Adam and Eve were put out of Eden, as Genesis 4:1, 2 implies, and that Genesis 4:25 says God appointed Seth in place of Abel, while Genesis 5:3 shows that Adam was 130 when he became father to Seth, after Abel’s violent death. So Abel may have been about 100 years old when Cain killed him, which also explains how Cain and Abel could have had plenty of time and opportunity to learn about Jehovah before they offered their gifts.',
       scriptures: ['Genesis 4:25']
+    },
+    {
+      id: 'worship-rr3-vision-setting', topic: 'worship', src: 'rr-ch03',
+      stem: 'What was the setting of Ezekiel’s first recorded vision?',
+      options: [
+        'The year was 613 B.C.E., and Ezekiel was among the exiles in Babylon by the river Chebar.',
+        'The year was 607 B.C.E., and Ezekiel was standing in the ruins of the temple in Jerusalem.',
+        'The year was 539 B.C.E., and Ezekiel was in Egypt with the remnant that had fled there.',
+        'The year was 597 B.C.E., and Ezekiel was on the road leading from Jerusalem to Babylon.',
+        'The year was 587 B.C.E., and Ezekiel was inside a siege camp outside the walls of Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! opens its discussion of the vision by fixing the setting: the year was 613 B.C.E., and Ezekiel was in Babylon, living among his fellow exiles in a community by the river Chebar. At about 30 years of age, this young man was having the first of a series of unforgettable experiences, and he felt “the hand of Jehovah” upon him, as Ezekiel 1:1-3 records. His home city, Jerusalem, lay some 500 miles (800 km) away, its temple corrupted and its throne a source of shame, so for a man of faith these must have seemed the darkest of times.',
+      scriptures: ['Ezekiel 1:1-3']
+    },
+    {
+      id: 'bible-rr3-chebar-canal', topic: 'bible', src: 'rr-ch03',
+      stem: 'What was the river Chebar, beside which Ezekiel lived in exile?',
+      options: [
+        'A seasonal torrent that dried up each summer and left a deep, impassable ravine of mud.',
+        'One of the four rivers that flowed out of Eden, still carrying water in Ezekiel’s day.',
+        'The northern branch of the Nile, on whose banks a Jewish colony had settled in Egypt.',
+        'Evidently a navigable, man-made canal branching off the Euphrates and later rejoining it.',
+        'A spring that rose inside the city of Babylon and supplied water to the royal palace gardens.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! identifies the Chebar as evidently a navigable, man-made canal that branched off from the river Euphrates and later rejoined it. The exiles’ community sat beside those waters, and the prophet’s home city of Jerusalem was some 500 miles (800 km) away by direct distance, though the route the exiles had likely taken was nearly twice that distance, as the book’s footnote notes. It was there, far from the temple and its altar, that Jehovah opened the heavens to his prophet, for as Ezekiel 1:1 says of that time in Babylon, “the heavens were opened.”',
+      scriptures: ['Ezekiel 1:1']
+    },
+    {
+      id: 'spirit-rr3-hand-of-jehovah', topic: 'spirit', src: 'rr-ch03',
+      stem: 'What was “the hand of Jehovah” that came upon Ezekiel?',
+      options: [
+        'The authority of the elders of the exile community, who commissioned him to speak in Jehovah’s name.',
+        'An angel of high rank who stood beside him throughout the entire experience.',
+        'The crushing weight of grief that came over him as he remembered ruined Jerusalem.',
+        'The irresistible power of Jehovah’s holy spirit, which caused him to see and hear the vision.',
+        'A literal hand that reached down from the fiery cloud and touched the prophet’s lips with fire.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Ezekiel felt “the hand of Jehovah” upon him, meaning the irresistible power of Jehovah’s holy spirit. What that spirit caused him to see and hear would be spectacular, far more amazing than any special-effects movie created by today’s filmmakers, and the vision would leave him facedown on the ground, completely overwhelmed, as Ezekiel 1:3 and 1:28 show. The same spirit operating on the cherubs was also in the wheels of the chariot, holding the whole symbolic vehicle together and governing its perfectly synchronized movements.',
+      scriptures: ['Ezekiel 1:3']
+    },
+    {
+      id: 'kingdom-rr3-chariot-meaning', topic: 'kingdom', src: 'rr-ch03',
+      stem: 'Taken as a whole, what did Ezekiel’s vision of the chariot represent?',
+      options: [
+        'The preaching work of the exiles, carried out in every direction from the river Chebar.',
+        'The heavenly part of Jehovah’s glorious universal organization, with Jehovah enthroned above it.',
+        'The future rebuilt temple in Jerusalem, with its courtyards and its restored priesthood of Levites.',
+        'The armies of Babylon advancing on Jerusalem under the command of King Nebuchadnezzar himself in 607 B.C.E.',
+        'The four world powers that Daniel had already seen in his vision of the great image.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! states that Ezekiel’s vision could fittingly represent only one thing: the heavenly part of Jehovah’s glorious universal organization. It looked like an immense, awe-inspiring vehicle, which has been described as a chariot, including four tremendous wheels accompanied by four unusual spirit creatures later identified as cherubs, as Ezekiel 10:1 shows. Above them stretched a vast platform like ice, above which sat the glorious throne of God, occupied by Jehovah himself. Three factors lead to that conclusion: Jehovah’s relationship with his heavenly creatures, the fact that the vehicle represents more than the cherubs, and Daniel’s similar vision of heaven.',
+      scriptures: ['Ezekiel 10:1']
+    },
+    {
+      id: 'bible-rr3-cherubs-support', topic: 'bible', src: 'rr-ch03',
+      stem: 'In what sense does Jehovah “ride” upon his cherubs?',
+      options: [
+        'He allows them to decide where the chariot should go and only observes their choices.',
+        'He has assigned each cherub a fixed region of the universe that it may never leave at any time.',
+        'He is not carried by them but directs them as agents who carry out his sovereign will.',
+        'He depends on them for transportation, as a king depends on the horses of his chariot.',
+        'He sits among them literally, since their wings form a solid platform beneath his feet.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! points out that Jehovah does not literally sit above his cherubs, as if he needed to be carried by those mighty spirit creatures, any more than he needs to ride on a literal chariot. But the cherubs support his sovereignty, and he can send them to any spot in the universe to carry out his sovereign will. They, like all of God’s holy angels, carry out Jehovah’s decisions as his ministers, or agents, as Psalm 104:4 says, and in that sense Jehovah “rides” upon them all, directing them with his sovereign rule, as if they comprised one huge, unified vehicle. Other passages likewise describe him as sitting enthroned above or between his cherubs, as 2 Kings 19:15, Exodus 25:22, and Psalm 80:1 do.',
+      scriptures: ['Psalm 104:4']
+    },
+    {
+      id: 'bible-rr3-four-cherubs', topic: 'bible', src: 'rr-ch03',
+      stem: 'Why is it fitting that Ezekiel saw four cherubs with the chariot?',
+      options: [
+        'Four recalls the four living creatures of Revelation chapter 4, which are different from these cherubs.',
+        'Four indicates that only four angels were faithful when the rest rebelled in Noah’s day.',
+        'Four suggests symmetry or completeness, so the cherubs represent all of Jehovah’s loyal spirit sons.',
+        'Four points to the four quarters of the earth, which the cherubs are assigned to guard.',
+        'Four matches the number of wheels, proving that each cherub drives exactly one wheel.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that the cherubs Ezekiel saw numbered four, a number often used in the Bible to suggest symmetry or completeness — an all-embracing universality. Fittingly, then, the presence of four cherubs suggests that all of Jehovah’s loyal spirit sons are represented. The wheels and even the cherubs themselves are full of eyes, suggesting the watchful alertness of many more than just the four spirit creatures shown, as Ezekiel 1:18 and 10:12 indicate, and the vehicle is so immense that it makes even those impressive cherubs look small.',
+      scriptures: ['Ezekiel 1:18']
+    },
+    {
+      id: 'kingdom-rr3-daniel-court', topic: 'kingdom', src: 'rr-ch03',
+      stem: 'How does Daniel’s vision of heaven compare with Ezekiel’s?',
+      options: [
+        'Daniel saw a single angel standing before a throne that rested firmly on the temple mount in Jerusalem.',
+        'Daniel saw the Ancient of Days walking among the exiles beside the river Chebar.',
+        'Daniel saw four beasts rise from the sea, each one representing a cherub of the chariot.',
+        'Daniel saw the chariot carried upward to heaven by the clouds, never to return to earth.',
+        'Daniel also saw Jehovah’s throne with wheels and a vast celestial Court of countless spirit sons.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that Daniel lived out the long years of exile in the city of Babylon and was also given a vision of heaven. Interestingly, in that vision as well, Jehovah’s throne had wheels, and Daniel’s vision focused on the immensity of Jehovah’s spirit family in heaven: he saw “a thousand thousands . . . and ten thousand times ten thousand” of God’s spirit sons standing before Jehovah, sitting as a celestial Court, each individual evidently in his own assigned place, as Daniel 7:9, 10 records. It seems reasonable to conclude that Ezekiel’s vision represented this same glorious spirit assemblage.',
+      scriptures: ['Daniel 7:9, 10']
+    },
+    {
+      id: 'living-rr3-unseen-protection', topic: 'living', src: 'rr-ch03',
+      stem: 'Why is meditating on visions such as Ezekiel’s a protection for us?',
+      options: [
+        'It keeps us too busy to be tempted by the amusements that Satan offers the world.',
+        'It fixes our minds on spiritual realities instead of on temporary physical concerns.',
+        'It satisfies our curiosity about the future so that we stop speculating about dates.',
+        'It replaces the need for personal Bible reading, since visions cover the same ground.',
+        'It proves that we have received holy spirit, which no one else can observe in us.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that Jehovah knows it is a protection for us humans to focus our minds on spiritual realities — “the things unseen,” as the apostle Paul called them. Being flesh-and-blood creatures, we tend to dwell too much on “the things seen,” our physical concerns, which are only temporary, as 2 Corinthians 4:18 states. Satan often plays on that tendency and pushes us toward becoming fleshly-minded people, and Jehovah lovingly provides such passages as this one in Ezekiel’s prophecy, giving us thrilling reminders of the awesome majesty of Jehovah’s celestial family.',
+      scriptures: ['2 Corinthians 4:18']
+    },
+    {
+      id: 'bible-rr3-wheels-chrysolite', topic: 'bible', src: 'rr-ch03',
+      stem: 'How did Ezekiel describe the wheels of the chariot?',
+      options: [
+        'They seemed made of glowing chrysolite, with rims so high that they inspired awe and were full of eyes.',
+        'They were carved from solid cedar wood and bound with bands of bronze, and each one had twelve thick spokes.',
+        'They were of iron, blackened by fire, and their rims were studded with sharp metal points.',
+        'They appeared as clouds of smoke that rolled along the ground without any visible rim.',
+        'They were small, like the wheels of a cart, and they turned only when the cherubs walked.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! describes the wheels Ezekiel saw right alongside the cherubs, evidently at four points, forming a huge square. They seemed to be composed of chrysolite, a precious stone that may be transparent or translucent and yellow or yellowish-green in color, and this beautiful material glowed. Ezekiel wrote of their rims, “Their rims were so high that they inspired awe,” and he added the intriguing detail, “The rims of all four were full of eyes all around,” as Ezekiel 1:16-18 records.',
+      scriptures: ['Ezekiel 1:16-18']
+    },
+    {
+      id: 'kingdom-rr3-wheel-within-wheel', topic: 'kingdom', src: 'rr-ch03',
+      stem: 'What did Ezekiel mean by “a wheel within a wheel”?',
+      options: [
+        'The four wheels were nested one inside another and turned together on a single shared axle beneath the expanse.',
+        'An inner ring of eyes turned in the opposite direction from the outer rim of each wheel.',
+        'The wheels of the chariot were duplicated in the sky, as a shadow is cast upon the ground.',
+        'Each wheel was two wheels set at right angles, so the chariot could move in four directions without turning.',
+        'Each wheel had a smaller wheel fixed inside its hub to measure the distance the chariot traveled.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! explains that evidently each wheel Ezekiel saw was, in effect, two wheels combined, with one wheel set at right angles to the other and sharing the same vertical axis. That would explain why these wheels performed as Ezekiel described: “When they moved, they could go in any of the four directions without turning as they went.” Wheels of such tremendous height would cover a lot of ground with even a single revolution, and the vision suggests that the vehicle moved with the speed of lightning, as Ezekiel 1:14 says, shifting directions without slowing down or even turning.',
+      scriptures: ['Ezekiel 1:14']
+    },
+    {
+      id: 'god-rr3-eyes-alert', topic: 'god', src: 'rr-ch03',
+      stem: 'What do the eyes covering the rims of the wheels convey?',
+      options: [
+        'That the chariot needs many drivers, each one watching a different part of the sky.',
+        'That Jehovah must search for his people because he does not know where they have gone.',
+        'That the wheels are purely decorative rather than functional, covered with jewels that are shaped like eyes.',
+        'That the heavenly organization is completely aware of everything around it, in every direction.',
+        'That the cherubs were once human and still retain the memory of what they saw on earth.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the eyes covering the rims vividly convey the idea that this vehicle is completely aware of everything around it, in every direction. Jehovah’s own eyes see all things, as Proverbs 15:3 and Jeremiah 23:24 affirm, and he has many millions of angelic servants whom he may send to any part of the universe; these can observe matters keenly and report back to their Sovereign, as Hebrews 1:13, 14 shows. The vision thus teaches that the heavenly part of his organization is both glorious and awe-inspiring and aware of everything.',
+      scriptures: ['Proverbs 15:3']
+    },
+    {
+      id: 'god-rr3-name-adaptable', topic: 'god', src: 'rr-ch03',
+      stem: 'How does the speed and maneuverability of Jehovah’s chariot reflect Jehovah himself?',
+      options: [
+        'It shows that he reacts to events only after they happen, adjusting his plans as he goes along and learns.',
+        'It indicates that he is present in every place at once and so has no need of angels.',
+        'It proves that his organization, like human governments, must adapt or become outdated.',
+        'It means that he moves from place to place because he cannot see the whole earth at once.',
+        'As his name suggests, he can become anything needed to accomplish his purpose for his servants.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! draws a contrast between the heavenly part of Jehovah’s organization and human governments, institutions, and organizations, which tend to blunder along blindly, failing to adapt to changing circumstances until they plunge into catastrophe or become outdated. Jehovah’s chariot perfectly reflects the reasonable, adaptable God who is in control of it, and as his very name suggests, he can become anything that is needed in order to accomplish his purpose, as Exodus 3:13, 14 indicates. He can swiftly become a mighty Warrior who fights for his people, or instantly shift to being the merciful Forgiver of sins who nurtures repentant sinners, as Psalm 30:5 and Isaiah 66:13 show.',
+      scriptures: ['Exodus 3:13, 14']
+    },
+    {
+      id: 'worship-rr3-wheelwork', topic: 'worship', src: 'rr-ch03',
+      stem: 'What did the heavenly cry “Wheelwork!” mean?',
+      options: [
+        'It was the name the angels use for the circular arrangement of the four cherubs.',
+        'It was evidently a command for the wheels of the chariot to set themselves in motion.',
+        'It was the sound of the cherubs’ wings beating as they lifted the platform upward into the sky.',
+        'It was a call for Ezekiel to record the measurements of the wheels in his scroll.',
+        'It was the signal for the exiles to begin the long journey back to Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah’s organization is active, ever on the move, and that Ezekiel heard a heavenly voice crying out: “Wheelwork!” — evidently a command for the wheels to set themselves in motion, as Ezekiel 10:13 records. The vision therefore assures us that Jehovah, his Son, and all the angels are never blind to some problem that discourages us, and that our God will not be late in responding to our needs or fail to adapt to some new challenge arising in the volatile world around us.',
+      scriptures: ['Ezekiel 10:13']
+    },
+    {
+      id: 'spirit-rr3-spirit-in-wheels', topic: 'spirit', src: 'rr-ch03',
+      stem: 'What held the parts of the symbolic chariot together and governed its movements?',
+      options: [
+        'Hidden axles of electrum that joined the four wheels beneath the expanse of ice.',
+        'The combined will of the four cherubs, who agreed among themselves where to travel.',
+        'The gravitational pull of the earth, which kept the wheels in contact with the ground.',
+        'The throne itself, which rested on the wheels and pressed them into their proper places below.',
+        'Jehovah’s holy spirit, the same active force operating on the cherubs and in the wheels.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! notes that some readers wonder what holds the platform up above the wheels and how the wheels function without axles to join them together, but the vehicle is not bound by physical laws, for it is symbolic, a depiction of a reality in the spirit realm. The key words are, “The spirit operating on the living creatures was also in the wheels,” as Ezekiel 1:20, 21 states. Without question, it was Jehovah’s holy spirit, the most powerful force in the universe: that active force holds this vehicle together, empowers it, and governs its perfectly synchronized movements.',
+      scriptures: ['Ezekiel 1:20, 21']
+    },
+    {
+      id: 'worship-rr3-sapphire-throne', topic: 'worship', src: 'rr-ch03',
+      stem: 'What did Ezekiel see above the expanse, at the very top of the vision?',
+      options: [
+        'A great white cloud with a voice coming out of it, but no form of any kind was visible within the cloud.',
+        'Twelve thrones arranged in a circle, each occupied by one of the patriarchs of old.',
+        'A scroll unrolling across the sky, written on both sides with lamentations and woe.',
+        'An altar of gold standing on the expanse, with smoke rising from it toward the north.',
+        'What looked like a sapphire stone resembling a throne, with a Personage whose appearance was human.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! follows Ezekiel’s gaze as it turns to the One in control of the chariot. The prophet saw “what looked like a sapphire stone, and it resembled a throne,” and there, seated on it, was a Personage whose “appearance resembled that of a human,” as Ezekiel 1:26-28 records. The majestic figure was discernible only in a general way, for Jehovah radiated flames of glory from the waist down and from the waist up, and above it all there was a brilliance like that of a rainbow in a cloud on a rainy day.',
+      scriptures: ['Ezekiel 1:26-28']
+    },
+    {
+      id: 'god-rr3-rainbow-peace', topic: 'god', src: 'rr-ch03',
+      stem: 'What does the rainbow around Jehovah’s throne remind us about him?',
+      options: [
+        'That the Almighty, powerful though he is, is a God of peace who spreads peace to his worshippers.',
+        'That he intends to destroy the whole earth by water again once the present wicked system of things ends.',
+        'That his glory can be seen only after a storm, when the clouds have begun to clear.',
+        'That he has made a covenant with the angels, promising never to send them to the earth.',
+        'That the throne is surrounded by a ring of precious stones, arranged in seven colors.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! calls the rainbow the crowning touch to the vision: “There was a brilliance all around him like that of a rainbow in a cloud on a rainy day.” That colorful, serene arch in the sky may remind us of Jehovah’s covenant of peace after the Deluge, as Genesis 9:11-16 records. Powerful though he is, the Almighty is a God of peace, as Hebrews 13:20 calls him, and peace reigns in his heart and spreads to all those who worship him faithfully.',
+      scriptures: ['Genesis 9:11-16']
+    },
+    {
+      id: 'living-rr3-facedown', topic: 'living', src: 'rr-ch03',
+      stem: 'How did Ezekiel react when he saw the glory of Jehovah, and how did other prophets react?',
+      options: [
+        'He fell facedown, overwhelmed with awe and godly fear, as Isaiah, Daniel, and John also did.',
+        'He shouted for joy and danced before the cherubs until the vision finally came to an end in the evening.',
+        'He turned and fled toward the city, afraid that the fire would consume the camp.',
+        'He argued with Jehovah about the message, as Jonah had done at the seashore.',
+        'He fell into a deep sleep and remembered nothing until the spirit returned him home.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! records Ezekiel’s own words: “When I saw it, I fell facedown.” Overcome with awe and godly fear, he dropped to the ground, and other prophets had similar reactions on receiving visions from Jehovah; the experience must be deeply humbling, even overwhelming, as Isaiah 6:1-5, Daniel 10:8, 9, and Revelation 1:12-17 show. In time, though, such men were greatly strengthened by what Jehovah revealed to them, and Ezekiel surely was.',
+      scriptures: ['Isaiah 6:1-5']
+    },
+    {
+      id: 'worship-rr3-wheels-touch-earth', topic: 'worship', src: 'rr-ch03',
+      stem: 'What detail of the vision showed that Jehovah was not far removed from the exiles?',
+      options: [
+        'The throne remained fixed above Jerusalem, showing that the exiles had been abandoned.',
+        'The wheels of the heavenly vehicle touched the very earth, so his people were within reach.',
+        'The cherubs descended and walked among the huts of the exile community each evening.',
+        'The river Chebar turned into a road that led directly back to the temple in Jerusalem.',
+        'The voice from the throne named each of the exiles and promised them a swift return home to Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! shows that Ezekiel saw the heavenly vehicle was not far removed from mankind: its wheels touched the very earth, as Ezekiel 1:19 records. So Jehovah was keenly interested in his faithful people there in exile, and they would always be within the reach of their Father’s loving care. It did not matter whether God’s faithful people were in Jerusalem or in Babylon or anywhere else; they would never be outside the reach of Jehovah’s magnificent chariot, and no satanic power could stand up against the God in control of it, as Psalm 118:6 says.',
+      scriptures: ['Ezekiel 1:19']
+    },
+    {
+      id: 'org-rr3-earthly-move', topic: 'org', src: 'rr-ch03',
+      stem: 'What shows that Jehovah’s organization has been on the move during the past century?',
+      options: [
+        'The growth of one congregation in Babylon, which has met continuously since the exile.',
+        'The quiet withdrawal of the organization from public view until the great tribulation begins.',
+        'The worldwide preaching work, the education of Christians, legal victories, and use of new technology.',
+        'The rebuilding of a literal temple in Jerusalem, with priests offering animal sacrifices once again in our day.',
+        'The discovery of ancient scrolls that confirm the date of Ezekiel’s vision in 613 B.C.E.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! reminds us that Jehovah’s organization has an earthly component. Granted, the earthly part is composed of imperfect humans, but all over the world Jehovah has moved mere humans to do what they could never have done on their own, as John 14:12 says. Just leafing through the pages of the book God’s Kingdom Rules! may remind us of the amazing scope of the preaching work over the course of the past century, and we may call to mind the strides made in educating true Christians, in securing legal victories, and even in using the latest technology to carry out God’s will. It is an awesome privilege to be associated with this organization and to serve such a Sovereign, as Psalm 84:10 expresses it.',
+      scriptures: ['Psalm 84:10']
     }
   ];
 
