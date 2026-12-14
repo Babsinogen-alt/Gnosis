@@ -2517,6 +2517,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Chapter 18, pp. 233-246', title: 'Lessons About Unfaithfulness',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000038',
       summary: 'Isaiah 22:1-25 describes Jerusalem under siege, called “the valley of the vision.” Instead of crying to Jehovah, the people appeal to false gods, exult, and trust in their own defenses—the armory, the repaired walls, the pools of water—while ignoring the One who formed the city. They say, “Let there be eating and drinking, for tomorrow we shall die,” so their error will not be atoned for. The chapter then turns to Shebna, the selfish steward who hews out a splendid tomb for himself and is hurled away, and to Eliakim, who receives the key of the house of David and becomes a peg in a lasting place.'
+    },
+    'ip-1-ch19': {
+      pub: 'ip', ref: 'Chapter 19, pp. 247-260', title: 'Jehovah Profanes the Pride of Tyre',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102000039',
+      summary: 'Isaiah 23:1-18 pronounces judgment on Tyre, the wealthy Phoenician port whose ships traded as far as Tarshish. The sailors howl when they learn at Kittim that their home port is despoiled, and Sidon is ashamed because the sea has lost her children. Jehovah of armies gives the counsel to profane the pride of all beauty, for Tyre grew rich by selling his people. The Chaldeans, not the Assyrians, would breach her towers, and the island-city would be forgotten seventy years, then return to her hire. In the end her profit would become something holy, used to feed and clothe Jehovah’s people.'
     }
   };
 
@@ -33772,6 +33777,342 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind I notes that we have no record of how the prophecy at Isaiah 22:18 about Shebna was fulfilled, but that when the Assyrian Rabshakeh demanded Jerusalem’s surrender, Hezekiah’s new steward Eliakim led the delegation while Shebna was at his side as secretary to the king, so evidently Shebna was still in the king’s service, as Isaiah 36:2, 22 shows. What a fine lesson for those who lose positions of service in God’s organization: rather than being bitter and resentful, they are wise to continue serving Jehovah in whatever capacity he allows, as Hebrews 12:6 counsels.',
       scriptures: ['Isaiah 22:18', 'Isaiah 36:2, 22']
+    },
+    {
+      id: 'ip1-ch19-tyre-beauty', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'How is ancient Tyre described in the Bible?',
+      options: [
+        'As a poor fishing village whose people lived by selling dried fish to the Phoenicians.',
+        'As a city of priests that sent missionaries to teach the worship of Jehovah to Greece.',
+        'As a mountain stronghold whose people had never traded with the islands of the Mediterranean.',
+        'As a military camp from which the Assyrians launched their attacks on the Philistines.',
+        'As “perfect in beauty,” abundant in wealth, whose valuable things made earth’s kings rich.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that Tyre was “perfect in beauty” and abundant in “wealth of every kind,” that her large fleet of ships sailed across the sea to faraway places, that she became “very glorious in the heart of the open sea,” and that with her “valuable things” she “made earth’s kings rich,” as Ezekiel 27:4, 12 and Ezekiel 27:25, 33 describe. In the seventh century B.C.E., such was the stature of Tyre, a Phoenician city on the eastern end of the Mediterranean.',
+      scriptures: ['Ezekiel 27:4, 12', 'Ezekiel 27:25, 33']
+    },
+    {
+      id: 'ip1-ch19-tarshish-how', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Why would the “ships of Tarshish” have reason to howl?',
+      options: [
+        'Because the gold mines of Spain would fail and leave the traders with nothing to carry.',
+        'Because the king of Tyre would order the ships to be burned to keep them from enemies.',
+        'Because a storm would scatter the fleet and sink the ships of the Phoenicians.',
+        'Because the Romans would close the Mediterranean to all Phoenician merchant shipping.',
+        'Because their home port of Tyre would be despoiled, no longer a place to enter in.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that under the title “The pronouncement of Tyre,” Isaiah declares: “Howl, you ships of Tarshish! for it has been despoiled from being a port, from being a place to enter in,” at Isaiah 23:1a. Tarshish is believed to have been a part of Spain, far from Tyre, and was perhaps the main source of her wealth, since Spain has mines rich with deposits of silver, iron, tin, and other metals, as Jeremiah 10:9 and Ezekiel 27:12 indicate.',
+      scriptures: ['Isaiah 23:1a', 'Ezekiel 27:12']
+    },
+    {
+      id: 'ip1-ch19-kittim', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Where would mariners from Tarshish first learn of the fall of Tyre?',
+      options: [
+        'In the land of Kittim, likely the island of Cyprus, where their ships stopped over.',
+        'In the city of Sidon, where the merchants gathered each year to divide their profits.',
+        'In the ports of Egypt, where the Phoenician traders bought grain for their voyages.',
+        'At the island of Sardinia, where the ships of Tarshish wintered during the storms.',
+        'At Carthage, where the colony of Tyre kept the records of all her merchant shipping.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 23:1b: “From the land of Kittim it has been revealed to them.” It explains that “the land of Kittim” likely refers to the island of Cyprus, about 60 miles west of the Phoenician coast, which was the last stop for eastbound ships from Tarshish before they arrived at Tyre, so the sailors would receive news of the overthrow of their beloved home port when they made a stopover there.',
+      scriptures: ['Isaiah 23:1b']
+    },
+    {
+      id: 'ip1-ch19-sidon-mother', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'What relationship existed between Tyre and Sidon?',
+      options: [
+        'Sidon was built by the Philistines after they fled from Crete and settled the coast.',
+        'The two cities were founded on the same day by the same Phoenician sailors.',
+        'Tyre was originally a colony of Sidon, which called itself the mother of Tyre.',
+        'The two cities were rivals that never traded with each other or shared any merchants.',
+        'Sidon was a colony of Tyre and paid a yearly tribute to the kings of the island-city.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that Tyre was originally a colony of the seaport city of Sidon, just 22 miles to the north, that on her coins Sidon describes herself as the mother of Tyre, and that although Tyre had eclipsed Sidon in wealth she is still a “daughter of Sidon,” her inhabitants still calling themselves Sidonians, as Isaiah 23:12 shows. Hence “the merchants from Sidon” probably refers to the commercial inhabitants of Tyre.',
+      scriptures: ['Isaiah 23:12']
+    },
+    {
+      id: 'ip1-ch19-shihor', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'What were “the seed of Shihor” and “the harvest of the Nile” that enriched Tyre?',
+      options: [
+        'Grain and other produce of Egypt, which the Sidonian merchants carried to many places.',
+        'Silver and tin brought from Spain by the ships that traded with the city of Tarshish.',
+        'Purple dye and glassware made in the workshops of Tyre and sold to the wealthy nobility.',
+        'Cedars of Lebanon floated down the coast for the building of the temple in Jerusalem.',
+        'Wool and linen woven by the women of Sidon and sold in the markets of the coastland.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that the wealthy Sidonian merchants carried to many places the seed, or grain, of Shihor, the easternmost branch of the Nile River in the delta region of Egypt, as Jeremiah 2:18 mentions, and that “the harvest of the Nile” also includes other produce from Egypt. Trading and bartering in such goods was highly profitable for these seafaring merchants as well as for the nations with which they did business, as Isaiah 23:2, 3 indicates.',
+      scriptures: ['Isaiah 23:2, 3', 'Jeremiah 2:18']
+    },
+    {
+      id: 'ip1-ch19-sidon-ashamed', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Why would Sidon be ashamed after the destruction of Tyre?',
+      options: [
+        'Her merchants would be forced to pay a heavy tribute to the king of Babylon.',
+        'Her people would be carried off to Assyria and settled in a distant province.',
+        'Her own harbor would be filled with the wrecks of the ships of Tarshish.',
+        'The sea would appear to cry out like a mother who disclaims ever having had children.',
+        'Her priests would lose the temple of Melkart and all the income from its many offerings.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 23:4, where Sidon is told to be ashamed because the sea, the stronghold of the sea, has said: “I have not had birth pains, and I have not given birth, nor have I brought up young men, raised up virgins.” After the destruction of Tyre the coastline would look barren and desolate, and the sea would appear to cry out in anguish, like a mother who has lost her children and is so distraught that she disclaims ever having had them.',
+      scriptures: ['Isaiah 23:4']
+    },
+    {
+      id: 'ip1-ch19-egypt-report', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'To what report does Isaiah compare the grief that would follow Tyre’s fall?',
+      options: [
+        'The report pertaining to Babylon, whose fall was announced by the watchman.',
+        'The report pertaining to Egypt, whose consternation was likewise widespread.',
+        'The report pertaining to Samaria, which fell to the Assyrians after a long siege.',
+        'The report pertaining to Sodom, which was overthrown in fire from the heavens.',
+        'The report pertaining to the flood, which destroyed all flesh in the days of Noah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 23:5: “Just as at the report pertaining to Egypt, people will likewise be in severe pains at the report on Tyre.” It suggests that the prophet may mean the fulfillment of his earlier pronouncement against Egypt, recorded at Isaiah 19:1-25, or perhaps the report of the destruction of Pharaoh’s army in Moses’ day, which caused widespread consternation, as Exodus 15:4, 5, 14-16 and Joshua 2:9-11 show.',
+      scriptures: ['Isaiah 23:5', 'Isaiah 19:1-25', 'Exodus 15:4, 5, 14-16']
+    },
+    {
+      id: 'ip1-ch19-tyre-antiquity', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'How ancient and how skilled was Tyre?',
+      options: [
+        'She was founded by the Greeks in the days of Alexander and grew rich through philosophy.',
+        'Her history reached back at least to Joshua’s time, and she made metal objects, glassware, and dye.',
+        'She was founded by the Philistines after the Exodus from Egypt and was known only for her fishing fleet.',
+        'Her history began with the Babylonian conquest, and she was known for her schools of law.',
+        'She was built by Solomon to serve as a port for the temple and was never a commercial city.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Tyre’s prosperous history extends at least as far back as Joshua’s time, as Joshua 19:29 shows, and over the years she became famous as a manufacturer of metal objects, glassware, and purple dye. Robes of Tyrian purple commanded the highest prices, and her costly fabrics were sought after by the nobility, as Ezekiel 27:7, 24 indicates. Tyre was also a trading center for overland caravans as well as a great import-export depot, as Isaiah 23:7a suggests.',
+      scriptures: ['Isaiah 23:7a', 'Joshua 19:29']
+    },
+    {
+      id: 'ip1-ch19-tyre-military', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'How did the Phoenicians defend their cities?',
+      options: [
+        'They relied entirely on their walls and never resisted a siege by any foreign army.',
+        'They hired Greek mercenaries to fight for them and never took part in the fighting themselves.',
+        'They trained their whole male population as cavalry and fought only on open plains.',
+        'They were businessmen, not soldiers, yet they defended their cities with fanatical courage.',
+        'They surrendered at once to any invader who demanded tribute and then paid it secretly.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes L. Sprague de Camp, who writes that although the Phoenicians were “not especially warlike—they were businessmen, not soldiers,” they defended their cities with fanatical courage and stubbornness, and that these qualities, as well as their naval might, enabled the Tyrians to hold out against the Assyrian army, the strongest of its time, as the pronouncement at Isaiah 23:1 implies.',
+      scriptures: ['Isaiah 23:1']
+    },
+    {
+      id: 'ip1-ch19-carthage', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'What shows that Tyre’s “feet” brought her far away to reside as an alien?',
+      options: [
+        'Tyre’s merchants traveled only by land and never established any colony overseas.',
+        'Tyre sent her criminals to distant islands and never traded with any of her many colonies.',
+        'Tyre’s colonies all remained small fishing villages that never grew into cities.',
+        'Tyre founded no colonies but only rented warehouses in the ports of other nations.',
+        'Phoenicians set up trading posts and colonies, and Carthage later surpassed Tyre itself.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that “her feet used to bring her far away to reside as an alien,” at Isaiah 23:7b, for Phoenicians traveled to distant places, setting up trading posts and ports of call, which in some instances grew into colonies. For example, Carthage, on the north coast of Africa, is a colony of Tyre, and in time it would surpass Tyre and rival Rome for influence in the Mediterranean world.',
+      scriptures: ['Isaiah 23:7b']
+    },
+    {
+      id: 'ip1-ch19-bestower-crowns', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Why is Tyre called “the bestower of crowns” whose “merchants were princes”?',
+      options: [
+        'She sold crowns of purple cloth to the nations and grew rich from this unusual trade.',
+        'She had defeated many kings in war and taken their crowns as trophies of victory.',
+        'She crowned the kings of Judah and required them to swear loyalty to the city of Tyre each year.',
+        'She gave golden crowns to the temples of Melkart and paid the priests a yearly salary.',
+        'She appointed powerful individuals to positions of authority in her colonies and elsewhere.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the question at Isaiah 23:8 asks who has given this counsel against Tyre, the bestower of crowns, whose merchants were princes, whose tradesmen were the honorable ones of the earth. Tyre had appointed powerful individuals to positions of high authority in her colonies and elsewhere, thus becoming a bestower of crowns, and Maurice Chehab, former director of antiquities at the National Museum of Beirut, compared her importance to that of London at the beginning of the twentieth century.',
+      scriptures: ['Isaiah 23:8']
+    },
+    {
+      id: 'ip1-ch19-pride-reason', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Why did Jehovah pronounce judgment against Tyre?',
+      options: [
+        'Because of her arrogant pride, for she had grown rich at the expense of other peoples.',
+        'Because she had captured the ark of the covenant and placed it in her temple of Melkart.',
+        'Because she had refused to send cedar timbers for the building of Solomon’s temple.',
+        'Because her people worshiped Baal and because Jezebel had persecuted the prophets.',
+        'Because she had made an alliance with Assyria and had attacked the kingdom of Judah.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Tyre was condemned not because its inhabitants were worshipers of Baal nor because of Tyre’s relationship with Jezebel, the daughter of King Ethbaal of Sidon, who married King Ahab and massacred Jehovah’s prophets, as 1 Kings 16:29, 31 and 18:4, 13, 19 record. Tyre was condemned because of her arrogant pride—she had grown fat at the expense of other peoples, including the Israelites, selling the sons of Judah and Jerusalem to the Greeks, as Joel 3:6 states.',
+      scriptures: ['Joel 3:6', '1 Kings 16:29, 31']
+    },
+    {
+      id: 'ip1-ch19-tyre-exult-jerusalem', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'How would Tyre react when Jerusalem fell to Nebuchadnezzar?',
+      options: [
+        'She would open her harbor to the Judean refugees and give them land in her distant colonies.',
+        'She would exult, saying that Jerusalem had been broken and that she would be filled.',
+        'She would appeal to Egypt for help and form a league against the king of Babylon.',
+        'She would mourn for Jerusalem and send gifts to the survivors who fled to her gates.',
+        'She would send an army to help Jerusalem resist the siege of the Babylonians.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says that when the army of King Nebuchadnezzar of Babylon destroyed Jerusalem in 607 B.C.E., Tyre would exult: “Aha! She has been broken, the doors of the peoples! The trend will certainly be to me. I shall be filled—she has been devastated,” as Ezekiel 26:2 records. Tyre would rejoice, expecting to benefit from the destruction of Jerusalem, and Jehovah would treat with contempt self-proclaimed “honorable ones” who pridefully stood with the enemies of his people.',
+      scriptures: ['Ezekiel 26:2']
+    },
+    {
+      id: 'ip1-ch19-daughter-tarshish', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Why is Tyre called the “daughter of Tarshish,” and what is she told to do?',
+      options: [
+        'Because the king of Tyre had married a princess from Tarshish and named the city for her.',
+        'Because the merchants of Tarshish had bought the island-city after the Babylonian siege.',
+        'Because Tarshish would be the stronger after her defeat; she is told to cross over like the Nile.',
+        'Because the ships of Tarshish were built in Tyre and carried the name of that city to distant lands.',
+        'Because Tarshish had founded Tyre and ruled her as a colony from the far west of the sea.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Tyre may be called the “daughter of Tarshish” perhaps because after the defeat of Tyre, Tarshish would be the more powerful of the two, and that the inhabitants of ruined Tyre would be scattered like a river in flood, its banks broken down and its waters overflowing, as Isaiah 23:10-12 shows. Jehovah himself stretches out his hand and gives the command against Phoenicia, so that no one can alter the outcome.',
+      scriptures: ['Isaiah 23:10-12']
+    },
+    {
+      id: 'ip1-ch19-virgin-sidon', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Why is Tyre called “the virgin daughter of Sidon”?',
+      options: [
+        'Because her people had never married outside their own city or traded with strangers.',
+        'Because her queen had remained unmarried and ruled the city as a virgin monarch.',
+        'Because she had not previously been seized and ravished by foreign conquerors.',
+        'Because her temple was served by virgins who guarded the temple treasures.',
+        'Because she had never been at war and had kept herself separate from other nations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I explains that Isaiah speaks of Tyre as “the virgin daughter of Sidon,” indicating that she had not previously been seized and ravished by foreign conquerors and still enjoyed an unsubdued state, as the usage at 2 Kings 19:21, Isaiah 47:1, and Jeremiah 46:11 illustrates. Now, though, she was to be annihilated, and like refugees some of her residents would cross over to the Phoenician colony of Kittim, yet find no rest there, as Isaiah 23:12 states.',
+      scriptures: ['Isaiah 23:12', '2 Kings 19:21']
+    },
+    {
+      id: 'ip1-ch19-chaldeans', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'Which power did Isaiah say would conquer Tyre?',
+      options: [
+        'The Persians, who would dam the harbor and starve the inhabitants into surrender.',
+        'The Egyptians, who would sail a great fleet up the coast and burn the ships of Tarshish.',
+        'The Assyrians, who would return with a greater army than the one Sargon had led.',
+        'The Chaldeans, not the Assyrians, would erect siege towers and strip her towers bare.',
+        'The Greeks, who would cross the sea and take the island-city by a night attack.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 23:13, 14, which says: “Look! The land of the Chaldeans. This is the people—Assyria did not prove to be the one—they founded her for the desert haunters. They have erected their siege towers; they have stripped bare her dwelling towers; one has set her as a crumbling ruin.” So the Chaldeans, not the Assyrians, would conquer Tyre, and true to the prophecy, Nebuchadnezzar laid siege to the city after she rebelled, as Ezekiel 29:18 relates.',
+      scriptures: ['Isaiah 23:13, 14', 'Ezekiel 29:18']
+    },
+    {
+      id: 'ip1-ch19-seventy-years', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'For how long would Tyre be “forgotten,” and what does that mean?',
+      options: [
+        'Three years, the years of a hired laborer, during which her ships would remain in port.',
+        'Forty years, the years of the wilderness, during which her merchants would wander.',
+        'One hundred and twenty years, the days of Noah, during which the sea would cover her.',
+        'Seventy years, the days of one king, during which she would not be a financial power.',
+        'A thousand years, during which the island would lie uninhabited and without trade.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 23:15a: “It must occur in that day that Tyre must be forgotten seventy years, the same as the days of one king.” Following the destruction of the mainland city by the Babylonians, the island-city of Tyre would be forgotten for the duration of “one king,” the Babylonian Empire, and would not be an important financial power, as Jeremiah 25:8-17, 22, 27 also shows in listing Tyre among the nations serving the king of Babylon.',
+      scriptures: ['Isaiah 23:15a', 'Jeremiah 25:8-17, 22, 27']
+    },
+    {
+      id: 'ip1-ch19-prostitute-song', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'To what is Tyre’s recovery after seventy years compared?',
+      options: [
+        'To a widow who marries again and regains the property that her husband had lost.',
+        'To a merchant who rebuilds his warehouse after a fire and doubles his business.',
+        'To a forgotten prostitute who goes around the city with a harp to be remembered.',
+        'To a king who is restored to his throne after being held captive in a foreign land.',
+        'To a sailor who returns home after a long voyage and is welcomed by his family.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 23:15b-17, which says that at the end of seventy years it would happen to Tyre as in the song of a prostitute: “Take a harp, go around the city, O forgotten prostitute. Do your best at playing on the strings; make your songs many, in order that you may be remembered.” After the fall of Babylon in 539 B.C.E., Tyre would resume her former activity and try hard to regain recognition as a world commercial center, and Zechariah 9:3 shows that she prospered greatly.',
+      scriptures: ['Isaiah 23:15b-17', 'Zechariah 9:3']
+    },
+    {
+      id: 'ip1-ch19-holy-profit', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'How did Tyre’s profit become “something holy to Jehovah”?',
+      options: [
+        'It was given to the priests, who burned it as an offering on the altar of Jehovah.',
+        'It was stored up in the temple to be used later in the rebuilding of the broken city walls.',
+        'It was brought into the temple treasury and counted as a holy contribution.',
+        'It was distributed to the poor of Tyre as a sign of the city’s repentance.',
+        'It was used according to his will, to feed his people and to provide their covering.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes Isaiah 23:18: “Her profit and her hire must become something holy to Jehovah. It will not be stored up, nor be laid up, because her hire will come to be for those dwelling before Jehovah, for eating to satisfaction and for elegant covering.” Jehovah maneuvered matters so that Tyre’s material profit was used according to his will, for the people of Tyre assisted the returning Israelites by supplying cedar timbers for rebuilding the temple, as Ezra 3:7 and Nehemiah 13:16 show.',
+      scriptures: ['Isaiah 23:18', 'Ezra 3:7']
+    },
+    {
+      id: 'ip1-ch19-alexander', topic: 'bible', src: 'ip-1-ch19',
+      stem: 'How was Zechariah’s further pronouncement against wealthy Tyre fulfilled?',
+      options: [
+        'An earthquake shook the island and sank a large part of the city into the depths of the sea.',
+        'Alexander the Great demolished the island-city in July 332 B.C.E. after a long siege.',
+        'The Romans levelled the city during the war that ended at Masada in 73 C.E.',
+        'Cyrus the Great destroyed the city when he conquered the Medo-Persian Empire.',
+        'Nebuchadnezzar took the island after a siege of thirteen years and burned it.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I notes that Zechariah prophesied concerning the now wealthy island-city: “Look! Jehovah himself will dispossess her, and into the sea he will certainly strike down her military force; and in the fire she herself will be devoured,” at Zechariah 9:4. This was fulfilled in July 332 B.C.E. when Alexander the Great demolished that proud mistress of the sea, ending the long history of Tyre’s commercial dominance.',
+      scriptures: ['Zechariah 9:4']
+    },
+    {
+      id: 'ip1-ch19-pride-satan', topic: 'living', src: 'ip-1-ch19',
+      stem: 'How is the pride of Tyre connected with Satan the Devil?',
+      options: [
+        'The people of Tyre worshiped Satan under the name Melkart in the temple of the city.',
+        'Satan was the guardian angel of Tyre and taught her merchants how to grow rich.',
+        'Paul associated pride with Satan, and Ezekiel’s description of Tyre resembles him.',
+        'The king of Tyre made a covenant with Satan and received his power to rule the sea.',
+        'Satan will be destroyed when the pride of Tyre is finally brought down forever.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says Jehovah condemned Tyre for her pride, a characteristic that he despises, and that “lofty eyes” are listed first among the seven things Jehovah hates, as Proverbs 6:16-19 shows. Paul associated pride with Satan the Devil, as 1 Timothy 3:6 indicates, and Ezekiel’s description of proud Tyre at Ezekiel 28:13-15 has elements that describe Satan himself, for the city’s heart became haughty because of her wealth.',
+      scriptures: ['Proverbs 6:16-19', '1 Timothy 3:6', 'Ezekiel 28:13-15']
+    },
+    {
+      id: 'ip1-ch19-rich-fool', topic: 'living', src: 'ip-1-ch19',
+      stem: 'What did Jesus’ parable of the rich man teach about wealth?',
+      options: [
+        'A man who harvests abundantly should keep his grain until the price rises.',
+        'A man who works hard deserves to enjoy the fruit of his labor for many years.',
+        'A man who dies leaves his wealth to his children as a blessing from God.',
+        'A man who lays up treasure for himself but is not rich toward God gains nothing.',
+        'A man who builds larger storehouses is wise because he provides well for his family.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I relates Jesus’ parable of a rich man whose fields produced very well and who planned to build larger storehouses and enjoy a long life of comfort. But God said to him: “Unreasonable one, this night they are demanding your soul from you. Who, then, is to have the things you stored up?” as Luke 12:16-20 records. Jesus concluded: “So it goes with the man that lays up treasure for himself but is not rich toward God,” at Luke 12:21.',
+      scriptures: ['Luke 12:16-20', 'Luke 12:21']
+    },
+    {
+      id: 'ip1-ch19-if-jehovah-wills', topic: 'living', src: 'ip-1-ch19',
+      stem: 'What did James say about the plans of those who engage in business for profit?',
+      options: [
+        'They should plan carefully for many years and then ask God to bless their efforts.',
+        'They should say, “If Jehovah wills, we shall live and also do this or that.”',
+        'They should consult the elders of the congregation before trading with unbelievers.',
+        'They should promise God a share of their profits before any new venture.',
+        'They should avoid all business dealings because commerce is a snare of the Devil.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I quotes James 4:13-15, where James addresses those who say they will journey to a city, spend a year there, engage in business, and make profits, and reminds them that they do not know what their life will be tomorrow, for they are a mist appearing for a little while and then disappearing. Instead, they ought to say: “If Jehovah wills, we shall live and also do this or that,” for James adds that all such taking of pride is wicked, at James 4:16.',
+      scriptures: ['James 4:13-15', 'James 4:16']
+    },
+    {
+      id: 'ip1-ch19-uncertain-riches', topic: 'living', src: 'ip-1-ch19',
+      stem: 'What admonition of Paul helps Christians avoid the trap that ensnared Tyre?',
+      options: [
+        'Not to be high-minded, resting their hope not on uncertain riches but on God.',
+        'Not to associate with wealthy people, lest their pride rub off on the congregation.',
+        'Not to work for a living, since the Kingdom will soon provide all that is needed.',
+        'Not to give to the poor, because such giving can encourage laziness among believers.',
+        'Not to save money at all, because savings show a lack of trust in Jehovah.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind I says the trap of putting the pursuit of material things ahead of all else ensnared Tyre, and that her example stands as a warning to nations and individuals today. How much better to follow the admonition of the apostle Paul, who urges Christians “not to be high-minded, and to rest their hope, not on uncertain riches, but on God, who furnishes us all things richly for our enjoyment,” at 1 Timothy 6:17, and John warns against loving the world at 1 John 2:15.',
+      scriptures: ['1 Timothy 6:17', '1 John 2:15']
     }
   ];
 
