@@ -1,5 +1,5 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v123';
+const CACHE = 'gnosis-v124';
 const ASSETS = [
   './',
   './index.html',

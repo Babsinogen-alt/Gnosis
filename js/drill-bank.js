@@ -2432,6 +2432,11 @@ const DrillBank = (() => {
       pub: 'rr', ref: 'Chapter 19, pp. 202-210', title: '“Everything Will Live Wherever the Stream Goes”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017179',
       summary: 'Ezekiel’s vision of a river flowing from the temple shows that Jehovah’s life-giving blessings flow from pure worship. The vision had a limited fulfillment when the exiles returned, it is being fulfilled today in the spiritual paradise, and it will be fulfilled most fully in the coming Paradise, where the river of water of life will become a torrent.'
+    },
+    'rr-ch20': {
+      pub: 'rr', ref: 'Chapter 20, pp. 211-217', title: '“Allot the Land as an Inheritance”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102017180',
+      summary: 'The division of the land in Ezekiel’s final vision assured the exiles that every returning worshipper would receive a secure inheritance. The vision finds its greater fulfillment in the spiritual land, the spiritual paradise, where all of Jehovah’s servants — anointed and other sheep alike — have an equal place and are equally precious to him.'
     }
   };
 
@@ -29263,6 +29268,286 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Pure Worship of Jehovah—Restored At Last! asks whether your heart is not filled with peace and hope as you contemplate Ezekiel’s visionary river, and answers that marvelous times lie ahead of us. Jehovah painted striking word pictures of that time thousands of years ago, patiently inviting us to be there to see the great fulfillment, the reality promised in the pictures. Will you be there? “Everything will live wherever the stream goes,” as Ezekiel 47:9 records, and the closing passages of Ezekiel’s prophecy give us reassurance that there will indeed be a place for us.',
       scriptures: ['Ezekiel 47:9']
+    },
+    {
+      id: 'bible-rr20-first-allotment', topic: 'bible', src: 'rr-ch20',
+      stem: 'To which earlier events did Ezekiel’s vision of allotting the land take his thoughts back?',
+      options: [
+        'To the days of Abraham, when the covenant about the land was first made.',
+        'To the days of David and Solomon, when the temple was first built in Jerusalem.',
+        'To the days of Hezekiah, when the Assyrians were driven from the land.',
+        'To the days of the judges, when the tribes fought to possess the land.',
+        'To the days of Moses and Joshua, when the Promised Land was first divided.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says Ezekiel has just seen a vision that must have made his thoughts travel back nearly 900 years to the days of Moses and Joshua. At that time, Jehovah outlined to Moses the boundaries of the Promised Land and later told Joshua how that land should be allotted among the tribes of Israel, as Numbers 34:1-15 and Joshua 13:7 and 22:4, 9 record. But now, in the year 593 B.C.E., Jehovah instructs Ezekiel and his fellow exiles to allot the Promised Land among the tribes of Israel again, as Ezekiel 45:1 and 47:14 and 48:29 show.',
+      scriptures: ['Numbers 34:1-15']
+    },
+    {
+      id: 'bible-rr20-year-593', topic: 'bible', src: 'rr-ch20',
+      stem: 'In what year did Jehovah instruct the exiles to allot the Promised Land again?',
+      options: [
+        'In 537 B.C.E., the year that the first exiles returned to Jerusalem from Babylon.',
+        'In 593 B.C.E., while Ezekiel and his fellow exiles were still in Babylon.',
+        'In 539 B.C.E., the year that Babylon fell to the armies of Cyrus the Great.',
+        'In 520 B.C.E., when Haggai and Zechariah urged the people to rebuild the temple.',
+        'In 607 B.C.E., the year that Jerusalem was destroyed by the Babylonians.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in the year 593 B.C.E., Jehovah instructs Ezekiel and his fellow exiles to allot the Promised Land among the tribes of Israel again, as Ezekiel 45:1 and 47:14 and 48:29 record. What message did this vision contain for Ezekiel and his fellow exiles? Why is this vision a source of encouragement for God’s people today? Will it see a larger fulfillment in the future? Those are the questions that this part of Ezekiel’s prophecy helps us to answer.',
+      scriptures: ['Ezekiel 45:1']
+    },
+    {
+      id: 'worship-rr20-four-assurances', topic: 'worship', src: 'rr-ch20',
+      stem: 'What four assurances did Ezekiel’s final vision give the exiles about the renewed nation?',
+      options: [
+        'Freedom from Babylon, safe travel home, rich harvests, and protection from enemies.',
+        'A new king, a new army, a new temple, and a new covenant with the nations.',
+        'Forgiveness of sins, healing of the sick, resurrection of the dead, and peace.',
+        'Restored worship, righteous leaders, land inheritances, and Jehovah’s presence.',
+        'A written Law, a class of teachers, a rebuilt city, and a lasting dynasty.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the final vision that Ezekiel received fills nine chapters of his book, as Ezekiel 40:1-48:35 shows, and it provided the exiles with four heartening assurances about the renewed nation of Israel. First, pure worship would be restored in God’s temple. Second, righteous priests and shepherds would lead the restored nation. Third, land inheritances would be reserved for all those who would return to Israel. And fourth, Jehovah would be with them, dwelling among them again.',
+      scriptures: ['Ezekiel 40:1-48:35']
+    },
+    {
+      id: 'bible-rr20-nine-chapters', topic: 'bible', src: 'rr-ch20',
+      stem: 'How much of Ezekiel’s book does his final vision fill?',
+      options: [
+        'It fills nine chapters, from Ezekiel 40:1 through Ezekiel 48:35 of the book.',
+        'It fills twelve chapters, beginning with the vision of the valley of dry bones.',
+        'It fills five chapters, running from Ezekiel chapter 44 through chapter 48.',
+        'It fills only the last chapter, which describes the gates of the city of God.',
+        'It fills three chapters, running from Ezekiel chapter 40 through chapter 42.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the final vision that Ezekiel received fills nine chapters of his book, that is, Ezekiel 40:1-48:35. It provided the exiles with four heartening assurances about the renewed nation of Israel, namely that pure worship would be restored in God’s temple, that righteous priests and shepherds would lead the restored nation, that land inheritances would be reserved for all those who would return, and that Jehovah would be with them, dwelling among them again.',
+      scriptures: ['Ezekiel 40:1-48:35']
+    },
+    {
+      id: 'kingdom-rr20-territory', topic: 'kingdom', src: 'rr-ch20',
+      stem: 'What territory did Jehovah point to in the vision of the land inheritance?',
+      options: [
+        'The land east of the Jordan, which Moses had given to two and a half tribes.',
+        'The territory of the Ammonites and Moabites, which Israel would conquer.',
+        'The restored land of Israel, which would soon resemble the garden of Eden.',
+        'The city of Babylon, which the exiles would inherit when it fell to Cyrus.',
+        'The whole earth, which the returning exiles would one day possess forever.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in vision, Jehovah directed Ezekiel’s attention to a portion of land that would soon resemble “the garden of Eden,” as Ezekiel 36:35 shows. Then Jehovah stated: “This is the territory that you will assign as the land inheritance of the 12 tribes of Israel,” as Ezekiel 47:13 records. “The territory” to be assigned was the restored land of Israel to which the exiles would return, and next Jehovah went on to describe in detail the precise external boundaries of the whole land, as Ezekiel 47:15-21 indicates.',
+      scriptures: ['Ezekiel 47:13']
+    },
+    {
+      id: 'bible-rr20-boundaries-purpose', topic: 'bible', src: 'rr-ch20',
+      stem: 'What was the purpose of the detailed description of the land’s boundaries?',
+      options: [
+        'It showed that the land was too small to hold all the returning exiles.',
+        'It reassured the exiles that their beloved land would definitely be restored.',
+        'It proved that the tribes would have to fight to regain their inheritance.',
+        'It marked out the route that the exiles would take on their journey home.',
+        'It enabled the exiles to settle boundary disputes with their neighbors at once.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the description of the precisely measured boundaries reassured Ezekiel and his fellow exiles that their beloved land would definitely be restored. Imagine how that reassurance from Jehovah, in such detailed and descriptive language, must have lifted the hearts of the exiles! Did God’s ancient people indeed receive land that was allotted to them as an inheritance? Yes, they did, as Ezekiel 47:15-21 had foretold.',
+      scriptures: ['Ezekiel 47:15-21']
+    },
+    {
+      id: 'bible-rr20-537-return', topic: 'bible', src: 'rr-ch20',
+      stem: 'What happened in 537 B.C.E., some 56 years after Ezekiel received his vision?',
+      options: [
+        'Thousands of exiles began to return to Israel and take possession of the land.',
+        'The Law was read publicly by Ezra to the assembled people in the square.',
+        'The temple in Jerusalem was dedicated with great rejoicing and sacrifice.',
+        'The last of the exiles in Babylon were released by order of King Cyrus.',
+        'The walls of Jerusalem were rebuilt under the direction of Nehemiah the governor.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in 537 B.C.E., some 56 years after Ezekiel received his vision, thousands of exiles began to return to the land of Israel and take possession of it. Those remarkable events of long ago remind us of a similar development that has been taking place among God’s people in modern times, for in a way, they too received an allotment of land, since Jehovah allowed his servants to enter a spiritual land and take possession of it, as Ezra 1:1-4 foretold.',
+      scriptures: ['Ezra 1:1-4']
+    },
+    {
+      id: 'kingdom-rr20-spiritual-israel', topic: 'kingdom', src: 'rr-ch20',
+      stem: 'What replacement did Jehovah make when the greater fulfillment began?',
+      options: [
+        'He replaced natural Israel with a spiritual nation of anointed Christians.',
+        'He replaced the twelve tribes with twelve congregations in Asia Minor.',
+        'He replaced the weekly Sabbath with a yearly celebration of the Memorial.',
+        'He replaced the temple in Jerusalem with a greater temple built by Herod.',
+        'He replaced the Law of Moses with a new set of laws for all mankind everywhere.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that in an earlier vision given to Ezekiel, Jehovah indicated that prophecies about Israel’s restoration would see a greater fulfillment after his “servant David,” Jesus Christ, began to rule as King, as Ezekiel 37:24 shows. That event occurred in 1914 C.E., and by that time the nation of natural Israelites had long since been replaced as God’s people by a nation of spiritual Israelites, made up of spirit-anointed Christians, as Matthew 21:43 and 1 Peter 2:9 record.',
+      scriptures: ['Matthew 21:43']
+    },
+    {
+      id: 'worship-rr20-spiritual-land-definition', topic: 'worship', src: 'rr-ch20',
+      stem: 'What is the spiritual land, and who settled in it?',
+      options: [
+        'It is the organization’s headquarters, from which the spiritual food is distributed to all.',
+        'It is the earthly Paradise that will be established only after Armageddon ends.',
+        'It is the secure spiritual realm where the anointed remnant have worshipped since 1919.',
+        'It is the restored land of Israel, where the anointed will rule during the Millennium.',
+        'It is the heavenly inheritance reserved for the 144,000 after their resurrection.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Jehovah replaced not only the natural nation of Israel with a spiritual nation but also the physical land of Israel with a spiritual land, or paradise, as Isaiah 66:8 shows. The spiritual land is the secure spiritual environment, or realm of activity, in which the remnant of the anointed ones have been worshipping Jehovah since 1919, and as time progressed, those with an earthly hope, the “other sheep,” also began to settle in this spiritual land, as John 10:16 indicates.',
+      scriptures: ['Isaiah 66:8']
+    },
+    {
+      id: 'bible-rr20-allotment-layout', topic: 'bible', src: 'rr-ch20',
+      stem: 'How were the 12 tribal inheritances laid out in the vision?',
+      options: [
+        'As wedges radiating outward from the temple mount toward the borders of the land.',
+        'As parallel strips running from the northern border to the southern one.',
+        'As squares around the city, with the temple standing at the very center.',
+        'As horizontal strips from the eastern boundary to the Great Sea in the west.',
+        'As equal portions drawn by lot among the tribes after their return to the land.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that after having established the outer boundaries of the land, Jehovah described in detail how to allot the land itself. He directed that the 12 tribal inheritances be laid out evenly and precisely from north to south, starting with the tribe of Dan at the northern tip of the land and ending with the tribe of Gad at the southernmost boundary. Each of the 12 inheritances consisted of a horizontal strip of territory stretching from the land’s outer boundary in the east to the Great Sea, or the Mediterranean Sea, in the west, as Ezekiel 47:20 and 48:1, 28 show.',
+      scriptures: ['Ezekiel 47:20']
+    },
+    {
+      id: 'org-rr20-organized-project', topic: 'org', src: 'rr-ch20',
+      stem: 'What did the detailed description of the land allotment impress on the exiles?',
+      options: [
+        'That the boundaries would be settled by the angel who measured the temple area.',
+        'That the land would be divided only after the temple had been completely rebuilt.',
+        'That the tribes would need to negotiate with one another for the best portions.',
+        'That the division of the land would be a well-organized project with no one left out.',
+        'That the priests and the Levites would receive far more land than all the ordinary tribes.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the detailed description that Ezekiel gave of the land allotment must have impressed on the exiles that the dividing of the land would be a well-organized project. Moreover, the precise division of the land among all 12 tribes underlined that every one of the returned exiles would receive a secure inheritance in the restored land. No one would return only to end up landless or homeless, as Ezekiel 48:1, 28 indicates.',
+      scriptures: ['Ezekiel 48:1']
+    },
+    {
+      id: 'org-rr20-place-for-all', topic: 'org', src: 'rr-ch20',
+      stem: 'What lesson do we draw from the fact that the restored land had room for everyone?',
+      options: [
+        'Each member of the great crowd is assigned to one of the twelve tribes.',
+        'The great crowd must wait until after Armageddon to enter the spiritual land.',
+        'The spiritual paradise has a secure place for all, whatever our role may be.',
+        'Only those who take the lead in the congregation have a valuable assignment.',
+        'The anointed alone enjoy a secure place, since they will rule with Christ.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the restored Promised Land had a place not only for the priests, the Levites, and the chieftains but also for all other members of the 12 tribes, as Ezekiel 45:4, 5, 7, 8 shows. Similarly today, the spiritual paradise has a place not only for the anointed remnant and for those among the “great crowd” who take the lead but also for all other members of the great crowd, as Revelation 7:9 indicates. No matter how modest our role in the organization may be, we have a secure place and a valuable assignment in the spiritual land.',
+      scriptures: ['Revelation 7:9']
+    },
+    {
+      id: 'bible-rr20-equal-shares', topic: 'bible', src: 'rr-ch20',
+      stem: 'How did Jehovah’s instruction about the size of the tribal shares differ from what Moses received?',
+      options: [
+        'Moses assigned the land only once; now it would be divided again every jubilee.',
+        'Moses was told to give the priests no land at all; now they received a large share.',
+        'Moses was told to give larger tribes more land; now all tribes got equal shares.',
+        'Moses gave the tribes land in Egypt; now they would inherit the Promised Land.',
+        'Moses divided the land by lot; now Jehovah named the portion for each tribe.'
+      ],
+      answer: 2,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that Moses had been instructed to give the larger tribes more land than the smaller ones, as Numbers 26:52-54 records, but in Ezekiel’s vision, Jehovah gave specific instructions to assign all tribes “equal shares,” or “each like his brother,” as Ezekiel 47:14 shows. Thus, the distance from the northern border to the southern border in a tribal inheritance was to be exactly the same in each of the 12 allotments, and all Israelites, no matter which tribe they belonged to, would have equal access to the natural bounty that the well-watered Promised Land was capable of producing.',
+      scriptures: ['Ezekiel 47:14']
+    },
+    {
+      id: 'bible-rr20-foreign-resident', topic: 'bible', src: 'rr-ch20',
+      stem: 'How did Jehovah’s instruction about foreign residents go beyond the Mosaic Law?',
+      options: [
+        'Foreign residents were now counted as members of the tribe of Levi in Israel.',
+        'Foreign residents were now allowed to serve as priests in the temple of Jehovah.',
+        'Foreign residents were now required to leave the land after seven years.',
+        'Foreign residents were now given an inheritance in the tribe where they lived.',
+        'Foreign residents were now exempt from keeping the Sabbath and the festivals.'
+      ],
+      answer: 3,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the Mosaic Law protected foreigners and allowed them to share in worshipping Jehovah, but they had no share in the land, as Leviticus 19:33, 34 shows. However, what Jehovah now told Ezekiel went beyond what He had stated in the Law, for Jehovah instructed him: “Give the foreign resident an inheritance in the territory of the tribe where he has taken up residence.” With that command, Jehovah swept away a major difference between the “native-born Israelites” and the foreign residents in the land, as Ezekiel 47:22, 23 records.',
+      scriptures: ['Ezekiel 47:22, 23']
+    },
+    {
+      id: 'god-rr20-equally-precious', topic: 'god', src: 'rr-ch20',
+      stem: 'What eternal truth about Jehovah did these instructions about land and inhabitants confirm?',
+      options: [
+        'That to Jehovah all his servants are equally precious, of heavenly or earthly hope.',
+        'That he judges his people according to the tribe and family they belong to.',
+        'That he rewards with land those who keep every detail of the Law perfectly.',
+        'That he prefers those who were born into the nation that bears his name.',
+        'That he will give the greatest inheritances to the most zealous and faithful worshippers.'
+      ],
+      answer: 0,
+      why: 'Pure Worship of Jehovah—Restored At Last! says these two remarkable instructions that Ezekiel received about the land and its people must have reassured the exiles, for they knew that Jehovah would allot an equal place to them, whether they were Israelites by birth or were foreigners who worshipped Jehovah, as Ezra 8:20 and Nehemiah 7:25 and Isaiah 56:3, 8 show. These instructions also confirmed the uplifting and eternal truth that to Jehovah, all his servants are equally precious, as Haggai 2:7 records, and today, whether we have a heavenly hope or an earthly one, we cherish that same truth.',
+      scriptures: ['Haggai 2:7']
+    },
+    {
+      id: 'living-rr20-impartiality', topic: 'living', src: 'rr-ch20',
+      stem: 'What question should each of us ask after considering Jehovah’s impartiality?',
+      options: [
+        'Do I have enough time to care for my own family’s spiritual needs first?',
+        'Do I reflect Jehovah’s impartiality and treat each fellow worshipper with heartfelt respect?',
+        'Do I attend enough meetings to be counted among the faithful in the congregation and the circuit?',
+        'Do I give more of my time to the preaching work than others in the congregation?',
+        'Do I have the qualifications needed to serve as an elder or a ministerial servant?'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says we are reminded that equality and unity need to be outstanding features of our worldwide brotherhood today, for Jehovah is not partial. We need to ask ourselves: ‘Do I reflect Jehovah’s impartiality? Do I treat each fellow worshipper with heartfelt respect, no matter what his racial background or circumstances in life may be?’ as Romans 12:10 urges. We rejoice that Jehovah has given all of us equal access to the spiritual paradise, where we render whole-souled sacred service to our heavenly Father and enjoy his blessings, as Galatians 3:26-29 and Revelation 7:9 show.',
+      scriptures: ['Romans 12:10']
+    },
+    {
+      id: 'org-rr20-equal-access', topic: 'org', src: 'rr-ch20',
+      stem: 'What equality do all of Jehovah’s worshippers enjoy in the spiritual paradise?',
+      options: [
+        'They all receive the same number of publications for the ministry each year.',
+        'They all live in the same land and speak the same language at assemblies.',
+        'They all share the same heavenly hope and will rule with Christ as kings.',
+        'They all receive the same assignment of service in the congregation and circuit.',
+        'They all have equal access to the spiritual paradise and all of its blessings.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says we rejoice that Jehovah has given all of us equal access to the spiritual paradise, where we render whole-souled sacred service to our heavenly Father and enjoy his blessings, as Galatians 3:26-29 and Revelation 7:9 show. Whether we have a heavenly hope or an earthly one, we are equally precious to Jehovah, and equality and unity need to be outstanding features of our worldwide brotherhood today.',
+      scriptures: ['Galatians 3:26-29']
+    },
+    {
+      id: 'kingdom-rr20-fullest-after-armageddon', topic: 'kingdom', src: 'rr-ch20',
+      stem: 'When will the blessings of the spiritual paradise be experienced to the fullest extent?',
+      options: [
+        'When all the other sheep have been gathered into one flock under one shepherd.',
+        'When the great tribulation begins and the anointed are raised to heaven.',
+        'Already now, since the spiritual paradise has reached its complete extent.',
+        'When the thousand years end and Satan is released from the abyss for a short time.',
+        'Only after Armageddon, although the paradise continues to develop and expand now.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that while the spiritual paradise continues to develop and expand today, its blessings will be experienced to the fullest extent only after Armageddon. The spiritual land is the secure spiritual environment, or realm of activity, in which the remnant of the anointed ones have been worshipping Jehovah since 1919, and as time progressed, those with an earthly hope, the “other sheep,” also began to settle in this spiritual land, as John 10:16 shows and Isaiah 66:8 indicates.',
+      scriptures: ['John 10:16']
+    },
+    {
+      id: 'worship-rr20-next-assurance', topic: 'worship', src: 'rr-ch20',
+      stem: 'Which of the four assurances of Ezekiel’s final vision is considered after the land inheritance?',
+      options: [
+        'The assurance that pure worship would be restored in God’s temple in Jerusalem.',
+        'The assurance that Jehovah would be with his people, dwelling among them again.',
+        'The assurance that righteous priests and shepherds would lead the nation.',
+        'The assurance that the city would be rebuilt with twelve gates and twelve foundations.',
+        'The assurance that the nations would no longer be able to attack the restored land.'
+      ],
+      answer: 1,
+      why: 'Pure Worship of Jehovah—Restored At Last! says the final vision assured the exiles that land inheritances would be reserved for all those who would return, as Ezekiel 47:13-21 and 48:1-7 and 23-29 show. Pure worship was to be restored and righteous shepherds were to lead the nation, and the vision also focused on the promise about the inheritance of the land. Having considered that third guarantee, it turns next to the fourth, namely the assurance that Jehovah would be with his people, dwelling among them again.',
+      scriptures: ['Ezekiel 47:13-21']
+    },
+    {
+      id: 'living-rr20-modest-role', topic: 'living', src: 'rr-ch20',
+      stem: 'How should a worshipper with a modest role in the organization feel?',
+      options: [
+        'Such a one should seek a more prominent assignment to be truly useful.',
+        'Such a one has only a temporary place until a better assignment opens up.',
+        'Such a one should leave the more important work to those with greater ability and training.',
+        'Such a one has no real inheritance until the earthly Paradise has begun.',
+        'Such a one has a secure place and a valuable assignment in the spiritual land now.'
+      ],
+      answer: 4,
+      why: 'Pure Worship of Jehovah—Restored At Last! says that similarly today, the spiritual paradise has a place not only for the anointed remnant and for those among the “great crowd” who take the lead but also for all other members of the great crowd, as Revelation 7:9 shows. No matter how modest our role in the organization may be, we have a secure place and a valuable assignment in the spiritual land. What a heartwarming assurance that is to every faithful worshipper of Jehovah.',
+      scriptures: ['Revelation 7:9']
     }
   ];
 
