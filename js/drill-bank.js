@@ -2667,6 +2667,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 19, pp. 277-287', title: 'Hypocrisy Exposed!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001039',
       summary: 'Isaiah 58 exposes the hypocrisy of Judah, where strife, oppression, and empty Sabbath ritual replaced genuine worship and where showy fasting hid selfishness. Jehovah explains what true repentance involves: loosening fetters of wickedness, sharing bread with the hungry, housing the homeless, and honoring the Sabbath as a delight. In return he promises light like the dawn, healing, guidance like a well-watered garden, and the rebuilding of devastated places, blessings that the Israel of God has enjoyed since 1919.'
+    },
+    'ip-2-ch20': {
+      pub: 'ip', ref: 'Volume II, chapter 20, pp. 289-303', title: 'Jehovah’s Hand Has Not Become Short',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001040',
+      summary: 'Isaiah 59 explains why Jehovah was not protecting Judah: the people’s own errors had caused a division between them and their God. Their palms were polluted with blood, truth had stumbled in the public square, and justice had been forced to move back. Jehovah therefore girds himself like a warrior with righteousness, salvation, and zeal and comes in like a distressing river to execute judgment. To Zion the Repurchaser comes, and the covenant with the Israel of God guarantees that his spirit and his words will remain with his witnesses and their offspring to time indefinite.'
     }
   };
 
@@ -44156,6 +44161,356 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that while eagerly awaiting the fulfillment of Jehovah’s promises, true Christians should continue to repudiate hypocrisy of all kinds, and that nourished by the hereditary possession of Jacob, they may continue to enjoy spiritual security upon the high places of the earth. The book also notes that since 1919 the spiritual land of the Israel of God has not been breached, as Isaiah 66:8 shows, and that they continue to be a people for his lofty name, which they joyfully declare worldwide, as Deuteronomy 32:3 and Acts 15:14 indicate.',
       scriptures: ['Isaiah 66:8', 'Deuteronomy 32:3', 'Acts 15:14']
+    },
+    {
+      id: 'ip2-ch20-judah-situation', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What was the situation in Judah during Isaiah’s day?',
+      options: [
+        'The Assyrians had carried the whole nation away, and only a few farmers remained.',
+        'The temple had been rebuilt, the people were prosperous, and the nation enjoyed peace.',
+        'A long drought had ruined the crops, so the people were starving in the streets.',
+        'Justice was in short supply, crime and oppression were rampant, and hopes went unrealized.',
+        'The priests had restored pure worship, but the king kept promoting idolatry among the people in secret.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that although the nation of Judah claimed to be in a covenant relationship with Jehovah, there was trouble everywhere, for justice was in short supply, crime and oppression were rampant, and hopes for improvement went unrealized. Many wondered whether Jehovah would ever correct matters. The book notes that Isaiah’s account of this time is more than mere ancient history, for his words contain prophetic warnings for any who claim to worship God but ignore his laws, as Isaiah 59:1-21 shows.',
+      scriptures: ['Isaiah 59:1-21']
+    },
+    {
+      id: 'ip2-ch20-hand-not-short', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'According to Isaiah 59:1, 2, why was Jehovah not saving his people?',
+      options: [
+        'He had made a covenant never to listen to the prayers of the nation again.',
+        'He was far away in the heavens, too distant to notice the troubles of the people on earth.',
+        'His hand had grown weak with age, so that he could no longer rescue anyone.',
+        'The angels had persuaded him to withhold his help until the people fasted.',
+        'Their own errors had caused a division, and their sins had concealed his face.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s covenant people had lapsed into apostasy and had turned their backs on their Maker, thus removing themselves from under his protective hand. Isaiah told them that the hand of Jehovah had not become too short that it could not save, nor had his ear become too heavy that it could not hear, but that the very errors of the people had become the things causing division between them and their God, and their own sins had caused the concealing of his face from them, as Isaiah 59:1, 2 records.',
+      scriptures: ['Isaiah 59:1, 2']
+    },
+    {
+      id: 'ip2-ch20-hearer-of-prayer', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What does Psalm 65:2 call Jehovah, and what does that mean for wrongdoers?',
+      options: [
+        'The Shepherd of Israel, who leads his flock but cannot hear their words.',
+        'The King of eternity, who has fixed the outcome of every human life already.',
+        'The Hearer of prayer, who listens to the faithful but does not bless wrongdoers.',
+        'The Judge of all the earth, who answers every prayer without any condition at all.',
+        'The God of the nations, who accepts the worship offered at every altar.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah is still the God of salvation and that, as the Hearer of prayer, he listens to the prayers of his faithful servants, as Psalm 65:2 describes him. However, he does not bless wrongdoers. The people themselves were responsible for their alienation from Jehovah, for their own wickedness had led him to conceal his face from them, exactly as Isaiah 59:2 states.',
+      scriptures: ['Psalm 65:2', 'Isaiah 59:2']
+    },
+    {
+      id: 'ip2-ch20-palms-polluted', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What charges does Isaiah 59:3 level against the people of Judah?',
+      options: [
+        'Their palms were polluted with blood, and their tongues muttered unrighteousness.',
+        'They had abandoned the city gates, so that robbers entered the streets at night.',
+        'They had married foreign women, and they had built altars on the rooftops of the city.',
+        'They had refused to pay the taxes that the king demanded for his building works.',
+        'They had neglected the festivals, and they had stopped bringing tithes to the temple.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prophecy lists some of the charges against Judah, namely that their own palms had become polluted with blood and their fingers with error, that their lips had spoken falsehood, and that their tongue kept muttering sheer unrighteousness, as Isaiah 59:3 records. The reference to palms polluted with blood indicates that some had even committed murder, a dishonor to God, whose Law forbids not only murder but also hating a brother in the heart, as Leviticus 19:17 says. The book urges each one of us to control sinful thoughts and feelings, lest we commit wicked acts that separate us from God, as Romans 12:9, Galatians 5:15, and James 1:14, 15 warn.',
+      scriptures: ['Isaiah 59:3', 'Leviticus 19:17', 'James 1:14, 15']
+    },
+    {
+      id: 'ip2-ch20-trusting-unreality', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What did the people of Judah trust in, according to Isaiah 59:4?',
+      options: [
+        'In the wisdom of the older men who sat in the gates and judged the people.',
+        'In the promises that the false prophets made when they claimed to speak in Jehovah’s name.',
+        'In alliances with other nations and in lifeless idols, all of which were unreality.',
+        'In the chariots that they had bought from Egypt with the silver of the kingdom.',
+        'In the strength of the temple walls and the deep cisterns beneath the city.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that according to Isaiah 59:4 no one was speaking righteousness, and that even in courts of law it was rare to find someone reliable or faithful. Judah had turned her back on Jehovah and had put her trust in alliances with nations, even in lifeless idols. All of these are unreality, of no value whatsoever, as Isaiah 40:17, 23 says, and Isaiah 41:29 likewise shows. As a result there was much talk, but all of it was worthless; plans were conceived, but they resulted in trouble and hurtfulness.',
+      scriptures: ['Isaiah 59:4', 'Isaiah 40:17, 23', 'Isaiah 41:29']
+    },
+    {
+      id: 'ip2-ch20-christendom-parallel-59', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'How is Christendom’s record like that of ancient Judah?',
+      options: [
+        'Her members have kept the Law of Moses more carefully than the Jews ever did.',
+        'So-called Christian nations fought two world wars and rely on military arsenals.',
+        'She has suffered more persecution than any other religious group in history.',
+        'She has sent missionaries to every land and has translated the Bible into many tongues.',
+        'Her clergy have refused all government funding and have stayed out of politics.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the unrighteousness and violence in Judah find a striking parallel in Christendom, for two vicious world wars have been fought involving so-called Christian nations, and down to the present her form of religion has proved powerless to stop ethnic cleansing and intertribal slaughter among her own members, as 2 Timothy 3:5 indicates. Although Jesus taught his followers to trust in God’s Kingdom, the nations of Christendom continue to rely for security on military arsenals and political alliances, as Matthew 6:10 shows, and most of the world’s major arms producers are found among them.',
+      scriptures: ['2 Timothy 3:5', 'Matthew 6:10']
+    },
+    {
+      id: 'ip2-ch20-viper-eggs', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'To what does Isaiah 59:5 compare the schemes of the unfaithful Jews?',
+      options: [
+        'To a lamp that burns brightly for an hour and then goes out in the darkness.',
+        'To the eggs of a poisonous snake and to the fragile web that a spider weaves.',
+        'To a field of wheat that looks ripe but is found to be full of weeds at harvest.',
+        'To a cistern that holds no water, so that the thirsty find only cracked clay.',
+        'To a house built on sand, which stands until the first heavy rainstorm comes.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that idolatry and dishonesty cannot produce a healthy society, and that because of resorting to such measures the unfaithful Jews were reaping the trouble that they themselves had sown. Isaiah 59:5 records that the eggs of a poisonous snake are what they hatched and that they kept weaving the mere cobweb of a spider, so that anyone eating some of their eggs would die and the egg that was smashed would be hatched into a viper. From conception to realization, Judah’s schemes produced nothing substantial, for their wrong thinking resulted only in bad.',
+      scriptures: ['Isaiah 59:5']
+    },
+    {
+      id: 'ip2-ch20-cobweb-garment', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What point does Isaiah make about trusting in physical force for protection?',
+      options: [
+        'It is as effective as a shield of bronze held by a soldier who is well trained.',
+        'It is as useless as a cobweb used as a garment against the wind and the driving rain.',
+        'It is as reliable as a wall of stone that has been built upon a foundation of solid rock.',
+        'It is as wise as buying grain in years of plenty and storing it away in barns.',
+        'It is as safe as hiding in a cave that no enemy has ever discovered or entered.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some inhabitants of Judah may resort to violence in an effort to protect themselves, but they will fail, for physical force cannot replace trust in Jehovah and works of righteousness as protection any more than cobwebs can replace real fabric as protection against the elements. Isaiah 59:6, 7 declares that their mere cobweb would not serve as a garment, that their works were hurtful works, that their feet kept running to sheer badness, and that despoiling and breakdown were in their highways.',
+      scriptures: ['Isaiah 59:6, 7']
+    },
+    {
+      id: 'ip2-ch20-way-of-peace', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'Why is true peace beyond the grasp of Christendom’s leaders?',
+      options: [
+        'They have spent all their funds on building cathedrals instead of on relief work at all.',
+        'They preach peace only in lands where the government already protects them.',
+        'While they talk of peace, they act with injustice, making their roadways crooked.',
+        'Their members refuse to serve in the armed forces, so they have no influence.',
+        'They have never been given the opportunity to negotiate with other governments.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that like the Jews of Isaiah’s day, Christendom has pursued a morally twisted course because her leaders believe it to be the only practical one, and that while they talk of peace, they act with injustice. Because her leaders continue using this tactic, true peace will remain beyond their grasp, exactly as Isaiah 59:8 goes on to say: “The way of peace they have ignored, and there is no justice in their tracks. Their roadways they have made crooked for themselves. No one at all treading in them will actually know peace.”',
+      scriptures: ['Isaiah 59:8']
+    },
+    {
+      id: 'ip2-ch20-bear-groan-dove', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'How does Isaiah describe the groaning of the nation over its spiritual darkness?',
+      options: [
+        'They groaned like bears and cooed mournfully like doves, groping as in the night.',
+        'They sang the psalms of David loudly in the temple courts every morning.',
+        'They wept silently in their houses and refused to speak to one another at all.',
+        'They sent messengers to Egypt and to Assyria asking those kings for guidance.',
+        'They offered sacrifices of bulls and rams in the hope that the light would return.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that speaking on behalf of the entire nation, Isaiah confessed Judah’s guilt, and that Isaiah 59:9-11a records how the people kept hoping for light but found darkness, groped for the wall like blind men, stumbled at high noon as in evening darkness, and kept groaning all of them just like bears while like doves they mournfully kept cooing. The book explains that the Jews had not let God’s Word be a lamp to their feet and a light to their roadway, as Psalm 119:105 says, and that as a consequence things looked dark even at high noon.',
+      scriptures: ['Isaiah 59:9-11a', 'Psalm 119:105']
+    },
+    {
+      id: 'ip2-ch20-revolts-testify', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'Why were Judah’s hopes for justice and salvation in vain?',
+      options: [
+        'The temple sacrifices had been offered by priests who were not of Levi’s line.',
+        'The Assyrian army had blocked the roads, so the prayers could not reach the heavens at all.',
+        'The nation had grown too small and weak for Jehovah to notice them any longer.',
+        'The people had not repented, so their revolts and sins still counted against them.',
+        'Jehovah had forgotten the covenant that he had made with Abraham long before.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah was only too aware that the reason for Judah’s plight was revolt against God, and that because the inhabitants of Judah had not repented, their sins still counted against them. Isaiah 59:11b-13 records his confession that they kept hoping for justice but there was none, that their revolts had become many, that they had denied Jehovah, and that words of falsehood were muttered from the very heart. Justice had left the land because the people had left Jehovah. The book adds that many in Christendom today not only ignore justice but actively persecute faithful Witnesses of Jehovah.',
+      scriptures: ['Isaiah 59:11b-13']
+    },
+    {
+      id: 'ip2-ch20-public-square', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What was happening to truth in the public square of Judah’s cities?',
+      options: [
+        'Truth was proclaimed there daily by the priests, and the people listened gladly.',
+        'Merchants had filled the square with their goods, so that no one could hear the judges speak.',
+        'The prophets read the Law aloud there each Sabbath so that all could hear it.',
+        'The older men had set up a court where every case was judged without any favor.',
+        'Truth had stumbled there, and anyone turning away from badness was being despoiled.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that behind the city gates in Judah there were public squares where the older men met to consider legal cases, as Ruth 4:1, 2, 11 describes, and that such men should have judged in righteousness and pursued justice, not accepted bribes, as Deuteronomy 16:18-20 commands. Instead, they judged according to their own selfish ideas. Isaiah 59:14, 15a says that justice was forced to move back, that truth had stumbled even in the public square, and that the truth proved to be missing so that anyone turning away from badness was being despoiled.',
+      scriptures: ['Isaiah 59:14, 15a', 'Deuteronomy 16:18-20', 'Ruth 4:1, 2, 11']
+    },
+    {
+      id: 'ip2-ch20-jehovah-astonished', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'When Jehovah saw that there was no one interposing, what did he do?',
+      options: [
+        'He raised up a king from among the people to reform the worship of the land again.',
+        'He waited patiently for the elders of the city to appoint a righteous judge.',
+        'He showed himself astonished at this, and his own arm proceeded to save for him.',
+        'He withdrew his spirit from the temple and left the city to its enemies.',
+        'He sent an angel to warn the nation that a foreign army was approaching.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that those who fail to speak out against moral perversion forget that God is not blind, ignorant, or powerless. Isaiah 59:15b, 16 records that Jehovah got to see, and it was bad in his eyes that there was no justice, that when he saw there was no man he began to show himself astonished that there was no one interposing, and that his arm proceeded to save for him while his own righteousness supported him. Since the appointed judges were derelict in their duty, Jehovah would intervene in the matter, acting in righteousness and with power.',
+      scriptures: ['Isaiah 59:15b, 16']
+    },
+    {
+      id: 'ip2-ch20-coat-of-mail', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'How does Isaiah 59:17 picture Jehovah as he prepares to act?',
+      options: [
+        'As a warrior putting on righteousness, salvation, vengeance, and zeal for battle.',
+        'As a farmer sharpening his sickle before the harvest of the wheat fields begins in earnest.',
+        'As a king seated on a throne while the nations bring him their tribute.',
+        'As a shepherd gathering his flock into a fold before the cold night comes.',
+        'As a potter shaping the clay into a vessel of honor for his own house.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we live in a world where many have come to be past all moral sense, as Ephesians 4:19 describes, and that few believe Jehovah will ever intervene to eliminate evil from the earth, yet his judgments are fair. Isaiah 59:17 pictures Jehovah as a warrior girding himself for battle: he put on righteousness as a coat of mail, the helmet of salvation upon his head, the garments of vengeance as raiment, and enwrapped himself with zeal as if a sleeveless coat. He is intent on the salvation of his cause and is sure of his own unassailable righteousness.',
+      scriptures: ['Isaiah 59:17', 'Ephesians 4:19']
+    },
+    {
+      id: 'ip2-ch20-no-personal-vengeance', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'How do true Christians conduct themselves when Jehovah executes judgment?',
+      options: [
+        'They keep silent about the truth until the judgment acts have all been completed on the earth.',
+        'They leave the country where the judgment falls, so as not to witness it at all.',
+        'They join with the political powers to rid the earth of false religion quickly.',
+        'They stand up for the truth but never seek personal vengeance against their opposers.',
+        'They pray that the destruction may be delayed until every relative has repented.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today in some lands enemies of truth try to hinder the work of Jehovah’s servants by spreading false and defamatory propaganda, and that true Christians do not hesitate to stand up for the truth but never seek personal vengeance, as Romans 12:19 says. Even when Jehovah settles accounts with apostate Christendom, his worshipers on earth will have no hand in her destruction, for Jehovah has reserved vengeance for himself. Isaiah 59:18 assures that he will reward correspondingly, with rage to his adversaries, and that to the islands he will recompense due treatment.',
+      scriptures: ['Isaiah 59:18', 'Romans 12:19']
+    },
+    {
+      id: 'ip2-ch20-distressing-river', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'To what does Isaiah 59:19 compare Jehovah’s spirit when he executes judgment?',
+      options: [
+        'To a lamp that is set on a stand so that all in the house may see clearly.',
+        'To a gentle rain that falls quietly on a field in the cool of the evening.',
+        'To a trumpet blast that warns the city that the enemy is at the gates.',
+        'To a fire that burns in the hearth and gives warmth to the whole household in winter.',
+        'To a distressing river driven along by a powerful windstorm that sweeps all away.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah foretold that from one horizon to the other such ones will survive, and that their experiencing Jehovah’s protection will profoundly strengthen their reverence for him, as Malachi 1:11 indicates. Isaiah 59:19 says that from the sunset they will begin to fear the name of Jehovah, for he will come in like a distressing river which the very spirit of Jehovah has driven along. The book explains that like a powerful windstorm pushing a destructive wall of water ahead of it, Jehovah’s spirit will sweep away all barriers to the fulfillment of his will.',
+      scriptures: ['Isaiah 59:19', 'Malachi 1:11']
+    },
+    {
+      id: 'ip2-ch20-repurchaser-zion', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What does Jehovah promise concerning Zion at Isaiah 59:20?',
+      options: [
+        'That a king of the line of David will sit on the throne of Zion forever.',
+        'That the nations will bring their wealth to Zion and serve her as her slaves.',
+        'That the walls of Zion will be rebuilt with stones of sapphire and agate.',
+        'That the temple in Zion will be filled with the glory of Jehovah once again as in the days of old.',
+        'That the Repurchaser will come to Zion and to those turning from transgression.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that under the Law of Moses an Israelite who sold himself into slavery could be bought back by a repurchaser, and that earlier in Isaiah’s book Jehovah has been characterized as the Repurchaser of repentant individuals, as Isaiah 48:17 says. Isaiah 59:20 records Jehovah’s promise: “To Zion the Repurchaser will certainly come, and to those turning from transgression in Jacob.” The book notes that this was fulfilled in 537 B.C.E. and that the apostle Paul quoted these words and applied them to Christians, as Romans 11:26, 27 shows.',
+      scriptures: ['Isaiah 59:20', 'Isaiah 48:17', 'Romans 11:26, 27']
+    },
+    {
+      id: 'ip2-ch20-israel-of-god', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'When and how did Jehovah bring into existence “the Israel of God”?',
+      options: [
+        'When the exiles returned from Babylon and rebuilt the altar and the temple.',
+        'At Pentecost 33 C.E., when he poured out his spirit on about 120 believers.',
+        'When Cornelius was baptized, for he was the first member of that new nation.',
+        'When Jesus was baptized in the Jordan and the spirit came down upon him.',
+        'At Mount Sinai, when he gave the Law to Moses in the hearing of all the people.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the first century a small remnant of the nation of Israel accepted Jesus as the Messiah, as Romans 9:27 and 11:5 show, and that on the day of Pentecost 33 C.E. Jehovah poured out his holy spirit on about 120 of those believers and brought them into his new covenant mediated by Jesus Christ, as Jeremiah 31:31-33 and Hebrews 9:15 foretell. On that day there came into existence the Israel of God, a new nation whose members are characterized, not by fleshly descent from Abraham, but by a begetting by God’s spirit, as Galatians 6:16 states.',
+      scriptures: ['Galatians 6:16', 'Jeremiah 31:31-33', 'Hebrews 9:15']
+    },
+    {
+      id: 'ip2-ch20-covenant-words', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What does Jehovah covenant to do for the Israel of God at Isaiah 59:21?',
+      options: [
+        'To make them the rulers over the other nations that surround the promised land.',
+        'To bring all of their dead back to life in the days of the Messiah’s reign.',
+        'Never to remove his spirit and his words from their mouths or their offspring.',
+        'To restore the kingship to the tribe of Judah in the city of Jerusalem again.',
+        'To give them the land of Canaan as an inheritance that will last forever.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the words of Isaiah 59:21 were certainly fulfilled in Jesus, who was assured that he would see his offspring, as Isaiah 53:10 says, and that Jesus spoke words that he had learned from Jehovah while Jehovah’s spirit rested upon him, as John 1:18 and 7:16 show. Fittingly, his brothers and fellow heirs, members of the Israel of God, also receive Jehovah’s holy spirit and preach a message that they have learned from their heavenly Father, as Luke 12:12 states. Jehovah covenants never to replace them but to use them to time indefinite as his witnesses, as Isaiah 43:10 says.',
+      scriptures: ['Isaiah 59:21', 'Isaiah 53:10', 'Isaiah 43:10', 'Luke 12:12']
+    },
+    {
+      id: 'ip2-ch20-offspring-modern', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'Who are the “offspring” that the Israel of God has produced in modern times?',
+      options: [
+        'Disciples whose hope is everlasting life on a paradise earth, millions in number.',
+        'The angels who serve Jehovah in heaven and who assist the anointed ones on earth.',
+        'The natural Jews who have accepted the Messiah since the year 1919 of our Common Era.',
+        'The members of the governments that have given legal recognition to the work.',
+        'The faithful men of old, such as Abraham and David, who will be raised to life.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today the full number of the Israel of God appears to have been gathered, yet the nations continue to be blessed on a grand scale, because the Israel of God has had offspring, disciples of Jesus whose hope is everlasting life on a paradise earth, as Psalm 37:11, 29 says. These offspring are also taught by Jehovah and are instructed in his ways, as Isaiah 2:2-4 foretells. While not baptized with holy spirit or considered to be participants in the new covenant, they are strengthened by Jehovah’s holy spirit to overcome all obstacles, and their number now reaches into the millions, as Revelation 21:3, 4, 7 indicates.',
+      scriptures: ['Psalm 37:11, 29', 'Isaiah 2:2-4', 'Revelation 21:3, 4, 7']
+    },
+    {
+      id: 'ip2-ch20-jerusalem-parallel', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'What does Jerusalem picture, according to the box “Apostate Jerusalem—A Parallel of Christendom”?',
+      options: [
+        'The temple arrangement that was replaced by the congregation of anointed ones.',
+        'God’s heavenly organization and the anointed Christians resurrected as Christ’s bride.',
+        'The mountain of Jehovah’s house to which all the nations will stream together in unity and peace.',
+        'The earthly city that will be the capital of the world during the Millennium.',
+        'The nation of Israel in the flesh, which will be restored at the end of the age.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in the box on page 294 that Jerusalem, the capital city of God’s chosen nation, pictures God’s heavenly organization of spirit creatures and also the body of anointed Christians resurrected to heaven as the bride of Christ, as Galatians 4:25, 26 and Revelation 21:2 show. Often, however, Jerusalem’s inhabitants were unfaithful to Jehovah, and the city was described as a prostitute and an adulteress, as Ezekiel 16:3, 15, 30-42 records, and in that state Jerusalem provided a fitting model of apostate Christendom.',
+      scriptures: ['Galatians 4:25, 26', 'Revelation 21:2', 'Ezekiel 16:3, 15, 30-42']
+    },
+    {
+      id: 'ip2-ch20-killer-of-prophets', topic: 'bible', src: 'ip-2-ch20',
+      stem: 'Why is apostate Jerusalem a fitting model of Christendom?',
+      options: [
+        'Because both were founded on the same day, and both adopted the same laws.',
+        'Because both used the same language in their worship and in their Scriptures.',
+        'Because both have been destroyed once already and rebuilt on the same site.',
+        'Because both have persecuted the Jews, and both have claimed to be the true Israel of God.',
+        'Like unfaithful Jerusalem, Christendom claims to serve God but deviates from his ways.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II notes that Jesus called Jerusalem “the killer of the prophets and stoner of those sent forth to her,” as Luke 13:34 records, and that he foretold his own suffering at her hands, as Matthew 16:21 shows. Like unfaithful Jerusalem, Christendom claims to serve the true God but deviates widely from his righteous ways. The book concludes that we can be confident Jehovah will judge Christendom by the same righteous standards with which he judged apostate Jerusalem.',
+      scriptures: ['Luke 13:34', 'Matthew 16:21']
+    },
+    {
+      id: 'ip2-ch20-living-sinful-thoughts', topic: 'living', src: 'ip-2-ch20',
+      stem: 'What lesson do we learn from the violence that infected Judah?',
+      options: [
+        'We should report every wrong thought to the elders so that they can counsel us.',
+        'We may safely entertain wrong desires as long as we never act on them openly.',
+        'We should avoid all contact with people who have committed serious sins already in their lives.',
+        'We need to control sinful thoughts and feelings before they lead to wicked acts.',
+        'We can rely on our own willpower, for desires fade away if they are ignored.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the unbridled sinfulness of the inhabitants of Judah and its inevitable outcome should remind each one of us today that we need to control sinful thoughts and feelings, for otherwise we could end up committing wicked acts that would separate us from God. The book cites Romans 12:9, Galatians 5:15, and James 1:14, 15, which shows that desire, when it has become fertile, gives birth to sin, and sin in turn brings forth death.',
+      scriptures: ['Romans 12:9', 'Galatians 5:15', 'James 1:14, 15']
+    },
+    {
+      id: 'ip2-ch20-living-word-as-lamp', topic: 'living', src: 'ip-2-ch20',
+      stem: 'How can we avoid groping about in spiritual darkness as Judah did?',
+      options: [
+        'By keeping a record of our sins and reviewing it at the end of each week.',
+        'By reading the prophecies of Isaiah more often than the rest of the Scriptures.',
+        'By relying on the counsel of the older men of the congregation in all matters.',
+        'By letting God’s Word be a lamp to our feet and a light to the roadway ahead.',
+        'By attending the meetings regularly, where the light of truth is explained.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jews had not let God’s Word be a lamp to their feet and a light to their roadway, as Psalm 119:105 says, and that as a consequence things looked dark, so that even at high noon they groped about as if it were night. The book thus shows that we avoid such spiritual darkness by letting God’s Word guide our steps, for Isaiah 59:9-11a describes the sad lot of those who neglected it.',
+      scriptures: ['Psalm 119:105', 'Isaiah 59:9-11a']
+    },
+    {
+      id: 'ip2-ch20-living-hand-never-short', topic: 'living', src: 'ip-2-ch20',
+      stem: 'What confidence can we have in Jehovah, and how should it affect us?',
+      options: [
+        'His hand will never be short, so we should maintain our faith and trust in him.',
+        'His promises are conditional, so we can never be sure of his help at all.',
+        'His covenant is with Israel in the flesh, so we should look to that nation.',
+        'His spirit is given only to the anointed, so we should rely on their guidance alone.',
+        'His judgments are delayed, so we should not expect any change in our lifetime.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II concludes that all of us should maintain our faith in Jehovah, for he is both willing and able to save. His hand will never be short, and he will always deliver his faithful people. All who trust in him will continue to bear his good words in their mouths from now on even to time indefinite, as the covenant recorded at Isaiah 59:21 assures.',
+      scriptures: ['Isaiah 59:21']
     }
   ];
 
