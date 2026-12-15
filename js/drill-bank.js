@@ -2632,6 +2632,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 12, pp. 164-179', title: 'Comfort for God’s People',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001032',
       summary: 'Isaiah 51 comforts a people facing 70 years of captivity. Jehovah tells those “pursuing after righteousness” to look to the rock from which they were hewn, Abraham, and to Sarah, the hollow of the pit, for the One who made one man into a nation can bring a remnant home. Zion’s wilderness will become like Eden. Jehovah’s righteousness is near, his salvation goes forth, and though the heavens must be dispersed like smoke and the earth wear out like a garment, his salvation will prove to be “to time indefinite.” The chapter ends with Jerusalem’s cup of rage passed to those who humiliated her.'
+    },
+    'ip-2-ch13': {
+      pub: 'ip', ref: 'Volume II, chapter 13, pp. 180-195', title: '“Cry Out Joyfully in Unison”!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001033',
+      summary: 'Isaiah 52 calls desolate Zion to wake up, put on her strength and her beautiful garments, and shake the dust from herself, for Jehovah will repurchase his people “without money.” The watchmen raise their voice and cry out joyfully in unison, and messengers with “comely feet” publish peace and say to Zion: “Your God has become king!” Jehovah bares his holy arm before the nations, and those carrying the utensils of Jehovah must “touch nothing unclean” as they leave Babylon, for Jehovah goes before them and is their rear guard.'
     }
   };
 
@@ -41405,6 +41410,342 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind II quotes the words of Isaiah 51:22, where Jehovah says: “Look! I will take away from your hand the cup causing reeling. The goblet, my cup of rage—you will not repeat the drinking of it anymore. And I will put it in the hand of the ones irritating you, who have said to your soul, ‘Bow down that we may cross over.’” Jehovah would now turn his anger away from Jerusalem and direct it toward Babylon, which had razed Jerusalem and humiliated her, as Psalm 137:7-9 shows; the cup would be given to those who rejoiced at her disgrace, and Babylon would go down, dead drunk, as Jeremiah 51:6-8 says.',
       scriptures: ['Isaiah 51:22', 'Jeremiah 51:6']
+    },
+    {
+      id: 'ip2-ch13-two-fulfillments', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'In what two settings are the prophetic words of Isaiah chapter 52 fulfilled?',
+      options: [
+        'On Jerusalem in 607 B.C.E., and on the city of Rome at the fall of the empire.',
+        'On Jerusalem in 537 B.C.E., and on “Jerusalem above,” Jehovah’s heavenly organization.',
+        'On the temple in the days of Solomon, and on the rebuilt temple after the return from the exile.',
+        'On Babylon in 539 B.C.E., and on the nations that Cyrus brought under his rule.',
+        'On Samaria in the days of the prophets, and on the congregation at Antioch.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since a major theme in the book of Isaiah is liberation and restoration, it is not surprising that aside from the Psalms this Bible book contains more expressions of joy than any other, and that Isaiah chapter 52 especially gives reason for God’s people to rejoice. Its prophetic words are fulfilled upon Jerusalem in 537 B.C.E., and they have a greater fulfillment involving “Jerusalem above,” Jehovah’s heavenly organization of spirit creatures, which is sometimes described as a mother and a wife, as Galatians 4:26 and Revelation 12:1 show.',
+      scriptures: ['Galatians 4:26', 'Revelation 12:1']
+    },
+    {
+      id: 'ip2-ch13-wake-up-zion', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What does Jehovah call out to Zion at Isaiah 52:1, 2?',
+      options: [
+        'To wake up, put on her strength and garments, shake off the dust, and loosen her bands.',
+        'To arise and go up to the temple, bring her offerings, and pay her vows before the altar.',
+        'To mourn for her sons, put on sackcloth, and sit in the ashes until the seventy years end.',
+        'To remember the days of Solomon, rebuild the walls, and gather the tribes to the city.',
+        'To listen to the voice of the watchman, open the gates, and receive the king of the Medes.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah, through Isaiah, called out to His beloved city, Zion, at Isaiah 52:1, 2: “Wake up, wake up, put on your strength, O Zion! Put on your beautiful garments, O Jerusalem, the holy city! For no more will there come again into you the uncircumcised and unclean one. Shake yourself free from the dust, rise up, take a seat, O Jerusalem. Loosen for yourself the bands on your neck, O captive daughter of Zion.” Because her inhabitants had provoked Jehovah’s anger, Jerusalem had lain desolate for 70 years, as 2 Chronicles 36:15-21 and Daniel 9:2 show, but now it was time for her to wake up and don the garments of liberty.',
+      scriptures: ['Isaiah 52:1']
+    },
+    {
+      id: 'ip2-ch13-no-unclean', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'Who would no more come into Jerusalem, according to the call recorded at Isaiah 52:1?',
+      options: [
+        'The kings of the nations would no more bring tribute to the city of David.',
+        'The merchants of Tyre would no more sell their wares in her marketplaces.',
+        'The priests of Marduk would no more offer their sacrifices in the house of Jehovah.',
+        'The uncircumcised and the unclean one would no more come into her holy city.',
+        'The Medes and the Persians would no more enter her gates with their armies.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah moved the heart of Cyrus to free the “captive daughter of Zion” so that the former inhabitants of Jerusalem and their offspring could leave Babylon, return to Jerusalem, and restore true worship, and that at Isaiah 52:1 Jehovah says no uncircumcised and unclean ones must be found in Jerusalem, as the decree recorded at Ezra 1:1-4 indicates, for Ezra 1:3 invites all who wish to go up to Jerusalem to do so.',
+      scriptures: ['Isaiah 52:1', 'Ezra 1:3']
+    },
+    {
+      id: 'ip2-ch13-daughter-zion', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'Why can the congregation of anointed Christians be called the modern-day “daughter of Zion”?',
+      options: [
+        'Because they were chosen from among the nations to replace the unfaithful priests.',
+        'Because they keep the Law of Moses and observe the festivals appointed for Israel.',
+        'Because they live in the city of Jerusalem and worship at the rebuilt temple there.',
+        'Because “Jerusalem above” is their mother, and they are circumcised in their hearts.',
+        'Because they are descended from the tribe of Judah and inherit the promises to David.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that these words of Isaiah also have a fulfillment on the Christian congregation, for the congregation of anointed Christians can be described as the modern-day “daughter of Zion,” since “Jerusalem above” is their mother, as Galatians 4:26 says. Set free from pagan teachings and apostate doctrines, the anointed must maintain a clean standing before Jehovah, not by being circumcised in the flesh, but by being circumcised in their hearts, as Jeremiah 31:33 and Romans 2:25-29, especially Romans 2:29, show, and this includes maintaining spiritual, mental, and moral cleanness before Jehovah, as 1 Corinthians 7:19 says.',
+      scriptures: ['Romans 2:29', 'Galatians 4:26']
+    },
+    {
+      id: 'ip2-ch13-1918-imprisonment', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What climaxed the spiritual captivity of anointed Christians in June 1918?',
+      options: [
+        'The congregations were ordered to disband and their meetings were forbidden by the police.',
+        'Eight staff members of the Watch Tower Society were imprisoned on false charges of conspiracy.',
+        'The printing presses were seized and the literature of the Society was burned publicly.',
+        'The president of the Society was exiled to a foreign land and could not direct the work.',
+        'The headquarters of the Society were closed by the government and all of their property was sold at auction.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that during the first world war her representatives on earth, anointed Christians, unwittingly broke Jehovah’s law because they did not properly understand true Christian neutrality, and losing divine favor they came into spiritual captivity to “Babylon the Great,” as Revelation 17:5 describes. Their condition of being in slavery climaxed in June 1918 when eight staff members of the Watch Tower Society were imprisoned on false charges, including conspiracy, and at that point the organized preaching of the good news virtually stopped. In 1919, however, a clarion call to spiritual wakefulness was sounded forth.',
+      scriptures: ['Revelation 17:5']
+    },
+    {
+      id: 'ip2-ch13-sold-for-nothing', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'Why could Jehovah repurchase his people without giving any compensation to their captors?',
+      options: [
+        'They were sold for nothing, so no money changed hands and Jehovah remained their legal Owner.',
+        'They were released in exchange for the treasures of the temple that the Babylonians took.',
+        'They had repaid their debt through seventy years of service, so no ransom was required.',
+        'They were freed by the decree of Cyrus, who refused to accept payment for the captives.',
+        'They had already paid the full price demanded by Babylon, so their release was a mere formality.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that both in 537 B.C.E. and in 1919 C.E. Jehovah had a perfect right to liberate his people, for at Isaiah 52:3 he says: “It was for nothing that you people were sold, and it will be without money that you will be repurchased.” Neither ancient Babylon nor Babylon the Great paid anything when they took possession of God’s covenant people as slaves, and since no transaction involving money took place, Jehovah was still the legal Owner of his people, so he could rightly repurchase his worshipers without giving any compensation to their captors, as Isaiah 45:13 also shows.',
+      scriptures: ['Isaiah 52:3']
+    },
+    {
+      id: 'ip2-ch13-egypt-assyria', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What lessons from history did Jehovah’s enemies fail to heed?',
+      options: [
+        'Egypt sought the life of Moses and its king died, and Assyria besieged Samaria and was starved out.',
+        'Egypt enslaved the guests in her land and was drowned, and Assyria oppressed and lost 185,000 men.',
+        'Egypt refused to let the people go and was struck with hail, and Assyria was turned back at the border.',
+        'Egypt worshiped the Nile and was dried up, and Assyria trusted in its chariots and was scattered.',
+        'Egypt broke its treaty with Judah and was plundered, and Assyria mocked the temple and was burned.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s enemies had not learned any lessons from history, for at Isaiah 52:4 he says: “It was to Egypt that my people went down in the first instance to reside there as aliens; and without cause Assyria, for its part, oppressed them.” Pharaoh of Egypt enslaved the Israelites, who had been invited to his land to reside as guests, but Jehovah drowned Pharaoh and his army in the Red Sea, as Exodus 1:11-14 and 14:27, 28 record, and when King Sennacherib of Assyria threatened Jerusalem, Jehovah’s angel struck down 185,000 of the king’s soldiers, as Isaiah 37:33-37 shows, for Isaiah 37:36 records that the angel struck down 185,000.',
+      scriptures: ['Isaiah 52:4', 'Isaiah 37:36']
+    },
+    {
+      id: 'ip2-ch13-name-disrespected', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'How was Jehovah’s name treated while his people were held captive?',
+      options: [
+        'It was forgotten by the nations, for they had never heard it in their own languages.',
+        'It was honored by the Babylonians, who feared the God who had given them victory.',
+        'All day long it was treated with disrespect, for Babylon howled over her captives.',
+        'It was written on the temple vessels, which the Babylonians carried away with them.',
+        'It was spoken only by the priests, who kept it secret from the common people.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the captive condition of Jehovah’s people had an effect on his name, for at Isaiah 52:5, 6 Jehovah says: “For my people were taken for nothing. The very ones ruling over them kept howling, and constantly, all day long, my name was being treated with disrespect. For that reason my people will know my name.” Jehovah had to act because Babylon had taken his people captive and had howled over them in triumph, and such bragging led to Babylon’s treating Jehovah’s name disrespectfully, as Ezekiel 36:20, 21 shows, and the coregent Belshazzar even mocked Jehovah by using vessels from His temple at a feast, as Daniel 5:1-4 records.',
+      scriptures: ['Isaiah 52:5']
+    },
+    {
+      id: 'ip2-ch13-know-my-name', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What does Jehovah promise his people at Isaiah 52:6, and why?',
+      options: [
+        'That they will see his temple rebuilt, because Cyrus has given the command to restore it.',
+        'That they will know his name, because he is the One speaking to them: “Look! It is I.”',
+        'That they will be avenged on Babylon, because she has shed the blood of his servants.',
+        'That they will be gathered from all nations, because the time of the end has arrived.',
+        'That they will return to the land, because he swore it to Abraham their forefather.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 52:6, where Jehovah says: “For that reason my people will know my name, even for that reason in that day, because I am the One that is speaking. Look! It is I.” The book notes that the Babylonian coregent Belshazzar had mocked Jehovah by using vessels from His temple during a feast in honor of Babylonian gods, as Daniel 5:1-4 records, yet Jehovah would act in behalf of his name and make it known to his people.',
+      scriptures: ['Isaiah 52:6']
+    },
+    {
+      id: 'ip2-ch13-name-after-apostles', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'How has God’s name been treated since the death of the apostles?',
+      options: [
+        'Apostate Christians ceased to use it, and Christendom’s conduct reflected badly on it.',
+        'It has been hidden from the nations, who were not yet ready to hear it and honor it.',
+        'It has been replaced by titles, which the apostles themselves used in their letters.',
+        'It has been restored by the translators, who put it back into every modern version.',
+        'It has been preserved by the churches, which have taught it to their members faithfully.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that ever since apostasy took root among professed Christians, it could be said that “the name of God is being blasphemed on account of those people among the nations,” as Romans 2:24 and Acts 20:29, 30 show. Because of superstition the Jews eventually started to avoid using the divine name, and soon after the death of the apostles apostate Christians followed suit and ceased to use God’s personal name; the apostasy resulted in the development of Christendom, a major part of Babylon the Great, as 2 Thessalonians 2:3, 7 and Revelation 17:5 indicate, and Christendom’s wanton immorality and brazen bloodguilt have reflected badly on Jehovah’s name, as 2 Peter 2:1, 2 says, and 2 Peter 2:2 describes the sensuality that brought reproach on the name.',
+      scriptures: ['Romans 2:24', '2 Peter 2:2']
+    },
+    {
+      id: 'ip2-ch13-1931-name', topic: 'living', src: 'ip-2-ch13',
+      stem: 'What deeper understanding of Jehovah’s name did his people come to have in modern times?',
+      options: [
+        'They received the name from the angels in 1935 and announced it at a convention in Ohio.',
+        'They adopted the name at Pentecost 33 C.E. and carried it to the ends of the earth.',
+        'They began to use the Hebrew form of the name in 1919 and printed it on all their literature.',
+        'They adopted the name Jehovah’s Witnesses in 1931 and restored the divine name in the Bible.',
+        'They learned the meaning of the name in 1950 and explained it in a series of articles.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when the Greater Cyrus, Jesus Christ, freed God’s covenant people from captivity to Babylon the Great in 1919, they came to a better understanding of Jehovah’s requirements, and that the modern-day servants of God also came to have a deeper understanding of the importance of Jehovah’s name. In 1931 they adopted the name Jehovah’s Witnesses, thus publicly announcing that they supported Jehovah and his name, as Isaiah 52:6 foretold when it said, “My people will know my name,” and moreover, by releasing the New World Translation in portions since 1950, Jehovah’s Witnesses have restored the divine name to its proper place in the Bible.',
+      scriptures: ['Isaiah 52:6']
+    },
+    {
+      id: 'ip2-ch13-comely-feet', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What does the messenger with “comely feet” say to Zion at Isaiah 52:7?',
+      options: [
+        'He proclaims the year of release, and he says to Zion: “Your debt has been paid!”',
+        'He calls the exiles together, and he says to Zion: “Your sons are coming home!”',
+        'He brings the decree of Cyrus, and he says to Zion: “Return to your own land!”',
+        'He announces the fall of Babylon, and he says to Zion: “Your enemies are no more at all!”',
+        'He publishes peace and salvation, and he says to Zion: “Your God has become king!”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 52:7: “How comely upon the mountains are the feet of the one bringing good news, the one publishing peace, the one bringing good news of something better, the one publishing salvation, the one saying to Zion: ‘Your God has become king!’” The book explains that in 537 B.C.E. the exclamation was appropriate because Babylon’s fall and the royal proclamation to rebuild the temple in Jerusalem and restore pure worship there constituted a new expression of Jehovah’s kingship, as Psalm 97:1 shows.',
+      scriptures: ['Isaiah 52:7']
+    },
+    {
+      id: 'ip2-ch13-king-537', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'Why is the exclamation “Your God has become king!” appropriate with regard to events in 537 B.C.E.?',
+      options: [
+        'Because Babylon’s fall and the decree to rebuild the temple showed his kingship anew.',
+        'Because the returning exiles crowned him at Jerusalem and set up his throne in the temple.',
+        'Because the seventy years of captivity had ended and the jubilee year was proclaimed.',
+        'Because Cyrus acknowledged Jehovah and made him the god of the Persian Empire.',
+        'Because Jehovah had not been King before that year, since the nations had ruled the earth.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah has always been King, for he is the “King of eternity,” as Revelation 15:3 calls him, but the exclamation at Isaiah 52:7, “Your God has become king!” is appropriate because Babylon’s fall and the royal proclamation to rebuild the temple in Jerusalem and restore pure worship there constituted a new expression of Jehovah’s kingship, as Psalm 97:1 shows.',
+      scriptures: ['Isaiah 52:7', 'Psalm 97:1']
+    },
+    {
+      id: 'ip2-ch13-bearer-identified', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'Who is Jehovah’s greatest messenger of peace, and how did he set an example?',
+      options: [
+        'The faithful and discreet slave, who provides food at the proper time to the household.',
+        'The apostle Paul, who traveled through the empire and established congregations in many cities.',
+        'Jesus Christ, who preached release from sin’s effects and seized every opportunity to teach.',
+        'The prophet Isaiah, who foretold the restoration and comforted the exiles with his message.',
+        'John the Baptist, who prepared the way and called the people to repentance in the wilderness.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in Isaiah’s day no individual or group of individuals was identified as “the one bringing good news,” but today the identity of the bearer of good news is known, for Jesus Christ is Jehovah’s greatest messenger of peace. While on earth he preached the good news that there would be a release from all the effects of sin inherited from Adam, including sickness and death, as Matthew 9:35 shows, and he set a zealous example in publishing this good news of something better, seizing every opportunity to teach people about the Kingdom of God, as Matthew 5:1, 2 and Luke 19:1-10 record; his disciples followed his example.',
+      scriptures: ['Matthew 9:35']
+    },
+    {
+      id: 'ip2-ch13-paul-plural', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'How did the apostle Paul expand the application of Isaiah 52:7?',
+      options: [
+        'He limited it to the apostles, who alone were authorized to preach to the Gentiles.',
+        'He applied it to the angels, who announce the good news from the heavens to the nations.',
+        'He changed the wording to speak of the feet of the King, who comes to rule the earth.',
+        'He applied it to the watchmen, who alone understand the fulfillment of the prophecy.',
+        'He used the plural “those,” showing that all Christians are messengers of that news.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in his letter to the Romans the apostle Paul quotes Isaiah 52:7 to highlight the importance of the work of preaching the good news, posing a series of thought-provoking questions, including how people will hear without someone to preach, and then saying at Romans 10:14, 15: “Just as it is written: ‘How comely are the feet of those who declare good news of good things!’” Paul thus expands the application of Isaiah 52:7, using the plural form “those” instead of the singular “one” that appears in the original text of Isaiah, so that imitating Jesus Christ, all Christians are messengers of the good news of peace.',
+      scriptures: ['Romans 10:14']
+    },
+    {
+      id: 'ip2-ch13-cedar-point', topic: 'living', src: 'ip-2-ch13',
+      stem: 'Where and how did the cry “Your God has become king!” begin to be heard in modern times?',
+      options: [
+        'At the 1935 Washington convention, when the great crowd was identified as the other sheep.',
+        'At the 1922 Cedar Point convention, when the appeal was made to advertise the King and his kingdom.',
+        'At the 1919 Cedar Point convention, when Rutherford urged his listeners to take up the preaching.',
+        'At the 1950 New York convention, when the New World Translation was first released.',
+        'At the 1931 Columbus convention, when the name Jehovah’s Witnesses was adopted by resolution.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the cry “Your God has become king!” has been heard since 1919, when at a convention in Cedar Point, Ohio, J. F. Rutherford, then president of the Watch Tower Society, stirred his listeners with a talk entitled “Address to Co-laborers.” The talk, based on Isaiah 52:7 and Revelation 15:2, encouraged all present to take up the preaching work, and thus ‘comely feet’ began to appear on “the mountains,” with anointed Christians and later their companions of the “other sheep” going forth zealously, as John 10:16 shows.',
+      scriptures: ['Isaiah 52:7']
+    },
+    {
+      id: 'ip2-ch13-1914-king', topic: 'living', src: 'ip-2-ch13',
+      stem: 'How had Jehovah become King in modern times, and what further expression of his kingship did he give?',
+      options: [
+        'He crowned his Son in 1919 and sent the angels to gather the nations for judgment in 1922.',
+        'He overthrew the Gentile powers in 1914 and set up his throne in Jerusalem in 1918.',
+        'He restored the temple worship in 1931 and gathered the great crowd of other sheep in 1935.',
+        'He began to rule directly in 1874 and gathered the anointed into the heavenly kingdom in 1914.',
+        'He installed his Son as King in 1914 and liberated the Israel of God from captivity in 1919.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah expressed his kingship anew in 1914 when he installed his Son, Jesus Christ, as King in the newly established heavenly Kingdom, and that Jehovah made yet another expression of his kingship in 1919 when he liberated “the Israel of God” from Babylon the Great, as Galatians 6:16 and Revelation 11:15, 17 show.',
+      scriptures: ['Revelation 11:15']
+    },
+    {
+      id: 'ip2-ch13-watchmen-who', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'Who are the “watchmen” who raise their voice at Isaiah 52:8?',
+      options: [
+        'Prophets who foretold the fall of Babylon and urged the people to leave it quickly.',
+        'Angels who announced the restoration of Zion to the exiles who were still in Babylon.',
+        'Priests who stood on the walls of Jerusalem and guarded the city against the Babylonians.',
+        'Kings of the line of David who would rule again in Jerusalem after the captivity.',
+        'Israelites who learned of Zion’s restoration in advance and passed the news to others.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that no literal watchmen took their positions in Jerusalem in 537 B.C.E. to welcome back the first returning exiles, for the city had lain desolate for 70 years, as Jeremiah 25:11, 12 shows. So the “watchmen” who raise their voice must be those Israelites who got the news in advance regarding Zion’s restoration and who became responsible for passing the news on to the rest of Zion’s children; upon seeing Jehovah give Babylon into the hands of Cyrus in 539 B.C.E., the watchmen had no doubt that Jehovah was liberating his people, and they kept crying out joyfully, in unison, as Isaiah 52:8 says.',
+      scriptures: ['Isaiah 52:8']
+    },
+    {
+      id: 'ip2-ch13-eye-into-eye', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What does it mean that the watchmen see Jehovah “eye into eye”?',
+      options: [
+        'That they enjoy a close, personal relationship with him, as it were, face-to-face.',
+        'That they look at one another as equals, since all of them have the same spirit.',
+        'That they will see him literally when he appears in the temple at the end of the age.',
+        'That they watch the horizon together for the approach of the Persian armies.',
+        'That they are eyewitnesses of the fall of Babylon and can testify to what they saw.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the alert watchmen establish a close, personal relationship with Jehovah, seeing him at Isaiah 52:8 “eye into eye,” or face-to-face, as it were, as Numbers 14:14 expresses it, and that their close contact with Jehovah and with one another highlights their unity and the joyful nature of their message, as 1 Corinthians 1:10 shows.',
+      scriptures: ['Isaiah 52:8', '1 Corinthians 1:10']
+    },
+    {
+      id: 'ip2-ch13-watchman-class', topic: 'living', src: 'ip-2-ch13',
+      stem: 'How has the modern-day watchman class raised its voice?',
+      options: [
+        'Through the Governing Body alone, which speaks for the congregation in every land.',
+        'Through the elders of each congregation, who read the announcements to the assembled flock.',
+        'Through the printed page only, since the spoken word cannot reach the distant islands.',
+        'Through “the faithful and discreet slave,” calling in the anointed and the great crowd.',
+        'Through the angels, who direct the preaching work from the heavens without being seen.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the modern-day fulfillment the watchman class, “the faithful and discreet slave,” raises its voice not just to the ones already in God’s visible organization but also to outsiders, as Matthew 24:45-47 shows. A call went out to gather in the remaining ones of the anointed in 1919, in 1922 the call was intensified at the Cedar Point convention with the appeal to “advertise, advertise, advertise, the King and his kingdom,” and since 1935 attention has been turned to gathering in a great crowd of sheeplike ones, as Revelation 7:9, 10 foretold; in the year 2000 some six million were sharing in telling of Jehovah’s kingship in more than 230 lands, and The Watchtower sounds out the joyful message in more than 130 languages.',
+      scriptures: ['Matthew 24:45', 'Revelation 7:9']
+    },
+    {
+      id: 'ip2-ch13-bared-arm', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What does it mean that Jehovah has “bared his holy arm” before the nations?',
+      options: [
+        'That he has raised up Cyrus as his arm, and the nations have submitted to his rule.',
+        'That he has revealed his purpose to the prophets, who have made it known to the nations.',
+        'That he has uncovered the ark of the covenant, which the nations will come to see.',
+        'That he has stretched out his arm in judgment against the nations that oppose his people.',
+        'That he has rolled up his sleeves, as it were, to save his people before the nations.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 52:9, 10: “Become cheerful, cry out joyfully in unison, you devastated places of Jerusalem, for Jehovah has comforted his people; he has repurchased Jerusalem. Jehovah has bared his holy arm before the eyes of all the nations; and all the ends of the earth must see the salvation of our God.” The book explains that Jehovah has his hand in this, for at Isaiah 52:10 he has “bared his holy arm,” as if rolling up his sleeves in order to apply himself to the task of saving his people, as Ezra 1:2, 3 shows, and that eventually he will bare his holy arm to bring salvation to his people at “Har–Magedon,” as Revelation 16:16 says.',
+      scriptures: ['Isaiah 52:10']
+    },
+    {
+      id: 'ip2-ch13-utensils-clean', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'What requirement must those “carrying the utensils of Jehovah” meet as they leave Babylon?',
+      options: [
+        'They must fast for seven days before they set out on the road back to Jerusalem.',
+        'They must carry the vessels of the temple on their shoulders in the sight of all the people.',
+        'They must touch nothing unclean and keep themselves clean, not merely in an outward way.',
+        'They must be examined by the priests and pronounced clean before they may depart.',
+        'They must leave their possessions behind and take only what the king has given them.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes Isaiah 52:11, 12: “Turn away, turn away, get out of there, touch nothing unclean; get out from the midst of her, keep yourselves clean, you who are carrying the utensils of Jehovah. For you people will get out in no panic, and you will go in no flight. For Jehovah will be going even before you, and the God of Israel will be your rear guard.” The departing Israelites had to leave behind anything having a taint of Babylon’s false worship, and since they carried the utensils of Jehovah that came from the temple in Jerusalem, they had to be clean, not merely in an outward, ceremonial way, but primarily in their hearts, as 2 Kings 24:11-13 and Ezra 1:7 show.',
+      scriptures: ['Isaiah 52:11']
+    },
+    {
+      id: 'ip2-ch13-paul-corinthians', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'How did the apostle Paul stress the need for cleanness among Christians?',
+      options: [
+        'He quoted Jesus when he told the Corinthians to be perfect as their heavenly Father is.',
+        'He quoted Isaiah 52:11 when he told the Corinthians to separate and quit unclean things.',
+        'He quoted the psalmist when he told the Corinthians to wash their hands before they pray.',
+        'He quoted the prophets when he told the Corinthians to flee from the wrath that is coming.',
+        'He quoted the Law of Moses when he told the Corinthians to keep the festivals of Israel.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s words about keeping clean have a major fulfillment on the offspring of “Jerusalem above,” for when Paul admonished the Corinthian Christians not to become unevenly yoked with unbelievers, he quoted the words of Isaiah 52:11 at 2 Corinthians 6:14-17, where 2 Corinthians 6:17 says: “Therefore get out from among them, and separate yourselves, says Jehovah, and quit touching the unclean thing.” Just like the Israelites heading home from Babylon, Christians have to steer clear of Babylonish false worship.',
+      scriptures: ['2 Corinthians 6:17']
+    },
+    {
+      id: 'ip2-ch13-no-panic', topic: 'bible', src: 'ip-2-ch13',
+      stem: 'Why did the departing Jews have no reason to panic or flee as though pursued?',
+      options: [
+        'Cyrus had given them a guard of soldiers to protect them on the whole journey home.',
+        'The road to Jerusalem was short, and the people would reach the city within a few days.',
+        'The Medes had sworn an oath to protect the returning exiles from every enemy.',
+        'Jehovah would be going before them, and the God of Israel would be their rear guard.',
+        'The Babylonians were occupied with their own affairs and paid no attention to the exiles.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah was going before the departing Israelites, so they did not have to panic, nor did they have to run frantically, as though bloodthirsty pursuers were hard on their heels, for the God of Israel was their rear guard, as Isaiah 52:12 and the account at Ezra 8:21-23 show. Anointed Christians together with the great crowd of other sheep are determined to touch nothing that is spiritually unclean, and their purified condition qualifies them to be bearers of “the utensils of Jehovah,” the precious provisions that God makes for sacred service.',
+      scriptures: ['Isaiah 52:12', 'Ezra 8:21']
     }
   ];
 
