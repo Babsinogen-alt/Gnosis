@@ -2697,6 +2697,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 25, pp. 361-369', title: 'A Prayer of Repentance',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001045',
       summary: 'Isaiah 63:15–64:12 records a prophetic prayer of repentance uttered on behalf of the Jews who would be exiled in Babylon. The people address Jehovah as their Father and Repurchaser, confess that their righteous acts are like a soiled garment, and compare themselves to clay in the hands of a Potter. They plead that Jehovah look upon Zion’s desolation and not hold back forever. Jehovah answered by restoring them in 537 B.C.E., and the chapter teaches Christians today about divine discipline, free will, forgiveness, and the need for humble confession in prayer.'
+    },
+    'ip-2-ch26': {
+      pub: 'ip', ref: 'Volume II, chapter 26, pp. 371-391', title: '“Be Joyful Forever in What I Am Creating”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001046',
+      summary: 'Isaiah 65 answers the prayer of chapter 64. Jehovah describes the stubbornness of Judah, who provoked him by idolatry and self-righteous hypocrisy, yet he promises to spare a faithful remnant for the sake of his servants. He contrasts the hunger of apostates with the joy of those who serve him, and he promises new heavens and a new earth in which weeping will no longer be heard. The chapter closes with a picture of security: houses built and occupied, vineyards enjoyed, and wolf and lamb feeding together.'
     }
   };
 
@@ -46272,6 +46277,356 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that we learn that a prayer of repentance must include a humble confession of sins, as Proverbs 28:13 indicates, and that Jehovah is the Hearer of prayer who is keenly interested in our thoughts and feelings, as Psalm 65:2, 3 says. This does not mean, though, that we can presume on God’s mercy, for the Bible warns Christians not to accept the undeserved kindness of God and miss its purpose, as 2 Corinthians 6:1 says, and only those who repent of their sins and turn around are in line for divine pardon, as Acts 3:19 shows.',
       scriptures: ['Proverbs 28:13', 'Psalm 65:2, 3', '2 Corinthians 6:1', 'Acts 3:19']
+    },
+    {
+      id: 'ip2-ch26-new-heavens-promise', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'About how long before Peter did Isaiah speak of “new heavens and a new earth”?',
+      options: [
+        'About 800 years earlier, and his promise had a small-scale fulfillment in 537 B.C.E.',
+        'About 1,900 years earlier, in the days of Moses, at the foot of Mount Sinai.',
+        'Only a few years earlier, during the reign of King Josiah, when the Law was found.',
+        'About 200 years earlier, and his promise was fulfilled when the temple was rebuilt there.',
+        'About 40 years earlier, during the reign of King Manasseh in Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Peter spoke of new heavens and a new earth, as recorded at 2 Peter 3:13, he was not introducing a new idea, for about 800 years earlier Jehovah through the prophet Isaiah had uttered similar words. That earlier promise had a small-scale fulfillment in 537 B.C.E. when the Jews were released from Babylonish captivity, enabling them to return to their homeland, but Isaiah’s prophecy is having a grand fulfillment today, and we look forward to an even more thrilling fulfillment in God’s coming new world.',
+      scriptures: ['2 Peter 3:13']
+    },
+    {
+      id: 'ip2-ch26-searched-for', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'Whom did Jehovah let find him, according to Isaiah 65:1?',
+      options: [
+        'A nation that had not been calling upon his name and had not looked for him.',
+        'The kings of Persia, who came to know him through the writings of Daniel.',
+        'The priests of the temple, who had remained faithful throughout the exile.',
+        'The people of Nineveh, who repented at the preaching of the prophet Jonah.',
+        'The people of Israel in the northern kingdom, who had returned to their land.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah has put up with persistent rebelliousness on the part of his people, but that the time will come when he will abandon them to their enemies and kindly welcome others into his favor. Through Isaiah, Jehovah says that he has let himself be searched for by those who had not asked for him and has let himself be found by those who had not looked for him, as Isaiah 65:1 records. The book notes that it is a sad commentary on Jehovah’s covenant people that those of the nations will come to Jehovah but stubborn Judah as a whole will refuse to do so, and that the apostle Paul quoted Isaiah 65:1, 2 to prove that people of the nations would obtain the righteousness that results from faith, as Romans 9:30 and Romans 10:20, 21 show.',
+      scriptures: ['Isaiah 65:1', 'Romans 9:30', 'Romans 10:20, 21']
+    },
+    {
+      id: 'ip2-ch26-spread-hands', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What does Jehovah say about his appeal to the stubborn people of Judah?',
+      options: [
+        'He has spread out his hands all day long to a people walking in a way that is not good.',
+        'He has spoken to them through dreams and visions, but they have forgotten them all.',
+        'He has withheld the rain for three years, so that they would turn back to him.',
+        'He has sent his angel three times to warn them before allowing the Babylonians to come against the city.',
+        'He has withheld his spirit from them, so that they could not understand his commands.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah explains why he will allow his own people to suffer calamity, stating that he has spread out his hands all day long to a stubborn people, those walking in the way that is not good, after their thoughts, as Isaiah 65:2 records. The book explains that to spread out one’s hands denotes an invitation or an entreaty, and that Jehovah has spread out his hands not just briefly but all day long, for his heartfelt desire is that Judah return to him. From these words we learn that Jehovah wants us to draw close to him because he is an approachable God, as James 4:8 says, and that he is humble, as Psalm 113:5, 6 indicates.',
+      scriptures: ['Isaiah 65:2', 'James 4:8', 'Psalm 113:5, 6']
+    },
+    {
+      id: 'ip2-ch26-provoked-face', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'How did the stubborn Jews provoke Jehovah “right to his face”?',
+      options: [
+        'They made an alliance with Egypt and put their trust in chariots and in horsemen.',
+        'They sacrificed in the gardens, sat among burial places, and ate the flesh of the pig.',
+        'They appointed priests from tribes other than Levi and allowed them to serve there.',
+        'They refused to bring any offerings at all to the temple during the days of the festivals.',
+        'They made pilgrimages to Bethel and Dan, where the golden calves had been set up.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the stubborn Jews repeatedly provoked Jehovah by their disgraceful conduct, for Isaiah 65:3-5 describes how they sacrificed in the gardens, made sacrificial smoke upon the bricks, seated themselves among the burial places, ate the flesh of the pig, and even said to others: “Keep close to yourself. Do not approach me, for I shall certainly convey holiness to you.” These seemingly pious ones offended Jehovah right to his face, making no effort to conceal their abominations. Their actions violated the Law, which condemns sacrifices to false deities, as Exodus 20:2-6 says, makes one unclean through contact with burial places, as Numbers 19:14-16 shows, and forbids eating pork, as Leviticus 11:7 states, and Jehovah demands exclusive devotion, as Deuteronomy 4:24 indicates.',
+      scriptures: ['Isaiah 65:3-5', 'Exodus 20:2-6', 'Leviticus 11:7', 'Deuteronomy 4:24']
+    },
+    {
+      id: 'ip2-ch26-smoke-nostrils', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'How does Jehovah view the self-righteous sinners of Judah?',
+      options: [
+        'As a pleasant aroma, since they continued to bring offerings to the temple courts.',
+        'As a garden that has been watered well, since they kept bringing the offerings.',
+        'As children who need instruction, so he sends prophets to teach them the Law.',
+        'As a smoke in his nostrils and a fire burning all day long, provoking his anger.',
+        'As lost sheep that he will search for and bring back to the fold in his due time.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that rather than considering these self-righteous ones to be holy, Jehovah says that they are a smoke in his nostrils and a fire burning all day long, as Isaiah 65:5 records. The book explains that the Hebrew word for nose or nostril is often used figuratively for anger, and that smoke too is associated with Jehovah’s burning anger, as Deuteronomy 29:20 indicates, so that the disgusting idolatry into which his people had fallen had provoked his burning anger.',
+      scriptures: ['Isaiah 65:5', 'Deuteronomy 29:20']
+    },
+    {
+      id: 'ip2-ch26-reward-bosom', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What does the expression “into their own bosom” mean in Isaiah 65:6, 7?',
+      options: [
+        'That they will carry the temple vessels home in the folds of their garments with joy.',
+        'That Jehovah will measure out their reward, or punishment, in full measure to them all.',
+        'That he will forgive them completely, since the punishment had already been measured.',
+        'That he will gather them back into his favor as a shepherd gathers lambs in his bosom.',
+        'That the priests will place the offerings in the bosom of the garment of the high priest.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by engaging in false worship these Jews reproached Jehovah, making worship of the true God appear to be no better than that of the nations around them, and that for their own errors, including idolatry and spiritism, Jehovah will recompense them into their own bosom, as Isaiah 65:6, 7 records. The book explains that the expression bosom evidently refers to a gathered fold of the upper garment that formed a pouch where vendors might pour a measured amount of produce, as Luke 6:38 illustrates, so that for apostate Jews the meaning is clear: Jehovah will measure out their reward, or punishment, for the God of justice will exact retribution, as Psalm 79:12 and Jeremiah 32:18 say, and since he does not change, he will do so in a similar way on this wicked system, as Malachi 3:6 indicates.',
+      scriptures: ['Isaiah 65:6, 7', 'Luke 6:38', 'Psalm 79:12', 'Malachi 3:6']
+    },
+    {
+      id: 'ip2-ch26-cluster-new-wine', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What does the illustration of the cluster of grapes teach about Jehovah’s mercy?',
+      options: [
+        'He will give the vineyard to other farmers, since the first ones proved unfaithful.',
+        'He will press the whole nation as grapes are pressed, leaving none of them alive.',
+        'He will not utterly destroy the nation but will spare a faithful remnant for his servants.',
+        'He will gather the good grapes and leave the rest for the birds of the sky.',
+        'He will wait until the whole cluster is ripe before he begins the harvest of the land of Judah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah compares his people to a cluster of grapes, an illustration they could readily understand, since grapes are abundant in the land and wine made from grapes is a blessing for mankind, as Psalm 104:15 says. The image may be that of a cluster on which some, but not all, of the grapes are good, or that one cluster is good while others are unripe or rotten, but in either case the vinedresser will not destroy good grapes. Jehovah thus reassures his people that he will not utterly destroy the nation but will spare a faithful remnant, and he states that this favored remnant will possess his mountains, that is, Jerusalem and the land of Judah, as Isaiah 65:8, 9 records.',
+      scriptures: ['Isaiah 65:8, 9', 'Psalm 104:15']
+    },
+    {
+      id: 'ip2-ch26-sharon-achor', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What two extremities of the land does Jehovah name in his promise of prosperity?',
+      options: [
+        'Mount Zion and the Mount of Olives, which will become places of pasture again.',
+        'The city of Dan in the north and Beersheba in the south, the ancient boundaries of the land.',
+        'The brook of Egypt in the south and the mountains of Lebanon in the far north.',
+        'The Plain of Sharon, which becomes a pasture ground for sheep, and the Valley of Achor.',
+        'Mount Carmel and the Salt Sea, which will both be given to the returning exiles.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah explains that Sharon must become a pasture ground for sheep and the low plain of Achor a resting-place for cattle, for his people who will have looked for him, as Isaiah 65:10 records. Flocks played an important role in the lives of many Jews, and abundant grazing land helps to create prosperity during times of peace, so Jehovah refers to two extremities of the land in order to paint a picture of peace and prosperity. To the west the Plain of Sharon, noted for its beauty and fertility, stretches along the Mediterranean Coast, while the Valley of Achor forms part of the northeastern boundary of the land, as Joshua 15:7 shows, and during the exile these areas would lie waste, but afterward they would become beautiful pasture grounds, as Isaiah 35:2 and Hosea 2:15 indicate.',
+      scriptures: ['Isaiah 65:10', 'Joshua 15:7', 'Isaiah 35:2', 'Hosea 2:15']
+    },
+    {
+      id: 'ip2-ch26-god-of-good-luck', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What practices of the backsliding Jews are described at Isaiah 65:11?',
+      options: [
+        'Making vows to the queen of the heavens and pouring out drink offerings to her.',
+        'Building altars on the rooftops and bowing down toward the sun as it rises in the east.',
+        'Burning incense to the queen of the heavens and baking cakes in the shape of the moon.',
+        'Consulting the mediums and the spiritistic priests in the valleys outside the city gates at night.',
+        'Setting a table for the god of Good Luck and filling up mixed wine for the god of Destiny.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s prophecy now turns back to those who have left Jehovah and have persisted in idolatry, describing them as those leaving Jehovah, those forgetting his holy mountain, those setting in order a table for the god of Good Luck and those filling up mixed wine for the god of Destiny, as Isaiah 65:11 records. By setting a table of food and drink before these gods, these backsliding Jews had fallen into the idolatrous practices of the heathen nations, and Jehovah warns that he will destine them to the sword, so that they will all bow down to being slaughtered, because he called but they did not answer, as Isaiah 65:12 says.',
+      scriptures: ['Isaiah 65:11', 'Isaiah 65:12']
+    },
+    {
+      id: 'ip2-ch26-destined-to-sword', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'When and how was Jehovah’s warning at Isaiah 65:12 fulfilled on the nation?',
+      options: [
+        'In 70 C.E., when the Roman armies surrounded the city and cut off its food supplies.',
+        'In 740 B.C.E., when the Assyrians carried the ten northern tribes away into captivity.',
+        'In 539 B.C.E., when the Medes and Persians overthrew the city of Babylon.',
+        'In 607 B.C.E., when Jehovah allowed the Babylonians to destroy Jerusalem and its temple.',
+        'In 537 B.C.E., when the returning exiles found the city still in ruins after seventy years.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that with a pun on the name of the god of Destiny in the original Hebrew, Jehovah says that those who are worshiping this false deity will be destined to the sword, that is, to destruction, as Isaiah 65:12 states, for he has repeatedly called these men to repentance by means of his prophets, but they have ignored him. In fulfillment of God’s warning, the nation suffered a great catastrophe in 607 B.C.E. when Jehovah allowed the Babylonians to destroy Jerusalem and her temple, and at that time the god of Good Luck failed to protect its devotees, as 2 Chronicles 36:17 records.',
+      scriptures: ['Isaiah 65:12', '2 Chronicles 36:17']
+    },
+    {
+      id: 'ip2-ch26-servants-rejoice', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What contrast does Jehovah draw at Isaiah 65:13, 14?',
+      options: [
+        'His servants will build the temple, while those who forsook him will live in tents.',
+        'His servants will rule the nations, while those who forsook him will serve as slaves.',
+        'His servants will eat, drink, and rejoice, while those who forsook him will hunger and howl.',
+        'His servants will be taken to heaven, while those who forsook him will remain on the earth below.',
+        'His servants will be given wealth, while the others will be forced to work for them.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in reproving those who have abandoned Jehovah, the prophecy describes the contrasting portions awaiting those who sincerely worship God and those who do so hypocritically, for Jehovah says that his own servants will eat, drink, and rejoice, while the others will go hungry, thirsty, and suffer shame, as Isaiah 65:13, 14 records. The book explains that eating, drinking, and rejoicing are terms signifying that Jehovah will abundantly satisfy the needs of his worshipers, whereas those who forsook him will hunger and thirst spiritually and will howl because of sheer breakdown of spirit. Jehovah’s words well describe the spiritual condition today of those who merely claim to serve God, while Jehovah’s worshipers are well fed spiritually and cry out joyfully.',
+      scriptures: ['Isaiah 65:13, 14']
+    },
+    {
+      id: 'ip2-ch26-name-for-oath', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What will remain of those who have forsaken Jehovah, according to Isaiah 65:15, 16?',
+      options: [
+        'Only their name, which will be used in an oath or as a symbol of God’s punishment.',
+        'Only their writings, which will be preserved in the temple as a warning to others forever.',
+        'Only their descendants, who will be taken captive and serve in a foreign land.',
+        'Only a remnant, which will be brought back to the land after seventy years.',
+        'Only their houses, which will stand empty until the returning exiles occupy them.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that all that will remain of those who have forsaken Jehovah is their name, which will be used only in an oath, or a curse, as Isaiah 65:15, 16 records. This may mean that those who wish to bind themselves in a solemn manner by an oath will in effect say: “If I do not fulfill this promise, let me experience the punishment that those apostates received,” and it may even mean that their name will be used illustratively, like Sodom and Gomorrah, as a symbol of God’s punishment of the wicked. How different the lot of God’s own servants, who will be called by another name, signifying the blessed condition and honor they will enjoy back in their homeland.',
+      scriptures: ['Isaiah 65:15, 16']
+    },
+    {
+      id: 'ip2-ch26-god-of-faith', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What does the expression “the God of Amen” mean, according to the footnote?',
+      options: [
+        'That he is the God worshiped in the land of Ammon, east of the Jordan River.',
+        'That he is the God who keeps his covenant only with those who keep the Sabbath.',
+        'That he is the God who confirms oaths only when they are sworn in the temple courts.',
+        'That he is the God of faithfulness, whose promises are sure and bound to come true.',
+        'That he is the God who answers only when the people say “Amen” at the end of a prayer.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote that according to Isaiah 65:16 in the Hebrew Masoretic text, Jehovah is the God of Amen. Amen means “so be it,” or “surely,” and is an affirmation or guarantee that something is true or is bound to come true, for by carrying out all that he promises, Jehovah shows that what he says is true. The book adds that God’s servants will be called by another name and will not seek a blessing from any false god or swear by any lifeless idol, but when they bless themselves or swear an oath they will do so by the God of faithfulness, for the inhabitants of the land will have reason for complete confidence in him.',
+      scriptures: ['Isaiah 65:16']
+    },
+    {
+      id: 'ip2-ch26-new-heavens-537', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What constituted the “new heavens” and the “new earth” in 537 B.C.E.?',
+      options: [
+        'The prophets Haggai and Zechariah together with the people who listened to them.',
+        'The governorship of Zerubbabel with High Priest Joshua, and the restored remnant.',
+        'The rebuilt temple and the altar, together with the priests who served in them.',
+        'The decree of Cyrus and the Persian officials who carried it to Jerusalem.',
+        'The Persian king Cyrus and the officials whom he appointed over the province of Judah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s promise of restoration is certain to be fulfilled, so he speaks of that future restoration as if it were already taking place, and that this prophecy was initially fulfilled in 537 B.C.E. when the Jewish remnant was restored to Jerusalem. The new heavens at that time were the governorship of Zerubbabel supported by High Priest Joshua and centered at Jerusalem, while the restored Jewish remnant made up a new earth, a cleansed society that submitted to such rulership and helped to reestablish pure worship in the land, as Ezra 5:1, 2 shows. The joy of that restoration eclipsed all previous suffering, for the former distresses were not even called to mind, as Psalm 126:1, 2 says.',
+      scriptures: ['Ezra 5:1, 2', 'Psalm 126:1, 2']
+    },
+    {
+      id: 'ip2-ch26-1914-new-heavens', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What “new heavens” came into existence in 1914?',
+      options: [
+        'A new arrangement of elders in the congregations, appointed to shepherd the flock.',
+        'A new earthly government centered in Jerusalem, made up of the returning exiles.',
+        'A new covenant with the nations, by which they would be blessed through Abraham.',
+        'The Messianic Kingdom under Christ and his 144,000 corulers, ruling from heaven.',
+        'A new earthly society made up of those who survived the first world war.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Peter echoed Isaiah’s prophecy and showed that it had a future fulfillment, writing that there are new heavens and a new earth that we are awaiting according to his promise, and in these righteousness is to dwell, as 2 Peter 3:13 records. In 1914 the long-awaited new heavens came into existence, for the Messianic Kingdom born in that year rules from heaven itself, and Jehovah has given it authority over all the earth, as Psalm 2:6-8 says. This Kingdom government, under Christ and his 144,000 corulers, is the new heavens, as Revelation 14:1 indicates.',
+      scriptures: ['2 Peter 3:13', 'Psalm 2:6-8', 'Revelation 14:1']
+    },
+    {
+      id: 'ip2-ch26-new-earth', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'Who will make up the “new earth,” and how are people being prepared now?',
+      options: [
+        'The resurrected faithful men of old, who will serve as princes in all the earth.',
+        'The angels, who will be assigned to care for the different regions of the globe.',
+        'The great crowd only, since the anointed will be in heaven with Christ ruling.',
+        'The anointed Christians only, who will rule with Christ over the paradise earth during the Millennium.',
+        'People of all nations who submit to the new heavenly government and follow its laws.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that following the pattern of the ancient fulfillment, the new earth will be made up of people who gladly submit to the rulership of the new heavenly government. Even now millions of rightly disposed individuals subject themselves to this government and strive to follow its laws as found in the Bible, coming from all nationalities, languages, and races, as Micah 4:1-4 foretells. After the passing of the present wicked system of things, this group will form the nucleus of a new earth that will eventually be a globe-encircling society of God-fearing humans who inherit the earthly realm of God’s Kingdom, as Matthew 25:34 says.',
+      scriptures: ['Micah 4:1-4', 'Matthew 25:34']
+    },
+    {
+      id: 'ip2-ch26-jerusalem-joy', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What does “New Jerusalem” refer to, and how will Jehovah use it?',
+      options: [
+        'The earthly city of Jerusalem, which will be rebuilt and made the world capital.',
+        'The congregation on earth, which will direct the work of preaching during the last days.',
+        'The rebuilt city in the land of Judah, which will become the capital of the world.',
+        'The heavenly temple, in which the anointed will serve as priests during the Millennium.',
+        'The 144,000 corulers, whom God will use to shower untold blessings on obedient mankind.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today, too, Jehovah makes Jerusalem a cause for joyfulness, for the new heavens that came into existence in 1914 will eventually include 144,000 corulers who have a share in the heavenly government, and these are prophetically described as New Jerusalem, as Revelation 21:2 says. It is with regard to New Jerusalem that God says: “Here I am creating Jerusalem a cause for joyfulness and her people a cause for exultation,” as Isaiah 65:18 records. New Jerusalem will be used by God to shower untold blessings on obedient mankind, and no more will be heard the sound of weeping or a plaintive cry, for Jehovah will satisfy the requests of our heart, as Psalm 37:3, 4 indicates.',
+      scriptures: ['Revelation 21:2', 'Isaiah 65:18', 'Psalm 37:3, 4']
+    },
+    {
+      id: 'ip2-ch26-no-suckling', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What security does Jehovah promise the returning exiles at Isaiah 65:20?',
+      options: [
+        'That the people will be given houses of stone that no army will ever be able to break down.',
+        'That the wild beasts will be driven out of the land, so that the flocks will be safe.',
+        'That no suckling a few days old will die, nor an old man who has not fulfilled his days.',
+        'That no enemy will ever enter the land again, since the nations will be disarmed.',
+        'That every family will have many children, so that the land will be repopulated.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah describes the security that the returning exiles will enjoy in their restored homeland, for Jehovah promises that no more will there come to be a suckling a few days old from that place, neither an old man that does not fulfill his days, and that one will die as a mere boy although a hundred years of age, as Isaiah 65:20 records. Safe in their land, the Jews need not worry that enemies will carry off their babes or slaughter their men, and under God’s Kingdom every child will have the prospect of a secure future, while any who choose to rebel will lose the privilege of life.',
+      scriptures: ['Isaiah 65:20']
+    },
+    {
+      id: 'ip2-ch26-build-houses', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What joys does Jehovah promise at Isaiah 65:21, 22?',
+      options: [
+        'Receiving houses built by others, and eating the grapes that others have gathered.',
+        'Dwelling in tents as their forefathers did, and moving the flocks from place to place.',
+        'Buying houses that others have built, and eating the fruit of their vineyards.',
+        'Living in the cities of the nations, since the land of Judah will remain desolate.',
+        'Building houses and having occupancy, and planting vineyards and eating the fruitage.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after returning to the desolate and no doubt houseless and vineless land of Judah, God’s obedient people will have the joy of living in their own homes and of eating the fruitage of their own vineyards, for they will certainly build houses and have occupancy, and they will not plant and someone else do the eating, as Isaiah 65:21, 22 records. God will bless their work, and they will have long lives, like the days of a tree, in which to enjoy the fruits of their labors, and the book notes that in our day Jehovah’s people came forth from spiritual exile in 1919 and began restoring their land, building congregations and cultivating spiritual fruitfulness.',
+      scriptures: ['Isaiah 65:21, 22']
+    },
+    {
+      id: 'ip2-ch26-not-toil-nothing', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What does Jehovah promise about answering his people’s needs at Isaiah 65:24?',
+      options: [
+        'That he will answer them after a long delay, so that their faith may be tested fully.',
+        'That before they call out he himself will answer, and while they are yet speaking he will hear.',
+        'That he will speak to them through a prophet, since they will not hear his voice directly at that time.',
+        'That he will answer only those prayers that are offered in the restored temple courts.',
+        'That he will answer their prayers only after they have fasted and prayed long.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the restored Jews will be blessed by Jehovah, so they will not labor in vain, and that they will not toil for nothing nor bring to birth for disturbance, because they are the offspring made up of the blessed ones of Jehovah, as Isaiah 65:23 says. So eager is God to fulfill his people’s needs that he promises: “It will actually occur that before they call out I myself shall answer; while they are yet speaking, I myself shall hear,” as Isaiah 65:24 records. The book adds that Jehovah will hear and respond to the needs of faithful humans, even anticipating them, opening his hand to satisfy the proper desire of every living thing, as Psalm 145:16 indicates.',
+      scriptures: ['Isaiah 65:23', 'Isaiah 65:24', 'Psalm 145:16']
+    },
+    {
+      id: 'ip2-ch26-wolf-lamb', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'How does Isaiah 65:25 describe the peace that will prevail in Jehovah’s holy mountain?',
+      options: [
+        'The wild animals will be removed from the land, so that the flocks can graze safely in the fields.',
+        'The serpent will be crushed, and the wild beasts will serve the returning exiles.',
+        'The animals will be kept in enclosures, so that they cannot harm the people of God.',
+        'The lion will be destroyed, and the wolf will be driven out of the land forever.',
+        'The wolf and the lamb will feed as one, and the lion will eat straw just like the bull.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when the faithful Jewish remnant return to their homeland, they will be under Jehovah’s care, for a lion will in effect eat straw like a bull, since the lion will do no harm to the Jews or their domestic animals. Isaiah 65:25 records that the wolf and the lamb themselves will feed as one, and the lion will eat straw just like the bull, and as for the serpent, his food will be dust, and they will do no harm nor cause any ruin in all Jehovah’s holy mountain. The book notes that this promise is sure, for it concludes with the words, “Jehovah has said,” and his word always comes true, as Isaiah 55:10, 11 says.',
+      scriptures: ['Isaiah 65:25', 'Isaiah 55:10, 11']
+    },
+    {
+      id: 'ip2-ch26-spiritual-paradise', topic: 'bible', src: 'ip-2-ch26',
+      stem: 'What changes do people make when they enter the spiritual paradise today?',
+      options: [
+        'Those with beastlike personalities tame undesirable traits and enjoy peace with others.',
+        'They move to the land of Israel, where they can worship in the places of the prophets.',
+        'They give up all their possessions so that the organization can distribute them to the poor.',
+        'They adopt the customs of the country where they live, so as to avoid trouble.',
+        'They leave their families and live in communities organized by the traveling overseers.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s words are finding a thrilling fulfillment among true worshipers today, for since 1919 God has blessed the spiritual land of his people, transforming it into a spiritual paradise, and those coming into this spiritual paradise make remarkable changes in their lives, as Ephesians 4:22-24 urges. With the help of God’s spirit, individuals who at one time had beastlike personalities, who perhaps exploited or victimized their fellowman, make progress in taming undesirable traits, and as a result they enjoy peace and unity of worship with fellow believers. These blessings will extend into the physical Paradise, where the peace among humans will be matched by peace with the animals, in fulfillment of God’s original commission to mankind at Genesis 1:28.',
+      scriptures: ['Ephesians 4:22-24', 'Genesis 1:28']
+    },
+    {
+      id: 'ip2-ch26-living-approachable-god', topic: 'living', src: 'ip-2-ch26',
+      stem: 'What lesson do we learn from Jehovah’s spreading out his hands to stubborn Judah?',
+      options: [
+        'He is changeable, so that his attitude toward his people depends on their mood.',
+        'He is distant and severe, and he expects his people to approach him through priests.',
+        'He is approachable and humble, and he wants us to draw close to him willingly.',
+        'He is patient only with the nations, since Israel had already been rejected by him.',
+        'He is pleased only with those who approach him through the appointed priests.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that to spread out one’s hands denotes an invitation or an entreaty, and that Jehovah spread out his hands not just briefly but all day long, for his heartfelt desire was that Judah return to him. What a heartwarming lesson we learn, for Jehovah wants us to draw close to him because he is an approachable God, as James 4:8 says, and these words also show us that he is humble, as Psalm 113:5, 6 indicates. After all, he continues figuratively to spread out his hands, entreating his people to return despite the fact that their stubbornness has made him feel hurt, as Psalm 78:40, 41 describes, and even when he finally abandons them to their enemies, he does not close the door on humble individuals among them.',
+      scriptures: ['James 4:8', 'Psalm 113:5, 6', 'Psalm 78:40, 41']
+    },
+    {
+      id: 'ip2-ch26-living-avoid-gambling', topic: 'living', src: 'ip-2-ch26',
+      stem: 'How do true Christians heed the warning found at Isaiah 65:11, 12?',
+      options: [
+        'They believe that Jehovah rewards those who take risks in business to support the work.',
+        'They avoid all forms of gambling and do not treat good luck as a supernatural force.',
+        'They play games of chance only when the money raised goes to the congregation.',
+        'They gamble only small amounts, since the Bible does not mention it directly.',
+        'They trust in good luck for small matters but pray to Jehovah about important ones.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today true Christians heed the warning found at Isaiah 65:11, 12, for they do not believe in Good Luck, as if it were some kind of supernatural force able to bestow favors. Refusing to squander their material possessions in trying to appease the god of Good Luck, they avoid all forms of gambling, and they are convinced that those devoting themselves to this god will eventually lose everything, for to such ones Jehovah says: “I will destine you men to the sword,” as Isaiah 65:12 records.',
+      scriptures: ['Isaiah 65:11, 12']
+    },
+    {
+      id: 'ip2-ch26-living-be-joyful', topic: 'living', src: 'ip-2-ch26',
+      stem: 'Why do we have every reason to “be joyful forever,” according to Isaiah 65:18?',
+      options: [
+        'Because the nations will soon be judged and the righteous will be rewarded then.',
+        'Because the great crowd will be taken to heaven to rule with Christ over the earth.',
+        'Because Jehovah is creating new heavens and a new earth that will bless obedient mankind.',
+        'Because all mankind will be given a second chance at the end of the thousand years.',
+        'Because the present system of things will soon be reformed by the rulers of the nations of the earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we are grateful for Jehovah’s promise to create new heavens and a new earth, for that promise had a fulfillment in 537 B.C.E. and is having a further fulfillment today, and these two fulfillments point the way to a glorious future for obedient mankind. Jehovah has kindly given us, through Isaiah’s prophecy, a glimpse of what he has in store for those who love him, so that truly we have every reason to heed Jehovah’s words: “Be joyful forever in what I am creating,” as Isaiah 65:18 records.',
+      scriptures: ['Isaiah 65:18']
     }
   ];
 
