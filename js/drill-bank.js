@@ -2652,6 +2652,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 16, pp. 233-245', title: 'A Message of Hope for Downhearted Captives',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001036',
       summary: 'Isaiah 55 extends a heartening invitation to the downhearted Jewish exiles: “Come to the water,” and buy wine and milk without money. Jehovah promises an indefinitely lasting covenant respecting the loving-kindnesses to David, which points to Jesus as a witness, leader, and commander to the national groups. The prophecy has a greater fulfillment in the spiritual captivity and release of anointed Christians in 1918-19 and in the gathering of a great crowd from a nation once unknown to the Israel of God.'
+    },
+    'ip-2-ch17': {
+      pub: 'ip', ref: 'Volume II, chapter 17, pp. 248-261', title: 'Foreigners Gathered to God’s House of Prayer',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001037',
+      summary: 'Isaiah 56 promises that foreigners and eunuchs who join themselves to Jehovah will be brought to his holy mountain and made to rejoice in his house of prayer, for his house will be called a house of prayer for all the peoples. The chapter also warns against blind watchmen and speechless dogs, religious leaders who cannot give spiritual direction. Since 1935 the “foreigners” have been identified as the great crowd, the other sheep who worship alongside the Israel of God.'
     }
   };
 
@@ -43007,6 +43012,370 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s blessing is not unconditional, nor is his invitation extended indefinitely, and that now is the time to seek God’s favor, for when the appointed time for Jehovah’s judgment arrives, it will be too late, as Isaiah 55:6 shows. Hence Isaiah says that the wicked man should leave his way and the harmful man his thoughts and return to Jehovah, who will have mercy upon him and will forgive in a large way, as Isaiah 55:7 says, and we do well to respond while he may be found.',
       scriptures: ['Isaiah 55:6', 'Isaiah 55:7']
+    },
+    {
+      id: 'ip2-ch17-1935-convention', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What thrilling announcement was made at the Washington, D.C., convention in 1935?',
+      options: [
+        'The anointed were told that their number had been completed and that the end was near.',
+        'The great crowd was told that they would rule with Christ in the heavenly kingdom.',
+        'The New World Translation was released for the first time in a single printed volume.',
+        'The Society announced that the preaching work would be extended to every country on earth.',
+        'Those with an earthly hope were identified as the “great multitude” of Revelation 7:9.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that on Friday, May 31, 1935, Joseph F. Rutherford addressed a convention crowd in Washington, D.C., and discussed the identity of the great crowd, or great multitude, seen in vision by the apostle John at Revelation 7:9. At the climax of his talk he asked all those who had the hope of living forever on the earth to stand, and according to one of those attending, over half of the audience stood, after which the speaker said: “Behold! The great multitude!”',
+      scriptures: ['Revelation 7:9']
+    },
+    {
+      id: 'ip2-ch17-two-applications', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'How does Isaiah chapter 56 apply to the prophet’s own day and to ours?',
+      options: [
+        'It applied to the nations surrounding Israel and not to Jehovah’s own covenant people.',
+        'It applied to the priests and Levites alone, since they were the ones who taught the Law.',
+        'It applied only to the first-century congregation and has no application after that time.',
+        'It was first addressed to God’s covenant people, and its fulfillment extends to our day.',
+        'It applied only to the exiles in Babylon and was completely fulfilled when they returned.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah chapter 56 contains both comforting promises and stern warnings, and that in the first application it is addressed to God’s covenant people of Isaiah’s own day, but that its fulfillment extends over the centuries to our day. The book also notes that this prophecy begins with admonition to the Jews at Isaiah 56:1, and yet all true worshipers should take heed of what the prophet writes.',
+      scriptures: ['Isaiah 56:1']
+    },
+    {
+      id: 'ip2-ch17-keep-justice', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What does Jehovah require of those who seek his salvation, according to Isaiah 56:1, 2?',
+      options: [
+        'To keep justice, do what is righteous, and keep their hand from doing any badness.',
+        'To separate themselves from all foreigners and to avoid any contact with them.',
+        'To bring a sin offering to the temple and to appear before the priest each year.',
+        'To memorize the Law and to teach it to their children in the synagogues.',
+        'To fast twice a week and to give a tenth of all that they earn to the sanctuary and the priests.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 56:1, 2 Jehovah tells his people to keep justice and do what is righteous, for his salvation is at hand to come in and his righteousness is to be revealed, and that happy is the mortal man that does this, keeping the sabbath in order not to profane it, and keeping his hand in order not to do any kind of badness. The inhabitants of Judah who seek salvation from God must obey the Mosaic Law, observing justice and leading righteous lives, because Jehovah himself is righteous, and those who pursue righteousness enjoy the happiness that comes from having Jehovah’s favor, as Psalm 144:15b says.',
+      scriptures: ['Isaiah 56:1, 2', 'Psalm 144:15']
+    },
+    {
+      id: 'ip2-ch17-sabbath-importance', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'Why does the prophecy highlight Sabbath observance?',
+      options: [
+        'Neglect of the Sabbath was one reason for the exile, and it was a sign of the covenant.',
+        'The Sabbath was the only law that the surrounding nations admired in the Jews.',
+        'The Sabbath was instituted for the first time in the days of the prophet Isaiah for the Jews.',
+        'The Sabbath replaced the Passover as the most important festival of the nation.',
+        'The Sabbath was required of foreigners but not of the natural-born Israelites.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prophecy highlights Sabbath observance because the Sabbath is an important feature of the Mosaic Law, and that one of the reasons why the inhabitants of Judah eventually go into exile is their neglect of the Sabbath, as Leviticus 26:34, 35 and 2 Chronicles 36:20, 21 show. The Sabbath is a sign of the special relationship Jehovah has with the Jews, as Exodus 31:13 indicates, and observing it would remind Isaiah’s contemporaries that Jehovah is the Creator and bring to mind his mercies, as Exodus 20:8-11 and Deuteronomy 5:12-15 say, and it would provide a regular, structured arrangement for worshiping Jehovah.',
+      scriptures: ['Leviticus 26:34, 35', '2 Chronicles 36:20, 21', 'Exodus 31:13', 'Exodus 20:8-11', 'Deuteronomy 5:12-15']
+    },
+    {
+      id: 'ip2-ch17-christian-sabbath', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'How do Christians apply the counsel to keep the Sabbath?',
+      options: [
+        'They observe the seventh day of each week as a day of rest, just as the Jews did.',
+        'They enter a “sabbath resting” by faith in Jesus’ ransom and ceasing to rely on works alone.',
+        'They keep the Sabbath only once a year, on the day of atonement for their sins.',
+        'They are not affected by the counsel at all, since it applied only to ancient Israel and its Law code.',
+        'They replace the Sabbath with the weekly meeting, which is held on the first day.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Christians are not under the Law and are therefore not required to observe the Sabbath, as Colossians 2:16, 17 shows, but that the apostle Paul explained that there is a sabbath resting for faithful Christians. That sabbath resting involves having faith in Jesus’ ransom sacrifice for salvation and ceasing to rely on works alone, as Hebrews 4:6-10 says, so the words of Isaiah’s prophecy regarding the Sabbath remind Jehovah’s servants today of the vital need to have faith in God’s arrangement for salvation and to pursue a course of regular, consistent worship.',
+      scriptures: ['Colossians 2:16, 17', 'Hebrews 4:6-10']
+    },
+    {
+      id: 'ip2-ch17-foreigner-eunuch', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What two groups does Jehovah address at Isaiah 56:3, and what does each fear?',
+      options: [
+        'The young fear dying in battle, and the old fear being forgotten by the next generation.',
+        'The foreigner fears being cut off, and the eunuch fears being a dry tree with no children.',
+        'The exiles fear that Babylon will never release them, and the poor fear the coming famine and sword.',
+        'The priest fears losing his office, and the Levite fears losing his share of the tithes.',
+        'The rich fear losing their wealth, and the poor fear that their labor will be wasted.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah now addresses two groups who want to serve him but who under the Mosaic Law are disqualified from coming into the Jewish congregation, telling the foreigner not to say that Jehovah will without doubt divide him off from his people, and telling the eunuch not to say that he is a dry tree. The foreigner’s fear is that he will be cut off from Israel, and the eunuch’s concern is that he will never have children to preserve his name, but both groups should take courage, as Isaiah 56:3 shows.',
+      scriptures: ['Isaiah 56:3']
+    },
+    {
+      id: 'ip2-ch17-law-limits', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What limits did the Law put on foreigners who lived in Israel?',
+      options: [
+        'Foreigners had to pay double the temple tax that an Israelite was required to pay.',
+        'Foreigners were barred from the temple entirely, even if they became circumcised proselytes.',
+        'Foreigners could not work for an Israelite and had to earn their living as hired soldiers.',
+        'Uncircumcised foreigners could not share in the Passover, and proselytes had no land inheritance.',
+        'Foreigners were forbidden to live in the cities of Israel and had to camp outside the walls in tents.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that uncircumcised foreigners are excluded from sharing in worship with Israel, and that for example they are not allowed to partake of the Passover, as Exodus 12:43 shows. Foreigners who do not flagrantly break the laws of the land enjoy justice and hospitality, but they have no permanent ties with the nation, though some fully embrace the Law and get circumcised and are then proselytes, privileged to worship in the courtyard of Jehovah’s house and considered part of the congregation of Israel, as Leviticus 17:10-14 and Leviticus 20:2 and Leviticus 24:22 indicate. However, even proselytes are not full participants in Jehovah’s covenant with Israel, and they have no land inheritance in the Promised Land, though other foreigners may turn to the temple in prayer and evidently offer sacrifices through the priesthood, as Leviticus 22:25 and 1 Kings 8:41-43 show.',
+      scriptures: ['Exodus 12:43', 'Leviticus 17:10-14', 'Leviticus 20:2', 'Leviticus 24:22', 'Leviticus 22:25', '1 Kings 8:41-43']
+    },
+    {
+      id: 'ip2-ch17-eunuch-status', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'How were eunuchs viewed under the Law, and what did the term sometimes mean?',
+      options: [
+        'They were treated as foreigners and had to be circumcised before they could worship.',
+        'They were allowed to serve as priests if they were born of the tribe of Levi.',
+        'They were excluded from the temple but permitted to marry and raise a family.',
+        'They were denied full membership, and the term could refer to a court official.',
+        'They were honored as teachers of the Law and were given seats in the Sanhedrin.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that eunuchs, even if they are born of Jewish parents, are denied full membership of the nation of Israel, as Deuteronomy 23:1 shows. Among some pagan nations of Bible times eunuchs had a special place, being appointed as officials in the royal courts and serving as a guardian of the women or of the concubines or as an attendant of the queen, as Esther 2:3, 12-15 and Esther 4:4-6, 9 indicate. The book notes in a footnote that the term also came to refer to a court official without reference to sexual mutilation, and that since the Ethiopian baptized by Philip appears to have been a proselyte, he must have been a eunuch in that sense, as Acts 8:27-39 shows, and Ebed-melech is likewise called a eunuch, as Jeremiah 38:7-13 records.',
+      scriptures: ['Deuteronomy 23:1', 'Esther 2:3, 12-15', 'Esther 4:4-6, 9', 'Acts 8:27-39', 'Jeremiah 38:7-13']
+    },
+    {
+      id: 'ip2-ch17-monument-name', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What does Jehovah promise the eunuchs who keep his sabbaths and lay hold of his covenant?',
+      options: [
+        'A share of land in the Promised Land, which would pass to the children of their brothers.',
+        'A monument and a name in his house, better than sons and daughters and never cut off.',
+        'A crown in the heavenly kingdom, where they would rule with Christ over the earth.',
+        'A place among the priests, so that they could offer the sacrifices of the nation.',
+        'A long life on earth, so that they would see their children’s children to many generations.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 56:4, 5 Jehovah tells the eunuchs that keep his sabbaths and that have chosen what he has delighted in and that are laying hold of his covenant that he will give them in his house and within his walls a monument and a name, something better than sons and daughters. A name to time indefinite he will give them, one that will not be cut off, and the book explains that physical eunuchs in Israel suffered the great humiliation of being unable to father children to carry on their family name, so these words are truly comforting.',
+      scriptures: ['Isaiah 56:4, 5']
+    },
+    {
+      id: 'ip2-ch17-name-indefinite', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'When did the situation of eunuchs change, and what privilege opened to them?',
+      options: [
+        'In the days of King Hezekiah, when the Law concerning eunuchs was set aside.',
+        'When the temple was destroyed in 70 C.E., so that physical distinctions no longer counted.',
+        'At Pentecost 33 C.E., when the apostles laid hands on the first Gentile converts.',
+        'After Jesus’ death, when all those exercising faith could render acceptable worship.',
+        'When the Jews returned from Babylon, since the Law was no longer in force there.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the time would come when being even a physical eunuch would no longer be an impediment to being fully accepted as Jehovah’s servant, and that this happened not until after the death of Jesus Christ, when the old Law covenant was replaced by the new covenant and fleshly Israel was replaced by “the Israel of God,” as Galatians 6:16 shows. Since then all of those exercising faith have been able to render acceptable worship to God, for fleshly distinctions and physical condition no longer count, and those who endure faithfully will have a name to time indefinite, one that will not be cut off, for their names will be written in Jehovah’s book of remembrance, as Malachi 3:16 indicates, and Proverbs 22:1 and 1 John 2:17 likewise show that a good name is to be chosen.',
+      scriptures: ['Galatians 6:16', 'Malachi 3:16', 'Proverbs 22:1', '1 John 2:17']
+    },
+    {
+      id: 'ip2-ch17-house-of-prayer', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What does Jehovah promise the foreigners who join themselves to him?',
+      options: [
+        'He will make them priests in his temple and let them offer the daily sacrifices.',
+        'He will free them from all taxation and from service in the armies of other nations that oppress them.',
+        'He will give them a share of land in Israel alongside the tribes that inherit it.',
+        'He will bring them to his holy mountain and make them rejoice in his house of prayer.',
+        'He will send them back to their own countries to build houses of worship there.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 56:6, 7 Jehovah promises that the foreigners who have joined themselves to him to minister to him and to love the name of Jehovah, keeping the sabbath and laying hold of his covenant, he will bring to his holy mountain and make them rejoice inside his house of prayer. Their whole burnt offerings and their sacrifices will be for acceptance upon his altar, for his own house will be called even a house of prayer for all the peoples, as Mark 11:17 also says.',
+      scriptures: ['Isaiah 56:6, 7', 'Mark 11:17']
+    },
+    {
+      id: 'ip2-ch17-other-sheep-understanding', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What did most Bible Students once believe about the “other sheep”?',
+      options: [
+        'That they were the same as the anointed, since all Christians have a heavenly hope.',
+        'That they were the angels who would serve alongside the anointed during the Millennium.',
+        'That they would make their appearance during the Millennial Reign of Christ the King.',
+        'That they had already been gathered, so that no further ingathering work remained.',
+        'That they were the natural Jews who would be restored to their land in the last days.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that before the first world war it was understood that a greater number of individuals would receive salvation than the number of those with the hope of ruling in heaven with Jesus, the ones we recognize today as the Israel of God. Bible students were aware of Jesus’ words at John 10:16 about other sheep, and these other sheep were understood to be an earthly class, but most Bible Students believed that the other sheep would make their appearance during the Millennial Reign of Jesus Christ.',
+      scriptures: ['John 10:16']
+    },
+    {
+      id: 'ip2-ch17-1923-los-angeles', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'Why was it reasoned that the sheep of Matthew chapter 25 must appear during the last days?',
+      options: [
+        'Because Jesus gave that parable as part of his answer about the sign of his presence.',
+        'Because the goats are described as reigning with Christ during the Millennium.',
+        'Because the sheep are said to be rewarded at the end of the thousand-year reign.',
+        'Because the parable mentions the nations, which did not exist until modern times.',
+        'Because the parable was spoken after Jesus’ resurrection, not during his earthly ministry at all.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in Matthew chapter 25 there is a record of Jesus’ parable of the sheep and the goats, according to which the sheep receive everlasting life because they support Jesus’ brothers, so that they are a class separate and distinct from the anointed brothers of Christ. In 1923, during a convention in Los Angeles, California, it was explained that those sheep must make their appearance, not during the Millennium, but during the concluding days of this system of things, because Jesus gave the parable as part of his answer to the question about when these things would be and what would be the sign of his presence and of the conclusion of the system of things, as Matthew 24:3 shows.',
+      scriptures: ['Matthew 24:3']
+    },
+    {
+      id: 'ip2-ch17-1931-vindication', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'How did the book Vindication, published in 1931, help explain the position of the other sheep?',
+      options: [
+        'It explained that the other sheep were the same as the 144,000 anointed Christians.',
+        'It showed that the other sheep would be resurrected during the thousand-year reign.',
+        'It proved that the great crowd would rule with Christ over the earth in the new world.',
+        'It identified the other sheep as the ten tribes of Israel that Assyria had carried away into captivity.',
+        'It explained the man with the writer’s inkhorn who marked the foreheads of the sighing ones.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 1931 the position of these zealous ones was better understood when the book Vindication was published, for as part of a verse-by-verse discussion of the Bible book of Ezekiel it explained the vision of the man with the writer’s inkhorn at Ezekiel 9:1-11. That man is seen going through Jerusalem and marking the foreheads of those sighing and crying over the abominations being committed there, and he represents Jesus’ brothers, the remnant of anointed Christians alive on earth during the time of judgment of antitypical Jerusalem, Christendom, while those marked are the other sheep living during that time, who are spared when Jehovah’s executioners bring vengeance on that apostate city.',
+      scriptures: ['Ezekiel 9:1-11']
+    },
+    {
+      id: 'ip2-ch17-foreigners-privileges', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What privileges and responsibilities do modern-day “foreigners” enjoy?',
+      options: [
+        'They rule with Christ in the heavenly kingdom and judge the twelve tribes of Israel.',
+        'They teach the anointed and correct them when they stray from the way of the truth.',
+        'They serve as priests in the spiritual temple and offer the sacrifices of the nations.',
+        'They remain separate from the Israel of God so as not to defile the congregation.',
+        'They worship at God’s spiritual temple and render him sacred service day and night.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the foreigners come to the Israel of God in order to worship Jehovah, as Zechariah 8:23 shows, and that with that spiritual nation they offer acceptable sacrifices to God and enter into the sabbath resting, as Hebrews 13:15, 16 says. Moreover, they worship at God’s spiritual temple, which like the temple at Jerusalem is a house of prayer for all the nations, as Mark 11:17 states, and they exercise faith in the ransom sacrifice of Jesus Christ, washing their robes and making them white in the blood of the Lamb, and they serve Jehovah constantly, rendering him sacred service day and night, as Revelation 7:14, 15 describes.',
+      scriptures: ['Zechariah 8:23', 'Hebrews 13:15, 16', 'Mark 11:17', 'Revelation 7:14, 15']
+    },
+    {
+      id: 'ip2-ch17-lay-hold-covenant', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'In what sense do the modern-day foreigners lay hold of the new covenant?',
+      options: [
+        'By keeping the Law of Moses, they qualify for the blessings that the covenant provides.',
+        'By being baptized, they become participants in the new covenant as its mediators.',
+        'By associating with the Israel of God, they enjoy the blessings that come through it.',
+        'By partaking of the emblems at the Memorial, they enter into the covenant with Christ.',
+        'By preaching from house to house, they earn a share in the covenant of the kingdom.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that these modern-day foreigners lay hold of the new covenant in the sense that by associating with the Israel of God they enjoy benefits and blessings that come through the new covenant, and that while they are not participants in that covenant, they submit wholeheartedly to the laws associated with it. Thus Jehovah’s law is within their hearts, and they come to know Jehovah as their heavenly Father and the supreme Sovereign, as Jeremiah 31:33, 34 shows, and they address him as such in prayer, as Matthew 6:9 and John 17:3 indicate.',
+      scriptures: ['Jeremiah 31:33, 34', 'Matthew 6:9', 'John 17:3']
+    },
+    {
+      id: 'ip2-ch17-collect-others', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What gathering work does Jehovah accomplish during the time of the end, at Isaiah 56:8?',
+      options: [
+        'He gathers the nations to Jerusalem, where he judges them for their treatment of Israel.',
+        'He gathers the twelve tribes from all the nations and restores them to their own land.',
+        'He collects the dispersed ones of Israel and, besides those, others of the great crowd.',
+        'He collects the righteous of all ages in the resurrection and gives them their reward.',
+        'He collects the wild animals of the field and forest, as the next verse describes.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 56:8 Jehovah, who is collecting together the dispersed ones of Israel, declares that he will collect together to him others besides those already collected together of his. During the time of the end Jehovah has collected the dispersed ones of Israel, those of the anointed remnant, and in addition he is collecting others, those of the great crowd, and together they worship in peace and harmony under the oversight of Jehovah and his enthroned King, Christ Jesus, so that the Fine Shepherd has made them into a united, joyful flock.',
+      scriptures: ['Isaiah 56:8']
+    },
+    {
+      id: 'ip2-ch17-wild-animals', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What does the invitation to the wild animals at Isaiah 56:9 foreshadow?',
+      options: [
+        'The beasts that would devour the crops of the Jews when they neglected the Sabbath.',
+        'The creatures that will live in peace with mankind during the thousand-year reign.',
+        'The slain of Armageddon, whose bodies will be left for the birds of heaven to devour.',
+        'The animals that were brought to the temple as sacrifices for the sins of the people.',
+        'The wild animals that attacked the exiles on their way back from Babylon to Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the warm, upbuilding words about foreigners and eunuchs are followed by a striking, almost shocking, contrast, for many who claim to be members of God’s congregation are condemned and are in line for judgment. They are not even deserving of a decent burial and are fit only to be devoured by ravenous beasts, which is why Jehovah says at Isaiah 56:9 that all the wild animals of the open field and of the forest should come to eat. The book notes that this may remind us of the fate awaiting those who oppose God at the coming war of Armageddon, whose slain bodies are left for the birds of heaven to devour, as Revelation 19:17, 18 shows.',
+      scriptures: ['Isaiah 56:9', 'Revelation 19:17, 18']
+    },
+    {
+      id: 'ip2-ch17-blind-watchmen', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What failings made the religious leaders of Judah useless as spiritual guides?',
+      options: [
+        'They were too old and too weak to travel around the land and teach the people.',
+        'They were not descendants of Aaron, so they had no right to serve at the altar of Jehovah.',
+        'They were trained only in the Law and knew nothing of the prophets’ writings.',
+        'They were too few in number to care for the many towns and villages of Judah.',
+        'They were blind, speechless, sleepy, and greedy for unjust gain and strong drink.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 56:10-12 the religious leaders of Judah profess to worship Jehovah and claim to be his watchmen, but they are spiritually blind, voiceless, and sleepy, so that if they cannot keep on the watch and sound the warning of danger, they are of no good. Such religious watchmen are without understanding and in no position to give spiritual direction to sheeplike people, and moreover they are corrupt, having insatiable selfish desires, pursuing unjust gain, overindulging in intoxicating liquor, and encouraging others to do the same, and so oblivious are they of God’s impending judgment that they tell people that things will be fine.',
+      scriptures: ['Isaiah 56:10-12']
+    },
+    {
+      id: 'ip2-ch17-first-century-leaders', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'How were the religious leaders of Jesus’ day like those of ancient Judah?',
+      options: [
+        'They rejected the good news and were called “blind guides” by Jesus himself.',
+        'They were humble men who fasted and prayed and taught the people the Scriptures.',
+        'They were Gentiles who had been appointed by Rome to collect the temple taxes.',
+        'They were few in number and were unable to reach the many towns of Galilee.',
+        'They accepted Jesus as the Messiah but were afraid to confess him before the crowd.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that earlier in his prophecy Isaiah used similar imagery to describe the unfaithful religious leaders of Judah as spiritually drunk, drowsy, and lacking in understanding, and that they burdened the people with traditions of men, spoke religious lies, and trusted in Assyria for help rather than looking to God, as 2 Kings 16:5-9 and Isaiah 29:1, 9-14 show. Sadly, the same sort of leaders were present in the first century, for instead of embracing the good news brought to them by God’s own Son they rejected Jesus and conspired to have him put to death, and Jesus frankly called them blind guides, adding that if a blind man guides a blind man, both will fall into a pit, as Matthew 15:14 records.',
+      scriptures: ['2 Kings 16:5-9', 'Isaiah 29:1, 9-14', 'Matthew 15:14']
+    },
+    {
+      id: 'ip2-ch17-peter-false-teachers', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What did the apostle Peter foretell about religious leaders, and how was it fulfilled?',
+      options: [
+        'That the temple would be destroyed, after which true worship would move to Rome.',
+        'That the apostles would all be martyred, and that no one would be left to lead.',
+        'That false teachers would bring in destructive sects, as Christendom’s leaders have done.',
+        'That the anointed would be scattered among the nations until the time of the end and then regathered.',
+        'That the great crowd would appear only after the thousand-year reign had ended.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the apostle Peter warned that false teachers would rise up to mislead Christians, writing that just as there came to be false prophets among the people of Israel, so there would also be false teachers among them who would quietly bring in destructive sects and disown even the owner that bought them, bringing speedy destruction upon themselves, as 2 Peter 2:1 says. The result of the false teachings and sectarianism of such false teachers has been Christendom, whose religious leaders today pray for God’s blessing on their political friends and then promise a bright future, proving themselves to be blind, voiceless, and asleep with regard to spiritual things.',
+      scriptures: ['2 Peter 2:1']
+    },
+    {
+      id: 'ip2-ch17-unity', topic: 'bible', src: 'ip-2-ch17',
+      stem: 'What unity exists between spiritual Israel and the foreigners today?',
+      options: [
+        'They are united by their common hope of ruling with Christ in the heavenly kingdom.',
+        'Though from many nations and languages, they are at unity and declare that Jesus is Lord.',
+        'They are united only in their preaching work, while each group worships separately in its own way.',
+        'They will be united only in the new world, since now they meet in separate groups.',
+        'They are united because both groups keep the Sabbath and the festivals of the Law.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah is bringing millions of foreigners to worship with the last ones of the Israel of God in his great spiritual house of prayer, and that these foreigners, although from many nations, races, and languages, are at unity with one another and with the Israel of God. They are convinced that salvation can come only from Jehovah God through Jesus Christ, and motivated by love for Jehovah they join Christ’s anointed brothers in giving voice to their faith, being comforted by the words that if we publicly declare that Jesus is Lord and exercise faith in our heart that God raised him up from the dead, we will be saved, as Romans 10:9 says.',
+      scriptures: ['Romans 10:9']
+    },
+    {
+      id: 'ip2-ch17-living-house-of-prayer', topic: 'living', src: 'ip-2-ch17',
+      stem: 'What should God’s house of prayer mean for us today?',
+      options: [
+        'It is a place reserved for the elders, since they represent the congregation before God.',
+        'It is a literal building where only the anointed may enter to offer their prayers.',
+        'It is a place where we go only at the annual festivals and not at other times.',
+        'It is a place where we may offer the sacrifices that the Law of Moses requires.',
+        'It is a place of acceptable worship where people of all nations can approach Jehovah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah promised that his own house would be called even a house of prayer for all the peoples, as Isaiah 56:7 shows, and that the modern-day foreigners worship at God’s spiritual temple, which like the temple at Jerusalem is a house of prayer for all the nations, as Mark 11:17 says. With the Israel of God they offer acceptable sacrifices to God, and they serve Jehovah constantly, rendering him sacred service day and night, as Revelation 7:14, 15 describes.',
+      scriptures: ['Isaiah 56:7', 'Mark 11:17', 'Revelation 7:14, 15']
+    },
+    {
+      id: 'ip2-ch17-living-sabbath-rest', topic: 'living', src: 'ip-2-ch17',
+      stem: 'What does the “sabbath resting” mean for faithful Christians?',
+      options: [
+        'Resting from all secular work one day each week, as the Jews were required to do by the Law.',
+        'Having faith in Jesus’ ransom and ceasing to rely on our own works for salvation.',
+        'Attending meetings on the Sabbath day and doing no work on that day of the week.',
+        'Waiting patiently for the Millennium, when all work will finally come to an end.',
+        'Ceasing to preach once we have been baptized, since our salvation is then secure.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Christians are not under the Law and are therefore not required to observe the Sabbath, as Colossians 2:16, 17 shows, but that the apostle Paul explained that there is a sabbath resting for faithful Christians. That sabbath resting involves having faith in Jesus’ ransom sacrifice for salvation and ceasing to rely on works alone, as Hebrews 4:6-10 says, and the words of Isaiah’s prophecy regarding the Sabbath remind Jehovah’s servants today of the vital need to cultivate a close relationship with Jehovah and to pursue a course of regular, consistent worship.',
+      scriptures: ['Colossians 2:16, 17', 'Hebrews 4:6-10']
+    },
+    {
+      id: 'ip2-ch17-living-watchmen', topic: 'living', src: 'ip-2-ch17',
+      stem: 'How can we avoid being like the blind watchmen of Isaiah’s day?',
+      options: [
+        'By attending the meetings regularly and leaving the witnessing to those with more time.',
+        'By staying spiritually awake and sounding a clear warning to those in danger.',
+        'By leaving the warning work to the elders, whose duty it is to watch over the flock.',
+        'By studying the prophets deeply but keeping our conclusions to ourselves.',
+        'By avoiding all discussion of judgment so that we do not frighten honesthearted ones.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the religious leaders of Judah claimed to be Jehovah’s watchmen, but that they were spiritually blind, voiceless, and sleepy, and that if they could not keep on the watch and sound the warning of danger, they were of no good. Such religious watchmen were without understanding and in no position to give spiritual direction to sheeplike people, and they were corrupt, seeking their own way, pursuing unjust gain, and overindulging in intoxicating liquor, as Isaiah 56:10-12 shows, so we do well to stay awake and to warn others.',
+      scriptures: ['Isaiah 56:10-12']
+    },
+    {
+      id: 'ip2-ch17-living-unity', topic: 'living', src: 'ip-2-ch17',
+      stem: 'What motivates the foreigners to join the Israel of God in giving voice to their faith?',
+      options: [
+        'Love for Jehovah and the conviction that salvation comes only through Jesus Christ.',
+        'The wish to be freed from the obligation to preach publicly from house to house.',
+        'The hope of being counted among the 144,000 who will rule with Christ in heaven.',
+        'The expectation of material blessings that come from associating with the anointed and the others.',
+        'The desire to receive a share of the land that will be given to the anointed.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the foreigners, although from many nations, races, and languages, are at unity with one another and with the Israel of God, and that they are convinced that salvation can come only from Jehovah God through Jesus Christ. Motivated by love for Jehovah, they join Christ’s anointed brothers in giving voice to their faith, and they are deeply comforted by the words of the inspired apostle who wrote that if we publicly declare that Jesus is Lord and exercise faith in our heart that God raised him up from the dead, we will be saved, as Romans 10:9 says.',
+      scriptures: ['Romans 10:9']
     }
   ];
 
