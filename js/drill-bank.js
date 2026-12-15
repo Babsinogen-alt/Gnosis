@@ -2682,6 +2682,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 22, pp. 321-335', title: 'Righteousness Sprouts in Zion',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001042',
       summary: 'Isaiah 61 foretells that Jehovah would anoint a messenger to tell good news to the meek, bind up the brokenhearted, and proclaim liberty to captives. Jesus applied those words to himself, and since Pentecost 33 C.E. his anointed followers have shared in the same commission during Jehovah’s “year of goodwill.” Those released from Babylon and from false religion are called big trees of righteousness, and they rebuild devastated places. Strangers and foreigners, the great crowd, serve as shepherds and vinedressers, while the anointed form a royal priesthood that will finally serve in heaven for the curing of the nations.'
+    },
+    'ip-2-ch23': {
+      pub: 'ip', ref: 'Volume II, chapter 23, pp. 337-349', title: '“A New Name”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001043',
+      summary: 'Isaiah 62 gives despondent Jews in Babylon assurance that Jehovah will restore Zion and give her a new name. She becomes a crown of beauty in his hand and is called “My Delight Is in Her,” while her land is called “Owned as a Wife.” Watchmen on her walls are commissioned never to keep silent, and the way is cleared for multitudes to stream in. The greater fulfillment centers on “Jerusalem above” and the Israel of God, restored in 1919, gathered around Christ Jesus as the signal for the peoples.'
     }
   };
 
@@ -45249,6 +45254,370 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that through their study of the Bible the anointed remnant learned to love justice and hate wickedness, as Proverbs 11:20 says, and that they learned to beat their swords into plowshares, remaining neutral in mankind’s wars and political upheavals, as Isaiah 2:4 foretells. They also left behind God-dishonoring practices, such as slander, adultery, theft, and drunkenness, as Galatians 5:19-21 lists, and Christians today follow the same course of neutrality and moral cleanliness.',
       scriptures: ['Isaiah 2:4', 'Proverbs 11:20', 'Galatians 5:19-21']
+    },
+    {
+      id: 'ip2-ch23-assurance-restoration', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What assurance does Isaiah chapter 62 give to the despondent Jews in Babylon?',
+      options: [
+        'That the Persian king will make them his officials in the royal court.',
+        'That they will be taken to Egypt, where a new temple will be built for them.',
+        'That Jehovah will bring them home and let them restore pure worship there.',
+        'That Babylon will soon fall and its treasures will be handed over to them.',
+        'That the seventy years of exile will be shortened to only a few more months of waiting.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that several decades had passed since Jerusalem and its temple were destroyed, and that some 500 miles, or 800 km, away from Babylon, Judah lay desolate while the Jews seemed to have been forgotten by Jehovah. What could improve their situation was Jehovah’s promise that he would bring them back home and allow them to restore pure worship, so that such descriptions as “left entirely” and “desolate” would be replaced by names denoting God’s approval, as Isaiah 62:4 and Zechariah 2:12 show. In its major fulfillment, Isaiah 62 assures us that the salvation of Jehovah’s spiritual nation, “the Israel of God,” is certain, as Galatians 6:16 says.',
+      scriptures: ['Isaiah 62:4', 'Zechariah 2:12', 'Galatians 6:16']
+    },
+    {
+      id: 'ip2-ch23-cyrus-decree', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What developments in 539 and 537 B.C.E. showed that Jehovah was again favoring Zion?',
+      options: [
+        'Egypt was defeated, its treasures were taken, and the exiles were set free at once.',
+        'The temple was rebuilt, the walls were finished, and the city was repopulated.',
+        'Babylon was overthrown, Cyrus issued a decree, and the first Jews returned home.',
+        'The Assyrian army withdrew, the siege of Jerusalem ended, and peace was restored.',
+        'The prophets of Babylon foretold the fall, and the Jews prepared to leave at once.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Babylon was overthrown in 539 B.C.E., after which King Cyrus of Persia issued a decree enabling God-fearing Jews to return to Jerusalem and restore Jehovah’s worship, as Ezra 1:2-4 records, and that in 537 B.C.E. the first returning Jews were back in their homeland. Jehovah once again showed favor to Jerusalem, as reflected in the warmth of his declaration: “For the sake of Zion I shall not keep still, and for the sake of Jerusalem I shall not stay quiet until her righteousness goes forth just like the brightness,” as Isaiah 62:1 states.',
+      scriptures: ['Ezra 1:2-4', 'Isaiah 62:1']
+    },
+    {
+      id: 'ip2-ch23-zion-rejected', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'Why did Jehovah finally abandon earthly Zion as his chosen nation?',
+      options: [
+        'Its priests lost the genealogical records, so that the priesthood could not continue.',
+        'Its people moved to Egypt in large numbers and never returned to the land again.',
+        'Its elders rejected the prophets and stoned those whom Jehovah sent to them.',
+        'Its kings made a treaty with Rome, which required the worship of the emperor.',
+        'Its inhabitants drifted away and finally rejected Jesus as the promised Messiah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 537 B.C.E. Jehovah fulfilled his promise to restore Zion, but that later its inhabitants again drifted away from pure worship, and eventually they rejected Jesus as the Messiah, so that Jehovah finally abandoned them as his chosen nation, as Matthew 21:43, Matthew 23:38, and John 1:9-13 show. Jehovah then caused a new nation, “the Israel of God,” to be born, as Galatians 6:16 says, and following the death of the apostles there was a falling away from true religion, so that an apostate form of Christianity developed, as Matthew 13:24-30, 36-43 and Acts 20:29, 30 foretell. In 1914, however, Jehovah’s year of goodwill began, as Isaiah 61:2 shows.',
+      scriptures: ['Matthew 21:43', 'John 1:9-13', 'Acts 20:29, 30', 'Isaiah 61:2']
+    },
+    {
+      id: 'ip2-ch23-jerusalem-above', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What thrilling event did “Jerusalem above” bring forth in 1914?',
+      options: [
+        'She gathered the last of the 144,000 into the heavenly courts with joy.',
+        'She gave birth to the Messianic Kingdom, which her children then proclaimed.',
+        'She brought forth a new nation in the Middle East, as the prophets of old had foretold.',
+        'She sent forth her children to every land to warn that the end was near.',
+        'She sent her angels to cleanse the earth of every trace of false religion.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today Jehovah’s promise to restore Zion has been fulfilled on his heavenly organization, “Jerusalem above,” as represented on earth by her children, spirit-anointed Christians, as Galatians 4:26 says. Jehovah’s heavenly organization serves as a devoted helper, watchful, loving, and industrious, and it was a thrilling occasion when in 1914 she gave birth to the Messianic Kingdom, as Revelation 12:1-5 describes. From 1919 in particular, her earthly children have preached to the nations about her righteousness and salvation, illuminating the darkness like a torch, as Matthew 5:15, 16 and Philippians 2:15 urge.',
+      scriptures: ['Galatians 4:26', 'Revelation 12:1-5', 'Matthew 5:15, 16']
+    },
+    {
+      id: 'ip2-ch23-no-silence', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'Why do the anointed remnant and their companions refuse to keep silent?',
+      options: [
+        'They are pointing people to the only way of salvation, as Jehovah keeps working.',
+        'They are warning that the end will come on a specific date that they have calculated.',
+        'They have been told to preach until every nation has received a written witness.',
+        'They are protesting against the clergy, who have persecuted them for many years.',
+        'They are demanding that the governments of the nations grant them equal rights.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah is keenly interested in his worshipers and will not rest, or stay quiet, until he has fulfilled all the promises he made to Zion and her children, and that the remaining ones of the anointed along with their other sheep companions also refuse to keep silent, as John 10:16 shows. The book adds that they are noisy indeed as they point people to the only way of salvation, as Romans 10:10 indicates.',
+      scriptures: ['John 10:16', 'Romans 10:10']
+    },
+    {
+      id: 'ip2-ch23-new-name', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What does Jehovah promise concerning the name of his heavenly “woman”?',
+      options: [
+        'Her name will be inscribed on the gates of the city for all the nations to read there.',
+        'Her name will be written on a white stone that only the victor may read.',
+        'Her name will be kept secret, so that only the anointed ones may ever know it.',
+        'Her old name will be restored, and the nations will remember it with respect.',
+        'She will be called by a new name, which the very mouth of Jehovah will designate.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah states that the nations will certainly see the righteousness of his heavenly “woman” and all kings her glory, and that she will actually be called by a new name, which the very mouth of Jehovah will designate, as Isaiah 62:2 records. As the Israelites act in righteousness, the nations are forced to look on attentively, and even kings are forced to acknowledge that Jehovah is using Jerusalem and that any rulership they exercise pales into insignificance beside Jehovah’s Kingdom, as Isaiah 49:23 says.',
+      scriptures: ['Isaiah 62:2', 'Isaiah 49:23']
+    },
+    {
+      id: 'ip2-ch23-new-name-meaning', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What does a new name from Jehovah signify in Bible prophecy?',
+      options: [
+        'A secret code that only the elders of the congregation are allowed to interpret.',
+        'A new position or privilege, showing that Jehovah acknowledges his people as his own.',
+        'A guarantee of protection, since the new name hides the person from enemies.',
+        'A promise of a longer life, since the new name replaces the name given at birth.',
+        'A change of family line, so that the one named belongs to another tribe entirely from birth.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote that in Bible prophecy a new name can signify a new position or privilege, as Revelation 2:17 and Revelation 3:12 indicate. Jehovah confirms the changed condition of Zion by giving her a new name, and that name signifies the blessed condition and honored status enjoyed by Zion’s earthly children beginning in 537 B.C.E. It shows that Jehovah acknowledges Zion as belonging to him, and today the Israel of God is thrilled to be the object of Jehovah’s delight in this way, while the other sheep rejoice with them.',
+      scriptures: ['Revelation 2:17', 'Revelation 3:12']
+    },
+    {
+      id: 'ip2-ch23-crown-of-beauty', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'How does Jehovah describe Zion’s honor at Isaiah 62:3?',
+      options: [
+        'As a city set on a mountain, which no enemy will ever be able to capture.',
+        'As a diadem of precious stones that the king wears on the day of his wedding.',
+        'As a seal upon his heart, which no power in heaven or earth can ever remove.',
+        'As a crown of beauty in his hand and a kingly turban in the palm of his God.',
+        'As a lampstand of gold that gives light to all the nations of the earth.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that having given Zion her new name, Jehovah promises that she must become a crown of beauty in the hand of Jehovah and a kingly turban in the palm of her God, as Isaiah 62:3 records. Jehovah holds up his symbolic wife, heavenly Zion, to be viewed with admiration, as Psalm 48:2 and 50:2 say, and the crown of beauty and the kingly turban indicate that she is clothed with honor and authority, as Zechariah 9:16 shows. Representing heavenly Zion, or Jerusalem above, the Israel of God is a remarkable result of God’s hand in action, as Galatians 4:26 indicates.',
+      scriptures: ['Isaiah 62:3', 'Psalm 48:2', 'Zechariah 9:16', 'Galatians 4:26']
+    },
+    {
+      id: 'ip2-ch23-my-delight', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What new names does Jehovah give to Zion and to her land?',
+      options: [
+        'She is called “My Delight Is in Her,” and her land is called “Owned as a Wife.”',
+        'She is called “Faithful City,” and her land is called “The Resting Place of Israel.”',
+        'She is called “The City of David,” and her land is called “The Garden of God.”',
+        'She is called “The Joy of the Whole Earth,” and her land “The Portion of Jehovah.”',
+        'She is called “Holy Mountain,” and her land is called “The Inheritance of Jacob.”'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that earthly Zion had been desolate since her destruction in 607 B.C.E., but that Jehovah’s words assure her of the restoration and repopulation of her land. No more will she be said to be a woman left entirely, and her land will no more be said to be desolate, for she will be called “My Delight Is in Her” and her land “Owned as a Wife,” as Isaiah 62:4 records. The restoration of Jerusalem in 537 B.C.E. meant a new condition for her, in complete contrast with her formerly ruined state, as Isaiah 54:1, 5, 6 and Isaiah 66:8 show.',
+      scriptures: ['Isaiah 62:4', 'Isaiah 54:1, 5, 6', 'Isaiah 66:8']
+    },
+    {
+      id: 'ip2-ch23-1919-transformed', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What transformation did the Israel of God experience starting in 1919?',
+      options: [
+        'Their favored status was restored and their worship purified, in teachings and activity.',
+        'They were granted legal recognition by the nations, so that they could preach freely.',
+        'They received a new translation of the Scriptures in the language of the common people of every land.',
+        'Their numbers were increased, and they were given new printing equipment.',
+        'They were given a new headquarters building in a land across the Atlantic Ocean.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that starting in 1919 a similar change was experienced by the Israel of God, for during the first world war anointed Christians appeared to be disowned by God, but in 1919 their favored status was restored and their way of worship purified. This affected their teachings, their organization, and their activity, and the Israel of God came into its “land,” its spiritual estate, or realm of activity, as Isaiah 66:7, 8, 20-22 indicates.',
+      scriptures: ['Isaiah 66:7, 8, 20-22']
+    },
+    {
+      id: 'ip2-ch23-sons-take-ownership', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'How could the Jews, the “sons” of Zion, take ownership of their mother as a wife?',
+      options: [
+        'By marrying women from the surrounding nations, so that the city would be repopulated again.',
+        'By paying a bride-price to the Persian king for the right to live in the city again.',
+        'By rebuilding the walls and gates so that the city could be protected again.',
+        'By rebuilding the temple first and only later asking permission to live in the city.',
+        'By returning from exile, taking possession of the old capital city, and settling in her.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah declares that just as a young man takes ownership of a virgin as his wife, the sons of Zion will take ownership of her as a wife, and that with the exultation of a bridegroom over a bride, her God will exult even over her, as Isaiah 62:5 records. The book explains that Zion’s returning sons released from Babylonian exile take possession of their old capital city and settle in her once again, and that when that happens Zion is no longer desolate but filled with sons, as Jeremiah 3:14 says.',
+      scriptures: ['Isaiah 62:5', 'Jeremiah 3:14']
+    },
+    {
+      id: 'ip2-ch23-people-for-name', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What has made it plain that Jehovah takes delight in anointed Christians since 1919?',
+      options: [
+        'Their bringing forth the fruits of the Kingdom and publishing Jehovah’s name.',
+        'Their careful preservation of the Hebrew language and of the ancient manuscripts.',
+        'Their building of large assembly halls in the principal cities of many nations.',
+        'Their zeal in building Kingdom Halls and in supporting the preaching work.',
+        'Their success in gaining the favor of kings and governors throughout the earth.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since 1919 the children of heavenly Zion have taken possession of their land, their spiritual estate, which has the prophetic name “Owned as a Wife,” and that their Christian activity in that land has made it evident that these anointed Christians are the people for Jehovah’s name, as Acts 15:14 says. Their bringing forth the fruits of the Kingdom and publishing Jehovah’s name have made it plain that Jehovah takes delight in these Christians, and he rejoices over them with the joy of a bridegroom over a bride, as Jeremiah 32:41 indicates.',
+      scriptures: ['Acts 15:14', 'Jeremiah 32:41']
+    },
+    {
+      id: 'ip2-ch23-watchmen', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What has Jehovah commissioned the watchmen on the walls of Jerusalem to do?',
+      options: [
+        'To teach the Law to the children of the city in the courts of the temple.',
+        'To close the gates at sunset so that no enemy can enter the city by night.',
+        'To stay awake day and night and never keep silent until Jerusalem is a praise.',
+        'To watch for the approach of the enemy and to warn the inhabitants in time of danger.',
+        'To count the returning exiles and assign each family a portion of the land.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that using a different illustration, Jehovah speaks to his people as to a walled city and states that upon the walls of Jerusalem he has commissioned watchmen who all day long and all night long, constantly, must not keep still, and that those making mention of Jehovah should give him no silence until he sets Jerusalem as a praise in the earth, as Isaiah 62:6, 7 records. In Jehovah’s due time after the return of the faithful remnant, Jerusalem does become a praise in the earth, a walled city providing safety to her inhabitants, with watchmen alert day and night, as Nehemiah 6:15 and 7:3 show, and as Isaiah 52:8 likewise pictures.',
+      scriptures: ['Isaiah 62:6, 7', 'Nehemiah 6:15', 'Isaiah 52:8']
+    },
+    {
+      id: 'ip2-ch23-watchman-class', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What is the role of the watchman class today?',
+      options: [
+        'As the traveling overseers, it settles legal cases among the congregations.',
+        'As the great crowd, it goes ahead of the anointed ones into every land.',
+        'As the elders of each congregation, it settles disputes among the members there.',
+        'As the Governing Body, it appoints the kings who will rule with Christ during the Millennium.',
+        'As the faithful and discreet slave, it provides spiritual food at the proper time.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in modern times Jehovah has used his anointed watchmen to show meek ones the way to freedom from bondage to false religion, and that these ones have been invited to come within his organization, where they find protection, as Jeremiah 33:9 and Zephaniah 3:19 indicate. Vital to such protection is the role of the watchman class, the faithful and discreet slave, which provides spiritual food at the proper time, as Matthew 24:45-47 says. Working with the watchman class, the great crowd also plays a significant role in making Zion a praise in the earth, as Revelation 7:9 shows.',
+      scriptures: ['Matthew 24:45-47', 'Revelation 7:9', 'Jeremiah 33:9']
+    },
+    {
+      id: 'ip2-ch23-day-and-night-service', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'How do the watchman class and their companions serve Jehovah constantly?',
+      options: [
+        'Through the elders, who visit each home in the congregation every month.',
+        'Through the schools, where they teach the children of the congregations each week.',
+        'Through traveling overseers, Bethel volunteers, missionaries, and pioneers.',
+        'Through the hospitals, where they care for the sick who have no family to help them.',
+        'Through the courts of law, where they defend the rights of religious minorities.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the service of the watchman class and their companions continues, and that their whole-souled attitude is seen in the zealous activity of millions of faithful individuals supported by traveling overseers and their wives, volunteers in the various Bethel homes and printing facilities, missionaries, and special, regular, and auxiliary pioneers. In addition, they work hard in constructing new Kingdom Halls, visiting the sick, and providing timely relief to victims of disasters, and many of these self-sacrificing individuals often serve literally day and night, as Revelation 7:14, 15 indicates.',
+      scriptures: ['Revelation 7:14, 15']
+    },
+    {
+      id: 'ip2-ch23-pray-without-ceasing', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'In what way do Jehovah’s servants “not give him any silence”?',
+      options: [
+        'They raise their hands toward Jerusalem three times each day in prayer.',
+        'They preach in the streets at night, when the noise of the city has died down.',
+        'They sing praises in the congregation until every member has learned all the songs by heart.',
+        'They keep repeating the same prayer at every meeting until the answer arrives.',
+        'They pray without ceasing, asking that God’s will take place on earth as in heaven.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s servants are encouraged to pray without ceasing and to ask God that his will take place, as in heaven, also upon earth, as Matthew 6:9, 10 and 1 Thessalonians 5:17 show. They are exhorted not to give Jehovah any silence until the desires and hopes regarding the restoration of true worship are granted, and Jesus stressed the need to pray constantly, urging his followers to cry out to God day and night, as Luke 18:1-8 records.',
+      scriptures: ['Matthew 6:9, 10', '1 Thessalonians 5:17', 'Luke 18:1-8']
+    },
+    {
+      id: 'ip2-ch23-sworn-by-arm', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What does Jehovah swear by his right hand and his strong arm?',
+      options: [
+        'That he will bring back every one of the exiles, not leaving a single family behind.',
+        'That he will make Jerusalem the capital of all the nations during the Millennium.',
+        'That he will no longer give the grain and new wine of his people to their enemies.',
+        'That he will bring back the vessels of the temple that the Babylonians took.',
+        'That he will destroy the nation of Babylon and never allow it to be rebuilt.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s right hand and strong arm are symbols of his power and strength, as Deuteronomy 32:40 and Ezekiel 20:5 indicate, and that his swearing by these shows that he is determined to change Zion’s state of affairs. Isaiah 62:8, 9 records his oath that he will no more give the grain of his people as food to their enemies, nor will foreigners drink their new wine, but the very ones gathering it will eat it and be certain to praise Jehovah. In 607 B.C.E. Jehovah had permitted Zion’s enemies to rob her, as Deuteronomy 28:33, 51 shows, but now her possessions will be enjoyed only by those who have a right to them, as Deuteronomy 14:22-27 says.',
+      scriptures: ['Isaiah 62:8, 9', 'Deuteronomy 32:40', 'Deuteronomy 28:33, 51']
+    },
+    {
+      id: 'ip2-ch23-spiritual-prosperity', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'How do Jehovah’s people today enjoy the fruits of their labor?',
+      options: [
+        'They see the number of their members decrease, so that the work becomes easier.',
+        'They are given lands and houses in return for the time they spend in the ministry.',
+        'They enjoy freedom from sickness, since their faith protects them from all illness.',
+        'They now see an increased number of disciples and an abundance of spiritual food.',
+        'They receive gifts of money from the governments of the lands where they preach.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the modern-day fulfillment of this promise, Jehovah’s restored people experience great spiritual prosperity, fully enjoying the fruits of their labor, namely an increased number of Christian disciples and an abundance of spiritual food, as Isaiah 55:1, 2 and Isaiah 65:14 describe. Because his people are faithful, Jehovah does not let their enemies interfere with their spiritual prosperity or rob them of the results of their whole-souled service, for none of the work done in Jehovah’s service is in vain, as Malachi 3:10-12 and Hebrews 6:10 show.',
+      scriptures: ['Isaiah 55:1, 2', 'Isaiah 65:14', 'Hebrews 6:10']
+    },
+    {
+      id: 'ip2-ch23-clear-the-way', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What commands does Isaiah 62:10 give concerning the highway to Zion?',
+      options: [
+        'Widen the streets of Jerusalem, build houses for the poor, and plant gardens.',
+        'Close the gates of the city, guard the highway, and set a watch on every tower of the wall.',
+        'Plant trees along the road, dig wells, and build shelters for the travelers.',
+        'Pass out through the gates, clear the way, bank up the highway, rid it of stones.',
+        'Sound the trumpet, gather the army, and prepare the city for a long siege.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah 62:10 records the commands to pass out through the gates, to clear the way of the people, to bank up the highway, to rid it of stones, and to raise up a signal for the peoples. In the first instance this call likely refers to passing out of the gates of the cities of Babylonia in order to return to Jerusalem, and the returnees were to clear stones out of the way to make the journey easier and to raise up a signal to show the way, as Isaiah 11:12 indicates.',
+      scriptures: ['Isaiah 62:10', 'Isaiah 11:12']
+    },
+    {
+      id: 'ip2-ch23-way-of-holiness', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What have anointed Christians been doing since 1919 on “the Way of Holiness”?',
+      options: [
+        'They have stationed guards along the road to keep the travelers from straying.',
+        'They have shattered the stumbling stones, using God’s Word like a forge hammer.',
+        'They have paved the highway with stone so that the journey would be easier.',
+        'They have built rest houses at intervals so that the pilgrims could sleep safely.',
+        'They have studied the Hebrew Scriptures and have memorized the Law of Moses.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since 1919 anointed Christians have been set apart for divine service and are traveling the Way of Holiness, as Isaiah 35:8 says, being the first to walk on the spiritual highway out of Babylon the Great, as Isaiah 40:3 and 48:20 indicate. Ridding it of stones, clearing away stumbling blocks, was mainly for their own benefit, as Isaiah 57:14 shows, for they needed to see God’s purposes and teachings clearly. False beliefs are stumbling stones on the pathway to life, but Jehovah’s Word is like a forge hammer that smashes the crag, as Jeremiah 23:29 says, and with it they shattered stumbling stones that could trip those who wanted to serve Jehovah.',
+      scriptures: ['Isaiah 35:8', 'Isaiah 40:3', 'Jeremiah 23:29']
+    },
+    {
+      id: 'ip2-ch23-signal-christ', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What signal has Jehovah established for those leaving false religion?',
+      options: [
+        'The faithful and discreet slave, which provides food at the proper time.',
+        'The rebuilt temple in Jerusalem, which the nations will come to worship in.',
+        'The printed Bible, which is distributed in hundreds of languages throughout the world.',
+        'The root of Jesse, Christ Jesus, reigning as King on heavenly Mount Zion.',
+        'The Governing Body of the anointed, which directs the preaching work from earth.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 537 B.C.E. Jerusalem became the signal that beckoned the Jewish remnant to return and rebuild the temple, as Isaiah 49:22 indicates, and that in 1919, when the anointed remnant were delivered from bondage to false religion, they did not wander aimlessly, for Jehovah had established a signal for them. That signal is the one foretold at Isaiah 11:10, the root of Jesse standing up as a signal for the peoples, which the apostle Paul applies to Jesus, as Romans 15:8, 12 shows. Yes, the signal is Christ Jesus, reigning as King on heavenly Mount Zion, as Hebrews 12:22 and Revelation 14:1 indicate.',
+      scriptures: ['Isaiah 11:10', 'Romans 15:8, 12', 'Hebrews 12:22', 'Revelation 14:1']
+    },
+    {
+      id: 'ip2-ch23-salvation-coming', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What message is to be announced to the daughter of Zion at Isaiah 62:11?',
+      options: [
+        'That her enemies are gathering, so that she should flee to the mountains at once.',
+        'That the temple will be rebuilt in three years, and the sacrifices will resume.',
+        'That the nations will bring their wealth, and her people will live in ease.',
+        'That the temple will be rebuilt and the daily sacrifices will be offered again.',
+        'That her salvation is coming, with the reward he gives and the wages he pays.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah 62:11 records Jehovah’s declaration that he has caused it to be heard to the farthest part of the earth that his people should say to the daughter of Zion: “Look! Your salvation is coming. Look! The reward he gives is with him, and the wages he pays are before him.” Salvation came to the Jews when Babylon fell and they returned to their homeland, but these words point to something greater, bringing to mind Zechariah’s prophecy that Zion’s king would come to her righteous, humble, and riding upon an ass, as Zechariah 9:9 foretells.',
+      scriptures: ['Isaiah 62:11', 'Zechariah 9:9']
+    },
+    {
+      id: 'ip2-ch23-1918-cleansed', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What did Jesus do three and a half years after his enthronement in 1914?',
+      options: [
+        'He cleansed Jehovah’s spiritual temple, represented by the anointed congregation.',
+        'He gathered the 144,000 into heaven to reign with him over the whole earth.',
+        'He sent his angels to separate the wheat from the weeds in the congregations.',
+        'He brought the great tribulation upon the nations that opposed his Kingdom.',
+        'He began to judge the nations and to gather the kings for the battle of Armageddon.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that three and a half years after Jesus was baptized in water and anointed with God’s spirit, he rode into Jerusalem and cleansed its temple, as Matthew 21:1-5 and John 12:14-16 record, and that today Jesus Christ is the one bringing salvation from Jehovah to all of those having faith in God. Since his enthronement in 1914 he is also Jehovah’s appointed Judge and Executioner, and in 1918, three and a half years after his enthronement, he cleansed Jehovah’s spiritual temple, as represented on earth by the congregation of anointed Christians, as Malachi 3:1-5 foretells.',
+      scriptures: ['Matthew 21:1-5', 'Malachi 3:1-5']
+    },
+    {
+      id: 'ip2-ch23-holy-people', topic: 'bible', src: 'ip-2-ch23',
+      stem: 'What will men call Jehovah’s people, according to Isaiah 62:12?',
+      options: [
+        'The chosen nation, the royal priesthood, the inheritance of Jehovah forever.',
+        'The holy people, those repurchased by Jehovah, Searched For, a City Not Left Entirely.',
+        'The remnant of Jacob, the flock of the pasture, the planting of Jehovah.',
+        'The people of the covenant, the treasure of Jehovah, the light of all the nations of the earth.',
+        'The house of David, the lamp of Israel, the city that Jehovah has chosen.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the outlook is positive for Jehovah’s heavenly organization, for its anointed representatives on earth, and for everyone actively associated with them, as Deuteronomy 26:19 indicates. Isaiah 62:12 prophesies that men will certainly call them the holy people, those repurchased by Jehovah, and that the city itself will be called Searched For, a City Not Left Entirely. At one time “Jerusalem above,” represented by the Israel of God, felt forsaken, but she will never feel that way again, for Jehovah’s people will forever be the object of his protective care.',
+      scriptures: ['Isaiah 62:12', 'Deuteronomy 26:19']
+    },
+    {
+      id: 'ip2-ch23-living-marriage-model', topic: 'living', src: 'ip-2-ch23',
+      stem: 'How does Jehovah’s relationship with Israel provide a model for marriage?',
+      options: [
+        'He demands that his “bride” obey him without question, as husbands may require of wives.',
+        'He tests his “bride” with trials, to prove that her devotion is genuine.',
+        'He provides wealth for his “bride” but leaves her to manage her affairs alone.',
+        'He protects, honors, values, and finds delight in his “bride,” as husbands should.',
+        'He keeps his “bride” hidden from others, so that no one may see her beauty.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in the box on page 342 that Isaiah portrays Jehovah’s relationship with the nation of Israel as a marriage, as Isaiah 62:1-5 shows, and that Jehovah as a husband protects and sanctifies his bride, as Isaiah 62:6, 7, 12 indicate, honors and values her, as Isaiah 62:3, 8, 9 show, and finds delight in her, as indicated by the new names he gives her at Isaiah 62:4, 5, 12. In the Christian Greek Scriptures, Paul echoes this description when he compares the relationship of a husband and wife to that of Christ and the congregation of anointed Christians, as Ephesians 5:21-27 records, and he encouraged Christians to imitate that relationship in their marriages, as Ephesians 5:28-33 says.',
+      scriptures: ['Isaiah 62:1-5', 'Ephesians 5:21-27', 'Ephesians 5:28-33']
+    },
+    {
+      id: 'ip2-ch23-living-clear-stones', topic: 'living', src: 'ip-2-ch23',
+      stem: 'How can Christians today help to “rid the highway of stones”?',
+      options: [
+        'By avoiding all discussion of doctrine, so that no one is offended by the truth.',
+        'By clearing away false beliefs that could make others stumble on the way to life.',
+        'By leaving the work of teaching to the traveling overseers who visit each year.',
+        'By avoiding the study of difficult prophecies that confuse sincere ones.',
+        'By removing from the congregation anyone who disagrees with the counsel of the elders.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that ridding the highway of stones, clearing away stumbling blocks, was mainly for the benefit of the anointed, who needed to see God’s purposes and teachings clearly, as Isaiah 57:14 indicates. The book explains that false beliefs are stumbling stones on the pathway to life, but Jehovah’s Word is like a forge hammer that smashes the crag, as Jeremiah 23:29 says, and with it anointed Christians shattered stumbling stones that could trip those who wanted to serve Jehovah. Christians today share in the same work by helping others to replace false beliefs with the clear teachings of God’s Word.',
+      scriptures: ['Isaiah 57:14', 'Jeremiah 23:29']
     }
   ];
 
