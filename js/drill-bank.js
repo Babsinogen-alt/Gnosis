@@ -2672,6 +2672,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 20, pp. 289-303', title: 'Jehovah’s Hand Has Not Become Short',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001040',
       summary: 'Isaiah 59 explains why Jehovah was not protecting Judah: the people’s own errors had caused a division between them and their God. Their palms were polluted with blood, truth had stumbled in the public square, and justice had been forced to move back. Jehovah therefore girds himself like a warrior with righteousness, salvation, and zeal and comes in like a distressing river to execute judgment. To Zion the Repurchaser comes, and the covenant with the Israel of God guarantees that his spirit and his words will remain with his witnesses and their offspring to time indefinite.'
+    },
+    'ip-2-ch21': {
+      pub: 'ip', ref: 'Volume II, chapter 21, pp. 303-315', title: 'True Worship Expands Worldwide',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001041',
+      summary: 'Isaiah 60 is written as a soul-stirring drama in which Jehovah commands his “woman,” Zion, to arise and shed forth light. Nations and kings stream to her light, camels of Midian and Sheba bring gold and frankincense, ships of Tarshish carry worshipers home, and foreigners build her walls. The prophecy had a first fulfillment when the exiles returned in 537 B.C.E., but its greater fulfillment centers on the Israel of God, restored to light in 1919, and on the great crowd who join them. Jehovah promises lasting light, organizational improvement pictured by gold replacing copper, and a “little one” that becomes a thousand.'
     }
   };
 
@@ -44511,6 +44516,370 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind II concludes that all of us should maintain our faith in Jehovah, for he is both willing and able to save. His hand will never be short, and he will always deliver his faithful people. All who trust in him will continue to bear his good words in their mouths from now on even to time indefinite, as the covenant recorded at Isaiah 59:21 assures.',
       scriptures: ['Isaiah 59:21']
+    },
+    {
+      id: 'ip2-ch21-woman-arise', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What command does Jehovah give to the “woman” at Isaiah 60:1?',
+      options: [
+        'To veil herself in mourning until the seventy years of desolation had passed.',
+        'To arise and shed forth light, for her light had come and Jehovah’s glory shone on her.',
+        'To build a high tower in the city so that her light could be seen from a distance by all.',
+        'To send messengers to the surrounding nations to invite their kings to a feast.',
+        'To sit quietly in her house until the nations had come to ask her for instruction.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the opening words of Isaiah 60 are addressed to a woman in sad circumstances, evidently lying prostrate in darkness on the ground, and that suddenly light pierces the gloom as Jehovah, through Isaiah, calls out: “Arise, O woman, shed forth light, for your light has come and upon you the very glory of Jehovah has shone forth,” as Isaiah 60:1 records. The woman should get to her feet and reflect God’s glory.',
+      scriptures: ['Isaiah 60:1']
+    },
+    {
+      id: 'ip2-ch21-darkness-covers', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What contrast does Isaiah 60:2, 3 draw between the nations and the “woman”?',
+      options: [
+        'The kings of the earth bring darkness upon her, and no nation comes to her aid.',
+        'Both the woman and the nations sit in the same darkness until the end of time on earth.',
+        'The woman is told to wait for the morning, for her light would come only then.',
+        'Darkness covers the earth, yet nations and kings come to her light and brightness.',
+        'The nations enjoy the light of the sun, while the woman is left in thick gloom.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the “woman” should get to her feet and reflect God’s glory, and that the prophecy explains the urgency of this by showing that darkness itself will cover the earth and thick gloom the national groups, while upon her Jehovah will shine forth and his own glory will be seen. For the benefit of those around her who are still groping in darkness, the “woman” must shed forth light, and the result is that nations will certainly go to her light and kings to the brightness of her shining forth, as Isaiah 60:2, 3 states.',
+      scriptures: ['Isaiah 60:2, 3']
+    },
+    {
+      id: 'ip2-ch21-woman-zion', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'Who is the “woman” addressed in Isaiah chapter 60?',
+      options: [
+        'The queen of Sheba, who came to Jerusalem to test Solomon with hard questions.',
+        'The congregation of Israel in the wilderness, which wandered for forty years.',
+        'The faithful prophetess Huldah, who spoke to the king in the days of Josiah.',
+        'Zion, or Jerusalem, the capital city of Judah, which stands for the whole nation.',
+        'The city of Babylon, which was to become a place of desolation for very many years.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that although Jehovah speaks about future events, he tells the “woman” that her light has come, and that this stresses the certainty that the prophecy will be fulfilled. The “woman” referred to is Zion, or Jerusalem, the capital of Judah, as Isaiah 52:1, 2 and Isaiah 60:14 indicate, and the city stands for the entire nation. Since Jerusalem was destroyed in 607 B.C.E., the “woman” is found lying in darkness, but in 537 B.C.E. a faithful remnant of exiled Jews returned and restored pure worship.',
+      scriptures: ['Isaiah 52:1, 2', 'Isaiah 60:14']
+    },
+    {
+      id: 'ip2-ch21-greater-fulfillment', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'Who today on earth represent Jehovah’s heavenly “woman”?',
+      options: [
+        'The nation of Israel in the flesh, which was restored to its land in 1948.',
+        'The clergy of Christendom, who claim to be the bride of Christ on earth.',
+        'The “other sheep,” who hope to live forever on a paradise earth under Christ.',
+        'The great crowd only, for they will rule with Christ over the paradise earth.',
+        '“The Israel of God,” the anointed Christians, along with their companions.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that our interest in these prophetic words goes beyond their fulfillment upon Jerusalem of old, for today Jehovah’s heavenly “woman” is represented on earth by “the Israel of God,” as Galatians 6:16 calls them. Over the period from Pentecost 33 C.E. until now, this spiritual nation has come to have a total of 144,000 spirit-anointed members, who have been bought from the earth with the prospect of ruling with Christ in heaven, as Revelation 14:1, 3 shows, and the prophecy also has to do with their companions, the great crowd of other sheep, as Revelation 7:9 and John 10:16 indicate.',
+      scriptures: ['Galatians 6:16', 'Revelation 14:1, 3', 'Revelation 7:9', 'John 10:16']
+    },
+    {
+      id: 'ip2-ch21-1919-light', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'When did Jehovah shed forth his light on the surviving members of the Israel of God?',
+      options: [
+        'In 1914, when the Kingdom was established in heaven and the last days began.',
+        'In 1931, when they adopted the name Jehovah’s Witnesses at a convention.',
+        'In 1878, when the first studies of the Bible Students were published in America.',
+        'In 1919, after they had been prostrate in darkness during the first world war.',
+        'In 1945, when the second world war ended and the work could be resumed.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that for a short time in the early 1900’s those of the Israel of God still on earth found themselves prostrate in darkness, so to speak, and that the first world war drew to a close with them in the situation described in Revelation 11:8, their corpses lying on the broad way of the great city. In 1919, however, Jehovah shed forth his light upon them, and in response they stood up and reflected God’s light, fearlessly proclaiming the good news of God’s Kingdom, as Matthew 5:14-16 and Matthew 24:14 show.',
+      scriptures: ['Revelation 11:8', 'Matthew 5:14-16', 'Matthew 24:14']
+    },
+    {
+      id: 'ip2-ch21-world-rejects', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'How has mankind in general responded to the announcement of Jesus’ royal presence?',
+      options: [
+        'The churches of Christendom have taught it clearly, so that their members obey it gladly today.',
+        'Influenced by Satan, most have rejected it, though millions have been drawn to the light.',
+        'The majority have listened, so that the preaching work is nearly finished now.',
+        'The great majority have accepted it gladly and have joined in the Kingdom work.',
+        'The rulers of the nations have promoted it, so that their peoples have listened.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that influenced by Satan, the chief of the world rulers of this darkness, as Ephesians 6:12 calls him, mankind in general has rejected the announcement of the royal presence of Jesus Christ, the light of the world, as John 8:12 and 2 Corinthians 4:3, 4 show. Nonetheless, millions have been drawn to Jehovah’s light, including “kings,” those who become anointed heirs of the heavenly Kingdom, and “nations,” the great crowd of other sheep.',
+      scriptures: ['Ephesians 6:12', 'John 8:12', '2 Corinthians 4:3, 4']
+    },
+    {
+      id: 'ip2-ch21-sons-daughters-come', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What heartwarming sight does the “woman” see when she raises her eyes?',
+      options: [
+        'Her enemies are gathering around the city, and their armies cover the plain.',
+        'The wells outside the city have dried up, so that the people must dig new ones.',
+        'The temple is being rebuilt by foreigners who bring cedars from Lebanon.',
+        'The nations are sending their ambassadors to conclude a treaty of peace with her city.',
+        'Her sons and daughters are coming home to her from far away, all collected together.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that developing the theme set forth at Isaiah 60:3, Jehovah gives the “woman” another command to raise her eyes all around and see, and that a heartwarming sight then greets her: her children are coming home, as Isaiah 60:4 records. The international Kingdom proclamation that began in 1919 resulted in thousands of additional anointed sons and daughters being joined to the Israel of God, and in this way Jehovah took steps to complete the foretold number of 144,000, who will rule with Christ, as Revelation 5:9, 10 shows.',
+      scriptures: ['Isaiah 60:3', 'Isaiah 60:4', 'Revelation 5:9, 10']
+    },
+    {
+      id: 'ip2-ch21-wealthiness-sea', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What additional reason for joy has the Israel of God had since the mid-1930’s?',
+      options: [
+        'The number of the 144,000 was finally completed, so that the heavenly hope was sealed.',
+        'The great tribulation was postponed, so that more time was left for the preaching work.',
+        'The fishing industry of the Great Sea has made the coastal cities very rich.',
+        'The governments of the nations granted them legal recognition in one country after another.',
+        'People who were once part of “the sea” of alienated mankind have come to worship with her.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the ingathering of anointed ones during the 1920’s and 1930’s brought great happiness to the Israel of God, yet they have had an additional reason for joy, for especially since the mid-1930’s people who were once part of “the sea” of mankind alienated from God have come out of all the nations to worship with the Israel of God. The book cites Isaiah 57:20, which likens the wicked to the restless sea, and Haggai 2:7, which foretells the desirable things of all the nations.',
+      scriptures: ['Isaiah 57:20', 'Haggai 2:7']
+    },
+    {
+      id: 'ip2-ch21-camels-sheba', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What does the “woman” see when she scans the eastern horizon?',
+      options: [
+        'Herds of cattle from Bashan, coming to be offered as sacrifices in the temple.',
+        'Camel caravans from Midian, Ephah, and Sheba, bringing gold and frankincense as gifts.',
+        'Ships with their sails unfurled, bringing silver and gold from distant islands.',
+        'Chariots of the Assyrian army, coming to demand tribute from the city of David.',
+        'Flocks of birds flying westward, fleeing from the drought in the desert regions of the east.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that using illustrations familiar to Isaiah’s contemporaries, Jehovah describes the expansion, and that the “woman,” looking from her vantage point on Mount Zion, first scans the eastern horizon and sees the heaving mass of camels covering her, the young male camels of Midian and of Ephah, and those from Sheba coming with gold and frankincense and announcing the praises of Jehovah, as Isaiah 60:6 records. The book notes that camel caravans were used by traveling merchants of various tribes, as Genesis 37:25, 28 and 1 Kings 10:1, 2 show.',
+      scriptures: ['Isaiah 60:6', 'Genesis 37:25, 28', '1 Kings 10:1, 2']
+    },
+    {
+      id: 'ip2-ch21-flocks-kedar', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'How does Jehovah receive the flocks of Kedar and the rams of Nebaioth?',
+      options: [
+        'He refuses them until the priests have purified the altar with cleansing water.',
+        'He turns them away, because the Law forbids the offering of animals from Arabia.',
+        'He commands that they be kept outside the camp until the priests examine them.',
+        'He accepts them only after the herdsmen have been circumcised and taught the Law fully.',
+        'With approval they come up upon his altar, and he beautifies his own house of beauty.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the merchants are not the only ones on the march, for pastoral tribes are also traveling to Jerusalem with gifts of their most valuable possessions, flocks of sheep, and offer themselves as ministers. Jehovah says that with approval they will come up upon his altar and that he will beautify his own house of beauty, as Isaiah 60:7 records. The book explains that Jehovah accepts their gifts, which will be used in pure worship, and cites Isaiah 56:7 and Jeremiah 49:28, 29.',
+      scriptures: ['Isaiah 60:7', 'Isaiah 56:7', 'Jeremiah 49:28, 29']
+    },
+    {
+      id: 'ip2-ch21-ships-tarshish', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What does the “woman” see when she looks to the western horizon?',
+      options: [
+        'A storm rising over the Great Sea, which threatens to destroy the harbor of Joppa entirely.',
+        'A dark cloud of locusts, coming from the sea to devour every crop in the land.',
+        'Ships of Tarshish, like doves flying to their birdhouse holes, bringing her sons home.',
+        'A great cloud of locusts coming from the sea to devour the crops of the land.',
+        'The armies of Egypt marching northward along the coastal road toward the city.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah directs the “woman” to look to the western horizon and asks who these are that come flying just like a cloud and like doves to their birdhouse holes, and that a distant cloud of white dots turns out to be ships with their sails unfurled. Isaiah 60:8, 9 says that in Jehovah the islands themselves will keep hoping, the ships of Tarshish also, in order to bring the woman’s sons from far away with their silver and their gold to the name of Jehovah, and the book notes that Tarshish was likely located in what is now known as Spain; Isaiah 49:12 likewise foretells that such worshipers would come from far away.',
+      scriptures: ['Isaiah 60:8, 9', 'Isaiah 49:12']
+    },
+    {
+      id: 'ip2-ch21-altar-sacrifice', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What does it mean that the new arrivals “come up upon Jehovah’s altar”?',
+      options: [
+        'They bring literal animals to the temple, as the Law of Moses required of the Jews in ancient times.',
+        'They bring baskets of fruit to the priests, who present them for the people.',
+        'They present themselves as a living sacrifice, giving their time and energy to pure worship.',
+        'They pay a sum of money to the congregation as a substitute for their own service.',
+        'They serve as priests in the temple, offering incense twice each day on the altar.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that a sacrifice is placed upon an altar, and that the apostle Paul used an expression involving sacrifice when he entreated Christians to present their bodies a sacrifice living, holy, acceptable to God, as Romans 12:1 says. Genuine Christians are willing to give of themselves, as Luke 9:23, 24 shows, devoting their time, energy, and skills to promoting pure worship, as Romans 6:13 says, and in doing so they offer acceptable sacrifices of praise to God, as Hebrews 13:15 states. They put personal desires secondary to the interests of God’s Kingdom, as Matthew 6:33 and 2 Corinthians 5:15 urge.',
+      scriptures: ['Romans 12:1', 'Luke 9:23, 24', 'Hebrews 13:15', 'Matthew 6:33']
+    },
+    {
+      id: 'ip2-ch21-foreigners-build', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What part do “foreigners” play in building up true worship today?',
+      options: [
+        'They finance the work from a distance but do not associate with the congregation.',
+        'They take the place of the anointed ones in the temple, offering daily sacrifices.',
+        'They support the anointed remnant, helping to build up congregations and Kingdom Halls.',
+        'They serve as the teachers of the anointed ones, instructing them in the Scriptures daily.',
+        'They replace the anointed remnant in the preaching work when those ones grow old.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s mercy was expressed in the sixth century B.C.E. when foreigners helped in the construction work in Jerusalem, as Ezra 3:7 and Nehemiah 3:26 show, and that in today’s larger fulfillment the “foreigners,” the great crowd, support the anointed remnant in building up true worship. They help build Christian qualities in their Bible students and thus build up congregations, as 1 Corinthians 3:10-15 says, and they also build in a literal way, working hard on Kingdom Halls and Assembly Halls, as Isaiah 61:5 indicates.',
+      scriptures: ['Ezra 3:7', 'Nehemiah 3:26', '1 Corinthians 3:10-15', 'Isaiah 61:5']
+    },
+    {
+      id: 'ip2-ch21-kings-minister', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'How did Jehovah move ancient “kings” to minister to Zion?',
+      options: [
+        'Cyrus sent the Jews back to rebuild the temple, and Artaxerxes sent Nehemiah.',
+        'Josiah gathered the elders of Judah and read the book of the Law to them all.',
+        'Hezekiah formed an alliance with Egypt against the Assyrian army of Sennacherib.',
+        'Solomon taxed the surrounding kings to pay for the building of the temple.',
+        'Jehu destroyed the house of Ahab, and Hezekiah cleansed the temple of idols.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in ancient times Jehovah moved the hearts of certain rulers to minister to Zion, for Cyrus, for example, took the initiative in sending the Jews back to Jerusalem to rebuild the temple, as Ezra 1:2, 3 shows, and later Artaxerxes contributed resources and sent Nehemiah to rebuild the walls, as Nehemiah 2:1-8 records. Truly a king’s heart is as streams of water in the hand of Jehovah, as Proverbs 21:1 says.',
+      scriptures: ['Ezra 1:2, 3', 'Nehemiah 2:1-8', 'Proverbs 21:1']
+    },
+    {
+      id: 'ip2-ch21-nations-perish', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What does Jehovah say will happen to any nation that refuses to serve Zion?',
+      options: [
+        'It will be forgiven after forty years, and its people will be restored again.',
+        'It will perish, and the nations themselves will without fail come to devastation.',
+        'It will be forced to pay a yearly tribute to the temple in Jerusalem forever.',
+        'It will be left in peace, but its kings will lose their thrones for a thousand years.',
+        'It will be given a period of seven years in which to change its course again.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that opposers who try to close the gates of Jehovah’s organization will never succeed, and that of them Jehovah says that any nation and any kingdom that will not serve Zion will perish and that the nations themselves will without fail come to devastation, as Isaiah 60:12 records. The book adds that all who fight against God’s “woman,” be they individuals or organizations, will perish in the coming war of Armageddon at the latest, as Revelation 16:14, 16 shows.',
+      scriptures: ['Isaiah 60:12', 'Revelation 16:14, 16']
+    },
+    {
+      id: 'ip2-ch21-milk-of-nations', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'How have Jehovah’s anointed servants sucked “the milk of nations” since 1919?',
+      options: [
+        'They have received donations from kings for the building of the temple in Zion.',
+        'They have taken the wealth of the churches of Christendom as their rightful inheritance from God.',
+        'They have used resources from the nations, such as modern technology, to spread the truth.',
+        'They have borrowed money from the banks of the nations to buy their printing presses.',
+        'They have levied a tax on their members in every land to support the preaching work.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that toward the end of the first world war the Israel of God experienced a period of desolation in which they felt left entirely, but that in 1919 Jehovah repurchased his anointed servants from captivity and since then has blessed them with unprecedented expansion. His people have sucked the milk of nations, using resources from the nations for the advancement of true worship, and wise use of modern technology has made possible translation and publication in hundreds of languages. As a result hundreds of thousands each year come to know that Jehovah, through Christ, is their Savior and Repurchaser, as Isaiah 60:15, 16 records and as Acts 5:31 and 1 John 4:14 show.',
+      scriptures: ['Isaiah 60:15, 16', 'Acts 5:31', '1 John 4:14']
+    },
+    {
+      id: 'ip2-ch21-copper-gold', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What does Jehovah promise at Isaiah 60:17 regarding the materials of the city?',
+      options: [
+        'Gold instead of copper, silver instead of iron, and peace appointed as overseers.',
+        'A wall of fire around the city, and the glory of Jehovah as its rear guard.',
+        'Bronze gates and iron bars, so that the city can never be entered by an enemy.',
+        'Fine linen instead of sackcloth, and gold ornaments instead of common stones.',
+        'Cedar instead of acacia wood, and marble instead of the rough stones of the field.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the growth in the number of Jehovah’s people is accompanied by organizational progress, and that Isaiah 60:17 records Jehovah’s promise to bring in gold instead of copper, silver instead of iron, copper instead of wood, and iron instead of stones, and to appoint peace as the overseers and righteousness as the task assigners. The book explains that replacing copper with gold is an improvement, and the same is true of the other materials mentioned, so in harmony with this Jehovah’s people have experienced improved organizational arrangements throughout the last days.',
+      scriptures: ['Isaiah 60:17']
+    },
+    {
+      id: 'ip2-ch21-service-director', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What organizational change regarding congregation servants began in 1919 and 1932?',
+      options: [
+        'Circuit overseers were appointed, and in 1932 they were given the authority to judge cases.',
+        'The elders were appointed by the Society, and in 1932 they chose their chairman.',
+        'A service director was theocratically appointed, and in 1932 the electing of elders ended.',
+        'All elders were elected by the congregation, and in 1932 the service director was removed.',
+        'The Governing Body was formed, and in 1932 its members began to visit the congregations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by 1919 congregations had elders and deacons who were elected in a democratic way, but that starting in that year a service director was theocratically appointed to supervise field service activities, and there were cases where some elected elders resisted him. In 1932 things changed, for through the Watchtower magazine congregations were instructed to discontinue the electing of elders and deacons and instead to elect a service committee to work along with the service director, and the book calls that a great improvement, in line with the promise of improved arrangements at Isaiah 60:17.',
+      scriptures: ['Isaiah 60:17']
+    },
+    {
+      id: 'ip2-ch21-1938-appointed', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What further “gold” was brought in during 1938?',
+      options: [
+        'All servants in the congregation came to be theocratically appointed under the faithful slave.',
+        'The congregations were told to elect their own elders and deacons by a vote.',
+        'The name Jehovah’s Witnesses was adopted at a convention held in Columbus, Ohio.',
+        'The congregations were given their own Kingdom Halls, built with funds contributed by the Society.',
+        'The Memorial was established as an annual observance to be held in every congregation.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 1938 more “gold” was brought in when it was established that all servants in the congregation were to be theocratically appointed, so that congregation administration came to be in the hands of a company servant and the various servants who assisted him, all appointed under the oversight of the faithful and discreet slave, as Matthew 24:45-47 describes. In 1972 it was seen that the Scriptural method of overseeing a congregation is through a body of elders rather than through one man, as Philippians 1:1 shows.',
+      scriptures: ['Matthew 24:45-47', 'Philippians 1:1']
+    },
+    {
+      id: 'ip2-ch21-peace-walls-salvation', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What does Jehovah promise about violence in the land of his people?',
+      options: [
+        'No more will violence be heard, and they will call their walls Salvation and their gates Praise.',
+        'Violence will continue until the end, but the walls of the city will never be broken down.',
+        'The nations will stop fighting one another once the temple has been rebuilt in Jerusalem.',
+        'The nations will beat swords into plowshares, and the city will need no walls.',
+        'The city will be protected by a standing army drawn from the tribes that return from exile in Babylon.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God-given peace has a transforming effect, and that Jehovah promises at Isaiah 60:18 that no more will violence be heard in the land and that his people will call their own walls Salvation and their gates Praise. The book notes that even opposers admit that peacefulness is an outstanding mark of true Christians, as Micah 4:3 indicates, and that this peace makes each meeting place a refreshing oasis in a violent world, as 1 Peter 2:17 shows, in foretaste of the time when all will be persons taught by Jehovah, as Isaiah 54:13 says.',
+      scriptures: ['Isaiah 60:18', 'Micah 4:3', '1 Peter 2:17', 'Isaiah 54:13']
+    },
+    {
+      id: 'ip2-ch21-lasting-light', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What does Jehovah promise about light for his “woman” at Isaiah 60:19, 20?',
+      options: [
+        'He himself will become an indefinitely lasting light, and her sun will never set.',
+        'The sun will shine more brightly than ever, and the moon will give light by night.',
+        'The city will be lit by lamps of gold that the priests will tend through the night.',
+        'The light of the temple will draw the nations, and no darkness will remain on earth.',
+        'The moon will give light by night, and the stars will guide the travelers.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah will continue to be an indefinitely lasting light for his “woman,” and that he will never set like the sun or wane like the moon, as Isaiah 60:19, 20 records. His constant light of approval shines upon anointed Christians, the human representatives of God’s “woman,” and they, along with the great crowd, enjoy such a blaze of spiritual light that no darkness on the world’s political or economic scene can diminish it. They have confidence in the bright future that Jehovah has set before them, as Romans 2:7 and Revelation 21:3-5 show.',
+      scriptures: ['Isaiah 60:19, 20', 'Romans 2:7', 'Revelation 21:3-5']
+    },
+    {
+      id: 'ip2-ch21-possess-land', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'What did the anointed remnant take possession of in 1919?',
+      options: [
+        'The literal land of Israel, which the nations returned to them after the war.',
+        'A spiritual land, a realm of activity marked by paradisaic spiritual prosperity.',
+        'The buildings of the churches of Christendom, which had been left empty by the war.',
+        'The printing facilities of the Watch Tower Society, which had been seized in 1918.',
+        'The kingdom of Judah, which was restored to the line of David in that year.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when natural Israel returned from Babylon they took possession of the land, but that in that case the expression to time indefinite turned out to mean until the first century C.E., when the armies of Rome destroyed Jerusalem. In 1919 the remnant of anointed Christians came out of spiritual captivity and took possession of a spiritual land, as Isaiah 66:8 indicates, a realm of activity marked by paradisaic spiritual prosperity that will not fade. Isaiah’s prophecy will also have a material fulfillment when the earth becomes a literal paradise, as Psalm 37:11, 29 says.',
+      scriptures: ['Isaiah 66:8', 'Psalm 37:11, 29']
+    },
+    {
+      id: 'ip2-ch21-little-one-thousand', topic: 'bible', src: 'ip-2-ch21',
+      stem: 'How has “the little one” become “a thousand,” as promised at Isaiah 60:22?',
+      options: [
+        'The little town of Bethlehem grew into a great city in the reign of Solomon.',
+        'The city of Jerusalem grew so quickly that its walls had to be enlarged at once.',
+        'The number of the priests increased until every village had its own place of worship.',
+        'The restored anointed ones multiplied, and then the great crowd was gathered in.',
+        'The tribes of Israel returned from Babylon and soon outnumbered their enemies.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when the dispersed anointed ones were restored to activity in 1919 they were “the little one,” for in 1918 the average number who shared in preaching the word each month was fewer than 4,000. But their number multiplied as the remaining spiritual Israelites were brought in, and the increase became phenomenal as the gathering of the great crowd got under way, so that the small one literally grew into a mighty nation, as Isaiah 60:22 foretells. Jehovah, through Jesus Christ, has directed the Kingdom work and has sped it up.',
+      scriptures: ['Isaiah 60:22']
+    },
+    {
+      id: 'ip2-ch21-living-respond-to-light', topic: 'living', src: 'ip-2-ch21',
+      stem: 'How can each of us respond to the light that Jehovah has shed on his people?',
+      options: [
+        'By waiting quietly until the rulers of the nations permit the preaching work to continue.',
+        'By studying privately, since public proclamation is the responsibility of the anointed.',
+        'By leaving the congregation whenever its light becomes too bright for our liking.',
+        'By giving financial support and letting others do the preaching in the field.',
+        'By standing up and reflecting God’s light, proclaiming the good news of the Kingdom.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 1919 Jehovah shed forth his light upon the Israel of God, and that in response they stood up and reflected God’s light, fearlessly proclaiming the good news of God’s Kingdom, as Matthew 5:14-16 urges and as Matthew 24:14 foretells. Thus each of us can play a part in the fulfillment of this fascinating portion of Isaiah’s prophecy, as Isaiah 60:1-3 shows.',
+      scriptures: ['Matthew 5:14-16', 'Matthew 24:14', 'Isaiah 60:1-3']
+    },
+    {
+      id: 'ip2-ch21-living-self-sacrifice', topic: 'living', src: 'ip-2-ch21',
+      stem: 'What spirit do the millions who worship Jehovah today display?',
+      options: [
+        'A preference for attending meetings rather than sharing in the public preaching work.',
+        'A desire to serve only when it does not interfere with their own plans for the future.',
+        'A hope of receiving material rewards for the time that they devote to the congregation of God.',
+        'A genuine spirit of self-sacrifice, putting Kingdom interests ahead of personal desires.',
+        'A hope of living in the heavenly Kingdom, which only the anointed may hold.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that it is heartwarming that millions of worshipers of Jehovah today, both young and old, have put their personal desires in a position secondary to the interests of God’s Kingdom, displaying a genuine spirit of self-sacrifice, as Matthew 6:33 and 2 Corinthians 5:15 urge. Such ones present themselves as a living sacrifice, giving of their time, energy, and skills to promote pure worship, as Romans 12:1 shows.',
+      scriptures: ['Matthew 6:33', '2 Corinthians 5:15', 'Romans 12:1']
+    },
+    {
+      id: 'ip2-ch21-living-peaceful-mark', topic: 'living', src: 'ip-2-ch21',
+      stem: 'What mark of true Christians do even opposers notice?',
+      options: [
+        'Their skill in debate, which silences the arguments of the clergy of Christendom.',
+        'Their wealth, which allows them to build fine buildings in the best parts of the cities of the land.',
+        'Their peacefulness, which makes each meeting place a refreshing oasis in a violent world.',
+        'Their ability to explain the prophecies, which amazes even the scholars.',
+        'Their influence with governments, which protects them from persecution in most lands.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God-given peace has a transforming effect, and that even opposers admit that peacefulness is an outstanding mark of true Christians, as Micah 4:3 indicates. This peace with God and among Jehovah’s Witnesses themselves makes each Christian meeting place a refreshing oasis in a violent world, as 1 Peter 2:17 shows, and it is a foretaste of the abundance of peace that will exist when all earth’s inhabitants are persons taught by Jehovah, as Isaiah 11:9 and Isaiah 54:13 say.',
+      scriptures: ['Micah 4:3', '1 Peter 2:17', 'Isaiah 11:9', 'Isaiah 54:13']
     }
   ];
 
