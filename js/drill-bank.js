@@ -2662,6 +2662,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 18, pp. 263-275', title: 'Jehovah Revives the Spirit of the Lowly Ones',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001038',
       summary: 'Isaiah 57 exposes the gross idolatry and political scheming of Judah, which brought on the Babylonian destruction in 607 B.C.E., and it contrasts that with Jehovah’s care for the crushed and lowly in spirit. The High and Lofty One promises to revive the heart of the contrite, to heal and comfort the repentant, and to give continuous peace to those far away and near, while the wicked are like a sea that cannot calm down. Christendom’s course parallels unfaithful Judah’s, and those taking refuge in Jehovah will inherit the land.'
+    },
+    'ip-2-ch19': {
+      pub: 'ip', ref: 'Volume II, chapter 19, pp. 277-287', title: 'Hypocrisy Exposed!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001039',
+      summary: 'Isaiah 58 exposes the hypocrisy of Judah, where strife, oppression, and empty Sabbath ritual replaced genuine worship and where showy fasting hid selfishness. Jehovah explains what true repentance involves: loosening fetters of wickedness, sharing bread with the hungry, housing the homeless, and honoring the Sabbath as a delight. In return he promises light like the dawn, healing, guidance like a well-watered garden, and the rebuilding of devastated places, blessings that the Israel of God has enjoyed since 1919.'
     }
   };
 
@@ -43787,6 +43792,370 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that today Jehovah’s worshipers everywhere declare the good news of God’s Kingdom, and that Christians far and near in more than 230 lands offer the fruit of their lips, sounding forth praise of the only true God, with their praises heard from the extremity of the earth, as Isaiah 42:10-12 shows. Those who hear their expressions and respond are embracing the truth of God’s Word and are coming to know peace, which comes from serving the God who gives peace, as Romans 16:20 says, and we should be determined never to lose God’s peace.',
       scriptures: ['Isaiah 42:10-12', 'Romans 16:20']
+    },
+    {
+      id: 'ip2-ch19-hypocrisy-focus', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'On what does Isaiah chapter 58 focus attention?',
+      options: [
+        'The deliverance of Judah from the Assyrian army that had surrounded Jerusalem.',
+        'The blessings that would come upon the nations that made peace with King Hezekiah.',
+        'The hypocrisy that was rampant in Judah, where worship had become an empty ritual.',
+        'The judgments that would fall on the surrounding nations for their cruelty to Israel.',
+        'The rebuilding of the temple that the returning exiles were about to undertake.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah chapter 58 specifically focuses attention on the hypocrisy that was rampant in Judah, for strife, oppression, and violence were the order of the day and Sabbath observance had degenerated into a meaningless ritual. The people gave mere token service to Jehovah and made a showy display of piety by insincere fasting, and Jesus’ condemnation of hypocrisy at Matthew 23:28 reflects the viewpoint of his heavenly Father.',
+      scriptures: ['Matthew 23:28']
+    },
+    {
+      id: 'ip2-ch19-call-out', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What did Jehovah command Isaiah to do at Isaiah 58:1?',
+      options: [
+        'To gather the people at the river and baptize them as a sign of their repentance.',
+        'To go into the temple and read the Law aloud during the festival of booths in Jerusalem city.',
+        'To call out full-throated and raise his voice like a horn, telling the people their sins.',
+        'To speak quietly to the elders, so that the common people would not be alarmed by it.',
+        'To write the message on a scroll and seal it until the day of Jehovah’s judgment came.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that although Jehovah was disgusted with Judah’s conduct, his words included a heartfelt appeal for the nation to repent, and that he did not want his reproof to be indistinct. Hence he commanded Isaiah to call out full-throated and not hold back, to raise his voice just like a horn and tell his people their revolt and the house of Jacob their sins, as Isaiah 58:1 records. Boldly proclaiming Jehovah’s words might earn Isaiah ill will, but he did not shrink back, for he still had the spirit of dedication that he showed when he said: “Here I am! Send me,” as Isaiah 6:8 shows.',
+      scriptures: ['Isaiah 58:1', 'Isaiah 6:8']
+    },
+    {
+      id: 'ip2-ch19-isaiah-example', topic: 'living', src: 'ip-2-ch19',
+      stem: 'What example does Isaiah set for Jehovah’s Witnesses today?',
+      options: [
+        'He asked the king to silence the false prophets before he would speak again.',
+        'He waited for the people to ask him for counsel rather than approaching them first at all.',
+        'He preached only to the faithful remnant and refused to address the wicked at all.',
+        'He withdrew from the nation and lived as a hermit until the people had repented.',
+        'He boldly proclaimed God’s word without shrinking back, even at the risk of ill will.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that boldly proclaiming Jehovah’s words might earn Isaiah ill will from the people, but that he did not shrink back, for he still had the same spirit of dedication that he showed when he said: “Here I am! Send me,” as Isaiah 6:8 records. The book says that Isaiah is a fine example of endurance to the modern-day Witnesses of Jehovah, who also are commissioned to preach God’s Word and expose religious hypocrisy, as Psalm 118:6 and 2 Timothy 4:1-5 show.',
+      scriptures: ['Isaiah 6:8', 'Psalm 118:6', '2 Timothy 4:1-5']
+    },
+    {
+      id: 'ip2-ch19-false-appearance', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What false appearance did the people of Isaiah’s day put on?',
+      options: [
+        'They claimed to be descendants of David, though they were of another tribe entirely.',
+        'They presented themselves as prophets, though Jehovah had not sent them at all.',
+        'They seemed to seek Jehovah daily and delight in his ways, but they had left his justice.',
+        'They said that the temple had been defiled, when in fact they had defiled it themselves by idols.',
+        'They pretended to be foreigners, so that they would not be expected to keep the Law.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that ostensibly the people in Isaiah’s day sought Jehovah and expressed delight in his righteous judgments, as Isaiah 58:2 records, but that their professed delight in Jehovah’s ways was not genuine. They were like a nation that carried on righteousness itself, but the resemblance was merely superficial, and in truth this nation had left the very justice of their God. The situation was much like that later revealed to the prophet Ezekiel, whom Jehovah warned that the people would hear his words but would not do them, being to them like a song of sensuous loves, as Ezekiel 33:30-32 says.',
+      scriptures: ['Isaiah 58:2', 'Ezekiel 33:30-32']
+    },
+    {
+      id: 'ip2-ch19-hypocritical-fast', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'Why did Jehovah take no note of the fasting of the people of Judah?',
+      options: [
+        'They fasted for quarreling and strife, while they kept driving their toilers to work.',
+        'They fasted on the wrong day of the year, since the Law specified the day of atonement.',
+        'They fasted in the temple instead of in their own homes, as the tradition required.',
+        'They fasted only once in their lives, so that their fasting was not a regular practice.',
+        'They fasted without bringing the offerings that the Law required to accompany a fast.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in apparent bewilderment the Jews asked why they had fasted and Jehovah did not see, and why they had afflicted their soul and he would take no note, and that Jehovah responded frankly at Isaiah 58:3-5. They were finding delight in the very day of their fasting, while they kept driving all their toilers to work, and they fasted for quarreling and struggle and for striking with the fist of wickedness. The book asks whether such bowing down of the head like a rush and spreading out of sackcloth and ashes is what they called a fast and a day acceptable to Jehovah.',
+      scriptures: ['Isaiah 58:3-5']
+    },
+    {
+      id: 'ip2-ch19-jesus-day-fasting', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'How did the Jews of Jesus’ day act hypocritically regarding fasting?',
+      options: [
+        'They fasted in secret, so that no one would know that they were observing the Law.',
+        'They refused to fast at all, since they said that the Law had been set aside.',
+        'They fasted only when the Roman authorities commanded them to do so publicly.',
+        'They put on a show of ceremonial fasting, some of them doing so twice each week.',
+        'They fasted for a whole month each year, longer than the Law had ever required.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jews of Jesus’ day put on a similar show of ceremonial fasting, some doing so twice a week, as Matthew 6:16-18 and Luke 18:11, 12 show, and that many of the religious leaders also imitated Isaiah’s generation by being harsh and domineering. Hence Jesus courageously exposed those religious hypocrites, telling them that their form of worship was futile, as Matthew 15:7-9 records, and today millions publicly declare that they know God but disown him by their works, as Titus 1:16 says, whereas Jehovah’s Witnesses display true godly devotion and genuine brotherly love, as John 13:35 indicates.',
+      scriptures: ['Matthew 6:16-18', 'Luke 18:11, 12', 'Matthew 15:7-9', 'Titus 1:16', 'John 13:35']
+    },
+    {
+      id: 'ip2-ch19-true-fast', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What fast does Jehovah choose, according to Isaiah 58:6?',
+      options: [
+        'To loosen the fetters of wickedness and to send away the crushed ones free.',
+        'To abstain from food and water for a full day, from evening to evening.',
+        'To wear sackcloth and ashes and to sit in the dust until the sin is forgiven.',
+        'To bring a guilt offering to the priest and to confess the sin before the altar.',
+        'To separate from the congregation for a time, until the elders restore the sinner.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah wants his people to do more than fast over their sins, for he wants them to repent, and that in order to be meaningful, fasting must be accompanied by a correction of past sins. He asks at Isaiah 58:6 whether this is not the fast that he chooses, namely to loosen the fetters of wickedness, to release the bands of the yoke bar, to send away the crushed ones free, and that the people should tear in two every yoke bar. Fetters and yoke bars are apt symbols of harsh bondage, so instead of fasting while oppressing fellow believers, the people ought to obey the command to love their fellow as themselves, as Leviticus 19:18 says, and Micah 6:8 likewise asks only that we exercise justice, love kindness, and be modest in walking with our God.',
+      scriptures: ['Isaiah 58:6', 'Leviticus 19:18', 'Micah 6:8']
+    },
+    {
+      id: 'ip2-ch19-share-bread', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What does Jehovah say is better than making a show of fasting?',
+      options: [
+        'Sharing bread with the hungry and bringing the homeless into your own house.',
+        'Reading the Law aloud in the marketplaces so that the nations may hear it.',
+        'Giving a tenth of all your produce to the priests and the Levites each year.',
+        'Refusing to eat meat or drink wine until the Messiah has come to his temple.',
+        'Praying three times a day in the temple courtyard, where all the people can see.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that justice, kindness, and modesty call for the doing of good to others, which is the essence of Jehovah’s Law, as Matthew 7:12 shows, and that far better than fasting would be a sharing of their bounty with the needy. Jehovah asks at Isaiah 58:7 whether the fast that he chooses is not the dividing of bread out to the hungry one and the bringing of the afflicted, homeless people into the house, and whether one who sees someone naked must cover him and must not hide himself from his own flesh. These principles of brotherly love and compassion guide Christians as well, as Galatians 6:10 and James 1:27 indicate, especially in view of the increasingly critical times, as 2 Timothy 3:1 says.',
+      scriptures: ['Isaiah 58:7', 'Matthew 7:12', 'Galatians 6:10', 'James 1:27', '2 Timothy 3:1']
+    },
+    {
+      id: 'ip2-ch19-light-break-forth', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What does Jehovah promise those who obey him, at Isaiah 58:8, 9a?',
+      options: [
+        'They would receive gold and silver from the nations that they had conquered in war.',
+        'Their light would break forth like the dawn, and Jehovah would answer when they call.',
+        'They would be taken out of Judah to a land that Jehovah had prepared for them.',
+        'They would be given a king from the line of David who would rule over them forever.',
+        'They would see the temple rebuilt with stones brought from the quarries of Lebanon by the exiles.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that if only Jehovah’s people would heed his loving reproof, their light would break forth just like the dawn and speedily recuperation would spring up for them, and their righteousness would walk before them with the very glory of Jehovah as their rear guard, and they would call and Jehovah himself would answer, as Isaiah 58:8, 9a records. Jehovah blesses and protects those delighting in loving-kindness and righteousness, and he will guard them as he did their forefathers when they were leaving Egypt, as Exodus 14:19, 20, 31 shows.',
+      scriptures: ['Isaiah 58:8, 9a', 'Exodus 14:19, 20, 31']
+    },
+    {
+      id: 'ip2-ch19-remove-yoke', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What must God’s people remove from their midst to enjoy his blessing, at Isaiah 58:9b, 10?',
+      options: [
+        'The foreign wives whom many of the returning exiles had taken for themselves.',
+        'The images of the sacred pole that had been placed behind the doors of their houses.',
+        'The priests who had been appointed by the wicked kings of the house of David.',
+        'The yoke bar, the poking out of the finger, and the speaking of what is hurtful.',
+        'The altars of the foreign gods that stood in the courtyards of the temple.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah adds to his earlier exhortation at Isaiah 58:9b, 10, telling his people to remove from their midst the yoke bar of harsh, unjust slavery, the poking out of the finger, possibly in scorn or false accusation, and the speaking of what is hurtful. If they would grant to the hungry one their own soulful desire and satisfy the soul that is being afflicted, their light would flash up even in the darkness and their gloom would be like midday, for kindness and generosity bring God’s rich blessing, while selfishness and harshness are self-defeating.',
+      scriptures: ['Isaiah 58:9b, 10']
+    },
+    {
+      id: 'ip2-ch19-nation-ignores', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What did Jehovah finally have to do when the nation ignored his appeal?',
+      options: [
+        'He withdrew his spirit from the prophets and spoke to the people no more.',
+        'He gave the nation over to the rule of the Assyrians, who destroyed the temple.',
+        'He raised up a new king who forced the people to destroy all their idols.',
+        'He sent them into exile, just as he had warned through Moses in the Law.',
+        'He caused a famine to come upon the land, so that many died of hunger.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that regrettably the nation ignored Jehovah’s appeal and plunged even deeper into wickedness, and that eventually they left Jehovah no choice but to send them into exile, just as he had warned at Deuteronomy 28:15, 36, 37, 64, 65. Still, Jehovah’s next words through Isaiah continued to offer hope, for God predicted that a disciplined, contrite remnant would joyfully return to the land of Judah even though it lay desolate.',
+      scriptures: ['Deuteronomy 28:15, 36, 37, 64, 65']
+    },
+    {
+      id: 'ip2-ch19-well-watered-garden', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What joyful restoration does Jehovah foretell at Isaiah 58:11?',
+      options: [
+        'His people would become like the sun and the moon, giving light to all the earth.',
+        'His people would become like a well-watered garden and a spring that does not fail.',
+        'His people would become like a great army that would conquer the nations around them.',
+        'His people would become like a fortified city that no enemy could ever break into.',
+        'His people would become like a mighty cedar that the nations would come to admire.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that pointing forward to the restoration of his people in 537 B.C.E., Jehovah promised at Isaiah 58:11 that he would be bound to lead them constantly and to satisfy their soul even in a scorched land, that he would invigorate their very bones, and that they must become like a well-watered garden and like the source of water, the waters of which do not lie. Jehovah would restore Israel’s scorched homeland to luxuriant productivity, and what is more wonderful, he would bless his repentant people, invigorating their very bones from a spiritually lifeless state to one of full vitality, as Ezekiel 37:1-14 shows.',
+      scriptures: ['Isaiah 58:11', 'Ezekiel 37:1-14']
+    },
+    {
+      id: 'ip2-ch19-repairer-gap', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What would the restored people be called, according to Isaiah 58:12?',
+      options: [
+        'The repairer of the gap and the restorer of roadways by which people may dwell.',
+        'The house of prayer and the mountain of Jehovah, which all the nations would seek.',
+        'The city of righteousness and the faithful town that would never again be forsaken.',
+        'The branch of David and the shoot from the stump of Jesse that would rule in justice.',
+        'The holy nation and the kingdom of priests that Jehovah had promised at Sinai.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that restoration would include the rebuilding of cities destroyed by the Babylonian invaders in 607 B.C.E., for at Isaiah 58:12 Jehovah promises that at their instance men would build up the places devastated a long time and raise up the foundations of continuous generations, and that they would be called the repairer of the gap and the restorer of roadways by which to dwell. The repatriated remnant would rebuild the ruined cities of Judah, especially Jerusalem, as Nehemiah 2:5 and Nehemiah 12:27 and Isaiah 44:28 show, and they would repair the gap, a collective term referring to breaches in the walls of Jerusalem, as Jeremiah 31:38-40 and Amos 9:14 indicate.',
+      scriptures: ['Isaiah 58:12', 'Nehemiah 2:5', 'Nehemiah 12:27', 'Isaiah 44:28', 'Jeremiah 31:38-40', 'Amos 9:14']
+    },
+    {
+      id: 'ip2-ch19-sabbath-for-man', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What did Jesus say about the purpose of the Sabbath?',
+      options: [
+        'That the sabbath would be replaced by the first day of the week after his death.',
+        'That the sabbath was a burden that he had come to remove from all his followers.',
+        'That the sabbath had to be kept by Christians in remembrance of his resurrection.',
+        'That the sabbath was given only to the Jews and never applied to any other people on earth.',
+        'That the sabbath came into existence for the sake of man, not man for the sabbath.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Sabbath was an expression of God’s deep concern for the physical and spiritual welfare of his people, and that Jesus said: “The sabbath came into existence for the sake of man,” as Mark 2:27 records. That day sanctified by Jehovah afforded the Israelites a special opportunity to show their love for God, but sadly by Isaiah’s time it had been reduced to a day of observing empty rituals and indulging in selfish desires, so that Jehovah had cause to censure his people.',
+      scriptures: ['Mark 2:27']
+    },
+    {
+      id: 'ip2-ch19-sabbath-delight', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What blessings would follow if the Jews honored the Sabbath as a delight?',
+      options: [
+        'They would see the temple filled with the glory of Jehovah as in the days of Solomon.',
+        'They would find exquisite delight in Jehovah and ride upon the high places of the earth.',
+        'They would be given the land of their enemies as an inheritance forever.',
+        'They would be freed from paying tribute to any foreign king for the rest of their days.',
+        'They would be taken to heaven to serve as priests in the temple that is not made with hands.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 58:13, 14 Jehovah appeals to his people to turn back their foot as regards doing their own delights on his holy day, to call the sabbath an exquisite delight, a holy day of Jehovah, one being glorified, and to glorify it rather than doing their own ways or speaking a word. In that case, Jehovah promises, they would find their exquisite delight in Jehovah, and he would make them ride upon the high places of the earth and cause them to eat from the hereditary possession of Jacob their forefather, for the mouth of Jehovah itself had spoken it.',
+      scriptures: ['Isaiah 58:13, 14']
+    },
+    {
+      id: 'ip2-ch19-sabbath-cut-off', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What danger did Judah face because of perverting the Sabbath?',
+      options: [
+        'Being struck with leprosy, as had happened to King Uzziah in the temple.',
+        'Being cut off from Jehovah’s blessing, since the land had to enjoy its sabbaths.',
+        'Being visited with a drought that would last for three and a half years.',
+        'Being taken captive by the Assyrians, who had already taken the northern tribes of Israel.',
+        'Being left without a priest to teach the Law in the towns and villages of Judah.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Sabbath is a day for spiritual contemplation, prayer, and family worship, and that it should help the Jews reflect on Jehovah’s wonderful deeds and on the justice and love manifest in his Law, so that faithful observance of that holy day should help the people draw closer to their God. Instead, they were perverting the Sabbath and were therefore in danger of being cut off from Jehovah’s blessing, as Leviticus 26:34 and 2 Chronicles 36:21 show.',
+      scriptures: ['Leviticus 26:34', '2 Chronicles 36:21']
+    },
+    {
+      id: 'ip2-ch19-high-places-meaning', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What did it mean for Jehovah to make his people “ride upon the high places of the earth”?',
+      options: [
+        'That they would build their houses on the hills and abandon the cities of the valleys.',
+        'That they would worship on the high places, as their forefathers had done before them in the land.',
+        'That their crops would grow on the terraces of the hills, safe from the floods.',
+        'That they would be taken up to the mountains where Jehovah would speak to them again.',
+        'Security and conquest of enemies, for whoever controls the high places controls the land.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah would make his people ride upon the high places of the earth, and that this expression signifies security and conquest of one’s enemies, for whoever controls the high places, the hills and the mountains, controls the land, as Deuteronomy 32:13 and Deuteronomy 33:29 show. At one time Israel obeyed Jehovah, and the nation enjoyed his protection and was respected, even feared, by other nations, as Joshua 2:9-11 and 1 Kings 4:20, 21 indicate.',
+      scriptures: ['Deuteronomy 32:13', 'Deuteronomy 33:29', 'Joshua 2:9-11', '1 Kings 4:20, 21']
+    },
+    {
+      id: 'ip2-ch19-hereditary-jacob', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What would Jehovah grant his people in “the hereditary possession of Jacob”?',
+      options: [
+        'A full share in the blessings promised through his covenant with their forefathers.',
+        'The privilege of serving as priests in the temple without any hereditary restriction.',
+        'The land of Egypt, which would be given to them because of its oppression of Israel.',
+        'The wealth of the nations that would be brought to Jerusalem as tribute each year.',
+        'The right to rule over the nations that had once enslaved them in a foreign land.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that if the Jews once again turned to Jehovah in obedience, some of their former glory would be restored, and that Jehovah would grant his people a full share in the hereditary possession of Jacob, the blessings promised through his covenant with their forefathers, especially the blessing of secure possession of the Promised Land, as Psalm 105:8-11 shows. The good effects of true worship and respect for the Sabbath would spill over into all aspects of their lives, as Deuteronomy 28:1-13 and Psalm 19:7-11 indicate.',
+      scriptures: ['Psalm 105:8-11', 'Deuteronomy 28:1-13', 'Psalm 19:7-11']
+    },
+    {
+      id: 'ip2-ch19-christian-sabbath', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What “sabbath resting” is there for Christians?',
+      options: [
+        'They enter it by keeping the festivals that the Law of Moses required of Israel each year.',
+        'They enter it by resting from all secular work on the seventh day of each week.',
+        'They enter it by obeying Jehovah and pursuing righteousness based on faith in his blood.',
+        'They enter it by partaking of the emblems at the Memorial celebration each year.',
+        'They enter it only after death, when they cease from all their labors forever.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that upon the death of Jesus Christ the Mosaic Law was done away with, including its Sabbath requirements, as Colossians 2:16, 17 shows, but that the spirit that Sabbath observance should have encouraged in Judah, namely putting spiritual interests first and drawing close to Jehovah, is still vital for worshipers of Jehovah, as Matthew 6:33 and James 4:8 indicate. Paul says that there remains a sabbath resting for the people of God, and Christians enter into it by being obedient to Jehovah and pursuing righteousness based on faith in the shed blood of Jesus Christ, as Hebrews 3:12, 18, 19 and Hebrews 4:6, 9-11, 14-16 show, and for Christians this kind of sabbath observance is kept every day, as Colossians 3:23, 24 says.',
+      scriptures: ['Colossians 2:16, 17', 'Matthew 6:33', 'James 4:8', 'Hebrews 3:12, 18, 19', 'Hebrews 4:6, 9-11, 14-16', 'Colossians 3:23, 24']
+    },
+    {
+      id: 'ip2-ch19-1919-high-places', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'How has Jehovah made the Israel of God “ride upon the high places of the earth” since 1919?',
+      options: [
+        'He has given them wealth and influence among the governments of the nations.',
+        'He has taken them to heaven, where they reign with Christ over the whole earth.',
+        'He has protected them from all sickness and death during the time of the end.',
+        'He has raised them on high spiritually as a kingdom of priests who keep faith with him.',
+        'He has given them the land of Israel as an inheritance that will never be taken away from them.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since their release from Babylonish captivity in 1919, anointed Christians have faithfully observed what was foreshadowed by the Sabbath, and that as a result Jehovah has made them ride upon the high places of the earth. Back in 1513 B.C.E. Jehovah made a covenant with Abraham’s descendants that if they were obedient they would become a kingdom of priests and a holy nation, as Exodus 19:5, 6 shows, and throughout the 40 years in the wilderness he carried them safely as an eagle carries its fledglings, as Deuteronomy 32:10-12 records. The nation lacked faith and lost out, but Jehovah does have a kingdom of priests today, the spiritual Israel of God, as Galatians 6:16 and 1 Peter 2:9 indicate.',
+      scriptures: ['Exodus 19:5, 6', 'Deuteronomy 32:10-12', 'Galatians 6:16', '1 Peter 2:9']
+    },
+    {
+      id: 'ip2-ch19-eat-jacob', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'How has Jehovah caused his anointed servants to “eat from the hereditary possession of Jacob”?',
+      options: [
+        'By giving them a share in the priesthood that was limited to the tribe of Levi.',
+        'By giving them authority over the tribes that descended from the sons of Jacob.',
+        'By giving them the material wealth that Jacob had acquired in the land of Haran.',
+        'By giving them the land of Canaan, which Jacob received from his father Isaac.',
+        'By giving them abundant spiritual food, which they appreciate as sacred things.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when Isaac blessed Jacob instead of Esau, the patriarch’s words foretold blessings for all who would exercise faith in the promised Seed of Abraham, as Genesis 27:27-29 and Galatians 3:16, 17 show. Like Jacob, and unlike Esau, anointed Christians and their companions appreciate sacred things, especially the spiritual food that God supplies in abundance, as Hebrews 12:16, 17 and Matthew 4:4 indicate, and that spiritual food is strengthening, invigorating, and vital for their spiritual life, so that it is crucial that they constantly take in spiritual nourishment by reading and meditating on God’s Word, as Psalm 1:1-3 says.',
+      scriptures: ['Genesis 27:27-29', 'Galatians 3:16, 17', 'Hebrews 12:16, 17', 'Matthew 4:4', 'Psalm 1:1-3']
+    },
+    {
+      id: 'ip2-ch19-debt-slavery', topic: 'bible', src: 'ip-2-ch19',
+      stem: 'What did the Law require regarding Israelites who sold themselves into slavery?',
+      options: [
+        'They were to be released only in the year of jubilee, no matter how they were treated.',
+        'They were to serve for life, and their children were to serve the same master after them.',
+        'They were to be sold to foreigners, since an Israelite could not own another Israelite.',
+        'They were to be freed after seven days of service, as a sign of the Sabbath rest.',
+        'They were to be treated kindly as hired laborers, and the brutalized were to be freed.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that Jehovah made the provision for those of his people who fell into debt to sell themselves into slavery, essentially becoming hired laborers, to pay off their debt, as Leviticus 25:39-43 shows. However, the Law required that slaves be treated kindly, and those treated brutally were to be set free, as Exodus 21:2, 3, 26, 27 and Deuteronomy 15:12-15 indicate. Showy religious acts such as fasting are no substitute for genuine godly devotion and acts demonstrating brotherly love.',
+      scriptures: ['Leviticus 25:39-43', 'Exodus 21:2, 3, 26, 27', 'Deuteronomy 15:12-15']
+    },
+    {
+      id: 'ip2-ch19-living-genuine-repentance', topic: 'living', src: 'ip-2-ch19',
+      stem: 'What does genuine repentance involve, according to Isaiah 58?',
+      options: [
+        'Giving a generous donation to the temple so that the priests may intercede for us.',
+        'Feeling deep sorrow for sin, even if no change of conduct follows afterwards.',
+        'Withdrawing from the congregation until we feel that we have been forgiven by God.',
+        'Correcting past sins and showing love to fellow believers, not merely fasting.',
+        'Confessing the sin publicly and accepting whatever punishment the elders decide.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah wants his people to do more than fast over their sins, for he wants them to repent, and that in order to be meaningful, fasting must be accompanied by a correction of past sins, as Isaiah 58:6 shows. Fetters and yoke bars are apt symbols of harsh bondage, so instead of fasting while oppressing fellow believers, the people ought to obey the command to love their fellow as themselves, as Leviticus 19:18 says, and showy religious acts such as fasting are no substitute for genuine godly devotion and acts demonstrating brotherly love, as Micah 6:8 indicates.',
+      scriptures: ['Isaiah 58:6', 'Leviticus 19:18', 'Micah 6:8']
+    },
+    {
+      id: 'ip2-ch19-living-help-needy', topic: 'living', src: 'ip-2-ch19',
+      stem: 'How can Christians apply Jehovah’s counsel about sharing with the needy?',
+      options: [
+        'By giving only to strangers, since those of our own household can care for themselves.',
+        'By giving money to the government so that it can care for the poor of the land.',
+        'By giving food, clothing, or housing to those in need, especially those in the faith.',
+        'By urging the needy to work harder so that they can provide for their own families.',
+        'By leaving the care of the poor to the elders, who decide who is worthy of help.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that rather than making a show of fasting, those having the means to do so should give food, clothing, or housing to needy fellow inhabitants of Judah, their own flesh, as Isaiah 58:7 shows. These beautiful principles of brotherly love and compassion do not apply only to the Jews in Isaiah’s time but guide Christians as well, for Paul wrote that as long as we have time favorable for it we should work what is good toward all, but especially toward those related to us in the faith, as Galatians 6:10 says, and the congregation must be a haven of love and brotherly affection in critical times, as 2 Timothy 3:1 and James 1:27 indicate.',
+      scriptures: ['Isaiah 58:7', 'Galatians 6:10', '2 Timothy 3:1', 'James 1:27']
+    },
+    {
+      id: 'ip2-ch19-living-spiritual-first', topic: 'living', src: 'ip-2-ch19',
+      stem: 'What spirit should Christians cultivate in place of outward ritual?',
+      options: [
+        'Observing one day each week as a strict rest day, as the Jews were commanded.',
+        'Putting spiritual interests first and drawing close to Jehovah every day of the week.',
+        'Fasting regularly so that Jehovah will see how sincerely we are serving him.',
+        'Keeping our worship private so that we do not appear to be showing off our piety.',
+        'Attending only the most important meetings so that the rest of the week stays entirely free.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the spirit that Sabbath observance should have encouraged in Judah, namely putting spiritual interests first and drawing close to Jehovah, is still vital for worshipers of Jehovah, as Matthew 6:33 and James 4:8 show. Moreover, Paul says that there remains a sabbath resting for the people of God, and Christians enter into it by being obedient to Jehovah and pursuing righteousness based on faith in the shed blood of Jesus Christ, as Hebrews 4:9-11 indicates, keeping this kind of sabbath observance not just one day a week but every day, as Colossians 3:23, 24 says.',
+      scriptures: ['Matthew 6:33', 'James 4:8', 'Hebrews 4:9-11', 'Colossians 3:23, 24']
+    },
+    {
+      id: 'ip2-ch19-living-repudiate-hypocrisy', topic: 'living', src: 'ip-2-ch19',
+      stem: 'While awaiting the fulfillment of Jehovah’s promises, what should true Christians keep doing?',
+      options: [
+        'Waiting quietly for the end, since the preaching work has largely been completed.',
+        'Repudiating hypocrisy of all kinds and enjoying spiritual security from Jehovah.',
+        'Seeking positions of responsibility so that they can guide the congregation.',
+        'Focusing on material security, since the great tribulation may be far away.',
+        'Separating themselves from all contact with those who do not share their beliefs.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that while eagerly awaiting the fulfillment of Jehovah’s promises, true Christians should continue to repudiate hypocrisy of all kinds, and that nourished by the hereditary possession of Jacob, they may continue to enjoy spiritual security upon the high places of the earth. The book also notes that since 1919 the spiritual land of the Israel of God has not been breached, as Isaiah 66:8 shows, and that they continue to be a people for his lofty name, which they joyfully declare worldwide, as Deuteronomy 32:3 and Acts 15:14 indicate.',
+      scriptures: ['Isaiah 66:8', 'Deuteronomy 32:3', 'Acts 15:14']
     }
   ];
 
