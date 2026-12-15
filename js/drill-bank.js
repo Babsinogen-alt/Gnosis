@@ -2692,6 +2692,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 24, pp. 351-361', title: 'Jehovah Makes a Beautiful Name for Himself',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001044',
       summary: 'Isaiah 63 opens with a victorious warrior marching from Edom with garments stained red, and he identifies himself as Jehovah, who trod the winepress of his anger alone because no human was equal to the task. He acts because the day of vengeance is in his heart and the year of his repurchased ones has come. The chapter then recalls Jehovah’s loving-kindnesses to Israel, his rescue from Egypt, and his pain when his people rebelled and grieved his holy spirit. Its climax shows his motive: he led his people in order to make a beautiful name for his own self.'
+    },
+    'ip-2-ch25': {
+      pub: 'ip', ref: 'Volume II, chapter 25, pp. 361-369', title: 'A Prayer of Repentance',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001045',
+      summary: 'Isaiah 63:15–64:12 records a prophetic prayer of repentance uttered on behalf of the Jews who would be exiled in Babylon. The people address Jehovah as their Father and Repurchaser, confess that their righteous acts are like a soiled garment, and compare themselves to clay in the hands of a Potter. They plead that Jehovah look upon Zion’s desolation and not hold back forever. Jehovah answered by restoring them in 537 B.C.E., and the chapter teaches Christians today about divine discipline, free will, forgiveness, and the need for humble confession in prayer.'
     }
   };
 
@@ -45959,6 +45964,314 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s prophecy serves as a powerful reminder that bearing the name of Jehovah is both an awesome privilege and a great responsibility, and that true Christians today love the name of Jehovah more than their own lives, as Isaiah 56:6 and Hebrews 6:10 show. They are loath to do anything that could possibly bring reproach upon that sacred name, and they respond to God’s loyal love by remaining loyal to him, praying that his name be sanctified, as Matthew 6:9 says.',
       scriptures: ['Isaiah 56:6', 'Hebrews 6:10', 'Matthew 6:9']
+    },
+    {
+      id: 'ip2-ch25-discipline-purpose', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What is the purpose of divine discipline, according to Hebrews 12:11?',
+      options: [
+        'It proves that the one disciplined has been rejected and will never be restored.',
+        'It shows that Jehovah has abandoned the sinner, so that no restoration follows.',
+        'It replaces the need for repentance, since suffering itself cleanses the sinner.',
+        'It yields peaceable fruit, namely, righteousness, to those who are trained by it.',
+        'It serves only to satisfy justice, so that no benefit at all comes to the one punished.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the destruction of Jerusalem and her temple in 607 B.C.E. was discipline from Jehovah, an expression of his extreme disapproval, and that the disobedient nation of Judah deserved the severe punishment, yet Jehovah did not intend that the Jews be exterminated. The book cites the apostle Paul’s words that no discipline seems for the present to be joyous, but grievous, yet afterward to those who have been trained by it it yields peaceable fruit, namely, righteousness, as Hebrews 12:11 says. The prophecy suggests that at least some of the former inhabitants of Judah would respond well to the discipline, repenting and being healed, as Isaiah 57:18 and Ezekiel 18:23 indicate.',
+      scriptures: ['Hebrews 12:11', 'Isaiah 57:18', 'Ezekiel 18:23']
+    },
+    {
+      id: 'ip2-ch25-abode-holiness', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What does Isaiah ask Jehovah to do at the opening of his prayer of repentance?',
+      options: [
+        'To look from heaven and see out of his lofty abode of holiness and beauty.',
+        'To destroy the Babylonians, who had defiled the temple and slain the priests.',
+        'To remember the covenant with Abraham and forget the sins of the nation.',
+        'To send his angel to Babylon and bring the exiles back to the land at once.',
+        'To remember the offerings that the priests had made in the temple before it fell.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah prays to Jehovah: “Look from heaven and see out of your lofty abode of holiness and beauty,” and that the prophet is speaking of the spiritual heavens, where Jehovah and his invisible spirit creatures dwell. Expressing the thoughts of the Jews in exile, Isaiah continues by asking where Jehovah’s zeal and full might are, the commotion of his inward parts and his mercies, as Isaiah 63:15 records, for Jehovah had held back his power and controlled his deep feelings toward his people. Yet Jehovah is the Father of the Jewish nation, and he has greater compassion than Abraham or Jacob would have, as Psalm 27:10 indicates.',
+      scriptures: ['Isaiah 63:15', 'Psalm 27:10']
+    },
+    {
+      id: 'ip2-ch25-our-father', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'How does Isaiah express the nation’s confidence in Jehovah at Isaiah 63:16?',
+      options: [
+        'By asking Jehovah to send Moses and Aaron to lead the people out of Babylon.',
+        'By reminding Jehovah that the temple had been dedicated in the days of Solomon.',
+        'By saying that Abraham and Jacob would surely receive their offspring back again to the land.',
+        'By declaring that the nation has kept the Law and deserves to be restored.',
+        'By saying: “You, O Jehovah, are our Father. Our Repurchaser of long ago is your name.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah is the Father of the Jewish nation, for Abraham and Israel, or Jacob, were their natural forefathers, but if these were restored to life they might be inclined to reject their apostate offspring, whereas Jehovah has greater compassion, as Psalm 27:10 says. Isaiah gratefully declares: “You, O Jehovah, are our Father. Our Repurchaser of long ago is your name,” as Isaiah 63:16 records.',
+      scriptures: ['Isaiah 63:16', 'Psalm 27:10']
+    },
+    {
+      id: 'ip2-ch25-wander-ways', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'In what sense does Jehovah make his people wander from his ways?',
+      options: [
+        'He permits the nations to oppress them, so that they learn to rely on his power.',
+        'He sends false prophets to mislead them, so that they learn to hate idolatry.',
+        'He allows them to use their free will, even though they may choose to rebel against him.',
+        'He hardens their hearts directly, so that they cannot repent even if they sincerely wished to.',
+        'He removes his spirit from them, so that they are left without any guidance at all.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah prays that Jehovah will again turn his attention to his servants, asking why he keeps making them wander from his ways, as Isaiah 63:17 records, and that Jehovah is not responsible for the hardness of their hearts. Rather, he allows it, so that in their despair the Jews lament that Jehovah gave them such freedom, as Exodus 4:21 and Nehemiah 9:16 show. The book explains that God does not deal with humans in that way, for we are free moral agents and Jehovah allows us to decide for ourselves whether to obey him, as Deuteronomy 30:15-19 says, and he wants worship that stems from hearts and minds motivated by genuine love, as 2 Chronicles 36:14-21 indicates.',
+      scriptures: ['Isaiah 63:17', 'Deuteronomy 30:15-19', '2 Chronicles 36:14-21']
+    },
+    {
+      id: 'ip2-ch25-sanctuary-stamped', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What did the Jews confess about their sanctuary at Isaiah 63:18, 19?',
+      options: [
+        'That the Babylonians had respected it and had carried its vessels to a safe place.',
+        'That the sanctuary had been enlarged by the kings of Judah before the exile began.',
+        'That their adversaries had stamped it down, as if Jehovah had never ruled over them.',
+        'That it had been rebuilt by the returning exiles and was more beautiful than before in every way.',
+        'That the priests had abandoned it and had fled to Egypt to escape the Babylonians.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah prophetically states that for a little while Jehovah’s holy people had possession, but that their own adversaries stamped down his sanctuary, so that they became for a long time as those over whom he did not rule, as those upon whom his name had not been called, as Isaiah 63:18, 19 records. Jehovah’s people had possession of his sanctuary for a while, and then Jehovah allowed it to be destroyed and his nation to be taken into exile, so that it was as if there had been no covenant between him and the offspring of Abraham.',
+      scriptures: ['Isaiah 63:18, 19']
+    },
+    {
+      id: 'ip2-ch25-rip-heavens', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What vain wish do the captive Jews express at Isaiah 64:1, 2?',
+      options: [
+        'That the temple would be rebuilt before the seventy years of exile had ended.',
+        'That the Babylonians would soon release them so that they could rebuild the temple.',
+        'That the nations around Babylon would rise up and overthrow the city in one night.',
+        'That Jehovah had ripped the heavens apart and come down to make his name known.',
+        'That the prophets would tell them how long the exile was going to last for them.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the captive Jews cry out in their hopelessness: “O if only you had ripped the heavens apart, that you had come down, that on account of you the very mountains had quaked,” as Isaiah 64:1, 2 records. The book explains that Jehovah does indeed have the power to save, for he could have come down and fought for his people, ripping apart heavenlike governmental systems and breaking up mountainlike empires, making his name known by showing his fiery zeal. Isaiah recounts that when Jehovah did fear-inspiring things for which they could not hope, he came down and the mountains themselves quaked, as Isaiah 64:3 says, yet the unfaithful Jews of Isaiah’s time had no right to expect him to act in such a way for their benefit.',
+      scriptures: ['Isaiah 64:1, 2', 'Isaiah 64:3']
+    },
+    {
+      id: 'ip2-ch25-no-other-god', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'How is Jehovah different from the false gods of the nations, according to Isaiah 64:4?',
+      options: [
+        'He acts for the one who keeps in expectation of him, which false gods never do.',
+        'He demands sacrifices, while the gods of the nations ask only for songs of praise.',
+        'He reveals his will through dreams, while the other gods speak through the priests.',
+        'He allows his worshipers to be tested, while the false gods protect their own.',
+        'He lives in temples made by human hands, whereas the false gods live in the sky.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that false gods perform no powerful acts of salvation for their worshipers, and that Isaiah writes: “From time long ago none have heard, nor have any given ear, nor has an eye itself seen a God, except you, that acts for the one that keeps in expectation of him,” as Isaiah 64:4, 5a records. Jehovah alone is the rewarder of those earnestly seeking him, as Hebrews 11:6 says, and he acts to protect those doing righteousness and those remembering him, as Isaiah 30:18 indicates. However, the Jews had not acted in that way, for Isaiah says to Jehovah that he became indignant while they kept sinning, as Isaiah 64:5b records.',
+      scriptures: ['Isaiah 64:4, 5a', 'Hebrews 11:6', 'Isaiah 30:18']
+    },
+    {
+      id: 'ip2-ch25-patient-expectation', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What must repentant Jews do while waiting for release from Babylon, and what lesson is there for us?',
+      options: [
+        'They must appoint a new high priest, since the line of Aaron had been broken.',
+        'They must return to Jerusalem at once, since the exile has already ended for them.',
+        'They must be patient, for Jehovah will not change his timetable of liberation.',
+        'They must send petitions to the Persian court, asking that the decree be issued.',
+        'They must rebuild the temple wherever they are, so that worship can continue.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jews cannot undo the past, but that if they repent and return to pure worship they can hope for forgiveness and future blessings, and that Jehovah will reward repentant ones in his due time by releasing them from Babylonian captivity. Still, they need to be patient, for despite their repentance Jehovah will not change his timetable, and if they keep alert and are responsive to his will, they are assured of eventual liberation. Similarly, Christians today patiently keep in expectation of Jehovah, as 2 Peter 3:11, 12 urges, and they take to heart Paul’s words that we should not give up in doing what is fine, for in due season we shall reap if we do not tire out, as Galatians 6:9 says.',
+      scriptures: ['2 Peter 3:11, 12', 'Galatians 6:9']
+    },
+    {
+      id: 'ip2-ch25-unclean-garment', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'To what does Isaiah compare the nation’s acts of righteousness at Isaiah 64:6?',
+      options: [
+        'To the ashes that a mourner puts on his head when he hears of a disaster.',
+        'To a garment for periods of menstruation, since the people were still imperfect.',
+        'To fine linen that has been washed white and spread out in the sun to dry.',
+        'To the gold of the temple, which had been carried off by the Babylonian soldiers.',
+        'To the cedars of Lebanon, which had been cut down to build the palace of the king.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s prophetic prayer expresses sincere recognition of the nation’s inability to save itself, for the prophet says that they become like someone unclean, all of them, and that all their acts of righteousness are like a garment for periods of menstruation, so that they fade away like leafage and their errors carry them away like a wind, as Isaiah 64:6 records. The book explains that by the end of the exile repentant Jews may have turned to Jehovah with acts of righteousness, but they are still imperfect, and their good deeds are no better than soiled garments when it comes to atonement for sins, for Jehovah’s forgiveness is an undeserved gift motivated by his mercy, as Romans 3:23, 24 says.',
+      scriptures: ['Isaiah 64:6', 'Romans 3:23, 24']
+    },
+    {
+      id: 'ip2-ch25-no-one-calling', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What unhealthy spiritual condition did Isaiah see among most of the Jews in exile?',
+      options: [
+        'The people were offering too many sacrifices, so that the altar could not hold them.',
+        'No one was calling upon Jehovah’s name, and no one was rousing himself to lay hold of him.',
+        'The people were offering sacrifices to the gods of Babylon in their own homes.',
+        'The priests had stopped reading the Law, so that the people forgot its commands.',
+        'The elders had begun to keep the Sabbath on a different day from the one required by the Law.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prophet prays: “There is no one calling upon your name, no one rousing himself to lay hold on you,” as Isaiah 64:7 records, and that the spiritual condition of the nation was abysmal. The people had not been calling upon God’s name in prayer, and while no longer guilty of the gross sin of idolatry, they were evidently negligent in their worship. Perhaps some felt unworthy to address Jehovah in prayer, while others went about their daily routine without taking him into account. Of course, there were such individuals as Daniel, Hananiah, Mishael, Azariah, and Ezekiel among the exiles, and these are fine examples of faith, as Hebrews 11:33, 34 says.',
+      scriptures: ['Isaiah 64:7', 'Hebrews 11:33, 34']
+    },
+    {
+      id: 'ip2-ch25-clay-potter', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'How does Isaiah describe the willingness of repentant Jews to be shaped by Jehovah?',
+      options: [
+        'They are the stones of the temple, and Jehovah is the builder who sets them in place.',
+        'They are the clay, and the priests are the potters who shape them for service.',
+        'They are the sheep of the flock, and Jehovah is the shepherd who leads them home.',
+        'They are the branches of the vine, and Jehovah is the farmer who prunes them.',
+        'They are the clay, and Jehovah is the Potter, all of them the work of his hand.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that repentant Jews are willing to change, and that representing them, Isaiah prays: “Now, O Jehovah, you are our Father. We are the clay, and you are our Potter; and all of us are the work of your hand,” as Isaiah 64:8 records. These words acknowledge Jehovah’s authority as Father, or Life-Giver, as Job 10:9 shows, and Jews who repent are compared to malleable clay, for those who respond to Jehovah’s discipline can be shaped in harmony with God’s standards, but only if Jehovah, the Potter, extends forgiveness. Hence Isaiah twice appeals to him not to be indignant to the extreme and to remember that the Jews are his people, as Isaiah 64:9 says.',
+      scriptures: ['Isaiah 64:8', 'Job 10:9', 'Isaiah 64:9']
+    },
+    {
+      id: 'ip2-ch25-holy-cities-wilderness', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What does Isaiah’s prayer say about the condition of Zion during the exile?',
+      options: [
+        'The holy cities have been filled with foreigners who worship at the high places.',
+        'The holy cities have become a wilderness, and the house of holiness has been burned.',
+        'The cities have been repopulated by foreigners, and the temple has been repaired.',
+        'The land has been restored to its former beauty, though the people still remain in exile.',
+        'The temple has been converted into a palace for the governor of the Persian king.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that during the exile the Jews endured much more than mere captivity in a pagan land, for the desolate condition of Jerusalem and her temple brought reproach upon them and their God. Isaiah’s prayer recounts that the holy cities have become a wilderness, that Zion itself has become a sheer wilderness and Jerusalem a desolate waste, and that the house of holiness and beauty in which their forefathers praised Jehovah has become something for burning in the fire, as Isaiah 64:10, 11 records.',
+      scriptures: ['Isaiah 64:10, 11']
+    },
+    {
+      id: 'ip2-ch25-warning-kings', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'How had Jehovah warned of the destruction that came upon Jerusalem?',
+      options: [
+        'He said that if the people served other gods, the temple would become heaps of ruins.',
+        'He warned that the temple would be destroyed only if the priests accepted bribes.',
+        'He said that the temple would be spared if the people kept the festivals faithfully.',
+        'He said that the city would be spared for the sake of the righteous men living in it at the time.',
+        'He told the prophets that the Babylonians would come, but that the city would stand.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that about 420 years before the destruction of Jerusalem, Jehovah warned his people that if they turned away from his commandments and served other gods, he would cut them off from upon the surface of the ground and the beautiful temple would become heaps of ruins, as 1 Kings 9:6-9 records. The book notes that Jehovah found delight in the land he had given his people, the magnificent temple built in his honor, and the sacrifices made to him, but that loyalty and obedience are more important than material things, even sacrifices, as the prophet Samuel said to King Saul: “To obey is better than a sacrifice,” as 1 Samuel 15:22 states.',
+      scriptures: ['1 Kings 9:6-9', '1 Samuel 15:22']
+    },
+    {
+      id: 'ip2-ch25-final-plea', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'How does Isaiah end his prophetic prayer, and how was the plea answered?',
+      options: [
+        'He asks Jehovah to forgive the priests only, and the rest of the people perished.',
+        'He asks Jehovah to remain quiet, and in 537 B.C.E. Jehovah allowed them to stay.',
+        'He asks Jehovah to send a king from David’s line, and Zerubbabel was appointed.',
+        'He asks Jehovah to destroy Babylon quickly, and the city fell within a few months of the prayer.',
+        'He asks Jehovah not to stay still, and in 537 B.C.E. Jehovah brought them back home.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that on behalf of the exiled Jews Isaiah pleads: “In the face of these things will you continue keeping yourself in check, O Jehovah? Will you stay still and let us be afflicted to the extreme?” as Isaiah 64:12 records. As the situation turns out, Jehovah does indeed forgive his people, and in 537 B.C.E. he brings them back to their land so that they can resume pure worship there, as Joel 2:13 indicates. Centuries later, however, Jerusalem and her temple were once again destroyed, and God’s covenant nation was finally rejected because the people had drifted away from his commandments and had rejected the Messiah, as John 1:11 and 3:19, 20 show, so he replaced Israel with a spiritual nation, the Israel of God, as Galatians 6:16 and 1 Peter 2:9 say.',
+      scriptures: ['Isaiah 64:12', 'Joel 2:13', 'John 1:11', 'Galatians 6:16']
+    },
+    {
+      id: 'ip2-ch25-ready-to-forgive', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What does the Bible teach regarding Jehovah’s forgiveness?',
+      options: [
+        'He is good and ready to forgive, but only those who repent and turn around are pardoned.',
+        'He forgives only the sins committed before baptism, and not those committed after it by anyone.',
+        'He requires that the sinner perform a work of penance before any pardon is given.',
+        'He forgives every sin automatically, so that repentance is not really necessary.',
+        'He forgives those who bring the proper sacrifice, whatever their attitude may be.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that important lessons can be learned from what happened to Israel, for we see that Jehovah is good and ready to forgive, as Psalm 86:5 says, and that as imperfect creatures we depend on his mercy and forgiveness to receive salvation, for no works of ours can help us to earn these blessings. However, Jehovah does not extend forgiveness indiscriminately, for only those who repent of their sins and turn around are in line for divine pardon, as Acts 3:19 indicates.',
+      scriptures: ['Psalm 86:5', 'Acts 3:19']
+    },
+    {
+      id: 'ip2-ch25-hearer-of-prayer-25', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What do we learn about prayer from Isaiah’s prayer of repentance?',
+      options: [
+        'Jehovah is the Hearer of prayer, and a prayer of repentance includes humble confession.',
+        'Prayers should mention only joyful things, since confession makes Jehovah angry.',
+        'Prayers are heard only when they are offered in the temple at Jerusalem by one of the priests.',
+        'Prayers must be repeated many times before Jehovah will pay attention to them.',
+        'Jehovah hears only the prayers that are spoken loudly in the congregation.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we learn that Jehovah is keenly interested in our thoughts and feelings when we express them in prayer to him, for he is the Hearer of prayer, as Psalm 65:2, 3 says, and the apostle Peter assures us that the eyes of Jehovah are upon the righteous ones and his ears are toward their supplication, as 1 Peter 3:12 records. Further, we learn that a prayer of repentance must include a humble confession of sins, as Proverbs 28:13 indicates, though this does not mean that we can presume on God’s mercy, for the Bible warns Christians not to accept the undeserved kindness of God and miss its purpose, as 2 Corinthians 6:1 says.',
+      scriptures: ['Psalm 65:2, 3', '1 Peter 3:12', 'Proverbs 28:13', '2 Corinthians 6:1']
+    },
+    {
+      id: 'ip2-ch25-patience-purpose', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'Why does Jehovah exercise patience toward sinful humans?',
+      options: [
+        'Because the prayers of the righteous ones prevent him from executing judgment.',
+        'Because he does not desire any to be destroyed but desires all to attain to repentance.',
+        'Because he is waiting for the number of the 144,000 to be completed first.',
+        'Because he has promised never to bring destruction upon any human being again.',
+        'Because he is unable to punish the wicked until the angels have gathered them all together.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we learn the purpose of God’s patience toward his sinful people, for the apostle Peter explained that Jehovah is patient because he does not desire any to be destroyed but desires all to attain to repentance, as 2 Peter 3:9 says. Nevertheless, those who persistently abuse God’s patience will eventually be punished, for Jehovah will render to each one according to his works, everlasting life to those seeking glory and honor by endurance in good work, but wrath and anger to those who disobey the truth, as Romans 2:6-8 records.',
+      scriptures: ['2 Peter 3:9', 'Romans 2:6-8']
+    },
+    {
+      id: 'ip2-ch25-unchanging-qualities', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'What qualities will Jehovah always display, since he does not change?',
+      options: [
+        'He is distant and silent, allowing mankind to find its own way without guidance.',
+        'He is patient but forgetful, so that past mercies are not remembered by him.',
+        'He is unpredictable, so that no one can ever know what he will do in any situation at all.',
+        'He is merciful and gracious, slow to anger, and abundant in loving-kindness and truth.',
+        'He is strict and severe, punishing every error without any allowance for weakness.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that this is the way God dealt with ancient Israel, and that our relationship with Jehovah today is governed by the same principles because he does not change. While not holding back deserved punishment, he will always be Jehovah, a God merciful and gracious, slow to anger and abundant in loving-kindness and truth, preserving loving-kindness for thousands, pardoning error and transgression and sin, as Exodus 34:6, 7 records.',
+      scriptures: ['Exodus 34:6, 7']
+    },
+    {
+      id: 'ip2-ch25-daniel-prayer', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'How did the prophet Daniel pray on behalf of the Jewish nation in Babylon?',
+      options: [
+        'He wrote a letter to the king of Babylon asking that the exiles be set free at once.',
+        'He traveled to Jerusalem to pray in the ruins of the temple that the Babylonians had destroyed.',
+        'He called the elders together and asked them to offer sacrifices for the nation.',
+        'He sent a letter to Jerusalem asking the priests to pray on his behalf there.',
+        'He set his face to seek Jehovah with prayer, entreaties, fasting, sackcloth, and ashes.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in the box on page 362 that the prophet Daniel lived in Babylon throughout the 70-year period of Jewish captivity, and that sometime during the 68th year of the exile he discerned from Jeremiah’s prophecy that Israel’s sojourn was nearing its end, as Jeremiah 25:11, 29:10, and Daniel 9:1, 2 show. Daniel turned to Jehovah in a prayer of repentance on behalf of the entire nation, saying that he set his face to Jehovah the true God in order to seek him with prayer and with entreaties, with fasting and sackcloth and ashes, as Daniel 9:3, 4 records.',
+      scriptures: ['Jeremiah 25:11', 'Daniel 9:1, 2', 'Daniel 9:3, 4']
+    },
+    {
+      id: 'ip2-ch25-eye-has-not-seen', topic: 'bible', src: 'ip-2-ch25',
+      stem: 'To what does Paul apply Isaiah’s words “Eye has not seen” at 1 Corinthians 2:9?',
+      options: [
+        'To the earthly paradise, which no human has yet seen with his own eyes.',
+        'To the heavenly inheritance that awaits the 144,000 after their resurrection.',
+        'To the new scrolls that will be opened during the thousand-year reign of Christ upon the earth.',
+        'To the resurrection of the dead, which will take place during the Millennium.',
+        'To blessings already enjoyed by first-century Christians, such as spiritual enlightenment.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in the box on page 366 that in his letter to the Corinthians the apostle Paul quoted the book of Isaiah when he wrote that eye has not seen and ear has not heard, neither have there been conceived in the heart of man the things that God has prepared for those who love him, as 1 Corinthians 2:9 records. Neither Paul’s statement nor the expressions of Isaiah refer to the things Jehovah has prepared in a heavenly inheritance or in a future earthly paradise, for Paul is applying Isaiah’s words to the blessings already being enjoyed by Christians in the first century, such as understanding the deeper things of God and receiving spiritual enlightenment from Jehovah.',
+      scriptures: ['1 Corinthians 2:9']
+    },
+    {
+      id: 'ip2-ch25-living-accept-discipline', topic: 'living', src: 'ip-2-ch25',
+      stem: 'How should a Christian respond when he receives discipline from Jehovah?',
+      options: [
+        'He should ignore it, since discipline is meant only for the wicked of the earth.',
+        'He should withdraw from the congregation until the discipline has been lifted.',
+        'He should ask the elders to transfer the discipline to someone else in the congregation.',
+        'He should accept it as training, repent, and be healed rather than resenting it.',
+        'He should tell others in the congregation how unfairly he has been treated.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the disobedient nation of Judah deserved the severe punishment that came in 607 B.C.E., and that the prophecy of Isaiah suggests that at least some of the former inhabitants of Judah would respond well to the discipline. The book asks whether they would hate Jehovah’s discipline, as Psalm 50:16, 17 warns against, or whether they would accept it as training, repent, and be healed, as Isaiah 57:18 and Ezekiel 18:23 indicate. Paul adds that discipline afterwards yields peaceable fruit, namely, righteousness, to those who have been trained by it, as Hebrews 12:11 says.',
+      scriptures: ['Psalm 50:16, 17', 'Isaiah 57:18', 'Hebrews 12:11']
+    },
+    {
+      id: 'ip2-ch25-living-humble-confession', topic: 'living', src: 'ip-2-ch25',
+      stem: 'What must a prayer of repentance include, and what must it avoid?',
+      options: [
+        'It must be offered only by the elders, since they represent the congregation.',
+        'It must include a promise of material gifts to the congregation as compensation.',
+        'It must include humble confession of sins, without presuming on God’s mercy.',
+        'It must be offered in the temple, since private prayer is not heard by God.',
+        'It must avoid mentioning specific wrongs, so as not to embarrass the one praying.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we learn that a prayer of repentance must include a humble confession of sins, as Proverbs 28:13 indicates, and that Jehovah is the Hearer of prayer who is keenly interested in our thoughts and feelings, as Psalm 65:2, 3 says. This does not mean, though, that we can presume on God’s mercy, for the Bible warns Christians not to accept the undeserved kindness of God and miss its purpose, as 2 Corinthians 6:1 says, and only those who repent of their sins and turn around are in line for divine pardon, as Acts 3:19 shows.',
+      scriptures: ['Proverbs 28:13', 'Psalm 65:2, 3', '2 Corinthians 6:1', 'Acts 3:19']
     }
   ];
 
