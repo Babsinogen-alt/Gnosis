@@ -2642,6 +2642,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 14, pp. 201-212', title: 'Jehovah Exalts His Messianic Servant',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001034',
       summary: 'Isaiah 52:13–53:12 paints a detailed portrait of the Messiah: a servant who acts with insight, is disfigured and despised, carries the sicknesses and sins of others, is pierced for their transgressions, stays silent before his accusers, is buried with the rich, and is finally exalted. Philip used these words to tell the Ethiopian eunuch the good news about Jesus, and the historical record of Jesus’ life identifies him unmistakably as the Servant whom Jehovah exalts.'
+    },
+    'ip-2-ch15': {
+      pub: 'ip', ref: 'Volume II, chapter 15, pp. 214-231', title: 'The Barren Woman Rejoices',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001035',
+      summary: 'Isaiah chapter 54 addresses Jerusalem as a barren woman who comes to have many sons. The apostle Paul shows that the “woman” is “Jerusalem above,” Jehovah’s heavenly organization, which rejoiced when it produced the promised Seed and then gathered 144,000 anointed sons and a great crowd of other sheep. Jehovah disciplines for but a moment but shows loving-kindness to time indefinite, and he promises that no weapon formed against his people will succeed.'
     }
   };
 
@@ -42171,6 +42176,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:10, 11 Jehovah set Jesus’ soul as “a guilt offering,” so that when Jesus ascended back to heaven he entered Jehovah’s presence bearing the merit of his sacrificed human life as a guilt offering, and Jehovah was pleased to accept it in behalf of all mankind, as Hebrews 9:24 and Hebrews 10:5-14 show. By means of his guilt offering Jesus acquired “offspring,” for as “Eternal Father” he is able to give eternal life to those who exercise faith in his shed blood, as Isaiah 9:6 indicates.',
       scriptures: ['Isaiah 53:10, 11', 'Hebrews 9:24', 'Hebrews 10:5-14', 'Isaiah 9:6']
+    },
+    {
+      id: 'ip2-ch15-barren-woman', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'Why does Isaiah chapter 54 address Jerusalem as a barren woman?',
+      options: [
+        'Because Jerusalem had no walls and no gates, so she could not protect her people.',
+        'Because the city had been destroyed by an earthquake and left without inhabitants.',
+        'Because the prophets often compared Jerusalem to a widow who had never married at all.',
+        'Because Jehovah pictures his people as his wife and foretells her joy at many sons.',
+        'Because the returning exiles were mostly women, since the men had died in Babylon.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jerusalem is there addressed as if she were a barren woman who comes to know the great joy of having many children, and that by picturing his ancient people collectively as his wife, Jehovah shows his tender feelings toward them. The book adds that this chapter helps us to unravel a crucial aspect of what the Bible calls a “sacred secret,” and that the identity of the “woman” and her experiences shed important light on pure worship today, as Romans 16:25, 26 shows.',
+      scriptures: ['Romans 16:25, 26']
+    },
+    {
+      id: 'ip2-ch15-cry-out', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What does Jehovah tell the barren woman at Isaiah 54:1, and on what basis?',
+      options: [
+        'To wait quietly, because her sons will return only after the seventy years are over.',
+        'To cry out joyfully, because the sons of the desolated one will be more numerous.',
+        'To build a house for herself, because she will never again be a wife or a mother.',
+        'To mourn for her children, because they have been carried off to a distant land.',
+        'To go up to the temple, because her sons will be counted there when they return.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah 54:1 opens on a happy note, calling on the barren woman who did not give birth to cry out joyfully and become cheerful with a joyful outcry, for the sons of the desolated one would be more numerous than the sons of the woman with a husbandly owner. At that time Jerusalem would still be lying desolate, and from a human standpoint there would seem to be no hope that she would ever again be populated, just as a barren woman could not normally hope to bear children in her old age, but this woman had a great blessing in her future, for she would become fertile and again teem with sons, or inhabitants.',
+      scriptures: ['Isaiah 54:1']
+    },
+    {
+      id: 'ip2-ch15-paul-identifies', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'How does the apostle Paul show that the “woman” of Isaiah 54 is more than earthly Jerusalem?',
+      options: [
+        'He says that the woman is the nation of Israel, which will be restored in the last days.',
+        'He says that the woman is the city of Jerusalem rebuilt after the Babylonian exile.',
+        'He says that the woman is the Christian congregation of the first century only.',
+        'He says that the woman is Sarah herself, restored to life in the resurrection.',
+        'He says that “Jerusalem above” is free and is our mother, God’s heavenly organization.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah may not have known it, but his prophecy would have more than one fulfillment, and that the apostle Paul quotes from Isaiah chapter 54 and explains that the “woman” signifies something far more important than the earthly city of Jerusalem, for he writes that “the Jerusalem above is free, and she is our mother,” as Galatians 4:26 reads. That Jerusalem is clearly not the city in the Promised Land, which is earthly, but is God’s heavenly “woman,” his organization of mighty spirit creatures.',
+      scriptures: ['Galatians 4:26']
+    },
+    {
+      id: 'ip2-ch15-family-picture', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'In Paul’s prophetic picture of Abraham’s family, whom does Hagar represent?',
+      options: [
+        'The angels who announced the birth of the promised Seed to the shepherds.',
+        'The great crowd of other sheep, who are the companions of the anointed today.',
+        'The heavenly organization of spirit creatures that is called “Jerusalem above.”',
+        'Earthly Jerusalem, where the Law covenant held its adherents as slaves to sin.',
+        'The anointed brothers of Christ, who are adopted as spiritual sons of God.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains that Hagar, Abraham’s secondary wife, or concubine, was a slave, and that she aptly pictures earthly Jerusalem, where the Mosaic Law code held sway, exposing all of its adherents as slaves to sin and death. Paul said that “Hagar means Sinai, a mountain in Arabia,” because the Law covenant was established there, as Galatians 3:10, 13 and Galatians 4:25 show, and the book notes that the whole family of Abraham serves as a symbolic drama, as Galatians 4:22-31 states.',
+      scriptures: ['Galatians 4:22-31', 'Galatians 3:10, 13', 'Galatians 4:25']
+    },
+    {
+      id: 'ip2-ch15-heavenly-barrenness', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'In what sense did God’s heavenly organization undergo a long period of barrenness?',
+      options: [
+        'She was inactive because Jehovah had given all authority to the nation of Israel.',
+        'She was hidden from the prophets, who knew nothing of a heavenly organization.',
+        'She waited many centuries after Eden before producing the promised Seed.',
+        'She ceased to exist during the years when Israel was captive in Egypt.',
+        'She had no spirit creatures to serve her until the angels were created in 1914.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after decades of barrenness Sarah bore Isaac when she was 90 years old, and that similarly Jehovah’s heavenly organization went through a long period of barrenness. Way back in Eden Jehovah promised that his “woman” would produce the “seed,” as Genesis 3:15 records, and over 2,000 years later Jehovah made his covenant with Abraham regarding the Seed of promise, but God’s heavenly “woman” had to wait many more centuries before producing that Seed. Still, the time came when the children of this once barren woman were more numerous than those of fleshly Israel, and the illustration helps us see why the angels were so eager to witness the arrival of the foretold Seed, as 1 Peter 1:12 shows.',
+      scriptures: ['Genesis 3:15', '1 Peter 1:12']
+    },
+    {
+      id: 'ip2-ch15-29ce-anointing', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'When did “Jerusalem above” first have occasion to rejoice at Isaiah 54:1, and why?',
+      options: [
+        'At Pentecost 33 C.E., when about 120 disciples were anointed in the upper room.',
+        'In 1914, when the Messianic Kingdom was born in heaven, as Revelation 12 shows.',
+        'In 29 C.E., when Jesus was begotten with holy spirit and acknowledged as God’s Son.',
+        'At Jesus’ birth in Bethlehem, when the angels sang before the shepherds in the fields.',
+        'In 537 B.C.E., when the exiles returned and the city of Jerusalem was rebuilt.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus’ birth as a human child was certainly an occasion for rejoicing among the angels, as Luke 2:9-14 shows, but that this was not the event foretold at Isaiah 54:1. Only when Jesus was begotten with holy spirit in 29 C.E. did he become a spiritual son of “Jerusalem above,” publicly acknowledged by God himself as his “Son, the beloved,” as Mark 1:10, 11 and Hebrews 1:5 and Hebrews 5:4, 5 record. It was then that God’s heavenly “woman” had cause for rejoicing, for at last she had produced the promised Seed, and her centuries of barrenness were over.',
+      scriptures: ['Luke 2:9-14', 'Isaiah 54:1', 'Mark 1:10, 11', 'Hebrews 1:5', 'Hebrews 5:4, 5']
+    },
+    {
+      id: 'ip2-ch15-pentecost-33', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'How did “Jerusalem above” begin to produce more spiritual sons after Jesus’ resurrection?',
+      options: [
+        'At Pentecost 33 C.E., about 120 were anointed, and 3,000 more were added that day.',
+        'When Jesus ascended to heaven, all his followers were anointed at the same hour.',
+        'When the good news reached the Gentiles, the whole household of Cornelius was anointed.',
+        'At the Passover of 33 C.E., the apostles were anointed before the crowds arrived.',
+        'When the temple curtain was torn, every worshiper in Jerusalem received the spirit.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after Jesus’ death and subsequent resurrection, God’s heavenly “woman” rejoiced to receive this favored Son back as “the firstborn from the dead,” as Colossians 1:18 calls him. Then she began to produce more spiritual sons, for at Pentecost 33 C.E. about 120 of Jesus’ followers were anointed with holy spirit and adopted as Christ’s joint heirs, as John 1:12 and Acts 1:13-15 and Acts 2:1-4 show, and later that day a further 3,000 were added, as Acts 2:41 records, which is why Romans 8:14-16 speaks of being led by God’s spirit as sons.',
+      scriptures: ['Colossians 1:18', 'John 1:12', 'Acts 1:13-15', 'Acts 2:1-4', 'Acts 2:41', 'Romans 8:14-16']
+    },
+    {
+      id: 'ip2-ch15-tent-spacious', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What did it mean for the woman to “make the place of your tent more spacious”?',
+      options: [
+        'She had to leave her family and travel to a distant land to find pasture.',
+        'She had to enlarge her home for a growing family, which was happy, busy work.',
+        'She had to hire servants, since she could no longer care for her many children.',
+        'She had to sell her tent and buy a house of stone inside the city walls.',
+        'She had to move to a larger house because her old one had been burned down.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 54:2-4 Jerusalem is addressed as if she were a wife and mother dwelling in tents, just like Sarah, and that when blessed with a growing family it is time for such a mother to see to the expansion of her home, putting up longer tent cloths and cords and securing the tent pins in their new positions. This is happy work for her, and at such a busy time she may easily forget the years she spent wondering anxiously whether she would ever bear children to carry on the family line.',
+      scriptures: ['Isaiah 54:2-4']
+    },
+    {
+      id: 'ip2-ch15-1919-growth', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What blessing have the anointed on earth experienced since 1919?',
+      options: [
+        'They were relieved of the preaching work so that they could study the prophets.',
+        'They were taken to heaven in 1919 so that they could rule with Christ over the earth.',
+        'They were granted a thousand years of peace before the beginning of the Millennium.',
+        'They were given a new earthly temple in Jerusalem in which to offer sacrifices.',
+        'Their offspring flourished, and they spread into many lands to gather fellow sons.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that earthly Jerusalem was blessed with a time of renewal after the Babylonian exile, but that “Jerusalem above” has been even more blessed, for particularly since 1919 her anointed offspring have flourished in their newly restored spiritual condition, as Isaiah 61:4 and Isaiah 66:8 show. They took possession of nations in that they spread abroad into many lands to seek out all those who would join their spiritual family, and as a result explosive growth occurred in the gathering of the anointed sons, whose final number of 144,000 appeared to be filled sometime in the mid-1930’s, as Revelation 14:3 indicates.',
+      scriptures: ['Isaiah 61:4', 'Isaiah 66:8', 'Revelation 14:3']
+    },
+    {
+      id: 'ip2-ch15-other-sheep', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'Who have been gathered into the congregation since the preaching work stopped focusing on the anointed?',
+      options: [
+        'The kings of the earth, who submitted to Christ after the first world war ended.',
+        'The natural Jews, who were restored to their land and to the temple worship.',
+        'A great crowd of “other sheep,” who now number well into the millions today.',
+        'The twelve tribes of Israel, who were sealed one by one during the 1930’s.',
+        'The angels, who were sent to the earth to serve alongside the anointed remnant.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus himself foretold that besides his “little flock” of anointed brothers he would have “other sheep” that must be brought into the sheepfold of true Christians, as Luke 12:32 and John 10:16 show, and that though not among the anointed sons of “Jerusalem above,” these faithful companions fill an important and long-prophesied role, as Zechariah 8:23 indicates. From the 1930’s until today a “great crowd” of them have been gathered, resulting in unprecedented expansion of the Christian congregation, as Revelation 7:9, 10 foretold, and today that great crowd numbers well into the millions.',
+      scriptures: ['Luke 12:32', 'John 10:16', 'Zechariah 8:23', 'Revelation 7:9, 10']
+    },
+    {
+      id: 'ip2-ch15-family-symbols', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'Why can it be said that God’s heavenly “woman” suffered shame and reproach?',
+      options: [
+        'Because she was rejected by the nations when they refused to worship Jehovah.',
+        'Because she suffers when her anointed offspring on earth suffer under attack.',
+        'Because she had no part in producing the promised Seed until the year 1914.',
+        'Because some of the angels who make up that organization sinned and left heaven.',
+        'Because she was hidden from mankind until the time of the end, when she appeared.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after reading Isaiah 54:4 we may wonder how an organization of perfect spirit creatures has ever suffered shame or reproach, since the ensuing verses say that God’s “woman” will be rejected, afflicted, and subjected to attack. The answer lies in the nature of family, for Jehovah uses family relationships to convey profound spiritual truths because such symbols are meaningful to humans, and when the human servants suffer, the faithful heavenly servants, “Jerusalem above,” suffer. Similarly, Jesus said that to the extent we do good to one of the least of his brothers, we do it to him, as Matthew 25:40 records.',
+      scriptures: ['Isaiah 54:4', 'Matthew 25:40']
+    },
+    {
+      id: 'ip2-ch15-husbandly-owner', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What is the initial fulfillment of the words at Isaiah 54:5, 6 about a wife left entirely?',
+      options: [
+        'The city of Samaria, which was besieged and destroyed by the Syrian army.',
+        'The northern kingdom of Israel, which was carried off by Assyria and never returned.',
+        'The nation of Egypt, which Jehovah called his wife but which oppressed his people.',
+        'Jerusalem, which felt rejected by Jehovah during the 70-year exile in Babylon.',
+        'Sarah, who felt rejected by Abraham because she had borne him no children.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 54:5, 6 Jehovah calls himself the Grand Maker, the husbandly owner, and the Repurchaser of his people, and that in the initial fulfillment the wife here addressed is Jerusalem, representing God’s people. During their 70-year exile in Babylon they would feel as if Jehovah had rejected them and left them entirely. In the greater fulfillment the words refer to “Jerusalem above” and her experience of finally producing the “seed” in fulfillment of Genesis 3:15.',
+      scriptures: ['Isaiah 54:5, 6', 'Genesis 3:15']
+    },
+    {
+      id: 'ip2-ch15-flood-indignation', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'In what sense did Jerusalem experience “a flood” of divine indignation?',
+      options: [
+        'An earthquake opened the ground and swallowed the temple and priests in a day.',
+        'A famine lasted until the city surrendered, after which the people were sold as slaves.',
+        'The Babylonian forces attacked her in 607 B.C.E., and she lay desolate for 70 years.',
+        'A plague killed most of the inhabitants, and the survivors fled to the mountains of Moab.',
+        'A literal flood swept over the city when the rains came during the siege of Nebuchadnezzar.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 54:7, 8 Jehovah promises that with a flood of indignation he concealed his face from his people for but a moment, but with loving-kindness to time indefinite he will have mercy upon them. Earthly Jerusalem is inundated by that flood of God’s indignation when the Babylonian forces attack in 607 B.C.E., and her 70 years in exile might seem a long time, yet such trials last for but a moment when compared with the eternal blessings in store for those who respond well to the discipline. Similarly, the anointed sons of “Jerusalem above” felt as if they had been overwhelmed by a flood of divine wrath when Jehovah allowed them to come under attack by political elements at the instigation of Babylon the Great.',
+      scriptures: ['Isaiah 54:7, 8']
+    },
+    {
+      id: 'ip2-ch15-wrath-principle', topic: 'living', src: 'ip-2-ch15',
+      stem: 'What important principle about Jehovah’s anger do these verses teach?',
+      options: [
+        'His anger never ends until the sinner has suffered fully for every wrong he has done.',
+        'His anger is unpredictable, so we can never know how long it will last against us.',
+        'His mercy is shown only to those who have never committed a serious sin in their lives.',
+        'His discipline is a sign of rejection, and those who receive it can never be forgiven.',
+        'His wrath is fleeting but his mercy lasts forever, so we should repent without delay.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that these verses express another great truth, namely that God’s wrath is fleeting but his mercy lasts forever. His anger blazes against wrongdoing, but it is always controlled and always purposeful, and if we accept Jehovah’s discipline his anger lasts “for but a moment” and then subsides, being replaced by his great mercies, his forgiveness and his loving-kindness, which last to time indefinite. When we commit a sin, then, we should never hesitate to repent and seek to make amends with God, and if the sin is of a serious nature we should approach the congregation elders immediately, as James 5:14 directs, remembering that discipline may be needed and hard to take, as Hebrews 12:11 says.',
+      scriptures: ['James 5:14', 'Hebrews 12:11']
+    },
+    {
+      id: 'ip2-ch15-rainbow-covenant', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'How does Jehovah reassure his people by referring to the days of Noah?',
+      options: [
+        'He promises that a global flood will again cleanse the earth before the Millennium.',
+        'He says that the rainbow will appear over Jerusalem when the exiles return home.',
+        'He reminds them that Noah built an ark and that they must build one for themselves.',
+        'He compares the exile to the ark, in which a few were saved through the waters.',
+        'He swears that his loving-kindness will not be removed, as with the days of Noah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 54:9, 10 Jehovah offers comforting reassurance, saying that just as he swore that the waters of Noah would no more pass over the earth, so he had sworn that he would not become indignant toward his people nor rebuke them. After the Deluge God made a covenant with Noah and every other living soul, promising that he would no more bring destruction upon the earth by means of a global flood, as Genesis 9:8-17 records, and the book notes that the mountains themselves may be removed and the hills may stagger, but Jehovah’s loving-kindness will not be removed from his people, nor will his covenant of peace stagger.',
+      scriptures: ['Isaiah 54:9, 10', 'Genesis 9:8-17']
+    },
+    {
+      id: 'ip2-ch15-peace-meaning', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What does God’s “covenant of peace” convey to his people?',
+      options: [
+        'A pledge that the mountains and hills will remain in place forever as a witness.',
+        'Well-being of every kind, not just the absence of war, and permanent on his part.',
+        'An assurance that the exile in Babylon will be the last trial his people will face.',
+        'A promise that the temple will never be destroyed and that its worship will continue.',
+        'A guarantee that no enemy will ever attack them again in any period of their history.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that it is comforting to know that the punishment the people must suffer, the 70-year exile in Babylon, will occur only once, and that when it is over, God’s “covenant of peace” mentioned at Isaiah 54:9, 10 will be in effect. The Hebrew word for “peace” conveys not just the absence of war but also well-being of every kind, and on God’s part this covenant is permanent, for sooner would the hills and mountains vanish than his loving-kindness toward his faithful people end. Sadly, his earthly nation would ultimately fail to live up to their side of the covenant and would shatter their own peace by rejecting the Messiah, but the sons of “Jerusalem above” fared much better.',
+      scriptures: ['Isaiah 54:9, 10']
+    },
+    {
+      id: 'ip2-ch15-precious-stones', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What do the precious stones of Isaiah 54:11-15 suggest about “Jerusalem above”?',
+      options: [
+        'Beauty, magnificence, purity, strength, and solidity for her offspring on earth.',
+        'That the temple of the Millennium will be decorated with the wealth of the nations.',
+        'That the anointed will wear crowns of precious stones when they rule with Christ.',
+        'That the streets of the heavenly city will be paved with gold for the great crowd.',
+        'That the literal city of Jerusalem will be rebuilt with sapphires and rubies.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that although Jehovah’s “woman” in the spirit realm has never been directly afflicted or tempest-tossed, she suffered when her anointed offspring on earth suffered, especially when they were in spiritual captivity during the 1918-19 period, and that when the heavenly “woman” is exalted this reflects a similar state among her offspring. The precious stones on the gates, the costly hard mortar, the foundations, and even the boundaries suggest, as one reference work notes, beauty, magnificence, purity, strength, and solidity, and this glowing description at Isaiah 54:11-15 shows the secure and blessed condition of her offspring.',
+      scriptures: ['Isaiah 54:11-15']
+    },
+    {
+      id: 'ip2-ch15-taught-by-jehovah', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What is the key to the secure condition of the anointed, mentioned at Isaiah 54:13?',
+      options: [
+        'All of them will be given a share in the heavenly priesthood under the Law.',
+        'All of them will be raised to life in the first resurrection at Christ’s return.',
+        'All of them will be protected by angels who stand guard over the congregation night and day.',
+        'All of them will be sealed before the great tribulation begins on the earth.',
+        'All of them will be “taught by Jehovah,” as Jesus applied the verse to his followers.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the key is provided at Isaiah 54:13, which states that all will be “taught by Jehovah,” and that Jesus himself applied the words of that verse to his anointed followers, as John 6:45 shows. The prophet Daniel foretold that during the time of the end the anointed would be blessed with an abundance of true knowledge and spiritual insight, as Daniel 12:3, 4 says, and such insight has enabled them to spearhead the greatest educational campaign in history, spreading divine teaching in all the earth, as Matthew 24:14 foretold.',
+      scriptures: ['Isaiah 54:13', 'John 6:45', 'Daniel 12:3, 4', 'Matthew 24:14']
+    },
+    {
+      id: 'ip2-ch15-boundaries', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What are the “boundaries of delightsome stones” mentioned at Isaiah 54:12?',
+      options: [
+        'The borders of the Promised Land, which were marked out by Joshua for the tribes.',
+        'The courts of the temple, which were separated by walls of polished marble.',
+        'The limits placed on the preaching work, which was confined to Israel for a time.',
+        'The walls of the rebuilt city of Jerusalem, which were repaired with costly stones by exiles.',
+        'The lines of spiritual demarcation that set God’s people apart from false religion.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that since 1919 Jehovah has given the anointed an ever clearer understanding of the boundaries, the lines of spiritual demarcation, setting them apart from false religion and ungodly elements of the world, and that this is what Isaiah 54:12 means by “boundaries of delightsome stones.” The book cites Ezekiel 44:23 and John 17:14 and James 1:27 in this connection, and it notes that God’s people are thus set apart as his own possession, as 1 Peter 2:9 says.',
+      scriptures: ['Isaiah 54:12', 'Ezekiel 44:23', 'John 17:14', 'James 1:27', '1 Peter 2:9']
+    },
+    {
+      id: 'ip2-ch15-how-taught', topic: 'living', src: 'ip-2-ch15',
+      stem: 'How can each of us make sure that we are being taught by Jehovah?',
+      options: [
+        'By studying the writings of the nations so that we can answer our critics wisely.',
+        'By waiting for a personal revelation that will come to us in a dream or a vision.',
+        'By relying on our own reasoning and on the traditions that have come down to us.',
+        'By reading his Word regularly, meditating on it, and taking in Bible-based instruction.',
+        'By attending only the annual festivals and leaving the rest of the year entirely to ourselves.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we do not receive such teaching automatically but must put forth effort, for if we read God’s Word regularly and meditate upon it, and if we take in instruction by reading the Bible-based literature published by “the faithful and discreet slave” and by preparing for and attending Christian meetings, we will indeed be taught by Jehovah, as Matthew 24:45-47 shows. If we endeavor to apply what we learn and remain spiritually awake and watchful, divine teaching will set us apart as different from those in this godless world, as 1 Peter 5:8, 9 indicates, and better still, it will help us draw close to God, as James 1:22-25 and James 4:8 say.',
+      scriptures: ['Matthew 24:45-47', '1 Peter 5:8, 9', 'James 1:22-25', 'James 4:8']
+    },
+    {
+      id: 'ip2-ch15-weapon-no-success', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What assurance does Jehovah give about any weapon formed against his servants?',
+      options: [
+        'No weapon formed against them will have success, and every accusing tongue will fail.',
+        'Any weapon formed against them will succeed only for a short time, as in 1918.',
+        'Weapons formed against them will be turned against those who made them at once.',
+        'No weapon will be formed against them after the great tribulation has begun.',
+        'No weapon will be made against them, since the nations will be at peace with them forever.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 54:16, 17 Jehovah reminds his servants that he is the Creator, describing a metalworker blowing on the coals of his forge as he creates his weapons of destruction, and a warrior, a ruinous man for wrecking work. Such men might present a frightening picture, but how can they hope to prevail against their own Creator? Jehovah therefore promises that any weapon whatever that will be formed against his people will have no success, and that any tongue that will rise up against them in the judgment they will condemn, for this is the hereditary possession of the servants of Jehovah.',
+      scriptures: ['Isaiah 54:16, 17']
+    },
+    {
+      id: 'ip2-ch15-satan-attacks', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'Why can we be sure that Satan’s attacks against God’s people will prove ineffective?',
+      options: [
+        'Jehovah created all things, and Satan has no weapon that can quell faith and zeal.',
+        'The nations have lost interest in persecuting those who preach the good news.',
+        'Satan has been bound since 1914 and can no longer organize any attack on the earth.',
+        'The angels now protect every worshiper of Jehovah with a wall of fire by night.',
+        'The great crowd is too numerous for Satan to attack, so he ignores them entirely.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the time for ruinous attack against God’s people and their worship with spirit and truth has passed, as John 4:23, 24 indicates, for Jehovah allowed Babylon the Great to make one attack that proved temporarily successful, when for a brief moment “Jerusalem above” saw her offspring brought to near silence as the preaching work ground to a virtual halt. Never again! Now she exults over her sons, for they are in a spiritual sense unconquerable, as John 16:33 and 1 John 5:4 show. There have been weapons of attack formed against them and there will be more, as Revelation 12:17 foretells, but Satan possesses no weapon that can quell the faith and burning zeal of the anointed and their companions, and this spiritual peace is the hereditary possession of the servants of Jehovah, as Psalm 118:6 and Romans 8:38, 39 say.',
+      scriptures: ['John 4:23, 24', 'John 16:33', '1 John 5:4', 'Revelation 12:17', 'Psalm 118:6', 'Romans 8:38, 39']
+    },
+    {
+      id: 'ip2-ch15-living-faith-futile', topic: 'living', src: 'ip-2-ch15',
+      stem: 'What will make Satan’s weapons futile in the fight against us?',
+      options: [
+        'Strong faith, which grows as we learn more of Jehovah’s heavenly organization.',
+        'The protection of the authorities, who guarantee our freedom to worship in peace.',
+        'Long experience in the truth, which makes us immune to any kind of opposition.',
+        'The support of the congregation, which never fails to answer every attack for us.',
+        'A quiet life, in which we avoid discussion of our beliefs with our neighbors.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that no, nothing that Satan’s world can do will ever put a stop to the work and enduring clean worship of God by his dedicated servants, and that the anointed offspring of “Jerusalem above” have taken great comfort in that assurance, as have members of the great crowd. The book explains that the more we come to know about Jehovah’s heavenly organization and its dealings with his worshipers on earth, the stronger our faith will be, and that as long as our faith is strong, Satan’s weapons will prove to be futile in the fight against us, as Isaiah 54:17 assures us.',
+      scriptures: ['Isaiah 54:17']
+    },
+    {
+      id: 'ip2-ch15-living-unconquerable', topic: 'living', src: 'ip-2-ch15',
+      stem: 'How should the assurance of spiritual security affect the way we serve Jehovah?',
+      options: [
+        'We can leave the preaching to the anointed, who are the ones promised protection.',
+        'We can focus on our families, since the time left for the world is very short.',
+        'We can keep preaching with zeal, knowing that no human can take our peace away.',
+        'We can relax our efforts, since nothing we do can change the outcome of the fight.',
+        'We can wait quietly for the end, since the witnessing work has already been done.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that this spiritual peace is “the hereditary possession of the servants of Jehovah,” so no one can forcibly take it away from them, as Psalm 118:6 and Romans 8:38, 39 show. Since nothing that Satan’s world can do will ever put a stop to the work and enduring clean worship of God by his dedicated servants, both the anointed and the members of the great crowd take comfort in that assurance and keep serving Jehovah with strong faith.',
+      scriptures: ['Psalm 118:6', 'Romans 8:38, 39']
+    },
+    {
+      id: 'ip2-ch15-kingdom-1914', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What “offspring” did God’s “woman” give birth to in 1914?',
+      options: [
+        'The Messianic Kingdom in heaven, not an individual spirit son, as Revelation 12 shows.',
+        'The earthly nation of Israel, which was restored to its land after the first world war.',
+        'The 144,000 anointed Christians, who were all sealed in the year 1914 and taken to heaven.',
+        'The man of lawlessness, who was revealed when the first world war broke out in 1914.',
+        'The great crowd of other sheep, who appeared on earth at the beginning of the last days.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote that according to Revelation 12:1-17, God’s “woman” was greatly blessed by giving birth to a most important “offspring,” not an individual spirit son but the Messianic Kingdom in heaven, and that this birth occurred in 1914. The prophecy of Isaiah focuses on the joy she feels as a result of God’s blessing on her anointed sons on earth.',
+      scriptures: ['Revelation 12:1-17']
+    },
+    {
+      id: 'ip2-ch15-ishmael', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'What does Ishmael picture in Paul’s symbolic drama?',
+      options: [
+        'The nations that persecuted Israel during the years of the Babylonian exile.',
+        'The angels who rebelled in the days of Noah and were destroyed in the Flood.',
+        'The Gentiles, who were brought into the congregation after the Jews rejected Christ.',
+        'The first-century Jews, the sons of Jerusalem who were enslaved to the Mosaic Law.',
+        'The Samaritans, who worshiped Jehovah at their own temple on Mount Gerizim.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Ishmael, Hagar’s son, pictures the first-century Jews, the sons of Jerusalem still enslaved to the Mosaic Law. As Ishmael persecuted Isaac, so those Jews persecuted the Christians, who were anointed sons of the figurative Sarah, the “Jerusalem above,” and just as Abraham sent Hagar and Ishmael away, Jehovah ultimately cast off Jerusalem and her rebellious sons, as Matthew 23:37, 38 shows.',
+      scriptures: ['Matthew 23:37, 38']
+    },
+    {
+      id: 'ip2-ch15-sarah', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'Whom does Sarah picture in the symbolic drama of Abraham’s family?',
+      options: [
+        'The earthly city of Jerusalem, which was the center of worship under the Law.',
+        'Jehovah’s heavenly wife, his organization of spirit beings, or “Jerusalem above.”',
+        'The Christian congregation on earth, which is made up of anointed and other sheep.',
+        'The wife of Noah, who was saved with her family through the waters of the Flood.',
+        'The nation of Israel according to the flesh, which was brought out of Egypt.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Sarah pictures God’s heavenly wife, his organization of spirit beings, and that this heavenly organization is aptly described as Jehovah’s wife, for she is intimately associated with Jehovah, is subservient to his headship, and is fully cooperative in fulfilling his purposes. She is also called “Jerusalem above,” as Galatians 4:26 shows, and the same woman is mentioned at Genesis 3:15 and is depicted in vision at Revelation 12:1-6, 13-17.',
+      scriptures: ['Galatians 4:26', 'Genesis 3:15', 'Revelation 12:1-6, 13-17']
+    },
+    {
+      id: 'ip2-ch15-isaac', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'Whom does Isaac typify in Paul’s prophetic picture?',
+      options: [
+        'The earthly nation of Israel, which Jehovah called his firstborn son out of Egypt and the wilderness.',
+        'The great crowd, who are the companions of the anointed in the last days.',
+        'The spiritual Seed of God’s woman, primarily Jesus Christ and his anointed brothers.',
+        'The angels, who were the first to see the promised Seed arrive in the heavens.',
+        'The prophets of old, who were persecuted by the kings of Israel and of Judah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaac typifies the spiritual Seed of God’s woman, which primarily is Jesus Christ. However, the seed also came to include Christ’s anointed brothers, who are adopted as spiritual sons and become joint heirs with Christ, as Romans 8:15-17 and Galatians 3:16, 29 show. Abraham’s willingness to offer up his dear son Isaac as a sacrifice foreshadows Jehovah’s willingness to offer up his own beloved Son as a sacrifice for mankind’s sins, as Genesis 22:1-13 and John 3:16 indicate.',
+      scriptures: ['Romans 8:15-17', 'Galatians 3:16, 29', 'Genesis 22:1-13', 'John 3:16']
+    },
+    {
+      id: 'ip2-ch15-abraham', topic: 'bible', src: 'ip-2-ch15',
+      stem: 'Whom does Abraham represent in the symbolic drama of his family?',
+      options: [
+        'The faithful slave, who provides food for the household at the proper time.',
+        'Jehovah God, the family head who was willing to offer up his beloved Son.',
+        'The patriarchs, who looked forward to the city having real foundations.',
+        'Jesus Christ, who is the head of the congregation and its husbandly owner.',
+        'Moses, who led the people out of Egypt and gave them the Law at Sinai.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Abraham, as family head, represents Jehovah God, and that Abraham’s willingness to offer up his dear son Isaac as a sacrifice foreshadows Jehovah’s willingness to offer up his own beloved Son as a sacrifice for mankind’s sins, as Genesis 22:1-13 and John 3:16 show. The apostle Paul explained that the family of Abraham serves as a symbolic drama and a prophetic picture of Jehovah’s relationship with his heavenly organization and with the earthly nation of Israel under the Mosaic Law covenant, as Galatians 4:22-31 indicates.',
+      scriptures: ['Genesis 22:1-13', 'John 3:16', 'Galatians 4:22-31']
+    },
+    {
+      id: 'ip2-ch15-living-sacred-secret', topic: 'living', src: 'ip-2-ch15',
+      stem: 'Why should the identity of the “woman” of Isaiah 54 matter to us today?',
+      options: [
+        'It shows that the Law of Moses is still binding on those who wish to serve God.',
+        'It reveals the date when the great tribulation will begin and the new world arrive.',
+        'It settles the question of which nation will lead the worship of Jehovah in the end.',
+        'It sheds light on pure worship today and strengthens our faith in Jehovah’s care.',
+        'It proves that the earthly city of Jerusalem will be rebuilt in the coming new world.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that this chapter of Isaiah helps us to unravel a crucial aspect of what the Bible calls a “sacred secret,” and that the identity of the “woman” and her experiences foretold in this prophecy shed important light on pure worship today, as Romans 16:25, 26 indicates. The more we come to know about Jehovah’s heavenly organization and its dealings with his worshipers on earth, the stronger our faith will be.',
+      scriptures: ['Romans 16:25, 26']
     }
   ];
 
