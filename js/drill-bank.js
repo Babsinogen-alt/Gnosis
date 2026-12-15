@@ -2702,6 +2702,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 26, pp. 371-391', title: '“Be Joyful Forever in What I Am Creating”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001046',
       summary: 'Isaiah 65 answers the prayer of chapter 64. Jehovah describes the stubbornness of Judah, who provoked him by idolatry and self-righteous hypocrisy, yet he promises to spare a faithful remnant for the sake of his servants. He contrasts the hunger of apostates with the joy of those who serve him, and he promises new heavens and a new earth in which weeping will no longer be heard. The chapter closes with a picture of security: houses built and occupied, vineyards enjoyed, and wolf and lamb feeding together.'
+    },
+    'ip-2-ch27': {
+      pub: 'ip', ref: 'Volume II, chapter 27, pp. 393-403', title: 'Jehovah Blesses Pure Worship',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001047',
+      summary: 'The final chapter of Isaiah brings the book’s themes to a climax. Jehovah declares that the heavens are his throne and the earth his footstool, so no building can contain him; the worship he seeks comes from those afflicted and contrite in spirit who tremble at his word. He hates the hypocritical worship of apostate Jerusalem, whose formal sacrifices he likens to murder and to offerings of unclean animals, and he promises to put such hypocrites to shame while restoring his faithful people swiftly, like a birth without labor pains. The chapter closes with tender pictures of a nursing mother and of bones sprouting like tender grass.'
     }
   };
 
@@ -46627,6 +46632,412 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that we are grateful for Jehovah’s promise to create new heavens and a new earth, for that promise had a fulfillment in 537 B.C.E. and is having a further fulfillment today, and these two fulfillments point the way to a glorious future for obedient mankind. Jehovah has kindly given us, through Isaiah’s prophecy, a glimpse of what he has in store for those who love him, so that truly we have every reason to heed Jehovah’s words: “Be joyful forever in what I am creating,” as Isaiah 65:18 records.',
       scriptures: ['Isaiah 65:18']
+    },
+    {
+      id: 'ip2-ch27-themes', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'Which themes are brought to a resounding climax in the final chapter of Isaiah?',
+      options: [
+        'The destruction of Assyria, the healing of Hezekiah, and the visit of the Babylonians.',
+        'The rebuilding of the temple, the return of the exiles, and the fall of Babylon.',
+        'The servant songs, the suffering of the servant, and his exaltation by Jehovah.',
+        'The birth of the Messiah, his rejection, and the calling of the nations.',
+        'Jehovah’s loftiness, his hatred of hypocrisy, and his love for the faithful.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the final chapter of Isaiah some of the major themes of this prophetic book are brought to a resounding climax and a number of important questions are answered. Among the themes highlighted are Jehovah’s loftiness, his hatred for hypocrisy, his determination to punish the wicked, and his love and concern for the faithful. It also answers such questions as what distinguishes true worship from false, how we can be sure that Jehovah will bring retribution upon hypocrites who pretend to be holy while oppressing God’s people, and how Jehovah will bless those who remain faithful to him, as Isaiah 66:1-14 shows.',
+      scriptures: ['Isaiah 66:1-14']
+    },
+    {
+      id: 'ip2-ch27-throne-footstool', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'How does Jehovah describe his grandeur at the opening of Isaiah 66?',
+      options: [
+        'The heavens declare my glory, and the earth shows the work of my hands to all men.',
+        'The heavens are my dwelling, and the earth is the inheritance that I give to my servants.',
+        'The heavens are my throne, and the earth is the footstool where I rest my weary feet.',
+        'The heavens will pass away, but the earth remains forever as a witness among the nations.',
+        'The heavens belong to Jehovah, but the earth he has given to the sons of men to rule.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the prophecy begins by emphasizing Jehovah’s grandeur, for he declares: “The heavens are my throne, and the earth is my footstool. Where, then, is the house that you people can build for me, and where, then, is the place as a resting-place for me?” as Isaiah 66:1 records. Jehovah’s throne and his resting-place are located in the spirit realm, which is the sense of the expression “the heavens” in this verse, so the earth is merely the footstool of the Universal Sovereign.',
+      scriptures: ['Isaiah 66:1']
+    },
+    {
+      id: 'ip2-ch27-not-discouraging', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'Does the pronouncement at Isaiah 66:1 discourage the Jews from rebuilding Jehovah’s temple?',
+      options: [
+        'No; Jehovah himself will command that the temple be rebuilt there by the exiles.',
+        'No; the exiles were told to build only the city walls and to leave the temple ruins.',
+        'No; the temple would be rebuilt by the Persians as a shrine for their own gods.',
+        'Yes; Isaiah foretold that the temple would never again be rebuilt after its destruction.',
+        'Yes; the temple was to be replaced by the worship that the exiles offered in Babylon.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some believe the prophet is discouraging the Jews from rebuilding the temple to Jehovah when the nation is restored to its homeland, but that this is not so, for Jehovah himself will command that the temple be rebuilt, as Ezra 1:1-6, Isaiah 60:13, and Haggai 1:7, 8 show. The point of the verse is not that the temple was unwanted but that no building could ever serve as a literal resting-place for the One whose throne is in the heavens, as Isaiah 66:1 states.',
+      scriptures: ['Isaiah 66:1', 'Ezra 1:1-6', 'Isaiah 60:13', 'Haggai 1:7, 8']
+    },
+    {
+      id: 'ip2-ch27-footstool-fitting', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'Why is it fitting that the earth alone is called Jehovah’s “footstool”?',
+      options: [
+        'It is where Abraham offered Isaac, and so it became holy ground to Jehovah God.',
+        'It is where the temple stood, and the temple is the place of his resting-place forever.',
+        'It is the smallest of the planets, so it is suited to be a resting-place for his feet.',
+        'It is the only planet that has been given into the hand of the angels to care for.',
+        'Here the ransom was paid, and here Jehovah will vindicate his sovereignty forever.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that “footstool” is not a derogatory term, for among all the billions of celestial bodies in the universe, the earth alone is given this special designation. Our planet will stand forever as unique, for it is here that Jehovah’s only-begotten Son paid the ransom, and it is here that Jehovah will vindicate his sovereignty by means of the Messianic Kingdom. A king might use such a stool for ascending to his lofty throne and thereafter as a resting-place for his feet, so it is fitting that the earth be called Jehovah’s footstool, as Isaiah 66:1 states.',
+      scriptures: ['Isaiah 66:1']
+    },
+    {
+      id: 'ip2-ch27-cannot-contain', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'Why is it impossible for any building on earth to be a resting-place for Jehovah God?',
+      options: [
+        'Because he has forbidden his people to build any house of stone for his name.',
+        'Because the temple was dedicated to him only until the coming of the Messiah.',
+        'Because he is present only where two or three of his servants gather together in his name.',
+        'Because he dwells only in the temple that Solomon built, and that is in ruins.',
+        'Even the vast physical heavens cannot contain him, so no house built on earth can.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that a king would not reside upon his footstool, nor does Jehovah reside upon this earth, for even the vast physical heavens cannot contain him, as 1 Kings 8:27 states, and far less could any mere building on the earth accommodate Jehovah so as to serve literally as a house for him. His throne and resting-place are in the spirit realm. As the Grand Creator, he deserves more than a mere building devoted to him; he deserves more than merely an outward form of worship, which is the point of Isaiah 66:1, 2.',
+      scriptures: ['Isaiah 66:1, 2', '1 Kings 8:27']
+    },
+    {
+      id: 'ip2-ch27-all-these-things', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What is meant by the phrase “all these things” at Isaiah 66:2?',
+      options: [
+        'The nations of the earth that Jehovah had created to serve his people Israel.',
+        'Everything in heaven and on earth, all of which his own hand has made to be.',
+        'The laws and judgments that Moses had written in the book of the Law of God.',
+        'The sacrifices and offerings that the Jews were bringing to the temple courts.',
+        'The temple furnishings that the returning exiles were preparing to make.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we should picture Jehovah making a sweeping gesture as he points out “all these things”—everything in heaven and on earth—as Isaiah 40:26 and Revelation 10:6 also describe him as the Maker of the starry heavens. The verse reads: “Now all these things my own hand has made, so that all these came to be,” as Isaiah 66:2a records. As the Grand Creator of all the universe, he deserves more than a mere building devoted to him.',
+      scriptures: ['Isaiah 66:2', 'Isaiah 40:26', 'Revelation 10:6']
+    },
+    {
+      id: 'ip2-ch27-living-sorrow-for-sin', topic: 'living', src: 'ip-2-ch27',
+      stem: 'How does a true worshiper show that he is “afflicted and contrite in spirit”?',
+      options: [
+        'He fasts often and wears coarse clothing to show that he is humble before God.',
+        'He refuses all joy, since Jehovah expects his worshipers to be unhappy in his service.',
+        'He is saddened by his sins, repents of them, and prays to Jehovah for forgiveness.',
+        'He confesses his sins to the priests, who then offer sacrifices in his behalf.',
+        'He keeps the Sabbath strictly and avoids all contact with people of the nations.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that essential to pure worship is a right heart attitude on the part of the worshiper, for Jehovah looks to “the one afflicted and contrite in spirit and trembling at my word,” as Isaiah 66:2b reads. This does not mean that Jehovah wants us to be unhappy, for he is “the happy God,” as 1 Timothy 1:11 says, and he wants his worshipers to be joyful too, as Philippians 4:4 shows. However, all of us sin frequently, and we ought to be afflicted by our sins, saddened that we miss the mark of Jehovah’s righteous standards, as Psalm 51:17 expresses. We show that we are contrite in spirit by repenting, fighting against our sinful tendencies, and praying to Jehovah for forgiveness, as Luke 11:4 and 1 John 1:8-10 encourage.',
+      scriptures: ['Isaiah 66:2', '1 Timothy 1:11', 'Philippians 4:4', 'Psalm 51:17', '1 John 1:8-10']
+    },
+    {
+      id: 'ip2-ch27-living-reverence-word', topic: 'living', src: 'ip-2-ch27',
+      stem: 'In what sense should true worshipers ‘tremble at God’s word’?',
+      options: [
+        'They add the traditions of the elders so that its meaning may be fully understood.',
+        'They quake with fear whenever they read the pronouncements of Jehovah.',
+        'They read it only on the Sabbath, treating the rest of the week as their own.',
+        'They view it with awe and reverence and use it as guidance in all of life.',
+        'They memorize it word for word so that they can repeat it to other people.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah does not want us to quake with fear whenever we read his pronouncements; rather, he wants us to view what he says with awe and reverence. We sincerely seek his counsel, using it for guidance in all the affairs of life, as Psalm 119:105 describes. We may also ‘tremble’ in the sense that we fear the very thought of disobeying God, of polluting his truth with human traditions, or of treating it lightly. Such a humble attitude is essential to pure worship, as Isaiah 66:2 shows, but sadly it is a rarity in today’s world.',
+      scriptures: ['Isaiah 66:2', 'Psalm 119:105']
+    },
+    {
+      id: 'ip2-ch27-hypocrisy-likened', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'To what does Jehovah liken the formal worship offered by religious hypocrites?',
+      options: [
+        'To a lamp that has gone out and leaves a house in darkness and in disorder.',
+        'To a field that produces thorns and thistles instead of good and lasting fruit.',
+        'To a broken vessel that a potter throws away because it cannot be repaired.',
+        'To heinous crimes, such as murder, and to the offerings of unclean animals.',
+        'To a heavy burden that the priests place upon the shoulders of the people.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah is well aware that few of his contemporaries have the disposition Jehovah seeks, and that apostate Jerusalem therefore deserves her impending judgment. Jehovah likens their offerings to heinous crimes: the one slaughtering the bull is as one striking down a man, the one sacrificing the sheep is as one breaking the neck of a dog, the one offering up a gift is as one bringing the blood of a pig, and the one presenting a memorial of frankincense is as one saying a blessing with uncanny words, as Isaiah 66:3 records. These words remind us of Jehovah’s words in the first chapter of Isaiah, where formal acts of worship actually intensified his righteous anger because the worshipers were hypocritical, as Isaiah 1:11-17 shows.',
+      scriptures: ['Isaiah 66:3', 'Isaiah 1:11-17']
+    },
+    {
+      id: 'ip2-ch27-dog-pig', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'Which animals does Isaiah 66:3 use to show that hypocritical sacrifices were unfit for Jehovah?',
+      options: [
+        'A dog and a pig, both animals that were unclean under the Law of Moses.',
+        'A camel and a hare, which the Law clearly showed were not to be eaten.',
+        'A horse and a mule, both of which were used only for the work of war and trade.',
+        'A goat and a raven, both of which were unclean to the people of Israel.',
+        'A lion and a bear, both of which were beasts of prey that lived in the land.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jews’ sacrificing a costly bull would no more appease Jehovah than would their murdering a human, and that other sacrifices are likened to the offering up of a dog or a pig, animals that are unclean under the Mosaic Law and certainly unfit for sacrifice, as Leviticus 11:7, 27 shows. In the same way, the offering of frankincense is likened to saying a blessing with uncanny words, which is what Isaiah 66:3 declares. Jehovah does not allow such religious hypocrisy to go unpunished.',
+      scriptures: ['Isaiah 66:3', 'Leviticus 11:7, 27']
+    },
+    {
+      id: 'ip2-ch27-called-no-answer', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'How does Jehovah describe the response of the Jews to his repeated calls?',
+      options: [
+        'He called, and a few answered, but they soon returned to their former ways.',
+        'He sent his prophets to them, and they received them with joy and gladness.',
+        'He called, but there was no one answering; he spoke, but none listened at all.',
+        'He called, but they answered that they had never heard his voice before.',
+        'He spoke to them only once, by means of a dream that was given to the prophet Isaiah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah declares: “I myself, in turn, shall choose ways of ill-treating them; and the things frightful to them I shall bring upon them; for the reason that I called, but there was no one answering; I spoke, but there were none that listened,” as Isaiah 66:4 records. For many years Isaiah had been Jehovah’s instrument, calling and speaking to his people, and the prophet knew all too well that, by and large, no one had been listening. Because they kept on doing bad, retribution was inevitable.',
+      scriptures: ['Isaiah 66:4']
+    },
+    {
+      id: 'ip2-ch27-christendom', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What shows that modern-day Christendom practices things in which Jehovah takes no delight?',
+      options: [
+        'She has translated the Scriptures into many languages for the people to read.',
+        'She has built hospitals and schools and has given much to the poor people of the earth.',
+        'She keeps the Sabbath and the festivals that were given through Moses.',
+        'Her members read the Bible daily and preach from door to door in many lands.',
+        'Idolatry flourishes, human traditions are exalted, and she seeks political power.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that modern-day Christendom has similarly practiced things in which Jehovah takes no delight: idolatry flourishes in her churches, unscriptural philosophies and traditions are exalted from her pulpits, as Mark 7:13 shows, and the quest for political power has led her ever deeper into a spiritually adulterous relationship with the nations of the world, as Revelation 18:4, 5, 9 depicts. As was the case with ancient Jerusalem, her just retribution—a frightful thing—is coming inexorably upon her, and among the reasons is the way she has treated God’s people, as Isaiah 66:4 goes on to show.',
+      scriptures: ['Isaiah 66:4', 'Mark 7:13', 'Revelation 18:4, 5, 9']
+    },
+    {
+      id: 'ip2-ch27-excluding-name', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'In what sense did the apostates ‘exclude’ faithful ones ‘by reason of God’s name’?',
+      options: [
+        'They hated and excluded the faithful ones who represented Jehovah truthfully.',
+        'They demanded that they use only the Hebrew tongue when they spoke of God.',
+        'They removed the divine name from the copies of the Law that were kept there.',
+        'They forbade them to enter the temple because they were of another tribe.',
+        'They excluded them from the city because they had been in Babylonish captivity.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that what adds to the sin of the apostates is that they hate men who are faithful and humble, such as Isaiah, and that these apostates hate and exclude the faithful because these represent Jehovah God truthfully. In that sense the exclusion is made “by reason of God’s name,” as Isaiah 66:5 records. At the same time, these false servants of Jehovah claim to represent him, piously using such religious-sounding phrases as “May Jehovah be glorified!”',
+      scriptures: ['Isaiah 66:5']
+    },
+    {
+      id: 'ip2-ch27-hallelujah', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What do many in Christendom do while refusing to use Jehovah’s personal name?',
+      options: [
+        'They teach that the name was lost when the temple was destroyed in 607 B.C.E.',
+        'They make pious use of the expression “Hallelujah,” which means “Praise Jah.”',
+        'They refer to him only as the Almighty and never as a person with a name.',
+        'They insist that the name should never be spoken aloud by any believer.',
+        'They claim that the name belongs only to the priests of the temple in Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II notes that today many in Christendom refuse to use Jehovah’s personal name, even removing it from numerous Bible translations, and that some deride God’s people for using his personal name. Yet many of these individuals make pious use of the expression “Hallelujah,” which means “Praise Jah,” as the footnote on Isaiah 66:5 observes. Their pious phrases cannot hide their hatred for those who represent Jehovah truthfully.',
+      scriptures: ['Isaiah 66:5']
+    },
+    {
+      id: 'ip2-ch27-1914-quote', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What did The Watch Tower say in 1914 about the source of persecution of God’s people?',
+      options: [
+        'Nearly all persecutions of God’s people have come from the rulers of the nations.',
+        'The persecution of God’s people would cease once the war had come to its end.',
+        'Nearly all persecutions of God’s people have come from professed Christians.',
+        'The clergy would soon turn to support the preaching work of God’s people.',
+        'The persecution would grow so great that no one would be able to preach at all.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that back in 1914, The Watch Tower quoted Isaiah 66:5, noting that nearly all the persecutions that have come to God’s people have come from professed Christians. The same article also said that they might go to the extreme in our day—to kill socially, to kill ecclesiastically, perhaps to kill physically. Not long after those words were published, clergy-instigated persecution reached a fever pitch during World War I, but Christendom was put to shame, just as Isaiah 66:5 foretold.',
+      scriptures: ['Isaiah 66:5']
+    },
+    {
+      id: 'ip2-ch27-uproar-city', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What is “the sound of uproar out of the city” mentioned at Isaiah 66:6?',
+      options: [
+        'The shout of the workmen as they rebuilt the walls of the city of Jerusalem again.',
+        'The sound of the trumpets that the priests blew on the festival days there.',
+        'The tumult of war that will be heard in the city when the Babylonians attack it.',
+        'The noise of the crowds that gathered at the temple to bring their gifts.',
+        'The wailing of the people when the temple foundation was laid in 537 B.C.E.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the original fulfillment of these words, “the city” is Jerusalem, where Jehovah’s temple is located, and the “sound of uproar” implies the tumult of war that is heard in the city when the invading Babylonian armies assault it in 607 B.C.E., as Isaiah 66:6 describes. The verse says: “There is a sound of uproar out of the city, a sound out of the temple! It is the sound of Jehovah repaying what is deserved to his enemies.”',
+      scriptures: ['Isaiah 66:6']
+    },
+    {
+      id: 'ip2-ch27-1918-inspection', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'When did Jehovah and Jesus evidently inspect all those claiming to represent pure worship?',
+      options: [
+        'In 1931, when God’s people adopted the name Jehovah’s Witnesses at a large convention.',
+        'In 607 B.C.E., when the Babylonians destroyed Jerusalem and its temple.',
+        'In 1918, when Jehovah came to his spiritual temple to inspect those serving there.',
+        'In 1914, when the Messianic Kingdom was established in the heavens above.',
+        'In 1919, when a new journal was published to complement The Watch Tower.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s words harmonize with Ezekiel 43:4, 6-9 and Malachi 3:1-5, both of which foretell a time when Jehovah God comes to his temple. Malachi shows that Jehovah comes to inspect his house of pure worship and to act as a Refiner, rejecting those who misrepresent him, and Ezekiel’s vision depicts Jehovah entering the temple and demanding that all traces of immorality and idolatry be removed. In the modern-day fulfillment there was an important spiritual development in 1918 when Jehovah and Jesus evidently made an inspection of all those claiming to represent pure worship; that inspection led to the final casting off of corrupt Christendom and, for Christ’s anointed followers, to refinement followed by a swift spiritual restoration in 1919, as 1 Peter 4:17 shows, and Isaiah 66:6 speaks of that sound of judgment coming out of the temple.',
+      scriptures: ['Isaiah 66:6', 'Ezekiel 43:4, 6-9', 'Malachi 3:1-5', '1 Peter 4:17']
+    },
+    {
+      id: 'ip2-ch27-birth-no-pangs', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What unusual birth does Isaiah 66:7, 8 describe?',
+      options: [
+        'A land is brought forth with labor pains over many years of hardship and of trial.',
+        'The nation is born at one time, but only after forty years in the wilderness.',
+        'Zion gives birth after a long period of labor, and her sons return one by one.',
+        'Zion travails and gives birth to daughters, who will later rebuild the city.',
+        'Zion gives birth before she begins labor pains, and a nation is born in one day.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Zion, or Jerusalem, is pictured as a woman giving birth, but that it is an unusual birth: it is so swift and sudden that it happens before birth pangs can begin, as Isaiah 66:7, 8 records. This is an apt picture, for the rebirth of God’s people as a distinct nation in 537 B.C.E. was so swift and sudden that it seemed miraculous. From the time that Cyrus freed the Jews from captivity to the time that a faithful remnant were back in their homeland was merely a matter of months.',
+      scriptures: ['Isaiah 66:7, 8']
+    },
+    {
+      id: 'ip2-ch27-1919-nation', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What does Zion picture in the modern-day fulfillment of Isaiah 66:7, 8?',
+      options: [
+        'The great crowd, who come out of all nations to serve Jehovah in these last days.',
+        'The faithful and discreet slave, who provides food at the proper time.',
+        'The earthly city of Jerusalem, which was rebuilt by the returning exiles.',
+        'Jehovah’s heavenly “woman,” his heavenly organization of spirit beings.',
+        'The new heavens, which went into operation in the year 1914 according to the book.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the modern-day fulfillment, Zion represents Jehovah’s heavenly “woman,” his heavenly organization of spirit beings, and that in 1919 this “woman” rejoiced to see the birth of her anointed sons on earth as an organized people, “a nation,” as Isaiah 66:7, 8 is fulfilled. In just a matter of months, the anointed as a group went from a state of deathlike inactivity to one of vibrant, active life in their God-given realm of spiritual activity, as Revelation 11:8-12 depicts. By the autumn of 1919 they had also begun to publish a new journal to complement The Watch Tower.',
+      scriptures: ['Isaiah 66:7, 8', 'Revelation 11:8-12']
+    },
+    {
+      id: 'ip2-ch27-golden-age', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What publication did God’s people announce in the autumn of 1919?',
+      options: [
+        'A new journal called The Golden Age, which is today known as the Awake! magazine.',
+        'A new journal called Consolation, which later became the official meeting program.',
+        'A new magazine called The Watchtower, which would explain the prophecies of Daniel.',
+        'A new book called The Finished Mystery, which explained the book of Revelation.',
+        'A new book called Studies in the Scriptures, which replaced the older volumes.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by the autumn of 1919 God’s people even announced a new journal to complement The Watch Tower. Called The Golden Age, and now known as Awake!, that new publication was evidence that God’s people were revitalized and once again organized for service, in fulfillment of the rebirth described at Isaiah 66:7, 8.',
+      scriptures: ['Isaiah 66:7, 8']
+    },
+    {
+      id: 'ip2-ch27-unstoppable', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What does Jehovah assure his people by the words recorded at Isaiah 66:9?',
+      options: [
+        'That he will allow the nations of the earth to bring his purpose to a very early end.',
+        'That he will stop the work whenever his people become unfaithful to him.',
+        'That the birth of the nation would fail if the people did not obey him fully.',
+        'That he will begin the work again only after the nations have been judged.',
+        'That nothing can prevent him from carrying out his purpose toward spiritual Israel.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that no force in the universe could prevent the spiritual rebirth of God’s people, and that Isaiah 66:9 vividly says as much: “As for me, shall I cause the breaking through and not cause the giving birth?” Just as the process of birth is inevitable once it has begun, so the rebirth of spiritual Israel, once begun, was unstoppable. True, there was opposition, and there will likely be more, but only Jehovah can put a stop to what he begins, and he never does that.',
+      scriptures: ['Isaiah 66:9']
+    },
+    {
+      id: 'ip2-ch27-nursing', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What illustration does Jehovah use at Isaiah 66:10, 11 to show his tender care?',
+      options: [
+        'A father who is teaching his son the way that he should walk in his youth.',
+        'A woman nursing her infant, so that its grief turns to happy contentment and peace.',
+        'A builder who is laying a sure foundation on which a house may safely stand.',
+        'A shepherd who is carrying a lost lamb back to the flock on his shoulders.',
+        'A gardener watering the plants so that they may grow up strong and fruitful in the garden.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah 66:10, 11 paints a touching picture of Jehovah’s tender care by using the illustration of a woman nursing her infant. When a baby feels the pangs of hunger, it wails insistently, but when it is drawn close to its mother’s breast for feeding, its grief turns to happy contentment and satisfaction. In a similar way, the remnant of faithful Jews in Babylon would rapidly be brought from a state of mourning to one of happiness and satisfaction when the time of release came, and they would again be nourished spiritually by means of an active priesthood, as Ezekiel 44:15, 23 shows.',
+      scriptures: ['Isaiah 66:10, 11', 'Ezekiel 44:15, 23']
+    },
+    {
+      id: 'ip2-ch27-spiritual-food', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'How was spiritual Israel blessed with nourishment after the restoration in 1919?',
+      options: [
+        'Each family was expected to study the Scriptures alone without any help.',
+        'The flow of spiritual food through the faithful and discreet slave has been steady.',
+        'The food was given only at the annual festivals that were held in Jerusalem each year.',
+        'The anointed received visions that told them what they should teach the people.',
+        'The food was supplied by the clergy of the churches of Christendom today.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that spiritual Israel too was blessed with abundant nourishment after the restoration in 1919. Since then the flow of spiritual food dispensed through “the faithful and discreet slave” has been steady, as Matthew 24:45-47 promises. This has indeed been a time of consolation and joy for the anointed remnant, as Isaiah 66:11 pictures, and there have been further blessings besides.',
+      scriptures: ['Isaiah 66:11', 'Matthew 24:45-47']
+    },
+    {
+      id: 'ip2-ch27-river-torrent', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'How does Jehovah describe the blessings he extends to Jerusalem at Isaiah 66:12?',
+      options: [
+        'Rain in its season and the dew of the heavens upon the fields of the land.',
+        'Peace like a river and the glory of the nations like a flooding torrent.',
+        'Bread in abundance and oil from the olive trees that grow on the hills.',
+        'Wealth like the sand of the sea and honor among all the peoples around.',
+        'Joy like a spring of water and strength like the mountains that cannot move.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 66:12 the image of nursing is combined with the picture of an abundant flow of blessings—“a river” and “a flooding torrent.” Jerusalem will be blessed not only with abundant peace from Jehovah but also with “the glory of nations,” which flows to and blesses God’s people, as Haggai 2:7 shows. In the ancient fulfillment a number of people from various nations attached themselves to Israel as proselytes, but a far greater fulfillment has occurred in our time when “a great crowd out of all nations and tribes and peoples and tongues” has attached itself to the remnant of spiritual Jews, as Revelation 7:9 and Zechariah 8:23 foretell.',
+      scriptures: ['Isaiah 66:12', 'Haggai 2:7', 'Revelation 7:9', 'Zechariah 8:23']
+    },
+    {
+      id: 'ip2-ch27-mother-comfort', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'To what does Jehovah compare his comforting of his people at Isaiah 66:13?',
+      options: [
+        'To a mother who keeps on comforting her grown son in a time of distress.',
+        'To a watchman who warns the city of the enemy that is approaching the gates.',
+        'To a teacher who instructs his pupils patiently until they understand.',
+        'To a king who grants pardon to a servant who has begged for mercy on his knees.',
+        'To a physician who heals the sick and restores them to their former strength.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah 66:12 speaks of expressions of maternal love—fondling a child upon the knees and carrying him upon the flank—and that in the next verse a similar thought is expressed with an interesting shift in perspective: “Like a man whom his own mother keeps comforting, so I myself shall keep comforting you people,” as Isaiah 66:12, 13 records, and at Isaiah 66:13 the child is now a man, an adult, but his mother has not lost her desire to comfort him in a time of distress.',
+      scriptures: ['Isaiah 66:12', 'Isaiah 66:13']
+    },
+    {
+      id: 'ip2-ch27-living-reflect-love', topic: 'living', src: 'ip-2-ch27',
+      stem: 'How can elders reflect Jehovah’s tender care in the congregation?',
+      options: [
+        'By assigning the sheep to work so that they have no time for personal matters.',
+        'By speaking to them only through letters that are read at the meetings.',
+        'By leaving the sheep to learn the truth from the publications on their own.',
+        'By showing gentle, motherlike care for the flock, as the apostle Paul did.',
+        'By making sure that every member keeps the rules of the congregation strictly.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that even the strongest maternal love is but a dim reflection of Jehovah’s deep love for his faithful people, as Isaiah 49:15 also shows, and that it is vital for all Christians to reflect this quality of their heavenly Father. The apostle Paul did so and thus left a fine example for elders in the Christian congregation, as 1 Thessalonians 2:7 indicates. Jesus said that brotherly love would be the chief identifying mark of his followers, as John 13:34, 35 records, and Isaiah 66:13 shows that Jehovah himself comforts his people like a mother.',
+      scriptures: ['Isaiah 66:13', 'Isaiah 49:15', '1 Thessalonians 2:7', 'John 13:34, 35']
+    },
+    {
+      id: 'ip2-ch27-bones-grass', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What does Jehovah promise the restored people at Isaiah 66:14?',
+      options: [
+        'Their enemies will be put to shame, and their kings will bring gifts to Zion.',
+        'Their sons will be gathered from far lands, and their daughters will return home.',
+        'Their cities will be rebuilt with stones, and their walls will reach to the heavens.',
+        'Their bones will sprout like tender grass, and the hand of Jehovah will be known.',
+        'Their fields will produce grain in abundance, and their flocks will multiply.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 66:14 Jehovah expresses his love in action, promising that his people will see, that their heart will exult, and that their very bones will sprout just like tender grass. A Hebrew-language grammarian suggests that the expression “you will certainly see” implies that wherever the returning exiles look in their restored land, joy now meets their eye. They will feel rejuvenated, as if their bones were growing strong again, invigorated like grass in the springtime, and all will know that this blessed state came about by “the hand of Jehovah.”',
+      scriptures: ['Isaiah 66:14']
+    },
+    {
+      id: 'ip2-ch27-rev12-difference', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'How does the birth at Isaiah 66:7, 8 differ from the birth described at Revelation 12:5?',
+      options: [
+        'The Revelation birth pictures the great crowd, who came out of the nations.',
+        'The Revelation birth pictures the new earth, which will appear after Armageddon.',
+        'The Revelation birth pictures Jesus, who was born of Mary in Bethlehem.',
+        'The Revelation birth pictures the Messianic Kingdom, which began in 1914.',
+        'The Revelation birth pictures the anointed, who were born again in 1919.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote on Isaiah 66:7, 8 that the birth there prophesied is not the same as the one described at Revelation 12:1, 2, 5. In that chapter of Revelation, the “son, a male,” pictures the Messianic Kingdom, which went into operation in 1914, whereas the birth in Isaiah pictures the anointed being brought forth as an organized nation in 1919. However, the “woman” of both prophecies is the same, namely Jehovah’s heavenly organization.',
+      scriptures: ['Isaiah 66:7, 8', 'Revelation 12:1, 2, 5']
+    },
+    {
+      id: 'ip2-ch27-carcasses-idols', topic: 'bible', src: 'ip-2-ch27',
+      stem: 'What does “the carcasses of their kings” at Ezekiel 43:7, 9 refer to?',
+      options: [
+        'The remains of the sacrifices that were left on the altar of the temple.',
+        'Idols, which the rebellious leaders had made to be kings in God’s temple.',
+        'The vessels of the temple that the Babylonians had taken away with them.',
+        'The bones of the priests who had served at the high places throughout Israel.',
+        'The bodies of the kings of Judah, who were buried in the city of David.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote that the expression “the carcasses of their kings,” used at Ezekiel 43:7, 9, refers to idols. Jerusalem’s rebellious leaders and people had polluted God’s temple with idols and, in effect, had made kings of them. That is why Ezekiel’s vision depicts Jehovah as entering the temple and demanding that all traces of immorality and idolatry be removed, an inspection that Isaiah 66:6 also implies when it speaks of a sound out of the temple.',
+      scriptures: ['Isaiah 66:6', 'Ezekiel 43:7, 9']
     }
   ];
 
