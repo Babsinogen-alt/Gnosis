@@ -2657,6 +2657,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 17, pp. 248-261', title: 'Foreigners Gathered to God’s House of Prayer',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001037',
       summary: 'Isaiah 56 promises that foreigners and eunuchs who join themselves to Jehovah will be brought to his holy mountain and made to rejoice in his house of prayer, for his house will be called a house of prayer for all the peoples. The chapter also warns against blind watchmen and speechless dogs, religious leaders who cannot give spiritual direction. Since 1935 the “foreigners” have been identified as the great crowd, the other sheep who worship alongside the Israel of God.'
+    },
+    'ip-2-ch18': {
+      pub: 'ip', ref: 'Volume II, chapter 18, pp. 263-275', title: 'Jehovah Revives the Spirit of the Lowly Ones',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001038',
+      summary: 'Isaiah 57 exposes the gross idolatry and political scheming of Judah, which brought on the Babylonian destruction in 607 B.C.E., and it contrasts that with Jehovah’s care for the crushed and lowly in spirit. The High and Lofty One promises to revive the heart of the contrite, to heal and comfort the repentant, and to give continuous peace to those far away and near, while the wicked are like a sea that cannot calm down. Christendom’s course parallels unfaithful Judah’s, and those taking refuge in Jehovah will inherit the land.'
     }
   };
 
@@ -43376,6 +43381,412 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that the foreigners, although from many nations, races, and languages, are at unity with one another and with the Israel of God, and that they are convinced that salvation can come only from Jehovah God through Jesus Christ. Motivated by love for Jehovah, they join Christ’s anointed brothers in giving voice to their faith, and they are deeply comforted by the words of the inspired apostle who wrote that if we publicly declare that Jesus is Lord and exercise faith in our heart that God raised him up from the dead, we will be saved, as Romans 10:9 says.',
       scriptures: ['Romans 10:9']
+    },
+    {
+      id: 'ip2-ch18-high-lofty', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'Where does the High and Lofty One say that he resides, according to Isaiah 57:15?',
+      options: [
+        'In the temple at Jerusalem, where the ark of the covenant is kept behind the curtain.',
+        'In the height and the holy place, and with the one crushed and lowly in spirit.',
+        'In the camp of Israel, where he leads his people by a pillar of cloud and fire.',
+        'In the heart of every man who has kept the Law of Moses without any failure.',
+        'In the heavens only, far removed from the affairs and the sufferings of mankind.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:15 Jehovah describes himself as the High and Lofty One, who is residing forever and whose name is holy, and who resides in the height and in the holy place, and also with the one crushed and lowly in spirit, to revive the spirit of the lowly ones and to revive the heart of the ones being crushed. Jehovah’s throne is in the highest heavens, and there is no position higher or loftier, yet from there he sees everything, not only the sins of the wicked but also the righteous acts of those who try to serve him, as Psalm 102:19 and Psalm 103:6 show.',
+      scriptures: ['Isaiah 57:15', 'Psalm 102:19', 'Psalm 103:6']
+    },
+    {
+      id: 'ip2-ch18-righteous-perished', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How does Isaiah 57:1, 2 describe the situation of righteous ones in Isaiah’s day?',
+      options: [
+        'The righteous were taken to Babylon as captives and died there far from their homeland.',
+        'The righteous were honored by the king and given seats among the princes of Judah.',
+        'The righteous fled to the mountains, where they lived as outlaws and were hunted down.',
+        'The righteous one perished and no one took it to heart, but he does enter into peace.',
+        'The righteous were few in number, but the nation as a whole remained faithful to Jehovah.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that this part of Isaiah’s prophecy seems to apply in Isaiah’s own day, when wickedness had become entrenched, for the righteous one perished and there was no one taking it to heart, and men of loving-kindness were being gathered to the dead while no one discerned that it was because of the calamity that the righteous one had been gathered away, as Isaiah 57:1, 2 records. If a righteous man fell, no one cared, and his untimely death went unnoticed, but falling asleep in death brings him peace, release from the suffering inflicted by the ungodly, and escape from calamity.',
+      scriptures: ['Isaiah 57:1, 2']
+    },
+    {
+      id: 'ip2-ch18-wicked-generation', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How does Jehovah address the wicked generation of Judah at Isaiah 57:3?',
+      options: [
+        'As children of Abraham who have inherited the promises made to their forefather.',
+        'As a house of prayer that has been defiled by the merchants who trade in the temple.',
+        'As sons of a soothsaying woman and seed of an adulterous person and a prostitute.',
+        'As a nation of priests who have been chosen to teach the Law to the Gentiles.',
+        'As a vineyard that has produced good fruit and is ready for the harvest of Jehovah.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah summons the wicked generation of Judah, saying that they should come up close, calling them sons of a soothsaying woman, the seed of an adulterous person and of a woman that commits prostitution, as Isaiah 57:3 records. The book explains that they have well earned such shameful descriptions, for the false worship to which they have turned includes disgusting acts of idolatry and spiritism as well as immoral sexual practices.',
+      scriptures: ['Isaiah 57:3']
+    },
+    {
+      id: 'ip2-ch18-mocking-prophets', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How did the wicked ones of Judah treat God’s prophets?',
+      options: [
+        'They listened to them carefully and repented whenever they were reproved.',
+        'They mocked them, sticking out the tongue, and did not take their correction to heart.',
+        'They allowed them to preach in the temple but not in the cities of the countryside at all.',
+        'They wrote down their words and preserved them for the generations that followed.',
+        'They asked them to explain the Law and paid them for their instruction.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the wicked ones of Judah practiced their shocking pagan worship openly, having a jolly good time, and that they scornfully mocked God’s prophets who had been sent to correct them, sticking out their tongues in a shameless, disrespectful gesture, as Isaiah 57:4 shows. Although they were children of Abraham, their rebellious ways made them children of transgression and the seed of falsehood, as Isaiah 1:4 and Isaiah 30:9 indicate, and as John 8:39, 44 likewise shows.',
+      scriptures: ['Isaiah 57:4', 'Isaiah 1:4', 'Isaiah 30:9', 'John 8:39, 44']
+    },
+    {
+      id: 'ip2-ch18-child-sacrifice', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What cruel worship did the people of Judah practice under the big trees?',
+      options: [
+        'They left their children in the fields to be taken by the priests of the foreign gods.',
+        'They offered only grain and oil, refusing to shed the blood of any living creature.',
+        'They sacrificed sheep and goats on the altars of the high places of Baal only.',
+        'They slaughtered their own children in the torrent valleys and under the crags.',
+        'They brought their firstborn sons to the temple to be dedicated to Jehovah.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that out among the big trees in the countryside the people stirred up religious fervor in their idolatrous worship, and that theirs was a cruel worship, for they even slaughtered their own children, like the nations whose detestable ways led to their being driven off the land by Jehovah, as Isaiah 57:5 shows. The book cites 1 Kings 14:23 and 2 Kings 16:3, 4 and Isaiah 1:29 in this connection, showing how detestable such practices were in Jehovah’s eyes.',
+      scriptures: ['Isaiah 57:5', '1 Kings 14:23', '2 Kings 16:3, 4', 'Isaiah 1:29']
+    },
+    {
+      id: 'ip2-ch18-smooth-stones', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What had the inhabitants of Judah chosen as their “portion” and “lot”?',
+      options: [
+        'The smooth stones of the torrent valley, to which they poured out drink offerings.',
+        'The ark of the covenant, before which they bowed down in the most holy place.',
+        'The city of Jerusalem, which they made the capital of the kingdom of David.',
+        'The land of promise, which they divided among the tribes by lot in the days of Joshua.',
+        'The temple of Jehovah, in which they offered the sacrifices required by the Law.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:6 the Jews, who are God’s covenant people, rather than worship Jehovah, pick stones out of the riverbed and make gods of these, so that with the smooth stones of the torrent valley was their portion and their lot, and to them they poured out a drink offering and offered up a gift. David proclaimed that Jehovah was his portion, as Psalm 16:5 shows, but these sinners had chosen lifeless stone idols as their lot, as Habakkuk 2:19 likewise indicates when it speaks of wood and stone that cannot speak.',
+      scriptures: ['Isaiah 57:6', 'Psalm 16:5', 'Habakkuk 2:19']
+    },
+    {
+      id: 'ip2-ch18-high-places', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How blatant was Judah’s idol worship, according to Isaiah 57:7, 8?',
+      options: [
+        'She destroyed the high places and broke down the altars of the foreign gods.',
+        'She worshiped Jehovah on the high places, though she had been told to go to the temple.',
+        'She set her bed on every high mountain and put memorials behind doors and doorposts.',
+        'She worshiped idols only in secret caves, so that the priests would not discover them.',
+        'She kept her idols in the temple treasury, where only the king could see them.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that everywhere, under big trees, in torrent valleys, on hills, and in their cities, Judah committed idolatry, and that Jehovah exposed her depravity at Isaiah 57:7, 8 by saying that upon a mountain high and lifted up she set her bed and there went up to offer sacrifice, and that behind the door and the doorpost she set her memorial. Upon the high places Judah made her bed of spiritual uncleanness and offered sacrifices to foreign gods, and even private houses had idols behind the doors and the doorposts.',
+      scriptures: ['Isaiah 57:7, 8']
+    },
+    {
+      id: 'ip2-ch18-spirit-of-prostitution', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'With what spirit did Judah engage in immoral worship?',
+      options: [
+        'Fearfully, because the priests of Baal threatened to kill anyone who refused them.',
+        'Secretly, because she knew that the worship of Jehovah was still the true religion.',
+        'Reluctantly, because the king had commanded her to abandon the worship of Jehovah.',
+        'Willingly and eagerly, for she loved her bed with her false gods and made a covenant.',
+        'Joyfully, because she believed that the foreign gods would bring her rain and good crops.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some may wonder why Judah became so involved in unclean worship, but that no stronger power forced her to abandon Jehovah, for she did it willingly and eagerly. Jehovah states at Isaiah 57:8b that apart from him she uncovered herself and proceeded to go up, that she made her bed spacious and concluded a covenant with them, that she loved a bed with them, and the book explains that Judah made a covenant with her false gods and loved her illicit relationship with them, especially the immoral sexual practices that characterized worship of these gods.',
+      scriptures: ['Isaiah 57:8']
+    },
+    {
+      id: 'ip2-ch18-manasseh', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'Which king of Judah especially promoted grossly immoral and cruel idol worship?',
+      options: [
+        'Manasseh, who erected altars to Baal and made his sons pass through the fire.',
+        'Josiah, who repaired the temple and read the Law to the assembled people.',
+        'Hezekiah, who broke the sacred poles and destroyed the copper serpent.',
+        'Uzziah, who sought Jehovah in the days of the prophet Zechariah and prospered.',
+        'Jehoshaphat, who sent princes and Levites throughout the cities to teach the Law.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the description of grossly immoral, cruel idol worship fits what we know of several wicked kings of Judah, and that Manasseh, for example, built up the high places, erected altars to Baal, and put false religious altars in two temple courtyards. He made his sons pass through the fire, practiced magic, employed divination, and promoted spiritistic practices, and he put into Jehovah’s temple the graven image of the sacred pole that he had made, seducing Judah into doing what was bad more than the nations whom Jehovah had annihilated, as 2 Kings 21:2-9 records. The book adds that some believe Manasseh had Isaiah killed, although Manasseh’s name does not appear at Isaiah 1:1.',
+      scriptures: ['2 Kings 21:2-9', 'Isaiah 1:1']
+    },
+    {
+      id: 'ip2-ch18-melech-envoys', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'Why did Judah send envoys far off, according to Isaiah 57:9?',
+      options: [
+        'To buy grain from Egypt during the famine that had struck the land of Judah.',
+        'To bring back craftsmen who could rebuild the walls and the gates of Jerusalem.',
+        'To persuade the Gentile nations to make political alliances instead of trusting Jehovah.',
+        'To carry the temple vessels to Babylon, where they would be kept in safety.',
+        'To announce to the nations that the worship of Jehovah had been restored in Judah once again.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Judah’s transgression went beyond serving false gods, for at Isaiah 57:9 Jehovah says that she descended toward Melech with oil and kept making her ointments abundant and continued sending her envoys far off, so that she lowered matters to Sheol. The book explains that the unfaithful kingdom went down to Melech, the king in Hebrew, likely the king of a foreign power, offering him expensive and appealing gifts symbolized by oil and perfumed ointments, and that Judah sent emissaries to faraway places to persuade Gentile nations to make political alliances with her, for having turned her back on Jehovah, she put her trust in foreign kings.',
+      scriptures: ['Isaiah 57:9']
+    },
+    {
+      id: 'ip2-ch18-ahaz-alliance', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How did King Ahaz seek an alliance with the king of Assyria?',
+      options: [
+        'He agreed to pay an annual tribute of grain and oil in exchange for protection.',
+        'He married the daughter of the Assyrian king so that the two nations would be joined.',
+        'He called himself the king’s servant and son and sent silver and gold as a bribe.',
+        'He sent an army to help Assyria in its war against Syria and received a share of the spoil.',
+        'He invited the Assyrian king to worship in the temple at Jerusalem as a sign of friendship.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that one example of Judah’s trust in foreign kings is in the days of King Ahaz, who, feeling threatened by an alliance between Israel and Syria, sent messengers to Tiglath-pileser III of Assyria saying, “I am your servant and your son. Come up and save me out of the palm of the king of Syria and out of the palm of the king of Israel, who are rising up against me.” Ahaz sent silver and gold as a bribe to the king of Assyria, and the king responded by launching a devastating attack on Syria, as 2 Kings 16:7-9 records, and in her dealings with the Gentile nations Judah stooped to the depths of Sheol.',
+      scriptures: ['2 Kings 16:7-9']
+    },
+    {
+      id: 'ip2-ch18-false-security', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What false sense of security did Judah display, according to Isaiah 57:10?',
+      options: [
+        'She trusted that Jehovah would never punish her because of his covenant with David.',
+        'She thought that the temple in Jerusalem could never be destroyed by any enemy.',
+        'She believed that she was succeeding in her own power and so had not grown sick.',
+        'She was certain that the prophets would intervene with Jehovah on her behalf.',
+        'She believed that the Assyrian army would protect her from every surrounding nation.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:10 Jehovah tells Judah that in the multitude of her ways she had toiled, that she had not said, “It is hopeless!” and that she had found a revival of her own power, which is why she had not grown sick. The nation had labored hard in her apostate ways and failed to see the hopelessness of her endeavors, and instead she deluded herself into believing that she was succeeding in her own power, feeling invigorated and healthy.',
+      scriptures: ['Isaiah 57:10']
+    },
+    {
+      id: 'ip2-ch18-christendom-parallel', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How does Christendom parallel unfaithful Judah?',
+      options: [
+        'She uses Jesus’ name but pursues alliances with nations and fills worship with idols.',
+        'She has sent her young people to preach in every land instead of to fight in wars.',
+        'She has restored the observance of the Sabbath and the festivals of the Mosaic Law.',
+        'She refuses to take any part in the politics of the nations and remains strictly neutral.',
+        'She has abandoned the use of images altogether and worships in a purely spiritual way.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today there is an organization whose conduct is reminiscent of that of Judah in Isaiah’s day, for Christendom uses the name of Jesus, but she pursues alliances with the nations and has filled her places of worship with idols, and her adherents even set up idolatrous images in their private homes. Christendom has sacrificed her young people in the wars of the nations, which must be offensive to the true God, who commands Christians to flee from idolatry, as 1 Corinthians 10:14 says, and by involving herself in politics she has committed fornication with the kings of the earth, as Revelation 17:1, 2 shows, being in fact a major supporter of the United Nations.',
+      scriptures: ['1 Corinthians 10:14', 'Revelation 17:1, 2']
+    },
+    {
+      id: 'ip2-ch18-forbearance', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How did Judah react to Jehovah’s patience, according to Isaiah 57:11?',
+      options: [
+        'She increased her sacrifices at the temple to show her gratitude for his patience.',
+        'She turned to the prophets and asked them to explain why Jehovah was silent.',
+        'She feared him all the more because his silence showed that his judgment was near.',
+        'She took up lying and lost all fear of him, viewing his silence as indifference.',
+        'She repented in sackcloth and ashes and begged him to forgive her idolatry.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:11 Jehovah asks whom Judah became frightened at and began to fear so that she took up lying, and that Judah certainly showed no wholesome, godly fear of Jehovah, for otherwise she would not have become a nation of liars and worshipers of false gods. Jehovah had kept silent, not inflicting immediate punishment upon Judah, but she did not appreciate this, and instead she viewed God’s forbearance as indifference and lost all fear of him.',
+      scriptures: ['Isaiah 57:11']
+    },
+    {
+      id: 'ip2-ch18-collection', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What did Jehovah say would happen to Judah’s “collection of things”?',
+      options: [
+        'It would not deliver her, for a wind would carry all of it away at once.',
+        'It would be melted down and used to make new vessels for the temple of Jehovah.',
+        'It would be taken to Babylon and kept there as a witness against her in the last days.',
+        'It would be given to the poor, so that her sins might be forgiven her.',
+        'It would be hidden in the mountains until the day of Jehovah’s anger had passed.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:12, 13a Jehovah declares that he himself will tell forth Judah’s righteousness and her works, but that they will not benefit her, and that when she cries for aid her collection of things will not deliver her, but a wind will carry even all of them away and an exhalation will take them away. Jehovah would expose Judah’s sham righteousness, for her hypocritical works would be of no benefit and her inventory of idols would not deliver her, and when calamity struck, the gods in which she trusted would be blown away by a mere breath of wind.',
+      scriptures: ['Isaiah 57:12, 13']
+    },
+    {
+      id: 'ip2-ch18-607-destruction', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'When and how were Jehovah’s words about Judah fulfilled?',
+      options: [
+        'In 70 C.E., when the Roman armies surrounded Jerusalem and destroyed the temple.',
+        'In the days of Hezekiah, when the Assyrian army besieged Jerusalem and was struck down.',
+        'In 1918, when the officers of the Watch Tower Society were imprisoned on false charges of sedition.',
+        'In 537 B.C.E., when Cyrus defeated Babylon and released the Jews to return home.',
+        'In 607 B.C.E., when Nebuchadnezzar destroyed Jerusalem, burned the temple, and took captives.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s words were fulfilled in 607 B.C.E., when Babylonian King Nebuchadnezzar destroyed Jerusalem, burned the temple, and took most of the people captive, so that Judah went into exile from off its soil, as 2 Kings 25:1-21 records. Similarly, Christendom’s large inventory of idols will not deliver her in the day of Jehovah’s anger, as Isaiah 2:19-22 and 2 Thessalonians 1:6-10 show.',
+      scriptures: ['2 Kings 25:1-21', 'Isaiah 2:19-22', '2 Thessalonians 1:6-10']
+    },
+    {
+      id: 'ip2-ch18-babylon-end', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What awaits Christendom and the rest of “Babylon the Great”?',
+      options: [
+        'She will be protected by the United Nations, of which she is a major supporter.',
+        'She will be judged and then restored to her former glory in the new world.',
+        'She will be converted and will come to worship Jehovah during the thousand-year reign of Christ.',
+        'She will be destroyed by a literal flood of waters, as in the days of Noah.',
+        'The scarlet-colored wild beast and its ten horns will devastate her and burn her with fire.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that along with the rest of “Babylon the Great,” the world conglomerate of false religion, Christendom will be annihilated, for the symbolic scarlet-colored wild beast and its ten horns will make Babylon the Great devastated and naked and will eat up her fleshy parts and completely burn her with fire, as Revelation 17:3, 16, 17 foretells. The book expresses gladness that we obeyed the command to get out of her, as Revelation 18:4, 5 says, so that we do not share in her sins or receive part of her plagues.',
+      scriptures: ['Revelation 17:3, 16, 17', 'Revelation 18:4, 5']
+    },
+    {
+      id: 'ip2-ch18-refuge-inherit', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What promise does Jehovah make to “the one taking refuge in me” at Isaiah 57:13?',
+      options: [
+        'He will be spared from death and will never see the grave during his lifetime.',
+        'He will be taken to heaven to rule with Christ over the nations of the earth.',
+        'He will receive wealth and honor from the kings who submit to Jehovah’s rule.',
+        'He will inherit the land and take possession of the holy mountain of Jehovah his God.',
+        'He will be made a judge over the nations and will decide their eternal destiny and reward.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:13b Jehovah promises that the one taking refuge in him will inherit the land and will take possession of his holy mountain, and that he is looking beyond the coming cataclysm and foretelling the liberation of his people from Babylon and the restoration of pure worship in his holy mountain, Jerusalem, as Isaiah 66:20 and Daniel 9:16 indicate. That was a source of encouragement to any Jews who remained faithful.',
+      scriptures: ['Isaiah 57:13', 'Isaiah 66:20', 'Daniel 9:16']
+    },
+    {
+      id: 'ip2-ch18-bank-up-way', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What does Jehovah say about the way of his people at Isaiah 57:14?',
+      options: [
+        'The way will be opened only after the temple has been rebuilt and dedicated again.',
+        'The way will be hidden from the nations so that they cannot follow the returning exiles.',
+        'Obstacles are to be removed, for the way will be ready when he delivers his people.',
+        'The way will be marked by a pillar of cloud that will lead them back to Jerusalem.',
+        'The way will be blocked by mountains until the people have paid their debt of sin.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:14 Jehovah says that one will certainly say, “Bank up, you people, bank up! Clear the way. Remove any obstacle from the way of my people,” and that when the time comes for God to deliver his people, the way will be ready with all obstacles removed, as 2 Chronicles 36:22, 23 shows in the decree of Cyrus that allowed the Jews to return.',
+      scriptures: ['Isaiah 57:14', '2 Chronicles 36:22, 23']
+    },
+    {
+      id: 'ip2-ch18-indignation-limited', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'Why does Jehovah say that his indignation will not last forever?',
+      options: [
+        'Because the wicked will all be destroyed, so that no one will be left to punish.',
+        'Because the angels intercede for mankind and ask him to restrain his anger.',
+        'Because his anger is only a pretense that he uses to frighten the nations into obeying him.',
+        'Because the Law requires that every punishment end after the seventh year.',
+        'Because of him the spirit itself would grow feeble, even the breathing creatures he made.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:16 Jehovah promises that it will not be to time indefinite that he will contend, nor perpetually that he will be indignant, for because of him the spirit itself would grow feeble, even the breathing creatures that he himself has made. None of God’s creatures could survive if Jehovah’s wrath were perpetual, without end, but happily his indignation is only for a limited time, and when it has accomplished its purpose, it ceases.',
+      scriptures: ['Isaiah 57:16']
+    },
+    {
+      id: 'ip2-ch18-heal-contrite', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How does Jehovah deal with a wrongdoer who responds to his discipline, at Isaiah 57:17, 18?',
+      options: [
+        'Jehovah removes his name from the book of remembrance and forgets him entirely.',
+        'Jehovah turns him over to the nations, who punish him severely for all the wrongs that he has committed.',
+        'Jehovah leaves him in his course and waits for him to come back on his own initiative.',
+        'Jehovah forgives him at once, without any discipline or correction being needed.',
+        'After striking him, Jehovah heals him, conducts him, and comforts him and his mourning ones.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 57:17, 18 Jehovah grew indignant at the erroneousness of the unjust gain and struck the wrongdoer, concealing his face while he was indignant, and that as long as one remains a renegade at heart, Jehovah remains indignant. But at Isaiah 57:18 Jehovah shows how his love and compassion move him to act, for he says that he has seen his very ways and began to heal him and conduct him and make compensation with comfort to him and to his mourning ones, and that is why in 537 B.C.E. the Jews were able to return home and true worship was restored.',
+      scriptures: ['Isaiah 57:17, 18']
+    },
+    {
+      id: 'ip2-ch18-1919-revival', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'How did Jehovah revive the spirit of anointed Christians in 1919?',
+      options: [
+        'Because of their humble spirit he noticed their affliction and delivered them from captivity.',
+        'He transferred them to heaven to serve as kings and priests with Christ during the Millennium.',
+        'He restored them to their former positions in the government of the nations.',
+        'He gave them great wealth so that they could buy the buildings they needed.',
+        'He revealed to them the date when the great tribulation would begin and end.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the High and Lofty One, Jehovah, also showed concern for the welfare of the anointed remnant in 1919, for because of their contrite, humble spirit the great God kindly noticed their affliction and delivered them from Babylonish captivity. He removed all stumbling blocks and led them to freedom so that they could render pure worship to him, and behind those words are eternal principles that apply to each one of us, for Jehovah accepts worship only from those who are lowly in mind and he opposes the haughty ones, as James 4:6 says.',
+      scriptures: ['James 4:6']
+    },
+    {
+      id: 'ip2-ch18-fruit-of-lips', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What is the “fruit of the lips” that Jehovah says he is creating?',
+      options: [
+        'The prayers that the anointed offer in the heavenly temple before the throne of God.',
+        'The sacrifice of praise, or public declaration made to God’s name, offered by his servants.',
+        'The words of the Law that the priests recite when they bless the people at the temple in Jerusalem.',
+        'The prophecies that Isaiah and the other prophets spoke in the name of Jehovah.',
+        'The songs of the psalms that were sung by the Levites in the courtyard of the temple.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the fruit of the lips is the sacrifice of praise offered to God, that is, public declaration to his name, as Hebrews 13:15 shows. Jehovah creates that public declaration because, in order to offer a sacrifice of praise, an individual first has to learn of God and then put faith in him, and faith, a fruit of God’s spirit, moves that person to tell others what he has heard, as Romans 10:13-15 and Galatians 5:22 indicate, and Jehovah is ultimately the one who commissions his servants to tell forth his praise, as 1 Peter 2:9 says.',
+      scriptures: ['Hebrews 13:15', 'Romans 10:13-15', 'Galatians 5:22', '1 Peter 2:9']
+    },
+    {
+      id: 'ip2-ch18-peace-far-near', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What contrast does Jehovah draw between the repentant and the wicked at Isaiah 57:19-21?',
+      options: [
+        'The repentant receive peace only after death, while the wicked enjoy peace in this life for now.',
+        'The repentant are promised health and wealth, while the wicked are promised sickness.',
+        'Both the repentant and the wicked receive peace, but the wicked receive a lesser reward.',
+        'Continuous peace is given to those far away and near, but the wicked have no peace at all.',
+        'The wicked are given a chance to repent at the end, and then all receive peace equally.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah contrasts the future of those who repent with that of those who persist in their wicked ways, declaring at Isaiah 57:19-21 that he is creating the fruit of the lips and that continuous peace will be to the one that is far away and to the one that is near, and that he will heal him. But the wicked are like the sea that is being tossed, when it is unable to calm down, the waters of which keep tossing up seaweed and mire, and there is no peace for the wicked ones.',
+      scriptures: ['Isaiah 57:19-21']
+    },
+    {
+      id: 'ip2-ch18-meek-possess', topic: 'bible', src: 'ip-2-ch18',
+      stem: 'What grand promise is made to the meek, at Psalm 37:10, 11?',
+      options: [
+        'The wicked one will be no more, and the meek will possess the earth and delight in peace.',
+        'The meek will be given authority to judge the wicked at the end of the thousand years of Christ.',
+        'The meek will be spared from the great tribulation and will live in the wilderness.',
+        'The meek will be taken to heaven, where they will rule over the earth with Christ.',
+        'The meek will receive back the lands that the wicked took from them in this life.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that soon the wicked will not be allowed to disturb the peace of the righteous, for Jehovah promises that just a little while longer and the wicked one will be no more, and that those taking refuge in Jehovah will inherit the land in a wonderful way. The meek ones themselves will possess the earth, and they will indeed find their exquisite delight in the abundance of peace, as Psalm 37:10, 11, 29 says.',
+      scriptures: ['Psalm 37:10, 11, 29']
+    },
+    {
+      id: 'ip2-ch18-living-lowly', topic: 'living', src: 'ip-2-ch18',
+      stem: 'What quality must we cultivate if we want Jehovah to accept our worship?',
+      options: [
+        'A confident spirit, for he expects his servants to rely on their own abilities.',
+        'A lowly mind, for he revives the spirit of the lowly and opposes the haughty ones.',
+        'A wealthy position, for he blesses those who give generously out of their abundance.',
+        'A quiet life, for he asks his servants to avoid discussing their faith with others.',
+        'A learned mind, for he reveals his purposes only to those who study deeply.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that behind the words of Isaiah 57:15 are eternal principles that apply to each one of us, for Jehovah accepts worship only from those who are lowly in mind, and if one of God’s servants should sin, he should be quick to acknowledge his error, accept reproof, and correct his ways. May we never forget that Jehovah heals and comforts humble ones but opposes the haughty ones, as James 4:6 says.',
+      scriptures: ['Isaiah 57:15', 'James 4:6']
+    },
+    {
+      id: 'ip2-ch18-living-reproof', topic: 'living', src: 'ip-2-ch18',
+      stem: 'What should we do if we should sin and receive correction?',
+      options: [
+        'Ask others to speak on our behalf, since they can explain our motives better.',
+        'Defend our conduct before the elders so that our reputation is not damaged.',
+        'Leave the congregation for a while and return when the matter has been settled.',
+        'Wait until the matter has been forgotten, since time heals every such difficulty.',
+        'Acknowledge the error quickly, accept the reproof, and correct our ways eagerly.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah accepts worship only from those who are lowly in mind, and that if one of God’s servants should sin, he should be quick to acknowledge his error, accept reproof, and correct his ways. May we never forget that Jehovah heals and comforts humble ones but opposes the haughty ones, as James 4:6 shows, and that after taking disciplinary action Jehovah heals the contrite one and comforts him and those mourning with him, as Isaiah 57:18 indicates.',
+      scriptures: ['James 4:6', 'Isaiah 57:18']
+    },
+    {
+      id: 'ip2-ch18-living-get-out', topic: 'living', src: 'ip-2-ch18',
+      stem: 'Why should we obey the command to “get out of her, my people”?',
+      options: [
+        'So that we can keep the Sabbath and the festivals that the Law of Moses requires.',
+        'So that we can inherit the land that will be given to the great crowd in the new world.',
+        'So that we can live in peace with the nations and avoid their political disputes.',
+        'So that we can avoid paying taxes to the governments that support false religion.',
+        'So that we do not share in Babylon the Great’s sins or receive part of her plagues.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Christendom, along with the rest of “Babylon the Great,” will be annihilated, for the symbolic scarlet-colored wild beast and its ten horns will devastate her and completely burn her with fire, as Revelation 17:3, 16, 17 foretells. The book expresses gladness that we have obeyed the command to get out of her, my people, if we do not want to share with her in her sins and if we do not want to receive part of her plagues, as Revelation 18:4, 5 says, and it urges that we never return to her or her ways.',
+      scriptures: ['Revelation 17:3, 16, 17', 'Revelation 18:4, 5']
+    },
+    {
+      id: 'ip2-ch18-living-peace', topic: 'living', src: 'ip-2-ch18',
+      stem: 'How can we keep the peace that Jehovah gives?',
+      options: [
+        'By separating ourselves from the congregation whenever any problems arise among its members.',
+        'By continuing to declare the good news and by never losing our determination to serve him.',
+        'By keeping our beliefs to ourselves so that others do not become offended.',
+        'By trusting in the nations to keep the peace, since Jehovah works through them.',
+        'By avoiding hard work in the ministry so that we do not become discouraged.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today Jehovah’s worshipers everywhere declare the good news of God’s Kingdom, and that Christians far and near in more than 230 lands offer the fruit of their lips, sounding forth praise of the only true God, with their praises heard from the extremity of the earth, as Isaiah 42:10-12 shows. Those who hear their expressions and respond are embracing the truth of God’s Word and are coming to know peace, which comes from serving the God who gives peace, as Romans 16:20 says, and we should be determined never to lose God’s peace.',
+      scriptures: ['Isaiah 42:10-12', 'Romans 16:20']
     }
   ];
 
