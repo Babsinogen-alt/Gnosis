@@ -2637,6 +2637,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 13, pp. 180-195', title: '“Cry Out Joyfully in Unison”!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001033',
       summary: 'Isaiah 52 calls desolate Zion to wake up, put on her strength and her beautiful garments, and shake the dust from herself, for Jehovah will repurchase his people “without money.” The watchmen raise their voice and cry out joyfully in unison, and messengers with “comely feet” publish peace and say to Zion: “Your God has become king!” Jehovah bares his holy arm before the nations, and those carrying the utensils of Jehovah must “touch nothing unclean” as they leave Babylon, for Jehovah goes before them and is their rear guard.'
+    },
+    'ip-2-ch14': {
+      pub: 'ip', ref: 'Volume II, chapter 14, pp. 201-212', title: 'Jehovah Exalts His Messianic Servant',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001034',
+      summary: 'Isaiah 52:13–53:12 paints a detailed portrait of the Messiah: a servant who acts with insight, is disfigured and despised, carries the sicknesses and sins of others, is pierced for their transgressions, stays silent before his accusers, is buried with the rich, and is finally exalted. Philip used these words to tell the Ethiopian eunuch the good news about Jesus, and the historical record of Jesus’ life identifies him unmistakably as the Servant whom Jehovah exalts.'
     }
   };
 
@@ -41746,6 +41751,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah was going before the departing Israelites, so they did not have to panic, nor did they have to run frantically, as though bloodthirsty pursuers were hard on their heels, for the God of Israel was their rear guard, as Isaiah 52:12 and the account at Ezra 8:21-23 show. Anointed Christians together with the great crowd of other sheep are determined to touch nothing that is spiritually unclean, and their purified condition qualifies them to be bearers of “the utensils of Jehovah,” the precious provisions that God makes for sacred service.',
       scriptures: ['Isaiah 52:12', 'Ezra 8:21']
+    },
+    {
+      id: 'ip2-ch14-portrait', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'What does the prophecy at Isaiah 52:13–53:12 describe about the Messiah?',
+      options: [
+        'The exact year of his birth, the name of his mother, and his hometown.',
+        'The signs at his birth and the gifts that were brought by the astrologers.',
+        'His physical appearance, his height, and the color of his hair and his eyes.',
+        'Not his appearance but the purpose and manner of his suffering and death.',
+        'The precise dates of his ministry, the names of his apostles, and his burial place.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that over 700 years in advance Isaiah described, not the physical appearance of the Messiah, but details that were more significant, namely the purpose and manner of his suffering and specifics about his death, burial, and exaltation. The prophecy at Isaiah 52:13-53:12 is perhaps the clearest Hebrew prophecy of the Messiah, and considering its fulfillment warms the heart and strengthens faith, as Acts 8:32-35 shows.',
+      scriptures: ['Isaiah 52:13-53:12', 'Acts 8:32-35']
+    },
+    {
+      id: 'ip2-ch14-servant-not-israel', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'Why does the nation of Israel not fit Isaiah’s description of the “servant”?',
+      options: [
+        'Because the Servant is said to be an angel who never lived among mankind.',
+        'Because Israel was never taken into exile in Babylon but stayed in its own land.',
+        'Because the Servant suffers voluntarily and innocently for the sins of others.',
+        'Because Israel was a small nation that had no prophets to instruct it at all.',
+        'Because the Servant is described as a king who conquers his enemies with a sword.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some Jewish scholars claimed the Servant represented the whole nation of Israel during its Babylonian exile, but that explanation does not match the prophecy. God’s Servant suffers voluntarily, and although innocent he suffers for the sins of others, which hardly describes the Jewish nation, for it went into exile because of its sinful ways, as 2 Kings 21:11-15 and Jeremiah 25:8-11 show.',
+      scriptures: ['2 Kings 21:11-15', 'Jeremiah 25:8-11']
+    },
+    {
+      id: 'ip2-ch14-philip-eunuch', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How did Philip help the Ethiopian eunuch identify Isaiah’s Servant?',
+      options: [
+        'He explained the Law of Moses to him in detail and urged him to be circumcised.',
+        'He read the prophet’s words to him and left him all alone to decide their meaning.',
+        'He told him that the Servant was the nation of Israel and that he must join it.',
+        'Starting with Isaiah 53:7, 8, he declared to him the good news about the Messiah.',
+        'He proved from Daniel 9:24-27 the exact year that the Messiah would appear.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when the Ethiopian eunuch admitted that he did not know the identity of the Servant of Isaiah’s prophecy, Philip “declared to him the good news about Jesus,” starting with the words of Isaiah 53:7, 8, as Acts 8:26-40 records. Before the advent of Christianity and to some extent during the early centuries of the Common Era, a few Jewish scholars did apply the prophecy to the Messiah, and the Christian Greek Scriptures confirm that this is the correct application.',
+      scriptures: ['Acts 8:26-40', 'Isaiah 53:7, 8']
+    },
+    {
+      id: 'ip2-ch14-act-with-insight', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'What does it mean that Jehovah’s servant would “act with insight”?',
+      options: [
+        'That he would be taught by the priests and the older men of his own nation and people.',
+        'That he would speak in parables so that the crowds could not understand him.',
+        'That he would gather an army and deliver Israel from the Roman yoke of rule.',
+        'That he would travel widely and study the customs of the nations he visited.',
+        'That he would act discreetly and prudently in doing God’s will, and so succeed.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the word “servant” indicates that the Messiah would submit to God’s will as a servant does to that of his master, and in so doing he “will act with insight.” Insight is the ability to see into a situation, so to act with insight is to act discreetly; one reference work says that at the heart of the Hebrew verb is the thought of prudent and wise dealing, and that he who deals wisely will obtain success. Jesus showed such understanding of the prophecies that applied to him, as John 17:4 and John 19:30 show.',
+      scriptures: ['John 17:4', 'John 19:30']
+    },
+    {
+      id: 'ip2-ch14-exalted-1914', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How was Jesus “elevated and exalted very much” after his resurrection?',
+      options: [
+        'He was given a place of honor among the prophets who had foretold his coming.',
+        'He became the high priest of a rebuilt temple in Jerusalem during the first century.',
+        'He returned to his former position among the angels and resumed his old duties.',
+        'He was made the judge of the twelve tribes and sat on a throne beside Moses.',
+        'God exalted him, and in 1914 he was enthroned as King of the Messianic Kingdom.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that following Jesus’ resurrection and ascension to heaven, “God exalted him to a superior position and kindly gave him the name that is above every other name,” as Philippians 2:9 and Acts 2:34-36 state. Then, in 1914 the glorified Jesus was elevated even further, for Jehovah exalted him to the throne of the Messianic Kingdom, as Revelation 12:1-5 shows, and so he was indeed “elevated and exalted very much.”',
+      scriptures: ['Philippians 2:9', 'Acts 2:34-36', 'Revelation 12:1-5']
+    },
+    {
+      id: 'ip2-ch14-kings-shut-mouth', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'Why will earthly kings “shut their mouth” when they confront the exalted Jesus?',
+      options: [
+        'Because they will be brought to Jerusalem and made to bow before the temple.',
+        'Because he will appear to them in person and show them the wounds in his hands and feet.',
+        'Because they will see the evidences of his power and learn what they never heard.',
+        'Because an angel will stand before them and read out the record of their sins.',
+        'Because the heavens will open and they will hear the voice of Jehovah himself.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when the exalted Jesus comes to execute judgment on this ungodly system of things, earthly rulers will ‘stare at him in amazement’ and will be forced to turn their consideration to what they have not heard recounted by religious leaders, namely that Jesus is the Executioner of God’s judgments, as Isaiah 52:14, 15 foretold. Human rulers will not literally see the glorified Jesus, but they will see the visible evidences of his power as a heavenly Fighter for Jehovah, as Matthew 24:30 shows.',
+      scriptures: ['Isaiah 52:14, 15', 'Matthew 24:30']
+    },
+    {
+      id: 'ip2-ch14-disfigured-today', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How is the “disfigurement” of Jesus seen in Christendom today?',
+      options: [
+        'Clergy teach that he was merely a good man who never claimed to be the Messiah.',
+        'Clergy describe him as a wise teacher whose sayings should guide modern society.',
+        'Clergy set him before the crowds as a healer who would end all sickness now.',
+        'Clergy portray him as a babe in a manger or a tragic figure nailed to a cross.',
+        'Clergy present him as a stern lawgiver who demands that his followers keep the Law.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s words at Isaiah 52:14b about the disfigurement of the Servant refer, not to any physical defect, but to the humiliation that Jesus experienced when his enemies accused him of being a lawbreaker, a blasphemer, a deceiver, and a seditionist against Rome, as 1 Peter 2:22, 23 shows. Today most people picture Jesus as a babe in a manger or as a tragic figure nailed to a cross, and Christendom’s clergy have encouraged such views, failing to present him as the mighty heavenly King who has ‘all authority in heaven and on the earth,’ as Matthew 28:18 says.',
+      scriptures: ['Isaiah 52:14', '1 Peter 2:22, 23', 'Matthew 28:18']
+    },
+    {
+      id: 'ip2-ch14-who-put-faith', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'What does Paul’s quotation of Isaiah 53:1 teach about how faith is obtained?',
+      options: [
+        'Faith follows the thing heard, and the thing heard is through the word about Christ.',
+        'Faith is planted in the heart at birth and needs only to be stirred up by reason.',
+        'Faith comes from studying the created things and reasoning about the Creator’s power.',
+        'Faith is granted to the meek by angels who visit them in dreams and visions.',
+        'Faith is given to those who keep the Law of Moses carefully and without fail.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in his letter to the Romans, Paul quotes Isaiah 53:1 to show that the prophecy heard and recorded by Isaiah came true in Jesus. Paul says that “they did not all obey the good news,” and then he explains that “faith follows the thing heard,” and that “the thing heard is through the word about Christ,” as Romans 10:16, 17 reads.',
+      scriptures: ['Isaiah 53:1', 'Romans 10:16, 17']
+    },
+    {
+      id: 'ip2-ch14-twig-waterless', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'What backdrop does Isaiah 53:2 give for the Messiah’s entry onto the earthly scene?',
+      options: [
+        'A lowly start, like a twig or a root in dry land, with no stately form or splendor.',
+        'A sudden appearing, with no family line and no record of his birth or youth.',
+        'A quiet arrival in the temple, announced by the priests and welcomed by the scribes.',
+        'A royal entry, with robes of royalty, sparkling diadems, and a host of attendants.',
+        'A dramatic arrival during a festival, with signs in the heavens seen by all.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:2 the prophecy shows the backdrop against which the Messiah is to enter the earthly scene: he is to have a lowly start and to observers he will appear unlikely to amount to anything, like a mere twig or tender sapling growing on the trunk of a tree, and like a water-dependent root in dry, unpromising soil. He was not to come with regal pomp and splendor, and instead his start was to be humble and unpretentious.',
+      scriptures: ['Isaiah 53:2']
+    },
+    {
+      id: 'ip2-ch14-bethlehem-poor', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How did Jesus’ birth show the lowly beginning foretold at Isaiah 53:2?',
+      options: [
+        'He was born while his parents were traveling with a large caravan of merchants.',
+        'He was born in Jerusalem in the house of a wealthy relative who sheltered his parents.',
+        'He was born in Nazareth, where his father owned a carpentry shop and a field.',
+        'He was born in the ancestral home of David, with many servants attending his mother.',
+        'He was born in a stable to a poor family that offered the sin offering of the poor.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the virgin Jewess Mary gave birth to Jesus in a stable in the little town of Bethlehem, as Luke 2:7 and John 7:42 record, and that Mary and her husband Joseph were poor. About 40 days after his birth they brought the sin offering permitted in the case of the poor, “a pair of turtledoves or two young pigeons,” as Luke 2:24 and Leviticus 12:6-8 show, and in time they settled in Nazareth, where Jesus grew up in a large family in modest circumstances, as Matthew 13:55, 56 indicates.',
+      scriptures: ['Luke 2:7', 'John 7:42', 'Luke 2:24', 'Leviticus 12:6-8', 'Matthew 13:55, 56']
+    },
+    {
+      id: 'ip2-ch14-despised-avoided', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How was Jesus “despised and avoided by men”?',
+      options: [
+        'They asked him to become their king and tried to force him to lead a revolt.',
+        'They challenged him to a debate in the temple and then went away convinced.',
+        'They invited him to the feasts of the nation and honored him as a great prophet of God.',
+        'They called him a friend of tax collectors, spat on him, and hit him with fists.',
+        'They ignored him and left him to preach in the villages without any opposition.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:3 the prophet describes how the Messiah would be viewed and treated, and because he was certain that his words would come true, he wrote in the past tense as if they had already been fulfilled. Self-righteous religious leaders and their followers called Jesus a friend of tax collectors and harlots, as Luke 7:34, 37-39 shows, they spit in his face, hit him with their fists, and reviled him, as Matthew 26:67 records, and his own people did not take him in, as John 1:10, 11 says.',
+      scriptures: ['Isaiah 53:3', 'Luke 7:34, 37-39', 'Matthew 26:67', 'John 1:10, 11']
+    },
+    {
+      id: 'ip2-ch14-acquainted-sickness', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'Why is Jesus called “a man meant for pains and for having acquaintance with sickness”?',
+      options: [
+        'He was struck with leprosy, which many Jews expected of the coming Messiah.',
+        'He never got sick himself but became intimately acquainted with others’ suffering.',
+        'He suffered from a chronic illness throughout his ministry and could not be cured.',
+        'He was plagued by demons that tormented him until he expelled them by God’s spirit.',
+        'He was wounded in an accident as a boy and carried the injury for the rest of his life.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that as a perfect man Jesus did not get sick, and yet, as Isaiah 53:3 says, he was “a man meant for pains and for having acquaintance with sickness.” Such pains and sicknesses were not his own, for Jesus came from heaven into a sick world, lived amid suffering and pain, and did not shun those who were ailing, either physically or spiritually. Like a caring physician he became intimately acquainted with the suffering of those around him and was able to do what no ordinary human physician can do, as Luke 5:27-32 shows.',
+      scriptures: ['Isaiah 53:3', 'Luke 5:27-32']
+    },
+    {
+      id: 'ip2-ch14-concealed-face', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How did Jesus’ enemies show that they “held him as of no account”?',
+      options: [
+        'They sold him to foreign merchants who carried him far away to a distant land as a slave.',
+        'They valued him at the price of a slave and preferred the murderer Barabbas to him.',
+        'They barred his followers from the temple and forbade them to mention his name.',
+        'They erased his name from the records of the nation and cursed his memory.',
+        'They refused to pay the temple tax for him and drove him from the synagogue.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus’ enemies viewed him as the ailing one and refused to look upon him with favor, and that when rendering Isaiah 53:3, The New English Bible uses the phrase “a thing from which men turn away their eyes.” His opposers found him so revolting that they in effect turned away from him, they reckoned his worth at no more than the price of a slave, as Exodus 21:32 and Matthew 26:14-16 show, and they had less esteem for him than for the murderer Barabbas, as Luke 23:18-25 indicates.',
+      scriptures: ['Isaiah 53:3', 'Exodus 21:32', 'Matthew 26:14-16', 'Luke 23:18-25']
+    },
+    {
+      id: 'ip2-ch14-pierced', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'What do the words “pierced for our transgression” and “crushed for our errors” mean?',
+      options: [
+        'That the Messiah would suffer only in appearance, without truly feeling any pain.',
+        'That the Messiah would die a violent death that brings healing and peace with God.',
+        'That the Messiah would be wounded in battle while fighting the enemies of Israel and Rome.',
+        'That the Messiah would be punished for his own sins and would need to repent.',
+        'That the Messiah would be crushed by an accident and then raised up again by God.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Messiah carried the sicknesses of others and bore their pains, lifting up their burdens and placing them on his own shoulders, and that since sickness and pain are consequences of mankind’s sinful state, the Messiah carried the sins of others, as Isaiah 53:4-6 describes. Many did not understand the reason for his suffering and believed that God was plaguing him, but his suffering culminated in his being pierced, crushed, and wounded, strong words that denote a violent and painful death, and his death has atoning power that provides the basis for finding peace with God.',
+      scriptures: ['Isaiah 53:4-6']
+    },
+    {
+      id: 'ip2-ch14-matthew-healings', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How did Jesus’ healings show that he was empowered to cleanse people from sin?',
+      options: [
+        'He healed only those who first brought a sacrifice to the temple and were declared clean.',
+        'He took the sicknesses of others upon himself, and the healings drew on his vitality.',
+        'He healed through the hands of his apostles, who received the power from the prophets.',
+        'He healed by pronouncing a formula that the priests had taught him in Jerusalem.',
+        'He healed only on the Sabbath, to show that the Law was still in force for Israel.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Gospel of Matthew, quoting Isaiah 53:4, records that Jesus expelled the spirits with a word and cured all who were faring badly, so that there might be fulfilled what was spoken through Isaiah the prophet, as Matthew 8:16, 17 states. By curing those who came to him with various diseases, Jesus in effect took their suffering upon himself, and such healings drew on his vitality, as Luke 8:43-48 shows. His ability to heal all kinds of ailments, physical and spiritual, proved that he was empowered to cleanse people from sin, as Matthew 9:2-8 indicates.',
+      scriptures: ['Isaiah 53:4', 'Matthew 8:16, 17', 'Luke 8:43-48', 'Matthew 9:2-8']
+    },
+    {
+      id: 'ip2-ch14-model-peter', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'According to 1 Peter 2:21-25, what did Jesus do for us by suffering on the stake?',
+      options: [
+        'He bore our sins in his own body upon the stake so that we might live to righteousness.',
+        'He suffered as a warning to sinners and left them to seek forgiveness by their own works.',
+        'He bore the sicknesses of Israel but left the sins of mankind to be atoned for later.',
+        'He showed that suffering is an evil to be avoided and that God will always prevent it.',
+        'He demonstrated that a righteous man can escape suffering by his own wisdom and strength.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus did not suffer on account of any sins of his own, for as Peter says, “Christ suffered for you, leaving you a model for you to follow his steps closely. He committed no sin, nor was deception found in his mouth. He himself bore our sins in his own body upon the stake, in order that we might be done with sins and live to righteousness. And ‘by his stripes you were healed,’” as 1 Peter 2:21, 22, 24 reads. We were all at one time lost in sin, “like sheep, going astray,” as 1 Peter 2:25 says, and through Jesus Jehovah provided redemption from our sinful state.',
+      scriptures: ['1 Peter 2:21, 22, 24', '1 Peter 2:25']
+    },
+    {
+      id: 'ip2-ch14-no-mouth', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How did Jesus show that he was willing to suffer and die?',
+      options: [
+        'He called on his apostles to fight for him and urged them to draw their swords.',
+        'He could have summoned twelve legions of angels but he would not open his mouth.',
+        'He argued his case before Pilate at length and demanded a fair hearing from Rome.',
+        'He fled from the soldiers in the garden and hid until the Passover had passed.',
+        'He appealed to the crowd that had welcomed him and asked them to set him free.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:7 the Messiah is shown as one who was hard pressed and let himself be afflicted, and who would not open his mouth, being brought like a sheep to the slaughtering and like a ewe that has become mute before her shearers. On the final night of his life Jesus could have summoned “more than twelve legions of angels” to come to his aid, but he asked how the Scriptures would then be fulfilled, as Matthew 26:53, 54 shows, and when the chief priests and older men falsely accused him before Pilate he made no answer, as Matthew 27:11-14 records. He was willing to die as the Lamb of God, as John 1:29 calls him.',
+      scriptures: ['Isaiah 53:7', 'Matthew 26:53, 54', 'Matthew 27:11-14', 'John 1:29']
+    },
+    {
+      id: 'ip2-ch14-restraint', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'In what way was “restraint” applied when Jesus was taken by his enemies?',
+      options: [
+        'They limited the number of witnesses so that the trial would not last too long.',
+        'They restrained the crowd from harming him and sent him to Pilate for a ruling.',
+        'They withheld justice, and the Septuagint renders the word as “humiliation.”',
+        'They restrained his followers from following him and scattered them by force.',
+        'They held back their hatred and gave him a fair trial according to the Law.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:8 the prophet gives more details of the Messiah’s suffering and humiliation, for when Jesus was finally taken by his enemies, the religious opposers applied “restraint” in the way they dealt with him. It was not that they held back from expressing their hatred but that they restrained, or withheld, justice, and in its rendering of Isaiah 53:8 the Greek Septuagint says “humiliation” instead of “restraint.” Jesus’ enemies humiliated him by withholding the fair treatment to which even a common criminal was entitled, and the trial of Jesus made a mockery of justice.',
+      scriptures: ['Isaiah 53:8']
+    },
+    {
+      id: 'ip2-ch14-sanhedrin-rules', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'What rules of their own did the Jewish religious leaders break when they tried Jesus?',
+      options: [
+        'They held the trial in the hall of hewn stones and announced the verdict the next day.',
+        'They allowed the accused to speak first and then gave the witnesses time to answer.',
+        'They declined to try the case during a festival and postponed it until after the Sabbath.',
+        'They refused to accept the testimony of false witnesses and dismissed the charges.',
+        'They met in the high priest’s house at night and sought a verdict the very same day.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that according to tradition the Sanhedrin could try a capital case only in the hall of hewn stones in the temple precincts, not in the high priest’s house, that such a trial had to be held during the day and not after sundown, and that in a capital case a guilty verdict had to be announced the day following the conclusion of the hearing, so that no trials could be held on the eve of a Sabbath or a festival. These rules were all ignored in the case of Jesus’ trial, as Matthew 26:57-68 shows, and the leaders even resorted to bribery to entrap Jesus, as Deuteronomy 16:19 and Luke 22:2-6 indicate, and gave heed to bearers of false witness, as Exodus 20:16 and Mark 14:55, 56 show.',
+      scriptures: ['Matthew 26:57-68', 'Deuteronomy 16:19', 'Luke 22:2-6', 'Exodus 20:16', 'Mark 14:55, 56']
+    },
+    {
+      id: 'ip2-ch14-burial', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How was Jesus’ burial both “with the wicked ones” and “with the rich class”?',
+      options: [
+        'He was buried by the Romans in a field that had been bought with his betrayal money.',
+        'He was buried in the tomb of his ancestor David, as the crowds had expected.',
+        'He was impaled between two evildoers and then buried in a rich man’s new tomb.',
+        'He was buried by his apostles in a borrowed tomb in the city of Nazareth.',
+        'He was thrown into a common grave with criminals and covered over with stones.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:9 the prophecy foretells that the Messiah would make his burial place even with the wicked ones and with the rich class in his death. On Nisan 14, 33 C.E., Jesus died on the execution stake outside the walls of Jerusalem, and since he was impaled between two evildoers, in a sense his burial place was with the wicked ones, as Luke 23:33 shows. However, after Jesus died, Joseph, a wealthy man from Arimathea, asked Pilate for permission to take down the body and, along with Nicodemus, placed it in a newly excavated tomb that belonged to him, as Matthew 27:57-60 and John 19:38-42 record.',
+      scriptures: ['Isaiah 53:9', 'Luke 23:33', 'Matthew 27:57-60', 'John 19:38-42']
+    },
+    {
+      id: 'ip2-ch14-delight-crushing', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'In what sense did Jehovah “take delight in crushing” his Son?',
+      options: [
+        'He personally inflicted the suffering on his Son in order to satisfy his justice.',
+        'He allowed the suffering but was displeased with his Son for failing to avoid it.',
+        'He withdrew his spirit and left his Son to face the trial without any help at all.',
+        'He took pleasure in the pain itself, for the Law required that the guilty be punished.',
+        'He permitted the cruel treatment and delighted in the blessings that would result.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah did not personally inflict suffering upon his dear Son, for Jesus’ enemies were fully responsible for what they did to him, but Jehovah permitted them to act cruelly, as John 19:11 shows. Surely the God of empathy and tender compassion was pained to see his innocent Son suffer, as Isaiah 63:9 and Luke 1:77, 78 indicate, and Jehovah was certainly not displeased in any way with Jesus. Even so, he took delight in his Son’s willingness to suffer because of all the blessings that would result from it, as Isaiah 53:10, 11 declares.',
+      scriptures: ['Isaiah 53:10, 11', 'John 19:11', 'Isaiah 63:9', 'Luke 1:77, 78']
+    },
+    {
+      id: 'ip2-ch14-integrity-satan', topic: 'living', src: 'ip-2-ch14',
+      stem: 'Why was Jesus’ integrity especially satisfying to him and to his heavenly Father?',
+      options: [
+        'His loyalty showed that the angels were wrong to praise Jehovah’s way of ruling men.',
+        'His loyalty proved that a human can stay faithful to God under the hardest test.',
+        'His loyalty ended the controversy over God’s name once and for all time.',
+        'His loyalty persuaded the nations to stop taunting Jehovah and his people.',
+        'His loyalty earned for him a reward that no other creature could ever receive.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that it must be satisfying for Jesus to have the prospect of delivering mankind from sin and death, but that it must be even more satisfying for him to know that his integrity provided his heavenly Father with an answer to the taunts of His Adversary, Satan the Devil, as Proverbs 27:11 shows. Jehovah values the loyalty of those who remain faithful to him, as Hebrews 6:10 states when it says that he will not forget our work and the love we show for his name.',
+      scriptures: ['Proverbs 27:11', 'Hebrews 6:10']
+    },
+    {
+      id: 'ip2-ch14-grateful-servant', topic: 'living', src: 'ip-2-ch14',
+      stem: 'Why should we be deeply grateful to Jehovah and to his exalted Servant?',
+      options: [
+        'Jehovah let his Son suffer and die so that we might be redeemed from sin and death.',
+        'Jehovah sent his Son to judge the nations and to reward those who keep the Law.',
+        'Jehovah has promised that faithful ones will never again face any trial or hardship.',
+        'Jehovah gave his Son authority to grant wealth and health to all who follow him.',
+        'Jehovah spared his Son the worst of the suffering and rewarded him with a throne.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the historical record of Jesus’ life and death enables us to make an unmistakable identification, namely that Jesus Christ is the Messianic Servant of Isaiah’s prophecy. We should be thankful that Jehovah was willing to let his dear Son fulfill the prophetic role of the Servant, suffering and dying that we might be redeemed from sin and death, for Jehovah thus showed great love for us, as Romans 5:8 says. We should also be grateful to Jesus Christ, the exalted Servant, who willingly poured out his soul to the very death, as Isaiah 53:12 describes.',
+      scriptures: ['Romans 5:8', 'Isaiah 53:12']
+    },
+    {
+      id: 'ip2-ch14-knowledge-standing', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'By means of what “knowledge” does Jesus bring “a righteous standing to many”?',
+      options: [
+        'Knowledge of the nations’ customs that he gained while traveling through their lands.',
+        'Knowledge of the future that was given to him on the night before his arrest.',
+        'Knowledge of the prophets that he received directly from the angels in heaven.',
+        'Knowledge of the Law that he learned in the temple as a boy and taught as a man.',
+        'Knowledge he acquired by becoming a man and suffering unjustly for his obedience.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus brings “a righteous standing to many” even now, and that he does so, as Isaiah 53:11 says, “by means of his knowledge,” which evidently is knowledge that Jesus acquired by becoming a man and suffering unjustly for his obedience to God, as Hebrews 4:15 shows. Having suffered to the point of death, Jesus was able to provide the sacrifice needed to help others acquire a righteous standing. That standing comes first to his anointed followers, whom Jehovah declares righteous with a view to adopting them as sons, as Romans 5:19 and Romans 8:16, 17 state, and then to a great crowd of other sheep, as Revelation 7:9 and John 10:16 show.',
+      scriptures: ['Isaiah 53:11', 'Hebrews 4:15', 'Romans 5:19', 'Romans 8:16, 17', 'Revelation 7:9', 'John 10:16']
+    },
+    {
+      id: 'ip2-ch14-portion-many', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'What does Jehovah’s promise to “deal him a portion among the many” teach about him?',
+      options: [
+        'That he values those who remain loyal to him and will reward their integrity.',
+        'That he gives the Messianic Servant a reward greater than that of any angel.',
+        'That he rewards only those who were alive when his Servant poured out his soul.',
+        'That he will divide the land of Israel among the tribes when the kingdom comes.',
+        'That he shares the spoils of war with the nations that submit to his Servant.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the closing words of Isaiah 53:12 teach something heartwarming about Jehovah, namely that he values those who remain loyal to him, and this is indicated by the promise that he will deal the Messianic Servant a portion among the many. Those words are apparently derived from the custom of dividing spoils of war, and Jehovah appreciates the loyalty of the many faithful ones of ancient times, including Noah, Abraham, and Job, and he has reserved a portion for them in his coming new world, as Hebrews 11:13-16 shows. We too can rest assured that Jehovah will not forget our work and the love we show for his name, as Hebrews 6:10 says.',
+      scriptures: ['Isaiah 53:12', 'Hebrews 11:13-16', 'Hebrews 6:10']
+    },
+    {
+      id: 'ip2-ch14-mighty-ones', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'Who are “the mighty ones” with whom the Messianic Servant shares the spoils?',
+      options: [
+        'The angels who fought alongside the Servant in the war in heaven against Satan.',
+        'The prophets of old who foretold the Servant’s suffering and his exaltation.',
+        'The 144,000 of “the Israel of God” who conquered the world just as Jesus did.',
+        'The great crowd of other sheep who survive the great tribulation on the earth.',
+        'The kings of the earth who submit to the Servant when he comes to execute judgment.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:12 God’s Servant will gain spoils of war by victory over his enemies and will share these spoils with “the mighty ones,” and that in the fulfillment these are the first disciples of Jesus to conquer the world as he did, namely the 144,000 citizens of “the Israel of God,” as Galatians 6:16 and Revelation 14:1 show. The spoils evidently include the “gifts in men” whom Jesus wrenches from Satan’s control and gives to the Christian congregation, as Ephesians 4:8-12 states, for by their victory the 144,000 wrest from Satan any basis for taunting God.',
+      scriptures: ['Isaiah 53:12', 'Galatians 6:16', 'Revelation 14:1', 'Ephesians 4:8-12']
+    },
+    {
+      id: 'ip2-ch14-luke-quote', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How did Jesus show on the night of his arrest that he knew he was fulfilling prophecy?',
+      options: [
+        'He quoted Isaiah 53:12 about reckoning with lawless ones and applied it to himself.',
+        'He read from the scroll of Isaiah in the upper room and closed it without comment.',
+        'He told his apostles that the prophets had spoken of him only in figures and shadows.',
+        'He explained to the crowd that the Scriptures would be fulfilled in a future generation.',
+        'He reminded the priests that no prophecy had ever been applied to a man like him.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus was aware that he was fulfilling the prophecy about God’s Servant, for on the night of his arrest he quoted the words recorded at Isaiah 53:12 and applied them to himself, saying that this which is written must be accomplished in him, namely, “And he was reckoned with lawless ones,” as Luke 22:36, 37 records. Sadly, Jesus was indeed treated like a lawless one, for he was executed as a lawbreaker and impaled between two robbers, as Mark 15:27 shows, yet he willingly bore this reproach, knowing full well that he was interceding for us.',
+      scriptures: ['Isaiah 53:12', 'Luke 22:36, 37', 'Mark 15:27']
+    },
+    {
+      id: 'ip2-ch14-judge-background', topic: 'living', src: 'ip-2-ch14',
+      stem: 'What lesson do we learn from the way people judged Jesus by his humble background?',
+      options: [
+        'We should look for the Messiah among the wealthy and the respected of the land.',
+        'We should honor those who come from Nazareth, since the Messiah came from there.',
+        'We should never rate a person’s worth by his origin or by his outward appearance.',
+        'We should judge a man by the size of his following and by the praise of the crowds.',
+        'We should avoid asking questions about where a teacher comes from or who taught him.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:2 the Messiah was to have no “stately form” or “splendor,” and that although Jesus was a perfect man and a descendant of King David, his humble circumstances did not impart to him any “stately form” or “splendor,” at least not in the eyes of those who were expecting the Messiah to come from a more impressive background, and that spurred on by the Jewish religious leaders, many were led to overlook and even despise him. In the end the crowds saw nothing desirable in the perfect Son of God, as Matthew 27:11-26 shows, and even Nathanael at first asked whether anything good could come out of Nazareth, as John 1:46 records.',
+      scriptures: ['Isaiah 53:2', 'Matthew 27:11-26', 'John 1:46']
+    },
+    {
+      id: 'ip2-ch14-comfort-values', topic: 'living', src: 'ip-2-ch14',
+      stem: 'What comfort can Jehovah’s servants draw from the way Jesus was treated?',
+      options: [
+        'Opposers will eventually stop their mocking once they see our good conduct and patience.',
+        'Jehovah will remove every trial from us as soon as we prove faithful for a time.',
+        'The way people treat us shows how much value we actually have in God’s sight.',
+        'What really matters is how Jehovah values us, not how opposers happen to view us.',
+        'We should answer our critics so that they learn to respect us and our message.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s servants today can derive much comfort from Isaiah’s words, for at times opposers may disdain faithful worshipers of Jehovah or treat them as if they were of no account, and yet, as was true with Jesus, what really matters is how Jehovah God values us. After all, even though men held Jesus as of no account, this certainly did not change his great value in God’s eyes, as Isaiah 53:3 and John 1:11 show.',
+      scriptures: ['Isaiah 53:3', 'John 1:11']
+    },
+    {
+      id: 'ip2-ch14-guilt-offering', topic: 'bible', src: 'ip-2-ch14',
+      stem: 'How did Jehovah set the soul of Jesus as “a guilt offering”?',
+      options: [
+        'Jehovah counted the sufferings of Jesus as a guilt offering for the nation of Israel alone.',
+        'Jehovah accepted the death of Jesus as payment for the sins of the angels only.',
+        'Jesus offered a guilt offering in the temple before he began his public ministry.',
+        'Jesus entered heaven bearing the merit of his sacrificed human life in our behalf.',
+        'Jesus presented the blood of bulls and goats when he ascended to heaven after his death.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 53:10, 11 Jehovah set Jesus’ soul as “a guilt offering,” so that when Jesus ascended back to heaven he entered Jehovah’s presence bearing the merit of his sacrificed human life as a guilt offering, and Jehovah was pleased to accept it in behalf of all mankind, as Hebrews 9:24 and Hebrews 10:5-14 show. By means of his guilt offering Jesus acquired “offspring,” for as “Eternal Father” he is able to give eternal life to those who exercise faith in his shed blood, as Isaiah 9:6 indicates.',
+      scriptures: ['Isaiah 53:10, 11', 'Hebrews 9:24', 'Hebrews 10:5-14', 'Isaiah 9:6']
     }
   ];
 
