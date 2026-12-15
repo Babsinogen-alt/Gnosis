@@ -2677,6 +2677,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 21, pp. 303-315', title: 'True Worship Expands Worldwide',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001041',
       summary: 'Isaiah 60 is written as a soul-stirring drama in which Jehovah commands his “woman,” Zion, to arise and shed forth light. Nations and kings stream to her light, camels of Midian and Sheba bring gold and frankincense, ships of Tarshish carry worshipers home, and foreigners build her walls. The prophecy had a first fulfillment when the exiles returned in 537 B.C.E., but its greater fulfillment centers on the Israel of God, restored to light in 1919, and on the great crowd who join them. Jehovah promises lasting light, organizational improvement pictured by gold replacing copper, and a “little one” that becomes a thousand.'
+    },
+    'ip-2-ch22': {
+      pub: 'ip', ref: 'Volume II, chapter 22, pp. 321-335', title: 'Righteousness Sprouts in Zion',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001042',
+      summary: 'Isaiah 61 foretells that Jehovah would anoint a messenger to tell good news to the meek, bind up the brokenhearted, and proclaim liberty to captives. Jesus applied those words to himself, and since Pentecost 33 C.E. his anointed followers have shared in the same commission during Jehovah’s “year of goodwill.” Those released from Babylon and from false religion are called big trees of righteousness, and they rebuild devastated places. Strangers and foreigners, the great crowd, serve as shepherds and vinedressers, while the anointed form a royal priesthood that will finally serve in heaven for the curing of the nations.'
     }
   };
 
@@ -44880,6 +44885,370 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that God-given peace has a transforming effect, and that even opposers admit that peacefulness is an outstanding mark of true Christians, as Micah 4:3 indicates. This peace with God and among Jehovah’s Witnesses themselves makes each Christian meeting place a refreshing oasis in a violent world, as 1 Peter 2:17 shows, and it is a foretaste of the abundance of peace that will exist when all earth’s inhabitants are persons taught by Jehovah, as Isaiah 11:9 and Isaiah 54:13 say.',
       scriptures: ['Micah 4:3', '1 Peter 2:17', 'Isaiah 11:9', 'Isaiah 54:13']
+    },
+    {
+      id: 'ip2-ch22-freedom-proclaimed', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What change was about to befall Israel, and to what is it compared?',
+      options: [
+        'Jehovah would restore the temple vessels, and the priests would offer sacrifice again.',
+        'Jehovah would send a prophet to Egypt, and the people would return there for safety.',
+        'Jehovah would free his people, and true worship would sprout like a seed after rain.',
+        'Jehovah would enlarge the borders of the land, and the nations would pay tribute.',
+        'Jehovah would give the nation a new king, who would rebuild the palace in Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah has determined to free his people and restore them to their ancestral land, and that like a seed that sprouts after a gentle rain, true worship will once again appear. When that day arrives, despair will give way to joyful praise, and heads formerly covered with ashes of mourning will be crowned with divine approval. The prophet Zephaniah prophetically commanded the daughter of Zion to cry out joyfully because Jehovah had removed the judgments upon her, as Zephaniah 3:14, 15 records, and the gathering of the remnant from Babylon in 537 B.C.E. was like a dream come true, as Psalm 126:1 says.',
+      scriptures: ['Zephaniah 3:14, 15', 'Psalm 126:1']
+    },
+    {
+      id: 'ip2-ch22-spirit-anointed', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Who pointed to the most important fulfillment of Isaiah 61:1, and how?',
+      options: [
+        'The high priest Joshua read the words to the people after the return from Babylon.',
+        'Ezra read the words to the returning exiles and explained them to the whole assembly.',
+        'Paul wrote them in a letter to the Romans to prove that the Law had been abolished.',
+        'Jesus applied the words to himself, for he was anointed to tell good news to the meek.',
+        'Peter quoted them at Pentecost and said that they applied only to the twelve apostles there.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that likely, in the first instance, the one commissioned to tell good news is Isaiah, who is inspired by God to record good news for the captives in Babylon, but that Jesus pointed to the most important fulfillment when he applied Isaiah’s words to himself, as Luke 4:16-21 records. Jesus was sent forth to tell good news to the meek, and to this end he was anointed with holy spirit at his baptism, as Matthew 3:16, 17 shows.',
+      scriptures: ['Luke 4:16-21', 'Matthew 3:16, 17']
+    },
+    {
+      id: 'ip2-ch22-120-anointed', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What happened at Pentecost 33 C.E. to about 120 of Jesus’ followers?',
+      options: [
+        'They were anointed with holy spirit and became the first of the 144,000 spiritual sons.',
+        'They received the gift of healing and traveled to many lands to cure the sick.',
+        'They were given the authority to appoint elders in every city of the empire.',
+        'They were appointed as the twelve apostles and given authority over all the congregations.',
+        'They were given the Law in written form so that they could teach it to the nations.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus taught his followers to be evangelizers, or preachers of the good news, and that at Pentecost 33 C.E. about 120 of these were anointed with holy spirit and became spiritual sons of God, as Acts 2:1-4, 14-42 and Romans 8:14-16 show. They too were commissioned to tell the good news to the meek and brokenhearted, and those 120 were the first of 144,000 to be anointed in this way. Hence for about 2,000 years anointed followers of Jesus have been witnessing about repentance toward God and faith in our Lord Jesus, as Acts 20:21 says.',
+      scriptures: ['Acts 2:1-4, 14-42', 'Romans 8:14-16', 'Acts 20:21']
+    },
+    {
+      id: 'ip2-ch22-relief-today', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Who receive relief from the good news today?',
+      options: [
+        'The governments of the nations, which are advised on how to keep the peace in the world.',
+        'The rulers of the nations, who turn to the Bible for guidance in making laws.',
+        'The clergy of the churches, who are helped to reform their doctrines from within.',
+        'The wealthy, who learn how to use their riches to relieve the poor of the earth.',
+        'Millions ensnared by Christendom’s traditions, whose eyes of understanding are opened.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s inspired message brought relief to repentant Jews in Babylon and, in the days of Jesus and his disciples, to Jews who were brokenhearted because of the wickedness in Israel and who languished in captivity to the false religious traditions of first-century Judaism, as Matthew 15:3-6 shows. Today millions ensnared by Christendom’s pagan customs and God-dishonoring traditions are sighing and groaning because of the detestable things committed in that religious system, as Ezekiel 9:4 describes, and those who respond to the good news are liberated from that pitiable state, as Matthew 9:35-38 shows, their eyes being opened when they learn to worship Jehovah with spirit and truth, as John 4:24 says.',
+      scriptures: ['Matthew 15:3-6', 'Ezekiel 9:4', 'Matthew 9:35-38', 'John 4:24']
+    },
+    {
+      id: 'ip2-ch22-year-of-goodwill', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'When did the first-century “year of goodwill” for the Jewish nation begin and end?',
+      options: [
+        'It started in 455 B.C.E. when Nehemiah rebuilt the walls and gates of the city.',
+        'It started in 537 B.C.E. with the return from exile and ended in the days of Malachi.',
+        'It started in 29 C.E. with Jesus’ ministry and ended with the day of vengeance in 70 C.E.',
+        'It started in 33 C.E. at Pentecost and ended with the death of the apostle John.',
+        'It started in 1914 with the establishment of the Kingdom and is still continuing on earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s year of goodwill is the period during which he gives meek ones the opportunity to respond to his proclamation of freedom. In the first century the year of goodwill for the Jewish nation started in 29 C.E. when Jesus began his earthly ministry and told the Jews to repent because the kingdom of the heavens had drawn near, as Matthew 4:17 says, and it lasted until the day of vengeance of Jehovah, which climaxed in 70 C.E. when Jehovah allowed the Roman armies to destroy Jerusalem and its temple, as Matthew 24:3-22 foretells.',
+      scriptures: ['Matthew 4:17', 'Matthew 24:3-22']
+    },
+    {
+      id: 'ip2-ch22-1914-year', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'When did the present “year of goodwill” begin, and how will it conclude?',
+      options: [
+        'It began in 1914 with the Kingdom’s establishment and ends at the great tribulation.',
+        'It began in 1919 when the remnant was released and ends with the Millennium.',
+        'It began in 33 C.E. at Pentecost and will never come to an end at any time.',
+        'It began in 1945 when the second world war ended and the preaching work resumed.',
+        'It began in 1874 with the presence of Christ and ends at the battle of Armageddon itself.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that we today are living in another year of goodwill, one that began with the establishment of God’s Kingdom in the heavens in 1914, and that this year of goodwill will conclude with another, more widespread day of vengeance when Jehovah brings about the destruction of this entire world system of things at the great tribulation, as Matthew 24:21 describes.',
+      scriptures: ['Matthew 24:21']
+    },
+    {
+      id: 'ip2-ch22-who-benefit', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Who today benefit from Jehovah’s year of goodwill?',
+      options: [
+        'Those who attend the meetings but take no part in the public preaching activity.',
+        'Those who have died before the year began, for they will be raised during it.',
+        'Those who have never heard the message, since ignorance will be overlooked.',
+        'Those who accept the message, show meekness, and support the Kingdom proclamation.',
+        'Those who belong to the churches of Christendom, since they also honor God’s name in worship.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that those who accept the message, demonstrate meekness, and zealously support the proclamation of God’s Kingdom in all the nations benefit from God’s year of goodwill, as Mark 13:10 shows, and that such ones find that the good news brings real comfort. However, those who reject the message, refusing to take advantage of Jehovah’s year of goodwill, will soon have to face the reality of his day of vengeance, as 2 Thessalonians 1:6-9 warns.',
+      scriptures: ['Mark 13:10', '2 Thessalonians 1:6-9']
+    },
+    {
+      id: 'ip2-ch22-headdress-ashes', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What does Isaiah say would be given instead of ashes and a downhearted spirit?',
+      options: [
+        'A written copy of the Law, a harp for singing, and a lamp for the night.',
+        'A crown of thorns, a cloak of camel hair, and a staff for the wilderness journey.',
+        'A share of the land, a flock of sheep, and a house built of cedar wood.',
+        'A crown of gold, a robe of fine linen, and a scepter of royal authority.',
+        'A headdress instead of ashes, the oil of exultation, and a mantle of praise.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jews who returned from Babylon realized that Jehovah had performed a great deed in their behalf, so that their mourning as captives turned into exultation and praise because they were finally free. Thus Isaiah fulfilled his prophetic commission to assign to those mourning over Zion a headdress instead of ashes, the oil of exultation instead of mourning, and the mantle of praise instead of the downhearted spirit, and they were to be called big trees of righteousness, the planting of Jehovah, as Isaiah 61:3 records.',
+      scriptures: ['Isaiah 61:3']
+    },
+    {
+      id: 'ip2-ch22-three-thousand', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What response followed the preaching of the newly anointed Christians at Pentecost?',
+      options: [
+        'The crowds in Jerusalem rejected the message, so the apostles left the city for good.',
+        'The crowds brought their sick to the apostles, and many were healed at once.',
+        'The Roman governor released all the prisoners who had heard the good news.',
+        'About 3,000 meek individuals got baptized, receiving the oil of exultation.',
+        'The whole Sanhedrin repented and handed over the temple treasures to the apostles.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the change from a downhearted spirit to a mantle of praise was first experienced by Jesus’ disciples when their mourning over his death turned to rejoicing over their anointing with holy spirit by their resurrected Lord, and that soon after, a similar change was experienced by 3,000 meek individuals who responded to the preaching of those newly anointed Christians and got baptized at Pentecost 33 C.E., as Acts 2:41 records. Instead of mourning over Zion, they received holy spirit and were refreshed by the oil of exultation, which symbolizes the exultation of those who are richly blessed by Jehovah, as Hebrews 1:9 indicates.',
+      scriptures: ['Acts 2:41', 'Hebrews 1:9']
+    },
+    {
+      id: 'ip2-ch22-big-trees-ancient', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Who were outstanding “big trees of righteousness” among the returning Jews?',
+      options: [
+        'Ezra, Haggai, Zechariah, and High Priest Joshua, who were stalwarts for the truth.',
+        'Nehemiah, Mordecai, and Esther, who served in the palace of the Persian king.',
+        'Daniel, Shadrach, Meshach, and Abednego, who were taken to Babylon as youths.',
+        'Seraiah, Azariah, and Meshullam, who kept the genealogical records of the returning families.',
+        'Eliashib, Tobiah, and Sanballat, who supervised the building of the city walls.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the years following 537 B.C.E. the big trees of righteousness were individuals who studied and meditated on God’s Word and cultivated Jehovah’s righteous standards, as Psalm 1:1-3, Isaiah 44:2-4, and Jeremiah 17:7, 8 describe. Such men as Ezra, Haggai, Zechariah, and High Priest Joshua proved to be outstanding big trees, stalwarts for truth and against spiritual pollution in the nation.',
+      scriptures: ['Psalm 1:1-3', 'Isaiah 44:2-4', 'Jeremiah 17:7, 8']
+    },
+    {
+      id: 'ip2-ch22-big-trees-anointed', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Who have been “big trees of righteousness” since Pentecost 33 C.E.?',
+      options: [
+        'The elders of the congregation, who are chosen from among the other sheep.',
+        'Courageous anointed Christians, who have come to number 144,000 in the Israel of God.',
+        'The faithful men of old, who will be resurrected to serve as princes over the paradise earth.',
+        'The circuit overseers, who visit the congregations to strengthen them.',
+        'The nations that have supported the preaching work with their resources and laws.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that from Pentecost 33 C.E. onward God planted similar big trees of righteousness, courageous anointed Christians, in the spiritual estate of his new nation, the Israel of God, as Galatians 6:16 calls it. Over the centuries these trees have come to number 144,000, producing righteous fruitage to beautify, or bring glory to, Jehovah God, as Revelation 14:3 shows, and the final ones have flourished in the years since 1919, so that by an abundant supply of spiritual waters Jehovah has produced a virtual forest of righteous, fruit-bearing trees, as Isaiah 27:6 foretells.',
+      scriptures: ['Galatians 6:16', 'Revelation 14:3', 'Isaiah 27:6']
+    },
+    {
+      id: 'ip2-ch22-rebuild-devastated', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What work did Isaiah foretell for these “trees” at Isaiah 61:4?',
+      options: [
+        'They would dig a canal from the Jordan to supply water to the desert regions.',
+        'They would rebuild the long-standing devastated places and make the cities anew.',
+        'They would plant vineyards on the hills and export wine to the surrounding nations.',
+        'They would build ships at Joppa and trade with the nations across the sea.',
+        'They would build a new palace for the Persian king in the city of Susa.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that highlighting the work of these trees, Isaiah continues by saying that they must rebuild the long-standing devastated places, raise up the desolated places of former times, and make anew the devastated cities, the places desolate for generation after generation, as Isaiah 61:4 records. Under the decree of King Cyrus of Persia, faithful Jews who returned from Babylon rebuilt Jerusalem and its temple, which had been left in a devastated condition for so long, and restoration projects would also mark the years following 33 C.E. and 1919.',
+      scriptures: ['Isaiah 61:4']
+    },
+    {
+      id: 'ip2-ch22-1919-restore', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What restoration did Jesus Christ cause from 1919 onward?',
+      options: [
+        'He had the remnant return to the land of Israel to establish an earthly kingdom there.',
+        'He had the remnant rebuild the literal temple in Jerusalem as a witness to the nations.',
+        'He had the remnant gather the wealth of Christendom to fund the preaching work.',
+        'He had the remnant rebuild places desolate for generations, restoring pure worship.',
+        'He had the remnant move to a new headquarters in a country across the ocean.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that from 1919 onward Jesus Christ caused the remnant of his anointed brothers to rebuild places desolate for generation after generation. For centuries the clergy of Christendom had failed to impart the knowledge of Jehovah, replacing it with man-made traditions and unscriptural doctrines, and the anointed Christians cleaned out of their congregations practices that were tainted by false religion so that the restoration of true worship could go forward. They then began what would prove to be the greatest witnessing campaign that the world has ever known, as Acts 1:8 and Mark 13:10 show.',
+      scriptures: ['Acts 1:8', 'Mark 13:10']
+    },
+    {
+      id: 'ip2-ch22-strangers-shepherds', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Who are the “strangers” and “foreigners” who shepherd and farm for the anointed?',
+      options: [
+        'The Levites, who were restored to their temple duties after the exile ended.',
+        'The great crowd of other sheep, who help in shepherding, nurturing, and harvesting.',
+        'The kings of the earth, who protect the Witnesses by laws that promote tolerance.',
+        'The angels, who are sent to direct the work of the congregations on the earth.',
+        'The natural Jews, who have returned to the land and support the preaching work there.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the figurative strangers and foreigners have proved to be a great crowd of Jesus’ other sheep, as Revelation 7:9 and John 10:11 and John 10:16 show. They are not anointed with holy spirit with a view to a heavenly inheritance, but they have the hope of everlasting life on a paradise earth, as Revelation 21:3, 4 says. Still, they love Jehovah and have been entrusted with spiritual shepherding, farming, and vinedressing duties, helping in the shepherding, nurturing, and harvesting of people, as Luke 10:2, Acts 20:28, and 1 Peter 5:2 indicate.',
+      scriptures: ['Revelation 7:9', 'John 10:16', 'Revelation 21:3, 4', 'Luke 10:2']
+    },
+    {
+      id: 'ip2-ch22-priests-of-jehovah', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Why has no other sacrifice been needed since 33 C.E.?',
+      options: [
+        'The temple in Jerusalem was rebuilt, and the altar was sanctified once again.',
+        'The Levitical priesthood was restored, so that the daily offerings could continue.',
+        'The anointed Christians offer their own blood in behalf of the other sheep.',
+        'Jehovah accepted Jesus’ perfect life as a sacrifice for sins, valid for all time.',
+        'The blood of bulls and goats was accepted once more in the temple at Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in ancient Israel Jehovah provided the Levitical priesthood to offer sacrifices in behalf of the priests themselves and their fellow Israelites, but that in 33 C.E. Jehovah ceased using the Levitical priesthood and inaugurated a better arrangement. He accepted the perfect life of Jesus as a sacrifice for the sins of mankind, and since then no other sacrifice has been needed, for Jesus’ sacrifice is valid for all time, as John 14:6, Colossians 2:13, 14, and Hebrews 9:11-14, 24 show.',
+      scriptures: ['John 14:6', 'Colossians 2:13, 14', 'Hebrews 9:11-14, 24']
+    },
+    {
+      id: 'ip2-ch22-royal-priesthood', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What kind of priesthood do anointed Christians form, and what is their commission?',
+      options: [
+        'A levitical priesthood, commissioned to offer incense in the temple every morning.',
+        'A priesthood of all believers, commissioned to rule the nations with a rod of iron.',
+        'A priesthood of elders, commissioned to judge cases of wrongdoing in Israel.',
+        'A priesthood of angels, commissioned to guard the gates of the heavenly city.',
+        'A royal priesthood, commissioned to declare abroad the excellencies of Jehovah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that writing to fellow anointed Christians, the apostle Peter described them as a chosen race, a royal priesthood, a holy nation, a people for special possession, that they should declare abroad the excellencies of the one that called them out of darkness into his wonderful light, as 1 Peter 2:9 records. Hence as a group, anointed Christians form a priesthood with a specific commission: to tell the nations about Jehovah’s glory and to be witnesses of him, as Isaiah 43:10-12 says.',
+      scriptures: ['1 Peter 2:9', 'Isaiah 43:10-12']
+    },
+    {
+      id: 'ip2-ch22-priests-in-heaven', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What priestly service will members of the Israel of God perform after their resurrection?',
+      options: [
+        'They will offer sacrifices of animals in the heavenly temple on behalf of mankind.',
+        'They will teach the Law of Moses to the resurrected ones during the Millennium.',
+        'They will rule over the angels and give them orders during the Millennium.',
+        'They will judge the angels who sinned, condemning them to the lake of fire forever and ever.',
+        'They will apply the benefits of Jesus’ ransom to faithful mankind, curing the nations.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after their death, members of the Israel of God are resurrected to immortal spirit life in heaven, where they serve not only as rulers with Jesus in his Kingdom but also as priests of God, as Revelation 5:10 and Revelation 20:6 show. As such, they will be privileged to apply the benefits of Jesus’ ransom sacrifice to faithful mankind on earth, and in the vision recorded at Revelation 22:1, 2 all 144,000 trees are seen in heaven producing twelve crops of fruit, their leaves being for the curing of the nations.',
+      scriptures: ['Revelation 5:10', 'Revelation 20:6', 'Revelation 22:1, 2']
+    },
+    {
+      id: 'ip2-ch22-double-portion', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What did the anointed remnant experience during and after the first world war?',
+      options: [
+        'Victory in battle, then the spoils of the nations brought into the city of David.',
+        'A long period of famine, then abundance when the nations sent them relief supplies.',
+        'Shame and humiliation, then release and a double portion of Jehovah’s blessing.',
+        'The loss of their headquarters, then a move to a new country across the ocean.',
+        'Peace and prosperity, then persecution when the second world war broke out.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that during World War I the anointed remnant suffered shame and humiliation at the hands of nationalistic Christendom, and that members of the clergy were among those who falsely accused eight faithful brothers from the headquarters in Brooklyn of sedition, so that they were unjustly imprisoned for nine months. Finally, in the spring of 1919, they were freed and later all charges against them were dropped, so that instead of lasting shame Jehovah gave his worshipers a double portion of blessings, as Isaiah 61:7 foretells and as Revelation 12:17 shows regarding the opposition of Christendom’s clergy.',
+      scriptures: ['Isaiah 61:7', 'Revelation 12:17']
+    },
+    {
+      id: 'ip2-ch22-loving-justice', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'How have anointed Christians imitated Jehovah’s love of justice?',
+      options: [
+        'They have appealed to the courts to punish the clergy who opposed their work.',
+        'They beat their swords into plowshares, staying neutral in mankind’s wars.',
+        'They have entered politics in order to pass laws that favor true worship.',
+        'They have taken legal action against the clergy who spoke against their work.',
+        'They have served as soldiers in the armies of the nations that granted them freedom.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah declares that he is loving justice and hating robbery along with unrighteousness, as Isaiah 61:8 records, and that through their study of the Bible the anointed remnant learned to love justice and hate wickedness, as Proverbs 6:12-19 and 11:20 show. They learned to beat their swords into plowshares, remaining neutral in mankind’s wars and political upheavals, as Isaiah 2:4 says, and they also left behind God-dishonoring practices such as slander, adultery, theft, and drunkenness, as Galatians 5:19-21 lists.',
+      scriptures: ['Isaiah 61:8', 'Proverbs 6:12-19', 'Isaiah 2:4', 'Galatians 5:19-21']
+    },
+    {
+      id: 'ip2-ch22-new-covenant', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What is the “indefinitely lasting covenant” that Jehovah concluded with the anointed?',
+      options: [
+        'The covenant of peace, which guarantees that the nations will never make war.',
+        'The covenant with Noah, which guarantees that the earth will never be flooded again by water.',
+        'The new covenant, which Jesus announced to his followers the night before his death.',
+        'The covenant of the Law, which was mediated by Moses at Mount Sinai in the desert.',
+        'The covenant with Abraham, which promised the land of Canaan to his descendants.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that because anointed Christians share their Creator’s love of justice, Jehovah has given them their wages in trueness, and that one such wage is an indefinitely lasting covenant, the new covenant, which Jesus announced to his followers on the night before his death, as Jeremiah 31:31-34 and Luke 22:20 show. It is on the basis of this covenant that they became a spiritual nation, God’s special people, and under it Jehovah will apply all the benefits of Jesus’ ransom sacrifice, including the forgiveness of sins.',
+      scriptures: ['Jeremiah 31:31-34', 'Luke 22:20']
+    },
+    {
+      id: 'ip2-ch22-offspring-nations', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'Who are “the offspring whom Jehovah has blessed,” as foretold at Isaiah 61:9?',
+      options: [
+        'The priests who served in the rebuilt temple and taught the Law to the people.',
+        'The children of the exiles who were born in Babylon and returned with their parents to Judah.',
+        'The servants of the temple who carried water and cut wood for the sacrifices.',
+        'The kings of the earth who showed kindness to the returning Jews and helped them.',
+        'Those from the nations who respond to the ministry of the anointed, numbering millions.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah foretold at Isaiah 61:9 that the offspring of his people would actually be known even among the nations and that all those seeing them would recognize them as the offspring whom Jehovah has blessed. Members of the Israel of God, anointed Christians, have been active among the nations during Jehovah’s year of goodwill, and today those who have responded to their ministry number into the millions. By working closely with the Israel of God, those from the nations have the privilege of becoming the offspring whom Jehovah has blessed, and their happy condition is visible to all mankind.',
+      scriptures: ['Isaiah 61:9']
+    },
+    {
+      id: 'ip2-ch22-garments-salvation', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'How does Isaiah 61:10 describe the clothing that Jehovah provides?',
+      options: [
+        'Garments of salvation and a sleeveless coat of righteousness, like a bride’s ornaments.',
+        'Sackcloth and ashes, which the mourning ones wear until their sins are forgiven.',
+        'Fine linen and gold ornaments, which the bridegroom gives to his bride.',
+        'Robes of purple and fine linen, like those worn by the priests in the temple courts of Jerusalem.',
+        'A coat of mail and a helmet of salvation, like those worn by a warrior in battle.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that all Christians, both anointed and other sheep, look forward to praising Jehovah eternally, and that they wholeheartedly agree with Isaiah, who says under inspiration that he will exult in Jehovah, for he has clothed him with the garments of salvation and enwrapped him with the sleeveless coat of righteousness, like the bridegroom who puts on a headdress and like the bride who decks herself with her ornamental things, as Isaiah 61:10 records. Clad in that coat, anointed Christians are determined to remain pure and clean in Jehovah’s eyes, as 2 Corinthians 11:1, 2 says, and they are declared righteous with a view to heavenly life, as Romans 5:9 and 8:30 show.',
+      scriptures: ['Isaiah 61:10', '2 Corinthians 11:1, 2', 'Romans 5:9']
+    },
+    {
+      id: 'ip2-ch22-sprouting-righteousness', topic: 'bible', src: 'ip-2-ch22',
+      stem: 'What does Isaiah 61:11 foretell about righteousness during the Millennial Reign?',
+      options: [
+        'The garden of Eden will be restored in one place, and the rest of the earth left wild.',
+        'The mountains will be leveled, and the sea will be turned into dry land.',
+        'The nations will be destroyed, so that no unrighteousness will remain anywhere.',
+        'As the earth brings forth its sprout, Jehovah will cause righteousness to sprout.',
+        'Righteousness will be enforced by the kings of the earth through a code of laws.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that during Christ’s Millennial Reign the earth will experience the sprouting of righteousness, for humans will shout triumphantly and righteousness will expand to the ends of the earth, as Isaiah 26:9 shows. The closing words of Isaiah 61:11 say that as the earth itself brings forth its sprout and as the garden makes the things that are sown in it sprout, in like manner Jehovah will cause the sprouting of righteousness and of praise in front of all the nations. Even now righteousness is already sprouting among the millions who give glory to God and publish the good news.',
+      scriptures: ['Isaiah 61:11', 'Isaiah 26:9']
+    },
+    {
+      id: 'ip2-ch22-living-accept-goodwill', topic: 'living', src: 'ip-2-ch22',
+      stem: 'How should we respond while Jehovah’s year of goodwill continues?',
+      options: [
+        'Accept the message, show meekness, and support the Kingdom proclamation zealously.',
+        'Keep our beliefs private, so that we do not offend our neighbors or relatives.',
+        'Wait until the great tribulation begins, since then the truth will be obvious to all.',
+        'Attend only the Memorial each year, since that is the only command that really matters.',
+        'Rely on the intercession of the clergy, who pray for the world to be spared.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that those who accept the message, demonstrate meekness, and zealously support the proclamation of God’s Kingdom in all the nations benefit from God’s year of goodwill, as Mark 13:10 shows, and that such ones find that the good news brings real comfort. However, those who reject the message, refusing to take advantage of Jehovah’s year of goodwill, will soon have to face the reality of his day of vengeance, as 2 Thessalonians 1:6-9 warns.',
+      scriptures: ['Mark 13:10', '2 Thessalonians 1:6-9']
+    },
+    {
+      id: 'ip2-ch22-living-clean-worship', topic: 'living', src: 'ip-2-ch22',
+      stem: 'How do the other sheep imitate their anointed companions?',
+      options: [
+        'They leave the congregation whenever a member commits a serious sin against them.',
+        'They refuse to read publications that explain the prophecies of Isaiah.',
+        'They avoid any contamination by Babylon the Great, keeping their robes white.',
+        'They follow the customs of the land where they live, so as to avoid persecution.',
+        'They refrain from attending the Memorial, since they are not of the anointed.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the anointed Christians will never return to the desolate estate of Babylon the Great, from which they have been liberated, as Romans 8:30 indicates. Their other sheep companions are similarly determined to observe Jehovah God’s elevated standards of pure worship, and having washed their robes and made them white in the blood of the Lamb, they are declared righteous and will survive the great tribulation, as Revelation 7:14 and James 2:23, 25 show. Until then they imitate their anointed companions in avoiding any contamination by Babylon the Great.',
+      scriptures: ['Revelation 7:14', 'James 2:23, 25', 'Romans 8:30']
+    },
+    {
+      id: 'ip2-ch22-living-neutral', topic: 'living', src: 'ip-2-ch22',
+      stem: 'What does it mean for Christians to “beat their swords into plowshares”?',
+      options: [
+        'They destroy the weapons that they own and give the metal to the poor of the land.',
+        'They remain neutral in mankind’s wars and political upheavals, loving justice.',
+        'They refuse to vote in elections but join the army when their country is attacked.',
+        'They campaign for their governments to disarm and to abolish all standing armies.',
+        'They serve in the armies of their countries but refuse to carry any weapons.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that through their study of the Bible the anointed remnant learned to love justice and hate wickedness, as Proverbs 11:20 says, and that they learned to beat their swords into plowshares, remaining neutral in mankind’s wars and political upheavals, as Isaiah 2:4 foretells. They also left behind God-dishonoring practices, such as slander, adultery, theft, and drunkenness, as Galatians 5:19-21 lists, and Christians today follow the same course of neutrality and moral cleanliness.',
+      scriptures: ['Isaiah 2:4', 'Proverbs 11:20', 'Galatians 5:19-21']
     }
   ];
 
