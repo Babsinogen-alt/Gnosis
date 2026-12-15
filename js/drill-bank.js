@@ -2647,6 +2647,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 15, pp. 214-231', title: 'The Barren Woman Rejoices',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001035',
       summary: 'Isaiah chapter 54 addresses Jerusalem as a barren woman who comes to have many sons. The apostle Paul shows that the “woman” is “Jerusalem above,” Jehovah’s heavenly organization, which rejoiced when it produced the promised Seed and then gathered 144,000 anointed sons and a great crowd of other sheep. Jehovah disciplines for but a moment but shows loving-kindness to time indefinite, and he promises that no weapon formed against his people will succeed.'
+    },
+    'ip-2-ch16': {
+      pub: 'ip', ref: 'Volume II, chapter 16, pp. 233-245', title: 'A Message of Hope for Downhearted Captives',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001036',
+      summary: 'Isaiah 55 extends a heartening invitation to the downhearted Jewish exiles: “Come to the water,” and buy wine and milk without money. Jehovah promises an indefinitely lasting covenant respecting the loving-kindnesses to David, which points to Jesus as a witness, leader, and commander to the national groups. The prophecy has a greater fulfillment in the spiritual captivity and release of anointed Christians in 1918-19 and in the gathering of a great crowd from a nation once unknown to the Israel of God.'
     }
   };
 
@@ -42596,6 +42601,412 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that this chapter of Isaiah helps us to unravel a crucial aspect of what the Bible calls a “sacred secret,” and that the identity of the “woman” and her experiences foretold in this prophecy shed important light on pure worship today, as Romans 16:25, 26 indicates. The more we come to know about Jehovah’s heavenly organization and its dealings with his worshipers on earth, the stronger our faith will be.',
       scriptures: ['Romans 16:25, 26']
+    },
+    {
+      id: 'ip2-ch16-exile-situation', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What was life like for the Jewish exiles in Babylon?',
+      options: [
+        'They were forced to serve in the Babylonian army and to fight in its foreign wars.',
+        'They were scattered among many nations and had no contact with one another at all.',
+        'They were treated as honored guests and were given land and important positions in the government.',
+        'They had some freedom in daily affairs, yet they were in bondage physically and spiritually.',
+        'They were kept in prison camps and were not allowed to work or to trade with anyone.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jewish exiles were granted a measure of freedom to carry on their daily affairs, as Jeremiah 29:4-7 shows, and that some acquired professional skills or engaged in commercial enterprises, as Nehemiah 3:8, 31, 32 indicates. Nevertheless, life for the Jewish captives was not easy, for they were in bondage both physically and spiritually, and the downhearted condition of the exiles can be seen in the words of Psalm 137:1-3 about sitting down by the rivers of Babylon and weeping when they remembered Zion.',
+      scriptures: ['Jeremiah 29:4-7', 'Nehemiah 3:8, 31, 32', 'Psalm 137:1-3']
+    },
+    {
+      id: 'ip2-ch16-exile-worship', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'How did the exile in Babylon affect the worship of the Jews?',
+      options: [
+        'They built a smaller temple for themselves in Babylon and continued the sacrifices there for a time.',
+        'With no temple, altar, or organized priesthood, they could not offer the prescribed sacrifices.',
+        'They were forced to worship Marduk in the temple of Babylon and to abandon the Sabbath.',
+        'They appointed priests from among the Levites who had been taken captive with them.',
+        'They were allowed to return to Jerusalem each year for the festivals, but not to stay.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that when the Babylonian armies destroyed Jerusalem in 607 B.C.E., they did more than devastate a nation, for they also dealt a blow to true worship. They stripped Jehovah’s temple and destroyed it, crippling the priesthood arrangement by taking some of the tribe of Levi captive and putting others to death, and with no house of worship, no altar, and no organized priesthood, it was impossible for the Jews to offer sacrifices to the true God as prescribed by the Law. Faithful Jews could still preserve their religious identity by practicing circumcision and following the Law to the extent possible, for example by abstaining from forbidden foods and observing the Sabbath, and the Babylonians viewed the religious rituals of the Jews as foolish, so those who obeyed risked ridicule, as Psalm 137:1-3 indicates.',
+      scriptures: ['Psalm 137:1-3']
+    },
+    {
+      id: 'ip2-ch16-psalm-137', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What does Psalm 137:1-3 reveal about the feelings of the exiles?',
+      options: [
+        'They wept when they remembered Zion, and they hung their harps on the poplar trees.',
+        'They forgot Jerusalem and settled down to build houses and plant gardens in Babylon.',
+        'They sang the songs of Zion gladly whenever their captors asked them to do so.',
+        'They rejoiced that they had escaped the famine and the sword of the siege.',
+        'They composed new songs about Babylon and taught them to their children there.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the downhearted condition of the exiles can be seen in the psalmist’s words at Psalm 137:1-3, where the people say that by the rivers of Babylon there they sat down and wept when they remembered Zion, and that on the poplar trees they hung their harps. There those holding them captive asked them for the words of a song, and those mocking them asked them to sing one of the songs of Zion, which shows how the Babylonians viewed the religious rituals of the Jews as foolish.',
+      scriptures: ['Psalm 137:1-3']
+    },
+    {
+      id: 'ip2-ch16-no-help-nations', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'Why could the Jewish captives not look to the surrounding nations for deliverance?',
+      options: [
+        'Those nations had made a treaty with Babylon that obligated them to return the captives to her.',
+        'Those nations were too far away for their armies to reach Babylon in a single campaign.',
+        'Those nations had all been destroyed by Babylon and could no longer send any help.',
+        'Those nations were powerless against Babylon’s armies, and many were hostile to the Jews.',
+        'Those nations worshiped the same gods as Babylon and shared its hatred of Jehovah.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Jewish captives certainly could not expect salvation to come from any of the surrounding nations, for all of those were powerless against Babylon’s armies and many were hostile to the Jews. But the situation was not hopeless, for Jehovah, against whom they had rebelled when they were a free people, graciously extended a heartening invitation to them even though they were in exile, and he is described as a God “delighting in loving-kindness,” as Micah 7:18 says.',
+      scriptures: ['Micah 7:18']
+    },
+    {
+      id: 'ip2-ch16-come-to-water', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What does the invitation “Come to the water” mean for the thirsty exiles?',
+      options: [
+        'Jehovah will give them water from the rock, as he did for Israel in the wilderness.',
+        'Jehovah will send literal rain to end the drought that has struck the land of Babylon.',
+        'Jehovah will lead them to a river where they can be baptized and become clean again.',
+        'Jehovah will provide water for their crops so that they can trade with the Babylonians again.',
+        'Jehovah’s message will refresh them, quenching their thirst for truth and righteousness.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the words of Isaiah 55:1 are rich in symbolism, for without water life is impossible and humans can survive only about a week without that precious liquid. Hence it is fitting that Jehovah uses water as a metaphor for the effect that his words will have upon the Jewish captives, for his message will refresh them like a cold drink on a hot day, lift them out of their despondent state of mind, quench their thirst for truth and righteousness, and infuse them with hope of freedom from captivity. Still, to benefit, the exiles would have to drink in God’s message, pay attention to it, and act upon it.',
+      scriptures: ['Isaiah 55:1']
+    },
+    {
+      id: 'ip2-ch16-wine-milk', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What do the “wine and milk” offered at Isaiah 55:1 picture?',
+      options: [
+        'Milk and wine picture the literal food and drink that the exiles would soon enjoy.',
+        'Milk and wine picture the sacrifices that would again be offered in the temple.',
+        'Milk pictures the Law, and wine pictures the blessings that come from keeping it.',
+        'Milk strengthens God’s people spiritually, and wine pictures joy and prosperity.',
+        'Milk pictures the Gentiles, and wine pictures the Jews who would return from exile.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that milk strengthens young bodies and helps children to grow, and that similarly Jehovah’s words will strengthen his people spiritually and enable them to fortify their relationship with him. Wine is often used on festive occasions, and in the Bible it is associated with prosperity and rejoicing, as Psalm 104:15 shows, so by telling his people to buy wine Jehovah is assuring them that a wholehearted return to true worship will make them “nothing but joyful,” as Deuteronomy 16:15 and Psalm 19:8 and Proverbs 10:22 indicate.',
+      scriptures: ['Psalm 104:15', 'Deuteronomy 16:15', 'Psalm 19:8', 'Proverbs 10:22']
+    },
+    {
+      id: 'ip2-ch16-compassion', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'Why is Jehovah’s compassion toward the exiles so remarkable?',
+      options: [
+        'He took the first step toward reconciliation even though their history was one of rebellion.',
+        'He forgave them only after they had suffered the full seventy years of captivity.',
+        'He restored them because they had remained faithful to him throughout the exile.',
+        'He showed mercy because the surrounding nations had pleaded with him on their behalf and prayed.',
+        'He had never punished them for their sins, so his mercy cost him nothing at all.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s compassion is all the more remarkable when we remember the Jews’ history of waywardness and rebellion, and that it is not that they were deserving of Jehovah’s approval. However, the psalmist David wrote centuries earlier that Jehovah is merciful and gracious, slow to anger and abundant in loving-kindness, that he will not for all time keep finding fault, and that he will not to time indefinite keep resentful, as Psalm 103:8, 9 says. Far from cutting off his people, Jehovah was taking the first step toward reconciliation, for he is a God delighting in loving-kindness, as Micah 7:18 shows.',
+      scriptures: ['Psalm 103:8, 9', 'Micah 7:18']
+    },
+    {
+      id: 'ip2-ch16-misplaced-trust', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'Where had many Jews put their trust, despite Jehovah’s warning?',
+      options: [
+        'In the temple and its sacrifices, which they believed could never be taken away.',
+        'In the mountains of Judah, where they planned to hide until the danger of the siege had passed.',
+        'In powerful nations such as Egypt and Babylon, rather than in Jehovah for salvation.',
+        'In their own army, which they believed was stronger than the Babylonian forces.',
+        'In the prophets, whom they expected to deliver them by a miracle from Babylon.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that before Jerusalem’s fall her rulers looked to powerful nations for support, prostituting themselves as it were both to Egypt and to Babylon, as Ezekiel 16:26-29 and Ezekiel 23:14 show. With good reason Jeremiah warned them that cursed is the able-bodied man who puts his trust in earthling man and actually makes flesh his arm, and whose heart turns away from Jehovah himself, as Jeremiah 17:5 says, and yet that is precisely what God’s people did.',
+      scriptures: ['Ezekiel 16:26-29', 'Ezekiel 23:14', 'Jeremiah 17:5']
+    },
+    {
+      id: 'ip2-ch16-not-bread', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'How might many Jews be “paying out money for what is not bread”?',
+      options: [
+        'By buying grain from the Babylonians at prices that were far too high for them.',
+        'By working on the Sabbath in order to earn enough to feed their hungry families.',
+        'By giving their money to the poor among the exiles instead of buying food for themselves.',
+        'By trusting in anyone other than Jehovah, who alone could release them from Babylon.',
+        'By paying the temple tax to a priesthood that no longer served in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:2a Jehovah asks why the people keep paying out money for what is not bread and why their toil is for what results in no satisfaction, and that if the captive Jews are trusting in anyone other than Jehovah, they are paying out money for what is not bread. They would certainly get no release from Babylon with its policy of never allowing captives to return home, for Babylon with her imperialism, commercialism, and false worship had nothing to offer the exiled Jews.',
+      scriptures: ['Isaiah 55:2']
+    },
+    {
+      id: 'ip2-ch16-david-covenant', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What is the “indefinitely lasting covenant” that Jehovah offers to those who listen?',
+      options: [
+        'A new covenant that would replace the Law and be written on the hearts of his people.',
+        'A covenant with Abraham that would bring blessings to all the families of the earth.',
+        'A covenant respecting the loving-kindnesses to David, which pertains to rulership.',
+        'A covenant with the angels that would give them authority over the nations.',
+        'A covenant of peace like the one made with Noah after the waters of the Deluge.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:2b, 3 Jehovah implores his people to listen intently to him and to incline their ear, promising that their soul will keep alive and that he will readily conclude with them an indefinitely lasting covenant respecting the loving-kindnesses to David that are faithful, a promise repeated at Isaiah 55:3. Centuries earlier Jehovah had promised David that his throne would become firmly established to time indefinite, as 2 Samuel 7:16 shows, and hence the indefinitely lasting covenant mentioned here pertains to rulership.',
+      scriptures: ['Isaiah 55:2', 'Isaiah 55:3', '2 Samuel 7:16']
+    },
+    {
+      id: 'ip2-ch16-537-not-kingdom', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'Why did the release of the Jews in 537 B.C.E. not establish the everlasting kingdom?',
+      options: [
+        'They remained subject to Medo-Persia, for the appointed times of the nations had not expired.',
+        'They had no descendant of David left among them to sit on the throne in Jerusalem.',
+        'Jehovah had canceled his covenant with David because of the nation’s idolatry.',
+        'They refused the offer of a king and asked instead to be ruled by the priests and the prophets.',
+        'The temple was not rebuilt until the days of the Maccabees, centuries later.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 537 B.C.E. Jehovah released his people from Babylonian captivity and restored them to their homeland, but that this did not result in the establishment of an indefinitely lasting kingdom, for they continued subject to another pagan empire, Medo-Persia, since the appointed times for the nations to have their rule had not yet expired, as Luke 21:24 shows. With no king in Israel, the promise that Jehovah gave to David would remain unfulfilled for centuries to come.',
+      scriptures: ['Luke 21:24']
+    },
+    {
+      id: 'ip2-ch16-mary-announcement', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What major step did Jehovah take toward fulfilling his Kingdom covenant with David?',
+      options: [
+        'He caused the Roman Caesar to appoint a Jewish king over the land of Israel.',
+        'He transferred his firstborn Son’s life into the womb of the Jewish virgin Mary.',
+        'He raised up the Maccabees to restore the kingdom and the temple worship.',
+        'He sent the prophet Elijah to anoint a new king from the line of David in Judah.',
+        'He brought the Jews back to their land a second time and set a governor over them.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that more than 500 years after Israel’s release from Babylonian captivity, Jehovah took a major step toward fulfilling the Kingdom covenant when he transferred the life of his firstborn Son, the beginning of his creative work, from heavenly glory into the womb of the Jewish virgin Mary, as Colossians 1:15-17 shows. When announcing that event, Jehovah’s angel told Mary that this one would be great and would be called Son of the Most High, that Jehovah God would give him the throne of David his father, and that he would rule as king over the house of Jacob forever, as Luke 1:32, 33 records, so that Jesus was born into the royal line of David and inherited the right of kingship, as Isaiah 9:7 and Daniel 7:14 indicate.',
+      scriptures: ['Colossians 1:15-17', 'Luke 1:32, 33', 'Isaiah 9:7', 'Daniel 7:14']
+    },
+    {
+      id: 'ip2-ch16-witness-nations', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'How was Jesus “a witness to the national groups”?',
+      options: [
+        'He sent letters to the kings of the nations announcing that the Kingdom was near.',
+        'He traveled to many countries during his ministry and taught in their synagogues.',
+        'He appeared to the nations in visions after his resurrection and taught them the truth himself.',
+        'He appointed twelve apostles to go to the Gentiles while he stayed in Jerusalem.',
+        'He preached first to Israel, then sent his followers to make disciples of all nations.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:4 Jehovah says that he has given his servant as a witness to the national groups, as a leader and commander to the national groups, and that when Jesus grew up he was Jehovah’s representative on earth. During his human lifetime his ministry was directed to the lost sheep of the house of Israel, as Matthew 10:5, 6 and Matthew 15:24 show, but shortly before his ascension he told his followers to go and make disciples of people of all the nations, as Matthew 28:19, 20 records. In time the Kingdom message was carried to non-Jews, and some of them shared in the fulfillment of the covenant made with David, as Acts 13:46 shows.',
+      scriptures: ['Isaiah 55:4', 'Matthew 10:5, 6', 'Matthew 15:24', 'Matthew 28:19, 20', 'Acts 13:46']
+    },
+    {
+      id: 'ip2-ch16-leader-commander', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'How did Jesus prove himself to be “a leader and commander”?',
+      options: [
+        'He appointed judges over the twelve tribes and settled all their disputes by his wise rulings.',
+        'He directed the building of a new temple where true worship could be carried on.',
+        'He commanded the angels to protect his followers whenever they were in danger.',
+        'He took the lead in teaching the crowds and trained his disciples for the work ahead.',
+        'He organized the people into an army and led them against the Roman occupation.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that true to the prophetic description of Isaiah 55:4, when on earth Jesus fully accepted the responsibilities of his headship and took the lead in every respect, attracting huge crowds, teaching them words of truth, and indicating the benefits that come to those who follow his leadership, as Matthew 4:24 and Matthew 7:28, 29 and Matthew 11:5 show. He effectively trained his disciples, preparing them to undertake the preaching campaign that lay ahead, as Luke 10:1-12 and Acts 1:8 and Colossians 1:23 indicate, and in just three and a half years he laid the foundation for a unified, international congregation with thousands of members drawn from many races.',
+      scriptures: ['Isaiah 55:4', 'Matthew 4:24', 'Matthew 7:28, 29', 'Matthew 11:5', 'Luke 10:1-12', 'Acts 1:8', 'Colossians 1:23']
+    },
+    {
+      id: 'ip2-ch16-1914-distress', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What distress followed Jesus’ enthronement as King in 1914?',
+      options: [
+        'Satan was cast to the earth and waged war on the remnant, whose preaching virtually stopped.',
+        'A famine struck the earth, and the preaching work was stopped by a lack of food.',
+        'The nations immediately attacked one another, and Jerusalem was destroyed by the Roman armies.',
+        'The anointed were taken to heaven at once, leaving no witnesses on the earth.',
+        'The Watch Tower Society was dissolved, and its property was given to the churches.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus’ enthronement as King in 1914 was marked by unprecedented world distress, because upon becoming King Jesus ousted Satan and the other wicked spirit creatures from heaven, and once confined to the earth, Satan began waging war against the remaining holy ones, the remnant of anointed Christians, as Revelation 12:7-12 and Revelation 12:17 show. The climax came in 1918 when the public preaching work virtually stopped and responsible officers of the Watch Tower Society were imprisoned on false charges of sedition, so that Jehovah’s modern-day servants went into a spiritual captivity reminiscent of the physical captivity of the ancient Jews.',
+      scriptures: ['Revelation 12:7-12', 'Revelation 12:17']
+    },
+    {
+      id: 'ip2-ch16-1919-release', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'How was the captive condition of the anointed reversed in 1919?',
+      options: [
+        'The great tribulation began, and the anointed were taken to heaven before it peaked.',
+        'The imprisoned officers were released on March 26, and Jehovah poured out his spirit.',
+        'The government apologized and returned the property that it had seized from the Society.',
+        'The Society moved its headquarters to another country where it could work freely.',
+        'The charges against the officers were upheld, but they were allowed to preach in prison.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the captive condition of God’s anointed servants did not last long, for on March 26, 1919, the imprisoned officers were released and later all charges against them were dropped. Jehovah poured out holy spirit upon his liberated people, invigorating them for the work that lay ahead, and joyfully they responded to the invitation to take life’s water free, as Revelation 22:17 says. They bought wine and milk even without money and without price and were spiritually fortified for a marvelous expansion that was on the horizon, one that the anointed remnant had not foreseen.',
+      scriptures: ['Revelation 22:17']
+    },
+    {
+      id: 'ip2-ch16-two-groups', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What two groups are found among the disciples of Jesus Christ today?',
+      options: [
+        'The anointed, who number 144,000, and the angels, who serve alongside them on earth.',
+        'The Jews, who were the first to be called, and the Gentiles, who were added later.',
+        'The sealed, who have already been raised, and the rest, who await the resurrection.',
+        'The elders, who teach the congregation, and the publishers, who preach from door to door.',
+        'A little flock of 144,000 with a heavenly hope, and a great crowd with an earthly hope.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus’ disciples entertain one of two hopes, for first, a little flock numbering 144,000 has been gathered, anointed Christians of both Jewish and Gentile backgrounds who are “the Israel of God” and have the hope of ruling with Jesus in his heavenly Kingdom, as Luke 12:32 and Galatians 6:16 and Revelation 14:1 show. Second, in the last days a great crowd of other sheep have manifested themselves with the hope of living forever on a paradise earth, and before the outbreak of the great tribulation this multitude, whose number is not foreordained, serve alongside the little flock, and both groups form one flock under one shepherd, as Revelation 7:9, 10 and John 10:16 indicate.',
+      scriptures: ['Luke 12:32', 'Galatians 6:16', 'Revelation 14:1', 'Revelation 7:9, 10', 'John 10:16']
+    },
+    {
+      id: 'ip2-ch16-nation-unknown', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What “nation” previously unknown to the Israel of God has responded to its call?',
+      options: [
+        'The ten tribes of Israel, who were regathered from Assyria in the last days.',
+        'The Gentile nations that joined with Rome in persecuting the early Christians.',
+        'The nations that helped the exiles return to Jerusalem under the decree of Cyrus.',
+        'The Jewish nation, which returned to its land and rebuilt the temple in Jerusalem.',
+        'The great crowd of other sheep, who have run to the anointed because of Jehovah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:5 Jehovah foretells that a nation his people do not know they will call, and that those of a nation who have not known them will run to them for the sake of Jehovah, because he will have beautified them. In the years following their release from spiritual captivity the anointed remnant did not at first understand that before Armageddon they would be instrumental in calling to Jehovah’s worship a large nation, but many honesthearted ones without a heavenly hope began associating with the anointed and serving Jehovah with the same zeal, taking note of the beautified condition of God’s people, as Zechariah 8:23 shows, and in the 1930’s the anointed came to understand the real identity of this growing group.',
+      scriptures: ['Isaiah 55:5', 'Zechariah 8:23']
+    },
+    {
+      id: 'ip2-ch16-search-jehovah', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'Why is it urgent to “search for Jehovah” now?',
+      options: [
+        'He will extend his invitation to the wicked only after the righteous have been saved.',
+        'He is waiting for the nations to repent before he will listen to anyone at all.',
+        'He is far away from mankind and can be found only by a long and difficult search.',
+        'His blessing is not unconditional, and when judgment comes it will be too late.',
+        'He will withdraw his invitation forever when the thousand years have ended.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:6 the call went out to search for Jehovah while he may be found and to call to him while he proves to be near, and that in our day these words are appropriate both for those who form the Israel of God and for the growing great crowd. Jehovah’s blessing is not unconditional, nor is his invitation extended indefinitely, so now is the time to seek God’s favor, for when the appointed time for Jehovah’s judgment arrives it will be too late. Hence Isaiah says that the wicked man should leave his way and the harmful man his thoughts, and let him return to Jehovah, who will have mercy upon him and will forgive in a large way, as Isaiah 55:7 says.',
+      scriptures: ['Isaiah 55:6', 'Isaiah 55:7']
+    },
+    {
+      id: 'ip2-ch16-return-implies', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What does the phrase “let him return to Jehovah” imply about those who need to repent?',
+      options: [
+        'They had already been forgiven and needed only to return to their own homeland.',
+        'They were strangers from the nations who had never been in a covenant with God.',
+        'They had a relationship with God formerly, as Israel did when it promised to obey.',
+        'They had been faithful all along and needed only to continue in the same course.',
+        'They had never known Jehovah, so they must learn about him for the very first time now.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the phrase “let him return to Jehovah” implies that those needing to repent had a relationship with God formerly, and that the expression reminds us that many aspects of this part of Isaiah’s prophecy have their first application with the Jewish captives in Babylon. Centuries before, the forefathers of these captives declared their determination to be obedient to Jehovah when they stated that it was unthinkable on their part to leave Jehovah so as to serve other gods, as Joshua 24:16 records. History shows that the unthinkable did happen, repeatedly, and the lack of faith on the part of God’s people is the reason why they were exiles in Babylon.',
+      scriptures: ['Joshua 24:16']
+    },
+    {
+      id: 'ip2-ch16-thoughts-higher', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'Why does Jehovah say that his ways and thoughts are higher than those of humans?',
+      options: [
+        'His judgments are hidden, so no human can ever understand why he acts as he does.',
+        'His mercy reaches a level we can never attain, for he forgives though never needing forgiveness.',
+        'His power is greater, so he can save his people by miracles that amaze all the surrounding nations.',
+        'His knowledge of the future is greater, so he can warn his people of coming events.',
+        'His laws are more numerous, so his people must study them carefully to obey them.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:8, 9 Jehovah declares that his thoughts are not our thoughts and his ways are not our ways, for as the heavens are higher than the earth, so his ways are higher than our ways. Jehovah is perfect, and his thoughts and ways are unreachably high, and even his mercy is on a level that we humans can never hope to attain, for when we forgive a fellow human it is a case of a sinner forgiving a sinner, as Matthew 6:12 implies, but Jehovah, even though he never needs to be forgiven, forgives in a large way. In his mercy he opens the floodgates of the heavens, showering down blessings on those who return to him with all their hearts, as Malachi 3:10 shows.',
+      scriptures: ['Isaiah 55:8, 9', 'Matthew 6:12', 'Malachi 3:10']
+    },
+    {
+      id: 'ip2-ch16-rain-snow', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'How does Jehovah illustrate the certainty that his word will be fulfilled?',
+      options: [
+        'As the rivers flow to the sea and never return, so his word goes out and is forgotten.',
+        'As the sun rises each morning without fail, so his promises will be renewed every day.',
+        'As rain and snow saturate the earth and make it sprout, his word will not return without results.',
+        'As the wind blows where it wishes, so his word reaches whomever he chooses to bless.',
+        'As a seed must die before it sprouts, so his word must be hidden in the ground before it is fulfilled.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:10, 11 Jehovah promises that just as the pouring rain and the snow descend from the heavens and do not return to that place unless they actually saturate the earth and make it produce and sprout, giving seed to the sower and bread to the eater, so his word that goes forth from his mouth will prove to be. Everything Jehovah says is certain to be fulfilled, and what he promises he will fulfill with absolute certainty, as Numbers 23:19 states when it says that God is not a man that he should lie.',
+      scriptures: ['Isaiah 55:10, 11', 'Numbers 23:19']
+    },
+    {
+      id: 'ip2-ch16-go-forth-rejoicing', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What blessings await the exiles who act on Jehovah’s message through Isaiah?',
+      options: [
+        'They will see the mountains removed and the hills leveled to make a highway for them.',
+        'They will be made rulers over Babylon and will govern it in the name of Jehovah.',
+        'They will return to a land that is already rebuilt, with the temple restored and beautifully adorned.',
+        'They will receive wealth from the nations and will never again have to work the soil.',
+        'They will go forth with rejoicing, and the land will be transformed with juniper and myrtle.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that at Isaiah 55:12, 13 Jehovah promises that with rejoicing his people will go forth and with peace they will be brought in, that the mountains and the hills will become cheerful before them with a joyful outcry, and that the very trees of the field will clap their hands. Instead of the thicket of thorns the juniper tree will come up, and instead of the stinging nettle the myrtle tree, and it must become for Jehovah something famous, a sign to time indefinite that will not be cut off. In 537 B.C.E. the exiles did indeed go forth out of Babylon with rejoicing, as Psalm 126:1, 2 records, and when they arrived in Jerusalem they found a land choked with thorns and nettles, but God’s repatriated people could now help to bring about a lovely transformation.',
+      scriptures: ['Isaiah 55:12, 13', 'Psalm 126:1, 2']
+    },
+    {
+      id: 'ip2-ch16-spiritual-paradise', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'What blessed condition do God’s people enjoy today, since 1919?',
+      options: [
+        'They live in a world at peace, since the nations no longer persecute true worship.',
+        'Free of Babylonish influence, they serve God with rejoicing in a spiritual paradise.',
+        'They have returned to the land of Israel, where they serve God in a rebuilt and beautified temple.',
+        'They are free from sickness and death, since the Millennium has already begun.',
+        'They enjoy material prosperity, since Jehovah has blessed them with great wealth.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 1919 the remnant of anointed Christians were liberated from their spiritual captivity, as Isaiah 66:8 shows, and that together with the great crowd of other sheep they are now serving God with rejoicing in a spiritual paradise. Free of any taint of Babylonish influence, they enjoy a favored condition that has become for Jehovah something famous, and their spiritual prosperity glorifies his name and exalts him as the God of true prophecy, demonstrating his Godship and his faithfulness to his word and his mercy toward repentant ones.',
+      scriptures: ['Isaiah 66:8']
+    },
+    {
+      id: 'ip2-ch16-armageddon-commander', topic: 'bible', src: 'ip-2-ch16',
+      stem: 'In what further way will Jesus act as “a leader and commander” in God’s due time?',
+      options: [
+        'He will send the angels to gather the great crowd before the tribulation begins.',
+        'He will appoint the elders of each congregation and assign them their territories and duties.',
+        'He will direct the decisive battle against God’s enemies at the war of Armageddon.',
+        'He will lead the anointed to heaven in the first resurrection at his coming.',
+        'He will judge the nations and give each one its inheritance in the new world.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote that Jesus continues to oversee the disciple-making work, as Revelation 14:14-16 shows, that today Christian men and women view Jesus as the Head of the congregation, as 1 Corinthians 11:3 says, and that in God’s due time Jesus will act as a leader and commander in another way, when he directs the decisive battle against God’s enemies at the war of Armageddon, as Revelation 19:19-21 indicates.',
+      scriptures: ['Revelation 14:14-16', '1 Corinthians 11:3', 'Revelation 19:19-21']
+    },
+    {
+      id: 'ip2-ch16-living-trust', topic: 'living', src: 'ip-2-ch16',
+      stem: 'What lesson about trust do we learn from the exiles who looked to other nations?',
+      options: [
+        'We should put our full trust in Jehovah rather than in powerful humans or nations.',
+        'We should trust in the elders of the congregation, since they speak for Jehovah.',
+        'We should avoid all contact with worldly people so that we are not misled by them.',
+        'We should rely on the authorities, since Jehovah works through them to protect us.',
+        'We should trust in our own abilities, since Jehovah helps those who help themselves.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that up until then many Jews had not put their full trust in Jehovah for salvation, for before Jerusalem’s fall her rulers looked to powerful nations for support, prostituting themselves as it were both to Egypt and to Babylon, as Ezekiel 16:26-29 and Ezekiel 23:14 show. With good reason Jeremiah warned them that cursed is the able-bodied man who puts his trust in earthling man and actually makes flesh his arm, and whose heart turns away from Jehovah himself, as Jeremiah 17:5 says, and yet that is precisely what God’s people did, so we do well to put our full trust in Jehovah.',
+      scriptures: ['Ezekiel 16:26-29', 'Ezekiel 23:14', 'Jeremiah 17:5']
+    },
+    {
+      id: 'ip2-ch16-living-forgive-large', topic: 'living', src: 'ip-2-ch16',
+      stem: 'What does Jehovah’s readiness to “forgive in a large way” teach us?',
+      options: [
+        'We should forgive others only after they have apologized and made amends to us.',
+        'We should wait until we are perfect before asking Jehovah to forgive our mistakes.',
+        'We should keep a record of the wrongs done to us so that we can forgive them later.',
+        'We should expect Jehovah to forgive us automatically, without any change on our part.',
+        'We should repent without delay and imitate Jehovah’s generous forgiveness of others.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that through Isaiah Jehovah promises that he will forgive in a large way, and that even his mercy is on a level we humans can never hope to attain, for when we forgive a fellow human it is a case of a sinner forgiving a sinner, and we realize that sooner or later we will need to have some fellow human forgive us, as Matthew 6:12 implies. But Jehovah, even though he never needs to be forgiven, forgives in a large way, and in his mercy he opens the floodgates of the heavens, showering down blessings on those who return to him with all their hearts, as Malachi 3:10 shows.',
+      scriptures: ['Matthew 6:12', 'Malachi 3:10']
+    },
+    {
+      id: 'ip2-ch16-living-water-free', topic: 'living', src: 'ip-2-ch16',
+      stem: 'How did the anointed respond to the invitation to “take life’s water free”?',
+      options: [
+        'Joyfully, and they were spiritually fortified for an expansion they had not foreseen.',
+        'Cautiously, since they wanted first to be sure that the charges had been dropped.',
+        'Reluctantly, since they feared that the government would imprison them once again very soon.',
+        'Individually, since they had not yet been organized into congregations again.',
+        'Slowly, since many of them had lost confidence in the Society’s leadership.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after the imprisoned officers were released on March 26, 1919, Jehovah poured out holy spirit upon his liberated people, invigorating them for the work that lay ahead. Joyfully they responded to the invitation to take life’s water free, as Revelation 22:17 shows, and they bought wine and milk even without money and without price and were spiritually fortified for a marvelous expansion that was on the horizon, one that the anointed remnant had not foreseen.',
+      scriptures: ['Revelation 22:17']
+    },
+    {
+      id: 'ip2-ch16-living-seek-now', topic: 'living', src: 'ip-2-ch16',
+      stem: 'What should we do, in view of the urgency of searching for Jehovah?',
+      options: [
+        'Postpone any change of course until we see the sign of the great tribulation.',
+        'Wait for the elders to approach us, since Jehovah invites only those who are already ready.',
+        'Seek his favor now, leaving any wicked way and returning to him with all our heart.',
+        'Rely on the intercession of the anointed, who search for Jehovah on our behalf.',
+        'Attend the meetings occasionally, since regular attendance is not really required.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah’s blessing is not unconditional, nor is his invitation extended indefinitely, and that now is the time to seek God’s favor, for when the appointed time for Jehovah’s judgment arrives, it will be too late, as Isaiah 55:6 shows. Hence Isaiah says that the wicked man should leave his way and the harmful man his thoughts and return to Jehovah, who will have mercy upon him and will forgive in a large way, as Isaiah 55:7 says, and we do well to respond while he may be found.',
+      scriptures: ['Isaiah 55:6', 'Isaiah 55:7']
     }
   ];
 
