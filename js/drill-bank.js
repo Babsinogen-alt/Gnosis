@@ -2687,6 +2687,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 23, pp. 337-349', title: '“A New Name”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001043',
       summary: 'Isaiah 62 gives despondent Jews in Babylon assurance that Jehovah will restore Zion and give her a new name. She becomes a crown of beauty in his hand and is called “My Delight Is in Her,” while her land is called “Owned as a Wife.” Watchmen on her walls are commissioned never to keep silent, and the way is cleared for multitudes to stream in. The greater fulfillment centers on “Jerusalem above” and the Israel of God, restored in 1919, gathered around Christ Jesus as the signal for the peoples.'
+    },
+    'ip-2-ch24': {
+      pub: 'ip', ref: 'Volume II, chapter 24, pp. 351-361', title: 'Jehovah Makes a Beautiful Name for Himself',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001044',
+      summary: 'Isaiah 63 opens with a victorious warrior marching from Edom with garments stained red, and he identifies himself as Jehovah, who trod the winepress of his anger alone because no human was equal to the task. He acts because the day of vengeance is in his heart and the year of his repurchased ones has come. The chapter then recalls Jehovah’s loving-kindnesses to Israel, his rescue from Egypt, and his pain when his people rebelled and grieved his holy spirit. Its climax shows his motive: he led his people in order to make a beautiful name for his own self.'
     }
   };
 
@@ -45618,6 +45623,342 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind II says that ridding the highway of stones, clearing away stumbling blocks, was mainly for the benefit of the anointed, who needed to see God’s purposes and teachings clearly, as Isaiah 57:14 indicates. The book explains that false beliefs are stumbling stones on the pathway to life, but Jehovah’s Word is like a forge hammer that smashes the crag, as Jeremiah 23:29 says, and with it anointed Christians shattered stumbling stones that could trip those who wanted to serve Jehovah. Christians today share in the same work by helping others to replace false beliefs with the clear teachings of God’s Word.',
       scriptures: ['Isaiah 57:14', 'Jeremiah 23:29']
+    },
+    {
+      id: 'ip2-ch24-day-of-jehovah-interest', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What lofty issue is involved in the coming of the day of Jehovah?',
+      options: [
+        'The resurrection of the faithful ones, who will then be rewarded for their service.',
+        'The sanctification of God’s name, which is loftier than the relief of his people.',
+        'The establishment of peace on earth, so that mankind may live without any fear.',
+        'The rebuilding of the temple in Jerusalem, which the nations will help to finance.',
+        'The punishment of the nations that have persecuted the Jews throughout history.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that for nearly two thousand years Christians have been awaiting and keeping close in mind the presence of the day of Jehovah, as 2 Peter 3:12 and Titus 2:13 urge, and that they are anxious for that day because it will bring relief from the ravages of imperfection, as Romans 8:22 indicates, and an end to the pressures of critical times hard to deal with, as 2 Timothy 3:1 describes. While that day will mean destruction for those who do not know God, as 2 Thessalonians 1:7, 8 says, Isaiah 63 shows that there is a far loftier issue involved, namely, the sanctification of God’s name.',
+      scriptures: ['2 Peter 3:12', 'Romans 8:22', '2 Thessalonians 1:7, 8']
+    },
+    {
+      id: 'ip2-ch24-warrior-from-edom', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What does Isaiah see coming from Edom at the opening of Isaiah 63?',
+      options: [
+        'A warrior with garments of glowing colors, marching in the abundance of his power.',
+        'A caravan of merchants bringing spices and gold from the land of Sheba.',
+        'An army of Babylonians returning from the plunder of the cities of Judah.',
+        'A company of exiles returning from Babylon with the temple vessels in their hands and gifts.',
+        'A messenger from the king of Persia, riding swiftly to bring news of the decree.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in Isaiah 62 we read of the liberation of the Jews from captivity in Babylon and their restoration to their homeland, and that the question naturally arises whether the restored remnant would need to fear further devastation from other enemy nations. Isaiah’s vision does much to allay their fear, for the prophecy begins with the question: “Who is this one coming from Edom, the one with garments of glowing colors from Bozrah, this one who is honorable in his clothing, marching in the abundance of his power?” as Isaiah 63:1a records. The prophet sees a warrior, energetic and triumphant, marching toward Jerusalem, whose magnificent clothing indicates that he is of the very highest rank.',
+      scriptures: ['Isaiah 63:1']
+    },
+    {
+      id: 'ip2-ch24-who-is-warrior', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'Who is the warrior seen by Isaiah, and how does he identify himself?',
+      options: [
+        'Cyrus of Persia, who says that he speaks in righteousness and abounds in power to save all.',
+        'The high priest Joshua, who returns from Edom after defeating the enemies of Judah.',
+        'The angel Michael, who fights the battles of Jehovah against the nations of the earth.',
+        'An angel of the Lord, who comes to announce the fall of the city of Bozrah.',
+        'Jehovah God himself, saying: “I, the One speaking in righteousness, abounding in power.”'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the warrior himself indicates his own identity when he answers the question by saying: “I, the One speaking in righteousness, the One abounding in power to save,” as Isaiah 63:1b records, and that there is little question that this warrior is Jehovah God himself. Elsewhere he is described as having an abundance of dynamic energy and as speaking what is righteous, as Isaiah 40:26 and 45:19, 23 show, and his magnificent garments remind us of the psalmist’s words that Jehovah is clothed with dignity and splendor, as Psalm 104:1 says. While Jehovah is the God of love, the Bible shows that he takes on the mantle of a warrior when necessary, as Isaiah 34:2 and 1 John 4:16 indicate.',
+      scriptures: ['Isaiah 63:1', 'Isaiah 40:26', 'Psalm 104:1', '1 John 4:16']
+    },
+    {
+      id: 'ip2-ch24-judas-maccabaeus', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'Whom have some scholars identified as the warrior of Isaiah 63?',
+      options: [
+        'Nehemiah, who returned from the Persian court to rebuild the walls of the city.',
+        'King Cyrus of Persia, who is praised for his righteousness in the writings of Isaiah.',
+        'Judas Maccabaeus, the Jewish military leader, though the warrior identifies himself.',
+        'King Hezekiah, who defeated the Assyrian army outside the walls of Jerusalem.',
+        'The prophet Elijah, who was taken up in a windstorm to the heavens in a chariot.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some scholars identify the warrior with Jesus Christ, while others believe him to be the Jewish military leader Judas Maccabaeus. However, the warrior himself indicates his own identity when he answers the question by saying that he is the One speaking in righteousness and abounding in power to save, as Isaiah 63:1b records, showing that he is Jehovah God himself.',
+      scriptures: ['Isaiah 63:1']
+    },
+    {
+      id: 'ip2-ch24-edom-enmity', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'Why did Jehovah determine to unleash his sword of vengeance against Edom?',
+      options: [
+        'The Edomites had made an alliance with Egypt and had attacked the northern tribes.',
+        'The Edomites were age-old enemies who cheered on the Babylonians against the Jews.',
+        'The Edomites had seized the city of Jerusalem and had set up their own governor there.',
+        'The Edomites had taken the temple treasures and placed them in their own shrines.',
+        'The Edomites had refused to sell the Israelites any water during the exodus journey.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the Edomites, perpetuators of an animosity that began with their forefather Esau, are age-old enemies of God’s covenant people, as Genesis 25:24-34 and Numbers 20:14-21 show, and that the depth of Edom’s hatred for Judah became particularly evident during the desolation of Jerusalem when the Edomites cheered on the Babylonian soldiers, as Psalm 137:7 records. Jehovah took such animosity as an offense against him personally, so that he determined to unleash his sword of vengeance against Edom, as Isaiah 34:5-15 and Jeremiah 49:7-22 foretell.',
+      scriptures: ['Genesis 25:24-34', 'Psalm 137:7', 'Isaiah 34:5-15', 'Jeremiah 49:7-22']
+    },
+    {
+      id: 'ip2-ch24-edom-symbol', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What does Edom symbolize in prophecy, and who is prominent in that regard?',
+      options: [
+        'All the nations that prove to be enemies of Jehovah’s worshipers, especially Christendom.',
+        'The city of Jerusalem in its apostate condition, which was destroyed by the Romans.',
+        'The military powers of the earth, which will fight at Armageddon against the Kingdom.',
+        'The apostate nation of Israel, which was carried away by the Assyrians in 740 B.C.E.',
+        'The false religion of Babylon the Great, which will be destroyed by the kings of the earth.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that by the days of the prophet Malachi, God made Edom’s mountains a desolated waste and his inheritance for the jackals of the wilderness, as Malachi 1:3 records, yet Edom was determined to rebuild its devastated places, so that Malachi continued to call it the territory of wickedness and the people whom Jehovah has denounced to time indefinite, as Malachi 1:4, 5 shows. Prophetically, however, Edom encompasses more than the descendants of Esau, for it serves as a symbol of all the nations that prove themselves to be enemies of Jehovah’s worshipers, and the nations of Christendom have been particularly prominent in this regard.',
+      scriptures: ['Malachi 1:3', 'Malachi 1:4, 5']
+    },
+    {
+      id: 'ip2-ch24-herods-edomites', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What does the footnote reveal about the Herods of the first century C.E.?',
+      options: [
+        'They were converts to Judaism who had been circumcised in the days of John Hyrcanus.',
+        'They were Edomites, descendants of the people who had long opposed God’s nation.',
+        'They were of the line of David, though they had no right to the throne of Judah.',
+        'They were Samaritans, who worshiped at Mount Gerizim rather than in Jerusalem.',
+        'They were of the tribe of Levi, though they claimed to be of the house of David.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote that the Herods of the first century C.E. were Edomites, which shows how the ancient enmity of Edom toward God’s people persisted into the days of Jesus, for it was Herod who sought the life of the child Jesus, and later rulers of his line stood in opposition to God’s purpose, as the prophecy of Isaiah 63:1 implies in its reference to Edom.',
+      scriptures: ['Isaiah 63:1']
+    },
+    {
+      id: 'ip2-ch24-winepress', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What does the winepress of Isaiah’s prophecy symbolize, and when is it trodden?',
+      options: [
+        'The judgments that fell on Judah when the Babylonians destroyed the city and temple.',
+        'The joy of the harvest festival, when the people bring their grapes to the presses.',
+        'The suffering of God’s people at the hands of the nations during the great tribulation.',
+        'The crushing of the grapes at the festival of booths, which pictures the joy of harvest.',
+        'The trapped condition of Jehovah’s enemies when he destroys them at Armageddon itself.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah asks why the warrior’s clothing is red and his garments are like those of one treading in the winepress, as Isaiah 63:2, 3 records, and that these graphic words describe a bloodbath, for even God’s elegant garments are stained. A winepress is a fitting symbol of the trapped condition in which enemies of Jehovah God find themselves when he moves to destroy them, and the winepress of the prophecies of Joel and of the apostle John is to be trodden when Jehovah treads down his enemies to destruction at Armageddon, as Joel 3:13, Revelation 14:18-20, and Revelation 16:16 indicate.',
+      scriptures: ['Isaiah 63:2, 3', 'Joel 3:13', 'Revelation 14:18-20', 'Revelation 16:16']
+    },
+    {
+      id: 'ip2-ch24-by-myself', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'Why does Jehovah say that he trod the winepress by himself?',
+      options: [
+        'Jesus Christ refused to take any part in the execution of God’s judgment.',
+        'The nations had all repented, so that no one else needed to be destroyed.',
+        'No human is equal to the task of ridding the whole earth of Satan’s followers.',
+        'The nations had refused to join him, since they were afraid of the Babylonian army.',
+        'The angels were not permitted to accompany him into the land of Edom at all.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus Christ, as God’s representative, will take the lead in treading the winepress, as Revelation 19:11-16 shows, but that Jehovah is referring to humans, not spirit creatures, when he says there was no man with him from the peoples. He is saying that no human is equal to the task of ridding the earth of Satan’s followers, as Isaiah 59:15, 16 indicates, and so it is left to God Almighty to keep treading them in his anger until they have been completely crushed.',
+      scriptures: ['Revelation 19:11-16', 'Isaiah 59:15, 16']
+    },
+    {
+      id: 'ip2-ch24-day-of-vengeance-heart', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'Why does Jehovah bring a “day of vengeance,” and who has the right to execute it?',
+      options: [
+        'Because the nations have refused to keep the covenant that Noah made after the flood.',
+        'Because the angels demanded that the wicked be punished for their treatment of Israel for centuries.',
+        'Because the Law of Moses required that every seventh year be a year of reckoning.',
+        'Because harm to his people offends him, and only Jehovah has the right to avenge them.',
+        'Because the covenant of the Law required that every enemy be destroyed at once.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah explains why he performs this task personally by stating: “The day of vengeance is in my heart, and the very year of my repurchased ones has come,” as Isaiah 63:4 records, and that only Jehovah has the right to execute vengeance upon those who harm his people, as Deuteronomy 32:35 says. In ancient times the repurchased ones were the Jews who suffered at the hands of the Babylonians, as Isaiah 35:10, 43:1, and 48:20 show, while in modern times they are the anointed remnant, as Revelation 12:17 indicates.',
+      scriptures: ['Isaiah 63:4', 'Deuteronomy 32:35', 'Isaiah 35:10', 'Revelation 12:17']
+    },
+    {
+      id: 'ip2-ch24-repurchased-ones', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'Who are the “repurchased ones” today, and what have they suffered?',
+      options: [
+        'The kings of the earth, who will be spared to rule over the nations during the Millennium.',
+        'The faithful men of old, who will be raised to life in the earthly resurrection.',
+        'The natural Jews, who were brought back to their land from Babylon in 537 B.C.E.',
+        'The anointed remnant, repurchased from religious captivity and opposed by the nations.',
+        'The great crowd, who have survived the great tribulation and entered the new world.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in modern times the repurchased ones are the anointed remnant, as Revelation 12:17 indicates, and that like their ancient counterparts, they have been repurchased from religious captivity. Like the Jews of old, the anointed, along with their other sheep companions, have been the victims of persecution and opposition, as John 10:16 shows, and Isaiah’s prophecy thus assures Christians today that at God’s appointed time he will intervene in their behalf.',
+      scriptures: ['Revelation 12:17', 'John 10:16']
+    },
+    {
+      id: 'ip2-ch24-no-helper', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'How does Jehovah’s arm furnish salvation, and how does his rage support him?',
+      options: [
+        'His arm is strengthened by the angels, and his rage is tempered by his mercy.',
+        'His arm is strengthened by the loyalty of the great crowd, and his rage restrained.',
+        'His arm brings relief to the nations, and his rage is turned away by their repentance.',
+        'His powerful arm is sufficient for the task, and his righteous indignation motivates him.',
+        'His arm is lent to the anointed, and his rage is poured out upon their enemies by those ones.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that no human helper can claim credit for Jehovah’s grand day of vengeance, nor does Jehovah need any human support to carry out his will, for his immeasurably powerful arm of strength is sufficient for the task, as Psalm 44:3, Psalm 98:1, and Jeremiah 27:5 indicate. Moreover, his rage supports him, in that God’s rage is not uncontrolled emotion but righteous indignation, for since Jehovah always acts on the basis of righteous principles, his rage supports and motivates him in bringing down to the earth the spurting blood of his enemies, as Psalm 75:8, Isaiah 25:10, and Isaiah 26:5 show.',
+      scriptures: ['Psalm 44:3', 'Psalm 98:1', 'Jeremiah 27:5', 'Psalm 75:8']
+    },
+    {
+      id: 'ip2-ch24-loving-kindnesses', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What does Isaiah remind the Jews of at Isaiah 63:7-9?',
+      options: [
+        'The mercies that he showed to the nations that had never known his name at all.',
+        'The judgments of Jehovah upon the nations that had oppressed them in past centuries.',
+        'The loving-kindnesses of Jehovah and his abundant goodness to the house of Israel.',
+        'The promises of Jehovah concerning the land that he had sworn to give to Abraham.',
+        'The laws of Jehovah that Moses had written in a book and placed beside the ark.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in times past the Jews quickly lost appreciation for the things Jehovah did in their behalf, and that appropriately Isaiah reminds them of why Jehovah did such things. Isaiah declares that he will mention the loving-kindnesses of Jehovah and the praises of Jehovah according to all that Jehovah has rendered, even the abundant goodness to the house of Israel, as Isaiah 63:7-9 records, and he adds that Jehovah said: “Surely they are my people, sons that will not prove false,” so that it was to them that he came to be a Savior.',
+      scriptures: ['Isaiah 63:7-9']
+    },
+    {
+      id: 'ip2-ch24-egypt-rescue', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What outstanding example of Jehovah’s loving-kindness does the chapter give?',
+      options: [
+        'His deliverance of Jonah from the great fish after three days and three nights.',
+        'His preservation of Noah and his family through the waters of the global flood.',
+        'His protection of Daniel in the lions’ pit and of his three companions in the furnace.',
+        'His rescue of Abraham’s offspring from slavery in Egypt, in line with his promise.',
+        'His protection of them during the forty years of wandering in the desert.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah sets an outstanding example in demonstrating loving-kindness, or loyal love, as Psalm 36:7 and 62:12 describe, and that Jehovah formed a loving attachment to Abraham, as Micah 7:20 indicates, promising the patriarch that by means of his seed all nations of the earth would bless themselves, as Genesis 22:17, 18 records. Jehovah stuck to that promise, showing abundant goodness to the house of Israel, and outstanding among his loyal acts was his rescue of Abraham’s offspring from slavery in Egypt, as Exodus 14:30 says.',
+      scriptures: ['Psalm 36:7', 'Micah 7:20', 'Genesis 22:17, 18', 'Exodus 14:30']
+    },
+    {
+      id: 'ip2-ch24-sinai-covenant', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What confidence did Jehovah show when he made his covenant with Israel at Sinai?',
+      options: [
+        'A demand that the people prove their obedience before any blessing was given.',
+        'The hope and the confidence of love, sincerely wanting his people to succeed.',
+        'A doubt that the people would ever keep the covenant that they had accepted.',
+        'A certainty based on foreknowledge that the nation would always remain faithful.',
+        'A demand that the nation prove itself before he would make any promise to it.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that following the Exodus, Jehovah brought Israel to Mount Sinai and promised that if they strictly obeyed his voice they would become his special property, a kingdom of priests and a holy nation, as Exodus 19:5, 6 records. Isaiah reveals that Jehovah said to himself: “Surely they are my people, sons that will not prove false,” and the book quotes a scholar who observes that the “surely” is not the fiat of sovereignty or foreknowledge but the hope and confidence of love. Jehovah made his covenant in good faith, sincerely wanting his people to succeed, and elders today do much to strengthen those entrusted to their charge when they manifest similar confidence, as 2 Thessalonians 3:4 and Hebrews 6:9, 10 show.',
+      scriptures: ['Exodus 19:5, 6', '2 Thessalonians 3:4', 'Hebrews 6:9, 10']
+    },
+    {
+      id: 'ip2-ch24-distressing-to-him', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'How did Jehovah respond when the Israelites suffered because of their disobedience?',
+      options: [
+        'During all their distress it was distressing to him, and he felt for them as a father.',
+        'He rejoiced that they were learning a lesson, and he left them in their distress.',
+        'He withdrew his care completely, so that they had to find their own way in the desert alone.',
+        'He waited quietly until they repented, and then he restored them to the land.',
+        'He sent an angel to punish them further, so that they would repent of their sins.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the psalmist notes that the Israelites forgot God their Savior, the Doer of great things in Egypt, as Psalm 106:21 records, and that their disobedient, stiff-necked attitude often brought them into dire circumstances, as Deuteronomy 9:6 says. Yet Jehovah did not cease showing them loving-kindness, for Isaiah relates that during all their distress it was distressing to him. As with any loving father, it pained God to see his children suffer, even when the suffering was due to their own foolishness, and he sent his personal messenger, likely Jesus in his prehuman existence, to lead them, as Exodus 23:20 indicates, carrying the nation as a man carries his son, as Deuteronomy 1:31 and Psalm 106:10 say.',
+      scriptures: ['Psalm 106:21', 'Deuteronomy 9:6', 'Exodus 23:20', 'Deuteronomy 1:31']
+    },
+    {
+      id: 'ip2-ch24-became-enemy', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'Why did Jehovah come to be an enemy of his own people?',
+      options: [
+        'They had forgotten the language of their forefathers while they were in Egypt.',
+        'They had failed to bring the sacrifices that the Law required at the festivals.',
+        'They had made an alliance with the Philistines, who worshiped the god Dagon.',
+        'They had neglected to teach the Law to their children, so that a generation arose.',
+        'They rebelled and made his holy spirit feel hurt, so that he warred against them.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that never should we presume upon God’s loving-kindness, for Isaiah 63:10 records that the people themselves rebelled and made his holy spirit feel hurt, so that he was changed into an enemy of theirs and warred against them. Jehovah had warned that although he is a God merciful and gracious, by no means will he give exemption from punishment, as Exodus 34:6, 7 says, and the Israelites put themselves in line for punishment by establishing a pattern of rebellion, as Deuteronomy 9:7 shows. By resisting the wholesome effects of God’s spirit, they hurt, or grieved, it, as Ephesians 4:30 warns, and they forced Jehovah to become an enemy of theirs, as Leviticus 26:17 and Deuteronomy 28:63 indicate.',
+      scriptures: ['Isaiah 63:10', 'Exodus 34:6, 7', 'Deuteronomy 9:7', 'Ephesians 4:30']
+    },
+    {
+      id: 'ip2-ch24-moses-remembered', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What did the afflicted Jews remember about the days of Moses?',
+      options: [
+        'How the spies returned from Canaan with a report that filled the people with fear of giants.',
+        'How Moses struck the rock twice and water flowed out for the whole assembly.',
+        'How Joshua led the people across the Jordan into the land of Canaan at last.',
+        'How Jehovah brought them up out of the sea and made his beautiful arm go before them.',
+        'How Aaron made the golden calf while Moses was on the mountain for forty days.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the midst of their affliction some Jews were moved to reflect on the past, recalling how their shepherds, Moses and Aaron, led them safely through the Red Sea, as Psalm 77:20 and Isaiah 51:10 show. They recall a time when, instead of hurting God’s spirit, they were led by it through the guidance given by Moses and other spirit-appointed older men, as Numbers 11:16, 17 indicates, and they remember seeing Jehovah’s beautiful arm of strength used in their behalf through Moses, as Isaiah 63:11-14a records, until God led them into a land flowing with milk and honey, a place of rest, as Deuteronomy 1:19 and Joshua 5:6 say.',
+      scriptures: ['Psalm 77:20', 'Isaiah 51:10', 'Numbers 11:16, 17', 'Isaiah 63:11-14a']
+    },
+    {
+      id: 'ip2-ch24-name-primacy', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What was God’s primary reason for liberating Abraham’s descendants from Egypt?',
+      options: [
+        'He was acting in behalf of his name, so that it might be declared in all the earth.',
+        'He wanted to make life more convenient and pleasant for the enslaved Israelites.',
+        'He intended to demonstrate to Pharaoh how powerful the God of the Hebrews was.',
+        'He wanted to demonstrate to the nations how powerful the God of the Hebrews really was.',
+        'He had promised the land of Canaan to Abraham, Isaac, and Jacob long before.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Moses promised the Jews that Jehovah would establish them as a holy people to himself, so that all the peoples of the earth would have to see that Jehovah’s name had been called upon them, as Deuteronomy 28:9, 10 records. When Jehovah acted in defense of Abraham’s descendants, rescuing them from slavery in Egypt, he was not doing so simply to make life more convenient or pleasant for them, for he was acting in behalf of something far more important, his name, seeing to it that his name was declared in all the earth, as Exodus 9:15, 16 says. When God showed mercy after the rebellion of Israel in the wilderness, his reason was not mere sentiment, for he said that he acted for the sake of his own name that it might not be profaned before the eyes of the nations, as Ezekiel 20:8-10 records.',
+      scriptures: ['Deuteronomy 28:9, 10', 'Exodus 9:15, 16', 'Ezekiel 20:8-10']
+    },
+    {
+      id: 'ip2-ch24-beautiful-name', topic: 'bible', src: 'ip-2-ch24',
+      stem: 'What powerful conclusion does Isaiah give at Isaiah 63:14b?',
+      options: [
+        'That Jehovah will restore the temple so that the nations may come and worship there.',
+        'That the mountains will rejoice and the trees will clap their hands before Jehovah.',
+        'That Jehovah led his people in order to make a beautiful name for his own self alone.',
+        'That the people will return to their land and never again be taken into captivity.',
+        'That the nations will bring their glory into the city, and its gates will never close.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah concludes the prophecy by stating: “Thus you led your people in order to make a beautiful name for your own self,” as Isaiah 63:14b records, and that now it can be clearly seen why Jehovah fights mightily in the interests of his people, namely, to make a beautiful name for himself. Isaiah’s prophecy thus serves as a powerful reminder that bearing the name of Jehovah is both an awesome privilege and a great responsibility, and true Christians today love the name of Jehovah more than their own lives, as Isaiah 56:6 and Hebrews 6:10 show.',
+      scriptures: ['Isaiah 63:14b', 'Isaiah 56:6', 'Hebrews 6:10']
+    },
+    {
+      id: 'ip2-ch24-living-loyal-love', topic: 'living', src: 'ip-2-ch24',
+      stem: 'How can Christians imitate Jehovah’s loving-kindness, or loyal love?',
+      options: [
+        'By forgiving every wrong without ever correcting anyone in the congregation.',
+        'By keeping their affection for Jehovah private and not speaking of it to others.',
+        'By keeping a record of the kindnesses that others show, so as to repay them.',
+        'By giving material gifts to the congregation in proportion to their own prosperity.',
+        'By remaining loyal to him and showing loyal love to others, as he does to his own.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah sets an outstanding example in demonstrating loving-kindness, or loyal love, as Psalm 36:7 and Psalm 62:12 describe, and that true Christians respond to God’s loyal love by remaining loyal to him. Because they love Jehovah’s beautiful name, they long for the day when he will trample his enemies in the winepress of his anger, not merely because it will benefit them but because it will lead to the glorification of the name of the God they love, as Matthew 6:9 says.',
+      scriptures: ['Psalm 36:7', 'Psalm 62:12', 'Matthew 6:9']
+    },
+    {
+      id: 'ip2-ch24-living-throw-anxieties', topic: 'living', src: 'ip-2-ch24',
+      stem: 'What confidence can Christians today have regarding Jehovah’s care?',
+      options: [
+        'He expects his people to solve their problems, since he has given them wisdom.',
+        'He is aware of our sufferings and feels for us, so we can throw our anxieties on him.',
+        'He removes all suffering from his people now, so that they never experience trials.',
+        'He answers every request immediately, so that his servants never have to wait at all.',
+        'He expects his people to bear their anxieties alone, since he is busy with the nations.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that as with any loving father, it pained God to see his children suffer, even when the suffering was due to their own foolishness, and that he lifted the nation up and carried it just as a man carries his son, as Deuteronomy 1:31 and Psalm 106:10 say. Today we can be confident that Jehovah is equally aware of our sufferings and that he feels for us when we are in dire straits, for we can confidently throw all our anxieties upon him because he cares for us, as 1 Peter 5:7 urges.',
+      scriptures: ['Deuteronomy 1:31', 'Psalm 106:10', '1 Peter 5:7']
+    },
+    {
+      id: 'ip2-ch24-living-not-presume', topic: 'living', src: 'ip-2-ch24',
+      stem: 'Why should Christians never presume upon God’s loving-kindness?',
+      options: [
+        'Because the congregation will judge any member who commits a serious wrong.',
+        'Because his patience has a limit of seventy times seven acts of forgiveness for each person.',
+        'Because he will by no means give exemption from punishment to a rebellious course.',
+        'Because his mercy is so great that any course of conduct will be forgiven.',
+        'Because the angels keep a record of every mistake that humans make on earth.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that never should we presume upon God’s loving-kindness, for Jehovah warned that although he is a God merciful and gracious, by no means will he give exemption from punishment, as Exodus 34:6, 7 records. The Israelites put themselves in line for punishment by establishing a pattern of rebellion, as Deuteronomy 9:7 shows, and by resisting the wholesome effects of God’s spirit they hurt, or grieved, it, as Ephesians 4:30 warns.',
+      scriptures: ['Exodus 34:6, 7', 'Deuteronomy 9:7', 'Ephesians 4:30']
+    },
+    {
+      id: 'ip2-ch24-living-love-name', topic: 'living', src: 'ip-2-ch24',
+      stem: 'How do true Christians show that they love Jehovah’s name?',
+      options: [
+        'They love it more than their own lives and avoid anything that would bring reproach.',
+        'They print it on their buildings so that it can be seen by all who pass by.',
+        'They use it in their songs more often than any other title for God in their worship.',
+        'They pronounce it exactly as Moses did, in the ancient Hebrew language only.',
+        'They use it as a greeting among themselves and require others to do the same when they meet.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s prophecy serves as a powerful reminder that bearing the name of Jehovah is both an awesome privilege and a great responsibility, and that true Christians today love the name of Jehovah more than their own lives, as Isaiah 56:6 and Hebrews 6:10 show. They are loath to do anything that could possibly bring reproach upon that sacred name, and they respond to God’s loyal love by remaining loyal to him, praying that his name be sanctified, as Matthew 6:9 says.',
+      scriptures: ['Isaiah 56:6', 'Hebrews 6:10', 'Matthew 6:9']
     }
   ];
 
