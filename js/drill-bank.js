@@ -2727,6 +2727,16 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Satan” (it-2)', title: 'Satan',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Satan/',
       summary: 'Satan means “Resister,” a descriptive name given to a spirit creature who was created perfect and righteous but forsook the truth. He spoke through a serpent to seduce Eve, and by that act he challenged the rightfulness of Jehovah’s sovereignty and made himself a rival god. Later he appeared before Jehovah and charged that Job served God only for selfish reasons, and he was allowed to bring raids, fire, a windstorm and disease upon Job. The entry shows that Satan is a person, not an abstract principle of evil.'
+    },
+    'it-demon-possession': {
+      pub: 'it', ref: '“Demon Possession” (it-2)', title: 'Demon Possession',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Demon-Possession/',
+      summary: 'Demon possession is the captive control of a person by an invisible wicked spirit. In Bible times the victims could not speak, were blind, acted insane or showed superhuman strength, and men, women and children all suffered, sometimes with many demons in one person. Jesus freed them by Jehovah’s spirit, refused to let the demons witness about him, and gave that authority to his apostles. The entry warns that spirit mediums who claim to expel demons are not approved by Christ, and it urges Christians to put on the complete suit of armour from God.'
+    },
+    'it-nephilim': {
+      pub: 'it', ref: '“Nephilim” (it-2)', title: 'Nephilim',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nephilim/',
+      summary: 'Nephilim means “Fellers,” those who cause others to fall down. They were the hybrid offspring produced when materialised angels, the sons of the true God, cohabited with the daughters of men before the Flood. They were the mighty ones, the men of fame, and they did not survive the Deluge. Their fame lived on in the mythologies of the nations, and the ten spies used their name in a bad report meant to terrorise Israel. Their angelic fathers are now spirits in prison, unable to materialise again.'
     }
   };
 
@@ -47912,6 +47922,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Insight on the Scriptures observes that throughout the Scriptures the qualities and actions attributed to Satan could be attributed only to a person, not to an abstract principle of evil, and it is clear that the Jews, and Jesus and his disciples, knew that Satan existed as a person. He appeared in heaven in the presence of God, as Job 1:6 and Revelation 12:9 show, and Jesus spoke of him as one who was once in the truth, as John 8:44 states.',
       scriptures: ['Job 1:6', 'Revelation 12:9', 'John 8:44']
+    },
+    {
+      id: 'it-dp-what', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'A relative behaves strangely and the family wonders about demon possession. What is it?',
+      options: [
+        'An inherited weakness of the mind that runs in certain families for generations.',
+        'A form of epilepsy that doctors in Bible times could not yet diagnose or treat.',
+        'A test of faith that Jehovah gives only to those whom he intends to reward.',
+        'The captive control and influence of a person by an invisible wicked spirit.',
+        'A punishment that God sends on a family because of the sins of the parents.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures defines demon possession as the captive control and influence of a person by an invisible wicked spirit. In Bible times demonised persons were afflicted in various ways and were woefully mistreated by these invisible bullies, as Matthew 9:32 and Matthew 12:22 show. Jesus cured both demon possession and ordinary sickness, so the two are not the same, as Matthew 8:16 and Matthew 17:18 indicate.',
+      scriptures: ['Matthew 9:32', 'Matthew 12:22', 'Matthew 8:16', 'Matthew 17:18']
+    },
+    {
+      id: 'it-dp-symptoms', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'How were demonised persons afflicted in Bible times?',
+      options: [
+        'All of them became rich and powerful, and their neighbours feared them greatly.',
+        'All of them refused to eat and wasted away until their families buried them.',
+        'All of them fell into a deep sleep and spoke in a voice that was not their own.',
+        'Some could not speak, some were blind, some acted insane, some had superhuman strength.',
+        'All of them lost the use of their limbs and had to be carried from place to place by friends.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that in Bible times demonised persons were afflicted in various ways: some were unable to speak, some were blind, some acted insane, and some possessed superhuman strength, as Matthew 9:32, Matthew 12:22, Matthew 17:15 and Mark 5:3-5 illustrate. All of them were woefully mistreated by these invisible bullies, and men, women and children were their victims, as Matthew 15:22 and Mark 5:2 show.',
+      scriptures: ['Matthew 9:32', 'Matthew 12:22', 'Matthew 17:15', 'Mark 5:3-5']
+    },
+    {
+      id: 'it-dp-many', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'What shows that the agony of a possessed person could be made worse?',
+      options: [
+        'Sometimes the demons spoke kindly and promised the person great riches.',
+        'Sometimes the demons took the form of animals and lived inside the house.',
+        'Sometimes the person pretended to be possessed to gain attention and money.',
+        'Sometimes many demons gained possession of one person at the very same time.',
+        'Sometimes the person was possessed only during the night and was well by day.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures notes that sometimes the agony of a possessed person was compounded when many demons gained possession of a person at the same time, as Luke 8:2 and Luke 8:30 show: Mary Magdalene had had seven demons, and the man among the tombs called himself Legion because many demons had entered him. When the demon was expelled, the person returned to a normal, sane state of mind.',
+      scriptures: ['Luke 8:2', 'Luke 8:30']
+    },
+    {
+      id: 'it-dp-difference', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'How do we know that demon possession is different from ordinary sickness?',
+      options: [
+        'The Gospels say that sickness came from demons and possession came from sin.',
+        'Sick people in Bible times were never brought to Jesus, only the demonised.',
+        'Only the demons could be expelled, while sickness had to run its own course.',
+        'Jesus cured both kinds of disorder and spoke of them as two separate things.',
+        'The Gospels never describe any sick person as being freed by an exorcism at all.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures states that there is a difference between demon possession and ordinary physical sickness and disease, for Jesus cured both types of disorder, as Matthew 8:16, Matthew 17:18 and Mark 1:32, 34 show, where the sick and the demonised are named separately. Healing the sick and expelling demons were therefore distinct works, both of them proof that God’s spirit was with Jesus.',
+      scriptures: ['Matthew 8:16', 'Matthew 17:18', 'Mark 1:32, 34']
+    },
+    {
+      id: 'it-dp-beelzebub', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'How did the Pharisees react to Jesus’ work of setting possessed people free?',
+      options: [
+        'They asked the Roman governor to put him on trial for practising magic in Galilee.',
+        'They asked him to train their own sons to expel demons in the same way.',
+        'They accused him of being in league with Beelzebub, the ruler of the demons.',
+        'They praised him openly and urged the people to follow him through Galilee.',
+        'They reported him to the Roman authorities as a danger to public order.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures observes that not everyone was happy with Jesus’ demon-expelling work: the Pharisees accused him of being in league with the ruler of the demons, Beelzebub, whereas in reality they themselves were the offspring of the Devil, as Matthew 9:34, Matthew 12:24 and John 8:44 show. Jesus knew the source of the power that gave him mastery over the demons and openly confessed that it was Jehovah’s spirit, as Matthew 12:28 states.',
+      scriptures: ['Matthew 9:34', 'Matthew 12:24', 'John 8:44', 'Matthew 12:28']
+    },
+    {
+      id: 'it-dp-authority-source', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'What power did Jesus say he used when he expelled demons?',
+      options: [
+        'The name of Moses, which the Jewish exorcists had used for many centuries.',
+        'Jehovah’s spirit, which he openly confessed as the source of all his mastery.',
+        'A secret formula that he had learned during his years in Egypt as a young man.',
+        'The power of Beelzebub, which had been given to him at his baptism in the Jordan.',
+        'The authority of the Sanhedrin, which had granted him leave to heal the sick.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says that Jesus knew the source of the power that gave him mastery over the demons, and he openly confessed that it was Jehovah’s spirit, as Matthew 12:28 and Luke 11:20 record. He also told the man who had been freed to go home to his relatives and publish all the things Jehovah had done for him, as Luke 8:39 and Mark 5:18-20 show.',
+      scriptures: ['Matthew 12:28', 'Luke 11:20', 'Luke 8:39', 'Mark 5:18-20']
+    },
+    {
+      id: 'it-dp-recognized', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'How did the demons address Jesus when he met them?',
+      options: [
+        'As the Son of God, the Holy One of God, and the Son of the Most High God above.',
+        'As the promised King who would soon sit on the throne of David in Jerusalem.',
+        'As a mere teacher from Nazareth who had no authority over the spirit realm at all.',
+        'As Elijah the prophet who had returned to prepare the way before Jehovah.',
+        'As a deceiver who had come to lead the people away from the Law of Moses.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures relates that the demons themselves recognized Jesus’ identity and addressed him as the Son of God, the Holy One of God, and Jesus, Son of the Most High God, as Matthew 8:29, Mark 1:24 and Mark 5:7 show. Even so, at no time would Jesus allow them to witness in his behalf, as Mark 3:12 states.',
+      scriptures: ['Matthew 8:29', 'Mark 1:24', 'Mark 5:7', 'Mark 3:12']
+    },
+    {
+      id: 'it-dp-witness', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'Whom did Jesus allow to speak about what had been done for him?',
+      options: [
+        'The demons, who were permitted to announce that Jesus was the Son of God.',
+        'The Roman soldiers, who had witnessed the healing of the servant at Capernaum.',
+        'The man who had been set free, who was told to tell his relatives everything.',
+        'The Pharisees, who were asked by Jesus to explain the miracle to the crowds.',
+        'The Pharisees, who were told to report the miracle to the Sanhedrin in Jerusalem.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures points out that at no time would Jesus allow the demons to witness in his behalf, as Mark 3:12 shows. On the other hand, a man who was set free from the power of the demons was encouraged to publish to his relatives all the things Jehovah had done for him, as Mark 5:18-20 and Luke 8:39 record.',
+      scriptures: ['Mark 3:12', 'Mark 5:18-20', 'Luke 8:39']
+    },
+    {
+      id: 'it-dp-outsider', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'What happened when a man who was not one of Jesus’ close associates tried to expel a demon in his name?',
+      options: [
+        'He succeeded, and Jesus said that he who is not against them is for them.',
+        'He was struck blind for a week as a punishment for using the holy name.',
+        'He was rebuked publicly and told never to use the name of Jesus again anywhere.',
+        'He was told to stop at once, because only the apostles could do such works.',
+        'He failed, and the demon mocked him in front of the whole crowd of people.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that even one not an immediate associate of Jesus or his apostles was able to exorcise a demon on the basis of Jesus’ name, as Mark 9:38-40 and Luke 9:49, 50 show when John reported the man and Jesus said, “he that is not against us is for us.” After the death of Jesus the apostles continued to have this power, as Acts 16:16-19 shows.',
+      scriptures: ['Mark 9:38-40', 'Luke 9:49, 50', 'Acts 16:16-19']
+    },
+    {
+      id: 'it-dp-sceva', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'What happened to the seven sons of the priest Sceva when they tried to cast out a demon?',
+      options: [
+        'The demon obeyed them because they used the name of Jesus in their formula.',
+        'The possessed man mauled all seven of them and stripped them naked there.',
+        'The demon fled, but only after they had fasted for seven days together.',
+        'They fled the city of Ephesus and were never seen there again by any of the people.',
+        'They were accepted by the congregation and appointed as travelling exorcists.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures relates that when certain impostors, the seven sons of the priest Sceva, attempted to cast out a demon in the name of “Jesus whom Paul preaches,” the demon-possessed man seized and severely mauled the seven of them and stripped them naked, as Acts 19:13-16 records. The account shows that the power belonged to Jesus and to those whom he authorised, not to men who merely used his name.',
+      scriptures: ['Acts 19:13-16']
+    },
+    {
+      id: 'it-dp-watchful', topic: 'spirit', src: 'it-demon-possession',
+      stem: 'What counsel does the entry give to Christians who face the activity of the demons?',
+      options: [
+        'To trust in charms and amulets that have been blessed by the church for protection.',
+        'To fast for forty days whenever a demon is reported in the neighbourhood.',
+        'To avoid all contact with people who have ever been mentally ill at any time.',
+        'To seek out a spirit medium who can identify the demon that troubles them.',
+        'To be watchful and to put on the complete suit of armour that comes from God.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures observes that often the wild and uncontrolled conduct of mentally unbalanced persons is due to possession by these invisible minions of Satan, and it warns that spirit mediums who claim to expel them only call to mind Jesus’ words at Matthew 7:22, 23. It gives compelling reasons, then, for heeding the counsel, “Be watchful,” and, “Put on the complete suit of armor from God,” as 1 Peter 5:8 and Ephesians 6:11 urge.',
+      scriptures: ['Matthew 7:22, 23', '1 Peter 5:8', 'Ephesians 6:11']
+    },
+    {
+      id: 'it-nephilim-name', topic: 'spirit', src: 'it-nephilim',
+      stem: 'What does the name Nephilim mean, and from what Hebrew word does it come?',
+      options: [
+        'Fellers, or those who cause others to fall down, from the verb that means to fall.',
+        'Fallen ones, or those who left heaven, from the verb that means to come down.',
+        'Giants, or those of great height, from the verb that means to rise up tall.',
+        'Mighty ones, or heroes of old, from the verb that means to be strong in battle and war.',
+        'Watchers, or those who keep guard at night, from the verb that means to watch.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that Nephilim is a transliteration of the Hebrew word nephi·lim, plural in its three occurrences in the Bible, as at Genesis 6:4 and Numbers 13:33. It evidently stems from the causative form of the Hebrew verb na·phal, meaning fall, as found for example in 2 Kings 3:19 and 2 Kings 19:7, so the name means Fellers, those who cause others to fall down.',
+      scriptures: ['Genesis 6:4', 'Numbers 13:33', '2 Kings 3:19']
+    },
+    {
+      id: 'it-nephilim-origin', topic: 'spirit', src: 'it-nephilim',
+      stem: 'Which identity of the Nephilim does Insight accept, after weighing the views of commentators?',
+      options: [
+        'They were the angels who sinned and who left their own proper dwelling place.',
+        'They were simply wicked men like Cain, robbers and tyrants who roamed the earth.',
+        'They were the hybrid offspring of materialised angels and the daughters of men.',
+        'They were the offspring of Cain and the daughters of Seth in the first families.',
+        'They were the faithful sons of Seth who married into the family of Cain.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures weighs several suggestions and then takes into consideration not only the meaning of the name Nephilim but also the context of Genesis 6:4, concluding that the Nephilim were not themselves angels, but were the hybrid offspring resulting from materialised angels having intercourse with the daughters of men. Genesis 6:1-4 shows the sons of the true God taking wives and the Nephilim proving to be in the earth in those days.',
+      scriptures: ['Genesis 6:4', 'Genesis 6:1-4']
+    },
+    {
+      id: 'it-nephilim-mighty', topic: 'spirit', src: 'it-nephilim',
+      stem: 'What are the Nephilim called in the latter part of the account, and what does that mean?',
+      options: [
+        'The Anakim, the tall people whom Caleb later drove out of the hill country of Judah.',
+        'The Rephaim, the ancient people who were said to be as tall as cedars.',
+        'The sons of Anak, the family that later lived in the hill country of Judah.',
+        'The mighty ones, or gib·bo·rimʹ, the men of fame who were of old in the earth.',
+        'The watchers, the angels who were said to have brought arts to mankind.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures notes that certain translations place the phrase “and also after that” near the beginning of Genesis 6:4 and so identify the Nephilim with the mighty ones, the gib·bo·rimʹ, mentioned in the latter part of the verse, the heroes who were men of note in days of old. The Greek Septuagint also suggests that both are identical by using the same word giʹgan·tes, or giants, to translate both expressions.',
+      scriptures: ['Genesis 6:4']
+    },
+    {
+      id: 'it-nephilim-sons', topic: 'spirit', src: 'it-nephilim',
+      stem: 'Who were “the sons of the true God” that fathered the Nephilim?',
+      options: [
+        'The male descendants of Seth, who were the worshippers of Jehovah in that day.',
+        'Angels, spirit sons of God, who materialised and married the daughters of men.',
+        'The kings of the ancient cities, who took many wives as a sign of their great power.',
+        'The judges of Israel, who were called gods because they judged for Jehovah.',
+        'The sons of Noah, who carried the knowledge of God through the waters of the Flood.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures reasons that the sons of God mentioned at Genesis 6:2 must have been angels, spirit sons of God, for that expression is applied to angels at Job 1:6 and Job 38:7. Peter speaks of the spirits in prison who had once been disobedient in Noah’s days, as 1 Peter 3:19, 20 states, and Jude writes of the angels that did not keep their original position, as Jude 6 shows.',
+      scriptures: ['Genesis 6:2', 'Job 1:6', '1 Peter 3:19, 20', 'Jude 6']
+    },
+    {
+      id: 'it-nephilim-abode', topic: 'spirit', src: 'it-nephilim',
+      stem: 'Why was it rebellion for those angels to leave heaven and live with women?',
+      options: [
+        'Heaven is the proper abode of spirit persons, and there they have assigned service.',
+        'The angels had been told to wait until the Flood before they could marry.',
+        'The angels had been commanded to marry only women of the family of Noah.',
+        'Angels were forbidden to appear in human form even to bring messages from God above.',
+        'The women they married were not of the family of Noah and were under a curse.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that heaven is the proper abode of spirit persons, and the angels there have positions of service under Jehovah, as Daniel 7:9, 10 shows. Angels had the power to materialise in human form and some did so to bring messages from God, as Genesis 18:1, 2 and Joshua 5:13-15 record, but to leave that abode to dwell on earth and forsake their assigned service for fleshly relations was rebellion and perversion.',
+      scriptures: ['Daniel 7:9, 10', 'Genesis 18:1, 2', 'Joshua 5:13-15']
+    },
+    {
+      id: 'it-nephilim-prison', topic: 'spirit', src: 'it-nephilim',
+      stem: 'What is the present state of the angelic fathers of the Nephilim?',
+      options: [
+        'They were destroyed in the Flood together with their children and the whole wicked world.',
+        'They were changed into humans and now live among the nations without any power.',
+        'They are spirits in prison, unable again to materialise as they did before the Flood.',
+        'They returned to their former positions after the Flood and serve Jehovah again.',
+        'They were sent to the earth as humans and now live among the nations as men.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures states that the disobedient angels are now spirits in prison, having been thrown into Tartarus and reserved with eternal bonds under dense darkness for the judgment of the great day, as 1 Peter 3:19, 2 Peter 2:4 and Jude 6 show. This seems to indicate that they are greatly restricted, unable again to materialise as they did prior to the Flood.',
+      scriptures: ['1 Peter 3:19', '2 Peter 2:4', 'Jude 6']
+    },
+    {
+      id: 'it-nephilim-flood', topic: 'spirit', src: 'it-nephilim',
+      stem: 'What became of the Nephilim themselves, the mighty ones of old?',
+      options: [
+        'They lived on for hundreds of years after the Flood in the land of Canaan.',
+        'They were not men of faith and did not survive the Flood, as Noah and his family did.',
+        'They were turned into the false gods that the nations later came to worship.',
+        'They were carried on the ark with Noah and became the ancestors of the nations of the earth.',
+        'They climbed the highest mountains and there survived the waters of the Flood.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures observes that the mighty ones who were of old, the men of fame, were not men of faith with God, for they did not survive the Flood, as did Noah and his family, as Genesis 6:9 and Genesis 8:15, 16 show. They were Nephilim, bullies and tyrants, who no doubt helped to make conditions worse, and apparently they did not in turn have children.',
+      scriptures: ['Genesis 6:9', 'Genesis 8:15, 16']
+    },
+    {
+      id: 'it-nephilim-mythology', topic: 'spirit', src: 'it-nephilim',
+      stem: 'What did the fame of the Nephilim give rise to among the nations?',
+      options: [
+        'A class of priests who claimed to be descended from the Nephilim themselves.',
+        'A yearly festival at which the nations mourned the destruction of the giants of old.',
+        'A long poem that was sung at the funerals of the ancient heroes of the land.',
+        'A written law that forbade the nations to marry outside of their own tribes.',
+        'Many mythologies in which gods mated with humans and produced superhuman heroes.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures says that the fame and dread of the Nephilim gave rise to many mythologies of heathen people who, after the confusion of languages at Babel, as Genesis 11:9 records, were scattered throughout the earth. Though the historical forms of the Genesis account were greatly distorted and embellished, there was a remarkable resemblance in these ancient mythologies in which gods and goddesses mated with humans to produce superhuman heroes and fearful demigods.',
+      scriptures: ['Genesis 11:9']
+    },
+    {
+      id: 'it-nephilim-spies', topic: 'spirit', src: 'it-nephilim',
+      stem: 'Why did the ten spies speak of the Nephilim when they returned from Canaan?',
+      options: [
+        'They had actually seen the Nephilim, who had survived the Flood in that land.',
+        'They wanted to strike terror in the people and to turn them against going up.',
+        'They were quoting the Law of Moses, which warned Israel about those people.',
+        'They were repeating a report that Joshua and Caleb had given them earlier.',
+        'They were describing the walls of Jericho, which fell down before Israel much later.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures explains that the ten spies brought back a false report, saying that all the people they saw were of extraordinary size and that they saw the Nephilim, the sons of Anak, as Numbers 13:31-33 records. No doubt there were some large men in Canaan, but never except in this bad report, carefully couched in language designed to cause panic, are they called Nephilim, as Numbers 14:36, 37 shows.',
+      scriptures: ['Numbers 13:31-33', 'Numbers 14:36, 37']
+    },
+    {
+      id: 'it-tartarus-what', topic: 'spirit', src: 'it-tartarus',
+      stem: 'What is Tartarus, the word that appears in Peter’s second letter?',
+      options: [
+        'A deep cave beneath Jerusalem where the wicked are kept until the judgment day.',
+        'A prison in the spirit realm where faithful angels guard the wicked spirits.',
+        'A prisonlike, abased condition into which God cast disobedient angels in Noah’s day.',
+        'A mountain in the north where the rebel angels fought against Jehovah’s armies.',
+        'A place of fire in the unseen realm where human souls are tormented for ever and ever more.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures defines Tartarus as a prisonlike, abased condition into which God cast disobedient angels in Noah’s day. The word is found but once in the inspired Scriptures, at 2 Peter 2:4, where the apostle writes that God did not hold back from punishing the angels that sinned but, by throwing them into Tartarus, delivered them to pits of dense darkness to be reserved for judgment.',
+      scriptures: ['2 Peter 2:4']
+    },
+    {
+      id: 'it-tartarus-once', topic: 'spirit', src: 'it-tartarus',
+      stem: 'How often does the word Tartarus appear in the inspired Scriptures?',
+      options: [
+        'Twice, once in the Gospel of Luke and once in the letter to the Hebrews.',
+        'Three times, all of them in the book of Revelation and in the letter of Jude.',
+        'Seven times, in the Gospels and in the letters of the apostle Paul to the congregations.',
+        'Only once, in the second letter of Peter, where the Greek verb is used of them.',
+        'It does not appear at all, since the word comes from the Greek mythology of Homer.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures notes that this word is found but once in the inspired Scriptures, at 2 Peter 2:4, and that the expression “throwing them into Tartarus” is from the Greek verb tar·ta·roʹo, which therefore includes within itself the word Tartarus. The parallel text is Jude 6, which speaks of the angels that did not keep their original position but forsook their own proper dwelling place.',
+      scriptures: ['2 Peter 2:4', 'Jude 6']
+    },
+    {
+      id: 'it-tartarus-noah', topic: 'spirit', src: 'it-tartarus',
+      stem: 'Which period does Peter link with the throwing of the angels into Tartarus?',
+      options: [
+        'The days of Noah, when God’s patience was waiting while the ark was built.',
+        'The days of Enoch, when that prophet walked with God and was taken away.',
+        'The days of Moses, when Israel made the golden calf at the foot of Sinai.',
+        'The days of David, when the ark of the covenant was brought up to Zion.',
+        'The days of Abraham, when the cities of the plain were destroyed by fire from heaven.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures shows that Peter speaks of the spirits in prison who had once been disobedient when the patience of God was waiting in Noah’s days, while the ark was being constructed, as 1 Peter 3:19, 20 records. This directly links the matter to the account at Genesis 6:1-4 concerning the sons of the true God who abandoned their heavenly abode to cohabit with women and produced the Nephilim.',
+      scriptures: ['1 Peter 3:19, 20', 'Genesis 6:1-4']
+    },
+    {
+      id: 'it-tartarus-condition', topic: 'spirit', src: 'it-tartarus',
+      stem: 'Why is Tartarus a condition rather than a particular location?',
+      options: [
+        'Because Jude calls it a pit that was dug beneath the city of Jerusalem.',
+        'Because Jude says that the angels are kept in chains of iron beneath the earth.',
+        'Because the word Tartarus was borrowed from the myths of the ancient Greeks.',
+        'Because Peter says that the angels were thrown into a cave that has never been found.',
+        'Peter speaks of dense darkness, while Paul places them in heavenly places.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that from these texts it is evident that Tartarus is a condition rather than a particular location, inasmuch as Peter speaks of these disobedient spirits as being in pits of dense darkness, as 2 Peter 2:4 states, while Paul speaks of them as being in heavenly places from which they exercise a rule of darkness, as Ephesians 6:10-12 shows. The dense darkness is not literally a lack of light.',
+      scriptures: ['2 Peter 2:4', 'Ephesians 6:10-12']
+    },
+    {
+      id: 'it-tartarus-darkness', topic: 'spirit', src: 'it-tartarus',
+      stem: 'What does the dense darkness of Tartarus mean?',
+      options: [
+        'It is the smoke that rises from the fire of the lake of burning sulphur.',
+        'It is the blindness that the demons suffer because they have no eyes at all.',
+        'It is a literal place without windows where no light from the sun ever reaches them at all.',
+        'It is the night that covers the earth when the demons are allowed to roam free.',
+        'It is the state of being cut off from illumination by God as outcasts from his family.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures notes that the dense darkness of Tartarus is not literally a lack of light but results from the angels being cut off from illumination by God as renegades and outcasts from his family, with only a dark outlook as to their eternal destiny. They are reserved with eternal bonds under dense darkness for the judgment of the great day, as 2 Peter 2:4 and Jude 6 state.',
+      scriptures: ['2 Peter 2:4', 'Jude 6']
+    },
+    {
+      id: 'it-tartarus-sheol', topic: 'spirit', src: 'it-tartarus',
+      stem: 'How does Tartarus differ from Sheol and Hades?',
+      options: [
+        'Sheol and Hades are the prisons of the angels, while Tartarus is the grave.',
+        'Sheol and Hades are places of torment, while Tartarus is only a state of peaceful sleep.',
+        'Sheol and Hades are for angels, while Tartarus is the grave of human beings.',
+        'There is no difference at all, since the three words are simply synonyms.',
+        'Sheol and Hades refer to the common earthly grave of mankind, but Tartarus does not.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures states that Tartarus is not the same as the Hebrew Sheol or the Greek Hades, both of which refer to the common earthly grave of mankind. This is evident from the fact that while Peter shows that Jesus Christ preached to these spirits in prison, he also shows that Jesus did so, not during the three days while buried in Hades, but after his resurrection out of Hades, as 1 Peter 3:18-20 records.',
+      scriptures: ['1 Peter 3:18-20']
+    },
+    {
+      id: 'it-tartarus-abyss', topic: 'spirit', src: 'it-tartarus',
+      stem: 'How does Tartarus differ from the abyss into which the demons will be cast?',
+      options: [
+        'The angels were in Tartarus long before, yet they begged not to go into the abyss.',
+        'The abyss is only a deeper part of Tartarus, reserved for Satan alone.',
+        'The two words are the same, since both describe the prison of the wicked spirits.',
+        'The abyss is a place on earth, while Tartarus is a place beneath the sea.',
+        'The abyss is only for Satan, while Tartarus is the prison of all of his demons below.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures observes that the abased condition represented by Tartarus should not be confused with the abyss into which Satan and his demons are eventually to be cast for the thousand years of Christ’s rule, as Revelation 20:1-3 shows. Apparently the disobedient angels were cast into Tartarus in Noah’s days, as 1 Peter 3:20 states, but some 2,000 years later they were entreating Jesus not to order them into the abyss, as Luke 8:26-31 records.',
+      scriptures: ['Revelation 20:1-3', '1 Peter 3:20', 'Luke 8:26-31']
+    },
+    {
+      id: 'it-tartarus-myth', topic: 'spirit', src: 'it-tartarus',
+      stem: 'How does the Tartarus of the Bible compare with the Tartarus of Greek mythology?',
+      options: [
+        'The mythical one is for human souls, and the Bible’s one is also meant for human souls.',
+        'The mythical one is a condition, and the Bible’s one is a real prison.',
+        'The mythical one is imaginary, and the Bible’s one is a real cave in Greece.',
+        'The two are identical, since Peter took the word directly from Homer’s Iliad.',
+        'The mythical one is a place for lesser gods; the Bible’s is a condition for spirits.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures notes that in Homer’s Iliad the mythological Tartarus is represented as an underground prison for the lesser gods, Cronus and the other Titan spirits. The Tartarus of the Bible is not a place but a condition, and it is clearly not for the detention of human souls, as Matthew 11:23 shows, but only for wicked superhuman spirits who are rebels against God.',
+      scriptures: ['Matthew 11:23']
+    },
+    {
+      id: 'it-tartarus-end', topic: 'spirit', src: 'it-tartarus',
+      stem: 'What does the condition of Tartarus foreshadow for Satan and his demons?',
+      options: [
+        'A period of rest in which they will be taught the truth and then reformed.',
+        'The abyssing before the Thousand Year Reign and then destruction in the second death.',
+        'A final judgment in which they will be offered forgiveness if they show regret.',
+        'A release from all restraint during the thousand years of Christ’s peaceful rule on earth.',
+        'A return to their original position among the sons of God in the heavens above.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says that the condition of utter debasement represented by Tartarus is a precursor of the abyssing that Satan and his demons are to experience prior to the start of the Thousand Year Reign of Christ, as Revelation 20:1-3 shows. This, in turn, is to be followed after the end of the thousand years by their utter destruction in the second death, as Matthew 25:41 and Revelation 20:14 state.',
+      scriptures: ['Revelation 20:1-3', 'Matthew 25:41', 'Revelation 20:14']
+    },
+    {
+      id: 'it-nephilim-120', topic: 'spirit', src: 'it-nephilim',
+      stem: 'What did Jehovah say he would do about the conditions that led to the Nephilim?',
+      options: [
+        'He would take the faithful ones to heaven before the wickedness grew worse.',
+        'He would shorten the lives of the giants so that they died before forty years.',
+        'He would end his patience with men after 120 years, and the Flood came later.',
+        'He would send a plague on the earth that would kill the giants in one night.',
+        'He would change the language of mankind so that the giants could not marry.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures reviews the account and shows that Genesis 6:1-3 tells of the sons of the true God taking wives and of Jehovah’s statement that he was going to end his patience with men after 120 years, as Genesis 6:3 records. Verse 4 then speaks of the Nephilim proving to be in the earth in those days, evidently the days when Jehovah made the statement, and it shows that this situation continued after that.',
+      scriptures: ['Genesis 6:1-3', 'Genesis 6:3']
     }
   ];
 
