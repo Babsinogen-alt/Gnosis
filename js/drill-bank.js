@@ -55145,6 +55145,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The fact that the Ark was associated with the presence of Jehovah demanded that due respect and high regard be given the Ark; hence, when the Ark set out on the move and when it came to rest, Moses proclaimed words of praise to Jehovah (Numbers 10:35, 36).',
       scriptures: ['Numbers 10:35, 36']
+    },
+    {
+      id: 'kg-titles', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What other titles might the sovereign ruler of a kingdom bear?',
+      options: [
+        'Such titles as Father and Shepherd, and no others are found in the Bible.',
+        'Such titles as Pharaoh or Caesar, according to the nation and the period of time.',
+        'Such titles as Prophet and Priest, which every king of Israel had to hold.',
+        'Such titles as Judge or Elder, which the Bible applies to every ruler of men everywhere.',
+        'Such titles as Captain and Commander, since every king led his army in war.'
+      ],
+      answer: 1,
+      why: 'Often the kingship was hereditary; the sovereign ruler might bear other titles such as Pharaoh or Caesar (Genesis 12:15; Luke 2:1).',
+      scriptures: ['Genesis 12:15', 'Luke 2:1']
+    },
+    {
+      id: 'kg-symbols', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What did kingdoms of ancient times generally have as symbols of royalty?',
+      options: [
+        'A royal seal, a crown of gold, and a palace built of cedar and of cut stone.',
+        'A capital city or royal residence, a royal court, and a standing army of men.',
+        'A sacred temple, a hereditary priesthood, and a treasury filled with gold.',
+        'A national flag, a royal standard, and a company of chariots and horses.',
+        'A throne of ivory, a sceptre of gold, and a guard of foreign mercenary troops.'
+      ],
+      answer: 1,
+      why: 'Kingdoms of ancient times, as today, had various symbols of royalty; there was generally a capital city or place of the king’s residence, a royal court, a standing army, though perhaps quite reduced in size in times of peace (1 Kings 4:21).',
+      scriptures: ['1 Kings 4:21']
+    },
+    {
+      id: 'kg-range', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'Over what range of size and influence did the kingdoms of Bible times extend?',
+      options: [
+        'From the city-kingdoms of Greece up to the empire of Medo-Persia alone.',
+        'From small tribal groups up to the single empire of Rome, and nothing between.',
+        'From the kingdom of Israel, which was the largest of all the ancient powers.',
+        'From mighty world powers down to small city-kingdoms such as those in Canaan.',
+        'From the kingdom of Egypt only, since all other lands were its provinces.'
+      ],
+      answer: 3,
+      why: 'Kingdoms ranged in size and influence from the mighty world powers such as Egypt, Assyria, Babylon, Medo-Persia, Greece, and Rome, on down to small city-kingdoms such as those in Canaan at the time of the Israelite conquest (Joshua 12:7-24).',
+      scriptures: ['Joshua 12:7-24']
+    },
+    {
+      id: 'kg-structure', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What does the word “kingdom” of itself reveal about a government?',
+      options: [
+        'That the monarch holds absolute power without any royal court or body of advisers.',
+        'That the territory is always small and that the ruler governs one single city.',
+        'That the peoples under the king are always drawn from a single tribe or family.',
+        'Nothing definite as to structure, territorial extent, or the monarch’s authority.',
+        'That the government must be hereditary and that the eldest son always succeeds.'
+      ],
+      answer: 3,
+      why: 'The word “kingdom,” as used in the Bible, does not of itself reveal anything definite as to the governmental structure, the territorial extent, or the authority of the monarch (Daniel 2:37-39).',
+      scriptures: ['Daniel 2:37-39']
+    },
+    {
+      id: 'kg-vassal', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What was a vassal kingdom, and how much freedom did it have?',
+      options: [
+        'A province governed directly by an official sent from the imperial capital.',
+        'A kingdom that paid no tribute but supplied soldiers in time of war only.',
+        'A kingdom with considerable self-rule, though subject to a suzerain power.',
+        'A kingdom that was ruled by a member of the suzerain’s own royal family.',
+        'A kingdom that had been conquered and had lost every form of self-rule.'
+      ],
+      answer: 2,
+      why: 'Vassal kingdoms frequently enjoyed a considerable degree of autonomy, or self-rule, though subject to the will and demands of the suzerain power (2 Kings 17:3, 4; 2 Chronicles 36:4, 10).',
+      scriptures: ['2 Kings 17:3, 4', '2 Chronicles 36:4, 10']
+    },
+    {
+      id: 'kg-empires', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'How did the great empires of antiquity generally arise?',
+      options: [
+        'They began as religious movements that later took control of a whole region.',
+        'They were formed when a prophet anointed a ruler over several nations at once.',
+        'They were created by treaties between equal kingdoms that shared one throne.',
+        'They arose only by the election of a king by the older men of many of the cities of the land.',
+        'They grew out of small city-states or tribal groups that combined under a strong leader.'
+      ],
+      answer: 4,
+      why: 'The great empires, ruling vast areas and having other kingdoms tributary to them, generally seem to have arisen or grown out of small city-states or tribal groups that eventually combined under a dominant leader (Genesis 10:9-11).',
+      scriptures: ['Genesis 10:9-11']
+    },
+    {
+      id: 'kg-coalitions', topic: 'bible', src: 'it-kingdom',
+      stem: 'What was the nature of the coalitions mentioned in the early Bible record?',
+      options: [
+        'They were often of a temporary nature, formed for war against a common foe.',
+        'They were judicial bodies that settled disputes between neighboring kings.',
+        'They were trade agreements that bound the cities to a single marketplace.',
+        'They were permanent leagues, sealed by marriages between the royal houses of the day.',
+        'They were religious alliances that met each year at a common sanctuary.'
+      ],
+      answer: 0,
+      why: 'Such coalitions were sometimes of a temporary nature, often formed for war against a common foe (Genesis 14:1-5; Joshua 9:1, 2; 10:5).',
+      scriptures: ['Genesis 14:1-5', 'Joshua 9:1, 2']
+    },
+    {
+      id: 'kg-realm', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What did the royal realm of a great king include?',
+      options: [
+        'The cities of refuge and the Levite cities, which were exempt from tribute.',
+        'Only the capital city, since the outlying districts were governed by judges.',
+        'Not merely the capital city but the whole domain, with tributary kingdoms.',
+        'The temple estates, which supplied the court with grain, oil, and wine.',
+        'Only the lands that the king had inherited from his father and no others.'
+      ],
+      answer: 2,
+      why: 'It can refer to the realm or geographic area over which sovereignty is exercised; the royal realm thus included not merely the capital city but the entire domain, embracing any subordinate or tributary kingdoms (1 Kings 4:21; Esther 3:6, 8).',
+      scriptures: ['1 Kings 4:21', 'Esther 3:6, 8']
+    },
+    {
+      id: 'kg-any-gov', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'In what general way may the term “kingdom” be used in the Bible?',
+      options: [
+        'Of the kingdoms that God approved, and never of the Gentile powers at all.',
+        'Of the nation of Israel only, since no other nation had a legitimate ruler.',
+        'Of the empire of Rome alone, since it was the kingdom in power in the first century.',
+        'Of any or all human governments, whether actually headed by a king or not.',
+        'Of the rule of a single city over its own citizens, and of nothing wider.'
+      ],
+      answer: 3,
+      why: '“Kingdom” may refer in a general way to any or all human governments, whether actually headed by a king or not (Ezra 1:2; Matthew 4:8).',
+      scriptures: ['Ezra 1:2', 'Matthew 4:8']
+    },
+    {
+      id: 'kg-kingship', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'What does “kingdom” signify when it refers to the king himself?',
+      options: [
+        'The royal family, including all the sons and daughters of the reigning king.',
+        'The crown and the sceptre, which were kept in the temple treasury of the nation.',
+        'The palace of the king, which was the largest building in the capital city.',
+        'Kingship, the royal office or position, with its dignity, power, and authority.',
+        'The income of the crown, which came from the tribute of the subject peoples.'
+      ],
+      answer: 3,
+      why: 'It may signify kingship, the royal office or position of the king, with its accompanying dignity, power, and authority (Luke 17:21; Revelation 17:12, 13, 17).',
+      scriptures: ['Luke 17:21', 'Revelation 17:12, 13, 17']
+    },
+    {
+      id: 'kg-law-kingdom', topic: 'bible', src: 'it-kingdom',
+      stem: 'What did the Law covenant given through Moses make provision for?',
+      options: [
+        'A confederacy of the twelve tribes, each one with its own king and army.',
+        'A judgeship that would pass from a father to his son in the tribe of Levi.',
+        'A kingdom rule, with a king whom Jehovah would choose from among the people.',
+        'A council of elders that would govern the nation without any king at all.',
+        'A priesthood that would rule the nation instead of a human king forever and ever.'
+      ],
+      answer: 2,
+      why: 'The Law covenant given through Moses to the nation of Israel made provision for a kingdom rule (Deuteronomy 17:14, 15).',
+      scriptures: ['Deuteronomy 17:14, 15']
+    },
+    {
+      id: 'kg-samuel-warning', topic: 'bible', src: 'it-kingdom',
+      stem: 'What did the prophet Samuel warn the people about when they requested a human king?',
+      options: [
+        'That the twelve tribes would be carried away captive into a distant land.',
+        'That the temple would be destroyed in the third year of the king’s reign.',
+        'The heavy demands that such a ruler would make upon the people and their sons.',
+        'That the king would be chosen from a foreign nation and would not be an Israelite.',
+        'That Jehovah would abandon the nation and would never hear their prayers.'
+      ],
+      answer: 2,
+      why: 'When the Israelites in course of time requested a human king, the prophet Samuel warned of the demands such a ruler would make upon the people (1 Samuel 8:11-18).',
+      scriptures: ['1 Samuel 8:11-18']
+    },
+    {
+      id: 'kg-approachable', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'How did the kings of Israel differ from the monarchs of most ancient Oriental kingdoms?',
+      options: [
+        'They were chosen by the people, whereas other kings claimed a divine right.',
+        'They owned no personal property, since all the land belonged to the tribes.',
+        'They ruled for shorter periods, since the Law limited a reign to only seven years.',
+        'They were barred from warfare, since the army was led by the priests alone.',
+        'They seem to have been more approachable and more accessible to their subjects.'
+      ],
+      answer: 4,
+      why: 'The kings of Israel seem to have been more approachable and more accessible to their subjects than were the monarchs of most ancient Oriental kingdoms (2 Samuel 19:8).',
+      scriptures: ['2 Samuel 19:8']
+    },
+    {
+      id: 'kg-benjamin', topic: 'bible', src: 'it-kingdom',
+      stem: 'With which tribe did the kingdom of Israel begin, and which tribe became the royal tribe?',
+      options: [
+        'It began with a king from the tribe of Ephraim, and Levi thereafter became the royal tribe.',
+        'It began with a king from Benjamin, and Judah thereafter became the royal tribe.',
+        'It began with a king from Judah, and Benjamin thereafter became the royal tribe.',
+        'It began with a king from Levi, and Ephraim thereafter became the royal tribe.',
+        'It began with a king from Zebulun, and Joseph thereafter became the royal tribe.'
+      ],
+      answer: 1,
+      why: 'Though the kingdom of Israel began with a king from the line of Benjamin, Judah thereafter became the royal tribe, in keeping with Jacob’s deathbed prophecy (Genesis 49:10).',
+      scriptures: ['Genesis 49:10']
+    },
+    {
+      id: 'kg-david-dynasty', topic: 'bible', src: 'it-kingdom',
+      stem: 'What did Jehovah promise concerning a dynasty in David’s line?',
+      options: [
+        'That David’s sons would serve as priests in the temple alongside the Levites.',
+        'That he would raise up David’s offspring after him and establish his throne.',
+        'That the dynasty would end with David’s son and pass to the tribe of Ephraim.',
+        'That David would build the temple and would reign over all the nations of earth.',
+        'That the throne would pass to David’s brother after the end of his reign.'
+      ],
+      answer: 1,
+      why: 'A royal dynasty was established in David’s line, for Jehovah promised: “I will raise up your offspring after you . . . and I will establish the throne of his kingdom to time indefinite” (2 Samuel 7:12, 13).',
+      scriptures: ['2 Samuel 7:12, 13']
+    },
+    {
+      id: 'kg-rehoboam', topic: 'bible', src: 'it-kingdom',
+      stem: 'What happened when the kingdom was “ripped away” from Solomon’s son Rehoboam?',
+      options: [
+        'Eleven tribes formed a northern kingdom, and Judah stood alone in the south.',
+        'Ten tribes remained with Rehoboam, and only Benjamin and Levi broke away.',
+        'Ten tribes formed a northern kingdom, and Benjamin stayed with Judah still.',
+        'The whole nation was divided equally, six tribes against the other six.',
+        'The kingdom passed wholly to Jeroboam, and the house of David lost every tribe.'
+      ],
+      answer: 2,
+      why: 'When the kingdom was ‘ripped away’ from Solomon’s son Rehoboam, ten tribes formed a northern kingdom, while Jehovah God retained one tribe, Benjamin, to remain with Judah, “in order that David my servant may continue having a lamp always before me in Jerusalem” (1 Kings 11:31, 35, 36).',
+      scriptures: ['1 Kings 11:31, 35, 36']
+    },
+    {
+      id: 'kg-607', topic: 'bible', src: 'it-kingdom',
+      stem: 'What happened to the legal right to rule when the Judean kingdom fell in 607 B.C.E.?',
+      options: [
+        'It passed to the priests of the tribe of Levi, who ruled until the temple fell.',
+        'It eventually passed to the rightful heir, the “son of David,” Jesus Christ himself.',
+        'It ended altogether, and no heir of David was ever to sit on a throne again.',
+        'It passed to the ten tribes of the northern kingdom, which claimed to have kept the Law of God.',
+        'It passed to the kings of Medo-Persia, who were acknowledged by the prophets.'
+      ],
+      answer: 1,
+      why: 'Though the Judean kingdom fell to the Babylonians in 607 B.C.E., the legal right to rule eventually passed on to the rightful heir, the “son of David,” Jesus Christ, and his Kingdom was to be endless (Luke 1:31-33).',
+      scriptures: ['Luke 1:31-33']
+    },
+    {
+      id: 'kg-endless', topic: 'bible', src: 'it-kingdom',
+      stem: 'What did the prophets foretell about the duration of the Kingdom of the son of David?',
+      options: [
+        'That it would be established only after the temple had been rebuilt in Jerusalem.',
+        'That it would rule over the twelve tribes only, and over no other nations.',
+        'That it would last a thousand years and then pass to another royal house.',
+        'That it would endure for seventy weeks of years and then be dissolved.',
+        'That it would be endless, with no end to the increase of his government.'
+      ],
+      answer: 4,
+      why: 'His Kingdom was to be endless: “To the abundance of the princely rule and to peace there will be no end,” and “there will be no end of his kingdom” (Isaiah 9:6, 7; Luke 1:33).',
+      scriptures: ['Isaiah 9:6, 7', 'Luke 1:33']
+    },
+    {
+      id: 'kg-admin', topic: 'org', src: 'it-kingdom',
+      stem: 'What did the royal organization in Israel consist of?',
+      options: [
+        'The high priest and the Sanhedrin, who governed the whole nation in the name of the king.',
+        'A single vizier, who administered every department of the government alone.',
+        'A council of prophets, who directed the affairs of state by divine revelation.',
+        'The twelve tribal princes, who met each year to divide the royal revenues.',
+        'An inner circle of advisers and ministers of state, and departments with overseers.'
+      ],
+      answer: 4,
+      why: 'A royal organization developed in Israel; it consisted of an inner circle of advisers and ministers of state, as well as various governmental departments with their respective overseers to administer crown lands, supervise the economy, and supply the needs of the royal court (1 Kings 4:1-7).',
+      scriptures: ['1 Kings 4:1-7']
+    },
+    {
+      id: 'kg-legislative', topic: 'org', src: 'it-kingdom',
+      stem: 'Where did the actual legislative power rest in the Israelite kingdom?',
+      options: [
+        'With God, though the kings of the Davidic line could issue specific orders.',
+        'With the body of older men, who met at the gate to make new laws for the nation.',
+        'With the king, who alone could add to or take away from the Law of Moses.',
+        'With the prophets, whose words became law for the king and for the people.',
+        'With the priests, who interpreted the Law and decided every case of dispute.'
+      ],
+      answer: 0,
+      why: 'While the kings of Israel in the Davidic line could issue specific orders, the actual legislative power rested with God (Deuteronomy 4:1, 2; Isaiah 33:22).',
+      scriptures: ['Deuteronomy 4:1, 2', 'Isaiah 33:22']
+    },
+    {
+      id: 'kg-responsible', topic: 'org', src: 'it-kingdom',
+      stem: 'To whom was the king of Israel responsible, and what followed wrongdoing on his part?',
+      options: [
+        'To the body of older men, and wrongdoing brought removal from the throne.',
+        'To the prophets alone, and wrongdoing brought a public rebuke at the gate.',
+        'To the high priest, and wrongdoing brought a fine paid to the sanctuary.',
+        'To the true Sovereign Jehovah, and wrongdoing on his part brought divine sanctions.',
+        'To the assembly of the people, and wrongdoing brought a vote of no confidence in him.'
+      ],
+      answer: 3,
+      why: 'In all things the king was responsible to the true Sovereign and Lord, Jehovah; wrongdoing and waywardness on the part of the king would bring divine sanctions (1 Samuel 13:13, 14).',
+      scriptures: ['1 Samuel 13:13, 14']
+    },
+    {
+      id: 'kg-prophets', topic: 'org', src: 'it-kingdom',
+      stem: 'How did Jehovah at times give the king instruction, counsel, or reproof?',
+      options: [
+        'Through the judges, who traveled from city to city to instruct the king.',
+        'Through the voice of the people, which was taken as the voice of Jehovah.',
+        'Through appointed prophets, as when the prophet Nathan reproved David for his sin.',
+        'Through dreams that the king’s own wise men were paid to interpret for him each night.',
+        'Through the urim and the thummim, which the king kept in his own palace.'
+      ],
+      answer: 2,
+      why: 'At other times Jehovah gave the king instructions and counsel or reproof through appointed prophets (2 Samuel 7:4, 5; 2 Samuel 12:1-14).',
+      scriptures: ['2 Samuel 7:4, 5', '2 Samuel 12:1-14']
+    },
+    {
+      id: 'kg-older-men', topic: 'org', src: 'it-kingdom',
+      stem: 'What other source of counsel was available to the king of Israel?',
+      options: [
+        'The counsel of the priests, who alone could read the Law aloud to the king.',
+        'The counsel of the army commanders, who knew the state of the borders.',
+        'The counsel of the foreign ambassadors who resided at the royal court.',
+        'The wise counsel of the body of older men, whom the king could consult.',
+        'The counsel of the queen mother, who had the final word in every matter.'
+      ],
+      answer: 3,
+      why: 'The king could also draw upon the wise counsel of the body of older men (1 Kings 12:6, 7).',
+      scriptures: ['1 Kings 12:6, 7']
+    },
+    {
+      id: 'kg-enforcement', topic: 'org', src: 'it-kingdom',
+      stem: 'With whom did the enforcement of instructions or reproof rest?',
+      options: [
+        'With Jehovah, and not with the prophets or with the older men who spoke for him.',
+        'With the king, who alone could carry out the sentence of the Law on anyone.',
+        'With the older men, who sat in judgment at the gate of every city of Israel.',
+        'With the prophets, who could call down fire from heaven on those who disobeyed the Law.',
+        'With the priests, who decided who might enter the sanctuary of Jehovah and who might not.'
+      ],
+      answer: 0,
+      why: 'The enforcement of instructions or reproof, however, rested, not with the prophets or older men, but with Jehovah (Deuteronomy 18:19).',
+      scriptures: ['Deuteronomy 18:19']
+    },
+    {
+      id: 'kg-prosperity', topic: 'org', src: 'it-kingdom',
+      stem: 'What did the nation of Israel enjoy when king and people adhered to the Law covenant?',
+      options: [
+        'Complete freedom from taxation, since the temple supplied the royal court.',
+        'A degree of individual freedom, material prosperity, and national harmony.',
+        'Immunity from attack by surrounding nations for the whole of that period.',
+        'A guarantee that every family would receive an inheritance of land in Canaan.',
+        'Peace with Egypt and Assyria, sealed by treaties that the priests ratified.'
+      ],
+      answer: 1,
+      why: 'When the king and the people faithfully adhered to the Law covenant given them by God, the nation of Israel enjoyed a degree of individual freedom, material prosperity, and national harmony unparalleled by other kingdoms (1 Kings 4:20, 25).',
+      scriptures: ['1 Kings 4:20, 25']
+    },
+    {
+      id: 'kg-solomon-renown', topic: 'org', src: 'it-kingdom',
+      stem: 'What was true of the Israelite kingdom during the years of Solomon’s obedience?',
+      options: [
+        'It was widely renowned, with many tributary kingdoms and resources of many lands.',
+        'It was divided into two kingdoms, since the ten tribes had already broken away.',
+        'It was at war on every border, since the surrounding kings feared its growing power.',
+        'It was dependent on Egypt, to which Solomon paid tribute every year of his reign.',
+        'It was poor and isolated, since Solomon refused all trade with the surrounding nations.'
+      ],
+      answer: 0,
+      why: 'During the years of Solomon’s obedience to Jehovah, the Israelite kingdom was widely renowned and respected, having many tributary kingdoms and benefiting from the resources of many lands (1 Kings 4:21, 30, 34).',
+      scriptures: ['1 Kings 4:21, 30, 34']
+    },
+    {
+      id: 'kg-universal', topic: 'god', src: 'it-kingdom',
+      stem: 'What kind of sovereignty is Jehovah God’s kingship?',
+      options: [
+        'One that he shares with the angels, to whom he has committed the nations.',
+        'One that he exercises only when his people acknowledge him as their King.',
+        'One that is limited to the nation of Israel and to the land that it possessed.',
+        'One that began only when the kingdom of Israel was established by King Saul.',
+        'One of universal sovereignty, with all the earth part of his rightful domain.'
+      ],
+      answer: 4,
+      why: 'Jehovah God’s kingship, while visibly expressed for a time through the Israelite kingdom, is one of universal sovereignty; whether acknowledged by the peoples and kingdoms of mankind or not, his kingship is absolute and unalterable, and all the earth is part of his rightful domain (1 Chronicles 29:11, 12; Psalm 103:19).',
+      scriptures: ['1 Chronicles 29:11, 12', 'Psalm 103:19']
+    },
+    {
+      id: 'kg-creatorship', topic: 'god', src: 'it-kingdom',
+      stem: 'By virtue of what does Jehovah exercise his sovereign will in heaven and on earth?',
+      options: [
+        'By virtue of his creatorship, and acting according to his own purposes.',
+        'By virtue of the covenant with Abraham, which gave him the land of Canaan.',
+        'By virtue of his victory over the gods of Egypt at the time of the Exodus.',
+        'By virtue of the vote of the nations, which acknowledged him at Sinai.',
+        'By virtue of the Law covenant, which the twelve tribes accepted at Mount Sinai.'
+      ],
+      answer: 0,
+      why: 'By virtue of His creatorship, Jehovah exercises his sovereign will in heaven and on earth, according to his own purposes, answerable to no one (Daniel 4:25, 34, 35).',
+      scriptures: ['Daniel 4:25, 34, 35']
+    },
+    {
+      id: 'kg-standards', topic: 'god', src: 'it-kingdom',
+      stem: 'Although Jehovah is answerable to no one, how does he always act?',
+      options: [
+        'According to the counsel of the angels who stand before his throne in heaven.',
+        'According to the customs of the nations, so that all may understand his ways.',
+        'In keeping with the requests of the faithful men who serve him on earth.',
+        'In harmony with the Law covenant, which he is obliged to keep forever.',
+        'In harmony with his own righteous standards, which never change or vary.'
+      ],
+      answer: 4,
+      why: 'Jehovah always acts in harmony with his own righteous standards, with whom there is no variation or shadow of turning (Malachi 3:6; James 1:17).',
+      scriptures: ['Malachi 3:6', 'James 1:17']
+    },
+    {
+      id: 'kg-offspring', topic: 'kingdom', src: 'it-kingdom',
+      stem: 'How does the Bible refer to the children of a king?',
+      options: [
+        'As “the offspring of the kingdom,” as in the case of the sons of Athaliah.',
+        'As “the sons of the throne,” a phrase used only of Solomon’s children.',
+        'As “the children of the palace,” a term used of every royal household.',
+        'As “the seed of the crown,” a term found in the books of the Kings only.',
+        'As “the heirs of the realm,” a phrase that the prophets use of the Davidic line.'
+      ],
+      answer: 0,
+      why: 'Children of the king may be referred to as “the offspring of the kingdom” (2 Kings 11:1).',
+      scriptures: ['2 Kings 11:1']
     }
   ];
 
