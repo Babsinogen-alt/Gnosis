@@ -52625,6 +52625,846 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Lack of genuine repentance led to exile for Israel and Judah, two destructions of Jerusalem, and finally, complete rejection of the nation by God. When reproved, they did not really return to God but kept “going back into the popular course, like a horse that is dashing into the battle” (Jeremiah 8:4-6; Luke 19:41-44).',
       scriptures: ['Jeremiah 8:4-6', 'Luke 19:41-44']
+    },
+    {
+      id: 'fa-fidelity', topic: 'bible', src: 'it-faith',
+      stem: 'Besides confidence and trust, what may the Greek word piʹstis mean according to the context?',
+      options: [
+        'Faithfulness or fidelity, as when Paul praised the love and faith of Christians.',
+        'Credulity, that is, believing something without any evidence at all whatsoever.',
+        'A gift of miraculous healing that only the apostles could pass on to others.',
+        'The guarantee of salvation that a person receives at the very moment of his baptism in water.',
+        'A solemn oath that is sworn before the witnesses at the gate of the city.'
+      ],
+      answer: 0,
+      why: 'The word “faith” is translated from the Greek piʹstis, primarily conveying the thought of confidence, trust, firm persuasion. Depending on the context, the Greek word may also be understood to mean “faithfulness” or “fidelity” (1 Thessalonians 3:7; Titus 2:10).',
+      scriptures: ['1 Thessalonians 3:7', 'Titus 2:10']
+    },
+    {
+      id: 'fa-hypostasis', topic: 'bible', src: 'it-faith',
+      stem: 'Why does hy·poʹsta·sis, rendered “assured expectation,” suggest the idea of a title deed?',
+      options: [
+        'It was the word for the seal that a Roman official pressed into hot wax on a document.',
+        'It described a pledge left with a merchant until a debt was fully paid off.',
+        'It was used only in the temple records to describe the tithes of the Levites.',
+        'It appears only once in the Greek Scriptures, in the letter to the Hebrews.',
+        'It was common in papyrus business documents and guaranteed a future possession.'
+      ],
+      answer: 4,
+      why: 'This term is common in ancient papyrus business documents. It conveys the idea of something that underlies visible conditions and guarantees a future possession. In view of this, Moulton and Milligan suggest the rendering: “Faith is the title deed of things hoped for” (Hebrews 11:1).',
+      scriptures: ['Hebrews 11:1']
+    },
+    {
+      id: 'fa-basis-hope', topic: 'bible', src: 'it-faith',
+      stem: 'What is faith, therefore, in relation to hope and unseen realities?',
+      options: [
+        'A general feeling of optimism that everything will turn out well in the end.',
+        'A quality that is born in a person and cannot be strengthened or weakened.',
+        'The basis for hope and the evidence for conviction concerning unseen realities.',
+        'The reward that God gives to those who have performed a certain number of good works.',
+        'A substitute for knowledge, used when evidence is not available at all.'
+      ],
+      answer: 2,
+      why: 'Faith is, therefore, the basis for hope and the evidence for conviction concerning unseen realities (Hebrews 11:1). The entire body of truths delivered by Jesus Christ and his inspired disciples constitutes the true Christian “faith.”',
+      scriptures: ['Hebrews 11:1']
+    },
+    {
+      id: 'fa-body-of-truth', topic: 'bible', src: 'it-faith',
+      stem: 'What constitutes the true Christian “faith” spoken of in the Scriptures?',
+      options: [
+        'The writings of the early church fathers from the second century onward.',
+        'The Law of Moses, which remains binding on every Christian believer today.',
+        'The entire body of truths delivered by Jesus Christ and his inspired disciples.',
+        'The decrees of the councils that were held at Nicaea and at Chalcedon in later centuries.',
+        'The traditions that the elders of the congregation have handed down to others.'
+      ],
+      answer: 2,
+      why: 'The entire body of truths delivered by Jesus Christ and his inspired disciples constitutes the true Christian “faith” (John 18:37; Galatians 1:7-9). Christian faith is based on the complete Word of God, including the Hebrew Scriptures.',
+      scriptures: ['John 18:37', 'Galatians 1:7-9']
+    },
+    {
+      id: 'fa-hebrew-scriptures', topic: 'bible', src: 'it-faith',
+      stem: 'On what is Christian faith based, according to the article “Faith”?',
+      options: [
+        'The complete Word of God, including the Hebrew Scriptures that Jesus cited.',
+        'Only the letters that the apostle Paul wrote to the congregations he founded.',
+        'The book of Revelation, since it alone describes the things that are yet to come.',
+        'The oral traditions that were passed down from the apostles to the elders.',
+        'The four Gospel accounts alone, since they record the life of Jesus Christ.'
+      ],
+      answer: 0,
+      why: 'Christian faith is based on the complete Word of God, including the Hebrew Scriptures, to which Jesus and the writers of the Christian Greek Scriptures frequently referred in support of their statements (Acts 6:7).',
+      scriptures: ['Acts 6:7']
+    },
+    {
+      id: 'fa-creation', topic: 'god', src: 'it-faith',
+      stem: 'What visible evidence testifies to the existence of the invisible Creator?',
+      options: [
+        'The writings of the philosophers, who reasoned their way to the existence of God.',
+        'The miracles that are said to be performed in religious services in our own day.',
+        'The inner feeling that every person has had since the day of his birth.',
+        'The creative works themselves, which show his invisible qualities and power.',
+        'The traditions of the nations, which all speak of a creator in some form.'
+      ],
+      answer: 3,
+      why: 'Faith is based on concrete evidence. The visible creative works testify to the existence of an invisible Creator (Romans 1:20). God’s record of providing for his earthly creatures serves as a valid basis for believing that he will surely provide for his servants (Matthew 6:26, 30, 33).',
+      scriptures: ['Romans 1:20', 'Matthew 6:26, 30, 33']
+    },
+    {
+      id: 'fa-jesus-identity', topic: 'jesus', src: 'it-faith',
+      stem: 'What identifies Jesus as the Son of God, giving a basis for faith in him?',
+      options: [
+        'The inscription that was placed above his head on the torture stake at the time of his death.',
+        'The claims that he made about himself before the Sanhedrin and Pilate.',
+        'The actual occurrences during his ministry and earthly life, as the centurion saw.',
+        'The testimony of the prophets alone, since no one saw his mighty works.',
+        'The fact that he was born in Bethlehem, as the prophet Micah foretold.'
+      ],
+      answer: 2,
+      why: 'The actual occurrences taking place during the ministry and earthly life of Jesus Christ identify him as the Son of God (Matthew 27:54). Even the army officer who supervised his execution said: “Certainly this man was God’s Son.”',
+      scriptures: ['Matthew 27:54']
+    },
+    {
+      id: 'fa-provision', topic: 'god', src: 'it-faith',
+      stem: 'On what record does faith rest that God will provide for his servants?',
+      options: [
+        'The teaching of Jesus that his disciples should store up treasures on the earth.',
+        'His record of providing for his earthly creatures, such as the birds of heaven.',
+        'The fact that the nation of Israel never lacked anything during the forty years in the wilderness.',
+        'The promise that every servant of God will be wealthy if he is faithful.',
+        'The assurance that no servant of God will ever experience hunger or want.'
+      ],
+      answer: 1,
+      why: 'God’s record of providing for his earthly creatures serves as a valid basis for believing that he will surely provide for his servants (Matthew 6:26, 30, 33). Jesus pointed to the birds of heaven and the lilies of the field as evidence of the Father’s care.',
+      scriptures: ['Matthew 6:26, 30, 33']
+    },
+    {
+      id: 'fa-resurrection-evidence', topic: 'life', src: 'it-faith',
+      stem: 'What lends credibility to the hope of the resurrection?',
+      options: [
+        'The promise that the earth itself will one day restore those who sleep in it.',
+        'The near-death experiences that some people report after an accident or illness.',
+        'The teaching of the Greek philosophers about the immortality of the soul.',
+        'The fact that every human instinctively hopes to live on after he dies.',
+        'God’s record as a Giver and Restorer of life, shown in the raising of the dead.'
+      ],
+      answer: 4,
+      why: 'God’s record as a Giver and Restorer of life lends ample evidence to the credibility of the resurrection hope (Acts 17:31; 1 Corinthians 15:3-8, 20, 21). He has furnished a guarantee by raising Jesus from the dead.',
+      scriptures: ['Acts 17:31', '1 Corinthians 15:3-8']
+    },
+    {
+      id: 'fa-prophecy', topic: 'bible', src: 'it-faith',
+      stem: 'Why do the fulfillment of prophecy and the reliability of God’s Word build faith?',
+      options: [
+        'They guarantee that a person who reads the Bible will become wealthy and prosperous.',
+        'They show that God reveals the future only to the prophets of old Israel.',
+        'They instill confidence that all of his promises will be realized without fail.',
+        'They demonstrate that prophecy is more important than the teaching given by Jesus.',
+        'They prove that every prophecy has already been fulfilled in the past.'
+      ],
+      answer: 2,
+      why: 'The reliability of God’s Word and the accurate fulfillment of its prophecies instill confidence in the realization of all of His promises (Joshua 23:14). Thus, in these many ways, “faith follows the thing heard” (Romans 10:17).',
+      scriptures: ['Joshua 23:14', 'Romans 10:17']
+    },
+    {
+      id: 'fa-heard', topic: 'bible', src: 'it-faith',
+      stem: 'How does Paul describe the way faith arises?',
+      options: [
+        'Faith comes through fasting and through long periods of silent meditation.',
+        'Faith follows the thing heard, which is heard through the word about Christ.',
+        'Faith appears suddenly, without any evidence or teaching to support it.',
+        'Faith is inherited from one’s parents and cannot be acquired later in life.',
+        'Faith is given only to those who have first performed many of the works of the Law.'
+      ],
+      answer: 1,
+      why: 'In these many ways “faith follows the thing heard” (Romans 10:17). Paul adds that the thing heard is through the word about Christ, so that hearing the good news is what produces faith.',
+      scriptures: ['Romans 10:17']
+    },
+    {
+      id: 'fa-scientist', topic: 'bible', src: 'it-faith',
+      stem: 'How does the scientist’s work illustrate that faith is not credulity?',
+      options: [
+        'He accepts the conclusions of other scientists without examining them at all.',
+        'He bases his new experiments on past discoveries that he trusts to be true.',
+        'He believes only what he can see with his own eyes in the laboratory itself.',
+        'He refuses to accept any principle that has not been proved by a personal experiment.',
+        'He relies on the reports of others rather than on his own observations.'
+      ],
+      answer: 1,
+      why: 'The scientist has faith in the principles of his branch of science. He bases new experiments on past discoveries and looks for new discoveries on the basis of those things already established as true (compare Ecclesiastes 1:5-7).',
+      scriptures: ['Ecclesiastes 1:5-7']
+    },
+    {
+      id: 'fa-farmer', topic: 'bible', src: 'it-faith',
+      stem: 'How does the farmer’s work show that faith rests on evidence?',
+      options: [
+        'He trusts the signs of the zodiac to tell him the best season for sowing.',
+        'He follows the calendar of religious festivals to decide when to plant.',
+        'He sows his seed in the spring, expecting it to sprout as in previous years.',
+        'He prays for rain and then simply waits for a miracle to make the little seed grow.',
+        'He plants only after the priests have blessed the ground and the seed.'
+      ],
+      answer: 2,
+      why: 'Likewise, the farmer prepares his soil and sows the seed, expecting, as in previous years, that the seed will sprout and that the plants will grow as they receive the needed moisture and sunshine (Ecclesiastes 1:5-7).',
+      scriptures: ['Ecclesiastes 1:5-7']
+    },
+    {
+      id: 'fa-stability', topic: 'bible', src: 'it-faith',
+      stem: 'What foundation does the stability of natural law provide for man?',
+      options: [
+        'Assurance that the cycles described in Ecclesiastes will one day come to an end.',
+        'Evidence that the earth has existed for only a few thousand years in all.',
+        'A reason to fear that the universe could collapse at any moment at all.',
+        'A foundation for his plans and activities, since the seasons prove dependable.',
+        'Proof that man is able to control the forces of nature through modern science.'
+      ],
+      answer: 3,
+      why: 'Faith in the stability of the natural laws governing the universe actually constitutes a foundation for man’s plans and activities. Such stability is alluded to by the wise writer of Ecclesiastes (Ecclesiastes 1:5-7), who describes the sun, the wind, and the winter torrents.',
+      scriptures: ['Ecclesiastes 1:5-7']
+    },
+    {
+      id: 'fa-emeth', topic: 'bible', src: 'it-faith',
+      stem: 'What does the Hebrew noun ʼemethʹ usually denote?',
+      options: [
+        'The blessing that a dying father gives his firstborn son before he dies.',
+        'The seal of the covenant that is made between two men of standing and wealth.',
+        'A lie or a deliberate deception that is told in order to harm another person.',
+        'The oath that a witness takes before the elders at the gate of the city wall.',
+        'Truth, but also faithfulness or trustworthiness in a person or a promise.'
+      ],
+      answer: 4,
+      why: 'One related noun (ʼemethʹ) usually denotes “truth,” but also “faithfulness” or “trustworthiness” (2 Chronicles 15:3; 2 Samuel 15:20). The familiar term “Amen” (Hebrew, ʼa·menʹ) also comes from ʼa·manʹ.',
+      scriptures: ['2 Chronicles 15:3', '2 Samuel 15:20']
+    },
+    {
+      id: 'fa-amen', topic: 'bible', src: 'it-faith',
+      stem: 'From what Hebrew word does the term “Amen” come, and what do the related words convey?',
+      options: [
+        'From a word meaning to kneel, since the people knelt when they prayed.',
+        'From a word meaning to sing, since the psalms end with this word of praise.',
+        'From ʼemethʹ, meaning a solemn vow that can never be broken by anyone.',
+        'From ʼa·manʹ, a word conveying trustworthiness, steadiness and firmness.',
+        'From a word meaning to shout, since the people shouted at the reading of the Law.'
+      ],
+      answer: 3,
+      why: 'The familiar term “Amen” (Hebrew, ʼa·menʹ) also comes from ʼa·manʹ (Exodus 17:12; Deuteronomy 28:59). The related words convey the sense of trustworthiness, faithfulness, steadiness, steadfastness, being firmly established, and long-lasting.',
+      scriptures: ['Exodus 17:12', 'Deuteronomy 28:59']
+    },
+    {
+      id: 'fa-abel', topic: 'bible', src: 'it-faith',
+      stem: 'What gave Abel a basis for faith in the promise of a “seed”?',
+      options: [
+        'A sign that was placed on him so that no one would kill him in the field.',
+        'Tangible evidences of the sentence on his parents, including the guarded garden.',
+        'A direct vision in which Jehovah himself explained the promise to him personally.',
+        'The writings of Enoch, which his father had preserved and taught to him.',
+        'The example of his brother Cain, whose offering God had accepted first.'
+      ],
+      answer: 1,
+      why: 'Abel certainly knew about God’s promise concerning a “seed” that would bruise “the serpent” in the head. He saw tangible evidences of the fulfilment of the sentence Jehovah pronounced upon his parents in Eden, including the cherubs and the flaming blade of a sword at the garden’s entrance (Genesis 3:14-19; Genesis 3:24).',
+      scriptures: ['Genesis 3:14-19', 'Genesis 3:24']
+    },
+    {
+      id: 'fa-abraham', topic: 'bible', src: 'it-faith',
+      stem: 'On what did Abraham base his faith that God could raise Isaac from the dead?',
+      options: [
+        'The miraculous restoration of his and Sarah’s reproductive powers in old age.',
+        'A promise that was given to him in a dream at Bethel many years before.',
+        'The assurance of the Egyptian priests that the dead could be brought back.',
+        'The example of Noah, who had survived the Flood with his whole family still alive.',
+        'The words of Melchizedek, who blessed him after the defeat of the kings.'
+      ],
+      answer: 0,
+      why: 'Abraham had a firm basis for faith in a resurrection, for he and Sarah had experienced the miraculous restoration of their reproductive powers, allowing Abraham’s family line to continue through Sarah. When told to offer up Isaac, he had faith that God would resurrect his son, basing it on the promise: “It is by means of Isaac that what will be called your seed will be” (Genesis 21:12; Hebrews 11:17-19).',
+      scriptures: ['Genesis 21:12', 'Hebrews 11:17-19']
+    },
+    {
+      id: 'fa-healed', topic: 'jesus', src: 'it-faith',
+      stem: 'Why could those who came to Jesus to be healed exercise faith in him?',
+      options: [
+        'They had read the prophecies and recognized the exact time of his coming.',
+        'They had seen or heard of his powerful works and concluded he could heal them.',
+        'They had received a personal invitation from one of the twelve apostles.',
+        'They hoped that any teacher who claimed to be from God could heal them.',
+        'They were told by the priests in Jerusalem that Jesus was the promised Messiah.'
+      ],
+      answer: 1,
+      why: 'Even if not eyewitnesses personally, they at least had heard about Jesus’ powerful works. Then, on the basis of what they saw or heard, they concluded that Jesus could heal them also (John 7:40, 41; Matthew 9:22). It was therefore fitting for Jesus to say, “Your faith has made you well.”',
+      scriptures: ['John 7:40, 41', 'Matthew 9:22']
+    },
+    {
+      id: 'fa-army-officer', topic: 'jesus', src: 'it-faith',
+      stem: 'On what evidence did the army officer’s great faith rest?',
+      options: [
+        'On the sight of Jesus laying his hands on the sick in the marketplace.',
+        'On a dream in which an angel told him that his servant would soon recover.',
+        'On the teaching of the Jewish elders, who had asked Jesus to come to his house.',
+        'On the report of the centurion who had watched Jesus die there at Golgotha.',
+        'On the conclusion that Jesus’ merely saying the word would heal his servant.'
+      ],
+      answer: 4,
+      why: 'The great faith of the army officer who entreated Jesus in behalf of his manservant rested on evidence, on the basis of which he concluded that Jesus’ merely “saying the word” would result in the healing of his manservant (Matthew 8:5-10; Matthew 8:13). Jesus marveled and said that he had not found such faith in Israel.',
+      scriptures: ['Matthew 8:5-10', 'Matthew 8:13']
+    },
+    {
+      id: 'fa-healed-all', topic: 'jesus', src: 'it-faith',
+      stem: 'What does the record show about the faith of those whom Jesus healed?',
+      options: [
+        'He healed only those whose faith was strong enough to deserve such a cure.',
+        'He healed only the Jews, since the Gentiles had no part in his ministry.',
+        'He healed all who came, not requiring greater faith for a worse disease.',
+        'He refused to heal the sick in places where the people were unfaithful.',
+        'He required a gift of money before he would heal a person of his disease.'
+      ],
+      answer: 2,
+      why: 'Jesus healed all who came to him, not requiring faith greater or less according to their disease. In his home territory, where much unfaithfulness was expressed, he chose not to perform many powerful works, not because of inability, but because the people refused to listen and were unworthy (Matthew 13:58).',
+      scriptures: ['Matthew 13:58']
+    },
+    {
+      id: 'fa-necessary', topic: 'bible', src: 'it-faith',
+      stem: 'What is now necessary for a person to have a righteous standing with God?',
+      options: [
+        'Making a pilgrimage to the place where the temple once stood in Jerusalem.',
+        'Observing the works of the Mosaic Law as carefully as the Pharisees did.',
+        'Belonging to the nation of Israel, which is God’s chosen people here on earth.',
+        'Exercising faith in Jesus Christ, for those lacking such faith are rejected.',
+        'Receiving the approval of the elders of the congregation where he worships.'
+      ],
+      answer: 3,
+      why: 'To be acceptable to God, it is now necessary for one to exercise faith in Jesus Christ, and this makes possible a righteous standing with God (Galatians 2:16). Those lacking such faith are rejected by Jehovah (John 3:36).',
+      scriptures: ['Galatians 2:16', 'John 3:36']
+    },
+    {
+      id: 'fa-fruit', topic: 'spirit', src: 'it-faith',
+      stem: 'How does the Bible describe the source of faith in a Christian?',
+      options: [
+        'It is an inherited quality that every honest person receives at birth.',
+        'It is a gift that only the twelve apostles could pass on by the laying on of hands.',
+        'It is a reward that God gives to those who keep the Law of Moses perfectly.',
+        'It is a fruit of God’s spirit, and it is not the possession of all persons.',
+        'It is a tradition that children receive from their parents at an early age.'
+      ],
+      answer: 3,
+      why: 'Faith is not the possession of all persons, as it is a fruit of God’s spirit (2 Thessalonians 3:2; Galatians 5:22). And a Christian’s faith is not static, but it grows (2 Thessalonians 1:3).',
+      scriptures: ['2 Thessalonians 3:2', 'Galatians 5:22', '2 Thessalonians 1:3']
+    },
+    {
+      id: 'fa-more-faith', topic: 'bible', src: 'it-faith',
+      stem: 'Why was the disciples’ request “Give us more faith” appropriate?',
+      options: [
+        'Because faith grows, and Jesus supplied greater evidence for it to rest on.',
+        'Because a person can earn more faith by performing the works of the Law.',
+        'Because Jesus had withheld from them the evidence that he gave to the crowds.',
+        'Because faith is a quality that only the apostles were permitted to have.',
+        'Because faith is given in a fixed measure and can never be increased at all.'
+      ],
+      answer: 0,
+      why: 'A Christian’s faith is not static, but it grows. Hence the request of Jesus’ disciples, “Give us more faith,” was very appropriate, and he did provide them the foundation for increased faith by supplying greater evidence and understanding on which to base their faith (Luke 17:5).',
+      scriptures: ['Luke 17:5']
+    },
+    {
+      id: 'fa-governs', topic: 'living', src: 'it-faith',
+      stem: 'What does faith enable a Christian to do in his life course?',
+      options: [
+        'To know in advance exactly when the great tribulation will begin on earth.',
+        'To avoid every sickness and hardship that other people have to endure.',
+        'To live without the need for prayer, since faith replaces the need to ask.',
+        'To perform miraculous works that prove that he has God’s spirit in him.',
+        'To overcome mountainlike obstacles that would hinder his service to God.'
+      ],
+      answer: 4,
+      why: 'The entire life course of a Christian is actually governed by faith, enabling him to overcome mountainlike obstacles that would hinder his service to God (2 Corinthians 5:7; Matthew 21:21, 22). Additionally, there must be works consistent with and in display of faith.',
+      scriptures: ['2 Corinthians 5:7', 'Matthew 21:21, 22']
+    },
+    {
+      id: 'fa-works', topic: 'bible', src: 'it-faith',
+      stem: 'What works are required of a Christian who has faith?',
+      options: [
+        'Works consistent with faith, but not the works required by the Mosaic Law.',
+        'Works that earn salvation, since faith alone cannot save a person at all.',
+        'Only works of charity, since teaching and preaching are not required of anyone.',
+        'The works that the elders assign, such as cleaning the Kingdom Hall each week.',
+        'The works of the Mosaic Law, which remain binding upon all Christian believers.'
+      ],
+      answer: 0,
+      why: 'There must be works consistent with and in display of faith, but works of the Mosaic Law are not required (James 2:21-26; Romans 3:20). Abraham’s faith worked together with his works, and by his works his faith was made complete.',
+      scriptures: ['James 2:21-26', 'Romans 3:20']
+    },
+    {
+      id: 'fa-shield', topic: 'living', src: 'it-faith',
+      stem: 'What role does faith play in the Christian’s spiritual warfare?',
+      options: [
+        'It serves as a breastplate of righteousness that guards his heart and life.',
+        'It serves as a protective shield, helping him to conquer the world and the Devil.',
+        'It serves as a wide belt of truth that holds all the other pieces together tightly.',
+        'It serves as a sword with which he can strike down his enemies in battle.',
+        'It serves as a helmet that protects his mind from all false teachings.'
+      ],
+      answer: 1,
+      why: 'Faith serves as a protective shield in the Christian’s spiritual warfare, helping him to overcome the Devil and be a conqueror of the world (Ephesians 6:16; 1 John 5:4). “This is the conquest that has conquered the world, our faith.”',
+      scriptures: ['Ephesians 6:16', '1 John 5:4']
+    },
+    {
+      id: 'fa-trials', topic: 'living', src: 'it-faith',
+      stem: 'What effect can trials have on a Christian’s faith?',
+      options: [
+        'They are a punishment for the sins that were committed before baptism.',
+        'They are a sign that the end of the present wicked system of things is near.',
+        'They prove that a Christian has lost God’s favour and needs to repent at once.',
+        'They always weaken faith, so a Christian should try to avoid every trial.',
+        'They can strengthen faith, which is more precious than gold tried by fire.'
+      ],
+      answer: 4,
+      why: 'Trials can strengthen faith (1 Peter 1:6, 7), and the tested quality of faith is more precious than gold that is tried by fire. Faith also serves as a protective shield in the Christian’s spiritual warfare (1 Peter 5:9).',
+      scriptures: ['1 Peter 1:6, 7', '1 Peter 5:9']
+    },
+    {
+      id: 'fa-entangles', topic: 'bible', src: 'it-faith',
+      stem: 'How does the article describe a lack of faith?',
+      options: [
+        'As a weakness with which every Christian must simply learn to live from day to day.',
+        'As a sin that the elders must judge and that can lead to disfellowshipping from the congregation.',
+        'As a condition that only affects those who have never been baptized in water.',
+        'As the sin that so easily entangles one, so faith cannot be taken for granted.',
+        'As a test that God gives only to those who are strong enough to bear it.'
+      ],
+      answer: 3,
+      why: 'Faith cannot be taken for granted, because lack of faith is “the sin that so easily entangles one” (Hebrews 12:1). To maintain a firm faith requires putting up a hard fight for it.',
+      scriptures: ['Hebrews 12:1']
+    },
+    {
+      id: 'fa-fight', topic: 'living', src: 'it-faith',
+      stem: 'What is required to maintain a firm faith?',
+      options: [
+        'A hard fight for it, resisting immorality, materialism and false philosophies.',
+        'A vow of poverty, by which a person gives away all of his goods to the poor and needy.',
+        'A strict observance of all the dietary laws that were given to Israel.',
+        'A quiet withdrawal from the world, avoiding all contact with unbelievers.',
+        'A pilgrimage to Jerusalem at least once during a person’s whole lifetime.'
+      ],
+      answer: 0,
+      why: 'To maintain a firm faith requires putting up a hard fight for it, resisting men who could plunge one into immorality, combating the works of the flesh, avoiding the snare of materialism, shunning faith-destroying philosophies and traditions of men, and, above all, looking “intently at the Chief Agent and Perfecter of our faith, Jesus” (Hebrews 12:1, 2; Jude 3, 4; Colossians 2:8).',
+      scriptures: ['Hebrews 12:1, 2', 'Jude 3, 4', 'Colossians 2:8']
+    },
+    {
+      id: 'pr-words', topic: 'bible', src: 'it-prayer',
+      stem: 'What ideas do the Hebrew and Greek words relating to prayer convey?',
+      options: [
+        'Reciting a fixed formula in a language that the worshipper does not understand.',
+        'Only the idea of begging for food and clothing from a person who is wealthy.',
+        'Bringing a gift to the altar, as Cain and Abel brought their offerings to God.',
+        'Commanding God to act, as a master commands a servant in his household.',
+        'Asking, petitioning, entreating, supplicating, pleading, and imploring favour.'
+      ],
+      answer: 4,
+      why: 'The various Hebrew and Greek words relating to prayer convey such ideas as to ask, make request, petition, entreat, supplicate, plead, beseech, beg, implore favour, seek, inquire of, as well as to praise, thank, and bless (Genesis 4:9-14).',
+      scriptures: ['Genesis 4:9-14']
+    },
+    {
+      id: 'pr-men', topic: 'bible', src: 'it-prayer',
+      stem: 'Can petitions be made to men, and does that make such requests prayer?',
+      options: [
+        'Yes, provided the man is a prophet or an appointed elder of the congregation.',
+        'Yes, and the Scriptures call such petitions to kings a form of prayer.',
+        'No, since the original-language words for prayer are never used of men.',
+        'No, a petition that is made to a man is always idolatry in the sight of God.',
+        'Yes, men may be petitioned, but religious prayer does not apply to them.'
+      ],
+      answer: 4,
+      why: 'Petitions and supplications can be made to men, and the original-language words are sometimes so used (Genesis 44:18; Genesis 50:17; Acts 25:11), but “prayer,” used in a religious sense, does not apply to such cases.',
+      scriptures: ['Genesis 44:18', 'Genesis 50:17', 'Acts 25:11']
+    },
+    {
+      id: 'pr-stephen', topic: 'bible', src: 'it-prayer',
+      stem: 'Why was Stephen’s appeal “Lord Jesus, receive my spirit” an exceptional case?',
+      options: [
+        'He was repeating the words that Jesus had spoken from the torture stake.',
+        'He had a vision of Jesus standing at God’s right hand at that very moment.',
+        'He was the first Christian martyr and so received a special privilege from God.',
+        'He believed that Jesus had replaced Jehovah as the Hearer of all prayer.',
+        'He was speaking to Jesus as a man speaks to a fellow man who is present.'
+      ],
+      answer: 1,
+      why: 'Stephen, when about to die, appealed to Jesus, saying, “Lord Jesus, receive my spirit” (Acts 7:59). However, the context reveals a circumstance giving basis for this exceptional expression, for at that very time he had a vision of “Jesus standing at God’s right hand” (Acts 7:55, 56).',
+      scriptures: ['Acts 7:59', 'Acts 7:55, 56']
+    },
+    {
+      id: 'pr-john-come', topic: 'bible', src: 'it-prayer',
+      stem: 'Under what circumstance did the apostle John say, “Amen! Come, Lord Jesus”?',
+      options: [
+        'While he was writing his Gospel account many years after the ascension.',
+        'While he was praying in the temple at Jerusalem on the day of Pentecost in 33 C.E.',
+        'While he was imprisoned on the island of Patmos and longed for release.',
+        'While he was in a vision in which he heard Jesus speak of his future coming.',
+        'While he was with Mary, who had asked him to care for her as his own mother.'
+      ],
+      answer: 3,
+      why: 'John, at the conclusion of the Revelation, says, “Amen! Come, Lord Jesus” (Revelation 22:20). But the context shows that, in a vision (Revelation 1:10), John had been hearing Jesus speak of his future coming and thus responded with this expression of his desire for that coming.',
+      scriptures: ['Revelation 22:20', 'Revelation 1:10']
+    },
+    {
+      id: 'pr-everything', topic: 'worship', src: 'it-prayer',
+      stem: 'To whom did Paul say that petitions should be made known?',
+      options: [
+        'To the angels, who carry the prayers of the holy ones before the throne.',
+        'To God, in everything, by prayer and supplication along with thanksgiving.',
+        'To Christ Jesus, since he is the one who intercedes at God’s right hand.',
+        'To the elders of the congregation, who then present them before God in prayer.',
+        'To the holy spirit, which searches the deep things of God on our behalf.'
+      ],
+      answer: 1,
+      why: 'The apostle Paul writes: “In everything by prayer and supplication along with thanksgiving let your petitions be made known to God” (Philippians 4:6). Nothing indicates that Christian disciples expressed themselves to Jesus in prayer after his ascension.',
+      scriptures: ['Philippians 4:6']
+    },
+    {
+      id: 'pr-blood', topic: 'worship', src: 'it-prayer',
+      stem: 'Through what do Christians have boldness to approach God in prayer?',
+      options: [
+        'Through their own good works, which make them worthy to approach God in prayer.',
+        'Through the intercession of angels, who present their prayers to Jehovah.',
+        'Through Jesus’ blood, offered to God in sacrifice, giving boldness for entry.',
+        'Through the temple in Jerusalem, which remains the appointed place of prayer.',
+        'Through the prayers of the elders, which are heard before those of others.'
+      ],
+      answer: 2,
+      why: 'Through Jesus’ blood, offered to God in sacrifice, “we have boldness for the way of entry into the holy place,” that is, boldness to approach God’s presence in prayer, approaching “with true hearts in the full assurance of faith” (Hebrews 10:19-22).',
+      scriptures: ['Hebrews 10:19-22']
+    },
+    {
+      id: 'pr-foreigners', topic: 'worship', src: 'it-prayer',
+      stem: 'How could foreigners approach Jehovah in prayer during the time of Israel?',
+      options: [
+        'By offering their sacrifices on the high places outside the city of Jerusalem.',
+        'By asking an Israelite priest to pray in their behalf at the altar of incense.',
+        'By praying toward the east, in the direction of the land of their own birth.',
+        'By recognizing Israel as God’s instrument and the temple as his chosen place.',
+        'By becoming circumcised and keeping the whole Law of Moses without fault.'
+      ],
+      answer: 3,
+      why: 'Even during the period that Israel was God’s “private property,” foreigners could approach Jehovah in prayer by recognizing Israel as God’s appointed instrument and the temple at Jerusalem as his chosen place for sacrifice (2 Chronicles 6:32, 33).',
+      scriptures: ['2 Chronicles 6:32, 33']
+    },
+    {
+      id: 'pr-not-partial', topic: 'worship', src: 'it-prayer',
+      stem: 'What did Peter recognize about God when he visited Cornelius?',
+      options: [
+        'That the Gentiles must first be circumcised before their prayers are heard.',
+        'That God is not partial, and in every nation the man who fears him is acceptable.',
+        'That only the Jews could be heard by God, as the covenant people of old.',
+        'That the prayers of the uncircumcised are always detestable in the sight of God himself.',
+        'That God hears the prayers of those who give large gifts to the congregation.'
+      ],
+      answer: 1,
+      why: 'At the home of the Italian Cornelius, Peter recognized that “God is not partial, but in every nation the man that fears him and works righteousness is acceptable to him” (Acts 10:34, 35). The determining factor is the heart of the individual and what his heart is moving him to do.',
+      scriptures: ['Acts 10:34, 35']
+    },
+    {
+      id: 'pr-heart', topic: 'worship', src: 'it-prayer',
+      stem: 'What determines whose prayers God hears?',
+      options: [
+        'The heart of the individual and what his heart is moving him to do right now.',
+        'The posture of the one praying, whether standing, kneeling, or prostrate.',
+        'The language in which the prayer is spoken, whether Hebrew or another tongue.',
+        'The place where the prayer is offered, whether in a temple or in a private home.',
+        'The length of the prayer and the number of times that it has been repeated.'
+      ],
+      answer: 0,
+      why: 'The determining factor is the heart of the individual and what his heart is moving him to do (Psalm 119:145; Lamentations 3:41). Those who observe God’s commandments and do “the things that are pleasing in his eyes” have the assurance that his “ears” are also open to them.',
+      scriptures: ['Psalm 119:145', 'Lamentations 3:41']
+    },
+    {
+      id: 'pr-detestable', topic: 'worship', src: 'it-prayer',
+      stem: 'How does God view the prayers of those who disregard his Word and law?',
+      options: [
+        'Their prayers are heard on the condition that they fast before they pray.',
+        'Their prayers are postponed until the day of judgment, when all will be heard.',
+        'Their prayers are detestable to him, and the very prayer can become a sin.',
+        'Their prayers are heard, since God is merciful to every person who calls on him.',
+        'Their prayers are answered only if they bring a suitable sacrifice to the altar.'
+      ],
+      answer: 2,
+      why: 'Those who disregard God’s Word and law, shedding blood and practicing other wickedness, do not receive a favorable hearing from God; their prayers are “detestable” to him (Proverbs 15:29; Isaiah 1:15). The very prayer of such ones can “become a sin” (Psalm 109:3-7).',
+      scriptures: ['Proverbs 15:29', 'Isaiah 1:15', 'Psalm 109:3-7']
+    },
+    {
+      id: 'pr-sin-prayer', topic: 'bible', src: 'it-prayer',
+      stem: 'What happened when King Saul inquired of Jehovah after his rebellious course?',
+      options: [
+        'Jehovah never answered him, neither by dreams nor by Urim nor by prophets.',
+        'Jehovah answered him through Samuel, who had been raised from the dead.',
+        'Jehovah answered him through a dream, warning him of the coming battle.',
+        'Jehovah answered him by a prophet, commanding him to attack the Philistines.',
+        'Jehovah answered him by the Urim, but the answer was withheld from the people.'
+      ],
+      answer: 0,
+      why: 'King Saul, by his presumptuous, rebellious course, lost God’s favour, and “although Saul would inquire of Jehovah, Jehovah never answered him, either by dreams or by the Urim or by the prophets” (1 Samuel 28:6).',
+      scriptures: ['1 Samuel 28:6']
+    },
+    {
+      id: 'pr-hypocrites', topic: 'bible', src: 'it-prayer',
+      stem: 'What reward did hypocritical persons receive who prayed to be seen by men?',
+      options: [
+        'They received their “reward in full” from men, but nothing at all from God.',
+        'They received the answer they wanted, since God rewards persistence in prayer.',
+        'They received a blessing from God, since they prayed in the public view of men.',
+        'They received forgiveness, because they fasted while they prayed to God.',
+        'They received the praise of the elders, who admired their long prayers.'
+      ],
+      answer: 0,
+      why: 'Jesus said that hypocritical persons who sought to draw attention to their piety by praying received their “reward in full”—from men, but not from God (Matthew 6:5). The pious-appearing Pharisees made long prayers and boasted of their superior morality.',
+      scriptures: ['Matthew 6:5']
+    },
+    {
+      id: 'pr-pharisees', topic: 'bible', src: 'it-prayer',
+      stem: 'What did Jesus say about the long prayers of the scribes and Pharisees?',
+      options: [
+        'They would be honored in the synagogue for the beauty of their prayers.',
+        'They would be forgiven, because they fasted and gave gifts to the poor.',
+        'They would receive a heavier judgment, since their prayers were a pretense.',
+        'They would be rewarded, since length in prayer shows devotion to God above.',
+        'They would be praised by the people, who admired their knowledge of the Law.'
+      ],
+      answer: 2,
+      why: 'The pious-appearing Pharisees made long prayers, boasted of their superior morality, yet were condemned by God for their hypocritical course (Mark 12:40; Luke 18:10-14). Though they drew near with their mouths, their hearts were far from God and his Word of truth.',
+      scriptures: ['Mark 12:40', 'Luke 18:10-14']
+    },
+    {
+      id: 'pr-faith', topic: 'worship', src: 'it-prayer',
+      stem: 'What must a person believe about God if his prayer is to be heard?',
+      options: [
+        'That he hears only those who have completed a full course of study first.',
+        'That he speaks audibly to the one praying and tells him what to ask for.',
+        'That he grants requests according to the size of the gift that is offered to him.',
+        'That he answers every request exactly as it is made, without any condition.',
+        'That he is “the rewarder of those earnestly seeking him,” and approach in faith.'
+      ],
+      answer: 4,
+      why: 'The individual must have faith in God and in his being “the rewarder of those earnestly seeking him” (Hebrews 11:6), approaching in “the full assurance of faith” (Hebrews 10:22).',
+      scriptures: ['Hebrews 11:6', 'Hebrews 10:22']
+    },
+    {
+      id: 'pr-forgive', topic: 'worship', src: 'it-prayer',
+      stem: 'What must those who seek forgiveness in prayer do toward others?',
+      options: [
+        'They must ask the elders to pray in their behalf at the weekly meeting.',
+        'They must first make full restitution to everyone whom they have ever wronged in their life.',
+        'They must confess their sins to a priest before they can pray to God at all.',
+        'They must be forgiving toward others, so that their own trespasses may be forgiven too.',
+        'They must fast for a period, showing that their repentance is genuine.'
+      ],
+      answer: 3,
+      why: 'Those seeking forgiveness must be forgiving toward others (Matthew 6:14, 15). Jesus said that if we do not forgive men their trespasses, neither will our Father forgive our trespasses (Mark 11:25).',
+      scriptures: ['Matthew 6:14, 15', 'Mark 11:25']
+    },
+    {
+      id: 'pr-hindered', topic: 'living', src: 'it-prayer',
+      stem: 'What can happen to a man’s prayers if he fails to follow God’s counsel?',
+      options: [
+        'His prayers are refused entirely until he repents before the congregation.',
+        'His prayers are transferred to the elders, who pray in his behalf before God.',
+        'His prayers are heard, since God overlooks the errors of his servants.',
+        'His prayers can be “hindered,” though he is not cut off completely from God.',
+        'His prayers are answered only after he has fasted for a period of days.'
+      ],
+      answer: 3,
+      why: 'Though a person may not be cut off completely from receiving audience with God, his prayers can be “hindered” if he fails to follow God’s counsel (1 Peter 3:7). This is especially so where a husband fails to honor his wife.',
+      scriptures: ['1 Peter 3:7']
+    },
+    {
+      id: 'pr-contents', topic: 'worship', src: 'it-prayer',
+      stem: 'What do prayers basically involve, according to the article?',
+      options: [
+        'The reading of Scripture aloud, since reading is itself a form of prayer to God.',
+        'Only requests for material things, since God already knows what we need.',
+        'A fixed liturgy that must be recited in the ancient Hebrew tongue alone.',
+        'Only praise and thanksgiving, since asking for things is always selfish.',
+        'Confession of sin, petitions or requests, praise and thanksgiving, and vows.'
+      ],
+      answer: 4,
+      why: 'Basically prayers involve confession (2 Chronicles 30:22), petitions or requests (Hebrews 5:7), expressions of praise and thanksgiving (Psalm 34:1; Psalm 92:1), and vows (1 Samuel 1:11).',
+      scriptures: ['2 Chronicles 30:22', 'Hebrews 5:7', 'Psalm 34:1']
+    },
+    {
+      id: 'pr-model', topic: 'worship', src: 'it-prayer',
+      stem: 'How did Jesus’ disciples treat the model prayer that he gave them?',
+      options: [
+        'As a prayer to be used only by the Jews, since it mentions the Law of Moses.',
+        'As a prayer that replaced every other form of petition that was made to God.',
+        'As a pattern, since the later prayers did not rigidly adhere to the words of it.',
+        'As a secret prayer that only the twelve apostles were permitted to speak aloud.',
+        'As a formula that had to be repeated word for word at every congregation meeting.'
+      ],
+      answer: 2,
+      why: 'The prayer given by Jesus to his disciples was evidently a model, or a basic pattern, because later prayers by Jesus himself, as well as by his disciples, did not rigidly adhere to the specific words of his model prayer (Matthew 6:9-13).',
+      scriptures: ['Matthew 6:9-13']
+    },
+    {
+      id: 'pr-name', topic: 'worship', src: 'it-prayer',
+      stem: 'On what does the model prayer concentrate in its initial words?',
+      options: [
+        'The protection of the one praying from sickness and from an untimely death.',
+        'The daily needs of the one praying, such as food, clothing, and shelter.',
+        'The forgiveness of the sins of the one praying and of his whole household.',
+        'The sanctification of Jehovah’s name and the realization of his will by the Kingdom.',
+        'The coming of the Kingdom as a reward for the faithful service that was already given.'
+      ],
+      answer: 3,
+      why: 'In its initial words, this prayer concentrates on the matter of primary concern, the sanctification of Jehovah’s name, which name began to be profaned by the rebellion in Eden, as well as on the realization of the divine will by means of the promised Kingdom (Genesis 3:15).',
+      scriptures: ['Genesis 3:15']
+    },
+    {
+      id: 'pr-will', topic: 'worship', src: 'it-prayer',
+      stem: 'To what does “let your will take place, as in heaven, also upon earth” refer primarily?',
+      options: [
+        'To the angels, who carry out God’s will in heaven and who will rule on earth.',
+        'To the efforts of humans to do good works and so to earn God’s approval.',
+        'To the removal of sickness and death, which will take place at the resurrection.',
+        'To the preaching work, by which humans make God’s will known to others.',
+        'To God’s own acting in fulfillment of his will toward the earth and its people.'
+      ],
+      answer: 4,
+      why: 'The expression “let your will take place, as in heaven, also upon earth” refers primarily, not to the doing of God’s will by humans, but, rather, to God’s own acting in fulfillment of his will toward the earth and its inhabitants, manifesting his power to realize his declared purpose (Matthew 6:10).',
+      scriptures: ['Matthew 6:10']
+    },
+    {
+      id: 'pr-all-men', topic: 'worship', src: 'it-prayer',
+      stem: 'Why did Paul say that prayers should be made concerning kings and those in high station?',
+      options: [
+        'Because rulers are the only ones who can protect the congregation from all harm.',
+        'In order that God’s people might lead a calm and quiet life with godly devotion.',
+        'Because such prayers guarantee that the rulers will always favour the congregation.',
+        'Because the prayers of the congregation can change the decisions of rulers.',
+        'Because rulers have been appointed by God and must be honoured in prayer.'
+      ],
+      answer: 1,
+      why: 'At 1 Timothy 2:1, 2 the apostle speaks of prayers being made “concerning all sorts of men, concerning kings and all those who are in high station.” His further words indicate that such prayers are ultimately in favour of God’s people, “in order that we may go on leading a calm and quiet life with full godly devotion and seriousness.”',
+      scriptures: ['1 Timothy 2:1, 2']
+    },
+    {
+      id: 'pr-nehemiah', topic: 'worship', src: 'it-prayer',
+      stem: 'What did Nehemiah ask of God regarding King Artaxerxes?',
+      options: [
+        'That God would strike the king with a sickness until he released the Jewish people.',
+        'That God would give him pity before the king, so that his request might be granted.',
+        'That God would turn the heart of the king against all the enemies of Jerusalem.',
+        'That God would send an angel to speak to the king in a dream that night.',
+        'That God would remove the king from his throne and give the kingdom to a faithful Jew.'
+      ],
+      answer: 1,
+      why: 'Nehemiah prayed that God would “give him pity” before King Artaxerxes (Nehemiah 1:11). Similarly, Jehovah instructed the Israelites to “seek the peace of the city” in which they would be exiled, praying on its behalf.',
+      scriptures: ['Nehemiah 1:11']
+    },
+    {
+      id: 'pr-babylon', topic: 'worship', src: 'it-prayer',
+      stem: 'What did Jehovah tell the exiled Israelites to do for the city of Babylon?',
+      options: [
+        'To separate themselves from its people and have no dealings with them.',
+        'To pay the taxes that were demanded of them and then to pray for the king alone.',
+        'To build a temple there and offer sacrifices for the sins of all its people.',
+        'To pray that the city would fall quickly, so that they could return home.',
+        'To seek its peace and pray in its behalf, since its peace meant their peace.'
+      ],
+      answer: 4,
+      why: 'Jehovah instructed the Israelites to “seek the peace of the city” in which they would be exiled, praying on its behalf, since “in its peace there will prove to be peace for you yourselves” (Jeremiah 29:7).',
+      scriptures: ['Jeremiah 29:7']
+    },
+    {
+      id: 'pr-enemies', topic: 'worship', src: 'it-prayer',
+      stem: 'What did Jesus counsel his disciples to do about those persecuting them?',
+      options: [
+        'To leave the district quietly and shake the dust off their feet as a witness.',
+        'To call down fire from heaven upon them, as the prophet Elijah had done.',
+        'To pray for them, as he himself did, rather than to curse them in return.',
+        'To avoid them entirely, so that their unbelief would not spread to others.',
+        'To report them to the authorities, who would punish them for their crimes.'
+      ],
+      answer: 2,
+      why: 'In harmony with Christ’s counsel, the disciples prayed for those persecuting them (Matthew 5:44). Stephen also prayed for those who stoned him, and Paul expressed his desire for the salvation of his own people.',
+      scriptures: ['Matthew 5:44']
+    },
+    {
+      id: 'pr-anything', topic: 'worship', src: 'it-prayer',
+      stem: 'How should the promise that we may ask “anything” be understood?',
+      options: [
+        'It applies only to requests for spiritual things, and never for material needs.',
+        'It was given only to the apostles, who could perform miracles in that day.',
+        'It does not embrace things one knows are not pleasing to God; ask his will.',
+        'It applies to requests that are repeated until God finally grants them.',
+        'It applies to every request without exception, however selfish the motive.'
+      ],
+      answer: 2,
+      why: 'Statements regarding the asking of “anything” (John 16:23) are not to be taken out of context. “Anything” clearly does not embrace things the individual knows, or has reason to believe, are not pleasing to God. John states: “This is the confidence that we have toward him, that, no matter what it is that we ask according to his will, he hears us” (1 John 5:14).',
+      scriptures: ['John 16:23', '1 John 5:14']
+    },
+    {
+      id: 'pr-groanings', topic: 'worship', src: 'it-prayer',
+      stem: 'What does Romans 8:26, 27 show about prayer when a Christian does not know what to ask for?',
+      options: [
+        'He should remain silent in prayer until the spirit tells him what to say.',
+        'His unuttered groanings are understood by God through the power of His spirit.',
+        'He should ask the elders to compose a prayer that he can repeat aloud.',
+        'His prayer is not heard until he can put his request into words at all.',
+        'He should read a psalm aloud, since the psalms cover every situation that a person may face.'
+      ],
+      answer: 1,
+      why: 'Romans 8:26, 27 shows that the Christian, under certain circumstances, will not know just what to pray for; but his unuttered ‘groanings’ are nonetheless understood by God. The apostle shows that this is by means of God’s spirit, or active force.',
+      scriptures: ['Romans 8:26, 27']
+    },
+    {
+      id: 'pr-two-way', topic: 'worship', src: 'it-prayer',
+      stem: 'To whom was direct two-way communication with God for the most part restricted?',
+      options: [
+        'To special representatives of God, such as Abraham and Moses of old times.',
+        'To the kings of Judah, who received answers through the Urim and the Thummim.',
+        'To the prophets alone, who spoke directly with God in the courts of his temple.',
+        'To the high priests, who entered the Most Holy once each year to inquire.',
+        'To the elders of Israel, who inquired of God at the door of the tabernacle.'
+      ],
+      answer: 0,
+      why: 'Although God anciently carried on a measure of two-way communication with certain individuals, this was not common, for the most part being restricted to special representatives, such as Abraham and Moses (Genesis 15:1-5; Exodus 3:11-15).',
+      scriptures: ['Genesis 15:1-5', 'Exodus 3:11-15']
+    },
+    {
+      id: 'pr-four', topic: 'worship', src: 'it-prayer',
+      stem: 'What four requirements make prayer acceptable to God?',
+      options: [
+        'The right person, right matters, right manner, and right motive with a clean heart.',
+        'The approval of the elders, the consent of the family, and a written vow.',
+        'Right place, right time, right posture, and the right language of the petitioner.',
+        'Baptism, attendance at meetings, field service, and a good reputation.',
+        'A long prayer, a loud voice, a fast before it, and a generous gift to the poor ones.'
+      ],
+      answer: 0,
+      why: 'Acceptable prayer must be made to the right person, Jehovah God; on right matters, those in harmony with God’s declared purposes; in the right manner, through God’s appointed way, Christ Jesus; and with a right motive and a clean heart (James 4:3-6).',
+      scriptures: ['James 4:3-6']
+    },
+    {
+      id: 'pr-persist', topic: 'worship', src: 'it-prayer',
+      stem: 'What did Jesus say about persistence in prayer?',
+      options: [
+        'To keep on asking, and seeking, and knocking, and never to give up at all.',
+        'To ask once only, since repeating a request shows a lack of faith in God.',
+        'To ask only for those things that God has already promised in his Word.',
+        'To ask together with the congregation, since private prayer is of little value.',
+        'To ask in the morning and in the evening, but never during the night hours.'
+      ],
+      answer: 0,
+      why: 'Along with all of this, there is need for persistence. Jesus said to ‘keep on asking, seeking, and knocking,’ not giving up (Luke 11:5-10; Luke 18:1-7). He raised the question as to whether, at his future arrival, he would find faith in the power of prayer on earth.',
+      scriptures: ['Luke 11:5-10', 'Luke 18:1-7']
+    },
+    {
+      id: 'pr-jacob', topic: 'worship', src: 'it-prayer',
+      stem: 'To what did the article compare persistent prayer that waits for an answer?',
+      options: [
+        'To Elijah, who prayed for three and a half years that it might not rain upon the land.',
+        'To Hannah, who wept bitterly at Shiloh because she had no child at all.',
+        'To Moses, who fasted forty days and forty nights on Mount Sinai of old.',
+        'To Jacob, who wrestled a long time with an angel in order to obtain a blessing.',
+        'To David, who prayed seven times each day while in the wilderness of Judea.'
+      ],
+      answer: 3,
+      why: 'At times petitioners must be like Jacob in his wrestling a long time in order to obtain a blessing (Genesis 32:24-26). Primarily, however, it is evident that God allows his petitioners to demonstrate the depth of their concern, the intensity of their desire, the genuineness of their motive.',
+      scriptures: ['Genesis 32:24-26']
     }
   ];
 
