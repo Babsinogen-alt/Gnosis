@@ -3124,6 +3124,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 39', title: 'The Warrior-King Triumphs at Armageddon',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988039',
       summary: 'Reviews Vision 13—Jesus Christ in battle array leading the armies of heaven, the destruction of Gog’s forces, the great evening meal of God, and the final war that ends Satan’s system of things.'
+    },
+    'bhs-6': {
+      pub: 'bhs', ref: 'Chapter 6', title: 'Where Do We Go When We Die?',
+      url: 'https://www.jw.org/en/library/books/bible-study/what-happens-when-we-die/',
+      summary: 'Explains what the Bible says happens at death — that the dead know nothing at all — examines Jesus’ comparison of death to sleep, and refutes religious teachings about hell, spirits, and rebirth.'
+    },
+    'bhs-7': {
+      pub: 'bhs', ref: 'Chapter 7', title: 'There Will Be a Resurrection!',
+      url: 'https://www.jw.org/en/library/books/bible-study/there-will-be-a-resurrection/',
+      summary: 'Describes Jehovah’s promise to release mankind from death, examines the resurrections performed by Jesus, Peter, and Elijah, and explains who will be resurrected to life on earth or to heaven.'
+    },
+    'bhs-11': {
+      pub: 'bhs', ref: 'Chapter 11', title: 'Why So Much Suffering?',
+      url: 'https://www.jw.org/en/library/books/bible-study/why-does-god-allow-suffering/',
+      summary: 'Answers why God allows suffering — Satan’s challenge, human self-rule under sin — shows that Jehovah never causes bad things, and sets out the best use of the gift of free will.'
     }
   };
 
@@ -73369,6 +73384,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Jehovah’s Witnesses are not just an organization. They are a family with a loving Father — brothers and sisters who care for one another (2 Thessalonians 1:3). Since Jehovah’s people are organized to please God and to help others, they form the happiest family on earth (Psalm 33:12; Acts 20:35).',
       scriptures: ['2 Thessalonians 1:3', 'Psalm 33:12', 'Acts 20:35']
+    },
+    {
+      id: 'bible-bhs6-solomon', topic: 'bible', src: 'bhs-6',
+      stem: 'What did King Solomon write about the condition of the dead?',
+      options: [
+        'The dead roam as spirits who must be respected, or they may trouble the living in their homes',
+        'The dead are reborn into new bodies, beginning again the cycle of life in another form somewhere',
+        'The dead are awake in heaven, watching over the living and answering prayers sent up to them faithfully',
+        'The dead remember every sin and wait in torment until the day of final judgment comes for them',
+        '“The dead know nothing at all,” for there is no work, planning, knowledge, or wisdom in the Grave'
+      ],
+      answer: 4,
+      why: 'King Solomon wrote that “the dead know nothing at all.” The dead cannot love or hate, and “there is no work nor planning nor knowledge nor wisdom in the Grave” (Ecclesiastes 9:5, 6, 10). Psalm 146:4 tells us that when someone dies, “his thoughts” die.',
+      scriptures: ['Ecclesiastes 9:5, 6, 10', 'Psalm 146:4']
+    },
+    {
+      id: 'life-bhs6-end', topic: 'life', src: 'bhs-6',
+      stem: 'According to the chapter, what really happens to a person when he dies?',
+      options: [
+        'His spirit joins his ancestors in a spirit world where he can watch over and help his living family',
+        'His consciousness continues in paradise or torment, depending on how faithfully he obeyed God’s laws in that place',
+        'His life ends — he cannot see, hear, or think anymore, and his feelings and memories do not live on elsewhere',
+        'His soul leaves the body and travels to a waiting place until the resurrection day appointed by God',
+        'His personality is stored in heaven, and God decides later whether to send him back in another body'
+      ],
+      answer: 2,
+      why: 'Jehovah has told us that when a person dies, his life ends — death is the opposite of life. So when someone dies, his feelings and memories do not keep on living somewhere else. When we die we can’t see, we can’t hear, and we can’t think anymore (Ecclesiastes 9:5).',
+      scriptures: ['Ecclesiastes 9:5']
+    },
+    {
+      id: 'jesus-bhs6-sleep', topic: 'jesus', src: 'bhs-6',
+      stem: 'How did Jesus describe the death of his friend Lazarus?',
+      options: [
+        'In paradise, since John 11:4 records that Lazarus was already enjoying reward with Abraham there',
+        'Awake in heaven, where the faithful go at once to await the resurrection of their bodies',
+        'Reborn, as Lazarus would soon return in another body to finish the work he had left undone',
+        'Asleep — he told his disciples plainly, “Lazarus has died,” comparing death to a deep sleep',
+        'In torment, because Jesus wept to think of the suffering his friend would face in Hades'
+      ],
+      answer: 3,
+      why: 'When Lazarus died Jesus said: “Lazarus our friend has fallen asleep.” He didn’t mean resting — he further said: “Lazarus has died” (John 11:11-14). Jesus compared death to sleep, not to heaven, hell, or rebirth. Stephen “fell asleep in death” (Acts 7:60), and Paul wrote that some Christians had “fallen asleep in death” (1 Corinthians 15:6).',
+      scriptures: ['John 11:11-14', 'Acts 7:60', '1 Corinthians 15:6']
+    },
+    {
+      id: 'worship-bhs6-hell', topic: 'worship', src: 'bhs-6',
+      stem: 'Why does the teaching that the wicked burn forever in hell insult Jehovah?',
+      options: [
+        'Because he would never allow people to suffer that way — it would be as cruel as burning a child’s hands in fire',
+        'Because Satan rules hell, which would make Jehovah responsible for a place he does not control',
+        'Because the wicked are destroyed completely, but the fire exists only as a symbol for the priests',
+        'Because the fire is literal but goes out quickly, so the punishment does not actually last forever',
+        'Because hell was only a threat for Israel, and Deuteronomy applies it to no other nation in all of history thereafter'
+      ],
+      answer: 0,
+      why: 'Some teach that bad people will burn forever in hell. That lie is an insult to Jehovah — he would never allow people to suffer that way (1 John 4:8). How would you feel about someone who punishes a child by burning the child’s hands in a fire? You would think he is very cruel — and that is exactly how Satan wants us to feel about Jehovah.',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'worship-bhs6-feardead', topic: 'worship', src: 'bhs-6',
+      stem: 'Why should we not fear the dead according to the chapter?',
+      options: [
+        'They can harm us only if we neglect them, so regular offerings keep their anger from growing against us',
+        'They cannot feel or sense anything, and Jehovah our Creator is the only one we should worship and fear',
+        'They can befriend us if we honor them, and only those who insult the dead have anything to fear',
+        'They are protected by angels who prevent any spirit from ever contacting the world of the living',
+        'They have been locked in a separate realm until the resurrection, with no power over anyone at all'
+      ],
+      answer: 1,
+      why: 'Some religions teach that the dead become spirits who must be respected and feared. But the dead cannot feel or sense anything, so we don’t have to be afraid of them. Jehovah is our Creator, the true God, and we should worship only him (Revelation 4:11).',
+      scriptures: ['Revelation 4:11']
+    },
+    {
+      id: 'bible-bhs6-eden', topic: 'bible', src: 'bhs-6',
+      stem: 'Why was Jehovah’s command to Adam and Eve in Eden reasonable?',
+      options: [
+        'It was impossible to keep, so Jehovah gave it only to test how long they could resist the serpent’s words',
+        'It was given only to Adam, because Eve was not yet created when the command was first stated clearly',
+        'It came with a reward of wisdom, since eating in secret would open their eyes as the serpent promised',
+        'It was clear and simple, and obeying it would show respect for his authority and thankfulness for his gifts',
+        'It offered a choice of every tree except one, and any limit at all proves that God desired their obedience fully'
+      ],
+      answer: 3,
+      why: 'Jehovah told Adam he could eat from every tree but one, and that in the day he ate from it he would certainly die (Genesis 2:9, 16, 17). That clear command was not difficult to obey, and Jehovah had the right to tell them what is good and what is bad. By obeying, they would show they respected his authority and were thankful for all he had given.',
+      scriptures: ['Genesis 2:9, 16, 17']
+    },
+    {
+      id: 'bible-bhs6-lie', topic: 'bible', src: 'bhs-6',
+      stem: 'How did Satan mislead Eve, and why was there no excuse for the first couple?',
+      options: [
+        'He changed God’s command to allow touching the fruit, and they believed the revision without checking',
+        'He said they would not die but would be like God, yet they chose to disobey a clear and reasonable command',
+        'He hid the fruit from them so they could not eat, and they broke the rule by taking what was not offered at all',
+        'He told them the tree was dangerous, and their curiosity overcame the warning he had given them plainly',
+        'He offered them help to escape, but they refused his kindness and were punished for their ingratitude'
+      ],
+      answer: 1,
+      why: 'Satan said: “You certainly will not die. For God knows that in the very day you eat from it, your eyes will be opened and you will be like God, knowing good and bad” (Genesis 3:4-6). Eve had earlier added that they must not even touch the fruit (Genesis 3:3). Adam and Eve knew Jehovah had told them not to eat it; by eating they chose to disobey a clear, reasonable command and showed no respect for their loving Father. There is no excuse!',
+      scriptures: ['Genesis 3:3', 'Genesis 3:4-6']
+    },
+    {
+      id: 'life-bhs6-dust', topic: 'life', src: 'bhs-6',
+      stem: 'What did Jehovah mean when he told Adam, “For dust you are and to dust you will return”?',
+      options: [
+        'Adam would be transformed into a being of light, leaving the dust of the ground behind forevermore',
+        'Adam would become dust again, as if he had never been created — after sinning he died and no longer existed',
+        'Adam would age slowly over centuries until his body finally wore out from the burden of living on earth in sorrow',
+        'Adam would be buried and later rise in a glorified body when the time for judgment had finally come',
+        'Adam would work the soil all his days, sweating in the field as the price of keeping his life going'
+      ],
+      answer: 1,
+      why: 'When Adam and Eve disobeyed, they lost the opportunity to live forever. Jehovah had told Adam: “For dust you are and to dust you will return” (Genesis 3:19). That meant Adam would become dust again, as if he had never been created (Genesis 2:7). After Adam sinned, he died and no longer existed.',
+      scriptures: ['Genesis 3:19', 'Genesis 2:7']
+    },
+    {
+      id: 'bible-bhs6-sin', topic: 'bible', src: 'bhs-6',
+      stem: 'Why do humans die today according to the chapter?',
+      options: [
+        'Because Adam forfeited everlasting life only for himself, and each person dies for personal sins of their own',
+        'Because the ransom has not yet been paid in full, so even the righteous must wait in the Grave for release in death forever',
+        'Because the angelic rebellion damaged human DNA, weakening every body that has ever been conceived since',
+        'Because Jehovah decided after the Flood that everyone except the faithful would live only a short time',
+        'Because sin was inherited from our first parents — it is like a disease we are all born with, and death is an enemy'
+      ],
+      answer: 4,
+      why: 'If Adam and Eve had obeyed, they would still be alive today. When they disobeyed, they sinned, and eventually they died. Sin is like a terrible disease that we have inherited from our first parents — all of us are born as sinners, and that is why we die (Romans 5:12). That is not God’s purpose; the Bible calls death an “enemy” (1 Corinthians 15:26).',
+      scriptures: ['Romans 5:12', '1 Corinthians 15:26']
+    },
+    {
+      id: 'living-bhs6-free', topic: 'living', src: 'bhs-6',
+      stem: 'How does the truth about death set us free according to the chapter?',
+      options: [
+        'We are freed from funeral duties, as paying for services is the trick priests use to steal from the bereaved',
+        'We are freed from religious lies — the dead cannot speak to us or be helped by money, so we are not fooled or afraid of them',
+        'We are freed from doctor’s care, since the dead are healed by God and medicine only delays their recovery',
+        'We are freed from mourning entirely, because Ecclesiastes 7:2 forbids any sadness at the death of a loved one',
+        'We are freed from grief, since the Bible teaches that tears for the dead show a lack of faith in the resurrection hope itself'
+      ],
+      answer: 1,
+      why: 'The truth about death sets us free from wrong ideas: the dead don’t feel pain or sadness; we can’t speak to them, they can’t speak to us; we can’t help them, and they can’t harm us, so we needn’t fear them. Religions claim the dead are alive and that money to priests can help them — when we know the truth, we are not fooled by those lies (Ecclesiastes 9:5).',
+      scriptures: ['Ecclesiastes 9:5']
+    },
+    {
+      id: 'living-bhs7-comfort', topic: 'living', src: 'bhs-7',
+      stem: 'What real comfort does the Bible give when a family member or friend dies?',
+      options: [
+        'Grief is forbidden for the faithful, since 2 Corinthians 1:3, 4 speaks only of comfort for the living',
+        'The departed are already happy in heaven, so our tears are selfish and should be replaced with rejoicing in God',
+        'Jehovah and Jesus feel our grief and have promised to bring our loved ones back to life in the resurrection',
+        'The memory of the dead is enough, and asking for more shows a lack of contentment with God’s will',
+        'Our loved ones watch over us from spirit form, and we can speak to them whenever we miss them most'
+      ],
+      answer: 2,
+      why: 'When a loved one dies our pain can be unbearable, but the Bible gives real comfort (2 Corinthians 1:3, 4). The example of Jesus shows how much Jehovah and Jesus want to bring our loved ones back — Jesus loved Martha, Mary, and Lazarus (John 11:3-5) and, seeing their grief, felt hurt and cried (John 11:21, 33; John 11:35).',
+      scriptures: ['2 Corinthians 1:3, 4', 'John 11:3-5', 'John 11:35']
+    },
+    {
+      id: 'jesus-bhs7-lazarus', topic: 'jesus', src: 'bhs-7',
+      stem: 'How do we know the resurrection of Lazarus really happened?',
+      options: [
+        'Jesus was accused of sorcery, which confirms that a supernatural event had taken place in Bethany there',
+        'The Jewish leaders wrote it in their records, and no one ever disputed the account in later centuries',
+        'The tomb was empty, and the wrappings found inside proved that no one could have moved the body secretly away at night',
+        'Many people saw it, even Jesus’ enemies knew of the miracle, and visitors came to believe he was sent by God',
+        'Lazarus later testified at the temple, describing the light he had seen while he lay in the grave'
+      ],
+      answer: 3,
+      why: 'When Jesus resurrected Lazarus, many people saw it. Even his enemies knew he had performed this miracle (John 11:47). Many visited Lazarus and started to believe Jesus had been sent by God, so his enemies planned to kill both Jesus and Lazarus (John 11:53; John 12:9-11).',
+      scriptures: ['John 11:47', 'John 11:53', 'John 12:9-11']
+    },
+    {
+      id: 'jesus-bhs7-power', topic: 'jesus', src: 'bhs-7',
+      stem: 'Whose power raised Lazarus from the dead?',
+      options: [
+        'Jehovah’s — Jesus prayed to him, and his Father gave him the power to resurrect Lazarus from the tomb',
+        'Elijah’s, whose mantle had passed the power of resurrection down through the prophets to Jesus himself',
+        'The holy spirit’s, which descended on the grave and loosened the wrappings binding Lazarus’ body there',
+        'The archangel Michael’s, who was sent to unseal the tomb at the command of the Son of God on that day',
+        'His own, since Jesus had life in himself and never needed to ask his Father for authority over death'
+      ],
+      answer: 0,
+      why: 'Did Jesus resurrect people by his own power? No. Before he resurrected Lazarus, Jesus prayed to Jehovah, and Jehovah gave him the power to resurrect Lazarus (John 11:41, 42).',
+      scriptures: ['John 11:41, 42']
+    },
+    {
+      id: 'jesus-bhs7-jairus', topic: 'jesus', src: 'bhs-7',
+      stem: 'What did Jesus say to raise the twelve-year-old daughter of Jairus?',
+      options: [
+        '“Little girl, I say to you, ‘Get up!’” — and she immediately got up and started walking at once',
+        '“Come out,” the same command he used for Lazarus, spoken while the girl still lay in her room',
+        '“Arise in the name of Jehovah,” after which the parents reported that she had already drawn breath',
+        '“Sleep well,” and she woke at once, because Jesus called death only a nap for his friends',
+        '“Rise up and take your bed and walk,” words he spoke only to the sick and never to the dead'
+      ],
+      answer: 0,
+      why: 'Jesus told them: “Stop weeping, for she did not die but is sleeping.” He took her father and mother into the room, took her by the hand, and said: “Little girl, I say to you, ‘Get up!’” She immediately got up and started walking (Mark 5:22-24; Mark 5:35-42; Luke 8:49-56).',
+      scriptures: ['Mark 5:35-42', 'Luke 8:49-56']
+    },
+    {
+      id: 'bible-bhs7-job', topic: 'bible', src: 'bhs-7',
+      stem: 'What did faithful Job believe about the future of those who die?',
+      options: [
+        'That his redeemer stood in heaven already, and that no resurrection of the body would ever be needed',
+        'That his sons were in Sheol, and that he must wait there with them until the end of the system of things',
+        'That his flesh would be destroyed forever, and that hope of seeing God after death was pure presumption',
+        'That the grave was his house, and that no one would ever again call him by name from the darkness below in the grave',
+        'That Jehovah would call and he would answer, longing for the work of his hands — he believed he could live again'
+      ],
+      answer: 4,
+      why: 'The faithful man Job believed in the resurrection. He asked: “If a man dies, can he live again?” Then he said to Jehovah: “You will call, and I will answer you. You will long for the work of your hands” (Job 14:13-15). Job knew that Jehovah is looking forward to resurrecting the dead.',
+      scriptures: ['Job 14:13-15']
+    },
+    {
+      id: 'bible-bhs7-can', topic: 'bible', src: 'bhs-7',
+      stem: 'Why can we be sure Jehovah will resurrect the dead?',
+      options: [
+        'He has never forgotten a single person, since the names of all the faithful are written in the book of life',
+        'He created memory itself when he formed the brains of humans, so he can restore any mind at his command',
+        'He knows the name of every star, so he can remember everything about those he will bring back to life',
+        'He kept every drop of blood at the altar in Israel, which holds the record of every life ever taken away',
+        'He measures the dust of every grave, and from that measure he can rebuild any body he once has made'
+      ],
+      answer: 2,
+      why: 'Jesus said that “all those in the memorial tombs” will be resurrected (John 5:28). For Jehovah to resurrect someone he must remember everything about that person — and the Bible says he knows the name of every single star (Isaiah 40:26). If he can remember each star’s name, he can surely remember everything about all those he will bring back, and as Creator he has the power to do it.',
+      scriptures: ['John 5:28', 'Isaiah 40:26']
+    },
+    {
+      id: 'kingdom-bhs7-who', topic: 'kingdom', src: 'bhs-7',
+      stem: 'Who will be resurrected according to Acts 24:15 and the chapter’s explanation?',
+      options: [
+        'Only the righteous, since Acts 24:15 refers strictly to those who kept the Law of Moses faithfully all their days on earth',
+        'The righteous alone, while the unrighteous remain in the Grave until the thousand years have fully ended',
+        'Only those who heard the truth in this system and accepted it before their death came upon them at the last',
+        'Everyone who ever lived without exception, because Jehovah never withholds any blessing from any person',
+        'Both “the righteous and the unrighteous” — billions who never knew Jehovah will get the chance to learn about him'
+      ],
+      answer: 4,
+      why: 'Jesus said “all those in the memorial tombs will hear his voice and come out” (John 5:28, 29), and Revelation 20:13 says the sea, death, and the Grave will give up their dead. Paul said both “the righteous and the unrighteous” will be resurrected (Acts 24:15). The unrighteous include billions who did not have the opportunity to know Jehovah — he has not forgotten them, and they will learn about him and serve him.',
+      scriptures: ['John 5:28, 29', 'Revelation 20:13', 'Acts 24:15']
+    },
+    {
+      id: 'life-bhs7-notall', topic: 'life', src: 'bhs-7',
+      stem: 'Will everyone who has died be resurrected?',
+      options: [
+        'No — only those who died before the year 1914 remain in the Grave, as their chance has not yet arrived at all',
+        'Yes — every human being receives a fresh start, since Jehovah’s mercy overrides every judgment against them',
+        'No — Jesus said some would not come back, and Jehovah as final Judge excludes the wicked who refuse to change',
+        'Yes — but the wicked are resurrected first to pay off their sins fully before being taken from the earth again',
+        'No — women and children are excluded, because Luke 12:5 applies only to adult males who died in rebellion'
+      ],
+      answer: 2,
+      why: 'Does this mean that everyone who has died will be resurrected? No. Jesus said some would not be brought back to life (Luke 12:5). Jehovah is the final Judge, and he has given Jesus authority “to be judge of the living and the dead” (Acts 10:42). Anyone judged wicked and unwilling to change will not be resurrected.',
+      scriptures: ['Luke 12:5', 'Acts 10:42']
+    },
+    {
+      id: 'jesus-bhs7-first', topic: 'jesus', src: 'bhs-7',
+      stem: 'Who was the first person resurrected to heaven, and in what body?',
+      options: [
+        'Moses — he was resurrected after Jude’s account, disputing over his body with the archangel Michael there',
+        'Adam — he was restored to his original human perfection in heaven as the reward for his later repentance',
+        'Jesus — three days after he was killed, Jehovah raised him not in flesh but as a powerful spirit person',
+        'Enoch — he was taken to heaven as a spirit, since Genesis 5:24 says he never tasted death at any time',
+        'Elijah — he was taken into heaven in a fiery chariot and received a spirit body before anyone else there'
+      ],
+      answer: 2,
+      why: 'Jesus was the first person to receive a resurrection to heaven (John 3:13). Three days after Jesus was killed, Jehovah resurrected him (Psalm 16:10; Acts 13:34, 35) — not with a human body: he “was put to death in the flesh but made alive in the spirit” (1 Peter 3:18; 1 Corinthians 15:3-6).',
+      scriptures: ['John 3:13', 'Acts 13:34, 35', '1 Peter 3:18', '1 Corinthians 15:3-6']
+    },
+    {
+      id: 'kingdom-bhs7-flock', topic: 'kingdom', src: 'bhs-7',
+      stem: 'How many Christians will be resurrected to rule with Jesus in heaven?',
+      options: [
+        'A “little flock” of 144,000, anointed ones who reign with him after Christ started to rule in heaven',
+        'A hundred and forty-four thousand from every nation, with no distinction drawn between Israel and the rest',
+        'The apostles alone, plus the prophets, because Revelation limits the heavenly class to those two groups',
+        'All the faithful, since every believer receives the heavenly crown promised to the righteous',
+        'No fixed number — Jesus decides each year how many more to raise to heaven to fill the vacant thrones'
+      ],
+      answer: 0,
+      why: 'Jesus told his disciples: “I am going my way to prepare a place for you” (John 14:2) and called it a small number, a “little flock” (Luke 12:32). John saw Jesus with 144,000 on heavenly Mount Zion (Revelation 14:1). They would be resurrected after Christ started to rule in heaven (1 Corinthians 15:23) — a time we are living in now, and most of the 144,000 have already been raised.',
+      scriptures: ['Luke 12:32', 'Revelation 14:1', '1 Corinthians 15:23']
+    },
+    {
+      id: 'god-bhs11-habakkuk', topic: 'god', src: 'bhs-11',
+      stem: 'How did Jehovah answer the prophet Habakkuk’s anguished questions about oppression?',
+      options: [
+        'He removed Habakkuk from office, since questioning Jehovah’s ways is a sin he will not tolerate in prophets',
+        'He stayed silent for forty years, showing that unanswered prayer is the only response the faithful receive',
+        'He explained that every tragedy serves a hidden purpose known only to him and never to mere humans',
+        'He promised to correct the situation in his own time and reassured him that he deeply cares for his people',
+        'He sent an angel to strike down the oppressors at once, ending all violence in the land of Judah immediately'
+      ],
+      answer: 3,
+      why: 'Habakkuk asked Jehovah: “Why do you make me witness wrongdoing? Why do you tolerate oppression?” (Habakkuk 1:3). At Habakkuk 2:2, 3 we read God’s answer and his promise to correct the situation. Jehovah has deep love for people — “He cares for you” (1 Peter 5:7), and God hates to see suffering much more than we do (Isaiah 55:8, 9).',
+      scriptures: ['Habakkuk 1:3', 'Habakkuk 2:2, 3', '1 Peter 5:7', 'Isaiah 55:8, 9']
+    },
+    {
+      id: 'worship-bhs11-teachers', topic: 'worship', src: 'bhs-11',
+      stem: 'What do many religious teachers claim about suffering, and what does the Bible say?',
+      options: [
+        'They say little children who die become guardian angels, a teaching supported by Matthew 18:10 clearly',
+        'They say the wicked suffer in hell to warn the living, as the account of the rich man and Lazarus proves',
+        'They say God wills it or has decided everything, but “it is unthinkable for the true God to act wickedly”',
+        'They say suffering purifies the soul, which Romans 5:3 confirms as Jehovah’s main purpose for trials for us',
+        'They say God cannot intervene because his power is limited by the free will he gave to all his creatures'
+      ],
+      answer: 2,
+      why: 'Pastors, priests, and religious teachers often say it is God’s will that people suffer — that everything, even tragedies, has already been decided, or that little children die to be with God in heaven. That isn’t true. Jehovah never causes bad things: “It is unthinkable for the true God to act wickedly, for the Almighty to do wrong!” (Job 34:10).',
+      scriptures: ['Job 34:10']
+    },
+    {
+      id: 'bible-bhs11-ruler', topic: 'bible', src: 'bhs-11',
+      stem: 'Why do many people wrongly blame God for the suffering in the world?',
+      options: [
+        'They think God rules the world, but the real ruler of the world is Satan the Devil, who misleads its inhabitants',
+        'They have never read the book of Job, which shows that suffering is always sent to test a person’s faith',
+        'They refuse to accept that suffering began with their own parents, who set the pattern for all their children',
+        'They do not understand prophecy, and until the last days arrive God keeps the reason for suffering hidden from them',
+        'They forget that Jehovah created the world, so whatever happens in it must be part of his original design'
+      ],
+      answer: 0,
+      why: 'Many blame God because they think that God rules the world. But the real ruler of the world is Satan the Devil. “The whole world is lying in the power of the wicked one” (1 John 5:19), and Satan is vicious and cruel, “misleading the entire inhabited earth” (Revelation 12:9). Many people imitate him — that is one reason the world is full of lies, hatred, and cruelty.',
+      scriptures: ['1 John 5:19', 'Revelation 12:9']
+    },
+    {
+      id: 'life-bhs11-causes', topic: 'life', src: 'bhs-11',
+      stem: 'Besides Satan’s influence, what other reasons does the chapter give for human suffering?',
+      options: [
+        'Bad weather and natural disasters punish nations for abandoning the worship prescribed in the Law of Moses',
+        'The dead cry out for justice from below, and their unrest is what produces turmoil in the world of the living',
+        'Secret societies stir up conflict for profit, and Jehovah allows it to test whether his people stay loyal',
+        'Angels of nations fight one another in the spirit realm, and their clashes spill over into human affairs here',
+        'Inherited sin makes people fight, war, and bully, and “time and unexpected events” bring accidents to anyone'
+      ],
+      answer: 4,
+      why: 'After Adam and Eve rebelled, they passed sin on to their children, and because of sin, humans cause other humans to suffer — they want to be more important, fight, go to war, and bully others (Ecclesiastes 4:1; Ecclesiastes 8:9). Sometimes people suffer because of “time and unexpected events” — being in the wrong place at the wrong time (Ecclesiastes 9:11).',
+      scriptures: ['Ecclesiastes 4:1', 'Ecclesiastes 8:9', 'Ecclesiastes 9:11']
+    },
+    {
+      id: 'god-bhs11-notgod', topic: 'god', src: 'bhs-11',
+      stem: 'What assurance does the chapter give about who is responsible for war, crime, and disasters?',
+      options: [
+        'Jehovah sends disasters to warn mankind, since Revelation uses earthquakes and storms as signs of his anger against them',
+        'Jehovah never causes suffering — he is not to blame for war, crime, mistreatment, earthquakes, hurricanes, or floods',
+        'Jehovah has withdrawn from the earth entirely and no longer takes notice of anything that occurs among us',
+        'Jehovah permits them only because angels are restricted from acting until the great day of his wrath arrives',
+        'Jehovah causes natural disasters but not human cruelty, dividing responsibility between him and mankind alone'
+      ],
+      answer: 1,
+      why: 'Jehovah never causes suffering. He’s not to blame for war, crime, and mistreatment, and he does not cause disasters such as earthquakes, hurricanes, and floods. But you may wonder why he doesn’t stop them — we know God cares deeply about us (1 John 4:8), so he must have a very good reason for allowing suffering to continue.',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'bible-bhs11-challenge', topic: 'bible', src: 'bhs-11',
+      stem: 'How did Satan challenge Jehovah in the garden of Eden?',
+      options: [
+        'He demanded that Jehovah share his throne with the angels, since humans were unworthy of his attention on earth',
+        'He claimed that the tree of life would make humans immortal, so the command to avoid one tree was pointless',
+        'He questioned whether Jehovah even knew what had happened, since he had not appeared in the garden himself',
+        'He argued that Adam should be allowed to eat freely, claiming the command was unfair to a curious mind',
+        'He accused God of being a bad Ruler who was withholding something good, implying he himself would rule better'
+      ],
+      answer: 4,
+      why: 'In the garden of Eden, the Devil misled Adam and Eve. Satan accused God of being a bad Ruler — he claimed God was keeping something good from them and that he would be a better ruler than Jehovah, and that they did not need God (Genesis 3:2-5).',
+      scriptures: ['Genesis 3:2-5']
+    },
+    {
+      id: 'kingdom-bhs11-paradise', topic: 'kingdom', src: 'bhs-11',
+      stem: 'What will Jehovah do about the damage Satan has caused once his challenge is fully answered?',
+      options: [
+        'Leave the earth as it is but remove human rulers, letting the angels govern mankind from the spirit realm directly',
+        'Make earth a paradise, resurrect those in the memorial tombs, end sickness and death, and break up the Devil’s works',
+        'Wait until every angel has chosen sides, then repair only the places where his faithful servants once had lived',
+        'Destroy the earth entirely and create a new one in its place, since this world is too damaged to be repaired beyond measure',
+        'Restore the garden of Eden alone, keeping the rest of the planet exactly as sin has made it for all to see'
+      ],
+      answer: 1,
+      why: 'With God, all things are possible. When Satan’s challenges have been fully answered, Jehovah will make the earth into a paradise as it was meant to be, and all those in “the memorial tombs” will be resurrected (John 5:28, 29). People will never get sick or die, and Jehovah will use Jesus “to break up the works of the Devil” (1 John 3:8), and he has been patient with us so we can come to know him (2 Peter 3:9, 10).',
+      scriptures: ['John 5:28, 29', '1 John 3:8', '2 Peter 3:9, 10']
+    },
+    {
+      id: 'god-bhs11-freewill', topic: 'god', src: 'bhs-11',
+      stem: 'What wonderful gift has Jehovah given us that makes us different from animals and machines?',
+      options: [
+        'The prophetic spirit — we can discern future events and warn others, which animals and machines can never do on their own',
+        'The ability to read — we can study written laws and improve on them, while animals must learn only by repetition',
+        'An immortal soul — it lets us reason about ultimate questions far beyond the instincts that guide the animal world',
+        'Free will — we can choose how to live, whom to befriend, and whether to please Jehovah, rather than acting on instinct',
+        'A conscience that never errs — it guides every decision perfectly, much like the programming inside a machine'
+      ],
+      answer: 3,
+      why: 'Jehovah’s wonderful gift of free will makes us very different from the animals, which mainly act because of their instincts. We can choose how we want to live and decide whether we want to please Jehovah (Proverbs 30:24). We are not like machines that only do what they are made to do — Jehovah wants us to enjoy life.',
+      scriptures: ['Proverbs 30:24']
+    },
+    {
+      id: 'worship-bhs11-choice', topic: 'worship', src: 'bhs-11',
+      stem: 'What does the chapter say is the best use we can make of free will now?',
+      options: [
+        'Use it to improve society politically, as Daniel’s example shows that serving kings pleases the true God',
+        'Wait until the new world begins, since choosing God now carries risks that patience can easily avoid for us in life',
+        'Study every religion first, because Jehovah accepts those who examine all options before making a commitment',
+        'Serve Jehovah from the heart — millions have chosen to please God and reject Satan, and he wants our love freely',
+        'Keep the choice private, since Matthew 6:4 shows that public devotion earns no reward in the coming world'
+      ],
+      answer: 3,
+      why: 'Jehovah wants us to love him (Matthew 22:37, 38) — like a father happy to hear “I love you” from his child’s heart, not because the child is forced. Jehovah gave us freedom to choose whether to serve him; Satan, Adam, and Eve chose to reject him. Use your free will to serve Jehovah — millions have decided to please God and reject Satan (Proverbs 27:11).',
+      scriptures: ['Matthew 22:37, 38', 'Proverbs 27:11']
+    },
+    {
+      id: 'kingdom-bhs11-time', topic: 'kingdom', src: 'bhs-11',
+      stem: 'Why has Jehovah allowed suffering to go on for so long?',
+      options: [
+        'It has taken time to prove that every form of human government fails and that mankind cannot rule without God',
+        'He has been waiting for more people to be born, since the harvest of the righteous must be complete before the end arrives',
+        'He cannot act until the number of angels reaches its full count, a figure known only to him and not to anyone else',
+        'He was waiting for the last Bible student to finish reading the Scriptures before the final days could begin',
+        'He has been giving Satan extra chances to prove that he could rule better than his Maker ever could do so'
+      ],
+      answer: 0,
+      why: 'Why has Jehovah allowed suffering to continue for so long? It has taken time to prove that Satan’s rule has failed. Humans have tried every kind of government, without success. Even though they have made advances in science and technology, there is more injustice, poverty, crime, and war than ever before — we cannot successfully rule ourselves without God (Jeremiah 10:23).',
+      scriptures: ['Jeremiah 10:23']
     }
   ];
 
