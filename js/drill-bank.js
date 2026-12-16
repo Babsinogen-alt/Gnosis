@@ -53465,6 +53465,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'At times petitioners must be like Jacob in his wrestling a long time in order to obtain a blessing (Genesis 32:24-26). Primarily, however, it is evident that God allows his petitioners to demonstrate the depth of their concern, the intensity of their desire, the genuineness of their motive.',
       scriptures: ['Genesis 32:24-26']
+    },
+    {
+      id: 'pa-memorial', topic: 'bible', src: 'it-passover',
+      stem: 'What answer were Israelite parents to give when their sons asked what the Passover service meant?',
+      options: [
+        'That it was a harvest festival thanking God for the barley that he had given them.',
+        'That it was a feast in honor of the angel who had guided them through the wilderness.',
+        'That it was a reminder of the covenant that God had made with Abraham long before.',
+        'That it was the sacrifice of the passover to Jehovah, who passed over their houses.',
+        'That it was a memorial of the day when the Israelites had crossed the Red Sea on dry land.'
+      ],
+      answer: 3,
+      why: 'Passover was a memorial celebration. The command was: “And it must occur that when your sons say to you, ‘What does this service mean to you?’ then you must say, ‘It is the sacrifice of the passover to Jehovah, who passed over the houses of the sons of Israel in Egypt when he plagued the Egyptians, but he delivered our houses’” (Exodus 12:26, 27).',
+      scriptures: ['Exodus 12:26, 27']
+    },
+    {
+      id: 'pa-abib', topic: 'bible', src: 'it-passover',
+      stem: 'When did the Passover fall in the year and in the agricultural season?',
+      options: [
+        'On the first Sabbath of the year, whatever month that Sabbath happened to fall in.',
+        'On Tishri 10, in September-October, after the whole grape harvest had ended.',
+        'On Ethanim 15, at the end of the year, when the olives were being gathered in.',
+        'On Nisan 14, in the months of March-April, at the beginning of the barley harvest.',
+        'On Nisan 1, at the new year, before the spring rains had begun to fall on the land.'
+      ],
+      answer: 3,
+      why: 'Abib, later called Nisan, falls within the months March-April of the Gregorian calendar. Seasonally, the Passover fell at the beginning of the barley harvest (Leviticus 23:10). It was followed by seven days of the Festival of Unfermented Cakes, Nisan 15-21.',
+      scriptures: ['Leviticus 23:10']
+    },
+    {
+      id: 'pa-chosen-10th', topic: 'bible', src: 'it-passover',
+      stem: 'When was the Passover animal chosen, and how long was it kept before being slaughtered?',
+      options: [
+        'It was chosen by the priests at the sanctuary and delivered on the 13th day.',
+        'It was bought on the morning of the 14th day and slaughtered that same evening.',
+        'It was chosen on the first day of the month and kept for a full month.',
+        'It was taken into the house on Abib 10 and kept there until the 14th day.',
+        'It was selected seven days before the festival and kept in the temple courts.'
+      ],
+      answer: 3,
+      why: 'Each household was to choose a male sheep or goat that was sound and a year old. It was taken into the house on the 10th day of the month Abib and kept until the 14th, and then it was slaughtered (Exodus 12:3-6).',
+      scriptures: ['Exodus 12:3-6']
+    },
+    {
+      id: 'pa-threshold', topic: 'bible', src: 'it-passover',
+      stem: 'Where was the blood of the Passover lamb splashed, and where was it not?',
+      options: [
+        'On the threshold and the doorposts, but not on the upper part of the doorway.',
+        'On the garments of the household, so that all might be marked as belonging to God.',
+        'On all four sides of the house, so the angel could see it from any side.',
+        'On the altar of the tabernacle, where the priests poured out the blood before God.',
+        'On the doorposts and the upper part of the doorway, but never on the threshold.'
+      ],
+      answer: 4,
+      why: 'The blood was splashed with a bunch of hyssop on the doorposts and the upper part of the doorway of the dwelling in which they were to eat it, not on the threshold where the blood would be trampled on (Exodus 12:22).',
+      scriptures: ['Exodus 12:22']
+    },
+    {
+      id: 'pa-roasted', topic: 'bible', src: 'it-passover',
+      stem: 'How was the Passover animal prepared for eating?',
+      options: [
+        'It was cut into pieces and grilled over the coals on the altar of the sanctuary.',
+        'It was eaten raw, as the flesh of a lamb that had been offered to God.',
+        'It was boiled in water with bitter herbs, and its bones were removed first.',
+        'It was salted and dried for several days before it was eaten with the bread.',
+        'It was roasted whole and well-done, and not one of its bones was broken.'
+      ],
+      answer: 4,
+      why: 'The lamb (or goat) was slaughtered, skinned, its interior parts cleansed and replaced, and it was roasted whole, well-done, with no bones broken (2 Chronicles 35:11; Numbers 9:12).',
+      scriptures: ['2 Chronicles 35:11', 'Numbers 9:12']
+    },
+    {
+      id: 'pa-neighbour', topic: 'bible', src: 'it-passover',
+      stem: 'What was to be done if a household was too small to eat the whole Passover animal?',
+      options: [
+        'It was buried in the ground, since no part of it could be eaten the next day.',
+        'It was shared with a neighbouring household, and any leftovers were burned.',
+        'It was given to the priests, who ate it in the court of the tabernacle.',
+        'It was sold in the market, and the money was given to the poor of the city.',
+        'It was kept until the next morning and eaten cold with the remaining bread.'
+      ],
+      answer: 1,
+      why: 'If the household was too small to consume the whole animal, then it was to be shared with a neighbour household and eaten that same night. Anything left over was to be burned before morning (Exodus 12:10).',
+      scriptures: ['Exodus 12:10']
+    },
+    {
+      id: 'pa-standing', topic: 'bible', src: 'it-passover',
+      stem: 'In what posture did the Israelites eat the first Passover in Egypt?',
+      options: [
+        'Kneeling around a low table, with their heads bowed toward the ground.',
+        'Sitting cross-legged on mats, with the lamb placed on a wooden platter.',
+        'Reclining on their left side, as the Jews of the first century later did at the meal.',
+        'Standing, with their hips girded, a staff in hand, and sandals on their feet.',
+        'Walking in a circle around the table while the head of the house prayed.'
+      ],
+      answer: 3,
+      why: 'The partakers ate in a standing position, their hips girded, staff in hand, sandals on so as to be ready for a long journey over rough ground, whereas they often did their daily work barefoot (Exodus 12:11).',
+      scriptures: ['Exodus 12:11']
+    },
+    {
+      id: 'pa-inside', topic: 'bible', src: 'it-passover',
+      stem: 'What were the Israelites told to do on the night of the first Passover?',
+      options: [
+        'To stay inside the house, so that the destroying angel would not strike them.',
+        'To gather at the gate of the city and wait for the signal to begin the journey.',
+        'To light a lamp in every window, so that the angel would pass by the house.',
+        'To mark their doors with hyssop dipped in water, as a sign of cleansing.',
+        'To sing the songs of Egypt so that the Egyptians would not suspect their plans.'
+      ],
+      answer: 0,
+      why: 'At the Passover in Egypt, the head of the family was responsible for the slaying of the lamb at each home, and all were to stay inside the house to avoid being slain by the angel (Exodus 12:22, 23).',
+      scriptures: ['Exodus 12:22, 23']
+    },
+    {
+      id: 'pa-midnight', topic: 'bible', src: 'it-passover',
+      stem: 'What happened at midnight on the night of the first Passover?',
+      options: [
+        'A great wind arose and drove back the waters of the Red Sea for the people to cross.',
+        'The Israelites arose and left Egypt at once, carrying their kneading troughs on their shoulders.',
+        'Pharaoh summoned Moses and asked him to bless the land before the people departed.',
+        'All the firstborn of the Egyptians were slain, but the angel passed over the marked houses.',
+        'A pillar of fire appeared in the sky and led the people out of the land of Goshen.'
+      ],
+      answer: 3,
+      why: 'At midnight all the firstborn of the Egyptians were slain, but the angel passed over the houses on which the blood had been spattered (Exodus 12:29, 30). Every Egyptian household in which there was a firstborn male was affected, from the house of Pharaoh himself to the firstborn of the prisoner.',
+      scriptures: ['Exodus 12:29, 30']
+    },
+    {
+      id: 'pa-who-slain', topic: 'bible', src: 'it-passover',
+      stem: 'Whose firstborn were slain in Egypt on the night of the Passover?',
+      options: [
+        'Only the firstborn of the priests of Amon-Ra and of the whole royal family of Pharaoh.',
+        'Any male firstborn in the household under its head, and the firstborn of the animals.',
+        'Every male in Egypt who was older than twenty years of age at that time.',
+        'The firstborn of the Egyptians and of the Israelites alike, without distinction.',
+        'Only the firstborn sons of the heads of the Egyptian households themselves.'
+      ],
+      answer: 1,
+      why: 'It was not the head of the house, even though he may have been a firstborn, but any male firstborn in the household under the head, as well as the male firstborn of animals, that was slain (Exodus 12:29, 30).',
+      scriptures: ['Exodus 12:29, 30']
+    },
+    {
+      id: 'pa-gods', topic: 'bible', src: 'it-passover',
+      stem: 'Against what were the Ten Plagues upon Egypt a judgment?',
+      options: [
+        'Against the neighbouring nations, who had oppressed the descendants of Abraham.',
+        'Against the gods of Egypt, especially in the death of the firstborn sons.',
+        'Against the Israelites, who had begun to worship the idols of the Egyptians.',
+        'Against the angels who had rebelled and taken up rule over the nations.',
+        'Against the magicians of Egypt, who had tried to copy the signs of Moses.'
+      ],
+      answer: 1,
+      why: 'The Ten Plagues upon Egypt all proved to be a judgment against the gods of Egypt, especially the tenth, the death of the firstborn (Exodus 12:12). The psalmist later sang that Jehovah executed judgments on their gods.',
+      scriptures: ['Exodus 12:12']
+    },
+    {
+      id: 'pa-amon', topic: 'bible', src: 'it-passover',
+      stem: 'Why was splashing the blood of the Passover lamb on the doorways a blow to the god Amon-Ra?',
+      options: [
+        'Because the doorways of the houses faced the temple of Amon-Ra in the city of Thebes.',
+        'Because the lamb was the animal that the priests of Amon-Ra offered each morning.',
+        'Because Amon-Ra was believed to be the protector of all the firstborn of Egypt.',
+        'Because Amon-Ra was believed to enter a house through the blood on the doorposts.',
+        'Because the ram was sacred to Amon-Ra, so the blood was blasphemy to the Egyptians.'
+      ],
+      answer: 4,
+      why: 'The ram (male sheep) was sacred to the god Amon-Ra, so that splashing the blood of the Passover lamb on the doorways would be blasphemy in the eyes of the Egyptians (Exodus 12:12).',
+      scriptures: ['Exodus 12:12']
+    },
+    {
+      id: 'pa-pharaoh', topic: 'bible', src: 'it-passover',
+      stem: 'What did the death of Pharaoh’s own firstborn demonstrate?',
+      options: [
+        'The justice of Pharaoh, who had refused to listen to the words of Moses.',
+        'The weakness of the Israelite God, who could strike only the firstborn of Egypt.',
+        'The power of the Egyptian priests, who could not save the child from death.',
+        'The mercy of Jehovah, who had spared the firstborn of the Egyptians who feared him.',
+        'The impotence of both Ra and of Pharaoh, who was venerated as a son of Ra.'
+      ],
+      answer: 4,
+      why: 'Pharaoh himself was venerated as a son of Ra. The death of Pharaoh’s own firstborn would thus show the impotence of both Ra and Pharaoh (Exodus 12:12).',
+      scriptures: ['Exodus 12:12']
+    },
+    {
+      id: 'pa-wilderness', topic: 'bible', src: 'it-passover',
+      stem: 'How many Passover celebrations in the wilderness are mentioned in the Scriptures?',
+      options: [
+        'Three, one for each of the years that the people spent at Mount Sinai.',
+        'None at all, since the people could not keep it until they reached the promised land.',
+        'Forty, one for each year of the wilderness journey of the people of Israel.',
+        'Seven, corresponding to the seven weeks between Egypt and Mount Sinai.',
+        'Only one, at Sinai, in the second year after the Exodus from the land of Egypt.'
+      ],
+      answer: 4,
+      why: 'Only one Passover celebration in the wilderness is mentioned (Numbers 9:1-14). The keeping of the Passover during the wilderness journey likely was limited, for Jehovah’s original instructions were that it must be kept when they reached the Promised Land (Exodus 12:25).',
+      scriptures: ['Numbers 9:1-14', 'Exodus 12:25']
+    },
+    {
+      id: 'pa-uncircumcised', topic: 'bible', src: 'it-passover',
+      stem: 'Why was the Passover likely kept only in a limited way in the wilderness?',
+      options: [
+        'Because the people had no hyssop with which to splash the blood on the doorposts.',
+        'Because those born in the wilderness had not been circumcised, as required.',
+        'Because Moses had forbidden any festival until the people crossed the Jordan.',
+        'Because there were no lambs or goats to be found in the desert of Sinai.',
+        'Because the cloud above the tabernacle moved too often for them to stay in one place.'
+      ],
+      answer: 1,
+      why: 'Those born in the wilderness had not been circumcised (Joshua 5:5), whereas all male partakers of the Passover had to be circumcised (Exodus 12:45-49). Jehovah’s original instructions were also that it must be kept when they reached the Promised Land.',
+      scriptures: ['Joshua 5:5', 'Exodus 12:45-49']
+    },
+    {
+      id: 'pa-records', topic: 'bible', src: 'it-passover',
+      stem: 'Which Passovers does the Hebrew Scriptures directly record?',
+      options: [
+        'In Egypt, at Sinai, at Gilgal, under Hezekiah, under Josiah, and after the exile.',
+        'In Egypt, at Sinai, at Bethel, under Jeroboam, under wicked Ahab, and after the exile.',
+        'In Egypt, at Sinai, at Gilgal, under David, under Solomon, and after the exile.',
+        'In Egypt, at Kadesh, at Gilgal, under Joshua, under Asa, and after the exile.',
+        'In Egypt, at Sinai, at Shiloh, under Samuel, under Saul, and after the exile.'
+      ],
+      answer: 0,
+      why: 'The Hebrew Scriptures give direct accounts of the Passover in Egypt (Exodus 12), in the wilderness at Sinai (Numbers 9), when they reached the Promised Land at Gilgal (Joshua 5), at the time Hezekiah restored true worship (2 Chronicles 30), the Passover of Josiah (2 Chronicles 35), and the celebration after the return from exile (Ezra 6).',
+      scriptures: ['2 Chronicles 30', '2 Chronicles 35', 'Ezra 6']
+    },
+    {
+      id: 'pa-jerusalem', topic: 'bible', src: 'it-passover',
+      stem: 'Where did the Israelites observe the Passover after they were settled in the land?',
+      options: [
+        'In the place that Jehovah chose to have his name reside, which came to be Jerusalem.',
+        'At Shiloh, where the tabernacle stood throughout the period of the judges.',
+        'In the cities of the Levites, since only the Levites could eat of the lamb.',
+        'In their own homes, as they had done on the night of the first Passover in ancient Egypt.',
+        'At Bethel, where Jacob had seen the vision of the ladder reaching to heaven.'
+      ],
+      answer: 0,
+      why: 'After the Israelites were settled in the land, the Passover festival was observed “in the place that Jehovah will choose to have his name reside,” instead of in each home or in the various cities. In time, the chosen place came to be Jerusalem (Deuteronomy 16:1-8).',
+      scriptures: ['Deuteronomy 16:1-8']
+    },
+    {
+      id: 'pa-reclining', topic: 'bible', src: 'it-passover',
+      stem: 'How did first-century celebrants customarily eat the Passover?',
+      options: [
+        'While lying on their left side, with the head resting on the left hand.',
+        'While sitting upright on stools around a low table, with sandals on their feet.',
+        'While walking in procession around the walls of the city of Jerusalem.',
+        'While kneeling on cushions, with their faces turned toward the temple.',
+        'While standing, with staff in hand, as their forefathers had done in Egypt.'
+      ],
+      answer: 0,
+      why: 'The first-century celebrants customarily ate it while lying on their left side, with the head resting on the left hand. This explains how one of Jesus’ disciples could be “reclining in front of Jesus’ bosom” (John 13:23).',
+      scriptures: ['John 13:23']
+    },
+    {
+      id: 'pa-wine', topic: 'bible', src: 'it-passover',
+      stem: 'What does the record show about the use of wine at the Passover?',
+      options: [
+        'Wine was commanded by Moses for the Passover, and four cups had to be drunk.',
+        'Wine was not used in Egypt nor commanded by God, but the practice came later.',
+        'Wine replaced the blood of the lamb after the return from the Babylonian exile.',
+        'Wine was forbidden at the Passover until the days of King Josiah of Judah.',
+        'Wine was used only by the priests, who poured it out at the base of the altar.'
+      ],
+      answer: 1,
+      why: 'Wine was not used at the Passover in Egypt nor was there any command given by Jehovah for its use with the festival. This practice was introduced later on. Jesus did not condemn the use of wine with the meal, but he drank wine with his apostles and afterward offered a cup as he introduced the Lord’s Evening Meal (Luke 22:15-18; compare Luke 22:20).',
+      scriptures: ['Luke 22:15-18', 'Luke 22:20']
+    },
+    {
+      id: 'pa-cups', topic: 'bible', src: 'it-passover',
+      stem: 'What do traditional Jewish sources say about the cups and psalms at the Passover?',
+      options: [
+        'The cups were passed only to the men, and the women sang the psalms alone.',
+        'White wine was used and two cups were passed around, and Psalm 23 was sung.',
+        'Red wine was used and four cups were passed around, and Psalms 113 to 118 were sung.',
+        'Seven cups were passed around, one for each day of the Festival of Unfermented Cakes.',
+        'No wine was used, and the people sang the Song of Moses after the meal.'
+      ],
+      answer: 2,
+      why: 'According to traditional Jewish sources, red wine was used and four cups were handed around, although the service was not restricted to four cups. Psalms 113 to 118 were sung during the meal, concluding with Psalm 118.',
+      scriptures: ['Psalm 118']
+    },
+    {
+      id: 'pa-song', topic: 'bible', src: 'it-passover',
+      stem: 'What did Jesus and his apostles likely sing at the conclusion of the Lord’s Evening Meal?',
+      options: [
+        'The blessing that the high priest spoke over the people on festival days.',
+        'The prayer that Jesus had given them in his Sermon on the Mount near Capernaum.',
+        'A new song that Jesus had taught his apostles on the road to Jerusalem during that week.',
+        'One of the psalms that were sung at the Passover, perhaps the closing Psalm 118.',
+        'The song that Moses and the Israelites sang after crossing the Red Sea.'
+      ],
+      answer: 3,
+      why: 'Since Psalms 113 to 118 were sung during the Passover meal, concluding with Psalm 118, it is likely that it was one of these psalms that Jesus and his apostles sang in concluding the Lord’s Evening Meal (Matthew 26:30).',
+      scriptures: ['Matthew 26:30']
+    },
+    {
+      id: 'pa-whitened', topic: 'bible', src: 'it-passover',
+      stem: 'Why were graves whitened a month before the Passover?',
+      options: [
+        'So that the Romans would know where to bury the criminals who were executed.',
+        'So that travelers would see them and avoid defilement from contact with a dead body.',
+        'So that the priests could find the graves and raise the dead on the festival day itself.',
+        'So that the pilgrims would know where to bring their offerings for the dead.',
+        'So that the city would look beautiful for the crowds that came to the festival.'
+      ],
+      answer: 1,
+      why: 'Since contact with a dead body rendered a person unclean, special precautions were taken to protect the traveler. Graves in the open field were made conspicuous by being whitened a month ahead (Matthew 23:27), which supplies background for Jesus’ words that the scribes and Pharisees resembled “whitewashed graves.”',
+      scriptures: ['Matthew 23:27']
+    },
+    {
+      id: 'pa-lodging', topic: 'bible', src: 'it-passover',
+      stem: 'Where did the crowds who came to Jerusalem for the Passover find lodging?',
+      options: [
+        'Outside the city walls only, since no pilgrim was allowed to sleep within Jerusalem.',
+        'In the synagogues, which were converted into dormitories for the festival.',
+        'In homes in the city, on flat roofs, and in villages such as Bethphage and Bethany.',
+        'Only in the temple courts, where tents had been set up for the pilgrims.',
+        'In the palaces of the high priests, who were required to house the pilgrims.'
+      ],
+      answer: 2,
+      why: 'Accommodations were made available in the homes for those coming to Jerusalem for Passover observance. In an Oriental home all the rooms could be slept in, and the flat roof could be used. Numbers of the celebrants also obtained accommodations outside the city walls, especially at Bethphage and Bethany (Mark 11:1).',
+      scriptures: ['Mark 11:1']
+    },
+    {
+      id: 'pa-defilement', topic: 'bible', src: 'it-passover',
+      stem: 'Why did the Jews refuse to enter the governor’s palace on the morning of Jesus’ trial?',
+      options: [
+        'Because they feared that Pilate would arrest them along with Jesus of Nazareth.',
+        'Because the palace had been built with stones that the Law pronounced unclean.',
+        'Because they had already eaten the Passover meal and had no business there at all.',
+        'Because a Roman standard bearing an image of Caesar stood at the entrance.',
+        'So that they might not get defiled and might still be able to eat the passover.'
+      ],
+      answer: 4,
+      why: 'The Jews “did not enter into the governor’s palace, that they might not get defiled but might eat the passover” (John 18:28), for they considered it a defilement to enter into a Gentile dwelling. That statement was made “early in the day,” hence after the Passover meal had taken place.',
+      scriptures: ['John 18:28']
+    },
+    {
+      id: 'pa-edersheim', topic: 'bible', src: 'it-passover',
+      stem: 'How did Alfred Edersheim explain the passover meal the Jews still hoped to eat?',
+      options: [
+        'It was the meal that the priests ate in the temple courts after all the lambs were offered.',
+        'It was a second Passover for those who had been ceremonially unclean at the regular time.',
+        'It was the peace offering of Nisan 15, the first day of the Festival of Unfermented Cakes.',
+        'It was the meal that was eaten by those who had come from a distant land.',
+        'It was a private meal that each family ate in its own home after the sacrifice.'
+      ],
+      answer: 2,
+      why: 'Alfred Edersheim explained that a voluntary peace offering was made on Passover and another, a compulsory one, on the next day, Nisan 15, the first day of the Festival of Unfermented Cakes. It was this second offering that the Jews were afraid they might not be able to eat if they contracted defilement in the judgment hall of Pilate, as John 18:28 shows.',
+      scriptures: ['John 18:28']
+    },
+    {
+      id: 'pa-proteros', topic: 'bible', src: 'it-passover',
+      stem: 'How can the phrase “on the first day of the unfermented cakes” at Matthew 26:17 be rendered?',
+      options: [
+        'As “on the day before,” since the Greek word here sometimes means “earlier.”',
+        'As “on the Sabbath,” since the first day was always a weekly Sabbath day.',
+        'As “at the temple,” since that was where the lambs had to be slaughtered.',
+        'As “in the evening,” since the day began at sundown for the Jewish people there.',
+        'As “on the last day,” since the festival ended with that day of the week that year.'
+      ],
+      answer: 0,
+      why: 'The expression “the first day” at Matthew 26:17 could be rendered “the day before.” A footnote in the New World Translation says: “Or, ‘On the day before.’ This rendering of the Greek word proʹtos followed by the genitive case of the next word agrees with the sense and rendering of a like construction in John 1:15, 30.”',
+      scriptures: ['Matthew 26:17']
+    },
+    {
+      id: 'pa-preparation', topic: 'bible', src: 'it-passover',
+      stem: 'What does the Greek word pa·ra·skeu·eʹ, translated “preparation,” mark at John 19:14?',
+      options: [
+        'The day before the weekly Sabbath, which in that instance proved to be a “great” one.',
+        'The day before the Festival of Unfermented Cakes ended with a holy convention.',
+        'The day on which the pilgrims cleansed themselves before entering the temple.',
+        'The day on which the priests prepared all of the unfermented cakes for the whole festival.',
+        'The day before the Passover, on which the lamb was chosen and kept in the house.'
+      ],
+      answer: 0,
+      why: 'Here the Greek word pa·ra·skeu·eʹ is translated “preparation.” This word seems to mark, not the day preceding Nisan 14, but the day preceding the weekly Sabbath, which, in this instance, was “a great one,” namely, not only a Sabbath by virtue of being Nisan 15 but also a weekly Sabbath (John 19:31).',
+      scriptures: ['John 19:31']
+    },
+    {
+      id: 'pa-firstborn', topic: 'bible', src: 'it-passover',
+      stem: 'How did the blood on the houses in Egypt find a fulfilment in anointed Christians?',
+      options: [
+        'They are the ones who keep the Passover in the heavenly Jerusalem above.',
+        'They are the firstborn of Israel who were spared on the night of the Exodus.',
+        'They are the congregation of the firstborn, delivered by the blood of Christ.',
+        'They are the judges who will condemn the Egyptians at the resurrection.',
+        'They are the priests who offer the Passover lamb each year in the temple courts.'
+      ],
+      answer: 2,
+      why: 'The blood on the houses in Egypt delivered the firstborn from destruction at the hands of the destroying angel. Paul speaks of anointed Christians as the congregation of the firstborn (Hebrews 12:23), and of Christ as their deliverer through his blood (Ephesians 1:7).',
+      scriptures: ['Hebrews 12:23', 'Ephesians 1:7']
+    },
+    {
+      id: 'pa-bones', topic: 'bible', src: 'it-passover',
+      stem: 'How was the rule that no bone of the Passover lamb be broken fulfilled in Jesus?',
+      options: [
+        'The high priest examined the body of Jesus and found no bone out of place.',
+        'Jesus’ bones were burned with fire, as the leftovers of the lamb were burned.',
+        'None of the bones of Jesus was broken, as Psalm 34:20 had foretold long before.',
+        'The bones of Jesus were buried separately in the rock tomb of Joseph of Arimathea.',
+        'The soldiers broke the legs of Jesus, as they did those of the two robbers.'
+      ],
+      answer: 2,
+      why: 'No bones were to be broken in the Passover lamb. It had been prophesied that none of Jesus’ bones would be broken (Psalm 34:20), and this was fulfilled at his death (John 19:36).',
+      scriptures: ['Psalm 34:20', 'John 19:36']
+    },
+    {
+      id: 'pa-shadow', topic: 'bible', src: 'it-passover',
+      stem: 'What did the Passover kept by the Jews for centuries provide?',
+      options: [
+        'A pattern that Christians were commanded to observe each year in the congregation.',
+        'A type that was fulfilled in the Festival of Unfermented Cakes, not in Christ.',
+        'A shadow of the things to come, pointing to Jesus Christ, the Lamb of God.',
+        'A guarantee that every Jew would receive a resurrection to life on earth.',
+        'A reminder that the Law of Moses remains binding on the followers of Christ.'
+      ],
+      answer: 2,
+      why: 'The Passover kept by the Jews for centuries was one of those things in which the Law provided a shadow of the things to come and pointed to Jesus Christ, “the Lamb of God” (Hebrews 10:1; John 1:29).',
+      scriptures: ['Hebrews 10:1', 'John 1:29']
     }
   ];
 
