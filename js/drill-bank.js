@@ -2802,6 +2802,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Grave” (it-1)', title: 'Grave',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Grave/',
       summary: 'Explains the Hebrew and Greek words for an individual burial place, and how they differ from Sheol and Hades, the common grave of mankind.'
+    },
+    'it-leprosy': {
+      pub: 'it', ref: '“Leprosy” (it-2)', title: 'Leprosy',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Leprosy/',
+      summary: 'Describes the Biblical disease called leprosy, its varieties and diagnosis under the Mosaic Law, its effect on garments and houses, and its notable cases from Miriam to Naaman.'
     }
   };
 
@@ -59355,6 +59360,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Such transliteration and consistent rendering enables the Bible student to make an accurate comparison of the texts in which these original words appear and, with open mind, thereby to arrive at a correct understanding of their true significance (Acts 17:11).',
       scriptures: ['Acts 17:11']
+    },
+    {
+      id: 'az-vulgate', topic: 'bible', src: 'it-azazel',
+      stem: 'How does the Latin Vulgate render the Hebrew word ʼazaʼ·zelʹ?',
+      options: [
+        'As caper emissarius, that is, “the emissary goat,” or, more commonly, “the scapegoat.”',
+        'As agnus dei, that is, “the lamb of God that takes away the sin of the world.”',
+        'As hircus sacrificatus, that is, “the goat that has been sacrificed” upon the altar of God.',
+        'As hircus azazelis, that is, “the goat that belongs to the demon of the desert.”',
+        'As capra deserti, that is, “the goat that wanders about in the wilderness of Judea.”'
+      ],
+      answer: 0,
+      why: 'The Latin Vulgate renders the Hebrew word as caper emissarius, that is, “the emissary goat,” or “the scapegoat” (Leviticus 16:8).',
+      scriptures: ['Leviticus 16:8']
+    },
+    {
+      id: 'az-septuagint', topic: 'bible', src: 'it-azazel',
+      stem: 'What does the Greek expression used in the Septuagint for Azazel mean?',
+      options: [
+        '“The goat that is sent away to the mountains,” as those words suggest to the reader.',
+        '“The one who dwells in the desert,” as the words of that Greek expression suggest.',
+        '“The one carrying away (averting) evil,” as the words of that Greek expression suggest.',
+        '“The strength of the God of Israel,” as the words of that Greek expression suggest.',
+        '“The goat of the lot that is cast before Jehovah,” as those words suggest to the reader.'
+      ],
+      answer: 2,
+      why: 'The Greek expression used in the Septuagint means “the one carrying away (averting) evil” (Leviticus 16:10).',
+      scriptures: ['Leviticus 16:10']
+    },
+    {
+      id: 'az-kids', topic: 'worship', src: 'it-azazel',
+      stem: 'What did the high priest obtain from the assembly of the sons of Israel for Atonement Day?',
+      options: [
+        'Two rams, both of them yearlings, to be used for the sin offering of all the people.',
+        'Two turtledoves or two young pigeons, whichever the offerer was able to afford.',
+        'One bull and one goat, the goat being offered in behalf of the whole congregation.',
+        'Two goats, male kids, that is, one goat for Jehovah and the other one for Azazel.',
+        'One male kid and one female kid, both of them without any blemish whatsoever.'
+      ],
+      answer: 3,
+      why: 'Two goats (male kids) were obtained from the assembly of the sons of Israel by the high priest for use on the annual Day of Atonement (Leviticus 16:5).',
+      scriptures: ['Leviticus 16:5']
+    },
+    {
+      id: 'az-lots', topic: 'worship', src: 'it-azazel',
+      stem: 'How was it decided which of the two goats would be used for which purpose?',
+      options: [
+        'By the casting of lots, one being designated “for Jehovah” and the other “for Azazel.”',
+        'By the elders of the assembly, who inspected both goats and then made the choice.',
+        'By the age of the two animals, the older one being the one used for Jehovah.',
+        'By the drawing of the two stones known as Urim and Thummim from the ephod.',
+        'By the high priest himself, who chose the larger and the stronger of the two goats there.'
+      ],
+      answer: 0,
+      why: 'By the casting of lots, one goat was designated “for Jehovah,” and the other “for Azazel” (Leviticus 16:8).',
+      scriptures: ['Leviticus 16:8']
+    },
+    {
+      id: 'az-bull', topic: 'worship', src: 'it-azazel',
+      stem: 'Whose sins did the bull sacrificed on Atonement Day cover?',
+      options: [
+        'Those of the Levites alone, since it was the priests who offered up the bull.',
+        'Those of the high priest alone, and not those of the members of his own household.',
+        'Those of the high priest and of his household, doubtless including all the Levites.',
+        'Those of the whole nation, including both the Levites and the priests of Jehovah.',
+        'Those of the men of Israel only, but not those of the women and of the little children.'
+      ],
+      answer: 2,
+      why: 'After a bull had been sacrificed for the high priest and his household (doubtless including all the Levites), the goat for Jehovah was sacrificed as a sin offering (Leviticus 16:6; Leviticus 16:11).',
+      scriptures: ['Leviticus 16:6', 'Leviticus 16:11']
+    },
+    {
+      id: 'az-alive', topic: 'worship', src: 'it-azazel',
+      stem: 'What was done with the goat for Azazel before it was sent into the wilderness?',
+      options: [
+        'It was given to the Levites, who were to lead it out into the desert of Judea.',
+        'It was kept in the Most Holy compartment until the evening of that same day.',
+        'It was preserved alive for a time “before Jehovah to make atonement for it.”',
+        'It was slaughtered at once, and its blood was sprinkled on God’s altar.',
+        'It was burned outside the camp, just as the sin offering was burned with fire.'
+      ],
+      answer: 2,
+      why: 'However, the goat for Azazel was preserved alive for a time “before Jehovah to make atonement for it, so as to send it away for Azazel into the wilderness” (Leviticus 16:10).',
+      scriptures: ['Leviticus 16:10']
+    },
+    {
+      id: 'az-blood', topic: 'worship', src: 'it-azazel',
+      stem: 'From what did atonement for the live goat issue?',
+      options: [
+        'From the blood of the goat for Jehovah, which had just been killed as an offering.',
+        'From the blood of the bull, which was sprinkled upon the mercy seat in the sanctuary.',
+        'From the confession of the sins that the high priest pronounced over that animal.',
+        'From the incense that was burned in the Most Holy compartment on that solemn day.',
+        'From the washing of the goat in water before it was led away into the wilderness.'
+      ],
+      answer: 0,
+      why: 'Atonement for this live goat issued from the blood of the goat for Jehovah, which had just been killed as a sin offering, the life of the flesh being in the blood (Leviticus 17:11).',
+      scriptures: ['Leviticus 17:11']
+    },
+    {
+      id: 'az-transfer', topic: 'worship', src: 'it-azazel',
+      stem: 'What was transferred from the slain goat to the live goat on Atonement Day?',
+      options: [
+        'The uncleanness of the altar, which was cleansed by the sending away of the goat.',
+        'The ownership of the animal, which passed from the people to the high priest.',
+        'The blessing of the whole assembly, which came to rest upon that living animal.',
+        'The guilt of the priests, who had offered up the bull on that day, was transferred.',
+        'The blood value, or the life value, of the slain goat was thus transferred to it.'
+      ],
+      answer: 4,
+      why: 'The blood value, or life value, of the slain goat was thus transferred to the live goat, or the goat for Azazel (Leviticus 16:10).',
+      scriptures: ['Leviticus 16:10']
+    },
+    {
+      id: 'az-recognized', topic: 'worship', src: 'it-azazel',
+      stem: 'What did the presenting of the live goat before Jehovah evidently indicate?',
+      options: [
+        'That the goat would later be offered up on the altar of burnt offering of Jehovah.',
+        'That the goat was from then on to be regarded as the property of the sanctuary.',
+        'That the high priest spoke for God in all of the judgments that he delivered.',
+        'That Jehovah himself recognized this transfer of merit, or of sin-atoning power.',
+        'That the people were to look upon this living goat as their king and their leader.'
+      ],
+      answer: 3,
+      why: 'The fact that it was presented before Jehovah evidently indicates that he recognized this transfer of merit or sin-atoning power (Leviticus 16:10).',
+      scriptures: ['Leviticus 16:10']
+    },
+    {
+      id: 'az-hands', topic: 'worship', src: 'it-azazel',
+      stem: 'What did the high priest do after sacrificing the goat for Jehovah?',
+      options: [
+        'He took the live goat up to the altar of burnt offering and presented it there.',
+        'He laid his hands upon the head of the live goat and confessed the sins over it.',
+        'He washed his hands in the water of the copper basin and then blessed the people.',
+        'He entered the Most Holy a second time, carrying the blood of that living goat.',
+        'He burned the carcass of the goat for Jehovah outside the camp of the Israelites.'
+      ],
+      answer: 1,
+      why: 'After sacrificing the goat for Jehovah, the high priest laid his hands upon the head of the living goat and confessed the sins of the people over it (Leviticus 16:20-22).',
+      scriptures: ['Leviticus 16:20-22']
+    },
+    {
+      id: 'az-readyman', topic: 'worship', src: 'it-azazel',
+      stem: 'By whom was the goat for Azazel taken into the wilderness?',
+      options: [
+        'By an angel of Jehovah, as the account of that day records for the whole nation.',
+        'By the high priest himself, after he had come out from the Most Holy compartment.',
+        'By the eldest of the Levites who were serving at the tabernacle in those days.',
+        'By the man who had brought the two goats to the sanctuary on that solemn day.',
+        'By “a ready man,” a man appointed and ready to take the goat away from the camp.'
+      ],
+      answer: 4,
+      why: 'This goat was then sent away, being taken into the wilderness by “a ready man” (Leviticus 16:20-22).',
+      scriptures: ['Leviticus 16:20-22']
+    },
+    {
+      id: 'az-psalm', topic: 'worship', src: 'it-azazel',
+      stem: 'Which assurance does Psalm 103:12 give about the forgiveness Jehovah grants?',
+      options: [
+        '“As far off as the heavens are above the earth, so great is his loving-kindness to those fearing him.”',
+        '“As far off as the sunrise is from the sunset, so far off from us he has put our transgressions.”',
+        '“As deep as the sea is beneath the earth, so deep is his judgment upon the sins of the wicked.”',
+        '“As high as the mountains are above the valleys, so high is his righteousness toward his people.”',
+        '“As wide as the desert is, so wide is the mercy that he shows to those who call upon him.”'
+      ],
+      answer: 1,
+      why: 'Psalm 103:12 gives the assurance: “As far off as the sunrise is from the sunset, so far off from us he has put our transgressions” (Psalm 103:12).',
+      scriptures: ['Psalm 103:12']
+    },
+    {
+      id: 'az-hebrews', topic: 'jesus', src: 'it-azazel',
+      stem: 'What did Paul show that Jesus’ offering accomplished, compared with the sacrifices of the Law?',
+      options: [
+        'Exactly the same as “the blood of bulls and of goats” had achieved under the Law.',
+        'Nothing at all for the people, since his sacrifice was offered for the priests.',
+        'Far more than “the blood of bulls and of goats” had ever been able to achieve.',
+        'Considerably less than the yearly sacrifices, since his was offered only once.',
+        'Only a temporary cleansing, until the temple should be rebuilt in Jerusalem.'
+      ],
+      answer: 2,
+      why: 'As the apostle Paul explained, by Jesus’ offering of his own perfect human life as a sacrifice for the sins of mankind, he accomplished far more than had been achieved by “the blood of bulls and of goats” (Hebrews 10:4; Hebrews 10:11, 12).',
+      scriptures: ['Hebrews 10:4', 'Hebrews 10:11, 12']
+    },
+    {
+      id: 'le-terms', topic: 'bible', src: 'it-leprosy',
+      stem: 'By which Hebrew and Greek terms does the Bible designate leprosy?',
+      options: [
+        'By the Hebrew sheʼohlʹ and the Greek taʹphos, the afflicted one being called a dead man.',
+        'By the Hebrew cheʹrev and the Greek loimos, the afflicted one being called a plague victim.',
+        'By the Hebrew ʼazaʼ·zelʹ and the Greek haiʹdes, the afflicted one being called an outcast.',
+        'By the Hebrew tsa·raʹʽath and the Greek leʹpra, the afflicted one being known as a leper.',
+        'By the Hebrew neʹgheph and the Greek noʹsos, the afflicted one being called a sick man.'
+      ],
+      answer: 3,
+      why: 'Leprosy is a disease designated in the Bible by the Hebrew term tsa·raʹʽath and the Greek word leʹpra, and a person afflicted with it is called a leper (Leviticus 13:2).',
+      scriptures: ['Leviticus 13:2']
+    },
+    {
+      id: 'le-scope', topic: 'bible', src: 'it-leprosy',
+      stem: 'To what was the “leprosy” of the Scriptures not restricted?',
+      options: [
+        'To the disease known by that name today, since it affected clothing and houses too.',
+        'To the land of Israel, since it was known also in Egypt and in all of Asia as well.',
+        'To the priestly family, since it was a mark of the covenant that God made with them.',
+        'To the time of Moses, since it appeared again only in the days of Jesus Christ.',
+        'To the human family, since the cattle of Israel were also afflicted by that malady.'
+      ],
+      answer: 0,
+      why: 'In the Scriptures “leprosy” is not restricted to the disease known by that name today, for it could affect not only humans but also clothing and houses (Leviticus 14:55).',
+      scriptures: ['Leviticus 14:55']
+    },
+    {
+      id: 'le-varieties', topic: 'bible', src: 'it-leprosy',
+      stem: 'In how many basic varieties does leprosy, or Hansen’s disease, manifest itself today?',
+      options: [
+        'In two basic varieties: the nodular type and the anesthetic type, and no other kind.',
+        'In four basic varieties: the black, the white, the red, and the yellow kinds of it.',
+        'In five basic varieties, according to the part of the body that is affected by it.',
+        'In three basic varieties: the nodular type, the anesthetic type, and a mixed kind too.',
+        'In one basic variety only, for all cases follow the very same course in every patient there.'
+      ],
+      answer: 3,
+      why: 'Today leprosy, or Hansen’s disease, which is only slightly communicable, manifests itself in three basic varieties: the nodular type, the anesthetic type, and a mixed kind (Leviticus 13:2).',
+      scriptures: ['Leviticus 13:2']
+    },
+    {
+      id: 'le-nodular', topic: 'bible', src: 'it-leprosy',
+      stem: 'What does the nodular type of leprosy produce, and what is it called?',
+      options: [
+        'A loss of the hair and of the nails only, and it is called the dry leprosy.',
+        'A swelling of the joints and a fever, and it is commonly called red leprosy.',
+        'A numbness of the hands and of the feet, and it is commonly called white leprosy.',
+        'Ulcers of the throat and the loss of the voice, and it is simply called leprosy.',
+        'A thickening of the skin and lumps, first on the face; called black leprosy.'
+      ],
+      answer: 4,
+      why: 'The nodular type results in a thickening of one’s skin and the forming of lumps, first in the skin on the face and then on other parts of the body, and it also produces degenerative effects in mucous membranes of the victim’s nose and throat; this is known as black leprosy (Leviticus 13:2).',
+      scriptures: ['Leviticus 13:2']
+    },
+    {
+      id: 'le-anesthetic', topic: 'bible', src: 'it-leprosy',
+      stem: 'What is characteristic of anesthetic leprosy, sometimes called white leprosy?',
+      options: [
+        'It begins in the throat of the victim and then spreads to his lungs and heart.',
+        'It is not as severe as black leprosy, and it basically affects the peripheral nerves.',
+        'It is the most severe form of the disease, and it destroys the bones of the face.',
+        'It affects only the skin of the head, and it leaves all of the nerves unharmed.',
+        'It affects the eyes first of all and causes blindness within the space of a single year.'
+      ],
+      answer: 1,
+      why: 'Another type is anesthetic leprosy, sometimes called white leprosy; it is not as severe as black leprosy and basically affects the peripheral nerves, and it may manifest itself in skin that is painful to the touch, though it can also result in numbness (Leviticus 13:2).',
+      scriptures: ['Leviticus 13:2']
+    },
+    {
+      id: 'le-advanced', topic: 'bible', src: 'it-leprosy',
+      stem: 'What happens as leprosy progresses toward its advanced stage?',
+      options: [
+        'The skin becomes white as snow, the hair grows again, and the victim fully recovers.',
+        'The joints swell and stiffen, and the victim is unable to walk or to work any longer.',
+        'The swellings discharge pus, the hair may fall, the nails loosen, and death may ensue.',
+        'The flesh of the victim becomes as hard as stone, and he loses the use of his limbs.',
+        'The eyes of the victim water without ceasing, and he is blind for the rest of his life.'
+      ],
+      answer: 2,
+      why: 'As leprosy progresses toward its advanced stage, the swellings that initially develop discharge pus, the hair may fall from one’s head and eyebrows, nails may loosen, decay, and fall off, and then the victim’s fingers, limbs, nose, or eyes may be slowly eaten away, until finally, in the most serious cases, death ensues (Numbers 12:12).',
+      scriptures: ['Numbers 12:12']
+    },
+    {
+      id: 'le-diagnosis', topic: 'bible', src: 'it-leprosy',
+      stem: 'What did the Mosaic Law enable the priests of Israel to do about leprosy?',
+      options: [
+        'To diagnose it and to distinguish it from other, less serious afflictions of the skin.',
+        'To send the victim to the physicians of Egypt in order to obtain a remedy for it.',
+        'To quarantine the whole camp of Israel whenever a single case of it appeared there.',
+        'To cure it by the use of herbs and by the offering up of sacrifices at the sanctuary of God.',
+        'To declare the victim unclean straight away without any need for an inspection.'
+      ],
+      answer: 0,
+      why: 'By means of the Mosaic Law, Jehovah provided Israel with information enabling the priest to diagnose leprosy and to distinguish between it and other less serious skin afflictions (Leviticus 13:1-46).',
+      scriptures: ['Leviticus 13:1-46']
+    },
+    {
+      id: 'le-symptoms', topic: 'bible', src: 'it-leprosy',
+      stem: 'Which signs showed a priest that a person really had leprosy?',
+      options: [
+        'The skin had turned red, and the man was in great pain both by day and by night.',
+        'The man had lost his appetite and could no longer work out in the fields of the village there.',
+        'The flesh had become white as snow over the whole of the man’s body from head to foot.',
+        'The affected area had become quite dry, and it was not deeper than the skin at all.',
+        'The hair in the affected area had turned white, and the malady was deeper than the skin.'
+      ],
+      answer: 4,
+      why: 'Sometimes the symptoms were very clear; the hair in the affected area had turned white, and the malady was seen to be deeper than the skin, for example, a white eruption in the skin might turn the hair white, and raw flesh might appear in the eruption, which meant that one had leprosy and was to be declared unclean (Leviticus 13:3).',
+      scriptures: ['Leviticus 13:3']
+    },
+    {
+      id: 'le-clear', topic: 'bible', src: 'it-leprosy',
+      stem: 'When could a priest declare a leper clean because the disease was no longer contagious?',
+      options: [
+        'When the swellings had discharged and the hair of the man had begun to grow again.',
+        'When the man had offered up the two birds and the cedar wood that the Law required.',
+        'When the man had been shut up alone for seven days and had then been inspected again.',
+        'When the disease had overspread the whole body and every bit of it had turned white.',
+        'When the disease had left the face of the man and remained only on his hands and feet.'
+      ],
+      answer: 3,
+      why: 'It was acknowledged that leprosy could reach a stage in which it was not contagious; when it overspread the entire body, all of it having turned white, and living flesh was not in evidence, it was a sign that the diseased action was over and that only the marks of its ravages remained, so the priest would then declare the victim clean (Leviticus 13:12-17).',
+      scriptures: ['Leviticus 13:12-17']
+    },
+    {
+      id: 'le-cured', topic: 'bible', src: 'it-leprosy',
+      stem: 'What arrangements existed for a leper whose malady had left him?',
+      options: [
+        'He could ceremonially purify himself, and a sacrifice was offered up in his behalf.',
+        'He was anointed with oil by the priest and sent home to his own family at once.',
+        'He was restored to the camp without any ceremony or offering whatsoever being made.',
+        'He was required to serve at the sanctuary for the rest of his natural life thereafter.',
+        'He was given a new garment by the priest, and his old garments were then burned.'
+      ],
+      answer: 0,
+      why: 'If the leper’s malady left him and he was cured, there were arrangements whereby he could ceremonially purify himself, and these included the offering of sacrifice in his behalf by the priest (Leviticus 14:1-32).',
+      scriptures: ['Leviticus 14:1-32']
+    },
+    {
+      id: 'le-unclean', topic: 'bible', src: 'it-leprosy',
+      stem: 'What was required of a leper whom the priest declared unclean?',
+      options: [
+        'A period of fasting of forty days before he might return to his own house and family.',
+        'A written declaration of his uncleanness that he was to show to the elders of the city.',
+        'Torn garments, an ungroomed head, a covered upper lip, and the cry “Unclean, unclean!”',
+        'A scarlet cord upon his garments and a bell upon the hem of his robe as he walked.',
+        'A white garment, a shaven head, and a covering that was to be worn over the whole face.'
+      ],
+      answer: 2,
+      why: 'If the priest declared the uncured leper unclean, the leper’s garments were to be torn, his head was to become ungroomed, he was to cover the mustache or upper lip, and he was to call out “Unclean, unclean!” (Leviticus 13:43-46).',
+      scriptures: ['Leviticus 13:43-46']
+    },
+    {
+      id: 'le-isolation', topic: 'bible', src: 'it-leprosy',
+      stem: 'Why did the unclean leper have to dwell in isolation outside the camp?',
+      options: [
+        'So that he could be examined each day by the elders of the city where he had lived.',
+        'So that he would not contaminate those in whose midst Jehovah himself was tenting.',
+        'So that he would be exposed to the wild beasts that roamed the wilderness there.',
+        'So that the camp might be enlarged for the families of the Levites who served there.',
+        'So that he would not be able to speak to the priests who served the sanctuary.'
+      ],
+      answer: 1,
+      why: 'He had to dwell in isolation outside the camp, a measure that was taken so that the leper would not contaminate those in the midst of whom Jehovah was tenting (Numbers 5:1-4).',
+      scriptures: ['Numbers 5:1-4']
+    },
+    {
+      id: 'le-garments', topic: 'bible', src: 'it-leprosy',
+      stem: 'What was done with a garment in which a yellowish-green or reddish plague persisted?',
+      options: [
+        'It was hung outside the camp until the plague in it should disappear of itself.',
+        'It was kept for a week and then returned to its owner without any further action.',
+        'It was washed a second time and then given to the poor of the city of the man.',
+        'It was torn in pieces by the priest and buried in an unclean place outside the city.',
+        'It was judged to have malignant leprosy in it, and it was to be burned in the fire.'
+      ],
+      answer: 4,
+      why: 'Where this yellowish-green or reddish plague persisted, malignant leprosy was present and that garment was to be burned (Leviticus 13:47-59).',
+      scriptures: ['Leviticus 13:47-59']
+    },
+    {
+      id: 'le-houses', topic: 'bible', src: 'it-leprosy',
+      stem: 'What was done for a house in which yellowish-green or reddish depressions appeared in the wall?',
+      options: [
+        'The house was burned with fire, along with everything that was to be found in it.',
+        'The priest imposed a quarantine, and affected stones might be torn out of the wall.',
+        'The priest ordered the house to be pulled down at once, without any inspection at all.',
+        'The owner was required to build a new house for himself outside the city walls.',
+        'The house was sprinkled with the blood of a bird by the priest on the same day.'
+      ],
+      answer: 1,
+      why: 'If yellowish-green or reddish depressions appeared in the wall of a house, the priest imposed a quarantine; it might be necessary to tear out affected stones and have the house scraped off inside, the stones and scraped-off mortar being disposed of in an unclean place outside the city (Leviticus 14:33-57).',
+      scriptures: ['Leviticus 14:33-57']
+    },
+    {
+      id: 'le-miriam', topic: 'bible', src: 'it-leprosy',
+      stem: 'Why was Miriam stricken with leprosy, and for how long was she quarantined?',
+      options: [
+        'Because she doubted the promise of God; she was shut outside the camp forty days.',
+        'Because she had touched a dead body; she was shut outside the camp for one day.',
+        'Because she murmured about the manna; she was shut outside the camp a month.',
+        'Because she offered incense unlawfully; she was shut outside the camp for a year.',
+        'Because she spoke against Moses; she was shut outside the camp for seven days.'
+      ],
+      answer: 4,
+      why: 'Miriam was stricken with “leprosy as white as snow” as a divine act because she spoke against Moses; he begged God to heal her, which was done, but she was quarantined outside the camp for seven days (Numbers 12:1-2; Numbers 12:9-15).',
+      scriptures: ['Numbers 12:1-2', 'Numbers 12:9-15']
+    },
+    {
+      id: 'le-naaman', topic: 'bible', src: 'it-leprosy',
+      stem: 'What happened to Naaman the Syrian when he obeyed the instruction of Elisha?',
+      options: [
+        'He offered up a sacrifice at the altar of Jehovah, and he was made clean of the disease.',
+        'He washed in the Abana and in the Pharpar, and his flesh became whole once again.',
+        'He bathed in the pool of Siloam, and his leprosy departed from him at once and for good.',
+        'He plunged into the Jordan seven times, and his flesh came back like that of a boy.',
+        'He called upon the God of Israel from his own house, and he was healed of his malady.'
+      ],
+      answer: 3,
+      why: 'Naaman’s pride nearly lost him the opportunity of being cured, but he eventually did as instructed by Elisha, plunging into the Jordan seven times, and “his flesh came back like the flesh of a little boy and he became clean,” whereupon he became a worshiper of Jehovah (2 Kings 5:14).',
+      scriptures: ['2 Kings 5:14']
+    },
+    {
+      id: 'le-gehazi', topic: 'bible', src: 'it-leprosy',
+      stem: 'Why was Gehazi, the attendant of Elisha, stricken with leprosy?',
+      options: [
+        'Because he refused to open the door to Naaman when he came to see the prophet.',
+        'Because he greedily acquired a gift from Naaman in the name of the prophet of God.',
+        'Because he told the king of Israel about the cure of the Syrian army captain.',
+        'Because he advised Naaman to bathe in the rivers of Damascus instead of the Jordan.',
+        'Because he kept back a part of the offering that Naaman had brought to the prophet.'
+      ],
+      answer: 1,
+      why: 'Elisha’s attendant Gehazi greedily acquired a gift from Naaman in the prophet’s name, thus misrepresenting his master and, in effect, making the undeserved kindness of God a means of material gain; for his misdeed he was stricken with leprosy by God and became “a leper white as snow” (2 Kings 5:20-27).',
+      scriptures: ['2 Kings 5:20-27']
     }
   ];
 
