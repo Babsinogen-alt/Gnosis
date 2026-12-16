@@ -53885,6 +53885,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The Passover kept by the Jews for centuries was one of those things in which the Law provided a shadow of the things to come and pointed to Jesus Christ, “the Lamb of God” (Hebrews 10:1; John 1:29).',
       scriptures: ['Hebrews 10:1', 'John 1:29']
+    },
+    {
+      id: 'pe-meaning', topic: 'bible', src: 'it-pentecost',
+      stem: 'What does the name Pentecost, used in the Christian Greek Scriptures, actually mean?',
+      options: [
+        'It means “Convocation,” because every male had to gather at the sanctuary.',
+        'It means “Weeks of Joy,” because seven weeks of rejoicing followed the Passover.',
+        'It means “Harvest Home,” because it came at the very end of the whole grain harvest of the year.',
+        'It means “Fiftieth [Day],” because the festival fell on the fiftieth day after Nisan 16.',
+        'It means “Firstfruits,” because two loaves of the new wheat were offered then.'
+      ],
+      answer: 3,
+      why: 'Pentecost means “Fiftieth [Day],” since the festival was celebrated on the 50th day from Nisan 16, the day that the barley sheaf was offered (Leviticus 23:15, 16). In the Jewish calendar it falls on Sivan 6.',
+      scriptures: ['Leviticus 23:15, 16']
+    },
+    {
+      id: 'pe-barley-start', topic: 'bible', src: 'it-pentecost',
+      stem: 'From what point did the Israelites begin counting the seven weeks that led to Pentecost?',
+      options: [
+        'From when the sickle was first put to the standing grain of the barley harvest.',
+        'From the new moon of the month of Sivan, when the wheat had fully ripened.',
+        'From the day the people crossed the Jordan and ate the produce of the land.',
+        'From the day the priests blew the trumpets over the offerings at the sanctuary of God.',
+        'From the day the Passover lamb was slaughtered in the houses of the Israelites.'
+      ],
+      answer: 0,
+      why: 'In Deuteronomy 16:9, 10 the instructions are: “From when the sickle is first put to the standing grain you will start to count seven weeks. Then you must celebrate the festival of weeks to Jehovah your God.”',
+      scriptures: ['Deuteronomy 16:9, 10']
+    },
+    {
+      id: 'pe-wheat-time', topic: 'bible', src: 'it-pentecost',
+      stem: 'Where did Pentecost fall in relation to the two grain harvests of the year?',
+      options: [
+        'Between the olive harvest and the grape harvest, in the autumn of the agricultural year.',
+        'Before the barley harvest began and well before the wheat had ripened in the open fields.',
+        'At the very end of the wheat harvest, after all of the grain had been stored away in barns.',
+        'In the middle of the barley harvest, when the sheaves were still standing in the fields.',
+        'After the barley harvest and at the start of the wheat harvest, which ripened later still.'
+      ],
+      answer: 4,
+      why: 'It was after the barley harvest and the beginning of the harvest of wheat, which ripened later than the barley (Exodus 9:31, 32).',
+      scriptures: ['Exodus 9:31, 32']
+    },
+    {
+      id: 'pe-flour', topic: 'bible', src: 'it-pentecost',
+      stem: 'How much fine wheat flour went into the two loaves offered at Pentecost?',
+      options: [
+        'Two omers of fine flour, about 4.4 liters, taken from the firstfruits of the barley harvest.',
+        'One tenth of an ephah, about 2.2 liters, of fine flour baked without leaven.',
+        'Two tenths of an ephah of fine wheat flour, about 4.4 liters, baked with leaven.',
+        'A single omer, about 2.2 liters, of barley meal mixed with oil and with frankincense.',
+        'Three tenths of an ephah, about 6.6 liters, of the very best wheat flour of the whole land.'
+      ],
+      answer: 2,
+      why: 'Two tenths of an ephah of fine wheat flour (4.4 L; 4 dry qt) along with leaven was to be baked into two loaves (Leviticus 23:17).',
+      scriptures: ['Leviticus 23:17']
+    },
+    {
+      id: 'pe-wave', topic: 'bible', src: 'it-pentecost',
+      stem: 'How did the priest present the two loaves and the two male lambs before Jehovah?',
+      options: [
+        'He lifted them overhead and turned three times toward the four corners of the whole earth.',
+        'He waved them to and fro before Jehovah, with his hands beneath the loaves and lambs.',
+        'He laid them on the altar and let the fire of the altar consume them completely.',
+        'He sprinkled the blood of the lambs on the loaves and then placed them on the table.',
+        'He carried them in procession around the altar while the Levites sang the psalms.'
+      ],
+      answer: 1,
+      why: 'The priest waved the loaves and the lambs before Jehovah by putting his hands underneath the loaves and the pieces of the lambs and waving them back and forth, signifying that they were presented before Jehovah (Leviticus 23:18-20).',
+      scriptures: ['Leviticus 23:18-20']
+    },
+    {
+      id: 'pe-communion', topic: 'bible', src: 'it-pentecost',
+      stem: 'What did the communion offering of two male lambs at Pentecost signify for the congregation?',
+      options: [
+        'The gratitude of the people for the rain that had fallen on the fields before the harvest began.',
+        'The promise that the tribe of Levi would receive no inheritance in the land of Canaan.',
+        'The complete dedication of the nation to the wars that it would fight that year.',
+        'The forgiveness of the sins that the people had committed during the barley harvest.',
+        'Peaceful fellowship with Jehovah, since part of the offering was eaten by the priests.'
+      ],
+      answer: 4,
+      why: 'As a communion offering two male lambs were presented, and after the loaves and the lambs were offered, they became the priest’s for him to eat; this offering would also denote peaceful fellowship with Jehovah (Leviticus 23:19, 20).',
+      scriptures: ['Leviticus 23:19, 20']
+    },
+    {
+      id: 'pe-sin', topic: 'bible', src: 'it-pentecost',
+      stem: 'What did the sin offering that accompanied the wave loaves bring home to the Israelites?',
+      options: [
+        'That the harvest was imperfect and had to be atoned for before any of it could be eaten.',
+        'That the land itself was unclean because of the nations that had been driven out.',
+        'That they were sinners and needed to petition God for his mercy and for cleansing.',
+        'That the priests alone were guilty and had to be cleansed before the festival began.',
+        'That the nation had broken the covenant and had to be restored by a new mediator.'
+      ],
+      answer: 2,
+      why: 'At the same time the sin offering reminded the Israelites of sin on their part and was a petition to God for forgiveness and cleansing; a kid of the goats was offered for sin (Numbers 28:30).',
+      scriptures: ['Numbers 28:30']
+    },
+    {
+      id: 'pe-burnt', topic: 'bible', src: 'it-pentecost',
+      stem: 'What did the increased burnt offering at Pentecost express on the part of the people?',
+      options: [
+        'The dedication of the firstborn sons who had been spared on the night of the Passover.',
+        'Sorrow for the sins of the past year and a plea for the rain to continue falling.',
+        'Gratitude for God’s bountifulness and wholeheartedness in the covenant relationship.',
+        'The hope that the coming year would bring a harvest twice as large as the last one.',
+        'A vow that the nation would never again worship the gods of the surrounding nations.'
+      ],
+      answer: 2,
+      why: 'The increased burnt offering served as a practical expression of their gratitude for His bountifulness as well as a symbol of their wholeheartedness in carrying out their covenant relationship with God (Leviticus 23:18).',
+      scriptures: ['Leviticus 23:18']
+    },
+    {
+      id: 'pe-numbers', topic: 'bible', src: 'it-pentecost',
+      stem: 'How does the description of the festival offerings in Numbers differ from the one in Leviticus?',
+      options: [
+        'Numbers omits the wave loaves altogether, while Leviticus describes them in detail.',
+        'Numbers calls for seven rams and two bulls, while Leviticus has seven bulls and a ram.',
+        'Numbers lists two young bulls and one ram, while Leviticus has one bull and two rams.',
+        'Numbers lists fourteen lambs with the loaves, while Leviticus lists only seven lambs.',
+        'Numbers adds two kids of the goats, while Leviticus has only one kid of the goats.'
+      ],
+      answer: 2,
+      why: 'Instead of seven lambs, one young bull, two rams, and one kid of the goats, as at Leviticus 23:18, 19, Numbers 28:27-30 calls for seven lambs, two young bulls, one ram, and one kid of the goats.',
+      scriptures: ['Leviticus 23:18, 19', 'Numbers 28:27-30']
+    },
+    {
+      id: 'pe-josephus', topic: 'bible', src: 'it-pentecost',
+      stem: 'How does Josephus describe the sacrifices offered on the day of Pentecost?',
+      options: [
+        'He describes a single bull and a single ram offered for the whole nation on that day of the festival.',
+        'He first mentions the two lambs, then three calves, two rams, fourteen lambs, and two kids.',
+        'He says the offerings were brought by the high priest alone, without any of the people there.',
+        'He lists seven calves, seven rams, and seventy lambs to match the number of nations.',
+        'He mentions only the two loaves and says nothing at all about the animal sacrifices.'
+      ],
+      answer: 1,
+      why: 'Josephus, in describing the sacrifices on Pentecost day, first mentions the two lambs of the communion offering (Leviticus 23:19), then combines the remaining offerings, enumerating three calves, two rams (evidently a transcriber’s error for three), 14 lambs, and two kids (Jewish Antiquities, III, 253 [x, 6]).',
+      scriptures: ['Leviticus 23:19']
+    },
+    {
+      id: 'pe-dwelling', topic: 'bible', src: 'it-pentecost',
+      stem: 'Why were the Pentecost loaves to be brought “out of your dwelling places”?',
+      options: [
+        'To show that only the firstfruits of each household, not the field, were offered.',
+        'To show they were loaves like those made for daily use, not for holy purposes.',
+        'To show that the feast was to be kept in the home rather than at the sanctuary.',
+        'To show that all the leaven had been taken out of the houses before the festival.',
+        'To show that the loaves had been baked by the priests in the temple chambers.'
+      ],
+      answer: 1,
+      why: 'They were to be “out of your dwelling places,” which meant that they were to be loaves like those made for the daily use of the household and not expressly for holy purposes (Leviticus 23:17).',
+      scriptures: ['Leviticus 23:17']
+    },
+    {
+      id: 'pe-eve', topic: 'bible', src: 'it-pentecost',
+      stem: 'According to rabbinic sources, what did the participants do the day before Pentecost after the exile?',
+      options: [
+        'They brought their tithes to the storehouse and distributed them among the poor ones.',
+        'They remained in their own towns and celebrated the festival in their own houses.',
+        'They sent messengers to the villages to announce that the festival had been postponed.',
+        'They went up to Jerusalem and there prepared everything necessary for its observance.',
+        'They fasted from morning until evening and confessed the sins of the whole nation.'
+      ],
+      answer: 3,
+      why: 'According to rabbinic sources, after the exile the participants in the festival customarily went up to Jerusalem the day previous to its commencement and there prepared everything necessary for its observance (Deuteronomy 16:16).',
+      scriptures: ['Deuteronomy 16:16']
+    },
+    {
+      id: 'pe-trumpets', topic: 'bible', src: 'it-pentecost',
+      stem: 'What announced the approach of the festival day on the evening before Pentecost?',
+      options: [
+        'The blasts of the trumpets, which were sounded over the offerings by the priests.',
+        'The singing of the Levites, who took their places on the steps of the temple court.',
+        'The call of the watchman on the wall, who cried that the new moon had been seen.',
+        'The blowing of the ram’s horn by the high priest from the roof of his own house.',
+        'The opening of the temple gates, which were thrown wide at the close of the day.'
+      ],
+      answer: 0,
+      why: 'In the evening the blasts of the trumpets announced the approach of the festival day (Numbers 10:10).',
+      scriptures: ['Numbers 10:10']
+    },
+    {
+      id: 'pe-gates', topic: 'bible', src: 'it-pentecost',
+      stem: 'When were the gates of the temple opened on the night before Pentecost?',
+      options: [
+        'Only when the high priest had examined every animal that had been brought to him.',
+        'Immediately after midnight, for the priests and for the people bringing sacrifices.',
+        'At the first light of dawn, when the morning glow could be seen over the hills.',
+        'At the time of the evening sacrifice, just before the sun went down behind the city.',
+        'At the third hour of the day, when the regular morning sacrifice was about to begin.'
+      ],
+      answer: 1,
+      why: 'The altar of burnt sacrifice was cleansed, and the gates of the temple were opened immediately after midnight for the priests and for the people who brought the sacrifices (Leviticus 1:4).',
+      scriptures: ['Leviticus 1:4']
+    },
+    {
+      id: 'pe-why-gates', topic: 'bible', src: 'it-pentecost',
+      stem: 'Why did the priests open the temple gates in the middle of the night before Pentecost?',
+      options: [
+        'So that the pilgrims who had arrived late could register for the festival meals.',
+        'So that the crowds could find shelter from the cold night air inside the courts.',
+        'So that the Levites could begin sweeping the temple courts and washing the altar of God.',
+        'So that the people bringing their sacrifices could have them examined by the priests.',
+        'So that the high priest could begin the atonement rituals before the morning came.'
+      ],
+      answer: 3,
+      why: 'The gates were opened so that the people who brought the sacrifices for burnt offerings and for thanksgiving offerings to the court could have them examined by the priests (Leviticus 22:21).',
+      scriptures: ['Leviticus 22:21']
+    },
+    {
+      id: 'pe-edersheim', topic: 'bible', src: 'it-pentecost',
+      stem: 'What did Alfred Edersheim say about the examination of the offerings on the morning of Pentecost?',
+      options: [
+        'It was done the evening before, so that the morning could be given to the sacrifices.',
+        'It was conducted by the Levites, since the priests were too busy with the wave loaves.',
+        'It was limited to the lambs and the rams, since the birds and the flour needed no examination.',
+        'It was a brief ceremony that took no more than a few minutes for each of the many pilgrims.',
+        'It was a busy time until the morning glow extended to Hebron, the signal for the sacrifice.'
+      ],
+      answer: 4,
+      why: 'Alfred Edersheim comments: “Before the morning sacrifice all burnt- and peace-offerings which the people proposed to bring at the feast had to be examined by the officiating priesthood. Great as their number was, it must have been a busy time, till the announcement that the morning glow extended to Hebron put an end to all such preparations” (The Temple, 1874, p. 228). Every offering had to be examined before it was presented (Leviticus 1:3).',
+      scriptures: ['Leviticus 1:3']
+    },
+    {
+      id: 'pe-order', topic: 'bible', src: 'it-pentecost',
+      stem: 'In what order were the sacrifices of Pentecost morning offered at the temple?',
+      options: [
+        'The thank offerings of the people first, then the daily sacrifice, then the loaves.',
+        'The festive sacrifices first, then the wave loaves, then the daily sacrifice.',
+        'The daily morning sacrifice, then the festive sacrifices, then the wave loaves.',
+        'The wave loaves first, then the festive sacrifices, then the daily sacrifice last.',
+        'The daily sacrifice and the wave loaves together, then the festive sacrifices.'
+      ],
+      answer: 2,
+      why: 'After the regular daily morning sacrifice was offered, the festive sacrifices described in Numbers 28:26-30 were brought; afterward came the offering peculiar to Pentecost, the wave loaves with their accompanying sacrifices (Leviticus 23:18-20).',
+      scriptures: ['Numbers 28:26-30', 'Leviticus 23:18-20']
+    },
+    {
+      id: 'pe-divide', topic: 'bible', src: 'it-pentecost',
+      stem: 'After the two loaves were waved before Jehovah, what was done with them?',
+      options: [
+        'The high priest took one, and the second was divided among the officiating priests.',
+        'Both were burned on the altar of burnt offering until only ashes remained of them.',
+        'Both were given back to the man who had brought them, to be eaten with his family.',
+        'One was given to the high priest, and the other was taken home by the Levites.',
+        'One was placed on the table of showbread, and the other was sent to the Roman governor.'
+      ],
+      answer: 0,
+      why: 'After the loaves were waved, one of them was taken by the high priest, and the second was divided among all the officiating priests (Leviticus 23:20).',
+      scriptures: ['Leviticus 23:20']
+    },
+    {
+      id: 'pe-120', topic: 'bible', src: 'it-pentecost',
+      stem: 'On whom was the holy spirit poured out on the day of Pentecost in 33 C.E.?',
+      options: [
+        'On the whole nation of Israel, which had assembled in the temple courts that morning.',
+        'On the elders of the synagogues, who had come from every part of the Roman Empire.',
+        'On the apostles alone, who had been waiting in Galilee for the promised spirit.',
+        'On the 3,000 who were baptized that day, after they had heard the apostle Peter.',
+        'On about 120 disciples who were gathered together in an upper room in Jerusalem.'
+      ],
+      answer: 4,
+      why: 'It was on the day of Pentecost that the holy spirit was poured out by Jesus Christ on the group of about 120 disciples in the upper room at Jerusalem in the year 33 C.E. (Acts 1:13-15).',
+      scriptures: ['Acts 1:13-15']
+    },
+    {
+      id: 'pe-tongues', topic: 'bible', src: 'it-pentecost',
+      stem: 'Why were the disciples given the ability to speak in different tongues at Pentecost?',
+      options: [
+        'So that Jews and proselytes from many lands could hear the magnificent things of God.',
+        'So that the visitors would know the disciples had truly been with Jesus of Nazareth.',
+        'So that the good news could at once be preached in every language of the empire.',
+        'So that the Roman soldiers standing nearby would know that a miracle had occurred.',
+        'So that the apostles could read the Hebrew Scriptures in the languages of the nations.'
+      ],
+      answer: 0,
+      why: 'By this means, the multitudes of Jews and proselytes from all parts of the Roman Empire could hear with intelligibility “the magnificent things of God” (Acts 2:7-11).',
+      scriptures: ['Acts 2:7-11']
+    },
+    {
+      id: 'pe-baptism', topic: 'bible', src: 'it-pentecost',
+      stem: 'What was preached for the first time at Pentecost, as Jesus had commanded?',
+      options: [
+        'Baptism by immersion in the mikveh, as the Jews had practiced for many centuries.',
+        'Baptism of repentance, as John the Baptizer had preached in the wilderness of Judea.',
+        'Baptism in the name of Jesus Christ alone, for the forgiveness of the sins of Israel.',
+        'Baptism in the name of the Father, of the Son, and of the holy spirit, as commanded.',
+        'Baptism of fire, which the prophets had foretold for the day of Jehovah’s anger.'
+      ],
+      answer: 3,
+      why: 'First at this time, by means of Peter, baptism in the name of the Father, Son, and holy spirit was preached, as Jesus had commanded at Matthew 28:19 (Acts 2:38, 39).',
+      scriptures: ['Matthew 28:19', 'Acts 2:38, 39']
+    },
+    {
+      id: 'pe-3000', topic: 'bible', src: 'it-pentecost',
+      stem: 'How many people were added to the congregation on the day of Pentecost?',
+      options: [
+        'About 120 souls, who had been waiting in the upper room for the promised spirit.',
+        'About 5,000 souls, who were counted after the healing of the man at the temple gate.',
+        'About 70 souls, who were appointed as evangelizers to go out to the nations.',
+        'About 3,000 souls, who were baptized after hearing the words of the apostle Peter.',
+        'About 500 souls, who had seen the risen Jesus before he ascended into the heavens.'
+      ],
+      answer: 3,
+      why: 'About 3,000 souls were added to the disciples that day, having been baptized after they heard the words of Peter; with others later, they became God’s new nation (Acts 2:41).',
+      scriptures: ['Acts 2:41']
+    },
+    {
+      id: 'pe-firstfruits-jesus', topic: 'bible', src: 'it-pentecost',
+      stem: 'Who was the very first firstfruits to God, and when was he presented?',
+      options: [
+        'Jesus Christ, resurrected on Nisan 16 of 33 C.E., when the barley sheaves were waved.',
+        'The 120 disciples, anointed on the day of Pentecost in the upper room at Jerusalem that year.',
+        'The two loaves of wheat, waved before Jehovah by the high priest in the temple.',
+        'The 3,000 who were baptized, presented to God by the apostle Peter that same day.',
+        'The nation of Israel, brought into the covenant at Mount Sinai in the third month.'
+      ],
+      answer: 0,
+      why: 'The disciples anointed at Pentecost were not the very first firstfruits to God, for this was Jesus Christ himself, resurrected on Nisan 16 of 33 C.E., when the barley sheaves were waved (1 Corinthians 15:23).',
+      scriptures: ['1 Corinthians 15:23']
+    },
+    {
+      id: 'pe-certain-firstfruits', topic: 'bible', src: 'it-pentecost',
+      stem: 'Why are the disciples anointed at Pentecost called only “certain firstfruits” to God?',
+      options: [
+        'They were the first to be baptized, since no one had been baptized before that day.',
+        'They were the first persons ever to be anointed with holy spirit in all of history.',
+        'They were chosen from among the Gentiles, who were the firstfruits of the nations.',
+        'They were like the firstfruits of the wheat, a second crop, after the barley firstfruits.',
+        'They were a small sample of the great harvest that would be gathered at the end of the age.'
+      ],
+      answer: 3,
+      why: 'Rather than being the first firstfruits, they were like the firstfruits of the wheat, a second crop, “certain firstfruits” to God (James 1:18).',
+      scriptures: ['James 1:18']
+    },
+    {
+      id: 'pe-two-loaves', topic: 'bible', src: 'it-pentecost',
+      stem: 'What may the two loaves of Pentecost indicate about those who become spirit-begotten sons?',
+      options: [
+        'That only two of the apostles would share in the heavenly calling with Jesus Christ.',
+        'That more than one person would be involved, taken from two groups, Jews and Gentiles.',
+        'That the new covenant would last for two periods, before and after the year 70 C.E.',
+        'That the anointed would be divided into two separate classes, one heavenly and one earthly.',
+        'That the firstfruits would be offered on two days, Nisan 16 and Sivan 6 of each year.'
+      ],
+      answer: 1,
+      why: 'The fact that there were two loaves of newly ripened grain presented to Jehovah at Pentecost indicates that more than one person would be involved in the fulfillment; it may also point to two groups, first the natural circumcised Jews and later all the other nations (Ephesians 2:13-18).',
+      scriptures: ['Ephesians 2:13-18']
+    },
+    {
+      id: 'pe-sinai', topic: 'bible', src: 'it-pentecost',
+      stem: 'To what event do the Jews traditionally hold that Pentecost corresponded?',
+      options: [
+        'The return from Babylon, when the second temple was finished and dedicated to God.',
+        'The consecration of Aaron and his sons as priests at the tabernacle in the wilderness.',
+        'The dedication of Solomon’s temple, when the cloud filled the house of Jehovah.',
+        'The anointing of David as king over Israel by the prophet Samuel at Bethlehem.',
+        'The giving of the Law at Mount Sinai, when Israel became a distinguished people.'
+      ],
+      answer: 4,
+      why: 'The Jews traditionally hold that Pentecost corresponded to the time of the giving of the Law at Sinai, when Israel became a distinguished people; it was early in the third month (Sivan) that the Israelites gathered at Sinai (Exodus 19:1).',
+      scriptures: ['Exodus 19:1']
+    },
+    {
+      id: 'pe-mediator', topic: 'bible', src: 'it-pentecost',
+      stem: 'How does the apostle Paul compare the two gatherings, at Sinai and at Pentecost?',
+      options: [
+        'Christians are gathered to a far greater assemblage, a heavenly Mount Zion and city.',
+        'Christians are gathered to a wilderness camp, where they wait for the promised land.',
+        'Christians are gathered to the earthly Jerusalem, where the temple still stood then.',
+        'Christians are gathered to the same mountain where Moses received the Law of God.',
+        'Christians are gathered to the temple courts, where the priests offer the wave loaves.'
+      ],
+      answer: 0,
+      why: 'The apostle Paul draws a comparison from these two events, saying that Christians are gathered to a far greater assemblage at “a Mount Zion and a city of the living God, heavenly Jerusalem,” under new covenant arrangements (Hebrews 12:18-24).',
+      scriptures: ['Hebrews 12:18-24']
+    },
+    {
+      id: 'pe-leaven', topic: 'bible', src: 'it-pentecost',
+      stem: 'Why could Jesus be presented to Jehovah at Pentecost as firstfruits without leaven?',
+      options: [
+        'He had been declared righteous by the Law, having obeyed every one of its commands.',
+        'He had been made without sin by the holy spirit at his baptism in the Jordan River.',
+        'He had been raised on the very day the unleavened bread was offered in the temple.',
+        'He had kept the Passover without leaven, as the Law required of every household.',
+        'He was without leaven, which represents sin, and so was a fitting offering to God.'
+      ],
+      answer: 4,
+      why: 'Jesus was, in a figurative sense, without leaven, which represents sin (Hebrews 7:26).',
+      scriptures: ['Hebrews 7:26']
+    },
+    {
+      id: 'pe-nation', topic: 'bible', src: 'it-pentecost',
+      stem: 'What did the anointed followers of Jesus become as God’s new nation?',
+      options: [
+        'A great crowd that no man could number, standing before the throne of God.',
+        'A congregation of elders, who would judge the twelve tribes of Israel in the kingdom.',
+        'A chosen race, a royal priesthood, a holy nation, a people for special possession.',
+        'A company of prophets, who would declare the day of Jehovah to the nations.',
+        'A remnant according to the flesh, who had kept the Law of Moses from their youth.'
+      ],
+      answer: 2,
+      why: 'They now became God’s new nation, God’s “chosen race, a royal priesthood, a holy nation, a people for special possession” (1 Peter 2:9).',
+      scriptures: ['1 Peter 2:9']
+    },
+    {
+      id: 'pe-high-priest', topic: 'bible', src: 'it-pentecost',
+      stem: 'In what capacity did Jesus present his disciples to Jehovah at Pentecost?',
+      options: [
+        'As the Mediator of the Law covenant, who stood between God and the nation of Israel.',
+        'As the great High Priest, who could present additional sons to his Father Jehovah.',
+        'As the reigning King, who had taken his throne in the midst of all of his enemies.',
+        'As the Prophet greater than Moses, who would speak to the people in the last days.',
+        'As the Judge of the living and the dead, who rewards each one according to works.'
+      ],
+      answer: 1,
+      why: 'At Pentecost, as the great High Priest, Jesus could present to his Father Jehovah additional sons, his footstep followers, who were taken from sinful mankind and who accepted his sacrifice (Hebrews 9:24).',
+      scriptures: ['Hebrews 9:24']
     }
   ];
 
