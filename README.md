@@ -62,10 +62,11 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 
 ## Design
 
-- **Warm, calm surfaces** — cream cards on a soft background, with a colour from the palette for every part of the app.
+- **Warm, calm surfaces** — cream cards on a soft paper background, deeper layered shadows, and an editorial rule beneath every page title.
 - **Times New Roman throughout** — titles, writing, buttons, forms, drop-downs and labels — falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it, so it works offline and looks the same everywhere. Extended letters (Yoruba, Igbo, Hausa and most European languages) and the Naira sign are bundled too.
 - **One consistent icon family** (inline SVG, `js/icons.js`) instead of platform emoji.
 - One warm palette — cream, warm gold, yellow, terracotta and light green — with a colour from the family for every part of the app, in light and dark.
+- **Writing surfaces made to be read** — every note, gem, journal entry and meeting box sits on warm paper with generous padding, 18px serif text and 1.7 line spacing; placeholders are set in italics so your own words stand apart.
 - Large-text mode, keyboard focus rings, reduced-motion support, and print stylesheets.
 - Custom dialogs instead of browser alerts, one-tap Undo after deleting, and a "What's new" note after updates.
 
@@ -77,7 +78,7 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 Gnosis/
 ├── index.html               # App shell, grouped sidebar, mobile tab bar, PIN overlay & PWA metadata
 ├── manifest.webmanifest     # Standalone PWA manifest & app icons
-├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v178) & notification clicks
+├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v179) & notification clicks
 ├── .nojekyll                # Clean static serving on GitHub Pages
 ├── icon-192.png             # App icon (192×192)
 ├── icon-512.png             # High-res app & Apple Touch icon (512×512)
