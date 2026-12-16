@@ -72109,6 +72109,426 @@ const DrillBank = (() => {
       answer: 0,
       why: '“While still alive, they both were hurled into the fiery lake that burns with sulphur. But the rest were killed off with the long sword of the one seated on the horse” (Revelation 19:20). While still “alive,” or still functioning in their united opposition to God’s people, they are cast into “the lake of fire”—not a literal lake, but a symbol of complete, final destruction, a place of no return, where later death and Hades and the Devil himself will be hurled (Revelation 20:10, 14). It is certainly not an inferno of eternal torture, for that very idea is detestable to Jehovah (Jeremiah 19:5; 32:35; 1 John 4:8, 16).',
       scriptures: ['Revelation 19:20', 'Revelation 20:10, 14', '1 John 4:8, 16']
+    },
+    {
+      id: 'god-jv1-sovereignty', topic: 'god', src: 'jv-1',
+      stem: 'On what basis is Jehovah the Universal Sovereign?',
+      options: [
+        'By reason of his Creatorship, his Godship, and his Almightiness, yet he always administers his sovereignty in love',
+        'Since the nations have delegated their royal power to him by a covenant signed in the days of the kings',
+        'Because his name was written first upon the scroll of life from the founding of the world itself',
+        'Because he was the first of the gods to emerge from the cosmic waters of the deep at the very beginning of all creation',
+        'As the reward for defeating the rebel serpent in single combat in the garden of Eden long ago'
+      ],
+      answer: 0,
+      why: 'He is the Universal Sovereign by reason of his Creatorship, his Godship, and his Almightiness (Genesis 17:1; Exodus 6:3; Revelation 4:11). He thus has rightful domination over everything in heaven and on earth (1 Chronicles 29:12, ftn.), but he always administers his sovereignty in love (compare Jeremiah 9:24). What does he ask in return from his intelligent creatures? That they love him and show appreciation for his sovereignty (Psalm 84:10).',
+      scriptures: ['Genesis 17:1', 'Revelation 4:11', 'Psalm 84:10']
+    },
+    {
+      id: 'bible-jv1-tree', topic: 'bible', src: 'jv-1',
+      stem: 'What did the tree of the knowledge of good and bad symbolize?',
+      options: [
+        'The knowledge of good and bad that all humans would eventually acquire through experience and old age',
+        'The standard of perfect obedience that no imperfect descendant of Adam and Eve could ever hope to reach',
+        'The dividing line between the seed of the woman and the seed of the serpent that would bruise a head',
+        'God’s right to determine for humans what is good and what is bad, testing man’s respect for his sovereignty',
+        'The angelic arrangement by which the cherubs guarded the way to the tree of life in Eden’s garden center of old'
+      ],
+      answer: 3,
+      why: 'It was a literal tree, but God employed it for a symbolic purpose. Because he called it “the tree of the knowledge of good and bad” and commanded the first human pair not to eat of it, the tree fittingly symbolized God’s right to determine for humans what is “good” (pleasing to God) and what is “bad” (displeasing to God). The presence of this tree thus tested man’s respect for God’s sovereignty. Sadly, the first human pair disobeyed and ate of the forbidden fruit (Genesis 2:16, 17; Genesis 3:1-6).',
+      scriptures: ['Genesis 2:16, 17', 'Genesis 3:1-6']
+    },
+    {
+      id: 'life-jv1-freewill', topic: 'life', src: 'jv-1',
+      stem: 'Why did Adam and Eve’s eating of the fruit constitute rebellion against Jehovah’s sovereignty?',
+      options: [
+        'They attempted to clothe themselves with garments of skin that only Jehovah himself could provide for them',
+        'They placed their judgment above God’s, abusing the gift of free will bounded by the rule of God’s laws',
+        'They listened to the voice of their wife rather than to the commandment that Jehovah had given to the man',
+        'They sought to build a city and a tower with bricks and bitumen in defiance of the divine command',
+        'They followed the serpent’s advice to hide from Jehovah among the trees of the garden in that very day'
+      ],
+      answer: 1,
+      why: 'When Jehovah created the first human pair he gave them a remarkable gift—free will, complemented by mental abilities including perception, reason, and judgment (Hebrews 5:14). They were not mindless robots, nor animals acting on instinct; their freedom was relative, subject to the rule of God’s laws (compare Jeremiah 10:23, 24). Adam and Eve chose to eat of the forbidden fruit, and by eating they placed their judgment above God’s, indicating that they wanted to judge for themselves what is good and what is bad (Genesis 3:22; Revelation 12:9).',
+      scriptures: ['Hebrews 5:14', 'Genesis 3:22', 'Revelation 12:9']
+    },
+    {
+      id: 'spirit-jv1-job', topic: 'spirit', src: 'jv-1',
+      stem: 'What second issue did Satan raise about 24 centuries later in connection with Job?',
+      options: [
+        'Can humans under test be faithful to God? Satan charged that Job served God only for selfish advantage',
+        'If Jehovah’s servants would continue to worship him if the sacred services of the temple were stopped',
+        'Whether a perfect man would retain his loyalty to God even if all his material blessings were removed in one day',
+        'Whether Jehovah would protect his servants if the limit of their endurance were to be tested severely',
+        'If any man could be more righteous than Job in uprightness of heart, integrity, and fear of God alone'
+      ],
+      answer: 0,
+      why: 'The rebellion in Eden raised the issue: Can humans under test be faithful to God? This issue was put in clear focus 24 centuries later in connection with faithful Job. Satan challenged Jehovah to His face, saying: “Is it for nothing that Job has feared God?” and “Skin in behalf of skin, and everything that a man has he will give in behalf of his soul” (Job 1:8-11; Job 2:4). Intimating that Job’s uprightness was motivated by self-interest, Satan was really claiming that he could turn any servant of God away from Him—all of God’s servants were thus indirectly challenged regarding their integrity and loyalty to His sovereignty.',
+      scriptures: ['Job 1:8-11', 'Job 2:4']
+    },
+    {
+      id: 'worship-jv1-meaning', topic: 'worship', src: 'jv-1',
+      stem: 'What do the original-language words for “witness” reveal about the role?',
+      options: [
+        'A witness pours out libations at the sacred altar and offers up incense in behalf of the congregation he represents',
+        'A witness observes the affairs of others and reports them accurately to the scribes stationed at the gate',
+        'A witness quietly keeps silent about his knowledge until the proper time arrives for him to speak publicly',
+        'A witness emphatically affirms his testimony repeatedly and forcefully, at home in the language of the court',
+        'A witness is one who carries the sacred scrolls of the law and reads them before the people on the sabbath'
+      ],
+      answer: 3,
+      why: 'In the Hebrew Scriptures the noun rendered “witness” (ʽedh) is derived from a verb (ʽudh) meaning “return” or “repeat, do again”—“A witness is one, who by reiteration, emphatically affirms his testimony,” at home in the language of the court. In the Christian Scriptures the Greek words marʹtys and bear witness (mar·ty·reʹo) also had a legal connotation, making known facts or proclaiming convictions of which one is convinced (Hebrews 12:1). By the second century C.E., marʹtys—source of our word “martyr”—came to mean one willing to seal his witness by death: they were not called witnesses because they died; they died because they were loyal witnesses.',
+      scriptures: ['Hebrews 12:1']
+    },
+    {
+      id: 'bible-jv1-abel', topic: 'bible', src: 'jv-1',
+      stem: 'Why was Abel’s sacrifice of greater worth than Cain’s?',
+      options: [
+        'He made the right offering with the right motive and backed it up by right works, giving a blood sacrifice',
+        'He waited patiently for the appointed time of the new moon to offer his gift before the sacred veil',
+        'He gave a tenth of all his increase, acknowledging that everything belonged to Jehovah his Creator',
+        'He offered the firstlings of his flock on an altar that he built at the east of the garden of Eden',
+        'He brought the fat portions of his offering while Cain brought only the fruit of the ground to Jehovah in the field'
+      ],
+      answer: 0,
+      why: 'At Hebrews 11:4 Paul identifies Abel as the first witness of Jehovah: “By faith Abel offered God a sacrifice of greater worth than Cain.” Abel made the right offering with the right motive and backed it up by right works. As his gift he gave a blood sacrifice representing the life of the firstlings of his flock, whereas Cain offered lifeless produce—and Cain’s sacrifice lacked the motivation of faith that made Abel’s offering acceptable (Genesis 4:3, 4; 4:6-8; 1 John 3:11, 12). By his faithful course Abel demonstrated that a man can be faithful to God to the point of sealing his testimony by death.',
+      scriptures: ['Hebrews 11:4', 'Genesis 4:3, 4', '1 John 3:11, 12']
+    },
+    {
+      id: 'life-jv1-eno', topic: 'life', src: 'jv-1',
+      stem: 'How did Enoch serve as a witness of Jehovah?',
+      options: [
+        'He instructed his sons in the statutes and the judgments of Jehovah in writing before the flood came',
+        'He built an altar of stones and called upon the name of Jehovah in the land of the beginning of his dwelling',
+        'He walked with God and proclaimed the future destruction of the ungodly, and Jehovah took him away',
+        'He divided the land among his sons and set boundaries for the peoples according to the gods',
+        'He planted a vineyard, drank of the wine, and uncovered himself in the midst of the camp of his sons'
+      ],
+      answer: 2,
+      why: 'About five centuries after Abel’s death, Enoch began “walking with God,” pursuing a course in harmony with Jehovah’s standards of good and bad (Genesis 5:24). Rejection of God’s sovereignty had led to a proliferation of ungodly practices, and Enoch was convinced that the Supreme Sovereign would act against ungodly persons—God’s spirit moved him to proclaim their future destruction (Jude 14, 15). Enoch remained a faithful witness even to death, for Jehovah “took him,” apparently sparing him a violent death at the hands of his enemies (Hebrews 11:5).',
+      scriptures: ['Genesis 5:24', 'Jude 14, 15', 'Hebrews 11:5']
+    },
+    {
+      id: 'kingdom-jv1-pharaoh', topic: 'kingdom', src: 'jv-1',
+      stem: 'What issue did Pharaoh’s reply to Moses and Aaron raise before the gods of Egypt?',
+      options: [
+        'The issue of the sabbath—Which day should be kept sacred?—that Jehovah settled by giving manna for forty years',
+        'The issue of the land—Who would inherit the promise?—that Jehovah settled by dividing it among the tribes',
+        'The issue of the covenant—Who would keep the Law?—that Jehovah settled at the base of Mount Horeb in fire',
+        'The issue of godship—Who is the true God?—which Jehovah settled by ten plagues and deliverance at the Red Sea',
+        'The issue of the priesthood—Who would minister at the altar?—that Jehovah settled by choosing the Levites'
+      ],
+      answer: 3,
+      why: 'Moses and Aaron appeared before Pharaoh delivering Jehovah’s ultimatum: “Send my people away.” Proud Pharaoh replied: “Who is Jehovah, so that I should obey his voice to send Israel away? I do not know Jehovah at all and, what is more, I am not going to send Israel away” (Exodus 5:1, 2). By that disdainful response, Pharaoh, believed to be a living god himself, refused to recognize Jehovah’s Godship. Jehovah then sent ten plagues, each announced by Moses and Aaron, to demonstrate his dominion over earth’s elements and creatures as well as his supremacy over Egypt’s gods (Exodus 9:13-16; Exodus 12:12), bringing Israel out by “a strong hand” (Exodus 13:9).',
+      scriptures: ['Exodus 5:1, 2', 'Exodus 9:13-16', 'Exodus 12:12']
+    },
+    {
+      id: 'worship-jv1-witnesses', topic: 'worship', src: 'jv-1',
+      stem: 'What responsibility did Jehovah lay upon Israel through the prophet Isaiah?',
+      options: [
+        'To keep the sabbath as an everlasting sign between him and the sons of Israel throughout their generations',
+        'To build a temple in Jerusalem that would be a house of prayer for all the nations and peoples of the earth forevermore',
+        'To send scribes and wise men to the nations to translate the Law into the languages of the peoples',
+        'To be his witnesses who could proclaim with conviction that he is the Great Deliverer and the God of true prophecy',
+        'To offer up sacrifices of thanksgiving daily in behalf of the kings who sat upon the thrones of the earth'
+      ],
+      answer: 3,
+      why: 'Jehovah made clear to Israel their responsibility in settling the question, Who is the true God? He said: “You are my witnesses, . . . even my servant whom I have chosen, in order that you may know and have faith in me, and that you may understand that I am the same One. Before me there was no God formed, and after me there continued to be none. I—I am Jehovah, and besides me there is no savior. . . . So you are my witnesses, . . . and I am God” (Isaiah 43:10-12). On the basis of their past experiences they could proclaim with conviction that Jehovah is the Great Deliverer of his people and the God of true prophecy.',
+      scriptures: ['Isaiah 43:10-12']
+    },
+    {
+      id: 'jesus-jv1-seed', topic: 'jesus', src: 'jv-1',
+      stem: 'Why did Jehovah purpose for a spirit son to come to the earth as the promised “seed”?',
+      options: [
+        'To take up the throne of David in Jerusalem and restore the kingdom to Israel in the last days of the age',
+        'To settle perfectly the question of integrity under test, then act as the great vindicator who destroys the wicked',
+        'To serve as a high priest who would offer up a single sacrifice for the sins of the people once for all time forever',
+        'To lead the sons of Israel into the land of promise and divide the inheritance among them by lot forever',
+        'To become a king and lawgiver who would write the new covenant upon the hearts of all the nations of earth'
+      ],
+      answer: 1,
+      why: 'Since an angel had rebelled in Eden, the question of integrity to God’s sovereignty reached up to involve God’s heavenly creatures. Jehovah purposed for a spirit son to come to the earth, where Satan would have full opportunity to put him to the test. This son would settle, in a perfect way, the question: Will anyone be faithful to God under whatever trial may be brought against him? Having proved his loyalty, he would be empowered as Jehovah’s great vindicator, who would destroy the wicked and fully accomplish God’s original purpose regarding the earth (Genesis 3:15). Through the Hebrew prophets Jehovah provided many details about that Messianic “seed,” down to the very time he would appear (Daniel 9:24-27; Micah 5:2).',
+      scriptures: ['Genesis 3:15', 'Daniel 9:24-27', 'Micah 5:2']
+    },
+    {
+      id: 'jesus-jv2-assignment', topic: 'jesus', src: 'jv-2',
+      stem: 'Whom did Jehovah select to serve as his royal “seed” and witness on earth?',
+      options: [
+        'The great prince who stands up in behalf of the people of God and leads them to everlasting life itself',
+        'The loyal one of the sons of God who appeared among the sons of God in the assembly of Job’s day',
+        'The angel Gabriel, who was granted the privilege of announcing the birth of the anointed one to mankind',
+        'The mighty angel Michael, who had stood up in behalf of the sons of Daniel’s people in the time of distress',
+        'His Firstborn, his only-begotten Son, Jesus, who was most anxious to clear Jehovah’s name of reproach'
+      ],
+      answer: 4,
+      why: 'Out of all of his millions of spirit sons, whom did Jehovah select for this assignment? All of them had witnessed what happened in Eden and were aware of the universal issues, but who was the most anxious to serve in clearing Jehovah’s name and vindicating his sovereignty? Who could provide the most conclusive answer to Satan’s challenge that no one would maintain integrity to God’s sovereignty under test? The one Jehovah selected was his Firstborn, his only-begotten Son, Jesus (John 3:16; Colossians 1:15). Jesus eagerly and humbly accepted this assignment, although it meant leaving the heavenly home he had shared with his Father longer than anyone else.',
+      scriptures: ['John 3:16', 'Colossians 1:15']
+    },
+    {
+      id: 'jesus-jv2-birth', topic: 'jesus', src: 'jv-2',
+      stem: 'How was Jesus’ birth on earth made possible?',
+      options: [
+        'He was born of a woman in the usual way but with his memories of heaven preserved intact from his birth',
+        'He emptied himself of his divine nature and took the form of a man born of the seed of King David’s line',
+        'The archangel Gabriel blew the breath of life into the infant as he lay in the manger of Bethlehem’s town',
+        'Jehovah created a new body for him in the womb of Mary without any transfer whatsoever of life from the heavens above',
+        'Holy spirit transferred his life from heaven to the womb of the Jewish virgin Mary in early autumn of 2 B.C.E.'
+      ],
+      answer: 4,
+      why: 'His birth on earth, in early autumn of the year 2 B.C.E., was made possible by holy spirit—by means of which Jehovah transferred Jesus’ life from heaven to the womb of the Jewish virgin Mary (Matthew 1:18; Luke 1:26-38). Jesus was thus born into the nation of Israel (Galatians 4:4), the nation to which Jehovah by the prophet Isaiah had said: “You are my witnesses” (Isaiah 43:10).',
+      scriptures: ['Matthew 1:18', 'Luke 1:26-38', 'Galatians 4:4']
+    },
+    {
+      id: 'jesus-jv2-anointed', topic: 'jesus', src: 'jv-2',
+      stem: 'When and how was Jesus anointed for his witness work?',
+      options: [
+        'At his baptism in the Jordan River in 29 C.E., when Jehovah anointed him with holy spirit to proclaim goodwill',
+        'At his baptism, when a voice from heaven declared that this was his beloved son in whom he was well pleased',
+        'At his resurrection, when Jehovah exalted him to a superior position and gave him a name above every name',
+        'At his birth in Bethlehem, when the angels announced that he had been born King of the Jews in the land',
+        'On the night of the last Passover, when he instituted the memorial of his death before his disciples there in the upper room'
+      ],
+      answer: 0,
+      why: 'At Jesus’ baptism in the Jordan River in 29 C.E., Jehovah anointed him with holy spirit (Matthew 3:16). Thus Jesus was empowered, as he later testified, to “proclaim the year of goodwill on the part of Jehovah” (Isaiah 61:1, 2; Luke 4:16-19). He faithfully carried out his assignment and became Jehovah’s greatest witness ever on earth—with every right the apostle John calls him “the Faithful Witness” (Revelation 1:5), and the glorified Jesus calls himself “the Amen” and “the faithful and true witness” (Revelation 3:14).',
+      scriptures: ['Matthew 3:16', 'Isaiah 61:1, 2', 'Revelation 1:5']
+    },
+    {
+      id: 'bible-jv2-truth', topic: 'bible', src: 'jv-2',
+      stem: 'To what truth did Jesus bear witness, and how did he confirm it?',
+      options: [
+        'The truth of the Law of Moses, which he copied out longhand for the synagogues of Palestine during his ministry',
+        'The truth of the sacredness of the sabbath, which he kept faithfully from childhood in the synagogue itself',
+        'God’s truth—his eternal purposes—declaring and living it so that all prophetic promises became Yes by him',
+        'The truth of the resurrection hope, which he demonstrated by raising three persons from the dead in his day',
+        'The truth of the heavenly temple arrangement, which he served as a priest after the order of Melchizedek'
+      ],
+      answer: 2,
+      why: 'When on trial before Pilate, Jesus stated: “For this I have been born, and for this I have come into the world, that I should bear witness to the truth” (John 18:37). It was God’s truth, the revelation of Jehovah’s eternal purposes (John 18:33-36). “I am the truth,” Jesus said (John 14:6)—he lived in such a way as to fulfill God’s truth, completing in his earthly life course all the things prophesied about him. For this reason Paul could say: “No matter how many the promises of God are, they have become Yes by means of him” (2 Corinthians 1:20; Revelation 3:14).',
+      scriptures: ['John 18:37', 'John 14:6', '2 Corinthians 1:20']
+    },
+    {
+      id: 'worship-jv2-manifest', topic: 'worship', src: 'jv-2',
+      stem: 'In what sense did Jesus make his Father’s name known to his disciples?',
+      options: [
+        'By giving each of his apostles a seal bearing the name as a pledge of their inheritance in the heavenly kingdom',
+        'By commanding them to repeat the name aloud each day at the hour of prayer in the courtyards of the temple',
+        'Not just by using it, but by revealing the Person behind it—his purposes, activities, and qualities—to them',
+        'By writing the name in large letters upon the walls of the synagogues where he taught on the sabbath days',
+        'By translating the name from the Hebrew scrolls into Greek for the first time in the history of the world'
+      ],
+      answer: 2,
+      why: 'Jesus taught his followers to pray: “Our Father in the heavens, let your name be sanctified” (Matthew 6:9). On the final night he said: “I have made your name manifest to the men you gave me out of the world” (John 17:6, 26)—in fact, this was his primary purpose in coming to earth. In Bible times names were not mere labels: “The name of God in the New Testament is used for all those qualities which to his worshippers are summed up in that name, and by which God makes himself known to men.” As the one who had been in the bosom position with the Father, Jesus could explain the Father in a way that no one else could (John 1:18), and his disciples could ‘see’ the Father in the Son (John 14:9).',
+      scriptures: ['Matthew 6:9', 'John 17:6', 'John 1:18']
+    },
+    {
+      id: 'kingdom-jv2-kingdom', topic: 'kingdom', src: 'jv-2',
+      stem: 'How did Jesus make the Kingdom of God the theme of his preaching?',
+      options: [
+        'He wrote letters to the congregations of Asia setting out the Kingdom as the only hope for mankind in the end',
+        'He appointed twelve judges to sit upon thrones and foretell the Kingdom in the villages of Israel each sabbath',
+        'He built a temple in Jerusalem where the Kingdom truths would be taught to all who entered through its gates of worship',
+        'He offered himself to the high priest as the king who would rule only in the unseen realm beyond the veil',
+        'He proclaimed it personally throughout Palestine and trained his disciples to be proclaimers of the Kingdom as well'
+      ],
+      answer: 4,
+      why: '“I must declare the good news of the kingdom of God, because for this I was sent forth,” Jesus emphatically said (Luke 4:43). He proclaimed that heavenly Kingdom throughout Palestine, covering hundreds of miles on foot, preaching wherever there were people who would listen. But Jesus knew that there was a limit to the area he could cover, so with a view to covering the world field he trained and sent out his disciples to be proclaimers of the Kingdom (Matthew 10:5-7; Luke 10:1, 8, 9). By sharing wholeheartedly in proclaiming it, Jesus upheld Jehovah’s rightful sovereignty (Matthew 4:17).',
+      scriptures: ['Luke 4:43', 'Matthew 10:5-7', 'Matthew 4:17']
+    },
+    {
+      id: 'life-jv2-5000', topic: 'life', src: 'jv-2',
+      stem: 'What did Jesus do when a group of Jews wanted to make him an earthly king after he fed them?',
+      options: [
+        'He commanded his disciples to distribute the leftover fragments among the poor of the neighboring towns',
+        'He withdrew again into the mountain all alone, refusing to let anything sidetrack his Kingdom assignment',
+        'He departed from the region and crossed over by boat to the other side to escape their rising expectations',
+        'He ordered the crowd to sit down in fifties upon the green grass and gave thanks to his Father once more',
+        'He accepted the crown they offered and rode into the city upon a donkey fulfilling the words of the prophet'
+      ],
+      answer: 1,
+      why: 'After he miraculously fed about 5,000 men—perhaps well over 10,000 people counting also women and children—a group of Jews wanted to seize him and make him an earthly king. What did Jesus do? He “withdrew again into the mountain all alone” (John 6:1-15; compare Luke 19:11, 12). Although he performed many miracles of healing, Jesus was not primarily known as the Miracle Worker but was recognized by believers and unbelievers alike as “Teacher” (Matthew 8:19). He did not get so wrapped up in things bringing short-term relief that he neglected his God-given assignment of pointing people to the lasting solution—God’s Kingdom.',
+      scriptures: ['John 6:1-15', 'Matthew 8:19']
+    },
+    {
+      id: 'life-jv2-integrity', topic: 'life', src: 'jv-2',
+      stem: 'How did Jesus answer Satan’s temptations, and what did this prove?',
+      options: [
+        'You must not put Jehovah your God to the test, for man must live on bread alone and not on every word he hears',
+        'It is written that you must love Jehovah your God with your whole heart and with your whole soul and mind',
+        'Away with you, adversary, for the ruler of this world has been cast out and has no place in my kingdom at all',
+        'Begone, Satan, for it is written that the angels will carry you in their hands so you will not stumble anywhere on the stones',
+        'It is Jehovah your God you must worship and to him alone you must render sacred service—proving any human can stay loyal'
+      ],
+      answer: 4,
+      why: 'Shortly after Jesus’ baptism and anointing, Satan tempted him to display selfishness, to elevate himself, and finally to reject his Father’s sovereignty. But Jesus’ unequivocal statement to Satan, “It is Jehovah your God you must worship, and it is to him alone you must render sacred service,” showed where he stood on the issues—how unlike Adam (Matthew 4:1-10). Jesus thereby proved Satan a monstrous liar, completely settling the question: Will anyone maintain integrity to God’s sovereignty if Satan is allowed to put him to the test? His course appointed for him meant suffering and death, and “when he found himself in fashion as a man, he humbled himself and became obedient as far as death, yes, death on a torture stake” (Philippians 2:7, 8).',
+      scriptures: ['Matthew 4:1-10', 'Philippians 2:7, 8']
+    },
+    {
+      id: 'kingdom-jv2-ransom', topic: 'kingdom', src: 'jv-2',
+      stem: 'What did Jesus accomplish by his death, and how was his witness confirmed afterward?',
+      options: [
+        'He purchased the land of Israel for his people so that they might inherit the promise of the fathers of old forever',
+        'He conquered the last enemy by descending to the abyss and preaching to the spirits held there in prison',
+        'He offered up a final sin offering at the temple veil so that the high priest alone could enter once a year for them',
+        'He sanctified the sabbath once for all time by resting in the tomb and showing that the law had been fulfilled',
+        'He gave his soul a ransom for many, opening the way for forgiveness and eternal life—and was raised the third day'
+      ],
+      answer: 4,
+      why: 'By his death on the torture stake, Jesus gave “his soul a ransom in exchange for many” (Matthew 20:28; Mark 10:45). His perfect human life had sacrificial value—not only making forgiveness of sins possible but also opening the opportunity for eternal life on a paradise earth (Luke 23:43; Acts 13:38, 39; Revelation 21:3, 4). Jehovah proved his love for and approval of Jesus as “the Faithful Witness” by raising him from the dead on the third day, confirming that the witness Jesus had given pertaining to the Kingdom was true (Acts 17:31). After 40 days of appearances Jesus ascended to heaven (Acts 1:1-3, 9).',
+      scriptures: ['Matthew 20:28', 'Acts 13:38, 39', 'Acts 17:31']
+    },
+    {
+      id: 'bible-jv2-sign', topic: 'bible', src: 'jv-2',
+      stem: 'What sign did Jesus give so his followers could discern his presence and the conclusion of the system of things?',
+      options: [
+        'A sign of the Son of man coming in the clouds of heaven with power and great glory visible to every eye on earth',
+        'The sign of the great crowd standing before the throne with palm branches drawn out of the great tribulation',
+        'A composite sign of wars, earthquakes, food shortages, pestilences, lawlessness, and the Kingdom preached worldwide',
+        'The sign of Jonah the prophet, which is the only sign that would be given to this wicked and adulterous generation',
+        'A sign in the sun, the moon, and the stars that would be seen by all the peoples of the earth in that very generation'
+      ],
+      answer: 2,
+      why: 'Jesus indicated that the establishment of the Messianic Kingdom would be in the far distant future, and that event would mark the start of his “presence and of the conclusion of the system of things” (Matthew 24:3). How could his followers discern when these things would occur? Jesus gave them a “sign”—a composite sign made up of many evidences, including wars, earthquakes, food shortages, pestilences, and an increasing of lawlessness. A significant part of that sign would also be that the good news of the Kingdom would be preached throughout the inhabited earth as a witness to all nations. All the features of that remarkable sign can be observed in our day (Matthew 24:3-14).',
+      scriptures: ['Matthew 24:3', 'Matthew 24:3-14']
+    },
+    {
+      id: 'bible-jv3-commission', topic: 'bible', src: 'jv-3',
+      stem: 'What did Jesus mean when he commanded his disciples to be “witnesses of me”?',
+      options: [
+        'They were to bear witness of themselves, telling all they had personally done in the course of their ministry',
+        'They were to be witnesses of both Jehovah and Jesus, bearing witness to Jesus with Jehovah’s glory in view',
+        'They were to witness concerning the sacred writings of the Hebrew Scriptures and nothing beyond those scrolls',
+        'They were to witness only concerning his death and resurrection and say nothing about the God who sent him',
+        'They were to testify of the angels that had ministered to them and of the heavenly kingdom they had seen'
+      ],
+      answer: 1,
+      why: '“You will be witnesses of me . . . to the most distant part of the earth” (Acts 1:8). With those parting words Jesus commissioned his disciples—but witnesses of whom? “Witnesses of me,” said Jesus. Does this mean they were not to be witnesses of Jehovah? Far from it! Jesus’ disciples were given an unprecedented privilege—that of being witnesses of both Jehovah and Jesus. As faithful Jews they were already witnesses of Jehovah (Isaiah 43:10-12), but now they were to witness also concerning Jesus’ vital role in sanctifying Jehovah’s name by means of His Messianic Kingdom. Their thus bearing witness to Jesus was with Jehovah’s glory in view (Philippians 2:9-11).',
+      scriptures: ['Acts 1:8', 'Isaiah 43:10-12', 'Philippians 2:9-11']
+    },
+    {
+      id: 'org-jv3-disciples', topic: 'org', src: 'jv-3',
+      stem: 'What was involved in Jesus’ command to “go and make disciples of people of all the nations”?',
+      options: [
+        'Circumcising them in the flesh according to the law of Moses before they could be baptized in the name of the Father',
+        'Appointing them as judges of the twelve tribes of Israel to sit upon thrones in the regeneration of the world',
+        'Gathering them into one physical location where they would dwell together and hold all things in common daily',
+        'Teaching them to observe all he commanded—including preaching—so they become adherents whose whole life is shaped',
+        'Sealing them with the holy spirit immediately upon their expressing belief, without any further teaching required'
+      ],
+      answer: 3,
+      why: 'After Jesus’ resurrection he outlined the responsibility: “Go therefore and make disciples of people of all the nations, baptizing them in the name of the Father and of the Son and of the holy spirit, teaching them to observe all the things I have commanded you” (Matthew 28:19, 20). Going to all nations was a new command, especially challenging for Jewish believers (compare Acts 10:9-16, 28). “Make disciples”—the Greek word ma·the·tesʹ “implies the existence of a personal attachment which shapes the whole life of the one described.” A disciple accepts Jesus’ authority not just inwardly by believing but outwardly by obeying, including his command to preach the good news of the Kingdom (Matthew 24:14). Only those who accept the teaching and become genuine disciples get baptized.',
+      scriptures: ['Matthew 28:19, 20', 'Matthew 24:14']
+    },
+    {
+      id: 'kingdom-jv3-pentecost', topic: 'kingdom', src: 'jv-3',
+      stem: 'When and how did the extensive disciple-making work get under way?',
+      options: [
+        'On Pentecost 33 C.E., when holy spirit was poured out and Peter bore thorough witness to thousands gathered there',
+        'On the day of the Passover in 33 C.E., when the disciples first broke bread together in the upper room in Jerusalem',
+        'On the day of the ascension, when the disciples returned to Jerusalem with great joy and went to the temple daily',
+        'In the third year of the ministry, when Jesus sent out seventy others in pairs to announce the Kingdom at hand',
+        'Forty days after the resurrection, when Jesus opened up their minds to understand the things written in the Law'
+      ],
+      answer: 0,
+      why: 'Jesus returned to the heavenly courts of his Father (Acts 1:9-11). Ten days later, on the day of Pentecost 33 C.E., the extensive disciple-making work got under way. Jesus poured out the promised holy spirit upon his waiting disciples (Acts 2:1-4), filling them with zeal to preach about the resurrected Christ and his future return with Kingdom power. Those first-century disciples started their testifying right there in Jerusalem (Acts 1:8), and taking the lead at the festival the apostle Peter “bore thorough witness” to thousands of Jewish celebrators from many nations (Acts 2:5-11, 40). Soon the number of believing men alone was about 5,000 (Acts 4:4).',
+      scriptures: ['Acts 2:1-4', 'Acts 2:5-11, 40', 'Acts 4:4']
+    },
+    {
+      id: 'life-jv3-spread', topic: 'life', src: 'jv-3',
+      stem: 'How rapidly did the good news spread among the nations in the first century?',
+      options: [
+        'Immediately at Pentecost, so that by 40 C.E. it had reached the ends of the earth in every direction itself',
+        'Only after the destruction of Jerusalem when the refugees carried the message to distant lands',
+        'By the hand of the twelve apostles alone, who each covered one region of the known world in his lifetime',
+        'At a slow and steady pace, so that by the end of the second century it had reached but a single province',
+        'Starting in 36 C.E. with Cornelius, by about 60 C.E. it had been preached in all creation under heaven'
+      ],
+      answer: 4,
+      why: 'Starting in 36 C.E., with the conversion of Cornelius, an uncircumcised Gentile, the good news began to spread to non-Jewish people of all nations (Acts, chapter 10). Philip had already declared “the good news of the kingdom of God and of the name of Jesus Christ” to the Samaritans (Acts 8:12). In fact, so rapidly did it spread that by about 60 C.E. the apostle Paul could say that the good news had been “preached in all creation that is under heaven” (Colossians 1:23). By the end of the first century, Jesus’ faithful followers had made disciples throughout the Roman Empire—in Asia, Europe, and Africa.',
+      scriptures: ['Acts 8:12', 'Colossians 1:23']
+    },
+    {
+      id: 'org-jv3-leader', topic: 'org', src: 'jv-3',
+      stem: 'What kept the expanding first-century congregation from becoming a loose association of independents?',
+      options: [
+        'They were governed by the twelve tribes of Israel, each congregation corresponding to a tribe of the nation',
+        'They followed the Law covenant in full, offering sacrifices at one altar until the high priest declared peace',
+        'They were united under one Leader, Christ, and directed by a visible governing body of apostles and older men',
+        'They all worshipped at one temple in Jerusalem and traveled there three times a year for the festivals themselves',
+        'They were ruled by the older men of the Sanhedrin, who decided all matters of doctrine and organizational life'
+      ],
+      answer: 2,
+      why: 'From the beginning, Jesus Christ was the appointed Lord and Head of the congregation, recognized as such by all the congregations (Acts 2:34-36; Ephesians 1:22). From the heavens Christ actively directed the affairs of his congregation on earth by means of holy spirit and angels put at his disposal (Acts 2:33; 1 Peter 3:22). Christ also had a visible governing body at his disposal—first the faithful apostles, later including other older men of the Jerusalem congregation as well as the apostle Paul. Each congregation recognized the authority of this central body and looked to it for direction when organizational or doctrinal issues arose (Acts 15:1-31). “The congregations continued to be made firm in the faith and to increase in number from day to day” (Acts 16:4, 5).',
+      scriptures: ['Acts 2:34-36', 'Ephesians 1:22', 'Acts 15:1-31']
+    },
+    {
+      id: 'org-jv3-overseers', topic: 'org', src: 'jv-3',
+      stem: 'How were overseers and ministerial servants appointed in the first-century congregation?',
+      options: [
+        'By lot cast before the altar, in the same manner as the choice was made between Matthias and Barsabbas',
+        'By the high priest in Jerusalem after the candidates had passed an examination in the law and the prophets',
+        'By each individual congregation voting among its members to select the men best suited for the responsibilities of the flock',
+        'By the governing body under holy spirit, using spiritual qualifications for all congregations, not local standards',
+        'By the apostles alone, who laid their hands upon the candidates in a public ceremony at the temple itself'
+      ],
+      answer: 3,
+      why: 'The governing body, under the direction of holy spirit, supervised the appointment of overseers and assistants, ministerial servants, to care for each congregation. These were men who met spiritual qualifications that applied in all the congregations, not merely standards set locally (1 Timothy 3:1-13; Titus 1:5-9; 1 Peter 5:1-3). Overseers were urged to follow the Scriptures and submit to the leading of holy spirit (Acts 20:28; Titus 1:9), and all in the congregation were encouraged to “be obedient to those taking the lead” (Hebrews 13:17). In this way unity was maintained not only within each congregation but within the Christian congregation as a whole.',
+      scriptures: ['1 Timothy 3:1-13', 'Titus 1:5-9', 'Hebrews 13:17']
+    },
+    {
+      id: 'worship-jv3-clergy', topic: 'worship', src: 'jv-3',
+      stem: 'Was there a clergy-laity distinction among the first-century Christian witnesses?',
+      options: [
+        'No—they were all brothers, with but one Leader, the Christ, though some men held positions of responsibility',
+        'Yes—only those anointed with holy spirit were admitted to the sacred meal, while others looked on from afar',
+        'No—every individual was his own priest and offered up spiritual sacrifices without any need of organization',
+        'Yes—the apostles alone formed a priestly class that alone could approach God and teach the truths of his word',
+        'Yes—the Levites of Israel alone could serve at the altar, and the Christian priests succeeded to their office'
+      ],
+      answer: 0,
+      why: 'Even though some men held positions of responsibility, there was no clergy-laity distinction among the first-century Christian witnesses of Jehovah. They were all brothers; there was but one Leader, the Christ (Matthew 23:8, 10). Their testimony was not limited to “the fruit of lips” (Hebrews 13:15): discipleship shaped the entire life of a Christian witness—they put away the old personality with its sinful practices and clothed themselves with the new personality created according to God’s will (Colossians 3:5-10).',
+      scriptures: ['Matthew 23:8, 10', 'Hebrews 13:15', 'Colossians 3:5-10']
+    },
+    {
+      id: 'life-jv3-love', topic: 'life', src: 'jv-3',
+      stem: 'Which quality stood out above all others among the first-century Christian witnesses?',
+      options: [
+        'Wisdom—they were consulted by the kings of the earth concerning the interpretation of dreams and visions',
+        'Temperance—they kept strict watch over their drinking and their eating and never touched the unclean thing',
+        'Love—they loved one another more than themselves and were willing even to die for one another as Jesus did',
+        'Courage—they stood before the rulers of the nations and would not render worship to any creature in heaven',
+        'Endurance—they bore up under stripes and imprisonments and counted it all joy to suffer reproach for a name'
+      ],
+      answer: 2,
+      why: 'One quality stands out above all others—love. The early Christians demonstrated loving concern for the needs of fellow believers (Romans 15:26; Galatians 2:10). They loved one another not as themselves but more than themselves (compare Philippians 2:25-30), and they were willing even to die for one another. Was not Jesus willing to die for them? (John 15:13). He gave them a new commandment: “That you love one another; just as I have loved you, that you also love one another. By this all will know that you are my disciples, if you have love among yourselves” (John 13:34, 35).',
+      scriptures: ['John 13:34, 35', 'John 15:13', 'Romans 15:26']
+    },
+    {
+      id: 'worship-jv3-world', topic: 'worship', src: 'jv-3',
+      stem: 'What did it mean that first-century Christians were “no part of the world”?',
+      options: [
+        'They refused to speak the language of the nations around them and preserved the Hebrew tongue alone in speech',
+        'They kept separate from worldly affairs—no politics, no wars, no eager pursuit of material things or overindulgence',
+        'They declined all medical care, trusting solely in Jehovah to heal them of every sickness and every infirmity',
+        'They sold all their possessions and distributed them to the poor, holding nothing of their own from that day on thereafter',
+        'They withdrew from all human contact and dwelt in isolated communities in the wilderness and the desert places'
+      ],
+      answer: 1,
+      why: 'To fulfill their responsibility to make disciples and to be witnesses of God and Christ, first-century Christians could not allow themselves to be distracted by worldly affairs. To Pilate Jesus said: “My kingdom is no part of this world” (John 18:36), and to his disciples: “You are no part of the world” (John 15:19). Like Jesus, the early Christians kept separate from the world—they did not get involved in politics or wars (compare John 6:15). Neither did they get caught up in its eager pursuit of material things and its overindulgence in pleasure (Luke 12:29-31; Romans 12:2; 1 Peter 4:3, 4). They were strangers and pilgrims whose citizenship was in heaven.',
+      scriptures: ['John 18:36', 'John 15:19', 'Romans 12:2']
+    },
+    {
+      id: 'life-jv3-persecution', topic: 'life', src: 'jv-3',
+      stem: 'Why were the first-century witnesses targets of vicious persecution?',
+      options: [
+        'They refused to pay the temple tax and publicly tore up the certificates of their sacrifice at the festivals',
+        'Their high morality, outspoken disciple-making, and refusal to worship the emperor angered religious and political foes',
+        'They openly insulted the gods of the nations in the marketplaces and mocked the sacred rites of the temples',
+        'They seized the property of the unbelievers and refused to restore it at the year of jubilee according to law',
+        'They proclaimed that Jerusalem would be destroyed and refused to participate in the rebuilding of its walls in the last days'
+      ],
+      answer: 1,
+      why: 'It did not take long for the early Christians to be noticed. They were people with high principles of morality and integrity; they carried out a disciple-making work with outspokenness and zeal, and thousands abandoned false religious systems to become Christians. These refused to get involved in worldly affairs and would not join in worship of the emperor—so they quickly became the target of vicious persecution instigated by false religious leaders and misinformed political rulers (Acts 16:19-24). These, though, were only the human agents of the real persecutor—“the original serpent,” Satan (Revelation 12:9). No amount of persecution could shut their mouths; they were determined to obey God rather than men (Acts 5:29), relying on Jehovah’s strength and confident of his reward (Matthew 5:10; Romans 15:5).',
+      scriptures: ['Acts 16:19-24', 'Revelation 12:9', 'Matthew 5:10']
     }
   ];
 
