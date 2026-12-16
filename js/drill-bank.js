@@ -3019,6 +3019,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 18', title: 'Earthquakes in the Lord’s Day',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988018',
       summary: 'Considers the sixth seal: the end of the Gentile Times in 1914, the tremors in human society since, Jehovah’s shaking through the preaching since 1919, the great earthquake of the great tribulation, the darkened heavens, and the flight of opposers to the rocks.'
+    },
+    're-19': {
+      pub: 're', ref: 'Chapter 19', title: 'Sealing the Israel of God',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988019',
+      summary: 'Explains the fourth vision: the four angels holding back the four winds, the fifth angel sealing the slaves of God, the literal 144,000 of spiritual Israel listed by tribes, the new covenant limited to spiritual Israel, and who will stand in Jehovah’s day of wrath.'
+    },
+    're-20': {
+      pub: 're', ref: 'Chapter 20', title: 'A Multitudinous Great Crowd',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988020',
+      summary: 'Identifies the great crowd of Revelation 7:9—how the understanding brightened from 1931 to the historic 1935 convention, their white robes and palm branches, their earthly hope, their service in Jehovah’s temple, and the blessings they will enjoy.'
+    },
+    're-21': {
+      pub: 're', ref: 'Chapter 21', title: 'Jehovah’s Plagues on Christendom',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988021',
+      summary: 'Covers the fifth vision: the seventh seal and the half hour of silence, fire hurled to the earth in 1919, and the first four trumpets plagues on Christendom—the burned earth, the burning mountain, the star Wormwood, and the darkened light—closing with the eagle’s three woes.'
     }
   };
 
@@ -69064,6 +69079,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The kings of the earth, top-ranking ones, military commanders, rich, strong, slave, and free hid themselves in caves and rock-masses, saying, “Fall over us and hide us from the face of the One seated on the throne and from the wrath of the Lamb, because the great day of their wrath has come, and who is able to stand?” (Revelation 6:15-17). Similar cries were uttered when Samaria fell in 740 BCE (Hosea 10:8) and were repeated by Jesus concerning Jerusalem (Luke 23:29, 30).',
       scriptures: ['Revelation 6:15-17', 'Hosea 10:8', 'Luke 23:29, 30']
+    },
+    {
+      id: 'bible-re19-winds', topic: 'bible', src: 're-19',
+      stem: 'What do “the four winds” held back by the four angels symbolize?',
+      options: [
+        'The four living creatures around the throne, each with the face of a lion, bull, man, and eagle',
+        'Destructive judgment about to be let loose on wicked society, held back until God’s slaves are sealed',
+        'The four Gospels that must be preached first in all the inhabited earth before the end comes upon mankind',
+        'The four seasons of the year by which Jehovah makes his promise of seedtime and harvest sure',
+        'The four directions from which the kings of the east will cross the dried-up river Euphrates'
+      ],
+      answer: 1,
+      why: 'John saw four angels standing at the four corners of the earth, holding tight the four winds, that no wind might blow upon the earth, sea, or any tree (Revelation 7:1). These “four winds” are a vivid symbol of destructive judgment about to be let loose on a wicked earthly society, on the surging sea of lawless humanity, and on lofty treelike rulers (Isaiah 57:20; Psalm 37:35, 36).',
+      scriptures: ['Revelation 7:1', 'Isaiah 57:20', 'Psalm 37:35, 36']
+    },
+    {
+      id: 'kingdom-re19-fifth', topic: 'kingdom', src: 're-19',
+      stem: 'Who is the fifth angel ascending from the sunrising with a seal of the living God?',
+      options: [
+        'Michael the archangel who contends with the demon prince of the kingdom of Persia',
+        'The glorified Lord Jesus, who as Archangel has authority over the other angels',
+        'One of the four angels to whom it was granted to harm the earth and the sea',
+        'The strong angel who proclaims with a loud voice who is worthy to open the scroll',
+        'The faithful and discreet slave appointed over the master’s household in due time'
+      ],
+      answer: 1,
+      why: 'Though this fifth angel is not named, all the evidence indicates that he must be the glorified Lord Jesus. In line with Jesus’ being the Archangel, he is shown to have authority over the other angels (1 Thessalonians 4:16; Jude 9). He ascends from the east like the kings from the rising of the sun (Revelation 16:12; Isaiah 45:1; Daniel 5:31) and is entrusted with sealing anointed Christians (Ephesians 1:13, 14). (Revelation 7:2, 3)',
+      scriptures: ['Revelation 7:2, 3', '1 Thessalonians 4:16', 'Jude 9']
+    },
+    {
+      id: 'worship-re19-seal', topic: 'worship', src: 're-19',
+      stem: 'What is the sealing of God’s slaves, and when did it begin?',
+      options: [
+        'The marking of the great crowd on the forehead for preservation through the whole great tribulation',
+        'Anointed Christians adopted as God’s sons with the spirit as a token, begun at Pentecost 33 CE',
+        'The restoration of the Mosaic covenant upon the hearts of the natural Jews in the last days',
+        'The writing of the names of the 144,000 in the book of life before the foundation of the world',
+        'The sealing of the four angels at the four corners of the earth to hold back the four winds'
+      ],
+      answer: 1,
+      why: 'The sealing began at Pentecost 33 CE when the first Jewish Christians were anointed with holy spirit, and later God called out and anointed people of the nations (Acts 2:1-4; Romans 3:29; Acts 15:14). Paul wrote that God “has also put his seal upon us and has given us the token of what is to come, that is, the spirit, in our hearts” (2 Corinthians 1:21, 22), so that adopted sons can say, “We are God’s children…heirs of God, but joint heirs with Christ” (Romans 8:15-17).',
+      scriptures: ['Acts 2:1-4', '2 Corinthians 1:21, 22', 'Romans 8:15-17']
+    },
+    {
+      id: 'kingdom-re19-144', topic: 'kingdom', src: 're-19',
+      stem: 'What is the number of those sealed out of every tribe of the sons of Israel?',
+      options: [
+        'The firstfruits of mankind, those who were bought from among men as firstfruits to God',
+        'A hundred and forty-four thousand, twelve thousand sealed out of each of the twelve tribes',
+        'A number which no man was able to number, whom the Lamb will shepherd to fountains of life',
+        'A great crowd which no man was able to number, out of all nations and tribes and peoples and tongues',
+        'A thousand times ten thousand and thousands of thousands surrounding the throne of God'
+      ],
+      answer: 1,
+      why: 'John heard “the number of those who were sealed, a hundred and forty-four thousand, sealed out of every tribe of the sons of Israel”—twelve thousand from Judah, Reuben, Gad, Asher, Naphtali, Manasseh, Simeon, Levi, Issachar, Zebulun, Joseph, and Benjamin (Revelation 7:4-8). Jesus called them the “little flock” approved to receive the kingdom (Luke 12:32), and other scriptures indicate their number is limited and predetermined (Revelation 6:11; Romans 11:25).',
+      scriptures: ['Revelation 7:4-8', 'Luke 12:32', 'Romans 11:25']
+    },
+    {
+      id: 'bible-re19-tribes', topic: 'bible', src: 're-19',
+      stem: 'Why does Revelation list the twelve tribes in a listing that diverges from the usual one?',
+      options: [
+        'To identify the literal fleshly Jews by their tribes for a restoration to the land of Palestine',
+        'To mark the seven congregations of Asia with the names of the angels standing before God’s throne',
+        'To count the members of the great crowd who come out of every tribe and tongue and people and nation of the earth',
+        'To show a balanced organizational structure, since the whole nation will rule as kings and serve as priests',
+        'To prove that the natural Jews remain God’s covenant people despite their rejection of the Messiah'
+      ],
+      answer: 3,
+      why: 'The listing is not for identifying fleshly Jews by their tribes but to show a similar organizational structure for spiritual Israel (Numbers 1:17, 47). There are to be exactly 144,000 members of this new nation, 12,000 from each of 12 tribes, and no tribe is exclusively royal or priestly—the whole nation is to rule as kings and serve as priests (Galatians 6:16; Revelation 20:4, 6). (Revelation 7:4-8)',
+      scriptures: ['Revelation 7:4-8', 'Numbers 1:17, 47', 'Galatians 6:16']
+    },
+    {
+      id: 'org-re19-james', topic: 'org', src: 're-19',
+      stem: 'Why could Jesus’ half brother James properly address his letter “to the twelve tribes that are scattered about”?',
+      options: [
+        'The twelve tribes of spiritual Israel had been scattered by the Assyrians in the days of Hoshea',
+        'The ten tribes had been restored by Cyrus when he issued his decree to rebuild Jehovah’s house of worship',
+        'The Christian congregation is the new Israel, a chosen race and royal priesthood replacing natural Israel',
+        'The apostles were still preaching only to the lost sheep of the house of Israel in the whole first century',
+        'The natural Jews had returned to Palestine after the ending of the Gentile Times in 1914 CE'
+      ],
+      answer: 2,
+      why: 'The Christian congregation is “a chosen race, a royal priesthood, a holy nation” (1 Peter 2:9). Replacing natural Israel as God’s nation, it becomes a new Israel that is really “Israel” (Romans 9:6-8; Matthew 21:43). For this reason it was proper for James to address his pastoral letter “to the twelve tribes that are scattered about”—the worldwide congregation of anointed Christians that in time would number 144,000 (James 1:1).',
+      scriptures: ['James 1:1', '1 Peter 2:9', 'Romans 9:6-8']
+    },
+    {
+      id: 'org-re19-covenant', topic: 'org', src: 're-19',
+      stem: 'What did Jehovah’s people come to understand about the new covenant and natural Israel?',
+      options: [
+        'The new covenant is limited to spiritual Israel, for unresponsive natural Israel has no part in it',
+        'The new covenant embraces all mankind in general who exercise faith in the sacrifice of the Lamb',
+        'The natural Jews would be regathered to Palestine as a national home before 1914 ended the Gentiles’ times',
+        'The covenant was fulfilled in the earthly courtyard where the great crowd serve God day and night',
+        'The covenant was made with fleshly Israel anew when the State of Israel was brought forth in 1948'
+      ],
+      answer: 0,
+      why: 'In discussing Jeremiah 31:31-34, the book Jehovah, published in 1934, stated conclusively: “The new covenant has nothing to do with the natural descendants of Israel and with mankind in general, but…is limited to spiritual Israel.” Following tradition, the Jews continued to avoid using the divine name (Matthew 15:1-3, 7-9), and in 1931 God’s slaves could clearly discern that spiritual Israel alone had been brought into the new covenant (Hebrews 9:15; 12:22, 24).',
+      scriptures: ['Jeremiah 31:31-34', 'Hebrews 9:15', 'Matthew 15:1-3, 7-9']
+    },
+    {
+      id: 'life-re19-endure', topic: 'life', src: 're-19',
+      stem: 'What endurance is required of the remaining spirit-begotten sons of God, and until when?',
+      options: [
+        'Standing firm against the mark of the wild beast so as to receive the seal of the living God on the forehead',
+        'Washing their robes in the blood of the Lamb so as to come out of the great tribulation alive',
+        'Enduring faithful even to death, until the seal identifies all as tried and faithful slaves of God',
+        'Preaching the good news in all the inhabited earth as a witness before the end comes, without fail',
+        'Fleeing to the wilderness where Jehovah has prepared a place for the woman to be fed for 1,260 days'
+      ],
+      answer: 2,
+      why: 'Anointed Christians must endure, faithful even to death, to receive the crown of life (Revelation 2:10)—it is not a matter of “once saved, always saved” (Matthew 10:22; Luke 13:24). They are admonished to make their calling sure (2 Peter 1:10, 11) and to fight the fine fight to the finish (2 Timothy 4:7, 8), until the seal is firmly implanted in the forehead of all of spiritual Israel (Romans 11:25, 26).',
+      scriptures: ['Revelation 2:10', '2 Peter 1:10, 11', 'Romans 11:25, 26']
+    },
+    {
+      id: 'worship-re19-gentiles', topic: 'worship', src: 're-19',
+      stem: 'Why was it appropriate for the 24 elders to sing that the Lamb bought persons out of every tribe and tongue?',
+      options: [
+        'The angels had been forbidden to harm the earth until the slaves of God were sealed in their foreheads',
+        'The great crowd were to be saved as a group out of the great tribulation with palms in their hands',
+        'Natural Jews had the first opportunity but only a minority responded, so Jehovah invited the Gentiles',
+        'The woman clothed with the sun was given wings to fly to the wilderness from the face of the serpent',
+        'The two witnesses were to prophesy for 1,260 days clothed in sackcloth before all the peoples and nations'
+      ],
+      answer: 2,
+      why: 'Although the natural Jews and Jewish proselytes were given the first opportunity to be chosen for spiritual Israel, only a minority of that nation responded, so Jehovah extended the invitation to the Gentiles (John 1:10-13; Romans 11:7). As in the case of the Ephesians, previously alienated from the state of Israel, non-Jews could be sealed with God’s spirit and become part of the congregation (Ephesians 2:11-13; 3:5, 6; Acts 15:14). (Ephesians 3:5, 6)',
+      scriptures: ['Acts 15:14', 'John 1:10-13', 'Ephesians 3:5, 6']
+    },
+    {
+      id: 'life-re19-safe', topic: 'life', src: 're-19',
+      stem: 'Who will “get away safe” when the great day of divine wrath devastates Satan’s system?',
+      options: [
+        'The great crowd who come out of the tribulation and serve God in his temple day and night forever',
+        'Everyone who calls on the name of Jehovah, as his burning anger sweeps the wicked ones away',
+        'The nations who beat their swords into plowshares and never learn war any more in the new earth',
+        'The wild beast and its worshippers who receive the mark of the beast during the hour of temptation',
+        'Only the kings of the earth and commanders who hide in the caves of the mountains'
+      ],
+      answer: 1,
+      why: 'When the great day of divine wrath devastates Satan’s system, God’s prophet assures us: “Everyone who calls on the name of Jehovah will get away safe” (Joel 2:32), as the apostles Peter and Paul confirmed (Acts 2:19-21; Romans 10:13). It is remarkable that anyone should come through alive, for “a windstorm of Jehovah, rage itself, has gone forth” upon the head of the wicked (Jeremiah 30:23, 24).',
+      scriptures: ['Joel 2:32', 'Acts 2:19-21', 'Jeremiah 30:23, 24']
+    },
+    {
+      id: 'bible-re20-vision', topic: 'bible', src: 're-20',
+      stem: 'What does John see after the sealing of the 144,000 is described?',
+      options: [
+        'A rider on a white horse with a crown, who goes forth conquering and to complete his conquest',
+        'A woman clothed with the sun who flees into the wilderness for 1,260 days from the dragon’s face',
+        'The twenty-four elders falling on their faces before the throne and worshiping God forevermore',
+        'The four winds of the earth being released from the hands of the four angels at the corners',
+        'A great crowd no man can number, out of all nations, in white robes with palm branches in hand'
+      ],
+      answer: 4,
+      why: 'John reports: “After these things I saw, and, look! a great crowd, which no man was able to number, out of all nations and tribes and peoples and tongues, standing before the throne and before the Lamb, dressed in white robes; and there were palm branches in their hands” (Revelation 7:9). The holding back of the four winds allows for the salvation of this multilanguage, international great crowd besides the 144,000 (Revelation 7:1).',
+      scriptures: ['Revelation 7:9', 'Revelation 7:1']
+    },
+    {
+      id: 'kingdom-re20-1935', topic: 'kingdom', src: 're-20',
+      stem: 'How was the identity of the great crowd identified in 1935?',
+      options: [
+        'The Watch Tower magazine of October 15, 1923, explained the parable of the sheep and the goats in full detail',
+        'C. T. Russell published Volume Six of Studies in the Scriptures defining the definite fixed number',
+        'The Golden Age magazine announced that the harvest of the kingdom class was an accomplished fact',
+        'The book Vindication, Book Three, described the upright heart of Jehonadab in his chariot with Jehu',
+        'J. F. Rutherford’s talk to 20,000 conventioners in Washington, D.C., identified them with Revelation 7:9'
+      ],
+      answer: 4,
+      why: 'At the convention of May 30 to June 3, 1935, in Washington, D.C., J. F. Rutherford delivered a stirring talk on “The Great Multitude” to about 20,000 conventioners, giving Scriptural proof that the modern-day other sheep are identical with the great crowd of Revelation 7:9. When he asked all with the hope of living forever on earth to stand, a large part of the audience rose, and the following day 840 new Witnesses were baptized (Psalm 97:11).',
+      scriptures: ['Revelation 7:9', 'Psalm 97:11']
+    },
+    {
+      id: 'org-re20-light', topic: 'org', src: 're-20',
+      stem: 'How did the light regarding the earthly class become brighter in 1931, 1932, and 1934?',
+      options: [
+        'The end of the Gentile Times in 1931, the League of Nations in 1932, and the United Nations in 1934',
+        'The Divine Plan of the Ages in 1931, Light Book One in 1932, and Comfort for the Jews in 1934',
+        'The Balfour Declaration in 1931, the State of Israel in 1932, and the Memorial statistics of 1934',
+        'Ezekiel’s marked sheep in 1931, Jehonadab’s class in 1932, and the call to dedication in 1934',
+        'The release of the New World Translation in 1931, the Watchtower in 1932, and Awake in 1934'
+      ],
+      answer: 3,
+      why: 'In 1931, Vindication, Book One, discussed Ezekiel chapter 9, identifying those marked on the forehead for preservation as the sheep of the parable. Vindication, Book Three, released in 1932, described the class foreshadowed by Jehonadab, who would be preserved through Armageddon and given everlasting life on earth. In 1934 The Watchtower made clear that Christians with earthly hopes should make a dedication and be baptized (Proverbs 4:18; 2 Kings 10:15-17).',
+      scriptures: ['Proverbs 4:18', '2 Kings 10:15-17']
+    },
+    {
+      id: 'worship-re20-robes', topic: 'worship', src: 're-20',
+      stem: 'What do the white robes of the great crowd symbolize?',
+      options: [
+        'Their share in the first resurrection, reigning as kings with Christ for a thousand years',
+        'Their protection from the four winds that harm the earth, the sea, and every tree',
+        'Their resurrection to be immortal spirit creatures before the throne of God in heaven',
+        'Their priesthood in the inner sanctuary of the heavenly temple before the Ark cover',
+        'Their righteous standing before Jehovah by virtue of their faith in Jesus’ sacrifice'
+      ],
+      answer: 4,
+      why: 'The great crowd have a similar origin to the heavenly group but a different destiny, and unlike the Israel of God their number is not predetermined. Their robes are washed white in the blood of the Lamb, symbolizing that they have a righteous standing before Jehovah by virtue of their faith in Jesus’ sacrifice (Revelation 7:14; compare Revelation 5:9, 10). They qualify by exercising faith in Jesus as their Ransomer, dedicating themselves, and symbolizing it in water baptism (1 Peter 3:16, 21; Matthew 20:28).',
+      scriptures: ['Revelation 7:14', '1 Peter 3:16, 21', 'Matthew 20:28']
+    },
+    {
+      id: 'jesus-re20-palms', topic: 'jesus', src: 're-20',
+      stem: 'Why are the ones of the great crowd waving palm branches?',
+      options: [
+        'Their victory over the wild beast in the valley of decision before the great day of Jehovah nears',
+        'Their rejoicing at the festival of booths, when the booths reminded them of life in the wilderness',
+        'Their unbridled joy in accepting Jesus as Jehovah’s appointed King, as crowds hailed him in 33 CE',
+        'Their praise as the voice of many waters and of mighty peals of thunder before the glassy sea',
+        'Their cry of salvation to the Lamb who was slaughtered and bought them from every tribe and tongue'
+      ],
+      answer: 2,
+      why: 'On Nisan 9, 33 CE, when the crowds flocked to welcome Jesus into Jerusalem, they took branches of palm trees and shouted, “Save, we pray you! Blessed is he that comes in Jehovah’s name, even the king of Israel!” (John 12:12, 13). In like fashion, the waving of palm branches by the great crowd shows their unbridled joy in accepting Jesus as Jehovah’s appointed King, and it also recalls the ancient Festival of Booths (Leviticus 23:40).',
+      scriptures: ['John 12:12, 13', 'Leviticus 23:40']
+    },
+    {
+      id: 'kingdom-re20-before', topic: 'kingdom', src: 're-20',
+      stem: 'In what way is the great crowd “standing before the throne and before the Lamb” without being in heaven?',
+      options: [
+        'They are hidden in the secret place of the Most High under the shadow of the Almighty’s wings',
+        'They serve as priests in the inner sanctuary of the temple before the symbolic presence of God',
+        'They are gathered before the Son of man in the air to meet him in clouds and be with him forever',
+        'They stand in the view of Jehovah and Christ, who turn their attention to judging them favorably',
+        'They are seated on thrones all around the heavenly circle as joint heirs with Christ in his Kingdom'
+      ],
+      answer: 3,
+      why: 'The Greek word translated “before” (en·oʹpi·on) literally means “in [the] sight [of]” and is used of humans on earth who are before Jehovah (1 Timothy 5:21; Romans 14:22). When the Israelites murmured, Moses told Aaron to say, “Come near before Jehovah”—right there in the wilderness they stood in his view (Exodus 16:9). Likewise, when all the nations are gathered before the Son of man they will be judged on earth (Matthew 25:31-33, 41).',
+      scriptures: ['Exodus 16:9', 'Matthew 25:31-33', '1 Timothy 5:21']
+    },
+    {
+      id: 'worship-re20-temple', topic: 'worship', src: 're-20',
+      stem: 'Why does serving God “in his temple” not make the great crowd a priestly class?',
+      options: [
+        'The great crowd are not anointed with holy spirit and therefore cannot enter the heavenly Most Holy',
+        'Only the twenty-four elders carry golden bowls of incense that mean the prayers of the holy ones',
+        'The temple is the earthly courtyard of the spiritual temple, not the inner sanctuary, the Most Holy',
+        'The Lamb who is in the midst of the throne alone serves as the great high priest of the congregation',
+        'The Levitical priesthood was ended, so no one may burn incense before Jehovah in any sanctuary'
+      ],
+      answer: 2,
+      why: 'The 24 elders and the anointed 144,000 are described as round about the throne and upon the heavenly Mount Zion (Revelation 4:4; 14:1), but the great crowd is not a priestly class. Though described at Revelation 7:15 as serving God “in his temple,” this does not refer to the inner sanctuary, the Most Holy, but to the earthly courtyard of God’s spiritual temple—the entire structure for Jehovah’s worship that embraces heaven and earth (compare Matthew 26:61; John 2:19-21).',
+      scriptures: ['Revelation 7:15', 'Revelation 4:4', 'John 2:19-21']
+    },
+    {
+      id: 'spirit-re20-blessings', topic: 'spirit', src: 're-20',
+      stem: 'What blessings will the great crowd enjoy under the care of the Lamb?',
+      options: [
+        'Immortal spirit life in the heavenly class before the throne of God forever and ever',
+        'Authority over the nations as kings and priests with Christ during the thousand years of his reign',
+        'Entry through the gates into the city where no unclean thing ever enters nor any one doing abhorrence',
+        'A crown of life and a white stone with a new name written that no one knows except he who receives it',
+        'No more hunger or thirst, guidance to fountains of waters of life, and every tear wiped away'
+      ],
+      answer: 4,
+      why: 'The elder told John: “They will hunger no more nor thirst anymore, neither will the sun beat down upon them nor any scorching heat, because the Lamb…will shepherd them, and will guide them to fountains of waters of life. And God will wipe out every tear from their eyes” (Revelation 7:16, 17). This echoes Isaiah’s prophecy of those led by Jehovah to springs of water (Isaiah 49:8, 10), and in the fullest sense every tear will be wiped away (Revelation 21:4).',
+      scriptures: ['Revelation 7:16, 17', 'Isaiah 49:8, 10', 'Revelation 21:4']
+    },
+    {
+      id: 'life-re20-partakers', topic: 'life', src: 're-20',
+      stem: 'What do Memorial statistics reveal about the choosing of the 144,000?',
+      options: [
+        'Partakers fell from 36,732 in 1938 to 8,524 in 2005, showing the choosing was about complete',
+        'Partakers rose from 8,524 in 1938 to 36,732 in 2005 as more responded to the heavenly hope',
+        'The number of partakers has remained steady at 144,000 since the sealing began at Pentecost',
+        'Every one of the 59,047 Witnesses in 1938 partook, and in the year 2005 all of the 6,390,022 did as well',
+        'Attendance grew from 16 million in 1938 to 59 million in 2005 as the great crowd increased'
+      ],
+      answer: 0,
+      why: 'In 1938, worldwide, 59,047 Witnesses shared in the ministry, of whom 36,732 partook of the emblems at the Memorial, indicating a heavenly calling. Since then the number of partakers has progressively decreased as faithful Witnesses finished their earthly course. In 2005 only 8,524 partook—0.05 percent of the 16,390,116 attending—indicating that the choosing of the 144,000 was then about complete (Luke 12:32; John 10:16).',
+      scriptures: ['Luke 12:32', 'John 10:16']
+    },
+    {
+      id: 'life-re20-stand', topic: 'life', src: 're-20',
+      stem: 'Who will be able to “stand” when the great day of wrath has come?',
+      options: [
+        'All those who receive the mark of the Lamb on the forehead and are bought from among mankind',
+        'The twelve apostles sitting on thrones judging the twelve tribes of Israel in the last days',
+        'Only a minority—the sealed remnant who remain in the flesh and the great crowd who survive with them',
+        'Every one of all the nations gathered before the Son of man on his right hand as sheep of his pasture',
+        'The kings of the earth and the military commanders who hide themselves in the rocks of the mountains'
+      ],
+      answer: 2,
+      why: 'The answer to “who is able to stand?” (Revelation 6:17) is that only a minority of mankind will stand—any of the sealed 144,000 still remaining in the flesh and a great crowd of other sheep who survive with them (Jeremiah 35:19; 1 Corinthians 16:13). Anointed Christians pursue the prize with endurance (Philippians 3:14; Revelation 13:10), and individuals of the great crowd must exert themselves to remain clean and active, for “he that has endured to the end is the one that will be saved” (Matthew 24:13; Luke 21:34-36).',
+      scriptures: ['Revelation 6:17', 'Matthew 24:13', 'Luke 21:34-36']
+    },
+    {
+      id: 'bible-re21-seventh', topic: 'bible', src: 're-21',
+      stem: 'What happens when the Lamb opens the seventh seal of the scroll?',
+      options: [
+        'A silence occurs in heaven for about a half hour, and seven angels receive seven trumpets',
+        'A great earthquake occurs and the sun becomes black as sackcloth and the moon as blood',
+        'The four angels are released to harm the earth, the sea, and every tree of green vegetation',
+        'A woman clothed with the sun appears and the dragon stands before her to devour her child',
+        'The ark of the covenant is seen in the temple of God, followed by flashes of lightning and voices'
+      ],
+      answer: 0,
+      why: 'As the Lamb opened the seventh and final seal, John saw that “a silence occurred in heaven for about a half hour. And I saw the seven angels that stand before God, and seven trumpets were given them” (Revelation 8:1, 2). Before the tempestuous storm breaks over the earth, Jehovah’s adverse judgments against Satan’s world must first be made known, and the four winds are held back until the 144,000 are sealed and the great crowd is approved (Revelation 7:1-4, 9).',
+      scriptures: ['Revelation 8:1, 2', 'Revelation 7:1-4, 9']
+    },
+    {
+      id: 'worship-re21-incense', topic: 'worship', src: 're-21',
+      stem: 'What takes place during the symbolic half hour of silence in heaven?',
+      options: [
+        'An angel offers incense with the prayers of the holy ones, allowing those prayers to be heard',
+        'The four living creatures cry holy, holy, holy, the Lord God, the Almighty, who was and who is',
+        'The great crowd cry with a loud voice, saying salvation we owe to our God and to the Lamb',
+        'The twenty-four elders cast their crowns before the throne of the one seated upon it in heaven',
+        'The martyred souls underneath the altar cry out with a loud voice for vengeance upon the earth'
+      ],
+      answer: 0,
+      why: 'John sees another angel arrive and stand at the altar with a golden incense vessel, given a large quantity of incense to offer with the prayers of all the holy ones upon the golden altar (Revelation 8:3, 4). This reminds us of the daily incense burning at the tabernacle, when nonpriestly Israelites waited outside praying (Exodus 30:1-8; Luke 1:10), and incense represents such prayers (Revelation 5:8; Psalm 141:1, 2). Evidently the silence allows the prayers of the holy ones on earth to be heard.',
+      scriptures: ['Revelation 8:3, 4', 'Exodus 30:1-8', 'Revelation 5:8']
+    },
+    {
+      id: 'kingdom-re21-1918', topic: 'kingdom', src: 're-21',
+      stem: 'Which historical developments correspond to the period of the symbolic half hour of silence?',
+      options: [
+        'Russell’s death in 1916 and the 1918 imprisonment of Rutherford and seven other Society representatives',
+        'The destruction of Jerusalem in 607 BCE and the return of the Jewish remnant under Zerubbabel',
+        'The publication of The Watch Tower in 1879 and the organizing of the Watch Tower Bible and Tract Society',
+        'The outpouring of the holy spirit at Pentecost 33 CE and the scattering of the congregation to Samaria',
+        'The ending of the Gentile Times in 1914 and the installation of the League of Nations in 1920'
+      ],
+      answer: 0,
+      why: 'During 1918 and 1919, events on earth harmonized with the scenario of Revelation 8:1-4. For 40 years before 1914 the Bible Students had announced the end of the times of the Gentiles, but many also expected to be taken to heaven that year. Instead they endured severe persecution: Charles T. Russell died on October 31, 1916, and on July 4, 1918, Joseph F. Rutherford and seven other representatives were wrongly sentenced to long prison terms in Atlanta (Revelation 1:10; Luke 21:24).',
+      scriptures: ['Revelation 8:1-4', 'Revelation 1:10', 'Luke 21:24']
+    },
+    {
+      id: 'kingdom-re21-fire', topic: 'kingdom', src: 're-21',
+      stem: 'How was fire hurled to the earth after the silence in heaven, and what did it accomplish?',
+      options: [
+        'In 607 BCE Babylon hurled fire into the temple and burned the house of Jehovah to the ground',
+        'In 1914 the four winds were unleashed to scatter the symbolic earth, sea, and trees',
+        'In 33 CE Jesus came to start a fire on the earth by casting demons out of those possessed',
+        'In 1931 the name Jehovah’s Witnesses was adopted as a fiery proclamation to all the nations',
+        'In 1919 God’s Kingdom was made the burning issue as a worldwide preaching campaign began'
+      ],
+      answer: 4,
+      why: 'The angel filled the incense vessel with fire from the altar and hurled it to the earth, and thunders, voices, lightnings, and an earthquake occurred (Revelation 8:5)—evidently in response to the prayers of the holy ones, as at Mount Sinai when Jehovah turned his attention to his people (Exodus 19:16-20). In 1919 the small but active band of Christians was set on fire spiritually to begin a worldwide preaching campaign, making God’s Kingdom the burning issue (Luke 12:49; Romans 10:18).',
+      scriptures: ['Revelation 8:5', 'Exodus 19:16-20', 'Luke 12:49']
+    },
+    {
+      id: 'org-re21-third', topic: 'org', src: 're-21',
+      stem: 'Who is the symbolic “third” that receives the plaguing messages of the first four trumpets?',
+      options: [
+        'The nations of the world who are blinded by Satan, the god of this system of things',
+        'The great crowd, who are not of the little flock but of the other sheep of John 10:16',
+        'The kings of the north and the south who struggle for supremacy in the stream of time',
+        'Christendom clergy alone, who raised up themselves to a godlike position',
+        'Christendom, whose realm embraced about one third of mankind in the 1920s'
+      ],
+      answer: 4,
+      why: 'When the first four trumpets are blown, plagues are inflicted on a third of the earth, sea, rivers, and sources of light (Revelation 8:7-12). A third is a considerable part but not the whole, and one section is particularly guilty—it should have known better. That symbolic third is Christendom: in the 1920s her realm embraced about one third of mankind, and her religion is the fruit of the great apostasy Jesus and his disciples foretold (Matthew 13:24-30; 2 Thessalonians 2:3; 2 Peter 2:1-3).',
+      scriptures: ['Revelation 8:7-12', 'Matthew 13:24-30', '2 Thessalonians 2:3']
+    },
+    {
+      id: 'life-re21-first', topic: 'life', src: 're-21',
+      stem: 'What does the first trumpet blast picture, and how was it proclaimed in 1922?',
+      options: [
+        'An eagle flying in midheaven crying woe, woe, woe to those dwelling on the earth below',
+        'Christendom scorched by Jehovah’s disapproval, exposed by the resolution A Challenge to World Leaders',
+        'A third of the sun, moon, and stars darkened so the day gave no light for a third of it',
+        'A great star named Wormwood fell upon the rivers, embittering the waters so many men died',
+        'The sea turned to blood with a third of the sea creatures dead and a third of the boats all wrecked at sea'
+      ],
+      answer: 1,
+      why: 'The first angel blew his trumpet, and hail and fire mingled with blood was hurled to the earth; a third of the earth and trees was burned up and all the green vegetation (Revelation 8:7), similar to the seventh plague on Egypt (Exodus 9:24). Christendom’s third of the earth is scorched by the searing heat of Jehovah’s disapproval. This judgment was proclaimed at the Cedar Point convention of September 10, 1922, when God’s people adopted the resolution “A Challenge to World Leaders” (Matthew 24:45; Psalm 37:1, 2).',
+      scriptures: ['Revelation 8:7', 'Exodus 9:24', 'Matthew 24:45']
+    },
+    {
+      id: 'life-re21-second', topic: 'life', src: 're-21',
+      stem: 'What is pictured by the great mountain burning with fire hurled into the sea at the second trumpet?',
+      options: [
+        'The locusts like scorpions emerging from the smoke of the abyss to torment the men without the seal',
+        'The kings of the east gathering their armies to the valley of decision for the battle of Armageddon',
+        'The great sea creature rising from the abyss to give authority to the wild beast',
+        'Government becoming a burning issue, with Fascism, Nazism, and Communism convulsing mankind',
+        'Babylon the Great falling in one hour with the smoke of her burning rising to time indefinite'
+      ],
+      answer: 3,
+      why: 'Something like a great mountain burning with fire was hurled into the sea; a third of the sea became blood, a third of the sea creatures died, and a third of the boats were wrecked (Revelation 8:8, 9). In the Bible mountains often symbolize governments (Daniel 2:35, 44; Jeremiah 51:25), and the “sea” pictures restless, unsettled humanity (Isaiah 57:20). During and after the first world war the question of government became a burning issue—Mussolini’s Fascism, Hitler’s Nazism, and Bolshevik Communism convulsed the human sea.',
+      scriptures: ['Revelation 8:8, 9', 'Daniel 2:35, 44', 'Isaiah 57:20']
+    },
+    {
+      id: 'bible-re21-wormwood', topic: 'bible', src: 're-21',
+      stem: 'What fulfills the symbolism of the great star named Wormwood that fell upon the waters?',
+      options: [
+        'The morning star that rose in the hearts of God’s people as the bright day star from on high',
+        'The seven stars that are the angels of the seven congregations in his right hand',
+        'The son of the dawn, the king of Babylon, who was cut down to the earth in his self-exaltation',
+        'The apostate clergy, whose bitter lies like the Trinity poisoned those who believed them',
+        'The angel of the waters, who poured out his bowl upon the rivers and springs of water in judgment'
+      ],
+      answer: 3,
+      why: 'A great star burning as a lamp fell from heaven upon a third of the rivers and fountains of waters; its name was Wormwood, and many men died because the waters were made bitter (Revelation 8:10, 11). Paul warned that apostates would rise from among the starlike anointed ones (Acts 20:29, 30), forming the man of lawlessness (2 Thessalonians 2:3, 4). When the clergy apostatized they fell from their “heavenly” position (Ephesians 2:6, 7)—apparent in 1919 when the remnant was appointed over Kingdom interests (Matthew 24:45-47)—and served up wormwood, bitter lies such as the Trinity (Jeremiah 9:15; 23:15).',
+      scriptures: ['Revelation 8:10, 11', '2 Thessalonians 2:3, 4', 'Jeremiah 9:15']
+    },
+    {
+      id: 'bible-re21-darkness', topic: 'bible', src: 're-21',
+      stem: 'What fact about Christendom’s “light” does the fourth angel trumpet?',
+      options: [
+        'The light of truth will shine in the dark places of the earth until every knee bends in acknowledgment',
+        'The sun of righteousness will rise with healing in its wings for those who fear Jehovah’s name',
+        'A great light has shone upon those walking in darkness in the land of the shadow of death',
+        'Christendom’s light is in fact darkness, and her sources of light are Babylonish and non-Christian',
+        'The seven lamps of fire before the throne mean the fullness of the enlightening force of the spirit'
+      ],
+      answer: 3,
+      why: 'The fourth angel struck a third of the sun, moon, and stars so that a third of them was darkened (Revelation 8:12). No one looking at the fruits of the third of the world occupied by Christendom can deny that she gropes in gross spiritual darkness (2 Corinthians 4:4), though she claims to be Christian (Matthew 7:15-23). In line with this, the 1925 convention adopted “Message of Hope,” exposing the false light of the clergy, and in 1955 the booklet Christendom or Christianity was distributed worldwide (Exodus 10:21-29).',
+      scriptures: ['Revelation 8:12', '2 Corinthians 4:4', 'Exodus 10:21-29']
+    },
+    {
+      id: 'jesus-re21-eagle', topic: 'jesus', src: 're-21',
+      stem: 'What does the eagle flying in midheaven signify, and what does it proclaim?',
+      options: [
+        'A farsighted proclaimer crying woe, woe, woe for the three remaining trumpet blasts about to sound',
+        'The archangel who descends with a commanding call and the trumpet of God to raise the dead in Christ',
+        'The strong angel who proclaims with a loud voice that no one in heaven or earth is worthy',
+        'The fourth living creature with the face of a flying eagle, who is the first to cry out Come',
+        'The angel having the key of the abyss who chains the symbolic dragon for the thousand years'
+      ],
+      answer: 0,
+      why: 'During a pause in the series of trumpet blasts, John saw an eagle flying in midheaven say with a loud voice: “Woe, woe, woe to those dwelling on the earth because of the rest of the trumpet blasts of the three angels who are about to blow their trumpets!” (Revelation 8:13). An eagle flies high with exceptionally keen sight (Job 39:29), and one of the four cherubic living creatures was pictured as a flying eagle (Revelation 4:6, 7), so this signifies a farsighted proclaimer of Jehovah’s judgment.',
+      scriptures: ['Revelation 8:13', 'Job 39:29', 'Revelation 4:6, 7']
     }
   ];
 
