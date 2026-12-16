@@ -164,6 +164,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://wol.jw.org/en/wol/publication/r1/lp-e/cl',
       about: 'A study of Jehovah’s four cardinal attributes — power, justice, wisdom, and love — showing how each one gives us reason to draw close to him.'
+    },
+    re: {
+      title: 'Revelation—Its Grand Climax at Hand!',
+      short: 'Revelation Climax',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/Revelation-Its-Grand-Climax-at-Hand/',
+      about: 'A chapter-by-chapter study of the Bible book of Revelation that explains its signs and symbols and shows how they point to the grand climax of God’s purpose.'
     }
   };
 
@@ -2867,6 +2874,21 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Judgment Day” (it-2)', title: 'Judgment Day',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Judgment-Day/',
       summary: 'Defines Judgment Day as a period when groups or individuals are called to account, surveys past and future executional judgments, shows that judgment may be condemnatory or favorable, identifies the judges, and explains the role of the resurrection, the millennium, and the scrolls.'
+    },
+    'dp-3': {
+      pub: 'dp', ref: 'Chapter 3', title: 'Tested—But True to Jehovah!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999022',
+      summary: 'Follows Daniel and his three companions from Nebuchadnezzar’s victory at Carchemish and the siege of Jerusalem through their exile, their reeducation and their tests of faith, showing how Jehovah blessed their determination to remain true to him.'
+    },
+    're-1': {
+      pub: 're', ref: 'Chapter 1', title: 'Revelation—Its Happy Climax!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988001',
+      summary: 'Explains why Revelation leads to happiness, what the word “apocalypse” really means, who will survive Armageddon, and why Jehovah’s Witnesses have published books on Revelation to keep God’s people up to date with present truth.'
+    },
+    're-2': {
+      pub: 're', ref: 'Chapter 2', title: 'The Grand Theme of the Bible',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988002',
+      summary: 'Shows how the first prophecy in Eden sets the theme for the whole Bible, identifies the serpent and the woman of Genesis 3:15, and traces the two seeds in opposition down to the vindication of Jehovah’s sovereignty in Revelation.'
     }
   };
 
@@ -64712,6 +64734,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Jesus said that unwillingness to take note of his powerful works and repent, or unresponsiveness to God’s message, would make it hard for some to endure Judgment Day (Matthew 10:14-15; Matthew 11:21-24).',
       scriptures: ['Matthew 10:14-15', 'Matthew 11:21-24']
+    },
+    {
+      id: 'kingdom-dp3-carchemish', topic: 'kingdom', src: 'dp-3',
+      stem: 'What was the outcome of the Battle of Carchemish in the struggle for world domination?',
+      options: [
+        'Nebuchadnezzar surrendered to Necho and became an Egyptian vassal for the rest of his reign.',
+        'Necho’s forces won the battle, but they were destroyed later while crossing the river Tigris on their way home.',
+        'The battle ended in a draw, so both sides withdrew and left the land of Judah untouched.',
+        'Pharaoh Necho destroyed the Babylonian army and pushed its forces back beyond the Euphrates.',
+        'Nebuchadnezzar, still crown prince, crushed Pharaoh Necho’s forces and ended Egyptian domination.'
+      ],
+      answer: 4,
+      why: 'Crown Prince Nebuchadnezzar inflicted a devastating blow on Pharaoh Necho’s forces at Carchemish and, riding the momentum of that victory, swept over Syria and Palestine, putting an end to Egyptian domination in the region (Jeremiah 46:2).',
+      scriptures: ['Jeremiah 46:2']
+    },
+    {
+      id: 'kingdom-dp3-jehoiakim', topic: 'kingdom', src: 'dp-3',
+      stem: 'How did Jehoiakim become Nebuchadnezzar’s servant, and what did he later do?',
+      options: [
+        'He served as Nebuchadnezzar’s servant for three years and then rebelled against him.',
+        'He refused to serve Nebuchadnezzar at once, so the city was destroyed right away.',
+        'He served Necho of Egypt for three years and then rebelled against the Egyptian king.',
+        'He volunteered to serve Nebuchadnezzar to save Jerusalem from a siege in his day.',
+        'He conquered Nebuchadnezzar first and then forced the Babylonian king to serve him.'
+      ],
+      answer: 0,
+      why: 'In his days Nebuchadnezzar came up against Jerusalem, and Jehoiakim became his servant for three years; however, he turned back and rebelled against him (2 Kings 24:1).',
+      scriptures: ['2 Kings 24:1']
+    },
+    {
+      id: 'bible-dp3-thirdyear', topic: 'bible', src: 'dp-3',
+      stem: 'How should the words “in the third year of the kingship of Jehoiakim” at Daniel 1:1 be understood?',
+      options: [
+        'It refers to the third year of Nebuchadnezzar’s own kingship in the city of Babylon itself.',
+        'It means the third year after Jehoiakim had already been destroyed and removed from the throne of the nation.',
+        'It counts backward from the fall of Jerusalem, when the temple was completely destroyed.',
+        'It counts the third year of his complete kingship, when Nebuchadnezzar came to punish the rebellious vassal.',
+        'It means the third year of the reign of Pharaoh Necho over the land of Egypt at that time.'
+      ],
+      answer: 3,
+      why: 'Jehoiakim reigned from 628 to 618 B.C.E.; it was in 618 B.C.E., during the third year of his kingship as a vassal of Babylon, that King Nebuchadnezzar came to Jerusalem a second time to punish the rebellious Jehoiakim (Daniel 1:1; 2 Kings 24:1).',
+      scriptures: ['Daniel 1:1', '2 Kings 24:1']
+    },
+    {
+      id: 'bible-dp3-jehoiachin', topic: 'bible', src: 'dp-3',
+      stem: 'What happened to Jehoiachin after his father’s death?',
+      options: [
+        'He was immediately crowned as king of Babylon and given a throne in the court of Nebuchadnezzar himself.',
+        'His rule lasted only three months and ten days, and he surrendered to Nebuchadnezzar in 617 B.C.E.',
+        'He refused to surrender, so Nebuchadnezzar never captured the city during his lifetime.',
+        'He reigned for eleven years and then fled to Egypt to escape the Babylonian armies.',
+        'He ruled peacefully for many years and died a natural death in the land of Judah.'
+      ],
+      answer: 1,
+      why: 'Jehoiachin’s rule lasted only three months and ten days, and he surrendered to Nebuchadnezzar in 617 B.C.E., as the account of the deportation shows (2 Kings 24:10-15).',
+      scriptures: ['2 Kings 24:10-15']
+    },
+    {
+      id: 'worship-dp3-utensils', topic: 'worship', src: 'dp-3',
+      stem: 'What did Nebuchadnezzar do with the sacred utensils taken from Jehovah’s temple?',
+      options: [
+        'He gave them as a gift to Pharaoh Necho in payment for Egypt’s support of Babylon.',
+        'He carried them to Shinar and stored them in the treasure house of his god Marduk.',
+        'He scattered them among the provincial governors so none could gather too much power.',
+        'He returned them to Jerusalem at once as a sign of respect for the God of Israel.',
+        'He melted them down at once and turned them into a single golden statue of himself.'
+      ],
+      answer: 1,
+      why: 'Nebuchadnezzar brought the utensils to the land of Shinar and to the treasure house of his god Marduk; we read about them again in the days of King Belshazzar (Daniel 1:2; Jeremiah 50:2; Daniel 5:1-4).',
+      scriptures: ['Daniel 1:2', 'Jeremiah 50:2', 'Daniel 5:1-4']
+    },
+    {
+      id: 'bible-dp3-elite', topic: 'bible', src: 'dp-3',
+      stem: 'What marked out Daniel and his three companions among the youths taken to Babylon?',
+      options: [
+        'They were sons of Judah, sound in body, and rich in insight, wisdom, knowledge and discernment.',
+        'They were the only youths in the land who could not be taught the writing of the Chaldeans.',
+        'They were captured soldiers who had already proven themselves in battle against the Babylonians.',
+        'They were the oldest men in the land, chosen for their long experience in serving under kings.',
+        'They were priests of Jehovah who had been trained in the temple in Jerusalem for many years.'
+      ],
+      answer: 0,
+      why: 'Among the sons of Israel brought in were Daniel, Hananiah, Mishael and Azariah, children in whom there was no defect, good in appearance and having insight into all wisdom and knowledge and discernment (Daniel 1:3, 4; Daniel 1:6).',
+      scriptures: ['Daniel 1:3, 4', 'Daniel 1:6']
+    },
+    {
+      id: 'life-dp3-parents', topic: 'life', src: 'dp-3',
+      stem: 'What does the chapter conclude about the parents of Daniel and his three companions?',
+      options: [
+        'They were among the first exiles who perished during the long march to the land of Shinar.',
+        'They were unbelievers who opposed their sons’ training in the worship of Jehovah God.',
+        'They were court officials who arranged for their sons to receive special honors in Babylon.',
+        'They were evidently godly individuals who took their parental responsibilities seriously.',
+        'They were priests who had abandoned their position and no longer served at the temple.'
+      ],
+      answer: 3,
+      why: 'Nothing is told us about their parents, but the sterling qualities of the four youths did not come about by accident; parents are told to bring children up in the discipline and mental-regulating of Jehovah (Ephesians 6:4).',
+      scriptures: ['Ephesians 6:4']
+    },
+    {
+      id: 'worship-dp3-education', topic: 'worship', src: 'dp-3',
+      stem: 'What did Nebuchadnezzar decree that the Hebrew youths be taught, and why?',
+      options: [
+        'The Egyptian language, so that they could trade with the merchants from the land of Egypt.',
+        'The art of war, so that they could serve as soldiers in the army of King Nebuchadnezzar.',
+        'The trade of their fathers, so that they could support themselves in the land of Babylon.',
+        'The writing and the tongue of the Chaldeans, to mold them to fit in with the Babylonian system.',
+        'The worship of Marduk, so that they would forget completely the Law that their parents had taught them.'
+      ],
+      answer: 3,
+      why: 'Nebuchadnezzar decreed that his officials teach them the writing and the tongue of the Chaldeans; this comprised Sumerian, Akkadian and Aramaic with their extensive literature, in which omens and astrology played a large part (Daniel 1:4).',
+      scriptures: ['Daniel 1:4']
+    },
+    {
+      id: 'bible-dp3-names', topic: 'bible', src: 'dp-3',
+      stem: 'How were the names Daniel’s parents gave their sons in harmony with the worship of Jehovah?',
+      options: [
+        'They honored the temple in Jerusalem, since each name was believed to refer to some part of the building alone.',
+        'They honored the tribe of Levi, since each name was connected with the priestly service there.',
+        'They honored the Law of Moses, since each name pointed to one of the Ten Commandments given.',
+        'They honored Jehovah: “My Judge Is God,” “Jehovah Has Shown Favor,” “Who Is Like God?,” “Jehovah Has Helped.”',
+        'They honored the kings of Judah, since each name contained the title of a ruler of the nation.'
+      ],
+      answer: 3,
+      why: 'The names their parents had given were in harmony with the worship of Jehovah: Daniel means “My Judge Is God,” Hananiah “Jehovah Has Shown Favor,” Mishael possibly “Who Is Like God?” and Azariah “Jehovah Has Helped”; even Jehovah changed names to mark a significant event (Genesis 17:5, 15, 16).',
+      scriptures: ['Genesis 17:5, 15, 16']
+    },
+    {
+      id: 'bible-dp3-newnames', topic: 'bible', src: 'dp-3',
+      stem: 'What made the Babylonian names given to the four Hebrews an effort to sabotage their faith?',
+      options: [
+        'They were given only to the Hebrews, so that they could be singled out for heavier labor.',
+        'They were chosen to honor Nebuchadnezzar, so that the youths would forget their own families forever.',
+        'They were all closely associated with false gods, suggesting the true God had been subjugated.',
+        'They were written in a secret code that only the priests of Marduk could understand at all.',
+        'They were the names of the idols that stood in the plain of Dura where the image was set up.'
+      ],
+      answer: 2,
+      why: 'The new names were all closely associated with those of false gods; Belteshazzar means “Protect the Life of the King,” an invocation to Bel, and Daniel’s greatness was acknowledged as being “according to the name of his god” (Daniel 4:8).',
+      scriptures: ['Daniel 4:8']
+    },
+    {
+      id: 'worship-dp3-diet', topic: 'worship', src: 'dp-3',
+      stem: 'Why did Daniel and his companions object only to the king’s delicacies and his wine?',
+      options: [
+        'The food was prepared only for the magicians, who were considered unclean by the Israelites.',
+        'The wine was forbidden because Hebrews were never allowed to drink any wine at any time.',
+        'Those foods could break Mosaic law—unclean animals, unbled meat, and food offered to idols.',
+        'The diet was too poor in quality, since the king reserved all the best food for his own table.',
+        'The delicacies were served only to those who agreed to worship the golden image of the king.'
+      ],
+      answer: 2,
+      why: 'Daniel reasoned that he would not pollute himself: the delicacies may have included unclean animals, the Babylonians did not bleed slaughtered animals, and worshipers of false gods offered food to idols (Leviticus 11:1-31; Genesis 9:3, 4; 1 Corinthians 10:20-22).',
+      scriptures: ['Leviticus 11:1-31', 'Genesis 9:3, 4', '1 Corinthians 10:20-22']
+    },
+    {
+      id: 'life-dp3-persistence', topic: 'life', src: 'dp-3',
+      stem: 'What does the expression “he kept requesting” teach about resisting pressure to compromise?',
+      options: [
+        'Persistent effort is usually needed if we are to fight off temptations and overcome weaknesses.',
+        'Compromise is the wise course, since refusal only brings more trouble on the faithful servant of God.',
+        'It is better to say nothing at all and simply wait for the problem to disappear by itself.',
+        'A single bold refusal is always enough to make an opponent give up his demands at once.',
+        'Secretly breaking the rule is acceptable when no one else can see what a person is doing.'
+      ],
+      answer: 0,
+      why: '“Kept requesting” is a noteworthy expression, and Jehovah gave Daniel over to loving-kindness and mercy before the principal court official; trust in Jehovah and he will make your paths straight (Daniel 1:9; Proverbs 3:5, 6; Galatians 6:9).',
+      scriptures: ['Daniel 1:9', 'Proverbs 3:5, 6', 'Galatians 6:9']
+    },
+    {
+      id: 'bible-dp3-tendays', topic: 'bible', src: 'dp-3',
+      stem: 'What test did Daniel propose to the guardian, and what came of it?',
+      options: [
+        'A public debate with the wise men of Babylon, which the four Hebrews easily won.',
+        'Ten days on vegetables and water, after which their countenances looked better than the others’.',
+        'Thirty days without any food at all, after which the guardian could report to the king.',
+        'A month of service in the king’s army, where they could show their strength and skill.',
+        'A year of training in the laws of the Medes and the Persians, which they completed with complete ease.'
+      ],
+      answer: 1,
+      why: 'Daniel asked to be tested for ten days with vegetables and water; at the end of ten days their countenances appeared better and fatter in flesh than all the children who were eating the delicacies of the king (Daniel 1:12-15).',
+      scriptures: ['Daniel 1:12-15']
+    },
+    {
+      id: 'kingdom-dp3-tentimes', topic: 'kingdom', src: 'dp-3',
+      stem: 'How did the four Hebrews compare with Nebuchadnezzar’s own wise men at the royal interview?',
+      options: [
+        'They refused to compare themselves with the wise men, saying that only God can give wisdom.',
+        'They proved ten times better than all the magic-practicing priests and conjurers in the realm.',
+        'They proved weaker than the wise men, since they had no training in the lore of Babylon.',
+        'They proved five times better than the wise men, but only in matters of writing and of language.',
+        'They proved equal to the wise men, but only when it came to interpreting the king’s dreams.'
+      ],
+      answer: 1,
+      why: 'As regards every matter of wisdom and understanding the king inquired about, he found them ten times better than all the magic-practicing priests and conjurers; they trusted in wisdom from above, not Babylonian superstition (Daniel 1:20; 1 Corinthians 3:19-21).',
+      scriptures: ['Daniel 1:20', '1 Corinthians 3:19-21']
+    },
+    {
+      id: 'kingdom-dp3-cyrus', topic: 'kingdom', src: 'dp-3',
+      stem: 'How long did Daniel’s career of faithful service extend, according to the chapter?',
+      options: [
+        'He served until the seventh year of Cyrus and then went into hiding among the priests.',
+        'He served only three years in Babylon and then returned to Jerusalem with the exiles.',
+        'He was put to death in the days of Belshazzar for refusing to worship the gods of Babylon.',
+        'He served only during the reign of Nebuchadnezzar and then retired from public life.',
+        'He continued on until the first year of Cyrus, and he was nearly 100 at his final vision.'
+      ],
+      answer: 4,
+      why: 'Daniel continued on until the first year of Cyrus the king; if he was a teenager in 617 B.C.E., he would have been nearly 100 when he received the vision in the third year of Cyrus (Daniel 1:21; Daniel 10:1).',
+      scriptures: ['Daniel 1:21', 'Daniel 10:1']
+    },
+    {
+      id: 'worship-re1-happy', topic: 'worship', src: 're-1',
+      stem: 'Why does the book of Revelation lead to happiness for those who read and observe it?',
+      options: [
+        'The happy God entrusts glorious good news to his lovers, and Revelation assures happiness.',
+        'It promises that all who read it will be given riches and a long life without any suffering.',
+        'It describes the fall of Babylon the Great, which is the only hope the book holds out.',
+        'It was written only for the angels, who find joy in its mysterious and hidden symbols.',
+        'It contains no warnings of judgment, so its readers never have anything to fear at all.'
+      ],
+      answer: 0,
+      why: 'The Author of the Bible is described as the happy God, and Revelation assures us: “Happy is he who reads” and “Happy is anyone observing the words of the prophecy of this scroll” (1 Timothy 1:11; Revelation 1:3; Revelation 22:7).',
+      scriptures: ['1 Timothy 1:11', 'Revelation 1:3', 'Revelation 22:7']
+    },
+    {
+      id: 'bible-re1-apocalypse', topic: 'bible', src: 're-1',
+      stem: 'What does the word “apocalypse” actually mean, contrary to popular ideas?',
+      options: [
+        'Basically “unveiling” or “uncovering,” so the last Bible book is fittingly titled “A Revelation.”',
+        'A secret code that only specially anointed ones can understand in the final days.',
+        'A hidden book of the Bible that was deliberately left out of the inspired canon.',
+        'A nuclear holocaust that will wipe out all life on the surface of the earth in one single blinding flash.',
+        'An imminent cosmic cataclysm that will destroy the earth in a final burst of fire.'
+      ],
+      answer: 0,
+      why: 'The Greek a·po·kaʹly·psis basically means “unveiling” or “uncovering,” so the last book of the Bible is properly titled “A Revelation”—an uncovering of divine truths that builds hope and faith (Revelation 1:1).',
+      scriptures: ['Revelation 1:1']
+    },
+    {
+      id: 'kingdom-re1-armageddon', topic: 'kingdom', src: 're-1',
+      stem: 'Who will be destroyed at Armageddon, and who will survive it?',
+      options: [
+        'The angels are destroyed, while all of mankind is preserved alive on the earth forever.',
+        'Only Jehovah’s servants are destroyed, because they are judged unworthy of surviving it.',
+        'All human life on earth is destroyed, so that nobody at all survives the great day of God Almighty.',
+        'Only wicked opposers of God are destroyed, while a great crowd out of all nations survives.',
+        'All who live in the cities are destroyed, while those in the countryside continue living.'
+      ],
+      answer: 3,
+      why: 'Armageddon is “the war of the great day of God the Almighty,” far different from a nuclear holocaust: only wicked opposers of God are destroyed, and a great crowd of humans out of all nations survives (Revelation 16:14, 16; Psalm 37:9, 10; Revelation 7:9, 14, 17).',
+      scriptures: ['Revelation 16:14, 16', 'Psalm 37:9, 10', 'Revelation 7:9, 14, 17']
+    },
+    {
+      id: 'bible-re1-books', topic: 'bible', src: 're-1',
+      stem: 'Which books did Jehovah’s Witnesses publish to shed light on Revelation over the years?',
+      options: [
+        'The Harp of God, Bible Truth, “Let God Be True” and “Life Everlasting in Freedom of the Sons.”',
+        'The Finished Mystery, Light, “Babylon the Great Has Fallen!” and “Then Is Finished the Mystery.”',
+        'The Watchtower and its companion publications, published as a single bound volume each year.',
+        'Only one book on Revelation, which has been reprinted in the same form since 1917 without change.',
+        'Preparation, Qualified to Be Ministers, “Witnesses to the Good News” and “Keep Seeking God.”'
+      ],
+      answer: 1,
+      why: 'As the path of the righteous ones grew brighter, Jehovah’s Witnesses published The Finished Mystery (1917), Light (1930), “Babylon the Great Has Fallen!” God’s Kingdom Rules! (1963) and “Then Is Finished the Mystery of God” (1969) (Psalm 97:11; Proverbs 4:18).',
+      scriptures: ['Psalm 97:11', 'Proverbs 4:18']
+    },
+    {
+      id: 'bible-re1-presenttruth', topic: 'bible', src: 're-1',
+      stem: 'What is the strongest reason for keeping up to date with the meaning of Revelation?',
+      options: [
+        'Only then will the book be translated into the languages of all the nations on the earth.',
+        'The explanations in the book may change completely from time to time, so readers must buy each new printing.',
+        'Jehovah keeps shedding greater light, and our understanding sharpens as the great tribulation nears.',
+        'So that readers can win debates with others about the meaning of the signs in Revelation.',
+        'Prophecy cannot be understood at all until after the great tribulation has fully begun.'
+      ],
+      answer: 2,
+      why: 'Jehovah is continually shedding greater light, and our understanding of Revelation will be sharpened as we draw closer to the great tribulation; we do well to pay attention to it as to a lamp shining in a dark place (Matthew 24:21; Revelation 7:14; 2 Peter 1:19).',
+      scriptures: ['Matthew 24:21', 'Revelation 7:14', '2 Peter 1:19']
+    },
+    {
+      id: 'kingdom-re1-newworld', topic: 'kingdom', src: 're-1',
+      stem: 'To whom is the message of Revelation primarily addressed, and who else is strengthened by it?',
+      options: [
+        'To the Jewish nation only, because Revelation completes the promises made to ancient Israel.',
+        'To the kings and political rulers of the earth, so that they may reform their ways in time.',
+        'To the angels in heaven alone, since only they can understand the symbols that it contains and explain them fully.',
+        'To those who have already died, since only the dead can receive its message of comfort.',
+        'To anointed Christians, bought to be corulers with Christ, and it also fortifies millions with an earthly hope.'
+      ],
+      answer: 4,
+      why: 'Revelation’s message is primarily addressed to anointed Christians, whom Jesus has bought with his blood to become corulers with him in the new heavens, yet it also fortifies the faith of millions looking forward to life under Christ’s Kingdom (Revelation 5:9, 10; Revelation 21:1-5).',
+      scriptures: ['Revelation 5:9, 10', 'Revelation 21:1-5']
+    },
+    {
+      id: 'bible-re1-newearth', topic: 'bible', src: 're-1',
+      stem: 'What does Revelation add to the Bible’s testimony about God’s purpose for the future?',
+      options: [
+        'That only the anointed will live forever, while all other humans will cease to exist forever.',
+        'That this present earth will be destroyed completely and then replaced by an entirely different planet.',
+        'That Jehovah will create new heavens and a new earth, and that we may survive into that new world.',
+        'That paradise will be restored but only for a thousand years and then taken away again.',
+        'That mankind will colonize other planets, since this earth cannot be repaired of its damage.'
+      ],
+      answer: 2,
+      why: 'Revelation adds its testimony to other prophecies that Jehovah purposes to create new heavens and a new earth; survival into that new world is urgent, and we show we want it by heeding his word now (Isaiah 65:17; Revelation 21:1-5; Zephaniah 2:3).',
+      scriptures: ['Isaiah 65:17', 'Revelation 21:1-5', 'Zephaniah 2:3']
+    },
+    {
+      id: 'bible-re2-theme', topic: 'bible', src: 're-2',
+      stem: 'Which prophecy sets the theme for the whole Bible, including the book of Revelation?',
+      options: [
+        'The curse pronounced on Cain after he had slaughtered his brother Abel the righteous.',
+        'The words of Jesus to his apostles about the sign of his presence and of the conclusion.',
+        'The first divine prophecy, uttered by God himself to the serpent in the garden of Eden.',
+        'The promise to Abraham that his seed would become as numerous as the stars of heaven.',
+        'The prophecy of Daniel that set the times of the end for the nations of the earth.'
+      ],
+      answer: 2,
+      why: 'Genesis sets out the first divine prophecy, uttered by God himself in the garden of Eden some 6,000 years ago, and that prophecy sets the theme for the whole Bible, including Revelation (Genesis 1:1; Genesis 3:1-6, 14, 15).',
+      scriptures: ['Genesis 1:1', 'Genesis 3:1-6, 14, 15']
+    },
+    {
+      id: 'god-re2-sovereignty', topic: 'god', src: 're-2',
+      stem: 'What issue did the serpent’s lie raise, and how will Revelation show it resolved?',
+      options: [
+        'It questioned whether the earth would be destroyed, and Revelation answers that it never will.',
+        'It raised doubt about the resurrection hope, which Revelation says was only a symbol for man.',
+        'It challenged the power of the angels, which Revelation shows was never in any real doubt.',
+        'It raised a question about the date of the end, which Revelation will never explain to anyone at all.',
+        'It challenged Jehovah’s sovereignty; his Son’s Kingdom rule will clear all reproach from his name.'
+      ],
+      answer: 4,
+      why: 'The serpent made Jehovah out to be a liar and insinuated that humans could reject his supreme rulership; Revelation describes how the righteous Judge uses the Kingdom rule of his Son to vindicate his sovereignty (Revelation 12:10; Revelation 14:7; Genesis 3:1-5).',
+      scriptures: ['Revelation 12:10', 'Revelation 14:7', 'Genesis 3:1-5']
+    },
+    {
+      id: 'spirit-re2-serpent', topic: 'spirit', src: 're-2',
+      stem: 'How does Revelation identify the one who spoke to Eve through the snake?',
+      options: [
+        'As a demon who had been confined to the region of the garden of Eden until the very end of time itself.',
+        'As a literal snake that had been given the power of speech by one of the rebel angels.',
+        'As Michael the archangel, who was testing Eve to see whether she would obey Jehovah’s law.',
+        'As one of the Nephilim who survived the flood and continued to mislead the sons of men.',
+        'As the great dragon, the original serpent, the one called Devil and Satan, misleading the earth.'
+      ],
+      answer: 4,
+      why: 'Revelation identifies the infamous spirit creature that spoke through that snake: “the great dragon . . . the original serpent, the one called Devil and Satan, who is misleading the entire inhabited earth” (Revelation 12:9; 2 Corinthians 11:3).',
+      scriptures: ['Revelation 12:9', '2 Corinthians 11:3']
+    },
+    {
+      id: 'bible-re2-woman', topic: 'bible', src: 're-2',
+      stem: 'Why can’t the “woman” of Genesis 3:15 simply be Eve herself?',
+      options: [
+        'The woman must be the land of Israel, since only a land can produce such a lasting seed.',
+        'Eve was never promised a seed, so the prophecy must refer to Sarah, his wife only.',
+        'Eve was a sinner, so God would never use her in connection with any part of his purpose.',
+        'Eve died long ago, and Revelation shows the woman is Jehovah’s heavenly organization.',
+        'Eve is still alive in heaven, where she watches over the progress of the human family.'
+      ],
+      answer: 3,
+      why: 'A long-lasting enmity between Eve and Satan became impossible when Eve died more than 5,000 years ago; Revelation 12:1, 2 confirms that the figurative woman is Jehovah’s heavenly organization of spirit creatures (Genesis 4:1; Revelation 12:1-2; Isaiah 54:1, 5, 13).',
+      scriptures: ['Genesis 4:1', 'Revelation 12:1-2', 'Isaiah 54:1, 5, 13']
+    },
+    {
+      id: 'jesus-re2-principal', topic: 'jesus', src: 're-2',
+      stem: 'When did the principal part of the woman’s seed arrive, and what happened to him then?',
+      options: [
+        'In 29 C.E. he was baptized, begotten with holy spirit and anointed King-Designate of the Kingdom.',
+        'In 1914 C.E. he was enthroned in heaven and began to rule without any earlier preparation.',
+        'In 33 C.E. he was resurrected and crowned as the only king over all the nations of the entire earth.',
+        'In the first year of Cyrus the king, when he restored true worship in the land of Judah.',
+        'At the time of the flood of Noah’s day, when he first appeared as a mighty man of fame.'
+      ],
+      answer: 0,
+      why: 'In 29 of our Common Era Jesus presented himself at the Jordan and was baptized; Jehovah begot him with holy spirit, and he was anointed as King-Designate of the heavenly Kingdom, the principal One of the seed (Matthew 3:17; Revelation 11:15; Galatians 3:16; Daniel 9:25).',
+      scriptures: ['Matthew 3:17', 'Revelation 11:15', 'Galatians 3:16', 'Daniel 9:25']
+    },
+    {
+      id: 'kingdom-re2-144', topic: 'kingdom', src: 're-2',
+      stem: 'Who make up the secondary part of the seed of the woman?',
+      options: [
+        'The angels who remained faithful to Jehovah when Satan and his associates openly rebelled against him.',
+        'The kings of the earth who submit to the Kingdom rule of Christ during the Millennium itself.',
+        '144,000 integrity keepers chosen to be priestly corulers with the Messianic Seed, Jesus Christ.',
+        'The remnant of Jews who will be gathered back to the land of Israel in the last days of time.',
+        'All obedient humans who will live on earth forever and never be raised to heaven at all.'
+      ],
+      answer: 2,
+      why: 'Jehovah selects 144,000 integrity keepers from among mankind to become priestly corulers with the Messianic Seed; as Jesus’ brothers they share the same Father and the same heavenly mother (Revelation 12:17; Revelation 14:1-4; Hebrews 2:11).',
+      scriptures: ['Revelation 12:17', 'Revelation 14:1-4', 'Hebrews 2:11']
+    },
+    {
+      id: 'bible-re2-bruise', topic: 'bible', src: 're-2',
+      stem: 'Why is the wounding of the seed of the woman described as only a wound in the heel?',
+      options: [
+        'It refers to a stumble on the road to Calvary, which he recovered from before being impaled.',
+        'It shows that the seed would never die, but only pretend to be wounded for a short time.',
+        'It means the wound was inflicted secretly, so that no one ever learned who had attacked him.',
+        'It was only a small injury that healed at once and left absolutely no lasting effect on his human body.',
+        'It touched him only briefly on earth, since Jehovah resurrected him on the third day to spirit life.'
+      ],
+      answer: 4,
+      why: 'The wounding touched him only briefly here on earth; it was not permanent because Jehovah resurrected Jesus on the third day and exalted him to spirit life, and finally he will bruise Satan completely (Genesis 3:15; Acts 2:32, 33; 1 Peter 3:18; Romans 16:20).',
+      scriptures: ['Genesis 3:15', 'Acts 2:32, 33', '1 Peter 3:18', 'Romans 16:20']
+    },
+    {
+      id: 'kingdom-re2-beast', topic: 'kingdom', src: 're-2',
+      stem: 'How does Revelation portray the oppressive world powers that have misruled mankind?',
+      options: [
+        'As a humble lamb that leads mankind gently toward everlasting peace and security on earth.',
+        'As making up a proud and monstrous wild beast that reflects the way governments have misruled.',
+        'As a bride adorned for her husband, representing the happiness of all the people living on the earth.',
+        'As a great mountain that fills the whole earth and rules with justice for all its people.',
+        'As a river of water of life that brings healing and refreshment to the nations of mankind.'
+      ],
+      answer: 1,
+      why: 'Jehovah has permitted mankind to experiment with every form of government, but he does not approve of the way governments have misruled the people; Revelation portrays oppressive world powers as a proud and monstrous wild beast (Proverbs 22:22, 23; Revelation 13:1-2).',
+      scriptures: ['Proverbs 22:22, 23', 'Revelation 13:1-2']
     }
   ];
 
