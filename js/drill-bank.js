@@ -57665,6 +57665,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'When the full measure of Israel’s sins reached their limits and Jehovah removed typical Israel in 607 B.C.E., the unfaithful Nazirites within Jerusalem did not escape either; Jeremiah describes how the once healthy and strong Nazirites turned black as their skin shriveled up on their bones because of the terrible famine (Lamentations 4:7-9).',
       scriptures: ['Lamentations 4:7-9']
+    },
+    {
+      id: 'lv-definition', topic: 'bible', src: 'it-leaven',
+      stem: 'What is leaven, as the Scriptures use the term?',
+      options: [
+        'A preserving salt taken from the Dead Sea and added to the communion sacrifices.',
+        'A powder ground from parched grain and sprinkled over the loaves before baking.',
+        'A fine flour sifted for the grain offerings and mixed with oil at the sanctuary.',
+        'A substance added to dough or to liquids so as to cause fermentation in the lump.',
+        'A sweet syrup pressed from dates and used to sweeten the cakes of the wave offering.'
+      ],
+      answer: 3,
+      why: 'Leaven is a substance added to dough or liquids to cause fermentation, especially a portion of fermenting dough preserved for baking purposes (Exodus 12:15).',
+      scriptures: ['Exodus 12:15']
+    },
+    {
+      id: 'lv-hebrew', topic: 'bible', src: 'it-leaven',
+      stem: 'Which Hebrew words are used for the leavening agent and for a leavened thing?',
+      options: [
+        'Seʼorʹ, meaning “fermented wine,” and cha·metsʹ, meaning a loaf of barley bread.',
+        'Ma·tsahʹ, meaning “unfermented cake,” and cha·metsʹ, meaning a cake baked with oil.',
+        'Soʹleth, meaning “fine flour,” and cha·metsʹ, meaning dough that had been kneaded twice.',
+        'Deʹvash, meaning “honey,” and cha·metsʹ, meaning a cake sweetened with the honeycomb.',
+        'Seʼorʹ, meaning “sourdough,” and cha·metsʹ, meaning a leavened thing of any kind.'
+      ],
+      answer: 4,
+      why: 'This type of leavening agent is specified by the Hebrew word seʼorʹ (“sourdough”), and a leavened thing is designated by the Hebrew word cha·metsʹ (Exodus 12:15; Leviticus 2:11).',
+      scriptures: ['Exodus 12:15', 'Leviticus 2:11']
+    },
+    {
+      id: 'lv-greek', topic: 'bible', src: 'it-leaven',
+      stem: 'Which Greek word is used for leaven in the Christian Greek Scriptures?',
+      options: [
+        'Phyʹra·ma, as in the account of the dough that the woman hid in the measure of flour.',
+        'Aʹzy·mos, as in the account of the Festival of Unfermented Cakes in the Gospels.',
+        'Klaʹsis, as in the account of the breaking of the bread after the resurrection.',
+        'Arʹtos, as in the account of the feeding of the five thousand in the wilderness.',
+        'Zyʹme, as in the illustrations of the kingdom and in the warnings given by Jesus.'
+      ],
+      answer: 4,
+      why: 'The leavening agent is specified by the Greek word zyme (“leaven”), as in Jesus’ illustration of the woman who hid leaven in three measures of flour (Luke 13:21).',
+      scriptures: ['Luke 13:21']
+    },
+    {
+      id: 'lv-wine', topic: 'bible', src: 'it-leaven',
+      stem: 'How does wine differ from bread in the matter of fermentation?',
+      options: [
+        'Wine must have leaven added to it before the juice of the grape will begin to ferment.',
+        'Wine does not ferment at all, since the Law forbade any fermented drink in Israel.',
+        'Wine ferments only after it has been kept for a year in bottles of goatskin.',
+        'Wine ferments by itself, without any leaven being added to the juice of the fruit.',
+        'Wine was made to ferment by the addition of sourdough, as was the custom in Egypt.'
+      ],
+      answer: 3,
+      why: 'Wine, the fermented juice of grapes or other fruit, has long been known to mankind; of course, wine ferments without the addition of leaven (Numbers 6:3).',
+      scriptures: ['Numbers 6:3']
+    },
+    {
+      id: 'lv-egypt-beer', topic: 'bible', src: 'it-leaven',
+      stem: 'What beverage did the early Egyptians make that required a leavening agent?',
+      options: [
+        'A strong drink of honey, which they fermented in jars and sealed with clay.',
+        'Wine of the palm, which they pressed from the dates of the valley of the Nile.',
+        'A milk drink of the herds, which they soured in skins and kept for the harvest.',
+        'A vinegar of barley, which they used to season the bread that they baked.',
+        'Beer, which the Hebrews also likely knew as “wheat beer” in their own day.'
+      ],
+      answer: 4,
+      why: 'The early Egyptians made beer, which requires a leavening agent for its production; the Hebrews were likely familiar with “wheat beer” (Isaiah 1:22; Hosea 4:18).',
+      scriptures: ['Isaiah 1:22', 'Hosea 4:18']
+    },
+    {
+      id: 'lv-egypt-bread', topic: 'bible', src: 'it-leaven',
+      stem: 'What have excavations in Egypt shown about the bread that was baked there?',
+      options: [
+        'Bread wrapped in linen and stored in tombs, which was still soft after centuries.',
+        'Porous bread containing dead yeast cells, showing that leavened bread was baked.',
+        'Bread baked in molds of clay, which was always eaten on the same day it was made.',
+        'Flat cakes of barley flour only, so that leaven was not known there at all.',
+        'Bread made of millet and of lentils, which was unknown to the Hebrews of Canaan.'
+      ],
+      answer: 1,
+      why: 'The early Egyptians baked both leavened and unleavened bread, and excavations in Egypt have yielded porous bread containing dead yeast cells (Exodus 12:34).',
+      scriptures: ['Exodus 12:34']
+    },
+    {
+      id: 'lv-natron', topic: 'bible', src: 'it-leaven',
+      stem: 'What was natron used for in Egyptian breadmaking, and what was its limitation?',
+      options: [
+        'It preserved the bread for many months, though it could not make the loaf rise at all.',
+        'It provided the yeast that caused fermentation, though it made the bread taste bitter.',
+        'It killed the wild yeast in the dough, so that the bread remained flat and unfermented.',
+        'It provided gas bubbles to make bread rise, but it did not bring about fermentation.',
+        'It sweetened the bread of barley, though it gave the loaf a dark and heavy color.'
+      ],
+      answer: 3,
+      why: 'The Egyptians are also said to have used natron (sodium carbonate) in making bread; sodium carbonate would not bring about the process of fermentation as did sourdough, but it would provide gas bubbles to make the bread rise (Exodus 12:34).',
+      scriptures: ['Exodus 12:34']
+    },
+    {
+      id: 'lv-sourdough-method', topic: 'living', src: 'it-leaven',
+      stem: 'What was the primary practice in breadmaking in Egypt and in Israel?',
+      options: [
+        'To buy leaven each week from the priests, who prepared it at the sanctuary ovens.',
+        'To knead the dough only once, so that no air could enter the lump of flour.',
+        'To bake every loaf on the same day that the flour was ground at the handmill.',
+        'To dry the dough in the sun and to break it into cakes for the journey.',
+        'To save some dough from a batch, let it ferment, and leaven a fresh batch.'
+      ],
+      answer: 4,
+      why: 'In Egypt, as in Israel, the primary practice in breadmaking seems to have been to save some dough from a batch, let it ferment, and use the resulting sourdough to leaven a fresh batch (Exodus 12:34).',
+      scriptures: ['Exodus 12:34']
+    },
+    {
+      id: 'lv-grain-offering', topic: 'worship', src: 'it-leaven',
+      stem: 'What did the Law say about leaven in the grain offerings?',
+      options: [
+        'Leaven was allowed only in the grain offering that accompanied a sin offering for a priest.',
+        'Leaven was required in the grain offering of the firstfruits brought at the harvest.',
+        'No grain offering presented by fire to Jehovah was ever to be made of “a leavened thing.”',
+        'The grain offering was to be leavened on the Sabbath, but not on the other days of the week.',
+        'Every grain offering had to be leavened, so that it might rise in the flames of the altar.'
+      ],
+      answer: 2,
+      why: 'No grain offering that the Israelites presented by fire to Jehovah was to be made of “a leavened thing” (Leviticus 2:11).',
+      scriptures: ['Leviticus 2:11']
+    },
+    {
+      id: 'lv-thanksgiving', topic: 'worship', src: 'it-leaven',
+      stem: 'In which offerings did the Law permit the use of leaven?',
+      options: [
+        'In the guilt offerings, which were brought for trespasses against the holy things.',
+        'In the firstfruits of the barley, which were waved before Jehovah in the spring.',
+        'In the thanksgiving communion offerings, presented freely out of thankfulness.',
+        'In the sin offerings, which were offered for the errors of the priests and the people.',
+        'In the burnt offerings, which were wholly consumed upon the altar of Jehovah.'
+      ],
+      answer: 2,
+      why: 'Leaven could be used in connection with thanksgiving communion offerings, in which the offerer voluntarily made the presentation in a spirit of thankfulness for Jehovah’s many blessings; the meal was to be one of cheerfulness, and leavened bread was normally eaten on happy occasions (Leviticus 7:11-15).',
+      scriptures: ['Leviticus 7:11-15']
+    },
+    {
+      id: 'lv-ring-cakes', topic: 'worship', src: 'it-leaven',
+      stem: 'What was done with the ring-shaped cakes of leavened bread in a thanksgiving offering?',
+      options: [
+        'They were not put on the altar, but were eaten by the offerer and the officiating priest.',
+        'They were placed on the altar and burned entirely, with the meat of the communion offering.',
+        'They were given to the Levites alone, since the offerer could not eat of it.',
+        'They were stored in the temple chambers and eaten by the priests on the following Sabbath.',
+        'They were waved before Jehovah by the priest and then carried home to the offerer’s family.'
+      ],
+      answer: 0,
+      why: 'Along with the meat offered and the unfermented cakes, he would bring ring-shaped cakes of leavened bread, which were not put on the altar but were eaten by the offerer and by the officiating priest (Leviticus 7:11-15).',
+      scriptures: ['Leviticus 7:11-15']
+    },
+    {
+      id: 'lv-pentecost-loaves', topic: 'worship', src: 'it-leaven',
+      stem: 'How many loaves were waved at Pentecost, and what kind of bread were they?',
+      options: [
+        'Two loaves of leavened wheat bread, waved before Jehovah by the high priest.',
+        'One loaf of fine flour, baked in the sanctuary and waved by the officiating priest.',
+        'Two cakes of unleavened bread, with oil, waved together with two lambs.',
+        'Twelve loaves of unleavened barley bread, one for each tribe of Israel.',
+        'Seven loaves of leavened bread, corresponding to the seven days of the festival.'
+      ],
+      answer: 0,
+      why: 'At the presentation of the firstfruits of the wheat harvest, on the day of Pentecost, the high priest waved before Jehovah two loaves of leavened wheat bread (Leviticus 23:15-21).',
+      scriptures: ['Leviticus 23:15-21']
+    },
+    {
+      id: 'lv-cornelius', topic: 'jesus', src: 'it-leaven',
+      stem: 'Who were the first uncircumcised Gentiles to be anointed with holy spirit?',
+      options: [
+        'Cornelius and his household, about three years and four months after Pentecost 33 C.E.',
+        'The jailer of Philippi and his household, after the earthquake that opened the prison doors.',
+        'The centurion of Capernaum, whose servant Jesus healed from a distance by his word.',
+        'The Ethiopian eunuch, who was baptized by Philip on the road that goes down to Gaza.',
+        'The household of Lydia at Thyatira, who was the first convert in Europe at that time.'
+      ],
+      answer: 0,
+      why: 'About three years and four months after Pentecost 33 C.E., the first uncircumcised Gentile converts to Christianity, Cornelius and his household, were anointed with holy spirit, thereby being presented before God (Acts 10:24, 44-48).',
+      scriptures: ['Acts 10:24, 44-48']
+    },
+    {
+      id: 'lv-from-sinners', topic: 'jesus', src: 'it-leaven',
+      stem: 'What do the two leavened loaves of Pentecost show about those anointed with the spirit?',
+      options: [
+        'They were chosen from among the priests, who alone were holy to Jehovah in Israel.',
+        'They were perfect men, without sin, as was the first loaf of the harvest.',
+        'They were taken from sinful mankind, yet presented before God as firstfruits.',
+        'They were chosen from among the angels, who serve before the throne of God.',
+        'They were taken from the nation of Israel only, and never from the Gentiles.'
+      ],
+      answer: 2,
+      why: 'Jesus Christ, as Jehovah’s great High Priest, was able to present before God the first of his spirit-begotten brothers; these were taken from sinful mankind (Acts 2:1-4, 41; Romans 5:12).',
+      scriptures: ['Acts 2:1-4, 41', 'Romans 5:12']
+    },
+    {
+      id: 'lv-festival-dates', topic: 'worship', src: 'it-leaven',
+      stem: 'When did the Festival of Unfermented Cakes begin and end?',
+      options: [
+        'It occupied the seven days before Passover, namely Nisan 8 through 14 of that month.',
+        'It occupied the seven days following Passover day, namely Nisan 15 through 21.',
+        'It lasted fifty days, beginning with the waving of the sheaf of the firstfruits.',
+        'It lasted one day only, on the fourteenth day of the first month, at evening.',
+        'It lasted forty days, from the Passover until the day of Pentecost in the third month.'
+      ],
+      answer: 1,
+      why: 'The Festival of Unfermented Cakes occupied the seven days following Passover day, namely Abib, or Nisan, 15-21 (Exodus 12:14-20).',
+      scriptures: ['Exodus 12:14-20']
+    },
+    {
+      id: 'lv-festival-search', topic: 'worship', src: 'it-leaven',
+      stem: 'What was true of leaven in Israelite homes during the Festival of Unfermented Cakes?',
+      options: [
+        'Leaven was permitted in the houses, though it was not to be brought to the sanctuary.',
+        'Only the priests were required to remove leaven from their houses during those days.',
+        'Nothing leavened nor any sourdough was even to be found in their houses or seen.',
+        'Leaven was burned at the gate of the city on the first day of the festival.',
+        'Leaven was kept in a single sealed jar, so that it might be used after the festival.'
+      ],
+      answer: 2,
+      why: 'During those days nothing leavened nor any sourdough was even to be found in the Israelites’ houses or “seen” with them (Exodus 12:14-20; Exodus 13:6, 7; Exodus 23:15).',
+      scriptures: ['Exodus 12:14-20', 'Exodus 13:6, 7']
+    },
+    {
+      id: 'lv-troughs', topic: 'living', src: 'it-leaven',
+      stem: 'How did the Israelites carry their dough when they left Egypt?',
+      options: [
+        'They left the dough behind, since they had no time to bring anything out of Egypt.',
+        'They carried it in their kneading troughs, tied up in their mantles on their shoulders.',
+        'They carried it on the backs of their cattle, together with the grain of the harvest.',
+        'They carried it in clay jars, which they buried in the wilderness along the way.',
+        'They carried it in baskets of reed, which they had bought from the Egyptians that night.'
+      ],
+      answer: 1,
+      why: 'The festival reminded them of their hasty deliverance from Egypt by Jehovah’s hand, when they did not have time to wait for their dough to ferment but, in their hurry, carried it with them along with their kneading troughs (Exodus 12:34).',
+      scriptures: ['Exodus 12:34']
+    },
+    {
+      id: 'lv-jesus-pharisees', topic: 'jesus', src: 'it-leaven',
+      stem: 'What warning did Jesus give his disciples about the leaven of the Pharisees and Sadducees?',
+      options: [
+        '“Watch out for the leaven of the Pharisees and Sadducees,” meaning their wealth and power.',
+        '“Watch out for the leaven of the Pharisees and Sadducees,” meaning their teaching.',
+        '“Watch out for the leaven of the Pharisees and Sadducees,” meaning their fasting.',
+        '“Watch out for the leaven of the Pharisees and Sadducees,” meaning their prayers.',
+        '“Watch out for the leaven of the Pharisees and Sadducees,” meaning their clothing.'
+      ],
+      answer: 1,
+      why: 'Jesus Christ told his disciples: “Watch out for the leaven of the Pharisees and Sadducees”; the disciples finally discerned that he was warning them to be on guard against “the teaching of the Pharisees and Sadducees,” which teaching had a corrupting effect (Matthew 16:6; Matthew 16:11, 12).',
+      scriptures: ['Matthew 16:6', 'Matthew 16:11, 12']
+    },
+    {
+      id: 'lv-hypocrisy', topic: 'jesus', src: 'it-leaven',
+      stem: 'How did Jesus describe the leaven of the Pharisees in the Gospel of Luke?',
+      options: [
+        'He called it “the leaven of the Pharisees, which is violence,” in his warning.',
+        'He called it “the leaven of the Pharisees, which is unbelief,” in his warning.',
+        'He called it “the leaven of the Pharisees, which is hypocrisy,” in his warning.',
+        'He called it “the leaven of the Pharisees, which is greed,” in his warning there.',
+        'He called it “the leaven of the Pharisees, which is pride,” in his warning.'
+      ],
+      answer: 2,
+      why: 'Jesus warned: “Watch out for the leaven of the Pharisees, which is hypocrisy” (Luke 12:1).',
+      scriptures: ['Luke 12:1']
+    },
+    {
+      id: 'lv-teaching', topic: 'living', src: 'it-leaven',
+      stem: 'When did the disciples understand what Jesus meant by the leaven?',
+      options: [
+        'After Pentecost, when the holy spirit recalled all his words to their minds.',
+        'When Peter denied him, after which he wept bitterly and understood the warning.',
+        'At once, since they had often heard the scribes use the figure of leaven.',
+        'Later, when they discerned that he was warning them against false teaching.',
+        'Never, since the Gospel accounts leave the matter unexplained to this day.'
+      ],
+      answer: 3,
+      why: 'The disciples at first did not understand that Jesus was using a symbolism, but they finally discerned that he was warning them to be on guard against false doctrine and hypocritical practices (Matthew 16:11, 12).',
+      scriptures: ['Matthew 16:11, 12']
+    },
+    {
+      id: 'lv-herod', topic: 'bible', src: 'it-leaven',
+      stem: 'Whose leaven besides that of the Pharisees did Jesus mention in his warnings?',
+      options: [
+        '“The leaven of Herod,” evidently including the party followers of that ruler.',
+        '“The leaven of the scribes,” evidently including the teachers of the Law only.',
+        '“The leaven of Caiaphas,” evidently including the elders of the Sanhedrin.',
+        '“The leaven of the Zealots,” evidently including those who sought to rebel.',
+        '“The leaven of Pilate,” evidently including the soldiers of the Roman garrison.'
+      ],
+      answer: 0,
+      why: 'Jesus also mentioned Herod, evidently including his party followers, saying: “Keep your eyes open, look out for the leaven of the Pharisees and the leaven of Herod” (Mark 8:15).',
+      scriptures: ['Mark 8:15']
+    },
+    {
+      id: 'lv-sadducees', topic: 'bible', src: 'it-leaven',
+      stem: 'What did Jesus expose concerning the Sadducees and the party followers of Herod?',
+      options: [
+        'He pointed out the fasting of the Sadducees and the long prayers of Herod’s party.',
+        'He pointed out the zeal of the Sadducees for the temple and the honesty of Herod’s men.',
+        'He pointed out the wrong doctrinal viewpoint of the Sadducees and Herod’s treachery.',
+        'He pointed out the great learning of the Sadducees and the courage of Herod’s party.',
+        'He pointed out the poverty of the Sadducees and the generosity of Herod’s followers.'
+      ],
+      answer: 2,
+      why: 'Jesus boldly denounced the Pharisees as hypocrites concerned with outward show; he pointed out the wrong doctrinal viewpoint of the Sadducees and exposed the hypocrisy and political treachery of the party followers of Herod (Matthew 23:25-28; Matthew 22:15-21; Mark 3:6).',
+      scriptures: ['Matthew 23:25-28', 'Matthew 22:15-21']
+    },
+    {
+      id: 'lv-paul-lump', topic: 'living', src: 'it-leaven',
+      stem: 'What principle did Paul state when urging the Corinthians to expel an immoral man?',
+      options: [
+        '“A little leaven ferments the whole lump,” so the congregation would be corrupted.',
+        '“A little leaven ferments the whole lump,” so the man should be given more time.',
+        '“A little leaven ferments the whole lump,” so the elders should judge the matter alone.',
+        '“A little leaven ferments the whole lump,” so the man should be restored at once.',
+        '“A little leaven ferments the whole lump,” so the congregation should fast and pray.'
+      ],
+      answer: 0,
+      why: 'Paul commanded the congregation in Corinth to expel an immoral man, stating: “Do you not know that a little leaven ferments the whole lump?” (1 Corinthians 5:6-8).',
+      scriptures: ['1 Corinthians 5:6-8']
+    },
+    {
+      id: 'lv-paul-clear', topic: 'living', src: 'it-leaven',
+      stem: 'What did Paul tell the Corinthians to do about the “old leaven”?',
+      options: [
+        '“Burn the old leaven at the gate of the city,” in the sight of all the congregation.',
+        '“Clear away the old leaven, that you may be a new lump,” being free of ferment.',
+        '“Give the old leaven to the poor,” so that no bread might be wasted among them.',
+        '“Keep the old leaven until the festival,” for the sake of the weaker members.',
+        '“Bury the old leaven in the ground,” as a sign that the man had been forgiven.'
+      ],
+      answer: 1,
+      why: 'Paul wrote: “Clear away the old leaven, that you may be a new lump, according as you are free from ferment. For, indeed, Christ our passover has been sacrificed” (1 Corinthians 5:7).',
+      scriptures: ['1 Corinthians 5:7']
+    },
+    {
+      id: 'lv-paul-passover', topic: 'worship', src: 'it-leaven',
+      stem: 'What did Paul say had taken place for the Christian congregation?',
+      options: [
+        '“Christ our passover has been sacrificed,” so the leaven must be cleared away.',
+        '“Christ our king has been crowned,” so the nations must now keep the feast.',
+        '“Christ our prophet has spoken,” so the Law must be read at every meeting.',
+        '“Christ our judge has been seated,” so the wicked must be removed from the earth.',
+        '“Christ our high priest has entered the sanctuary,” so the festival has ended.'
+      ],
+      answer: 0,
+      why: 'Paul wrote: “For, indeed, Christ our passover has been sacrificed,” drawing on the pictorial meaning of the Jewish Festival of Unfermented Cakes, which immediately followed the Passover celebration (1 Corinthians 5:7).',
+      scriptures: ['1 Corinthians 5:7']
+    },
+    {
+      id: 'lv-paul-sincerity', topic: 'worship', src: 'it-leaven',
+      stem: 'With what did Paul say Christians should keep the festival?',
+      options: [
+        '“With bread of affliction and tears,” as in the days of the captivity in Egypt.',
+        '“With unfermented cakes of sincerity and truth,” not with leaven of wickedness.',
+        '“With two loaves of leavened bread,” as at the festival of the wheat harvest.',
+        '“With cakes of fine flour and oil,” as in the grain offering of the sanctuary.',
+        '“With unleavened bread of fasting and prayer,” not with leaven of the Pharisees.'
+      ],
+      answer: 1,
+      why: 'He then clearly showed what he meant by “leaven”: “Consequently let us keep the festival, not with old leaven, neither with leaven of badness and wickedness, but with unfermented cakes of sincerity and truth” (1 Corinthians 5:8).',
+      scriptures: ['1 Corinthians 5:8']
+    },
+    {
+      id: 'lv-paul-purpose', topic: 'living', src: 'it-leaven',
+      stem: 'Why did Paul insist that the Corinthians remove the immoral man from their midst?',
+      options: [
+        'Just as the loaves were waved at Pentecost, the man should be presented before God.',
+        'Just as the priest inspected the offering, the elders should examine every member.',
+        'Just as the Israelites left Egypt in haste, the congregation should act without delay.',
+        'Just as the leaven was burned at the festival, the man should be handed to the rulers.',
+        'Just as a bit of sourdough leavens a batch, the whole congregation would be unclean.'
+      ],
+      answer: 4,
+      why: 'Just as a bit of sourdough soon causes the whole lump of bread to be leavened, so the congregation as a body would become unclean in Jehovah’s eyes if they did not clear out this corrupting influence; they must act to get the “leaven” out of their midst (1 Corinthians 5:6-8).',
+      scriptures: ['1 Corinthians 5:6-8']
+    },
+    {
+      id: 'lv-plutarch', topic: 'bible', src: 'it-leaven',
+      stem: 'How did the Greek biographer Plutarch describe leaven?',
+      options: [
+        'As “a gift of the gods, which gives life and strength to the bread of mankind.”',
+        'As “a mystery of the bakers, which they kept hidden from the common people.”',
+        'As “the soul of the loaf, without which the dough would remain cold and dead indeed.”',
+        'As “itself also the product of corruption, and produces corruption in the dough.”',
+        'As “a thing unclean, which the priests of Athens forbade in their sacrifices.”'
+      ],
+      answer: 3,
+      why: 'Leaven was associated with corruption even in the minds of peoples of antiquity other than the Hebrews; Plutarch, a Greek biographer, spoke of it as “itself also the product of corruption, and produces corruption in the dough with which it is mixed” (1 Corinthians 5:8).',
+      scriptures: ['1 Corinthians 5:8']
+    },
+    {
+      id: 'lv-amos', topic: 'bible', src: 'it-leaven',
+      stem: 'What did Jehovah say with irony to transgressing Israel in the days of Amos?',
+      options: [
+        '“Offer the two loaves at Pentecost,” and the famine will pass from your land.',
+        '“Remove the leaven from your houses,” and I will turn my anger from you.',
+        '“Bring your unleavened cakes to Bethel,” and your worship will be accepted there.',
+        '“With that which is leavened make a thanksgiving sacrifice to smoke,” go on.',
+        '“Keep the festival of unleavened bread in Gilgal,” and I will bless your harvest.'
+      ],
+      answer: 3,
+      why: 'It was with irony that Jehovah told transgressing Israel in Amos’ day: “With that which is leavened make a thanksgiving sacrifice to smoke, and proclaim voluntary offerings” (Amos 4:5).',
+      scriptures: ['Amos 4:5']
+    },
+    {
+      id: 'lv-amos-point', topic: 'worship', src: 'it-leaven',
+      stem: 'What was Jehovah showing Israel by that ironic command in Amos?',
+      options: [
+        'That they should build another altar at Dan, where the worship would be accepted.',
+        'That leavened bread was now permitted on the altar, since the Law had been changed for them.',
+        'That their thanksgiving offerings were pleasing to him, though their sins were many.',
+        'That the festival should be kept in the northern kingdom, and not in Jerusalem.',
+        'That all their worship at Bethel and Gilgal was transgression, since they were idolaters.'
+      ],
+      answer: 4,
+      why: 'God was telling them that all their worship at Bethel and at Gilgal was transgression against him, so they might as well go ahead and offer leavened as well as unleavened bread on the altar; it would all still be in vain because they were committing idolatry (Amos 4:5).',
+      scriptures: ['Amos 4:5']
     }
   ];
 
