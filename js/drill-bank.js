@@ -2752,6 +2752,21 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Love” (it-2)', title: 'Love',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Love/',
       summary: 'Love is warm affection, but the Scriptures also speak of love guided by principle — an unselfish devotion to righteousness and a sincere concern for the lasting welfare of others. The Greek a·gaʹpe is the word most often used, and it is known from the actions it prompts: God’s love is seen in the gift of his Son, given while we were yet sinners. Phi·liʹa denotes tender affection, while a wrong kind of love can be ruled by self-interest, as with Demas and those who love the darkness. Jehovah himself is the personification of love.'
+    },
+    'it-angel': {
+      pub: 'it', ref: '“Angel” (it-1)', title: 'Angel',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Angel/',
+      summary: 'The Hebrew mal·ʼakhʹ and the Greek agʹge·los both mean “messenger,” and the words occur nearly 400 times in the Bible. Angels are invisible spirit creatures, individually created by Jehovah through his firstborn Son long before mankind, and they are also called sons of the true God, morning stars and holy myriads. They have order and rank, with Michael the archangel foremost and the seraphs and cherubs holding special positions, and they are free moral agents who can choose to serve God or rebel. They supported the earthly life of Jesus and continue to minister to those who will inherit salvation.'
+    },
+    'it-cherub': {
+      pub: 'it', ref: '“Cherub” (it-1)', title: 'Cherub',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Cherub/',
+      summary: 'A cherub is an angelic creature of high rank with special duties, distinguished from the seraphs and mentioned 92 times in the Bible, first at Genesis 3:24 guarding the way to the tree of life. Figures of cherubs were placed on the ark cover and embroidered on the tabernacle curtains, and two huge cherubs stood in the Most Holy of Solomon’s temple. Jehovah was said to sit between the cherubs and to ride upon a cherub, and Ezekiel saw visionary cherubs, the living creatures, attending the celestial chariot. The king of Tyre was called the anointed covering cherub in Eden.'
+    },
+    'it-seraphs': {
+      pub: 'it', ref: '“Seraphs” (it-1)', title: 'Seraphs',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Seraphs/',
+      summary: 'Seraphs are spirit creatures stationed about Jehovah’s throne in the heavens, and the Hebrew sera·phimʹ means “burning ones.” Isaiah saw them standing above the throne, each with six wings, and heard them call to one another, “Holy, holy, holy is Jehovah of armies.” They are angels of very high rank, and one of them touched Isaiah’s lips with a glowing coal from the altar to cleanse away his sin. Their winged form is symbolic, representing abilities and functions rather than the actual appearance of spirit creatures.'
     }
   };
 
@@ -49645,6 +49660,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Insight on the Scriptures observes that although Christian love is distinguished by respect for principle, it is not unfeeling, for otherwise it would not differ from cold justice; but it is not ruled by feeling or sentiment, and it never ignores principle. Christians rightly show love toward others for whom they do not feel special affection, doing so for the welfare of those persons, as Galatians 6:10 directs.',
       scriptures: ['Galatians 6:10']
+    },
+    {
+      id: 'it-ang-messenger', topic: 'spirit', src: 'it-angel',
+      stem: 'What do the Hebrew and Greek words translated “angel” literally mean?',
+      options: [
+        'A servant who carries written letters between the kings and cities of the ancient world.',
+        'A messenger or an agent, a word used of spirit creatures and also of human envoys.',
+        'A holy one who stands in the presence of God and never speaks to men at all.',
+        'A bright shining one, always and only a spirit creature of the highest rank.',
+        'A guardian spirit assigned to a single family and never sent with a message.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that both the Hebrew mal·ʼakhʹ and the Greek agʹge·los literally mean “messenger,” as at Genesis 16:7 and James 2:25, and that the words occur nearly 400 times from the first book of the Bible to the last. When spirit messengers are meant they are translated “angels,” but where the reference is clearly to humans the same words are rendered “messengers,” as Revelation 22:8 shows.',
+      scriptures: ['Genesis 16:7', 'James 2:25', 'Revelation 22:8']
+    },
+    {
+      id: 'it-ang-number', topic: 'spirit', src: 'it-angel',
+      stem: 'How many angels did Daniel see in his vision of heaven?',
+      options: [
+        'Twelve legions of angels, the number Jesus said he could have called for.',
+        'A great multitude that no man could number, drawn out of every nation, tribe, people and tongue.',
+        'A thousand thousands ministering, and ten thousand times ten thousand standing before him.',
+        'One hundred and forty-four thousand, sealed out of every tribe of Israel.',
+        'Seven angels who stood before the throne and blew the seven trumpets of judgment.'
+      ],
+      answer: 2,
+      why: 'Daniel said he saw “a thousand thousands that kept ministering to him, and ten thousand times ten thousand that kept standing right before him,” as Daniel 7:10 records, which indicates a host numbering well over a hundred million. Hebrews 12:22 speaks of innumerable angels in festal assembly, and Jude 14 mentions the holy myriads who accompany Jehovah.',
+      scriptures: ['Daniel 7:10', 'Hebrews 12:22', 'Jude 14']
+    },
+    {
+      id: 'it-ang-created', topic: 'spirit', src: 'it-angel',
+      stem: 'How did the angels come to exist, and why do they not marry?',
+      options: [
+        'Each was created individually by Jehovah through his firstborn Son long before man.',
+        'They came into being by the power of the wind at the founding of the earth.',
+        'They are the spirits of righteous men who died and were raised to heavenly life.',
+        'They were formed from the dust of the earth and given spirit bodies at the Flood.',
+        'They were created in pairs and increase in number as their families grow in the heavenly realm.'
+      ],
+      answer: 0,
+      why: 'The angels were individually created by Jehovah through his firstborn Son, “the beginning of the creation by God,” as Colossians 1:15-17 and Revelation 3:14 show, and they existed long before man, for at the founding of the earth the morning stars cried out together, according to Job 38:4-7. Jesus said that those resurrected to heaven neither marry nor are given in marriage but are as angels, at Matthew 22:30.',
+      scriptures: ['Colossians 1:15-17', 'Revelation 3:14', 'Job 38:4-7', 'Matthew 22:30']
+    },
+    {
+      id: 'it-ang-titles', topic: 'spirit', src: 'it-angel',
+      stem: 'Which terms does the Bible use for the angelic host besides the word “angels”?',
+      options: [
+        'Spirits of just men made perfect, and the firstfruits of the creation.',
+        'Watchers of the night, keepers of the gate, and the elders of the heavenly court.',
+        'Flames of fire, winds of the storm, and the seven spirits before the throne.',
+        'Sons of the true God, morning stars, and holy myriads or simply holy ones.',
+        'Sons of thunder, pillars of fire, and the chariots of Israel that went before them.'
+      ],
+      answer: 3,
+      why: 'Angels are termed “sons of the true God,” “morning stars,” and “holy myriads” or “holy ones,” as Job 1:6, Job 38:7, and Deuteronomy 33:2 show, and Insight on the Scriptures lists these expressions among the designations of the angelic host. Hebrews 1:14 adds that they are “spirits for public service, sent forth to minister” for those who will inherit salvation.',
+      scriptures: ['Job 1:6', 'Job 38:7', 'Deuteronomy 33:2', 'Hebrews 1:14']
+    },
+    {
+      id: 'it-ang-spirits', topic: 'spirit', src: 'it-angel',
+      stem: 'Why are angels sometimes called spirits, and where do they live?',
+      options: [
+        'They dwell on the earth in hidden places and are seen only by faithful prophets.',
+        'They live in the sun and travel to the earth as rays of light when God sends them.',
+        'They are called spirits because they appear only in dreams and visions of men.',
+        'They are forces of energy without any body, mind, or personality of their own.',
+        'They have invisible spiritual bodies and make their home in the heavens above us.'
+      ],
+      answer: 4,
+      why: 'Angels are sometimes termed spirits because that which is spirit is invisible and powerful, as 1 Kings 22:21 and Hebrews 1:14 indicate, and having invisible spiritual bodies they make their abode “in the heavens,” according to Mark 12:25 and 1 Corinthians 15:44, 50. Paul’s words that if there is a physical body there is also a spiritual one show that angels are real creatures with spirit bodies.',
+      scriptures: ['1 Kings 22:21', 'Hebrews 1:14', 'Mark 12:25', '1 Corinthians 15:44']
+    },
+    {
+      id: 'it-ang-michael', topic: 'spirit', src: 'it-angel',
+      stem: 'Who is the foremost angel in power and authority, and what is his rank called?',
+      options: [
+        'Gabriel the messenger, who alone stands in the presence of Jehovah God.',
+        'The angel of Jehovah, whose name is hidden because it is a wonderful one.',
+        'Michael the archangel, the great prince standing in behalf of God’s people.',
+        'Abaddon the destroyer, the angel of the abyss who rules over the locusts of judgment.',
+        'The prince of the army of Jehovah, who appeared to Joshua near Jericho.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures states that the foremost angel, both in power and authority, is Michael, the archangel, as Daniel 10:13, 21 and Daniel 12:1 show, and Jude 9 calls him the archangel. Because of his preeminence and his being called “the great prince,” he is presumed to be the angel that led Israel through the wilderness, and Revelation 12:7 shows him warring against the dragon.',
+      scriptures: ['Daniel 10:13', 'Daniel 12:1', 'Jude 9', 'Revelation 12:7']
+    },
+    {
+      id: 'it-ang-worship', topic: 'spirit', src: 'it-angel',
+      stem: 'How did faithful angels respond when men tried to honour them unduly?',
+      options: [
+        'They refused to give their names and refused to accept any worship from men.',
+        'They gave their names freely so that men could call on them in times of danger.',
+        'They accepted the honour gladly, since they acted as God’s representatives.',
+        'They allowed men to bow before them, provided the worship was meant for God.',
+        'They asked to be worshipped only when they appeared in visible human form.'
+      ],
+      answer: 0,
+      why: 'When Jacob asked an angel for his name he refused to give it, as Genesis 32:29 records, and the angel who approached Joshua identified himself only as “prince of the army of Jehovah,” at Joshua 5:14. Samson’s parents were told that the angel’s name was a wonderful one, according to Judges 13:17, 18, and the apostle John was twice rebuked for attempting to worship an angel, at Revelation 19:10 and Revelation 22:8, 9.',
+      scriptures: ['Genesis 32:29', 'Joshua 5:14', 'Judges 13:17, 18', 'Revelation 22:8, 9']
+    },
+    {
+      id: 'it-ang-sexless', topic: 'spirit', src: 'it-angel',
+      stem: 'What does the Bible show about the sex and appearance of angels?',
+      options: [
+        'They change sex at will and can appear as either men or as women to human beings.',
+        'They have no form at all and appear only as light or as a voice to men.',
+        'They are sexless, though always represented and materialised in the male form.',
+        'They are both male and female and raise families in the heavenly realm.',
+        'They are all female, since they are described as the brides of heaven.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that angels are sexless because Jehovah made them so, and that they are generally represented as males, materialising always in the male form, as Matthew 22:30 and Genesis 18:2 show. When certain materialised angels indulged in sex in the days of Noah they were expelled from Jehovah’s heavenly courts, according to Genesis 6:2, 4 and 2 Peter 2:4.',
+      scriptures: ['Matthew 22:30', 'Genesis 18:2', 'Genesis 6:2, 4', '2 Peter 2:4']
+    },
+    {
+      id: 'it-ang-power', topic: 'spirit', src: 'it-angel',
+      stem: 'How great is the power of the angels, and what proves it?',
+      options: [
+        'They are mighty in power, and a single angel killed 185,000 Assyrians in one night.',
+        'They are equal in strength to men, though they can travel faster than wind.',
+        'They have power only over the weather, and never over the lives of men.',
+        'They are weaker than the demons, who alone can perform powerful works on the earth today.',
+        'They can lift heavy stones but cannot harm a human being without permission.'
+      ],
+      answer: 0,
+      why: 'Man was created “a little lower than angels,” as Hebrews 2:7 says, so angels have greater mental capacity and are superhuman in power, being described as “mighty in power, carrying out his word” at Psalm 103:20. A single angel killed 185,000 of the Assyrian army in one night, according to 2 Kings 19:35, and two angels brought flaming destruction on Sodom and Gomorrah, at Genesis 19:13, 24.',
+      scriptures: ['Hebrews 2:7', 'Psalm 103:20', '2 Kings 19:35', 'Genesis 19:13']
+    },
+    {
+      id: 'it-ang-speed', topic: 'spirit', src: 'it-angel',
+      stem: 'What shows that angels can travel at tremendous speed?',
+      options: [
+        'An angel stood beside Peter in prison the moment the chains fell off him.',
+        'An angel crossed the whole earth in a single night to number the people.',
+        'An angel carried Habakkuk by the hair from Judea to Babylon in one hour.',
+        'An angel reached Daniel with the answer before his prayer had been concluded.',
+        'An angel appeared to Mary in Nazareth on the same day that he had left the throne.'
+      ],
+      answer: 3,
+      why: 'When Daniel was praying, God dispatched an angel to answer him, and the angel arrived within moments, even before the prayer was concluded, as Daniel 9:20-23 shows. Insight on the Scriptures uses this account to illustrate that angels can travel at tremendous speeds, far exceeding the limits of the physical world, unlike any creature confined to the earth.',
+      scriptures: ['Daniel 9:20-23']
+    },
+    {
+      id: 'it-ang-limits', topic: 'spirit', src: 'it-angel',
+      stem: 'What limitations do the angels have, for all their higher powers?',
+      options: [
+        'They cannot appear to more than one person at a time in any generation.',
+        'They do not know the day and hour of judgment and long to peer into some things.',
+        'They grow old and must be replaced by newly created angels from time to time in heaven.',
+        'They cannot travel between heaven and earth without a chariot of fire.',
+        'They cannot understand human speech unless God translates it for them first.'
+      ],
+      answer: 1,
+      why: 'Jesus said that the angels do not know the “day and hour” when this system of things would be swept away, as Matthew 24:36 records, and 1 Peter 1:12 says that they desire to peer into the things now reported by the good news. Insight on the Scriptures therefore concludes that for all their higher mental and spiritual powers, angels have their limitations.',
+      scriptures: ['Matthew 24:36', '1 Peter 1:12']
+    },
+    {
+      id: 'it-ang-jesus', topic: 'spirit', src: 'it-angel',
+      stem: 'How did the holy angels support Jesus during his life on earth?',
+      options: [
+        'They guarded him in Egypt for forty years and taught him the trade of a carpenter at Nazareth.',
+        'They announced his birth, strengthened him in Gethsemane, and announced his resurrection.',
+        'They preached the Sermon on the Mount and baptised the crowds in the Jordan.',
+        'They carried him to the temple roof and offered him all the kingdoms of the world.',
+        'They appeared to him only after his death, when he ascended into the heavens.'
+      ],
+      answer: 1,
+      why: 'The holy angels announced the conception and birth of Jesus, ministered to him after his 40-day fast, and an angel strengthened him when he prayed in Gethsemane, as Luke 1:30, 31, Matthew 4:11, and Luke 22:43 show. Angels also announced his resurrection and were present at his ascension into heaven, according to Matthew 28:5-7 and Acts 1:10, 11.',
+      scriptures: ['Luke 1:30, 31', 'Matthew 4:11', 'Luke 22:43', 'Matthew 28:5-7', 'Acts 1:10, 11']
+    },
+    {
+      id: 'it-ang-guardian', topic: 'spirit', src: 'it-angel',
+      stem: 'What assurance does the Bible give about angelic protection of God’s servants?',
+      options: [
+        'Angels protect only the anointed, and never those of the other sheep of the flock.',
+        'Angels protect a man only if he prays to them by name every morning and evening.',
+        'Angels guard a man only while he is inside the temple, and not on the road.',
+        'Each servant is given a personal angel who may never leave his side for any reason at all.',
+        'Their angels always behold the Father’s face, and angels encamp around those fearing him.'
+      ],
+      answer: 4,
+      why: 'Jesus promised that the angels of the little ones in heaven always behold the face of his Father, as Matthew 18:10 records, and Hebrews 1:14 describes the angels as spirits for public service sent to minister for those who will inherit salvation. Psalm 91:11 and Psalm 34:7 assure God’s servants that he gives his angels a command to guard them, as the armies surrounding Elisha showed at 2 Kings 6:15-17.',
+      scriptures: ['Matthew 18:10', 'Hebrews 1:14', 'Psalm 91:11', 'Psalm 34:7', '2 Kings 6:15-17']
+    },
+    {
+      id: 'it-ang-revelation', topic: 'spirit', src: 'it-angel',
+      stem: 'What part do angels play in the book of Revelation?',
+      options: [
+        'They are described as the twenty-four elders who sit on thrones around the throne.',
+        'They act only as scribes, writing down what John saw for the seven congregations.',
+        'They are never mentioned, because that book deals only with the Lamb and the 144,000 sealed ones.',
+        'They are mentioned there far more than in any other book, blowing trumpets and pouring bowls.',
+        'They appear only once, at the very end, when the New Jerusalem comes down.'
+      ],
+      answer: 3,
+      why: 'In Revelation angels are mentioned far more times than in any other Bible book: innumerable angels were seen around the great throne, as Revelation 5:11 shows, seven blew the seven trumpets at Revelation 8:6, another seven poured out the seven bowls of God’s anger at Revelation 16:1, and an angel flying in midheaven had everlasting good news, according to Revelation 14:6.',
+      scriptures: ['Revelation 5:11', 'Revelation 8:6', 'Revelation 14:6', 'Revelation 16:1']
+    },
+    {
+      id: 'it-cher-rank', topic: 'spirit', src: 'it-cherub',
+      stem: 'How does the Bible first introduce the cherubs?',
+      options: [
+        'As angelic creatures of high rank posted at Eden to guard the way to the tree of life.',
+        'As the messengers who carried Enoch away so that he should not see death.',
+        'As the guardians of the garden of Eden who welcomed Adam back after his sin against God.',
+        'As the spirits who taught Noah how to build the ark before the Flood came.',
+        'As the fiery beings who destroyed Sodom and Gomorrah with brimstone from heaven.'
+      ],
+      answer: 0,
+      why: 'The first of the 92 times cherubs are mentioned in the Bible is at Genesis 3:24, where, after God drove Adam and Eve out of Eden, cherubs were posted at the east entrance with a flaming blade of a sword “to guard the way to the tree of life.” Insight on the Scriptures describes a cherub as an angelic creature of high rank having special duties, distinguished from the order of seraphs.',
+      scriptures: ['Genesis 3:24']
+    },
+    {
+      id: 'it-cher-ark', topic: 'spirit', src: 'it-cherub',
+      stem: 'How were the two cherubs on the ark cover in the tabernacle made and arranged?',
+      options: [
+        'Of solid silver, each one holding a flaming sword pointed toward the curtain.',
+        'Of carved olive wood, standing upright with their faces turned toward the east gate.',
+        'Of polished bronze, kneeling on the cover with their wings folded across their broad breasts.',
+        'Of woven linen, hanging above the cover and moving when the Spirit blew on them.',
+        'Of hammered gold, facing each other and bowing toward the cover in an attitude of worship.'
+      ],
+      answer: 4,
+      why: 'Rising above each end of the ark’s cover were two cherubs of hammered gold; they were facing each other and bowing toward the cover in an attitude of worship, and each had two wings that spread upward and screened over the cover, as Exodus 25:10-21 and Exodus 37:7-9 describe. The apostle Paul calls them “glorious cherubs overshadowing the propitiatory cover” at Hebrews 9:5.',
+      scriptures: ['Exodus 25:10-21', 'Exodus 37:7-9', 'Hebrews 9:5']
+    },
+    {
+      id: 'it-cher-embroidered', topic: 'spirit', src: 'it-cherub',
+      stem: 'Where else in the tabernacle did cherub figures appear?',
+      options: [
+        'Carved on the tables of showbread and on the seven lamps of the lampstand.',
+        'Painted on the outer gate of the courtyard and on the poles of the ark.',
+        'Embroidered on the inner tent cloths and on the curtain before the Most Holy.',
+        'Engraved on the laver and on the copper altar of burnt offering in the courtyard.',
+        'Woven into the high priest’s turban and into the sash around his waist.'
+      ],
+      answer: 2,
+      why: 'The inner covering of tent cloths for the tabernacle and the curtain dividing the Holy from the Most Holy both had cherub figures embroidered on them, as Exodus 26:1, 31 and Exodus 36:8, 35 show. These were not grotesque figures after the monstrous winged images of the nations but the finest works of art, made in every detail according to the pattern Moses received from Jehovah, at Exodus 25:9.',
+      scriptures: ['Exodus 26:1, 31', 'Exodus 36:8, 35', 'Exodus 25:9']
+    },
+    {
+      id: 'it-cher-pattern', topic: 'spirit', src: 'it-cherub',
+      stem: 'What form did the cherub figures have, and what did they represent?',
+      options: [
+        'No form at all, for they were only a voice that spoke from above the cover.',
+        'The human form, representing angelic creatures of glorious beauty made after the pattern.',
+        'The form of a serpent with wings, taken from the idol images of the Philistines at Ashdod.',
+        'The form of a winged bull, copied from the idols of Assyria and of Babylon.',
+        'The form of a lion’s body with an eagle’s head and the hands of a man.'
+      ],
+      answer: 1,
+      why: 'According to the unanimous testimony of ancient Jewish tradition, these cherubs had human form, and the Bible says they were made in every detail “according to the pattern” Moses received from Jehovah, as Exodus 25:9 shows. Insight on the Scriptures says they were the finest works of art, representing angelic creatures of glorious beauty, and Paul calls them glorious cherubs at Hebrews 9:5.',
+      scriptures: ['Exodus 25:9', 'Hebrews 9:5']
+    },
+    {
+      id: 'it-cher-presence', topic: 'spirit', src: 'it-cherub',
+      stem: 'What did the cherubs on the ark indicate about Jehovah’s presence?',
+      options: [
+        'He dwelt inside the ark itself, between the two tables of the Law of Moses.',
+        'He appeared in visible form above them once a year to the whole congregation.',
+        'He sent only an angel to speak from the cover, never speaking himself.',
+        'He refused to speak from the ark after the golden calf was made at Sinai.',
+        'He spoke from between them, and he was said to be sitting upon the cherubs.'
+      ],
+      answer: 4,
+      why: 'Jehovah said, “I will present myself to you there and speak with you from above the cover, from between the two cherubs,” as Exodus 25:22 and Numbers 7:89 record, and so he was said to be “sitting upon” or between the cherubs, at 1 Samuel 4:4 and Psalm 80:1. The cherubs in symbol also served as the representation of his chariot, according to 1 Chronicles 28:18.',
+      scriptures: ['Exodus 25:22', 'Numbers 7:89', '1 Samuel 4:4', 'Psalm 80:1', '1 Chronicles 28:18']
+    },
+    {
+      id: 'it-cher-chariot', topic: 'spirit', src: 'it-cherub',
+      stem: 'How did David describe the speed with which Jehovah came to his aid?',
+      options: [
+        'As one who descended in a whirlwind with horses and chariots of fire from heaven.',
+        'As one who rode upon the wings of the storm wind and made the clouds his chariot.',
+        'As one who walked upon the wings of the morning and dwelt in thick darkness.',
+        'As one who came riding upon a cherub and came flying upon the wings of a spirit.',
+        'As one who flew upon the back of a great eagle out of the land of Edom.'
+      ],
+      answer: 3,
+      why: 'In poetic song David described the speed with which Jehovah came to his aid, like one who “came riding upon a cherub and came flying” even “upon the wings of a spirit,” as 2 Samuel 22:11 and Psalm 18:10 read. Insight on the Scriptures explains that in symbol the cherubs served as the representation of Jehovah’s chariot, and their wings offered both guarding protection and swiftness in travel.',
+      scriptures: ['2 Samuel 22:11', 'Psalm 18:10']
+    },
+    {
+      id: 'it-cher-temple', topic: 'spirit', src: 'it-cherub',
+      stem: 'What were the two cherubs in the Most Holy of Solomon’s temple like?',
+      options: [
+        'Of cedar wood, each reaching from floor to ceiling and touching the ark below.',
+        'Of cast bronze, each twenty cubits high, standing at the door of the temple.',
+        'Of oil-tree wood overlaid with gold, ten cubits high, their wings spanning the room.',
+        'Of gold leaf over stone, each with four faces and four wings like Ezekiel’s.',
+        'Of white marble, each five cubits high, holding up the curtain of the Most Holy place.'
+      ],
+      answer: 2,
+      why: 'The plans for Solomon’s temple called for two huge cherubs in the Most Holy, made of oil-tree wood overlaid with gold and each standing ten cubits high, as 1 Kings 6:23-35 shows. Although standing ten cubits apart, one wing of each cherub reached to touch the tip of the other’s extended wing, so that their wings spanned the 20-cubit width of the room, overshadowing the ark, according to 1 Kings 8:6, 7.',
+      scriptures: ['1 Kings 6:23-35', '1 Kings 8:6, 7']
+    },
+    {
+      id: 'it-cher-tyre', topic: 'spirit', src: 'it-cherub',
+      stem: 'Whom did Ezekiel call “the anointed cherub that is covering”?',
+      options: [
+        'The high priest of Jerusalem, who was taken captive to Babylon in 607 B.C.E.',
+        'The prince of Persia, who withstood the angel sent to Daniel for 21 days.',
+        'The angel who resisted Israel, and whom Jehovah rebuked at the gate of Jerusalem.',
+        'The king of Tyre, once faultless in Eden but destroyed for unrighteousness.',
+        'The king of Babylon, who was cut down like a tree at the command of God.'
+      ],
+      answer: 3,
+      why: 'Ezekiel was told to “lift up a dirge concerning the king of Tyre,” in which God calls him a glorious covering cherub that was once “in Eden, the garden of God” but was stripped of his beauty and made as ashes upon the ground, as Ezekiel 28:11-19 records. The dirge says, “You are the anointed cherub that is covering, and I have set you,” and foretells his destruction.',
+      scriptures: ['Ezekiel 28:11-19']
+    },
+    {
+      id: 'it-ser-name', topic: 'spirit', src: 'it-seraphs',
+      stem: 'What does the Hebrew word sera·phimʹ literally mean?',
+      options: [
+        'Shining ones, from a verb meaning “shine,” and used only of heavenly creatures.',
+        'Covering ones, from a verb meaning “hide,” because they cover their faces.',
+        'Singing ones, from a verb meaning “chant,” because they sang at the temple.',
+        'Flying ones, from a verb meaning “soar,” because they never rest from their flight above.',
+        'Burning ones, from a verb meaning “burn,” though the same word names fiery snakes.'
+      ],
+      answer: 4,
+      why: 'The Hebrew sera·phimʹ is a plural noun derived from the verb sa·raphʹ, meaning “burn,” as Leviticus 4:12 shows, so the term literally means “burning ones.” Elsewhere the noun occurs in the singular or plural and refers to earthly creatures, with the meaning “poisonous,” “fiery,” or “fiery snake,” as at Numbers 21:6, 8 with its footnotes.',
+      scriptures: ['Leviticus 4:12', 'Numbers 21:6, 8']
+    },
+    {
+      id: 'it-ser-vision', topic: 'spirit', src: 'it-seraphs',
+      stem: 'What did Isaiah see when he was given a vision of Jehovah’s throne?',
+      options: [
+        'Jehovah riding on a cherub above the ark, with the high priest burning incense.',
+        'Jehovah standing in the temple doorway, with cherubs holding up the curtain.',
+        'Jehovah sitting on a throne lofty and lifted up, with seraphs standing above him.',
+        'Jehovah on a throne of ivory, with twenty-four elders seated on thrones around him.',
+        'Jehovah in a whirlwind, surrounded by four living creatures with four faces.'
+      ],
+      answer: 2,
+      why: 'Isaiah says, “I got to see Jehovah, sitting on a throne lofty and lifted up, and his skirts were filling the temple. Seraphs were standing above him,” as Isaiah 6:1, 2 records. In the same vision he saw the Lord’s throne lifted above the ground, and the seraphs’ “standing” may mean hovering by means of one of their sets of wings.',
+      scriptures: ['Isaiah 6:1, 2']
+    },
+    {
+      id: 'it-ser-wings', topic: 'spirit', src: 'it-seraphs',
+      stem: 'How were the six wings of each seraph used?',
+      options: [
+        'Two covered the face, two covered the feet, and with two they would fly about.',
+        'Two were golden, two were white, and two were of fire from off the altar.',
+        'Two were raised in praise, two were folded in rest, and two pointed to the ark.',
+        'Two held the throne, two shaded the altar, and two beat upon the air like drums.',
+        'Two bore the body aloft, two carried the coal, and two covered the mercy seat.'
+      ],
+      answer: 0,
+      why: 'Isaiah describes each seraph as having six wings: “With two he kept his face covered, and with two he kept his feet covered, and with two he would fly about,” as Isaiah 6:2 reads. Insight on the Scriptures explains that with humility and modesty in the presence of the Supreme One they covered their faces, and being in a holy location they covered their feet in due respect for the heavenly King.',
+      scriptures: ['Isaiah 6:2']
+    },
+    {
+      id: 'it-ser-cry', topic: 'spirit', src: 'it-seraphs',
+      stem: 'What did the seraphs cry to one another as they stood above the throne?',
+      options: [
+        'Worthy are you, Jehovah our God, to receive the glory and the honour and the power.',
+        'Holy, holy, holy is Jehovah of armies; the fullness of all the earth is his glory.',
+        'Great and wonderful are your works, Jehovah God, the Almighty, righteous and true.',
+        'Bless Jehovah, all you his works, in all places of his dominion, for ever and ever.',
+        'Salvation we owe to our God, who is seated on the throne, and to the Lamb.'
+      ],
+      answer: 1,
+      why: 'The seraphs called to one another, “Holy, holy, holy is Jehovah of armies. The fullness of all the earth is his glory,” as Isaiah 6:3 reads. Insight on the Scriptures says the number of seraphs is not mentioned, but their calling to one another evidently means that some were on each side of the throne and declared Jehovah’s holiness in antiphonal song, one group responding to the other.',
+      scriptures: ['Isaiah 6:3']
+    },
+    {
+      id: 'it-ser-coal', topic: 'spirit', src: 'it-seraphs',
+      stem: 'What did one of the seraphs do for Isaiah, and what did it mean?',
+      options: [
+        'He struck his mouth with a stone, and he was made a man of unclean lips no more.',
+        'He placed a crown on his head, and he was appointed a prophet to the nations.',
+        'He poured water on his hands, and he was cleansed from the blood of the temple.',
+        'He touched his lips with a glowing coal from the altar, and his error departed.',
+        'He covered his eyes with a wing, and he was told not to look upon the King.'
+      ],
+      answer: 3,
+      why: 'One of the seraphs flew to Isaiah with a glowing coal that he had taken with tongs off the altar, and he touched his mouth and said, “This has touched your lips, and your error has departed and your sin itself is atoned for,” as Isaiah 6:6, 7 records. Insight on the Scriptures notes that this may indicate their work is in some way associated with cleansing away sin from among God’s people.',
+      scriptures: ['Isaiah 6:6, 7']
+    },
+    {
+      id: 'it-ser-rank', topic: 'spirit', src: 'it-seraphs',
+      stem: 'What position do the seraphs hold among the angels?',
+      options: [
+        'They are the same as the cherubs, and the two terms are used interchangeably.',
+        'They are angels of very high rank, shown in personal attendance at Jehovah’s throne.',
+        'They are not angels at all, but symbolic figures representing the twelve tribes of Israel.',
+        'They are angels of the lowest rank, sent only to guard the gates of the temple.',
+        'They are the spirits of the prophets who died faithful and now serve in heaven.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says these mighty heavenly creatures are angels, evidently of very high position in God’s arrangement, since they are shown in attendance at God’s throne, as Isaiah 6:2, 6 shows. It adds that ranking very high among the angels in privileges and honor are the seraphs, and Colossians 1:16 speaks of invisible things, whether thrones or lordships or governments or authorities.',
+      scriptures: ['Isaiah 6:2, 6', 'Colossians 1:16']
+    },
+    {
+      id: 'it-ser-unclean', topic: 'spirit', src: 'it-seraphs',
+      stem: 'How did Isaiah react when he saw Jehovah in the temple vision?',
+      options: [
+        'Woe to me, for I am as good as brought to silence, because I am a man unclean in lips.',
+        'He asked the seraph to cover his eyes, since no man may see the heavenly King and live.',
+        'He fell on his face and remained as one dead until the seraph raised him up.',
+        'He ran out of the temple and hid himself among the tombs outside the city wall.',
+        'He offered a sacrifice of incense on the altar, and the smoke hid the throne.'
+      ],
+      answer: 0,
+      why: 'Isaiah said, “Woe to me! For I am as good as brought to silence, because a man unclean in lips I am, and in among a people unclean in lips I am dwelling; for my eyes have seen the King, Jehovah of armies, himself!” as Isaiah 6:5 records. He was then cleansed when one of the seraphs touched his mouth with a glowing coal taken from the altar, at Isaiah 6:6, 7.',
+      scriptures: ['Isaiah 6:5', 'Isaiah 6:6, 7']
+    },
+    {
+      id: 'it-ser-form', topic: 'spirit', src: 'it-seraphs',
+      stem: 'How should the seraphs’ feet, wings and other features be understood?',
+      options: [
+        'As describing the wings of the wind, for the seraphs are forces and not persons.',
+        'As a copy of the golden cherubs, which alone show the true form of angels.',
+        'As an invention of Isaiah, who borrowed the imagery from Babylonian temples.',
+        'As literal, since spirit creatures have the same bodily parts as men on earth.',
+        'As symbolic, representing abilities or functions rather than their actual form.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures says the description of the seraphs as having feet, wings, and so forth must be understood to be symbolic, their likeness to the form of earthly creatures being only representative of abilities they have or of functions they perform, just as God often speaks symbolically of himself as having eyes and ears. 1 John 3:2 adds that it has not yet been made manifest what we shall be.',
+      scriptures: ['1 John 3:2']
     }
   ];
 
