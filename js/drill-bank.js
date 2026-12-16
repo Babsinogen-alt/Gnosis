@@ -3109,6 +3109,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 36', title: 'The Great City Devastated',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988036',
       summary: 'Reviews Vision 12—the fall and destruction of Babylon the Great from 1919 onward, the decline of false religion, the call to get out of her, and the announcement of the marriage of the Lamb.'
+    },
+    're-37': {
+      pub: 're', ref: 'Chapter 37', title: 'Mourning and Rejoicing at Babylon’s End',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988037',
+      summary: 'Describes the mourning of kings, merchants, and seafarers over Babylon the Great, the rejoicing of heaven over her annihilation, the hurled millstone guaranteeing her finality, and her appalling bloodguilt.'
+    },
+    're-38': {
+      pub: 're', ref: 'Chapter 38', title: 'Praise Jah for His Judgments!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988038',
+      summary: 'Examines the four Hallelujahs of Revelation 19, Jehovah beginning to rule as king after Babylon’s devastation, the preparation of the Lamb’s wife, and the happiness of those invited to the marriage of the Lamb.'
+    },
+    're-39': {
+      pub: 're', ref: 'Chapter 39', title: 'The Warrior-King Triumphs at Armageddon',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988039',
+      summary: 'Reviews Vision 13—Jesus Christ in battle array leading the armies of heaven, the destruction of Gog’s forces, the great evening meal of God, and the final war that ends Satan’s system of things.'
     }
   };
 
@@ -71674,6 +71689,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Millennia ago Isaiah spoke of a watchman who stood constantly by day at his guardpost, and what he discerned and proclaimed with lionlike boldness was this: “She has fallen! Babylon has fallen, and all the graven images of her gods he has broken to the earth!” (Isaiah 21:8, 9). This watchman well foreshadows the wide-awake John class today, as it uses the Watchtower magazine and other theocratic publications to sound abroad the news that Babylon has fallen (Revelation 18:2).',
       scriptures: ['Isaiah 21:8, 9', 'Revelation 18:2']
+    },
+    {
+      id: 'bible-re37-kings', topic: 'bible', src: 're-37',
+      stem: 'How do “the kings of the earth” react to the sudden destruction of Babylon the Great?',
+      options: [
+        'They beat their swords into plowshares and celebrate a festival of peace in the streets of the city',
+        'They fall down before the wild beast and worship it, asking it to restore the harlot to her former glory',
+        'They send forth their armies to defend the great city and drive away the enemy from her gates forever in her hour of need',
+        'They gather all their gold and silver and precious stones and carry them out of the city on camels',
+        'They weep and beat themselves in grief, standing at a distance and crying, One hour your judgment has arrived'
+      ],
+      answer: 4,
+      why: 'John tells us: “The kings of the earth who committed fornication with her and lived in shameless luxury will weep and beat themselves in grief over her, when they look at the smoke from the burning of her, while they stand at a distance because of their fear of her torment and say, ‘Too bad, too bad, you great city, Babylon you strong city, because in one hour your judgment has arrived!’” (Revelation 18:9, 10). Notice, however, that these grief-stricken kings stand at a distance—they are sad to see her go but not sad enough to take risks in her behalf.',
+      scriptures: ['Revelation 18:9, 10']
+    },
+    {
+      id: 'org-re37-why-grieve', topic: 'org', src: 're-37',
+      stem: 'Since the ten horns destroy Babylon the Great, why do “the kings of the earth” grieve over her end?',
+      options: [
+        'She kept their people pacified and in subjection, screening corrupt rulers behind a facade of holiness',
+        'She taught them the secret arts of astrology by which they could foretell the outcome of coming battles',
+        'She supplied them with horses and chariots of war for their campaigns against the neighboring nations',
+        'She alone could interpret the dreams of the kings and reveal to them the writing on the wall itself',
+        'She had crowned each of them with a diadem of gold at the time of their entering into a league together'
+      ],
+      answer: 0,
+      why: 'When Babylon is gone, “the kings of the earth” will evidently realize how useful she was to them in keeping the people pacified and in subjection. The clergy have declared wars to be sacred, acted as recruiting agents, and preached the youth into the battle lines. Religion has provided a screen of holiness behind which corrupt rulers have operated in oppressing the common people (compare Jeremiah 5:30, 31; Matthew 23:27, 28). Yet they stand at a distance—they do not get close enough to come to her aid (Revelation 18:10).',
+      scriptures: ['Jeremiah 5:30, 31', 'Matthew 23:27, 28', 'Revelation 18:10']
+    },
+    {
+      id: 'life-re37-merchants', topic: 'life', src: 're-37',
+      stem: 'Why do the traveling merchants of the earth weep and mourn over Babylon the Great?',
+      options: [
+        'The ship captains have refused to transport their goods across the many waters to distant shores',
+        'There is no one to buy their full stock anymore—a full stock of gold, spices, slaves, and human souls',
+        'The great city has closed her gates to them and refused them entry into her markets for evermore',
+        'The kings have levied a tribute upon them that they are unable to pay in the day of their calamity',
+        'She has carried off their cargoes of silver and fine linen into the wilderness where no one can find them'
+      ],
+      answer: 1,
+      why: 'John lists the stock in detail: “gold and silver and precious stone and pearls and fine linen and purple and silk and scarlet,” scented wood, ivory, cinnamon, incense, perfumed oil, wine, wheat, cattle, sheep, horses, coaches, “slaves and human souls” (Revelation 18:11-14). Babylon the Great was a close friend and a good customer of wealthy merchants—the monasteries, nunneries, and churches acquired huge amounts of material wealth, and religion’s missionaries opened up new lands as markets for “the traveling merchants” of this world.',
+      scriptures: ['Revelation 18:11-14']
+    },
+    {
+      id: 'life-re37-ships', topic: 'life', src: 're-37',
+      stem: 'How do the ship captains and sailors react as they look at the smoke of her burning?',
+      options: [
+        'They sing a song of victory, for the merchants of the sea have at last received their just reward',
+        'They sail their ships into the harbor of the great city to rescue whatever goods remain on her docks',
+        'They cast their crowns of gold into the sea and give praise to the one seated upon the great throne',
+        'They stand at a distance, throw dust upon their heads, and cry, What city is like the great city?',
+        'They put out to sea with all speed, fleeing the wrath of the Lamb before it overtakes them'
+      ],
+      answer: 3,
+      why: '“Every ship captain and every man that voyages anywhere, and sailors and all those who make a living by the sea, stood at a distance and cried out as they looked at the smoke from the burning of her and said, ‘What city is like the great city?’ And they threw dust upon their heads and cried out, weeping and mourning” (Revelation 18:17b-19). Ancient Babylon was a commercial city with a great fleet of ships; similarly, Babylon the Great does much business by the “many waters” of her people, providing employment for many of her religious subjects. What an economic blow her destruction will be for these (Revelation 17:15).',
+      scriptures: ['Revelation 18:17b-19', 'Revelation 17:15']
+    },
+    {
+      id: 'worship-re37-glad', topic: 'worship', src: 're-37',
+      stem: 'What does the voice out of heaven say to heaven, holy ones, apostles, and prophets?',
+      options: [
+        'Sing a new song, for the marriage of the Lamb has arrived and his wife has prepared herself',
+        'Mourn over her, for the great city that was clothed in fine linen has been devastated in one hour',
+        'Come out of her, my people, that you do not share in her sins or receive a part of her plagues',
+        'Keep silent before Jehovah, for the day of his anger has already passed over his anointed ones',
+        'Be glad over her, because God has judicially exacted punishment for you from her, says Jehovah'
+      ],
+      answer: 4,
+      why: 'When ancient Babylon was overthrown, Jeremiah prophetically said: “Over Babylon the heavens and the earth and all that is in them will certainly cry out joyfully” (Jeremiah 51:48). When Babylon the Great is destroyed, the voice out of heaven climaxes its message: “Be glad over her, O heaven, also you holy ones and you apostles and you prophets, because God has judicially exacted punishment for you from her!” (Revelation 18:20). Jehovah and the angels will be delighted, as will the apostles and early Christian prophets, who by now are resurrected and have taken their position in the 24-elders arrangement (compare Psalm 97:8-12).',
+      scriptures: ['Revelation 18:20', 'Jeremiah 51:48', 'Psalm 97:8-12']
+    },
+    {
+      id: 'bible-re37-millstone', topic: 'bible', src: 're-37',
+      stem: 'What does the strong angel hurling a great millstone into the sea guarantee?',
+      options: [
+        'That the merchants of the earth will mourn for one full hour and then be comforted in their grief',
+        'That Babylon the great city will be hurled down with a swift pitch and never be found again',
+        'That the ships of the sea will dock at her wharves once more to load cargoes of spice',
+        'That the sound of a millstone will again be heard in her after a period of many long centuries',
+        'That the kings of the earth will return to her and rebuild her walls with costly stones of value'
+      ],
+      answer: 1,
+      why: '“A strong angel lifted up a stone like a great millstone and hurled it into the sea, saying: ‘Thus with a swift pitch will Babylon the great city be hurled down, and she will never be found again’” (Revelation 18:21). In Jeremiah’s time, Seraiah tied a stone to the book of Jeremiah’s prophecy and threw it into the river Euphrates, saying: “This is how Babylon will sink down and never rise up” (Jeremiah 51:59-64). John’s seeing a similar act is likewise a powerful guarantee that Jehovah’s purpose toward Babylon the Great will be fulfilled.',
+      scriptures: ['Revelation 18:21', 'Jeremiah 51:59-64']
+    },
+    {
+      id: 'bible-re37-silence', topic: 'bible', src: 're-37',
+      stem: 'What sounds will never again be heard in Babylon the Great?',
+      options: [
+        'No call of the crier in the marketplace, for the merchants will sell their goods in other cities',
+        'No cry of the watchman at night, for the cities of Judah will be without inhabitant forevermore',
+        'No voice of the prophets, for Jehovah will no longer send them to a people of uncircumcised ears',
+        'No harp or flute or trumpet or millstone or voice of bridegroom and bride, for she lies desolate',
+        'No sound of praise or of rejoicing, for all her people will be taken away into exile beyond the river'
+      ],
+      answer: 3,
+      why: 'The strong angel declares: “The sound of singers who accompany themselves on the harp and of musicians and of flutists and of trumpeters will never be heard in you again, and no craftsman of any trade will ever be found in you again, and no sound of a millstone will ever be heard in you again, and no light of a lamp will ever shine in you again, and no voice of a bridegroom and of a bride will ever be heard in you again” (Revelation 18:22, 23). In comparable terms Jeremiah prophesied concerning apostate Jerusalem: “I will destroy out of them the sound of exultation and the sound of rejoicing, the voice of the bridegroom and the voice of the bride, the sound of the hand mill and the light of the lamp” (Jeremiah 25:10, 11).',
+      scriptures: ['Revelation 18:22, 23', 'Jeremiah 25:10, 11']
+    },
+    {
+      id: 'kingdom-re37-blood', topic: 'kingdom', src: 're-37',
+      stem: 'What reason does the strong angel give for the severity of Jehovah’s judgment on her?',
+      options: [
+        'Since she became proud in her heart and said, I am, and there is no one besides me, I shall not sit',
+        'On account of her many abominations, for she has committed fornication with all the kings of earth',
+        'In her was found the blood of prophets and of holy ones and of all those slaughtered on the earth',
+        'For she has multiplied her lying words, saying, Steadfastness is gone from the land, none dwell in it',
+        'Because she has said in her heart, I sit a queen and I am no widow and I shall not know mourning'
+      ],
+      answer: 2,
+      why: 'In conclusion, the strong angel tells why Jehovah judges Babylon the Great so severely: “In her was found the blood of prophets and of holy ones and of all those who have been slaughtered on the earth” (Revelation 18:24). When on earth, Jesus told the religious leaders in Jerusalem that they were accountable for “all the righteous blood spilled on earth, from the blood of righteous Abel” onward, and accordingly that crooked generation was destroyed in 70 C.E. (Matthew 23:35-38). Today, another generation of religionists bears bloodguilt for its persecution of God’s servants.',
+      scriptures: ['Revelation 18:24', 'Matthew 23:35-38']
+    },
+    {
+      id: 'org-re37-ways', topic: 'org', src: 're-37',
+      stem: 'In what two ways are the world’s religions bloodguilty for the wars of modern times?',
+      options: [
+        'They refused to open their monasteries as hospitals for the wounded soldiers on both warring sides',
+        'They kept the nations in ignorance of the Bible so that they could not discern the signs of the times',
+        'They taxed the poor to finance the campaigns of kings and princes and refused to shelter the refugees of conflict',
+        'Many wars are religiously motivated, and they never taught followers to imitate Jesus and love all others',
+        'They blessed the weapons of war and consecrated the flags of the armies that marched into battle'
+      ],
+      answer: 3,
+      why: 'First, many wars are related to religious differences—the violence between Muslims and Hindus in India in 1946-48, the sectarian conflict between Iraq and Iran in the 1980’s, the trouble in Northern Ireland. Columnist C. L. Sulzberger said in 1976: “Probably half or more of the wars now being fought around the world are either openly religious conflicts or involved with religious disputes.” Second, from Jehovah’s viewpoint the religions are bloodguilty because they have not convincingly taught their followers to imitate Christ and show love toward others regardless of national origin (John 13:34, 35; Acts 10:34, 35). Both world wars started in Christendom, with fellow religionists slaughtering one another.',
+      scriptures: ['John 13:34, 35', 'Acts 10:34, 35']
+    },
+    {
+      id: 'life-re37-catholic', topic: 'life', src: 're-37',
+      stem: 'On what two counts was the Catholic Church bloodguilty in Nazi Germany?',
+      options: [
+        'It remained silent while the government confiscated the property of all the religious orders of the land',
+        'It preached a gospel of prosperity that persuaded the poor to give their last coins to the church treasury',
+        'It blessed the banners of the armies on both sides of the conflict and sold indulgences to the soldiers',
+        'It reported Witnesses practicing forbidden religion to the Nazis and urged Catholics to die for the fatherland',
+        'It refused to open its churches as places of refuge for the persecuted Jews during the dark night of the pogroms'
+      ],
+      answer: 3,
+      why: 'Guenter Lewy writes in The Catholic Church and Nazi Germany that when Jehovah’s Witnesses were suppressed in Bavaria on April 13, 1933, “the Church even accepted the assignment given it by the Ministry of Education and Religion of reporting on any member of the sect still practicing the forbidden religion.” The church thus shares responsibility for consigning thousands of Witnesses to concentration camps. At the same time, it was encouraging young German Catholics to die in the army of the fatherland—while the Vatican shares in terrible bloodguilt regarding the six million Jews who died in Nazi pogroms (Revelation 18:24).',
+      scriptures: ['Revelation 18:24']
+    },
+    {
+      id: 'worship-re38-first', topic: 'worship', src: 're-38',
+      stem: 'What does John hear as the loud voice of a great crowd in heaven?',
+      options: [
+        'Hallelujah! The salvation and glory and power belong to our God, because his judgments are true and righteous',
+        'Amen! Blessing and glory and wisdom and thanksgiving and honor and power and strength be our God',
+        'Hallelujah! For Jehovah our God the Almighty has begun to rule as king over all the nations of mankind',
+        'Holy, holy, holy is Jehovah God the Almighty, who was and who is and who is coming, the Almighty One',
+        'Worthy is the Lamb that was slaughtered to receive the power and the riches and the wisdom and the might and the blessing'
+      ],
+      answer: 0,
+      why: 'John hears happy exclamations of praise in heaven: “After these things I heard what was as a loud voice of a great crowd in heaven. They said: ‘Hallelujah! The salvation and the glory and the power belong to our God, because his judgments are true and righteous. For he has executed judgment upon the great harlot who corrupted the earth with her fornication, and he has avenged the blood of his slaves at her hand’” (Revelation 19:1). Babylon the Great is no more, and this is truly joyous news.',
+      scriptures: ['Revelation 19:1']
+    },
+    {
+      id: 'bible-re38-meaning', topic: 'bible', src: 're-38',
+      stem: 'What does the word “Hallelujah” mean, and why is it heard twice here?',
+      options: [
+        'Amen and amen, twice uttered, because the decree of the King has been established and cannot be altered',
+        'Holy is our God, twice repeated, because his name is to be sanctified among all the nations of the earth',
+        'Sing praise, all his slaves, twice commanded, because the smoke from her goes up forever and ever',
+        'Praise Jah, you people—with Jah the shortened form of Jehovah, demonstrating the continuity of divine revelation',
+        'Praise to the Lamb who was slaughtered, sung twice because he is found worthy to receive the honor due from all the peoples'
+      ],
+      answer: 3,
+      why: 'The word means “Praise Jah, you people,” “Jah” being the shortened form of the divine name, Jehovah (compare Psalm 150:6). John’s hearing the exultant heavenly chorus sing “Hallelujah!” twice at this point in Revelation demonstrates the continuity of the divine revelation of truth—the God of the Christian Greek Scriptures is the same as the God of the earlier Hebrew Scriptures, and Jehovah is his name. The God that caused the fall of ancient Babylon has now judged and destroyed Babylon the Great (Isaiah 12:2; Revelation 4:11).',
+      scriptures: ['Psalm 150:6', 'Isaiah 12:2', 'Revelation 4:11']
+    },
+    {
+      id: 'life-re38-deserving', topic: 'life', src: 're-38',
+      stem: 'Why has the great harlot been so deserving of her judgment?',
+      options: [
+        'She closed her gates and would not let the merchants enter to buy and sell within her markets anymore',
+        'She is bloodguilty and a gross fornicatrix, having shed blood and taught falsehoods and allied with politicians',
+        'She carried off the sacred vessels of the house of Jehovah and set them up in her temple of the false god',
+        'She exalted herself above every god and spoke marvelous things against the God of gods himself in pride',
+        'She refused to give the sacred waters of life to the thirsty peoples who came to her wells for refreshment in the day'
+      ],
+      answer: 1,
+      why: 'According to the law Jehovah gave to Noah, the wanton shedding of blood calls for the death sentence (Genesis 9:6; Numbers 35:20, 21), and under the Mosaic Law both physical and spiritual adultery merited death (Leviticus 20:10; Deuteronomy 13:1-5). For thousands of years Babylon the Great has been bloodguilty and a gross fornicatrix—the policy of forbidding priests to marry has resulted in gross immorality (1 Corinthians 6:9, 10), but her major sins, “massing together clear up to heaven,” are her shocking acts of spiritual fornication in teaching falsehoods and allying herself with corrupt politicians (Revelation 18:5).',
+      scriptures: ['Genesis 9:6', 'Leviticus 20:10', 'Revelation 18:5']
+    },
+    {
+      id: 'kingdom-re38-smoke', topic: 'kingdom', src: 're-38',
+      stem: 'What is symbolized by the smoke from Babylon the Great ascending forever and ever?',
+      options: [
+        'The incense of her false worship that once rose high but now hovers low over her ruined altars',
+        'The finality of her judgment—and no one will ever be able to restore that iniquitous city again',
+        'The ongoing torment of her inhabitants, who will suffer for her sins throughout the thousand years',
+        'The prayers of the holy ones that have finally ascended before the throne of God for vengeance',
+        'The many fires of war that will burn in the cities of mankind until the last days are concluded'
+      ],
+      answer: 1,
+      why: 'When a literal city is burned by conquering armies, the smoke keeps ascending as long as the ashes are hot—anyone who tries to rebuild it while it is still smoking will simply get burned by the smoldering ruins. Since the smoke from Babylon the Great will rise “forever and ever” in token of the finality of her judgment, no one will ever be able to restore that iniquitous city. False religion is gone forever (Revelation 19:3; compare Isaiah 34:5, 9, 10).',
+      scriptures: ['Revelation 19:3', 'Isaiah 34:5, 9, 10']
+    },
+    {
+      id: 'bible-re38-third', topic: 'bible', src: 're-38',
+      stem: 'Who thunder forth a third Hallelujah over the destruction of Babylon the Great?',
+      options: [
+        'The twenty-four elders and the four living creatures, falling down and worshiping God, saying, Amen! Hallelujah!',
+        'The four living creatures full of eyes within and around, who never cease from saying day and night, holy, holy, holy is God',
+        'The two beasts of Revelation, one coming out of the sea and one out of the earth, that perform signs',
+        'The seven angels that stand before God and are given the seven bowls of the anger of God to pour out',
+        'The great crowd out of all nations who wave their palm branches before the throne of God and of the Lamb'
+      ],
+      answer: 0,
+      why: 'Around the throne John earlier saw four living creatures, together with the 24 elders that picture the Kingdom heirs in their glorious heavenly position (Revelation 4:8-11). Now he sees them again as they thunder forth a third Hallelujah: “The twenty-four elders and the four living creatures fell down and worshiped God seated upon the throne, and said: ‘Amen! Hallelujah!’” (Revelation 19:4). This grand chorus is in addition to their “new song” of praise to the Lamb (Revelation 5:8, 9), ascribing all glory to the Sovereign Lord Jehovah for his decisive victory over the great harlot.',
+      scriptures: ['Revelation 19:4', 'Revelation 4:8-11', 'Revelation 5:8, 9']
+    },
+    {
+      id: 'jesus-re38-voice', topic: 'jesus', src: 're-38',
+      stem: 'Whose “voice” is heard from the throne, and what does it urge?',
+      options: [
+        'Jesus Christ, God’s Mouthpiece in the midst of the throne, urging all his slaves, small and great, to praise God',
+        'The angel with great authority, who descends from heaven and cries out that Babylon the Great has fallen',
+        'The four living creatures, who give glory and honor and thanks to the one seated upon the throne forever',
+        'The twenty-four elders, who cast their crowns before the one who lives forever and ever upon the throne',
+        'The archangel Michael, who sounds the last trumpet and wakes the dead in the memorial tombs of the earth on the last day'
+      ],
+      answer: 0,
+      why: '“A voice issued forth from the throne and said: ‘Be praising our God, all you his slaves, who fear him, the small ones and the great’” (Revelation 19:5). This is the “voice” of Jehovah’s Mouthpiece, his own Son, Jesus Christ, who stands “in the midst of the throne” (Revelation 5:6). Not only in heaven but also here on earth “all you his slaves” share in the singing, with the anointed John class taking the lead—since 1918 Jehovah has been rewarding those fearing his name, the small and the great (Revelation 11:18).',
+      scriptures: ['Revelation 19:5', 'Revelation 5:6', 'Revelation 11:18']
+    },
+    {
+      id: 'kingdom-re38-begun', topic: 'kingdom', src: 're-38',
+      stem: 'In what sense does Jehovah “begin” to rule as king after Babylon the Great’s devastation?',
+      options: [
+        'He takes up his great power for the first time since he created the heavens and the earth itself',
+        'His kingdom is born for the first time when the last of the kings of the earth is slain at Armageddon',
+        'The presumptuous rival to his sovereignty is gone, so no man-made god remains to contest his rule',
+        'He sits upon the great white throne for the first time and opens the books of the dead for judging',
+        'The last of his royal line of kings in Jerusalem ascends the throne of David to judge the living'
+      ],
+      answer: 2,
+      why: 'The heavenly chorus sings: “Hallelujah, because Jehovah our God, the Almighty, has begun to rule as king” (Revelation 19:6). Millenniums have passed since the psalmist declared “God is my King from long ago” (Psalm 74:12), so in what sense does he begin? When Babylon the Great is destroyed, Jehovah will no longer have that presumptuous rival to detract from obedience to him as the Universal Sovereign—no longer will false religion incite earth’s rulers to oppose him (Isaiah 52:7; Revelation 11:17).',
+      scriptures: ['Revelation 19:6', 'Psalm 74:12', 'Isaiah 52:7']
+    },
+    {
+      id: 'jesus-re38-marriage', topic: 'jesus', src: 're-38',
+      stem: 'With Babylon gone, what do the heavenly throngs announce about the Lamb?',
+      options: [
+        'The Lamb has taken his great power and begun ruling as king with a rod of iron from Zion’s hill',
+        'The Lamb has crushed the serpent’s head and will reign with his holy ones for a thousand years',
+        'The marriage of the Lamb has arrived and his wife has prepared herself in bright, clean, fine linen',
+        'The Lamb will shepherd all the nations until the last of the kings has been broken like clay vessels',
+        'The Lamb has received the seven seals and will open them to reveal the end of all things to come'
+      ],
+      answer: 2,
+      why: '“Let us rejoice and be overjoyed, and let us give him the glory, because the marriage of the Lamb has arrived and his wife has prepared herself. Yes, it has been granted to her to be arrayed in bright, clean, fine linen, for the fine linen stands for the righteous acts of the holy ones” (Revelation 19:7, 8). Down through the centuries Jesus has been cleansing the 144,000 so that he might present the congregation to himself in its splendor, holy and without blemish (Ephesians 5:25-27; 2 Corinthians 11:2).',
+      scriptures: ['Revelation 19:7, 8', 'Ephesians 5:25-27', '2 Corinthians 11:2']
+    },
+    {
+      id: 'bible-re38-invited', topic: 'bible', src: 're-38',
+      stem: 'What is the fourth of the seven happinesses in Revelation, and who share in it?',
+      options: [
+        'Happy are the dead who die in the Lord from now on, for their works will follow them into rest',
+        'Happy are those who wash their robes so as to have the right to life in the new Jerusalem forever',
+        'Happy are those invited to the evening meal of the Lamb’s marriage—the members of the bride class',
+        'Happy are the ones who are called to the marriage supper of the great king and his twelve apostles',
+        'Happy is anyone observing the words of the prophecy of this scroll—more blessed is he who keeps it'
+      ],
+      answer: 2,
+      why: 'John records: “He tells me: ‘Write: Happy are those invited to the evening meal of the Lamb’s marriage.’ Also, he tells me: ‘These are the true sayings of God’” (Revelation 19:9). The ones invited are the members of the bride class (compare Matthew 22:1-14). Most of the invitees have already gone to heaven, the place of the marital evening meal; those still on earth are happy too, for their place at the meal is secure, and when they are resurrected the entire united bride will share with the Lamb in that supremely happy marriage (John 14:1-3).',
+      scriptures: ['Revelation 19:9', 'Matthew 22:1-14', 'John 14:1-3']
+    },
+    {
+      id: 'worship-re38-angel', topic: 'worship', src: 're-38',
+      stem: 'How does John react to the angel’s words, and what is the angel’s reply?',
+      options: [
+        'He offers a sacrifice of thanksgiving upon the golden altar before the throne of the heavenly one',
+        'He takes the little scroll from the angel’s hand and eats it, and it is sweet as honey in his mouth',
+        'He falls down before his feet to worship him, but the angel says, Be careful! Worship God only',
+        'He cries out with a loud voice and summons the four angels holding back the four winds of the earth',
+        'He measures the temple and the altar and those worshiping with a reed like a rod of gold'
+      ],
+      answer: 2,
+      why: 'The angel adds that “these are the true sayings of God,” and John, deeply moved as one invited to that marriage feast, relates: “At that I fell down before his feet to worship him. But he tells me: ‘Be careful! Do not do that! All I am is a fellow slave of you and of your brothers who have the work of witnessing to Jesus. Worship God’” (Revelation 19:10a). Throughout Revelation the angels are humble slaves—they are no more than fellow workers in the channel of revealed truth (Revelation 1:1), and Christians worship only Jehovah, making their petitions in Jesus’ name (Colossians 2:18; John 14:12, 13).',
+      scriptures: ['Revelation 19:10a', 'Colossians 2:18', 'John 14:12, 13']
+    },
+    {
+      id: 'bible-re39-armageddon', topic: 'bible', src: 're-39',
+      stem: 'What is Armageddon, and what leads up to it?',
+      options: [
+        'A literal mountain plain in Israel where the armies of the nations will gather for their final conflict',
+        'The great white throne judgment at which the dead are judged according to the things written in the scrolls',
+        'The abyss into which the dragon is cast for a thousand years before he is released for a little while',
+        'The marriage feast of the Lamb to which all the peoples of the earth are invited by the angelic heralds',
+        'The war of the great day of God the Almighty—a global situation, not a literal place, after Babylon falls'
+      ],
+      answer: 4,
+      why: 'Armageddon is not man’s war but “the war of the great day of God the Almighty”—his day of vengeance against earth’s rulers (Revelation 16:14, 16; Ezekiel 25:17). With the desolating of Babylon the Great, the great tribulation will already have started; then, urged on by Satan, the scarlet-colored wild beast and its ten horns will concentrate their attack on Jehovah’s people (Revelation 12:17). This is Satan’s last opportunity, and the battle lines are the global situation that calls for the execution of Jehovah’s judgment, not a literal location.',
+      scriptures: ['Revelation 16:14, 16', 'Ezekiel 25:17', 'Revelation 12:17']
+    },
+    {
+      id: 'kingdom-re39-gog', topic: 'kingdom', src: 're-39',
+      stem: 'Who is Gog of Magog, and how does Jehovah maneuver him to attack?',
+      options: [
+        'The king of the south who pushes against the king of the north but is broken and does not stand his ground',
+        'The king of Babylon who ascends like the clouds and makes the land like a garden of Eden behind him',
+        'The king of the north who comes against the beautiful land and plants the tents of his royal pavilion there',
+        'The great red dragon with seven heads and ten horns who pursues the woman to devour her child as soon as born',
+        'The debased Satan, whom Jehovah draws with hooks to attack his seemingly defenseless Witnesses on earth'
+      ],
+      answer: 4,
+      why: 'Ezekiel vividly describes the Devil’s assault: there the debased Satan is called “Gog of the land of Magog,” and Jehovah puts figurative hooks in Gog’s jaws, drawing him and his numerous military force to the attack. He does this by causing Gog to see His Witnesses as a defenseless people “gathered together out of the nations, one that is accumulating wealth and property, those who are dwelling in the center of the earth.” Their spiritual strength and prosperity enrage Gog, so he and his forces swarm in for the kill—but unlike Babylon the Great, God’s clean people enjoy divine protection (Ezekiel 38:1, 4, 11, 12; Ezekiel 38:15).',
+      scriptures: ['Ezekiel 38:1, 4, 11, 12', 'Ezekiel 38:15']
+    },
+    {
+      id: 'kingdom-re39-plagues', topic: 'kingdom', src: 're-39',
+      stem: 'How does Jehovah dispose of Gog’s militarized forces?',
+      options: [
+        'With the seven plagues poured out by the seven angels from the sanctuary filled with thick darkness',
+        'With the sword of the one seated upon the white horse that proceeds out of his mouth to strike the nations',
+        'With the four winds of the earth that are released to harm the sea, the trees, and all the rivers and fountains of the deep',
+        'With pestilence and blood, a flooding downpour, hailstones, fire, and sulphur, magnifying himself before many nations',
+        'With the trumpet blasts that sound and bring a third part of the earth, the sea, and the rivers to ruin'
+      ],
+      answer: 3,
+      why: 'Jehovah declares: “I will bring myself into judgment with him, with pestilence and with blood; and a flooding downpour and hailstones, fire and sulphur I shall rain down upon him and upon his bands and upon the many peoples that will be with him. And I shall certainly magnify myself and sanctify myself and make myself known before the eyes of many nations; and they will have to know that I am Jehovah” (Ezekiel 38:21-23; compare Ezekiel 39:11). Neither nuclear nor conventional arms will avail in that strife—Jehovah fights for his people (compare Joshua 10:8-14; Judges 7:19-22; 2 Chronicles 20:15, 22-24).',
+      scriptures: ['Ezekiel 38:21-23', 'Ezekiel 39:11', 'Joshua 10:8-14']
+    },
+    {
+      id: 'jesus-re39-array', topic: 'jesus', src: 're-39',
+      stem: 'How does John describe Jesus Christ in battle array?',
+      options: [
+        'Standing upon the sea and the earth, lifting up his hand to heaven and swearing by the one who lives forever',
+        'Seated on a white horse, called Faithful and True, judging in righteousness, fiery eyes, many diadems',
+        'As one like a son of man, with hair like white wool, eyes like a flame of fire, and a sharp sword',
+        'Clothed in a robe dipped in blood, with the name King of kings and Lord of lords on his outer garment',
+        'Riding upon a chariot of fire, with a drawn bow of gold and a crown of diadems upon his head of glory'
+      ],
+      answer: 1,
+      why: '“I saw the heaven opened, and, look! a white horse. And the one seated upon it is called Faithful and True, and he judges and carries on war in righteousness. His eyes are a fiery flame, and upon his head are many diadems” (Revelation 19:11, 12a). The white horse is a fitting symbol of righteous warfare (Revelation 6:2), and being “called Faithful and True,” he must be “the faithful and true witness,” Jesus Christ (Revelation 3:14). Though the wild beast had ten diadems picturing its temporary rulership, Jesus has “many diadems”—his glorious rulership is unmatched, for he is “King of those who rule as kings and Lord of those who rule as lords” (1 Timothy 6:15).',
+      scriptures: ['Revelation 19:11, 12a', 'Revelation 3:14', '1 Timothy 6:15']
+    },
+    {
+      id: 'bible-re39-name', topic: 'bible', src: 're-39',
+      stem: 'What is the written name that no one knows but Jesus himself?',
+      options: [
+        'The name Immanuel, which is given to him because God is with us to save us from our many sins forever',
+        'The name Wonderful Counselor, which he received when he was brought as a firstborn into the inhabited earth',
+        'A name that stands for the position and privileges he enjoys during the Lord’s day, shared with his bride',
+        'The name Jesus, which was given to him by the angel before he was conceived in the womb of his mother',
+        'The name Michael, which is borne by him as the great prince who stands up in behalf of the sons of his people'
+      ],
+      answer: 2,
+      why: 'John continues: “He has a name written that no one knows but he himself” (Revelation 19:12b). The Bible already speaks of God’s Son by names such as Jesus, Immanuel, and Michael, but this unstated “name” appears to stand for the position and privileges that Jesus enjoys during the Lord’s day (compare Revelation 2:17; Isaiah 9:6; Philippians 2:9, 10). Apart from Jehovah himself, only Jesus can comprehend what it means to hold such a high position (Matthew 11:27)—nevertheless, he includes his bride in some of these privileges, promising the one who conquers “that new name of mine” (Revelation 3:12).',
+      scriptures: ['Revelation 19:12b', 'Philippians 2:9, 10', 'Revelation 3:12']
+    },
+    {
+      id: 'life-re39-blood', topic: 'life', src: 're-39',
+      stem: 'What is indicated by Jesus’ outer garment being sprinkled with blood?',
+      options: [
+        'It is the blood of the great crowd, washed from their robes in the midst of the great tribulation',
+        'It is the blood of his enemies, confirming that his victory over them is decisive and complete',
+        'It is the blood of the covenant, which was poured out on the many for the releasing of their sins',
+        'It is his own lifeblood shed for mankind, which he presents before the throne of God in our behalf',
+        'It is the blood of the martyred holy ones, crying out from under the altar for vengeance'
+      ],
+      answer: 1,
+      why: 'John adds: “He is arrayed with an outer garment sprinkled with blood, and the name he is called is The Word of God” (Revelation 19:13). Whose “blood” is this? It could be Jesus’ lifeblood, shed for the sake of mankind (Revelation 1:5), but in this context it more likely refers to the blood of his enemies that is spilled when Jehovah’s judgments are executed upon them. We are reminded of the earlier vision in which the vine of the earth is reaped and trodden in the great winepress until the blood reaches “as high up as the bridles of the horses,” signifying a great victory over God’s enemies (Revelation 14:18-20). The blood sprinkled on Jesus’ outer garment confirms that his victory is decisive and complete (compare Isaiah 63:1-6).',
+      scriptures: ['Revelation 19:13', 'Revelation 14:18-20', 'Isaiah 63:1-6']
+    },
+    {
+      id: 'org-re39-armies', topic: 'org', src: 're-39',
+      stem: 'Who make up the heavenly “armies” following Jesus on white horses?',
+      options: [
+        'The holy angels and Christ’s anointed brothers, clothed in white, clean, fine linen of righteous standing',
+        'The seven angels that were standing before God, to whom the seven bowls of the anger are handed over',
+        'The prophets of old who were resurrected and given a crown of life for the witness they bore on earth in days gone by',
+        'The four living creatures and the twenty-four elders who never stop worshiping God upon the throne',
+        'The great crowd out of all nations who wave palm branches and cry out with one loud voice before God'
+      ],
+      answer: 0,
+      why: '“The armies that were in heaven were following him on white horses, and they were clothed in white, clean, fine linen” (Revelation 19:14). The horses being “white” denotes righteous warfare, and the linen indicates a pure, righteous standing before Jehovah. These armies doubtless include the holy angels—Michael and his angels hurled Satan and his demons out of heaven early in the Lord’s day (Revelation 12:7-9), and all the angels attend Jesus as he judges the nations (Matthew 25:31, 32). Others too are involved: Christ’s brothers already in heaven will have a part, for he promised the one who conquers authority over the nations (Revelation 2:26, 27).',
+      scriptures: ['Revelation 19:14', 'Revelation 12:7-9', 'Revelation 2:26, 27']
+    },
+    {
+      id: 'life-re39-earth-role', topic: 'life', src: 're-39',
+      stem: 'What part do God’s servants on earth have in the fighting at Armageddon?',
+      options: [
+        'They wave the palm branches of victory while the angels of heaven fight the battles in their behalf',
+        'They fire the first shots of the conflict, for the sword of the spirit is sharper than any two-edged blade',
+        'They build the fortifications of the holy city and man its walls against the encircling heathen hosts',
+        'They march with the armies of their nations, bearing the banners of the cross into the fields of battle',
+        'No active part—they have beaten swords to plowshares, but they are the attacked signal that starts it all'
+      ],
+      answer: 4,
+      why: 'The John class will have no active part in the fighting at Armageddon; neither will its loyal companions, those peoples out of all nations who have been streaming to Jehovah’s spiritual house of worship. These peaceable humans have already beaten swords into plowshares (Isaiah 2:2-4). Yet they are very much involved—it is Jehovah’s seemingly defenseless people that are viciously attacked by Gog and all his crowd, and that is the signal for Jehovah’s Warrior-King, supported by the armies in heaven, to start fighting a war of extermination (Ezekiel 39:6, 7, 11). As spectators, God’s people will be eyewitnesses of Jehovah’s great war of vindication, and it will mean their salvation.',
+      scriptures: ['Isaiah 2:2-4', 'Ezekiel 39:6, 7, 11']
+    },
+    {
+      id: 'worship-re39-sword', topic: 'worship', src: 're-39',
+      stem: 'What does the sharp long sword protruding from Jesus’ mouth symbolize?',
+      options: [
+        'The two-edged sword of the spirit, with which he will convict the hearts of all the nations of earth',
+        'The rod of iron with which he will shepherd the nations until they are broken to pieces like clay vessels',
+        'The word of God that is alive and exerts power, sharper than any two-edged sword of human making',
+        'The lightning and thunder that proceed from the throne of God to strike his enemies with terror',
+        'His God-given authority to issue orders for the execution of all who refuse to support God’s Kingdom'
+      ],
+      answer: 4,
+      why: 'John informs us: “Out of his mouth there protrudes a sharp long sword, that he may strike the nations with it, and he will shepherd them with a rod of iron” (Revelation 19:15a). That “sharp long sword” represents Jesus’ God-given authority to issue orders for the execution of all who refuse to support God’s Kingdom (Revelation 1:16; Revelation 2:16). Isaiah foreshadowed Jesus, who proclaims God’s judgments and executes them, as with an unerring arrow: “He proceeded to make my mouth like a sharp sword” (Isaiah 49:2).',
+      scriptures: ['Revelation 19:15a', 'Revelation 2:16', 'Isaiah 49:2']
+    },
+    {
+      id: 'bible-re39-lake', topic: 'bible', src: 're-39',
+      stem: 'What judgment is executed on the wild beast and the false prophet, and what does the lake mean?',
+      options: [
+        'While still functioning in opposition they are hurled into a figurative lake of complete, final destruction',
+        'They are carried off into the land of the north and buried in a grave beneath the mountains of Israel',
+        'They are struck with a great hailstone of the weight of a talent and crushed beneath its awful weight',
+        'They are bound with a great chain and cast into the abyss where they are shut up and sealed until the end of the thousand years',
+        'They are struck blind with everlasting blindness and led away into a darkness where they stumble at noon'
+      ],
+      answer: 0,
+      why: '“While still alive, they both were hurled into the fiery lake that burns with sulphur. But the rest were killed off with the long sword of the one seated on the horse” (Revelation 19:20). While still “alive,” or still functioning in their united opposition to God’s people, they are cast into “the lake of fire”—not a literal lake, but a symbol of complete, final destruction, a place of no return, where later death and Hades and the Devil himself will be hurled (Revelation 20:10, 14). It is certainly not an inferno of eternal torture, for that very idea is detestable to Jehovah (Jeremiah 19:5; 32:35; 1 John 4:8, 16).',
+      scriptures: ['Revelation 19:20', 'Revelation 20:10, 14', '1 John 4:8, 16']
     }
   ];
 
