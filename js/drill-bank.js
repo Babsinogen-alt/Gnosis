@@ -2694,22 +2694,22 @@ const DrillBank = (() => {
       summary: 'Isaiah 63 opens with a victorious warrior marching from Edom with garments stained red, and he identifies himself as Jehovah, who trod the winepress of his anger alone because no human was equal to the task. He acts because the day of vengeance is in his heart and the year of his repurchased ones has come. The chapter then recalls Jehovah’s loving-kindnesses to Israel, his rescue from Egypt, and his pain when his people rebelled and grieved his holy spirit. Its climax shows his motive: he led his people in order to make a beautiful name for his own self.'
     },
     'ip-2-ch25': {
-      pub: 'ip', ref: 'Volume II, chapter 25, pp. 361-369', title: 'A Prayer of Repentance',
+      pub: 'ip', ref: 'Volume II, chapter 25, pp. 360-371', title: 'A Prayer of Repentance',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001045',
       summary: 'Isaiah 63:15–64:12 records a prophetic prayer of repentance uttered on behalf of the Jews who would be exiled in Babylon. The people address Jehovah as their Father and Repurchaser, confess that their righteous acts are like a soiled garment, and compare themselves to clay in the hands of a Potter. They plead that Jehovah look upon Zion’s desolation and not hold back forever. Jehovah answered by restoring them in 537 B.C.E., and the chapter teaches Christians today about divine discipline, free will, forgiveness, and the need for humble confession in prayer.'
     },
     'ip-2-ch26': {
-      pub: 'ip', ref: 'Volume II, chapter 26, pp. 371-391', title: '“Be Joyful Forever in What I Am Creating”',
+      pub: 'ip', ref: 'Volume II, chapter 26, pp. 372-389', title: '“Be Joyful Forever in What I Am Creating”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001046',
       summary: 'Isaiah 65 answers the prayer of chapter 64. Jehovah describes the stubbornness of Judah, who provoked him by idolatry and self-righteous hypocrisy, yet he promises to spare a faithful remnant for the sake of his servants. He contrasts the hunger of apostates with the joy of those who serve him, and he promises new heavens and a new earth in which weeping will no longer be heard. The chapter closes with a picture of security: houses built and occupied, vineyards enjoyed, and wolf and lamb feeding together.'
     },
     'ip-2-ch27': {
-      pub: 'ip', ref: 'Volume II, chapter 27, pp. 393-403', title: 'Jehovah Blesses Pure Worship',
+      pub: 'ip', ref: 'Volume II, chapter 27, pp. 390-402', title: 'Jehovah Blesses Pure Worship',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001047',
       summary: 'The final chapter of Isaiah brings the book’s themes to a climax. Jehovah declares that the heavens are his throne and the earth his footstool, so no building can contain him; the worship he seeks comes from those afflicted and contrite in spirit who tremble at his word. He hates the hypocritical worship of apostate Jerusalem, whose formal sacrifices he likens to murder and to offerings of unclean animals, and he promises to put such hypocrites to shame while restoring his faithful people swiftly, like a birth without labor pains. The chapter closes with tender pictures of a nursing mother and of bones sprouting like tender grass.'
     },
     'ip-2-ch28': {
-      pub: 'ip', ref: 'Volume II, chapter 28, pp. 405-415', title: 'A Light for the Nations',
+      pub: 'ip', ref: 'Volume II, chapter 28, pp. 403-415', title: 'A Light for the Nations',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001048',
       summary: 'The last verses of Isaiah describe the day of Jehovah’s anger, when he comes like a fire against unfaithful Jerusalem and against the idolatry of Christendom. Yet judgment is not the end: Jehovah sets a sign among the nations and sends out those who have escaped to tell of his glory, so that people from Tarshish, Pul, Lud, Tubal and Javan hear of him. Brothers are brought back as a gift to Jehovah, first in 537 B.C.E. and then in the modern ingathering of the anointed and the great crowd. The book closes with the warning picture of Gehenna and with the assurance that the righteous will keep standing before Jehovah forever.'
     }
