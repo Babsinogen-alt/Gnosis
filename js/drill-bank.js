@@ -3004,6 +3004,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 16', title: 'Four Horsemen at the Gallop!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988016',
       summary: 'Explains the ride of the four horsemen of Revelation 6—the white horse of Christ’s conquest, the fiery-colored horse of war, the black horse of famine, and the pale horse of Death—and why the first four seals reassure God’s people.'
+    },
+    'dp-14': {
+      pub: 'dp', ref: 'Chapter 14', title: 'The Two Kings Change Identities',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999034',
+      summary: 'Shows how the identities of the king of the north and the king of the south changed—from Rome’s humiliation of Antiochus IV and Caesar Augustus’s census, to Tiberius and the broken Leader of the covenant, Aurelian and Zenobia, and finally Germany and the Anglo-American World Power.'
+    },
+    're-17': {
+      pub: 're', ref: 'Chapter 17', title: '‘Slaughtered Souls’ Rewarded',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988017',
+      summary: 'Explains the fifth seal: the symbolic altar, the sacrificial deaths of anointed Christians, the cry for vengeance like Abel’s blood, the bloodguilt of Babylon the Great, the white robes of the resurrected, and the heavenly resurrection that began in 1918.'
+    },
+    're-18': {
+      pub: 're', ref: 'Chapter 18', title: 'Earthquakes in the Lord’s Day',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988018',
+      summary: 'Considers the sixth seal: the end of the Gentile Times in 1914, the tremors in human society since, Jehovah’s shaking through the preaching since 1919, the great earthquake of the great tribulation, the darkened heavens, and the flight of opposers to the rocks.'
     }
   };
 
@@ -68629,6 +68644,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Following the ravages of World War I, the Spanish flu reaped over 20 million human lives in just a few months of 1918-19, and the only territory to escape was the small island of St. Helena. Today the scourge of AIDS has also been called a deadly plague. Jehovah’s people are kept away from such diseases by the wise counsel of his Word, which steers them clear of fornication and misuse of blood (Acts 15:28, 29; compare 1 Corinthians 6:9-11). (Revelation 6:8)',
       scriptures: ['Revelation 6:8', 'Acts 15:28, 29', '1 Corinthians 6:9-11']
+    },
+    {
+      id: 'bible-dp14-eleusis', topic: 'bible', src: 'dp-14',
+      stem: 'How did Antiochus IV bow to Rome’s demands, and when did Syria become a Roman province?',
+      options: [
+        'Napoleon refused to recognize the empire in 1805, and Syria was later detached from the Hapsburg crown',
+        'Wilhelm I was named kaiser in 1871, and Germany then assumed the role of the king of the north',
+        'A Roman ambassador drew a circle around him at Eleusis in 168 BCE, and Syria fell to Rome in 64 BCE',
+        'Octavian defeated his fleet at Actium in 31 BCE, and Syria became a Roman province in 30 BCE',
+        'Pope Leo III crowned Charlemagne emperor in 800 CE, and the Holy Roman Empire then controlled Syria'
+      ],
+      answer: 2,
+      why: 'Roman Ambassador Caius Popilius Laenas met Antiochus IV at Eleusis, drew a circle around the king, and told him to answer before stepping across the line. Humiliated, Antiochus withdrew from Egypt in 168 BCE. Though other Seleucid kings ruled after his death in 163 BCE, they no longer occupied the position of king of the north, and Syria finally became a Roman province in 64 BCE (Daniel 11:15). (Daniel 11:31)',
+      scriptures: ['Daniel 11:15', 'Daniel 11:31']
+    },
+    {
+      id: 'kingdom-dp14-egypt', topic: 'kingdom', src: 'dp-14',
+      stem: 'How did Rome gain supremacy over Egypt, the position of the king of the south?',
+      options: [
+        'Sultan Mehmed II took Constantinople in 1453, and Egypt then became a province of the caliphs',
+        'Ptolemy V married Cleopatra I in 193 BCE and gave Judah to Syria as her dowry in the marriage',
+        'Napoleon conquered Egypt in 1798, but a British-Ottoman alliance forced French withdrawal',
+        'Britain declared Egypt a protectorate in 1914 after Turkey sided with Germany in the world war',
+        'Octavian defeated Cleopatra VII and Mark Antony at Actium in 31 BCE, and Egypt fell in 30 BCE'
+      ],
+      answer: 4,
+      why: 'During the battle of Actium in 31 BCE, Roman ruler Octavian defeated the combined forces of the last Ptolemaic queen, Cleopatra VII, and her Roman lover, Mark Antony. After Cleopatra’s suicide the following year, Egypt became a Roman province and no longer played the role of the king of the south. By 30 BCE Rome had supremacy over both Syria and Egypt (Daniel 11:14). (Daniel 11:20)',
+      scriptures: ['Daniel 11:14', 'Daniel 11:20']
+    },
+    {
+      id: 'bible-dp14-augustus', topic: 'bible', src: 'dp-14',
+      stem: 'Who stood up as king of the north as “one causing an exactor to pass through the splendid kingdom”?',
+      options: [
+        'Tiberius Caesar, who took power by smoothness and let the Roman Senate delay naming him emperor',
+        'Emperor Aurelian, who pursued Queen Zenobia to the Euphrates and paraded her through Rome',
+        'Caesar Augustus, who ordered a registration in 2 BCE that brought Joseph and Mary to Bethlehem',
+        'Emperor Constantine, who gave state recognition to apostate Christianity at Nicaea in 325 CE',
+        'Charlemagne, who was crowned emperor by Pope Leo III in Rome on Christmas day of the year 800'
+      ],
+      answer: 2,
+      why: 'The one standing up in the position of Antiochus IV proved to be the first Roman emperor, Octavian, known as Caesar Augustus. In 2 BCE he sent out “an exactor” by ordering a registration, probably for taxation and conscription. Because of this decree Joseph and Mary traveled to Bethlehem, resulting in Jesus’ birth there (Micah 5:2; Matthew 2:1-12; Luke 2:1-3). (Daniel 11:20)',
+      scriptures: ['Daniel 11:20', 'Micah 5:2', 'Luke 2:1-3']
+    },
+    {
+      id: 'bible-dp14-despised', topic: 'bible', src: 'dp-14',
+      stem: 'Who was “the one who is to be despised” that took hold of the kingdom by means of smoothness?',
+      options: [
+        'Gaius Caesar, called Caligula, whose short reign was marked by madness, cruelty, and ordered killings',
+        'Vespasian, who besieged Jerusalem for three months before his generals captured the city',
+        'Tiberius Caesar, whom Augustus adopted in 4 CE and who gained power through the Senate’s flattery',
+        'Nero Caesar, who made Christians scapegoats for the burning of Rome in the year 64 CE',
+        'Odoacer, the German leader who removed the last emperor ruling from the city of Rome in 476'
+      ],
+      answer: 2,
+      why: 'The “one who is to be despised” was Tiberius Caesar, the stepson whom Augustus hated and did not want as successor. Augustus adopted him in 4 CE, and after the death of Augustus the 54-year-old Tiberius stood up. He played politics with the Senate, suggesting the republic be restored, until “at last he accepted power,” thus taking hold of the kingdom by means of smoothness (Daniel 11:21, 22). (Daniel 11:15, 21)',
+      scriptures: ['Daniel 11:21, 22', 'Daniel 11:15, 21']
+    },
+    {
+      id: 'jesus-dp14-leader', topic: 'jesus', src: 'dp-14',
+      stem: 'How was “the Leader of the covenant” broken during the reign of Tiberius Caesar?',
+      options: [
+        'Peter was executed by Nero, and Paul was beheaded in Rome as the empire persecuted the saints',
+        'James, the brother of John, was executed by Herod with the sword in the early days of the congregation',
+        'Stephen was stoned after the vision he saw of the Son of man standing at God’s right hand',
+        'John was exiled to the island of Patmos under the persecution of the emperor Domitian in 96 CE',
+        'Jesus, the promised Seed, was handed over to be impaled on Nisan 14, 33 CE, by Pilate’s sentence'
+      ],
+      answer: 4,
+      why: 'Jesus was the Seed of Abraham promised in the covenant for blessing all the families of the earth (Genesis 22:18; Galatians 3:16). On Nisan 14, 33 CE, the Jewish priests charged Jesus with treason, and because Tiberius had broadened the law of injured majesty to include virtually any insult to Caesar, Pilate handed Jesus over to be “broken,” or impaled (John 18:36; 19:12-16; Mark 15:14-20). (John 19:12-16)',
+      scriptures: ['Genesis 22:18', 'Galatians 3:16', 'John 19:12-16']
+    },
+    {
+      id: 'org-dp14-guard', topic: 'org', src: 'dp-14',
+      stem: 'By what means did Tiberius “become mighty by means of a little nation”?',
+      options: [
+        'The Frankish kings, whom the pope crowned as emperors of the new Western Roman Empire',
+        'The Jewish priests, who pressured Governor Pontius Pilate to have Jesus executed by the Romans',
+        'The Germanic tribes, who broke through the frontiers and removed the last emperor in 476 CE',
+        'The Roman Senate, which constitutionally allied itself with him and named him emperor in Rome at last',
+        'The Praetorian Guard of some 10,000 men camped near Rome’s walls, which intimidated the Senate'
+      ],
+      answer: 4,
+      why: 'Members of the Roman Senate had constitutionally allied themselves with Tiberius, but the “little nation” by which he became mighty was the Roman Praetorian Guard, encamped close to Rome’s walls. Its proximity intimidated the Senate and helped Tiberius keep check on uprisings, so that by means of some 10,000 guards he remained mighty (Daniel 11:23). (Daniel 11:24)',
+      scriptures: ['Daniel 11:23', 'Daniel 11:24']
+    },
+    {
+      id: 'kingdom-dp14-zenobia', topic: 'kingdom', src: 'dp-14',
+      stem: 'Who occupied the roles of the king of the north and the king of the south about 300 years after Octavian?',
+      options: [
+        'Emperor Constantine and Queen Helena, who traveled to Jerusalem to find the true cross of Christ',
+        'Emperor Nero and Queen Cleopatra, who ruled Egypt until her suicide after the battle of Actium',
+        'Emperor Hadrian and Queen Bernice, who allied with the king of the north for an equitable arrangement',
+        'Emperor Theodosius and Queen Zenobia, who ruled from Constantinople after the empire divided',
+        'Emperor Aurelian and Queen Zenobia of Palmyra, who was defeated and captured at the Euphrates'
+      ],
+      answer: 4,
+      why: 'About 300 years after Octavian made Egypt a Roman province, Emperor Aurelian assumed the role of the king of the north, while Queen Septimia Zenobia of the Roman colony of Palmyra occupied the position of the king of the south (Daniel 11:25, 26). The Palmyrenes took Egypt in 269 CE, but Aurelian recovered Egypt, defeated Zenobia at Emesa, and captured her at the Euphrates in 272 CE.',
+      scriptures: ['Daniel 11:25, 26']
+    },
+    {
+      id: 'kingdom-dp14-division', topic: 'kingdom', src: 'dp-14',
+      stem: 'How was the Roman Empire divided after the death of Emperor Theodosius I in 395 CE?',
+      options: [
+        'Honorius received the west and Arcadius the east, until Constantinople fell to the Turks in 1453',
+        'Charlemagne received the west and Otto I the east, until Napoleon ended the empire in 1806',
+        'Wilhelm I took the west and Francis II the east, until the Hapsburgs resigned their imperial title',
+        'Arcadius received the west and Honorius the east, until the Germanic kings took Rome in 476 CE',
+        'Constantine took Byzantium and Honorius the west, until Rome itself fell to the Saracens in 642'
+      ],
+      answer: 0,
+      why: 'Following the death of Theodosius I on January 17, 395 CE, the empire was divided between his sons: Honorius received the western part and Arcadius the eastern, with Constantinople as his capital. The western provinces included Britannia, Gaul, Italy, Spain, and North Africa, while the eastern included Syria and Egypt. Ottoman Turks took Constantinople on May 29, 1453, ending the Eastern Roman Empire. (Daniel 11:14)',
+      scriptures: ['Daniel 11:14']
+    },
+    {
+      id: 'kingdom-dp14-hre', topic: 'kingdom', src: 'dp-14',
+      stem: 'What was the Holy Roman Empire, and how did it finally come to an end?',
+      options: [
+        'Pope Leo III crowned Charlemagne in 800 CE, and it ended in 1806 under pressure from Napoleon',
+        'Otto I was crowned by Pope John XII in 962 CE, and it ended when the Saracens took Jerusalem',
+        'Charlemagne crowned himself in 800 CE, and it ended when Constantine XI fell to the Byzantines',
+        'Pope Leo I asserted papal authority in the fifth century, and it ended when Nero burned Rome in 64 CE',
+        'Wilhelm I was named kaiser in 1871, and it ended with the abdication of the last Hapsburg emperor'
+      ],
+      answer: 0,
+      why: 'On Christmas day of 800 CE, Pope Leo III crowned Frankish King Charlemagne emperor, a coronation that according to some historians marked the beginning of the Holy Roman Empire. Later Pope John XII crowned Otto I in 962 CE. Napoleon delivered the deathblow when he refused to recognize the empire after his victories in Germany in 1805, and Emperor Francis II resigned on August 6, 1806, ending it after 1,006 years. (Daniel 11:20)',
+      scriptures: ['Daniel 11:20']
+    },
+    {
+      id: 'kingdom-dp14-modern', topic: 'kingdom', src: 'dp-14',
+      stem: 'Which two powers came into the positions of the king of the north and the king of the south by the late 19th century?',
+      options: [
+        'Britain under Victoria and the empire of the Assyrians who took Samaria in 740 BCE before Christ',
+        'Austria under Francis II and the Ottoman Empire whose sultan took Constantinople in the year 1453 CE',
+        'France under Napoleon and the papacy whose pope crowned Charlemagne emperor in 800 CE',
+        'Germany under Kaiser Wilhelm I and the Anglo-American World Power joined by close ties after 1914',
+        'Russia under the czars and the Frankish kingdom whose king was crowned by Pope Leo III'
+      ],
+      answer: 3,
+      why: 'In 1871 a Germanic empire began with Wilhelm I being named caesar, or kaiser, putting the modern-day king of the north—Germany—on the world scene. After 1882 Egypt was a British dependency, and when World War I broke out in 1914 Britain declared Egypt a protectorate. Gradually Britain and the United States became the Anglo-American World Power, taking the position of the king of the south. (Daniel 11:25, 26) (Daniel 11:20)',
+      scriptures: ['Daniel 11:20', 'Daniel 11:25, 26']
+    },
+    {
+      id: 'bible-re17-altar', topic: 'bible', src: 're-17',
+      stem: 'What did John see when the Lamb opened the fifth seal of the scroll?',
+      options: [
+        'The souls of those slaughtered because of God’s word and their witness work under a symbolic altar',
+        'A great crowd out of all nations standing before the throne and before the Lamb with palm branches in hand',
+        'A white horse with a rider who had a bow and a crown, going forth to complete his conquest',
+        'Seven bowl angels receiving the last plagues, for the anger of God was then fully poured out',
+        'The Lamb opening the seventh seal, followed by silence in heaven for about half an hour’s space'
+      ],
+      answer: 0,
+      why: 'John describes a moving scene: “When he opened the fifth seal, I saw underneath the altar the souls of those slaughtered because of the word of God and because of the witness work that they used to have” (Revelation 6:9). It is the first time John mentions an altar, but he had already described the throne, cherubs, glassy sea, lamps, and the 24 elders—all resembling features of the earthly tabernacle (Exodus 25:17, 18; 1 Chronicles 24:4). (Exodus 40:24-27, 30-32)',
+      scriptures: ['Revelation 6:9', 'Exodus 40:24-27, 30-32', '1 Chronicles 24:4']
+    },
+    {
+      id: 'worship-re17-souls', topic: 'worship', src: 're-17',
+      stem: 'What do the “souls” underneath the symbolic altar in heaven represent?',
+      options: [
+        'Disembodied spirits of the dead, who cry out for vengeance from a realm called the pit of darkness',
+        'The golden bowls of incense that mean the prayers of the holy ones offered up before Jehovah',
+        'The blood of the sacrificed ones, which priests poured at the base of the altar of burnt offering',
+        'The white outer garments given to each one of them as an adjudged righteousness before God',
+        'The lampstands that stand for the seven congregations under the care of the glorified King'
+      ],
+      answer: 2,
+      why: 'These could not be disembodied souls like those believed in by the pagan Greeks, for the soul is life (Genesis 2:7; Ezekiel 18:4). John knew that the soul is symbolized by the blood, and when the priests slaughtered a sacrificial animal they sprinkled the blood round about upon the altar or poured it at the base of the altar of burnt offering (Leviticus 3:2, 8, 13; 4:7). Their deaths are viewed as sacrificial. (Leviticus 4:7)',
+      scriptures: ['Leviticus 4:7', 'Genesis 2:7', 'Ezekiel 18:4']
+    },
+    {
+      id: 'kingdom-re17-sacrificial', topic: 'kingdom', src: 're-17',
+      stem: 'In what way is the death of spirit-begotten Christians sacrificial?',
+      options: [
+        'They offer up public sacrifices at the temple courtyard in the sight of all the worshippers of God',
+        'They renounce any hope of life everlasting on earth and submit to death for Jehovah’s sovereignty',
+        'They cast their crowns before the throne and fall down on their faces to worship the living God',
+        'They burn incense upon the altar of fire before entering the most holy of the tabernacle itself',
+        'They wash their robes in the blood of the Lamb and make them white as snow for the kingdom'
+      ],
+      answer: 1,
+      why: 'Because of the role they are to play in Jehovah’s heavenly Kingdom, it is God’s will that those begotten as spirit sons of God renounce and sacrifice any hope of life everlasting on earth. In this respect they submit to a sacrificial death in behalf of Jehovah’s sovereignty (Philippians 3:8-11; compare 2:17), as did the anointed ones whom John saw under the altar, martyred for their zealous ministry. (Philippians 2:17)',
+      scriptures: ['Philippians 3:8-11', 'Philippians 2:17']
+    },
+    {
+      id: 'life-re17-cry', topic: 'life', src: 're-17',
+      stem: 'How can the souls of faithful ones, although dead, cry out for vengeance?',
+      options: [
+        'The harvesters of the earth thrust in the sickle because the time has come to reap the vintage of wrath',
+        'The dead are conscious in heaven and able to speak words of accusation from the altar',
+        'Like Abel’s blood crying out, their innocence calls for justice against those who murdered them',
+        'The angel of the waters testifies against Babylon the Great for shedding the blood of the saints',
+        'The living remnant on earth cry out in their behalf at every congregation gathering held in secret'
+      ],
+      answer: 2,
+      why: 'The Bible shows that the dead are unconscious (Ecclesiastes 9:5), yet Abel’s blood cried out after Cain murdered him, and Jehovah said, “Your brother’s blood is crying out to me from the ground” (Genesis 4:10, 11; Hebrews 12:24). It was not literally uttering words—Abel had died as an innocent victim and justice called out for his murderer to be punished (Luke 18:7, 8).',
+      scriptures: ['Genesis 4:10, 11', 'Hebrews 12:24', 'Luke 18:7, 8']
+    },
+    {
+      id: 'org-re17-manasseh', topic: 'org', src: 're-17',
+      stem: 'What shedding of innocent blood was avenged in the desolation of Jerusalem in 607 BCE?',
+      options: [
+        'The blood of the righteous Abel, which cried out from the ground when his brother Cain murdered him',
+        'The blood of the two witnesses whom the wild beast from the abyss was allowed to conquer and kill',
+        'The bloodguilt of Manasseh, for which Jehovah ordered Judah’s destruction without granting forgiveness',
+        'The blood of Zechariah the son of Barachiah, slain between the temple and the altar in the temple courtyard',
+        'The blood of Uriah the Hittite, whom David had placed at the front of the very hottest battle to die'
+      ],
+      answer: 2,
+      why: 'King Manasseh came to the throne in 716 BCE and shed much innocent blood, probably ‘sawing asunder’ the prophet Isaiah (Hebrews 11:37; 2 Kings 21:16). Although he later repented, that bloodguilt remained. In 607 BCE the Babylonians desolated Judah “only by the order of Jehovah… for the sins of Manasseh…and also for the innocent blood that he had shed” (2 Kings 24:3, 4).',
+      scriptures: ['2 Kings 24:3, 4', '2 Kings 21:16']
+    },
+    {
+      id: 'org-re17-babylon', topic: 'org', src: 're-17',
+      stem: 'Who is primarily guilty of shedding “the blood of the holy ones and with the blood of the witnesses of Jesus”?',
+      options: [
+        'The king of the south, who excites himself for war with an exceedingly great and mighty force',
+        'The wild beast out of the sea, which was given authority to act for 42 months against the saints',
+        'The dragon, that old serpent, who makes war with the remnant of her seed',
+        'Babylon the Great, the world empire of false religion, drunk with the blood of the holy ones',
+        'The Roman emperors, who persecuted the saints and made Christians scapegoats for the fires in Rome'
+      ],
+      answer: 3,
+      why: 'The individuals who killed God’s witnesses may be long dead, but the organization that caused their martyrdom is still alive and bloodguilty—it is Satan’s earthly organization, prominently featuring Babylon the Great, described as “drunk with the blood of the holy ones and with the blood of the witnesses of Jesus” (Revelation 17:5, 6; 18:24). As long as she exists, the blood of her victims cries out for justice (Revelation 19:1, 2). (Revelation 18:24)',
+      scriptures: ['Revelation 17:5, 6', 'Revelation 18:24', 'Revelation 19:1, 2']
+    },
+    {
+      id: 'life-re17-nero', topic: 'life', src: 're-17',
+      stem: 'What instances of martyrdom and persecution marked John’s own lifetime?',
+      options: [
+        'Nero in 64 CE made Christians scapegoats, and Domitian’s persecution exiled John to Patmos',
+        'Caligula demanded his statue be set up in the temple and desecrated the sacred precincts',
+        'Diocletian’s edict closed all congregations until Constantine granted toleration in 313 CE',
+        'Trajan forbade Christians to meet and ordered them punished as members of a forbidden sect',
+        'Vespasian taxed the Jews and seized the vessels of Jehovah’s house from the temple treasury'
+      ],
+      answer: 0,
+      why: 'John had seen our Lord impaled and survived the slayings of Stephen, his brother James, Peter, Paul, and other close associates (Acts 7:59, 60; 8:2; 12:2; 2 Timothy 4:6, 7). In 64 CE Nero made a scapegoat of the Christians, and Tacitus reports they died by mocking methods—some torn by dogs, some burned as torches. A further wave under Domitian (81-96 CE) resulted in John’s exile to Patmos (John 15:20). (Acts 12:2)',
+      scriptures: ['John 15:20', 'Acts 12:2', '2 Timothy 4:6, 7']
+    },
+    {
+      id: 'life-re17-hitler', topic: 'life', src: 're-17',
+      stem: 'How did some rulers in Christendom treat Jehovah’s Witnesses during the world wars?',
+      options: [
+        'They were welcomed into every land as neutral preachers of the good news of God’s Kingdom',
+        'Under Hitler one third were killed by execution, violence, hunger, sickness, or slave labor',
+        'They were honored as citizens for refusing to learn war anymore in all the combatant nations',
+        'They were appointed as court chaplains and blessed the armies going off to the front lines',
+        'They were granted exemption from military service by concordat with the Vatican in 1933'
+      ],
+      answer: 1,
+      why: 'By the fourth century Christendom had become Satan’s masterpiece of deception, a Babylonish system under a Christian veneer, and like unfaithful Judah she carries heavy bloodguilt from both sides of the world wars. A review of Friedrich Zipfel’s book on the church struggle in Germany stated: “One third of them [the Witnesses] were killed, either by execution, other violent acts, hunger, sickness or slave labor” (Jeremiah 2:34). (Revelation 17:5)',
+      scriptures: ['Jeremiah 2:34', 'Revelation 17:5']
+    },
+    {
+      id: 'spirit-re17-robe', topic: 'spirit', src: 're-17',
+      stem: 'In what sense do martyred anointed Christians receive “a white robe”?',
+      options: [
+        'Their protection from the four winds by the angels who seal the servants of God on their foreheads',
+        'Their inheritance of the earth as kings and priests serving God in the temple for a thousand years',
+        'Their forgiveness of sins through the blood of the Lamb at the memorial of Christ’s death',
+        'Their resurrection to heavenly life as part of the 24 elders, adjudged righteous before Jehovah',
+        'Their share in the great crowd that survives the great tribulation into the promised new earth'
+      ],
+      answer: 3,
+      why: 'Their receiving “a white robe” has to do with their resurrection to be immortal spirit creatures (Revelation 6:11). No longer do they lie as slaughtered souls underneath the altar, but they are raised to be part of the group of 24 elders before the heavenly throne, themselves given thrones and “dressed in white outer garments,” signifying they have been adjudged righteous (Revelation 3:5; 4:4; 1 Peter 1:4). (Revelation 4:4)',
+      scriptures: ['Revelation 6:11', 'Revelation 4:4', '1 Peter 1:4']
+    },
+    {
+      id: 'kingdom-re17-resurrect', topic: 'kingdom', src: 're-17',
+      stem: 'When did the heavenly resurrection of anointed ones begin, and how does it relate to those still on earth?',
+      options: [
+        'In 1919, when he broke the prison bars and sent his people to the most distant part of the earth',
+        'In 33 CE, when Jesus was impaled and the tomb could not hold him for a third day',
+        'In 1914, when the seven times ran out and Jesus was enthroned as King in heavenly Jerusalem',
+        'In 1918, when Jesus began raising those dead in union with Christ ahead of the survivors',
+        'At the end of the Millennium, when death and Hades give up the dead in them for judgment day'
+      ],
+      answer: 3,
+      why: 'Paul wrote that “we the living who survive to the presence of the Lord shall in no way precede those who have fallen asleep in death,” for “those who are dead in union with Christ will rise first” (1 Thessalonians 4:15-17). All evidence indicates this heavenly resurrection began in 1918, after Jesus’ enthronement in 1914; afterward those still alive are changed “in the twinkling of an eye” (1 Corinthians 15:50-52). (Isaiah 34:8)',
+      scriptures: ['1 Thessalonians 4:15-17', '1 Corinthians 15:50-52', 'Isaiah 34:8']
+    },
+    {
+      id: 'bible-re18-sixth', topic: 'bible', src: 're-18',
+      stem: 'What does John see when the Lamb opens the sixth seal of the scroll?',
+      options: [
+        'A woman clothed with the sun who flees into the wilderness for 1,260 days from the serpent’s face',
+        'A great earthquake—the culmination of all shakings that destroys those opposed to Jehovah’s rule',
+        'Seven angels with seven trumpets, the last three of which bring the three woes upon mankind',
+        'A mighty angel with one foot on the sea and one on the earth, holding an open little scroll',
+        'The Ark of the covenant appearing in Jehovah’s temple, followed by flashes of lightning and voices'
+      ],
+      answer: 1,
+      why: 'When the Lamb opened the sixth seal, “a great earthquake occurred” (Revelation 6:12a), falling within the same time frame as the other seals in the Lord’s day. The advance tremors have ended, and there comes a great earthquake totally new to human experience, so great that it cannot be measured by any human gauge—it devastates the entire “earth,” all depraved human society (Revelation 1:10).',
+      scriptures: ['Revelation 6:12', 'Revelation 1:10']
+    },
+    {
+      id: 'kingdom-re18-gentile', topic: 'kingdom', src: 're-18',
+      stem: 'What period ended in 1914, and how had Jehovah’s people long anticipated it?',
+      options: [
+        'The 1,260 days of the two witnesses, counted from the restoration of worship in the temple',
+        'The 2,520-year Gentile Times from 607 BCE, expected since the mid-1870s and announced in 1914',
+        'The 42 months of the wild beast, which men had calculated from the founding of the Roman empire',
+        'The seven last plagues, which had been expected since the book of Revelation was first fulfilled',
+        'The thousand years of Christ’s reign, which the Bible Students first proclaimed from 1914 onward'
+      ],
+      answer: 1,
+      why: 'From the mid-1870s Jehovah’s people anticipated that catastrophic events would start in 1914, marking the end of the Gentile Times—the period of “seven times” (2,520 years) from the overthrow of the Davidic kingdom in 607 BCE to Jesus’ enthronement in 1914 (Daniel 4:24, 25; Luke 21:24, KJV). On the morning of October 2, 1914, C. T. Russell announced: “The Gentile Times have ended; their kings have had their day.” (Isaiah 9:6, 7)',
+      scriptures: ['Daniel 4:24, 25', 'Luke 21:24', 'Isaiah 9:6, 7']
+    },
+    {
+      id: 'life-re18-upheaval', topic: 'life', src: 're-18',
+      stem: 'What upheavals in human society since 1914 show that the “tremors” continue?',
+      options: [
+        'The fall of Babylon the Great, which took place in one hour and left the kings of the earth staring',
+        'The destruction of the temple in Jerusalem by Titus, after which no sacrifice could ever be offered',
+        'The binding of the dragon in the abyss, after which the nations were no longer misled by him',
+        'Wars and the 1929 crash, plus unstable governments like Italy’s 47 in the 42 years after the war',
+        'The pouring out of the seven bowls, which dried up the river Euphrates for the kings of the east'
+      ],
+      answer: 3,
+      why: 'World War II brought another wave of upheavals, and smaller wars with terrorism continue to shake the earth. One of the most traumatic upheavals was triggered by the U.S. stock-market crash of October 29, 1929, which brought on the Great Depression. Instability is illustrated by Italy, which had 47 new governments in just 42 years after World War II (Jeremiah 5:26-31; Luke 21:25-31).',
+      scriptures: ['Luke 21:25-31', 'Jeremiah 5:26-31']
+    },
+    {
+      id: 'worship-re18-haggai', topic: 'worship', src: 're-18',
+      stem: 'How is the prophecy of Haggai 2:6, 7 about rocking all the nations being fulfilled?',
+      options: [
+        'The great crowd comes out of the great tribulation to serve Jehovah day and night in his temple',
+        'The angel of the waters declares that Babylon the Great must be paid back for all her bloodshed',
+        'The nations beat their swords into plowshares during the reign of the King of kings',
+        'Jehovah’s warning since 1919 stirs God-fearing people to share in filling his house with glory',
+        'The four winds are loosed to harm the earth and dry up the river Euphrates for the kings of the east'
+      ],
+      answer: 3,
+      why: 'Since 1919 in particular, Jehovah has caused his witnesses to proclaim his judgments among all elements of human society, putting Satan’s world on notice by a global warning. As the warning intensifies, God-fearing humans—“the desirable things”—are stirred to separate themselves from the nations and, by preaching the good news of God’s Kingdom, fill Jehovah’s house of worship with glory (Matthew 24:14; Hebrews 12:26-29). (Haggai 2:6, 7)',
+      scriptures: ['Haggai 2:6, 7', 'Matthew 24:14', 'Hebrews 12:26-29']
+    },
+    {
+      id: 'life-re18-tremors', topic: 'life', src: 're-18',
+      stem: 'How do the literal earthquakes since 1914 relate to the great symbolic earthquake?',
+      options: [
+        'They are only a beginning of pangs of distress, preliminary to the finale of the sixth seal',
+        'They are the great earthquake itself, for no greater quake can occur since the world began',
+        'They foreshadow the seven trumpet blasts that herald judgments upon mankind in the last days',
+        'They replace the symbolic earthquake, since Revelation is fulfilled only in physical events',
+        'They mark the end of the Gentile Times and the cast away of Satan from heaven to the earth'
+      ],
+      answer: 0,
+      why: 'Jesus foretold “earthquakes in one place after another” as part of “a beginning of pangs of distress” (Matthew 24:3, 7, 8). Since 1914, with earth’s population exploding into the thousands of millions, literal temblors have contributed significantly to the distresses of our times. Yet even though they fulfill prophecy, those earthquakes have been natural, physical disasters, preliminary to the great symbolic earthquake of Revelation 6:12.',
+      scriptures: ['Matthew 24:3, 7, 8', 'Revelation 6:12']
+    },
+    {
+      id: 'bible-re18-prophets', topic: 'bible', src: 're-18',
+      stem: 'Which prophets foretold the great shaking of Jehovah’s day of judgment?',
+      options: [
+        'Jonah, Nahum, and Obadiah, each warning Nineveh and Edom of the desolation coming upon them',
+        'Joel, Habakkuk, and Ezekiel, each describing a great rocking when Jehovah threshes the nations',
+        'Amos, Hosea, and Micah, each calling the northern kingdom to return before Samaria was destroyed',
+        'Isaiah, Jeremiah, and Daniel, each foretelling the fall of Babylon to the Medes and the Persians',
+        'Ezra, Nehemiah, and Malachi, each urging the restored ones to rebuild the temple and its worship'
+      ],
+      answer: 1,
+      why: 'About 820 BCE Joel spoke of the great and fear-inspiring day of Jehovah, when “the sun itself will be turned into darkness, and the moon into blood” and “heaven and earth certainly will rock” (Joel 2:31; 3:14-16). Habakkuk prayed of Jehovah, “He stood still, that he might shake up the earth…in anger you went threshing the nations” (Habakkuk 3:1, 2, 6, 12, 18), and Ezekiel foretold “a great quaking” in the soil of Israel (Ezekiel 38:18, 19).',
+      scriptures: ['Joel 2:31', 'Habakkuk 3:1, 2, 6, 12, 18', 'Ezekiel 38:18, 19']
+    },
+    {
+      id: 'bible-re18-darkness', topic: 'bible', src: 're-18',
+      stem: 'How does the great earthquake affect the sun, the moon, and the stars?',
+      options: [
+        'The sun becomes black as sackcloth, the moon as blood, and the stars fall like unripe figs',
+        'The moon is covered with blood as the sign of the Son of man appears in power and great glory',
+        'The sun is turned back ten degrees on the dial of Ahaz as a sign to the king of Judah',
+        'The stars open the locusts from the abyss, and the sun darkens the air so that no one sees it',
+        'The sun stands still over Gibeon and the moon over the valley of Aijalon until victory was won'
+      ],
+      answer: 0,
+      why: 'John reports: “The sun became black as sackcloth of hair, and the entire moon became as blood, and the stars of heaven fell to the earth, as when a fig tree shaken by a high wind casts its unripe figs” (Revelation 6:12b, 13). This is paralleled by Jesus’ words at Matthew 24:29, and similar darkness was foretold for Jerusalem in 607 BCE and for Babylon at its fall in 539 BCE (Isaiah 13:9-11).',
+      scriptures: ['Revelation 6:12b, 13', 'Matthew 24:29', 'Isaiah 13:9-11']
+    },
+    {
+      id: 'bible-re18-heaven', topic: 'bible', src: 're-18',
+      stem: 'What is “the heaven” that will depart as a scroll being rolled up?',
+      options: [
+        'The spirit heaven where Jehovah sits enthroned above the circle of the earth before his judgment seat',
+        'The heavenly temple of Jehovah, whose lampstands and incense stand for the seven congregations',
+        'The heavens that were stretched out like a tent by Jehovah when he created the earth to be inhabited',
+        'The celestial bodies of the universe, which will melt with fervent heat and pass away with a roar',
+        'The anti-God governments that rule the earth, removed with finality by the Rider of the white horse'
+      ],
+      answer: 4,
+      why: 'We are helped by Isaiah’s prophecy against all the nations: “The heavens must be rolled up, just like a book scroll” (Isaiah 34:4). When Edom was overrun after 607 BCE, her human governmental powers were abased from their heavenlike position and “rolled up” like a useless scroll (Isaiah 34:5). Peter confirms the understanding: “The heavens and the earth that are now are stored up for fire…to the day of judgment and of destruction of the ungodly men” (2 Peter 3:7). (Revelation 19:11-16) (Isaiah 34:4, 5)',
+      scriptures: ['Isaiah 34:4, 5', '2 Peter 3:7', 'Revelation 19:11-16']
+    },
+    {
+      id: 'kingdom-re18-mountains', topic: 'kingdom', src: 're-18',
+      stem: 'What are “every mountain and every island” that will be removed from their places?',
+      options: [
+        'The literal mountainous islands of the sea, which will sink beneath the waves of the tsunami',
+        'Political governments and their dependent organizations, rocked out of place to everyone’s horror',
+        'The thrones of the twenty-four elders, which will be cast before the throne of the one sitting there',
+        'The fortified cities of the nations, whose walls will collapse at the blowing of the seventh trumpet',
+        'The congregation elders who shepherd the flock, who will stumble and fall in the final temptation'
+      ],
+      answer: 1,
+      why: 'In Bible prophecy mountains and islands are destabilized at times of great political upheaval. When Nahum foretold the fall of Nineveh he wrote, “Mountains themselves have rocked because of him” (Nahum 1:5), yet no literal mountains broke up when Nineveh fell in 632 BCE—a world power that had seemed mountainlike suddenly collapsed (Jeremiah 4:24). So the mountains and islands are political governments and their dependents.',
+      scriptures: ['Nahum 1:5', 'Jeremiah 4:24']
+    },
+    {
+      id: 'life-re18-hide', topic: 'life', src: 're-18',
+      stem: 'How will humans who oppose God’s sovereignty act when the great day of wrath comes?',
+      options: [
+        'Gather the nations into the valley of Jehoshaphat for judgment with the sharp sickle of harvest',
+        'Buy and sell with the mark of the wild beast so as to trade in the souls of mankind for silver',
+        'Come up over the breadth of the earth to surround the camp of the saints and the beloved city',
+        'Beat themselves in lamentation as they see the Son of man coming on the clouds with great power',
+        'Hide in caves begging the mountains to fall on them, crying out who is able to stand before it'
+      ],
+      answer: 4,
+      why: 'The kings of the earth, top-ranking ones, military commanders, rich, strong, slave, and free hid themselves in caves and rock-masses, saying, “Fall over us and hide us from the face of the One seated on the throne and from the wrath of the Lamb, because the great day of their wrath has come, and who is able to stand?” (Revelation 6:15-17). Similar cries were uttered when Samaria fell in 740 BCE (Hosea 10:8) and were repeated by Jesus concerning Jerusalem (Luke 23:29, 30).',
+      scriptures: ['Revelation 6:15-17', 'Hosea 10:8', 'Luke 23:29, 30']
     }
   ];
 
