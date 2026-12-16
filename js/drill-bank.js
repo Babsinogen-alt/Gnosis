@@ -2989,6 +2989,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 14', title: 'The Magnificence of Jehovah’s Celestial Throne',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988014',
       summary: 'Considers John’s vision of the opened door in heaven: Jehovah enthroned, the 24 elders, the lightnings and voices and thunders, the seven lamps and glassy sea, and the four living creatures that praise Jehovah without ceasing.'
+    },
+    'dp-13': {
+      pub: 'dp', ref: 'Chapter 13', title: 'Two Kings in Conflict',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999032',
+      summary: 'Traces Daniel 11’s prophecy of the king of the north and the king of the south—from the four kings of Persia and Alexander’s divided empire to the Hellenistic struggle, Roman constraint of Antiochus III, and the desecration of the temple in 167 B.C.E.'
+    },
+    're-15': {
+      pub: 're', ref: 'Chapter 15', title: 'Who Is Worthy to Open the Scroll?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988015',
+      summary: 'Follows John’s weeping over the sealed scroll, the elder’s reveal of the Lion of the tribe of Judah, the slaughtered Lamb with seven horns and eyes, the new song of the 24 elders, and the swelling anthem of praise to the Lamb.'
+    },
+    're-16': {
+      pub: 're', ref: 'Chapter 16', title: 'Four Horsemen at the Gallop!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988016',
+      summary: 'Explains the ride of the four horsemen of Revelation 6—the white horse of Christ’s conquest, the fiery-colored horse of war, the black horse of famine, and the pale horse of Death—and why the first four seals reassure God’s people.'
     }
   };
 
@@ -68194,6 +68209,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'First there is the lion, symbol of courage in pursuit of justice—“courageous justice” (Proverbs 28:1). The young bull represents power, dynamic energy as supplied by Jehovah (Proverbs 14:4). The man’s face represents godlike love, man alone being created in God’s image; the flying eagle symbolizes farsighted wisdom (Revelation 4:7; Genesis 1:26-28; Job 39:29; Proverbs 2:6).',
       scriptures: ['Revelation 4:7', 'Proverbs 28:1', 'Proverbs 14:4', 'Genesis 1:26-28']
+    },
+    {
+      id: 'bible-dp13-start', topic: 'bible', src: 'dp-13',
+      stem: 'From what starting point did Jehovah’s angel date the prophecy of the two kings in conflict?',
+      options: [
+        'The third year of Cyrus the Mede, or 536/535 BCE, when Daniel fasted for three weeks beside the Hiddekel river in Babylon',
+        'The first year of Darius the Mede, or 539/538 BCE, while Michael contended with the demon prince of Medo-Persia',
+        'The year that Cyrus issued his decree to rebuild Jehovah’s house in the city of Jerusalem',
+        'The seventieth year after Jerusalem fell, when Nebuchadnezzar first besieged the city of Judah',
+        'The first year of Belshazzar’s reign in Babylon, when Daniel interpreted the handwriting on the wall'
+      ],
+      answer: 1,
+      why: 'The angel dated the prophecy from “the first year of Darius the Mede” (539/538 BCE), though Darius was no longer living and had ordered Daniel released from the lions’ pit and that all subjects fear Daniel’s God (Daniel 6:21-27). The one the angel actually strengthened was Michael, the prince of Daniel’s people, while he contended with the demon prince of Medo-Persia (Daniel 10:12-14). (Daniel 11:1)',
+      scriptures: ['Daniel 11:1', 'Daniel 6:21-27', 'Daniel 10:12-14']
+    },
+    {
+      id: 'kingdom-dp13-persia', topic: 'kingdom', src: 'dp-13',
+      stem: 'Who were the foretold four kings of Persia before the rise of Greece?',
+      options: [
+        'Cyrus the Great, Cambyses II, Darius I, and Xerxes I, since Bardiya ruled only seven months',
+        'Cambyses II, Bardiya, Darius I, and Artaxerxes Longimanus during the rebuilding of Jerusalem',
+        'Cyrus the Great, Darius the Mede, Belshazzar, and Nabonidus before Babylon fell to Cyrus',
+        'Cyrus the Great, Cambyses II, Bardiya, and Darius I before the battle of the Medes and Persians',
+        'Xerxes I, Artaxerxes I, Darius II, and Artaxerxes Mnemon before Alexander crossed the Euphrates'
+      ],
+      answer: 0,
+      why: 'The first three kings were Cyrus the Great, Cambyses II, and Darius I (Hystaspes). Bardiya (or a pretender named Gaumata) ruled only seven months, so the prophecy did not count him. The fourth, Xerxes I, was the King Ahasuerus who married Esther (Esther 1:1; 2:15-17). (Esther 2:15-17) (Daniel 11:2)',
+      scriptures: ['Daniel 11:2', 'Esther 1:1', 'Esther 2:15-17']
+    },
+    {
+      id: 'bible-dp13-xerxes', topic: 'bible', src: 'dp-13',
+      stem: 'How did the fourth king “rouse up everything against the kingdom of Greece,” and what was the result?',
+      options: [
+        'He besieged Jerusalem in 707 BCE and carried Judah’s people into Assyrian exile in chains',
+        'He invaded Greece in 480 BCE, was defeated at Salamis, and lost again at Plataea in 479 BCE',
+        'He crossed the Euphrates in 336 BCE but was scattered by Alexander’s forty-seven thousand men',
+        'He marched on Egypt in 525 BCE and defeated Cambyses II at the battle of Pelusium by surprise',
+        'He attacked the city of Tyre in 332 BCE and forced its inhabitants to rebuild it on an island'
+      ],
+      answer: 1,
+      why: 'Xerxes I launched his assault by land and sea in 480 BCE, overcoming the Greek delaying action at Thermopylae and ravaging Athens, but the Persian fleet met terrible defeat at Salamis. Another Greek victory followed at Plataea in 479 BCE, and none of the seven kings who succeeded Xerxes carried war into Greece. (Esther 1:1) (Daniel 11:2)',
+      scriptures: ['Daniel 11:2', 'Esther 1:1']
+    },
+    {
+      id: 'kingdom-dp13-alexander', topic: 'kingdom', src: 'dp-13',
+      stem: 'Who was the “mighty king” who would “rule with extensive dominion and do according to his will”?',
+      options: [
+        'Antiochus the Great, who recovered territory in Asia Minor after the battle of Magnesia was lost',
+        'Xerxes the Persian, who gathered over two million men before his defeat upon the plains of Marathon',
+        'Seleucus I Nicator, who secured Mesopotamia and Syria after the empire of Alexander was divided',
+        'Cyrus the Great, who conquered Babylon in 539 BCE and let Jehovah’s people return to Judah',
+        'Alexander the Great, king from 336 BCE, who died in Babylon in 323 BCE at about 33 years of age'
+      ],
+      answer: 4,
+      why: 'Twenty-year-old Alexander “stood up” as king of Macedonia in 336 BCE. His 47,000 men scattered the 250,000 troops of Darius III at Gaugamela, ending the Persian dynasty, and he ruled with extensive dominion. He was not quite 33 when sudden illness took his life in Babylon in 323 BCE. (Daniel 11:4) (Daniel 11:3)',
+      scriptures: ['Daniel 11:3', 'Daniel 11:4']
+    },
+    {
+      id: 'bible-dp13-divided', topic: 'bible', src: 'dp-13',
+      stem: 'How was Alexander’s kingdom “divided toward the four winds of the heavens” after his death?',
+      options: [
+        'Cambyses II, Bardiya, Darius I, and Xerxes each received a portion of the Median conquests',
+        'Nebuchadnezzar, Evil-Merodach, Belshazzar, and Nabonidus each ruled from the city of Babylon',
+        'Cassander, Lysimachus, Seleucus, and Ptolemy each took a quarter of the empire by 301 BCE',
+        'Philip III, Alexander IV, Heracles, and Olympias each reigned briefly before being murdered',
+        'Darius III, Bessus, Artabazus, and Mazaeus fled to a different province of the empire'
+      ],
+      answer: 2,
+      why: 'Alexander’s many generals quarreled over territory. By 301 BCE, four of them held the vast domain: Cassander ruled Macedonia and Greece, Lysimachus gained Asia Minor and Thrace, Seleucus I Nicator secured Mesopotamia and Syria, and Ptolemy Lagus took Egypt and Palestine. The empire was uprooted from Alexander’s posterity, each of his bloodline being murdered. (Daniel 11:11) (Daniel 11:4)',
+      scriptures: ['Daniel 11:4', 'Daniel 11:11']
+    },
+    {
+      id: 'kingdom-dp13-two', topic: 'kingdom', src: 'dp-13',
+      stem: 'Which two strong kings emerged from the four Hellenistic kingdoms to begin the long struggle of Daniel 11?',
+      options: [
+        'Antiochus II over Syria and Ptolemy II over Egypt after the treaty of Berenice was signed',
+        'Cassander over Macedonia and Lysimachus over Thrace before Rome made Macedonia a Roman province in 146 BCE',
+        'Ptolemy III over Egypt and Seleucus II over Syria after Berenice was murdered in Antioch',
+        'Antiochus III over Syria and Ptolemy IV over Egypt before the battle of Raphia was fought',
+        'Seleucus I Nicator over Syria and Ptolemy I over Egypt, whose dynasties outlasted the other two'
+      ],
+      answer: 4,
+      why: 'Only two of the four kingdoms remained prominent: Seleucus I Nicator, who established the Seleucid dynasty in Syria (founding Antioch and Seleucia), and Ptolemy I, who took the title of king in 305 BCE and established the Ptolemaic dynasty in Egypt. Seleucid Syria fell to Rome in 64 BCE and Ptolemaic Egypt in 30 BCE, and the apostle Paul later taught in Antioch, where disciples first came to be called Christians (Acts 11:25, 26). (Daniel 11:5)',
+      scriptures: ['Daniel 11:5', 'Acts 11:25, 26']
+    },
+    {
+      id: 'bible-dp13-arrangement', topic: 'bible', src: 'dp-13',
+      stem: 'How did the king of the north and the king of the south enter into “an equitable arrangement” about 250 BCE?',
+      options: [
+        'Ptolemy II surrendered Phoenicia and Coele-Syria to Antiochus II after the battle of Raphia',
+        'Antiochus III gave his daughter Cleopatra I in marriage to young Ptolemy V as a dowry',
+        'Seleucus II married Laodice and gave his daughter in marriage to the king of the south',
+        'Ptolemy III plundered Babylonia and returned Egypt’s gods as a price for peace',
+        'Antiochus II divorced Laodice and married Berenice, daughter of Ptolemy II of Egypt'
+      ],
+      answer: 4,
+      why: 'Antiochus II (king of the north) and Ptolemy II (king of the south) made the alliance in 250 BCE. To pay its price, Antiochus II divorced his wife Laodice and married Berenice, “the very daughter of the king of the south,” and by her had a son who became heir to the Syrian throne instead of the sons of Laodice. (Daniel 11:9) (Daniel 11:6)',
+      scriptures: ['Daniel 11:6', 'Daniel 11:9']
+    },
+    {
+      id: 'kingdom-dp13-avenger', topic: 'kingdom', src: 'dp-13',
+      stem: 'Who was “one from the sprout” of Berenice’s roots, and how did he act against the king of the north?',
+      options: [
+        'Seleucus II, her husband, who struck back and retreated to Antioch with a small remnant',
+        'Judas Maccabaeus, her kinsman, who rededicated the temple in the year 164 BCE at Hanukkah',
+        'Ptolemy III, her brother, who avenged her murder and recovered Egypt’s gods from Susa',
+        'Antiochus II, her father-in-law, who poisoned Laodice and restored her to the throne',
+        'Ptolemy IV, her nephew, who raised a crowd of seventy-five thousand troops at Raphia'
+      ],
+      answer: 2,
+      why: '“One from the sprout of her roots” was Berenice’s brother Ptolemy III, who stood up as king of the south and set out to avenge her murder. He took the fortified part of Antioch, dealt a deathblow to Laodice, plundered Babylonia, and marched on to India, recovering from Susa the Egyptian gods that Cambyses II had carried off, together with silver and gold. (Daniel 11:8) (Daniel 11:7)',
+      scriptures: ['Daniel 11:7', 'Daniel 11:8']
+    },
+    {
+      id: 'bible-dp13-rome', topic: 'bible', src: 'dp-13',
+      stem: 'Why did the king of the north end up making “equitable terms” of peace with the king of the south?',
+      options: [
+        'Heliodorus murdered Seleucus IV and gave the throne to Antiochus IV instead of his brother',
+        'Rome’s demands forced peace with Ptolemy V, and later Roman defeats ended his power in 187 BCE',
+        'The Maccabees made a treaty with Rome that ended the kingdom they had established in 104 BCE',
+        'He suffered defeat at Raphia and handed Phoenicia and Coele-Syria over to the Egyptian king in treaty',
+        'The Jewish revolutionaries stumbled, and Pompey took Jerusalem after a siege of three months'
+      ],
+      answer: 1,
+      why: 'Antiochus III “set his face” to dominate Egypt with the forcefulness of his entire kingdom, but Rome’s demands caused him to accept “equitable terms.” He married his daughter Cleopatra I to Ptolemy V in 193 BCE, but she sided with her husband and the scheme failed. Defeated by Rome at Magnesia in 190 BCE, Antiochus III died trying to rob a temple at Elymais in 187 BCE. (Daniel 11:18, 19) (Daniel 11:17)',
+      scriptures: ['Daniel 11:17', 'Daniel 11:18, 19']
+    },
+    {
+      id: 'worship-dp13-hanukkah', topic: 'worship', src: 'dp-13',
+      stem: 'How did Antiochus IV show himself mightier than Jehovah, and what resulted?',
+      options: [
+        'He desecrated the temple with a pagan altar in 167 BCE, and Judas rededicated it in 164 BCE',
+        'He besieged Jerusalem in 607 BCE and carried the vessels of Jehovah’s house to Babylon',
+        'He demanded that Daniel cease praying to Jehovah and thrown into the den of hungry lions',
+        'He cut down every palm tree and destroyed the fig trees after the battle of Raphia was lost',
+        'He taxed the land of Judah heavily to pay the fine that Rome imposed upon the king of the north'
+      ],
+      answer: 0,
+      why: 'Antiochus IV dedicated Jerusalem’s temple to Zeus. In December 167 BCE a pagan altar was erected on the great altar, and ten days later a sacrifice to Zeus was offered. This led to a Jewish uprising under the Maccabees, and on the anniversary of the desecration in 164 BCE Judas Maccabaeus rededicated the temple, instituting the festival of dedication—Hanukkah (John 10:22). (Daniel 11:31)',
+      scriptures: ['Daniel 11:31', 'John 10:22']
+    },
+    {
+      id: 'bible-re15-scroll', topic: 'bible', src: 're-15',
+      stem: 'What scroll does John see in the right hand of the One seated on the throne, and who can open it?',
+      options: [
+        'A scroll sealed with seven seals that none in heaven, on earth, or under the earth could open',
+        'A scroll of judgment containing the names of all those written in the book of life for eternity',
+        'A scroll written within and on the reverse that the four living creatures immediately unrolled',
+        'A scroll of praise that the twenty-four elders carried in golden bowls of fragrant incense',
+        'A little scroll open in the hand of the strong angel that John was told to eat up with bitterness'
+      ],
+      answer: 0,
+      why: 'John saw in Jehovah’s right hand a scroll written within and on the reverse, sealed tight with seven seals. A strong angel proclaimed who was worthy to open it, but neither in heaven nor upon earth nor underneath the earth was there a single one able, and John gave way to weeping (Revelation 5:1-4). The invitation at Revelation 4:1 had promised to show him things that must take place.',
+      scriptures: ['Revelation 5:1-4', 'Revelation 4:1']
+    },
+    {
+      id: 'bible-re15-lion', topic: 'bible', src: 're-15',
+      stem: 'Who does one of the elders reveal to be worthy to open the scroll and its seven seals?',
+      options: [
+        'The strong angel who proclaimed in a loud voice that no one was found worthy to look into it',
+        'Michael the archangel, one of the foremost princes, who strengthened Daniel with his hand',
+        'The Lamb that was slaughtered, standing in the midst of the throne with seven horns',
+        'The Lion that is of the tribe of Judah, the root of David, who has conquered to open it',
+        'The faithful and discreet slave, given a stewardship over his master’s household in due time'
+      ],
+      answer: 3,
+      why: 'When John wept, one of the elders told him to stop weeping: “The Lion that is of the tribe of Judah, the root of David, has conquered so as to open the scroll and its seven seals” (Revelation 5:5). Jacob had pronounced this prophecy concerning his fourth son Judah, saying that the scepter would not turn aside from him until Shiloh comes (Genesis 49:9, 10).',
+      scriptures: ['Revelation 5:5', 'Genesis 49:9, 10']
+    },
+    {
+      id: 'bible-re15-shiloh', topic: 'bible', src: 're-15',
+      stem: 'Who is Shiloh, to whom “the obedience of the peoples will belong” according to Jacob’s prophecy?',
+      options: [
+        'Rehoboam, who refused the counsel of the older men and caused the kingdom to divide',
+        'Jesus, to whom the Davidic Kingdom permanently belongs—“He Whose Right It Is”',
+        'David, the shepherd boy whom Samuel anointed as the first king over the united tribes',
+        'Hezekiah, who trusted in Jehovah and prayed for deliverance from Assyria',
+        'Solomon, who built Jehovah’s temple in Jerusalem and ruled the people with wisdom'
+      ],
+      answer: 1,
+      why: 'Shiloh means “He Whose [Right] It Is.” Prophetically the name pointed to Jesus, the one to whom the Davidic Kingdom now permanently belongs. Not one of the kings who ruled in Jerusalem until its destruction by Babylon was the foretold Shiloh, and the royal line stemmed from Judah, whose scepter would not turn aside until he came (Ezekiel 21:25-27; Luke 1:32, 33; Revelation 19:16). (Genesis 49:10)',
+      scriptures: ['Genesis 49:10', 'Ezekiel 21:25-27', 'Luke 1:32, 33']
+    },
+    {
+      id: 'jesus-re15-twig', topic: 'jesus', src: 're-15',
+      stem: 'In what way was Jesus both “a twig” of Jesse and “the root of Jesse”?',
+      options: [
+        'He received the key of David and opened a door that no one is able to shut in this day',
+        'Born into David’s royal line, yet he revived the Davidic dynasty forever as its root',
+        'He restored the worship of Jehovah in the temple after the kings turned aside',
+        'He was born in Bethlehem of Judah and later taught his followers to pray for the Kingdom',
+        'He was anointed with the oil of exultation more than his partners in the house of Jehovah'
+      ],
+      answer: 1,
+      why: 'The Messiah was prophetically called both “a twig out of the stump of Jesse” and “the root of Jesse that will be standing up as a signal for the peoples” (Isaiah 11:1, 10). Jesus was a twig of Jesse by being born into the royal line of David, son of Jesse, and as the root of Jesse he caused the Davidic dynasty to sprout again, giving it life and sustenance forever (2 Samuel 7:16).',
+      scriptures: ['Isaiah 11:1, 10', '2 Samuel 7:16']
+    },
+    {
+      id: 'jesus-re15-worthy', topic: 'jesus', src: 're-15',
+      stem: 'What makes Jesus worthy to take the scroll from the hand of the One seated on the throne?',
+      options: [
+        'His faithful integrity as a perfect human, answering Satan’s challenge and conquering the world',
+        'His authority as one of the twenty-four elders who sit on thrones and wear golden crowns in heaven',
+        'His humility in washing the feet of his apostles on the night before the Passover was kept',
+        'His power as the first of God’s creatures, through whom all other things were created to be',
+        'His zeal in throwing the money changers out of the temple courtyard before the Passover feast'
+      ],
+      answer: 0,
+      why: 'Jesus preeminently served Jehovah in integrity and under excruciating trials as a perfect human, supplying the complete answer to Satan’s challenge (Proverbs 27:11). He could say, “I have conquered the world” (John 16:33), and Jehovah entrusted the resurrected Jesus with “all authority in heaven and on the earth” (Matthew 28:18), so he alone is qualified to receive the scroll.',
+      scriptures: ['Proverbs 27:11', 'John 16:33', 'Matthew 28:18']
+    },
+    {
+      id: 'kingdom-re15-elder', topic: 'kingdom', src: 're-15',
+      stem: 'Why is it appropriate that one of the twenty-four elders reveals who is worthy to open the seals?',
+      options: [
+        'They are the great crowd who come out of the great tribulation and serve God day and night',
+        'They alone carry golden bowls of incense meaning the prayers of holy ones',
+        'They alone sing the new song saying that the Lamb is worthy to take the scroll',
+        'They are the four living creatures who cry holy day and night before Jehovah’s throne',
+        'They sit on thrones and wear crowns as joint heirs with Christ in his Kingdom'
+      ],
+      answer: 4,
+      why: 'It is appropriate because the elders sit on thrones and wear crowns, being joint heirs with Christ in his Kingdom (Romans 8:17; Revelation 4:4). Since 1914 Jesus has been enthroned as King of God’s Messianic Kingdom, and the scroll reveals much concerning that Kingdom and what it will accomplish, so an elder of these joint heirs appropriately points John to the one worthy to open it. (Revelation 4:1)',
+      scriptures: ['Romans 8:17', 'Revelation 4:4', 'Revelation 4:1']
+    },
+    {
+      id: 'spirit-re15-horns', topic: 'spirit', src: 're-15',
+      stem: 'What do the seven horns of the Lamb picture?',
+      options: [
+        'The seven times during which the nations would trample down the city of Jerusalem',
+        'The seven congregations of Asia that received counsel from the glorified one',
+        'The fullness of power Jehovah entrusted to Jesus, exercised as King since 1914',
+        'The seven bowls of anger that are poured out upon the earth in Jehovah’s great day',
+        'The complete wisdom of God by which Daniel interpreted the dream of Nebuchadnezzar of Babylon'
+      ],
+      answer: 2,
+      why: 'Horns in the Bible are often a symbol of power or authority, and seven indicates completeness. The Lamb’s seven horns therefore represent the fullness of power that Jehovah has entrusted to Jesus, who is far above every government and authority (Ephesians 1:20-23; 1 Peter 3:22). Jesus has particularly exercised governmental power since 1914, when Jehovah enthroned him as heavenly King (Psalm 2:6). (Revelation 5:6)',
+      scriptures: ['Revelation 5:6', 'Ephesians 1:20-23', 'Psalm 2:6']
+    },
+    {
+      id: 'spirit-re15-eyes', topic: 'spirit', src: 're-15',
+      stem: 'What do the seven eyes of the Lamb picture, and what does this mean for his service?',
+      options: [
+        'The complete number of angels who surround Jehovah’s throne and who do his commandments without delay',
+        'The fullness of the knowledge of God stored up in the scrolls sealed with seven seals of power',
+        'The seven eyes of the goatlike demon that stood beside the fruitful tree in Daniel’s vision',
+        'The fullness of Jehovah’s active force in him, giving perfect discernment of all things on earth',
+        'The seven lampstands that symbolize the congregations under the care of the glorified King'
+      ],
+      answer: 3,
+      why: 'Jesus is filled to completeness with holy spirit, as pictured by the Lamb’s seven eyes, which “mean the seven spirits of God.” He is a channel through whom the fullness of Jehovah’s active force flows to His earthly servants (Titus 3:6), and by this same spirit he sees from heaven what happens on earth, with perfect discernment like his Father (Psalm 11:4; Zechariah 4:10). (Revelation 5:6)',
+      scriptures: ['Revelation 5:6', 'Titus 3:6', 'Psalm 11:4']
+    },
+    {
+      id: 'worship-re15-incense', topic: 'worship', src: 're-15',
+      stem: 'What do the golden bowls of incense carried by the twenty-four elders mean?',
+      options: [
+        'The prayers of the holy ones, offered as they enter the antitypical Most Holy before Jehovah',
+        'The fine perfumed incense that the high priest burned before entering the Ark cover itself',
+        'The tears of John weeping because no one was found worthy to open the sealed scroll itself',
+        'The sacrifices of the firstborn that were offered up in the courtyard of the great temple',
+        'The songs of praise that the four living creatures cry out day and night without ever ceasing in heaven'
+      ],
+      answer: 0,
+      why: 'When the Lamb took the scroll, the twenty-four elders fell before him with harps and golden bowls full of incense, and “the incense means the prayers of the holy ones” (Revelation 5:8). In the Christian system each of the 144,000 underpriests enters the antitypical Most Holy, but entry is impossible unless they “burn incense”—constantly offering prayers and supplications (Hebrews 10:19-23; Hebrews 5:7).',
+      scriptures: ['Revelation 5:8', 'Hebrews 10:19-23', 'Hebrews 5:7']
+    },
+    {
+      id: 'kingdom-re15-newsong', topic: 'kingdom', src: 're-15',
+      stem: 'For what do the twenty-four elders praise Jesus in their new song before the Lamb?',
+      options: [
+        'He created the heavens and the earth and keeps his covenant of peace toward his servants',
+        'He bought persons for God with his blood and made them a kingdom of priests to rule earth',
+        'He delivered Israel from the hand of the Egyptians by stretching out his arm in great power',
+        'He restored true worship in the temple when the kings of Judah had turned away from Jehovah',
+        'He judges the living and the dead and gives everlasting life to those written in the book of life'
+      ],
+      answer: 1,
+      why: 'The elders sing: “You are worthy to take the scroll and open its seals, because you were slaughtered and with your blood you bought persons for God out of every tribe and tongue and people and nation” (Revelation 5:9). They praise him for making possible a new nation as Jehovah’s special possession, for the new covenant formed “you to be a kingdom and priests to our God, and they are to rule as kings over the earth” (Revelation 5:10). (Revelation 5:8) (Revelation 5:9, 10)',
+      scriptures: ['Revelation 5:9, 10', 'Revelation 5:8']
+    },
+    {
+      id: 'bible-re16-signs', topic: 'bible', src: 're-16',
+      stem: 'How does Jehovah reveal to John the contents of the scroll that Jesus opens?',
+      options: [
+        'Through letters to the seven congregations that a voice like a trumpet announces to John',
+        'Through thunder and lightning and a great earthquake that announces the day of Jehovah’s wrath',
+        'In signs by a series of dynamic, action-packed scenes that John does not have to read aloud',
+        'In plain words that John writes down in a book and is told to eat up before he prophesies',
+        'By an angel having the key of the abyss who chains the symbolic dragon for a thousand years'
+      ],
+      answer: 2,
+      why: 'John does not have to read the scroll, because its contents are conveyed to him “in signs” by a series of dynamic, action-packed scenes (Revelation 1:1, 10). As Jesus opens each seal, one of the four living creatures summons with a voice as of thunder, and a horse and rider charge forth, so the prophecy of events due in the Lord’s day unfolds before John’s eyes. (Revelation 6:1)',
+      scriptures: ['Revelation 1:1, 10', 'Revelation 6:1']
+    },
+    {
+      id: 'jesus-re16-rider', topic: 'jesus', src: 're-16',
+      stem: 'Who is the Rider of the white horse who goes forth conquering and to complete his conquest?',
+      options: [
+        'The great crowd who come out of the great tribulation and serve Jehovah day and night forever',
+        'The faithful and discreet slave, who was appointed over his household to give food in due season',
+        'One of the twenty-four elders who received a crown as a reward for his faithfulness to death',
+        'Jesus Christ, who received his crown in 1914 and went forth as Jehovah’s newly installed king',
+        'Michael the archangel, who cast the serpent Satan down to the earth at the birth of the Kingdom'
+      ],
+      answer: 3,
+      why: 'The only righteous ones seen wearing crowns during the Lord’s day are Jesus and the class represented by the twenty-four elders, and it is unlikely that an elder would receive a crown on his own merit. Hence this lone horseman must be Jesus Christ. John sees him at the historic moment in 1914 when Jehovah declares, “I, even I, have installed my king” (Psalm 2:6-8; Revelation 14:14). (Revelation 6:2)',
+      scriptures: ['Revelation 6:2', 'Psalm 2:6-8', 'Revelation 14:14']
+    },
+    {
+      id: 'kingdom-re16-white', topic: 'kingdom', src: 're-16',
+      stem: 'What must the white horse picture in harmony with Bible symbolism, and why?',
+      options: [
+        'A famine so severe that food must be rationed out by the scales in the midst of the living ones',
+        'A wilderness in which Jehovah’s people are fed with the proper food at the proper time each day',
+        'Clean and righteous warfare by Jehovah’s conquering King, for a horse often symbolizes warfare',
+        'A plague of death that follows the fourth horseman and takes the people of every land captive',
+        'A time of peace and security when nations beat their swords into plowshares and never learn war'
+      ],
+      answer: 2,
+      why: 'In the Bible the horse often symbolizes warfare (Psalm 20:7; Proverbs 21:31; Isaiah 31:1). This horse, likely a beautiful stallion, gleams with a whiteness that indicates unblemished holiness (compare Revelation 1:14; 4:4; 7:9; 20:11), portraying warfare that is clean and righteous in Jehovah’s holy eyes, as at Revelation 19:11, 14. (Revelation 6:2)',
+      scriptures: ['Revelation 6:2', 'Psalm 20:7', 'Revelation 19:11, 14']
+    },
+    {
+      id: 'kingdom-re16-michael', topic: 'kingdom', src: 're-16',
+      stem: 'Why must the newly crowned King go forth conquering, and how did he begin his conquest?',
+      options: [
+        'He had to measure the temple with a reed and trample the city for forty-two months of testimony',
+        'He was appointed to dispose of false religion before turning his attention to the great crowd',
+        'He needed to gather the surviving remnant of spiritual Israel from the north, south, east, and west',
+        'He had to break the prison bars in 1919 and free his people from the custody of Babylon the Great',
+        'The birth of the Kingdom triggered war in heaven where he as Michael hurled Satan down to earth'
+      ],
+      answer: 4,
+      why: 'His kingship was established in the face of bitter opposition from Satan the Devil, and the birth of the Kingdom itself called for a major war in heaven. Fighting under the name Michael, meaning “Who Is Like God?”, Jesus overcomes Satan and his demons and hurls them down to the earth (Revelation 12:7-12), while the whole world still lies in the power of the wicked one (1 John 5:19).',
+      scriptures: ['Revelation 12:7-12', '1 John 5:19']
+    },
+    {
+      id: 'kingdom-re16-victories', topic: 'kingdom', src: 're-16',
+      stem: 'With what victories has the conquering King blessed his people in defending and legally establishing the good news?',
+      options: [
+        'Measuring the new Jerusalem with a golden reed and healing the nations by its river of life',
+        'Pouring out the bowls of anger so that darkness came over the throne of the kingdom of beasts',
+        'Sending his angel to seal the servants of God on their foreheads before the four winds were loosed',
+        'Bringing the nations to beat their swords into plowshares during the Thousand Year Reign of Christ',
+        'Rescuing his people in 1919 and gaining court victories that kept house-to-house preaching open'
+      ],
+      answer: 4,
+      why: 'The King protected the Bible Students from annihilation in 1918 and in 1919 broke prison bars to rescue them, enlivening them to proclaim the good news to the most distant part of the earth (Revelation 13:7; Acts 1:8). Among 50 legal victories gained in the United States Supreme Court were those guaranteeing the right to preach publicly and from house to house and to desist from idolatrous patriotic ceremonies. (Acts 5:42)',
+      scriptures: ['Acts 1:8', 'Revelation 13:7', 'Acts 5:42']
+    },
+    {
+      id: 'life-re16-red', topic: 'life', src: 're-16',
+      stem: 'What does the fiery-colored horse and its rider picture, and when was “a great sword” given him?',
+      options: [
+        'The jealousy of the king of the north against the king of the south at the battle of Raphia',
+        'The famine that has claimed millions since 1914, from the Ukraine in the 1930s onward in lands across the earth',
+        'The persecution of God’s people under the Roman emperors before Constantine granted toleration',
+        'International warfare from World War I on, with nine million soldiers falling in the 1914-18 bloodbath',
+        'A silent plague that swept through the nations in 1918 and carried off over twenty million'
+      ],
+      answer: 3,
+      why: 'The rider on the fire-red horse was granted to take peace away from the earth, picturing cruel, man-made international warfare (Revelation 6:4). With the eruption of World War I, human warfare became more sanguinary than ever before, and during the 1914-18 bloodbath more than nine million soldiers were slaughtered, so that “security and quiet have disappeared from the lives of men since 1914.” (Isaiah 2:4)',
+      scriptures: ['Revelation 6:4', 'Isaiah 2:4']
+    },
+    {
+      id: 'life-re16-black', topic: 'life', src: 're-16',
+      stem: 'What does the black horse and its rider with a pair of scales picture, and what did the voice say?',
+      options: [
+        'Famine, with a quart of wheat for a denarius—a whole day’s wage—and three quarts of barley',
+        'The trading of Babylon the Great by means of the kings of the earth who were made rich by her',
+        'Prosperity, with the abundance of grain on the earth and bread without scarcity in the mountains',
+        'The judgment of the nations when sheep and goats are separated before the Son of man sits down',
+        'The marketplace where the temple tax was collected by the appointed collectors each year'
+      ],
+      answer: 0,
+      why: 'The black horse pictures stark famine, a continuing worldwide problem since 1914 as warfare diverts resources and curtails food production (Revelation 6:5). The voice said, “A quart of wheat for a denarius, and three quarts of barley for a denarius” (Revelation 6:6)—in John’s time a quart of wheat was the daily ration of a soldier, and a denarius was a whole day’s wage (Matthew 20:2). (Ezekiel 4:16) (Revelation 6:5, 6)',
+      scriptures: ['Revelation 6:5, 6', 'Matthew 20:2', 'Ezekiel 4:16']
+    },
+    {
+      id: 'life-re16-oilwine', topic: 'life', src: 're-16',
+      stem: 'What is implied by the voice’s command, “Do not harm the olive oil and the wine”?',
+      options: [
+        'The wine of Jehovah’s anger will be poured out upon the great harlot Babylon the Great in wrath',
+        'The rich will keep their luxuries while the poor starve for want of bread and clean water',
+        'Oil and wine must be offered on the altar of Jehovah before the people eat',
+        'Be sparing with these basic commodities so they do not run out before the famine ends',
+        'The nations will beat their plowshares into swords and press the harvest of the vineyards early'
+      ],
+      answer: 3,
+      why: 'In the Middle East oil and wine were not luxuries; in Bible times bread, oil, and wine were viewed as staples (compare Genesis 14:18; Psalm 104:14, 15), and wine was also used for drinking and sometimes for medicinal purposes (1 Timothy 5:23). The command therefore appears to be advice not to use up these basic commodities too quickly but to be sparing, or they will run out before the famine ends. (Revelation 6:6)',
+      scriptures: ['Revelation 6:6', 'Psalm 104:14, 15', '1 Timothy 5:23']
+    },
+    {
+      id: 'life-re16-pale', topic: 'life', src: 're-16',
+      stem: 'Who is the rider of the pale horse, and how does he claim his victims?',
+      options: [
+        'The king of the north, who stands in the land of the Decoration with extermination in his hand',
+        'The locusts from the abyss, who torment the men who did not have the seal of God on their brows',
+        'Death, closely followed by Hades, killing with sword, food shortage, plague, and wild beasts',
+        'The wild beast from the sea, who was given authority over all the tribes and tongues of earth',
+        'Hades, who receives the dead until the resurrection of both the just and the unjust occurs'
+      ],
+      answer: 2,
+      why: 'The rider of the last horse has the name Death, the only one of the four horsemen to reveal his identity so directly, and Hades closely follows him, receiving the greater number of victims (Revelation 6:8). Authority was given them over the fourth part of the earth to kill with a long sword, with food shortage, with deadly plague, and by the wild beasts—the four injurious acts foretold at Ezekiel 14:21. (Revelation 20:13)',
+      scriptures: ['Revelation 6:8', 'Ezekiel 14:21', 'Revelation 20:13']
+    },
+    {
+      id: 'worship-re16-plague', topic: 'worship', src: 're-16',
+      stem: 'How has the prophecy of “deadly plague” been fulfilled, and how are God’s people protected?',
+      options: [
+        'The seven bowl judgments of Jehovah are poured out only upon the beasts and their worshippers',
+        'The waters of the river of life flowing from the throne make every tree of life bear its fruit again',
+        'The trumpet blasts of the fifth and sixth woes healed all who had been marked by the angels of death',
+        'The 1918-19 Spanish flu killed over 20 million, while Bible counsel keeps his people from such diseases',
+        'The great tribulation will cut short all disease before the resurrection of the righteous and unrighteous'
+      ],
+      answer: 3,
+      why: 'Following the ravages of World War I, the Spanish flu reaped over 20 million human lives in just a few months of 1918-19, and the only territory to escape was the small island of St. Helena. Today the scourge of AIDS has also been called a deadly plague. Jehovah’s people are kept away from such diseases by the wise counsel of his Word, which steers them clear of fornication and misuse of blood (Acts 15:28, 29; compare 1 Corinthians 6:9-11). (Revelation 6:8)',
+      scriptures: ['Revelation 6:8', 'Acts 15:28, 29', '1 Corinthians 6:9-11']
     }
   ];
 
