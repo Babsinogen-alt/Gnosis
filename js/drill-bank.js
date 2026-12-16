@@ -55565,6 +55565,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Children of the king may be referred to as “the offspring of the kingdom” (2 Kings 11:1).',
       scriptures: ['2 Kings 11:1']
+    },
+    {
+      id: 'hm-frame', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'From what language does the name Har–Magedon come, and what does it mean?',
+      options: [
+        'From Aramaic, and it means “the place of the great assembly of all the tribes.”',
+        'From Latin, and it means “the mountain of the Lord of hosts in the last days.”',
+        'From Egyptian, and it means “the plain where the kings gather for the battle.”',
+        'From Greek, and it means “the valley of the final judgment of nations.”',
+        'From Hebrew, and it means simply “Mountain of Megiddo,” the name of a city.'
+      ],
+      answer: 4,
+      why: 'The name Har–Magedon is taken from Hebrew and means simply “Mountain of Megiddo” (Revelation 16:16).',
+      scriptures: ['Revelation 16:16']
+    },
+    {
+      id: 'hm-armageddon', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'How do a number of Bible versions render the name Har–Magedon?',
+      options: [
+        'As “Magedon,” a shorter form that is used in most modern versions of it.',
+        'As “Armageddon,” a form familiar from many English translations of the Bible.',
+        'As “Harmagedon,” a form that keeps the final letter of the Hebrew name.',
+        'As “the Mount of Meeting,” a rendering that is found in the older versions.',
+        'As “the Valley of Slaughter,” a rendering that follows the Greek text only there.'
+      ],
+      answer: 1,
+      why: 'In a number of versions the name is rendered “Armageddon” (Revelation 16:14, 16, AT; KJ; JB; RS; TEV).',
+      scriptures: ['Revelation 16:14, 16']
+    },
+    {
+      id: 'hm-condition', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'To what does the term Har–Magedon apply specifically?',
+      options: [
+        'To a literal mountain in the plain of Esdraelon, where the last battle will be fought.',
+        'To the heavenly city of Jerusalem, where the armies of God assemble for war.',
+        'To the condition, or situation, to which the kings of the earth are gathered.',
+        'To the valley of Jehoshaphat, where the nations will be judged in the last days.',
+        'To the throne of Jehovah, from which the sentence of judgment will be pronounced.'
+      ],
+      answer: 2,
+      why: 'The term applies specifically to the condition, or situation, to which “the kings of the entire inhabited earth” are gathered in opposition to Jehovah and his Kingdom by Jesus Christ (Revelation 16:14).',
+      scriptures: ['Revelation 16:14']
+    },
+    {
+      id: 'hm-kings', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'Who are gathered at Har–Magedon, and against whom do they take their stand?',
+      options: [
+        'The kings of the entire inhabited earth, against Jehovah and his Kingdom.',
+        'The kings of the north and of the south, against each other in the final war.',
+        'The ten kings of the Roman Empire, against the Christians of Asia Minor.',
+        'The elders of the nations, against the angels who pour out the seven bowls.',
+        'The kings of Israel and Judah, against the nations that surrounded the land.'
+      ],
+      answer: 0,
+      why: 'The name is directly associated with “the war of the great day of God the Almighty,” and the term applies to the situation to which “the kings of the entire inhabited earth” are gathered in opposition to Jehovah and his Kingdom by Jesus Christ (Revelation 16:14).',
+      scriptures: ['Revelation 16:14']
+    },
+    {
+      id: 'hm-position', topic: 'bible', src: 'it-har-magedon',
+      stem: 'Where was the ancient city of Megiddo situated?',
+      options: [
+        'A few miles north of the Sea of Galilee, on the road that leads to Damascus.',
+        'In the hill country of Judah, a short distance from the city of Jerusalem.',
+        'On the coastal plain, south of Joppa, where the Philistines kept their chariots.',
+        'In the valley of the Jordan, near where the Israelites crossed the river.',
+        'A few miles southeast of Mount Carmel, overlooking the Plain of Esdraelon.'
+      ],
+      answer: 4,
+      why: 'Megiddo was situated a few miles SE of Mount Carmel, overlooking and dominating the Plain of Esdraelon (Jezreel) (Joshua 12:21).',
+      scriptures: ['Joshua 12:21']
+    },
+    {
+      id: 'hm-routes', topic: 'bible', src: 'it-har-magedon',
+      stem: 'What made the position of Megiddo so important in ancient times?',
+      options: [
+        'It guarded the only ford of the Jordan River that an army could cross.',
+        'It was the only city in Canaan that had a spring of water inside its walls.',
+        'It controlled major north-south and east-west trade and military routes.',
+        'It was the capital of the Canaanite kings who fought against Joshua’s army.',
+        'It stood on the highest mountain of the region, visible from every direction.'
+      ],
+      answer: 2,
+      why: 'Megiddo overlooked and dominated the Plain of Esdraelon (Jezreel) and controlled major N-S and E-W trade and military routes (Judges 5:19).',
+      scriptures: ['Judges 5:19']
+    },
+    {
+      id: 'hm-joshua', topic: 'bible', src: 'it-har-magedon',
+      stem: 'Who first conquered the Canaanite city of Megiddo?',
+      options: [
+        'Josiah, who rebuilt its walls after the Babylonians had destroyed them.',
+        'Joshua, who defeated its king when he took the land of Canaan from the nations.',
+        'David, who captured it on his way to take Jerusalem from the Jebusites.',
+        'Solomon, who fortified it and made it one of the cities where he kept his chariots.',
+        'Barak, who took the city after he had defeated the army of Sisera there.'
+      ],
+      answer: 1,
+      why: 'Joshua first conquered this Canaanite city (Joshua 12:7, 8, 21).',
+      scriptures: ['Joshua 12:7, 8, 21']
+    },
+    {
+      id: 'hm-song', topic: 'bible', src: 'it-har-magedon',
+      stem: 'What did the song of Deborah say about the battle at Megiddo?',
+      options: [
+        'That the sun stood still over the valley until the nation had avenged itself.',
+        'That the angels of God rode before the army in chariots of fire from heaven above them.',
+        'That the mountains melted like wax and the earth shook at the presence of Jehovah.',
+        'That the rivers of Canaan ran red with blood for seven days after the battle.',
+        'That the stars fought from their orbits and the torrent of Kishon washed them away.'
+      ],
+      answer: 4,
+      why: 'After the victory, Barak and the prophetess Deborah sang: “From heaven did the stars fight, from their orbits they fought against Sisera. The torrent of Kishon washed them away” (Judges 5:19-22).',
+      scriptures: ['Judges 5:19-22']
+    },
+    {
+      id: 'hm-taanach', topic: 'bible', src: 'it-har-magedon',
+      stem: 'Where does the song of Deborah say that the kings of Canaan fought?',
+      options: [
+        'In Taanach, by the waters of Megiddo, where no gain of silver was taken.',
+        'At the fords of the Jordan, where the kings of Canaan gathered their chariots.',
+        'By the waters of Merom, where Joshua later defeated the northern kings.',
+        'In the valley of Aijalon, where Joshua commanded the sun to stand still.',
+        'In Megiddo itself, within the walls of the city that Joshua had conquered.'
+      ],
+      answer: 0,
+      why: 'The song says: “Kings came, they fought; it was then that the kings of Canaan fought in Taanach by the waters of Megiddo. No gain of silver did they take” (Judges 5:19).',
+      scriptures: ['Judges 5:19']
+    },
+    {
+      id: 'hm-nations', topic: 'bible', src: 'it-har-magedon',
+      stem: 'What does secular history record about the plain of Esdraelon?',
+      options: [
+        'That it was reserved as a pastureland and was forbidden to armies of any nation.',
+        'That it was flooded each spring, so no army could cross it with chariots.',
+        'That only the kings of Israel and Judah ever fought a battle on that plain.',
+        'That many nations, from the Jews to the Arabs, all pitched their tents there.',
+        'That it was never again used for war after the days of the judges of Israel.'
+      ],
+      answer: 3,
+      why: 'Because of its commanding position, many other nations, according to secular history, warred around Megiddo; “Jews, Gentiles, Saracens, crusaders, Egyptians, Persians, Druses, Turks, and Arabs have all pitched their tents on the plain of Esdraelon” (Judges 5:19).',
+      scriptures: ['Judges 5:19']
+    },
+    {
+      id: 'hm-topos', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'In what senses may the Greek word toʹpos be used in the Bible?',
+      options: [
+        'Of a written record, of a letter, or of a scroll that is sealed with seven seals.',
+        'Of a literal location, of an opportunity or “chance,” or of a figurative realm.',
+        'Of a period of time, of a season of the year, or of a festival of the Jews.',
+        'Of a heavenly sanctuary only, since the word is used of the temple in heaven.',
+        'Of a person, of an angel, or of the Messiah, as the context may require.'
+      ],
+      answer: 1,
+      why: 'In the Bible toʹpos may refer to a literal location, to one’s opportunity, or “chance,” or to a figurative realm, condition, or situation (Acts 25:16; Revelation 12:6, 14).',
+      scriptures: ['Acts 25:16', 'Revelation 12:6, 14']
+    },
+    {
+      id: 'hm-place-sense', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'In what sense is Har–Magedon a “place” to which the military powers are marching?',
+      options: [
+        'In the sense of a period of time, during which all the nations will be judged by God.',
+        'In the sense of a symbolic name, which has no bearing on the events at all.',
+        'In the sense of a heavenly sanctuary, where the armies of God are gathered.',
+        'In the figurative sense of a realm, condition, or situation, as the context shows.',
+        'In the literal sense of a valley in Israel where the armies will assemble openly.'
+      ],
+      answer: 3,
+      why: 'The Revelation account depicts the forces as gathered “to the place that is called in Hebrew Har–Magedon”; in view of the context, it is to a “place” in the sense of a figurative realm or situation that earth’s combined military powers are marching (Revelation 16:16).',
+      scriptures: ['Revelation 16:16']
+    },
+    {
+      id: 'hm-sixth-bowl', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'As a result of what are the kings gathered to Har–Magedon?',
+      options: [
+        'The pouring out of the sixth of the seven bowls containing the “last” plagues.',
+        'The loosing of the four angels that are bound at the great river Euphrates.',
+        'The opening of the sixth seal, when the kings hide themselves in the caves of the earth.',
+        'The breaking of the seventh seal, after which there is silence in heaven.',
+        'The sounding of the seventh trumpet, which announces the kingdom of the world.'
+      ],
+      answer: 0,
+      why: 'The gathering of the kings to Har–Magedon is described as being a result of the pouring out of the sixth of the seven bowls containing the “last” plagues that will bring to a finish the anger of God (Revelation 15:1; Revelation 16:1, 12).',
+      scriptures: ['Revelation 15:1', 'Revelation 16:1, 12']
+    },
+    {
+      id: 'hm-thief', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'What warning is placed between verses 14 and 16 of Revelation chapter 16?',
+      options: [
+        'The warning that the mark of the wild beast must be refused by all the saints.',
+        'The warning that Christ is coming as a thief, which shows his presence is near.',
+        'The warning that the two witnesses will be killed in the great city of Sodom.',
+        'The warning that the dragon has been cast down to the earth with his angels.',
+        'The warning that the dead will be judged out of all of the books that were opened.'
+      ],
+      answer: 1,
+      why: 'Indicating that the war at Har–Magedon is closely associated with Christ’s presence is the warning of his coming as a thief, which is placed between verses 14 and 16 of Revelation chapter 16 (Revelation 16:15).',
+      scriptures: ['Revelation 16:15']
+    },
+    {
+      id: 'hm-demons', topic: 'spirit', src: 'it-har-magedon',
+      stem: 'By what are the opponents of Jehovah mobilized for the gathering at Har–Magedon?',
+      options: [
+        'By the proclamation of the ten kings, who command all men to worship the beast.',
+        'By the miracles of the false prophet, who calls down fire from heaven.',
+        'By the spirits of the prophets of old, who have been raised for the battle.',
+        'By “expressions inspired by demons,” which go out to the kings of the earth.',
+        'By the voice of the dragon, which speaks from the sea to all the nations.'
+      ],
+      answer: 3,
+      why: 'The opponents of Jehovah are identified as “the kings of the entire inhabited earth,” who are mobilized by “expressions inspired by demons” (Revelation 16:14).',
+      scriptures: ['Revelation 16:14']
+    },
+    {
+      id: 'hm-beast', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'What did John see gathered to wage war with the one seated on the white horse?',
+      options: [
+        'The nations of the four corners of the earth, whom Satan has deceived again.',
+        'The dragon, the false prophet, and the ten horns of the beast from the sea.',
+        'The kings of the north, the kings of the south, and the vast armies of Gog of Magog.',
+        'The wild beast, the kings of the earth, and their armies, all gathered together.',
+        'The horsemen of the sixth seal, who ride on horses of fire and of smoke.'
+      ],
+      answer: 3,
+      why: 'John says: “And I saw the wild beast and the kings of the earth and their armies gathered together to wage the war with the one seated on the horse and with his army” (Revelation 19:19).',
+      scriptures: ['Revelation 19:19']
+    },
+    {
+      id: 'hm-white-horse', topic: 'jesus', src: 'it-har-magedon',
+      stem: 'By what titles is the leader of the heavenly armies identified in Revelation 19?',
+      options: [
+        '“The Lion of the tribe of Judah” and “the Root of David,” names of the Lamb.',
+        '“The King of the ages” and “the Judge of all the earth,” titles of Jehovah.',
+        '“Michael the archangel” and “the prince of the covenant,” the names of that angel.',
+        '“The Morning Star” and “the Amen,” titles used of the faithful witness.',
+        '“Faithful and True” and “The Word of God,” the names given to the rider there.'
+      ],
+      answer: 4,
+      why: 'Revelation chapter 19 identifies the leader of the heavenly armies, seated on a white horse, as one who is called “Faithful and True” and “The Word of God” (Revelation 19:11-13).',
+      scriptures: ['Revelation 19:11-13']
+    },
+    {
+      id: 'hm-lamb', topic: 'jesus', src: 'it-har-magedon',
+      stem: 'Why will the Lamb conquer the earthly forces that battle with him?',
+      options: [
+        'Because the armies of heaven outnumber the armies that the kings can gather.',
+        'Because the angels will carry the saints away before the fighting starts.',
+        'Because the beast will be bound for a thousand years before that battle even begins.',
+        'Because he is Lord of lords and King of kings, and those with him are faithful.',
+        'Because the kings will have already destroyed one another on the plain.'
+      ],
+      answer: 3,
+      why: 'The earthly forces “battle with the Lamb, but, because he is Lord of lords and King of kings, the Lamb will conquer them” (Revelation 17:13, 14).',
+      scriptures: ['Revelation 17:13, 14']
+    },
+    {
+      id: 'hm-called-chosen', topic: 'jesus', src: 'it-har-magedon',
+      stem: 'Who else will conquer along with the Lamb at Har–Magedon?',
+      options: [
+        'The great crowd out of all the nations, who wash their robes white in the blood of the Lamb.',
+        'The elders who sit on the thrones, who judge the twelve tribes of Israel.',
+        'Those who are called and chosen and faithful with him, and who share in his victory.',
+        'The two witnesses, who are raised up after three and a half days of death.',
+        'The angels of the seven congregations, who carry his messages to the churches.'
+      ],
+      answer: 2,
+      why: 'The Lamb will conquer them, and “those called and chosen and faithful with him will do so” (Revelation 17:14).',
+      scriptures: ['Revelation 17:14']
+    },
+    {
+      id: 'hm-heaven-only', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'What does the vision in Revelation chapter 19 indicate about Jehovah’s servants on earth?',
+      options: [
+        'That they will march behind the heavenly armies as witnesses of the victory.',
+        'That they will be taken to heaven before the war begins so as to be kept safe.',
+        'That they will proclaim the sentence of judgment from the earth during the war.',
+        'That none of them will participate in the fighting, since only heaven’s armies do.',
+        'That they will be given authority to judge all the nations alongside the holy angels.'
+      ],
+      answer: 3,
+      why: 'Since the vision in Revelation chapter 19 reveals only armies in heaven as participating in the warfare as supporters of Jesus Christ, it indicates that none of Jehovah’s Christian servants on earth will participate in the fighting (Revelation 19:11-21).',
+      scriptures: ['Revelation 19:11-21']
+    },
+    {
+      id: 'hm-mt2652', topic: 'jesus', src: 'it-har-magedon',
+      stem: 'With what words of Jesus does the vision of armies in heaven harmonize?',
+      options: [
+        'That his disciples should flee to the mountains when the armies draw near.',
+        'That his disciples should pay the taxes to Caesar and also serve in his armies.',
+        'That his disciples should take up the sword in defense of the good news.',
+        'That his disciples should pray for the kings who persecute them each day.',
+        'That his disciples should not resort to weapons of physical warfare at all.'
+      ],
+      answer: 4,
+      why: 'This is in harmony with the words of Jesus Christ at Matthew 26:52 that his disciples not resort to weapons of physical warfare (Matthew 26:52).',
+      scriptures: ['Matthew 26:52']
+    },
+    {
+      id: 'hm-birds', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'What will dispose of the bodies of those slaughtered at Har–Magedon?',
+      options: [
+        'The sea, which will cover the plain of Esdraelon as it did in the days of Noah.',
+        'The fire that comes down from heaven and devours the armies of the kings.',
+        'The birds that fly in midheaven, which are called to the great evening meal.',
+        'The wild beasts of the field, which will come up from the valleys to feed.',
+        'The angels of the four winds, who will gather the dead into the winepress.'
+      ],
+      answer: 2,
+      why: 'The birds that fly in midheaven will dispose of the bodies of those slaughtered (Revelation 19:11-21).',
+      scriptures: ['Revelation 19:11-21']
+    },
+    {
+      id: 'hm-certain', topic: 'god', src: 'it-har-magedon',
+      stem: 'What assurance is given that the war at Har–Magedon will certainly come?',
+      options: [
+        'It will begin when the temple in Jerusalem has been rebuilt by the nations.',
+        'It will come when the good news has been preached in all the inhabited earth.',
+        'It will start when the last of the anointed ones has finished his earthly course here.',
+        'It will begin as soon as the nations have finished gathering their armies.',
+        'It will take place at the time set by Jehovah, who does his own will in all things.'
+      ],
+      answer: 4,
+      why: 'Its coming is certain and it will take place at the time set by Jehovah God, who “is doing according to his own will among the army of the heavens and the inhabitants of the earth” (Daniel 4:35; Matthew 24:36).',
+      scriptures: ['Daniel 4:35', 'Matthew 24:36']
+    },
+    {
+      id: 'hm-not-past', topic: 'kingdom', src: 'it-har-magedon',
+      stem: 'When does the war of the great day of God the Almighty take place?',
+      options: [
+        'In the future from the time of John’s vision, and not as a past event at all.',
+        'Only at the end of the thousand years, after Satan has been released once more.',
+        'In the past, at the fall of Babylon the Great in the days of the apostles.',
+        'In the past, at the destruction of Jerusalem by the Roman armies in 70 C.E. exactly.',
+        'In the present, whenever a war is fought between the nations of the earth today.'
+      ],
+      answer: 0,
+      why: '“The war of the great day of God the Almighty” at Har–Magedon was not some past event but is depicted in Revelation as future from the time of John’s vision (Revelation 16:14).',
+      scriptures: ['Revelation 16:14']
+    },
+    {
+      id: 'hm-invisible', topic: 'god', src: 'it-har-magedon',
+      stem: 'What kind of fight is Har–Magedon seen to be?',
+      options: [
+        'A fight that is decided by a single angel who strikes the nations with a sword.',
+        'Not merely a fight among men, but one in which God’s invisible armies take part.',
+        'A fight in which the angels stand by and merely watch the nations destroy each other.',
+        'A legal contest in the courts of heaven, with no actual fighting at all.',
+        'A fight between the armies of the nations only, with no heavenly involvement.'
+      ],
+      answer: 1,
+      why: 'Har–Magedon is thus seen to be a fight, not merely among men, but one in which God’s invisible armies take part (Revelation 19:11-21).',
+      scriptures: ['Revelation 19:11-21']
+    },
+    {
+      id: 'hm-jabin', topic: 'bible', src: 'it-har-magedon',
+      stem: 'Whose army was destroyed near Megiddo in the days of the judges of Israel?',
+      options: [
+        'The army of the Ammonites, which Jephthah defeated near the fords of the Jordan.',
+        'The army of Jabin, the Canaanite king, which was under the command of Sisera.',
+        'The army of the five kings of the Amorites, who fought against Gibeon.',
+        'The army of the Midianites, which Gideon defeated with three hundred men.',
+        'The army of the Philistines, which Samson defeated with the jawbone of an ass.'
+      ],
+      answer: 1,
+      why: 'Near this site Jabin’s army under command of Sisera was later destroyed, and Jehovah there employed natural forces to assist the Israelite army under Barak (Judges 4:14-16).',
+      scriptures: ['Judges 4:14-16']
+    },
+    {
+      id: 'hm-baraks-descent', topic: 'bible', src: 'it-har-magedon',
+      stem: 'How did Barak begin the attack on Sisera’s army?',
+      options: [
+        'He went descending from Mount Tabor with ten thousand men marching behind him.',
+        'He rode out from the city of Megiddo with the chariots that he had captured.',
+        'He sent messengers to Sisera offering peace before the battle had begun.',
+        'He came up from the Jordan valley with the whole army of the tribes of Israel.',
+        'He waited in the plain until the Kishon had dried up before attacking the camp.'
+      ],
+      answer: 0,
+      why: 'The account reads: “Barak went descending from Mount Tabor with ten thousand men behind him. And Jehovah began to throw Sisera and all his war chariots and all the camp into confusion” (Judges 4:14).',
+      scriptures: ['Judges 4:14']
+    },
+    {
+      id: 'hm-harosheth', topic: 'bible', src: 'it-har-magedon',
+      stem: 'How far did Barak chase the fleeing forces of Sisera, and what became of them?',
+      options: [
+        'As far as the border of Egypt, where the survivors were taken as slaves.',
+        'As far as the Kishon torrent only, since the waters stopped his pursuit there.',
+        'As far as Harosheth of the nations, until not one of the camp remained.',
+        'As far as the walls of Megiddo, where the remnant took refuge in the city.',
+        'As far as Mount Carmel, where the soldiers were captured in the woods.'
+      ],
+      answer: 2,
+      why: 'Barak chased after the war chariots and the camp as far as Harosheth of the nations, so that all the camp of Sisera fell by the edge of the sword, and “not as much as one remained” (Judges 4:16).',
+      scriptures: ['Judges 4:16']
+    },
+    {
+      id: 'hm-silver', topic: 'bible', src: 'it-har-magedon',
+      stem: 'What does the song of Deborah say about the plunder that the kings of Canaan hoped to take?',
+      options: [
+        'That they gained no silver at all in their fighting by the waters of Megiddo.',
+        'That they paid tribute to the house of Jabin after they had won the victory.',
+        'That they returned every captive to his family when the fighting had ended.',
+        'That they divided the spoil in the city before the battle had been decided.',
+        'That they carried off the gold of the sanctuary and the vessels of the temple.'
+      ],
+      answer: 0,
+      why: 'The song sings: “Kings came, they fought; it was then that the kings of Canaan fought in Taanach by the waters of Megiddo. No gain of silver did they take” (Judges 5:19).',
+      scriptures: ['Judges 5:19']
+    },
+    {
+      id: 'hm-chariots', topic: 'bible', src: 'it-har-magedon',
+      stem: 'What happened to the war chariots and the camp of Sisera before Barak’s assault?',
+      options: [
+        'They fled before the battle began, since Sisera feared the army of Israel.',
+        'They were overturned by the sudden flooding of the Jordan in the night.',
+        'Jehovah threw them into confusion by the edge of the sword before Barak.',
+        'They were struck by lightning from the sky and were burned up in their lines.',
+        'They became bogged down in a swamp where the plain of Esdraelon reaches the sea.'
+      ],
+      answer: 2,
+      why: 'The account reads: “Jehovah began to throw Sisera and all his war chariots and all the camp into confusion by the edge of the sword before Barak,” when he attacked the camp (Judges 4:15).',
+      scriptures: ['Judges 4:15']
     }
   ];
 
