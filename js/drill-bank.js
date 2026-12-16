@@ -62760,6 +62760,258 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The non-Jewish nations were “alienated from the state of Israel and strangers to the covenants of the promise, and . . . had no hope and were without God in the world,” but Christ’s sacrifice opened the way for them to come near (Ephesians 2:11-13).',
       scriptures: ['Ephesians 2:11-13']
+    },
+    {
+      id: 'it-ransom-pr21', topic: 'bible', src: 'it-ransom',
+      stem: 'Proverbs 21:18 says that “the wicked is [or serves as] a ransom for the righteous one.” What is the point of this inspired saying?',
+      options: [
+        'The wicked king is removed from his throne so that a righteous ruler may take over.',
+        'The wicked can serve in place of the righteous, taking the place of the upright ones.',
+        'The righteous are required to pay a ransom price to release the wicked from judgment.',
+        'The wicked must always be destroyed before the righteous can be delivered from trouble.',
+        'A person who deals treacherously will be shown no mercy whatever by Jehovah God.'
+      ],
+      answer: 1,
+      why: 'The saying illustrates the redeeming exchange, the thought that one thing is given for another: “the wicked is [or serves as] a ransom for the righteous one; and the one dealing treacherously takes the place of the upright ones” (Proverbs 21:18).',
+      scriptures: ['Proverbs 21:18']
+    },
+    {
+      id: 'it-ransom-gaal', topic: 'bible', src: 'it-ransom',
+      stem: 'A student notices that Hosea 13:14 uses two Hebrew terms for redemption in parallel. What does the verse show?',
+      options: [
+        'Pa·dhahʹ means “redeem” while ga·ʼalʹ means “recover,” showing related ideas of release.',
+        'Ga·ʼalʹ is a Greek term borrowed into Hebrew after the Jewish people returned from exile.',
+        'The two words are identical in meaning and are used interchangeably without any difference.',
+        'Pa·dhahʹ refers only to paying money, while ga·ʼalʹ refers only to the use of force.',
+        'Ga·ʼalʹ means “create,” showing that Jehovah brings his people into existence anew.'
+      ],
+      answer: 0,
+      why: 'Hosea 13:14 reads: “From the hand of Sheol I shall redeem them; from death I shall recover them,” using forms of pa·dhahʹ and ga·ʼalʹ to convey related thoughts of releasing and reclaiming (Hosea 13:14; Psalm 69:18).',
+      scriptures: ['Hosea 13:14', 'Psalm 69:18']
+    },
+    {
+      id: 'it-ransom-lev25', topic: 'bible', src: 'it-ransom',
+      stem: 'Under the Law, a poor Israelite had to sell his hereditary land. Who had the right to buy it back for him?',
+      options: [
+        'The king of Israel, from the royal treasury, whenever he saw fit to do so.',
+        'No one, since hereditary land in Israel could never be repurchased at all.',
+        'Any foreign resident who had lived in the land of Israel for at least ten full years.',
+        'A close relative, or the seller himself if funds became available to him again.',
+        'The high priest alone, once each year on the day of atonement for the nation.'
+      ],
+      answer: 3,
+      why: 'The Law provided that “a repurchaser closely related to him,” or a go·ʼelʹ, had the right to “buy back what his brother sold,” or the seller could do so himself if funds became available to him (Leviticus 25:23-27; Ruth 4:1-15).',
+      scriptures: ['Leviticus 25:23-27', 'Ruth 4:1-15']
+    },
+    {
+      id: 'it-ransom-vowfifth', topic: 'bible', src: 'it-ransom',
+      stem: 'A man vows an offering to God of a house or a field and later wants to buy it back. What did the Law require?',
+      options: [
+        'He was allowed to buy it back free of charge during the next festival season held.',
+        'He could buy it back at half the value that the priests had set when he originally made the vow.',
+        'He had to pay the value placed on the property plus a fifth in addition to that value.',
+        'The valuation was doubled for anyone who had made a vow over a house or a field.',
+        'He had to wait until the jubilee year, when all property returned to its owner.'
+      ],
+      answer: 2,
+      why: 'If a man vowed a house or a field and then desired to buy it back, he had to pay the valuation placed on the property plus a fifth in addition to that estimated value (Leviticus 27:14-19).',
+      scriptures: ['Leviticus 27:14-19']
+    },
+    {
+      id: 'it-ransom-sold', topic: 'bible', src: 'it-ransom',
+      stem: 'Israel “kept selling themselves to do what was bad.” How did Jehovah respond when they repented?',
+      options: [
+        'Jehovah received a large payment of silver from each nation that conquered Israel.',
+        'Their repentance caused Jehovah to buy them back, or repurchase them, out of distress or exile.',
+        'The nations released Israel free of charge because they feared the great power of Jehovah their God.',
+        'Israel bought back its freedom by sending its best animals to the enemy king.',
+        'Jehovah never allowed Israel to be conquered, since they were his special property.'
+      ],
+      answer: 1,
+      why: 'Because the Israelites kept “selling themselves to do what was bad,” Jehovah on several occasions sold them into the hands of their enemies; their repentance caused him to buy them back out of distress or exile (2 Kings 17:16-17; Psalm 107:2-3).',
+      scriptures: ['2 Kings 17:16-17', 'Psalm 107:2-3']
+    },
+    {
+      id: 'it-ransom-tangible', topic: 'bible', src: 'it-ransom',
+      stem: 'When Jehovah repurchased his people exiled in Babylon, what did Isaiah 52:3 say about the transaction?',
+      options: [
+        'The deported Jews paid the Babylonians a large sum of money to buy back their freedom from exile.',
+        'The nations that oppressed Israel were paid compensation to let the people return.',
+        'Cyrus received payment from the Persian treasury for releasing the Jewish exiles.',
+        'It was “for nothing” that they were sold and “without money” that they were repurchased.',
+        'Jehovah paid the Babylonians with silver and gold taken from the house of Dagon.'
+      ],
+      answer: 3,
+      why: 'It was “for nothing” that Judah was sold and “without money” that they were repurchased; Jehovah needed to make no payment to their captors, effecting the repurchase through the power of “his holy arm” (Isaiah 52:3-10; Psalm 77:14-15).',
+      scriptures: ['Isaiah 52:3-10', 'Psalm 77:14-15']
+    },
+    {
+      id: 'it-ransom-job', topic: 'bible', src: 'it-ransom',
+      stem: 'Living before and outside the nation of Israel, what did the disease-stricken Job say about his redeemer?',
+      options: [
+        '“My redeemer is Jehovah himself, who will personally come down from heaven and heal my afflicted flesh in the dust.”',
+        '“I have no redeemer at all, since I have sinned and forfeited any claim to one.”',
+        '“My redeemer has died, and none will rise up over the dust of the ground for me.”',
+        '“My redeemer is a powerful angel who will rescue me from the grave immediately.”',
+        '“I myself well know that my redeemer is alive, and that, coming after me, he will rise up over the dust.”'
+      ],
+      answer: 4,
+      why: 'Job said: “I myself well know that my redeemer is alive, and that, coming after me, he will rise up over the dust,” showing faith in a repurchaser to come (Job 19:25; compare Psalm 69:18; Psalm 103:4).',
+      scriptures: ['Job 19:25', 'Psalm 69:18', 'Psalm 103:4']
+    },
+    {
+      id: 'it-ransom-eden', topic: 'bible', src: 'it-ransom',
+      stem: 'How did Adam’s rebellion in Eden make a ransom necessary for his descendants?',
+      options: [
+        'He handed the Eden garden over to Satan and agreed to serve him as ruler of the earth.',
+        'He sold himself and his descendants into slavery to sin and to death, the price justice required.',
+        'He transferred his human perfection to his wife, so that only she remained perfect then.',
+        'He sold the right to eat from the tree of life to the serpent in exchange for great wisdom and knowledge.',
+        'He agreed to offer his children as sacrifices to Jehovah to atone for his own disobedience.'
+      ],
+      answer: 1,
+      why: 'Adam sold himself to do evil and thereby shared the same condemned standing with his wife; he sold himself and his descendants into slavery to sin and to death, the price that God’s justice required (Romans 5:12-19; Romans 7:14-25).',
+      scriptures: ['Romans 5:12-19', 'Romans 7:14-25']
+    },
+    {
+      id: 'it-ransom-token', topic: 'bible', src: 'it-ransom',
+      stem: 'Why could the animal sacrifices under the Law not actually take sins away?',
+      options: [
+        'They applied only to the priests and never covered the sins of ordinary Israelites.',
+        'They were replaced by money payments at the temple before the exile to Babylon began.',
+        'They were only a symbolic or token covering, since such animals were inferior to man.',
+        'They were required only for unintentional sins and never for deliberate transgressions.',
+        'They were full payments that completely removed sin from the worshiper who offered them.'
+      ],
+      answer: 2,
+      why: 'The Law provided animal sacrifices as a covering for sin, but this was only a symbolic or token covering, since such animals were inferior to man; it was “not possible for the blood of bulls and of goats [actually] to take sins away” (Hebrews 10:1-4).',
+      scriptures: ['Hebrews 10:1-4']
+    },
+    {
+      id: 'it-ransom-soul', topic: 'jesus', src: 'it-ransom',
+      stem: 'God’s justice requires “like for like, a soul for a soul.” What does this mean for the ransom sacrifice?',
+      options: [
+        'Only thereby could he earn the right to sit at God’s right hand as the promised King himself.',
+        'Only thereby could he prove that he was mightier than all the angels who had sinned against God in heaven.',
+        'Only thereby could he fulfill the Law covenant and bring the temple service to its end.',
+        'Only thereby could he satisfy God’s perfect justice that requires like for like, a ‘soul for a soul.’',
+        'Only thereby could he show mankind how to live perfectly without any divine help at all.'
+      ],
+      answer: 3,
+      why: 'The real ransom sacrifice must correspond to the perfect Adam and possess human perfection, for only thereby could he satisfy God’s perfect justice that requires like for like, a ‘soul for a soul’ (Exodus 21:23-25; Deuteronomy 19:21).',
+      scriptures: ['Exodus 21:23-25', 'Deuteronomy 19:21']
+    },
+    {
+      id: 'it-ransom-ps49', topic: 'god', src: 'it-ransom',
+      stem: 'Why did mankind’s own inability to provide a redeemer magnify God’s love?',
+      options: [
+        'No human could live long enough on earth to accumulate a sufficient ransom price.',
+        'The angels in heaven declined to give their lives in behalf of sinful mankind on earth.',
+        'The people of Israel refused to offer the redemption price that the Law covenant demanded of every one of them.',
+        'Jehovah set aside his perfect justice so that imperfect humans could redeem themselves.',
+        'The strictness of God’s justice made it impossible for mankind itself to provide its own redeemer.'
+      ],
+      answer: 4,
+      why: 'The strictness of God’s justice made it impossible for mankind itself to provide its own redeemer; this results in the magnifying of God’s own love and mercy, in that he met his own requirements at tremendous cost to himself, giving the life of his own Son (Psalm 49:6-9; Romans 5:6-8).',
+      scriptures: ['Psalm 49:6-9', 'Romans 5:6-8']
+    },
+    {
+      id: 'it-ransom-birth', topic: 'jesus', src: 'it-ransom',
+      stem: 'Why was Jesus born free from any inheritance of sin or imperfection?',
+      options: [
+        'Born free from any inheritance of sin or imperfection, he was like an unblemished lamb.',
+        'Born as a perfect spirit creature, he merely adopted a human body for his earthly ministry.',
+        'Born under the Law covenant, his errors were covered by the sacrifices he offered there.',
+        'Born of an imperfect human father, he received special protection from Jehovah’s spirit.',
+        'Born with the sinful nature inherited from Adam, he nonetheless never committed a sin.'
+      ],
+      answer: 0,
+      why: 'Jesus did not owe his life to any human father descended from the sinner Adam, and God’s holy spirit overshadowed Mary; he was born free from any inheritance of sin or imperfection, being, as it were, “an unblemished and spotless lamb” (Luke 1:35; John 1:29; 1 Peter 1:18-19).',
+      scriptures: ['Luke 1:35', 'John 1:29', '1 Peter 1:18-19']
+    },
+    {
+      id: 'it-ransom-agorazo', topic: 'bible', src: 'it-ransom',
+      stem: 'What does the Greek verb a·go·raʹzo, used of Christians being “bought with a price,” basically mean?',
+      options: [
+        'It means “loose by ransom,” referring specifically to Christ’s death on the torture stake.',
+        'It means “set free by law,” referring to a court order releasing a slave from bondage.',
+        'It means “cover over sin,” referring to the blood applied on the day of atonement.',
+        'It means “buy at the market,” showing that Christians were in fact bought with a price.',
+        'It means “redeem by correspondence,” referring to one life given in exchange for another.'
+      ],
+      answer: 3,
+      why: 'The verb a·go·raʹzo means simply “buy at the market”; Christians are said to be “bought with a price,” and Jesus is presented as the Lamb who with his blood bought persons for God out of every tribe (1 Corinthians 6:20; Revelation 5:9).',
+      scriptures: ['1 Corinthians 6:20', 'Revelation 5:9']
+    },
+    {
+      id: 'it-ransom-lytron', topic: 'jesus', src: 'it-ransom',
+      stem: 'The Greek word lyʹtron appears in only two texts of the inspired Scriptures. What do they say?',
+      options: [
+        'They translate the Hebrew term used for the half shekel of silver at a census.',
+        'They show that David asked Jehovah to redeem him from all his enemies.',
+        'They describe Christ’s giving “his soul a ransom in exchange for many.”',
+        'They appear in every account of Jesus’ instituting the evening meal he shared.',
+        'They refer to the release of creation from corruption that Paul mentions.'
+      ],
+      answer: 2,
+      why: 'Lyʹtron, from the verb lyʹo meaning “loose,” was used for a price paid to ransom prisoners of war or those in slavery; in its two Scriptural occurrences it describes Christ’s giving “his soul a ransom in exchange for many” (Matthew 20:28; Mark 10:45).',
+      scriptures: ['Matthew 20:28', 'Mark 10:45']
+    },
+    {
+      id: 'it-ransom-antilytron', topic: 'jesus', src: 'it-ransom',
+      stem: 'The related word an·tiʹly·tron appears at 1 Timothy 2:6. What does a Greek lexicon say it means?',
+      options: [
+        'It means “a covering sacrifice,” referring to the blood applied yearly on the mercy seat at Jerusalem in the temple.',
+        'It means “a free gift,” emphasizing that God provides forgiveness without any price at all.',
+        'It means “a yearly offering,” referring to the annual Day of Atonement under the Law covenant.',
+        'It means “a full payment,” meaning that no further price will ever be required of mankind.',
+        'It means “a corresponding ransom,” a price by which the life of one is redeemed by the life of another.'
+      ],
+      answer: 4,
+      why: 'Parkhurst’s Greek and English Lexicon says an·tiʹly·tron means “a ransom, price of redemption, or rather a correspondent ransom,” that kind of exchange in which the life of one is redeemed by the life of another (1 Timothy 2:5-6).',
+      scriptures: ['1 Timothy 2:5-6']
+    },
+    {
+      id: 'it-ransom-lastadam', topic: 'jesus', src: 'it-ransom',
+      stem: 'Paul calls Jesus “the last Adam.” Why was he the only one capable of providing the redemption price?',
+      options: [
+        'As “the last Adam,” he was the first man created by Jehovah directly from the dust of the ground.',
+        'As “the last Adam,” he inherited the same sinfulness as Adam and needed a ransom for himself.',
+        'As “the last Adam,” he replaced Adam as the ruler of the earth and of all its kingdoms.',
+        'As “the last Adam,” he never died, having been created as an immortal human from the start.',
+        'As “the last Adam,” he was the only human capable of providing the price for Adam’s offspring.'
+      ],
+      answer: 4,
+      why: 'Jesus as a perfect man, “the last Adam,” was the only human capable of providing the redemption price for Adam’s offspring, who were all unborn in his loins and so died with him (1 Corinthians 15:45; Hebrews 7:4-10).',
+      scriptures: ['1 Corinthians 15:45', 'Hebrews 7:4-10']
+    },
+    {
+      id: 'it-ransom-notadam', topic: 'jesus', src: 'it-ransom',
+      stem: 'For whom did Jesus give himself as “a corresponding ransom,” according to 1 Timothy 2:6?',
+      options: [
+        'For the redemption of all mankind descended from Adam, not for the one sinner Adam.',
+        'For the redemption of perfect humans who would be born after Jesus’ sacrificial death.',
+        'For the redemption of the angels who had deserted their assigned positions in heaven.',
+        'For the redemption of Adam’s descendants only, since Adam forfeited every right he had.',
+        'For the redemption of Adam himself, who repented of his course after leaving Eden.'
+      ],
+      answer: 0,
+      why: 'Jesus was indeed “a corresponding ransom,” not for the redemption of the one sinner, Adam, but for the redemption of all mankind descended from Adam, presenting the full value of his sacrifice to the God of absolute justice (1 Timothy 2:6; Hebrews 9:24).',
+      scriptures: ['1 Timothy 2:6', 'Hebrews 9:24']
+    },
+    {
+      id: 'it-ransom-bride', topic: 'kingdom', src: 'it-ransom',
+      stem: 'The ransom embraces more than Christ’s heavenly Bride. Who else is to benefit from it?',
+      options: [
+        'Besides his heavenly Bride, earthly subjects of Christ’s Kingdom are to benefit from it.',
+        'Only the heavenly congregation will benefit, since earthly subjects never sin before God.',
+        'Only the 144,000 anointed ones who are called to rule with Christ in the heavens.',
+        'Mankind in general benefits automatically, without any need for faith or obedience.',
+        'The people of Israel alone, since the promise was never extended to any other nation.'
+      ],
+      answer: 0,
+      why: 'Those “bought from among mankind as firstfruits” form the heavenly congregation, but others are to benefit from the ransom and gain everlasting life; they are earthly subjects of Christ’s Kingdom as children of an “Eternal Father” (Revelation 14:4; 1 John 2:1-2; Revelation 5:10).',
+      scriptures: ['Revelation 14:4', '1 John 2:1-2', 'Revelation 5:10']
     }
   ];
 
