@@ -2707,6 +2707,11 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 27, pp. 393-403', title: 'Jehovah Blesses Pure Worship',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001047',
       summary: 'The final chapter of Isaiah brings the book’s themes to a climax. Jehovah declares that the heavens are his throne and the earth his footstool, so no building can contain him; the worship he seeks comes from those afflicted and contrite in spirit who tremble at his word. He hates the hypocritical worship of apostate Jerusalem, whose formal sacrifices he likens to murder and to offerings of unclean animals, and he promises to put such hypocrites to shame while restoring his faithful people swiftly, like a birth without labor pains. The chapter closes with tender pictures of a nursing mother and of bones sprouting like tender grass.'
+    },
+    'ip-2-ch28': {
+      pub: 'ip', ref: 'Volume II, chapter 28, pp. 405-415', title: 'A Light for the Nations',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001048',
+      summary: 'The last verses of Isaiah describe the day of Jehovah’s anger, when he comes like a fire against unfaithful Jerusalem and against the idolatry of Christendom. Yet judgment is not the end: Jehovah sets a sign among the nations and sends out those who have escaped to tell of his glory, so that people from Tarshish, Pul, Lud, Tubal and Javan hear of him. Brothers are brought back as a gift to Jehovah, first in 537 B.C.E. and then in the modern ingathering of the anointed and the great crowd. The book closes with the warning picture of Gehenna and with the assurance that the righteous will keep standing before Jehovah forever.'
     }
   };
 
@@ -47038,6 +47043,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Isaiah’s Prophecy—Light for All Mankind II explains in a footnote that the expression “the carcasses of their kings,” used at Ezekiel 43:7, 9, refers to idols. Jerusalem’s rebellious leaders and people had polluted God’s temple with idols and, in effect, had made kings of them. That is why Ezekiel’s vision depicts Jehovah as entering the temple and demanding that all traces of immorality and idolatry be removed, an inspection that Isaiah 66:6 also implies when it speaks of a sound out of the temple.',
       scriptures: ['Isaiah 66:6', 'Ezekiel 43:7, 9']
+    },
+    {
+      id: 'ip2-ch28-source-of-light', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Why should Jehovah be acknowledged as the Source of light and of life?',
+      options: [
+        'He created the angels, who carry his light to every part of the universe.',
+        'He sends the rain and the dew, which keep every living thing on earth alive and fruitful.',
+        'He gives the sun for light by day and the moon and stars for light by night.',
+        'He has set a great lamp in the heavens that never goes out or grows dim.',
+        'He commanded light to shine out of darkness on the first creative day.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah is the Source of light, “the Giver of the sun for light by day, the statutes of the moon and the stars for light by night,” as Jeremiah 31:35 describes him. On this basis alone he should be acknowledged as the Source of life, since light means life. If the earth were not constantly bathed in the warmth and light of the sun, life as we know it would be impossible and our planet would be uninhabitable.',
+      scriptures: ['Jeremiah 31:35']
+    },
+    {
+      id: 'ip2-ch28-darkness-foretold', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What did Jehovah foretell through Isaiah about the time in which we live?',
+      options: [
+        'War will sweep over the earth, and the nations will be broken in pieces.',
+        'A false light will deceive the earth, and the nations will follow after it.',
+        'Darkness itself will cover the earth, and thick gloom the national groups of mankind.',
+        'A thick cloud will hide the sun from the sky, and the moon will not give its light to men.',
+        'A great famine will cover the earth, and hunger the nations that forget God.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that it is of utmost concern to us that Jehovah, looking forward to our day, foretold a time of darkness, not light. Under inspiration Isaiah wrote: “Look! darkness itself will cover the earth, and thick gloom the national groups,” as Isaiah 60:2 records. Of course, these words had to do with spiritual, not physical, darkness, but their seriousness should not be underestimated, for life eventually becomes impossible for those without spiritual light, just as it does for those deprived of light from the sun.',
+      scriptures: ['Isaiah 60:2']
+    },
+    {
+      id: 'ip2-ch28-where-to-turn', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'During these dark times, where can we turn for spiritual light?',
+      options: [
+        'To God’s Word, read daily, and to the Christian meetings that encourage us.',
+        'To the traditions that have been handed down by the churches for centuries.',
+        'To our own conscience, which is a reliable guide in every situation we face.',
+        'To the wisdom of the world, which explains the meaning of present events.',
+        'To the counsel of well-known religious leaders and their published books.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that during these dark times we cannot afford to ignore the spiritual light that Jehovah makes available to us. It is essential that we look to God’s Word to light up our roadway, reading the Bible daily if possible, as Psalm 119:105 urges. Christian meetings provide opportunities for us to encourage one another to remain on “the path of the righteous ones,” as Proverbs 4:18 and Hebrews 10:23-25 show, and the strength we derive from diligent Bible study and wholesome association helps us to avoid being swallowed up in the darkness of these “last days,” which will culminate in the great “day of Jehovah’s anger,” as 2 Timothy 3:1 and Zephaniah 2:3 describe.',
+      scriptures: ['Psalm 119:105', 'Proverbs 4:18', 'Hebrews 10:23-25', '2 Timothy 3:1', 'Zephaniah 2:3']
+    },
+    {
+      id: 'ip2-ch28-fire-chariots', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'How does Jehovah describe his coming against unfaithful Jerusalem?',
+      options: [
+        'As a very fire, with chariots like a storm wind and a sword against all flesh.',
+        'As a flood of waters, with waves that cover the city and its high walls.',
+        'As a shepherd, with a rod and a staff to guide his people back to the fold.',
+        'As a quiet voice, with a message of peace for all those who will listen to him.',
+        'As a gentle rain, with dew upon the fields and mercy for every inhabitant.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the concluding verses of Isaiah’s prophecy Jehovah graphically describes the events leading up to the day of his anger: “Jehovah himself comes as a very fire, and his chariots are like a storm wind, in order to pay back his anger with sheer rage and his rebuke with flames of fire. For as fire Jehovah himself will for a fact take up the controversy, yes, with his sword, against all flesh; and the slain of Jehovah will certainly become many,” as Isaiah 66:15, 16 records.',
+      scriptures: ['Isaiah 66:15, 16']
+    },
+    {
+      id: 'ip2-ch28-executioners-607', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Whom did Jehovah use as his executioners when this prophecy was fulfilled in 607 B.C.E.?',
+      options: [
+        'The Babylonians, whose chariots stirred up clouds of dust like a storm wind.',
+        'The Medes, who joined with the Chaldeans in the final assault on the city.',
+        'The Persians, who overthrew the city and allowed the Jews to return home.',
+        'The Egyptians, who came up against Jerusalem in the days of King Josiah.',
+        'The Assyrians, whose armies had already taken the northern kingdom of Israel.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the time was approaching when the Babylonians, as Jehovah’s executioners, would come against Jerusalem, their chariots stirring up clouds of dust just like a storm wind, as Isaiah 66:15, 16 foretold. What a fear-inspiring sight that was! Jehovah used the invaders to carry out his own fiery judgments against all unfaithful Jewish “flesh,” and many Jews fell as “the slain of Jehovah.” In 607 B.C.E. this prophecy was fulfilled, and the footnote notes that Jeremiah 52:15 speaks of only “the rest of the people that were left remaining in the city.”',
+      scriptures: ['Isaiah 66:15, 16', 'Jeremiah 52:15']
+    },
+    {
+      id: 'ip2-ch28-gardens-pig', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What reprehensible practices were taking place in Judah at that time?',
+      options: [
+        'Consulting the dead through mediums and spiritistic priests in secret places at night.',
+        'Making pilgrimages to the high places and offering incense on the rooftops.',
+        'Burning their children in the fire to Molech in the Valley of Hinnom near the city.',
+        'Bowing down to the golden calves that Jeroboam had set up at Bethel and Dan.',
+        'Pagan purification rites in special gardens and the eating of the flesh of the pig.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah was not blind to the actions of the Jews, who were supposedly dedicated to him but were steeped in false worship. The prophecy reads: “Those sanctifying themselves and cleansing themselves for the gardens behind one in the center, eating the flesh of the pig and the loathsome thing, even the jumping rodent, they will all together reach their end,” as Isaiah 66:17 records. Those Jews were not preparing for pure worship; they were engaging in pagan purification rites in special gardens and then greedily devouring the flesh of the pig and of other creatures unclean under the Law, as Leviticus 11:7, 21-23 shows.',
+      scriptures: ['Isaiah 66:17', 'Leviticus 11:7, 21-23']
+    },
+    {
+      id: 'ip2-ch28-christendom-resembles', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'How does Christendom resemble the idolatrous Judah of Isaiah’s day?',
+      options: [
+        'She has stopped building churches and now meets only in private homes.',
+        'She has abandoned all religious teaching and now preaches only social reform.',
+        'She refuses to use any of the Bible’s own words in her public worship of the true God.',
+        'She claims to serve God but mixes pagan teachings and traditions with his worship.',
+        'She has united all of her churches into one body under a single earthly leader.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that a comparably disgusting situation exists today among the religions of Christendom. These similarly claim to serve God, and many of their leaders make a pretense of piety, yet they sully themselves with pagan teachings and traditions, proving themselves to be in spiritual darkness. How great that darkness is, as Matthew 6:23 and John 3:19, 20 show, just as the idolatrous Jews of Isaiah’s day claimed to serve Jehovah while practicing false worship.',
+      scriptures: ['Matthew 6:23', 'John 3:19, 20']
+    },
+    {
+      id: 'ip2-ch28-see-glory', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'In what sense will the nations ‘see Jehovah’s glory’ when he judges?',
+      options: [
+        'They will be gathered to Mount Zion and see his glory with their own eyes.',
+        'They will witness the events and have to admit that his word has come true.',
+        'They will be given a vision of his throne and of the angels who serve him.',
+        'They will be taught the Law from his own mouth and learn his righteous ways.',
+        'They will hear his voice from heaven and be converted at the sound of it.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jehovah is aware of and prepared to judge not only the works but also the thoughts of those who profess to be his servants, as Isaiah 66:18 declares when it says that he is coming to collect all the nations and tongues together so that they will have to come and see his glory. When the nation is cut down, it will be in full view of her idol-worshiping neighbors, who will witness the events and be forced to admit that Jehovah’s word has come true. When Christendom meets her end, many of her former friends and business partners will be forced to stand by and watch helplessly, as Jeremiah 25:31-33, Revelation 17:15-18, and Revelation 18:9-19 depict.',
+      scriptures: ['Isaiah 66:18', 'Jeremiah 25:31-33', 'Revelation 17:15-18', 'Revelation 18:9-19']
+    },
+    {
+      id: 'ip2-ch28-daniel-exiles', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Who continued to serve Jehovah faithfully even as exiles in Babylon?',
+      options: [
+        'The kings of Judah, who were taken to Babylon in chains and later released.',
+        'Outstanding integrity-keepers, such as Daniel and his three companions too.',
+        'The priests of the temple, who carried the sacred vessels into captivity.',
+        'The prophets of Baal, who were spared by the Babylonians for their wisdom.',
+        'The scribes of the Law, who hid the scrolls so that they would survive the fire.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jerusalem’s destruction in 607 B.C.E. did not mean that Jehovah would no longer have witnesses on earth. Outstanding integrity-keepers, such as Daniel and his three companions, would continue to serve Jehovah even as exiles in Babylon, as Daniel 1:6, 7 shows. The chain of faithful witnesses would remain intact, and at the end of 70 years faithful men and women would leave Babylon and return to Judah to restore pure worship there.',
+      scriptures: ['Daniel 1:6, 7']
+    },
+    {
+      id: 'ip2-ch28-sign-537', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'In what sense did faithful Jews liberated from Babylon serve as a sign?',
+      options: [
+        'They were an astonishing sign, evidence that Jehovah had delivered his people.',
+        'They were proof that the Babylonians had never really conquered them at all in the end.',
+        'They were a sign of the Messiah, who would soon appear in their temple.',
+        'They were a warning to the nations of the judgment that was still to come.',
+        'They showed that the Sabbath was the only sign Jehovah required of them.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the host of faithful men and women who returned to Jerusalem in 537 B.C.E. served as an astonishing sign, evidence that Jehovah had delivered his people. Who would have dreamed that the captive Jews would one day be free to pursue pure worship at Jehovah’s temple, as Isaiah 66:19 describes? In a comparable way in the first century, the ones serving “as signs and as miracles” were anointed Christians, as Isaiah 8:18 and Hebrews 2:13 show.',
+      scriptures: ['Isaiah 66:19', 'Isaiah 8:18', 'Hebrews 2:13']
+    },
+    {
+      id: 'ip2-ch28-sign-today', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Who serve as an astonishing sign in the earth today?',
+      options: [
+        'The governments of the nations, which have made a covenant with God’s people.',
+        'The angels, who appear to people in dreams to direct them to the truth.',
+        'The descendants of Abraham after the flesh, who have returned to their land.',
+        'Anointed Christians, prospering in their restored land of spiritual activity.',
+        'The wise men of the world, who have explained the prophecies of Isaiah to the nations.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that today anointed Christians, prospering in their restored land, serve as an astonishing sign in the earth, as Isaiah 66:8 describes them as a nation born in one day. They are living evidence of the power of Jehovah’s spirit, attracting meek ones whose hearts impel them to serve Jehovah, just as the anointed did in the first century when they served “as signs and as miracles,” as Isaiah 8:18 and Hebrews 2:13 record.',
+      scriptures: ['Isaiah 66:8', 'Isaiah 8:18', 'Hebrews 2:13']
+    },
+    {
+      id: 'ip2-ch28-zechariah-8-23', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'How was Zechariah 8:23 initially fulfilled after the restoration?',
+      options: [
+        'Ten men from each nation brought gifts to the rebuilt temple in Jerusalem.',
+        'Many from the nations became Jewish proselytes, as the Ethiopian eunuch did.',
+        'The returned exiles took hold of the skirts of the priests and begged for food.',
+        'The Persian king commanded all his subjects to worship the God of the Jews.',
+        'The priests traveled to every nation to teach the Law to the Gentiles there.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that not all faithful Jews returned to Jerusalem at the end of the captivity; some, like Daniel, remained in Babylon, and others scattered, so that by the fifth century B.C.E. there were Jews living throughout the Persian Empire, as Esther 1:1, 3:8 shows. No doubt some of them told their pagan neighbors about Jehovah, for many from those nations became Jewish proselytes, as was evidently the case with the Ethiopian eunuch to whom Philip preached, as Acts 8:26-40 records. All of this was an initial fulfillment of Zechariah 8:23, where ten men out of all the languages of the nations take hold of the skirt of a Jew.',
+      scriptures: ['Esther 1:1, 3:8', 'Acts 8:26-40', 'Zechariah 8:23']
+    },
+    {
+      id: 'ip2-ch28-gift-conveyances', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'On what did the nations bring the “brothers” as a gift to Jehovah?',
+      options: [
+        'On horses and in chariots, in covered wagons, on mules and swift she-camels.',
+        'On camels loaded with spices, with gifts for the priests who served in the temple.',
+        'On ships from Tarshish, with silver and gold from the islands of the sea.',
+        'In carts drawn by oxen, with the temple vessels that had been taken away.',
+        'On foot, carrying only what they could hold in their hands along the way.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that after Jerusalem was rebuilt, Jews scattered far beyond their homeland would look to the city along with its restored priesthood as the center of pure worship, and many would travel long distances to the annual festivals. Isaiah writes that they would bring all the brothers out of all the nations as a gift to Jehovah, “on horses and in chariots and in covered wagons and on mules and on swift she-camels,” up to his holy mountain, as Isaiah 66:20, 21 records, just as the sons of Israel bring the gift in a clean vessel into the house of Jehovah.',
+      scriptures: ['Isaiah 66:20, 21']
+    },
+    {
+      id: 'ip2-ch28-pentecost', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Who were among the “brothers out of all the nations” present at Pentecost?',
+      options: [
+        'The Pharisees who had questioned Jesus about the greatest of the commands.',
+        'Only the apostles, who had remained in the upper room after the ascension into heaven.',
+        'The Roman soldiers who had guarded the tomb and now believed in Jesus.',
+        'The Greeks who came to Jerusalem to see the temple during the festival.',
+        'Reverent Jews from every nation under heaven who were dwelling in Jerusalem.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that some of those “brothers out of all the nations” were present on the day of Pentecost when holy spirit was poured out on Jesus’ disciples. The account reads: “There were dwelling in Jerusalem Jews, reverent men, from every nation of those under heaven,” as Acts 2:5 records. They came to Jerusalem to worship according to Jewish custom, but when they heard the good news about Jesus Christ, many exercised faith in him and were baptized.',
+      scriptures: ['Acts 2:5']
+    },
+    {
+      id: 'ip2-ch28-gathering-1914', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What did Jehovah’s anointed servants discern following World War I?',
+      options: [
+        'That the great tribulation had already begun and the door to the Kingdom was shut fast.',
+        'That the earthly resurrection was at hand and the graves would soon be opened.',
+        'That the Kingdom had been set up in heaven in 1914 and more heirs were to be gathered.',
+        'That the number of the anointed had been completed and no more were to be sought.',
+        'That the preaching work was finished and only a short time remained for them.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that following World War I, Jehovah’s anointed servants discerned from the Scriptures that God’s Kingdom had been set up in heaven in 1914. Through careful Bible study, they learned that additional Kingdom heirs, or “brothers,” were to be gathered, and intrepid ministers traveled to “the most distant part of the earth,” using all manner of conveyance, in search of prospective members of the anointed remnant, most of whom came out of Christendom’s churches, as Acts 1:8 directs.',
+      scriptures: ['Acts 1:8']
+    },
+    {
+      id: 'ip2-ch28-clean-vessel', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What did the anointed ones do so that they could be presented as “a gift in a clean vessel”?',
+      options: [
+        'They were baptized again by the elders of the congregation before they began preaching.',
+        'They studied only the writings of the Watch Tower and no other books at all.',
+        'They withdrew from the world entirely and lived in separate communities.',
+        'They adopted the customs of the countries in which they preached the truth.',
+        'They cleansed themselves of spiritual and moral defilements and stayed neutral.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the anointed ones gathered in the early years did not expect Jehovah to accept them as they were before coming to a knowledge of Bible truth. They took steps to cleanse themselves of spiritual and moral defilements so that they could be presented as “a gift in a clean vessel,” the gift that Isaiah 66:20 describes, or as stated by the apostle Paul, “a chaste virgin to the Christ,” as 2 Corinthians 11:2 reads. In addition to rejecting doctrinal error, the anointed ones had to learn how to remain strictly neutral in the political affairs of this world.',
+      scriptures: ['Isaiah 66:20', '2 Corinthians 11:2']
+    },
+    {
+      id: 'ip2-ch28-name-1931', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What privilege did Jehovah grant his cleansed servants in 1931?',
+      options: [
+        'The privilege of sending out the first missionaries to Africa and to Asia.',
+        'The privilege of building a great house of worship in the city of Jerusalem.',
+        'The privilege of assembling at a convention where the great crowd first appeared.',
+        'The privilege of bearing his own name, Jehovah’s Witnesses, before all nations.',
+        'The privilege of printing the whole Bible in one volume for the first time.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in 1931, when his servants had been cleansed to an appropriate degree, Jehovah graciously granted them the privilege of bearing his name as Jehovah’s Witnesses, just as Isaiah 43:10-12 foretold. As a group these anointed ones became part of “a royal priesthood, a holy nation,” offering sacrifices of praise to God, as 1 Peter 2:9 and Hebrews 13:15 describe, and Isaiah 54:1 also rejoices over the increase of Zion’s children.',
+      scriptures: ['Isaiah 43:10-12', '1 Peter 2:9', 'Isaiah 54:1', 'Hebrews 13:15']
+    },
+    {
+      id: 'ip2-ch28-144000', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'How many make up the “royal priesthood,” and what happened to their gathering?',
+      options: [
+        'A thousand from each generation, chosen from the days of the apostles on.',
+        'A hundred and forty-four thousand, whose gathering was eventually completed.',
+        'A hundred and forty-four thousand, who will serve upon the earth as its princes.',
+        'A great crowd that no man can number, drawn from every nation and tongue.',
+        'Twelve thousand from each tribe, who will rule from the earthly Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the full number of that “royal priesthood” is 144,000, and that in time the gathering of them was completed, as Revelation 7:1-8 and Revelation 14:1 show. That did not mean the end of the ingathering work, however, for Isaiah’s prophecy goes on to speak of the offspring of God’s people and of their name that would keep standing, as Isaiah 66:22 declares.',
+      scriptures: ['Revelation 7:1-8', 'Revelation 14:1', 'Isaiah 66:22']
+    },
+    {
+      id: 'ip2-ch28-offspring-crowd', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Who are the “offspring of you people” mentioned at Isaiah 66:22?',
+      options: [
+        'The Jews after the flesh, who will be restored to their land in our day.',
+        'The faithful men of old, who will be raised from the dead as princes over the earth.',
+        'The angels of God, who will serve as overseers in the coming new world.',
+        'The hundred and forty-four thousand, who will rule with Christ in heaven.',
+        'The great crowd, who have the hope of everlasting life here upon the earth.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that in the initial fulfillment of Isaiah 66:22, Jews who returned from Babylonian captivity would begin raising children, so that the restored Jewish remnant, “the new earth,” under the new Jewish administration, “the new heavens,” would become firmly established. However, the prophecy has had a most remarkable fulfillment in our day: “the offspring” that the nation of spiritual brothers produces are the “great crowd,” who have the hope of everlasting life on earth, as Revelation 7:9-14 and Revelation 22:17 describe, and as Psalm 37:11, 29 promises.',
+      scriptures: ['Isaiah 66:22', 'Revelation 7:9-14', 'Revelation 22:17', 'Psalm 37:11, 29']
+    },
+    {
+      id: 'ip2-ch28-new-heavens-stand', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What assures us that the “new heavens” and “new earth” will keep standing?',
+      options: [
+        'The prophets have promised that they will last for a thousand years exactly.',
+        'Jehovah says they are standing before him, and so will the offspring and name.',
+        'The nations have agreed to protect them in a covenant that will never be broken.',
+        'The kings of the earth will defend them against every enemy that arises.',
+        'The great crowd will rebuild them after the destruction of this system.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Isaiah’s prophecy continues: “Just as the new heavens and the new earth that I am making are standing before me, so the offspring of you people and the name of you people will keep standing,” as Isaiah 66:22 records. In the initial fulfillment, the restored Jewish remnant, “the new earth,” under the new Jewish administration, “the new heavens,” became firmly established, and the prophecy has had a most remarkable fulfillment in our day among the anointed and the great crowd.',
+      scriptures: ['Isaiah 66:22']
+    },
+    {
+      id: 'ip2-ch28-new-moon-sabbath', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What does “from new moon to new moon and from sabbath to sabbath” mean?',
+      options: [
+        'Whenever the priests announced a new moon by blowing on the trumpets of the temple.',
+        'When the moon is new and the harvest is gathered in before Jehovah, the Lord.',
+        'On the seventh day only, as the Law of Moses had commanded the people of Israel.',
+        'Regularly, every week of every month, all flesh will come to bow down to Jehovah.',
+        'Only at the annual festivals, when all the tribes gathered in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that the words of Isaiah 66:23 are being fulfilled today: “From new moon to new moon and from sabbath to sabbath”—that is, regularly, every week of every month—anointed Christians and their companions, the great crowd, come together to worship Jehovah by attending Christian meetings and engaging in the public ministry. Revelation 7:15 describes them as rendering him sacred service day and night in his temple, and they look forward to the time when all flesh will serve Jehovah in this way for all eternity.',
+      scriptures: ['Isaiah 66:23', 'Revelation 7:15']
+    },
+    {
+      id: 'ip2-ch28-gehenna', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What was Gehenna, and what does it symbolize?',
+      options: [
+        'A place of eternal torment where the wicked suffer for ever and ever without end.',
+        'A furnace of fire in the temple courts where the offerings were burned.',
+        'A place of refuse and carcasses near Jerusalem, symbolizing final destruction.',
+        'A valley where the Jews offered their children to Molech in the fire of the high place.',
+        'A prison in Jerusalem where the enemies of the king were kept in chains.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II quotes the Jewish scholar David Kimhi, who wrote that Gehenna is a place adjoining Jerusalem, a loathsome place where they throw unclean things and carcasses, with a continual fire to burn the unclean things and the bones of the carcasses. If Gehenna was used for the disposal of refuse and carcasses of those deemed unworthy of burial, fire would be a suitable means of eliminating such refuse, and what the fire did not consume the maggots would. It is a fitting picture of the final end of all of God’s enemies, as Isaiah 66:24 describes, and a footnote notes that since dead carcasses, not live people, are consumed there, Gehenna is not symbolic of eternal torment.',
+      scriptures: ['Isaiah 66:24']
+    },
+    {
+      id: 'ip2-ch28-jesus-gehenna', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'What did Jesus likely have in mind when he spoke of being pitched into Gehenna?',
+      options: [
+        'The destruction of Sodom and Gomorrah by fire from the heavens above them.',
+        'The burning of the city of Babylon at the hands of the Medes and Persians.',
+        'The flood in the days of Noah, which destroyed all flesh on the earth.',
+        'The words of Isaiah about carcasses, undying worms, and unquenched fire.',
+        'The plagues that fell on Egypt before Israel was led out of captivity.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jesus Christ likely had Isaiah 66:24 in mind when he encouraged his disciples to simplify their lives and put Kingdom interests first. He said: “If your eye makes you stumble, throw it away; it is finer for you to enter one-eyed into the kingdom of God than with two eyes to be pitched into Gehenna, where their maggot does not die and the fire is not put out,” as Mark 9:47, 48 records and as Matthew 5:29, 30 and Matthew 6:33 also show.',
+      scriptures: ['Isaiah 66:24', 'Mark 9:47, 48', 'Matthew 5:29, 30', 'Matthew 6:33']
+    },
+    {
+      id: 'ip2-ch28-heartening-end', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Why does Isaiah’s prophecy end on a heartening note for God’s friends?',
+      options: [
+        'It explains that the wicked will be given a chance to repent in the end.',
+        'It promises that the temple will be rebuilt and the city made beautiful once more.',
+        'It reveals that the faithful will be taken to heaven at the end of time.',
+        'It assures them that their enemies will be destroyed and never rise again.',
+        'It shows that the nations will bring their wealth into the city of God.'
+      ],
+      answer: 3,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that God’s avowed enemies would undoubtedly think that Isaiah’s prophecy concludes on a gruesome note with its reference to corpses, fire, and worms that Isaiah 66:24 describes, but to God’s friends the description of the everlasting destruction of the wicked is most heartening. Jehovah’s people need this assurance that their enemies will never again have the upper hand, and that those who have caused God’s worshipers so much affliction will be everlastingly destroyed, so that “distress will not rise up a second time,” as Nahum 1:9 promises.',
+      scriptures: ['Isaiah 66:24', 'Nahum 1:9']
+    },
+    {
+      id: 'ip2-ch28-message-today', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'How is the book of Isaiah more than dead history?',
+      options: [
+        'It foretells the history of the nations that surrounded ancient Israel.',
+        'It lists the names of the men who rebuilt the walls of Jerusalem in 537.',
+        'It preserves the songs that were sung in the temple at the annual feasts.',
+        'It records the laws that Israel was to keep after the return from Babylon.',
+        'It has a message for us today, for our times resemble the days of Isaiah.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that as we conclude our study of the book of Isaiah, we appreciate that this Bible book is not dead history but has a message for us today. When we reflect on the dark times in which Isaiah lived, we can see the similarities between that period and our day: political unrest, religious hypocrisy, judicial corruption, and oppression of the faithful and the poor characterized Isaiah’s time, and it characterizes ours. Faithful Jews in the sixth century B.C.E. must have been grateful for Isaiah’s prophecy, and we today are comforted as we study it, knowing that the light means everlasting life for all who accept it, as Acts 10:34, 35 shows.',
+      scriptures: ['Acts 10:34, 35']
+    },
+    {
+      id: 'ip2-ch28-living-walk-in-light', topic: 'living', src: 'ip-2-ch28',
+      stem: 'What does it mean in practice to keep walking in the light of God’s Word?',
+      options: [
+        'Reading the Bible daily, meditating on it, and cherishing its message always.',
+        'Copying the words of the prophets into a notebook at least once a year.',
+        'Asking the elders to explain the harder passages to us when they visit.',
+        'Buying a copy of the Bible for every member of the household to keep and read.',
+        'Attending only the meetings where the Bible is read aloud to the people.'
+      ],
+      answer: 0,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II closes by urging us to keep on walking in the light of God’s Word, reading it daily, meditating upon it, and cherishing its message, as Psalm 119:105 also directs. This will be to our own eternal blessing and to the praise of Jehovah’s holy name. The book notes that Jehovah, through Isaiah, has provided light for all mankind, and that spiritual light means nothing less than everlasting life for all who wholeheartedly accept it, regardless of their national origin or ethnic background.',
+      scriptures: ['Psalm 119:105']
+    },
+    {
+      id: 'ip2-ch28-living-meetings-path', topic: 'living', src: 'ip-2-ch28',
+      stem: 'How do Christian meetings help us to remain in the light?',
+      options: [
+        'They make us feel good and forget the troubles that we face in the world.',
+        'They encourage us to remain on “the path of the righteous ones” every day.',
+        'They provide a place where the faithful can rest from the work of preaching.',
+        'They show that we belong to the congregation and are counted as members.',
+        'They replace the need to read the Bible for ourselves during the week.'
+      ],
+      answer: 1,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Christian meetings provide opportunities for us to encourage one another to remain on “the path of the righteous ones,” as Proverbs 4:18 describes that path and Hebrews 10:23-25 urges us not to forsake gathering together. The strength that we derive from diligent Bible study and wholesome Christian association helps us to avoid being swallowed up in the darkness of these “last days,” which will culminate in the great “day of Jehovah’s anger,” as 2 Timothy 3:1 and Zephaniah 2:3 warn.',
+      scriptures: ['Proverbs 4:18', 'Hebrews 10:23-25', '2 Timothy 3:1', 'Zephaniah 2:3']
+    },
+    {
+      id: 'ip2-ch28-living-share-light', topic: 'living', src: 'ip-2-ch28',
+      stem: 'What good news did Jehovah declare right after foretelling Jerusalem’s fall?',
+      options: [
+        'That the temple would never be rebuilt, but true worship would continue by rivers.',
+        'That the nations would forget his name and worship the gods of their own lands.',
+        'That the city of Jerusalem would be destroyed and never be inhabited again.',
+        'That his people would remain in Babylon until the end of seventy generations.',
+        'That he would always have witnesses on earth who would tell about his glory.'
+      ],
+      answer: 4,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that Jerusalem’s destruction in 607 B.C.E. did not mean that Jehovah would no longer have witnesses on earth. He promised: “I will set among them a sign, and I will send some of those who are escaped to the nations, to Tarshish, Pul, and Lud, those drawing the bow, Tubal and Javan, the faraway islands, who have not heard a report about me or seen my glory; and they will for certain tell about my glory among the nations,” as Isaiah 66:19 records. Outstanding integrity-keepers such as Daniel would keep serving Jehovah, and after 70 years a faithful remnant would return to restore pure worship.',
+      scriptures: ['Isaiah 66:19']
+    },
+    {
+      id: 'ip2-ch28-living-avoid-darkness', topic: 'living', src: 'ip-2-ch28',
+      stem: 'What should a Christian do so as not to be swallowed up by spiritual darkness?',
+      options: [
+        'Rely on the wise men of the world to explain the meaning of the prophecy.',
+        'Wait for the great day of Jehovah to settle every question that arises.',
+        'Study the Bible diligently and enjoy wholesome Christian association often.',
+        'Avoid all contact with the world, including work and family relationships.',
+        'Follow the traditions of the religion in which you were brought up as a child.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II says that during these dark times we cannot afford to ignore the spiritual light that Jehovah makes available. The strength that we derive from diligent Bible study and wholesome Christian association helps us to avoid being swallowed up in the darkness of these “last days,” which will culminate in the great “day of Jehovah’s anger,” as 2 Timothy 3:1 and Zephaniah 2:3 show. We should look to God’s Word to light up our roadway and keep on the path of the righteous ones, as Psalm 119:105 and Proverbs 4:18 direct.',
+      scriptures: ['Psalm 119:105', 'Proverbs 4:18', '2 Timothy 3:1', 'Zephaniah 2:3']
+    },
+    {
+      id: 'ip2-ch28-bible-brown', topic: 'bible', src: 'ip-2-ch28',
+      stem: 'Which brother set out in 1923 to preach the Kingdom message in West Africa?',
+      options: [
+        'George Young, who traveled on to Brazil, Costa Rica, Panama and Venezuela.',
+        'David Kimhi, who wrote about the valley of Gehenna in his commentaries.',
+        'William R. Brown, often called Bible Brown, who labored for years in West Africa.',
+        'Juan Muñiz, who left the United States for Spain and then journeyed on to Argentina.',
+        'Edwin Skinner, who sailed from England to India and labored there for years.'
+      ],
+      answer: 2,
+      why: 'Isaiah’s Prophecy—Light for All Mankind II relates in a box that from 1923 on, the light of truth shone on honesthearted ones in West Africa when missionary William R. Brown, often called Bible Brown, set out to preach the Kingdom message in such places as Sierra Leone, Ghana, Liberia, The Gambia, and Nigeria. The box that Isaiah 66:19 points forward to also notes that in 1920 Juan Muñiz left the United States for Spain and then journeyed on to Argentina, that George Young went to Brazil and on to Costa Rica, Panama, and Venezuela, and that Edwin Skinner sailed from England to India, where he labored for many years in the harvest work.',
+      scriptures: ['Isaiah 66:19']
     }
   ];
 
