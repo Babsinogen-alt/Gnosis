@@ -2767,6 +2767,16 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Seraphs” (it-1)', title: 'Seraphs',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Seraphs/',
       summary: 'Seraphs are spirit creatures stationed about Jehovah’s throne in the heavens, and the Hebrew sera·phimʹ means “burning ones.” Isaiah saw them standing above the throne, each with six wings, and heard them call to one another, “Holy, holy, holy is Jehovah of armies.” They are angels of very high rank, and one of them touched Isaiah’s lips with a glowing coal from the altar to cleanse away his sin. Their winged form is symbolic, representing abilities and functions rather than the actual appearance of spirit creatures.'
+    },
+    'it-messiah': {
+      pub: 'it', ref: '“Messiah” (it-2)', title: 'Messiah',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Messiah/',
+      summary: 'Messiah comes from the Hebrew ma·shachʹ, meaning “anoint,” and so means “anointed one”; its Greek equivalent is Khri·stosʹ, or Christ. In the Hebrew Scriptures many men were called anointed ones, including David, Saul, Solomon, the high priest and even Cyrus, but Daniel 9:25, 26 applies the word exclusively to the coming One. The Jews of the first century expected a king of David’s line born in Bethlehem, a prophet like Moses who would perform signs, yet they did not grasp that the Messiah had to suffer and die. Because the prophecies described two widely separated appearances, they tried to make him an earthly king and stumbled over him.'
+    },
+    'it-transfiguration': {
+      pub: 'it', ref: '“Transfiguration” (it-2)', title: 'Transfiguration',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Transfiguration/',
+      summary: 'The transfiguration was a miraculous event witnessed by Peter, James and John on a lofty mountain, probably a spur of Mount Hermon near Caesarea Philippi, when Jesus’ face shone as the sun and his garments became brilliant as the light. Moses and Elijah appeared in glory and spoke of his departure at Jerusalem, and a cloud formed, from which Jehovah’s voice said, The voice said: “This is my Son, the one that has been chosen. Listen to him.” Jesus called it a vision, not a dream, and told the three to tell no one until he was raised from the dead. Peter later cited it as confirmation of the prophetic word.'
     }
   };
 
@@ -50080,6 +50090,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Insight on the Scriptures says the description of the seraphs as having feet, wings, and so forth must be understood to be symbolic, their likeness to the form of earthly creatures being only representative of abilities they have or of functions they perform, just as God often speaks symbolically of himself as having eyes and ears. 1 John 3:2 adds that it has not yet been made manifest what we shall be.',
       scriptures: ['1 John 3:2']
+    },
+    {
+      id: 'it-mes-word', topic: 'jesus', src: 'it-messiah',
+      stem: 'What does the title Messiah mean, and what is its Greek equivalent?',
+      options: [
+        'Ruler one, from a Hebrew verb meaning “rule”; in Greek, the Sovereign.',
+        'Chosen one, from a Hebrew verb meaning “choose”; in Greek, the Beloved.',
+        'Holy one, from a Hebrew verb meaning “set apart”; in Greek, the Sanctified one indeed.',
+        'Teacher one, from a Hebrew verb meaning “teach”; in Greek, the Instructor.',
+        'Anointed one, from a Hebrew verb meaning “smear” or “anoint”; in Greek, Christ.'
+      ],
+      answer: 4,
+      why: 'Messiah comes from the Hebrew root verb ma·shachʹ, meaning “smear,” and so “anoint,” as Exodus 29:2, 7 shows, and ma·shiʹach therefore means “anointed” or “anointed one.” The Greek equivalent is Khri·stosʹ, or Christ, and John 1:41 explains the transliterated form Mes·siʹas as meaning “when translated, Christ.”',
+      scriptures: ['Exodus 29:2, 7', 'John 1:41']
+    },
+    {
+      id: 'it-mes-men', topic: 'jesus', src: 'it-messiah',
+      stem: 'To whom was the Hebrew word ma·shiʹach applied besides the promised Messiah?',
+      options: [
+        'To the judges of Israel, who were anointed whenever they took their seat in court.',
+        'Only to prophets, since they alone spoke in the name of Jehovah to the people.',
+        'To every firstborn son of Israel, who was reckoned holy from the day of his birth.',
+        'To kings such as David, Saul and Solomon, to the high priest, and to the patriarchs.',
+        'Only to the high priest, since anointing with oil belonged to the sanctuary service alone.'
+      ],
+      answer: 3,
+      why: 'David was officially appointed king by being anointed with oil and is spoken of as “anointed one,” as 2 Samuel 19:21 and Psalm 18:50 show, and Saul and Solomon are likewise termed “the anointed of Jehovah,” at 1 Samuel 2:10 and 2 Chronicles 6:42. The word is applied also to the high priest, at Leviticus 4:3, and to the patriarchs Abraham, Isaac and Jacob, at 1 Chronicles 16:16, 22.',
+      scriptures: ['2 Samuel 19:21', 'Psalm 18:50', 'Leviticus 4:3', '1 Chronicles 16:16, 22']
+    },
+    {
+      id: 'it-mes-cyrus', topic: 'jesus', src: 'it-messiah',
+      stem: 'Why is the Persian king Cyrus called Jehovah’s “anointed one”?',
+      options: [
+        'Because he was a descendant of David and therefore heir to the throne of Judah.',
+        'Because he converted to the worship of Jehovah after the fall of Babylon in 539.',
+        'Because he was anointed with holy oil by the high priest in the temple at Jerusalem.',
+        'Because God appointed him for a certain assignment, though he was not an Israelite.',
+        'Because he rebuilt the temple with his own money and restored its golden vessels.'
+      ],
+      answer: 3,
+      why: 'Persian King Cyrus is termed “anointed one” in that he was appointed by God for a certain assignment, as Isaiah 45:1 shows, where Jehovah calls him “my anointed one, Cyrus, whose right hand I have taken hold of.” He was not an Israelite and was never anointed with oil, but he was commissioned to overthrow Babylon and release the Jewish exiles, as Isaiah 44:28 foretold.',
+      scriptures: ['Isaiah 45:1', 'Isaiah 44:28']
+    },
+    {
+      id: 'it-mes-john', topic: 'jesus', src: 'it-messiah',
+      stem: 'Where does the Greek text itself use the transliterated form Mes·siʹas?',
+      options: [
+        'At John 1:41, where Andrew tells Simon that they have found the Mes·siʹas at last.',
+        'At Matthew 2:4, where Herod asks the chief priests where the Christ is born.',
+        'At Revelation 12:10, where the kingdom of God and the authority of Christ come at last.',
+        'At Romans 5:8, where Paul says that Christ died for us while we were sinners.',
+        'At Mark 13:21, where false christs and false prophets arise to mislead people.'
+      ],
+      answer: 0,
+      why: 'In the Christian Greek Scriptures the transliterated form Mes·siʹas occurs in the Greek text at John 1:41, with the explanation, “which means, when translated, Christ,” where Andrew tells his brother Simon that they have found the Messiah. John 4:25 also records the Samaritan woman’s words, “I know that Mes·siʹas is coming,” showing how familiar the title was.',
+      scriptures: ['John 1:41', 'John 4:25']
+    },
+    {
+      id: 'it-mes-daniel', topic: 'jesus', src: 'it-messiah',
+      stem: 'Which Hebrew Scripture text applies the word ma·shiʹach exclusively to the coming Messiah?',
+      options: [
+        'Micah 5:2, where Bethlehem is named as the place from which the ruler would come.',
+        'Genesis 49:10, where the scepter is said not to depart from the tribe of Judah.',
+        'Isaiah 45:1, where Jehovah speaks of Cyrus as the one whose right hand he has taken.',
+        'Psalm 2:2, where the rulers of the earth take their stand against Jehovah’s anointed one.',
+        'Daniel 9:25, 26, where the appearing and the cutting off of the Messiah are foretold.'
+      ],
+      answer: 4,
+      why: 'At Daniel 9:25, 26 the word ma·shiʹach applies exclusively to the coming Messiah, for the prophecy speaks of the appearing of the Messiah and of his being cut off, which no earlier anointed king or priest fulfilled. Many other texts of the Hebrew Scriptures also point to that coming One, even if not exclusively so, as Psalm 2:2 shows when it is applied to Jesus at Acts 4:25-27.',
+      scriptures: ['Daniel 9:25, 26', 'Psalm 2:2', 'Acts 4:25-27']
+    },
+    {
+      id: 'it-mes-psalm2', topic: 'jesus', src: 'it-messiah',
+      stem: 'How was Psalm 2:2, about the rulers against Jehovah’s anointed, understood?',
+      options: [
+        'It applied only to Solomon, whose reign brought peace to the whole land of Israel and Judah.',
+        'It applied only to the high priest, who was anointed to serve in the Most Holy.',
+        'It was never applied to any man, being purely a prophecy of the distant future.',
+        'It applied to Cyrus, who was anointed to overthrow Babylon and free the exiles.',
+        'It first applied to David, and a second application to Jesus is established at Acts 4.'
+      ],
+      answer: 4,
+      why: 'Psalm 2:2 evidently had first application at the time when Philistine kings tried to unseat anointed King David, but a second application to the foretold Messiah is established by Acts 4:25-27, where the text is applied to Jesus Christ. Many of the men called “anointed” in various ways prefigured Jesus and the work he would do, among them David and the high priest of Israel.',
+      scriptures: ['Psalm 2:2', 'Acts 4:25-27']
+    },
+    {
+      id: 'it-mes-moses', topic: 'jesus', src: 'it-messiah',
+      stem: 'Which ancient servant of God is spoken of as “Christ,” or anointed one, in Hebrews?',
+      options: [
+        'Joshua, who led Israel across the Jordan and into the land of promise.',
+        'Moses, who chose to be ill-treated with God’s people rather than enjoy sin’s pleasure.',
+        'Aaron, who was anointed with oil and served as the first high priest of Israel.',
+        'Samuel, who anointed both Saul and David and judged Israel in the days of the judges of old.',
+        'Elijah, who called down fire from heaven on Mount Carmel before all the people.'
+      ],
+      answer: 1,
+      why: 'Moses is spoken of as “Christ” at Hebrews 11:23-26, where he is said to have esteemed the reproach of the Christ as greater riches than the treasures of Egypt. Insight on the Scriptures lists Moses among those who prefigured, or pictured, Jesus Christ and the work he would do, along with David and the high priest of Israel.',
+      scriptures: ['Hebrews 11:23-26']
+    },
+    {
+      id: 'it-mes-others', topic: 'jesus', src: 'it-messiah',
+      stem: 'How many Hebrew Scripture passages did the ancient synagogue treat as Messianic?',
+      options: [
+        'Only the twelve passages that are quoted in the Christian Greek Scriptures.',
+        'Exactly seventy weeks of years, which the rabbis divided among the prophets.',
+        'One hundred and forty-four, the number sealed from the tribes in Revelation.',
+        'Edersheim located 456 passages, with 558 references in the oldest rabbinic writings.',
+        'Thirty-nine, the number of the books that the Jews counted in their Hebrew Scriptures.'
+      ],
+      answer: 3,
+      why: 'Alfred Edersheim located 456 passages to which the “ancient Synagogue referred as Messianic,” and there were 558 references in the most ancient rabbinic writings supporting such applications, as recorded in The Life and Times of Jesus the Messiah. As an example, Genesis 49:10 prophesied that the ruling scepter would belong to Judah and that Shiloh would come through that line.',
+      scriptures: ['Genesis 49:10']
+    },
+    {
+      id: 'it-mes-shiloh', topic: 'jesus', src: 'it-messiah',
+      stem: 'How did the ancient Jewish Targums understand the name “Shiloh” at Genesis 49:10?',
+      options: [
+        'As a name of the Messiah, through whom the scepter would belong to the tribe of Judah.',
+        'As a reference to the city of Shiloh, which was destroyed by the Philistines.',
+        'As a reference to King Solomon, in whose reign the temple was built at Jerusalem.',
+        'As a place in Ephraim where the tabernacle stood for many generations after Joshua died.',
+        'As a title of the high priest, who alone could wear the breastpiece of judgment.'
+      ],
+      answer: 0,
+      why: 'Genesis 49:10 prophesied that the ruling scepter would belong to the tribe of Judah and that Shiloh would come through that line, and the Targum of Onkelos, the Jerusalem Targums and the Midrash all recognize the expression “Shiloh” as applying to the Messiah. Such prophecies combined to form one grand picture that would help true worshipers to identify him when he appeared.',
+      scriptures: ['Genesis 49:10']
+    },
+    {
+      id: 'it-mes-david', topic: 'jesus', src: 'it-messiah',
+      stem: 'What did the Jews of the first century believe about the Messiah’s ancestry?',
+      options: [
+        'That he would be a priest of the line of Aaron, serving in a rebuilt temple at Jerusalem.',
+        'That he would be a judge like Samson, delivering Israel from the Romans.',
+        'That he would be an angel, since no man could rule over the whole earth.',
+        'That he would be a king of the line of David, as the Pharisees readily agreed.',
+        'That he would be a prophet like Elijah, coming down from heaven in fire.'
+      ],
+      answer: 3,
+      why: 'It was commonly accepted among the Jews that the Messiah would be a king of the line of David, and when the astrologers asked about “the one born king of the Jews,” Herod the Great knew that they were asking about “the Christ,” as Matthew 2:2-4 records. Jesus questioned the Pharisees about whose descendant the Christ would be, and though they did not believe in him, they knew he would be David’s son, at Matthew 22:41-45.',
+      scriptures: ['Matthew 2:2-4', 'Matthew 22:41-45']
+    },
+    {
+      id: 'it-mes-bethlehem', topic: 'jesus', src: 'it-messiah',
+      stem: 'When Herod asked where the Messiah was to be born, what answer did the chief priests give?',
+      options: [
+        'In Nazareth of Galilee, where the family of David had settled after the exile.',
+        'In Jerusalem, the city that Jehovah had chosen out of all the tribes of Israel.',
+        'In Bethlehem of Judea, quoting the prophecy of Micah about the ruler in Israel.',
+        'In Egypt, since the prophets had foretold that God would call his son from there.',
+        'In Bethlehem of Zebulun, a village in the north near the Sea of Galilee.'
+      ],
+      answer: 2,
+      why: 'Micah 5:2, 4 had indicated that out of Bethlehem would come one to be “ruler in Israel,” and when Herod the Great asked the chief priests and scribes where the Messiah was to be born, they answered, “In Bethlehem of Judea,” quoting that prophecy, as Matthew 2:3-6 records. Even some of the common people knew this, according to John 7:41, 42.',
+      scriptures: ['Micah 5:2, 4', 'Matthew 2:3-6', 'John 7:41, 42']
+    },
+    {
+      id: 'it-mes-prophet', topic: 'jesus', src: 'it-messiah',
+      stem: 'Which prophecy led the Jews to expect a great prophet as part of the Messianic hope?',
+      options: [
+        'Isaiah 7:14, where a maiden was to give birth to a son called Immanuel.',
+        'Deuteronomy 18:18, where God promised a prophet like Moses, whom the people must hear.',
+        'Joel 2:28, where God promised to pour out his spirit on all sorts of flesh and people everywhere.',
+        'Deuteronomy 28:15, where God warned of curses for disobedience to the Law.',
+        'Malachi 4:5, where Elijah the prophet was to be sent before the great day.'
+      ],
+      answer: 1,
+      why: 'Through Moses, God had foretold the coming of a great prophet, at Deuteronomy 18:18, and in Jesus’ day the Jews were waiting for this one, as John 6:14 shows. The way Peter used Moses’ words at Acts 3:22, 23 indicates that he knew they would be accepted as Messianic even by religious opposers, and the Samaritan woman also thought the Messiah would be a prophet, at John 4:19, 25.',
+      scriptures: ['Deuteronomy 18:18', 'John 6:14', 'Acts 3:22, 23', 'John 4:19, 25']
+    },
+    {
+      id: 'it-mes-variety', topic: 'jesus', src: 'it-messiah',
+      stem: 'What shows that first-century Jews did not all hold the same views about the Messiah?',
+      options: [
+        'None of them expected him to come at all, since the prophets had long been silent.',
+        'All of them expected him to appear in the same year and at the same place.',
+        'They believed that he had already come in the days of Ezra and had been rejected.',
+        'They agreed that he would be a priest, and disputed only which family he came from in Israel.',
+        'Some believed the Prophet to be someone separate from the Christ, while others did not.'
+      ],
+      answer: 4,
+      why: 'Though knowledge about the coming Messiah was common among the Jews, not all persons had the same understanding, for some believed the Prophet to be separate from the Christ, as John 1:20, 21 and John 7:40, 41 show. Certain prophecies about the Messiah were not understood even by Jesus’ disciples, particularly those dealing with his rejection, suffering, death and resurrection, according to Isaiah 53:3 and Luke 24:21.',
+      scriptures: ['John 1:20, 21', 'John 7:40, 41', 'Isaiah 53:3', 'Luke 24:21']
+    },
+    {
+      id: 'it-mes-suffering', topic: 'jesus', src: 'it-messiah',
+      stem: 'Which prophecies about the Messiah were hardest for his disciples to understand?',
+      options: [
+        'Those dealing with the destruction of Jerusalem and the end of the Jewish system.',
+        'Those dealing with his birth in Bethlehem and his descent from the house of David his father.',
+        'Those dealing with his rejection, suffering, death and resurrection, which they resisted.',
+        'Those dealing with the calling of the Gentiles into the congregation of God.',
+        'Those dealing with the signs and miracles that he would perform among the people.'
+      ],
+      answer: 2,
+      why: 'Certain prophecies about the Messiah were not understood, even by Jesus’ disciples, and this was particularly true of those dealing with his rejection, suffering, death and resurrection, as Isaiah 53:3, 5, 12 and Psalm 16:10 show. Matthew 16:21-23 records Peter’s protest when Jesus spoke of his death, and John 12:34 shows the crowd’s puzzlement over the Son of man being lifted up.',
+      scriptures: ['Isaiah 53:3, 5, 12', 'Psalm 16:10', 'Matthew 16:21-23', 'John 12:34']
+    },
+    {
+      id: 'it-mes-preaching', topic: 'jesus', src: 'it-messiah',
+      stem: 'Why did the early Christians stress that the Messiah had to suffer and die?',
+      options: [
+        'Because the apostles wished to distinguish themselves from the followers of John.',
+        'Because most Jews did not accept that teaching, so it had to be proved from Scripture.',
+        'Because the suffering of the Messiah was a new doctrine that no prophet had foretold at all.',
+        'Because the congregation at Jerusalem had begun to doubt that Jesus had died at all.',
+        'Because the Roman authorities had forbidden any mention of the resurrection.'
+      ],
+      answer: 1,
+      why: 'Since the fact that the Messiah had to suffer and die was not recognized by most Jews, this point was stressed by early Christians when preaching to Jews, as Acts 3:18, Acts 17:1-3 and Acts 26:21-23 show. Once those things had taken place and the prophecies had been explained, the disciples and even ones who were not yet disciples began to appreciate the prophetic nature of those texts, according to Luke 24:45, 46.',
+      scriptures: ['Acts 3:18', 'Acts 17:1-3', 'Acts 26:21-23', 'Luke 24:45, 46']
+    },
+    {
+      id: 'it-mes-roles', topic: 'jesus', src: 'it-messiah',
+      stem: 'Why did the Jews fail to recognise the Messiah when he came?',
+      options: [
+        'They expected him to be a priest, and Jesus came from the tribe of Judah.',
+        'They did not see that the prophecies described two appearances far apart in time.',
+        'They were forbidden by the Law to read the writings of the prophets for themselves.',
+        'They had no prophecies at all about the time or the place of the Messiah’s birth on earth.',
+        'They believed the Messiah would be born among the Gentiles and rule from Rome.'
+      ],
+      answer: 1,
+      why: 'The prophecies showed the Messiah in two different roles: one “humble, and riding upon an ass,” at Zechariah 9:9, and the other “with the clouds of the heavens” to annihilate opposers, at Daniel 7:13. The Jews failed to appreciate that these related to two distinct appearances occurring at widely separated times, and so they tried to make him an earthly king, as John 6:15 shows, and rejected him when he would not meet their expectations.',
+      scriptures: ['Zechariah 9:9', 'Daniel 7:13', 'John 6:15']
+    },
+    {
+      id: 'it-mes-john-q', topic: 'jesus', src: 'it-messiah',
+      stem: 'What did John the Baptizer mean when he asked, “Are we to expect a different one?”',
+      options: [
+        'He was asking whether the Messiah would rule from Jerusalem or from the heavens.',
+        'He wanted to know whether the Gentiles would be included in the coming kingdom.',
+        'He may have meant, “Are we to expect yet another who will fulfil all the hopes of the Jews?”',
+        'He wished to know whether the Messiah would come before or after the resurrection.',
+        'He doubted that Jesus was the Messiah, because he had never seen the spirit descend upon him at his baptism.'
+      ],
+      answer: 2,
+      why: 'John knew Jesus to be the Messiah and the Son of God, having seen him anointed with holy spirit and having heard God’s voice of approval, so he did not lack faith, as Matthew 11:11 shows. His question may have meant, “Are we to expect yet another one who will fulfil all the hopes of the Jews?” and Christ in reply pointed to the works he was doing, as Matthew 11:3 and Luke 7:18-23 record.',
+      scriptures: ['Matthew 11:11', 'Matthew 11:3', 'Luke 7:18-23']
+    },
+    {
+      id: 'it-mes-expectation', topic: 'jesus', src: 'it-messiah',
+      stem: 'What were the Jews of Jesus’ day anxiously waiting for, according to Luke?',
+      options: [
+        'The end of the seventy weeks of years that the prophet Daniel had foretold.',
+        'Israel’s consolation and Jerusalem’s deliverance from the Roman yoke and its armies.',
+        'The rebuilding of the temple that Nebuchadnezzar had destroyed in 607 B.C.E. at Jerusalem.',
+        'The coming of Elijah in person to anoint the Messiah at the river Jordan.',
+        'The return of the ten tribes that Assyria had carried away into captivity.'
+      ],
+      answer: 1,
+      why: 'Luke’s account shows that many Jews were anxiously expecting the Messiah at that time, for Simeon and other Jews were “waiting for Israel’s consolation” and “Jerusalem’s deliverance” when the babe Jesus was brought to the temple, as Luke 2:25, 38 records. During the ministry of John the Baptizer the people “were in expectation” about the Christ, according to Luke 3:15.',
+      scriptures: ['Luke 2:25, 38', 'Luke 3:15']
+    },
+    {
+      id: 'it-tr-witnesses', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'Which three apostles witnessed the transfiguration of Jesus?',
+      options: [
+        'Matthew, Mark and Luke, who later wrote the accounts of the event for us.',
+        'James, John and Judas, who were sent ahead to prepare a place for the Passover.',
+        'Peter, Thomas and Nathanael, who were together at the Sea of Tiberias.',
+        'Peter, James and John, who accompanied him up a lofty mountain to pray there.',
+        'Peter, Andrew and Philip, who were the first to follow him from Bethsaida.'
+      ],
+      answer: 3,
+      why: 'The transfiguration was a miraculous event witnessed by Peter, James and John, in which Jesus’ “face shone as the sun, and his outer garments became brilliant as the light,” as Matthew 17:1-9 and Mark 9:2-10 record. Luke 9:28-36 adds that it took place while Jesus was praying, and that the apostles were weighed down with sleep when they saw his glory.',
+      scriptures: ['Matthew 17:1-9', 'Mark 9:2-10', 'Luke 9:28-36']
+    },
+    {
+      id: 'it-tr-appearance', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'How did Jesus’ appearance change during the transfiguration?',
+      options: [
+        'His garments turned the colour of blood, and his face was hidden in a cloud.',
+        'He became invisible to the three, and only his voice remained on the mountain for a while.',
+        'His face shone as the sun, and his outer garments became brilliant as the light.',
+        'He grew taller than the mountain, and his voice was heard in every village.',
+        'His face became pale as linen, and his garments clung to him like wet cloth.'
+      ],
+      answer: 2,
+      why: 'Matthew records that Jesus’ “face shone as the sun, and his outer garments became brilliant as the light,” at Matthew 17:2, and Mark says that his outer garments became “far whiter than any clothes cleaner on earth could whiten them,” at Mark 9:3. Luke states that “the appearance of his face became different,” according to Luke 9:29.',
+      scriptures: ['Matthew 17:2', 'Mark 9:3', 'Luke 9:29']
+    },
+    {
+      id: 'it-tr-when', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'When did the transfiguration take place in relation to Jesus’ ministry?',
+      options: [
+        'Forty days after his resurrection, on the mountain where he gave the Great Commission.',
+        'Immediately after his baptism, while he was still in the wilderness beyond the Jordan.',
+        'On the night of his arrest, while he was praying in the garden of Gethsemane.',
+        'During the festival of Tabernacles, in the presence of a great crowd in the temple.',
+        'On a mountain sometime after Passover of 32 C.E., before his final trip to Jerusalem.'
+      ],
+      answer: 4,
+      why: 'The transfiguration occurred on a mountain sometime after Passover of 32 C.E., quite a while before Jesus’ final trip to Jerusalem, as the sequence of the Gospels shows. Just before it, Jesus and his disciples were in the region of Caesarea Philippi, according to Mark 8:27, and it came about six days after his promise that some would not taste death until they saw the kingdom come in power, at Matthew 17:1.',
+      scriptures: ['Mark 8:27', 'Matthew 17:1']
+    },
+    {
+      id: 'it-tr-where', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'Which mountain is the probable site of the transfiguration, and why?',
+      options: [
+        'Mount Hermon, only about 25 km from Caesarea Philippi and lofty enough for the account.',
+        'Mount Carmel, where Elijah called down fire from heaven before the four hundred and fifty prophets of Baal.',
+        'The Mount of Olives, just outside Jerusalem, where Jesus often spent the night.',
+        'Mount Tabor, which tradition has favoured since about the fourth century C.E.',
+        'Mount Sinai, where Moses received the Law in the midst of fire and cloud.'
+      ],
+      answer: 0,
+      why: 'Mount Tabor has been viewed as the traditional site from about the fourth century C.E., but lying about 70 km south-southwest of Caesarea Philippi, it seems an improbable location. Mount Hermon, on the other hand, is only about 25 km northeast of Caesarea Philippi and rises to 2,814 m, and so the transfiguration may have taken place on some spur of it, as Mark 9:2 and Matthew 17:1 suggest, though the Bible leaves the exact location uncertain.',
+      scriptures: ['Mark 9:2', 'Matthew 17:1']
+    },
+    {
+      id: 'it-tr-night', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'What indicates that the transfiguration probably took place at night?',
+      options: [
+        'The apostles were weighed down with sleep, and they descended only the next day.',
+        'The stars are said to have shone brightly above the mountain during the vision.',
+        'Peter suggested building three tents because the night was cold and windy.',
+        'The Law forbade such visions to be seen in the daylight hours of the week.',
+        'The crowds had already gone home, and no one could be found to guide them down the hill.'
+      ],
+      answer: 0,
+      why: 'The transfiguration probably took place at night, for the apostles “were weighed down with sleep,” as Luke 9:32 records, and they did spend the night on the mountain, for it was not until the next day that they descended, according to Luke 9:37. At night the event would be more vivid, though just how long the transfiguration lasted the Bible does not say.',
+      scriptures: ['Luke 9:32', 'Luke 9:37']
+    },
+    {
+      id: 'it-tr-promise', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'What promise of Jesus was fulfilled at the transfiguration?',
+      options: [
+        'That he would be raised on the third day and would appear to his disciples in Galilee again.',
+        'That the holy spirit would come upon them and they would speak in other tongues.',
+        'That the temple would be destroyed and not one stone left upon another stone.',
+        'That he would return in glory with all the angels to judge the living and the dead.',
+        'That some of his disciples would not taste death until they saw the kingdom come in power.'
+      ],
+      answer: 4,
+      why: 'Jesus had promised that some of his disciples would “not taste death at all” until they had first seen “the Son of man coming in his kingdom,” or “the kingdom of God already come in power,” as Matthew 16:28 and Mark 9:1 record. This promise was fulfilled “six days later,” or “eight” according to Luke, when Peter, James and John accompanied Jesus into a lofty mountain, at Luke 9:28.',
+      scriptures: ['Matthew 16:28', 'Mark 9:1', 'Luke 9:28']
+    },
+    {
+      id: 'it-tr-moses-elijah', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'What did Moses and Elijah do during the transfiguration?',
+      options: [
+        'They read the Law and the Prophets aloud to the three apostles on the mountain.',
+        'They warned Jesus to flee to Galilee, since Herod was seeking to kill him.',
+        'They appeared with glory and spoke of the departure Christ was to fulfil at Jerusalem.',
+        'They rebuked Peter for speaking, and then vanished in a flame of fire.',
+        'They crowned Jesus with glory and handed him the keys of the kingdom of the heavens above.'
+      ],
+      answer: 2,
+      why: 'During Jesus’ transfiguration, Moses and Elijah also appeared “with glory,” as Luke 9:30, 31 and Matthew 17:3 show, and they talked about Christ’s “departure,” a form of the Greek word eʹxo·dos, that he was destined to fulfil at Jerusalem. This departure evidently involved both Christ’s death and his subsequent resurrection to spirit life.',
+      scriptures: ['Luke 9:30, 31', 'Matthew 17:3']
+    },
+    {
+      id: 'it-tr-vision', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'Why is the transfiguration not to be dismissed as a dream?',
+      options: [
+        'Jesus called it a vision, not an illusion; the three were awake and saw it with their own eyes.',
+        'Because the voice from the cloud was heard by the whole crowd waiting at the foot of the mountain.',
+        'Because the mountain was afterwards marked with a stone that the apostles set up.',
+        'Because Moses and Elijah were still alive on earth and could be seen by anyone.',
+        'Because all three apostles wrote down an identical account of what they saw and heard.'
+      ],
+      answer: 0,
+      why: 'Peter, James and John would not logically all have had exactly the same dream, and Jesus himself called what took place a “vision,” at Matthew 17:9, though not a mere illusion. The Greek word used there is hoʹra·ma, also rendered “sight,” as at Acts 7:31, and it does not imply unreality; the apostles were fully awake, for they were weighed down with sleep but saw his glory, according to Luke 9:32.',
+      scriptures: ['Matthew 17:9', 'Acts 7:31', 'Luke 9:32']
+    },
+    {
+      id: 'it-tr-tents', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'What did Peter suggest while Moses and Elijah were being separated from Jesus?',
+      options: [
+        'That they return at once to Capernaum and tell the other apostles everything they had seen and heard.',
+        'That the three apostles go down and call the crowds to come up and see the vision.',
+        'That Jesus ask the Father to let them stay on the mountain for forty days.',
+        'That three tents be erected, one each for Jesus, Moses and Elijah, not knowing what he said.',
+        'That a stone altar be built on the mountain and a sacrifice offered upon it.'
+      ],
+      answer: 3,
+      why: 'As Moses and Elijah were being separated from Jesus, Peter, “not realizing what he was saying,” suggested the erecting of three tents, one each for Jesus, Moses and Elijah, as Luke 9:33 records. But as the apostle spoke, a cloud formed, evidently symbolizing Jehovah’s presence there on the mountain of the transfiguration, according to Luke 9:34 and Exodus 40:34-38.',
+      scriptures: ['Luke 9:33', 'Luke 9:34', 'Exodus 40:34-38']
+    },
+    {
+      id: 'it-tr-cloud', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'What did the voice out of the cloud say at the transfiguration?',
+      options: [
+        'The voice said: “This is my servant, in whom I delight; do not be afraid of him.”',
+        'The voice said: “You are my beloved Son; I have approved you this day on the mountain.”',
+        'The voice said: “This is my Son, the one that has been chosen. Listen to him today.”',
+        'The voice said: “My glory I will not give to another, nor my praise to graven images.”',
+        'The voice said: “Fear God and give him glory, because the hour of his judgment has come.”'
+      ],
+      answer: 2,
+      why: 'From out of the cloud there came Jehovah’s voice, saying, “This is my Son, the one that has been chosen. Listen to him,” as Luke 9:35 records, and years later Peter identified the heavenly voice as that of “God the Father,” at 2 Peter 1:17, 18. Whereas in the past God had spoken through prophets, he now indicated that he would do so through his Son, according to Hebrews 1:1-3.',
+      scriptures: ['Luke 9:35', '2 Peter 1:17, 18', 'Hebrews 1:1-3']
+    },
+    {
+      id: 'it-tr-peter', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'How did the apostle Peter later describe the value of the transfiguration?',
+      options: [
+        'As a marvelous confirmation of the prophetic word, since he was an eyewitness of Christ’s magnificence.',
+        'As a private vision that was not to be mentioned to anyone outside the congregation at Jerusalem at any time.',
+        'As a warning that the end was near, since the cloud had passed over the mountain.',
+        'As a symbol of the baptism with holy spirit that came at Pentecost that same year.',
+        'As proof that Moses and Elijah would rule with Christ in the heavenly kingdom.'
+      ],
+      answer: 0,
+      why: 'The apostle Peter viewed the transfiguration as a marvelous confirmation of the prophetic word, and by having been an eyewitness of Christ’s magnificence, he was able to acquaint his readers “with the power and presence of our Lord Jesus Christ,” as 2 Peter 1:16, 19 shows. He had experienced the fulfilment of Christ’s promise that some of his followers would not taste death until they saw the kingdom of God come in power, according to Mark 9:1.',
+      scriptures: ['2 Peter 1:16, 19', 'Mark 9:1']
+    },
+    {
+      id: 'it-tr-silence', topic: 'jesus', src: 'it-transfiguration',
+      stem: 'What command did Jesus give the three apostles as they came down the mountain?',
+      options: [
+        'To build three tents on the spot and to return there every year at Passover.',
+        'To tell the vision to no one until the Son of man was raised up from the dead.',
+        'To report the vision to the chief priests, so that they might believe in him at last.',
+        'To tell the vision at once to the other nine apostles, but to no one else.',
+        'To say nothing at all about it to anyone, not even after his resurrection.'
+      ],
+      answer: 1,
+      why: 'Jesus told his three apostles, “Tell the vision to no one until the Son of man is raised up from the dead,” as Matthew 17:9 records, and they did refrain from then reporting what they saw to anyone, apparently even to the other apostles, according to Luke 9:36. The command kept the event hidden until the resurrection gave it its full meaning.',
+      scriptures: ['Matthew 17:9', 'Luke 9:36']
     }
   ];
 
