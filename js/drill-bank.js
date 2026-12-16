@@ -72529,6 +72529,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'It did not take long for the early Christians to be noticed. They were people with high principles of morality and integrity; they carried out a disciple-making work with outspokenness and zeal, and thousands abandoned false religious systems to become Christians. These refused to get involved in worldly affairs and would not join in worship of the emperor—so they quickly became the target of vicious persecution instigated by false religious leaders and misinformed political rulers (Acts 16:19-24). These, though, were only the human agents of the real persecutor—“the original serpent,” Satan (Revelation 12:9). No amount of persecution could shut their mouths; they were determined to obey God rather than men (Acts 5:29), relying on Jehovah’s strength and confident of his reward (Matthew 5:10; Romans 15:5).',
       scriptures: ['Acts 16:19-24', 'Revelation 12:9', 'Matthew 5:10']
+    },
+    {
+      id: 'spirit-bhs10-sons', topic: 'spirit', src: 'bhs-10',
+      stem: 'A student asks what the angels are called in the Bible when they gather before Jehovah.',
+      options: [
+        'Mighty spirits, created to rule over nations from birth; Genesis 6:4 shows they took human wives',
+        'Angel ranks, a fixed ladder no spirit can climb after creation; Colossians 1:16 lists every step',
+        'Throne guardians, six-winged creatures that never leave the heavenly court; Isaiah 6:2 limits them there',
+        'Sons of God, a family serving Jehovah together; Job 38:7 records their shouts of joy at earth’s foundation',
+        'Holy watchers, a silent crowd that observes humans without ever caring about them; Daniel 4:17 proves it by decree'
+      ],
+      answer: 3,
+      why: 'The angels are part of God’s family, called “sons of God” (Job 38:7). When Jehovah laid the earth’s foundations they all shouted for joy, showing a close family serving him together (Job 38:4-7).',
+      scriptures: ['Job 38:7', 'Job 38:4-7']
+    },
+    {
+      id: 'spirit-bhs10-created', topic: 'spirit', src: 'bhs-10',
+      stem: 'Someone claims the angels were the first of all creation. What does Colossians 1:16 actually teach?',
+      options: [
+        'The angels were created first, before the Father himself existed outside of them; Colossians 1:15 proves it beyond dispute',
+        'All things, without exception, include Jehovah himself, so the Father also came into being through the Son',
+        'The angels were never created, since spirit creatures simply emanated from God like rays from the sun',
+        'Only the physical world was created through Jesus, while the angels predated him as ideas in God’s mind',
+        'Jesus was created first, then all other things — heavenly and earthly — including the angels, were created through him'
+      ],
+      answer: 4,
+      why: 'Colossians 1:16 says that after Jehovah created Jesus, “all other things were created in the heavens and on the earth.” The angels are among those “other things,” so they came into existence after the Son.',
+      scriptures: ['Colossians 1:16']
+    },
+    {
+      id: 'spirit-bhs10-count', topic: 'spirit', src: 'bhs-10',
+      stem: 'A reader wonders how many angels Jehovah created. What figure does the Bible give?',
+      options: [
+        'Exactly one third of all creatures, since Revelation 12:4 counts the dragon’s sweep of stars',
+        'Twelve legions only, because Matthew 26:53 was the full reserve Jesus could have called',
+        'Hundreds of millions, as Psalm 103:20 and Revelation 5:11 both indicate when they gather',
+        'An uncountable single archangel, as Daniel 10:13 implies when he speaks of “one of the chief princes”',
+        'A thousand times ten thousand, and no more, since Revelation 5:11 stops at that number'
+      ],
+      answer: 2,
+      why: 'The Bible says there are hundreds of millions of angels (Psalm 103:20). Revelation 5:11 pictures “myriads of myriads and thousands of thousands” around the throne, confirming a vast number.',
+      scriptures: ['Psalm 103:20', 'Revelation 5:11']
+    },
+    {
+      id: 'spirit-bhs10-interest', topic: 'spirit', src: 'bhs-10',
+      stem: 'What shows that the angels have always been genuinely interested in humans?',
+      options: [
+        'They watched Jehovah’s purpose for earth and people with concern, and they rejoice when someone repents',
+        'They never change their view of humans, so the Fall made no difference to their interest at all',
+        'They record every human deed in ledgers, as Daniel 7:10 describes the opened books of judgment',
+        'They were given dominion over animals in Eden, fulfilling the mandate of Genesis 1:26',
+        'They receive a share of earthly territory at creation, which Genesis 1:1 assigns to their care from the very start'
+      ],
+      answer: 0,
+      why: 'Proverbs 8:30, 31 shows the angels looking on with delight as Jehovah’s master worker, concerned for the earth and its people. Luke 15:10 says there is rejoicing among them when a sinner repents.',
+      scriptures: ['Proverbs 8:30, 31', 'Luke 15:10']
+    },
+    {
+      id: 'spirit-bhs10-peter', topic: 'spirit', src: 'bhs-10',
+      stem: 'Which three ways did angels help in the record, according to the chapter’s examples?',
+      options: [
+        'Freed Peter from prison, ministered to Jesus after baptism, and strengthened him before execution',
+        'Guided Israel by fire, stopped Balaam’s donkey, and opened Sarah’s tent door',
+        'Warned Abraham of Isaac’s test, closed the temple door, and counted Jericho’s wall',
+        'Chose Saul as king, struck down Sennacherib’s army, and rolled back the sundial',
+        'Fed Elijah in the wilderness, parted Jordan for Elisha in full view of both camps, and carried off his mantle'
+      ],
+      answer: 0,
+      why: 'Jehovah sent an angel to set Peter free from prison (Acts 12:6-11). After Jesus’ baptism angels ministered to him (Mark 1:13), and before his execution an angel strengthened him (Luke 22:43).',
+      scriptures: ['Acts 12:6-11', 'Mark 1:13', 'Luke 22:43']
+    },
+    {
+      id: 'bible-bhs10-satan', topic: 'bible', src: 'bhs-10',
+      stem: 'How did an angel become Satan the Devil, and who stayed faithful when others were tricked?',
+      options: [
+        'He rebelled and wanted to rule, tricked Eve, yet Abel, Enoch, and Noah remained faithful to Jehovah',
+        'He questioned Jehovah’s love at Job’s house and was cast down for testing a righteous man',
+        'He refused a promotion over the earth and withdrew to the wilderness to accuse humans instead and never stopped',
+        'He was a former high priest who stole a heavenly name and now demands worship from afar',
+        'He disguised himself as a serpent to argue with Adam, then left when his case was lost'
+      ],
+      answer: 0,
+      why: 'An angel rebelled against God and wanted to rule over others; the Bible calls him Satan the Devil (Revelation 12:9). He tricked Eve, yet Abel, Enoch, and Noah remained faithful (Hebrews 11:4, 5, 7).',
+      scriptures: ['Revelation 12:9', 'Hebrews 11:4, 5, 7']
+    },
+    {
+      id: 'worship-bhs10-divination', topic: 'worship', src: 'bhs-10',
+      stem: 'A friend practices palm reading for fun and calls it harmless. How does the chapter answer?',
+      options: [
+        'Divination uses supernatural powers to learn the future or the unknown, so it is very dangerous to avoid',
+        'Divination works because demons know the future, so believers can use it for guidance wisely',
+        'Divination is acceptable when it is only entertainment, since Acts 16:18 shows Paul tolerating it openly as harmless entertainment',
+        'Divination is a medical condition that only prayer can cure, as Deuteronomy 18:11 suggests',
+        'Divination was banned only for Israel, while Christians today may use tarot cards freely'
+      ],
+      answer: 0,
+      why: 'Divination is the use of supernatural powers to find out about the future or the unknown — stars, omens, tarot cards, crystal balls, palm reading. Far from harmless, it is very dangerous: demons and fortune-tellers work together (Acts 16:16-18).',
+      scriptures: ['Acts 16:16-18']
+    },
+    {
+      id: 'worship-bhs10-customs', topic: 'worship', src: 'bhs-10',
+      stem: 'Why do Christians refuse funeral customs based on speaking with the dead?',
+      options: [
+        'The dead can speak but only through a relative, so mediums alone are forbidden for Christians',
+        'The dead are not alive somewhere, cannot communicate, and such customs belong to demonic practices',
+        'Funeral anniversaries are allowed, but only celebrations of a person’s birth may be held',
+        'Mourning shows a lack of faith, and Psalm 115:17 bans tears at a believer’s funeral',
+        'Funerals are too sad, so the chapter advises Christians to avoid all gatherings for the dead without exception'
+      ],
+      answer: 1,
+      why: 'Demons try to make people believe the dead are still alive and can be contacted (1 Samuel 28:3-19). But “the dead do not rise,” and it is impossible to communicate with them (Psalm 115:17). Christians therefore refuse customs based on that belief, avoiding demonic practices (Deuteronomy 18:10, 11; Isaiah 8:19).',
+      scriptures: ['Psalm 115:17', 'Deuteronomy 18:10, 11', 'Isaiah 8:19']
+    },
+    {
+      id: 'life-bhs10-faith', topic: 'life', src: 'bhs-10',
+      stem: 'What practical protection does the chapter give against the demons’ attacks?',
+      options: [
+        'Relocate to a village without demonism, since Revelation 12:12 keeps them in the cities',
+        'Wear protective charms blessed by a priest, since Ephesians 6:16 calls faith a shield for them',
+        'Take up the shield of faith, read the Bible daily, and carry on prayer by using Jehovah’s name',
+        'Fast regularly until the demons flee, following the pattern of Matthew 17:20 closely',
+        'Avoid speaking their names aloud, for Proverbs 18:10 warns that naming them invites them closer'
+      ],
+      answer: 2,
+      why: 'Paul told the Ephesians to take up “the large shield of faith” (Ephesians 6:16) and to “carry on prayer on every occasion” (Ephesians 6:18). Reading the Bible daily strengthens reliance on Jehovah (1 John 5:5; Proverbs 18:10).',
+      scriptures: ['Ephesians 6:16', 'Ephesians 6:18', '1 John 5:5']
+    },
+    {
+      id: 'bible-bhs10-ephesus', topic: 'bible', src: 'bhs-10',
+      stem: 'How did Christians in Ephesus break free from the demons, and what continued afterward?',
+      options: [
+        'They destroyed the temple of Artemis, ending all demonic activity in the region permanently',
+        'They fasted forty days, and the demons were bound until the last days of the present system',
+        'They sold their belongings to the demons’ owners and moved to Jerusalem for safety',
+        'They left the city for Asia Minor and never returned to face their spiritual enemies again in that region',
+        'They burned their magic books before everyone, yet still had to struggle against wicked spirit forces'
+      ],
+      answer: 4,
+      why: '“Quite a number of those who practiced magical arts brought their books together and burned them up before everybody” (Acts 19:19). Even so, Paul wrote that they still had to “struggle” against the wicked spirit forces (Ephesians 6:12), and faith plus prayer kept resisting (James 4:7, 8).',
+      scriptures: ['Acts 19:19', 'Ephesians 6:12', 'James 4:7, 8']
+    },
+    {
+      id: 'god-bhs13-creator', topic: 'god', src: 'bhs-13',
+      stem: 'According to the chapter, who gave us life and why does life matter so much?',
+      options: [
+        'Jehovah, the living God and Creator, wanted us to have life, so it is a precious gift from him',
+        'Our parents, who decided independently of God whether a new life should begin or end',
+        'Fate, which releases a soul into each body when the time for a new birth has come',
+        'The angels, who moulded bodies from dust under the direction of the holy spirit alone',
+        'Jesus, who breathed life into Adam before Jehovah took notice of the earth at all in the beginning'
+      ],
+      answer: 0,
+      why: 'Jehovah “is the living God” (Jeremiah 10:10) and our Creator: “You created all things, and because of your will they came into existence” (Revelation 4:11). Life is a precious gift from him (Psalm 36:9).',
+      scriptures: ['Jeremiah 10:10', 'Revelation 4:11', 'Psalm 36:9']
+    },
+    {
+      id: 'life-bhs13-success', topic: 'life', src: 'bhs-13',
+      stem: 'What does the chapter say is the key to making a success of life?',
+      options: [
+        'Leaving decisions to chance, trusting that Jehovah will guide the steps of the careless',
+        'Gathering as much wealth as possible, since Ecclesiastes 5:19 calls riches the real reward from God',
+        'Avoiding every risk, so that Psalm 11:5 keeps you inside a safe and quiet career',
+        'Following your heart freely, because Acts 14:17 says God approves of all sincere desires',
+        'Obeying God’s laws, because Jehovah shows the way to succeed and gives the knowledge that saves'
+      ],
+      answer: 4,
+      why: 'Jehovah gives food and water and wants us to enjoy life (Acts 17:28; Acts 14:15-17), but “to be successful in life, we need to obey God’s laws” — Jehovah shows the right way and gives knowledge that leads to saving life (Isaiah 48:17, 18).',
+      scriptures: ['Isaiah 48:17, 18', 'Acts 14:15-17']
+    },
+    {
+      id: 'bible-bhs13-cain', topic: 'bible', src: 'bhs-13',
+      stem: 'What lesson about the value of life does Jehovah’s response to Cain teach?',
+      options: [
+        'Hatred is natural among brothers, and Genesis 4:7 approves of strong family feelings',
+        'Jehovah regrets creating humans, so Genesis 4:11 cancels his interest in protecting anyone from that day',
+        'Life and the lives of others are precious to Jehovah, so anger that turns violent must be controlled',
+        'Jehovah values male life more, so Cain’s sentence was lighter than Abel deserved as a victim',
+        'Murder is always forgiven quietly, since Cain’s punishment was only a symbolic mark'
+      ],
+      answer: 2,
+      why: 'When Cain killed Abel, Jehovah warned him to control his anger, but Cain did not listen and murdered his brother (Genesis 4:3-8), for which he was punished (Genesis 4:9-11). Anger and hatred can make a person violent or cruel, and such a one cannot gain everlasting life (1 John 3:15); we must learn to love all people (1 John 3:11, 12).',
+      scriptures: ['Genesis 4:3-8', '1 John 3:15', '1 John 3:11, 12']
+    },
+    {
+      id: 'life-bhs13-murder', topic: 'life', src: 'bhs-13',
+      stem: 'What do the Ten Commandments teach about the gift of life?',
+      options: [
+        '“You must not steal,” because taking property is treated as taking a life as well',
+        '“You must not murder,” and a deliberate killer would pay with his own life under that law',
+        '“You must honour parents,” and any harm to family members was overlooked by the judges',
+        '“You must not hate,” and Jehovah forgave every taking of life during Israel’s conquest of the land',
+        '“You must rest,” showing that even one day of work endangers the life he gave you'
+      ],
+      answer: 1,
+      why: 'Among the laws Jehovah gave Moses was “You must not murder” (Deuteronomy 5:17). A person who killed someone on purpose would be killed, showing how seriously Jehovah views the life he gave.',
+      scriptures: ['Deuteronomy 5:17']
+    },
+    {
+      id: 'living-bhs13-body', topic: 'living', src: 'bhs-13',
+      stem: 'A believer asks how to show Jehovah that he views life as precious in daily habits.',
+      options: [
+        'Use only natural remedies, because Romans 6:19 forbids trusting doctors with the body',
+        'Avoid all medicine, since sickness is Jehovah’s test and healing would show a lack of faith',
+        'Fast often to prove self-control, as 2 Corinthians 7:1 recommends for cleansing the flesh',
+        'Care for the body, avoid tobacco, betel nut, and drug abuse, since harming the body displeases God',
+        'Train the body to extremes, for Romans 12:1 approves of pushing every physical limit hard in training'
+      ],
+      answer: 3,
+      why: 'We should not do anything that endangers life — no tobacco, betel nut, or abuse of drugs, because they harm us and may kill us. God gave us our life and body, and we should use them as he wants (Romans 6:19; Romans 12:1; 2 Corinthians 7:1).',
+      scriptures: ['Romans 6:19', 'Romans 12:1', '2 Corinthians 7:1']
+    },
+    {
+      id: 'living-bhs13-roof', topic: 'living', src: 'bhs-13',
+      stem: 'What everyday safety duty does the chapter draw from Israel’s law on rooftops?',
+      options: [
+        'Live only in one-storey houses, since Deuteronomy 22:8 bans building anything taller at all in Israel',
+        'Make homes safe — like the parapet law — and drive carefully to avoid endangering anyone’s life',
+        'Leave rooftops unused, because Deuteronomy 22:8 reserved them for the priests alone',
+        'Build a wall around every property to keep neighbours from falling under your roof line',
+        'Avoid heights entirely, so Psalm 11:5 keeps believers off ladders and rooftops for life'
+      ],
+      answer: 1,
+      why: 'We protect life by how we drive and by avoiding dangerous sports (Psalm 11:5). Jehovah commanded Israel: “If you build a new house, you must also make a parapet for your roof,” so bloodguilt would not come through someone falling (Deuteronomy 22:8).',
+      scriptures: ['Deuteronomy 22:8', 'Psalm 11:5']
+    },
+    {
+      id: 'bible-bhs13-noahblood', topic: 'bible', src: 'bhs-13',
+      stem: 'What did Jehovah tell Noah about blood that first ties it to life?',
+      options: [
+        '“Eat freely of every animal,” since the Flood purified blood and lifted the restriction',
+        '“Keep blood for anointing kings,” as Samuel later used it to confirm Jehovah’s choice',
+        '“Only flesh with its life — its blood — you must not eat,” because blood represents life',
+        '“Pour out every drop on the altar,” because Noah’s family could only eat sacrificial meat',
+        '“Do not touch a dead body,” so blood would remain holy only for the priests after him'
+      ],
+      answer: 2,
+      why: 'After Cain murdered Abel, Jehovah said: “Your brother’s blood is crying out to me” — Abel’s blood represented his life (Genesis 4:10). After the Flood, Jehovah told Noah: “Only flesh with its life — its blood — you must not eat” (Genesis 1:29; Genesis 9:3, 4).',
+      scriptures: ['Genesis 4:10', 'Genesis 9:3, 4']
+    },
+    {
+      id: 'bible-bhs13-israelblood', topic: 'bible', src: 'bhs-13',
+      stem: 'What command about blood did God give Israel when hunters caught game?',
+      options: [
+        'Save the blood in jars, to be used later for the annual Day of Atonement service',
+        'Bring the blood to the temple, where the priest would drink it as an offering of thanks',
+        'Burn the blood with fire, so that no trace of it remained on the ground anywhere',
+        'Pour the blood out and cover it with dust, and “you must not eat the blood” at all',
+        'Eat the blood with the meat, for Deuteronomy 12:24 permits it outside the camp'
+      ],
+      answer: 3,
+      why: 'About 800 years after Noah, Jehovah commanded: a hunter “must pour its blood out and cover it with dust,” and “You must not eat the blood” (Leviticus 17:13, 14). Israel could eat meat but not the blood; it had to be poured on the ground.',
+      scriptures: ['Leviticus 17:13, 14']
+    },
+    {
+      id: 'worship-bhs13-acts15', topic: 'worship', src: 'bhs-13',
+      stem: 'How did the apostles and elders in Jerusalem settle what still applied to Christians about blood?',
+      options: [
+        'They wrote that Christians should abstain from blood, making it as serious as idolatry or sexual immorality',
+        'They applied the law only to Jewish Christians, leaving Gentile believers completely free',
+        'They removed the blood law entirely, since Jesus had abolished every law on moral matters concerning blood and food',
+        'They postponed the decision until Paul’s trial in Rome finally settled the question there',
+        'They allowed blood transfusions but kept the dietary ban on eating blood at meals'
+      ],
+      answer: 0,
+      why: 'The apostles and elders in Jerusalem decided what parts of the Law still applied: Christians were to keep abstaining from blood (Acts 15:28, 29; Acts 21:25). Eating or drinking blood or meat not bled was just as bad as worshipping idols or being sexually immoral.',
+      scriptures: ['Acts 15:28, 29', 'Acts 21:25']
+    },
+    {
+      id: 'life-bhs13-transfusion', topic: 'life', src: 'bhs-13',
+      stem: 'Why do Christians decline blood transfusions according to the chapter’s reasoning?',
+      options: [
+        'Transfusions weaken faith, because Hebrews 9:22 says only Jesus’ blood can ever cleanse people',
+        'Jehovah forgives the transfusion only if the patient prays for a substitute medicine first',
+        'The blood of animals carries disease, and Leviticus 17:14 warns of illness from any blood',
+        'Not eating or drinking blood means refusing it medically too, and obeying God outweighs extending life',
+        'Transfusions were invented after the Bible closed, so Acts 15:29 cannot address them at all in Scripture'
+      ],
+      answer: 3,
+      why: 'Jehovah commanded us not to eat or drink blood; just as a doctor who bans alcohol would not have you inject it, the command means refusing a blood transfusion. Christians seek alternative treatments and obey God rather than try to extend life by disobeying him (Matthew 16:25; Hebrews 11:6).',
+      scriptures: ['Matthew 16:25', 'Hebrews 11:6']
+    },
+    {
+      id: 'worship-bhs15-authority', topic: 'worship', src: 'bhs-15',
+      stem: 'Religions teach very different things about God. Who can tell us the right way to worship him?',
+      options: [
+        'Scholars of comparative religion, so that the majority view settles every doctrinal question',
+        'The clergy of every church, since John 17:17 says all sincere teachers speak for God equally',
+        'Our own conscience alone, because Isaiah 48:17 proves that inner feelings never deceive anyone',
+        'The traditions of our ancestors, for 1 Thessalonians 2:13 approves of handed-down customs',
+        'Only Jehovah himself, and he has given us the Bible so we can learn that right way from him'
+      ],
+      answer: 4,
+      why: 'Religions teach very different things, so no church can be the source of truth. “Jehovah is the only one who can tell us how we should worship him,” and he has given us the Bible to learn it — study it and he will help you benefit (Isaiah 48:17).',
+      scriptures: ['Isaiah 48:17']
+    },
+    {
+      id: 'worship-bhs15-will', topic: 'worship', src: 'bhs-15',
+      stem: 'What did Jesus teach about merely saying “Lord, Lord” at the final judgment?',
+      options: [
+        'All who say “Lord, Lord” are accepted, since Romans 10:13 saves everyone who calls on him',
+        'Those who say it in Greek are heard, but translations do not carry the same saving power',
+        'Saying “Lord, Lord” is enough when backed by miracles, as Matthew 7:22 proves clearly',
+        'Only the one doing the will of his Father enters the Kingdom; the rest are workers of lawlessness',
+        'Only apostles must do the Father’s will, while ordinary believers need only sincere speech from the heart'
+      ],
+      answer: 3,
+      why: 'Jesus said: “Not everyone saying to me, ‘Lord, Lord,’ will enter into the Kingdom of the heavens, but only the one doing the will of my Father.” He compared disobedient ones to criminals, “workers of lawlessness” (Matthew 7:21-23).',
+      scriptures: ['Matthew 7:21-23']
+    },
+    {
+      id: 'life-bhs15-gate', topic: 'life', src: 'bhs-15',
+      stem: 'What do the narrow gate and the spacious road teach about worship and life?',
+      options: [
+        'The broad gate is open to everyone, since Matthew 7:13 promises all travelers a safe arrival upon the last day',
+        'The roads are geographic, referring to the routes pilgrims took to the temple in Jerusalem',
+        'The narrow gate applies to apostles, while ordinary ones may walk the spacious road freely',
+        'Both roads end the same way, so Matthew 7:14 only tests patience rather than faithfulness',
+        'The cramped road to worship God leads to everlasting life; the broad one leads to death, and few find it'
+      ],
+      answer: 4,
+      why: 'Jesus warned: “Go in through the narrow gate” — the cramped road leads to life and few find it, while the broad, spacious road leads to destruction (Matthew 7:13, 14). Jehovah does not want anyone to die but gives everyone the opportunity to learn about him (2 Peter 3:9).',
+      scriptures: ['Matthew 7:13, 14', '2 Peter 3:9']
+    },
+    {
+      id: 'worship-bhs15-fruits', topic: 'worship', src: 'bhs-15',
+      stem: 'How can we identify those who worship God in the right way?',
+      options: [
+        'By their numbers, since Matthew 7:16 says the largest crowd proves it has the right teaching',
+        'By their fruits, for a good tree produces fine fruit, even though its servants are not perfect',
+        'By their location, as John 4:21 replaces worship in a place with worship in Jerusalem only',
+        'By their wealth, for 1 Timothy 6:10 shows Jehovah blesses those he favors with riches',
+        'By their age, because older congregations naturally hold the truth more accurately than new ones'
+      ],
+      answer: 1,
+      why: 'Jesus said: “By their fruits you will recognize them” and “Every good tree produces fine fruit” (Matthew 7:16, 17). Those who worship God in the right way are not perfect, but they always try to do what is right.',
+      scriptures: ['Matthew 7:16, 17']
+    },
+    {
+      id: 'worship-bhs15-scripture', topic: 'worship', src: 'bhs-15',
+      stem: 'On what foundation must true worship stand according to 2 Timothy 3:16, 17?',
+      options: [
+        'On personal revelation, so that new light may correct what the Scriptures actually say',
+        'On the clergy’s consensus, for Matthew 18:20 binds whatever the elders decide on earth',
+        'On Bible and tradition together, since 1 Thessalonians 2:13 approves of both equally',
+        'Only on God’s Word, the Bible — not on human ideas, traditions, or anything else men invent',
+        'On the Bible plus the writings of the Church Fathers, which Paul calls equally inspired in his letters'
+      ],
+      answer: 3,
+      why: '“All Scripture is inspired of God and beneficial for teaching, for reproving, for setting things straight” (2 Timothy 3:16, 17). Paul told Thessalonians they received God’s word as it truly was (1 Thessalonians 2:13). Everything Jesus taught was based on God’s Word (John 17:17), so true worship rests only on the Bible.',
+      scriptures: ['2 Timothy 3:16, 17', '1 Thessalonians 2:13', 'John 17:17']
+    },
+    {
+      id: 'worship-bhs15-name', topic: 'worship', src: 'bhs-15',
+      stem: 'What did Jesus teach about whose name we should worship and use?',
+      options: [
+        'Worship the Father through the Son, dropping Jehovah’s name as outdated for Christian times from then on',
+        'Worship any name that sounds sacred, because Philippians 2:11 blesses every tongue that speaks',
+        'Worship Jehovah only when praying alone, but use titles in public worship for reverence',
+        'Worship the holy spirit, since it is the active force that empowers all true worship today',
+        'Worship Jehovah alone — “Jehovah your God you must worship, and to him alone render sacred service”'
+      ],
+      answer: 4,
+      why: 'Psalm 83:18 says: “You, whose name is Jehovah, you alone are the Most High over all the earth.” Jesus taught people God’s name (John 17:6) and said: “It is Jehovah your God you must worship, and it is to him alone you must render sacred service” (Matthew 4:10).',
+      scriptures: ['Psalm 83:18', 'John 17:6', 'Matthew 4:10']
+    },
+    {
+      id: 'jesus-bhs15-way', topic: 'jesus', src: 'bhs-15',
+      stem: 'Why must we obey Jesus if we accept him as the way to God?',
+      options: [
+        'He saves us without conditions, so obedience is optional for those who merely believe in him',
+        'He is the only name for salvation, gave his life as a ransom, and will rule as King over the earth',
+        'He was an angel once, so obedience earns us a place among the spirit creatures after death',
+        'He left no teachings of his own, so obeying him simply means following Jewish custom alone',
+        'He demands obedience only until Pentecost, after which the Father replaced his authority entirely on earth'
+      ],
+      answer: 1,
+      why: '“There is no salvation in anyone else” than Jesus’ name (Acts 4:12). Jehovah sent Jesus to give his life as a ransom (Matthew 20:28) and chose him to rule as King over the earth, so we must obey him to live forever (John 3:36).',
+      scriptures: ['Acts 4:12', 'Matthew 20:28', 'John 3:36']
+    },
+    {
+      id: 'org-bhs15-politics', topic: 'org', src: 'bhs-15',
+      stem: 'How do Christians balance political involvement with obedience to governments?',
+      options: [
+        'They vote quietly and keep it private, because Mark 12:17 bans public political speech only',
+        'They join parties to improve society, since Romans 13:1 approves of every government’s policies fully',
+        'They take no part in politics but obey the superior authorities, obeying God when laws conflict',
+        'They form their own political party to apply Kingdom principles through earthly legislation',
+        'They obey governments without exception, so Acts 5:29 never permits any conscientious refusal'
+      ],
+      answer: 2,
+      why: 'Jesus said: “My Kingdom is no part of this world” (John 18:36), so Christians take no part in politics. They obey “the superior authorities,” the governments (Romans 13:1), but when a law conflicts with God’s laws they say: “We must obey God as ruler rather than men” (Acts 5:29; Mark 12:17).',
+      scriptures: ['John 18:36', 'Romans 13:1', 'Acts 5:29', 'Mark 12:17']
+    },
+    {
+      id: 'kingdom-bhs15-solution', topic: 'kingdom', src: 'bhs-15',
+      stem: 'Why is God’s Kingdom the only solution for the world’s problems?',
+      options: [
+        'It works through the United Nations, which Revelation 17:5 identifies as its earthly agency',
+        'It is preached worldwide, will destroy all human governments, and alone will stand forever',
+        'It depends on human leaders first building a righteous world before Jesus can take over',
+        'It rules only in heaven, leaving earth’s governments to improve on their own without interference',
+        'It already rules invisibly in every heart, so Daniel 2:44 needs no future fulfillment at all'
+      ],
+      answer: 1,
+      why: 'Jesus said the good news of the Kingdom would be preached all over the world (Matthew 24:14) and taught us to pray for it (Matthew 6:10). No human government can do what the Kingdom will: “It alone will stand forever,” destroying all human governments (Daniel 2:44).',
+      scriptures: ['Matthew 24:14', 'Matthew 6:10', 'Daniel 2:44']
+    },
+    {
+      id: 'worship-bhs15-false', topic: 'worship', src: 'bhs-15',
+      stem: 'What is “Babylon the Great,” and why is it urgent to get out of her?',
+      options: [
+        'Jerusalem’s temple opposition, which Acts 6:9 shows rejecting the apostles’ preaching in vain',
+        'Political empires only, since Revelation 17:5 never applies the name to religious systems at all',
+        'All false religion, which started in Babylon, teaches against God’s Word, and will soon be destroyed',
+        'The ancient city itself, which must be rebuilt before true worship can return to its walls once more in history',
+        'A secret society that controls banks, which Revelation 18:8 commands believers to leave quickly'
+      ],
+      answer: 2,
+      why: 'False religion is any religion that teaches worship against God’s Word; the Bible calls all of it “Babylon the Great” (Revelation 17:5). Its teachings started in Babylon after the Flood — the Trinity contradicts John 17:3, and the immortal soul and hell are untrue. God has foretold that soon all false religion will be destroyed (Revelation 18:8), so leaving her is urgent before it is too late (Revelation 18:4).',
+      scriptures: ['Revelation 17:5', 'John 17:3', 'Revelation 18:8', 'Revelation 18:4']
     }
   ];
 
