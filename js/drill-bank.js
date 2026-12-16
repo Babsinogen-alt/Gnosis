@@ -48762,6 +48762,454 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Insight on the Scriptures explains that the word tree here translates the Greek word xyʹlon, which literally means wood, and in the plural could refer to an orchard of trees. Partaking of the tree of life in the paradise of God evidently relates to the divine provision for sustained life granted the Christian conquerors, other texts showing that they receive the prize of immortality and incorruptibility, as Revelation 2:7 and 1 Corinthians 15:50-54 and 1 Peter 1:3, 4 state.',
       scriptures: ['Revelation 2:7', '1 Corinthians 15:50-54', '1 Peter 1:3, 4']
+    },
+    {
+      id: 'it-ransom-idea', topic: 'jesus', src: 'it-ransom',
+      stem: 'A Bible student asks what the word “ransom” really means. What is the basic idea?',
+      options: [
+        'A penalty that is imposed by a court on a person who has done wrong to another.',
+        'A gift that is given freely, with no thought of any return or any exchange.',
+        'A promise that is made to God and then paid at the temple in Jerusalem.',
+        'A debt that is owed to a neighbour and forgiven when he asks for mercy at his door.',
+        'A price that covers, paid to buy back or to bring about a full release from debt.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures defines a ransom as a price paid to buy back or to bring about release from some obligation or undesirable circumstance, and it explains that the basic idea is a price that covers, as in payment for damages or to satisfy justice. Redemption emphasizes the releasing accomplished as a result of the ransom paid, and the most significant ransom price is the shed blood of Jesus Christ, which made deliverance from sin and death possible for the offspring of Adam, as 1 Timothy 2:6 states.',
+      scriptures: ['1 Timothy 2:6']
+    },
+    {
+      id: 'it-ransom-kopher', topic: 'jesus', src: 'it-ransom',
+      stem: 'From which Hebrew verb does the noun for “ransom price” come, and what does the verb mean?',
+      options: [
+        'From sha·lomʹ, meaning “peace,” as in the making of a treaty between kings.',
+        'From na·phalʹ, meaning “fall,” as in the falling of the mighty ones of old.',
+        'From pa·dhahʹ, meaning “redeem,” as in the release of a Hebrew slave from bondage.',
+        'From ga·ʼalʹ, meaning “reclaim,” as in the work of a near kinsman in Israel.',
+        'From ka·pharʹ, meaning “cover,” as when Noah covered the ark with tar and pitch.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that the Hebrew noun koʹpher comes from the verb ka·pharʹ, meaning basically “cover,” as in Noah’s covering the ark with tar at Genesis 6:14. Ka·pharʹ is used almost entirely to describe the satisfying of justice through the covering of or atoning for sins, and the noun koʹpher refers to the thing given to accomplish this, the ransom price, as Psalm 65:3 and Psalm 79:8, 9 show.',
+      scriptures: ['Genesis 6:14', 'Psalm 65:3', 'Psalm 79:8, 9']
+    },
+    {
+      id: 'it-ransom-covering', topic: 'jesus', src: 'it-ransom',
+      stem: 'How does a covering correspond to the thing it covers in the matter of a ransom?',
+      options: [
+        'Either in its form, as a lid, or in its value, as a payment for damages done.',
+        'Only in its value, since the form of a covering has no importance at all.',
+        'In the number of pieces into which the animal was cut at the altar stone.',
+        'Only in its form, since a covering must always be made of that very same material.',
+        'In neither way, since a covering is a figure of speech and not a real thing.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures says that a covering corresponds to the thing it covers, either in its form, as in a material lid such as the cover of the ark of the covenant, as Exodus 25:17-22 describes, or in its value, as in a payment to cover the damages caused by an injury. Jehovah designated various sacrifices and offerings in the Law covenant to atone for, or cover, sins, as Leviticus 1:4 and Leviticus 4:20 show.',
+      scriptures: ['Exodus 25:17-22', 'Leviticus 1:4', 'Leviticus 4:20']
+    },
+    {
+      id: 'it-ransom-day', topic: 'jesus', src: 'it-ransom',
+      stem: 'Why could the day of atonement be called the “day of the ransoms”?',
+      options: [
+        'Because the goat for Azazel was sold to the priests of the surrounding nations.',
+        'Because the sacrifices offered that day covered sins, as a ransom price does.',
+        'Because every Israelite brought a lamb to the temple on that day to be sold.',
+        'Because the high priest read the names of all the ransomed from a scroll.',
+        'Because on that day every Israelite paid a half shekel to the sanctuary.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that in effect the life of the animal sacrificed went in place of the life of the sinner, its blood making atonement on God’s altar to the extent that it could, as Leviticus 17:11 and Hebrews 10:1-4 show. On that basis the day of atonement could just as properly be referred to as the day of the ransoms, as Leviticus 23:26-28 indicates.',
+      scriptures: ['Leviticus 17:11', 'Hebrews 10:1-4', 'Leviticus 23:26-28']
+    },
+    {
+      id: 'it-ransom-bull', topic: 'jesus', src: 'it-ransom',
+      stem: 'Under the Law, what happened if a bull known to gore someone killed a person?',
+      options: [
+        'The owner paid a tenth of his income to the family of the dead person.',
+        'The owner was always put to death, and no payment could ever be accepted.',
+        'The bull was set free, and the owner was required to leave the city at once.',
+        'The owner was sold into slavery to pay for the life of the person killed.',
+        'The owner could pay a ransom, viewed as taking the place of his own life.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that the owner who let a bull go loose so that it killed someone was to be put to death, paying for the life of the slain person with his own life, but if the judges viewed it proper to impose a ransom instead, then he must pay that redemption price, as Exodus 21:28-32 records. The sum paid was viewed as taking the place of his own life and compensating for the life lost.',
+      scriptures: ['Exodus 21:28-32']
+    },
+    {
+      id: 'it-ransom-murderer', topic: 'jesus', src: 'it-ransom',
+      stem: 'Could a ransom be accepted for a deliberate murderer?',
+      options: [
+        'Yes, if the murder had been committed in the heat of a sudden burst of anger.',
+        'No, only his own life could cover the death of the person he had murdered.',
+        'Yes, if his family brought a generous gift to the judges who sat at the city gate.',
+        'No, unless the murder took place outside the borders of the land of Israel.',
+        'Yes, if the avenger of blood agreed to accept silver in place of a life.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures states that no ransom could be accepted for the deliberate murderer; only his own life could cover the death of the victim, as Numbers 35:31-33 shows. This is in harmony with the principle at Deuteronomy 19:21 that life should be for life, and it explains why the murderer could not claim sanctuary in a city of refuge.',
+      scriptures: ['Numbers 35:31-33', 'Deuteronomy 19:21']
+    },
+    {
+      id: 'it-ransom-census', topic: 'jesus', src: 'it-ransom',
+      stem: 'Why did every Israelite male over 20 have to give a half shekel when a census was taken?',
+      options: [
+        'Because the amount was a tax that every man paid once in his lifetime.',
+        'Because the money was used to pay the wages of the priests and the Levites.',
+        'Because a census involved lives, so a ransom had to be given for his soul.',
+        'Because the silver was melted down to make the sockets of the tabernacle.',
+        'Because the half shekel was the price of a lamb for the daily sacrifice.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that evidently because a census involved lives, at the time such was taken each male over 20 had to have a ransom of half a shekel given for his soul to Jehovah, the same price applying whether the individual was rich or poor, as Exodus 30:11-16 records.',
+      scriptures: ['Exodus 30:11-16']
+    },
+    {
+      id: 'it-ransom-padhah', topic: 'jesus', src: 'it-ransom',
+      stem: 'What does the Hebrew verb pa·dhahʹ emphasize, in contrast with ka·pharʹ?',
+      options: [
+        'The guilt of the sinner, while ka·pharʹ stresses the mercy of the judge.',
+        'The value of the price, while ka·pharʹ stresses the release that follows it.',
+        'The releasing accomplished by the price, while ka·pharʹ stresses its value.',
+        'The freedom of the person who was released from his obligation and his debt.',
+        'The place of the altar, while ka·pharʹ stresses the time of the offering.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures says that the Hebrew verb pa·dhahʹ means “redeem,” and the related noun means “redemption price,” as Exodus 21:30 shows. These terms evidently emphasize the releasing accomplished by the redemption price, while ka·pharʹ places stress on the quality or content of the price and its efficacy in balancing the scales of justice; the releasing may be from slavery, from oppression, or from death itself, as Job 33:28 and Psalm 49:15 indicate.',
+      scriptures: ['Exodus 21:30', 'Job 33:28', 'Psalm 49:15']
+    },
+    {
+      id: 'it-ransom-goel', topic: 'jesus', src: 'it-ransom',
+      stem: 'What was a go·ʼelʹ in Israel, and what right did he have?',
+      options: [
+        'A prophet who declared the year of release to the people throughout the land of Israel.',
+        'A witness who testified at the gate of the city in a case of murder there.',
+        'A judge who decided the amount of the ransom for a person who had sinned.',
+        'A priest who offered the sacrifices of atonement on the Day of Atonement.',
+        'A near kinsman with the right to repurchase the land his brother had sold.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that the Hebrew term ga·ʼalʹ conveys primarily the thought of reclaiming, recovering or repurchasing, and that a near kinsman, called a go·ʼelʹ, was thus a repurchaser, as Ruth 2:20 and Ruth 3:9 show. The Law provided that in the case of a poor Israelite who sold his hereditary lands or sold himself into servitude, a repurchaser closely related to him had the right to buy back what his brother sold, as Leviticus 25:23-27 states.',
+      scriptures: ['Ruth 2:20', 'Ruth 3:9', 'Leviticus 25:23-27']
+    },
+    {
+      id: 'it-ransom-egypt', topic: 'jesus', src: 'it-ransom',
+      stem: 'How did Jehovah redeem Israel from Egypt, and what price was paid?',
+      options: [
+        'He paid silver and gold to Pharaoh from the treasures of the patriarchs.',
+        'He gave the land of Goshen to Egypt in exchange for the freedom of Israel.',
+        'He caused the price to be paid by Egypt, whose firstborn sons were exacted.',
+        'He paid the price with the gold and silver that Israel took from Egypt.',
+        'He paid no price at all, since Israel was already his own private property among the nations.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures notes that the redemption of Israel from Egypt involved a price, an exchange, and that Jehovah evidently caused the price to be paid by Egypt: Israel was in effect God’s firstborn, and Pharaoh’s stubborn refusal to release Israel would cause the life of Pharaoh’s firstborn and the firstborn of all Egypt to be exacted, as Exodus 4:21-23 and Exodus 11:4-8 record.',
+      scriptures: ['Exodus 4:21-23', 'Exodus 11:4-8']
+    },
+    {
+      id: 'it-ransom-cyrus', topic: 'jesus', src: 'it-ransom',
+      stem: 'What did Jehovah give in return for Cyrus’ overthrow of Babylon and the release of the Jews?',
+      options: [
+        'He gave the land of Canaan to the returning exiles as a new inheritance.',
+        'He gave the temple treasures of Babylon back to the house of Cyrus the Persian king.',
+        'He gave the islands of the sea to the Persians as a reward for their kindness.',
+        'He gave Egypt as a ransom for his people, and Ethiopia and Seba in their place.',
+        'He gave the city of Babylon itself to Cyrus as a reward for his conquest.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that in return for Cyrus’ overthrow of Babylon and his liberation of the Jews from their exiled state, Jehovah gave Egypt as a ransom for his people, Ethiopia and Seba in their place, as Isaiah 43:1-4 records. The Persian Empire thus later conquered those regions, and so national groups were given in place of the Israelites’ souls, in harmony with Proverbs 21:18.',
+      scriptures: ['Isaiah 43:1-4', 'Proverbs 21:18']
+    },
+    {
+      id: 'it-med-definition', topic: 'jesus', src: 'it-mediator',
+      stem: 'What is a mediator, and to whom is the term applied in the Scriptures?',
+      options: [
+        'One who stands between the altar and the people and offers their gifts.',
+        'One who judges between two parties and decides which of them is guilty.',
+        'One who interposes between two parties at variance, as Moses and Jesus did.',
+        'One who stands guard at the door of the temple and admits the worshippers.',
+        'One who buys back a slave from his master and then sets that slave free at once.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures defines a mediator as one who interposes between two parties at variance to reconcile them, an intercessor or go-between, and it notes that in the Scriptures the term is applied to Moses and Jesus, the mediators respectively of the Law covenant and the new covenant, as Galatians 3:19 and 1 Timothy 2:5 show.',
+      scriptures: ['Galatians 3:19', '1 Timothy 2:5']
+    },
+    {
+      id: 'it-med-diatheke', topic: 'jesus', src: 'it-mediator',
+      stem: 'Why is di·a·theʹke rightly rendered “covenant” rather than “will” or “testament”?',
+      options: [
+        'Because the translators of the Septuagint avoided the word in their version.',
+        'Because the Greek word always refers to a will made by a man who is dying.',
+        'Because the Hebrew Scriptures never use the word for an agreement at all.',
+        'Because Paul is speaking of the Law covenant and the new covenant with God.',
+        'Because the Greek word was used only for agreements between nations at war.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that the rendering of di·a·theʹke as “covenant” expresses correctly the writer’s meaning, while “testament” and “will” are inconsistent with the use of the term in the Greek Septuagint as well as in many places in the Christian Greek Scriptures, as Luke 1:72 and Romans 9:4 show. Neither the Law covenant nor the new covenant was a will, for Paul is speaking of covenants between God and man, as Hebrews 8:6-10 indicates.',
+      scriptures: ['Luke 1:72', 'Romans 9:4', 'Hebrews 8:6-10']
+    },
+    {
+      id: 'it-med-blood', topic: 'jesus', src: 'it-mediator',
+      stem: 'Why was blood required to validate a covenant between God and man?',
+      options: [
+        'Because the blood was a sign that the people had agreed to obey the Law.',
+        'Because the blood was used to wash the garments of the people and priests.',
+        'Because approaches to God and covenants with him were based on sacrifices.',
+        'Because the blood was sprinkled on the people to show that they were clean.',
+        'Because the Law demanded blood only from the Gentiles who joined Israel.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures observes that particularly with the Hebrews, approaches to God and covenants with God were regularly based on sacrifices, the victims sometimes being cut in pieces on the occasion of entering a covenant. It is quite obvious that the Law covenant and the new covenant required the shedding of blood in order to go into operation or to be effective before God, as Hebrews 9:17 shows.',
+      scriptures: ['Hebrews 9:17']
+    },
+    {
+      id: 'it-med-validate', topic: 'jesus', src: 'it-mediator',
+      stem: 'What validated the Law covenant, and what validates the new covenant?',
+      options: [
+        'The Passover lamb validated the Law; the goat for Azazel validates the new covenant.',
+        'The blood of Moses himself validated the Law; the blood of bulls the new covenant.',
+        'The blood of the Passover lamb validated the Law; the blood of goats the new.',
+        'Bulls and goats took the place of Moses; the human life of Jesus validates the new.',
+        'The oath of the nation validated the Law; the oath of the apostles validates the new.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures states that for the validation of the Law covenant the sacrifice used was that of animals, bulls and goats, these taking the place of Moses the mediator, as Hebrews 9:19 shows. For validating the new covenant, the sacrifice was the human life of Jesus Christ, as Luke 22:20 records when Jesus speaks of the cup as the new covenant in his blood.',
+      scriptures: ['Hebrews 9:19', 'Luke 22:20']
+    },
+    {
+      id: 'it-med-moses', topic: 'jesus', src: 'it-mediator',
+      stem: 'How close was the relationship between Jehovah and Moses as mediator of the Law covenant?',
+      options: [
+        'Jehovah spoke with him through his father-in-law Jethro in the land of Midian.',
+        'Jehovah spoke with him mouth to mouth, and he was entrusted with all God’s house.',
+        'Jehovah spoke with him only through dreams, as he did with the other prophets of Israel.',
+        'Jehovah spoke with him through the Urim and Thummim of the high priest.',
+        'Jehovah spoke with him only once, at the burning bush in the wilderness.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says that Jehovah spoke with Moses mouth to mouth, as Numbers 12:8 records, although actually Jehovah’s angel spoke representatively for God, as Acts 7:38 and Galatians 3:19 show. As mediator he was entrusted with all of Jehovah’s house, as Numbers 12:7 states, and he was an intermediary spokesman for Jehovah to Israel, as Exodus 19:3, 7 indicates.',
+      scriptures: ['Numbers 12:8', 'Acts 7:38', 'Numbers 12:7']
+    },
+    {
+      id: 'it-med-request', topic: 'jesus', src: 'it-mediator',
+      stem: 'Why did Israel need a mediator at Mount Sinai?',
+      options: [
+        'They had been told by the Egyptians that no one could approach the mountain.',
+        'They had no high priest at the time, and Moses served in his place before God.',
+        'They were afraid that Moses would take the glory of the Law for himself.',
+        'They were sinful and so begged that God should not speak to them directly.',
+        'They wished to have a king who could speak to God on their behalf there.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that in the Law covenant God was one party and the nation of Israel the other, and that because of their sinful condition the Israelites were unable to approach God in a covenant and needed a mediator. Their weakness was demonstrated in their request: “You speak with us, and let us listen; but let not God speak with us for fear we may die,” as Exodus 20:19 and Hebrews 12:18-20 record.',
+      scriptures: ['Exodus 20:19', 'Hebrews 12:18-20']
+    },
+    {
+      id: 'it-med-sprinkle', topic: 'jesus', src: 'it-mediator',
+      stem: 'What did Moses do on the occasion of the inauguration of the Law covenant?',
+      options: [
+        'He washed the feet of the priests and led the nation in a solemn fast that lasted a week.',
+        'He directed the sacrifice, read the book, and sprinkled the people with the blood.',
+        'He built an altar of uncut stones and offered incense on it before the people.',
+        'He set up twelve pillars and poured water on them before the assembled nation.',
+        'He poured oil on the heads of the elders and gave them each a copy of the Law.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures relates that on the occasion of the inauguration of the covenant Moses officiated, directing the sacrifice of the animals, then sprinkled their blood on the book of the covenant, read the book to the people, and sprinkled them with the blood, saying: “Here is the blood of the covenant that Jehovah has concluded with you,” as Exodus 24:3-8 and Hebrews 9:18-22 record.',
+      scriptures: ['Exodus 24:3-8', 'Hebrews 9:18-22']
+    },
+    {
+      id: 'it-med-priests', topic: 'jesus', src: 'it-mediator',
+      stem: 'Could the priests of Aaron’s house begin to serve on their own initiative?',
+      options: [
+        'No, they had to be installed in office under the direction of God’s servant.',
+        'Yes, but only after the high priest had examined them at the door of the tent.',
+        'No, unless the people voted to accept him at the door of the tabernacle.',
+        'Yes, provided that he had first offered a sacrifice for his own sins at home.',
+        'Yes, any man of the tribe of Levi could begin to serve whenever he wished.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that the designated priests of the house of Aaron could not begin functioning as priests on their own, but had to be installed in office under the direction of God’s servant, as the account of their installation shows at Leviticus 8:1-13. The mediator Moses officiated at that installation, and the same principle of appointment runs through the new covenant, whose mediator is Jesus Christ.',
+      scriptures: ['Leviticus 8:1-13']
+    },
+    {
+      id: 'it-med-one', topic: 'jesus', src: 'it-mediator',
+      stem: 'What did Paul mean when he said, “There is no mediator where only one person is concerned”?',
+      options: [
+        'A mediator is needed only when two parties exist, and here there were two.',
+        'A mediator is needed only when the parties cannot speak the same language at all.',
+        'A mediator is needed only when one party is richer than the other party.',
+        'A mediator is needed only when one of the parties has broken a written contract.',
+        'A mediator is needed only when a dispute concerns property and not personal injury.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that the apostle Paul says: “Now there is no mediator where only one person is concerned, but God is only one,” as Galatians 3:20 records. In the Law covenant God was one party and the nation of Israel was the other party, and because the Israelites were sinful they were unable to approach God in a covenant and so needed a mediator, as Hebrews 12:18-20 indicates.',
+      scriptures: ['Galatians 3:20', 'Hebrews 12:18-20']
+    },
+    {
+      id: 'it-med-new', topic: 'jesus', src: 'it-mediator',
+      stem: 'Why is Jesus a better mediator than Moses was?',
+      options: [
+        'He served as mediator without any need of a sacrifice to ratify the covenant.',
+        'He was the only mediator who ever spoke with Jehovah mouth to mouth here on earth.',
+        'He validated the new covenant with his own perfect human life, not with animals.',
+        'He was the only mediator who ever lived without committing a single sin at all.',
+        'He was an angel in heaven before he came to the earth as a man of Israel.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures shows that the inspired writer of Hebrews discusses two principal covenants and refers to Christ’s mediating the new covenant, as Hebrews 9:15 states. The Law covenant was validated by animals, bulls and goats, which took the place of Moses, its mediator, as Hebrews 9:19 shows, whereas the new covenant was validated by the human life of Jesus Christ, as Luke 22:20 records.',
+      scriptures: ['Hebrews 9:15', 'Hebrews 9:19', 'Luke 22:20']
+    },
+    {
+      id: 'it-med-testament', topic: 'jesus', src: 'it-mediator',
+      stem: 'What does the literal Greek wording of Hebrews 9:16 show about the covenant?',
+      options: [
+        'That the covenant needed no death at all, since God himself was the one party.',
+        'That the covenant was made between two men and not between God and man.',
+        'That the covenant was ratified by the blood of the animals and not by the death of any man.',
+        'That the death of the one making the covenant had to be brought in for it to stand.',
+        'That the covenant was a will, which took effect only when the writer died.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures sets out the literal rendering of Hebrews 9:16 in interlinear translations: “Where for covenant, death necessity to be borne of the one having made for self covenant,” and “For where there is a covenant, the death there is necessity to be offered of the one making covenant.” This shows that the death of the one making the covenant had to be brought in, and it is why Moses sprinkled the people with the blood of the covenant, as Exodus 24:3-8 records.',
+      scriptures: ['Hebrews 9:16', 'Exodus 24:3-8']
+    },
+    {
+      id: 'it-aton-day', topic: 'worship', src: 'it-atonement',
+      stem: 'When was the Day of Atonement observed, and what did the high priest do on it?',
+      options: [
+        'On the first day of the seventh month, when he blew the trumpet of alarm.',
+        'On Nisan 14, when he offered the Passover lamb for every household in Israel.',
+        'On Tishri 10, when he offered sacrifices as a sin covering for the people.',
+        'On the tenth day of the first month, when he cleansed the temple courts.',
+        'On the tenth day of the seventh month, when he cleansed the temple courts.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that the Day of Atonement, called in Hebrew the day of the coverings, was one of propitiation or sin covering, commemorated by Israel on the tenth day of the seventh month of the sacred year, or Tishri 10, as Leviticus 16:29-31 shows. On this day Israel’s high priest offered sacrifices as a sin covering for himself, for the other Levites and for the people, and it was also a time for cleansing the tabernacle from the polluting effects of sin.',
+      scriptures: ['Leviticus 16:29-31']
+    },
+    {
+      id: 'it-aton-fast', topic: 'worship', src: 'it-atonement',
+      stem: 'What did the Israelites do on the Day of Atonement besides resting from their work?',
+      options: [
+        'They released every slave and cancelled every debt in the land of Israel.',
+        'They afflicted their souls, for it was the only fast enjoined by the Law.',
+        'They wore sackcloth and threw ashes on their heads for the whole of that day.',
+        'They brought a tenth of their harvest to the temple as a thank offering.',
+        'They sang the songs of ascent while walking around the walls of the city.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says that the Atonement Day was a time of holy convention and of fasting, as is indicated by the fact that the people were then to afflict their souls, and that this was the only fast enjoined under the Mosaic Law, as Leviticus 16:29-31 and Numbers 29:7 show. It was also a sabbath, a time to abstain from regular labors, as Leviticus 23:26-32 states.',
+      scriptures: ['Leviticus 16:29-31', 'Numbers 29:7', 'Leviticus 23:26-32']
+    },
+    {
+      id: 'it-aton-mostholy', topic: 'worship', src: 'it-atonement',
+      stem: 'How often could the high priest enter the Most Holy compartment of the tabernacle?',
+      options: [
+        'Whenever he wished, since he alone had the right to enter the inner room.',
+        'Only once a year, on the Day of Atonement, and not at any other time in the year.',
+        'Every sabbath, when he went in to trim the lamps of the golden lampstand in the Holy place.',
+        'Only once in a lifetime, when he was first installed as the high priest.',
+        'Three times a year, at the three festivals that all the males attended.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that on only one day a year, on the Atonement Day, was the high priest permitted to enter the Most Holy compartment of the tabernacle or of the temple, as Hebrews 9:7 and Leviticus 16:2, 12, 14, 15 show. The Jubilee year, when due, began with the Day of Atonement, as Leviticus 25:9 states.',
+      scriptures: ['Hebrews 9:7', 'Leviticus 16:2, 12, 14, 15', 'Leviticus 25:9']
+    },
+    {
+      id: 'it-aton-lots', topic: 'worship', src: 'it-atonement',
+      stem: 'What did the high priest do with the two goats brought by the assembly?',
+      options: [
+        'He gave one to the priests and the other to the poor of the city gate.',
+        'He drew lots over them, one for Jehovah and one for the goat for Azazel.',
+        'He kept both of them until the next year and then offered them both together.',
+        'He examined them for blemishes and then gave one to each of the priests.',
+        'He sacrificed both of them on the altar of burnt offering that morning.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures relates that lots were drawn by the high priest over two goats that were exactly alike in their sound and unblemished condition, as Leviticus 16:5, 7 records. The high priest drew lots over them to determine which would be sacrificed to Jehovah as a sin offering and which would be released in the wilderness, bearing the sins of the people as the goat for Azazel, as Leviticus 16:8, 9 shows.',
+      scriptures: ['Leviticus 16:5, 7', 'Leviticus 16:8, 9']
+    },
+    {
+      id: 'it-aton-bull', topic: 'worship', src: 'it-atonement',
+      stem: 'For whom did the high priest offer the young bull on the Day of Atonement?',
+      options: [
+        'For himself and his own house, which included the entire tribe of Levi.',
+        'For the twelve tribes of Israel, without any distinction between them.',
+        'For the sins that the people had committed during the previous year only.',
+        'For the foreigners who lived among the people of Israel in those days.',
+        'For the sins of the nations that surrounded the land of Israel at that time.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that the high priest sacrificed the young bull as a sin offering for himself and his house, which included the entire tribe of Levi, of which his household was a part, as Leviticus 16:6, 11 records. The goat on which the lot fell for Jehovah was then sacrificed as a sin offering for the people, as Leviticus 16:8-10 shows.',
+      scriptures: ['Leviticus 16:6, 11', 'Leviticus 16:8-10']
+    },
+    {
+      id: 'it-aton-incense', topic: 'worship', src: 'it-atonement',
+      stem: 'Why did the high priest burn perfumed incense when he entered the Most Holy?',
+      options: [
+        'So that the sweet smoke would rise above the camp as a sign of God’s favour.',
+        'So that the people outside would know that the atonement had been accepted.',
+        'So that the golden cherubs on the cover would shine in the light of the burning coals.',
+        'So that the smell would drive away the insects that lived in the inner room.',
+        'So that the cloud of incense would cover the Ark cover and he could enter safely.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures describes how the high priest took perfumed incense and the fire holder full of burning coals and went inside the curtain, entering the Most Holy, where the incense was burned before the golden Ark cover with its two cherubs, as Leviticus 16:12, 13 and Exodus 25:17-22 show. This act paved the way for Aaron afterward to re-enter the Most Holy safely.',
+      scriptures: ['Leviticus 16:12, 13', 'Exodus 25:17-22']
+    },
+    {
+      id: 'it-aton-blood', topic: 'worship', src: 'it-atonement',
+      stem: 'How was the blood of the bull and of the goat used in the Most Holy?',
+      options: [
+        'It was spattered with the finger seven times in front of the Ark cover.',
+        'It was applied to the horns of the golden altar of incense in the Holy place.',
+        'It was mixed with oil and used to anoint the high priest and his sons.',
+        'It was poured on the altar of burnt offering and then carried to the camp.',
+        'It was poured out on the floor of the Most Holy and left to dry there.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures shows that the high priest entered the Most Holy with the bull’s blood and spattered some of it with his finger seven times in front of the Ark cover on the east side, completing the atonement for the priesthood, as Leviticus 16:14 records. He then took the blood of the goat for Jehovah into the Most Holy and sprinkled it toward the cover and before the cover, as Leviticus 16:15 states.',
+      scriptures: ['Leviticus 16:14', 'Leviticus 16:15']
+    },
+    {
+      id: 'it-aton-azazel', topic: 'worship', src: 'it-atonement',
+      stem: 'What was done with the goat for Azazel?',
+      options: [
+        'The high priest shut it inside the Most Holy until the next Day of Atonement.',
+        'The high priest gave it to the man who had led the other goat to the altar.',
+        'The high priest sacrificed it on the altar and burned its fat upon the fire.',
+        'The high priest confessed Israel’s sins over it and sent it into the wilderness.',
+        'The high priest kept it in the courtyard for a year and then released it himself.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures relates that the high priest laid his hands on the head of the goat for Azazel, confessed over it all the errors of the sons of Israel and all their revolts in all their sins, and then sent it away by the hand of a ready man into the wilderness, as Leviticus 16:20-22 records. Thus the goat carried the errors of the Israelites into the wilderness, where it disappeared, and the man who led it away had to wash his garments before re-entering the camp, as Leviticus 16:26 states.',
+      scriptures: ['Leviticus 16:20-22', 'Leviticus 16:26']
+    },
+    {
+      id: 'it-aton-flesh', topic: 'worship', src: 'it-atonement',
+      stem: 'What was done with the carcasses of the bull and the goat of the sin offering?',
+      options: [
+        'They were carried outside the camp and burned there with fire, skins and all.',
+        'They were burned on the altar of burnt offering together with the fat of them.',
+        'They were buried beneath the altar of burnt offering in the courtyard.',
+        'They were given to the priests to eat in the court of the tabernacle there.',
+        'They were kept as a memorial and shown to the people at the next festival.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that the remains of the carcasses of the bull and the goat of the sin offering were taken from the court of the tabernacle to a clean place outside the camp and burned there with fire, as Leviticus 16:27 records. The man who burned them also had to wash his garments and bathe his flesh in water before he could re-enter the camp.',
+      scriptures: ['Leviticus 16:27']
+    },
+    {
+      id: 'it-aton-festival', topic: 'worship', src: 'it-atonement',
+      stem: 'How did the Israelites view the Day of Atonement, according to the entry?',
+      options: [
+        'They regarded it as a day when all their debts to one another were cancelled.',
+        'They viewed it as a day of mourning for the destruction of the temple in Babylon.',
+        'They looked on it as a day of feasting and of rejoicing with music and dancing.',
+        'They saw it as the beginning of the year of Jubilee and of the release of all the slaves.',
+        'They were moved to a greater consciousness of their sinfulness and of God’s mercy.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures says that visualizing the impressive events of the day makes possible a better understanding of what it meant to the Israelites, and that they were undoubtedly moved to greater consciousness of their sinfulness and the need of redemption, as well as to a fuller appreciation of Jehovah’s abundant mercy in making this arrangement to cover their sins of the past year. The Jubilee year, when due, began with the Day of Atonement, as Leviticus 25:9 shows.',
+      scriptures: ['Leviticus 25:9']
     }
   ];
 
