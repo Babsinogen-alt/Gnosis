@@ -2737,6 +2737,21 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Nephilim” (it-2)', title: 'Nephilim',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Nephilim/',
       summary: 'Nephilim means “Fellers,” those who cause others to fall down. They were the hybrid offspring produced when materialised angels, the sons of the true God, cohabited with the daughters of men before the Flood. They were the mighty ones, the men of fame, and they did not survive the Deluge. Their fame lived on in the mythologies of the nations, and the ten spies used their name in a bad report meant to terrorise Israel. Their angelic fathers are now spirits in prison, unable to materialise again.'
+    },
+    'it-sovereignty': {
+      pub: 'it', ref: '“Sovereignty” (it-2)', title: 'Sovereignty',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Sovereignty/',
+      summary: 'Sovereignty means supremacy in rule or power. The Hebrew ʼAdho·naiʹ and the Greek de·spoʹtes both carry the flavour of supreme lordship when applied to Jehovah, who is Sovereign by reason of his Creatorship, his Godship and his supremacy as the Almighty. He owns all things and is the Source of all authority, and he delegates ruling responsibilities as he pleases. Earthly rulers hold their power only by his permission, and Christians are to remain in subjection to the superior authorities while waiting for his kingdom to vindicate his rule.'
+    },
+    'it-perfection': {
+      pub: 'it', ref: '“Perfection” (it-1)', title: 'Perfection',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Perfection/',
+      summary: 'The Hebrew and Greek words for perfection convey completeness, maturity and the reaching of an appointed end. Absolute perfection belongs to Jehovah alone, whose activity, word and law are flawless; every other perfection is relative, measured against the purpose for which a thing was made. The earth was pronounced very good, the tabernacle was perfect for its purpose and pointed to a greater tent, and Jerusalem was called the perfection of prettiness. The Law was perfect, yet it brought nothing to perfection, which required the sacrifice of Christ.'
+    },
+    'it-love': {
+      pub: 'it', ref: '“Love” (it-2)', title: 'Love',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Love/',
+      summary: 'Love is warm affection, but the Scriptures also speak of love guided by principle — an unselfish devotion to righteousness and a sincere concern for the lasting welfare of others. The Greek a·gaʹpe is the word most often used, and it is known from the actions it prompts: God’s love is seen in the gift of his Son, given while we were yet sinners. Phi·liʹa denotes tender affection, while a wrong kind of love can be ruled by self-interest, as with Demas and those who love the darkness. Jehovah himself is the personification of love.'
     }
   };
 
@@ -49210,6 +49225,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Insight on the Scriptures says that visualizing the impressive events of the day makes possible a better understanding of what it meant to the Israelites, and that they were undoubtedly moved to greater consciousness of their sinfulness and the need of redemption, as well as to a fuller appreciation of Jehovah’s abundant mercy in making this arrangement to cover their sins of the past year. The Jubilee year, when due, began with the Day of Atonement, as Leviticus 25:9 shows.',
       scriptures: ['Leviticus 25:9']
+    },
+    {
+      id: 'it-sov-definition', topic: 'god', src: 'it-sovereignty',
+      stem: 'What does sovereignty mean?',
+      options: [
+        'The authority that a father has over the members of his own household.',
+        'The right of a people to choose the ruler who will govern them in future.',
+        'Supremacy in rule or power, the dominion of a lord, king or emperor of old.',
+        'The power that a judge has to decide the outcome of a case in a court of law.',
+        'The freedom of a city to make its own laws without any interference from outside.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures defines sovereignty as supremacy in rule or power, the dominion or rule of a lord, king, emperor or the like, the power that in the final analysis determines the government of a state. When the word is applied to Jehovah in the Scriptures, it denotes the excellence of his lordship, for he is the Supreme Ruler in government, as Psalm 103:19 and Psalm 145:13 show.',
+      scriptures: ['Psalm 103:19', 'Psalm 145:13']
+    },
+    {
+      id: 'it-sov-adonai', topic: 'god', src: 'it-sovereignty',
+      stem: 'What does the Hebrew title ʼAdho·naiʹ mean, and how is it used in the Scriptures?',
+      options: [
+        'It is the singular of “shepherd,” used of the leaders of the people of Israel.',
+        'It is the plural of “king,” used of the rulers of Israel and of Judah.',
+        'It is the plural of “judge,” used of the men who judged Israel before kings.',
+        'It is the singular of “father,” used of Abraham and of the patriarchs.',
+        'It is the plural of “lord” or “master,” used of God to denote his majesty.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that ʼAdho·naiʹ is a plural form of ʼa·dhohnʹ, meaning lord or master, and that without an additional suffix it is always used in the Scriptures with reference to God, the plural being employed to denote excellence or majesty. When it appears with the name of God, as at Psalm 73:28, the expression is rendered “Sovereign Lord Jehovah” in the New World Translation, and it appears in that combination 285 times.',
+      scriptures: ['Psalm 73:28']
+    },
+    {
+      id: 'it-sov-despotes', topic: 'god', src: 'it-sovereignty',
+      stem: 'What does the Greek word de·spoʹtes mean?',
+      options: [
+        'One who serves another as a slave and has no rights of his own at all.',
+        'One who acts as a steward over the property of a wealthy householder nearby.',
+        'One who speaks for a community and represents it before the provincial governor.',
+        'One who commands a whole company of soldiers in the army of the Roman emperor.',
+        'One who possesses supreme authority, absolute ownership and uncontrolled power.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures says that the Greek word de·spoʹtes means one who possesses supreme authority, or absolute ownership and uncontrolled power. It is translated lord, master and owner, and when used in direct address to God it is rendered “Sovereign Lord,” as at Luke 2:29, Acts 4:24 and Revelation 6:10.',
+      scriptures: ['Luke 2:29', 'Acts 4:24', 'Revelation 6:10']
+    },
+    {
+      id: 'it-sov-why', topic: 'god', src: 'it-sovereignty',
+      stem: 'Why is Jehovah the Sovereign of the universe?',
+      options: [
+        'Because he created the heavens and the earth and gave life to every creature.',
+        'Because the angels elected him as their king at the founding of the earth.',
+        'Because of his Creatorship, his Godship and his supremacy as the Almighty.',
+        'Because he defeated the other gods in a contest on Mount Carmel long ago.',
+        'Because the nations of the earth have voted to submit to his rule and law.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures states that Jehovah God is the Sovereign of the universe by reason of his Creatorship, his Godship and his supremacy as the Almighty, as Genesis 17:1, Exodus 6:3 and Revelation 16:14 show. He is the Owner of all things and the Source of all authority and power, the Supreme Ruler in government, as Psalm 24:1 and Revelation 4:11 indicate.',
+      scriptures: ['Genesis 17:1', 'Exodus 6:3', 'Revelation 16:14', 'Psalm 24:1']
+    },
+    {
+      id: 'it-sov-throne', topic: 'god', src: 'it-sovereignty',
+      stem: 'How did the psalmist describe Jehovah’s throne and his kingship?',
+      options: [
+        'He sits on the mercy seat of the ark and rules over the tribes of Israel.',
+        'He will set up his throne on the earth when the temple is rebuilt in Jerusalem.',
+        'He has given his throne to the angels, and they rule over the nations in his own name.',
+        'He has firmly established his throne in the heavens, and his kingship dominates all.',
+        'He sits on a throne of ivory in the temple, and his kingship is over Israel only.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures quotes the psalmist, who sang of Jehovah: “Jehovah himself has firmly established his throne in the very heavens; and over everything his own kingship has held domination,” as Psalm 103:19 records, and Psalm 145:13 adds that his kingdom is a kingdom for all times. Jesus’ disciples therefore prayed, addressing God as Sovereign Lord, “you are the One who made the heaven and the earth,” as Acts 4:24 states.',
+      scriptures: ['Psalm 103:19', 'Psalm 145:13', 'Acts 4:24']
+    },
+    {
+      id: 'it-sov-israel', topic: 'god', src: 'it-sovereignty',
+      stem: 'How did Jehovah serve as ruler over the nation of Israel?',
+      options: [
+        'He gave the Law to Moses and appointed judges to settle all their disputes among them.',
+        'He left the government to the priests, who alone made laws for the people.',
+        'He appointed a king who ruled the people without any law or judges at all.',
+        'He allowed the nations around Israel to appoint judges over his people.',
+        'He constituted all three branches of government: judicial, legislative, executive.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures observes that to the nation of Israel God himself constituted all three branches of government, the judicial, the legislative and the executive. The prophet Isaiah said: “Jehovah is our Judge, Jehovah is our Statute-giver, Jehovah is our King; he himself will save us,” as Isaiah 33:22 records, and Moses gives a notable description of God as Sovereign at Deuteronomy 10:17.',
+      scriptures: ['Isaiah 33:22', 'Deuteronomy 10:17']
+    },
+    {
+      id: 'it-sov-delegates', topic: 'god', src: 'it-sovereignty',
+      stem: 'How did David acknowledge Jehovah even though he was king of Israel?',
+      options: [
+        'He said that everything in heaven and earth is Jehovah’s and that he is head over all.',
+        'He said that his own kingdom was independent of Jehovah and of his law.',
+        'He said that he had built the temple and that the kingdom was his reward.',
+        'He said that the kingdom belonged to the priests, who had chosen him as king.',
+        'He said that Jehovah had given him the throne as a reward for all his great faithfulness.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that in his sovereign position Jehovah has the right and authority to delegate ruling responsibilities, and that although David was made king of Israel, he acknowledged Jehovah as the great Sovereign Ruler, saying: “Yours, O Jehovah, are the greatness and the mightiness . . . Yours is the kingdom, O Jehovah, the One also lifting yourself up as head over all,” as 1 Chronicles 29:11 records.',
+      scriptures: ['1 Chronicles 29:11']
+    },
+    {
+      id: 'it-sov-earthly', topic: 'god', src: 'it-sovereignty',
+      stem: 'From where do the political governments of the earth receive their authority?',
+      options: [
+        'From the Dragon, Satan the Devil, who gives the beast its power and throne.',
+        'From Jehovah, who sets each ruler on his throne and removes him again.',
+        'From Jehovah, who appoints each king and gives him his authority directly.',
+        'From the angels, who supervise the affairs of all the nations on God’s behalf.',
+        'From the people, who choose their rulers and may remove them at any time.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that the rulers of the nations exercise their limited rulership by the toleration or permission of the Sovereign Lord Jehovah, but that the political governments do not receive their authority from God. This is shown at Revelation 13:1, 2, where the seven-headed, ten-horned wild beast is said to get its power and its throne and great authority from the Dragon, Satan the Devil, as Revelation 12:9 identifies him.',
+      scriptures: ['Revelation 13:1, 2', 'Revelation 12:9']
+    },
+    {
+      id: 'it-sov-nebuchadnezzar', topic: 'god', src: 'it-sovereignty',
+      stem: 'What did Nebuchadnezzar say after he had learned the fact of Jehovah’s sovereignty?',
+      options: [
+        'That the God of the heavens had given him a kingdom that would never end.',
+        'That Jehovah’s rulership lasts for all time and that no one can check his hand.',
+        'That his own kingdom would last for a thousand generations without end.',
+        'That he would rebuild the temple in Jerusalem as a gift to the Jewish exiles there.',
+        'That the gods of Babylon had proved stronger than the God of the Jews.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures relates that one of the mighty kings, after having had demonstrated in his own experience the fact of Jehovah’s sovereignty, was moved to say: “His rulership is a rulership to time indefinite and his kingdom is for generation after generation. And all the inhabitants of the earth are being considered as merely nothing . . . And there exists no one that can check his hand,” as Daniel 4:34, 35 records.',
+      scriptures: ['Daniel 4:34, 35']
+    },
+    {
+      id: 'it-sov-subjection', topic: 'god', src: 'it-sovereignty',
+      stem: 'What counsel did Paul give Christians about the superior authorities?',
+      options: [
+        'To pay taxes to them and to show them honour in every way that is required.',
+        'To ignore them completely, since the kingdom of God is very near at hand.',
+        'To obey them only when their own laws agree with the Law of Moses entirely today.',
+        'To be in subjection to them, since there is no authority except that from God.',
+        'To resist them whenever they ask for taxes that are too heavy for us to pay.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures says that as long as it is God’s will to permit man-made governments to rule, the apostle Paul’s injunction applies: “Let every soul be in subjection to the superior authorities, for there is no authority except by God,” as Romans 13:1-6 states. When such governments punish one who does what is bad, the ruler acts indirectly as a minister of God in that capacity.',
+      scriptures: ['Romans 13:1-6']
+    },
+    {
+      id: 'it-sov-relative', topic: 'god', src: 'it-sovereignty',
+      stem: 'What does it mean that the authorities are “placed in their relative positions by God”?',
+      options: [
+        'That he has promised to keep every government in power for ever and ever.',
+        'That he has decided in advance every law that each government will make.',
+        'That he formed every government himself and guides all of its decisions.',
+        'That he will reward every ruler who keeps peace among the nations of the earth.',
+        'That he has maneuvered them to suit his purpose, not that he backs them up.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that this expression does not mean that God formed these governments or that he backs them up, but rather that he has maneuvered them to suit his good purpose with relation to his will concerning his servants in the earth. Moses said that when the Most High gave the nations an inheritance, he fixed the boundary of the peoples with regard for the number of the sons of Israel, as Deuteronomy 32:8 records.',
+      scriptures: ['Deuteronomy 32:8']
+    },
+    {
+      id: 'it-per-word', topic: 'god', src: 'it-perfection',
+      stem: 'What do the Hebrew and Greek words for perfection basically convey?',
+      options: [
+        'Flawless beauty of form, without any blemish or variation of any kind.',
+        'Great age and experience, gained through many years of faithful service.',
+        'The ability to do whatever one wishes without any limitation whatsoever.',
+        'Completeness, maturity, and the reaching of an appointed end or purpose.',
+        'Absolute power, such as only a king or an emperor is able to exercise over men.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures shows that the thought of perfection is expressed through Hebrew terms drawn from verbs such as ka·lalʹ, sha·lamʹ and ta·mamʹ, and that in the Christian Greek Scriptures the words teʹlei·os, te·lei·oʹtes and te·lei·oʹo convey such ideas as bringing to completeness or full measure, as Luke 8:14 and James 1:4 show, being full grown or mature, as Hebrews 5:14 states, and attaining the appointed end, as John 19:28 indicates.',
+      scriptures: ['Luke 8:14', 'James 1:4', 'Hebrews 5:14', 'John 19:28']
+    },
+    {
+      id: 'it-per-absolute', topic: 'god', src: 'it-perfection',
+      stem: 'Whose perfection alone is absolute, without any limitation?',
+      options: [
+        'The perfection of the prophets, who spoke in Jehovah’s name to the people.',
+        'Jehovah God’s alone, for Jesus said that nobody is good except the one God.',
+        'The perfection of the Law of Moses, which was given directly by Jehovah.',
+        'The perfection of the angels, who have never sinned against Jehovah God.',
+        'The perfection of the new Jerusalem, which comes down out of heaven to earth.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures warns against the common error of thinking that everything called perfect is so in an absolute sense, and it states that perfection in this absolute sense distinguishes only the Creator, Jehovah God. Because of this Jesus could say of his Father: “Nobody is good, except one, God,” as Mark 10:18 records, and the psalmist says that his name alone is unreachably high, as Psalm 148:1-13 shows.',
+      scriptures: ['Mark 10:18', 'Psalm 148:1-13']
+    },
+    {
+      id: 'it-per-moses', topic: 'god', src: 'it-perfection',
+      stem: 'How did Moses extol the perfection of Jehovah?',
+      options: [
+        'He said that the Rock had led Israel through the wilderness for forty years.',
+        'He said that the temple would be perfect because it was built of costly stones.',
+        'He said that the Law was perfect because it had been written by God himself.',
+        'He said that the Rock’s activity is perfect and that all his ways are justice.',
+        'He said that Jehovah’s perfection was shown by the plagues on the Egyptians.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures relates that Moses extolled God’s perfection, saying: “For I shall declare the name of Jehovah. Do you attribute greatness to our God! The Rock, perfect is his activity, for all his ways are justice. A God of faithfulness, with whom there is no injustice; righteous and upright is he,” as Deuteronomy 32:3, 4 records. All of God’s ways, words and law are perfect, refined and free from defect, as Psalm 18:30 and Psalm 19:7 show.',
+      scriptures: ['Deuteronomy 32:3, 4', 'Psalm 18:30', 'Psalm 19:7']
+    },
+    {
+      id: 'it-per-relative', topic: 'god', src: 'it-perfection',
+      stem: 'In what sense is the perfection of any other person or thing relative?',
+      options: [
+        'It is perfect according to the purpose for which its designer appointed it.',
+        'It is perfect when it lasts for ever without any change or decay at all.',
+        'It is perfect when it is as beautiful as all the things around it are.',
+        'It is perfect only when it can be compared with nothing else in creation.',
+        'It is perfect when it is accepted by the majority of the people who use it daily.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that perfection of any other person or thing is relative, not absolute, and that a thing is perfect according to, or in relation to, the purpose or end for which it is appointed by its designer or producer, as Psalm 119:96 suggests. Ultimately God the Creator is the final Arbiter of perfection, the Standard-Setter, in accord with his own righteous purposes, as Romans 12:2 indicates.',
+      scriptures: ['Psalm 119:96', 'Romans 12:2']
+    },
+    {
+      id: 'it-per-earth', topic: 'god', src: 'it-perfection',
+      stem: 'How was the earth perfect when God pronounced it “very good”?',
+      options: [
+        'It met his supreme standards of excellence, yet man was told to subdue it.',
+        'It was perfect because it had no mountains and no seas in the beginning.',
+        'It was perfect because it had been made in six literal days of twenty-four hours.',
+        'It was perfect only in Eden, while the rest of the planet remained a waste.',
+        'It was finished in every detail, so that man had nothing left to cultivate.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures says that the planet Earth was one of God’s creations, and at the end of six creative days of work toward it God pronounced the results very good, as Genesis 1:31 records. It met his supreme standards of excellence, hence it was perfect, yet he thereafter assigned man to subdue it, evidently in the sense of cultivating the earth and making the whole planet a garden of God, as Genesis 1:28 and Genesis 2:8 show.',
+      scriptures: ['Genesis 1:31', 'Genesis 1:28', 'Genesis 2:8']
+    },
+    {
+      id: 'it-per-tabernacle', topic: 'god', src: 'it-perfection',
+      stem: 'In what way was the tabernacle perfect, and what did it point forward to?',
+      options: [
+        'It was perfect because it stood for nearly five hundred years in the land.',
+        'It satisfied God’s requirements, and it was a type of a greater and more perfect tent.',
+        'It was perfect because its materials were the finest that all Israel could provide for it.',
+        'It was perfect because it was made of gold and of the finest linen of Egypt.',
+        'It was perfect because Moses had seen the pattern of it in a dream at Sinai.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures explains that the tent or tabernacle built in the wilderness at God’s command and according to his specifications served as a type or small-scale prophetic model of a greater and more perfect tent, the Most Holy of which is Jehovah’s heavenly residence into which Christ Jesus entered as High Priest, as Hebrews 9:11-14, 23, 24 show. The earthly tent was perfect in that it satisfied God’s requirements and served its appointed end.',
+      scriptures: ['Hebrews 9:11-14, 23, 24']
+    },
+    {
+      id: 'it-per-jerusalem', topic: 'god', src: 'it-perfection',
+      stem: 'Why was Jerusalem called “the perfection of prettiness”?',
+      options: [
+        'Because of the splendour God conferred on it as the city of his kings and temple.',
+        'Because the walls of the city were higher and stronger than those of any other.',
+        'Because every stone of the city was cut and polished by the finest craftsmen.',
+        'Because the city had never been captured by an enemy in all of its history.',
+        'Because it was built on a hill that could be seen from far away in every direction.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that the city of Jerusalem with its hill of Zion was called “the perfection of prettiness,” as Lamentations 2:15 and Psalm 50:2 record, and that this does not mean that every minute aspect of the city’s appearance was supremely attractive. Rather, it relates to its use by God, the city’s beauty resulting from the splendour that he conferred upon it, as Ezekiel 16:14 shows.',
+      scriptures: ['Lamentations 2:15', 'Psalm 50:2', 'Ezekiel 16:14']
+    },
+    {
+      id: 'it-per-tyre', topic: 'god', src: 'it-perfection',
+      stem: 'How is the wealthy city of Tyre described in the prophecy of Ezekiel?',
+      options: [
+        'As a ship whose builders had perfected its prettiness with luxuries of many lands.',
+        'As a bride adorned for her husband, with jewels brought from the islands of the sea.',
+        'As a mountain of gold that the nations came to admire from the ends of the earth.',
+        'As a garden planted by the gods, in which every tree bore fruit all year long.',
+        'As a merchant who sells the finest wares to the kings of the islands of the sea.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures says that the wealthy commercial city of Tyre is portrayed as a ship whose builders, those working in behalf of the city’s material interests, had perfected its prettiness, filling it with luxury products of many lands, as Ezekiel 27:3-25 describes. The entry adds that in each case the context must be considered to determine in what sense or relation perfection is meant.',
+      scriptures: ['Ezekiel 27:3-25']
+    },
+    {
+      id: 'it-per-law', topic: 'god', src: 'it-perfection',
+      stem: 'Did the Law of Moses bring perfection to those under it?',
+      options: [
+        'Yes, since the Law was perfect, it made every obedient Israelite perfect.',
+        'Yes, but only for the priests, who offered the sacrifices at the altar.',
+        'No, neither the Law, its priesthood nor its sacrifices brought perfection.',
+        'No, because the Law was imperfect and had been given by angels only to Israel.',
+        'Yes, since every sacrifice under the Law removed the guilt of the sinner completely.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that the Law given to Israel through Moses included the establishment of a priesthood and the offering of various animal sacrifices, and that though from God, and hence perfect, neither the Law, its priesthood nor the sacrifices brought perfection to those under the Law, as Hebrews 7:11, 19 and Hebrews 10:1 show. Rather than bring freedom from sin and death, it actually made sin more evident.',
+      scriptures: ['Hebrews 7:11, 19', 'Hebrews 10:1']
+    },
+    {
+      id: 'it-love-def', topic: 'god', src: 'it-love',
+      stem: 'Besides warm affection, what other kind of love do the Scriptures describe?',
+      options: [
+        'Love that is based on the family ties that bind a people together in one single nation.',
+        'Love that is based on the beauty and the talents of the one who is loved.',
+        'Love that is felt only for members of one’s own family and nation and kinsmen.',
+        'Love that is shown only in times of trouble, when a person needs help urgently.',
+        'Love guided by principle, an unselfish devotion to righteousness and to others’ good.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures states that aside from warm affection and fondness, the Scriptures speak also of love guided by principle, as love of righteousness or even love for one’s enemies, for whom a person may not have affection. This facet of love is an unselfish devotion to righteousness and a sincere concern for the lasting welfare of others, along with an active expression of this for their good, as Galatians 6:10 directs.',
+      scriptures: ['Galatians 6:10']
+    },
+    {
+      id: 'it-love-agape', topic: 'god', src: 'it-love',
+      stem: 'Which Greek word for love appears most frequently in the Christian Greek Scriptures?',
+      options: [
+        'Eʹros, which describes the love that draws a man and a woman together.',
+        'Stor·geʹ, which is used only of the natural affection of parents for children.',
+        'A·gaʹpe, which often conveys love that is guided or governed by principle.',
+        'A·gaʹpe, which is used only in the writings of the apostle Paul and not elsewhere.',
+        'Phi·liʹa, which alone is used of the love that God has for his own Son.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that the Christian Greek Scriptures mainly employ forms of the words a·gaʹpe, phi·liʹa and two words drawn from stor·geʹ, the word eʹros for love between the sexes not being used at all. A·gaʹpe appears more frequently than the other terms, and it often conveys the meaning of love guided or governed by principle, as John 3:35 and 1 John 4:9, 10 illustrate.',
+      scriptures: ['John 3:35', '1 John 4:9, 10']
+    },
+    {
+      id: 'it-love-actions', topic: 'god', src: 'it-love',
+      stem: 'According to Vine’s dictionary, how can love be known?',
+      options: [
+        'Only from the feelings that a person has when he is close to another person.',
+        'Only from the actions it prompts, as God’s love is seen in the gift of his Son.',
+        'Only from the words that a person speaks when he is speaking about love.',
+        'Only from the gifts that a person gives on the special days of the year to others.',
+        'By the words a person says about love when he is speaking with his friends.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures quotes Vine’s Expository Dictionary, which says that love can be known only from the actions it prompts, and that God’s love is seen in the gift of his Son, as 1 John 4:9, 10 states. That love was not drawn out by any excellency in its objects, as Romans 5:8 shows, but was an exercise of the divine will in deliberate choice, as Deuteronomy 7:7, 8 indicates.',
+      scriptures: ['1 John 4:9, 10', 'Romans 5:8', 'Deuteronomy 7:7, 8']
+    },
+    {
+      id: 'it-love-phileo', topic: 'god', src: 'it-love',
+      stem: 'How does phi·leʹo differ from a·ga·paʹo?',
+      options: [
+        'Phi·leʹo is the stronger word and is never used of ordinary friendship.',
+        'Phi·leʹo is the word used for the love that God showed by sending his own Son.',
+        'Phi·leʹo refers to love between the sexes, while a·ga·paʹo is family love.',
+        'Phi·leʹo more nearly represents tender affection, while a·ga·paʹo is wider.',
+        'Phi·leʹo is used only of God, while a·ga·paʹo is used only of men and angels.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures quotes Vine, who says that phi·leʹo is to be distinguished from a·ga·paʹo in that phi·leʹo more nearly represents tender affection. James Strong remarks that phi·leʹo denotes personal attachment as a matter of sentiment or feeling, while a·ga·paʹo is wider, embracing especially the judgment and the deliberate assent of the will as a matter of principle, duty and propriety, as John 12:25 and 1 Peter 3:10 illustrate.',
+      scriptures: ['John 12:25', '1 Peter 3:10']
+    },
+    {
+      id: 'it-love-affection', topic: 'god', src: 'it-love',
+      stem: 'How do we know that a·gaʹpe may include affection and warmth?',
+      options: [
+        'Because the word a·gaʹpe was first used by the Greek philosophers of Athens.',
+        'Because the word a·gaʹpe appears in the Greek text more often than any other.',
+        'Jesus said both that the Father loves the Son and that he has affection for him.',
+        'Because the word a·gaʹpe is used in the account of the resurrection of Lazarus of Bethany.',
+        'Because the word a·gaʹpe is used only in the letters of the apostle John.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures observes that a·gaʹpe often conveys the meaning of love guided by principle, and that it is usually accompanied by affection and fondness. At John 3:35 Jesus said that the Father loves the Son, and at John 5:20 he said that the Father has affection for the Son, and Jesus explained that he who loves him will be loved by his Father, as John 14:21 records.',
+      scriptures: ['John 3:35', 'John 5:20', 'John 14:21']
+    },
+    {
+      id: 'it-love-wrong', topic: 'god', src: 'it-love',
+      stem: 'What kind of a·gaʹpe does Jesus show to be of no credit to a person?',
+      options: [
+        'Love that is expressed in deeds of kindness toward strangers and toward foreigners.',
+        'Love that is shown to the poor and to the fatherless who cannot repay it.',
+        'Love that is shown to enemies who have spoken evil of the one who loves them.',
+        'Love that is guided by self-interest, such as loving only those who love you.',
+        'Love that is shown only to those of the same nation and the same language.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures points out that there is a wrong kind of a·gaʹpe that could be expressed, guided by self-interest, and Jesus asked: “If you love those loving you, of what credit is it to you? For even the sinners love those loving them,” as Luke 6:32-34 records. The principle upon which such ones operate is, do good to me and I will do good to you.',
+      scriptures: ['Luke 6:32-34']
+    },
+    {
+      id: 'it-love-demas', topic: 'god', src: 'it-love',
+      stem: 'Why did Demas forsake the apostle Paul?',
+      options: [
+        'Because he was afraid of the persecution that had come upon the congregation.',
+        'Because he had been appointed to serve the congregation in another city.',
+        'Because he had been sent to Rome on business for the congregation at Ephesus.',
+        'Because he disagreed with Paul about the question of circumcision and the Law.',
+        'Because he loved the present system of things, perhaps its material benefits.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures relates that the apostle Paul said of one who had worked alongside him: “Demas has forsaken me because he loved the present system of things,” as 2 Timothy 4:10 records, and that Demas apparently loved the world for selfish reasons, perhaps loving its material benefits. In a similar way, men have loved the darkness rather than the light because their works were wicked, as John 3:19, 20 states.',
+      scriptures: ['2 Timothy 4:10', 'John 3:19, 20']
+    },
+    {
+      id: 'it-love-enemies', topic: 'god', src: 'it-love',
+      stem: 'What command did Jesus give about love that God himself established by example?',
+      options: [
+        'To love those who are poor, since they cannot return the favour to us.',
+        'To love our enemies, just as God showed love while we were yet sinners.',
+        'To love our neighbours only, since no one is commanded to love an enemy at all.',
+        'To love only the brothers, since the whole world is at enmity with God.',
+        'To love those who are kind to us, since that is what the Law commands.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that Jesus commanded: “Love your enemies,” as Matthew 5:44 records, and that God himself established the principle, for Paul states that God recommends his own love to us in that, while we were yet sinners, Christ died for us, as Romans 5:8-10 shows. An outstanding instance of such love is God’s dealing with Saul of Tarsus, who became the apostle Paul, as Acts 9:1-16 relates.',
+      scriptures: ['Matthew 5:44', 'Romans 5:8-10', 'Acts 9:1-16']
+    },
+    {
+      id: 'it-love-god', topic: 'god', src: 'it-love',
+      stem: 'What did the apostle John mean when he wrote that “God is love”?',
+      options: [
+        'That love is an abstract quality that exists apart from any person at all.',
+        'That Jehovah is the very personification of love, his most dominant quality.',
+        'That everything God does is done because he feels affection for mankind.',
+        'That God loves only those who have kept his commandments from their youth on until the end.',
+        'That God and love are the same thing, so that whatever is loving is God.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures explains that the apostle John writes, “God is love,” as 1 John 4:8 records, and that Jehovah is the very personification of love, which is his dominant quality. The converse is not true, however, that love as an abstract quality is God, for he reveals himself as a person with a name, purposes and a throne, as Psalm 103:19 shows.',
+      scriptures: ['1 John 4:8', 'Psalm 103:19']
+    },
+    {
+      id: 'it-love-principle', topic: 'god', src: 'it-love',
+      stem: 'How is Christian love different from cold justice on the one hand and mere sentiment on the other?',
+      options: [
+        'It is the same as sentiment, since a love without feeling would be no love.',
+        'It is exactly the same as justice, since both give each one what he deserves.',
+        'It respects principle but is not unfeeling, and it is never ruled by sentiment.',
+        'It is ruled entirely by feeling, since love without feeling is not really love at all.',
+        'It ignores principle whenever the feelings of the person loved are involved.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures observes that although Christian love is distinguished by respect for principle, it is not unfeeling, for otherwise it would not differ from cold justice; but it is not ruled by feeling or sentiment, and it never ignores principle. Christians rightly show love toward others for whom they do not feel special affection, doing so for the welfare of those persons, as Galatians 6:10 directs.',
+      scriptures: ['Galatians 6:10']
     }
   ];
 
