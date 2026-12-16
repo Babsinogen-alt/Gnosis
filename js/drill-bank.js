@@ -2852,6 +2852,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Fast” (it-1)', title: 'Fast',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Fast/',
       summary: 'Explains what a fast is, the right motivation and occasions for fasting, Israel’s and Judah’s fasts, Isaiah’s denunciation of hypocritical fasting, and the Christian position on fasting.'
+    },
+    'it-declare': {
+      pub: 'it', ref: '“Declare Righteous” (it-1)', title: 'Declare Righteous',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Declare-Righteous/',
+      summary: 'Explains the Hebrew and Greek terms for declaring righteous or justifying, how men of faith were counted righteous before Christ, Christ’s one act of justification, the standing of Christians and the great crowd, and how God remains righteous when declaring others righteous.'
     }
   };
 
@@ -63437,6 +63442,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Christians are neither under command to fast nor prohibited from doing so; each one must be fully convinced in his own mind about such matters (Romans 14:5, 6).',
       scriptures: ['Romans 14:5, 6']
+    },
+    {
+      id: 'dr-hebrew', topic: 'bible', src: 'it-declare',
+      stem: 'From which Hebrew verb does the expression “declare righteous” derive, and how is it related?',
+      options: [
+        'From tsa·dheqʹ, related to tseʹdheq, meaning “righteousness,” rendered “justify” also.',
+        'From cha·yatsʹ, related to che·yatsʹ, meaning “divide,” used of casting lots for the land.',
+        'From tsa·dhaqʹ, related to tsaddaʹq, meaning “king,” used only of Israel’s kings.',
+        'From ga·dalʹ, related to ga·dolʹ, meaning “great,” used of men of high station.',
+        'From qa·dashʹ, related to qoʹdesh, meaning “holy,” used only of God’s own name.'
+      ],
+      answer: 0,
+      why: 'The Hebrew verb tsa·dheqʹ, related to tseʹdheq meaning “righteousness,” is at times rendered “declare righteous” and “pronounce righteous,” and this biblical expression is also rendered “justify” (Exodus 23:7; Deuteronomy 25:1).',
+      scriptures: ['Exodus 23:7', 'Deuteronomy 25:1']
+    },
+    {
+      id: 'dr-greek', topic: 'bible', src: 'it-declare',
+      stem: 'What basic idea do the Greek words for justification carry in the Christian Greek Scriptures?',
+      options: [
+        'The idea of purchasing a person from the market and transferring ownership to God.',
+        'The idea of crowning a conqueror after he has returned in triumph from a war.',
+        'The idea of teaching a person a trade so that he may earn his living by honest labor.',
+        'The idea of healing a sick person so that he may return to his former state of health.',
+        'The idea of absolving or clearing of a charge, holding as guiltless, and acquitting.'
+      ],
+      answer: 4,
+      why: 'The original words, di·kai·oʹo as a verb and di·kaiʹo·ma and di·kaiʹo·sis as nouns, basically carry the idea of absolving or clearing of any charge, holding as guiltless, and hence acquitting, or pronouncing and treating as righteous (Romans 5:16; Romans 8:33).',
+      scriptures: ['Romans 5:16', 'Romans 8:33']
+    },
+    {
+      id: 'dr-proved', topic: 'bible', src: 'it-declare',
+      stem: 'How does Paul use the verb “justify” when speaking of God’s words being judged?',
+      options: [
+        'He speaks of God as being “concealed” in His words from those who refuse to seek Him.',
+        'He speaks of God as being “forgiven” in His words because of His great mercy toward men.',
+        'He speaks of God as being “proved righteous” in His words when judged by detractors.',
+        'He speaks of God as being “condemned” in His words by those who do not know Him.',
+        'He speaks of God as being “weakened” in His words because of the sinfulness of mankind.'
+      ],
+      answer: 2,
+      why: 'The apostle Paul speaks of God as being “proved righteous” in his words and winning when being judged by detractors; the same verb is used of wisdom proved righteous by its works (Romans 3:4; Matthew 11:19).',
+      scriptures: ['Romans 3:4', 'Matthew 11:19']
+    },
+    {
+      id: 'dr-judgmentday', topic: 'bible', src: 'it-declare',
+      stem: 'On Judgment Day, by what will men be declared righteous or condemned?',
+      options: [
+        'By the amount of their material offerings brought to the place of worship.',
+        'By their very words, since out of the abundance of the heart the mouth speaks.',
+        'By the number of times they had forgiven a brother who had sinned against them.',
+        'By the number of years they spent in the full-time preaching of the good news.',
+        'By the opinion of the majority of their neighbors in the place where they lived.'
+      ],
+      answer: 1,
+      why: 'Jesus said that when rendering an account on Judgment Day, men would be “declared righteous” or condemned by their words (Matthew 12:36-37).',
+      scriptures: ['Matthew 12:36-37']
+    },
+    {
+      id: 'dr-taxcollector', topic: 'bible', src: 'it-declare',
+      stem: 'What did Jesus say about the humble tax collector who prayed in the temple?',
+      options: [
+        'He went down to his home unchanged, since prayer alone does not justify a man.',
+        'He went down to his home condemned, since he had beaten his breast in public.',
+        'He went down to his home enriched, since God had blessed him with great wealth.',
+        'He went down to his home silenced, since he had no words left to say in his prayer at all.',
+        'He went down to his home proved more righteous than the boastful Pharisee who prayed.'
+      ],
+      answer: 4,
+      why: 'Jesus said that the humble tax collector who prayed repentantly in the temple “went down to his home proved more righteous” than the boastful Pharisee praying at the same time (Luke 18:9-14; Luke 16:15).',
+      scriptures: ['Luke 18:9-14', 'Luke 16:15']
+    },
+    {
+      id: 'dr-acquitted', topic: 'bible', src: 'it-declare',
+      stem: 'How is the word “justify” used of a person who has died?',
+      options: [
+        'Paul states that the one who dies is forgotten by God and has no further existence at all.',
+        'Paul states that the one who dies is raised at once to life in the earthly Paradise.',
+        'Paul states that the one who dies is condemned afresh for every sin he had committed.',
+        'Paul states that the one who dies is “acquitted from his sin,” having paid its penalty.',
+        'Paul states that the one who dies is forgiven only if he had confessed his sins first.'
+      ],
+      answer: 3,
+      why: 'The apostle Paul states that the person who dies is “acquitted from his sin,” having paid the penalty of death, which is the wages sin pays (Romans 6:7; Romans 6:23).',
+      scriptures: ['Romans 6:7', 'Romans 6:23']
+    },
+    {
+      id: 'dr-special', topic: 'god', src: 'it-declare',
+      stem: 'In what special sense are the Greek words for justification used of God’s acts?',
+      options: [
+        'As God’s act of granting a person complete freedom from the need ever to exercise faith in him at all.',
+        'As God’s act of accounting one guiltless and declaring one perfect in integrity and worthy of life.',
+        'As God’s act of giving a person a position of oversight in the congregation on earth.',
+        'As God’s act of restoring a person to perfect human life in the garden of Eden itself.',
+        'As God’s act of removing a person’s name from the book of life after a final test of loyalty.'
+      ],
+      answer: 1,
+      why: 'In addition to ordinary usages, these Greek words are used in a special sense as referring to an act of God whereby one is accounted guiltless and God’s act in declaring a person perfect in integrity and judged worthy of the right to life (Acts 13:38-39; Romans 8:33).',
+      scriptures: ['Acts 13:38-39', 'Romans 8:33']
+    },
+    {
+      id: 'dr-adam', topic: 'bible', src: 'it-declare',
+      stem: 'What was Adam’s original standing, and what caused him to lose it?',
+      options: [
+        'He was imperfect from creation but was declared righteous by God after he repented.',
+        'He was righteous in his own right and never lost that standing before his Creator.',
+        'He was a righteous man who lost his standing only because his wife tempted him to sin.',
+        'He was perfect and righteous, a son of God, but failed to maintain integrity before God.',
+        'He was declared righteous for a period of years and then judged as unrighteous after that.'
+      ],
+      answer: 3,
+      why: 'Originally, Adam was perfect, a righteous man, a human “son of God,” declared “very good” by his Creator, but he failed to maintain integrity before God and lost righteousness for himself and his offspring (Luke 3:38; Genesis 1:31; Genesis 3:17-19; Romans 5:12).',
+      scriptures: ['Luke 3:38', 'Genesis 1:31', 'Genesis 3:17-19', 'Romans 5:12']
+    },
+    {
+      id: 'dr-walked', topic: 'bible', src: 'it-declare',
+      stem: 'Which men of faith are named as having “walked with the true God” among Adam’s descendants?',
+      options: [
+        'Abel, Seth, and Enosh, who offered sacrifices in the days before the flood came.',
+        'Noah, Enoch, and Job, each of whom is described as walking with the true God.',
+        'Melchizedek, Jethro, and Balaam, who each had dealings with God’s servants.',
+        'Caleb, Joshua, and Daniel, who each remained faithful during a time of testing.',
+        'Samuel, David, and Solomon, who each ruled as kings over the nation of Israel.'
+      ],
+      answer: 1,
+      why: 'From among Adam’s descendants there came men of faith who “walked with the true God,” such as Noah, Enoch, and Job (Genesis 5:22; Genesis 6:9; Job 1:1, 8; Job 2:3).',
+      scriptures: ['Genesis 5:22', 'Genesis 6:9', 'Job 1:1, 8', 'Job 2:3']
+    },
+    {
+      id: 'dr-abraham', topic: 'bible', src: 'it-declare',
+      stem: 'How were Abraham and Rahab declared righteous, according to James?',
+      options: [
+        'Abraham by his circumcision and Rahab by her offering of incense to God.',
+        'Abraham by his faith in God, and Rahab by her faith shown through her works.',
+        'Abraham by his long life and Rahab by her descent from the house of Judah.',
+        'Abraham by his sacrifices and Rahab by her many years of patient service.',
+        'Abraham by his victories in battle over the kings, and Rahab by her hospitality to strangers.'
+      ],
+      answer: 1,
+      why: 'Of Abraham it is stated that he exercised faith in God and was “declared righteous”; also Rahab manifested her faith by her works and so was “declared righteous,” her life being spared at Jericho (James 2:21-23; James 2:25).',
+      scriptures: ['James 2:21-23', 'James 2:25']
+    },
+    {
+      id: 'dr-counted', topic: 'bible', src: 'it-declare',
+      stem: '“Abraham’s faith was counted to him as righteousness.” What does the Greek verb lo·giʹzo·mai mean?',
+      options: [
+        'It means “cleanse,” and was used of the washing of vessels before a sacred meal.',
+        'It means “create,” and was used of God’s forming things out of nothing at the start.',
+        'It means “count,” and was used in ancient times for numerical calculations in accounting.',
+        'It means “conceal,” and was used of hiding something from the sight of other people.',
+        'It means “conquer,” and was used of a king’s victory over his enemies in battle in the days of old.'
+      ],
+      answer: 2,
+      why: 'The Greek verb lo·giʹzo·mai was used regularly in ancient times for numerical calculations or computations such as in accounting; in the Bible it means “reckon, credit, count, or take into account” (Genesis 15:6; Romans 4:3-5).',
+      scriptures: ['Genesis 15:6', 'Romans 4:3-5']
+    },
+    {
+      id: 'dr-ledger', topic: 'bible', src: 'it-declare',
+      stem: 'How is lo·giʹzo·mai used in the statements about love and about sin not being counted?',
+      options: [
+        'Love is accounted as nothing unless it is accompanied by a public display of fasting.',
+        'Love “does not keep account” of injury, and Jehovah will by no means take sin into account.',
+        'Love “does keep account” of injury, so that every wrong is remembered against the offender.',
+        'Sin is always taken into account twice, since it must be atoned for by the offender.',
+        'Sin is not counted against anyone at all, so that all persons are declared righteous at once.'
+      ],
+      answer: 1,
+      why: 'First Corinthians 13:5 says that love “does not keep account of the injury,” and the psalmist David is quoted as saying: “Happy is the man whose sin Jehovah will by no means take into account” (1 Corinthians 13:5; Romans 4:8).',
+      scriptures: ['1 Corinthians 13:5', 'Romans 4:8']
+    },
+    {
+      id: 'dr-both-sides', topic: 'bible', src: 'it-declare',
+      stem: 'What concern did Paul express about how his ministry was evaluated?',
+      options: [
+        'That no one should put to his credit more than was correct as regards his ministry.',
+        'That everyone should put to his credit the full amount of his own good works done.',
+        'That his ministry should be judged only by the converts he had brought into the truth.',
+        'That no record of his ministry should be kept anywhere by the congregations at all.',
+        'That his accusers should be put to his credit for the wrong they had spoken against him.'
+      ],
+      answer: 0,
+      why: 'Paul showed the need to look at both sides of the ledger, as it were, and was concerned that “no one should put to his credit more than was correct as regards his ministry” (2 Corinthians 10:2, 7, 10-12; 2 Corinthians 12:6, 7).',
+      scriptures: ['2 Corinthians 10:2, 7, 10-12', '2 Corinthians 12:6, 7']
+    },
+    {
+      id: 'dr-reckon-class', topic: 'bible', src: 'it-declare',
+      stem: 'How else is lo·giʹzo·mai used, besides numerical accounting?',
+      options: [
+        'As “journey, travel, or go on a pilgrimage” to a distant place far from home.',
+        'As “esteem, appraise, count, rate, or reckon with a group, class, or type.”',
+        'As “heal, cure, or make whole” a person who had been afflicted with disease.',
+        'As “command, order, or direct” someone to carry out a task assigned to him.',
+        'As “worship, bow down, or prostrate oneself” before a person of high rank.'
+      ],
+      answer: 1,
+      why: 'The word lo·giʹzo·mai may also mean “esteem, appraise, count, rate, or reckon with a group, class, or type”; Jesus said he would be “reckoned with lawless ones,” and uncircumcision would be counted as circumcision (Luke 22:37; Romans 2:26).',
+      scriptures: ['Luke 22:37', 'Romans 2:26']
+    },
+    {
+      id: 'dr-abraham-when', topic: 'bible', src: 'it-declare',
+      stem: 'How could Abraham be declared righteous before the death of Christ?',
+      options: [
+        'His faith, combined with works, was counted to him as righteousness while he awaited redemption.',
+        'He was declared righteous because he never once sinned during the whole course of his entire life.',
+        'He offered the sacrifices of the Law of Moses, which covered his sins completely in advance.',
+        'He was made perfect by a direct act of God and so needed no basis for a righteous standing.',
+        'He was declared righteous only after he had died and had been resurrected from the grave.'
+      ],
+      answer: 0,
+      why: 'Abraham’s faith, combined with works, was “counted to him as righteousness”; he was not perfect or free from sin, but by his faith in the promised seed he was not classed as unrighteous with no standing (Romans 4:20-22; Genesis 3:15; Psalm 32:1-2).',
+      scriptures: ['Romans 4:20-22', 'Genesis 3:15', 'Psalm 32:1-2']
+    },
+    {
+      id: 'dr-oneact', topic: 'jesus', src: 'it-declare',
+      stem: 'What is meant by Christ Jesus’ “one act of justification”?',
+      options: [
+        'His single offering of a lamb at the temple when he was presented as a young child in Jerusalem.',
+        'His judging of the Pharisees as unrighteous, which justified all who opposed their teachings.',
+        'His being declared righteous once at his baptism and never again tested at all during his whole ministry.',
+        'His proving himself perfectly righteous through his entire flawless course, including his sacrifice.',
+        'His forgiving of one man’s sins on the Sabbath day, which justified all others by a similar act.'
+      ],
+      answer: 3,
+      why: 'By this “one act of justification,” that is, by Jesus proving himself perfectly righteous through his entire flawless course, including his sacrifice, he provided the basis for declaring righteous those having faith in Christ (Romans 5:17-19; Romans 3:25-26; Hebrews 2:10).',
+      scriptures: ['Romans 5:17-19', 'Romans 3:25-26', 'Hebrews 2:10']
+    },
+    {
+      id: 'dr-why-sons', topic: 'god', src: 'it-declare',
+      stem: 'Why does God declare righteous those whom he accepts as his sons?',
+      options: [
+        'Because he is perfect and holy, and those whom he accepts as sons must be perfect.',
+        'Because they have earned the right to sonship by decades of faithful preaching work.',
+        'Because he has decided to lower his standard of righteousness for the present time.',
+        'Because the Law covenant required him to justify every person who offered a sacrifice.',
+        'Because their parents had been faithful and handed the blessing down to them.'
+      ],
+      answer: 0,
+      why: 'Jehovah is perfect and holy; hence, in harmony with his holiness, those whom he accepts as his sons must be perfect, though his followers are taken from the imperfect sons of Adam (Isaiah 6:3; Deuteronomy 32:4-5; Romans 5:12).',
+      scriptures: ['Isaiah 6:3', 'Deuteronomy 32:4-5', 'Romans 5:12']
+    },
+    {
+      id: 'dr-adoption', topic: 'bible', src: 'it-declare',
+      stem: 'How does God bring his favored ones into his family as sons?',
+      options: [
+        'By transferring the life of Adam back into them so that they become perfect as he was.',
+        'By giving them perfect human bodies at the moment they first hear the good news preached.',
+        'By a process of adoption, laying the basis by declaring them righteous through Christ’s merit.',
+        'By allowing them to earn sonship gradually through years of perfect obedience to the Law.',
+        'By making them spirit creatures from birth, so that they never know what human imperfection is at all.'
+      ],
+      answer: 2,
+      why: 'Jesus’ followers were not to begin with sons of God; by his undeserved kindness Jehovah arranged a process of “adoption,” laying the basis by declaring them righteous through the merit of Christ’s ransom sacrifice (John 1:12-13; Romans 8:15-16; Romans 5:1-2).',
+      scriptures: ['John 1:12-13', 'Romans 8:15-16', 'Romans 5:1-2']
+    },
+    {
+      id: 'dr-counted-perfect', topic: 'bible', src: 'it-declare',
+      stem: 'What does it mean that declared-righteous Christians are “counted” as righteous?',
+      options: [
+        'They are credited as being completely righteous persons, their sins forgiven and not charged.',
+        'They are excused from the need to pray or to seek forgiveness for their daily errors.',
+        'They are rated as righteous only for a limited time and then judged again by the Law.',
+        'They are placed above the angels and given authority to judge the world of mankind.',
+        'They are given perfect bodies immediately, so that they can no longer sin in any way whatsoever.'
+      ],
+      answer: 0,
+      why: 'They are, therefore, “counted,” or credited, as being completely righteous persons, all their sins being forgiven and not charged against them, though they do not possess literal perfection in the flesh (Romans 4:6-8; Hebrews 10:12-14; 1 John 1:8).',
+      scriptures: ['Romans 4:6-8', 'Hebrews 10:12-14', '1 John 1:8']
+    },
+    {
+      id: 'dr-abraham-friend', topic: 'bible', src: 'it-declare',
+      stem: 'In what sense was Abraham declared righteous, and how does it differ from a Christian’s standing?',
+      options: [
+        'As a priest of God, not as a friend of God, because he built altars in the land of Canaan.',
+        'As a son of God, not as a friend of God, because he was born again with heavenly life in view.',
+        'As a prophet like Moses, not as a friend of God, because he spoke the words of Jehovah.',
+        'As a king over the nations, not as a friend of God, because God promised him dominion.',
+        'As a friend of God, not as a son of God, because heavenly sonship was not yet opened to men.'
+      ],
+      answer: 4,
+      why: 'Because of his faith, Abraham was declared righteous as a friend of God, not as a son of God because of being “born again” with heavenly life in view, for neither sonship nor the heavenly hope had been opened before Christ (James 2:20-23; John 3:3; John 1:12-18).',
+      scriptures: ['James 2:20-23', 'John 3:3', 'John 1:12-18']
+    },
+    {
+      id: 'dr-no-perfection', topic: 'bible', src: 'it-declare',
+      stem: 'Do declared-righteous Christians possess literal perfection in the flesh?',
+      options: [
+        'Yes; they become perfect in the flesh only after they have completed their earthly course.',
+        'No; they will never need any standing before God, since their sins are simply overlooked completely.',
+        'No; they do not, though it is not needed in view of the prospect of heavenly life for them.',
+        'Yes; but only those who are anointed with holy spirit receive literal perfection in body.',
+        'Yes; they are made perfect in the flesh at once when God declares them righteous by faith.'
+      ],
+      answer: 2,
+      why: 'Though enjoying the status of righteous persons before God, these Christians do not possess actual or literal perfection in the flesh; in view of the prospect of heavenly life, such literal perfection is not actually needed (1 John 1:8; 1 Corinthians 15:42-44; 1 Peter 1:3-4).',
+      scriptures: ['1 John 1:8', '1 Corinthians 15:42-44', '1 Peter 1:3-4']
+    },
+    {
+      id: 'dr-conflict', topic: 'worship', src: 'it-declare',
+      stem: 'What conflict remains in a Christian even though his sins are forgiven?',
+      options: [
+        'The conflict between his hope of earthly life and his hope of a heavenly resurrection after death.',
+        'The conflict between his desire for wealth and his obligation to share with his brothers.',
+        'The conflict between his wish to preach and the opposition of unbelieving family members.',
+        'The conflict between his knowledge of the truth and his doubt about God’s promises.',
+        'The conflict between the law of his renewed mind and the law of sin that is in his members.'
+      ],
+      answer: 4,
+      why: 'A conflict exists between the law of the renewed mind and “sin’s law” in their members, because their fleshly bodies are not perfected; they can win it with God’s spirit and the merciful High Priest (Romans 7:21-25; Romans 12:2; Hebrews 2:17-18).',
+      scriptures: ['Romans 7:21-25', 'Romans 12:2', 'Hebrews 2:17-18']
+    },
+    {
+      id: 'dr-maintain', topic: 'worship', src: 'it-declare',
+      stem: 'How do declared-righteous Christians maintain their standing before God?',
+      options: [
+        'By never sinning again after they have been declared righteous by God through their faith.',
+        'By keeping a record of their good deeds and presenting it to God for his review each year.',
+        'By withdrawing from contact with all unbelievers so that they cannot be tested at all.',
+        'By constantly exercising faith in Christ’s ransom sacrifice and following him faithfully.',
+        'By performing the sacrifices of the Law of Moses in addition to their Christian worship.'
+      ],
+      answer: 3,
+      why: 'To win the conflict, they must constantly exercise faith in Christ’s ransom sacrifice and follow him, thereby maintaining their righteousness in God’s eyes and making their calling and choosing sure (2 Peter 1:10; Romans 5:1-9; Revelation 22:11).',
+      scriptures: ['2 Peter 1:10', 'Romans 5:1-9', 'Revelation 22:11']
+    },
+    {
+      id: 'dr-lose', topic: 'bible', src: 'it-declare',
+      stem: 'What happens to those who take up the practice of sin after being declared righteous?',
+      options: [
+        'They lose their favored standing, for they impale the Son of God afresh and face destruction.',
+        'They keep their standing but receive a lighter punishment than those who never believed.',
+        'They are never judged at all, since once declared righteous a person can never lose that status.',
+        'They are restored without any need for repentance, because their original declaration stands.',
+        'They are given a new probation period during which their sins are not charged against them.'
+      ],
+      answer: 0,
+      why: 'If they take up the practice of sin, falling away from the faith, they lose their favored standing because they “impale the Son of God afresh for themselves and expose him to public shame” (Hebrews 6:4-8; Hebrews 10:26-31; Matthew 12:31-32).',
+      scriptures: ['Hebrews 6:4-8', 'Hebrews 10:26-31', 'Matthew 12:31-32']
+    },
+    {
+      id: 'dr-spirit', topic: 'jesus', src: 'it-declare',
+      stem: 'In what sense was Jesus “declared righteous in spirit”?',
+      options: [
+        'After his resurrection, he declared other spirits righteous and released them from the power of Sheol.',
+        'While still a man, he declared himself righteous by his own words before the Jewish court.',
+        'After being made alive in the spirit, given immortality, he was pronounced righteous and enthroned.',
+        'At his baptism, he was declared righteous in spirit instead of in the flesh like other men.',
+        'When he fasted forty days, his spirit was declared righteous for having resisted temptation.'
+      ],
+      answer: 2,
+      why: 'Jesus, after maintaining faithfulness until death, was “made alive in the spirit,” given immortality and incorruption; he was thus “declared righteous in spirit” and sat down at God’s right hand (1 Timothy 3:16; Romans 1:2-4; 1 Peter 3:18).',
+      scriptures: ['1 Timothy 3:16', 'Romans 1:2-4', '1 Peter 3:18']
+    },
+    {
+      id: 'dr-sheep', topic: 'kingdom', src: 'it-declare',
+      stem: 'In the illustration of the sheep and the goats, how are the “righteous ones” related to Christ’s brothers?',
+      options: [
+        'They are shown as the same persons, since Christ calls every righteous one his brother.',
+        'They are shown as judges who condemn his brothers for failing to show more faith.',
+        'They are shown as enemies who oppose his brothers and are therefore left without a reward.',
+        'They are shown as separate from his brothers, being blessed for assisting them in their need.',
+        'They are shown as little children who need to be taught who his brothers really are in the truth.'
+      ],
+      answer: 3,
+      why: 'In Jesus’ illustration, the sheeplike “righteous ones” are presented as separate from those Christ calls “my brothers”; because they assist Christ’s spiritual brothers, they are blessed and accounted righteous as friends of God (Matthew 25:31-46; James 2:23).',
+      scriptures: ['Matthew 25:31-46', 'James 2:23']
+    },
+    {
+      id: 'dr-greatcrowd', topic: 'kingdom', src: 'it-declare',
+      stem: 'Are the “great crowd” that survives the great tribulation declared righteous for life at once?',
+      options: [
+        'Yes; they are declared righteous for life the moment the great tribulation comes to its end.',
+        'No; they must first die and be resurrected before any righteous standing is credited to them.',
+        'No; they are never declared righteous at all, since only the 144,000 enjoy that standing with God in heaven.',
+        'Yes; they are declared righteous without any further need for loyalty or obedience afterward.',
+        'No; they must keep partaking of the waters of life, and are declared righteous only after a final test.'
+      ],
+      answer: 4,
+      why: 'The great crowd is distinct from the 144,000 sealed ones and has washed its robes in the blood of the Lamb, yet is not yet declared righteous for life; if loyal at the final test, names remain in the book of life (Revelation 7:3-17; Revelation 7:14; Revelation 20:7-8).',
+      scriptures: ['Revelation 7:3-17', 'Revelation 7:14', 'Revelation 20:7-8']
+    },
+    {
+      id: 'dr-legal', topic: 'god', src: 'it-declare',
+      stem: 'How can God declare sinners righteous without violating his own standards of justice?',
+      options: [
+        'He simply overlooks their sins entirely and makes no judgment about their course at all.',
+        'He declares them righteous on their own merit, provided they are sincere in their worship.',
+        'He lowers his standard of righteousness so that all imperfect persons can measure up to it.',
+        'He transfers their sins to the angels, who then bear the punishment that is due to humans in their place instead.',
+        'Through a legal arrangement based on Christ’s sacrifice, he can be righteous even when justifying them.'
+      ],
+      answer: 4,
+      why: 'God does not declare sinful persons righteous on their own merit; through undeserved kindness he provided a legal arrangement on the basis of Christ’s sacrifice, that he might be righteous even when declaring righteous the man that has faith (Psalm 143:1-2; Romans 3:23-26).',
+      scriptures: ['Psalm 143:1-2', 'Romans 3:23-26']
+    },
+    {
+      id: 'dr-selfrighteous', topic: 'bible', src: 'it-declare',
+      stem: 'Why are attempts to prove oneself righteous of no value?',
+      options: [
+        'Because only an angel can declare a man righteous, and angels no longer minister to men.',
+        'Because men are always right about themselves and need no correction from anyone at all.',
+        'Because righteousness was abolished together with the Law of Moses and no longer applies to any person.',
+        'Because God alone can declare a man righteous, and works of Law cannot establish righteousness.',
+        'Because righteous acts are hidden from God and cannot be seen or judged by him ever.'
+      ],
+      answer: 3,
+      why: 'Since God alone can declare a man righteous, such attempts are of no value; Job was reproved for “declaring his own soul righteous rather than God,” and none could be declared righteous by works of the Law (Job 32:1-2; Romans 3:19-24; Galatians 3:10-12).',
+      scriptures: ['Job 32:1-2', 'Romans 3:19-24', 'Galatians 3:10-12']
+    },
+    {
+      id: 'dr-tribunal', topic: 'org', src: 'it-declare',
+      stem: 'How did Paul respond when false apostles set themselves up as a “human tribunal” judging him?',
+      options: [
+        'He excommunicated everyone in Corinth who had listened to the false apostles at all.',
+        'He appealed to Caesar and asked the Roman authorities to settle the dispute for him in Rome.',
+        'He did not rely on their judgment or his own, but looked to Jehovah as his Examiner.',
+        'He withdrew from the congregation and refused to write any further letters to them.',
+        'He conceded the point and agreed that his accusers were correct in their judgment.'
+      ],
+      answer: 2,
+      why: 'Paul stated that he was not concerned with the judgment of men who sat as a “human tribunal,” nor did he rely on his own judgment, but he looked to Jehovah as his Examiner and let God’s Word examine him (2 Corinthians 11:12-13; 1 Corinthians 4:1-4; Hebrews 4:12).',
+      scriptures: ['2 Corinthians 11:12-13', '1 Corinthians 4:1-4', 'Hebrews 4:12']
     }
   ];
 
