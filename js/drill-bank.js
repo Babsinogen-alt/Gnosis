@@ -2807,6 +2807,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Leprosy” (it-2)', title: 'Leprosy',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Leprosy/',
       summary: 'Describes the Biblical disease called leprosy, its varieties and diagnosis under the Mosaic Law, its effect on garments and houses, and its notable cases from Miriam to Naaman.'
+    },
+    'it-temple': {
+      pub: 'it', ref: '“Temple” (it-2)', title: 'Temple',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Temple/',
+      summary: 'Traces the meaning of the word “temple,” the building and inauguration of Solomon’s temple, its measurements and furnishings, and the later history of that house of Jehovah.'
     }
   };
 
@@ -59780,6 +59785,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Elisha’s attendant Gehazi greedily acquired a gift from Naaman in the prophet’s name, thus misrepresenting his master and, in effect, making the undeserved kindness of God a means of material gain; for his misdeed he was stricken with leprosy by God and became “a leper white as snow” (2 Kings 5:20-27).',
       scriptures: ['2 Kings 5:20-27']
+    },
+    {
+      id: 'tm-words', topic: 'bible', src: 'it-temple',
+      stem: 'What does the Hebrew word heh·khalʹ, translated “temple,” also mean?',
+      options: [
+        'It also means “altar,” the temple being the place of sacrifice to God.',
+        'It also means “court,” the temple being the place of assembly for Israel.',
+        'It also means “mountain,” since the temple was built upon Mount Moriah.',
+        'It also means “palace,” the temple being the dwelling of the great King.',
+        'It also means “tent,” since the temple was at first a dwelling of tent cloths.'
+      ],
+      answer: 3,
+      why: 'The Hebrew word heh·khalʹ, translated “temple,” also means “palace” (1 Kings 6:2).',
+      scriptures: ['1 Kings 6:2']
+    },
+    {
+      id: 'tm-david', topic: 'bible', src: 'it-temple',
+      stem: 'Why did Jehovah tell David that his son would build the temple rather than David himself?',
+      options: [
+        'Because David had numbered the people, and so the site had not yet been purchased.',
+        'Because David was a man of the field, and his son had learned the builder’s craft.',
+        'Because David was too old to begin the work, and his son was in the prime of life.',
+        'Because David had taken a census of Israel, and the plague had defiled his hands and house.',
+        'Because David had shed much blood in warfare, and the temple was to be built in peace.'
+      ],
+      answer: 4,
+      why: 'Jehovah was pleased with David’s proposal but told him that, because he had shed much blood in warfare, his son (Solomon) would be privileged to do the building; the temple was to be built in peace by a man of peace (1 Chronicles 22:6-10).',
+      scriptures: ['1 Chronicles 22:6-10']
+    },
+    {
+      id: 'tm-site', topic: 'bible', src: 'it-temple',
+      stem: 'Which site did David purchase as the location for the temple?',
+      options: [
+        'The threshing floor of Ornan the Jebusite on Mount Moriah, which he bought.',
+        'The slope of the Mount of Olives, which looked down upon the city of Jerusalem.',
+        'The threshing floor of Boaz at Bethlehem, which his own family had owned there.',
+        'The field of Machpelah, which Abraham had bought as a burial place for his dead.',
+        'The hill of Gibeon, where the tabernacle and the copper altar then stood.'
+      ],
+      answer: 0,
+      why: 'Later David purchased the threshing floor of Ornan (Araunah) the Jebusite on Mount Moriah as the temple site (2 Samuel 24:24, 25; 1 Chronicles 21:24, 25).',
+      scriptures: ['2 Samuel 24:24, 25']
+    },
+    {
+      id: 'tm-cost', topic: 'bible', src: 'it-temple',
+      stem: 'How much gold and silver had David amassed and contributed for the temple?',
+      options: [
+        'Some 12,000 talents of gold and 120,000 talents of silver, from all Israel.',
+        'Some 3,000 talents of gold and 7,000 talents of silver, from his own fortune.',
+        'Some 5,000 talents of gold and 10,000 talents of silver, from the princes.',
+        'Some 100,000 talents of gold and 1,000,000 talents of silver, and nothing more.',
+        'Some 108,000 talents of gold and 1,017,000 talents of silver, worth billions.'
+      ],
+      answer: 4,
+      why: 'This total, amounting to 108,000 talents and 10,000 darics of gold and 1,017,000 talents of silver, would be worth $48,337,047,000 at current values (1 Chronicles 22:14; 1 Chronicles 29:3-7).',
+      scriptures: ['1 Chronicles 22:14', '1 Chronicles 29:3-7']
+    },
+    {
+      id: 'tm-start', topic: 'bible', src: 'it-temple',
+      stem: 'When did Solomon begin building the temple, and by what plan?',
+      options: [
+        'In the second year of his reign, in Bul, by the plan of the craftsmen of Tyre.',
+        'In the seventh year of his reign, in Ethanim, by the plan of the tabernacle.',
+        'In the fourth year of his reign, in Ziv, by the inspired plan David had received.',
+        'In the eleventh year of his reign, in Ziv, by the plan of the elders of Israel.',
+        'In the fourth year of his reign, in Ethanim, by the plan that the priests had drawn up.'
+      ],
+      answer: 2,
+      why: 'King Solomon began building the temple for Jehovah in the fourth year of his reign (1034 B.C.E.), in the second month, Ziv, following the architectural plan that David had received by inspiration (1 Kings 6:1; 1 Chronicles 28:11-19).',
+      scriptures: ['1 Kings 6:1']
+    },
+    {
+      id: 'tm-duration', topic: 'bible', src: 'it-temple',
+      stem: 'How long did the building of Solomon’s temple take?',
+      options: [
+        'Three years and six months, since the workmen were very many in number in Israel.',
+        'Seven and a half years, from the spring of 1034 to the fall of 1027 B.C.E.',
+        'Exactly seven years, from the spring of 1034 to the spring of 1027 B.C.E.',
+        'Twenty years, counting the building of the temple and of his own palace.',
+        'Twelve years, from the fourth year of his reign to the twelfth year of it.'
+      ],
+      answer: 1,
+      why: 'The work was completed in seven and a half years, from spring 1034 B.C.E. to fall (Bul, the eighth month) 1027 B.C.E. (1 Kings 6:1; 1 Kings 6:38).',
+      scriptures: ['1 Kings 6:1', '1 Kings 6:38']
+    },
+    {
+      id: 'tm-hiram', topic: 'bible', src: 'it-temple',
+      stem: 'What did Hiram king of Tyre supply for the building of the temple?',
+      options: [
+        'The plan of the temple itself, which his own craftsmen had drawn up in Tyre.',
+        'The ships of Tyre, to bring the timber of Lebanon by way of the sea for free.',
+        'Stone from the quarries of Tyre and workers, in exchange for olive oil only.',
+        'Timbers from Lebanon and skilled workers, in exchange for wheat, barley, oil, wine.',
+        'Gold and silver from the mines of Tyre, in exchange for the grain and the oil of Israel.'
+      ],
+      answer: 3,
+      why: 'In exchange for wheat, barley, oil, and wine, Hiram king of Tyre supplied timbers from Lebanon along with skilled workers in wood and stone (1 Kings 5:8-11).',
+      scriptures: ['1 Kings 5:8-11']
+    },
+    {
+      id: 'tm-craftsman', topic: 'bible', src: 'it-temple',
+      stem: 'What was the background of the special expert named Hiram who worked on the temple?',
+      options: [
+        'His father was a craftsman of Egypt and his mother a woman of Gibeon there.',
+        'His father was an Israelite and his mother a widow of the city of Tyre.',
+        'His father was a Tyrian and his mother an Israelitess of the tribe of Naphtali.',
+        'Both of his parents were Levites, and he had served at the tabernacle from his youth.',
+        'Both of his parents were Tyrians, and he had learned his craft in Sidon.'
+      ],
+      answer: 2,
+      why: 'One special expert, also named Hiram, whose father was a Tyrian and his mother an Israelitess of the tribe of Naphtali, was a fine workman in gold, silver, copper, iron, wood, stones, and fabrics (1 Kings 7:13-14).',
+      scriptures: ['1 Kings 7:13-14']
+    },
+    {
+      id: 'tm-conscripts', topic: 'bible', src: 'it-temple',
+      stem: 'How did Solomon organize the 30,000 men conscripted out of Israel for the work?',
+      options: [
+        'He sent them to Lebanon in shifts of 5,000 for six weeks, with a month at home.',
+        'He kept them all in Jerusalem for a year, and then sent them back to their homes.',
+        'He divided them into two companies, one working by day and one working by night.',
+        'He sent them to Lebanon in shifts of 10,000 for a month, and two months at home.',
+        'He sent them to the quarries in shifts of 3,000 men, changing them every week.'
+      ],
+      answer: 3,
+      why: 'In organizing the work, Solomon conscripted 30,000 men out of Israel, sending them to Lebanon in shifts of 10,000 for a month, with a two-month stay at home between shifts (1 Kings 5:13-14).',
+      scriptures: ['1 Kings 5:13-14']
+    },
+    {
+      id: 'tm-burdeners', topic: 'bible', src: 'it-temple',
+      stem: 'How many burden bearers and how many cutters did Solomon conscript for the building?',
+      options: [
+        'Thirty thousand burden bearers and ten thousand cutters from among the aliens.',
+        'Eighty thousand burden bearers and seventy thousand cutters from the residents.',
+        'Seventy thousand burden bearers and eighty thousand cutters from the residents.',
+        'Fifty thousand burden bearers and fifty thousand cutters from among the aliens.',
+        'One hundred thousand burden bearers and eighty thousand cutters in all of Israel.'
+      ],
+      answer: 2,
+      why: 'As burden bearers, he conscripted 70,000 from among the “alien residents” in the land, and as cutters, 80,000 (1 Kings 5:15; 2 Chronicles 2:2).',
+      scriptures: ['1 Kings 5:15']
+    },
+    {
+      id: 'tm-cubit', topic: 'bible', src: 'it-temple',
+      stem: 'On what cubit is the measurement of the temples usually calculated, and what other was possible?',
+      options: [
+        'On the cubit of 44.5 cm, though a longer cubit of about 51.8 cm was possible.',
+        'On the cubit of 51.8 cm, though a shorter cubit of about 44.5 cm was possible.',
+        'On the cubit of 38.5 cm, though a longer cubit of about 44.5 cm was possible.',
+        'On the cubit of 61.8 cm, since the temple was built on a very large scale.',
+        'On the cubit of 44.5 cm only, since no other cubit was ever used in Israel.'
+      ],
+      answer: 0,
+      why: 'In the discussion of the measurements of the three temples the calculations are made on the basis of the cubit of 44.5 cm (17.5 in.), though it is possible that they used the longer cubit of about 51.8 cm (20.4 in.) (2 Chronicles 3:3).',
+      scriptures: ['2 Chronicles 3:3']
+    },
+    {
+      id: 'tm-holy', topic: 'bible', src: 'it-temple',
+      stem: 'What were the inside dimensions of the Holy and of the Most Holy in Solomon’s temple?',
+      options: [
+        'The Holy was 40 by 20 by 30 cubits, and the Most Holy a cube of 20 cubits on a side.',
+        'The Holy was 20 by 20 by 20 cubits, and the Most Holy a cube of 10 cubits on every side.',
+        'The Holy was 40 by 30 by 30 cubits, and the Most Holy a cube of 30 cubits.',
+        'The Holy was 30 by 10 by 30 cubits, and the Most Holy a cube of 15 cubits.',
+        'The Holy was 60 by 20 by 30 cubits, and the Most Holy a cube of 20 cubits.'
+      ],
+      answer: 0,
+      why: 'The Holy was 40 cubits (17.8 m; 58.3 ft) long, 20 cubits (8.9 m; 29.2 ft) wide, and evidently 30 cubits (13.4 m; 43.7 ft) high, and the Most Holy was a cube 20 cubits on a side (1 Kings 6:2; 1 Kings 6:20).',
+      scriptures: ['1 Kings 6:2', '1 Kings 6:20']
+    },
+    {
+      id: 'tm-roofchambers', topic: 'bible', src: 'it-temple',
+      stem: 'What was built over the Most Holy, and what surrounded the temple on three sides?',
+      options: [
+        'A roof of cedar beams only, and a porch of pillars along the front of it.',
+        'A great tower about 30 cubits high, and a court with dining rooms around it.',
+        'Roof chambers about 10 cubits high, and a side structure with storage chambers.',
+        'A second Most Holy, and a gallery of cedar wood for the singers of Israel.',
+        'Roof chambers about 20 cubits high, and a wall of stone with no chambers at all.'
+      ],
+      answer: 2,
+      why: 'There were roof chambers over the Most Holy that were approximately 10 cubits (4.5 m; 14.6 ft) high, and there was also a side structure around the temple on three sides, containing storage chambers, and so forth (1 Chronicles 28:11; 1 Kings 6:4-6).',
+      scriptures: ['1 Chronicles 28:11', '1 Kings 6:4-6']
+    },
+    {
+      id: 'tm-cedar', topic: 'bible', src: 'it-temple',
+      stem: 'How were the inside walls of Solomon’s temple decorated and finished?',
+      options: [
+        'Stone carved with vines, pomegranates, and lilies, and painted with colours.',
+        'Cedar engraved with cherubs, palm trees, and blossoms, and overlaid with gold.',
+        'Juniper engraved with lions, oxen, and eagles, and overlaid with plates of silver.',
+        'Olive wood carved with the law of Moses, and overlaid with plates of copper.',
+        'Cedar carved with the names of the twelve tribes, and left without any gold.'
+      ],
+      answer: 1,
+      why: 'The floors of these rooms were overlaid with juniper wood; the inside walls were of cedar engraved with carvings of cherubs, palm trees, and blossoms, and the walls and ceiling were entirely overlaid with gold (1 Kings 6:15; 1 Kings 6:18; 1 Kings 6:21, 22).',
+      scriptures: ['1 Kings 6:15', '1 Kings 6:18']
+    },
+    {
+      id: 'tm-doors', topic: 'bible', src: 'it-temple',
+      stem: 'Of what were the doors of the temple made, and how were they finished?',
+      options: [
+        'Of cedar and of acacia wood, carved and overlaid with plates of silver.',
+        'Of olive wood only, carved with cherubs and left without any overlay at all.',
+        'Of stone set in frames of bronze, carved and gilded by the craftsmen of Tyre also.',
+        'Of cypress wood brought from Lebanon, carved and painted with bright colours.',
+        'Of juniper and of oil-tree wood, carved and overlaid with gold foil throughout.'
+      ],
+      answer: 4,
+      why: 'The doors of the Holy (at the temple entrance) were made of juniper, carved and overlaid with gold foil, and doors of oil-tree wood, likewise carved and overlaid with gold, provided entrance between the Holy and Most Holy (1 Kings 6:34; 1 Kings 6:35).',
+      scriptures: ['1 Kings 6:34', '1 Kings 6:35']
+    },
+    {
+      id: 'tm-cherubs', topic: 'bible', src: 'it-temple',
+      stem: 'What occupied the Most Holy of Solomon’s temple, and what was placed under them?',
+      options: [
+        'Two golden calves of beaten work, and the pot of manna beneath them there also.',
+        'Two pillars of copper named Jachin and Boaz, and the molten sea beneath them.',
+        'Two lampstands of pure gold, and the table of showbread beneath them both.',
+        'Two carved palm trees of cedar wood, and the altar of incense beneath them.',
+        'Two gigantic cherubs of oil-tree wood overlaid with gold, and the ark beneath.'
+      ],
+      answer: 4,
+      why: 'Two gigantic cherubs of oil-tree wood, gold overlaid, occupied the Most Holy; under these the ark of the covenant was placed (1 Kings 6:23-28).',
+      scriptures: ['1 Kings 6:23-28']
+    },
+    {
+      id: 'tm-utensils', topic: 'bible', src: 'it-temple',
+      stem: 'Which utensils of the Holy of Solomon’s temple were made of gold?',
+      options: [
+        'The laver of water, the shovels, and the basins used for the blood of victims.',
+        'The altar of incense, the ten tables of showbread, and the ten lampstands.',
+        'The courtyard gates, the dining rooms, and the chambers of the priests.',
+        'The two pillars, the doors of the temple, and the floor of the inner room.',
+        'The altar of sacrifice, the molten sea, and the ten carriages for water.'
+      ],
+      answer: 1,
+      why: 'All the utensils of the Holy were of gold: the altar of incense, the ten tables of showbread, and the ten lampstands, together with their appurtenances (1 Kings 7:48-50).',
+      scriptures: ['1 Kings 7:48-50']
+    },
+    {
+      id: 'tm-pillars', topic: 'bible', src: 'it-temple',
+      stem: 'What stood beside the entrance to the Holy, and what were they called?',
+      options: [
+        'Two stone pillars, called “Moriah” and “Zion,” on either side of the door.',
+        'Two bronze lions, called “Judah” and “Benjamin,” before the inner court.',
+        'Two copper pillars, called “Jachin” and “Boaz,” of very great height there.',
+        'Two golden pillars, called “Eli” and “Samuel,” of great beauty there also.',
+        'Two cedar pillars, called “David” and “Solomon,” at the entrance of the temple.'
+      ],
+      answer: 2,
+      why: 'Beside the entrance to the Holy (the first compartment) stood two copper pillars, called “Jachin” and “Boaz” (1 Kings 7:15-22).',
+      scriptures: ['1 Kings 7:15-22']
+    },
+    {
+      id: 'tm-copper', topic: 'bible', src: 'it-temple',
+      stem: 'Which furnishings of the courtyard were made of copper?',
+      options: [
+        'The roof chambers, the side chambers, and the dining rooms of the priests.',
+        'The altar of incense, the tables of showbread, and the golden lampstands of the Holy.',
+        'The two cherubs of the Most Holy, and the ark of the covenant itself there.',
+        'The altar of sacrifice, the molten sea, and the ten carriages for the water basins.',
+        'The doors of the Holy, the floor of the house, and the inner walls of it.'
+      ],
+      answer: 3,
+      why: 'The courtyard furnishings, the altar of sacrifice, the great “molten sea,” ten carriages for water basins, and other utensils were of copper (1 Kings 7:23-47).',
+      scriptures: ['1 Kings 7:23-47']
+    },
+    {
+      id: 'tm-quarry', topic: 'bible', src: 'it-temple',
+      stem: 'What outstanding feature marked the construction of Solomon’s temple?',
+      options: [
+        'All the gold was beaten thin on the spot, so that no furnace was needed.',
+        'All the stones were laid without any mortar, so that the walls might stand for ages.',
+        'All the timber was floated from Tyre, so that no road was used to carry it.',
+        'All the stone was cut at the quarry, so that no iron tool was heard on site.',
+        'All the work was done by Israelites, so that no alien touched the house.'
+      ],
+      answer: 3,
+      why: 'An outstanding feature of the construction of this temple was the fact that all the stone was cut at the quarry, so that it fit perfectly at the temple site: “As for hammers and axes or any tools of iron, they were not heard in the house while it was being built” (1 Kings 6:7).',
+      scriptures: ['1 Kings 6:7']
+    },
+    {
+      id: 'tm-inauguration', topic: 'worship', src: 'it-temple',
+      stem: 'When did Solomon congregate the men of Israel for the inauguration of the temple?',
+      options: [
+        'In the seventh month, Ethanim, in the very year that he began to build.',
+        'In the eighth month, Bul, apparently in the fourth year of his reign as king.',
+        'In the seventh month, Ethanim, apparently in the 12th year of his reign.',
+        'In the first month, Abib, apparently in the twentieth year of his reign.',
+        'In the second month, Ziv, apparently in the eleventh year of his reign there.'
+      ],
+      answer: 2,
+      why: 'In the seventh month, Ethanim, apparently in the 12th year of Solomon’s reign (1026 B.C.E.), Solomon congregated the men of Israel to Jerusalem for the temple inauguration and the Festival of Booths (1 Kings 8:1; 1 Kings 8:2).',
+      scriptures: ['1 Kings 8:1', '1 Kings 8:2']
+    },
+    {
+      id: 'tm-cloud', topic: 'worship', src: 'it-temple',
+      stem: 'What happened when the ark of the covenant had been placed in the Most Holy?',
+      options: [
+        'A fire came down from heaven and consumed the sacrifices upon the altar.',
+        'The cherubs spread their wings over the ark and lifted it from its place.',
+        'The doors of the temple closed of themselves, and a voice was heard within.',
+        'Jehovah’s cloud filled the temple, so that the priests could not stand to serve.',
+        'The gold of the walls shone with a light that was brighter than the light of the sun.'
+      ],
+      answer: 3,
+      why: 'The tabernacle with its holy furniture was brought up, and the ark of the covenant was placed in the Most Holy; at this Jehovah’s cloud filled the temple (1 Kings 8:6; 1 Kings 8:10-11).',
+      scriptures: ['1 Kings 8:6', '1 Kings 8:10-11']
+    },
+    {
+      id: 'tm-prayer', topic: 'worship', src: 'it-temple',
+      stem: 'What did Solomon’s prayer at the inauguration ask of Jehovah?',
+      options: [
+        'The building of a greater house, since the one that he had built was small.',
+        'Loving-kindness and mercy for those who turned toward him, Israelite and foreigner.',
+        'Victory over the nations round about, and the enlargement of Israel’s borders.',
+        'The return of the ark to the tabernacle in the wilderness, since it had been taken from it.',
+        'Long life and riches for himself, and the confusion of all of his enemies.'
+      ],
+      answer: 1,
+      why: 'Standing on a special platform before the copper altar of sacrifice, Solomon offered a long prayer praising Jehovah and asking for his loving-kindness and mercy in behalf of those who turned toward Him to fear and to serve Him, both the Israelite and the foreigner (1 Kings 8:22; 1 Kings 8:23).',
+      scriptures: ['1 Kings 8:22', '1 Kings 8:23']
+    },
+    {
+      id: 'tm-sacrifice', topic: 'worship', src: 'it-temple',
+      stem: 'What sacrifice was offered at the inauguration of Solomon’s temple?',
+      options: [
+        'Two hundred and twenty cattle and a thousand sheep, and many birds also.',
+        'Twenty-two thousand cattle and a hundred and twenty thousand sheep of the flock.',
+        'Twenty thousand cattle and ten thousand sheep, and a thousand rams besides.',
+        'Twelve thousand cattle and a hundred thousand sheep, with many oxen also of the herd.',
+        'A thousand cattle and a thousand sheep, and a thousand goats offered too.'
+      ],
+      answer: 1,
+      why: 'A grand sacrifice of 22,000 cattle and 120,000 sheep was offered at the inauguration of the temple (1 Kings 8:63).',
+      scriptures: ['1 Kings 8:63']
+    },
+    {
+      id: 'tm-festival', topic: 'worship', src: 'it-temple',
+      stem: 'How long did the inauguration and the Festival of Booths last, and when were the people sent home?',
+      options: [
+        'Fourteen days in all, and on the last day of the month they were sent home.',
+        'Ten days for each, and on the 10th day of the month the people went home.',
+        'Seven days in all, and on the 15th day of the month the people went home then.',
+        'Seven days for each, and on the first day of the next month they went home.',
+        'Seven days for each, and on the 23rd day of the month the people went home.'
+      ],
+      answer: 4,
+      why: 'The inauguration occupied 7 days, and the Festival of Booths 7 days, after which, on the 23rd day of the month, Solomon sent the people home joyful and thankful for Jehovah’s goodness and bountifulness (2 Chronicles 7:8-10).',
+      scriptures: ['2 Chronicles 7:8-10']
+    },
+    {
+      id: 'tm-destroyed', topic: 'org', src: 'it-temple',
+      stem: 'When and by whom was Solomon’s temple destroyed?',
+      options: [
+        'In 587 B.C.E., by the Egyptian army under Pharaoh Shishak of Egypt there.',
+        'In 607 B.C.E., by the Babylonian army under King Nebuchadnezzar of Babylon.',
+        'In 537 B.C.E., by the Medes and the Persians under Cyrus the Great of Persia.',
+        'In 607 B.C.E., by the army of Tyre under Hiram, who had helped build it.',
+        'In 617 B.C.E., by the Assyrian army under King Sennacherib of Nineveh.'
+      ],
+      answer: 1,
+      why: 'This temple existed until 607 B.C.E., when it was destroyed by the Babylonian army under King Nebuchadnezzar (2 Kings 25:9; 2 Chronicles 36:19; Jeremiah 52:13).',
+      scriptures: ['2 Kings 25:9']
+    },
+    {
+      id: 'tm-shishak', topic: 'org', src: 'it-temple',
+      stem: 'Who robbed Solomon’s temple of its treasures about 33 years after its inauguration?',
+      options: [
+        'King Shishak of Egypt, in the days of Rehoboam the son of Solomon the king.',
+        'King Ahaz of Judah, in the days of his son Hezekiah, the king of Judah then.',
+        'King Ben-hadad I of Syria, in the days of Baasha the king of Israel then.',
+        'King Jehoash of Israel, in the days of Amaziah the king of Judah there.',
+        'King Asa of Judah, in the days of his father Abijah the son of Rehoboam.'
+      ],
+      answer: 0,
+      why: 'King Shishak of Egypt robbed it of its treasures (993 B.C.E.) in the days of Rehoboam the son of Solomon, only about 33 years after its inauguration (1 Kings 14:25-26; 2 Chronicles 12:9).',
+      scriptures: ['1 Kings 14:25-26']
+    },
+    {
+      id: 'tm-asa', topic: 'org', src: 'it-temple',
+      stem: 'What did King Asa of Judah do with silver and gold from the temple treasures?',
+      options: [
+        'He bribed Ben-hadad I of Syria to break his covenant with Baasha of Israel.',
+        'He took them with him when he fled from the army of the king of Israel.',
+        'He gave them to the priests, to pay for the repair of the temple of Jehovah.',
+        'He sent them to Shishak of Egypt, to keep that king from attacking Jerusalem.',
+        'He melted them down to make vessels for the house that his father had built.'
+      ],
+      answer: 0,
+      why: 'King Asa had respect for Jehovah’s house, but to protect Jerusalem he foolishly bribed King Ben-hadad I of Syria, with silver and gold from the treasures of the temple, to break his covenant with Baasha king of Israel (1 Kings 15:18-19).',
+      scriptures: ['1 Kings 15:18-19']
+    },
+    {
+      id: 'tm-ahaz', topic: 'org', src: 'it-temple',
+      stem: 'How did King Ahaz of Judah pollute the temple?',
+      options: [
+        'He burned his son as a sacrifice in the valley that lay below the temple.',
+        'He set up an image of Baal in the Most Holy, beside the ark of the covenant.',
+        'He took the golden cherubs from the Most Holy and gave them to the king of Assyria.',
+        'He turned the side chambers of the temple into stalls for horses and chariots.',
+        'He built an altar patterned after one in Damascus and replaced the copper altar.'
+      ],
+      answer: 4,
+      why: 'King Ahaz of Judah (761-746 B.C.E.) not only sent the treasures of the temple to Tiglath-pileser III, king of Assyria, as a bribe but he also polluted the temple by building an altar patterned after one in Damascus and by replacing the copper altar of the temple with it (2 Kings 16:5-16).',
+      scriptures: ['2 Kings 16:5-16']
+    },
+    {
+      id: 'tm-hezekiah', topic: 'org', src: 'it-temple',
+      stem: 'What did King Hezekiah do for the temple at the very beginning of his reign?',
+      options: [
+        'He reopened the temple and had it cleaned up, undoing the bad works of Ahaz.',
+        'He brought the ark back into the Most Holy, since it had been taken out.',
+        'He rebuilt the temple from its foundations, since it had been pulled down.',
+        'He asked the king of Assyria for help in order to restore the house of Jehovah.',
+        'He appointed singers and gatekeepers, and he wrote out the temple service.'
+      ],
+      answer: 0,
+      why: 'Ahaz’ son Hezekiah (745-717 B.C.E.) did what he could to undo the bad works of his father; at the very beginning of his reign, he reopened the temple and had it cleaned up (2 Chronicles 29:3, 15, 16).',
+      scriptures: ['2 Chronicles 29:3']
     }
   ];
 
