@@ -2837,6 +2837,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“High Priest” (it-1)', title: 'High Priest',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/High-Priest/',
       summary: 'Explains the titles, appointment, qualifications, and lifetime tenure of Israel’s high priest, and his installation in office.'
+    },
+    'it-christ': {
+      pub: 'it', ref: '“Christ” (it-1)', title: 'Christ',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Christ/',
+      summary: 'Shows that “Christ” is an official title, when Jesus became the Anointed One, and how the title is used of priests, kings, prophets, Moses, and Cyrus.'
     }
   };
 
@@ -61910,6 +61915,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'By “gate” is meant the open space inside the city near the gate; the gates were places where the Law was read to the congregated people and where ordinances were proclaimed (Nehemiah 8:1-3).',
       scriptures: ['Nehemiah 8:1-3']
+    },
+    {
+      id: 'ch-title', topic: 'bible', src: 'it-christ',
+      stem: 'A workmate says, “Christ is just Jesus’ last name, the way Smith is mine.” How would you answer from the Scriptures?',
+      options: [
+        '“Christ” is a family name that Joseph passed on to Jesus when the child was named at his circumcision in Bethlehem.',
+        '“Christ” is a title that the disciples invented after his resurrection and ascension to heaven.',
+        '“Christ” is the personal name that the angel Gabriel gave to Jesus before he was born to Mary.',
+        '“Christ” is an official title from the Greek Khri·stosʹ, equivalent to the Hebrew Ma·shiʹach, or “Messiah.”',
+        '“Christ” was the surname Jesus took from his adoptive father Joseph, the carpenter of Nazareth.'
+      ],
+      answer: 3,
+      why: 'The title comes from the Greek Khri·stosʹ, the equivalent of the Hebrew Ma·shiʹach, or “Messiah,” meaning “Anointed One.” It is not a mere appellative added to distinguish the Lord Jesus from others of the same name; it is an official title (Matthew 2:4, footnote).',
+      scriptures: ['Matthew 2:4']
+    },
+    {
+      id: 'ch-foretold', topic: 'bible', src: 'it-christ',
+      stem: 'A householder asks whether the coming of the Messiah was announced long in advance or only recognized after Jesus appeared. What does the prophecy of Daniel show?',
+      options: [
+        'The idea of a Messiah arose among the Jews during the Greek period, well after the exile.',
+        'The coming of the Christ was foretold centuries before Jesus was born, at Daniel 9:25, 26.',
+        'Daniel foretold the birth of the Messiah but gave no indication of when he would appear.',
+        'The prophets first spoke of an anointed one only after Jesus had begun his public ministry.',
+        'The title Messiah was applied to Jesus only after his resurrection, by his faithful apostles.'
+      ],
+      answer: 1,
+      why: 'Long before Jesus’ birth, the prophecy of Daniel foretold the coming of the Christ, the one whom Jehovah would anoint with his spirit to be the Messianic King (Daniel 9:25-26).',
+      scriptures: ['Daniel 9:25-26']
+    },
+    {
+      id: 'ch-birth', topic: 'jesus', src: 'it-christ',
+      stem: 'A Bible student reads that a Savior was born “who is Christ the Lord” and asks whether Jesus was already the Anointed One as a baby. What is the accurate answer?',
+      options: [
+        'He became the Christ only after his resurrection, when God exalted him at his right hand.',
+        'He was anointed as the Christ while still in his mother’s womb, before he was born.',
+        'He became the Christ at his birth, when the angels announced him to the shepherds.',
+        'He was the Christ from eternity past and needed no anointing at any point in his life.',
+        'At his birth Jesus was not yet the Christ; the angel told Joseph to name him Jesus.'
+      ],
+      answer: 4,
+      why: 'In foretelling the birth, the angel instructed Joseph, “You must call his name Jesus.” Jesus became the Anointed One later, when he was baptized and anointed with Jehovah’s spirit (Matthew 1:21).',
+      scriptures: ['Matthew 1:21']
+    },
+    {
+      id: 'ch-shepherds', topic: 'jesus', src: 'it-christ',
+      stem: 'At Luke 2:11 the angel calls the newborn babe “Christ the Lord.” How is that expression to be understood?',
+      options: [
+        'It shows that Jesus was already the reigning King at the moment of his birth.',
+        'It proves that the babe lying in the manger was already the anointed King of Israel.',
+        'It was said in anticipation of his future role — “who is to be Christ the Lord.”',
+        'It indicates that the title Christ belonged to him as a name from the day of his birth.',
+        'It means the shepherds were the first ones to anoint him as the promised Messiah.'
+      ],
+      answer: 2,
+      why: 'The footnote shows the sense of the angel’s words to be “who is to be Christ the Lord.” The announcement looked forward to the role Jesus would later take up (Luke 2:11, footnote).',
+      scriptures: ['Luke 2:11']
+    },
+    {
+      id: 'ch-anointed', topic: 'jesus', src: 'it-christ',
+      stem: 'A neighbor wants to know when and how Jesus actually became the Christ. What do the Gospels report?',
+      options: [
+        'On the mountain of transfiguration, when his face shone as the sun before three apostles.',
+        'When John the Baptist pointed to him and called him the Lamb of God who takes away sin.',
+        'At about 30 years of age, when he was baptized and Jehovah’s spirit came upon him.',
+        'At the age of twelve, when his parents found him in the temple among the teachers.',
+        'At his circumcision on the eighth day, when he was formally presented to Jehovah.'
+      ],
+      answer: 2,
+      why: 'Jesus became the Christ when he reached about 30 years of age, was baptized in water, and was anointed with Jehovah’s spirit, visibly observed in the form of a dove descending upon him (Matthew 3:13-17).',
+      scriptures: ['Matthew 3:13-17']
+    },
+    {
+      id: 'ch-pentecost', topic: 'jesus', src: 'it-christ',
+      stem: 'At Pentecost, Peter told the crowd that “God made him both Lord and Christ, this Jesus.” What point was he making?',
+      options: [
+        'That God had replaced the Law of Moses with the rule of Christ over all the nations.',
+        'That God had made the crucified Jesus both Lord and the promised Anointed One.',
+        'That the title Christ was now to be given to every baptized member of the congregation.',
+        'That the crowd itself had made Jesus Lord and Christ by its own acclamation.',
+        'That Jesus had made himself Lord and Christ by his own resurrection from the dead.'
+      ],
+      answer: 1,
+      why: 'This is the point Peter made at Pentecost: “God made him both Lord and Christ, this Jesus,” evidently recalling the expression he had heard from the lips of Jesus, who first used the term “Jesus Christ” (Acts 2:36-38; John 17:3).',
+      scriptures: ['Acts 2:36-38', 'John 17:3']
+    },
+    {
+      id: 'ch-order', topic: 'bible', src: 'it-christ',
+      stem: 'Someone asks why the Scriptures sometimes say “Jesus Christ” and sometimes “Christ Jesus.” What difference does the order make?',
+      options: [
+        '“Christ Jesus” refers to the glorified Lord, and “Jesus Christ” only to the man on earth.',
+        'The order depends on which apostle is writing, since each one preferred a different form.',
+        'The two orders are purely stylistic, and no shade of meaning is intended by either of them in Greek.',
+        '“Christ Jesus” is used only in the Hebrew Scriptures, and “Jesus Christ” in the Greek.',
+        '“Jesus Christ” puts the personal name first, pointing to the person who became the Anointed One.'
+      ],
+      answer: 4,
+      why: 'The personal name followed by the title may call attention to the person himself and to the fact that he is the one who became the Anointed One of Jehovah (Matthew 1:1; Acts 2:36).',
+      scriptures: ['Matthew 1:1', 'Acts 2:36']
+    },
+    {
+      id: 'ch-christjesus', topic: 'jesus', src: 'it-christ',
+      stem: 'A study group notices that Paul often writes “Christ Jesus” rather than “Jesus Christ.” What does that order emphasize?',
+      options: [
+        'It emphasizes the office Jesus holds as Jehovah’s Anointed One, an honor not shared by others.',
+        'It shows that Jesus was merely a prophet like Moses, anointed with the same spirit as others.',
+        'It suggests that the anointing was a temporary appointment that ended at his resurrection.',
+        'It indicates that the title belonged to him only during his earthly ministry and not afterward.',
+        'It means that he shared the title equally with the 144,000 who are anointed with the spirit.'
+      ],
+      answer: 0,
+      why: 'Putting the title ahead of the name places greater emphasis on the office or position held by Jesus, as in saying King David or Governor Zerubbabel; Paul used the expression in his first inspired letter (1 Thessalonians 2:14).',
+      scriptures: ['1 Thessalonians 2:14']
+    },
+    {
+      id: 'ch-thechrist', topic: 'bible', src: 'it-christ',
+      stem: 'Why do the Gospels sometimes speak of “the Christ” with the definite article, as when Peter said, “You are the Christ”?',
+      options: [
+        'It marks the moment when the title became a personal name rather than an office.',
+        'It indicates that there were several Christs, and Jesus was the principal one among them.',
+        'The article shows that the title was borrowed from Greek philosophy and had no Hebrew background.',
+        'Its use depends entirely on Greek grammar, with no significance at all.',
+        'The article is another way attention is drawn to the office as held by Jesus.'
+      ],
+      answer: 4,
+      why: 'Saying “the Christ,” with “the” before the title, is another way attention is sometimes drawn to the office as held by Jesus; Peter’s confession is one example (Matthew 16:16; Mark 14:61).',
+      scriptures: ['Matthew 16:16', 'Mark 14:61']
+    },
+    {
+      id: 'ch-titles', topic: 'bible', src: 'it-christ',
+      stem: 'A speaker says “the Lord Christ Jesus” in a public prayer. Why does that wording not match the pattern of the Scriptures?',
+      options: [
+        'Because the name Jesus should always come before every title in the Scriptures.',
+        'Because the title Christ may not be used together with the title Lord in prayer.',
+        'Titles are never multiplied before the name; any other title is added only after it.',
+        'Because the expression Lord is reserved for the resurrected and glorified Jesus only.',
+        'Because the title Lord belongs only to Jehovah and may never be applied to Jesus.'
+      ],
+      answer: 2,
+      why: 'In the Scriptures titles are never multiplied before or after Jesus’ name; we never find a combination like the Lord Christ Jesus, but we do find the Lord Jesus Christ (2 Timothy 1:10; Titus 1:4).',
+      scriptures: ['2 Timothy 1:10', 'Titus 1:4']
+    },
+    {
+      id: 'ch-savior', topic: 'bible', src: 'it-christ',
+      stem: 'Why does 2 Timothy 1:10 read “our Savior, Christ Jesus” rather than simply “our Savior Christ Jesus”?',
+      options: [
+        'The Greek text has no such words, and the difference exists only in the English rendering.',
+        'Because the title Christ may not follow the word Savior without another title added.',
+        'Because Timothy, not Paul, wrote that letter and used a different expression in it.',
+        'The Greek text has “of us” between “Savior” and “Christ” to identify who the Savior is.',
+        'Because the expression Christ Jesus was not yet familiar to the readers of that time.'
+      ],
+      answer: 3,
+      why: 'The expression “our Savior, Christ Jesus,” in the Greek text has the expression “of us” between “Savior” and “Christ” to identify who the Savior is, in keeping with “Christ Jesus our Savior” (Titus 1:4).',
+      scriptures: ['Titus 1:4']
+    },
+    {
+      id: 'ch-mediator', topic: 'jesus', src: 'it-christ',
+      stem: 'Someone reads of “a man, Christ Jesus” as Mediator at 1 Timothy 2:5 and wonders whether “a man” is another title of Jesus.',
+      options: [
+        '“A man” is a title showing that the Mediator must always remain a human being.',
+        '“A man” is a title that belongs equally to Moses, the mediator of the Law covenant.',
+        '“A man” indicates that the Mediator is a different person from Christ Jesus himself.',
+        '“A man” is not a title; it shows that Christ Jesus was at one time a man on earth.',
+        '“A man” is a title given to Jesus only after his ascension to the right hand of God.'
+      ],
+      answer: 3,
+      why: 'At 1 Timothy 2:5 mention is made of “a man, Christ Jesus” as the Mediator, but “a man” is not a title; the expression only explains that Christ Jesus was at one time a man on earth (1 Timothy 2:5).',
+      scriptures: ['1 Timothy 2:5']
+    },
+    {
+      id: 'ch-moses', topic: 'bible', src: 'it-christ',
+      stem: 'At Hebrews 11:26 Paul speaks of “the reproach of the Christ.” To whom was he referring in that verse?',
+      options: [
+        'To Joshua, who led Israel out of the wilderness into the land that had been promised.',
+        'To Moses, who esteemed that reproach as greater riches than Egypt’s treasures.',
+        'To Aaron, who was reproached by the people when he made the golden calf.',
+        'To Jesus, who endured the reproach of the torture stake and despised its shame.',
+        'To Joseph, who was reproached by his brothers and sold into slavery in Egypt.'
+      ],
+      answer: 1,
+      why: 'Paul’s reference is to Moses, who “esteemed the reproach of the Christ as riches greater than the treasures of Egypt; for he looked intently toward the payment of the reward” (Hebrews 11:26).',
+      scriptures: ['Hebrews 11:26']
+    },
+    {
+      id: 'ch-moses-oil', topic: 'bible', src: 'it-christ',
+      stem: 'Moses was never anointed with literal oil as were Israel’s high priests and kings. Why, then, could he be called Jehovah’s anointed one?',
+      options: [
+        'He was anointed by his father-in-law Jethro, who blessed him in the land of Midian.',
+        'He was anointed by the elders of Israel, who laid their hands upon him publicly.',
+        'He was anointed secretly by Aaron, who poured the holy anointing oil on his head.',
+        'He was anointed at Mount Sinai, when the Law was given to the whole nation of Israel.',
+        'His anointing was an appointment by God — the commission given at the burning bush.'
+      ],
+      answer: 4,
+      why: 'Anointing with God’s holy spirit served as an appointment by God, or a commission, even though literal anointing oil was not used; so Moses received a special appointment at the burning bush (Exodus 3:2-4:17; Acts 10:38).',
+      scriptures: ['Exodus 3:2-4:17', 'Acts 10:38']
+    },
+    {
+      id: 'ch-body', topic: 'org', src: 'it-christ',
+      stem: 'Paul tells the congregation, “Now you are Christ’s body, and members individually.” What does that mean for the anointed?',
+      options: [
+        'They form a body that replaces Christ as the head of the whole Christian congregation.',
+        'They are literally members of the body of Jesus, which was raised on the third day.',
+        'They are members of Christ’s body in a spiritual sense, united with him as their Head.',
+        'They share in the very same physical body that Jesus took back to heaven at his ascension.',
+        'They are members of an earthly organization that Christ founded in the first century.'
+      ],
+      answer: 2,
+      why: 'The term “Christ” is also used of the Christian congregation and its relationship to the Lord: “Now you are Christ’s body, and members individually,” in a spiritual sense (1 Corinthians 12:27).',
+      scriptures: ['1 Corinthians 12:27']
+    },
+    {
+      id: 'ch-baptized-death', topic: 'org', src: 'it-christ',
+      stem: 'A brother asks what it means that anointed ones were “baptized into Christ Jesus.” What does Romans 6:3-5 say?',
+      options: [
+        'They were baptized into the Law of Moses, which Christ came to fulfil for Israel.',
+        'They were baptized into the earthly ministry of Jesus, to imitate his pattern of preaching.',
+        'They were baptized into the name of the congregation, to serve its governing body.',
+        'They were baptized into the hope of living forever on a paradise earth under the Kingdom.',
+        'They were baptized into his death, with the hope of being joint heirs with Christ.'
+      ],
+      answer: 4,
+      why: 'Those “baptized into Christ Jesus were baptized into his death,” with hope of being “joint heirs with Christ” of the heavenly Kingdom (Romans 6:3-5; Romans 8:17).',
+      scriptures: ['Romans 6:3-5', 'Romans 8:17']
+    },
+    {
+      id: 'ch-sufferings', topic: 'worship', src: 'it-christ',
+      stem: 'Peter tells anointed Christians to rejoice because they share in “the sufferings of the Christ.” What did he mean?',
+      options: [
+        'They experience reproach for the name of Christ, just as he himself was reproached.',
+        'They must endure the same physical wounds that Christ received on the torture stake.',
+        'They must repeat the sacrificial death of Christ in their own bodies in order to be saved.',
+        'They must suffer in order to add something to the ransom that Christ already paid.',
+        'They are to share in the sufferings of the Jewish nation under the Roman yoke.'
+      ],
+      answer: 0,
+      why: 'Anointed Christians share in “the sufferings of the Christ,” being “reproached for the name of Christ,” and the spirit of glory rests upon them (1 Peter 4:13-14; 1 Peter 5:1).',
+      scriptures: ['1 Peter 4:13-14', '1 Peter 5:1']
+    },
+    {
+      id: 'ch-union', topic: 'bible', src: 'it-christ',
+      stem: 'A student notices the phrases “in union with Christ” and “Christ in union with you” and asks whether they mean exactly the same thing.',
+      options: [
+        'Yes; the two expressions are interchangeable and describe exactly the same relationship.',
+        'No; the first describes the believer’s position, the second Christ’s relation to the congregation.',
+        'Yes; both expressions refer only to the anointed and never to anyone else in the whole congregation.',
+        'No; the first is used only by Paul, while the second is used only by the apostle John.',
+        'No; the first refers to the heavenly hope, the second only to the earthly hope of mankind.'
+      ],
+      answer: 1,
+      why: 'A number of times the relationship is described as being “in union with Christ” or “in Christ,” and also the reverse expression “Christ in union with you,” with its different implications, is used (Romans 8:1-2; Colossians 1:27).',
+      scriptures: ['Romans 8:1-2', 'Colossians 1:27']
+    },
+    {
+      id: 'ch-babes', topic: 'org', src: 'it-christ',
+      stem: 'Paul calls certain members of the Corinthian congregation “babes in Christ.” What was his point?',
+      options: [
+        'They were false teachers who had crept into the congregation to mislead the flock.',
+        'They were men who had not yet received the anointing of the spirit from Jehovah.',
+        'They were newly baptized converts who needed to learn the basic teachings again.',
+        'They were weak in such association and should have been strong by that time.',
+        'They were young children who attended the meetings with their parents.'
+      ],
+      answer: 3,
+      why: 'Weak ones in such association, who should be strong, are called “babes in Christ,” still needing milk and not solid food (1 Corinthians 3:1).',
+      scriptures: ['1 Corinthians 3:1']
+    },
+    {
+      id: 'ch-gather', topic: 'kingdom', src: 'it-christ',
+      stem: 'Ephesians 1:10 speaks of gathering all things together again “in the Christ.” What does this show about God’s purpose?',
+      options: [
+        'The gathering was completed in the first century and nothing further remains to be done.',
+        'The gathering applies only to the things in heaven and not to the earth.',
+        'All things in heaven and on earth are to be gathered again under Christ as Head.',
+        'All things are to be gathered into the Christian congregation by the preaching work alone.',
+        'The gathering means that the literal earth will be taken up into heaven at the end.'
+      ],
+      answer: 2,
+      why: 'In the course of time all things in heaven and on earth are gathered again “in the Christ,” who is Head over all things to the congregation (Ephesians 1:10).',
+      scriptures: ['Ephesians 1:10']
+    },
+    {
+      id: 'ch-false', topic: 'bible', src: 'it-christ',
+      stem: 'A brother is studying Jesus’ prophecy on the conclusion of the system of things and asks what “false Christs” means.',
+      options: [
+        'Images and pictures of Christ that are venerated by the churches of Christendom in our day.',
+        'Wicked persons who falsely lay claim to the title and office of the Lord Jesus Christ.',
+        'Prophets of the Hebrew Scriptures who foretold a Messiah other than Jesus.',
+        'Christians who fail to live up to the name they bear but hold no false claim.',
+        'Teachers who deny that Jesus ever lived but accept his moral teaching only today.'
+      ],
+      answer: 1,
+      why: 'Jesus warned that many would come on the basis of his name saying, “I am the Christ,” and that false Christs (Greek, pseu·doʹkhri·stoi) and false prophets would arise and give great signs and wonders (Matthew 24:4-5; Matthew 24:24).',
+      scriptures: ['Matthew 24:4-5', 'Matthew 24:24']
+    },
+    {
+      id: 'ch-antichrist', topic: 'bible', src: 'it-christ',
+      stem: 'A student asks who the antichrist is, since the word appears only in John’s letters. How would you explain the term?',
+      options: [
+        'It is John’s term, used five times, for those who deny the Father and the Son.',
+        'It refers to a political coalition that will oppose God’s people in the last days.',
+        'It refers only to the Roman emperor who persecuted the early Christians.',
+        'It describes Christians who commit sins and need the ransom sacrifice applied to them.',
+        'It is a term used many times throughout the Scriptures for a single world ruler.'
+      ],
+      answer: 0,
+      why: 'Such wicked persons who falsely lay claim to the title and office of the Lord Jesus Christ are included in the antikhristos (“antichrist”) mentioned five times by the apostle John (1 John 2:18; 1 John 2:22; 1 John 4:3; 2 John 7).',
+      scriptures: ['1 John 2:18', '1 John 2:22', '1 John 4:3', '2 John 7']
+    },
+    {
+      id: 'ch-lxx', topic: 'bible', src: 'it-christ',
+      stem: 'A brother points out that the Greek word for “Christ” appears in the Septuagint long before Jesus was born. How is it used there?',
+      options: [
+        'About a dozen times, and always of the high priest serving in the temple at Jerusalem.',
+        'Only twice, and in each case it refers to a future Messiah who had not yet appeared.',
+        'More than 400 times, always of the nation of Israel as a whole, never a person.',
+        'More than 40 times, frequently as a title of anointed priests, kings, and prophets.',
+        'It does not appear there at all; the word is found only in the Christian Greek Scriptures.'
+      ],
+      answer: 3,
+      why: 'The Septuagint translation of the Hebrew Scriptures uses the same Greek word khri·stosʹ more than 40 times, frequently as a title of anointed priests, kings, and prophets (1 Samuel 2:35; Psalm 2:1-2).',
+      scriptures: ['1 Samuel 2:35', 'Psalm 2:1-2']
+    },
+    {
+      id: 'ch-aaron', topic: 'worship', src: 'it-christ',
+      stem: 'Why is Aaron the high priest called “the anointed one” in the Greek Septuagint?',
+      options: [
+        'He was chosen by the people and anointed by them at the foot of Mount Sinai.',
+        'He was the only Israelite ever anointed with the holy oil described in Exodus.',
+        'He was anointed by Moses only after the death of his older brother there in the wilderness.',
+        'He was the firstborn of the nation and so inherited the office from his father Amram.',
+        'He was commissioned and appointed in behalf of men over the things pertaining to God.'
+      ],
+      answer: 4,
+      why: 'Aaron the high priest was “the anointed one,” commissioned and “appointed in behalf of men over the things pertaining to God,” having been anointed with the holy oil (Leviticus 4:3; Leviticus 8:12; Hebrews 5:1).',
+      scriptures: ['Leviticus 4:3', 'Leviticus 8:12', 'Hebrews 5:1']
+    },
+    {
+      id: 'ch-eli', topic: 'bible', src: 'it-christ',
+      stem: 'In his judgment on the house of Eli, Jehovah promised to raise up a faithful priest. For what did that priest walk before God’s anointed one?',
+      options: [
+        'God promised a faithful priest who would walk before his anointed one for all time.',
+        'God promised a king who would build the temple for his anointed one in Jerusalem.',
+        'God promised a prophet who would anoint the anointed one in the sight of Israel.',
+        'God promised that the ark would remain in Shiloh under the care of his anointed one.',
+        'God promised that Eli’s own sons would serve before the anointed one forever.'
+      ],
+      answer: 0,
+      why: 'Expressing his judgment on the house of Eli, Jehovah promised to raise up a faithful priest who would walk before God’s anointed one (khri·stosʹ) for all time (1 Samuel 2:35).',
+      scriptures: ['1 Samuel 2:35']
+    },
+    {
+      id: 'ch-saul', topic: 'bible', src: 'it-christ',
+      stem: 'David refused to harm Saul and even restrained Abishai. How did David describe Saul, and why did it matter?',
+      options: [
+        'He called Saul the son of Kish and spared him because of an oath to Jonathan.',
+        'He called Saul his father-in-law and spared him only out of family loyalty.',
+        'He called Saul a usurper and said that Jehovah had already rejected him as king of Israel.',
+        'He called Saul Jehovah’s anointed and said it was unthinkable to thrust out his hand.',
+        'He called Saul a prophet of Jehovah and feared that God would avenge him sevenfold.'
+      ],
+      answer: 3,
+      why: '“It is unthinkable, on my part,” exclaimed David, “to thrust my hand out against the anointed of Jehovah!” So he would not allow his nephew Abishai to touch Saul (1 Samuel 26:8-11; 1 Samuel 12:3).',
+      scriptures: ['1 Samuel 26:8-11', '1 Samuel 12:3']
+    },
+    {
+      id: 'ch-amalekite', topic: 'bible', src: 'it-christ',
+      stem: 'A young Amalekite came to David claiming to have killed Saul. How did David react to that report?',
+      options: [
+        'He had the man put to death for saying he had killed Jehovah’s anointed.',
+        'He questioned the man for three days before deciding what to do with him.',
+        'He made the man a servant in his household because of the news he brought.',
+        'He sent the man away unharmed, since Saul had already been fatally wounded.',
+        'He rewarded the man with silver for ending the life of a rejected king.'
+      ],
+      answer: 0,
+      why: 'David had the Amalekite slain because that one said he had killed Saul, “the anointed of Jehovah” (2 Samuel 1:13-16).',
+      scriptures: ['2 Samuel 1:13-16']
+    },
+    {
+      id: 'ch-cyrus', topic: 'bible', src: 'it-christ',
+      stem: 'Isaiah 45:1 calls the Persian king Cyrus Jehovah’s “anointed one,” though Cyrus was never anointed with holy oil. How is that explained?',
+      options: [
+        'The expression is a title given because of his commission and appointment from God.',
+        'Cyrus was secretly anointed by Jewish exiles who wished to honor their deliverer.',
+        'The word refers to Israel as a nation and not to the Persian king personally.',
+        'Cyrus was anointed at Babylon by the priests of Marduk when he entered that city in triumph.',
+        'The prophet used the word loosely, and the Septuagint omits it from that verse.'
+      ],
+      answer: 0,
+      why: 'Cyrus was never literally anointed with holy oil as were the kings of Israel, but the expression “anointed one” is a titled form of address given to him because of his commission and appointment from God (Isaiah 45:1-3).',
+      scriptures: ['Isaiah 45:1-3']
+    },
+    {
+      id: 'ch-ps2', topic: 'bible', src: 'it-christ',
+      stem: 'Psalm 2:1, 2 speaks of the nations massing “against Jehovah and against his anointed one.” How did the apostles apply that prophecy?',
+      options: [
+        'They applied it to the congregation, which was persecuted by the Jewish leaders.',
+        'They applied it to the Gentile believers, who were rejected by the synagogue.',
+        'They applied it to the holy servant Jesus, whom Jehovah had anointed with his spirit.',
+        'They applied it to King David, who was repeatedly delivered from the hand of his enemies.',
+        'They applied it to the nation of Israel, which was oppressed by the Roman power.'
+      ],
+      answer: 2,
+      why: 'The apostles quoted this prophecy and applied the title to the “holy servant Jesus, whom Jehovah had anointed,” in their prayer after being released (Acts 4:24-27; Psalm 2:1-2).',
+      scriptures: ['Acts 4:24-27', 'Psalm 2:1-2']
+    },
+    {
+      id: 'ch-prophets', topic: 'bible', src: 'it-christ',
+      stem: 'Were prophets also called Jehovah’s anointed ones, even when no anointing with oil is recorded for them?',
+      options: [
+        'Yes; but only those prophets who served in the temple as members of the priesthood.',
+        'Yes; Psalm 105:15 calls them that, and Elijah was told to anoint Elisha as prophet.',
+        'No; the prophets were called seers, and the title anointed one never applies to them.',
+        'Yes; but the anointing of a prophet was always performed by a priest with holy oil.',
+        'No; the title anointed one is limited in the Scriptures to kings and high priests.'
+      ],
+      answer: 1,
+      why: 'The prophets too were titled Jehovah’s anointed ones, as the parallelism in Psalm 105:15 indicates; Jehovah told Elijah to anoint Elisha as prophet in his place (Psalm 105:15; 1 Kings 19:16).',
+      scriptures: ['Psalm 105:15', '1 Kings 19:16']
     }
   ];
 
