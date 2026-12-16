@@ -3094,6 +3094,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 33', title: 'Judging the Infamous Harlot',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988033',
       summary: 'Identifies the great harlot as the world empire of false religion, reviews her modern-day harlotry from the Nazi concordat to her support of the League of Nations and the United Nations, and describes her riding the scarlet-colored wild beast.'
+    },
+    're-34': {
+      pub: 're', ref: 'Chapter 34', title: 'An Awesome Mystery Solved',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988034',
+      summary: 'Explains the angel’s unraveling of the mystery of the woman and the wild beast, Knorr’s 1942 identification of the League of Nations, its revival as the United Nations, and why cries of peace and security will not mislead those who stay awake.'
+    },
+    're-35': {
+      pub: 're', ref: 'Chapter 35', title: 'Executing Babylon the Great',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988035',
+      summary: 'Decodes the seven heads as seven world powers, the wild beast as an eighth king, the ten horns as today’s political nations, and shows how Jehovah carries out his thought to execute Babylon the Great.'
+    },
+    're-36': {
+      pub: 're', ref: 'Chapter 36', title: 'The Great City Devastated',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988036',
+      summary: 'Reviews Vision 12—the fall and destruction of Babylon the Great from 1919 onward, the decline of false religion, the call to get out of her, and the announcement of the marriage of the Lamb.'
     }
   };
 
@@ -71239,6 +71254,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The harlot’s cup contains the contents of the cup she holds in her hand: lies of her fornication and filthy practices. She is drunk from the blood of the holy ones too, all of which makes her inebriated, weak, unable to guide her victims, and they stumble toward their destruction (Revelation 17:4; Jeremiah 51:7; Revelation 18:23). As Jeremiah foretold, “Babylon has been a cup in the hand of Jehovah, making all the nations drink” (Jeremiah 51:7). Matthew applied Isaiah’s words about her lying conduct, warning against the hypocrisy of painting the outside of the cup and the dish while the inside is full of extortion and excessiveness (Matthew 23:25, 26). Jehovah’s servants must therefore keep free from her contamination (Revelation 18:4).',
       scriptures: ['Revelation 17:4', 'Jeremiah 51:7', 'Revelation 18:4']
+    },
+    {
+      id: 'bible-re34-wonder', topic: 'bible', src: 're-34',
+      stem: 'What does the angel offer to explain in response to John’s great wonderment?',
+      options: [
+        'The mystery of the great crowd standing before the throne of God with palm branches in their hands',
+        'The mystery of the woman and of the wild beast that is carrying her with seven heads and ten horns',
+        'The mystery of the four living creatures full of eyes that never stop crying holy, holy, holy',
+        'The mystery of the seven heads of the scarlet-colored wild beast and of its ten horns that you saw in the wilderness vision',
+        'The mystery of the woman clothed with the sun who cried out in her pain to give birth to a child'
+      ],
+      answer: 1,
+      why: 'John reports his own reaction: “Well, on catching sight of her I wondered with great wonderment” (Revelation 17:6b). The angel notices his amazement and says: “Why is it you wondered? I will tell you the mystery of the woman and of the wild beast that is carrying her and that has the seven heads and the ten horns” (Revelation 17:7). Mere human imagination could never conjure up such a sight, yet the vision becomes a startling reality in our day, and God’s people have already had a remarkable share in its fulfillment.',
+      scriptures: ['Revelation 17:6b', 'Revelation 17:7']
+    },
+    {
+      id: 'bible-re34-mystery', topic: 'bible', src: 're-34',
+      stem: 'Whose privilege is it to understand the symbols of Revelation, and on what basis?',
+      options: [
+        'The United Nations Assembly, whose scholars study prophetic texts to forecast the course of world events',
+        'Any private reader of the Bible, since the plain statement of the prophecy is its own best interpreter',
+        'The seven kings of Revelation, who receive authority to reveal the meaning of the sacred scroll itself',
+        'The clergy of Christendom, who hold divinity degrees in theology from accredited schools of higher learning, it is claimed',
+        'Jehovah’s people, to whom he opens up interpretations by wisdom from above, for interpretations belong to God'
+      ],
+      answer: 4,
+      why: 'The angel conveys wisdom from above, the only wisdom that can give understanding of the symbols in Revelation (Revelation 17:9, 10; James 3:17). “Do not interpretations belong to God?”—like faithful Joseph, God’s people believe that they do (Genesis 40:8; compare Daniel 2:29, 30). They are placed center stage as Jehovah interprets to them the meaning of the vision and its impact on their lives (Psalm 25:14), and right on time he has opened up to their understanding the mystery of the woman and of the wild beast (Psalm 32:8).',
+      scriptures: ['Revelation 17:9, 10', 'Genesis 40:8', 'Psalm 32:8']
+    },
+    {
+      id: 'kingdom-re34-knorr', topic: 'kingdom', src: 're-34',
+      stem: 'In what setting did N. H. Knorr identify the scarlet-colored wild beast in 1942?',
+      options: [
+        'In a radio address broadcast from Brooklyn to all the branches of the Society during the war',
+        'In the public talk “Peace—Can It Last?” at the New World Theocratic Assembly in Cleveland, Ohio',
+        'In a conversation with newspaper reporters who asked about the meaning of the great tribulation',
+        'In an editorial in the Watchtower magazine commenting on the founding charter of the United Nations',
+        'In a talk to the Bethel family when he took up his duties as president of the Watch Tower Society'
+      ],
+      answer: 1,
+      why: 'From September 18 to 20, 1942, at the height of World War II, Jehovah’s Witnesses held their New World Theocratic Assembly. The key city, Cleveland, Ohio, was tied in by telephone with more than 50 other convention cities, for a peak attendance of 129,699. The title of the public talk, “Peace—Can It Last?,” aroused much curiosity, and in it N. H. Knorr clearly identified the scarlet-colored wild beast of Revelation 17:3 as the League of Nations, discussing its stormy career from the angel’s words to John (Revelation 17:8a).',
+      scriptures: ['Revelation 17:3', 'Revelation 17:8a']
+    },
+    {
+      id: 'kingdom-re34-was', topic: 'kingdom', src: 're-34',
+      stem: 'How had the wild beast that “was” come to be “is not” by 1942?',
+      options: [
+        'The Roman Empire was divided into eastern and western parts and then fell to the barbarian tribes',
+        'The image of the wild beast was struck by the great hailstones out of heaven weighing a talent each',
+        'The League of Nations plunged into an abyss of inactivity after failing to keep world peace in 1939',
+        'The United Nations was dissolved after its peacekeeping forces failed in several regional conflicts around the globe',
+        'The seven-headed beast received a mortal wound and the whole world wondered at the healed creature'
+      ],
+      answer: 2,
+      why: '“The wild beast you saw was.” Yes, it had existed as the League of Nations from January 10, 1920, onward, with 63 nations participating at one time or another. But Japan, Germany, and Italy withdrew, and the former Soviet Union was dropped from the League. In September 1939 the Nazi dictator launched World War II. Having failed to keep peace in the world, the League virtually plunged into an abyss of inactivity. By 1942 it had become a has-been—and right at that critical time Jehovah interpreted to his people the full depth of meaning of the vision (Revelation 17:8a).',
+      scriptures: ['Revelation 17:8a']
+    },
+    {
+      id: 'kingdom-re34-un', topic: 'kingdom', src: 're-34',
+      stem: 'Why is the United Nations actually a revival of the scarlet-colored wild beast?',
+      options: [
+        'It appointed a king from the line of Solomon to judge the living and the dead in the last day itself',
+        'It was founded by the same six world powers that had seated the seven heads of the original wild beast in days gone by',
+        'Its Charter was accepted by 50 nations in 1945 with organs much like the League’s, but with far broader membership',
+        'It restored the throne of David in Jerusalem as the center of worship for all the nations of the earth',
+        'It occupies the same building in Geneva where the League of Nations held its first assembly in 1920'
+      ],
+      answer: 2,
+      why: 'On June 26, 1945, with noisy fanfare in San Francisco, 50 nations voted to accept the Charter of the United Nations organization, “to maintain international peace and security.” There were many similarities between the League and the UN: the World Book Encyclopedia notes that the UN resembles the League, many of the nations that founded the UN had also founded the League, and the main organs of the UN are much like those of the League. Its membership of some 190 nations far exceeds the League’s 63, and it has taken on broader responsibilities (Revelation 17:8).',
+      scriptures: ['Revelation 17:8']
+    },
+    {
+      id: 'worship-re34-scroll', topic: 'worship', src: 're-34',
+      stem: 'Why have the names of the UN’s founders and admirers not been written in God’s scroll of life?',
+      options: [
+        'Because the Giver of life is not the UN, and God’s scroll excludes adherents of Babylon and beast worshippers',
+        'Because they were not born in the land of promise that Jehovah swore to give to Abraham’s seed',
+        'Because they failed to support the International Year of Peace proclaimed for the year of 1986',
+        'Because they did not vote in favor of the treaty that established the League of Nations in 1920',
+        'Because they refused to attend the assembly of the United Nations in San Francisco in June of 1945 for the charter signing'
+      ],
+      answer: 0,
+      why: '“When they see how the wild beast was, but is not, and yet will be present, those who dwell on the earth will wonder admiringly, but their names have not been written upon the scroll of life from the founding of the world” (Revelation 17:8b). The UN does not have the answers because the Giver of life to all mankind is not the UN’s life-giver; its life span will be short, for it is to go off into destruction (Daniel 7:27; Revelation 11:15). Obviously, God’s scroll of life will never contain the names of die-hard adherents of Babylon the Great or of any who continued to worship the wild beast (Exodus 32:33).',
+      scriptures: ['Revelation 17:8b', 'Daniel 7:27', 'Exodus 32:33']
+    },
+    {
+      id: 'kingdom-re34-answer', topic: 'kingdom', src: 're-34',
+      stem: 'What will Jehovah’s Kingdom accomplish that the United Nations never can?',
+      options: [
+        'Proclaim an International Year of Peace with a theme to safeguard the future of humanity',
+        'Assemble the leaders of the world’s religions each year at Assisi in Italy to pray for peace',
+        'Establish eternal peace and, on the basis of the ransom, raise the dead who are in God’s memory',
+        'Station peacekeeping armies in Korea, the Sinai Peninsula, Lebanon, and other troubled lands of the region',
+        'Reduce global military expenditures below one trillion dollars in any single year of its rule'
+      ],
+      answer: 2,
+      why: 'The UN is actually a blasphemous counterfeit of God’s Messianic Kingdom by his Prince of Peace, Jesus Christ, to whose princely rule there will be no end (Isaiah 9:6, 7). Even if the UN patched up some temporary peace, wars would soon erupt again. Jehovah’s Kingdom by Christ will not only establish eternal peace on earth but, on the basis of Jesus’ ransom sacrifice, raise the dead, the righteous and the unrighteous who are in God’s memory (John 5:28, 29; Acts 24:15).',
+      scriptures: ['Isaiah 9:6, 7', 'John 5:28, 29', 'Acts 24:15']
+    },
+    {
+      id: 'life-re34-assisi', topic: 'life', src: 're-34',
+      stem: 'Why did none of the prayers at Assisi, Italy, in 1986 reach beyond the rain clouds?',
+      options: [
+        'Since one group had already prayed unceasingly for twelve hours without a pause for rest or refreshment',
+        'They were not offered to Jehovah in the name of Jesus, and none were doing God’s will of proclaiming the Kingdom',
+        'Because the United Nations had not yet proclaimed the International Year of Peace for that coming year',
+        'As the organizers failed to provide microphones for the many speakers at the colorful outdoor gathering',
+        'Because the pope forgot to invite the Dalai Lama and the Anglican Archbishop of Canterbury to the assembly in the open air'
+      ],
+      answer: 1,
+      why: 'On October 27, 1986, the pope assembled the leaders of many of the world’s religions at Assisi to pray for peace—12 “religious families” in all, represented by such notables as the Archbishop of Canterbury, the Dalai Lama, and the president of Tokyo’s Shinto Shrine Association. But not one of those religionists was praying to Jehovah, the living God, whose name appears some 7,000 times in the original text of the Bible (Micah 4:5; Isaiah 42:8). As a group they did not approach God in the name of Jesus (John 14:13), and none are doing God’s will for our day, which is to proclaim worldwide God’s incoming Kingdom as the real hope for mankind (Matthew 24:14).',
+      scriptures: ['Micah 4:5', 'John 14:13', 'Matthew 24:14']
+    },
+    {
+      id: 'worship-re34-peace', topic: 'worship', src: 're-34',
+      stem: 'What divinely foretold climax will the world’s cries for peace and security culminate in?',
+      options: [
+        'The moment when the great crowd out of all nations stands before the throne with palm branches in hand',
+        'The end of the great tribulation, when the nations at last lay down their weapons in mutual disarmament',
+        'The time when the last of the unrighteous ones is judged and death itself is hurled into the lake of fire of sulfur',
+        'Jehovah’s day will come as a thief, with sudden destruction instantly upon those saying, Peace and security!',
+        'The thousand-year reign, when swords are beaten into plowshares under the administration of the Christ'
+      ],
+      answer: 3,
+      why: 'The world’s religious leaders join hands with the United Nations in calling for peace, and like the unfaithful leaders of ancient Israel they call out, “There is peace! There is peace! when there is no peace” (Jeremiah 6:14). Their cries will rise in support of the climax concerning which the apostle Paul prophesied: “Jehovah’s day is coming exactly as a thief in the night. Whenever it is that they are saying: ‘Peace and security!’ then sudden destruction is to be instantly upon them” (1 Thessalonians 5:2, 3). Christians stay awake to the meaning of world events and heed the prophetic warnings (Mark 13:32-37).',
+      scriptures: ['Jeremiah 6:14', '1 Thessalonians 5:2, 3', 'Mark 13:32-37']
+    },
+    {
+      id: 'org-re34-1986', topic: 'org', src: 're-34',
+      stem: 'What sobering fact contradicted the UN’s 1986 International Year of Peace?',
+      options: [
+        'As many as five million people were killed as a result of wars during that very year of peace',
+        'The secretary-general publicly resigned his office in protest over the failure of the member states',
+        'More than one hundred nations refused to attend the special assembly held in New York City',
+        'The arms race came to a complete halt, leaving the world’s economies without their chief support',
+        'Every member nation laid down its weapons for one full year as the theme of the year required'
+      ],
+      answer: 0,
+      why: 'The United Nations proclaimed 1986 to be an “International Year of Peace,” with the theme “To Safeguard Peace and the Future of Humanity.” Warring nations were called upon to lay down their weapons, at least for one year. But according to a report by the International Peace Research Institute, as many as five million people were killed as a result of wars during 1986 alone. Though special coins and stamps were issued, most of the nations did little about pursuing the ideal of peace—yet another sign that the wild beast is to go off into destruction (Revelation 17:8).',
+      scriptures: ['Revelation 17:8']
+    },
+    {
+      id: 'bible-re35-heads', topic: 'bible', src: 're-35',
+      stem: 'What do the seven heads of the scarlet-colored wild beast mean?',
+      options: [
+        'Seven congregations of Asia, of which the Lord is coming quickly to those who do not repent of deeds',
+        'Seven seals of the scroll that only the Lamb that was slaughtered is found worthy to open and break',
+        'Seven angels that stand before God and are given the seven trumpets to blow upon the earth itself',
+        'Seven mountains of gold and silver that the merchants of the earth will mourn when they see her fall from afar',
+        'Seven governmental powers—five had fallen, one was, and one would arrive and remain only a short while'
+      ],
+      answer: 4,
+      why: 'The angel tells John: “The seven heads mean seven mountains, where the woman sits on top. And there are seven kings: five have fallen, one is, the other has not yet arrived, but when he does arrive he must remain a short while” (Revelation 17:9, 10). Both terms are used Scripturally to refer to governmental powers (Jeremiah 51:24, 25; Daniel 2:34, 35, 44, 45). In the Bible, six world powers impacted the affairs of God’s people: Egypt, Assyria, Babylon, Medo-Persia, Greece, and Rome. Five had already come and gone by John’s day, whereas Rome was still very much a world power.',
+      scriptures: ['Revelation 17:9, 10', 'Jeremiah 51:24, 25', 'Daniel 2:34, 35']
+    },
+    {
+      id: 'org-re35-seventh', topic: 'org', src: 're-35',
+      stem: 'Which world power is the seventh head, and how long does it remain?',
+      options: [
+        'The Roman Empire, which continued for hundreds of years after the city of Rome itself fell to the Visigoths in 410 C.E.',
+        'The British Empire alone, on which it was said that the sun never set across its far-flung domains',
+        'The Anglo-American dual world power, which remains only a short while until the Kingdom ends all nations',
+        'The Holy Roman Empire formed by Charlemagne in alliance with Pope Leo the Third in the ninth century',
+        'The Byzantine Empire centered at Constantinople until it fell to the Ottoman ruler Mehmed the Second'
+      ],
+      answer: 2,
+      why: 'By the 19th century some of Britain’s North American colonies had broken away to form the United States, and the first world war forced both countries to recognize their common interests, cementing a special relationship. Thus a kind of dual world power came to exist, made up of the United States, now the world’s wealthiest nation, and Great Britain, seat of the world’s largest empire. Here is the seventh head that continues into the time of the end—compared with the long reign of the sixth, it remains only “a short while,” until God’s Kingdom destroys all national entities (Revelation 17:10).',
+      scriptures: ['Revelation 17:10']
+    },
+    {
+      id: 'kingdom-re35-eighth', topic: 'kingdom', src: 're-35',
+      stem: 'In what way is the scarlet-colored wild beast itself an eighth king?',
+      options: [
+        'It receives authority as a king for one hour together with the ten horns of the great wild beast',
+        'It sits above the seven mountains where the great harlot sits in the wilderness',
+        'It is given the crown of the King of kings who rules the nations with a rod of iron for evermore',
+        'It springs from the seven heads, born of their authority, yet it too goes off into destruction',
+        'It conquers the ten kings who battle against the Lamb and his called and chosen and faithful ones'
+      ],
+      answer: 3,
+      why: 'The angel explains: “And the wild beast that was but is not, it is also itself an eighth king, but springs from the seven, and it goes off into destruction” (Revelation 17:11). It springs from the seven heads in that in 1919 the Anglo-American power was the ascendant head—the moving force in establishing the League of Nations and still the major promoter and financial support of the United Nations. Viewed this way, it harmonizes well with the revelation that the lamblike two-horned beast urged the making of the image and gave it life (Revelation 13:11, 14, 15).',
+      scriptures: ['Revelation 17:11', 'Revelation 13:11, 14, 15']
+    },
+    {
+      id: 'worship-re35-springs', topic: 'worship', src: 're-35',
+      stem: 'Besides the seventh head’s role, how else does the scarlet beast “spring from the seven”?',
+      options: [
+        'Its assembly hall was built with stones quarried from the ruins of ancient Babylon and of Rome itself',
+        'Its first secretary-general had personally served as an ambassador to five of the six prior world powers in succession',
+        'Its charter was drafted in the very city where the sixth world power kept its imperial senate in session',
+        'Original League members included governments ruling the seats of earlier heads—Greece, Persia, and Italy',
+        'It adopted the eagle, the bull, and the lion as symbols from the coats of arms of the older empires'
+      ],
+      answer: 3,
+      why: 'Additionally, original members of the League of Nations included, along with Great Britain, governments that ruled in the seats of some of the previous heads, namely Greece, Iran (Persia), and Italy (Rome). Eventually, governments ruling the territory controlled by the previous six world powers came to be supportive members of the image of the wild beast. In this sense too it could be said that the scarlet-colored wild beast sprang from the seven world powers (Revelation 17:11).',
+      scriptures: ['Revelation 17:11']
+    },
+    {
+      id: 'bible-re35-horns', topic: 'bible', src: 're-35',
+      stem: 'What do the ten horns of the symbolic scarlet-colored wild beast mean?',
+      options: [
+        'Ten horns on the four beasts of Daniel’s vision, each of which had dominion given to it for a time',
+        'Ten pounds into which the nobleman divided his minas and gave to his slaves to gain business return',
+        'Ten tributary kings of the seventh head who are given one thought and hand over their power to it for one hour',
+        'Ten kings who have not yet received a kingdom but receive authority as kings one hour with the wild beast',
+        'Ten virgins who took their lamps and went out to meet the bridegroom at the midnight hour of decision'
+      ],
+      answer: 3,
+      why: 'The angel speaks of “the ten horns that you saw mean ten kings, who have not yet received a kingdom, but they do receive authority as kings one hour with the wild beast. These have one thought, and so they give their power and authority to the wild beast” (Revelation 17:12, 13). The ten horns depict all the political powers that presently hold sway on the world scene and that support the image of the wild beast. Very few of the countries that now exist were known in John’s day, so in the first century the ten horns had not yet received a kingdom.',
+      scriptures: ['Revelation 17:12, 13']
+    },
+    {
+      id: 'kingdom-re35-onthought', topic: 'kingdom', src: 're-35',
+      stem: 'In what way do the ten horns have “one thought,” and what does it ensure?',
+      options: [
+        'They confess with one voice that the Lamb is Lord of lords and King of kings and worthy of praise',
+        'They cling to nationalism and sovereignty rather than God’s Kingdom, ensuring opposition to the Lamb',
+        'They pledge to render to Babylon the Great exactly as she rendered to them in days that are past',
+        'They resolve to beat their swords into plowshares and learn war no more under the new rulership',
+        'They agree that the wild beast must supply food to all nations in distress during the four months of devastation'
+      ],
+      answer: 1,
+      why: 'Today, nationalism is one of the strongest forces motivating these ten horns. They have “one thought” in that they want to preserve their national sovereignty rather than accept God’s Kingdom—that was their purpose in subscribing to the League of Nations and the United Nations in the first place. Such an attitude ensures that the horns will oppose the Lamb, the “Lord of lords and King of kings,” because Jehovah has purposed that his Kingdom under Jesus Christ will shortly replace all these kingdoms (Revelation 17:13; Daniel 7:13, 14; Matthew 24:30; Daniel 2:44).',
+      scriptures: ['Revelation 17:13', 'Daniel 7:13, 14', 'Daniel 2:44']
+    },
+    {
+      id: 'life-re35-battle', topic: 'life', src: 're-35',
+      stem: 'How is it possible for the rulers of the world to battle with the Lamb, and what is the outcome?',
+      options: [
+        'They launch a military campaign against the holy city, but fire from heaven consumes their armies utterly',
+        'They wage war in the midst of the valley of decision, but the hailstones of a talent weigh them down',
+        'They vent hostility against his brothers still on earth, but the Lamb and his faithful ones conquer them',
+        'They assemble their armies at the place called in Hebrew Har-Magedon, but the waters swallow them up',
+        'They close the gates of the great city and shut out the crowds, but the Lamb breaks the gates to pieces'
+      ],
+      answer: 2,
+      why: 'There is nothing the rulers of this world can do against Jesus himself—he is in heaven, far out of their reach. But Jesus’ brothers, the remaining ones of the woman’s seed, are still on earth and apparently vulnerable (Revelation 12:17). Many of the horns have already demonstrated bitter hostility toward them, and in this way they have battled with the Lamb (Matthew 25:40, 45). But the time will come for God’s Kingdom to “crush and put an end to all these kingdoms” (Daniel 2:44), and the called and chosen and faithful will conquer too, having kept integrity (Romans 8:37-39; Revelation 12:10, 11).',
+      scriptures: ['Revelation 12:17', 'Matthew 25:40, 45', 'Romans 8:37-39']
+    },
+    {
+      id: 'bible-re35-harlot-end', topic: 'bible', src: 're-35',
+      stem: 'What will the ten horns and the wild beast do to the harlot?',
+      options: [
+        'Cast her down from her high place of worship and tear down her altars and break her sacred pillars in pieces',
+        'Hate her, make her devastated and naked, eat up her fleshy parts, and completely burn her with fire',
+        'Mourn over her while the merchants stand afar off weeping and wailing at her sudden downfall',
+        'Carry her away on a scarlet-colored beast into the wilderness where she will be nourished there',
+        'Drink the cup of her fornication and give her of the blood of the holy ones that she has shed'
+      ],
+      answer: 1,
+      why: 'The angel says: “The waters that you saw, where the harlot is sitting, mean peoples and crowds and nations and tongues. And the ten horns that you saw, and the wild beast, these will hate the harlot and will make her devastated and naked, and will eat up her fleshy parts and will completely burn her with fire” (Revelation 17:15, 16). Her immense material wealth will not save her—they strip off her royal robes and all her jewelry, shamefully exposing her real character, reducing her to a lifeless skeleton and burning her up like a carrier of the plague, without even a decent burial (Isaiah 44:27; Jeremiah 51:36, 37).',
+      scriptures: ['Revelation 17:15, 16', 'Isaiah 44:27', 'Jeremiah 51:36, 37']
+    },
+    {
+      id: 'kingdom-re35-thought', topic: 'kingdom', src: 're-35',
+      stem: 'Whose “thought” is really being carried out when the nations turn upon Babylon the Great?',
+      options: [
+        'Jehovah’s—he puts it into their hearts to band together and destroy her, until his words are accomplished',
+        'The seven heads’—they agree with one accord to give their royal power to the one seated on the throne',
+        'The wild beast’s—it gives breath to the image so that all who refuse to worship it would be killed throughout all the earth',
+        'The false prophet’s—it performs great signs in the sight of the people and misleads the nations of earth',
+        'The dragon’s—he puts it into the hearts of the kings to gather them together for the war of the great day'
+      ],
+      answer: 0,
+      why: '“For God put it into their hearts to carry out his thought, even to carry out their one thought by giving their kingdom to the wild beast, until the words of God will have been accomplished” (Revelation 17:17). What is God’s thought? To arrange for the executioners of Babylon the Great to band together in order to destroy her completely. The rulers’ motive will be their own nationalistic “one thought,” but Jehovah will actually be maneuvering matters—they will carry out his thought by destroying his age-old, adulterous enemy at one stroke (compare Jeremiah 7:8-11, 34).',
+      scriptures: ['Revelation 17:17', 'Jeremiah 7:8-11, 34']
+    },
+    {
+      id: 'org-re35-607', topic: 'org', src: 're-35',
+      stem: 'How does Jehovah’s judgment on apostate Jerusalem in 607 B.C.E. illustrate the end of Christendom?',
+      options: [
+        'Shishak king of Egypt carried off the treasures of the house of Jehovah and all the treasures of the king’s house',
+        'Cyrus diverted the river Euphrates and entered the city by its gates while the kings were drinking themselves drunk at their feast',
+        'Sennacherib’s army surrounded the city until the angel of Jehovah struck down a hundred and eighty-five thousand',
+        'Nebuchadnezzar stripped her garments and took her beautiful articles, as false religion will be stripped and exposed',
+        'Nebuchadnezzar’s battering rams breached the walls and the sons of Zedekiah were slain before the king’s eyes'
+      ],
+      answer: 3,
+      why: 'In 607 B.C.E., Jehovah used Nebuchadnezzar to “strip off the garments, take away the beautiful articles, and leave naked and nude” that spiritually adulterous city (Ezekiel 23:4, 26, 29). Jerusalem of that time was a pattern of Christendom today, and Jehovah will administer to Christendom and the rest of false religion a similar punishment. The desolated, uninhabited condition of Jerusalem after 607 B.C.E. shows what religious Christendom will look like after being stripped of her wealth and shamefully exposed—her end is far from dignified (Jeremiah 23:14).',
+      scriptures: ['Ezekiel 23:4, 26, 29', 'Jeremiah 23:14']
+    },
+    {
+      id: 'bible-re36-angel', topic: 'bible', src: 're-36',
+      stem: 'Who is the mighty angel that descends from heaven and announces the fall of Babylon?',
+      options: [
+        'One of the four living creatures who hand the seven bowls to the angels of God',
+        'The great crowd’s angel who carries John away in the power of the spirit to a wilderness',
+        'The Lord Jesus, the reflection of God’s glory, who became a heavenly King back in 1914',
+        'Michael the archangel who stands for the sons of Daniel’s people in the time of distress',
+        'The angel that was given authority to harm the earth with fire and hail and smoke of sulfur'
+      ],
+      answer: 2,
+      why: 'John sees “another angel descending from heaven, with great authority; and the earth was lighted up from his glory,” who cries out: “She has fallen! Babylon the Great has fallen” (Revelation 18:1, 2a). It is the second time John hears that angelic announcement (compare Revelation 14:8), and the significance is emphasized by the magnificence of the angel, for his glory lights up the whole earth. Only the Lord Jesus shines with glory comparable to Jehovah’s, for he is “the reflection of [God’s] glory and the exact representation of his very being” (Hebrews 1:3; Ezekiel 43:2).',
+      scriptures: ['Revelation 18:1, 2a', 'Hebrews 1:3', 'Ezekiel 43:2']
+    },
+    {
+      id: 'kingdom-re36-1919', topic: 'kingdom', src: 're-36',
+      stem: 'Why can it be said that Babylon the Great had fallen by 1919 although she was not yet destroyed?',
+      options: [
+        'Her many temples had been closed by government decree and her clergy had fled into the surrounding nations of the earth',
+        'The wild beast and the ten horns had already eaten her fleshy parts and completely burned her with fire',
+        'Her king had been weighed in the balance and found wanting and had fled from the city in great terror',
+        'The river Euphrates had literally dried up and her walls had crumbled into the desert sands of ruin',
+        'She was judicially condemned and could no longer hold Jehovah’s people captive, who were then released to serve'
+      ],
+      answer: 4,
+      why: 'By 1919 Babylon the Great had fallen, opening the way for God’s people to be released and restored, in one day as it were, to their land of spiritual prosperity (Isaiah 66:8). Jehovah God and Jesus Christ, the Greater Darius and the Greater Cyrus, had maneuvered matters so that false religion could no longer keep a hold on Jehovah’s people (Isaiah 45:1-4; Daniel 5:30, 31). She was judicially condemned, awaiting execution, and her people were released to serve as the Master’s faithful and discreet slave in providing spiritual food at the proper time (Matthew 24:45-47).',
+      scriptures: ['Isaiah 66:8', 'Isaiah 45:1-4', 'Matthew 24:45-47']
+    },
+    {
+      id: 'org-re36-wasteland', topic: 'org', src: 're-36',
+      stem: 'In what sense has Babylon the Great become “a dwelling place of demons” and a place of unclean birds?',
+      options: [
+        'Her spiritually dead condition is pictured by desert animals, stagnant poisonous air, and unclean fowl',
+        'Unclean birds of prey have nested in the graven images that stand in the high places of her cities',
+        'The spirits of her dead priests haunt her ruined temples where the idols stand in her courts forever',
+        'Her worshippers chant repetitious prayers that draw the spirits of the dead down from the empyrean',
+        'Literal demons have entered her sanctuaries and taken up residence among the clergy of her many sects in every land'
+      ],
+      answer: 0,
+      why: 'The mighty angel announces: “She has become a dwelling place of demons and a lurking place of every unclean exhalation and a lurking place of every unclean and hated bird” (Revelation 18:2b). The word “demons” is likely a reflection of the word “goat-shaped demons” found in Isaiah’s description of fallen Babylon, where goat-shaped demons go skipping about (Isaiah 13:21)—it may not refer to literal demons but to shaggy-haired desert-dwelling animals. Such animals, stagnant poisonous air, and unclean birds signify her spiritually dead condition; she holds forth no life prospect whatever (Ephesians 2:1, 2).',
+      scriptures: ['Revelation 18:2b', 'Isaiah 13:21', 'Ephesians 2:1, 2']
+    },
+    {
+      id: 'bible-re36-decline', topic: 'bible', src: 're-36',
+      stem: 'What worldwide trends since World War I show the decline of Babylonish religion?',
+      options: [
+        'The conversion of all the kings of the earth to the worship of the one living God and his Anointed One',
+        'Shinto emperor worship banned in Japan, religion controlled in China, indifference in Europe, schisms in the church',
+        'The burning of every copy of the sacred texts in the lands once governed by the Byzantine emperors',
+        'The closing of every cathedral in Europe and the exile of all the bishops to remote monasteries of retreat in the hills',
+        'The abolition of the papacy by treaty and the dissolution of the Catholic Church into independent dioceses'
+      ],
+      answer: 1,
+      why: 'Ancient Babylon’s fall in 539 B.C.E. was the start of a long decline that ended in her desolation. Similarly, since the first world war the influence of Babylonish religion has declined remarkably on a global scale. In Japan, Shinto emperor worship was proscribed following the second world war. In China, the Communist government controls all religious appointments and activity. In Protestant northern Europe, most people have become indifferent to religion, and the Roman Catholic Church has recently been weakened by schisms and internal dissent (compare Mark 3:24-26).',
+      scriptures: ['Mark 3:24-26']
+    },
+    {
+      id: 'life-re36-lateran', topic: 'life', src: 're-36',
+      stem: 'What happened six years after the Lateran Treaty claimed to give “Italy back to God”?',
+      options: [
+        'Italy invaded Abyssinia and Catholic bishops blessed the armed forces and consecrated regimental flags',
+        'The Italian clergy refused to bless the troops and were arrested for disloyalty to the fatherland',
+        'Italy left the League of Nations and the pope publicly condemned the aggression in a papal encyclical',
+        'Mussolini was excommunicated and the papal states were restored to full temporal sovereignty again by decree of the pope',
+        'The Vatican withdrew its support from the Catholic Center Party and closed every parish in the land'
+      ],
+      answer: 0,
+      why: 'On February 11, 1929, the Lateran Treaty was signed by Mussolini and Cardinal Gasparri, making Vatican City a sovereign state, and Pope Pius XI claimed that he had “given Italy back to God, and God back to Italy.” But on October 3, 1935, Italy invaded Abyssinia. While the pope issued ambiguous statements, his bishops were quite vocal in blessing the armed forces—the Bishop of Cremona consecrated a number of regimental flags, saying the blessing of God be upon the soldiers who would conquer new and fertile lands on African soil (compare Acts 20:26).',
+      scriptures: ['Acts 20:26']
+    },
+    {
+      id: 'worship-re36-wine', topic: 'worship', src: 're-36',
+      stem: 'What does the mighty angel say about the “passion-arousing wine of her fornication”?',
+      options: [
+        'The wine of her fornication is the blood of the holy ones that she has poured out upon the earth itself in her madness',
+        'The merchants of the earth weep and wail over her since no one buys her cargoes of silk and fine linen',
+        'The kings of the earth will mourn over her and stand at a distance in haircloth and throw dust on heads',
+        'She has made all the peoples drink of the cup of her madness until they stumble and fall into the pit',
+        'All the nations have fallen victim, the kings of the earth fornicated with her, and the merchants grew rich'
+      ],
+      answer: 4,
+      why: 'The mighty angel proclaims: “For because of the passion-arousing wine of her fornication all the nations have fallen victim, and the kings of the earth committed fornication with her, and the traveling merchants of the earth became rich due to the power of her shameless luxury” (Revelation 18:3). She has indoctrinated all nations of mankind in her unclean religious ways—the immorality rife in ancient Babylon, where each maiden was required to prostitute her virginity in temple worship, is mirrored in the shocking excesses tolerated within Christendom today.',
+      scriptures: ['Revelation 18:3']
+    },
+    {
+      id: 'org-re36-merchants', topic: 'org', src: 're-36',
+      stem: 'Why do the traveling merchants of the earth come up for unfavorable mention in Revelation?',
+      options: [
+        'They load their ships with the gold and precious stones that the kings have stored up in their treasuries',
+        'They refuse to sell provisions to the great crowd during the time of the end of this wicked system of things',
+        'They refuse to hire the poor for fair wages and defraud the laborers of the pay that is due to them',
+        'Satan’s world abounds with corruption in business, from arms trade billions to Vatican financial scandals',
+        'They barter in the slave market and traffic in the bodies of the sons of men for their own enrichment'
+      ],
+      answer: 3,
+      why: 'Corruption abounds in Satan’s world—in religion, in politics, and in big business (1 Timothy 6:6). International trading in arms is soaring beyond a trillion dollars each year, while hundreds of millions of humans are deprived of life’s necessities, and the Pentagon alone loses some $900-million worth of arms and equipment every year. Religion is deeply involved too: there is the Vatican’s involvement in the collapse of Italy’s Banco Ambrosiano in 1982, with arrest warrants issued for three Vatican clerics in 1987 that were later nullified. No wonder these merchants will mourn when their business partner is no more (Revelation 18:3).',
+      scriptures: ['1 Timothy 6:6', 'Revelation 18:3']
+    },
+    {
+      id: 'bible-re36-getout', topic: 'bible', src: 're-36',
+      stem: 'What does the voice out of heaven command, and why is it so urgent?',
+      options: [
+        'Get out of her, my people, so as not to share in her sins or receive part of her plagues',
+        'Stand firm and see the salvation of Jehovah he will execute for you this day',
+        'Come out of her, my people, and count the cost of the fine pearl before you sell all you have',
+        'Flee to the mountains and hide in the caves and the rocks before the great day of Jehovah arrives',
+        'Go out through the gates and prepare the way for the people; build up, build up the highway'
+      ],
+      answer: 0,
+      why: 'John hears “another voice out of heaven” say: “Get out of her, my people, if you do not want to share with her in her sins, and if you do not want to receive part of her plagues” (Revelation 18:4). Prophecies of ancient Babylon’s fall likewise include Jehovah’s command: “Take your flight out of the midst of Babylon” (Jeremiah 50:8, 13). Remaining within that organization would make them as guilty as she is of spiritual adultery and of shedding the blood “of all those who have been slaughtered on the earth” (Revelation 18:24), and Jehovah’s plaguelike judgments are now being proclaimed (Revelation 16:1-21).',
+      scriptures: ['Revelation 18:4', 'Jeremiah 50:8, 13', 'Revelation 18:24']
+    },
+    {
+      id: 'kingdom-re36-double', topic: 'kingdom', src: 're-36',
+      stem: 'What standard of justice will Jehovah apply to Babylon the Great?',
+      options: [
+        'She will be restored to her former glory and given a hundredfold more than she enjoyed in shameless luxury',
+        'She will pay back the blood of the holy ones drop for drop, as she measured out to others their measure',
+        'She will be judged by the Law of the loyal ones and receive according to the deeds done in the flesh',
+        'She will be weighed in the balance and found wanting and her kingdom will be given to the saints alone',
+        'She will receive twice as much as she gave out, with no mercy, for she showed no mercy to her victims'
+      ],
+      answer: 4,
+      why: 'Under the Mosaic Law, one who stole had to pay back at least double in compensation (Exodus 22:1, 4). In the coming destruction of Babylon the Great, Jehovah applies a comparable standard of justice: “Render to her even as she herself rendered, and do to her twice as much… in the cup in which she put a mixture put twice as much of the mixture for her” (Revelation 18:6). There will be no mercy shown because she has shown no mercy to her victims; she fed parasitically on the peoples to keep herself in shameless luxury, but her destruction will happen quickly, as if “in one day” (Isaiah 47:8, 9).',
+      scriptures: ['Revelation 18:6', 'Exodus 22:1, 4', 'Isaiah 47:8, 9']
+    },
+    {
+      id: 'bible-re36-watchman', topic: 'bible', src: 're-36',
+      stem: 'Who foreshadows the watchman of Isaiah who calls out, “She has fallen! Babylon has fallen”?',
+      options: [
+        'The great crowd who come out of the great tribulation and wash their robes in the blood of the Lamb',
+        'The seven angels that stand before God and are given authority over the earth to rule as kings with Christ',
+        'The angel standing in midheaven sun who proclaims the everlasting good news to every nation and tribe',
+        'The two witnesses who prophesy in sackcloth for a thousand two hundred and sixty days before the peoples',
+        'The wide-awake John class, which uses the Watchtower and other publications to sound abroad the news'
+      ],
+      answer: 4,
+      why: 'Millennia ago Isaiah spoke of a watchman who stood constantly by day at his guardpost, and what he discerned and proclaimed with lionlike boldness was this: “She has fallen! Babylon has fallen, and all the graven images of her gods he has broken to the earth!” (Isaiah 21:8, 9). This watchman well foreshadows the wide-awake John class today, as it uses the Watchtower magazine and other theocratic publications to sound abroad the news that Babylon has fallen (Revelation 18:2).',
+      scriptures: ['Isaiah 21:8, 9', 'Revelation 18:2']
     }
   ];
 
