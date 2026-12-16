@@ -2847,6 +2847,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Reconciliation” (it-2, pp. 760-762)', title: 'Reconciliation',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Reconciliation/',
       summary: 'Explains how man, alienated by sin, is brought back into harmony with God through the ransom, the steps involved, and how a world can be reconciled.'
+    },
+    'it-fast': {
+      pub: 'it', ref: '“Fast” (it-1)', title: 'Fast',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Fast/',
+      summary: 'Explains what a fast is, the right motivation and occasions for fasting, Israel’s and Judah’s fasts, Isaiah’s denunciation of hypocritical fasting, and the Christian position on fasting.'
     }
   };
 
@@ -63012,6 +63017,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Those “bought from among mankind as firstfruits” form the heavenly congregation, but others are to benefit from the ransom and gain everlasting life; they are earthly subjects of Christ’s Kingdom as children of an “Eternal Father” (Revelation 14:4; 1 John 2:1-2; Revelation 5:10).',
       scriptures: ['Revelation 14:4', '1 John 2:1-2', 'Revelation 5:10']
+    },
+    {
+      id: 'fst-meaning', topic: 'bible', src: 'it-fast',
+      stem: 'A householder asks what the Bible means by “fasting.” Which description fits the term best?',
+      options: [
+        'A fast is the offering of a sacrifice without any shedding of blood at all.',
+        'A fast is a form of self-inflicted punishment for sins previously committed.',
+        'A fast is the abstinence from all food for a limited and stated period of time.',
+        'A fast is a period of mourning during which no work of any kind is done.',
+        'A fast is a complete abstaining from water as well as food for an entire week without exception.'
+      ],
+      answer: 2,
+      why: 'A fast is an abstinence from all food for a limited period of time; rightly motivated fasts showed godly sorrow and repentance concerning past sins (1 Samuel 7:6; Joel 2:12-15; Jonah 3:5).',
+      scriptures: ['1 Samuel 7:6', 'Joel 2:12-15', 'Jonah 3:5']
+    },
+    {
+      id: 'fst-motive', topic: 'worship', src: 'it-fast',
+      stem: 'With what motivation were fasts rightly to be observed?',
+      options: [
+        'To show humility before men by a public display of one’s own affliction.',
+        'To show godly sorrow and repentance concerning sins committed in the past.',
+        'To show that the person had formally dedicated his life to Jehovah in a set way.',
+        'To show that the worshiper was willing to abstain from every kind of pleasure.',
+        'To show gratitude to Jehovah for the blessings of a successful harvest season.'
+      ],
+      answer: 1,
+      why: 'Rightly motivated fasts were to show godly sorrow and repentance concerning past sins; they were also fitting when in sore need of divine guidance (1 Samuel 7:6; Joel 2:12-15; 2 Chronicles 20:3).',
+      scriptures: ['1 Samuel 7:6', 'Joel 2:12-15', '2 Chronicles 20:3']
+    },
+    {
+      id: 'fst-danger', topic: 'worship', src: 'it-fast',
+      stem: 'Besides repentance, on what occasions were fasts fitting?',
+      options: [
+        'At the start of each new month, as a reminder of the passing of the years.',
+        'In the face of great danger, when in sore need of divine guidance from Jehovah.',
+        'On every Sabbath day, as a regular feature of the worship of the people at the tabernacle.',
+        'Whenever a king of Israel was enthroned and anointed with oil by a prophet.',
+        'Only after a sin had been discovered and the sinner had been publicly punished.'
+      ],
+      answer: 1,
+      why: 'Fasts were fitting in the face of great danger, when in sore need of divine guidance, while enduring tests and temptations, or when studying God’s purposes (2 Chronicles 20:3; Ezra 8:21; Esther 4:3, 16; Matthew 4:1, 2).',
+      scriptures: ['2 Chronicles 20:3', 'Ezra 8:21', 'Esther 4:3, 16', 'Matthew 4:1, 2']
+    },
+    {
+      id: 'fst-esther', topic: 'bible', src: 'it-fast',
+      stem: 'What did Queen Esther do before daring to approach the king uninvited?',
+      options: [
+        'She asked Mordecai to write a letter to the king asking permission to speak to him.',
+        'She put on sackcloth and ashes and stayed away from the banquet for forty days.',
+        'She called a fast, saying that she and her maidens would fast in a similar manner.',
+        'She offered a bull and seven rams on the altar before entering the king’s court.',
+        'She purified herself with water for seven days before going in to see the king.'
+      ],
+      answer: 2,
+      why: 'Esther commanded Mordecai and all the Jews in Susa to fast for her, saying, “I and my maidens will fast likewise,” before she went in to the king (Esther 4:3, 16).',
+      scriptures: ['Esther 4:3, 16']
+    },
+    {
+      id: 'fst-notpunish', topic: 'worship', src: 'it-fast',
+      stem: 'A reader assumes that fasting was a form of punishment. How does the article answer?',
+      options: [
+        'Fasting was a required observance of the Law for every Israelite three times each year.',
+        'Fasting was a means of earning merit in itself, so that God would bless the worshiper with riches.',
+        'Fasting was not a self-inflicted form of punishment, but a humbling of oneself before Jehovah.',
+        'Fasting was a public display of mourning designed to move other men to show compassion.',
+        'Fasting was indeed a self-inflicted punishment to appease Jehovah’s anger at wrongdoing.'
+      ],
+      answer: 2,
+      why: 'Fasting was not a self-inflicted form of punishment, but a humbling of oneself before Jehovah; King Ahab humbled himself in this way (Ezra 8:21; Ezra 9:5; 1 Kings 21:27-29).',
+      scriptures: ['Ezra 8:21', 'Ezra 9:5', '1 Kings 21:27-29']
+    },
+    {
+      id: 'fst-forty', topic: 'jesus', src: 'it-fast',
+      stem: 'The article links three figures by the length of their fasts. Who fasted 40 days?',
+      options: [
+        'Jesus never fasted at all; the 40 days refers only to his temptation in the wilderness.',
+        'Jesus fasted for 40 days, and Moses alone also fasted for 40 days before him in the past.',
+        'Jesus fasted for 40 days, but Moses and Elijah each fasted for only 20 days each.',
+        'Jesus fasted for 40 days, and so did both Moses and Elijah before him in earlier times.',
+        'Jesus fasted for 12 days, while Moses and Elijah each fasted for 40 days apiece.'
+      ],
+      answer: 3,
+      why: 'Jesus fasted 40 days, as did Moses and Elijah, both of whom appeared in a visionary way with Jesus at his transfiguration (Matthew 17:1-9; Exodus 34:28; Deuteronomy 9:9; 1 Kings 19:7, 8).',
+      scriptures: ['Matthew 17:1-9', 'Exodus 34:28', 'Deuteronomy 9:9', '1 Kings 19:7, 8']
+    },
+    {
+      id: 'fst-lawterm', topic: 'bible', src: 'it-fast',
+      stem: 'Does the Mosaic Law command fasting by that very term?',
+      options: [
+        'No; the Mosaic Law does not use the term “fast,” though it commands afflicting one’s soul.',
+        'No; the Law forbids fasting altogether, since it views hunger as something unclean before Jehovah.',
+        'Yes; the Law commands a fast on each of the seven annual sabbaths that Israel observed.',
+        'Yes; the Law requires a fast on the first day of every month throughout the whole year.',
+        'No; the Law limits afflicting the soul to the high priest alone on the day of atonement.'
+      ],
+      answer: 0,
+      why: 'The Mosaic Law does not use the term “fast,” but in connection with the Day of Atonement it does command, “You must afflict your souls” (Leviticus 16:29-31; Leviticus 23:27; Numbers 29:7).',
+      scriptures: ['Leviticus 16:29-31', 'Leviticus 23:27', 'Numbers 29:7']
+    },
+    {
+      id: 'fst-doa', topic: 'bible', src: 'it-fast',
+      stem: 'How is the command “You must afflict your souls” on the Day of Atonement understood?',
+      options: [
+        'It means putting on sackcloth and ashes for a whole week without any food at all.',
+        'It means remaining silent from sunset to sunset without speaking to anyone at all during that time.',
+        'It is generally understood to mean fasting, a view supported by Isaiah and the Psalms.',
+        'It means refraining from work, since labor of any kind was forbidden on that day.',
+        'It means whipping the body as a way of punishing oneself for one’s own sins.'
+      ],
+      answer: 2,
+      why: 'The command is generally understood to mean fasting, and this view is supported by Isaiah’s words about afflicting the soul and by the Psalms (Isaiah 58:3, 5; Psalm 35:13).',
+      scriptures: ['Isaiah 58:3, 5', 'Psalm 35:13']
+    },
+    {
+      id: 'fst-pretense', topic: 'worship', src: 'it-fast',
+      stem: 'In Isaiah’s day, what was wrong with the way the people of Judah were worshiping?',
+      options: [
+        'They abandoned worship entirely and served the gods of the surrounding nations.',
+        'They refused to bring any sacrifices to the temple during the years of the siege.',
+        'They stopped fasting altogether, since they no longer believed that Jehovah heard their prayer.',
+        'They demanded that Jehovah send them prophets who would promise them deliverance.',
+        'They made a pretense of worshiping Jehovah, giving him lip service and acting for show.'
+      ],
+      answer: 4,
+      why: 'The sins of the Jews were heavy, yet they did not sincerely repent, though they made a pretense of worshiping Jehovah, giving him lip service and performing religious acts for show (Isaiah 58:1-5).',
+      scriptures: ['Isaiah 58:1-5']
+    },
+    {
+      id: 'fst-whyfast', topic: 'bible', src: 'it-fast',
+      stem: 'The people asked, “For what reason did we fast and you did not see?” What was Jehovah’s answer?',
+      options: [
+        'They had not applied to the priests for permission to observe a fast at that particular time.',
+        'They had fasted more often than the Law required of them during those years of difficulty.',
+        'Jehovah had turned a deaf ear to all prayer during the years that Jerusalem was under siege.',
+        'They had fasted in private instead of assembling together with the rest of the people on that very day.',
+        'Even during the fast they pursued their own pleasure, indulging in strife, oppression, and violence.'
+      ],
+      answer: 4,
+      why: 'Even during the fast, while asking for his righteous judgments, they were pursuing their own pleasure and business, indulging in strife, oppression, and violence, showing none of the godly sorrow of sincere fasts (Isaiah 58:1-5).',
+      scriptures: ['Isaiah 58:1-5']
+    },
+    {
+      id: 'fst-denounce', topic: 'bible', src: 'it-fast',
+      stem: 'How did Jehovah denounce the fast that the people of Judah observed?',
+      options: [
+        'He told them their fast would be acceptable if they offered an additional sacrifice.',
+        'He promised to reward them if they would continue fasting in that way for seventy years more.',
+        'He commended them for afflicting their souls more strictly than their forefathers.',
+        'He commanded them to fast twice a week, as the Pharisees would later do.',
+        'He denounced their showy display, asking if that is what they call an acceptable fast.'
+      ],
+      answer: 4,
+      why: 'Jehovah denounced the hypocritical act they put on, asking: “Is this what you call a fast and a day acceptable to Jehovah?” with bowed head and sackcloth and ashes (Isaiah 58:1-5).',
+      scriptures: ['Isaiah 58:1-5']
+    },
+    {
+      id: 'fst-real', topic: 'worship', src: 'it-fast',
+      stem: 'According to Isaiah 58:6, what does Jehovah consider to be a real, acceptable fast?',
+      options: [
+        'To loosen the fetters of wickedness, to release the bands of the yoke bar, to send the crushed free.',
+        'To offer a sacrifice in place of every single meal for a period of seven days each month in the year.',
+        'To refrain from speaking any lie for the whole period of the fast that is chosen.',
+        'To assemble at the temple three times a year and to eat unleavened bread for a week.',
+        'To wash one’s body with water and to put on clean garments before Jehovah.'
+      ],
+      answer: 0,
+      why: 'To be acceptable, the fast must be accompanied by a correction of past sins: “To loosen the fetters of wickedness, to release the bands of the yoke bar, and to send away the crushed ones free” (Isaiah 58:6, 7).',
+      scriptures: ['Isaiah 58:6, 7']
+    },
+    {
+      id: 'fst-mercy', topic: 'worship', src: 'it-fast',
+      stem: 'What works of mercy does Isaiah pair with the fast that Jehovah chooses?',
+      options: [
+        'Offering a bull in place of your firstborn son and a sheep for your firstborn daughter.',
+        'Bringing the firstfruits of your harvest to the priests at the tabernacle each week.',
+        'Building an altar of unhewn stones wherever you may happen to rest on your journey.',
+        'Dividing your bread out to the hungry one, and bringing the afflicted homeless into your house.',
+        'Teaching the law of Jehovah to the foreign resident who lives among you there in your own cities.'
+      ],
+      answer: 3,
+      why: 'The fast Jehovah chooses includes dividing your bread out to the hungry one, bringing the afflicted homeless people into your house, and covering the naked (Isaiah 58:6, 7).',
+      scriptures: ['Isaiah 58:6, 7']
+    },
+    {
+      id: 'fst-fourfasts', topic: 'bible', src: 'it-fast',
+      stem: 'Why did the Jews establish their four annual fasts?',
+      options: [
+        'To celebrate the four annual feasts that the Law of Moses required of all Israel.',
+        'Evidently to mark the calamitous events of Jerusalem’s siege and desolation in the seventh century B.C.E.',
+        'To give thanks for the harvests of wine, grain, oil, and new wine each year.',
+        'To mark the four separate and distinct occasions on which Jehovah answered a fast with deliverance from the enemy armies.',
+        'To commemorate the four occasions when Moses fasted in behalf of the people of Israel.'
+      ],
+      answer: 1,
+      why: 'The Jews established many fasts and at one time had four annual ones, evidently to mark the calamitous events associated with Jerusalem’s siege and desolation in the seventh century B.C.E. (Zechariah 8:19).',
+      scriptures: ['Zechariah 8:19']
+    },
+    {
+      id: 'fst-fast4', topic: 'bible', src: 'it-fast',
+      stem: 'What event did “the fast of the fourth month” apparently commemorate?',
+      options: [
+        'The breaching of Jerusalem’s walls by the Babylonians on Tammuz 9, 607 B.C.E.',
+        'The commencement of King Nebuchadnezzar’s siege against the great city of Jerusalem.',
+        'The return of the exiles from Babylon to the land of Judah under Zerubbabel.',
+        'The destruction of the great temple at Jerusalem by the armies of Babylon.',
+        'The assassination of Gedaliah the son of Ahikam, the governor of the land.'
+      ],
+      answer: 0,
+      why: '“The fast of the fourth month” apparently commemorated the breaching of Jerusalem’s walls by the Babylonians on Tammuz 9, 607 B.C.E. (2 Kings 25:2-4; Jeremiah 52:5-7).',
+      scriptures: ['2 Kings 25:2-4', 'Jeremiah 52:5-7']
+    },
+    {
+      id: 'fst-fast5', topic: 'bible', src: 'it-fast',
+      stem: 'What did “the fast of the fifth month” serve to remind the people of?',
+      options: [
+        'It was held in memory of the breaching of the city walls in the fifth month.',
+        'It was held as a reminder of the temple’s destruction in the fifth month Ab.',
+        'It marked the death of Gedaliah, who was murdered in the fifth month by Ishmael.',
+        'It celebrated the deliverance of the three Hebrews from the fiery furnace.',
+        'It commemorated the day Moses came down from Mount Sinai with the Law.'
+      ],
+      answer: 1,
+      why: 'It was in the fifth Jewish month Ab that the temple was destroyed, and evidently “the fast of the fifth month” was held as a reminder of this event (2 Kings 25:8, 9; Jeremiah 52:12, 13).',
+      scriptures: ['2 Kings 25:8, 9', 'Jeremiah 52:12, 13']
+    },
+    {
+      id: 'fst-fast7', topic: 'bible', src: 'it-fast',
+      stem: 'What did “the fast of the seventh month” apparently remember?',
+      options: [
+        'A sad remembrance of Gedaliah’s death and the desolation that followed it.',
+        'The day the temple was rededicated after its desolation had been repaired.',
+        'A celebration of the anointing of Solomon as king in the seventh month.',
+        'A joyful remembrance of the ingathering of the second crop of the year.',
+        'The day the Law was read publicly to all the people after their return home.'
+      ],
+      answer: 0,
+      why: '“The fast of the seventh month” was apparently held as a sad remembrance of Gedaliah’s death or of the complete desolation of the land following his assassination (2 Kings 25:22-26).',
+      scriptures: ['2 Kings 25:22-26']
+    },
+    {
+      id: 'fst-fast10', topic: 'bible', src: 'it-fast',
+      stem: 'What event may “the fast of the tenth month” have been associated with?',
+      options: [
+        'The day Jeremiah the prophet was delivered from the prison cistern by the king.',
+        'The day Ezra read the Law to all the people assembled together in Jerusalem.',
+        'The rebuilding of the altar after the Jewish remnant returned from exile.',
+        'The release of the people from Babylonian servitude under King Cyrus the Persian.',
+        'Exiled Jews already in Babylon receiving the sad news that Jerusalem had fallen.'
+      ],
+      answer: 4,
+      why: '“The fast of the tenth month” may have been associated with the exiled Jews in Babylon receiving the sad news that Jerusalem had fallen, or with the commencement of the siege in 609 B.C.E. (Ezekiel 33:21; 2 Kings 25:1).',
+      scriptures: ['Ezekiel 33:21', '2 Kings 25:1']
+    },
+    {
+      id: 'fst-zec7', topic: 'bible', src: 'it-fast',
+      stem: 'Through Zechariah, Jehovah asked: “When you fasted . . . for seventy years, did you really fast to me, even me?” What did he mean?',
+      options: [
+        'He showed that a real fast to him would have been accompanied by obedience to him.',
+        'He told them that only the Day of Atonement fast was acceptable in his sight.',
+        'He approved of their mourning fasts, since they had continued them faithfully for years.',
+        'He commanded them to continue the same fasts for seventy years more in exile.',
+        'He said he had never required any fasting of his people in all their history before.'
+      ],
+      answer: 0,
+      why: 'Jehovah showed that a real fast to him would have been accompanied by obedience, and that what he required was truthfulness, judgment, peace, and a sincere heart (Zechariah 7:3-7; Zechariah 8:16).',
+      scriptures: ['Zechariah 7:3-7', 'Zechariah 8:16']
+    },
+    {
+      id: 'fst-zec8', topic: 'worship', src: 'it-fast',
+      stem: 'Instead of mournful fasting, what did Jehovah say he required of his people?',
+      options: [
+        'Three fasts each year and three festivals each year without any exceptions at all.',
+        'A journey to the place of worship three times a year at the annual festivals of Israel’s celebrations.',
+        'The offering of incense morning and evening at the altar of incense before Jehovah.',
+        'Circumcision of every male child on the eighth day after his birth in the land.',
+        'Truthfulness, judgment, peace, and a sincere heart in their dealings with one another.'
+      ],
+      answer: 4,
+      why: 'God showed that a real fast would have been accompanied by obedience, that he required truthfulness, judgment, peace, and a sincere heart, and that his people would then exult and rejoice (Zechariah 8:16, 19, 23).',
+      scriptures: ['Zechariah 8:16, 19, 23']
+    },
+    {
+      id: 'fst-joy', topic: 'worship', src: 'it-fast',
+      stem: 'According to Zechariah’s prophecy, what would replace mournful fasting after the restoration?',
+      options: [
+        'They would gather together to fast in secret without any feast or celebration.',
+        'They would mourn for seventy years more, since their sins could never possibly be forgiven.',
+        'They would offer a monthly sacrifice in place of every fast they had observed.',
+        'They would exult and rejoice in festal seasons with the blessings of true worship.',
+        'They would be required to double the number of fasts they observed each year.'
+      ],
+      answer: 3,
+      why: 'Instead of fasting mournfully and looking back into the past, they would be able to exult and rejoice in festal seasons with the blessings of restoration of true worship (Zechariah 7:3-7; Zechariah 8:16, 19).',
+      scriptures: ['Zechariah 7:3-7', 'Zechariah 8:16, 19']
+    },
+    {
+      id: 'fst-counsel', topic: 'jesus', src: 'it-fast',
+      stem: 'How did Jesus counsel his disciples to conduct themselves when they were fasting?',
+      options: [
+        'When fasting, abstain from water as well as food for the entire three days.',
+        'When fasting, sit in sackcloth and ashes at the entrance of the synagogue gate.',
+        'When fasting, announce it to your brothers so that they may pray together with you.',
+        'When fasting, grease your head and wash your face, so as not to appear to men.',
+        'When fasting, say nothing to anyone until your fast has been completed in full.'
+      ],
+      answer: 3,
+      why: 'Jesus said: “But you, when fasting, grease your head and wash your face, that you may appear to be fasting, not to men, but to your Father who is in secrecy” (Matthew 6:16-18).',
+      scriptures: ['Matthew 6:16-18']
+    },
+    {
+      id: 'fst-pharisees', topic: 'bible', src: 'it-fast',
+      stem: 'What fasting custom did the Pharisees have?',
+      options: [
+        'It was customary for them to fast once a week, on the seventh day of the week.',
+        'It was customary for them to fast only during the month of Nisan each year.',
+        'It was customary for them to fast for forty days before each festival season.',
+        'It was customary for them to fast twice a week, on the second and fifth days.',
+        'It was customary for them to fast on each new moon throughout the whole year.'
+      ],
+      answer: 3,
+      why: 'It was customary for the Pharisees to fast twice a week, on the second and fifth days of the week, as Jesus alluded to in an illustration (Luke 18:9-14; Luke 18:12).',
+      scriptures: ['Luke 18:9-14', 'Luke 18:12']
+    },
+    {
+      id: 'fst-col22', topic: 'bible', src: 'it-fast',
+      stem: 'How did Paul describe the self-imposed worship of “Do not handle, nor taste, nor touch”?',
+      options: [
+        'It is a return to the Law of Moses, under which Christians were never placed.',
+        'It is a command from God that every Christian must observe without any exception.',
+        'It has an appearance of wisdom in a self-imposed form of worship, but is of no value against the flesh.',
+        'It is presented by its practitioners as the only way that a person can subdue the body and its sinful desires.',
+        'It is a useful discipline that helps a person to conquer the desires of the flesh.'
+      ],
+      answer: 2,
+      why: 'Paul says such things are possessed of an appearance of wisdom in a self-imposed form of worship and mock humility, a severe treatment of the body, but they are of no value in combating the satisfying of the flesh (Colossians 2:20-23).',
+      scriptures: ['Colossians 2:20-23']
+    },
+    {
+      id: 'fst-nocommand', topic: 'worship', src: 'it-fast',
+      stem: 'Does the Bible command Christians to fast?',
+      options: [
+        'Yes; it commands Christians to fast forty days before each festival of booths.',
+        'Yes; it commands Christians to fast on each anniversary of the Lord’s death each year without fail.',
+        'Yes; it commands Christians to fast whenever a brother has been disfellowshipped.',
+        'Yes; it commands Christians to fast twice a week, as the Pharisees had done formerly.',
+        'No; the Bible itself gives no command to Christians to fast, though it does not prohibit it.'
+      ],
+      answer: 4,
+      why: 'The Bible itself gives no command to Christians to fast; when Jesus spoke about fasting at Matthew 6:16-18, he and his disciples were still under the Mosaic Law (Matthew 6:16-18).',
+      scriptures: ['Matthew 6:16-18']
+    },
+    {
+      id: 'fst-textual', topic: 'bible', src: 'it-fast',
+      stem: 'What does the article note about the fasting text at Matthew 17:21 in the King James Version?',
+      options: [
+        'All the ancient manuscripts agree that Matthew 17:21 commands Christians to fast.',
+        'It appears in every one of the ancient manuscripts and was added to the later versions by copyists.',
+        'It alone preserves the original text of Matthew 17:21 exactly as it was written.',
+        'It is not contained in some of the most important ancient manuscripts of the Scriptures.',
+        'It was removed by modern translators because it contradicts Matthew chapter 6.'
+      ],
+      answer: 3,
+      why: 'The text about fasting at Matthew 17:21, appearing in the King James Version, is not contained in some of the most important ancient manuscripts, as is also true of Mark 9:29, Acts 10:30, and 1 Corinthians 7:5 (Matthew 17:21).',
+      scriptures: ['Matthew 17:21']
+    },
+    {
+      id: 'fst-mt915', topic: 'jesus', src: 'it-fast',
+      stem: 'Some take Matthew 9:15 as a command for Christians to fast. What was Jesus really saying?',
+      options: [
+        'He was instructing them to fast on each anniversary of his institution of the meal.',
+        'He was making a statement of what was going to happen when he died, not a command.',
+        'He was rebuking the Pharisees for fasting twice a week instead of only once.',
+        'He was explaining why his disciples had to fast for forty days in the wilderness.',
+        'He was commanding his followers to fast every Friday until his return in glory.'
+      ],
+      answer: 1,
+      why: 'Jesus was merely making a statement of what was going to happen when he died; they mourned and fasted, but had no cause for mournful fasting after his resurrection and the outpouring of spirit (Mark 2:18-20; Luke 5:33-35).',
+      scriptures: ['Mark 2:18-20', 'Luke 5:33-35']
+    },
+    {
+      id: 'fst-lordsmeal', topic: 'worship', src: 'it-fast',
+      stem: 'Were Christians under obligation to fast on the anniversary of the Lord’s death?',
+      options: [
+        'Yes; Paul said the evening meal should be preceded by seven days of fasting.',
+        'Yes; Paul said that all present should fast the whole day before partaking of the meal.',
+        'No; Paul said that anyone who is hungry should eat at home before coming together.',
+        'No; Paul said the meal should be delayed until everyone had fasted for that day.',
+        'Yes; Paul said that only those who had fasted might partake of the emblems.'
+      ],
+      answer: 2,
+      why: 'Christians were not under obligation to fast on the anniversary of the Lord’s death; Paul wrote: “If anyone is hungry, let him eat at home, that you may not come together for judgment” (1 Corinthians 11:22, 33, 34).',
+      scriptures: ['1 Corinthians 11:22, 33, 34']
+    },
+    {
+      id: 'fst-special', topic: 'org', src: 'it-fast',
+      stem: 'How did the early Christians relate to fasting, even though it was not a requirement?',
+      options: [
+        'They never fasted at all, since the Law covenant had been fulfilled and taken out of the way.',
+        'They did fast on special occasions, such as sending out missionaries and appointing elders.',
+        'They fasted for forty days before each Christian assembly held in a city.',
+        'They fasted regularly every week, since the early Christians observed weekly fasts.',
+        'They fasted only on the Day of Atonement each year, as the Jews continued to do.'
+      ],
+      answer: 1,
+      why: 'While not fasting as a religious requirement, the early Christians did fast on special occasions: Barnabas and Paul fasted and prayed when sent out, and prayer with fastings accompanied the appointing of elders (Acts 13:2, 3; Acts 14:23).',
+      scriptures: ['Acts 13:2, 3', 'Acts 14:23']
+    },
+    {
+      id: 'fst-free', topic: 'worship', src: 'it-fast',
+      stem: 'What freedom do Christians have regarding fasting?',
+      options: [
+        'Christians are neither under command to fast, nor are they prohibited from doing so.',
+        'Christians must fast for forty days before being baptized as followers of Christ.',
+        'Christians are prohibited from fasting, since it reflects a lack of faith in Jehovah God.',
+        'Christians are under command to fast on each memorial of the Lord’s death.',
+        'Christians are under command to fast once a week for the rest of their lives.'
+      ],
+      answer: 0,
+      why: 'Christians are neither under command to fast nor prohibited from doing so; each one must be fully convinced in his own mind about such matters (Romans 14:5, 6).',
+      scriptures: ['Romans 14:5, 6']
     }
   ];
 
