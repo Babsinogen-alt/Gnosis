@@ -58505,6 +58505,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Synagogue exercises appear to have consisted of praise, prayer, recital and reading of the Scriptures, as well as exposition and exhortation or preaching; the giving of praise featured the Psalms (Nehemiah 12:46).',
       scriptures: ['Nehemiah 12:46']
+    },
+    {
+      id: 'sc-meaning', topic: 'bible', src: 'it-scribe',
+      stem: 'What did the word “scribe” come to mean among the Jews?',
+      options: [
+        'A secretary or copyist of the Scriptures; later, a person educated in the Law.',
+        'A herald who announced the decrees of the king at the gate of each city.',
+        'A watchman who stood on the wall of Jerusalem and warned of the coming enemy.',
+        'A singer who led the Psalms in the temple at the morning and the evening sacrifice.',
+        'A treasurer who kept the accounts of the temple and paid the workmen there.'
+      ],
+      answer: 0,
+      why: 'A scribe was a secretary or a copyist of the Scriptures; later, the word designated a person educated in the Law (Ezra 7:6).',
+      scriptures: ['Ezra 7:6']
+    },
+    {
+      id: 'sc-greek', topic: 'bible', src: 'it-scribe',
+      stem: 'Which Greek word is rendered “scribe,” and what does the term imply?',
+      options: [
+        'Kri·tesʹ, also rendered “judge,” a term implying a man with authority in the courts.',
+        'Pre·sbyʹte·ros, also rendered “older man,” a term implying a man of advanced age.',
+        'Di·daʹska·los, also rendered “teacher,” a term implying a man trained in the schools.',
+        'Gram·ma·teusʹ, also rendered “treasurer,” a term implying a man of great wealth.',
+        'Gram·ma·teusʹ, also rendered “public instructor,” a term implying a man of learning.'
+      ],
+      answer: 4,
+      why: 'The Greek word gram·ma·teusʹ is rendered “scribe” and “public instructor”; the term implies one who has learning (Matthew 23:2).',
+      scriptures: ['Matthew 23:2']
+    },
+    {
+      id: 'sc-zebulun', topic: 'bible', src: 'it-scribe',
+      stem: 'Which tribe was said to possess “the equipment of a scribe,” and for what use?',
+      options: [
+        'Benjamin, for recording the genealogies of the families of the nation.',
+        'Ephraim, for keeping the records of the years of the judges in the land.',
+        'Zebulun, for numbering and enrolling the troops of the tribes of Israel.',
+        'Levi, for copying the Law for the priests who served at the sanctuary.',
+        'Judah, for writing out the decrees of the kings of the house of David in the land.'
+      ],
+      answer: 2,
+      why: 'The tribe of Zebulun had those who possessed “the equipment of a scribe” for numbering and enrolling troops (Judges 5:14).',
+      scriptures: ['Judges 5:14']
+    },
+    {
+      id: 'sc-jehoash', topic: 'bible', src: 'it-scribe',
+      stem: 'What did King Jehoash’s secretary do together with the high priest?',
+      options: [
+        'He counted the money contributed and gave it to those paying the temple workers.',
+        'He wrote out the decree that the king sent to all the cities of Judah and Israel.',
+        'He read the book of the Law aloud to the people gathered in the temple courtyard.',
+        'He weighed the gold and the silver vessels that were brought as gifts to the temple.',
+        'He kept the record of the genealogies of the priests who served at the altar.'
+      ],
+      answer: 0,
+      why: 'King Jehoash’s secretary worked together with the high priest in counting money contributed and then gave it to those paying wages to the workers repairing the temple (2 Kings 12:10-12).',
+      scriptures: ['2 Kings 12:10-12']
+    },
+    {
+      id: 'sc-ahasuerus', topic: 'bible', src: 'it-scribe',
+      stem: 'Under whose direction did the secretaries of King Ahasuerus write?',
+      options: [
+        'Under the priests of Susa, who kept the records of the kingdom in the palace there.',
+        'Under Mordecai for the decree of destruction, and under Haman for the counterdecree.',
+        'Under Esther alone, since the king had given her the signet ring of his royal authority.',
+        'Under Haman for the decree of destruction, and under Mordecai for the counterdecree.',
+        'Under the seven princes of Persia, who advised the king in all the affairs of state.'
+      ],
+      answer: 3,
+      why: 'Secretaries of King Ahasuerus of Persia worked under the direction of Haman in writing out the decree for the destruction of the Jews, and under Mordecai when the counterdecree was sent out (Esther 3:12; Esther 8:9).',
+      scriptures: ['Esther 3:12', 'Esther 8:9']
+    },
+    {
+      id: 'sc-egypt', topic: 'bible', src: 'it-scribe',
+      stem: 'What equipment did the Egyptian scribe carry?',
+      options: [
+        'A copper chisel, a hammer of stone, and a rule for measuring the width of the letters.',
+        'A bundle of papyrus sheets, a sponge, and a small knife for cutting the reeds.',
+        'A palette with hollows for inks of different colors, a water jug, and a reed case.',
+        'A leather roll, a pot of black ink, and a brush made from the hair of a camel.',
+        'A wooden tablet, a lump of clay, and a stylus of bronze for pressing the marks.'
+      ],
+      answer: 2,
+      why: 'The Egyptian scribe carried his equipment, consisting of a palette with hollow places to hold ink of different colors, a water jug, and a reed-brush case (Jeremiah 36:32).',
+      scriptures: ['Jeremiah 36:32']
+    },
+    {
+      id: 'sc-babylon', topic: 'bible', src: 'it-scribe',
+      stem: 'Where did the Babylonian secretary usually sit, and why?',
+      options: [
+        'On the wall of the city, where the merchants displayed the goods of their caravans.',
+        'In the temple of Marduk, where the records of the kingdom were kept in safety.',
+        'In the marketplace, beside the sellers of grain and of wool from the flocks.',
+        'Near the city gate, with his stylus and lump of clay, ready to sell his services.',
+        'At the palace door, where the king’s officers brought the business of the empire.'
+      ],
+      answer: 3,
+      why: 'The secretary would sit near the city gate, where most of the business was carried on, with his stylus and lump of clay, ready to sell his services whenever required (Jeremiah 32:10-12).',
+      scriptures: ['Jeremiah 32:10-12']
+    },
+    {
+      id: 'sc-notaries', topic: 'org', src: 'it-scribe',
+      stem: 'How were the fees of the Hebrew scribes handled in later times?',
+      options: [
+        'They had no fixed fee, so one could bargain beforehand; one party or both paid.',
+        'They were supported by the temple treasury and took nothing from the people.',
+        'They were paid a tenth of the value of every transaction that they recorded.',
+        'They received a fixed sum of silver from the elders of the city for each document.',
+        'They were paid only by the poor, since the rich wrote their own documents.'
+      ],
+      answer: 0,
+      why: 'The Hebrew scribes acted as public notaries, prepared bills of divorce, and recorded other transactions; at least in later times they had no fixed fee, so one could bargain with them beforehand, and usually one of the parties paid the fee, but sometimes both shared (Jeremiah 32:10-12).',
+      scriptures: ['Jeremiah 32:10-12']
+    },
+    {
+      id: 'sc-inkhorn', topic: 'bible', src: 'it-scribe',
+      stem: 'What did Ezekiel see in vision concerning a recorder?',
+      options: [
+        'A man with a censer of fire, standing among the living creatures by the river Kebar.',
+        'A man with a recorder’s inkhorn at his side, doing a marking work in Jerusalem.',
+        'A man with a scroll in his hand, reading the Law to those who were in exile.',
+        'A man with a sword at his side, standing at the gate of the temple courtyard.',
+        'A man with a measuring reed in his hand, measuring the walls of the city.'
+      ],
+      answer: 1,
+      why: 'Ezekiel, in his vision, saw a man with a recorder’s inkhorn doing a marking work (Ezekiel 9:3, 4).',
+      scriptures: ['Ezekiel 9:3, 4']
+    },
+    {
+      id: 'sc-careful', topic: 'org', src: 'it-scribe',
+      stem: 'How careful were the Sopherim as copyists of the Hebrew Scriptures?',
+      options: [
+        'They regarded mistakes with terror and counted not only the words but the letters.',
+        'They worked quickly, since many copies were needed for the synagogues of the land.',
+        'They trusted their memory, since the text was well known to every reader among them.',
+        'They compared their copies only once a year, at the festival of the Passover.',
+        'They left the checking of the text to the priests, who examined the rolls in the temple.'
+      ],
+      answer: 0,
+      why: 'They were copyists of the Hebrew Scriptures, very careful in their work and regarding mistakes with terror; as time went on they became extremely meticulous, going so far as to count not only the words copied but the letters also (Ezra 7:6).',
+      scriptures: ['Ezra 7:6']
+    },
+    {
+      id: 'sc-consonants', topic: 'bible', src: 'it-scribe',
+      stem: 'Why was the copying of the Hebrew text so exacting?',
+      options: [
+        'The letters were written in a code that only the priests of the temple understood.',
+        'The Hebrew text was written from right to left, which the scribes often confused.',
+        'The written Hebrew had only consonants, so one letter could change a whole word.',
+        'Each copy had to be made on leather of a fixed size, cut from a clean animal.',
+        'The scribes were required to write every scroll in the presence of two witnesses.'
+      ],
+      answer: 2,
+      why: 'Until centuries after Christ was on earth, the written Hebrew consisted only of consonants, and the omission or addition of a single letter often would have changed one word into another (Ezra 7:6).',
+      scriptures: ['Ezra 7:6']
+    },
+    {
+      id: 'sc-reject', topic: 'org', src: 'it-scribe',
+      stem: 'What was done if a copyist detected even the slightest error?',
+      options: [
+        'The error was marked in the margin and corrected by the reader in the synagogue.',
+        'That entire section of the roll was rejected, cut out, and replaced by a new one.',
+        'The scribe fasted for seven days and then corrected the letter with a knife.',
+        'The roll was kept for private use, though it could not be read in the synagogue at all.',
+        'The roll was sold to a school, where the children learned to read from it.'
+      ],
+      answer: 1,
+      why: 'If they detected the slightest error, the miswriting of a single letter, that entire section of the roll was rejected as unfit for synagogue use; thereupon that section was cut out and replaced by a new and faultless one (Ezra 7:6).',
+      scriptures: ['Ezra 7:6']
+    },
+    {
+      id: 'sc-aloud', topic: 'living', src: 'it-scribe',
+      stem: 'What practice did the copyists follow to avoid error, and what was regarded as gross sin?',
+      options: [
+        'They wrote in silence, so that no sound might disturb their concentration on the text.',
+        'They read aloud each word before writing it, since writing from memory was gross sin.',
+        'They dictated the text to a second scribe, who wrote it down and checked it afterward.',
+        'They wrote each word twice and compared the two copies before going on to the next.',
+        'They wrote only in the morning hours, when the light was best for seeing the letters.'
+      ],
+      answer: 1,
+      why: 'They read aloud each word before writing; to write even a single word from memory was regarded as gross sin (Ezra 7:6).',
+      scriptures: ['Ezra 7:6']
+    },
+    {
+      id: 'sc-absurd', topic: 'living', src: 'it-scribe',
+      stem: 'What absurd practice is said to have crept in among the religious scribes?',
+      options: [
+        'They would not write the name of a king unless the king had first blessed the scroll.',
+        'They refused to write on any day when the wind blew from the east in Jerusalem.',
+        'They washed their hands seven times before beginning a new column of the text.',
+        'They burned a candle at each corner of the table while they copied the Prophets.',
+        'They prayerfully wiped the pen before writing the words ʼElo·himʹ or ʼAdho·naiʹ.'
+      ],
+      answer: 4,
+      why: 'Absurdities of practice crept in; it is said that the religious scribes prayerfully wiped their pen before writing the word ʼElo·himʹ (God) or ʼAdho·naiʹ (Sovereign Lord) (Ezra 7:6).',
+      scriptures: ['Ezra 7:6']
+    },
+    {
+      id: 'sc-134', topic: 'bible', src: 'it-scribe',
+      stem: 'In how many passages did the Sopherim change the Hebrew text to read ʼAdho·naiʹ instead of YHWH?',
+      options: [
+        'In 70 passages, one for each of the seventy older men who assisted Moses.',
+        'In 134 passages, while in other places ʼElo·himʹ was used as a substitute.',
+        'In 18 passages, and in the rest of the text the divine name was left unchanged.',
+        'In 7 passages, all of them in the book of the prophet Ezekiel the priest.',
+        'In 15 passages, where certain letters were marked with extraordinary points.'
+      ],
+      answer: 1,
+      why: 'In 134 passages the Sopherim changed the primitive Hebrew text to read ʼAdho·naiʹ instead of YHWH; in other passages ʼElo·himʹ was the word used as a substitute (Ezra 7:6).',
+      scriptures: ['Ezra 7:6']
+    },
+    {
+      id: 'sc-superstition', topic: 'worship', src: 'it-scribe',
+      stem: 'Why did the Sopherim make many of their changes to the Hebrew text?',
+      options: [
+        'Because of superstition about the divine name and to avoid anthropomorphisms.',
+        'Because the Sanhedrin ordered that the name be hidden from the common people.',
+        'Because the older text had been worn away and could no longer be read clearly.',
+        'Because the Greek Septuagint had rendered the name of God in a different way.',
+        'Because they wished to make the reading of the Law easier for the children.'
+      ],
+      answer: 0,
+      why: 'Many of the changes were made by the Sopherim because of superstition in connection with the divine name and to avoid anthropomorphisms, that is, attributing human attributes to God (Exodus 3:15).',
+      scriptures: ['Exodus 3:15']
+    },
+    {
+      id: 'sc-masoretes', topic: 'bible', src: 'it-scribe',
+      stem: 'Who took note of the alterations made by the Sopherim, and how?',
+      options: [
+        'The Sanhedrin, which kept a list of them in the temple treasury at Jerusalem.',
+        'The Sanhedrin, which kept a list of them in the treasury of the temple at Jerusalem.',
+        'The Masoretes, who recorded them in the margin or at the end of the Hebrew text.',
+        'The Masoretes, who restored the original readings in a revised copy of the text.',
+        'The prophets, who foretold that the name would one day be restored to the text.'
+      ],
+      answer: 2,
+      why: 'The Masoretes, the name by which copyists came to be known centuries after Jesus’ days on earth, took note of the alterations made by the earlier Sopherim, recording them in the margin or at the end of the Hebrew text; these marginal notes came to be known as the Masorah (Nehemiah 8:8).',
+      scriptures: ['Nehemiah 8:8']
+    },
+    {
+      id: 'sc-emendations', topic: 'bible', src: 'it-scribe',
+      stem: 'What were the “eighteen Emendations of the Sopherim,” and how are they judged?',
+      options: [
+        'Additions made by the Masoretes, which the scribes later removed from the text.',
+        'Translations made for the Jews of the Dispersion, who no longer read Hebrew.',
+        'Notes written in the margin by the Masoretes, which were never part of the text.',
+        'Corrections made when a letter had faded, restoring the reading of the original scroll.',
+        'Changes made to avoid apparent irreverence, an unjustified alteration of God’s Word.'
+      ],
+      answer: 4,
+      why: 'In standard Hebrew manuscripts the Masorah contains a note opposite a number of passages that reads: “This is one of the eighteen Emendations of the Sopherim”; these were made evidently because the original passages appeared to show irreverence for Jehovah or disrespect for his earthly representatives, and however well intentioned, this was an unjustified alteration of God’s Word (Malachi 3:16).',
+      scriptures: ['Malachi 3:16']
+    },
+    {
+      id: 'sc-priests-first', topic: 'org', src: 'it-scribe',
+      stem: 'Who served as scribes at first, before the scholars formed an independent group?',
+      options: [
+        'The kings served as scribes, since they alone could command the writing of law.',
+        'The prophets served as scribes, since they alone received the word of Jehovah.',
+        'The priests served as scribes, as in the case of Ezra, a priest and a skilled copyist.',
+        'The Levites served as scribes, since they carried the ark and the holy vessels of the sanctuary.',
+        'The older men served as scribes, since they sat at the gate to judge the people.'
+      ],
+      answer: 2,
+      why: 'At first the priests served as scribes, as in the case of Ezra, who was a priest and a skilled copyist of the Law (Ezra 7:1-6).',
+      scriptures: ['Ezra 7:1-6']
+    },
+    {
+      id: 'sc-class', topic: 'org', src: 'it-scribe',
+      stem: 'How did a class of men learned in the Law come to exist by the time Jesus was on earth?',
+      options: [
+        'Great stress was laid on knowledge of the Law, so scholars formed an independent group.',
+        'The high priest chose the teachers from among the priests, and paid them from the tithes.',
+        'The Romans appointed men to teach the Law in every city of Palestine and abroad.',
+        'The Sanhedrin required every family to send one son to be trained in the Law.',
+        'The prophets founded schools at Bethel and at Gilgal to train men in the Scriptures.'
+      ],
+      answer: 0,
+      why: 'Great stress was laid on the need for every Jew to have a knowledge of the Law; therefore those who studied and gained a great deal of knowledge were looked up to, and these scholars eventually formed an independent group, many not being priests (Ezra 7:1-6).',
+      scriptures: ['Ezra 7:1-6']
+    },
+    {
+      id: 'sc-pharisees', topic: 'org', src: 'it-scribe',
+      stem: 'With which religious sect were the scribes generally associated, and why?',
+      options: [
+        'With the Herodians, who supported the rule of the family of Herod the Great.',
+        'With the Sadducees, who accepted only the written Law and rejected all tradition.',
+        'With the Essenes, who lived apart in the wilderness near the Dead Sea.',
+        'With the Zealots, who sought to overthrow the Roman rule by force of arms.',
+        'With the Pharisees, who recognized the scribes’ interpretations and traditions.'
+      ],
+      answer: 4,
+      why: 'The scribes were generally associated with the religious sect of the Pharisees, for this body recognized the interpretations or “traditions” of the scribes that had developed in course of time into a bewildering maze of minute, technical regulations (Mark 2:16).',
+      scriptures: ['Mark 2:16']
+    },
+    {
+      id: 'sc-rabbi-meaning', topic: 'jesus', src: 'it-scribe',
+      stem: 'What did the title “Rabbi” mean, and what did Jesus forbid his disciples to do with it?',
+      options: [
+        '“My master; My owner,” a title that Jesus told them to use of one another.',
+        '“My teacher; My guide,” a title that Jesus allowed only for the older men.',
+        '“My father; My elder,” a title that Jesus said belonged only to the patriarchs.',
+        '“My great one; My excellent one,” a title that Jesus forbade them to covet.',
+        '“My lord; My king,” a title that Jesus said belonged only to Jehovah himself.'
+      ],
+      answer: 3,
+      why: 'The scribes were called “Rabbi,” meaning “My great one; My excellent one,” a title of respect with which teachers were addressed; Jesus forbade his disciples, at Matthew 23:8, to covet that designation or to apply it to themselves as a title (Matthew 23:8).',
+      scriptures: ['Matthew 23:8']
+    },
+    {
+      id: 'sc-burdens', topic: 'jesus', src: 'it-scribe',
+      stem: 'How did Jesus describe the load that the scribes placed on the people?',
+      options: [
+        'They laid on the people the duty of rebuilding the walls of Jerusalem each and every year.',
+        'They required the people to bring their tithes to the temple three times each week.',
+        'They added many things, making the Law burdensome and not lifting a finger to help.',
+        'They taught the people to carry the ark, which had not been done since the exile.',
+        'They lightened the Law for the poor, but made it heavy for the rich and the rulers.'
+      ],
+      answer: 2,
+      why: 'Jesus declared that the scribes, like the Pharisees, had added many things, making the Law burdensome for the people to follow, and being unwilling to use a finger to lighten the people’s burdens (Matthew 23:4).',
+      scriptures: ['Matthew 23:4']
+    },
+    {
+      id: 'sc-gehenna', topic: 'jesus', src: 'it-scribe',
+      stem: 'What did Jesus say to the scribes and Pharisees about their judgment?',
+      options: [
+        '“Fools and blind men, who will deliver you from the wrath that is coming?”',
+        '“Whitewashed walls, how long will you stand in the courts of the temple of God there?”',
+        '“Hypocrites, why do you fast when your hearts are far from the Law of Moses?”',
+        '“Serpents, offspring of vipers, how are you to flee from the judgment of Gehenna?”',
+        '“Blind guides, how are you to enter the kingdom that your fathers refused?”'
+      ],
+      answer: 3,
+      why: 'Jesus showed how difficult their attitude and practices had made it for them to come into God’s favor, saying to them: “Serpents, offspring of vipers, how are you to flee from the judgment of Gehenna?” (Matthew 23:33).',
+      scriptures: ['Matthew 23:33']
+    },
+    {
+      id: 'sc-key', topic: 'jesus', src: 'it-scribe',
+      stem: 'What did Jesus say the scribes had taken away from the people?',
+      options: [
+        '“The key of the Sabbath,” which they bound with many minute regulations.',
+        '“The key of David,” which they hid from the Gentiles who sought the kingdom.',
+        '“The key of the covenant,” which they broke by their traditions and their greed.',
+        '“The key of the temple,” which they kept from the priests who served at the altar.',
+        '“The key of knowledge,” which they took away while refusing to enter themselves.'
+      ],
+      answer: 4,
+      why: 'The scribes were heavily responsible, for they knew the Law; yet they took away the key of knowledge, and they fought bitterly to keep anyone else from acknowledging Jesus (Luke 11:52).',
+      scriptures: ['Luke 11:52']
+    },
+    {
+      id: 'sc-nopay', topic: 'living', src: 'it-scribe',
+      stem: 'Why were the scribes not to receive any pay for judging?',
+      options: [
+        'Because judging was done only on the Sabbath day, when no money at all could be handled.',
+        'Because the Romans paid the judges, and no one was to take a second payment.',
+        'Because the treasury of the temple paid them a fixed wage for all their services.',
+        'Because they had all inherited wealth from their fathers and needed nothing more.',
+        'Because the Law prohibited presents or bribes, so judgment was to be without payment.'
+      ],
+      answer: 4,
+      why: 'They were not to receive any pay for judging, because the Law prohibited presents or bribes (Exodus 23:8).',
+      scriptures: ['Exodus 23:8']
+    },
+    {
+      id: 'sc-trade', topic: 'living', src: 'it-scribe',
+      stem: 'What did almost all the rabbis do in addition to their work of teaching?',
+      options: [
+        'They served as guards in the temple, keeping watch by night over the holy place.',
+        'They practiced a trade, of which they were proud, so as to support themselves.',
+        'They worked as physicians, since healing was regarded as a part of the Law.',
+        'They served as priests in the temple, since most of them were of the tribe of Levi.',
+        'They bought and sold land, since a teacher was not allowed to take money for teaching.'
+      ],
+      answer: 1,
+      why: 'Some rabbis may have had inherited wealth; almost all practiced a trade, of which they were proud, in that they were capable of supporting themselves aside from their rabbinic office (Acts 18:3).',
+      scriptures: ['Acts 18:3']
+    },
+    {
+      id: 'sc-rylands', topic: 'living', src: 'it-scribe',
+      stem: 'What is the Papyrus Rylands No. 457, and why is it notable?',
+      options: [
+        'The oldest scroll of the Hebrew Scriptures, containing the book of Isaiah whole.',
+        'A letter of Paul to the Laodiceans, which is mentioned in the letter to the Colossians there.',
+        'A codex of the Psalms, written in Greek for the Jews of the Dispersion in Egypt.',
+        'The oldest extant fragment of the Christian Greek Scriptures, with about 100 letters.',
+        'The first copy of Matthew’s Gospel, made by a scribe in the city of Antioch.'
+      ],
+      answer: 3,
+      why: 'Typical of the work of the early Christian copyists is the oldest extant fragment of any of the Christian Greek Scriptures, the Papyrus Rylands No. 457, which consists of but some 100 letters of Greek and has been dated as early as the first half of the second century C.E. (Colossians 4:16).',
+      scriptures: ['Colossians 4:16']
+    },
+    {
+      id: 'sc-chester', topic: 'bible', src: 'it-scribe',
+      stem: 'What are the Chester Beatty Biblical Papyri?',
+      options: [
+        'The vellum manuscripts of the fourth century known as the Vatican and Sinaiticus.',
+        'A collection of 66 leaves containing the whole of the Gospel of John in Greek.',
+        'A group of Hebrew scrolls found in caves near the Dead Sea in the twentieth century.',
+        'Portions of 11 Greek codices with parts of 9 Hebrew and 15 Christian Bible books.',
+        'The original letters of Paul, sent to the congregations of Asia Minor and of Greece.'
+      ],
+      answer: 3,
+      why: 'The Chester Beatty Biblical Papyri consist of portions of 11 Greek codices, produced between the second and fourth centuries C.E.; they contain parts of 9 Hebrew and 15 Christian Bible books (Colossians 4:16).',
+      scriptures: ['Colossians 4:16']
+    },
+    {
+      id: 'sc-kenyon', topic: 'bible', src: 'it-scribe',
+      stem: 'What conclusion did Sir Frederic Kenyon draw from his examination of the Chester Beatty Papyri?',
+      options: [
+        'That they contain striking additions to the Gospels that were later removed from the text.',
+        'That they confirm the essential soundness of the existing texts of the Scriptures.',
+        'That they prove the Hebrew text was corrupted by the Sopherim beyond repair.',
+        'That they show the original letters of Paul were written in the Greek tongue.',
+        'That they are the work of professional scribes of the fourth century only.'
+      ],
+      answer: 1,
+      why: 'Sir Frederic Kenyon stated that the first and most important conclusion from examining the papyri is “the satisfactory one that they confirm the essential soundness of the existing texts”; no striking or fundamental variation is shown either in the Old or the New Testament (Colossians 4:16).',
+      scriptures: ['Colossians 4:16']
     }
   ];
 
