@@ -2842,6 +2842,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Christ” (it-1)', title: 'Christ',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Christ/',
       summary: 'Shows that “Christ” is an official title, when Jesus became the Anointed One, and how the title is used of priests, kings, prophets, Moses, and Cyrus.'
+    },
+    'it-reconciliation': {
+      pub: 'it', ref: '“Reconciliation” (it-2, pp. 760-762)', title: 'Reconciliation',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Reconciliation/',
+      summary: 'Explains how man, alienated by sin, is brought back into harmony with God through the ransom, the steps involved, and how a world can be reconciled.'
     }
   };
 
@@ -62335,6 +62340,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The prophets too were titled Jehovah’s anointed ones, as the parallelism in Psalm 105:15 indicates; Jehovah told Elijah to anoint Elisha as prophet in his place (Psalm 105:15; 1 Kings 19:16).',
       scriptures: ['Psalm 105:15', '1 Kings 19:16']
+    },
+    {
+      id: 'rc-meaning', topic: 'bible', src: 'it-reconciliation',
+      stem: 'A Bible student asks what it means to be reconciled to God. Which description best fits the word?',
+      options: [
+        'To be forgiven of sins without any change in one’s standing before God.',
+        'To be brought back into harmony with God, or to have friendly relations restored.',
+        'To be restored to the condition of Adam before he sinned, with no further requirements.',
+        'To make a payment that persuades God to overlook wrongdoing without any basis in justice.',
+        'To have one’s sins forgotten by God while remaining alienated from him in heart.'
+      ],
+      answer: 1,
+      why: 'To reconcile means to bring back into harmony or cause to be friendly again; also to adjust or settle, as in reconciling differences (Colossians 1:20-22).',
+      scriptures: ['Colossians 1:20-22']
+    },
+    {
+      id: 'rc-greek', topic: 'bible', src: 'it-reconciliation',
+      stem: 'A brother studying the Greek background of “reconciliation” asks what the root verb al·lasʹso basically means.',
+      options: [
+        'It basically means “redeem,” as when a price is paid to release a captive from bondage.',
+        'It basically means “appease,” as when a gift turns away the anger of an offended ruler of the land.',
+        'It basically means “cover,” as when a covering hides something from view completely.',
+        'It basically means “restore,” as when a thing is returned to its former owner and place.',
+        'It basically means “change, alter,” as the Greek verb is used at Acts 6:14 and Galatians 4.'
+      ],
+      answer: 4,
+      why: 'In Greek, the words related to reconciliation are derived from the verb al·lasʹso, which basically means “change, alter” (Acts 6:14; Galatians 4:20).',
+      scriptures: ['Acts 6:14', 'Galatians 4:20']
+    },
+    {
+      id: 'rc-katallasso', topic: 'bible', src: 'it-reconciliation',
+      stem: 'How did the compound Greek verb kat·al·lasʹso, used by Paul, develop in meaning?',
+      options: [
+        'It meant “to forget,” and Paul used it of God’s no longer remembering the sins of men.',
+        'It always meant “to exchange goods or property,” and it was never applied to persons anywhere in the Greek Scriptures.',
+        'Though basically “exchange,” it came to mean “reconcile,” as of a wife making up with her husband.',
+        'It meant “to separate,” and Paul used it of a husband divorcing his wife under the Law.',
+        'It meant “to punish,” and Paul used it of a judge imposing a penalty on an offender.'
+      ],
+      answer: 2,
+      why: 'The compound form kat·al·lasʹso, while basically meaning “exchange,” came to have the meaning “reconcile”; Paul used it when speaking of a woman’s “making up again” with her husband (Romans 5:10; 1 Corinthians 7:11).',
+      scriptures: ['Romans 5:10', '1 Corinthians 7:11']
+    },
+    {
+      id: 'rc-wife', topic: 'living', src: 'it-reconciliation',
+      stem: 'A sister separated from her husband asks what 1 Corinthians 7:11 shows about reconciliation in marriage.',
+      options: [
+        'Paul said a woman who leaves her husband is free to marry any other man without any restriction at all.',
+        'Paul said the congregation should decide whether a separated couple may live together again.',
+        'Paul used the word for reconciliation when speaking of a woman making up again with her husband.',
+        'Paul said that reconciliation is impossible once a husband and wife have separated legally.',
+        'Paul said a separated couple must not come together again at any time.'
+      ],
+      answer: 2,
+      why: 'Paul used this verb when speaking of a woman’s ‘making up again’ with her husband, from whom she had separated, showing that reconciliation between marriage mates is the desired course (1 Corinthians 7:11).',
+      scriptures: ['1 Corinthians 7:11']
+    },
+    {
+      id: 'rc-diallasso', topic: 'worship', src: 'it-reconciliation',
+      stem: 'A brother remembers that Jesus told his hearers to make peace with a brother before bringing a gift to the altar. Which Greek word is used there?',
+      options: [
+        'Di·al·lasʹso·mai, related to reconciliation, appears in Jesus’ instruction at Matthew 5:24.',
+        'Kat·al·lasʹso appears there, the same verb Paul used when writing to the Romans.',
+        'No Greek word for reconciliation is used there, since the verse speaks only of forgiveness between brothers.',
+        'A·po·kat·al·lasʹso appears there, the intensified form used only in Paul’s letters.',
+        'Hi·laʹsko·mai appears there, the word for making atonement for sin before God.'
+      ],
+      answer: 0,
+      why: 'The related verb di·al·lasʹso·mai appears at Matthew 5:24 in Jesus’ instructions that a person should first ‘make his peace’ with his brother before presenting an offering on the altar (Matthew 5:24).',
+      scriptures: ['Matthew 5:24']
+    },
+    {
+      id: 'rc-enmity', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Why does the Bible say that reconciliation to God is necessary? What existed before it?',
+      options: [
+        'A temporary misunderstanding arose between God and man that time alone healed.',
+        'An alienation and state of enmity came through Adam’s sin and inherited sinfulness.',
+        'Reconciliation is necessary only because men have broken human laws and customs.',
+        'God had changed his standards and had become unreasonably hostile toward mankind.',
+        'Only the Gentile nations were alienated, while Israel enjoyed full harmony with God.'
+      ],
+      answer: 1,
+      why: 'Such reconciliation to God is necessary because an alienation has existed, a separation and a state of enmity, which came through the first man Adam’s sin and the sinfulness inherited by all his descendants (Romans 5:12; Isaiah 43:27).',
+      scriptures: ['Romans 5:12', 'Isaiah 43:27']
+    },
+    {
+      id: 'rc-flesh', topic: 'bible', src: 'it-reconciliation',
+      stem: 'A student reads that “the minding of the flesh means enmity with God.” What reason does Paul give?',
+      options: [
+        'The fleshly mind is hostile only when a person commits a serious crime against others.',
+        'The flesh becomes hostile to God only after a person has received the knowledge of truth.',
+        'The flesh is evil in itself, since the body was created by an enemy of God.',
+        'The fleshly mind is not subject to God’s law, nor can it be, because of inherited sin.',
+        'The fleshly mind is weak and needs education, but it is not truly hostile to God.'
+      ],
+      answer: 3,
+      why: 'Paul says the minding of the flesh is enmity with God because it is not under subjection to God’s law, nor can it be, owing to the inherited imperfect, sinful nature (Romans 8:7-8).',
+      scriptures: ['Romans 8:7-8']
+    },
+    {
+      id: 'rc-standards', topic: 'god', src: 'it-reconciliation',
+      stem: 'How is God’s love toward sinful mankind described, since his standards do not allow him to condone wrongdoing?',
+      options: [
+        'It is a love that God shows only to those who already love him and keep his commands.',
+        'It is affection based on friendship (phi·liʹa), since God sees the good in every person.',
+        'It is a tolerance that overlooks sin, since God’s mercy is said to cancel his standards of justice entirely.',
+        'It is love toward enemies, guided by principle (a·gaʹpe) rather than by affection or friendship.',
+        'It is a sentimental feeling that moves God to excuse wrongdoing without any basis at all.'
+      ],
+      answer: 3,
+      why: 'Even though “God is love,” mankind as a whole has been in a state of enmity toward him, and his love toward the world was love toward enemies, guided by principle (a·gaʹpe) rather than affection or friendship (phi·liʹa) (1 John 4:16; John 3:16; James 4:4).',
+      scriptures: ['1 John 4:16', 'John 3:16', 'James 4:4']
+    },
+    {
+      id: 'rc-basis', topic: 'jesus', src: 'it-reconciliation',
+      stem: 'A householder asks whether there is any other way to be reconciled to God besides Jesus. How would you answer?',
+      options: [
+        'No; but reconciliation can also be gained by good works alone, without the ransom.',
+        'Yes; God accepts all worship offered with sincerity, whatever the object of that worship may happen to be.',
+        'No; it is only by and through the ransom sacrifice of Christ Jesus that full reconciliation is possible.',
+        'Yes; any religion that teaches honesty and kindness leads its members back to God.',
+        'Yes; sincere adherence to the Mosaic Law brings full reconciliation with God.'
+      ],
+      answer: 2,
+      why: 'It is only by and through the ransom sacrifice of Christ Jesus that full reconciliation to God is possible; he is “the way,” and no one comes to the Father except through him (John 14:6).',
+      scriptures: ['John 14:6']
+    },
+    {
+      id: 'rc-hilasmos', topic: 'jesus', src: 'it-reconciliation',
+      stem: 'First John 2:2 calls Jesus’ death “a propitiatory sacrifice for our sins.” What does the Greek word hi·la·smosʹ mean here?',
+      options: [
+        'A soothing of God’s hurt feelings, which had been wounded by man’s disobedience.',
+        'A ransom price paid to Satan in order to buy mankind out of his hands completely.',
+        'A means of appeasing, or atonement — satisfying the demands of God’s perfect justice.',
+        'A gift offered to God to persuade him to lower the standard of his righteous law.',
+        'A covering of sin that hides it from God’s sight without removing its condemnation from the sinner.'
+      ],
+      answer: 2,
+      why: 'The word hi·la·smosʹ signifies a “means of appeasing,” an “atonement.” Christ’s sacrifice was not a means of soothing hurt feelings on God’s part; it satisfied the demands of his perfect justice, providing the basis for pardoning sin (1 John 2:2; Romans 3:24-26).',
+      scriptures: ['1 John 2:2', 'Romans 3:24-26']
+    },
+    {
+      id: 'rc-col', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Colossians 1:19-22 says God was pleased to reconcile all other things to himself. How was this accomplished?',
+      options: [
+        'By removing the Law covenant and thereby forgiving every sin without any sacrifice.',
+        'By granting all mankind a period of probation during which sins are overlooked.',
+        'By raising up a prophet like Moses who would teach all nations to obey the Law.',
+        'By making peace through the blood that Jesus shed on the torture stake, says Paul.',
+        'By sending angels to announce pardon to every nation on earth at the same time.'
+      ],
+      answer: 3,
+      why: 'Through Christ, God made it possible to “reconcile again to himself all other things by making peace through the blood he shed on the torture stake,” so that those once alienated could be presented holy and unblemished (Colossians 1:19-22).',
+      scriptures: ['Colossians 1:19-22']
+    },
+    {
+      id: 'rc-declare', topic: 'god', src: 'it-reconciliation',
+      stem: 'What did God’s provision of reconciliation make possible for those he selected as spirit-begotten sons?',
+      options: [
+        'He could adopt them as earthly subjects who would never be judged for their sins.',
+        'He could declare them righteous, so that they were open to no accusation before him.',
+        'He could set aside his own standards of justice in order to welcome them as his sons.',
+        'He could declare them sinless in the flesh, so that they no longer needed the ransom.',
+        'He could grant them perfect health and long life on earth during their lifetime here.'
+      ],
+      answer: 1,
+      why: 'Jehovah God could now ‘declare righteous’ those whom he selected to become his spirit-begotten sons; they would not be subject to any accusation, since they were now fully reconciled to, and at peace with, God (Romans 5:9-10; Romans 8:33; Acts 13:38-39).',
+      scriptures: ['Romans 5:9-10', 'Romans 8:33', 'Acts 13:38-39']
+    },
+    {
+      id: 'rc-prefaith', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Men such as Abel, Enoch, Abraham, and Daniel lived before Christ’s death. Yet God dealt with them favorably. How is that explained?',
+      options: [
+        'They were fully reconciled to God by the animal sacrifices they offered under the Law covenant.',
+        'They were declared righteous by their own works, without any need of a ransom.',
+        'They needed no reconciliation, since they lived before the Law covenant was made.',
+        'They were reconciled by the direct intervention of angels who pleaded their case.',
+        'They enjoyed a measure of reconciliation on the basis of faith, in view of the future ransom.'
+      ],
+      answer: 4,
+      why: 'These persons obviously enjoyed a measure of reconciliation to God, but it was contingent upon God’s future provision of the ransom, and their faith was counted as righteousness (Hebrews 11:4-5; James 2:23; Daniel 9:23).',
+      scriptures: ['Hebrews 11:4-5', 'James 2:23', 'Daniel 9:23']
+    },
+    {
+      id: 'rc-stillsinners', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Why did faithful men of old still need the reconciliation that Christ’s sacrifice would make possible?',
+      options: [
+        'They had been declared righteous only outwardly, while their hearts remained corrupt.',
+        'They had committed sins that the Law of Moses could not atone for at all.',
+        'They were still sinners by inheritance, as their animal sacrifices acknowledged.',
+        'They had been born outside the covenant nation and had no standing with God.',
+        'They had rejected the prophets sent to them and had turned to the worship of idols.'
+      ],
+      answer: 2,
+      why: 'They, even as the rest of the world of mankind, were still sinners by inheritance and had acknowledged themselves as such by the animal sacrifices they offered (Romans 3:9; Romans 3:22-23; Hebrews 10:1-2).',
+      scriptures: ['Romans 3:9', 'Romans 3:22-23', 'Hebrews 10:1-2']
+    },
+    {
+      id: 'rc-credited', topic: 'god', src: 'it-reconciliation',
+      stem: 'How could Jehovah have friendly relations with men of old before the ransom was paid?',
+      options: [
+        'He credited their faith as righteousness, with the certainty of the future ransom in view.',
+        'He counted them righteous because they had kept every detail of the Mosaic Law.',
+        'He postponed all judgment and made no reckoning of righteousness or of faith in their case at any time.',
+        'He accepted their good intentions in place of the righteousness his law requires.',
+        'He overlooked their sins entirely, since they had no knowledge of his standards.'
+      ],
+      answer: 0,
+      why: 'God “counted,” “reckoned,” or credited their faith as righteousness, and on that basis, with the absolute certainty of his own provision of a ransom in view, Jehovah could provisionally have friendly relations with them (Romans 4:3; Romans 4:9-10).',
+      scriptures: ['Romans 4:3', 'Romans 4:9-10']
+    },
+    {
+      id: 'rc-who', topic: 'bible', src: 'it-reconciliation',
+      stem: 'A student asks who must become reconciled — God to man, or man to God. What does the Bible show?',
+      options: [
+        'It is man who must become reconciled to God, not God to man, since God is the offended party.',
+        'Neither party needs to change, since the alienation was only an appearance, not real.',
+        'God must become reconciled to man, since his anger is the cause of the separation.',
+        'Both parties must change, since God’s position and man’s position are equally at fault.',
+        'God must adjust his standards, since they are too strict for imperfect humans to meet on their own.'
+      ],
+      answer: 0,
+      why: 'Since God is the offended party whose law has been and is being violated, it is man who must become reconciled to God, not God to man (Psalm 51:1-4).',
+      scriptures: ['Psalm 51:1-4']
+    },
+    {
+      id: 'rc-equal', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Why can reconciliation not be negotiated as between equals?',
+      options: [
+        'Both sides must compromise, since neither can be fully right in the dispute at all.',
+        'Man does not meet God on equal terms, and God’s stand as to what is right cannot change.',
+        'Man is able to set his own terms, since God values free will above obedience.',
+        'God is willing to modify his standards if man presents a reasonable case to him in prayer.',
+        'The terms were settled once at Sinai and may be renegotiated in each generation.'
+      ],
+      answer: 1,
+      why: 'Man does not meet God on equal terms, nor is God’s stand as to what is right subject to change, emendation, or modification; his conditions for reconciliation are therefore nonnegotiable (Isaiah 55:6-11; Malachi 3:6; James 1:17).',
+      scriptures: ['Isaiah 55:6-11', 'Malachi 3:6', 'James 1:17']
+    },
+    {
+      id: 'rc-isa118', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Isaiah 1:18 is often rendered “Come now, and let us reason together.” What is a more consistent rendering of Jehovah’s invitation?',
+      options: [
+        '“Come, now, and let us agree to overlook the past and begin again,” says Jehovah.',
+        '“Come, now, and let us debate the matter as two parties of equal standing,” says Jehovah.',
+        '“Come, now, and let us settle our differences by mutual concession,” says Jehovah.',
+        '“Come, now, you people, and let us set matters straight between us,” says Jehovah.',
+        '“Come, now, and let us bargain together over the terms of your pardon,” says Jehovah.'
+      ],
+      answer: 3,
+      why: 'A more appropriate and consistent translation is: “‘Come, now, you people, and let us set matters straight between us,’ says Jehovah.” The fault producing the disharmony lies entirely with man, not with God (Isaiah 1:18; Ezekiel 18:25).',
+      scriptures: ['Isaiah 1:18', 'Ezekiel 18:25']
+    },
+    {
+      id: 'rc-initiative', topic: 'god', src: 'it-reconciliation',
+      stem: 'Since man is the offending party, how did Jehovah show mercy in the matter of reconciliation?',
+      options: [
+        'He lowered his righteous standards so that imperfect men could satisfy them.',
+        'He appointed angels to plead the case of repentant sinners before his throne.',
+        'He allowed each nation to approach him through its own priests and temples.',
+        'He waited for mankind to make the first move and then accepted the offerings they brought.',
+        'He took the initiative, sending his Son to die for ungodly men while they were sinners.'
+      ],
+      answer: 4,
+      why: 'This does not prevent God from mercifully taking the initiative in opening the way for reconciliation; he did so through his Son, Christ dying for ungodly men while we were yet sinners (Romans 5:6-11).',
+      scriptures: ['Romans 5:6-11']
+    },
+    {
+      id: 'rc-sin', topic: 'jesus', src: 'it-reconciliation',
+      stem: 'Second Corinthians 5:21 says that God made the sinless Jesus “to be sin for us.” What does that mean?',
+      options: [
+        'Jesus took upon himself the sins of the angels who had sinned before the Flood.',
+        'Jesus became the source of sin for his followers, who then had to atone for it.',
+        'Jesus himself became a sinner and so needed to offer a sacrifice for his own sins.',
+        'Jesus died as a human sin offering, relieving persons of the charge and penalty of sin.',
+        'Jesus was counted guilty of Adam’s sin only, since he had committed no sin himself at any time during his life.'
+      ],
+      answer: 3,
+      why: 'Jesus, who “did not know sin,” was made to “be sin for us,” dying as a human sin offering, to relieve persons of the charge and penalty of sin, so that they might “become God’s righteousness by means of him” (2 Corinthians 5:18; 2 Corinthians 5:21).',
+      scriptures: ['2 Corinthians 5:18', '2 Corinthians 5:21']
+    },
+    {
+      id: 'rc-ambassadors', topic: 'org', src: 'it-reconciliation',
+      stem: 'God sends Christian ambassadors to mankind. In ancient times, when were ambassadors usually sent out?',
+      options: [
+        'Primarily in times of hostility, to see whether war could be averted or terms arranged.',
+        'Only in times of peace, to conclude trade agreements and to exchange valuable gifts between kingdoms.',
+        'Only after a war had ended, to divide the conquered territory among the victors.',
+        'At harvest time each year, to collect taxes owed by the conquered nations.',
+        'Whenever a king wished to announce the birth of an heir to his throne.'
+      ],
+      answer: 0,
+      why: 'In ancient times ambassadors were sent out primarily in times of hostility, not peace, their mission frequently being to see if war could be averted or to arrange terms for peace where a state of war prevailed (Luke 19:14; Isaiah 33:7; Luke 14:31-32).',
+      scriptures: ['Luke 19:14', 'Isaiah 33:7', 'Luke 14:31-32']
+    },
+    {
+      id: 'rc-entreaty', topic: 'org', src: 'it-reconciliation',
+      stem: 'Paul writes, “As substitutes for Christ we beg: ‘Become reconciled to God.’” What does such an entreaty not mean?',
+      options: [
+        'It does not mean that God desires all sorts of men to be saved and to come to a knowledge of the truth.',
+        'It does not mean that God’s position has weakened or that his opposition to wrongdoing has.',
+        'It does not mean that Christ’s followers represent him in speaking to mankind.',
+        'It does not mean that the terms of reconciliation are made known to the hearers.',
+        'It does not mean that the message is urgent, since there is no fixed time limit.'
+      ],
+      answer: 1,
+      why: 'Such entreaty does not signify any weakening of God’s position nor of his opposition to wrongdoing; it is, instead, a merciful urging to the offenders to seek peace and escape the destruction awaiting those who persist (2 Corinthians 5:20; Ezekiel 33:11).',
+      scriptures: ['2 Corinthians 5:20', 'Ezekiel 33:11']
+    },
+    {
+      id: 'rc-steps', topic: 'worship', src: 'it-reconciliation',
+      stem: 'A Bible student asks what steps an individual must take to attain reconciliation with God.',
+      options: [
+        'Feel sincere regret for the past and resolve to be a better person from now on.',
+        'Be baptized first, and then ask God for forgiveness of the sins committed after that baptism.',
+        'Join a church that teaches the Bible and follow whatever its clergy directs.',
+        'Recognize the need, accept God’s provision, repent, and convert from a sinful course.',
+        'Attend meetings regularly and contribute financially to the work of the congregation.'
+      ],
+      answer: 3,
+      why: 'Recognizing the need for reconciliation and accepting God’s provision, namely the sacrifice of his Son, the individual must then repent of his sinful course and convert, or turn around, from following the way of the sinful world (Acts 3:18-19).',
+      scriptures: ['Acts 3:18-19']
+    },
+    {
+      id: 'rc-refreshing', topic: 'worship', src: 'it-reconciliation',
+      stem: 'What does Acts 3:18, 19 say can be obtained by appealing to God on the basis of Christ’s ransom?',
+      options: [
+        'A guarantee of perfect health and freedom from sickness for the rest of one’s life.',
+        'Forgiveness of sins and reconciliation, bringing “seasons of refreshing” from Jehovah.',
+        'A position of authority in the congregation once the person has been baptized.',
+        'Freedom from the obligation to preach the good news to other people thereafter.',
+        'An immediate end to all opposition from family members who do not share the same faith as you do.'
+      ],
+      answer: 1,
+      why: 'By appealing to God on the basis of Christ’s ransom, forgiveness of sins and reconciliation can be obtained, bringing “seasons of refreshing . . . from the person of Jehovah” as well as peace of mind and heart (Acts 3:18-19; Philippians 4:6-7).',
+      scriptures: ['Acts 3:18-19', 'Philippians 4:6-7']
+    },
+    {
+      id: 'rc-world', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Second Corinthians 5:19 says God was “reconciling a world to himself.” Does that mean all people are automatically reconciled?',
+      options: [
+        'No; God provided the means for those willing to respond, and ambassadors still entreat men.',
+        'No; the verse refers only to the anointed, who will rule with Christ in the heavens.',
+        'No; the reconciliation applies only to the Jews, who were God’s covenant people then.',
+        'Yes; the verse shows that God no longer reckons the trespasses of any human being anywhere in the world.',
+        'Yes; every person who has ever lived is reconciled from the moment of Christ’s death.'
+      ],
+      answer: 0,
+      why: 'This should not be misread as meaning that all persons are automatically reconciled to God by Jesus’ sacrifice, since Paul immediately goes on to describe the ambassadorial work of entreating men to “become reconciled to God” (2 Corinthians 5:19-20; Matthew 20:28; John 3:36).',
+      scriptures: ['2 Corinthians 5:19-20', 'Matthew 20:28', 'John 3:36']
+    },
+    {
+      id: 'rc-israel', topic: 'bible', src: 'it-reconciliation',
+      stem: 'Romans 11:15 says that “the casting of them away meant reconciliation for the world.” Of what casting away was Paul speaking?',
+      options: [
+        'The scattering of the ten tribes into Assyria after the fall of Samaria in the year 740 B.C.E.',
+        'The removal of the unfaithful high priest from office in the days of King Solomon.',
+        'The expulsion of Adam and Eve from the garden of Eden after their disobedience there.',
+        'The rejection of the Gentiles before the Christian congregation was established at all.',
+        'God’s ending of his covenant relationship with Israel as a nation because of unfaithfulness.'
+      ],
+      answer: 4,
+      why: 'Jehovah terminated his covenant relationship with Israel as a nation because of its unfaithfulness and its national rejection of his Son; evidently Paul refers to this, for the way was thereby opened for the world outside the Jewish community (Romans 11:15; Matthew 21:42-43; Hebrews 8:7-13).',
+      scriptures: ['Romans 11:15', 'Matthew 21:42-43', 'Hebrews 8:7-13']
+    },
+    {
+      id: 'rc-nonjews', topic: 'bible', src: 'it-reconciliation',
+      stem: 'How did Christ’s sacrifice affect the relationship between Jews and non-Jews?',
+      options: [
+        'It removed the division produced by the Law covenant and reconciled both peoples in one body.',
+        'It left the Law covenant in force for Jews while excusing non-Jews from observing it.',
+        'It made no change, since non-Jews had already been accepted as part of God’s covenant people from the start.',
+        'It separated the two groups, since non-Jews were given a lesser standing before God.',
+        'It required non-Jews to become Jewish proselytes before they could approach God.'
+      ],
+      answer: 0,
+      why: 'That sacrifice removed the division between Jew and non-Jew, for it fulfilled the Law covenant and took it out of the way, allowing Christ to “fully reconcile both peoples in one body to God through the torture stake” (Ephesians 2:14-22; Hebrews 9:15).',
+      scriptures: ['Ephesians 2:14-22', 'Hebrews 9:15']
+    },
+    {
+      id: 'rc-unity', topic: 'kingdom', src: 'it-reconciliation',
+      stem: 'What will be the final result of God’s purpose to gather all things together again in the Christ?',
+      options: [
+        'A world in which all religions will be tolerated and given equal standing before God in his sight.',
+        'An earth ruled by angels, with mankind serving them in a restored paradise condition.',
+        'A universe in which every person who ever lived will be restored to life on earth.',
+        'A world where law is administered by human judges under the direction of the nations.',
+        'A universe in total harmony with God, with mankind enjoying his friendship as in Eden.'
+      ],
+      answer: 4,
+      why: 'Though a destruction of those who refuse to “set matters straight” with Jehovah God is required, the result will be a universe in total harmony with God, and mankind will again rejoice in God’s friendship as at the start in Eden (Ephesians 1:10; Revelation 21:1-4).',
+      scriptures: ['Ephesians 1:10', 'Revelation 21:1-4']
+    },
+    {
+      id: 'rc-covenant', topic: 'bible', src: 'it-reconciliation',
+      stem: 'As God’s “special property,” what measure of reconciliation did the Jewish people enjoy before Christ came?',
+      options: [
+        'A reconciliation that depended on keeping the festivals three times each year at the temple in Jerusalem.',
+        'Full reconciliation, since the Law covenant removed every trace of Adam’s sin.',
+        'No reconciliation at all, since they were as alienated as the surrounding nations were.',
+        'A reconciliation that ended when the temple was built and the ark was placed in it.',
+        'A measure of reconciliation, though still needing full reconciliation by the promised Messiah.'
+      ],
+      answer: 4,
+      why: 'As God’s covenant people, his “special property,” the Jewish people had enjoyed a measure of reconciliation to God, though still in need of full reconciliation by means of the foretold Redeemer, the Messiah (Exodus 19:5-6; Isaiah 53:5-7; Daniel 9:24-26).',
+      scriptures: ['Exodus 19:5-6', 'Isaiah 53:5-7', 'Daniel 9:24-26']
+    },
+    {
+      id: 'rc-alienated', topic: 'bible', src: 'it-reconciliation',
+      stem: 'How were the non-Jewish nations described before Christ’s sacrifice opened the way for them?',
+      options: [
+        'As nations that God had never noticed and for whom no purpose had been formed.',
+        'As nations destined for immediate destruction when the Messiah appeared in glory.',
+        'As alienated from the state of Israel and strangers to the covenants of the promise.',
+        'As worshipers of the true God whose sacrifices he accepted on the same basis as Israel.',
+        'As peoples who were already near to God through a covenant made with Noah.'
+      ],
+      answer: 2,
+      why: 'The non-Jewish nations were “alienated from the state of Israel and strangers to the covenants of the promise, and . . . had no hope and were without God in the world,” but Christ’s sacrifice opened the way for them to come near (Ephesians 2:11-13).',
+      scriptures: ['Ephesians 2:11-13']
     }
   ];
 
