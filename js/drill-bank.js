@@ -2712,6 +2712,21 @@ const DrillBank = (() => {
       pub: 'ip', ref: 'Volume II, chapter 28, pp. 403-415', title: 'A Light for the Nations',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1102001048',
       summary: 'The last verses of Isaiah describe the day of Jehovah’s anger, when he comes like a fire against unfaithful Jerusalem and against the idolatry of Christendom. Yet judgment is not the end: Jehovah sets a sign among the nations and sends out those who have escaped to tell of his glory, so that people from Tarshish, Pul, Lud, Tubal and Javan hear of him. Brothers are brought back as a gift to Jehovah, first in 537 B.C.E. and then in the modern ingathering of the anointed and the great crowd. The book closes with the warning picture of Gehenna and with the assurance that the righteous will keep standing before Jehovah forever.'
+    },
+    'it-spiritism': {
+      pub: 'it', ref: '“Spiritism” (it-2)', title: 'Spiritism',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Spiritism/',
+      summary: 'Spiritism is the belief that the spirits of the dead survive and can communicate with the living, usually through a medium. Egypt’s religion was permeated with it and Babylon was its chief centre, and God’s law made it a capital offence in Israel. Because the dead are conscious of nothing, any claimed message from them must come from wicked spirits. The entry shows how Jesus expelled demons without ritual, how he answered the Pharisees’ charge about Beelzebub, and why those who practise spiritism will not inherit God’s kingdom.'
+    },
+    'it-demon': {
+      pub: 'it', ref: '“Demon” (it-1)', title: 'Demon',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Demon/',
+      summary: 'A demon is an invisible, wicked spirit creature with superhuman powers. The demons were not created wicked: Satan was the first to make himself one, and other angels joined him. In Noah’s day disobedient angels materialized and fathered the Nephilim, and after the Flood they were reserved in dense darkness. They still influence human minds and lives, and their aim is to turn people away from Jehovah. Jesus expelled them by his authority and gave that power to his apostles and to the seventy.'
+    },
+    'it-satan': {
+      pub: 'it', ref: '“Satan” (it-2)', title: 'Satan',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Satan/',
+      summary: 'Satan means “Resister,” a descriptive name given to a spirit creature who was created perfect and righteous but forsook the truth. He spoke through a serpent to seduce Eve, and by that act he challenged the rightfulness of Jehovah’s sovereignty and made himself a rival god. Later he appeared before Jehovah and charged that Job served God only for selfish reasons, and he was allowed to bring raids, fire, a windstorm and disease upon Job. The entry shows that Satan is a person, not an abstract principle of evil.'
     }
   };
 
@@ -47463,6 +47478,440 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Isaiah’s Prophecy—Light for All Mankind II relates in a box that from 1923 on, the light of truth shone on honesthearted ones in West Africa when missionary William R. Brown, often called Bible Brown, set out to preach the Kingdom message in such places as Sierra Leone, Ghana, Liberia, The Gambia, and Nigeria. The box that Isaiah 66:19 points forward to also notes that in 1920 Juan Muñiz left the United States for Spain and then journeyed on to Argentina, that George Young went to Brazil and on to Costa Rica, Panama, and Venezuela, and that Edwin Skinner sailed from England to India, where he labored for many years in the harvest work.',
       scriptures: ['Isaiah 66:19']
+    },
+    {
+      id: 'it-spiritism-defined', topic: 'spirit', src: 'it-spiritism',
+      stem: 'A workmate says that her aunt can pass on messages from dead relatives. What is that belief?',
+      options: [
+        'Fatalism, the belief that every event in life is fixed in advance and cannot be changed.',
+        'Ancestor veneration, the belief that dead forefathers bless the household that honours them.',
+        'Materialism, the belief that only what can be seen and touched really exists at all.',
+        'Astrology, the belief that the stars and the planets direct the events of a person’s life.',
+        'Spiritism, the belief that the spirits of the dead survive and can talk to the living.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures defines spiritism as the belief or doctrine that the spirits of the human dead, surviving the death of the physical body, can and do communicate with the living, especially through a person, a medium, particularly susceptible to their influence. Both the Bible and secular history show that spiritism existed from very early times. Egypt’s religion was permeated with it, as Isaiah 19:3 indicates, and the religion of Babylon was spiritistic, as Isaiah 47:12, 13 describes.',
+      scriptures: ['Isaiah 19:3', 'Isaiah 47:12, 13']
+    },
+    {
+      id: 'it-spiritism-egypt-babylon', topic: 'spirit', src: 'it-spiritism',
+      stem: 'Which two ancient powers does the Bible point to as being steeped in spiritism?',
+      options: [
+        'Greece, whose philosophers taught it, and Rome, which adopted it from the Greeks.',
+        'Tyre and Sidon, the two cities whose merchants traded with the islands of the sea.',
+        'Moab and Ammon, the two nations that descended from the daughters of Lot.',
+        'Egypt, whose religion was permeated with it, and Babylon, its chief religious centre.',
+        'Assyria, whose kings practised it, and Persia, which learned it from the Babylonians in turn.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures notes that both the Bible and secular history reveal that spiritism existed from very early times. Egypt’s religion was permeated with it, as Isaiah 19:3 shows when Jehovah says that the Egyptians will resort to the idle gods and to the charmers of spirits. The religion of Babylon, which city was also the chief religious centre for Assyria, was spiritistic, for Isaiah 47:12, 13 invites Babylon to stand up with its spells and its many sorceries.',
+      scriptures: ['Isaiah 19:3', 'Isaiah 47:12, 13']
+    },
+    {
+      id: 'it-spiritism-pharmakia', topic: 'spirit', src: 'it-spiritism',
+      stem: 'The Greek word for “spiritism” is phar·ma·kiʹa. What did the word basically mean?',
+      options: [
+        'The washing of hands and vessels that the Pharisees insisted on before eating.',
+        'The use of medicine, drugs, and spells, and so sorcery, a work of the flesh.',
+        'The singing of psalms by the Levites at the morning and evening sacrifices.',
+        'The gift of speaking in foreign tongues that came upon the apostles at Pentecost.',
+        'The anointing of a king with oil by a prophet who had been sent by Jehovah.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures quotes Vine’s Expository Dictionary, which says that the Greek word behind “spiritism” primarily signified the use of medicine, drugs, spells; then poisoning; then sorcery. In sorcery the use of drugs was generally accompanied by incantations and appeals to occult powers, with charms and amulets professedly designed to protect the applicant. Paul lists the practice among the works of the flesh, as Galatians 5:20 shows, and the Revelation mentions it at Revelation 9:21 and Revelation 18:23.',
+      scriptures: ['Galatians 5:20', 'Revelation 18:23']
+    },
+    {
+      id: 'it-spiritism-dead-conscious', topic: 'spirit', src: 'it-spiritism',
+      stem: 'Why is any claimed conversation with the dead actually impossible?',
+      options: [
+        'The dead have been given new bodies and now live far away on another world in space.',
+        'The dead live on as invisible souls that God forbids to speak with those who are still on earth.',
+        'The dead sleep in heaven and will not be woken until the final judgment day has come.',
+        'The dead “are conscious of nothing at all,” so they cannot think, speak, or feel anything.',
+        'The dead are held in a place of fire where they can neither see nor hear the living.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that a major feature of spiritism is claimed communication with the dead, but since the dead “are conscious of nothing at all,” such communication is impossible, as Ecclesiastes 9:5 states. God’s law to Israel therefore forbade anyone’s inquiring of the dead and made the practice of spiritism a capital offence, as Leviticus 19:31 and Deuteronomy 18:9-12 show. Any claimed message from a dead person must, then, come from an evil source that opposes Jehovah.',
+      scriptures: ['Ecclesiastes 9:5', 'Leviticus 19:31', 'Deuteronomy 18:9-12']
+    },
+    {
+      id: 'it-spiritism-capital', topic: 'spirit', src: 'it-spiritism',
+      stem: 'How did Jehovah’s law to Israel treat a person who inquired of the dead or practised spiritism?',
+      options: [
+        'It left the matter to the conscience of each family and set no penalty in the Law.',
+        'It required only a sin offering and a period of uncleanness of seven days.',
+        'It made the practice a capital offence and forbade Israel to inquire of the dead.',
+        'It allowed the practice for foreigners living in the land but not for the Jews.',
+        'It imposed a fine of silver that had to be paid to the priests at the temple gate.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures states that God’s law to Israel forbade anyone’s inquiring of the dead and made the practice of spiritism a capital offence, as Leviticus 19:31, Leviticus 20:6, 27 and Deuteronomy 18:9-12 set out. Isaiah 8:19, 20 records Jehovah’s own view: the people should apply to their God and not to dead persons in behalf of living persons, and they should appeal to the law and to the attestation.',
+      scriptures: ['Leviticus 20:6, 27', 'Deuteronomy 18:9-12', 'Isaiah 8:19, 20']
+    },
+    {
+      id: 'it-spiritism-kingdom', topic: 'spirit', src: 'it-spiritism',
+      stem: 'Paul lists spiritism among the works of the flesh. What does he say of those who practise it?',
+      options: [
+        'They will serve as priests in the temple throughout the thousand years of Christ’s reign.',
+        'They “will not inherit God’s kingdom,” for their portion is the lake that means death.',
+        'They will be forgiven at the great judgment because their parents taught them the practice.',
+        'They will be granted a second chance during the thousand years of Christ’s kingdom.',
+        'They may still inherit the kingdom if they later feel sorry for what they have done.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures observes that God’s Word calls spiritism, not a work of the spirit, but a work of the flesh, and it classifies it with fornication, idolatry, strife, drunken bouts and things like these, warning that “those who practice such things will not inherit God’s kingdom,” as Galatians 5:19-21 states. The Revelation adds that the portion of those practising spiritism is in the lake that burns with fire and sulphur, which means the second death, as Revelation 21:8 shows.',
+      scriptures: ['Galatians 5:19-21', 'Revelation 21:8']
+    },
+    {
+      id: 'it-spiritism-philippi', topic: 'spirit', src: 'it-spiritism',
+      stem: 'In Philippi a servant girl earned much gain for her masters by predicting events. What was the source of her power?',
+      options: [
+        'An evil spirit that she had inherited from her mother, who had served in the temple.',
+        'Her own sharp observation of the habits of the people who came to consult her.',
+        'A gift of prophecy that Jehovah had given to the household of her masters.',
+        'An illness of the mind that made her believe that she saw events before they happened.',
+        'A demon of divination, a wicked spirit that Paul expelled in the name of Jesus.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures relates that a certain servant girl in Philippi used to furnish her masters with much gain by practising the art of prediction, one of the things related to spiritism, as Deuteronomy 18:11 lists. The account plainly says that the source of her predictions was not God but “a demon of divination,” a wicked spirit, and when Paul expelled the spirit the girl lost her powers at once, as Acts 16:16-19 records.',
+      scriptures: ['Deuteronomy 18:11', 'Acts 16:16-19']
+    },
+    {
+      id: 'it-spiritism-endor', topic: 'spirit', src: 'it-spiritism',
+      stem: 'What really happened when King Saul asked the medium of En-dor to bring up Samuel?',
+      options: [
+        'A spirit impersonated Samuel, and the medium herself was deceived by the apparition.',
+        'Jehovah made an exception and allowed the dead prophet to speak with Saul once more.',
+        'Samuel appeared because the medium was a true prophetess of Jehovah in that city.',
+        'Samuel was raised from the dead for a short time to pronounce a final judgment on Saul.',
+        'The woman used a trick of ventriloquism and spoke in her own voice to deceive the king.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that when the account says the woman saw “Samuel” and cried out, it recounts the event as viewed by the medium, who was deceived by a spirit that impersonated the prophet, as 1 Samuel 28:12 shows. Jehovah had already refused to answer Saul by dreams, by the Urim or by the prophets, as 1 Samuel 28:6 states, and he would never send a dead prophet to a man he had abandoned; his own view of such inquiry is given at Isaiah 8:19, 20.',
+      scriptures: ['1 Samuel 28:12', '1 Samuel 28:6', 'Isaiah 8:19, 20']
+    },
+    {
+      id: 'it-spiritism-jesus-expel', topic: 'spirit', src: 'it-spiritism',
+      stem: 'How did Jesus expel demons from the people who were possessed?',
+      options: [
+        'He asked the afflicted person to repeat a prayer seven times and to offer a sacrifice.',
+        'He used an ancient formula of words that the priests of the temple had preserved.',
+        'He fasted forty days before each case and then pronounced the divine name aloud.',
+        'He simply commanded the demons to come out, without ritual or séance or any magic.',
+        'He touched the eyes and ears of the possessed and spoke a blessing over them quietly.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures says that when Jesus was on earth he proved that he was the Messiah by expelling demons, and this he did without special ritual or séance or any form of magic: he simply commanded the demons to come out, and they obeyed his voice, as Matthew 8:29-34 and Mark 5:7-13 record. Even unwillingly the demons were forced to recognize his authority, and he performed this work without cost, as Matthew 8:16 shows.',
+      scriptures: ['Matthew 8:29-34', 'Mark 5:7-13', 'Matthew 8:16']
+    },
+    {
+      id: 'it-spiritism-pharisees', topic: 'spirit', src: 'it-spiritism',
+      stem: 'When the Pharisees said that Jesus expelled demons by Beelzebub, how did he answer them?',
+      options: [
+        'He said nothing at all, and the Pharisees took his silence as an admission of guilt.',
+        'He admitted that he used the power of the ruler of the demons to set the people free.',
+        'He called down fire from heaven upon them to prove that Jehovah’s holy spirit was with him.',
+        'If Satan expelled Satan, his kingdom would be divided against itself and could not stand.',
+        'He told them that their own sons also expelled demons by the power of the same ruler.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures shows that Jesus reasoned from their own argument: every kingdom divided against itself comes to desolation, and if Satan were expelling Satan he would be divided against himself, as Matthew 12:22-27 records. He added that if it is by means of God’s spirit that he expelled the demons, then the kingdom of God had really overtaken them, as Matthew 12:28 states, and he warned them about sinning against the holy spirit by attributing this work to the Devil, as Matthew 12:29-32 shows.',
+      scriptures: ['Matthew 12:22-27', 'Matthew 12:28', 'Matthew 12:29-32']
+    },
+    {
+      id: 'it-spiritism-books', topic: 'living', src: 'it-spiritism',
+      stem: 'When many Ephesians believed Paul’s preaching, what did those who practised magical arts do with their books?',
+      options: [
+        'They gave their books to the elders, who kept them in the congregation’s archives.',
+        'They sold their books to the temple to raise money for the poor of the city.',
+        'They hid their books in a cave so that later generations could study the arts.',
+        'They kept on using their books but promised the elders to use them only for good.',
+        'They brought their books together and burned them up publicly before everybody.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures notes that magical art is related to spiritism, and it reports that in Ephesus quite a number of those who practised magical arts brought their books together and burned them up before everybody, as Acts 19:19 records. The Greek word for magical arts literally means things that are around work, that is, superfluous, and it describes the arts of those who pry into forbidden things with the aid of evil spirits, which the Law of God forbade at Deuteronomy 18:10-12.',
+      scriptures: ['Acts 19:19', 'Deuteronomy 18:10-12']
+    },
+    {
+      id: 'it-demon-defined', topic: 'spirit', src: 'it-demon',
+      stem: 'A neighbour asks what the Bible means when it speaks of demons. What is a demon?',
+      options: [
+        'A fallen star that dropped from the heavens and now wanders through the night sky.',
+        'A guardian spirit that watches over a family and brings it good fortune and health.',
+        'A departed ancestor whose soul returns from time to time to advise the family.',
+        'A symbol of the evil that lies in every human heart, not a real creature at all.',
+        'An invisible, wicked spirit creature that has superhuman powers and opposes God.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures defines a demon as an invisible, wicked spirit creature having superhuman powers, and it notes that the common Greek word for demon occurs in the Christian Greek Scriptures, as at Matthew 8:31. The Greek word for “spirit” is at times applied to wicked spirits, as Matthew 8:16 shows, and it also occurs qualified by such terms as wicked, unclean, speechless and deaf, as Luke 7:21 and Mark 9:25 illustrate.',
+      scriptures: ['Matthew 8:31', 'Matthew 8:16', 'Luke 7:21']
+    },
+    {
+      id: 'it-demon-first', topic: 'spirit', src: 'it-demon',
+      stem: 'Who was the first to make himself a demon, and who joined him?',
+      options: [
+        'Satan the Devil, who became ruler of other angels that also made themselves demons.',
+        'A group of angels that Jehovah had created evil from the beginning to test mankind.',
+        'The Nephilim, who were born as demons and later taught men the arts of war.',
+        'The serpent in Eden, which was a demon that Jehovah had formed on the sixth day of creation.',
+        'The sons of God who were mentioned in the book of Job and who sang for joy.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures states plainly that the demons as such were not created by God: the first to make himself one was Satan the Devil, who became the ruler of other angelic sons of God who also made themselves demons, as Matthew 12:24, 26 shows when the Pharisees speak of Beelzebub as the ruler of the demons. Their becoming demons was their own doing, for God is the only Creator and his activity is perfect, as Deuteronomy 32:4 states.',
+      scriptures: ['Matthew 12:24, 26', 'Deuteronomy 32:4']
+    },
+    {
+      id: 'it-demon-noah', topic: 'spirit', src: 'it-demon',
+      stem: 'What did the disobedient angels do in the days of Noah?',
+      options: [
+        'They materialized, married women, and fathered a hybrid generation, the Nephilim.',
+        'They guarded the garden of Eden with flaming swords after Adam and Eve were expelled.',
+        'They taught Noah how to build the ark and warned him of the coming deluge.',
+        'They built the tower of Babel so that they could reach the heavens in that day.',
+        'They carried Enoch to heaven without dying so that he could serve as a messenger.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that in Noah’s day disobedient angels materialized, married women, fathered a hybrid generation known as Nephilim, and then dematerialized when the Flood came, as Genesis 6:1-4 records. Upon returning to the spirit realm they did not regain their lofty original position, but were reserved with eternal bonds under dense darkness for the judgment of the great day, as Jude 6 and 1 Peter 3:19, 20 show.',
+      scriptures: ['Genesis 6:1-4', 'Jude 6', '1 Peter 3:19, 20']
+    },
+    {
+      id: 'it-demon-reserved', topic: 'spirit', src: 'it-demon',
+      stem: 'What happened to the disobedient angels after the Flood, when they returned to the spirit realm?',
+      options: [
+        'They were restored to their former privileges after they showed regret for their sin.',
+        'They were changed into humans and forced to live out their lives upon the earth.',
+        'They were allowed to return to heaven but were stripped of their former authority there.',
+        'They were destroyed at once and will never be remembered or raised from the dead.',
+        'They did not regain their lofty original position but were reserved in dense darkness.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures says that upon returning to the spirit realm those angels did not regain their lofty original position, for Jude 6 states that the angels who did not keep their original position but forsook their own proper dwelling place he has reserved with eternal bonds under dense darkness for the judgment of the great day. It is in this condition of dense spiritual darkness that they must now confine their operations, as 2 Peter 2:4 shows.',
+      scriptures: ['Jude 6', '2 Peter 2:4']
+    },
+    {
+      id: 'it-demon-power', topic: 'spirit', src: 'it-demon',
+      stem: 'What power do the demons still have today, even though they are restrained from materializing?',
+      options: [
+        'Great power over human minds and lives; they can even possess people and animals.',
+        'No power at all, since they were bound in the days of Noah and can no longer act.',
+        'Power only over the wicked, since the righteous are shielded from every attack.',
+        'Power to change the weather and to bring famines on the nations that disobey God.',
+        'Power to appear in visible bodies whenever they wish to deceive the nations of the earth.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures observes that though the demons are evidently restrained from materializing, they still have great power and influence over the minds and lives of men, even having the ability to enter into and possess humans and animals, as Matthew 12:43-45 and Luke 8:27-33 show. The facts also show that they use inanimate things such as houses, fetishes and charms to mislead people.',
+      scriptures: ['Matthew 12:43-45', 'Luke 8:27-33']
+    },
+    {
+      id: 'it-demon-purpose', topic: 'spirit', src: 'it-demon',
+      stem: 'What is the purpose of all demonic activity?',
+      options: [
+        'To punish the wicked on Jehovah’s behalf before the great day of judgment.',
+        'To turn people against Jehovah and against the pure worship of the true God.',
+        'To test the angels and to show which of them stay loyal to Jehovah’s rule.',
+        'To gather the kings of the earth for the war of the great day of God the Almighty.',
+        'To teach men the arts and sciences that they could not otherwise discover.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures states that the purpose of all such demonic activity is to turn people against Jehovah and the pure worship of God. That is why Jehovah’s law strictly forbade demonism in any form, as Deuteronomy 18:10-12 shows, and why wayward Israel went so far astray as to sacrifice their sons and daughters to the demons, as Psalm 106:37 and Deuteronomy 32:17 record.',
+      scriptures: ['Deuteronomy 18:10-12', 'Psalm 106:37', 'Deuteronomy 32:17']
+    },
+    {
+      id: 'it-demon-israel', topic: 'spirit', src: 'it-demon',
+      stem: 'How far did wayward Israel go astray with the demons?',
+      options: [
+        'They worshipped the golden calves at Dan and Bethel and called them Jehovah.',
+        'They made images of the demons and carried them inside the ark of the covenant.',
+        'They appointed demons as judges over the tribes during the period of the judges.',
+        'They sacrificed their own sons and daughters to the demons, which God forbade.',
+        'They built a temple to the demons beside the temple of Jehovah in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures notes that Jehovah’s law strictly forbade demonism in any form, yet wayward Israel went so far astray as to sacrifice their sons and daughters to the demons, as Psalm 106:37 records. They sacrificed to the demons and not to God, to gods they had not known, as Deuteronomy 32:17 states, and Jeroboam appointed priests for the high places and for the goat-shaped demons, as 2 Chronicles 11:15 shows.',
+      scriptures: ['Psalm 106:37', 'Deuteronomy 32:17', '2 Chronicles 11:15']
+    },
+    {
+      id: 'it-demon-authority', topic: 'spirit', src: 'it-demon',
+      stem: 'What authority did Jesus give to the twelve apostles and to the seventy whom he sent out?',
+      options: [
+        'The gift of healing every sickness among the crowds that followed them in Galilee.',
+        'Power to cast out unclean spirits in his name, which they did with great joy.',
+        'The right to sit on twelve thrones and judge the twelve tribes of Israel.',
+        'Permission to baptize only those who had first become Jewish proselytes.',
+        'Authority to forgive the sins that the nations had committed against Jehovah.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says that Jesus gave this same power to his twelve apostles and to the seventy that he sent out, so that in the name of Jesus they too could cast out the demons, as Matthew 10:8, Mark 3:14, 15 and Luke 9:1 show. When the seventy returned they rejoiced that even the demons were made subject to them by the use of his name, as Luke 10:17 records.',
+      scriptures: ['Matthew 10:8', 'Mark 3:14, 15', 'Luke 10:17']
+    },
+    {
+      id: 'it-demon-james', topic: 'spirit', src: 'it-demon',
+      stem: 'What did James say about the belief of the demons?',
+      options: [
+        'The demons have no belief at all, since they have never seen Jehovah’s glory.',
+        'The demons believe and shudder, so belief alone is not enough to save a person.',
+        'The demons believe and tremble, but their belief will be counted as righteousness.',
+        'The demons believe only in the Son and not in the Father who sent him to the earth.',
+        'The demons believe and are saved, because their knowledge of God is complete.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures points out that Christians must put up a hard fight against these unseen wicked spirits, and James, in arguing that belief alone is not sufficient, says: “You believe there is one God, do you? You are doing quite well. And yet the demons believe and shudder,” as James 2:19 records. The faithful must therefore fight against the wicked spirit forces in the heavenly places, as Ephesians 6:12 urges.',
+      scriptures: ['James 2:19', 'Ephesians 6:12']
+    },
+    {
+      id: 'it-demon-later-periods', topic: 'spirit', src: 'it-demon',
+      stem: 'What did Paul warn would happen in later periods of time?',
+      options: [
+        'Some would fall away from the faith, paying attention to teachings of demons.',
+        'The demons would become flesh and live among the nations as teachers of wisdom.',
+        'The demons would be destroyed before the end of the first century arrived.',
+        'The demons would be allowed to rule the earth for a thousand years of peace.',
+        'All nations would turn to the demons and forget the name of Jehovah entirely.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures notes that demon influence in human affairs is no less manifest today, and Paul warned that in later periods of time some would fall away from the faith, paying attention to misleading inspired utterances and teachings of demons, as 1 Timothy 4:1 states. He also showed that one cannot eat of Jehovah’s table and at the same time feed from the table of demons, as 1 Corinthians 10:21 puts it.',
+      scriptures: ['1 Timothy 4:1', '1 Corinthians 10:21']
+    },
+    {
+      id: 'it-satan-name', topic: 'god', src: 'it-satan',
+      stem: 'What does the name Satan mean, and why was it given?',
+      options: [
+        'Wanderer, given because he was cast out of the heavens down to the earth below.',
+        'Shining one, kept from the time when he served in the presence of Jehovah above.',
+        'Destroyer, given because he destroys the works of Jehovah across the entire earth today.',
+        'A name that was given to him after he was hurled down to the earth by Michael.',
+        'Resister, given because he took a course of opposition and resistance to the true God.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that the creature known as Satan did not always have that name: the descriptive name means Resister and was given to him because of his taking a course of opposition and resistance to God. In the Greek Scriptures the word applies to Satan the Devil in nearly all of its occurrences, as Revelation 12:9 shows when it calls him the original serpent, the one called Devil and Satan.',
+      scriptures: ['Revelation 12:9']
+    },
+    {
+      id: 'it-satan-balaam', topic: 'god', src: 'it-satan',
+      stem: 'Where does the word satan appear first, in its simple form without the definite article?',
+      options: [
+        'At the accuser who appeared before Jehovah in the days of the patriarch Job.',
+        'At the angel that stood in the road to resist Balaam as he set out to curse Israel.',
+        'At the serpent in the garden, when it spoke to Eve about the forbidden fruit.',
+        'At the adversary who stirred up David to number the people of Israel in his pride.',
+        'At the angel who wrestled with Jacob beside the ford of the river Jabbok in the night.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that in many places in the Hebrew Scriptures the word sa·tanʹ appears without the definite article, and in its first appearance it applies to the angel that stood in the road to resist Balaam as he set out with the objective of cursing the Israelites, as Numbers 22:22, 32 records. Elsewhere it refers to individuals as resisters of other men, as at 1 Samuel 29:4 and 2 Samuel 19:21, 22.',
+      scriptures: ['Numbers 22:22, 32', '2 Samuel 19:21, 22']
+    },
+    {
+      id: 'it-satan-origin', topic: 'god', src: 'it-satan',
+      stem: 'Was Satan created wicked, or how did he become what he is?',
+      options: [
+        'He was created perfect and righteous but forsook the truth and became a resister.',
+        'He was an angel who was given the evil nature of the Nephilim after the Flood.',
+        'He was a human king who died and later became the ruler of the wicked spirits.',
+        'He was created together with the angels who kept their original position in heaven.',
+        'He was formed evil from the beginning and appointed to test the loyalty of mankind.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures reasons that God is the only Creator and his activity is perfect, with no injustice or unrighteousness, as Deuteronomy 32:4 states; therefore the one becoming Satan was, when created, a perfect, righteous creature of God. Jesus said of him that he was a manslayer when he began and did not stand fast in the truth, as John 8:44 and 1 John 3:8 show, which means that Satan was once in the truth but forsook it.',
+      scriptures: ['Deuteronomy 32:4', 'John 8:44', '1 John 3:8']
+    },
+    {
+      id: 'it-satan-desire', topic: 'god', src: 'it-satan',
+      stem: 'How does James describe the process by which a perfect creature became a sinner?',
+      options: [
+        'Another spirit person must persuade a creature before it can commit any wrong.',
+        'Jehovah places an evil thought in the mind of a creature to test his loyalty.',
+        'One act of anger against a fellow creature turns an angel into a wicked spirit of darkness.',
+        'Desire draws a person out and entices him, and the desire then gives birth to sin at last.',
+        'Sin enters a person only after another creature tempts him and he agrees to it.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures says that from a righteous, perfect start this spirit person deviated into sin and degradation, and the process is described by James when he writes that each one is tried by being drawn out and enticed by his own desire, that the desire when it has become fertile gives birth to sin, and that sin when accomplished brings forth death, as James 1:14, 15 records.',
+      scriptures: ['James 1:14, 15']
+    },
+    {
+      id: 'it-satan-serpent', topic: 'god', src: 'it-satan',
+      stem: 'Through what did Satan speak when he seduced Eve into disobedience?',
+      options: [
+        'Through an angel that appeared to her in bright light beside the tree of knowledge.',
+        'Through her husband Adam, who repeated words that he had heard from a stranger.',
+        'Through the speech of a serpent, which the Bible later calls the original serpent.',
+        'Through a dream that Eve had while she slept in the middle of the garden of Eden.',
+        'Through a voice from the tree of life that Adam and Eve were allowed to approach.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures makes plain that it was Satan who spoke through the medium of a serpent, seducing Eve into disobedience to God’s command, and that Eve in turn induced Adam to take the same rebellious course, as Genesis 3:1-7 and 2 Corinthians 11:3 relate. As a consequence of Satan’s use of the serpent the Bible gives him the title Serpent, which came to signify deceiver, as Revelation 12:9 shows.',
+      scriptures: ['Genesis 3:1-7', '2 Corinthians 11:3', 'Revelation 12:9']
+    },
+    {
+      id: 'it-satan-titles', topic: 'god', src: 'it-satan',
+      stem: 'Which titles did Satan gain from his course of deception?',
+      options: [
+        'King, Prophet, and “the prince of peace,” because he rules the kingdoms of the earth.',
+        'Teacher, Healer, and “the light of the world,” because he enlightens the nations.',
+        'Serpent, Tempter, and “the father of the lie,” because he lied to the first woman.',
+        'Dragon, Beast, and “the king of the abyss,” because he rules the waters below.',
+        'Judge, Shepherd, and “the faithful witness,” because he tests all of mankind.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures says that because Satan used the serpent, the Bible gives him the title Serpent, which came to signify deceiver; he also became the Tempter, as Matthew 4:3 calls him, and a liar, the father of the lie, as John 8:44 and Revelation 12:9 show. In every case the title describes what he has done, not a name that God gave him at his creation.',
+      scriptures: ['Matthew 4:3', 'John 8:44', 'Revelation 12:9']
+    },
+    {
+      id: 'it-satan-sovereignty', topic: 'god', src: 'it-satan',
+      stem: 'What did Satan actually challenge when he approached Eve?',
+      options: [
+        'The accuracy of the record that Moses later wrote about the creation of the world.',
+        'The authority of the angels that had been appointed to guard the garden of Eden.',
+        'The rightfulness and righteousness of Jehovah’s sovereignty over his creatures.',
+        'The right of the angels to marry the daughters of men and to rule the earth.',
+        'The length of the six creative days and the true age of the earth and its rocks.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that when Satan approached Eve he actually challenged the rightfulness and righteousness of Jehovah’s sovereignty: he intimated that God was unrightfully withholding something from the woman, declared that God was a liar in saying she would die, and made her believe she would be free and independent of God, as Genesis 3:1-7 records. By this means he brought man and woman under his leadership and stood up as a rival god in opposition to Jehovah.',
+      scriptures: ['Genesis 3:1-7']
+    },
+    {
+      id: 'it-satan-job', topic: 'god', src: 'it-satan',
+      stem: 'What charge did Satan make against Job when he appeared before Jehovah?',
+      options: [
+        'That Job had stolen the flocks of his neighbours and deserved to be punished for it.',
+        'That Job had cursed God in his heart after he lost his flocks and his children.',
+        'That Job served God for selfish reasons and would curse God if his blessings went.',
+        'That Job did not know the Law of Moses, since he lived long before it was given.',
+        'That Job had offered sacrifices to the demons in secret and hidden it from his family.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures says that Satan charged God, in effect, with unrighteously giving Job everything along with full protection, and he implied that Job served God primarily for selfish considerations, saying: “Skin in behalf of skin, and everything that a man has he will give in behalf of his soul,” as Job 1:6-12 and Job 2:1-7 record. He claimed that if God touched Job’s bone and flesh, Job would curse him to his very face.',
+      scriptures: ['Job 1:6-12', 'Job 2:1-7']
+    },
+    {
+      id: 'it-satan-job-calamity', topic: 'god', src: 'it-satan',
+      stem: 'What did Jehovah permit Satan to bring upon Job?',
+      options: [
+        'Raids, fire from the heavens, a windstorm, and then a loathsome disease on his body.',
+        'A flood that carried away his house and all of his children in a single night of terror.',
+        'A captivity in Babylon from which he was later brought back to his own land.',
+        'A famine in the land of Uz that lasted seven years and took away his flocks.',
+        'A plague of locusts that covered his fields for a season and then departed.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures relates that Jehovah allowed Satan to bring calamity upon Job: a raid from Sabean marauders, destruction of flocks and shepherds by what Job’s messenger called the very fire of God, a raid by three bands of Chaldeans, and a windstorm that killed all of Job’s children, as Job 1:13-19 records. Finally Satan inflicted a loathsome disease upon Job himself, as Job 2:7, 8 states.',
+      scriptures: ['Job 1:13-19', 'Job 2:7, 8']
+    },
+    {
+      id: 'it-satan-person', topic: 'god', src: 'it-satan',
+      stem: 'Some say that Satan is only a symbol of evil. What does the Bible show about him?',
+      options: [
+        'He is a myth that grew out of the superstitions of the nations around Israel.',
+        'He is a legend that the Jews borrowed from the nations during the exile in ancient Babylon.',
+        'He is a person: the qualities and actions attributed to him belong only to a person.',
+        'He is a force of nature that the ancients personified as an enemy of mankind.',
+        'He is an abstract principle of evil that exists in the heart of every human being.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures observes that throughout the Scriptures the qualities and actions attributed to Satan could be attributed only to a person, not to an abstract principle of evil, and it is clear that the Jews, and Jesus and his disciples, knew that Satan existed as a person. He appeared in heaven in the presence of God, as Job 1:6 and Revelation 12:9 show, and Jesus spoke of him as one who was once in the truth, as John 8:44 states.',
+      scriptures: ['Job 1:6', 'Revelation 12:9', 'John 8:44']
     }
   ];
 
