@@ -3034,6 +3034,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 21', title: 'Jehovah’s Plagues on Christendom',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988021',
       summary: 'Covers the fifth vision: the seventh seal and the half hour of silence, fire hurled to the earth in 1919, and the first four trumpets plagues on Christendom—the burned earth, the burning mountain, the star Wormwood, and the darkened light—closing with the eagle’s three woes.'
+    },
+    're-22': {
+      pub: 're', ref: 'Chapter 22', title: 'The First Woe—Locusts',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988022',
+      summary: 'Explains the fifth trumpet and the first woe: Joel’s locust plague, the first-century fulfillment, the tormenting witness work since 1919, the star with the key of the abyss, the locusts’ battle equipment, and the stinging exposures of the clergy.'
+    },
+    're-23': {
+      pub: 're', ref: 'Chapter 23', title: 'The Second Woe—Armies of Cavalry',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988023',
+      summary: 'Covers the sixth trumpet: the voice from the golden altar, the four angels bound at the Euphrates released in 1919, the cavalry of two myriads of myriads, the great crowd’s reinforcements from 1918 to 1935, and the unrepentant reaction of mankind.'
+    },
+    're-24': {
+      pub: 're', ref: 'Chapter 24', title: 'A Sweet-and-Bitter Message',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988024',
+      summary: 'Examines the sixth vision: the strong angel with the little scroll, the seven thunders, the oath that there will be no delay, the sacred secret brought to a finish, John eating the sweet-and-bitter scroll, and the opened scroll given to the John class in 1919.'
     }
   };
 
@@ -69499,6 +69514,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'During a pause in the series of trumpet blasts, John saw an eagle flying in midheaven say with a loud voice: “Woe, woe, woe to those dwelling on the earth because of the rest of the trumpet blasts of the three angels who are about to blow their trumpets!” (Revelation 8:13). An eagle flies high with exceptionally keen sight (Job 39:29), and one of the four cherubic living creatures was pictured as a flying eagle (Revelation 4:6, 7), so this signifies a farsighted proclaimer of Jehovah’s judgment.',
       scriptures: ['Revelation 8:13', 'Job 39:29', 'Revelation 4:6, 7']
+    },
+    {
+      id: 'bible-re22-joel', topic: 'bible', src: 're-22',
+      stem: 'When was the prophecy of Joel chapter 2 first fulfilled, and how?',
+      options: [
+        'At Pentecost 33 CE, when holy spirit was poured out and Peter quoted Joel as being fulfilled',
+        'In 1919, when the outpouring of spirit at Cedar Point activated a global preaching campaign',
+        'At the installation of Jesus as King in 1914, when the times of the Gentiles were brought to their end',
+        'In 70 CE, when Jehovah brought the Roman armies against Jerusalem to destroy the temple',
+        'In the days of Josiah, when the king read the law and the people renewed their covenant with Jehovah'
+      ],
+      answer: 0,
+      why: 'There was a fulfillment of Joel chapter 2 in the first century: at Pentecost 33 CE holy spirit was poured out, anointing the first Christians and empowering them to speak “the magnificent things of God” in many tongues. The apostle Peter addressed the astonished onlookers, quoting Joel 2:28, 29 and explaining that they were witnessing its fulfillment (Acts 2:1-21). (Joel 2:1-11, 25)',
+      scriptures: ['Joel 2:1-11, 25', 'Acts 2:1-21', 'Joel 2:28, 29']
+    },
+    {
+      id: 'life-re22-firstcentury', topic: 'life', src: 're-22',
+      stem: 'How was there a figurative plague of locusts among the Jews in the first century?',
+      options: [
+        'The Roman legions swarmed over the whole of Judaea like locusts, devouring every green thing before the siege',
+        'A literal insect plague caused discomfort to some and led others to repentance in Samaria',
+        'The Samaritan worshippers at Mount Gerizim harassed the returning Jews rebuilding the temple walls',
+        'The anointed Christians’ relentless preaching tormented unbelieving Jews until Jerusalem fell in 70 CE',
+        'The Sadducees tormented the Pharisees with accusations until the temple was finally destroyed'
+      ],
+      answer: 3,
+      why: 'Through the newly anointed Christians, Jehovah invited those Jews who would listen to repent (Acts 2:38-40; 3:19). To those who refused, the Christians became like a devastating swarm of locusts, starting in Jerusalem and spreading through all Judaea and Samaria, proclaiming Jesus’ resurrection (Acts 1:8; 5:17-21; 17:5, 6). That plaguing continued until the fear-inspiring day in 70 CE, and only those who called on Jehovah’s name were saved (Joel 2:32; Proverbs 18:10). (Acts 17:5, 6)',
+      scriptures: ['Acts 1:8', 'Acts 17:5, 6', 'Joel 2:32']
+    },
+    {
+      id: 'kingdom-re22-1919', topic: 'kingdom', src: 're-22',
+      stem: 'How has Joel’s prophecy had a final fulfillment since 1919?',
+      options: [
+        'The publication of The Watchtower in 1879 began a century of exposing the clergy’s political dealings',
+        'The pouring out of the seven bowls darkened the third of the sun belonging to the kingdom of beasts',
+        'The destruction of the two witnesses by the wild beast fulfilled the martyrdom spoken of by Joel',
+        'The return of the Jewish remnant to Palestine fulfilled the regathering of spiritual Israel in the land',
+        'The Cedar Point convention launched a global preaching campaign that tormented apostate Christendom'
+      ],
+      answer: 4,
+      why: 'At the Bible Students’ convention at Cedar Point, Ohio, September 1-8, 1919, a notable outpouring of Jehovah’s spirit activated his people to organize a global campaign of preaching. They alone, recognizing that Jesus had been enthroned as heavenly King, spared no effort in publishing that good news, and their relentless witnessing became as a tormenting plague to apostate Christendom (Matthew 24:3-8, 14; Acts 1:8).',
+      scriptures: ['Matthew 24:3-8, 14', 'Acts 1:8']
+    },
+    {
+      id: 'jesus-re22-star', topic: 'jesus', src: 're-22',
+      stem: 'Whom does the star that had fallen from heaven to the earth symbolize?',
+      options: [
+        'The great star named Wormwood, which embittered a third of the rivers and fountains of water',
+        'Michael the archangel, who contends with the demon prince of all Persia',
+        'Jesus Christ, Jehovah’s appointed King, who holds the key of the pit of the abyss',
+        'Satan the Devil, who was cast down to the earth with his angels because he was hurled down',
+        'The angel who shuts the abyss and chains the symbolic dragon there for the thousand years'
+      ],
+      answer: 2,
+      why: 'John saw “a star that had fallen from heaven to the earth, and the key of the pit of the abyss was given him” (Revelation 9:1). The holder of this key is later described as hurling Satan into the abyss (Revelation 20:1-3), so he must be a mighty spirit person, and the locusts have “a king, the angel of the abyss” (Revelation 9:11). The star must symbolize Jehovah’s appointed King, Jesus Christ, since anointed Christians acknowledge only the one angelic King (Colossians 1:13; 1 Corinthians 15:25).',
+      scriptures: ['Revelation 9:1', 'Revelation 9:11', 'Colossians 1:13']
+    },
+    {
+      id: 'worship-re22-abyss', topic: 'worship', src: 're-22',
+      stem: 'What is “the abyss,” and who spent a short time in such a condition?',
+      options: [
+        'The lake of fire and sulfur, into which the wild beast and the false prophet were hurled for ever and ever',
+        'The grave where the dead rest unconscious until the resurrection morning dawns for all mankind',
+        'The bottomless pit from which the locusts ascended to sting the men without the seal of God',
+        'A place of inactivity, even death, as Jesus’ brothers experienced at the end of the first world war',
+        'The prison house where the angels who sinned were bound with eternal chains in dense darkness'
+      ],
+      answer: 3,
+      why: 'Scripturally, “the abyss” is a place of inactivity, even of death (compare Romans 10:7; Revelation 17:8; 20:1, 3). The small band of Jesus’ brothers spent a short time in such an “abyss” of relative inactivity at the end of the first world war (1918-19). But when Jehovah poured his spirit upon his repentant servants in 1919, they swarmed forth to meet the challenge of the work that lay ahead. (Revelation 20:1, 3) (Revelation 9:2, 3)',
+      scriptures: ['Revelation 9:2, 3', 'Romans 10:7', 'Revelation 20:1, 3']
+    },
+    {
+      id: 'life-re22-smoke', topic: 'life', src: 're-22',
+      stem: 'What does the smoke like that of a great furnace that darkened the sun and air picture?',
+      options: [
+        'The cloud of incense rising from the golden altar with the prayers of all the holy ones before God',
+        'The darkness that fell over Egypt during the ninth plague sent by Jehovah against Pharaoh',
+        'The smoke of the abyss pouring out the locusts with the authority that scorpions of the earth have',
+        'The fiery destruction of Babylon the Great, whose smoke rose to time indefinite in God’s sight',
+        'A smokelike pall of divine judgment messages spreading over apostate Christendom after 1919'
+      ],
+      answer: 4,
+      why: 'The release of the locusts was accompanied by much smoke, “as the smoke of a great furnace”—how it proved to be in 1919! The situation darkened for Christendom as that locust band exercised divine authority in proclaiming powerful judgment messages. Christendom’s “sun”—her appearance of enlightenment—suffered an eclipse, and “the air” became thick with declarations of judgment, showing that “the ruler of the authority of the air” was Christendom’s god (Ephesians 2:2; John 12:31; 1 John 5:19). (Revelation 9:2, 3)',
+      scriptures: ['Revelation 9:2, 3', 'Ephesians 2:2', '1 John 5:19']
+    },
+    {
+      id: 'life-re22-torment', topic: 'life', src: 're-22',
+      stem: 'Against whom are the locusts told to direct their torment, and for how long?',
+      options: [
+        'Only those lacking God’s seal, for five months—the normal life span of a literal locust',
+        'The great crowd who come out of the great tribulation wearing white robes before the throne',
+        'The vegetation and every green tree of the earth, for forty days as Jonah preached',
+        'The four angels that are bound at the great river Euphrates until the appointed hour arrives',
+        'The kings of the earth who hide themselves in the caves and rock-masses of the mountains'
+      ],
+      answer: 0,
+      why: 'The locusts were told to harm no vegetation or green thing, “but only those men who do not have the seal of God on their foreheads,” those in Christendom who claim to be sealed but whose record belies that claim (Revelation 9:4; Ephesians 1:13, 14). The torment lasts five months—describing the normal life span of a literal locust—and is so severe that men seek death but cannot find it, like the suffering foreseen by Jeremiah (Jeremiah 8:3; compare Matthew 15:14). (Revelation 9:4-6)',
+      scriptures: ['Revelation 9:4-6', 'Ephesians 1:13, 14', 'Jeremiah 8:3']
+    },
+    {
+      id: 'org-re22-battle', topic: 'org', src: 're-22',
+      stem: 'Why did John’s description of the locusts fit the group of revived Christians in 1919?',
+      options: [
+        'They sat on thrones around the circle of the heaven with harps and golden bowls of incense',
+        'They had tails like serpents with heads that did harm to all who refused to worship the image of gold',
+        'They flew as eagles in midheaven crying woe, woe, woe to those dwelling upon the earth below',
+        'They wore literal crowns of gold as kings ruling from the heavenly Mount Zion with the Lamb',
+        'They were ready for battle with a royal appearance, lionlike courage, and unbreakable righteousness'
+      ],
+      answer: 4,
+      why: 'Like horses, the loyal group of revived Christians in 1919 were ready for battle, eager to fight for the truth (Ephesians 6:11-13; 2 Corinthians 10:4). On their heads were what seemed to be crowns as of gold—they had a royal appearance as brothers of the King, though they do not begin ruling while on earth (1 Corinthians 4:8; Revelation 20:4). Their iron breastplates symbolize unbreakable righteousness, their men’s faces the quality of love, and their lion’s teeth courage in taking in and distributing solid spiritual food. (Ephesians 6:14-18) (Revelation 9:7-9)',
+      scriptures: ['Revelation 9:7-9', 'Ephesians 6:11-13', 'Ephesians 6:14-18']
+    },
+    {
+      id: 'org-re22-golden', topic: 'org', src: 're-22',
+      stem: 'What magazine announced at the 1919 convention intensified the sting of the locusts’ witnessing?',
+      options: [
+        'The Informant, which replaced The Golden Age and announced the conventions of the Lord’s day',
+        'The Watch Tower, which began publication in 1879 and carried the food at the proper time',
+        'The Watchtower, which in 1934 directed the Jonadab class to flee to God’s organization',
+        'The Golden Age, which was later renamed Consolation in 1937 and then Awake in 1946',
+        'Awake, brought forth in 1919 as a journal of fact, hope, and conviction'
+      ],
+      answer: 3,
+      why: 'The locust band was overjoyed when the new magazine The Golden Age was announced at their 1919 convention. A biweekly designed to intensify the sting of their witnessing, its issue of September 29, 1920, exposed the clergy’s duplicity in persecuting the Bible Students during 1918-19, and through the 1920s and 1930s it tormented the clergy with articles and cartoons exposing their dabbling in politics (Isaiah 61:2; Psalm 94:20, KJV). It was renamed Consolation in 1937 and Awake in 1946.',
+      scriptures: ['Isaiah 61:2', 'Psalm 94:20']
+    },
+    {
+      id: 'kingdom-re22-london', topic: 'kingdom', src: 're-22',
+      stem: 'What was proclaimed at the London convention of May 25-31, 1926, in response to the fifth trumpet?',
+      options: [
+        'The public talk Why World Powers Are Tottering given at the Royal Albert Hall in Toronto',
+        'The resolution A Testimony to the Rulers of the World, later distributed as 50 million tracts',
+        'The book Deliverance, which proved that the man child government had been born in the year 1914',
+        'The manifesto of eight clergymen declaring that the times of the Gentiles were soon to close',
+        'The talk Freedom for the Peoples, delivered in the usual dynamic style of the president'
+      ],
+      answer: 1,
+      why: 'In obedience to the angels’ trumpet blasts, a particular aspect of Jehovah’s judgments was emphasized at the convention in London, England, May 25-31, 1926, featuring the resolution “A Testimony to the Rulers of the World” and the public talk at the Royal Albert Hall on “Why World Powers Are Tottering—The Remedy.” The locust band later distributed worldwide, as a tract, 50 million copies of that resolution—a torment indeed to the clergy (Revelation 9:11). (Revelation 9:7)',
+      scriptures: ['Revelation 9:11', 'Revelation 9:7']
+    },
+    {
+      id: 'worship-re23-voice', topic: 'worship', src: 're-23',
+      stem: 'What does the one voice out of the horns of the golden altar represent?',
+      options: [
+        'The seven thunders uttering their own voices in complete expressions of Jehovah’s purposes',
+        'The great crowd crying with one loud voice that salvation they owe to God and to the Lamb',
+        'The united prayers of the holy ones, petitioning deliverance for energetic service as messengers',
+        'The angel of the waters, who pours out his bowl upon the rivers and the springs of water in judgment',
+        'The four angels bound at the Euphrates, who are commanded to be untied for their commission'
+      ],
+      answer: 2,
+      why: 'When the sixth angel blew his trumpet, one voice out of the horns of the golden altar said, “Untie the four angels that are bound at the great river Euphrates” (Revelation 9:13, 14). This is the golden incense altar, and twice previously incense from it has been associated with the prayers of the holy ones (Revelation 5:8; 8:3, 4). Therefore this voice represents the united prayers of the holy ones on earth, who petition that they be delivered for further service as Jehovah’s “messengers”—the basic meaning of the Greek word for angels. (Revelation 8:3, 4)',
+      scriptures: ['Revelation 9:13, 14', 'Revelation 5:8', 'Revelation 8:3, 4']
+    },
+    {
+      id: 'kingdom-re23-bound', topic: 'kingdom', src: 're-23',
+      stem: 'How had the four angels been “bound at the great river Euphrates”?',
+      options: [
+        'Restrained at the border of their God-given realm, as spiritual Israelites in 1919 sought guidance',
+        'Held back from the sea until the four winds of the earth were released upon the dry ground',
+        'Chained in the abyss for a thousand years until the appointed thousand-year reign of Christ has begun',
+        'Sealed in the forehead as slaves of God before the harm came upon the earth, sea, or trees',
+        'Gathered to the valley of decision for the battle of the great day of God Almighty at Armageddon'
+      ],
+      answer: 0,
+      why: 'The river Euphrates was the northeastern border of the land Jehovah promised to Abraham (Genesis 15:18; Deuteronomy 11:24). Apparently the angels had been restrained at the border of their God-given land, or earthly realm of activity, held back from entering fully into their prepared service. The Euphrates was also associated with Babylon, where fleshly Israelites spent 70 years captive (Psalm 137:1), and in 1919 the spiritual Israelites were bound in a similar restraint, asking Jehovah for guidance.',
+      scriptures: ['Genesis 15:18', 'Deuteronomy 11:24', 'Psalm 137:1']
+    },
+    {
+      id: 'kingdom-re23-kill', topic: 'kingdom', src: 're-23',
+      stem: 'What is the commission of the four angels “to kill a third of the men,” and how has it been done?',
+      options: [
+        'Putting to death a literal third of mankind by the sword, food shortage, deadly plague, and wild beasts',
+        'Blotting out a third of the names from the book of life of those who do not endure faithfully',
+        'Destroying the third part of the sea creatures and boats that float upon the restless ocean of peoples',
+        'Exposing to completion Christendom’s spiritually dead condition by pronouncements from 1922 onward',
+        'Dashing to pieces the third of the nations that gather against Jerusalem in the final great tribulation'
+      ],
+      answer: 3,
+      why: 'Jehovah is a precise Timekeeper, and these messengers were released exactly on schedule in 1919, prepared for the hour, day, month, and year to kill a third of the men (Revelation 9:15). Their commission goes further than the plagues of the first four trumpets: they “kill,” exposing to a completion Christendom’s spiritually dead condition. Trumpeted pronouncements, made from 1922 onward and continuing to the present time, have accomplished this (Revelation 8:7-12).',
+      scriptures: ['Revelation 9:15', 'Revelation 8:7-12']
+    },
+    {
+      id: 'life-re23-toronto', topic: 'life', src: 're-23',
+      stem: 'How was the sound of the sixth trumpet blast echoed in 1927?',
+      options: [
+        'The London convention distributed 50 million copies of A Testimony to the Rulers of the World',
+        'The Indianapolis convention published the famous resolution Message of Hope in some 50 million copies',
+        'The Columbus convention released the tract Ecclesiastics Indicted for distribution worldwide',
+        'The Toronto convention aired its Sunday program through a chain of 53 radio stations to millions',
+        'The Cedar Point convention adopted the resolution A Challenge to World Leaders for publication'
+      ],
+      answer: 3,
+      why: 'Responding to the sixth trumpet, the sixth of the series of annual international conventions was held in Toronto, Ontario, Canada. The program on Sunday, July 24, 1927, was aired through a chain of 53 radio stations—the most extensive broadcast network up to that time—reaching an audience of possibly many millions. A forceful resolution exposed Christendom as spiritually dead, and J. F. Rutherford delivered the public talk “Freedom for the Peoples.” (Revelation 9:13, 14)',
+      scriptures: ['Revelation 9:13, 14']
+    },
+    {
+      id: 'kingdom-re23-cavalry', topic: 'kingdom', src: 're-23',
+      stem: 'What does the symbolic army of cavalry with lion-headed horses represent?',
+      options: [
+        'The nations that sweep like a flooding tempest over the whole land of Israel in the final great shaking',
+        'The four angels who were bound at the Euphrates and released to kill a third of the men on earth',
+        'The anointed John class, used in theocratic warfare under Jesus Christ as their Leader and Commander',
+        'The demonic horse locusts with scorpion tails, king Abaddon, prince of the pit of the abyss',
+        'The kings of the east who gather their armies to the valley of decision for the great day of God'
+      ],
+      answer: 2,
+      why: 'The cavalry thunders forth under the guiding direction of the four angels. The locusts were like horses; in the cavalry there are horses—both involved in theocratic warfare (Proverbs 21:31). The locusts had teeth like lions; the horses have heads like lions—both tied in with the courageous Lion of the tribe of Judah, Jesus Christ, who is their Leader, Commander, and Exemplar (Revelation 5:5; Proverbs 28:1). The same living group used for the stinging is used for the killing. (Revelation 9:16-18)',
+      scriptures: ['Revelation 9:16-18', 'Proverbs 21:31', 'Revelation 5:5']
+    },
+    {
+      id: 'bible-re23-myriads', topic: 'bible', src: 're-23',
+      stem: 'In what sense are there two myriads of myriads of cavalry, or 200 million?',
+      options: [
+        'It counts every one of the stars of heaven, which Jehovah promised Abraham would be his seed',
+        'A myriad can mean an innumerable multitude, as Moses used the word for Israel’s myriads of thousands',
+        'The number is literal, since the great crowd will eventually number in the hundreds of millions',
+        'It totals the number of the sealed 144,000 multiplied by the twelve tribes of spiritual Israel',
+        'It refers to the thousand times ten thousand angels who stand around the throne of the living God of heaven'
+      ],
+      answer: 1,
+      why: 'A myriad is literally 10,000, so two myriads of myriads would come to 200 million—yet millions of Kingdom proclaimers fall far short of that. But Moses’ words at Numbers 10:36, “Do return, O Jehovah, to the myriads of thousands of Israel,” cannot be literal, since Israel numbered only two to three million. He used the word for “myriad” to indicate a large but unspecified number—an “innumerable multitude” (Genesis 22:17; 1 Chronicles 27:23).',
+      scriptures: ['Numbers 10:36', 'Genesis 22:17', '1 Chronicles 27:23']
+    },
+    {
+      id: 'life-re23-reinforce', topic: 'life', src: 're-23',
+      stem: 'Where did the reinforcements come from that made the John class “myriads” even symbolically?',
+      options: [
+        'The two witnesses who prophesied for 1,260 days in sackcloth before the peoples',
+        'The ten thousand times ten thousand who come out of the great tribulation with palms in hand',
+        'The great crowd of earthly hope, identified progressively from 1918 to the 1935 convention',
+        'The angelic armies of Michael, who battle with the dragon and his demons in the heavens above',
+        'The seven congregations of Asia, who were told to repent or their lampstand would be removed'
+      ],
+      answer: 2,
+      why: 'From 1918 to 1922 the John class held out the prospect that “millions now living will never die”; in 1923 the sheep of Matthew 25 were shown to inherit life on earth; in the early 1930s the upright Jehonadab class was identified with the symbolic sheep (Ezekiel 9:4; 2 Kings 10:15, 16). In 1935 J. F. Rutherford’s talk “The Great Multitude” showed that this group of Revelation 7:9 was the same as the sheep of Matthew 25:33—a dedicated group with earthly hopes—and 840 new Witnesses were baptized.',
+      scriptures: ['Ezekiel 9:4', '2 Kings 10:15, 16', 'Revelation 7:9']
+    },
+    {
+      id: 'life-re23-1963', topic: 'life', src: 're-23',
+      stem: 'What did the 1963 “Everlasting Good News” assembly reveal about the great crowd’s part in the cavalry charge?',
+      options: [
+        'Of 59,047 Witnesses in the field, 36,732 partook of the emblems at the Memorial celebration',
+        'Of 454,977 conventioners at 24 assemblies, well over 95 percent were of the great crowd',
+        'Of the millions attending the Memorial, only 8,524 partook of the emblems that same evening',
+        'Of 20,000 conventioners in Washington, 840 were baptized the next day as Witnesses',
+        'Of 176,456 ministers worldwide, most had come from the lands where the work was under ban'
+      ],
+      answer: 1,
+      why: 'At the world-circling “Everlasting Good News” Assembly of 1963, the great crowd joined the John class in a rousing resolution declaring that the world’s political institutions and modern religious Babylon would be shaken to bits. Adopted enthusiastically at 24 assemblies around the globe by a grand total of 454,977 conventioners, well over 95 percent were of the great crowd. By 2005 the great crowd made up more than 99.8 percent of the workforce in the field, wholeheartedly in accord with the John class (John 17:20, 21). (Revelation 7:9)',
+      scriptures: ['John 17:20, 21', 'Revelation 7:9']
+    },
+    {
+      id: 'org-re23-mouths', topic: 'org', src: 're-23',
+      stem: 'What correspond to the mouths and the serpentlike tails of the symbolic horses?',
+      options: [
+        'The golden bowls of incense that are full of the prayers of all the holy ones before the throne of God',
+        'The seven thunders uttering voices and the angel with one foot on the sea and one on the earth',
+        'The fiery pillars on which the strong angel stands and the little scroll opened in his hand',
+        'Trained ministers preaching authoritatively and billions of publications distributed in 450 languages',
+        'The breastplates of fire-red, hyacinth-blue, and sulphur-yellow worn by the riders of the horses'
+      ],
+      answer: 3,
+      why: '“The authority of the horses is in their mouths and in their tails; for their tails are like serpents and have heads” (Revelation 9:19). Jehovah has ordained his dedicated, baptized ministers through the Theocratic Ministry School, teaching them to speak with “the tongue of the taught ones” (2 Timothy 4:2; Isaiah 50:4; Acts 20:20). Their stinging message corresponds to “tails”—the thousands of millions of Bibles, books, brochures, and magazines distributed over the years (Joel 2:4-6).',
+      scriptures: ['Revelation 9:19', '2 Timothy 4:2', 'Acts 20:20']
+    },
+    {
+      id: 'life-re23-unrepentant', topic: 'life', src: 're-23',
+      stem: 'How did the rest of the men who were not killed by these plagues react?',
+      options: [
+        'They did not repent of demon worship, murders, spiritistic practices, fornication, or thefts',
+        'They beat their swords into plowshares and never learned war any more in all the earth forever',
+        'They washed their robes and made them white in the blood of the Lamb before the throne of God',
+        'They fled to the caves and begged the mountains to fall on them and hide them from the Lamb',
+        'They called on the name of Jehovah and got away safe from the great day of his burning anger'
+      ],
+      answer: 0,
+      why: 'John reports: “The rest of the men who were not killed by these plagues did not repent of the works of their hands, so that they should not worship the demons and the idols of gold and silver and copper and stone and wood…and they did not repent of their murders nor of their spiritistic practices nor of their fornication nor of their thefts” (Revelation 9:20, 21). There will be no world conversion of such unrepentant ones, but everyone who calls on Jehovah’s name will get away safe (Joel 2:32; Psalm 145:20).',
+      scriptures: ['Revelation 9:20, 21', 'Joel 2:32', 'Psalm 145:20']
+    },
+    {
+      id: 'jesus-re24-strong', topic: 'jesus', src: 're-24',
+      stem: 'Who is the strong angel arrayed with a cloud, with a rainbow upon his head?',
+      options: [
+        'Michael the archangel who stands up to aid the people of Daniel in the land of Judah',
+        'One of the four angels holding tight the four winds of the earth at the four corners',
+        'The angel having the key of the abyss, who chains the symbolic dragon down for a thousand years',
+        'The faithful and discreet slave, given authority over all his master’s household in due time',
+        'The glorified Jesus Christ in the role of a special peace messenger, Jehovah’s Prince of Peace'
+      ],
+      answer: 4,
+      why: 'It is evidently the glorified Jesus Christ in another role. He is arrayed with a cloud of invisibility, reminding us of his coming with clouds (Revelation 1:7; compare Matthew 17:2-5). The rainbow upon his head recalls the rainbow like an emerald around Jehovah’s throne (Revelation 4:3; Ezekiel 1:28), which suggested the serenity and peace surrounding God’s throne—so this rainbow identifies him as a special peace messenger, Jehovah’s foretold “Prince of Peace” (Isaiah 9:6, 7). (Revelation 10:1)',
+      scriptures: ['Revelation 10:1', 'Revelation 4:3', 'Isaiah 9:6, 7']
+    },
+    {
+      id: 'jesus-re24-sun', topic: 'jesus', src: 're-24',
+      stem: 'What is denoted by the strong angel’s face being “as the sun” and his feet “as fiery pillars”?',
+      options: [
+        'The sun of righteousness shining with healing, firmly vested with all authority in heaven and earth',
+        'The rainbow of promise, signifying Jehovah’s covenant of peace with all living creatures on earth',
+        'The four cherubic living creatures full of eyes, whose faces stand for godlike qualities of Jehovah',
+        'The morning star rising in the hearts of the faithful as the bright day star from on high',
+        'The seven lamps of fire before the throne that mean the seven spirits of God sent out into the earth'
+      ],
+      answer: 0,
+      why: 'John had earlier noted that Jesus’ countenance was “as the sun when it shines in its power” (Revelation 1:16). Jesus, as “the sun of righteousness,” shines forth with healing in his wings for those who fear Jehovah’s name (Malachi 4:2). His feet, “as fiery pillars,” denote his firm stance as the One to whom Jehovah has given “all authority in heaven and on the earth” (Matthew 28:18; Revelation 1:14, 15). (Revelation 10:1)',
+      scriptures: ['Revelation 10:1', 'Malachi 4:2', 'Matthew 28:18']
+    },
+    {
+      id: 'kingdom-re24-feet', topic: 'kingdom', src: 're-24',
+      stem: 'When was the psalm about putting everything under the feet of Jehovah’s appointed one fulfilled?',
+      options: [
+        'In 33 CE, when Jesus was impaled and later seated at the right hand of God',
+        'In the days of King David, when he subdued the Philistines and the nations round about',
+        'In 1914, when Jesus was installed as King and given full authority over earth and sea',
+        'In 1919, when the faithful slave was appointed over all the master’s possessions on earth',
+        'At the end of the Millennium, when the last enemy, death, is hurled into the lake of fire'
+      ],
+      answer: 2,
+      why: 'His fiery feet are upon the earth and the sea, over which he now exercises full authority, as stated in the prophetic psalm: “You make him dominate over the works of your hands…anything passing through the paths of the seas” (Psalm 8:5-8; Hebrews 2:5-9). This psalm was completely fulfilled in 1914, when Jesus was installed as King of God’s Kingdom and the time of the end began (Psalm 110:1-6; Acts 2:34-36; Daniel 12:4).',
+      scriptures: ['Psalm 8:5-8', 'Psalm 110:1-6', 'Daniel 12:4']
+    },
+    {
+      id: 'bible-re24-thunders', topic: 'bible', src: 're-24',
+      stem: 'What are the “voices of the seven thunders” that spoke when the angel roared?',
+      options: [
+        'The seven eyes of the Lamb that mean the seven spirits of God sent forth into all the earth',
+        'Jehovah’s own expression of his purposes, with seven suggesting the completeness of what was heard',
+        'The seven angels who stand before God, each one of them receiving a trumpet to blow in turn upon the earth',
+        'The seven bowls of anger that are poured out upon the earth in Jehovah’s great day of wrath',
+        'The seven congregations of Asia, to whom letters of counsel were sent by the glorified one'
+      ],
+      answer: 1,
+      why: 'John had previously heard thunders proceeding from the very throne of Jehovah (Revelation 4:5). In David’s day literal thunder was at times spoken of as “the voice of Jehovah” (Psalm 29:3), and when Jehovah audibly proclaimed his purpose to glorify his name in Jesus’ day, to many it sounded like thunder (John 12:28, 29). It is therefore reasonable to conclude that the “voices of the seven thunders” are Jehovah’s own expression of his purposes, with “seven” suggesting completeness. (Revelation 10:3)',
+      scriptures: ['Revelation 10:3', 'Revelation 4:5', 'John 12:28, 29']
+    },
+    {
+      id: 'bible-re24-seal', topic: 'bible', src: 're-24',
+      stem: 'What command does the voice out of heaven give concerning the things the seven thunders spoke?',
+      options: [
+        'Seal up the things the seven thunders spoke, and do not write them down',
+        'Prophesy again with regard to peoples and nations and tongues and to many kings',
+        'Write what you see in this book and send it to the seven congregations',
+        'Measure the temple and the altar and those who worship there, but not the courtyard outside',
+        'Take the opened scroll and eat it up, for it will be sweet as honey in your mouth'
+      ],
+      answer: 0,
+      why: 'When the seven thunders spoke, John was at the point of writing, but he heard a voice out of heaven say: “Seal up the things the seven thunders spoke, and do not write them down” (Revelation 10:4). John must have been anxious to record those thunderous messages, just as the John class today has waited eagerly for Jehovah to disclose his divine purposes. Such revelations come only at Jehovah’s appointed time (Luke 12:42; compare Daniel 12:8, 9).',
+      scriptures: ['Revelation 10:4', 'Luke 12:42', 'Daniel 12:8, 9']
+    },
+    {
+      id: 'bible-re24-oath', topic: 'bible', src: 're-24',
+      stem: 'By whom does the strong angel swear, and to what pronouncement?',
+      options: [
+        'By the angel of the waters, that Babylon the Great must pay back to her all she owes for their spilled blood',
+        'By Jehovah the Creator—there will be no further delay in bringing the sacred secret to a finish',
+        'By the four angels bound at the Euphrates, that they will be untied on the appointed day',
+        'By the Lamb that was slaughtered, that the seven seals will be opened before the end comes',
+        'By himself, the one who lives forever and ever, that time itself will end for all creation'
+      ],
+      answer: 1,
+      why: 'The strong angel raised his right hand to heaven and swore by the One who lives forever and ever, who created the heaven and the earth and the sea and the things in them: “There will be no delay any longer” (Revelation 10:5, 6). The glorified Jesus swears not by himself but by the highest Authority of all, Jehovah, the immortal Creator (Isaiah 45:12, 18). The Greek word for “delay” here means a period of time—there will be no further period of delay by Jehovah (Hebrews 10:37; Habakkuk 2:3, 4).',
+      scriptures: ['Revelation 10:5, 6', 'Isaiah 45:12, 18', 'Hebrews 10:37']
+    },
+    {
+      id: 'kingdom-re24-secret', topic: 'kingdom', src: 're-24',
+      stem: 'What is the sacred secret of God that is brought to a finish in the days of the seventh angel?',
+      options: [
+        'The woman clothed with the sun, who flees into the wilderness from the dragon',
+        'The mystery of the seven stars and the seven lampstands that John was told to write down',
+        'The Kingdom arrangement centered on the seed, which must be preached in all the earth',
+        'The number of the wild beast, the one who has understanding, count the number of the beast itself',
+        'The four winds of the earth that are held back until the slaves of God are sealed in the forehead'
+      ],
+      answer: 2,
+      why: 'The sacred secret involves the seed first promised in Eden, which proved primarily to be Jesus Christ (Genesis 3:15; 1 Timothy 3:16). It also has to do with the identity of the woman out of whom the Seed comes (Isaiah 54:1; Galatians 4:26-28), the secondary members of the seed class, and the Kingdom in which the Seed reigns (Colossians 1:26, 27; Revelation 1:5, 6). The good news about this unique heavenly Kingdom must be preached in all the earth during the time of the end (Matthew 24:14).',
+      scriptures: ['Genesis 3:15', 'Colossians 1:26, 27', 'Matthew 24:14']
+    },
+    {
+      id: 'life-re24-eat', topic: 'life', src: 're-24',
+      stem: 'Why did the little scroll taste sweet as honey to John, but prove bitter in his belly?',
+      options: [
+        'Sweet since Jerusalem would be rebuilt, but bitter because the desolating enemy would surround it',
+        'Sweet as honey from a divine source, but bitter because it foretells judgments against rebellious humans',
+        'Sweet as the words of the faithful slave, but bitter because the clergy would reject his message',
+        'Sweet because it contained the promises of everlasting life, but bitter over the loss of his brother James',
+        'Sweet like the fine flour of the new grain offering, but bitter like the wormwood of the star'
+      ],
+      answer: 1,
+      why: 'John’s experience was similar to Ezekiel’s, commanded to eat a scroll that tasted sweet but made him responsible to foretell bitter things for the rebellious house of Israel (Ezekiel 2:8-3:15). To feed upon the opened scroll was sweet for John because it was from a divine source (Psalm 119:103; Jeremiah 15:15, 16), but bitter to digest because, as with Ezekiel, it foretold unsavory things for rebellious humans (Psalm 145:20).',
+      scriptures: ['Ezekiel 2:8-3:15', 'Psalm 119:103', 'Jeremiah 15:15, 16']
+    },
+    {
+      id: 'kingdom-re24-1919', topic: 'kingdom', src: 're-24',
+      stem: 'When were the John class given the opened little scroll, and what did that mean for them?',
+      options: [
+        'In 1914 they were given the key of David, opening a door that no one is able to shut in that day',
+        'At Pentecost 33 they were anointed with holy spirit to speak the magnificent things of God',
+        'In 1927 they released the book Deliverance with the sign of the presence of the Son of man',
+        'In 1935 they were shown the identity of the great crowd gathered from every nation and tribe',
+        'In 1919 they received an open message to preach to mankind, like Ezekiel and John before them'
+      ],
+      answer: 4,
+      why: 'Like John, the John class were used by Jehovah even before the voices of the seven thunders were fully published. They had preached diligently for 40 years before 1914 and struggled to stay active during the first world war, proving to be the faithful slave found giving the domestics food at the proper time (Matthew 24:45-47). Thus, in 1919 they were the ones given the opened little scroll—an open message to preach to mankind, with a message for unfaithful Christendom and for “peoples and nations and tongues and many kings.” (Revelation 10:8-11)',
+      scriptures: ['Matthew 24:45-47', 'Revelation 10:8-11']
+    },
+    {
+      id: 'worship-re24-today', topic: 'worship', src: 're-24',
+      stem: 'How has the message of the little scroll become sweet also to the great crowd?',
+      options: [
+        'They wash their robes white in the blood of the Lamb and render sacred service in his temple',
+        'They are led by the Lamb to fountains of waters of life, and God wipes out every tear from their eyes',
+        'They receive the white robes of righteousness and rest a little while longer until the number fills',
+        'They stand before the throne with palms, crying out salvation belongs to the Lamb',
+        'They sigh over Christendom’s detestable things and proclaim it with gracious, sweet words'
+      ],
+      answer: 4,
+      why: 'In time the message of this scroll also became sweet to the “great crowd out of all nations and tribes and peoples and tongues” who were found sighing on account of the detestable things done in Christendom (Revelation 7:9; Ezekiel 9:4). These too vigorously proclaim the good news, using sweet, gracious words to describe Jehovah’s marvelous provision for sheeplike Christians (Psalm 37:11, 29; Colossians 4:6). But to opponents this is bad news, for the system in which they trust must go (Philippians 1:27, 28; 2 Corinthians 2:15, 16).',
+      scriptures: ['Revelation 7:9', 'Ezekiel 9:4', 'Colossians 4:6']
     }
   ];
 
