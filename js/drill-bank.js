@@ -48342,6 +48342,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Insight on the Scriptures reviews the account and shows that Genesis 6:1-3 tells of the sons of the true God taking wives and of Jehovah’s statement that he was going to end his patience with men after 120 years, as Genesis 6:3 records. Verse 4 then speaks of the Nephilim proving to be in the earth in those days, evidently the days when Jehovah made the statement, and it shows that this situation continued after that.',
       scriptures: ['Genesis 6:1-3', 'Genesis 6:3']
+    },
+    {
+      id: 'it-res-word', topic: 'life', src: 'it-resurrection',
+      stem: 'What does the Greek word for resurrection literally mean?',
+      options: [
+        'Rising again, or being born anew, and it is used of baptism in water by disciples.',
+        'Living on, or surviving death, and it is used of the human soul that never dies.',
+        'Awakening, or waking from sleep, and it is used only of the prophets of God.',
+        'Raising up, or standing up, and it is used of the dead being raised up to life.',
+        'Returning, or coming back, and it is used of the exiles coming home to their land.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that the Greek word a·naʹsta·sis literally means “raising up; standing up,” and that it is used frequently in the Christian Greek Scriptures with reference to the resurrection of the dead. The Hebrew Scriptures at Hosea 13:14, quoted by the apostle Paul at 1 Corinthians 15:54, 55, speak of the abolition of death and the rendering powerless of Sheol.',
+      scriptures: ['Hosea 13:14', '1 Corinthians 15:54, 55']
+    },
+    {
+      id: 'it-res-sheol', topic: 'life', src: 'it-resurrection',
+      stem: 'What do Sheol and Hades refer to in the Scriptures?',
+      options: [
+        'A dark underworld where the dead continue to think and to speak to one another.',
+        'The tomb of a single family, in which its dead are laid side by side in the rock.',
+        'The common grave of mankind, or gravedom, and not an individual grave at all.',
+        'A place of fiery torment where the wicked are punished without end for sin.',
+        'A heavenly resting place where the souls of the righteous wait for judgment.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures shows that the usage of Sheol in the Scriptures, along with the usage of its Greek equivalent Hades in the Christian Greek Scriptures, shows that it refers, not to an individual grave, but to the common grave of mankind, gravedom, as Ezekiel 32:21-32 and Revelation 20:13 indicate. The dead are spoken of as going there, as Genesis 37:35 and Ecclesiastes 9:10 show.',
+      scriptures: ['Ezekiel 32:21-32', 'Revelation 20:13', 'Genesis 37:35']
+    },
+    {
+      id: 'it-res-through-jesus', topic: 'life', src: 'it-resurrection',
+      stem: 'Why is Jesus Christ central to the hope of the resurrection?',
+      options: [
+        'He shed light on life and incorruption, and he is the only way to the Father.',
+        'He promised his disciples that they would never die but be changed at once.',
+        'He was the first man to teach that the soul survives the death of the body.',
+        'He explained that the resurrection had already been fulfilled in the prophets.',
+        'He was the only person in the Hebrew Scriptures to raise the dead at all.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures observes that the teaching of resurrection appears in the Hebrew Scriptures, yet it remained for Jesus Christ to shed light upon life and incorruption through the good news, as 2 Timothy 1:10 states. Jesus said: “I am the way and the truth and the life. No one comes to the Father except through me,” as John 14:6 records, and he himself performed resurrections while on earth, as Luke 7:11-15 and John 11:38-44 show.',
+      scriptures: ['2 Timothy 1:10', 'John 14:6', 'Luke 7:11-15', 'John 11:38-44']
+    },
+    {
+      id: 'it-res-firstfruits', topic: 'life', src: 'it-resurrection',
+      stem: 'What did Paul argue about the resurrection of Christ and our own hope?',
+      options: [
+        'Christ was raised up as a spirit, and therefore the dead will never be raised.',
+        'Christ was raised up in a spiritual sense, and the dead remain asleep for ever.',
+        'If Christ has been raised up, then every person will be raised at the same moment.',
+        'If Christ has not been raised up, our faith is useless; but he is firstfruits.',
+        'Christ was raised up only in the memory of his disciples and not in reality.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures says the apostle affirms that the resurrection is a sure hope, arguing that if Christ has not been raised up our preaching is certainly in vain and our faith is in vain, and we are yet in our sins, as 1 Corinthians 15:12-21 sets out. However, now Christ has been raised up from the dead, the firstfruits of those who have fallen asleep in death, for since death is through a man, resurrection of the dead is also through a man.',
+      scriptures: ['1 Corinthians 15:12-21']
+    },
+    {
+      id: 'it-res-raised-by-jesus', topic: 'life', src: 'it-resurrection',
+      stem: 'Which resurrections did Jesus perform while he was on earth?',
+      options: [
+        'The daughter of Pharaoh and the servant of the high priest at Jerusalem.',
+        'The widow’s son at Nain, the daughter of Jairus and his dear friend Lazarus.',
+        'The son of the widow of Nain and the kings of Judah in the days of Isaiah.',
+        'The son of the widow of Zarephath and the son of the Shunammite woman.',
+        'The son of the widow of Zarephath and the daughter of the ruler of the synagogue.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that Christ himself when on earth performed resurrections, as Luke 7:11-15 records the raising of the widow’s son at Nain, Luke 8:49-56 the raising of the daughter of Jairus, and John 11:38-44 the calling of Lazarus out of the tomb. Only through Jesus Christ can resurrection, with everlasting life thereafter, be possible, as John 5:26 shows.',
+      scriptures: ['Luke 7:11-15', 'Luke 8:49-56', 'John 11:38-44', 'John 5:26']
+    },
+    {
+      id: 'it-res-sadducees', topic: 'life', src: 'it-resurrection',
+      stem: 'How did Jesus prove the resurrection to the Sadducees from the writings of Moses?',
+      options: [
+        'The Law commanded Israel to give offerings for the dead on the Day of Atonement.',
+        'Moses wrote that the souls of the patriarchs had gone up to be with God.',
+        'Moses saw the dead alive in a vision at the burning bush in the wilderness.',
+        'The Law said that the dead must be remembered at the Feast of Ingathering.',
+        'Jehovah called himself the God of Abraham, Isaac and Jacob, who were dead.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that Jesus pointed out to the Sadducees that the writings of Moses prove there is a resurrection: when Jehovah said he was the God of Abraham and the God of Isaac and the God of Jacob, who were actually dead, he counted those men as alive because of the resurrection he purposed to give them, as Matthew 22:23, 31-33 shows. God makes the dead alive and calls the things that are not as though they were, as Romans 4:17 states.',
+      scriptures: ['Matthew 22:23, 31-33', 'Romans 4:17']
+    },
+    {
+      id: 'it-res-ability', topic: 'life', src: 'it-resurrection',
+      stem: 'Why is it no problem for Jehovah to resurrect a person?',
+      options: [
+        'He created man in his image and can repattern the same personality in a new body.',
+        'He has recorded every human life in his book and can read it aloud at the judgment.',
+        'He has kept the souls of the dead safe and can simply return them to their bodies.',
+        'He has promised to bring the dead back to life only if they were faithful.',
+        'He has already raised the faithful ones and will only raise the wicked at the end.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures reasons that for the One with the ability and power to create man in his own image it would pose no insurmountable problem to resurrect an individual, and that the Creator can resurrect a person by repatterning the same personality in a newly formed body. Concerning the revitalizing of Sarah, the angel said: “Is anything too extraordinary for Jehovah?” as Genesis 18:14 and Jeremiah 32:17, 27 show.',
+      scriptures: ['Genesis 18:14', 'Jeremiah 32:17, 27']
+    },
+    {
+      id: 'it-res-need', topic: 'life', src: 'it-resurrection',
+      stem: 'Why did the need for a resurrection arise in the first place?',
+      options: [
+        'Jehovah created the first pair with bodies that were bound to wear out in time.',
+        'Satan was given the power of death and used it to claim the offspring of Adam.',
+        'Death came through Adam’s transgression, for God purposed living humans, not dead.',
+        'The first human pair were created mortal and were meant to die after a long life.',
+        'Jehovah had set a life span of a thousand years for man and then took back his spirit.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures explains that in the beginning a resurrection was not necessary, because death was not the natural, purposed thing for humans; God’s work was perfect, as Deuteronomy 32:4 states, and he blessed the first pair and told them to fill the earth, as Genesis 1:28 records. Death was introduced by the transgression of Adam, as Romans 5:12 shows, for God had told him that disobedience is what would cause death, as Genesis 2:17 and Genesis 3:17-19 record.',
+      scriptures: ['Deuteronomy 32:4', 'Genesis 1:28', 'Romans 5:12', 'Genesis 2:17']
+    },
+    {
+      id: 'it-res-purpose', topic: 'life', src: 'it-resurrection',
+      stem: 'What does the resurrection prove about Jehovah and about his servants?',
+      options: [
+        'That he has already settled the issue of sovereignty and needs no more proof.',
+        'That he rewards his servants with riches and long life here upon the earth.',
+        'That he can let Satan go to the limit and still keep his faithful ones secure.',
+        'That he protects his people from every sickness and from every enemy attack.',
+        'That he can forgive the sins of the wicked without any need of a resurrection at all.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures says that having resurrection power, Jehovah can go to the extent of showing that his servants will be faithful to him to the very death, and he can answer Satan’s accusation that asserted that skin in behalf of skin, and everything that a man has he will give in behalf of his soul, as Job 2:4 states. The fact that his servants are willing to give up life itself proves that their service is out of love, as Revelation 12:11 shows.',
+      scriptures: ['Job 2:4', 'Revelation 12:11']
+    },
+    {
+      id: 'it-res-happiness', topic: 'life', src: 'it-resurrection',
+      stem: 'Why is the resurrection essential to human happiness?',
+      options: [
+        'It makes it possible for the faithful to escape death altogether from now on.',
+        'It removes the need for Christians to endure trials, since all will be rewarded now.',
+        'It makes everyone who has ever lived equal in reward, whether good or bad.',
+        'It undoes all the harm, suffering and oppression that sin and Satan have brought.',
+        'It guarantees that every person who has ever lived will be approved by God.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures describes the resurrection of the dead as an undeserved kindness on God’s part that is essential to mankind’s happiness and to the undoing of all the harm, suffering and oppression that have come upon the human race. We cannot be completely happy if we do not believe in a resurrection, and Paul expressed the feeling when he wrote that if in this life only we have hoped in Christ, we are of all men most to be pitied, as 1 Corinthians 15:19 states.',
+      scriptures: ['1 Corinthians 15:19']
+    },
+    {
+      id: 'it-res-first-hope', topic: 'life', src: 'it-resurrection',
+      stem: 'Where was the hope of the resurrection first given to mankind?',
+      options: [
+        'In the first prophecy, when Jehovah said the serpent’s head would be bruised.',
+        'In the promise to Noah that the earth would never again be destroyed by water.',
+        'In the law that Moses gave to Israel after the exodus from the land of Egypt.',
+        'In the blessing that Jacob gave to his sons before he died in the land of Egypt.',
+        'In the covenant that Jehovah made with Abraham and with his offspring Isaac.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures shows that after Adam had sinned, God addressed the serpent and said that he would put enmity between the serpent and the woman and between their seeds, as Genesis 3:15 records. Since Satan, the original serpent, is also called a manslayer from the beginning, as John 8:44 and Revelation 12:9 show, the fulfillment of that prophecy would require the undoing of the death introduced by Adam, as 1 John 3:8 and 1 Corinthians 15:26 indicate.',
+      scriptures: ['Genesis 3:15', 'John 8:44', '1 John 3:8']
+    },
+    {
+      id: 'it-par-word', topic: 'life', src: 'it-paradise',
+      stem: 'A Bible student asks what the word “paradise” means. What is the answer?',
+      options: [
+        'A palace in the heavens where God lives with the angels who serve before him.',
+        'A beautiful park or parklike garden, a word used three times in the Greek text.',
+        'An underground resting place where the souls of the righteous wait for the judgment.',
+        'A mountain in the east where the first human pair were placed by their Creator.',
+        'A resting place beneath the altar where the souls of the martyrs wait.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures explains that paradise means a beautiful park, or a parklike garden, and that the Greek word pa·raʹdei·sos occurs three times in the Christian Greek Scriptures, at Luke 23:43, 2 Corinthians 12:4 and Revelation 2:7. Greek writers as far back as Xenophon used the word, and Pollux attributed it to a Persian origin, but all of the terms convey the basic idea of a beautiful park.',
+      scriptures: ['Luke 23:43', '2 Corinthians 12:4', 'Revelation 2:7']
+    },
+    {
+      id: 'it-par-eden', topic: 'life', src: 'it-paradise',
+      stem: 'Which was the first paradise, and who made it?',
+      options: [
+        'The land of Havilah, which was rich in gold and in sweet-smelling spices.',
+        'The land of Canaan, which Jehovah gave to the descendants of Abraham as a gift.',
+        'The temple garden in Jerusalem, which Solomon built for the worship of Jehovah.',
+        'The islands of the sea, which the nations believed to be the home of the blessed.',
+        'The garden of Eden, made by Jehovah God himself and planted with every tree.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures states that the first such park was that made by man’s Creator, Jehovah God, in Eden, as Genesis 2:8, 9, 15 records. It is called a gan, or garden, in Hebrew but was obviously parklike in size and nature, and the Greek Septuagint appropriately uses the term pa·raʹdei·sos with reference to that garden.',
+      scriptures: ['Genesis 2:8, 9, 15']
+    },
+    {
+      id: 'it-par-lost', topic: 'life', src: 'it-paradise',
+      stem: 'How did the first human pair come to lose the garden of Eden?',
+      options: [
+        'Because Jehovah gave the garden to the angels, who drove out the human family.',
+        'Because Adam and Eve chose to leave it and to make their home in the open fields.',
+        'Because of sin, Adam lost the right to live there, and angelic guards kept the way in.',
+        'Because the earth was cursed, and the garden withered away in a single season.',
+        'Because the garden was destroyed by the Flood, and its trees were carried away by water.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures says that because of sin Adam lost his right to live in that paradise and his opportunity to gain the right to everlasting life. The garden of Eden may have been enclosed in some way, since it was necessary to place angelic guards only at the east side to prevent human entrance, as Genesis 3:22-24 records.',
+      scriptures: ['Genesis 3:22-24']
+    },
+    {
+      id: 'it-par-evildoer', topic: 'life', src: 'it-paradise',
+      stem: 'What did Jesus mean when he said to the evildoer, “You will be with me in Paradise”?',
+      options: [
+        'That the man would be raised to life in a restored earthly Paradise, not that day.',
+        'That the man would join Jesus in the heavenly Kingdom before the sun set.',
+        'That the man would be taken to a part of Sheol set aside for those approved by God.',
+        'That the man would be with him in the heavenly Kingdom from that very afternoon.',
+        'That the man would live on as an invisible spirit and serve among the angels.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures explains that Jesus’ use of the word “today” was not to give the time of the evildoer’s being in Paradise but to call attention to the time in which the promise was being made, at Luke 23:39-43. Jesus himself was dead and in the tomb until the third day and was then resurrected as the firstfruits, as Acts 10:40 and 1 Corinthians 15:20 show, and he ascended to heaven forty days later, as John 20:17 records.',
+      scriptures: ['Luke 23:39-43', 'Acts 10:40', '1 Corinthians 15:20', 'John 20:17']
+    },
+    {
+      id: 'it-par-not-kingdom', topic: 'life', src: 'it-paradise',
+      stem: 'Why is the Paradise Jesus promised not the same as the heavenly Kingdom?',
+      options: [
+        'The evildoer died before Jesus, so he could not enter the Kingdom with him.',
+        'The evildoer was a Gentile, and the heavenly Kingdom is reserved for the Jews.',
+        'The Kingdom had not yet been established, and it will be on the earth forever.',
+        'The evildoer had not been born again and was not one of the conquering ones.',
+        'The evildoer was a Jew, and only Gentiles are invited into the heavenly Kingdom.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures reasons that the Paradise of which Jesus spoke is clearly not synonymous with the heavenly Kingdom, for the evildoer had not been born again of water and spirit, which Jesus showed was a prerequisite, as John 3:3-6 states, nor was he one of the conquerors who would sit with Christ on his heavenly throne, as Revelation 3:11, 12 and Revelation 20:4-6 show.',
+      scriptures: ['John 3:3-6', 'Revelation 3:11, 12', 'Revelation 20:4-6']
+    },
+    {
+      id: 'it-par-earthly', topic: 'life', src: 'it-paradise',
+      stem: 'What hope did Jesus’ promise hold out for that wrongdoer?',
+      options: [
+        'A share in the first resurrection, because he died alongside the Son of God.',
+        'A place among the twelve apostles, since one of them had betrayed the Master.',
+        'An immediate entrance into heaven as a reward for defending Jesus before the crowd there.',
+        'A place among the great crowd that will serve in the temple day and night.',
+        'A resurrection of an unrighteous man to an opportunity of life in a restored Paradise.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures observes that the paradise truly familiar to the Jewish malefactor was the earthly Paradise described in Genesis, so Jesus’ promise would reasonably point to a restoration of such earthly paradisaic conditions. His promise would therefore give assured hope of a resurrection of such an unrighteous one to an opportunity of life in that restored Paradise, as Acts 24:15 and Revelation 21:1-5 indicate, in answer to the prayer of Matthew 6:10.',
+      scriptures: ['Acts 24:15', 'Revelation 21:1-5', 'Matthew 6:10']
+    },
+    {
+      id: 'it-par-spiritual', topic: 'life', src: 'it-paradise',
+      stem: 'What did the restoration prophecies mean when they spoke of the land becoming like Eden?',
+      options: [
+        'That the nations would bring trees from every land to plant in Jerusalem.',
+        'That the exiles would rebuild the garden of Eden in the same place as before.',
+        'That the restored people would flourish spiritually as a well-watered garden.',
+        'That the whole earth would become a park and no one would need to work.',
+        'That the exiles would plant vineyards again and rebuild the walls of the city.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures shows that the restoration prophecies said people would say that the land laid desolate had become like the garden of Eden, as Ezekiel 36:6-11, 29-35 and Isaiah 51:3 record. These prophecies also show that paradise conditions related to the people themselves, who by faithfulness could sprout and flourish as trees of righteousness, enjoying prosperity like a well-watered garden, as Isaiah 58:11 and Jeremiah 31:12 state.',
+      scriptures: ['Ezekiel 36:6-11, 29-35', 'Isaiah 51:3', 'Isaiah 58:11', 'Jeremiah 31:12']
+    },
+    {
+      id: 'it-par-physical', topic: 'life', src: 'it-paradise',
+      stem: 'Why must the restoration prophecies also have a literal fulfillment?',
+      options: [
+        'Features such as the healing of the blind and the lame were never fulfilled before then.',
+        'Because the Jews of the restoration expected a king to rule from Jerusalem.',
+        'Because the prophets wrote about the days of the Maccabees and their great victories over Syria.',
+        'Because the spiritual paradise of today has already exhausted the prophecies.',
+        'Because the prophets always spoke in figures and never described real events.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures points out that features in Isaiah 35:1-7, such as the healing of the blind and the lame, did not have a literal fulfillment following the restoration from Babylon, nor are they fulfilled in the Christian spiritual paradise. It would be inconsistent for God to inspire such prophecies as Isaiah 11:6-9, Ezekiel 34:25 and Hosea 2:18 with the intention that they have only a figurative meaning.',
+      scriptures: ['Isaiah 35:1-7', 'Isaiah 11:6-9', 'Ezekiel 34:25', 'Hosea 2:18']
+    },
+    {
+      id: 'it-par-god', topic: 'life', src: 'it-paradise',
+      stem: 'What is “the paradise of God” mentioned in Revelation?',
+      options: [
+        'A symbolic name for the new Jerusalem, which comes down out of heaven to earth.',
+        'A heavenly paradise, since the promises there relate to a heavenly inheritance.',
+        'The garden of Eden, which will be restored on the earth during the Millennium.',
+        'The earthly congregation, which is called a paradise in the letters of Paul.',
+        'A symbolic name for the congregation, which is compared to a garden in the Song.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that Revelation 2:7 mentions a tree of life in the paradise of God and that eating from it would be the privilege of the one that conquers. Since other promises given to such conquering ones clearly relate to their gaining a heavenly inheritance, as Revelation 2:26-28 and Revelation 3:21 show, it seems evident that the paradise of God in this case is a heavenly one, where they receive immortality, as 1 Corinthians 15:50-54 states.',
+      scriptures: ['Revelation 2:7', 'Revelation 2:26-28', 'Revelation 3:21', '1 Corinthians 15:50-54']
+    },
+    {
+      id: 'it-lake-symbol', topic: 'life', src: 'it-lake',
+      stem: 'What does the lake of fire in the book of Revelation represent?',
+      options: [
+        'The destruction of the city of Rome by fire at the end of the present system.',
+        'A literal lake of burning sulphur somewhere in the unseen world of the dead.',
+        'A place of cleansing where sinners are purified before they are restored.',
+        'The final plague that will strike the nations that fight against Jerusalem.',
+        'The second death, which the Bible itself gives as the meaning of the symbol.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures states that the expression lake of fire occurs only in the book of Revelation and is clearly symbolic, and that the Bible gives its own explanation and definition of the symbol by stating, “This means the second death, the lake of fire,” as Revelation 20:14 and Revelation 21:8 record.',
+      scriptures: ['Revelation 20:14', 'Revelation 21:8']
+    },
+    {
+      id: 'it-lake-death', topic: 'life', src: 'it-lake',
+      stem: 'Why can the lake of fire not be a literal place of burning?',
+      options: [
+        'Because death itself is said to be hurled into it, and death cannot be burned.',
+        'Because the book of Revelation says the lake was seen by John in a vision only.',
+        'Because the fire of the lake is said to go out before the thousand years begin.',
+        'Because the lake is described as being empty until the final judgment day arrives.',
+        'Because the lake is described as being filled with the bodies of the wicked.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures says that the symbolic quality of the lake of fire is evident from the context, for death is said to be hurled into this lake of fire, as Revelation 19:20 and Revelation 20:14 show, and death obviously cannot be literally burned. Moreover, the Devil, an invisible spirit creature, is thrown into the lake, and being spirit he cannot be hurt by literal fire, as Revelation 20:10 states.',
+      scriptures: ['Revelation 19:20', 'Revelation 20:14', 'Revelation 20:10']
+    },
+    {
+      id: 'it-lake-hades', topic: 'life', src: 'it-lake',
+      stem: 'How do we know that the lake of fire is not the grave that mankind inherited from Adam?',
+      options: [
+        'Because the lake receives only the souls of the wicked and never their bodies.',
+        'Because death and Hades themselves are cast into it, so it must be a different death.',
+        'Because Adam was never buried, and therefore his grave is not a part of Hades.',
+        'Because the lake is said to receive only the Devil and not any of the human dead at all.',
+        'Because the lake was prepared before Adam sinned and existed before the garden.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures reasons that since the lake of fire represents the second death and since Revelation 20:14 says that both death and Hades are to be cast into it, the lake cannot represent the death man has inherited from Adam, as Romans 5:12 describes, nor does it refer to Hades. It must therefore be symbolic of another kind of death, one that is without reversal, for the record nowhere speaks of the lake as giving up those in it, as Revelation 20:13 notes of death and Hades.',
+      scriptures: ['Revelation 20:14', 'Romans 5:12', 'Revelation 20:13']
+    },
+    {
+      id: 'it-lake-book', topic: 'life', src: 'it-lake',
+      stem: 'Who are hurled into the lake of fire?',
+      options: [
+        'The kings of the earth who fought against Jerusalem in the final great war.',
+        'All who have died since Adam, whether they were righteous or unrepentant men.',
+        'All who have ever died, since every person inherits the sin of the first man.',
+        'Those not found written in the book of life, the unrepentant opposers of God.',
+        'Only the angels who sinned in the days of Noah and were cast into Tartarus by God.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures states that those not found written in the book of life, unrepentant opposers of God’s sovereignty, are hurled into the lake of fire, meaning eternal destruction, or the second death, as Revelation 20:15 records. The lake therefore does not receive everyone who has died, for death and Hades give up those in them at the resurrection, as Revelation 20:13 shows.',
+      scriptures: ['Revelation 20:15', 'Revelation 20:13']
+    },
+    {
+      id: 'it-lake-torment', topic: 'life', src: 'it-lake',
+      stem: 'Revelation 20:10 says the Devil is tormented forever in the lake of fire. How should that be understood?',
+      options: [
+        'It means that the Devil will be tormented for a thousand years and then released.',
+        'It means that the Devil will be kept alive in fire and made to suffer endlessly.',
+        'It means that the Devil will feel the pain of every person whom he misled.',
+        'It means that the Devil will be destroyed at once and never tormented at all.',
+        'It cannot mean conscious torment, since those in the lake die the second death.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures acknowledges that Revelation 20:10 has been appealed to by those who believe in a literal place of fire and torment, but it explains that this cannot refer to actual conscious torment, since those thrown into the lake of fire undergo the second death, as Revelation 20:14 states. In death there is no consciousness and hence no feeling of pain or suffering, as Ecclesiastes 9:5 shows.',
+      scriptures: ['Revelation 20:10', 'Revelation 20:14', 'Ecclesiastes 9:5']
+    },
+    {
+      id: 'it-lake-destruction', topic: 'life', src: 'it-lake',
+      stem: 'How is the word “torment” used elsewhere in the book of Revelation?',
+      options: [
+        'As a name for the plagues that struck Egypt before the Israelites marched out.',
+        'As a symbol of the sorrow that the faithful feel when they see the wicked.',
+        'As a parallel with destruction, as in the case of Babylon the Great herself.',
+        'As a description of the fire that will purify the earth during the Millennium.',
+        'As a name for the plague that will fall on the nations at Armageddon itself.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures notes that in the Scriptures fiery torment is associated with destruction and death, and that the Septuagint uses the word for torment with reference to punishment by death, as Ezekiel 3:20 and Ezekiel 32:24 show. Concerning Babylon the Great, Revelation 18:9, 10 speaks of her torment, and an angel explains that she will be hurled down and never found again, as Revelation 18:21 records.',
+      scriptures: ['Ezekiel 3:20', 'Ezekiel 32:24', 'Revelation 18:9, 10', 'Revelation 18:21']
+    },
+    {
+      id: 'it-lake-jailed', topic: 'life', src: 'it-lake',
+      stem: 'What does the related Greek word for torment suggest about those in the lake of fire?',
+      options: [
+        'It is used for a merchant, so they are bought and sold as slaves of sin.',
+        'It is used for a judge, so they are sentenced and then given a new trial.',
+        'It is used for a physician, so they are healed of the sins they committed.',
+        'It is used for a jailer, so they are held under restraint in death forever.',
+        'It is used for a teacher, so they are instructed until they repent of their sins.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that the related Greek word ba·sa·ni·stesʹ is translated jailer at Matthew 18:34, so those hurled into the lake of fire will be held under restraint, or jailed, in death throughout eternity. Those who are tormented forever in the lake of fire undergo second death from which there is no resurrection, as Revelation 20:14 and Revelation 21:8 show.',
+      scriptures: ['Matthew 18:34', 'Revelation 20:14', 'Revelation 21:8']
+    },
+    {
+      id: 'it-res-prophets', topic: 'life', src: 'it-resurrection',
+      stem: 'Who performed resurrections in Israel before the ransom was given?',
+      options: [
+        'Samuel and Nathan, who raised the dead in the days of King David and of Solomon.',
+        'The prophets Elijah and Elisha, who raised the dead by Jehovah’s mighty power.',
+        'Moses and Aaron, who raised the dead while Israel wandered through the wilderness.',
+        'Joshua and the judges, who raised the dead after Israel entered the land.',
+        'The priests of the temple, who raised the dead on the Day of Atonement.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that resurrections were performed by or through the prophets Elijah and Elisha, as 1 Kings 17:17-24 records the raising of the widow’s son at Zarephath and 2 Kings 4:32-37 the raising of the Shunammite woman’s son. These resurrections took place before the ransom was given, showing that Jehovah’s power to restore life was not limited to the Christian era.',
+      scriptures: ['1 Kings 17:17-24', '2 Kings 4:32-37']
+    },
+    {
+      id: 'it-res-job-faith', topic: 'life', src: 'it-resurrection',
+      stem: 'What hope did Job express in the middle of his suffering?',
+      options: [
+        'That his suffering would end when the three comforters were proved wrong at last.',
+        'That Jehovah would conceal him in Sheol and would call him out at a set time.',
+        'That his children would be raised first and he would be raised after them.',
+        'That he would be taken to heaven without dying, like the prophet Elijah.',
+        'That he would see his children again in the resurrection of the righteous ones.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says that Job expressed faith similar to Abraham’s, saying in his intense suffering: “O that in Sheol you would conceal me . . . that you would set a time limit for me and remember me! If an able-bodied man dies can he live again? . . . You will call, and I myself shall answer you,” as Job 14:13-15 records. Abraham likewise had a basis for faith in a resurrection because of God’s promise of the seed, as Hebrews 11:17-19 shows.',
+      scriptures: ['Job 14:13-15', 'Hebrews 11:17-19']
+    },
+    {
+      id: 'it-par-tree', topic: 'life', src: 'it-paradise',
+      stem: 'What does eating from “the tree of life” in the paradise of God mean for the conquerors?',
+      options: [
+        'It means that they will eat of the tree in the earthly Paradise of Eden.',
+        'It means that they will return to the garden of Eden and eat literal fruit there.',
+        'It means that they will rule over the trees and the animals of the new world.',
+        'It means that they will plant the tree in the new Jerusalem for the nations.',
+        'It relates to the divine provision of sustained life and of incorruption.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures explains that the word tree here translates the Greek word xyʹlon, which literally means wood, and in the plural could refer to an orchard of trees. Partaking of the tree of life in the paradise of God evidently relates to the divine provision for sustained life granted the Christian conquerors, other texts showing that they receive the prize of immortality and incorruptibility, as Revelation 2:7 and 1 Corinthians 15:50-54 and 1 Peter 1:3, 4 state.',
+      scriptures: ['Revelation 2:7', '1 Corinthians 15:50-54', '1 Peter 1:3, 4']
     }
   ];
 
