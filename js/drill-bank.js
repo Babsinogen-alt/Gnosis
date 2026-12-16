@@ -52205,6 +52205,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'John said of the coming One: “That one will baptize you people with holy spirit and with fire” (Matthew 3:11, 12). The baptism with fire is not the same as baptism with holy spirit, nor the tongues of fire at Pentecost, for the disciples there were not immersed in fire (Acts 2:3). Fire stands for destruction, as when it rained on Sodom (Luke 17:29, 30).',
       scriptures: ['Matthew 3:11, 12', 'Acts 2:3', 'Luke 17:29, 30']
+    },
+    {
+      id: 'rp-nacham', topic: 'bible', src: 'it-repentance',
+      stem: 'What does the Hebrew word na·chamʹ mean in many texts?',
+      options: [
+        'To sprinkle a person with water, or to immerse him in a running stream.',
+        'To turn aside from the right path, to wander, or to leave the way of truth.',
+        'To feel regret over a past act, to keep a period of mourning, or to repent of a course.',
+        'To fast for a season, to weep, or to wail loudly before the elders at the city gate.',
+        'To offer a sacrifice at the altar, to burn incense, or to pour out a drink offering before God.'
+      ],
+      answer: 2,
+      why: 'In many texts the thought of the Hebrew na·chamʹ is that of repenting. It can mean “feel regret, keep a period of mourning, repent,” as at Exodus 13:17, Genesis 38:12 and Job 42:6, and it can also mean “comfort oneself” and “relieve oneself.” Whether regret or comfort is meant, a change of mind or feeling is involved.',
+      scriptures: ['Exodus 13:17', 'Genesis 38:12', 'Job 42:6']
+    },
+    {
+      id: 'rp-kittel', topic: 'bible', src: 'it-repentance',
+      stem: 'What does the Theological Dictionary of the New Testament observe about these two Greek words?',
+      options: [
+        'That the words appear only in the Septuagint and never once in the four Gospel accounts of Matthew, Mark, Luke and John.',
+        'That repentance was an idea unknown to anyone before the Christian era had begun.',
+        'That the two words are treated as exact synonyms everywhere in the Greek Scriptures.',
+        'That the New Testament shows a clear awareness of the unchangeable substance of both concepts.',
+        'That the words were coined by the apostle Paul for use in the Christian congregation.'
+      ],
+      answer: 3,
+      why: 'The Theological Dictionary of the New Testament (edited by G. Kittel, Vol. IV, p. 629) comments: “When, therefore, the New Testament separates the meanings of these terms, it displays a clear awareness of the unchangeable substance of both concepts. In contrast, Hellenistic usage often effaced the boundary between the two words.” The glorified Jesus himself said, “Be zealous and repent” (Revelation 3:19).',
+      scriptures: ['Revelation 3:19']
+    },
+    {
+      id: 'rp-whole-life', topic: 'worship', src: 'it-repentance',
+      stem: 'Over what may a person’s repentance range?',
+      options: [
+        'Only over wrongs that are public and already known to the whole congregation.',
+        'Over his whole life course or over some particular wrong aspect of that course.',
+        'Only over faults that a judicial committee has formally proved against him by witnesses.',
+        'Only over the sins he has committed since he was baptized as a Christian.',
+        'Only over sins of the flesh, never over wrong attitudes, tendencies, or desires.'
+      ],
+      answer: 1,
+      why: 'Repentance may be with regard to one’s whole life course, a course that has been contrary to God’s purpose and will and instead in harmony with the world under the control of God’s Adversary (1 Peter 4:3; 1 John 2:15-17). Or it may be with regard to a particular aspect of one’s life, a wrong practice marring an otherwise acceptable course.',
+      scriptures: ['1 Peter 4:3', '1 John 2:15-17']
+    },
+    {
+      id: 'rp-single-act', topic: 'bible', src: 'it-repentance',
+      stem: 'Besides a whole life course, what smaller matters may call for repentance?',
+      options: [
+        'Only matters that two or three witnesses have seen and can testify about in a court.',
+        'A single act of wrongdoing or even a wrong tendency, inclination, or settled attitude.',
+        'Only a crime that is punishable by the secular authorities of the land today.',
+        'A single failure to attend a congregation meeting without a good reason given.',
+        'Only a wrong that has caused serious financial loss to another member of the family circle.'
+      ],
+      answer: 1,
+      why: 'Repentance may be for just a single act of wrongdoing or even a wrong tendency, inclination, or attitude (Psalm 141:3, 4; Proverbs 6:16-19). The range of faults may therefore be very broad or quite specific, and the degree of regret ought to be commensurate with the degree of deviation.',
+      scriptures: ['Psalm 141:3, 4', 'Proverbs 6:16-19']
+    },
+    {
+      id: 'rp-degree', topic: 'bible', src: 'it-repentance',
+      stem: 'How should the degree of regret compare with the degree of deviation?',
+      options: [
+        'The regret should last a fixed period of forty days, as the Law prescribed for all Israel.',
+        'The regret should always be exactly the same, whatever the size of the wrong committed.',
+        'The regret ought to be commensurate with the degree of the deviation from right.',
+        'The regret should exceed the wrong by as much as the person is able to show before others.',
+        'The regret matters little, since only the outward act counts with God above.'
+      ],
+      answer: 2,
+      why: 'The extent to which a person deviates from righteousness may be major or minor, and logically the degree of regret ought to be commensurate with the degree of deviation. The Israelites went “deep in their revolt” against Jehovah and were “rotting away” in their transgressions (Isaiah 31:6; Isaiah 64:5, 6).',
+      scriptures: ['Isaiah 31:6', 'Isaiah 64:5, 6']
+    },
+    {
+      id: 'rp-mercy', topic: 'worship', src: 'it-repentance',
+      stem: 'Why do God’s servants not need to live in a constant state of remorse?',
+      options: [
+        'Because baptism cancels every sin that a Christian commits after he is immersed.',
+        'Because remorse over past errors is itself a sin that grieves the holy spirit of God.',
+        'Because the elders are required to declare every repentant wrongdoer righteous right away.',
+        'Because only deliberate sins are counted against a servant of God who tries hard.',
+        'Because Jehovah mercifully considers the fleshly weakness of all of his human servants.'
+      ],
+      answer: 4,
+      why: 'Since Jehovah mercifully considers the fleshly weakness of his servants, they need not be in a constant state of remorse due to errors resulting from inherent imperfection (Psalm 103:8-14; Psalm 130:3). If they are conscientiously walking in God’s ways, they may be joyful (Philippians 4:4-6).',
+      scriptures: ['Psalm 103:8-14', 'Psalm 130:3', 'Philippians 4:4-6']
+    },
+    {
+      id: 'rp-nineveh', topic: 'bible', src: 'it-repentance',
+      stem: 'What showed that repentance may be on a collective as well as an individual basis?',
+      options: [
+        'The city of Sodom repented when Lot warned its people to flee from the coming doom.',
+        'The whole nation of Israel repented at the foot of Mount Sinai before the golden calf was made.',
+        'The Egyptian army repented after it was drowned in the waters of the Red Sea.',
+        'The Philistines repented when the ark of the covenant was returned to Israel on a new cart.',
+        'Nineveh repented, from its king down to the least one of them, for all shared in the wrong.'
+      ],
+      answer: 4,
+      why: 'Jonah’s preaching caused the entire city of Nineveh, from the king down to “the least one of them,” to repent, for in God’s eyes they were all sharers in the wrong (Jonah 3:5-9). Similarly, the entire congregation of returned Israelites, under Ezra’s prompting, acknowledged community guilt before God.',
+      scriptures: ['Jonah 3:5-9']
+    },
+    {
+      id: 'rp-corinth', topic: 'bible', src: 'it-repentance',
+      stem: 'Over what did the congregation at Corinth express repentance?',
+      options: [
+        'Over having contributed too generously to the relief fund that was sent to Judea.',
+        'Over having observed the Lord’s Evening Meal with bread that was leavened that year.',
+        'Over having appointed elders without the consent of the apostles in Jerusalem.',
+        'Over having tolerated a practicer of gross wrongdoing in their midst for a time.',
+        'Over having allowed women to pray in the congregation without a head covering.'
+      ],
+      answer: 3,
+      why: 'The congregation at Corinth expressed repentance over having tolerated in their midst a practicer of gross wrongdoing (2 Corinthians 7:8-11; compare 1 Corinthians 5:1-5). Paul said that the sadness his rebuke produced was of a godly sort, leading to earnest repentance for their wrong attitude and course.',
+      scriptures: ['2 Corinthians 7:8-11', '1 Corinthians 5:1-5']
+    },
+    {
+      id: 'rp-prophets-guilty', topic: 'bible', src: 'it-repentance',
+      stem: 'What did Jeremiah and Daniel do when confessing the wrongdoing of Judah?',
+      options: [
+        'They refused to pray until the people had first repented of their own accord.',
+        'They offered sacrifices for the sins of the people at the temple in Jerusalem.',
+        'They did not completely exempt themselves of guilt in their confession before God.',
+        'They confessed only the sins of the priests and of the false prophets of the day.',
+        'They placed all the blame on the kings who had led the nation astray into idolatry.'
+      ],
+      answer: 2,
+      why: 'Even the prophets Jeremiah and Daniel did not completely exempt themselves of guilt when confessing the wrongdoing of Judah that led to her overthrow (Lamentations 3:40-42; Daniel 9:4, 5). Daniel’s prayer is a model of sincere confession, expressing prime concern for Jehovah’s name.',
+      scriptures: ['Lamentations 3:40-42', 'Daniel 9:4, 5']
+    },
+    {
+      id: 'rp-ignorance', topic: 'bible', src: 'it-repentance',
+      stem: 'What blocks a person from repenting?',
+      options: [
+        'Ignorance or forgetfulness of God’s will and of his righteous standards is a barrier.',
+        'A lack of education in the traditions that the Pharisees and the elders had handed down.',
+        'Living far from Jerusalem, where the temple of Jehovah once stood in all its glory.',
+        'Poverty, which keeps a man from bringing the offerings required by the Law of Moses.',
+        'Speaking only a foreign language in which the Scriptures are not available at all.'
+      ],
+      answer: 0,
+      why: 'The wrongness of the course or act must be recognized, and this requires an acknowledgment that God’s standards and will are righteous. Ignorance or forgetfulness of his will and standards is a barrier to repentance (2 Kings 22:10, 11; Jonah 4:11). For this reason Jehovah mercifully has sent prophets and preachers to call persons to repentance.',
+      scriptures: ['2 Kings 22:10, 11', 'Jonah 4:11']
+    },
+    {
+      id: 'rp-timothy', topic: 'worship', src: 'it-repentance',
+      stem: 'How was Timothy to deal with those not favorably disposed in the congregation?',
+      options: [
+        'To avoid all contact with them until they came to the elders of their own accord.',
+        'To instruct them with mildness, as God might give them repentance and truth.',
+        'To reprove them sharply before the whole congregation at the very first offense.',
+        'To hand them over to Satan for the destruction of their fleshly desires.',
+        'To require them to fast for a week before they could be readmitted to the group.'
+      ],
+      answer: 1,
+      why: 'Timothy was instructed not to fight when dealing with Christians but to “instruct with mildness those not favorably disposed” as God might give them “repentance leading to an accurate knowledge of truth, and they may come back to their proper senses out from the snare of the Devil” (2 Timothy 2:23-26).',
+      scriptures: ['2 Timothy 2:23-26']
+    },
+    {
+      id: 'rp-against-god', topic: 'bible', src: 'it-repentance',
+      stem: 'Whom must the repentant person recognize that he has sinned against?',
+      options: [
+        'The secular court, which decides what penalty the wrongdoing deserves.',
+        'God, for every wrong done, even one against a human, is a sin against him.',
+        'Himself, since every sin chiefly harms the one who commits it in the end.',
+        'The congregation, which must vote on whether to forgive him for the wrong that he did.',
+        'The elders, who alone can pronounce forgiveness in the name of Jehovah God.'
+      ],
+      answer: 1,
+      why: 'The person must see that he has sinned against God (Psalm 51:3, 4; Jeremiah 3:25). Even in what one might consider a “private matter” or something between himself and another human, wrongs committed must be recognized as sins against God, a treating of Jehovah with disrespect (2 Samuel 12:7-14).',
+      scriptures: ['Psalm 51:3, 4', 'Jeremiah 3:25', '2 Samuel 12:7-14']
+    },
+    {
+      id: 'rp-private', topic: 'bible', src: 'it-repentance',
+      stem: 'How did Nathan help David see his sin in the matter of Bath-sheba?',
+      options: [
+        'He told David that the matter was private and needed no confession at all before God.',
+        'He waited until the whole nation demanded that David step down as king of Israel.',
+        'He advised David to settle the matter quietly with the family of Uriah the Hittite.',
+        'He showed David that his private wrong was really a sin against God himself.',
+        'He asked the priests to offer a sin offering without David knowing it.'
+      ],
+      answer: 3,
+      why: 'When Nathan confronted him, David had to recognize that his wrong, though it involved another human, was a sin against God. Nathan said, “You yourself are the man,” and David later pleaded, “Against you, you alone, I have sinned” (2 Samuel 12:7-14; Psalm 51:4).',
+      scriptures: ['2 Samuel 12:7-14', 'Psalm 51:4']
+    },
+    {
+      id: 'rp-ignorance-guilt', topic: 'bible', src: 'it-repentance',
+      stem: 'How are wrongs committed in ignorance or by mistake viewed?',
+      options: [
+        'They still make one guilty before the Sovereign Ruler of the universe, Jehovah God.',
+        'They are forgiven automatically when the person learns what the Law required.',
+        'They are judged by the elders, who decide whether to forgive the person or not.',
+        'They matter only if another person was actually harmed by the mistake made.',
+        'They are excused entirely, since the person did not know any better at the time he acted.'
+      ],
+      answer: 0,
+      why: 'Even wrongs committed in ignorance or by mistake are to be recognized as making one guilty before the Sovereign Ruler, Jehovah God (Leviticus 5:17-19; Psalm 119:67). The apostle Paul said that he had acted in ignorance and unbelief before he received mercy (1 Timothy 1:13-16).',
+      scriptures: ['Leviticus 5:17-19', 'Psalm 119:67', '1 Timothy 1:13-16']
+    },
+    {
+      id: 'rp-heart-sense', topic: 'bible', src: 'it-repentance',
+      stem: 'What must those repenting do besides intellectually recognizing that their ways were wrong?',
+      options: [
+        'They must give a large part of their goods to the poor to make up for the wrong done.',
+        'They must perform a public act of penance before the whole congregation.',
+        'They must “get the sense of it with their hearts,” a genuine heart appreciation.',
+        'They must fast until the elders are satisfied that their sorrow is sincere.',
+        'They must memorize the Law so that they can repeat it word for word to others.'
+      ],
+      answer: 2,
+      why: 'Not only does the mind perceive and grasp what the ear hears and the eye sees, but more important, those repenting “get the sense of it with their hearts” (Matthew 13:15; Acts 28:27). There is therefore not merely an intellectual recognition of the wrongness of their ways but a heart appreciation of this fact.',
+      scriptures: ['Matthew 13:15', 'Acts 28:27']
+    },
+    {
+      id: 'rp-rehoboam', topic: 'bible', src: 'it-repentance',
+      stem: 'Why did King Rehoboam’s humbling of himself prove to be no real repentance?',
+      options: [
+        'He refused to listen to the prophet Shemaiah when the Egyptians came up against Jerusalem.',
+        'He did what was bad, for he had not firmly established his heart to search for Jehovah.',
+        'He taxed the northern tribes so heavily that ten of them broke away from his kingdom.',
+        'He took back the gold shields that his father had made for the temple service.',
+        'He continued to worship at the high places instead of at the temple in Jerusalem.'
+      ],
+      answer: 1,
+      why: 'Rehoboam humbled himself under the expression of Jehovah’s anger, but afterward he “did what was bad, for he had not firmly established his heart to search for Jehovah” (2 Chronicles 12:12-14). There must be a definite rejection of the bad course along with a loving of righteousness and a firm determination to adhere to a righteous course.',
+      scriptures: ['2 Chronicles 12:12-14']
+    },
+    {
+      id: 'rp-godly-sadness', topic: 'bible', src: 'it-repentance',
+      stem: 'What contrast did Paul draw between two kinds of sadness?',
+      options: [
+        'Both kinds of sadness are equally acceptable, since tears are what matter to God.',
+        'Sadness over sin is always wrong, since God forgives every wrong freely.',
+        'Sadness in a godly way lasts only a day or two, while worldly sadness lasts a lifetime.',
+        'Sadness in a godly way leads to repentance, but the world’s sadness produces death.',
+        'The world’s sadness leads to life, while godly sadness leads to discouragement.'
+      ],
+      answer: 3,
+      why: 'Paul refers to the “sadness in a godly way” that the Corinthians expressed as a result of the reproof given them in his first letter (2 Corinthians 7:8-13). He contrasts this with “the sadness of the world [that] produces death,” which mourns the unpleasant consequences of sin but not the sin itself (2 Corinthians 7:10).',
+      scriptures: ['2 Corinthians 7:8-13', '2 Corinthians 7:10']
+    },
+    {
+      id: 'rp-cain', topic: 'bible', src: 'it-repentance',
+      stem: 'What did Cain’s regret after murdering Abel show about his heart?',
+      options: [
+        'He regretted the severity of the punishment, not the wrong that he had committed.',
+        'He offered a lamb as a sacrifice to atone for the blood that he had shed.',
+        'He repented sincerely and was restored to God’s favor before he finally died in old age.',
+        'He wept bitterly because he had lost the companionship of his only brother.',
+        'He confessed his sin to Adam and asked forgiveness for the murder of Abel.'
+      ],
+      answer: 0,
+      why: 'Cain was the first one called on by God to repent, being warned to “turn to doing good” so that sin should not win out over him. Rather than repent, he let murderous hatred motivate him to kill his brother. Only when sentence was pronounced did he express any regret, regret over the severity of the punishment, not over the wrong committed (Genesis 4:5-14).',
+      scriptures: ['Genesis 4:5-14']
+    },
+    {
+      id: 'rp-esau', topic: 'bible', src: 'it-repentance',
+      stem: 'Whose “repentance” did Esau seek with tears after Jacob received the blessing?',
+      options: [
+        'His own repentance over having despised his birthright as the firstborn son.',
+        'The repentance of Rebekah, who had planned the deception of her husband Isaac.',
+        'The repentance of Jehovah, who had allowed the blessing to be given to Jacob.',
+        'His father’s change of mind, not a change of mind in himself over the wrong.',
+        'The repentance of Jacob, who had taken the blessing by a clever deception.'
+      ],
+      answer: 3,
+      why: 'Esau cried out “in an extremely loud and bitter manner,” with tears seeking “repentance”—not his own, but “a change of mind” on the part of his father (Genesis 27:34; Hebrews 12:17). He regretted his loss, not the materialistic attitude that caused him to “despise the birthright” (Genesis 25:34).',
+      scriptures: ['Genesis 27:34', 'Hebrews 12:17', 'Genesis 25:34']
+    },
+    {
+      id: 'rp-judas', topic: 'bible', src: 'it-repentance',
+      stem: 'How did Judas’ remorse differ from Peter’s repentance?',
+      options: [
+        'Judas’ remorse came before the betrayal, while Peter’s came afterward.',
+        'Both men showed the same godly sadness, but only one of them was forgiven.',
+        'Judas repented and was completely restored, while Peter went out and hanged himself.',
+        'Judas felt remorse and despair, while Peter’s bitter weeping led to repentance.',
+        'Judas confessed to God in prayer, while Peter confessed to the high priest.'
+      ],
+      answer: 3,
+      why: 'After betraying Jesus, Judas “felt remorse,” tried to return the bribe, and then committed suicide by hanging (Matthew 27:3-5). There is nothing to show that he expressed the godly sadness that leads to repentance. His course contrasts with that of Peter, whose bitter weeping after denying his Lord was due to heartfelt repentance, which led to his being restored (Matthew 26:75).',
+      scriptures: ['Matthew 27:3-5', 'Matthew 26:75']
+    },
+    {
+      id: 'rp-tears', topic: 'bible', src: 'it-repentance',
+      stem: 'Are regret, remorse and tears a certain measure of genuine repentance?',
+      options: [
+        'Yes, provided the tears are shed publicly before the whole congregation gathered.',
+        'No, for tears are forbidden to Christians, who must always be joyful in hope.',
+        'No, for repentance is shown only by the amount of the restitution made.',
+        'Yes, for tears of sorrow always prove that a person has truly repented.',
+        'No, for the heart motive is what is determinative in the eyes of God himself.'
+      ],
+      answer: 4,
+      why: 'Regret, remorse, and tears are not a certain measure of genuine repentance; the heart motive is determinative. Jehovah said of Israel that “they did not call to me for aid with their heart, although they kept howling on their beds,” and that they were like “a loose bow” that never hits the mark (Hosea 7:14-16).',
+      scriptures: ['Hosea 7:14-16']
+    },
+    {
+      id: 'rp-rip-hearts', topic: 'worship', src: 'it-repentance',
+      stem: 'What did Jehovah ask of Israel through Joel when fasting, weeping and wailing were proper?',
+      options: [
+        'To rip apart their hearts, and not simply their garments, in their sorrow.',
+        'To gather the elders alone, since the people were not to fast at that time.',
+        'To tear their garments in public so that all the people could see their sorrow.',
+        'To bring a sin offering for every single day that the fast continued in the land.',
+        'To sound the trumpet in Zion before any weeping or wailing could begin.'
+      ],
+      answer: 0,
+      why: 'Fasting, weeping, and wailing were proper—but only if the repentant ones “ripped apart their hearts” and not simply their garments (Joel 2:12, 13). Their groaning for relief in time of calamity was selfishly motivated if, after relief was granted, they did not use the opportunity to improve their relationship with God.',
+      scriptures: ['Joel 2:12, 13']
+    },
+    {
+      id: 'rp-tax-collector', topic: 'worship', src: 'it-repentance',
+      stem: 'Which man in Jesus’ illustration showed the humble spirit of true repentance?',
+      options: [
+        'The elder son, who stayed at home and served his father faithfully for years.',
+        'The priest, who passed by on the other side of the road that went to Jericho.',
+        'The rich young ruler, who had kept all the commandments from his early youth.',
+        'The Pharisee, who thanked God that he was not like the other men of the whole town.',
+        'The tax collector, who beat his breast and begged God for mercy as a lost sinner.'
+      ],
+      answer: 4,
+      why: 'The repentant person is not like the self-righteous Pharisee of Jesus’ illustration but is like the tax collector whom Jesus portrayed as beating his breast and saying, “O God, be gracious to me a sinner” (Luke 18:9-14). That man went down to his house justified rather than the other.',
+      scriptures: ['Luke 18:9-14']
+    },
+    {
+      id: 'rp-confess', topic: 'bible', src: 'it-repentance',
+      stem: 'What does the apostle John say about confessing sin?',
+      options: [
+        'If we confess our sins, God is faithful and righteous so as to forgive us.',
+        'If a person has no sin, he should say so plainly before the whole congregation.',
+        'Confession should be made only to the elders, never to God in private prayer.',
+        'A sin confessed privately need not be abandoned, only forgiven by God.',
+        'Confession is unnecessary once a person has been baptized in water as a believer.'
+      ],
+      answer: 0,
+      why: 'John writes: “If we make the statement: ‘We have no sin,’ we are misleading ourselves and the truth is not in us. If we confess our sins, he is faithful and righteous so as to forgive us our sins and to cleanse us from all unrighteousness” (1 John 1:8, 9). “He that is covering over his transgressions will not succeed” (Proverbs 28:13).',
+      scriptures: ['1 John 1:8, 9', 'Proverbs 28:13']
+    },
+    {
+      id: 'rp-james-confess', topic: 'worship', src: 'it-repentance',
+      stem: 'Why does James counsel Christians to confess their sins to one another?',
+      options: [
+        'So that the elders can decide which sins deserve being disfellowshipped from the congregation.',
+        'So that no one needs to approach God personally through Christ Jesus as a priest.',
+        'So that a guilty person can transfer his responsibility to the others.',
+        'So that the congregation can keep a written record of every single offense.',
+        'So that they may pray for one another and get healed, not because men atone.'
+      ],
+      answer: 4,
+      why: 'James counsels: “Openly confess your sins to one another and pray for one another, that you may get healed” (James 5:16). Such confession is not because any human serves as a helper for man with God, since Christ alone fills that role (1 John 2:1, 2). Christians cannot of themselves right the wrong toward God on behalf of others.',
+      scriptures: ['James 5:16', '1 John 2:1, 2']
+    },
+    {
+      id: 'rp-conversion', topic: 'bible', src: 'it-repentance',
+      stem: 'What do the Hebrew and Greek verbs relating to conversion mean?',
+      options: [
+        'To “rise up,” as one rises from a seated position to greet a visitor at the door.',
+        'Simply “turn back, turn around, or return,” as in a change of one’s course.',
+        'To “pay back,” as one restores double what he has taken from another person.',
+        'To “seal,” as a document is sealed with the mark of its owner and maker.',
+        'To “wash clean,” as the priests washed at the basin in the tabernacle court.'
+      ],
+      answer: 1,
+      why: 'Both in Hebrew and in Greek the verbs relating to conversion (Hebrew, shuv; Greek, streʹpho and e·pi·streʹpho) mean simply “turn back, turn around, or return.” Used in a spiritual sense, this can refer to either a turning away from God or a turning to God from a wrong way (Acts 15:3).',
+      scriptures: ['Acts 15:3']
+    },
+    {
+      id: 'rp-works-befit', topic: 'worship', src: 'it-repentance',
+      stem: 'What does conversion require besides a mere attitude or verbal expression?',
+      options: [
+        'It requires a period of silence in which the person speaks to no one at all for a time.',
+        'It requires the public confession of every sin ever committed since birth.',
+        'It requires the “works that befit repentance,” an active seeking of Jehovah.',
+        'It requires the payment of a ransom to those whom the person has wronged.',
+        'It requires a pilgrimage to Jerusalem at least once in a person’s lifetime.'
+      ],
+      answer: 2,
+      why: 'Conversion implies more than a mere attitude or verbal expression; it involves the “works that befit repentance” (Acts 26:20; Matthew 3:8). It is an active seeking, searching, and inquiring for Jehovah with all one’s heart and soul, which means seeking God’s favor by listening to his voice as expressed in his Word.',
+      scriptures: ['Acts 26:20', 'Matthew 3:8']
+    },
+    {
+      id: 'rp-dead-works', topic: 'bible', src: 'it-repentance',
+      stem: 'What are the “dead works” from which Christians must repent?',
+      options: [
+        'Only the sins of the flesh that are listed among the works of the flesh.',
+        'Only the works done on the Sabbath day, which the Law forbade to Israel.',
+        'All works that are in themselves spiritually dead, vain, and of no real value.',
+        'Only the works of the nations that worshipped idols made of wood and stone.',
+        'Only the sins committed by a person before he came to an accurate knowledge of truth.'
+      ],
+      answer: 2,
+      why: 'Hebrews 6:1, 2 includes “repentance from dead works, and faith toward God” among the primary doctrine. The “dead works” (an expression appearing elsewhere only at Hebrews 9:14) evidently mean not merely sinful works but all works that in themselves are spiritually dead, vain, and fruitless, including works of self-justification (Romans 9:30-33).',
+      scriptures: ['Hebrews 6:1, 2', 'Hebrews 9:14', 'Romans 9:30-33']
+    },
+    {
+      id: 'rp-beyond', topic: 'bible', src: 'it-repentance',
+      stem: 'Who have gone beyond the point of repentance?',
+      options: [
+        'Those who sinned before they were old enough to understand the Scriptures.',
+        'Those who have committed a serious sin more than seventy-seven times in their lives.',
+        'Those who have been disfellowshipped and later restored to the congregation after repentance.',
+        'Those who neglected to attend the Memorial of Christ’s death one year.',
+        'Those practicing sin willfully after receiving the accurate knowledge of truth.'
+      ],
+      answer: 4,
+      why: 'Those “practicing sin willfully” after having received the accurate knowledge of the truth have gone beyond the point of repentance, for they have rejected the very purpose for which God’s Son died and so have joined the ranks of those who sentenced him to death, in effect, “impaling the Son of God afresh for themselves and exposing him to public shame” (Hebrews 6:4-8).',
+      scriptures: ['Hebrews 6:4-8']
+    },
+    {
+      id: 'rp-unrepentant', topic: 'bible', src: 'it-repentance',
+      stem: 'What did a lack of genuine repentance finally bring upon Israel and Judah?',
+      options: [
+        'Exile, two destructions of Jerusalem, and finally rejection of the nation.',
+        'A famine of seven years, followed by a plague of locusts and a mildew on the crops.',
+        'The loss of the ark of the covenant to the Philistines at the battle of Ebenezer.',
+        'The division of the kingdom into two parts under Rehoboam and Jeroboam.',
+        'A captivity of exactly seventy days in the land of the Chaldeans far away.'
+      ],
+      answer: 0,
+      why: 'Lack of genuine repentance led to exile for Israel and Judah, two destructions of Jerusalem, and finally, complete rejection of the nation by God. When reproved, they did not really return to God but kept “going back into the popular course, like a horse that is dashing into the battle” (Jeremiah 8:4-6; Luke 19:41-44).',
+      scriptures: ['Jeremiah 8:4-6', 'Luke 19:41-44']
     }
   ];
 
