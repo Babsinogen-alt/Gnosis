@@ -58085,6 +58085,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'God was telling them that all their worship at Bethel and at Gilgal was transgression against him, so they might as well go ahead and offer leavened as well as unleavened bread on the altar; it would all still be in vain because they were committing idolatry (Amos 4:5).',
       scriptures: ['Amos 4:5']
+    },
+    {
+      id: 'sy-septuagint', topic: 'bible', src: 'it-synagogue',
+      stem: 'Which two Greek words does the Septuagint use for “assembly” and “synagogue”?',
+      options: [
+        'Ek·kle·siʹa, meaning “assembly,” and sy·na·go·geʹ, meaning a bringing together.',
+        'E·pi·sy·na·go·geʹ, meaning “gathering again,” and pa·ra·go·geʹ, a leading along.',
+        'Ek·kle·siʹa only, since that word was reserved for the temple in Jerusalem.',
+        'Sy·na·go·geʹ only, since the other word was unknown to the translators.',
+        'Sy·na·xis, meaning “a meeting,” and hoʹmi·los, meaning “a crowd of the people.”'
+      ],
+      answer: 0,
+      why: 'In the Greek Septuagint the two words ek·kle·siʹa, meaning “assembly” or “congregation,” and sy·na·go·geʹ, a bringing together, are used interchangeably (James 2:2).',
+      scriptures: ['James 2:2']
+    },
+    {
+      id: 'sy-meaning', topic: 'bible', src: 'it-synagogue',
+      stem: 'How did the meaning of the word “synagogue” develop?',
+      options: [
+        'It lost its original sense entirely and came to mean only the reading of the Law.',
+        'It came to mean the courtyard of the temple, where the people gathered to pray.',
+        'It always meant a building, and never an assembly of the people at any time.',
+        'It came to mean a school for children, where the Law was taught to the young.',
+        'It came to mean the building, yet it did not completely lose its original sense.'
+      ],
+      answer: 4,
+      why: 'The word “synagogue” eventually took on the meaning of the place or building where the assembly was held; however, it did not completely lose its original meaning (Acts 6:9).',
+      scriptures: ['Acts 6:9']
+    },
+    {
+      id: 'sy-great', topic: 'bible', src: 'it-synagogue',
+      stem: 'What was the Great Synagogue, and what is it credited with doing?',
+      options: [
+        'A company of scribes, who translated the Hebrew Scriptures into the Greek language.',
+        'A band of pilgrims, who returned from Babylon with Ezra to rebuild the temple walls.',
+        'A council of priests, who fixed the order of the sacrifices in the second temple.',
+        'An assembly of noted scholars, credited with settling the Hebrew canon for the Jews.',
+        'A large building in Jerusalem, where the Sanhedrin met to judge the nation of Israel.'
+      ],
+      answer: 3,
+      why: 'The Great Synagogue was not a large building but an assembly of noted scholars, credited with settling the Hebrew Scripture canon for the Palestinian Jews; it is said to have begun in the days of Ezra or of Nehemiah and to have continued until the time of the Great Sanhedrin, about the third century B.C.E. (Nehemiah 8:1-8).',
+      scriptures: ['Nehemiah 8:1-8']
+    },
+    {
+      id: 'sy-james', topic: 'bible', src: 'it-synagogue',
+      stem: 'In what sense does the disciple James use the word “synagogue”?',
+      options: [
+        'In the sense of the Sanhedrin, which judged the cases of the whole nation.',
+        'In the sense of a Christian meeting or a public gathering of the disciples.',
+        'In the sense of the temple court, where the Gentiles were allowed to pray.',
+        'In the sense of the Jewish place of worship, where the Law of Moses was read aloud to the people.',
+        'In the sense of a school, where the children of the Jews learned to read.'
+      ],
+      answer: 1,
+      why: 'James uses the word in the sense of a Christian meeting or public gathering (James 2:2).',
+      scriptures: ['James 2:2']
+    },
+    {
+      id: 'sy-satan', topic: 'bible', src: 'it-synagogue',
+      stem: 'What does “synagogue” mean in the messages to the congregations in Revelation?',
+      options: [
+        'An assembly under the domination of Satan, as in “the synagogue of Satan.”',
+        'A school of the prophets, where the Scriptures were copied for the churches.',
+        'A group of Jewish Christians who met in the home of a wealthy member there.',
+        'A council of elders that governed the seven congregations of Asia Minor.',
+        'A congregation that had remained faithful under persecution in Asia Minor.'
+      ],
+      answer: 0,
+      why: 'In Revelation 2:9 and 3:9, “synagogue” applies to an assembly under the domination of Satan (Revelation 2:9; Revelation 3:9).',
+      scriptures: ['Revelation 2:9', 'Revelation 3:9']
+    },
+    {
+      id: 'sy-freedmen', topic: 'bible', src: 'it-synagogue',
+      stem: 'Which synagogue is mentioned by name in the book of Acts?',
+      options: [
+        'The Synagogue of the Cyrenians, where Paul first preached after his conversion.',
+        'The Synagogue of the Pharisees, where the elders plotted against Jesus.',
+        'The Synagogue of the Alexandrians, where Apollos taught the way of God.',
+        'The Synagogue of the Essenes, whose members lived apart in the wilderness.',
+        'The Synagogue of the Freedmen, whose members disputed with Stephen there.'
+      ],
+      answer: 4,
+      why: 'We read of the “Synagogue of the Freedmen,” whose members rose up and disputed with Stephen (Acts 6:9).',
+      scriptures: ['Acts 6:9']
+    },
+    {
+      id: 'sy-each-town', topic: 'org', src: 'it-synagogue',
+      stem: 'How many synagogues were there in Palestine in the days of Jesus’ ministry?',
+      options: [
+        'Only one synagogue existed in all of Palestine, and it stood in Jerusalem.',
+        'There were exactly seventy synagogues, one for each of the older men of Israel.',
+        'Each town of any size had one, and the larger cities and Jerusalem had many.',
+        'Each town had three synagogues, so that no congregation would be overcrowded.',
+        'There were twelve synagogues only, one for each tribe, all of them in Galilee.'
+      ],
+      answer: 2,
+      why: 'In the days of Jesus Christ’s earthly ministry, each town of any size in Palestine had its own synagogue, and the larger cities had more than one; Jerusalem had many (Matthew 4:23).',
+      scriptures: ['Matthew 4:23']
+    },
+    {
+      id: 'sy-centurion', topic: 'worship', src: 'it-synagogue',
+      stem: 'What unusual instance of synagogue building is recorded in the Scriptures?',
+      options: [
+        'A wealthy merchant of Tyre built a synagogue in Galilee for the Galileans.',
+        'A proselyte from Ethiopia built a synagogue in Jerusalem for the foreign Jews.',
+        'A company of sailors built a synagogue at Joppa, in thanks for their safe voyage.',
+        'A Roman army officer built a synagogue for the Jews of that city, as Luke says.',
+        'A Samaritan woman built a synagogue at Sychar, where Jacob’s well was located.'
+      ],
+      answer: 3,
+      why: 'There is even an instance in the Scriptures of a synagogue that was built for the Jews by a Roman army officer (Luke 7:2, 5, 9).',
+      scriptures: ['Luke 7:2, 5, 9']
+    },
+    {
+      id: 'sy-capernaum', topic: 'bible', src: 'it-synagogue',
+      stem: 'What has been discovered at Tell Hum, the likely site of ancient Capernaum?',
+      options: [
+        'A Roman fortress, with a small synagogue inside its walls for the soldiers.',
+        'One of the finest synagogue ruins yet found, built over an older building.',
+        'The house of Peter, with a small synagogue joined to its eastern wall.',
+        'A large palace of Herod, with a synagogue of marble in its own courtyard.',
+        'The tomb of the prophet Nahum, with a synagogue raised above it in his honor.'
+      ],
+      answer: 1,
+      why: 'One of the finest synagogue ruins yet discovered has been excavated at Tell Hum (Kefar Nahum), the likely site of ancient Capernaum; the structure itself was built on the site of an earlier synagogue dating back to the first century C.E. (Luke 4:31).',
+      scriptures: ['Luke 4:31']
+    },
+    {
+      id: 'sy-scrolls', topic: 'worship', src: 'it-synagogue',
+      stem: 'Where were the Scripture rolls kept in the oldest synagogues?',
+      options: [
+        'Outside the main building, or in a separate room, for the sake of safety.',
+        'In a cave beneath the synagogue, sealed with a stone at its entrance there.',
+        'In the temple at Jerusalem, from which they were borrowed by each synagogue weekly.',
+        'In the temple treasury, from which the rulers borrowed them each week.',
+        'Inside the ark, which stood in the center of the hall for all to see it.'
+      ],
+      answer: 0,
+      why: 'Evidently the oldest custom was to keep the scrolls either outside the main building or in a separate room, for safety’s sake (Nehemiah 8:1-8).',
+      scriptures: ['Nehemiah 8:1-8']
+    },
+    {
+      id: 'sy-ark', topic: 'worship', src: 'it-synagogue',
+      stem: 'How did the ark for the Scripture rolls change over time?',
+      options: [
+        'A chest carried on poles was replaced by a room beneath the floor of the hall.',
+        'A recess in the wall was replaced by a curtained tent of goatskin hair.',
+        'A wooden chest in the courtyard was replaced by a stone altar in the center.',
+        'A portable chest brought in for worship became part of the building itself.',
+        'A chest of gold was replaced by a simple shelf of cedar in later times.'
+      ],
+      answer: 3,
+      why: 'Eventually the scrolls came to be kept in a portable ark, or chest, that was put in position during worship; in later synagogues, the ark became an architectural feature of the building itself, being built into or onto one of the walls (Nehemiah 8:1-8).',
+      scriptures: ['Nehemiah 8:1-8']
+    },
+    {
+      id: 'sy-seating', topic: 'org', src: 'it-synagogue',
+      stem: 'Who had seats adjacent to the ark and facing the congregation?',
+      options: [
+        'The women of the congregation, who sat apart from the men in the hall.',
+        'The children, who were seated at the front so that they might learn the Law of Moses.',
+        'The presiding officers of the synagogue and any guests of high distinction there.',
+        'The Levites, who sang the Psalms before the reading of the Scriptures.',
+        'The poor of the city, who were given the places of honor near the ark.'
+      ],
+      answer: 2,
+      why: 'Adjacent to the ark and facing the congregation was seating for the presiding officers of the synagogue and any distinguished guests (Matthew 23:6).',
+      scriptures: ['Matthew 23:6']
+    },
+    {
+      id: 'sy-platform', topic: 'worship', src: 'it-synagogue',
+      stem: 'From where was the Law read in ancient synagogues?',
+      options: [
+        'From the roof of the synagogue, so that those outside might also hear.',
+        'From an elevated platform, traditionally located in the center of the building.',
+        'From the steps of the ark, at the front of the hall nearest the wall there.',
+        'From the courtyard, through a window that opened toward the people who were inside the hall.',
+        'From the seat of the presiding officer, at the side of the congregation.'
+      ],
+      answer: 1,
+      why: 'The reading of the Law was done from an elevated platform, traditionally located in the center of the synagogue (Nehemiah 8:4, 5).',
+      scriptures: ['Nehemiah 8:4, 5']
+    },
+    {
+      id: 'sy-orientation', topic: 'worship', src: 'it-synagogue',
+      stem: 'What was considered important about the orientation of a synagogue building?',
+      options: [
+        'An effort was made to have the worshipers face Jerusalem while they prayed.',
+        'An effort was made to have the worshipers face the temple mount at all times.',
+        'The building faced the Sea of Galilee, so that the fishermen might see it.',
+        'The building faced the wilderness, in memory of the years of wandering there.',
+        'The building faced east, so that the light of the rising sun might enter it.'
+      ],
+      answer: 0,
+      why: 'It seems that the orientation of the building was considered important, an effort being made to have the worshipers face Jerusalem (Daniel 6:10).',
+      scriptures: ['Daniel 6:10']
+    },
+    {
+      id: 'sy-instruction', topic: 'org', src: 'it-synagogue',
+      stem: 'What was the basic purpose of the synagogue, as distinguished from the temple?',
+      options: [
+        'It served as a place of prayer only, where no reading of the Scriptures was done.',
+        'It served as a place of judgment only, where the elders tried the cases of the people.',
+        'It served as a place for sacrifice, while instruction was given only at the temple.',
+        'It served as a place for the payment of tithes, which were stored in its chambers.',
+        'It served as a place for instruction, while sacrifices were made only at the temple.'
+      ],
+      answer: 4,
+      why: 'The synagogue served as a place for instruction, not sacrifice; sacrifices were made only at the temple (Acts 15:21).',
+      scriptures: ['Acts 15:21']
+    },
+    {
+      id: 'sy-shema', topic: 'worship', src: 'it-synagogue',
+      stem: 'What was the Shema, and from what did it receive its name?',
+      options: [
+        'A prayer of thanksgiving named from the first word of the book of Psalms.',
+        'A confession of faith named from “Listen,” the first word of Deuteronomy 6:4.',
+        'A psalm of praise named from the first word of the song that Moses sang at the sea.',
+        'A blessing of the priests named from the first word of the Aaronic blessing.',
+        'A reading of the prophets named from the first word of the book of Isaiah.'
+      ],
+      answer: 1,
+      why: 'One element of synagogue worship was the reciting of the Shema, or what amounted to the Jewish confession of faith; it received its name from the first word of the first scripture used, “Listen, O Israel: Jehovah our God is one Jehovah” (Deuteronomy 6:4).',
+      scriptures: ['Deuteronomy 6:4']
+    },
+    {
+      id: 'sy-torah-days', topic: 'org', src: 'it-synagogue',
+      stem: 'On which days was the Torah read in the synagogues?',
+      options: [
+        'On the first day of each month, when the new moon was announced in Israel.',
+        'On the Sabbath only, since the other days were given to ordinary work.',
+        'On Mondays, on Thursdays, and on each Sabbath day of the week in Israel.',
+        'On the three festival seasons only, when the people came up to worship.',
+        'On the Day of Atonement only, when the whole nation fasted before Jehovah.'
+      ],
+      answer: 2,
+      why: 'The most important part of the service was the reading of the Torah, or Pentateuch, which took place on Mondays, Thursdays, and each Sabbath (Acts 15:21).',
+      scriptures: ['Acts 15:21']
+    },
+    {
+      id: 'sy-torah-cycle', topic: 'org', src: 'it-synagogue',
+      stem: 'Over what period was the whole Law read in the various synagogues?',
+      options: [
+        'In most synagogues it was read in fifty years, ending with the Jubilee year there, it is said.',
+        'It was not scheduled at all, since each reader chose his own portion each week.',
+        'In every synagogue it was read in seven years, one year for each day of the week.',
+        'In every synagogue it was read in one year, so that all might hear it together.',
+        'In many synagogues it was read in one year; in others the program took three years.'
+      ],
+      answer: 4,
+      why: 'In many synagogues, the Law was scheduled to be read entirely in the course of one year; in others the program took three years (Acts 15:21).',
+      scriptures: ['Acts 15:21']
+    },
+    {
+      id: 'sy-james-moses', topic: 'org', src: 'it-synagogue',
+      stem: 'What did James say to the governing body about Moses and the synagogues?',
+      options: [
+        '“Moses is read by the priests alone,” since the people cannot understand it.',
+        '“Moses has had in city after city those who preach him” on the Sabbath day.',
+        '“Moses is read in the temple only,” and not in the cities of the nations.',
+        '“Moses will be preached to the Gentiles,” once the Law has been set aside.',
+        '“Moses has been abolished,” so the synagogues no longer read his writings.'
+      ],
+      answer: 1,
+      why: 'It was because of the emphasis on the reading of the Torah that the disciple James could well observe to the members of the governing body at Jerusalem: “From ancient times Moses has had in city after city those who preach him, because he is read aloud in the synagogues on every sabbath” (Acts 15:21).',
+      scriptures: ['Acts 15:21']
+    },
+    {
+      id: 'sy-ephesus', topic: 'org', src: 'it-synagogue',
+      stem: 'How long did Paul teach in the synagogue at Ephesus, and where did he go afterward?',
+      options: [
+        'Six months, and then the theater of Ephesus, where he addressed the crowd.',
+        'One Sabbath only, and then the riverside outside the city for many months.',
+        'Two years, and then the synagogue of the Freedmen for the remaining time there.',
+        'Three years, and then the house of Aquila and Priscilla for about six months.',
+        'Three months, and then the school auditorium of Tyrannus for about two years.'
+      ],
+      answer: 4,
+      why: 'In Ephesus he taught in the synagogue for three months, and after opposition arose, he withdrew the disciples who believed and used the school auditorium of Tyrannus for about two years (Acts 19:8-10).',
+      scriptures: ['Acts 19:8-10']
+    },
+    {
+      id: 'sy-not-church', topic: 'living', src: 'it-synagogue',
+      stem: 'Why did Paul preach in the synagogues on the Sabbath?',
+      options: [
+        'Because the Law required all believers to assemble in the synagogue each Sabbath.',
+        'Because the Gentiles were not permitted to hear the good news on any other day.',
+        'Because the Sanhedrin had given him permission to teach in every synagogue.',
+        'Because the Christians had no other place in which they might hold their meetings.',
+        'Because the Jews were gathered there on that day, and he gave them first chance.'
+      ],
+      answer: 4,
+      why: 'Paul was not using the Jewish synagogues as places of meeting for a Christian congregation; he was using the Jewish Sabbath, which was Saturday, to preach to the Jews because of their being gathered together on that day (Acts 17:1, 2).',
+      scriptures: ['Acts 17:1, 2']
+    },
+    {
+      id: 'sy-no-clergy', topic: 'living', src: 'it-synagogue',
+      stem: 'What feature of synagogue worship was absent from both the synagogue and the Christian congregation?',
+      options: [
+        'The exposition of the Scriptures after the reading of the Law and Prophets.',
+        'The public reading of the Scriptures in the hearing of the whole assembly.',
+        'A set-apart priesthood or clergyman who did virtually all of the talking.',
+        'The offering of prayers on behalf of the people by one of the older men.',
+        'The contribution of funds for the relief of the poor in the congregation.'
+      ],
+      answer: 2,
+      why: 'In the Jewish synagogue, as also in the Christian congregation, there was no set-apart priesthood or clergyman who did virtually all the talking (Hebrews 10:23-25).',
+      scriptures: ['Hebrews 10:23-25']
+    },
+    {
+      id: 'sy-open', topic: 'living', src: 'it-synagogue',
+      stem: 'To whom was the sharing in the reading and exposition open in the synagogue?',
+      options: [
+        'To the priests alone, since only they had been taught to read the Law.',
+        'To the scribes alone, who had studied the Law in the schools of Jerusalem.',
+        'To any devout Jew, even as all Christians were to make public declaration.',
+        'To the men of the city who owned land, since they supported the synagogue.',
+        'To the presiding officers alone, who alone were allowed to teach the people.'
+      ],
+      answer: 2,
+      why: 'In the synagogue, sharing in the reading and in the exposition was open to any devout Jew; in the Christian congregation, all were to make public declaration and to incite to love and fine works, but in an orderly way (Hebrews 10:23-25).',
+      scriptures: ['Hebrews 10:23-25']
+    },
+    {
+      id: 'sy-officers', topic: 'org', src: 'it-synagogue',
+      stem: 'What officers did the synagogue have that the early Christian congregations also had?',
+      options: [
+        'Presiding officers and overseers, along with attendants or assistants of the hall.',
+        'A high priest and underpriests, along with the Levites who sang the psalms.',
+        'A prophet and his disciples, along with the scribes who copied the Scriptures.',
+        'A king and his counselors, along with the judges who tried the cases of the people.',
+        'A treasurer and his clerks, along with the guards who kept the doors of the hall.'
+      ],
+      answer: 0,
+      why: 'Synagogues had presiding officers and overseers, as did the early Christian congregations; synagogues also had attendants or assistants, and so did the Christians in their form of worship (Mark 5:22; Luke 13:14; Acts 20:28).',
+      scriptures: ['Mark 5:22', 'Luke 13:14', 'Acts 20:28']
+    },
+    {
+      id: 'sy-attendants', topic: 'org', src: 'it-synagogue',
+      stem: 'What was the “sent one,” or messenger, of the synagogue?',
+      options: [
+        'A messenger who carried the Scripture rolls from city to city for the readers.',
+        'A teacher who was sent out to the villages to instruct the children of the Jews.',
+        'A collector who gathered the contributions of the people for the poor of the city there.',
+        'An officer of the synagogue; a similar designation, “angel,” appears in Revelation.',
+        'A delegate sent to the Sanhedrin, to represent the synagogue at Jerusalem.'
+      ],
+      answer: 3,
+      why: 'There was one called the sent one or messenger of the synagogue; while finding no counterpart in the historical record of the early Christian congregation, a similar designation, “angel,” appears in the messages that Jesus Christ sent to the seven congregations in Asia Minor (Revelation 2:1; Revelation 2:8).',
+      scriptures: ['Revelation 2:1', 'Revelation 2:8']
+    },
+    {
+      id: 'sy-sanhedrin', topic: 'org', src: 'it-synagogue',
+      stem: 'Whose authority did the local synagogues recognize, and what was the Christian parallel?',
+      options: [
+        'The authority of the Sanhedrin at Jerusalem, as congregations did the governing body.',
+        'The authority of the temple priests, as congregations did the elders of Jerusalem.',
+        'The authority of the scribes of each city, as congregations did their own teachers there.',
+        'The authority of the king of Israel, as congregations did the Roman governor.',
+        'The authority of the high priest alone, as congregations did their presiding elder.'
+      ],
+      answer: 0,
+      why: 'The local synagogues recognized the authority of the Sanhedrin at Jerusalem, even as Christian congregations recognized the authority of the governing body at Jerusalem, as Acts chapter 15 so clearly shows (Acts 15:1-41).',
+      scriptures: ['Acts 15:1-41']
+    },
+    {
+      id: 'sy-scourged', topic: 'jesus', src: 'it-synagogue',
+      stem: 'What did Jesus foretell about the treatment of his followers in the synagogues?',
+      options: [
+        'That the synagogues would be taken over by the Gentiles and used for their worship.',
+        'That they would be scourged in the synagogues and put out, expelled by the Jews.',
+        'That they would be welcomed in every synagogue and honored by the rulers there.',
+        'That they would be invited to read the Law in the synagogue on every sabbath.',
+        'That the synagogues would be destroyed before the end of that generation came.'
+      ],
+      answer: 1,
+      why: 'Jesus foretold that his followers would be scourged in the synagogues and that they would be put out, expelled (Matthew 10:17; Matthew 23:34; Mark 13:9; John 16:2).',
+      scriptures: ['Matthew 10:17', 'Matthew 23:34', 'Mark 13:9']
+    },
+    {
+      id: 'sy-rulers', topic: 'living', src: 'it-synagogue',
+      stem: 'Why would some of the rulers among the Jews not confess Jesus?',
+      options: [
+        'They did not believe in him, since they had not seen the signs that he performed.',
+        'They were told by the Sanhedrin that no ruler could ever enter the kingdom.',
+        'They feared the Romans, who had forbidden any Jew to speak of a coming king.',
+        'They believed in him, but they feared expulsion from the Jewish congregation.',
+        'They were bound by an oath that they had sworn to the high priest in the temple.'
+      ],
+      answer: 3,
+      why: 'Some of the rulers among the Jews believed in Jesus, but for fear of being expelled from the Jewish congregation, they would not confess him (John 12:42).',
+      scriptures: ['John 12:42']
+    },
+    {
+      id: 'sy-blind', topic: 'jesus', src: 'it-synagogue',
+      stem: 'What happened to the man whom Jesus healed of congenital blindness?',
+      options: [
+        'He was allowed to remain in the synagogue, though he was watched closely.',
+        'He was made a ruler of the synagogue, in thanks for the miracle done to him.',
+        'He was taken before the Sanhedrin, who released him after a long hearing.',
+        'For giving testimony in behalf of Jesus, he was expelled by the Jews there.',
+        'He was sent to the priests, who examined him and declared that he was clean.'
+      ],
+      answer: 3,
+      why: 'For giving testimony in behalf of Jesus, a man Jesus had healed from congenital blindness was thrown out by the Jews (John 9:1, 34).',
+      scriptures: ['John 9:1, 34']
+    },
+    {
+      id: 'sy-praise', topic: 'worship', src: 'it-synagogue',
+      stem: 'What did the giving of praise in the synagogue service feature?',
+      options: [
+        'New hymns composed by the scribes of each generation for the Sabbath day.',
+        'The chanting of the genealogies by the Levites who served in the synagogue.',
+        'The Psalms of the Hebrew Scriptures, which the congregation used in praise.',
+        'The reciting of the ten commandments in the hearing of the whole assembly.',
+        'The songs of Moses and of Miriam only, which were sung at the great festivals.'
+      ],
+      answer: 2,
+      why: 'Synagogue exercises appear to have consisted of praise, prayer, recital and reading of the Scriptures, as well as exposition and exhortation or preaching; the giving of praise featured the Psalms (Nehemiah 12:46).',
+      scriptures: ['Nehemiah 12:46']
     }
   ];
 
