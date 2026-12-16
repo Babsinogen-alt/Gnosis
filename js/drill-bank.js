@@ -2889,6 +2889,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 2', title: 'The Grand Theme of the Bible',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988002',
       summary: 'Shows how the first prophecy in Eden sets the theme for the whole Bible, identifies the serpent and the woman of Genesis 3:15, and traces the two seeds in opposition down to the vindication of Jehovah’s sovereignty in Revelation.'
+    },
+    'dp-4': {
+      pub: 'dp', ref: 'Chapter 4', title: 'The Rise and Fall of an Immense Image',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999023',
+      summary: 'Explains Nebuchadnezzar’s dream of the immense image, identifying each part with a world power from Babylon through the Anglo-American power and the politically divided world, and the stone that becomes a mountain filling the earth.'
+    },
+    'dp-5': {
+      pub: 'dp', ref: 'Chapter 5', title: 'Their Faith Survived the Crucible',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999024',
+      summary: 'Shows the religious spirit of Babylon and how Shadrach, Meshach and Abednego refused to bow to Nebuchadnezzar’s golden image, survived the fiery furnace, and left a lasting example of faithfulness for Christians today.'
+    },
+    're-3': {
+      pub: 're', ref: 'Chapter 3', title: 'Things That Must Shortly Take Place',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988003',
+      summary: 'Introduces Revelation as a message from God through Jesus Christ to his slaves, explains the channel of communication from John to the faithful and discreet slave, and shows how to escape God’s judgment on this world.'
     }
   };
 
@@ -65154,6 +65169,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Jehovah has permitted mankind to experiment with every form of government, but he does not approve of the way governments have misruled the people; Revelation portrays oppressive world powers as a proud and monstrous wild beast (Proverbs 22:22, 23; Revelation 13:1-2).',
       scriptures: ['Proverbs 22:22, 23', 'Revelation 13:1-2']
+    },
+    {
+      id: 'kingdom-dp4-dream', topic: 'kingdom', src: 'dp-4',
+      stem: 'When did Nebuchadnezzar have his first prophetic dream?',
+      options: [
+        'In the year that Cyrus the king of Persia took the city of Babylon without a battle.',
+        'In the very first year of his kingship, before he had even besieged the city of Jerusalem once.',
+        'In the fortieth year of his reign, after his bout of madness had been ended by God.',
+        'In the seventh year of his reign, after the image was set up on the plain of Dura.',
+        'In the second year of his kingship, after he had become world ruler by destroying Jerusalem.'
+      ],
+      answer: 4,
+      why: 'Nebuchadnezzar had effectively become world ruler in 607 B.C.E. when Jehovah allowed him to destroy Jerusalem and its temple; in the second year of his kingship as world ruler God sent him a terrifying dream (Daniel 2:1).',
+      scriptures: ['Daniel 2:1']
+    },
+    {
+      id: 'bible-dp4-wise', topic: 'bible', src: 'dp-4',
+      stem: 'Why did Nebuchadnezzar issue a command to destroy all the wise men of Babylon?',
+      options: [
+        'The wise men had told him that he would not live out the year at all and had frightened him greatly.',
+        'The wise men had counseled him to surrender to Pharaoh Necho before the battle of Carchemish.',
+        'The wise men had demanded that he set up an image of gold on the plain of Dura for worship.',
+        'The magicians, enchanters and sorcerers could neither relate the forgotten dream nor interpret it.',
+        'The wise men had refused to help him rebuild the temples of the gods of Babylon for him.'
+      ],
+      answer: 3,
+      why: 'The task of relating and interpreting the dream was beyond Babylon’s wise men, and their failure infuriated Nebuchadnezzar; Daniel and his three Hebrew companions were counted among those wise men (Daniel 2:2-14).',
+      scriptures: ['Daniel 2:2-14']
+    },
+    {
+      id: 'worship-dp4-prayer', topic: 'worship', src: 'dp-4',
+      stem: 'How did Daniel learn the secret of the king’s dream, and what did he say in appreciation?',
+      options: [
+        'Arioch, the chief of the bodyguard, had written the dream down before the king forgot it.',
+        'He and his three friends prayed, and in a vision that night Jehovah revealed it; he praised God.',
+        'The angel Gabriel appeared to him in the daytime and dictated the meaning in plain words.',
+        'He remembered the dream himself from having heard the wise men discussing it much earlier that week.',
+        'He found an old scroll in the archives of Babylon that recorded the dream of an earlier king.'
+      ],
+      answer: 1,
+      why: 'Daniel asked the king for time, and he and his three friends prayed for mercies; in a vision that very night Jehovah revealed the secret, and Daniel blessed God for changing times and seasons and revealing deep things (Daniel 2:15-23).',
+      scriptures: ['Daniel 2:15-23']
+    },
+    {
+      id: 'kingdom-dp4-image', topic: 'kingdom', src: 'dp-4',
+      stem: 'What did the immense image in Nebuchadnezzar’s dream consist of, from top to bottom?',
+      options: [
+        'A head of clay, breasts of copper, thighs of silver, legs of gold, and feet of pure iron.',
+        'A head of iron, arms of clay, a belly of gold, legs of silver, and feet of hammered bronze.',
+        'A head of gold, breasts and arms of silver, belly and thighs of copper, iron legs, and iron-clay feet.',
+        'A head of copper, arms of iron, a belly of silver, legs of clay, and feet of molded gold.',
+        'A head of silver, breasts of gold, thighs of iron, legs of copper, and feet of precious shining stones.'
+      ],
+      answer: 2,
+      why: 'Daniel recounted the dream: a head of good gold, breasts and arms of silver, belly and thighs of copper, legs of iron, feet partly of iron and partly of molded clay, struck by a stone cut out not by hands (Daniel 2:31-35).',
+      scriptures: ['Daniel 2:31-35']
+    },
+    {
+      id: 'kingdom-dp4-head', topic: 'kingdom', src: 'dp-4',
+      stem: 'When did Nebuchadnezzar become the head of gold, and what did that head represent?',
+      options: [
+        'When he set up the image on the plain of Dura, and it represents the worship of the god Marduk.',
+        'When he conquered Pharaoh Necho at Carchemish, and it represents the Egyptian line of kings.',
+        'When he destroyed Jerusalem in 607 B.C.E., and it represents his entire Babylonian line of rulers.',
+        'When he released Jehoiachin from prison, and it represents the kingdom of Judah restored again.',
+        'When he first besieged Jerusalem as crown prince, and it represents only his own reign as the king.'
+      ],
+      answer: 2,
+      why: 'As head of gold Nebuchadnezzar had the distinction of overturning God’s typical kingdom by destroying Jerusalem; the head represented not just him but the whole Babylonian line that ruled until Belshazzar died in 539 B.C.E. (Daniel 2:37, 38; 1 Chronicles 29:23).',
+      scriptures: ['Daniel 2:37, 38', '1 Chronicles 29:23']
+    },
+    {
+      id: 'kingdom-dp4-silver', topic: 'kingdom', src: 'dp-4',
+      stem: 'Why was the kingdom represented by the silver breasts and arms inferior to Babylon?',
+      options: [
+        'It never controlled the city of Babylon itself, but remained only in the land of Media alone.',
+        'It never developed a written language of its own, so its culture was considered secondary by historians.',
+        'It did not have the distinction of overturning Judah, the typical kingdom of God at Jerusalem.',
+        'It had a smaller army than Babylon, so it could not conquer as many lands for its empire.',
+        'It lasted for fewer years than Babylon had lasted as the dominant world power on the earth.'
+      ],
+      answer: 2,
+      why: 'Medo-Persia, foretold by Isaiah some 200 years earlier with the name of its victorious king Cyrus, was inferior to Babylon because it was not honored with the privilege of overturning Judah, the typical kingdom of God (Daniel 2:39; Isaiah 13:1-17).',
+      scriptures: ['Daniel 2:39', 'Isaiah 13:1-17']
+    },
+    {
+      id: 'kingdom-dp4-decree', topic: 'kingdom', src: 'dp-4',
+      stem: 'How did the decree issued by Cyrus in 537 B.C.E. benefit the exiled Jews?',
+      options: [
+        'It made them citizens of Persia and released them from paying taxes to the Persian kings forevermore.',
+        'It commanded all the nations to send back the sacred utensils that had been taken from the temple.',
+        'It granted them the right to rebuild the temple only, but not to live in Jerusalem any longer.',
+        'It allowed them to return home and rebuild Jerusalem and Jehovah’s temple, though not the kingdom.',
+        'It restored the typical kingdom of God in Judah with a descendant of David as its ruling king.'
+      ],
+      answer: 3,
+      why: 'In 537 B.C.E. Cyrus issued a decree that allowed the Jewish exiles to return to their homeland and rebuild Jerusalem and Jehovah’s temple; the typical kingdom of God, however, was not reestablished (2 Chronicles 36:22, 23; Ezra 1:1).',
+      scriptures: ['2 Chronicles 36:22, 23', 'Ezra 1:1']
+    },
+    {
+      id: 'bible-dp4-artaxerxes', topic: 'bible', src: 'dp-4',
+      stem: 'What commission did Artaxerxes I give in 455 B.C.E., and why is that date significant?',
+      options: [
+        'He commissioned Ezra to read the Law to all the people, starting the restoration of true worship.',
+        'He commissioned Nehemiah to rebuild Jerusalem’s walls, starting the seventy weeks to the Messiah.',
+        'He commissioned Zerubbabel to rebuild the temple, starting the counting of the years of the exile.',
+        'He commissioned Joshua the high priest to resume the sacrifices, starting the tenth day of the seventh month.',
+        'He commissioned Mordecai to serve as his second in rule, starting the days of the Persian rule.'
+      ],
+      answer: 1,
+      why: 'During the 20th year of his reign Artaxerxes commissioned his Jewish cupbearer Nehemiah to be governor of Judah and rebuild Jerusalem’s walls; that action marked the start of the seventy weeks of years and set the dates for the Messiah (Daniel 9:24-27; Nehemiah 1:1; Nehemiah 2:1-18).',
+      scriptures: ['Daniel 9:24-27', 'Nehemiah 1:1', 'Nehemiah 2:1-18']
+    },
+    {
+      id: 'kingdom-dp4-greece', topic: 'kingdom', src: 'dp-4',
+      stem: 'What world power did the belly and thighs of copper represent, and where did it end?',
+      options: [
+        'Greece, which lasted until 30 B.C.E. when its last kingdom, in Egypt, finally fell to Rome.',
+        'Medo-Persia, which lasted until 1914 C.E. when the appointed times of the nations ended.',
+        'Assyria, which lasted until the battle of Carchemish when Pharaoh Necho crushed its armies.',
+        'Egypt, which lasted until 607 B.C.E. when Nebuchadnezzar destroyed Jerusalem and the temple.',
+        'Rome, which lasted until 539 B.C.E. when the Medo-Persians captured the city of Babylon.'
+      ],
+      answer: 0,
+      why: 'The copper kingdom was Greece: Alexander defeated Darius III at Gaugamela in 331 B.C.E., his empire divided into four territories, and the copperlike world power continued only until 30 B.C.E. when the Ptolemaic dynasty fell to Rome (Daniel 2:32, 39).',
+      scriptures: ['Daniel 2:32, 39']
+    },
+    {
+      id: 'kingdom-dp4-iron', topic: 'kingdom', src: 'dp-4',
+      stem: 'In addition to the Roman Empire, what do the iron legs of the image picture?',
+      options: [
+        'The Medo-Persian Empire, which Rome never conquered but traded with as an equal partner.',
+        'The Grecian Empire, which Rome crushed and swallowed up before it divided into four parts.',
+        'The Anglo-American dual world power, which arose from one of Rome’s captured territories.',
+        'The kingdom of Judah, which Rome hoped to restore by appointing Herod as its ruling king.',
+        'The Babylonian Empire, which Rome restored for a time before it was destroyed by the Huns.'
+      ],
+      answer: 2,
+      why: 'The iron legs picture not only Rome but also its political outgrowth: five world powers had fallen when John wrote, Rome was, and the seventh would arise from a captured territory—the Anglo-American combination (Daniel 2:40; Revelation 17:10).',
+      scriptures: ['Daniel 2:40', 'Revelation 17:10']
+    },
+    {
+      id: 'kingdom-dp4-feet', topic: 'kingdom', src: 'dp-4',
+      stem: 'What does the mixture of iron and clay in the feet and toes of the image picture?',
+      options: [
+        'A returning world of empires, as the great nations once more divide the earth among themselves.',
+        'A kingdom of perfect human rule in which the offspring of mankind will at last be unified.',
+        'A divided world of authoritarian and claylike governments that will not stick together in unity.',
+        'A single strong government that will crush all opposition before the end of the system of things.',
+        'A religious alliance of all the churches of Christendom that will bring true peace to mankind.'
+      ],
+      answer: 2,
+      why: 'We have reached the feet of the image in the time of the end: ironlike authoritarian rules must listen to the common people, yet there is no sticking together of iron with clay, so the world will be politically fragmented (Daniel 2:41-43; Daniel 12:4).',
+      scriptures: ['Daniel 2:41-43', 'Daniel 12:4']
+    },
+    {
+      id: 'kingdom-dp4-stone', topic: 'kingdom', src: 'dp-4',
+      stem: 'Out of what “mountain” was the “stone” cut, and when was the Kingdom established?',
+      options: [
+        'Out of the nation of Israel, when Jesus was baptized in the Jordan River in the year 29 C.E.',
+        'Out of Mount Sinai, when the Law was given to Moses and the nation of Israel was formed.',
+        'Out of the city of Jerusalem, when the temple was destroyed by the Romans in the year 70 C.E.',
+        'Out of the Christian congregation, when the last of the apostles died in the first century C.E.',
+        'Out of Jehovah’s universal sovereignty, when the appointed times of the nations ended in 1914.'
+      ],
+      answer: 4,
+      why: 'When the appointed times of the nations ended in October 1914, the God of heaven established the heavenly Kingdom by enthroning his Son as King of kings; by divine power the stone was cut out of the mountain of Jehovah’s sovereignty (Daniel 2:44, 45; Luke 21:24; Revelation 11:15).',
+      scriptures: ['Daniel 2:44, 45', 'Luke 21:24', 'Revelation 11:15']
+    },
+    {
+      id: 'kingdom-dp4-days', topic: 'kingdom', src: 'dp-4',
+      stem: 'How was God’s Kingdom born “in the days of those kings” of the image?',
+      options: [
+        'By 1914 their remnants still existed: the Ottomans held Babylonia and nations had governments.',
+        'In 539 B.C.E. the kings of Babylon and Medo-Persia were both living when Belshazzar was slain.',
+        'In 607 B.C.E. the kings of Judah and Egypt were both living when Jerusalem was destroyed.',
+        'In 29 C.E. the kings of Judah and Rome were both living when Jesus began his ministry on earth.',
+        'In 331 B.C.E. the kings of Greece and Persia were both living when Alexander won at Gaugamela.'
+      ],
+      answer: 0,
+      why: 'Although Babylon, Persia, Greece and Rome had passed away as world powers, their remnants still existed in 1914: the Ottoman Empire occupied Babylonia, and national governments functioned in Persia, Greece and Italy (Daniel 2:44).',
+      scriptures: ['Daniel 2:44']
+    },
+    {
+      id: 'worship-dp5-nebuchadnezzar', topic: 'worship', src: 'dp-5',
+      stem: 'What shows that Nebuchadnezzar was a deeply religious man?',
+      options: [
+        'He copied the Law of Moses and had it read publicly to all the people of his realm each year.',
+        'He ordered all the idols of the captured lands to be stored away in the treasure house of his own god.',
+        'He refused to take part in any celebration that did not honor the God of the Israelite exiles.',
+        'His name honors Nebo, he built temples to Babylon’s gods, and he credited Marduk with his victories.',
+        'He set aside a day each week for consulting only the priests of the temple of Marduk in Babylon.'
+      ],
+      answer: 3,
+      why: 'His very name means “O Nebo, Protect the Heir!”; he built and beautified the temples of numerous Babylonian gods, was especially devoted to Marduk, and appears to have relied heavily on divination to formulate his battle plans (Ezekiel 21:18-23).',
+      scriptures: ['Ezekiel 21:18-23']
+    },
+    {
+      id: 'worship-dp5-challenge', topic: 'worship', src: 'dp-5',
+      stem: 'What warning had Moses given that made living in Babylon a special challenge?',
+      options: [
+        'That the exiles would be scattered among the nations until they stopped worshiping at Jerusalem.',
+        'That the kings of the nations would demand that they build temples to the gods of each land.',
+        'That Jehovah would march them to a nation where they would have to serve other gods of wood and stone.',
+        'That no exile would ever be permitted to return to the land that Jehovah had given to their forefathers.',
+        'That they would forget the Law of Moses within a generation after crossing the river Jordan.'
+      ],
+      answer: 2,
+      why: 'Centuries earlier Moses warned that if the Israelites rebelled, Jehovah would march them and their king to a nation unknown to them, there to serve other gods of wood and stone—the very predicament the exiles now faced (Deuteronomy 28:15, 36).',
+      scriptures: ['Deuteronomy 28:15, 36']
+    },
+    {
+      id: 'bible-dp5-image', topic: 'bible', src: 'dp-5',
+      stem: 'What did the golden image set up by Nebuchadnezzar on the plain of Dura look like?',
+      options: [
+        'It was a small statue of the king that only the satraps and the governors could see from the terrace.',
+        'It was a hollow image filled with gold that could be opened to reveal the gods of Babylon inside.',
+        'It was a mirror-like plate of gold that reflected the sun so brightly that all had to look at it.',
+        'It was a living image made of woven reeds that was painted to look like a man of massive size.',
+        'It was 60 cubits high and 6 cubits wide—a towering symbol of the Babylonian Empire to be revered.'
+      ],
+      answer: 4,
+      why: 'Evidently to strengthen the unity of his empire, Nebuchadnezzar set up an image 60 cubits in height and 6 cubits in breadth; whatever its exact form, it was a symbol of the Babylonian Empire meant to be seen and revered (Daniel 3:1).',
+      scriptures: ['Daniel 3:1']
+    },
+    {
+      id: 'bible-dp5-penalty', topic: 'bible', src: 'dp-5',
+      stem: 'What did the herald command, and what was the penalty for refusing to bow down?',
+      options: [
+        'To learn the writing of the Chaldeans when the pipe began, or be removed from their government post.',
+        'To worship the image when the instruments sounded, or be thrown at once into the burning fiery furnace.',
+        'To swear loyalty to the king when the trumpet blew, or lose all their possessions to the treasury.',
+        'To offer sacrifices at the altar when the music began, or be banished from the jurisdictional district.',
+        'To praise the king’s gods when the horn sounded, or be thrown into the river in front of everyone there.'
+      ],
+      answer: 1,
+      why: 'A herald cried out that at the sound of the horn, the pipe, the zither and all the musical instruments, all should fall down and worship the image, and whoever did not would at that moment be thrown into the burning fiery furnace (Daniel 3:2-6).',
+      scriptures: ['Daniel 3:2-6']
+    },
+    {
+      id: 'worship-dp5-refusal', topic: 'worship', src: 'dp-5',
+      stem: 'Why did Shadrach, Meshach and Abednego refuse to bow down before the image?',
+      options: [
+        'They refused only the music, saying that worship could not be commanded by any musical sound.',
+        'Their God had commanded no carved image and no bowing down, for he exacts exclusive devotion.',
+        'They thought bowing was disloyalty to the king, not realizing it was an act of worship at all.',
+        'They believed the image was too small to be a true god worthy of any worship from men.',
+        'They had been told by Daniel that the king would soon die and the ceremony would be canceled.'
+      ],
+      answer: 1,
+      why: 'The Jews had been commanded by Jehovah: “You must not make for yourself a carved image . . . You must not bow down to them nor be induced to serve them, because I Jehovah your God am a God exacting exclusive devotion” (Exodus 20:4, 5; Daniel 3:7).',
+      scriptures: ['Exodus 20:4, 5', 'Daniel 3:7']
+    },
+    {
+      id: 'bible-dp5-accuse', topic: 'bible', src: 'dp-5',
+      stem: 'What did certain Chaldeans do after the three Hebrews refused to worship the image?',
+      options: [
+        'They quietly supported the Hebrews and asked the king to excuse them from the ceremony at once.',
+        'They challenged the Hebrews to a public debate about whose god was truly the greatest in all the realm.',
+        'They reported the Hebrews to Darius the Mede, who was the first ruler of the conquered city.',
+        'They destroyed the Hebrews’ homes in Babylon while they were away attending the inauguration.',
+        'They accused the Jews before the king, an Aramaic expression meaning to chew a person up by slander.'
+      ],
+      answer: 4,
+      why: 'The refusal of the three Hebrew officials infuriated certain Chaldeans, who at once approached the king and “accused the Jews”; the Aramaic expression translated “accused” means to eat the pieces of a person by slander (Daniel 3:8-12).',
+      scriptures: ['Daniel 3:8-12']
+    },
+    {
+      id: 'kingdom-dp5-offer', topic: 'kingdom', src: 'dp-5',
+      stem: 'What second chance did Nebuchadnezzar extend to the three Hebrews?',
+      options: [
+        'To bow down when the instruments sounded and be spared, challenging that no god could rescue them.',
+        'To defend themselves before the assembled officials and explain why they had refused to bow.',
+        'To appoint their own god as the one true god of the realm if they would only worship the image too.',
+        'To leave Babylon at once and return to Judah if they would promise never to return again.',
+        'To build a temple to their own god in Babylon if they would worship the image on feast days.'
+      ],
+      answer: 0,
+      why: 'Nebuchadnezzar was willing to give them another chance, asking “who is that god that can rescue you out of my hands?”—apparently forgetting his own words that the God of Daniel is a God of gods and a Lord of kings (Daniel 3:15; Daniel 2:47).',
+      scriptures: ['Daniel 3:15', 'Daniel 2:47']
+    },
+    {
+      id: 'worship-dp5-stand', topic: 'worship', src: 'dp-5',
+      stem: 'How did Shadrach, Meshach and Abednego answer the king’s offer?',
+      options: [
+        'They declared that only Daniel could interpret such matters and called him before the king.',
+        'Their God could rescue them, but if not, they would still not serve his gods or worship the image.',
+        'They asked for three days to pray about the matter before giving the king any answer at all.',
+        'They agreed to worship the image on just one condition: that the king release all the Jewish exiles.',
+        'They said that they would bow down only if the king first agreed to worship the God of Israel.'
+      ],
+      answer: 1,
+      why: 'They responded that their God was able to rescue them out of the furnace and the king’s hand, but if not, they would not serve his gods or worship the image of gold he had set up (Daniel 3:16-18).',
+      scriptures: ['Daniel 3:16-18']
+    },
+    {
+      id: 'bible-dp5-furnace', topic: 'bible', src: 'dp-5',
+      stem: 'What did Nebuchadnezzar see when he looked into the burning fiery furnace?',
+      options: [
+        'Four able-bodied men walking about free in the fire, the fourth resembling a son of the gods.',
+        'The angel of Jehovah standing at the door of the furnace and refusing them entry to the fire.',
+        'A great fire that had gone out at once, leaving the furnace cold and the three men unharmed.',
+        'Only three men, burned to ashes, which proved that no god could deliver them from his hand.',
+        'The image of gold melting in the flames, so that all the people there worshiped the God of Israel.'
+      ],
+      answer: 0,
+      why: 'The servants had heated the furnace seven times hotter and cast the three in bound, yet they walked about free; Nebuchadnezzar saw four able-bodied men, with no hurt to them, the fourth resembling a son of the gods (Daniel 3:19-25).',
+      scriptures: ['Daniel 3:19-25']
+    },
+    {
+      id: 'worship-dp5-acknowledge', topic: 'worship', src: 'dp-5',
+      stem: 'What was King Nebuchadnezzar forced to acknowledge after the deliverance?',
+      options: [
+        'That Jehovah is the Most High God, who sent his angel and rescued all who put their trust in him.',
+        'That only Daniel could explain the matter and that he should be made chief priest over Babylon.',
+        'That the furnace itself had been faulty and needed to be rebuilt before it could be used again.',
+        'That the three Hebrews had used magic to survive and must be removed from his jurisdiction at once.',
+        'That the God of the Hebrews was weaker than Marduk but stronger than the gods of the other nations.'
+      ],
+      answer: 0,
+      why: 'He declared: “Blessed be the God of Shadrach, Meshach and Abednego, who sent his angel and rescued his servants that trusted in him”; he put through an order against speaking anything wrong against their God, and the three were restored to royal favor (Daniel 3:28-30).',
+      scriptures: ['Daniel 3:28-30']
+    },
+    {
+      id: 'worship-re3-no-part', topic: 'worship', src: 're-3',
+      stem: 'How can a person escape God’s execution of judgment upon this world?',
+      options: [
+        'By storing up years of food and supplies so that he can survive whatever destruction comes upon the earth.',
+        'By moving to a remote place where no political or commercial trouble can ever reach him.',
+        'By keeping silent about his faith so that neither side in the coming conflict can find fault with him.',
+        'By making himself no part of the world, separating from its corruption and seeking to do God’s will.',
+        'By joining the world’s governments so that he can reform them from the inside before the end comes.'
+      ],
+      answer: 3,
+      why: 'You can escape by making yourself no part of the doomed world—separating from political corruption, greedy commercialism and God-dishonoring religion, and following God’s high standards of conduct (John 17:14-16; Zephaniah 2:2-3; Revelation 21:8).',
+      scriptures: ['John 17:14-16', 'Zephaniah 2:2-3', 'Revelation 21:8']
+    },
+    {
+      id: 'jesus-re3-revelation', topic: 'jesus', src: 're-3',
+      stem: 'How does John introduce the grand prophecy of Revelation, and from whom did it come?',
+      options: [
+        'As a vision that John received directly from Jehovah while he was in exile on the isle of Patmos alone.',
+        'As a message from the archangel Michael to the twelve apostles gathered in Jerusalem secretly.',
+        'As a letter from the faithful and discreet slave to all the congregations of Christendom at once.',
+        'As a revelation by Jesus Christ, which God gave him to show his slaves what must shortly take place.',
+        'As a prophecy that God gave to Moses on Mount Sinai to be completed in the last days of time.'
+      ],
+      answer: 3,
+      why: 'John introduces the prophecy with the words “A revelation by Jesus Christ, which God gave him, to show his slaves the things that must shortly take place”; the resurrected Jesus received it from God and is subject to his Father (Revelation 1:1; Revelation 14:4; Ephesians 5:24).',
+      scriptures: ['Revelation 1:1', 'Revelation 14:4', 'Ephesians 5:24']
+    },
+    {
+      id: 'bible-re3-slaves', topic: 'bible', src: 're-3',
+      stem: 'Who make up the “slaves” that John describes, and what are they doing today?',
+      options: [
+        'Only the twelve apostles, who alone will rule with Christ in heaven over the nations of the earth.',
+        'The angels in heaven, who alone can preach the good news to the people dwelling on the earth below.',
+        'All humans who have ever lived, since every person is a slave of God in one way or another.',
+        'The clergymen of Christendom, who have been appointed to teach all the nations of the earth before the end comes.',
+        'The anointed remnant with a great crowd sharing in declaring everlasting good news under angelic direction.'
+      ],
+      answer: 4,
+      why: 'John, the last surviving apostle, describes himself as one of the select spirit-anointed slaves; today a few thousand remain, and a great crowd of millions shares with them in declaring everlasting good news (Matthew 24:14; Revelation 7:9, 14; Revelation 14:6).',
+      scriptures: ['Matthew 24:14', 'Revelation 7:9, 14', 'Revelation 14:6']
+    },
+    {
+      id: 'bible-re3-shortly', topic: 'bible', src: 're-3',
+      stem: 'How could John speak of “things that must shortly take place” more than 1,900 years ago?',
+      options: [
+        'He expected the end to come within ten years and was simply mistaken about when the fulfillment would come.',
+        'He was quoting a calculation of the rabbis that the end would come exactly 1,900 years later.',
+        'The words “shortly take place” were added later by copyists and were not in the original scroll.',
+        'He meant that the events would happen quickly once they began, not that they were close at hand.',
+        'From Jehovah’s viewpoint a thousand years are as yesterday, and the evidence shows all is on schedule.'
+      ],
+      answer: 4,
+      why: 'In Jehovah’s eyes a thousand years are but as yesterday, so 1,900 years is short compared with the aeons spent creating the earth; today the evidence abounds that all foretold will take place on schedule (Psalm 90:4; Philippians 1:20; Isaiah 45:21).',
+      scriptures: ['Psalm 90:4', 'Philippians 1:20', 'Isaiah 45:21']
+    },
+    {
+      id: 'spirit-re3-channel', topic: 'spirit', src: 're-3',
+      stem: 'How was Revelation communicated to John and then to the congregations of his day?',
+      options: [
+        'Paul appeared to John in a dream and dictated the contents of the prophecy from his prison cell.',
+        'Jesus sent his angel, who presented it in signs to John, who wrote it in a scroll for the congregations.',
+        'Peter sent the scroll from Rome, where he had received it from the resurrected Jesus before his death.',
+        'Jesus spoke to John directly in visions each night, and John repeated them to the elders entirely by memory.',
+        'The seven angels of the seven congregations each wrote a part of the scroll and delivered it themselves.'
+      ],
+      answer: 1,
+      why: 'Revelation 1:1, 2 continues that Jesus sent forth his angel and presented the message in signs through him to his slave John, who bore witness to all the things he saw; John wrote it in a scroll for the congregations (Revelation 1:1-2).',
+      scriptures: ['Revelation 1:1-2']
+    },
+    {
+      id: 'jesus-re3-faithful', topic: 'jesus', src: 're-3',
+      stem: 'How did Jesus identify the channel used to provide spiritual food for his slaves today?',
+      options: [
+        'As the faithful and discreet slave whom his master appointed over his domestics to feed them in time.',
+        'As the twelve apostles, who alone would be appointed to teach all the nations until the end came.',
+        'As the political rulers of the nations, who would maintain order until Christ’s Kingdom took over.',
+        'As every individual Christian, who must read the Bible alone without any organized channel at all.',
+        'As the angels, who would descend to the earth to distribute spiritual food during the great tribulation.'
+      ],
+      answer: 0,
+      why: 'In his great prophecy concerning the conclusion of the system of things, Jesus identified the earthly part of the channel as “the faithful and discreet slave whom his master appointed over his domestics, to give them their food at the proper time” (Matthew 24:3, 45-47).',
+      scriptures: ['Matthew 24:3, 45-47']
+    },
+    {
+      id: 'bible-re3-beasts', topic: 'bible', src: 're-3',
+      stem: 'How does Daniel’s prophecy help us understand the beasts of Revelation?',
+      options: [
+        'Daniel’s beasts show that Revelation’s beasts are only symbols of wild animals in the ancient world.',
+        'Daniel’s beasts prove that Revelation’s beasts must all be understood as individual wicked men.',
+        'Daniel’s beasts reveal that Revelation’s beasts are the mountains of the nations mentioned by John.',
+        'Daniel’s four fearsome beasts portrayed ruling powers, so Revelation’s beasts are political entities.',
+        'Daniel’s beasts indicate that the beasts of Revelation are demons that rule over us from the invisible world.'
+      ],
+      answer: 3,
+      why: 'The visions of Revelation are not in chronological order, and many echo earlier prophecies; Daniel described four fearsome beasts as ruling powers, so we are helped to see that Revelation’s beasts represent political entities (Daniel 7:1-8, 17; Revelation 13:2, 11-13; Revelation 17:3).',
+      scriptures: ['Daniel 7:1-8, 17', 'Revelation 13:2, 11-13', 'Revelation 17:3']
     }
   ];
 
