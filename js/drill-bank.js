@@ -2777,6 +2777,21 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Transfiguration” (it-2)', title: 'Transfiguration',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Transfiguration/',
       summary: 'The transfiguration was a miraculous event witnessed by Peter, James and John on a lofty mountain, probably a spur of Mount Hermon near Caesarea Philippi, when Jesus’ face shone as the sun and his garments became brilliant as the light. Moses and Elijah appeared in glory and spoke of his departure at Jerusalem, and a cloud formed, from which Jehovah’s voice said, The voice said: “This is my Son, the one that has been chosen. Listen to him.” Jesus called it a vision, not a dream, and told the three to tell no one until he was raised from the dead. Peter later cited it as confirmation of the prophetic word.'
+    },
+    'it-abyss': {
+      pub: 'it', ref: '“Abyss” (it-1)', title: 'Abyss',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Abyss/',
+      summary: 'The Greek aʹbys·sos means “very or exceedingly deep,” or “unfathomable, boundless,” and the Septuagint uses it for the Hebrew watery deep. It occurs nine times in the Christian Greek Scriptures, seven of them in Revelation: the symbolic locusts come out of it under Abaddon, the wild beast comes out of it, and Satan is cast into it for a thousand years. It is not to be limited to Sheol or Hades, nor is it the lake of fire, and it is not Tartarus. Romans 10:7 shows that it is the place from which the Father resurrected Christ, a prison of absolute restraint.'
+    },
+    'it-michael': {
+      pub: 'it', ref: '“Michael” (it-2)', title: 'Michael',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Michael/',
+      summary: 'Michael means “Who Is Like God?” He is the only holy angel other than Gabriel named in the Bible and the only one called archangel. Daniel calls him “one of the foremost princes” and “the great prince who is standing in behalf of the sons of Daniel’s people,” and he is presumed to be the angel who led Israel through the wilderness and who disputed with the Devil about Moses’ body. The Scriptures indicate that Michael is God’s Son, both before he became Jesus Christ and after his return, for at 1 Thessalonians 4:16 his voice is described as an archangel’s and Revelation 12:7 shows him warring with the dragon.'
+    },
+    'it-archangel': {
+      pub: 'it', ref: '“Archangel” (it-1)', title: 'Archangel',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Archangel/',
+      summary: 'The prefix “arch,” meaning “chief” or “principal,” implies that there is only one archangel, the chief angel, and the word is never found in the plural in the Scriptures. First Thessalonians 4:16 speaks of the preeminence of the archangel and the authority of his office in reference to the resurrected Lord Jesus Christ, who descends from heaven with a commanding call, an archangel’s voice and God’s trumpet. The only name directly associated with the word “archangel” is Michael.'
     }
   };
 
@@ -50510,6 +50525,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Jesus told his three apostles, “Tell the vision to no one until the Son of man is raised up from the dead,” as Matthew 17:9 records, and they did refrain from then reporting what they saw to anyone, apparently even to the other apostles, according to Luke 9:36. The command kept the event hidden until the resurrection gave it its full meaning.',
       scriptures: ['Matthew 17:9', 'Luke 9:36']
+    },
+    {
+      id: 'it-aby-word', topic: 'spirit', src: 'it-abyss',
+      stem: 'What does the Greek word aʹbys·sos, translated “abyss,” mean?',
+      options: [
+        'The lowest part of the sea, from a word meaning “the sand” or “the shore” of it.',
+        'The region above the clouds, from a word meaning “high” or “lifted up.”',
+        'A place of burning, from a word meaning “to set on fire” or “to scorch.”',
+        'A hidden chamber, from a word meaning “to shut” or “to lock with a key.”',
+        'Very or exceedingly deep, and by another lexicon, “unfathomable, boundless.”'
+      ],
+      answer: 4,
+      why: 'According to Parkhurst’s Greek and English Lexicon to the New Testament, the Greek aʹbys·sos means “very or exceedingly deep,” and according to Liddell and Scott’s Greek-English Lexicon it means “unfathomable, boundless.” The Greek Septuagint uses it regularly to translate the Hebrew tehohmʹ, or watery deep, as at Genesis 1:2 and Genesis 7:11.',
+      scriptures: ['Genesis 1:2', 'Genesis 7:11']
+    },
+    {
+      id: 'it-aby-count', topic: 'spirit', src: 'it-abyss',
+      stem: 'How often does aʹbys·sos occur in the Christian Greek Scriptures?',
+      options: [
+        'Nine times in all, seven of them in the book of Revelation, which is the last book.',
+        'Twenty-four times in all, and half of them in the Hebrew Scriptures of Israel.',
+        'Twelve times in all, and ten of them in the letters written by the apostle Paul himself.',
+        'Only once, in the short letter of Jude that speaks of the angels who sinned.',
+        'Three times in all, and each time within the Gospel of John the apostle.'
+      ],
+      answer: 0,
+      why: 'Insight on the Scriptures states that aʹbys·sos occurs nine times in the Christian Greek Scriptures, seven of them being in the book of Revelation. Revelation 9:1-3, 11 speaks of the locusts that come out of the abyss, and Revelation 20:1-3 describes the future casting of Satan into it for a thousand years.',
+      scriptures: ['Revelation 9:1-3, 11', 'Revelation 20:1-3']
+    },
+    {
+      id: 'it-aby-locusts', topic: 'spirit', src: 'it-abyss',
+      stem: 'What comes out of the abyss under the headship of its king?',
+      options: [
+        'The great dragon, who sweeps a third of the stars of heaven down with his tail.',
+        'The symbolic locusts, whose king is Abaddon, or Apollyon, the angel of the abyss.',
+        'The four horsemen, who ride out to conquer, to war, to famine and to death.',
+        'The seven angels who pour out the seven bowls of God’s anger upon the earth.',
+        'The two witnesses, who prophesy for 1,260 days dressed in sackcloth and ashes of mourning.'
+      ],
+      answer: 1,
+      why: 'It is from “the abyss” that the symbolic locusts come forth under the headship of their king, Abaddon or Apollyon, “the angel of the abyss,” as Revelation 9:1-3, 11 records. “The wild beast” that makes war against the “two witnesses” of God and kills them is also spoken of as coming “out of the abyss,” according to Revelation 11:3, 7.',
+      scriptures: ['Revelation 9:1-3, 11', 'Revelation 11:3, 7']
+    },
+    {
+      id: 'it-aby-satan', topic: 'spirit', src: 'it-abyss',
+      stem: 'What does Revelation 20 foretell about Satan and the abyss?',
+      options: [
+        'That he will be shut up in Tartarus with the angels who sinned before the Flood.',
+        'That he will be cast into the abyss and shut up there for a thousand years.',
+        'That he will be thrown into the sea and covered by its waves for ever.',
+        'That he will be imprisoned on the earth, unable to reach the heavenly realm.',
+        'That he will be bound in the lake of fire for a thousand years and then released.'
+      ],
+      answer: 1,
+      why: 'Revelation 20:1-3 describes the future casting of Satan into the abyss for a thousand years, an angel with “the key of the abyss” seizing the dragon and binding him. Something like this a legion of demons urged Jesus not to do to them on a certain occasion, according to Luke 8:31, where they kept entreating him not to order them to go away into the abyss.',
+      scriptures: ['Revelation 20:1-3', 'Luke 8:31']
+    },
+    {
+      id: 'it-aby-demons', topic: 'spirit', src: 'it-abyss',
+      stem: 'What did the legion of demons beg Jesus not to do?',
+      options: [
+        'To order them to go away into the abyss, which is described as a place of restraint.',
+        'To let them remain in the country of the Gerasenes for another year or two longer still.',
+        'To command them to return to the man from whom they had just come out.',
+        'To give them permission to enter the house of the ruler of the synagogue.',
+        'To send them into the great herd of swine that was feeding on the hillside.'
+      ],
+      answer: 0,
+      why: 'When Jesus met the man possessed by a legion of demons, they kept entreating him not to order them to go away into the abyss, as Luke 8:31 records. Insight on the Scriptures uses this account to show that spirit creatures are cast into the abyss, which is why it cannot properly be limited in meaning to Sheol or Hades, the common earthly grave of mankind, as Job 17:13-16 shows.',
+      scriptures: ['Luke 8:31', 'Job 17:13-16']
+    },
+    {
+      id: 'it-aby-notsheol', topic: 'spirit', src: 'it-abyss',
+      stem: 'Why is the abyss not to be identified with Sheol or Hades?',
+      options: [
+        'Because Sheol is found only in the Greek Scriptures and the abyss only in Hebrew.',
+        'Because the Septuagint never uses it for Sheol, and spirit creatures are cast into it.',
+        'Because the abyss is a place of fire, while Sheol is a place of cool water.',
+        'Because the abyss is a symbol only, while Sheol is a literal place beneath the surface of the earth.',
+        'Because the abyss refers to the sea, and Sheol refers to the dry land of the dead.'
+      ],
+      answer: 1,
+      why: 'The Greek Septuagint does not use aʹbys·sos to translate the Hebrew sheʼohlʹ, and in view of the fact that spirit creatures are cast into it, it cannot properly be limited in meaning to Sheol or Hades, since these two words clearly refer to the common earthly grave of mankind, as Job 17:13-16 shows.',
+      scriptures: ['Job 17:13-16']
+    },
+    {
+      id: 'it-aby-notlake', topic: 'spirit', src: 'it-abyss',
+      stem: 'Why is the abyss not the same as the lake of fire?',
+      options: [
+        'Because the lake of fire is a symbol of the sea, while the abyss is a symbol of the sky.',
+        'Because the lake of fire is reserved for the faithful angels and the abyss for the wicked ones.',
+        'Because Satan is hurled into the lake of fire only after his release from the abyss ends.',
+        'Because the abyss is mentioned only in the Hebrew Scriptures and the lake only in Greek.',
+        'Because the lake of fire will be destroyed at the end, while the abyss lasts for ever.'
+      ],
+      answer: 2,
+      why: 'The abyss does not refer to “the lake of fire,” since it is after Satan’s release from the abyss that he is thereupon hurled into the lake of fire, as Revelation 20:1-3, 7-10 shows. Paul’s statement at Romans 10:7, in which he speaks of Christ as being in the abyss, also precludes such a possibility and shows as well that the abyss is not the same as Tartarus.',
+      scriptures: ['Revelation 20:1-3, 7-10', 'Romans 10:7']
+    },
+    {
+      id: 'it-aby-romans', topic: 'spirit', src: 'it-abyss',
+      stem: 'What does Paul mean by descending into the abyss at Romans 10:7?',
+      options: [
+        'Going down to the sea in a ship, as Jonah did when he fled from Jehovah.',
+        'Descending into the depths of human wisdom, which no man can search out.',
+        'Bringing Christ up from the dead, since the abyss is where he spent part of three days.',
+        'Entering the grave of the patriarchs, where the faithful of old await the resurrection of the dead.',
+        'Going down into Egypt, which is used in Scripture as a symbol of slavery.'
+      ],
+      answer: 2,
+      why: 'Romans 10:6, 7 speaks of not saying in your heart, “Who will descend into the abyss?” that is, to bring Christ up from the dead, and it is evident that the abyss here refers to the place in which Christ Jesus spent part of three days and from which his Father resurrected him. Compare Psalm 71:19, 20 and Matthew 12:40, and note that Revelation 20:7 refers to the abyss as a “prison,” which harmonizes with the confinement of death, as Acts 2:24 shows.',
+      scriptures: ['Romans 10:6, 7', 'Psalm 71:19, 20', 'Matthew 12:40', 'Revelation 20:7', 'Acts 2:24']
+    },
+    {
+      id: 'it-aby-hebrew', topic: 'spirit', src: 'it-abyss',
+      stem: 'Which Hebrew word is translated “large abyss” at Psalm 88:6?',
+      options: [
+        'The word abaddohʹ, which is used for destruction and for the place of the dead ones.',
+        'The word sheʼohlʹ, which is elsewhere translated as the grave or the pit.',
+        'The word baʹthos, which Paul uses for the depth of God’s riches and wisdom.',
+        'The plural of metsoh·lahʹ, literally “abysses” or “depths,” related to tsu·lahʹ.',
+        'The singular of tehohmʹ, the watery deep that was covered with darkness.'
+      ],
+      answer: 3,
+      why: 'The plural form of the Hebrew word metsoh·lahʹ, or metsu·lahʹ, is translated “large abyss” in Psalm 88:6 and literally means “abysses,” or “depths,” as the comparison with Zechariah 10:11 shows. It is related to tsu·lahʹ, meaning “watery deep,” as at Isaiah 44:27, where Jehovah says to the watery deep, “Be dried up.”',
+      scriptures: ['Psalm 88:6', 'Zechariah 10:11', 'Isaiah 44:27']
+    },
+    {
+      id: 'it-aby-prison', topic: 'spirit', src: 'it-abyss',
+      stem: 'What does Revelation 20:7 call the abyss, and how does that fit Christ’s death?',
+      options: [
+        'A “lake,” which harmonises with the fiery destruction of the wicked at the end.',
+        'A “throne,” which harmonises with the rule of the demons over the earth.',
+        'A “tent,” which harmonises with the dwelling of God among men during the thousand years.',
+        'A “gate,” which harmonises with the release of the nations at the end of the thousand years.',
+        'A “prison,” which harmonises with the confinement of absolute restraint in death.'
+      ],
+      answer: 4,
+      why: 'Revelation 20:7 refers to the abyss as a “prison,” and the confinement of absolute restraint resulting from death in the case of Jesus certainly harmonises with this, as Acts 2:24 shows when it says that God resurrected him because it was not possible for him to be held by death. Compare also 2 Samuel 22:5, 6 and Psalm 9:13, which speak of the ropes of Sheol and the snares of death.',
+      scriptures: ['Revelation 20:7', 'Acts 2:24', '2 Samuel 22:5, 6', 'Psalm 9:13']
+    },
+    {
+      id: 'it-aby-fathom', topic: 'spirit', src: 'it-abyss',
+      stem: 'How does Paul’s language at Romans 10 show the vastness of the abyss?',
+      options: [
+        'He says that it has been measured and found to be a thousand cubits deep.',
+        'He calls it the bottomless pit that no angel has ever been able to enter or even look into.',
+        'He contrasts its inaccessibility with the accessibility of righteousness by faith.',
+        'He describes it as a lake that can be crossed only by the power of God.',
+        'He compares it to the wilderness, where Israel wandered for forty years.'
+      ],
+      answer: 2,
+      why: 'Hastings’ Encyclopædia of Religion and Ethics comments on Romans 10:6, 7 that the impression conveyed by Paul’s language is of the vastness of that realm, as of one that we should vainly attempt to explore. Paul contrasts the inaccessibility of “heaven” and of the “abyss” with the accessibility of righteousness by faith, and his use of baʹthos at Romans 11:33 illustrates this, speaking of the depth of God’s riches and wisdom.',
+      scriptures: ['Romans 10:6, 7', 'Romans 11:33']
+    },
+    {
+      id: 'it-mic-name', topic: 'spirit', src: 'it-michael',
+      stem: 'What does the name Michael mean, and what is his distinction among the angels?',
+      options: [
+        '“Strength of God”—the first angel created, who became the leader of all the angels in heaven.',
+        '“Flame of God”—the angel who stood in the way of Balaam with a drawn sword.',
+        '“Messenger of God”—the angel who spoke to Moses in the burning bush at Horeb.',
+        '“Prince of God”—the angel who wrestled with Jacob until the breaking of day.',
+        '“Who Is Like God?”—the only holy angel besides Gabriel named, and the only archangel.'
+      ],
+      answer: 4,
+      why: 'The name Miʹcha·el means “Who Is Like God?” and he is the only holy angel other than Gabriel named in the Bible, and the only one called “archangel,” as Jude 9 shows. Gabriel is named at Luke 1:19, 26, where he announces the births of John and of Jesus, but no other angel is given a name in the Scriptures.',
+      scriptures: ['Jude 9', 'Luke 1:19, 26']
+    },
+    {
+      id: 'it-mic-first', topic: 'spirit', src: 'it-michael',
+      stem: 'How does the book of Daniel first describe Michael?',
+      options: [
+        'As “one of the foremost princes,” who came to the aid of a lesser angel in need.',
+        'As “the angel of the abyss,” whose name in Hebrew is Abaddon the destroyer.',
+        'As “the angel of Jehovah,” who stood in the gate between the two walls.',
+        'As “the great dragon,” who was hurled down to the earth with all his angels.',
+        'As “the prince of the army of Jehovah,” who appeared to Joshua near Jericho at night.'
+      ],
+      answer: 0,
+      why: 'The first occurrence of the name Michael is in the tenth chapter of Daniel, where Michael is described as “one of the foremost princes,” and he came to the aid of a lesser angel who was opposed by “the prince of the royal realm of Persia,” as Daniel 10:13, 20, 21 records. Michael was also called “the prince of Daniel’s people” and “the great prince who is standing in behalf of the sons of Daniel’s people,” at Daniel 12:1.',
+      scriptures: ['Daniel 10:13, 20, 21', 'Daniel 12:1']
+    },
+    {
+      id: 'it-mic-wilderness', topic: 'spirit', src: 'it-michael',
+      stem: 'What points to Michael as the angel who led Israel through the wilderness?',
+      options: [
+        'His being called the great prince standing in behalf of Daniel’s people.',
+        'His being the angel who announced the birth of Jesus to the shepherds.',
+        'His being described as one of the foremost princes in the royal court of Persia.',
+        'His being named in the book of Daniel, which was written during the exile.',
+        'His being the only angel who is said to have spoken with a human voice.'
+      ],
+      answer: 0,
+      why: 'Michael’s being called “the great prince who is standing in behalf of the sons of Daniel’s people,” at Daniel 12:1, points to him as the angel who led the Israelites through the wilderness, as Exodus 23:20, 21, 23 and Exodus 32:34 and 33:2 show. Lending support to this conclusion is the fact that “Michael the archangel had a difference with the Devil and was disputing about Moses’ body,” according to Jude 9.',
+      scriptures: ['Daniel 12:1', 'Exodus 23:20, 21, 23', 'Exodus 32:34', 'Jude 9']
+    },
+    {
+      id: 'it-mic-body', topic: 'spirit', src: 'it-michael',
+      stem: 'Over what did Michael have a dispute with the Devil?',
+      options: [
+        'Over the ark of the covenant, which the Devil wished to see destroyed.',
+        'Over the high priest Joshua, whose filthy garments the Devil wished to keep.',
+        'Over the body of Moses, as Jude records, though he did not bring a judgment against him.',
+        'Over the city of Jerusalem, which the Devil claimed as his own royal city.',
+        'Over the body of Abraham, which the Devil claimed belonged to him by an ancient purchase.'
+      ],
+      answer: 2,
+      why: 'Jude 9 says that “Michael the archangel had a difference with the Devil and was disputing about Moses’ body,” and that he did not dare to bring a judgment against him in abusive terms but said, “May Jehovah rebuke you.” Insight on the Scriptures cites this dispute as support for the conclusion that Michael was the angel who led Israel through the wilderness.',
+      scriptures: ['Jude 9']
+    },
+    {
+      id: 'it-mic-1th', topic: 'spirit', src: 'it-michael',
+      stem: 'Why does 1 Thessalonians 4:16 suggest that Jesus himself is the archangel?',
+      options: [
+        'Because the trumpet of God is said to be blown by Michael in that verse.',
+        'Because the verse calls Jesus the chief of the angels in so many words.',
+        'Because the text says that Jesus will be accompanied by the seven archangels of heaven.',
+        'Because the dead in union with Christ are said to rise at Michael’s command.',
+        'Because the voice of the resurrected Lord is described as that of an archangel.'
+      ],
+      answer: 4,
+      why: 'At 1 Thessalonians 4:16 the voice of the resurrected Lord Jesus Christ is described as being that of an archangel, suggesting that he is, in fact, himself the archangel: “The Lord himself will descend from heaven with a commanding call, with an archangel’s voice and with God’s trumpet.” Insight on the Scriptures reasons that it is only logical that the voice expressing this commanding call be described by a word that would not diminish the great authority Christ now has as King of kings.',
+      scriptures: ['1 Thessalonians 4:16']
+    },
+    {
+      id: 'it-mic-plural', topic: 'spirit', src: 'it-michael',
+      stem: 'What does the singular form of the word “archangel” imply?',
+      options: [
+        'That the word was borrowed from Greek philosophy and has no real meaning.',
+        'That only one angel at a time may speak on behalf of Jehovah in any age.',
+        'That there is but one whom God has designated chief, or head, of the angelic host.',
+        'That the word refers to a class of seven spirits who stand before the throne of God.',
+        'That the archangel is a title given to each angel in turn as duties rotate.'
+      ],
+      answer: 2,
+      why: 'Michael is the only one said to be “the archangel,” meaning “chief angel,” or “principal angel,” and the term occurs in the Bible only in the singular, as Jude 9 shows. Insight on the Scriptures says this seems to imply that there is but one whom God has designated chief, or head, of the angelic host.',
+      scriptures: ['Jude 9']
+    },
+    {
+      id: 'it-mic-standup', topic: 'spirit', src: 'it-michael',
+      stem: 'What is meant by Michael’s “standing up” at Daniel 12:1?',
+      options: [
+        'That he rises from his throne to welcome the faithful dead into the kingdom.',
+        'That he stands as a witness in a court of law against all the nations of the earth.',
+        'That he stands still while the angels of heaven fight the dragon without him.',
+        'That he takes up royal power, as a king acts effectively, in a time of distress.',
+        'That he stands at the gate of the city to keep the wicked from entering in.'
+      ],
+      answer: 3,
+      why: 'Daniel 12:1 says, “During that time Michael will stand up, the great prince who is standing in behalf of the sons of Daniel’s people,” and his standing up was to be associated with a time of distress such as has not occurred since there came to be a nation. In Daniel’s prophecy, “standing up” frequently refers to the action of a king, either taking up his royal power or acting effectively in his capacity as king, as Daniel 11:2-4 shows, and this supports the conclusion that Michael is Jesus Christ.',
+      scriptures: ['Daniel 12:1', 'Daniel 11:2-4']
+    },
+    {
+      id: 'it-mic-rev12', topic: 'spirit', src: 'it-michael',
+      stem: 'How does Revelation 12 connect Michael with the establishment of God’s Kingdom?',
+      options: [
+        'Michael pours out the seventh bowl, and a loud voice cries, “It has come to pass!”',
+        'Michael holds the key of the abyss and binds the dragon for a thousand years.',
+        'Michael blows the seventh trumpet, and the kingdom of the world becomes the kingdom of our Lord.',
+        'Michael measures the temple and the altar, and he counts those who worship there.',
+        'War breaks out in heaven, Michael and his angels battle the dragon, and it is hurled down.'
+      ],
+      answer: 4,
+      why: 'Revelation 12:7, 10, 12 mentions Michael in connection with the establishment of God’s Kingdom: “And war broke out in heaven: Michael and his angels battled with the dragon, and the dragon and its angels battled,” and a loud voice announces that the kingdom of God and the authority of his Christ have come because the accuser has been hurled down. Jesus Christ is later depicted as leading the heavenly armies in war against the nations of the earth, at Revelation 19:11-16.',
+      scriptures: ['Revelation 12:7, 10, 12', 'Revelation 19:11-16']
+    },
+    {
+      id: 'it-mic-word', topic: 'spirit', src: 'it-michael',
+      stem: 'What names and titles tie Michael to his prehuman and posthuman existence?',
+      options: [
+        'He was called the archangel on earth, the Son of man in heaven, and the Amen.',
+        'He was “the Word” on earth, Michael in heaven, and Immanuel among the nations.',
+        'He was called Michael on earth, Jesus in heaven, and the Lamb after his ascension.',
+        'He was “the Word,” was named Jesus on earth, and is called “The Word of God” again.',
+        'He was called Gabriel in heaven, Jesus on earth, and Michael after the resurrection.'
+      ],
+      answer: 3,
+      why: 'In his prehuman existence Jesus was called “the Word,” as John 1:1 shows, and he also had the personal name Michael. By retaining the name Jesus after his resurrection, according to Acts 9:5, “the Word” shows that he is identical with the Son of God on earth, and his resuming his heavenly name Michael and his title “The Word of God,” at Revelation 19:13, ties him in with his prehuman existence.',
+      scriptures: ['John 1:1', 'Acts 9:5', 'Revelation 19:13']
+    },
+    {
+      id: 'it-mic-champion', topic: 'spirit', src: 'it-michael',
+      stem: 'What does the very name Michael, “Who Is Like God?”, point to?',
+      options: [
+        'That the angels must ask, “Who is like God?” before they may enter his presence.',
+        'That Michael alone is equal to Jehovah and shares his throne in the heavens.',
+        'That no angel can know the name of God, since it is too wonderful for them.',
+        'That Jehovah is without like or equal, and that Michael is his great Champion.',
+        'That Michael is a title given to every angel who vindicates Jehovah’s name.'
+      ],
+      answer: 3,
+      why: 'Insight on the Scriptures explains that the very name Michael, asking as it does, “Who Is Like God?” points to the fact that Jehovah God is without like, or equal, and that Michael his archangel is his great Champion or Vindicator. This is in harmony with the words of Moses at Deuteronomy 32:39 and with the song of Moses at Exodus 15:11, “Who among the gods is like you, O Jehovah?”',
+      scriptures: ['Deuteronomy 32:39', 'Exodus 15:11']
+    },
+    {
+      id: 'it-mic-king', topic: 'spirit', src: 'it-michael',
+      stem: 'What authority is said to belong to the one whose voice is an archangel’s?',
+      options: [
+        'Authority to judge the dead only, since the living are judged by the angels.',
+        'All authority in heaven and on the earth, as King of kings and Lord of lords.',
+        'Authority over the abyss alone, since he holds the key to the bottomless pit.',
+        'Authority over the angels only, since the nations are ruled by earthly kings.',
+        'Authority to forgive sins only, since all judgment has been given to the Father.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures reasons that the voice of the resurrected Lord is described as an archangel’s so as not to diminish the great authority that Christ Jesus now has as King of kings and Lord of lords, as Matthew 28:18 and Revelation 17:14 show. If the designation “archangel” applied, not to Jesus Christ, but to other angels, then the reference to “an archangel’s voice” would be describing a voice of lesser authority than that of the Son of God.',
+      scriptures: ['Matthew 28:18', 'Revelation 17:14']
+    },
+    {
+      id: 'it-mic-daniel', topic: 'spirit', src: 'it-michael',
+      stem: 'What did Daniel record after making the first reference to Michael?',
+      options: [
+        'A vision of the four beasts coming up out of the sea, one after the other.',
+        'The account of the three Hebrews who were thrown into the fiery furnace.',
+        'The prayer of Nebuchadnezzar after he had been driven out to eat grass.',
+        'A prophecy reaching down to “the time of the end,” followed by Michael’s standing up.',
+        'The handwriting on the wall of Belshazzar’s palace, which Daniel himself read and explained.'
+      ],
+      answer: 3,
+      why: 'After making the first reference to Michael at Daniel 10:13, Daniel recorded a prophecy reaching down to “the time of the end,” at Daniel 11:40, and then stated: “And during that time Michael will stand up, the great prince who is standing in behalf of the sons of Daniel’s people,” at Daniel 12:1. Michael’s standing up was to be associated with a time of distress such as has not been made to occur since there came to be a nation until that time.',
+      scriptures: ['Daniel 10:13', 'Daniel 11:40', 'Daniel 12:1']
+    },
+    {
+      id: 'it-mic-others', topic: 'spirit', src: 'it-michael',
+      stem: 'Besides the archangel, which other men named Michael are listed in the Scriptures?',
+      options: [
+        'The father of Sethur, a forefather of Asaph, a head of Issachar and a chieftain of Manasseh.',
+        'The son of Saul, a captain of David, a builder of the temple and a priest at Bethel in the hill country.',
+        'The father of Joshua, a son of Aaron, a judge of Ephraim and a prophet in Samaria.',
+        'The father of Gideon, a head of Dan, a watchman in Jezreel and a scribe of King Hezekiah.',
+        'The brother of Moses, the father of Caleb, a head of Zebulun and a seer in Judah.'
+      ],
+      answer: 0,
+      why: 'Besides the archangel, the Scriptures list several men named Michael: the father of chieftain Sethur of the tribe of Asher, at Numbers 13:2, 13, a forefather of Asaph of the family of Gershom at 1 Chronicles 6:39, 40, 43, one of the heads of the tribe of Issachar at 1 Chronicles 7:1-3, and a chieftain of Manasseh who deserted to David at Ziklag, at 1 Chronicles 12:20.',
+      scriptures: ['Numbers 13:2, 13', '1 Chronicles 6:39, 40, 43', '1 Chronicles 7:1-3', '1 Chronicles 12:20']
+    },
+    {
+      id: 'it-mic-war', topic: 'spirit', src: 'it-michael',
+      stem: 'Why is it reasonable that Michael led the battle against the dragon and his angels?',
+      options: [
+        'Because the Son of God is the one who will fight the nations at Har–Magedon.',
+        'Because the dragon had once been Michael’s own commander in the heavenly host.',
+        'Because the angels refused to fight until a man had been found to lead them.',
+        'Because the battle was fought on the earth, where only an angel could stand.',
+        'Because Michael alone among the angels had never sinned against Jehovah.'
+      ],
+      answer: 0,
+      why: 'Since the Son of God is to fight the nations, as Revelation 19:11-16 shows, it is only reasonable that he was the one who with his angels earlier battled against the superhuman dragon, Satan the Devil, and his angels, at Revelation 12:7-9. This would mean a period of distress for the nations, which would logically be included in the “time of distress” associated with Michael’s standing up, according to Daniel 12:1.',
+      scriptures: ['Revelation 19:11-16', 'Revelation 12:7-9', 'Daniel 12:1']
+    },
+    {
+      id: 'it-arc-prefix', topic: 'spirit', src: 'it-archangel',
+      stem: 'What does the prefix “arch” in “archangel” indicate?',
+      options: [
+        'That there are many archangels, ranked above the cherubs and the seraphs.',
+        'That the archangel is a title that passes from one angel to another in turn.',
+        'That the archangel is a messenger sent only to the nations and never to the people of Israel at all.',
+        'That the archangel is the youngest of the angels, made after the others.',
+        'That there is only one archangel, the chief angel of God in the heavens above.'
+      ],
+      answer: 4,
+      why: 'The prefix “arch,” meaning “chief” or “principal,” implies that there is only one archangel, the chief angel, and in the Scriptures “archangel” is never found in the plural. It is, therefore, not without significance that the only name directly associated with the word “archangel” is Michael, as Jude 9 shows.',
+      scriptures: ['Jude 9']
+    },
+    {
+      id: 'it-arc-plural', topic: 'spirit', src: 'it-archangel',
+      stem: 'In what number does the word “archangel” appear in the Scriptures?',
+      options: [
+        'Only in the plural, since several angels are called chief in the Scriptures.',
+        'Only in the singular, which suggests that just one angel holds that office.',
+        'Twice, once in the singular and once in the plural, in the book of Revelation.',
+        'Only in the Hebrew Scriptures, where it is applied to the prince of Persia.',
+        'Never in the Scriptures, since the word was invented by later writers.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that the prefix “arch,” meaning “chief” or “principal,” implies that there is only one archangel, the chief angel, and that in the Scriptures “archangel” is never found in the plural. The word appears at 1 Thessalonians 4:16 and Jude 9, always in the singular and always pointing to one who is chief of the angelic host.',
+      scriptures: ['1 Thessalonians 4:16', 'Jude 9']
+    },
+    {
+      id: 'it-arc-1th', topic: 'spirit', src: 'it-archangel',
+      stem: 'How does 1 Thessalonians 4:16 speak of the archangel?',
+      options: [
+        'It says that he will be the first to be raised from the dead at the sounding of the trumpet.',
+        'It names him as the angel who will open the graves of the righteous at the last day.',
+        'It describes him as one of the seven spirits who stand before the throne of God.',
+        'It speaks of his preeminence and the authority of his office in connection with the Lord.',
+        'It describes him as the angel who holds the keys of death and of Hades in his hand.'
+      ],
+      answer: 3,
+      why: '1 Thessalonians 4:16, in speaking of the preeminence of the archangel and the authority of his office, does so in reference to the resurrected Lord Jesus Christ: “The Lord himself will descend from heaven with a commanding call, with an archangel’s voice and with God’s trumpet, and those who are dead in union with Christ will rise first.”',
+      scriptures: ['1 Thessalonians 4:16']
+    },
+    {
+      id: 'it-arc-michael', topic: 'spirit', src: 'it-archangel',
+      stem: 'Which name alone is directly associated with the word “archangel”?',
+      options: [
+        'Melchizedek, who was king of Salem and priest of the Most High God in Abraham’s day.',
+        'Michael, who is also called one of the foremost princes in the book of Daniel.',
+        'Elijah, who was taken up in a windstorm to the heavens in a chariot of fire.',
+        'Gabriel, who stands in the presence of God and announced the birth of Jesus.',
+        'Abaddon, who is called the angel of the abyss and rules over the locusts.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures says it is not without significance that the only name directly associated with the word “archangel” is Michael, as Jude 9 records, where Michael the archangel is shown disputing with the Devil about Moses’ body. Daniel also calls him “one of the foremost princes” and “the great prince who is standing in behalf of the sons of Daniel’s people,” at Daniel 10:13 and Daniel 12:1.',
+      scriptures: ['Jude 9', 'Daniel 10:13', 'Daniel 12:1']
+    },
+    {
+      id: 'it-arc-voice', topic: 'spirit', src: 'it-archangel',
+      stem: 'Why would it be inappropriate to apply “archangel” to angels other than Jesus?',
+      options: [
+        'Because the archangel is said to be silent until the thousand years have ended.',
+        'Because the word archangel is reserved for the angels who fell away in Noah’s day before the Flood.',
+        'Because the reference to an archangel’s voice would then describe a voice of lesser authority.',
+        'Because angels do not speak, but only carry out commands given to them in silence.',
+        'Because the Scriptures never connect any voice with the coming of the Lord.'
+      ],
+      answer: 2,
+      why: 'Insight on the Scriptures reasons that if the designation “archangel” applied, not to Jesus Christ, but to other angels, then the reference to “an archangel’s voice” at 1 Thessalonians 4:16 would not be appropriate, for in that case it would be describing a voice of lesser authority than that of the Son of God. That text depicts him as descending from heaven with “a commanding call,” in harmony with the authority he has as King of kings, at Revelation 17:14.',
+      scriptures: ['1 Thessalonians 4:16', 'Revelation 17:14']
     }
   ];
 
