@@ -2974,6 +2974,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 12', title: '“Keep On Holding Fast What You Have”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988012',
       summary: 'Considers Jesus’ message to the congregation in Philadelphia: the key of David, the opened door, the hour of test, the faithful and discreet slave appointed in 1919, and the blessings promised to the conquerors.'
+    },
+    'dp-12': {
+      pub: 'dp', ref: 'Chapter 12', title: 'Strengthened by a Messenger From God',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999031',
+      summary: 'Describes Daniel’s anxious years in Babylon, the awe-inspiring vision of the man clothed in linen, the threefold angelic strengthening, the resistance of the prince of Persia, and the identity of Michael the archangel.'
+    },
+    're-13': {
+      pub: 're', ref: 'Chapter 13', title: 'Buy Gold Refined by Fire',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988013',
+      summary: 'Examines Jesus’ message to the congregation in Laodicea—its lukewarm condition, the counsel to buy gold refined by fire, white outer garments and eyesalve, the promise of the evening meal, and the throne promised to the conquerors.'
+    },
+    're-14': {
+      pub: 're', ref: 'Chapter 14', title: 'The Magnificence of Jehovah’s Celestial Throne',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988014',
+      summary: 'Considers John’s vision of the opened door in heaven: Jehovah enthroned, the 24 elders, the lightnings and voices and thunders, the seven lamps and glassy sea, and the four living creatures that praise Jehovah without ceasing.'
     }
   };
 
@@ -67759,6 +67774,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Jesus says: “I will write upon him the name of my God and the name of the city of my God, the new Jerusalem which descends out of heaven.” This shows clearly that Jehovah and Jesus are two separate persons, not parts of a Trinity (John 14:28; 20:17). All creation comes to see that these anointed ones belong to Jehovah—they are his witnesses, citizens of the heavenly Jerusalem (Revelation 3:12; Philippians 3:20; Hebrews 12:22).',
       scriptures: ['Revelation 3:12', 'John 14:28', 'Philippians 3:20', 'Hebrews 12:22']
+    },
+    {
+      id: 'bible-dp12-thirdyear', topic: 'bible', src: 'dp-12',
+      stem: 'When was a matter revealed to Daniel, and how old would he have been by then?',
+      options: [
+        'In the first year of Cyrus, 537 B.C.E., when the faithful remnant returned to the land of Judah and Daniel himself went with them.',
+        'In the thirteenth year of Nebuchadnezzar, when Daniel was promoted to a high position over the wise men of Babylon.',
+        'In the second year of Belshazzar, when the writing appeared on the wall and the kingdom was divided to the Medes.',
+        'In the third year of Cyrus, 536/535 B.C.E., when he would have been nearly 100 years of age by the account’s reckoning.',
+        'In the seventieth year of the exile, when Jeremiah’s prophecy of desolation reached its fulfillment without exception.'
+      ],
+      answer: 3,
+      why: '“In the third year of Cyrus the king of Persia there was a matter revealed to Daniel, whose name was called Belteshazzar.” That would correspond to 536/535 B.C.E., more than 80 years after Daniel was brought to Babylon—had he been in his early teens then, he would be nearly 100 now (Daniel 10:1; Daniel 1:3).',
+      scriptures: ['Daniel 10:1', 'Daniel 1:3']
+    },
+    {
+      id: 'kingdom-dp12-concern', topic: 'kingdom', src: 'dp-12',
+      stem: 'What reports from Jerusalem were likely causes of concern to Daniel?',
+      options: [
+        'The people had begun to worship the idols of the surrounding lands, and the priests had abandoned the arrangement of true worship.',
+        'The altar had been reestablished and the temple foundation laid, but neighboring nations opposed the work and schemed mischief.',
+        'The annual festivals had been forgotten entirely, since none of the returning exiles knew how to observe them in a lawful way.',
+        'A new king had risen in Babylon who swore to destroy every last Jew and to confiscate the treasures of the temple for himself.',
+        'The walls of the city were still broken down and its gates burned with fire, and no workmen could be found to repair them at all.'
+      ],
+      answer: 1,
+      why: 'From the reports Daniel learned that the altar had been reestablished and the foundation of the temple laid (Ezra, chapter 3), but the neighboring nations were in opposition to the reconstruction and scheming mischief against the returned Jews (Ezra 4:1-5). Knowing Jeremiah’s prophecy (Daniel 9:2), he could easily have become discouraged.',
+      scriptures: ['Ezra 4:1-5', 'Daniel 9:2']
+    },
+    {
+      id: 'life-dp12-mourning', topic: 'life', src: 'dp-12',
+      stem: 'What did Daniel do for three full weeks, and what period did that fast include?',
+      options: [
+        'He mourned, eating no dainty bread or flesh and drinking no wine, until the 24th day of the first month, covering Passover.',
+        'He fasted in sackcloth and ashes before the altar of Jehovah, offering no sacrifice until the feast of tabernacles had ended.',
+        'He circled the walls of Jerusalem each morning and evening, praying aloud until the sabbath of the seventh month came.',
+        'He copied the words of Jeremiah into a new scroll, working without rest until the law had been read to all the people.',
+        'He remained silent, speaking no word to man, until the day of atonement had passed and was over.'
+      ],
+      answer: 0,
+      why: '“In those days I myself, Daniel, happened to be mourning for three full weeks. Dainty bread I did not eat, and no flesh or wine entered into my mouth, and in no way did I grease myself.” The 21 days apparently ended on the 24th day of the first month, so the fast included the Passover and the seven-day festival of unleavened bread (Daniel 10:2-3; Daniel 10:4).',
+      scriptures: ['Daniel 10:2-3', 'Daniel 10:4']
+    },
+    {
+      id: 'bible-dp12-vision', topic: 'bible', src: 'dp-12',
+      stem: 'Where was Daniel when the vision came to him, and what did he see?',
+      options: [
+        'In the court of the king’s house, where he saw a fiery chariot with wheels of blazing fire and eyes all around its rims.',
+        'On the bank of the Hiddekel, where he saw a certain man clothed in linen with his hips girded with gold of Uphaz.',
+        'At the entrance of the gate of Shushan the castle, where he saw two angels standing beside the Ulai watercourse itself.',
+        'Beside the river Chebar, where he saw a great cloud with fire flashing back and forth and four living creatures within.',
+        'Upon the roof of his own house, where he saw a scroll written within and without and sealed with seven seals.'
+      ],
+      answer: 1,
+      why: 'Daniel was on the bank of the great river Hiddekel when he raised his eyes and saw “a certain man clothed in linen, with his hips girded with gold of Uphaz.” Hiddekel was one of the four rivers from Eden—the Tigris of later Greek usage—confirming that Daniel was still in Babylonia (Daniel 10:4-5; Genesis 2:10-14).',
+      scriptures: ['Daniel 10:4-5', 'Genesis 2:10-14']
+    },
+    {
+      id: 'bible-dp12-appearance', topic: 'bible', src: 'dp-12',
+      stem: 'How did Daniel describe the messenger, and how did those with him react?',
+      options: [
+        'A scribe in white robes carrying a scroll of cedar wood; the men reported him to the governor, who had him removed.',
+        'A radiant angel with two great wings and a voice like the sound of many waters; the men fell asleep at once.',
+        'A warrior with a sword of flame and a shield of bright light; the men drew their swords and fought until struck down.',
+        'Body like chrysolite, face like lightning, eyes like fiery torches; the men fled in trembling, leaving Daniel powerless.',
+        'Hair like fine wool, eyes like lamps of fire, feet like burnished copper; the men bowed down with their faces to the ground.'
+      ],
+      answer: 3,
+      why: 'Daniel’s vivid description: “His body was like chrysolite, and his face like the appearance of lightning, and his eyes like fiery torches, and his arms and the place of his feet were like the sight of burnished copper, and the sound of his words was like the sound of a crowd.” The men with him did not see the appearance but ran away in hiding, and Daniel retained no power (Daniel 10:6; Daniel 10:7-8).',
+      scriptures: ['Daniel 10:6', 'Daniel 10:7-8']
+    },
+    {
+      id: 'bible-dp12-linen', topic: 'bible', src: 'dp-12',
+      stem: 'What did the messenger’s clothing indicate about him?',
+      options: [
+        'Victory in battle, since the warriors of ancient times were clothed in fine linen after they had conquered their enemies in war.',
+        'Royal authority over the nations, since gold girdles were worn by the kings of Judah when they sat upon their thrones of state.',
+        'Freedom from slavery, since those set free from Egypt were given clean linen garments as a mark of their status.',
+        'Mourning for the dead, since the Israelites wrapped themselves in fine linen whenever they observed grief.',
+        'Holiness and dignity of office, since linen and gold were used for the garments of Israel’s high priest and the other priests.'
+      ],
+      answer: 4,
+      why: 'He was “clothed in linen, with his hips girded with gold of Uphaz.” In ancient Israel the high priest’s ephod and breastpiece, and the robes of the other priests, were made with fine twisted linen decorated with gold—so the messenger’s clothing indicates holiness and dignity of office (Exodus 28:4-8; Exodus 39:27-29).',
+      scriptures: ['Exodus 28:4-8', 'Exodus 39:27-29']
+    },
+    {
+      id: 'kingdom-dp12-assist', topic: 'kingdom', src: 'dp-12',
+      stem: 'How did the angel help Daniel so that he could receive the message?',
+      options: [
+        'The angel wrote the message upon the ground with his finger, and Daniel copied it out at once while the angel looked silently on.',
+        'A hand touched him and stirred him to his knees and palms, and the angel told the very desirable man to stand up.',
+        'The angel carried Daniel in his arms to the river and bathed his face until his strength was fully restored.',
+        'The angel sang a song of praise until Daniel’s fear departed, and then the prophet resumed his post at the gate.',
+        'The angel struck him three times with a rod of cedar and then fed him bread and water until he could finally stand by himself.'
+      ],
+      answer: 1,
+      why: 'Daniel had fallen asleep upon his face. “There was a hand that touched me, and it gradually stirred me up to get upon my knees and the palms of my hands.” The angel encouraged him: “O Daniel, you very desirable man, have understanding . . . and stand up where you were standing, for now I have been sent to you.” Though shivering, Daniel stood up (Daniel 10:9-11).',
+      scriptures: ['Daniel 10:9-11']
+    },
+    {
+      id: 'god-dp12-delay', topic: 'god', src: 'dp-12',
+      stem: 'Why was the angel delayed for 21 days in coming to Daniel’s aid?',
+      options: [
+        'The prince of Greece had captured the city and posted guards at every gate, and no messenger could pass unseen.',
+        'The waters of the river Hiddekel had risen and covered the road, so that the angel could not travel until they had subsided again.',
+        'Daniel himself had sinned by neglecting the law, and the angel waited for a full period of repentance.',
+        'The prince of the royal realm of Persia opposed him until Michael, one of the foremost princes, came to help.',
+        'Jehovah was testing Daniel’s faith, keeping the message from him until the prophet had fasted again three full weeks.'
+      ],
+      answer: 3,
+      why: 'The angel said: “From the first day that you gave your heart to understanding and humbling yourself before your God your words have been heard.” But “the prince of the royal realm of Persia” stood in opposition 21 days until “Michael, one of the foremost princes, came to help” (Daniel 10:12-14).',
+      scriptures: ['Daniel 10:12-14']
+    },
+    {
+      id: 'spirit-dp12-michael', topic: 'spirit', src: 'dp-12',
+      stem: 'Who was Michael the archangel, and what does that mean for the “princes” over the nations?',
+      options: [
+        'Michael is simply another name for Jehovah himself; the princes over the nations were human kings with divine authority.',
+        'Michael is Gabriel’s superior in the heavenly court; the princes over the nations were resurrected kings of Israel on earth.',
+        'Michael is the angel of death who took Moses’ body; the princes were faithful patriarchs in heaven above.',
+        'Michael is the angel who guards the Law covenant; the princes over the nations were righteous angels guiding each government.',
+        'Michael is Jesus Christ, the chief angel; the princes over Persia and Greece were demonic rulers placed by Satan, not God.'
+      ],
+      answer: 4,
+      why: 'Michael the archangel—“the chief angel”—can be applied to none other than Jesus Christ, who also led Israel through the wilderness (Jude 9; 1 Thessalonians 4:16; Revelation 12:7-9). Jesus said the ruler of the world has no hold on him, and “the whole world is lying in the power of the wicked one”; Jehovah does not appoint his angels over the nations, so their “princes” must be demonic rulers (John 14:30; 1 John 5:19; Romans 13:1-7).',
+      scriptures: ['Jude 9', '1 Thessalonians 4:16', 'Revelation 12:7-9', 'Romans 13:1-7']
+    },
+    {
+      id: 'worship-dp12-imitate', topic: 'worship', src: 'dp-12',
+      stem: 'What can we learn from the way Jehovah dealt with his tired and frightened servant?',
+      options: [
+        'He deals with his servants according to their potential and limitations, listening to them and providing what they need.',
+        'He withdraws all encouragement until the servant has proved by fasting that he is worthy of further truth.',
+        'He sends affliction upon his servants when they show any fear, to teach them dread of man is sin.',
+        'He requires that every servant complete his assignment without any help at all, so that no excuse of weakness may ever be offered.',
+        'He reveals his purposes only to the young and strong, since advanced age makes it impossible to grasp the things of the spirit.'
+      ],
+      answer: 0,
+      why: 'How loving and considerate of Jehovah! He always deals with his servants according to their potential and limitations—giving assignments they can accomplish and then providing what is needed to help them carry them out. May we imitate our heavenly Father by lovingly encouraging and strengthening our fellow worshipers (Hebrews 10:24).',
+      scriptures: ['Hebrews 10:24']
+    },
+    {
+      id: 'bible-re13-laodicea', topic: 'bible', src: 're-13',
+      stem: 'What was the city of Laodicea like, and how did its water supply affect its residents?',
+      options: [
+        'A prosperous banking and commerce center near Denizli, whose channeled spring water arrived only lukewarm on the way.',
+        'A poor fishing village on the coast, where sea water could not be used and fresh water had to be carried inland.',
+        'A desert outpost on the caravan route, where wells were dug very deep and the water drawn up was always icy cold for each drink.',
+        'A fortified mountain stronghold near Jerusalem, fed by cisterns that caught the winter rains for the dry summer.',
+        'A temple city beside a sacred lake, where the priests declared the water holy and forbidden to outsiders.'
+      ],
+      answer: 0,
+      why: 'Today the ruins lie near Denizli, about 55 miles southeast of Alasehir. In the first century Laodicea was prosperous—a road junction key for banking and commerce, famous for eye salve and fine black wool. Lack of water was overcome by channeling it from hot springs, so it would be only lukewarm by the time it arrived (Colossians 4:15-16).',
+      scriptures: ['Colossians 4:15-16']
+    },
+    {
+      id: 'jesus-re13-amen', topic: 'jesus', src: 're-13',
+      stem: 'How is Jesus “the Amen”?',
+      options: [
+        'He was the first one to call Jehovah’s promises true, since he alone believed them when no one else on earth would accept them.',
+        'His flawless integrity and sacrificial death confirmed and guaranteed the fulfillment of all of Jehovah’s precious promises.',
+        'He always agrees with his Father in every matter, so that Jehovah never has to correct what he said.',
+        'He is the end of the Law, since the Mosaic covenant was closed when he cried out from the stake that it was finally accomplished.',
+        'He is the final word of God, since no further revelation will be given to mankind after the closing words of the prophecy of John.'
+      ],
+      answer: 1,
+      why: '“Amen” is a transliteration of a Hebrew word meaning “surely” or “so be it,” used at the end of prayers. Jesus is “the Amen” because his flawless integrity and sacrificial death confirmed and guaranteed the fulfillment of all of Jehovah’s precious promises, and since that time all prayers are properly addressed to Jehovah through Jesus (2 Corinthians 1:20; 1 Corinthians 14:16; John 15:16).',
+      scriptures: ['2 Corinthians 1:20', '1 Corinthians 14:16', 'John 15:16']
+    },
+    {
+      id: 'jesus-re13-witness', topic: 'jesus', src: 're-13',
+      stem: 'In what way is Jesus “the faithful and true witness”?',
+      options: [
+        'He is the greatest Witness for Jehovah, who declared God’s glory from the very start and directed his people in preaching.',
+        'He witnessed faithfully at his trial before the Sanhedrin, never denying his Father’s name when the accusers demanded death.',
+        'He witnessed to his disciples for 40 days after his resurrection, teaching them all the things they needed to know.',
+        'He alone has witnessed the things of heaven, since no other creature has entered the most holy of the heavenly temple.',
+        'He is the witness of Jehovah’s judgments, since he alone will pronounce final sentences when the dead are resurrected.'
+      ],
+      answer: 0,
+      why: 'He is completely trustworthy as a servant of Jehovah and the greatest Witness for Jehovah. As “the beginning of the creation by God,” Jesus declared God’s glory from the very start, bore witness to the truth as a man, and from Pentecost 33 C.E. onward directed anointed Christians in preaching “in all creation that is under heaven” (Proverbs 8:22-30; Acts 1:6-8; Colossians 1:23; John 18:36-37).',
+      scriptures: ['Proverbs 8:22-30', 'Acts 1:6-8', 'Colossians 1:23']
+    },
+    {
+      id: 'kingdom-re13-lukewarm', topic: 'kingdom', src: 're-13',
+      stem: 'How does Jesus describe the spiritual condition of the congregation in Laodicea?',
+      options: [
+        'Rich in fine works and faithful in the ministry, yet needing only a little refining to be ready for the wedding feast.',
+        'Zealous in preaching but lacking in love for the brothers, so that their lamps are fast going out for want of a supply of oil.',
+        'Neither cold nor hot but lukewarm like the city’s water, he is going to vomit them out unless they bestir themselves.',
+        'Poor and afflicted but keeping a firm hold on the truth, and therefore worthy of a crown of life when the trial of faith is over.',
+        'Blind to the prophecies of the last days, and therefore in need of a new prophet to reveal things to come.'
+      ],
+      answer: 2,
+      why: 'Jesus has no word of commendation: “I know your deeds, that you are neither cold nor hot. I wish you were cold or else hot. So, because you are lukewarm . . . I am going to vomit you out of my mouth.” Like the water that flowed into their city, they had become tepid; Jesus displays fiery zeal (John 2:17) and is gentle and mild (Matthew 11:28-29), so they must strive to provide refreshment for others (Revelation 3:15-16; Matthew 9:35-38).',
+      scriptures: ['Revelation 3:15-16', 'John 2:17', 'Matthew 11:28-29']
+    },
+    {
+      id: 'life-re13-rich', topic: 'life', src: 're-13',
+      stem: 'Why does Jesus call the Laodiceans “miserable and pitiable and poor and blind and naked”?',
+      options: [
+        'Because they had given all their possessions to the apostles and now had nothing left with which to care for their own households.',
+        'Because they had sold their homes to build a temple to the emperor and were now homeless in the city.',
+        'Because living in a wealthy city they felt self-sufficient, but were spiritually impoverished with no vision.',
+        'Because the Roman governor had taxed them heavily, leaving them unable to afford necessities for daily life.',
+        'Because they had fasted so long in pursuit of holiness that their bodies had failed and their strength had utterly been spent.'
+      ],
+      answer: 2,
+      why: '“Because you say: ‘I am rich and have acquired riches and do not need anything at all,’ but you do not know you are miserable and pitiable and poor and blind and naked.” Living in a wealthy city they felt confident, but they had few treasures in heaven (Matthew 6:19-21), had not kept their eye simple, and in Jesus’ eyes had no spiritual garments (Revelation 3:17; Revelation 16:15; 2 Timothy 3:4).',
+      scriptures: ['Revelation 3:17', 'Matthew 6:19-21', '2 Timothy 3:4']
+    },
+    {
+      id: 'worship-re13-modern', topic: 'worship', src: 're-13',
+      stem: 'How can the self-confident condition of the Laodiceans exist among God’s people today?',
+      options: [
+        'Some retire from the full-time service early, so that they may enjoy their worldly friends before their strength fails.',
+        'Some neglect the field service because of poor health, and convince themselves Jehovah will overlook their idleness in the end.',
+        'Some refuse to contribute to the worldwide preaching work, storing up money instead of treasuring up fine works.',
+        'Some deceive themselves into thinking that attending meetings occasionally pleases God, until their spiritual sense is dulled.',
+        'Some doubt the visible organization and follow their own private interpretations, refusing the counsel of the faithful slave.'
+      ],
+      answer: 3,
+      why: 'It is a self-confident attitude that springs from reliance on material possessions and human resources. Some of Jehovah’s people deceive themselves, thinking they can please God by merely attending meetings occasionally and being token “doers of the word”; they set hearts on stylish clothes, cars and homes, which dulls spiritual perception (James 1:22; 1 Timothy 6:9-10; Hebrews 5:11-12; 2 Timothy 4:2-5).',
+      scriptures: ['James 1:22', '1 Timothy 6:9-10', 'Hebrews 5:11-12', '2 Timothy 4:2-5']
+    },
+    {
+      id: 'org-re13-reproof', topic: 'org', src: 're-13',
+      stem: 'How should the congregation react to Jesus’ strong counsel to the Laodiceans?',
+      options: [
+        'They should remove any who give the counsel, since no man has the right to judge the motives of his fellow believers.',
+        'They should respond by increasing their donations to the organization, since material sacrifice is what Jesus desires most.',
+        'Recognizing that his discipline is a sign of affection, they should be zealous and repent, letting the elders stir up the gift.',
+        'They should wait quietly for a new vision from heaven, since the words of men are of no value without an angel.',
+        'They should dismiss it as a message meant only for the seven congregations of Asia and not for God’s people in this day of ours.'
+      ],
+      answer: 2,
+      why: '“All those for whom I have affection I reprove and discipline. Therefore be zealous and repent” (Revelation 3:19). As with discipline from Jehovah, Jesus’ discipline is a sign of his love (Hebrews 12:4-7). The congregation should apply his counsel, repenting of lukewarmness (Hebrews 3:12-13; James 4:17), and remember that “the reproofs of discipline are the way of life” (Proverbs 6:23; 2 Timothy 1:6).',
+      scriptures: ['Revelation 3:19', 'Hebrews 12:4-7', 'Proverbs 6:23']
+    },
+    {
+      id: 'jesus-re13-knock', topic: 'jesus', src: 're-13',
+      stem: 'What opportunity does Jesus set before the Christians in Laodicea?',
+      options: [
+        'He promises to return in person and dwell in their houses, eating with them daily until the end of this system.',
+        'He sends them a helper from the spirit world to reveal the treasures stored beneath the temple’s foundation stone.',
+        'He offers them a share in the throne of David if they will take up the sword and drive the Romans from their land.',
+        'He waits at the gate of the city with a crown for each one who runs the race of faith to the finish and never once looks backward.',
+        'He stands at the door and knocks; whoever hears his voice and opens it will take the evening meal with him, rich in blessing.'
+      ],
+      answer: 4,
+      why: '“Look! I am standing at the door and knocking. If anyone hears my voice and opens the door, I will come into his house and take the evening meal with him and he with me.” The evening meal reminds us of when Jesus ate with his disciples and of his post-resurrection meals with them—occasions that brought rich spiritual blessings (Revelation 3:20; John 12:1-8; Luke 24:28-32; Matthew 18:20).',
+      scriptures: ['Revelation 3:20', 'John 12:1-8', 'Luke 24:28-32']
+    },
+    {
+      id: 'kingdom-re13-throne', topic: 'kingdom', src: 're-13',
+      stem: 'To what further reward does Jesus speak, and how was it fulfilled in modern times?',
+      options: [
+        'Conquerors will be lifted up to the heavens before the great tribulation, to escape the destruction of this world.',
+        'Conquerors will receive the key of David and open the scrolls of prophecy, a trust given in 1919 to the faithful and discreet one.',
+        'Conquerors will be given white garments and eyesalve, gifts distributed to the anointed at the 1919 convention.',
+        'Conquerors will enter through the opened door into that temple courtyard, to offer sacred service for a thousand years.',
+        'Conquerors will sit with him on his throne; he sat with his Father in 33 C.E., became King in 1914 and judges from 1918.'
+      ],
+      answer: 4,
+      why: '“To the one that conquers I will grant to sit down with me on my throne, even as I conquered and sat down with my Father on his throne.” In fulfillment of Psalm 110:1, 2, Jesus was exalted in 33 C.E., sat down on his Messianic throne as King in 1914, and began judging professed Christians in 1918—having promised his disciples thrones to judge the twelve tribes (Revelation 3:21; Acts 2:32-33; Luke 22:28-30; 1 Peter 4:17).',
+      scriptures: ['Revelation 3:21', 'Acts 2:32-33', 'Luke 22:28-30', '1 Peter 4:17']
+    },
+    {
+      id: 'kingdom-re13-evening', topic: 'kingdom', src: 're-13',
+      stem: 'What future evening meal may Jesus have had in mind, and who will share in it?',
+      options: [
+        'The feast of tabernacles fulfilled in spirit, when the peoples of the earth will dwell in booths and praise Jehovah.',
+        'The banquet of the king’s son described in the parable, entered only by those wearing the wedding garment.',
+        'The great evening meal of the resurrection, at which all of faithful men will eat bread and wine with every resurrected patriarch.',
+        'The last supper reenacted in heaven, at which the anointed will again break bread with the twelve apostles.',
+        'The marriage of the Lamb’s evening meal—a victory banquet after judgment on false religion, shared by Christ and his 144,000.'
+      ],
+      answer: 4,
+      why: '“Happy are those invited to the evening meal of the Lamb’s marriage”—the majestic victory banquet in praise of Jehovah after he executes judgment on false religion, shared by Christ and his completed bride of 144,000 in heaven. Responsive ones of the Laodicean congregation, and faithful brothers today, will feast with their Bridegroom (Revelation 19:1-9; Matthew 22:2-13).',
+      scriptures: ['Revelation 19:1-9', 'Matthew 22:2-13']
+    },
+    {
+      id: 'bible-re14-door', topic: 'bible', src: 're-14',
+      stem: 'What experience does John have at the start of the second vision?',
+      options: [
+        'He sees an opened door in heaven and hears a voice as of a trumpet bidding him come up to see what must take place.',
+        'He sees a great sign in heaven: a woman clothed with the sun, with the moon under her feet and twelve stars on her head.',
+        'He hears a voice like the sound of many waters telling him to write what he sees and send it to the seven congregations.',
+        'He is given a reed like a measuring rod and told to measure the temple and those who worship there.',
+        'He is caught up to the third heaven and seated upon a cloud, where the nations are gathered before the throne for judgment.'
+      ],
+      answer: 0,
+      why: '“After these things I saw, and, look! an opened door in heaven, and the first voice that I heard was as of a trumpet, speaking with me, saying: ‘Come on up here, and I shall show you the things that must take place.’” John penetrates the invisible heavens of Jehovah’s presence—undoubtedly Jehovah is the Source of the summons, like the horn blast at Mount Sinai (Revelation 4:1; Exodus 19:18-20; Revelation 1:1).',
+      scriptures: ['Revelation 4:1', 'Exodus 19:18-20', 'Revelation 1:1']
+    },
+    {
+      id: 'god-re14-throne', topic: 'god', src: 're-14',
+      stem: 'What reality does John see that had been symbolized by the cover of the ark of the covenant?',
+      options: [
+        'The seven spirits of God blazing like lamps before the throne, fulfilling the meaning of light from between the cherubs.',
+        'The great crowd standing before the throne with palms in their hands, crying out that salvation belongs to God and to the Lamb.',
+        'Jehovah himself sitting in exquisite grandeur on his lofty heavenly throne, the reality the gold cover represented.',
+        'The river of water of life flowing out from under the throne, shining brighter than any crystal on earth.',
+        'Jesus Christ seated at the right hand of Jehovah, holding the seven stars in his right hand and bearing the sharp two-edged sword.'
+      ],
+      answer: 2,
+      why: 'In the Holy of Holies of the tabernacle was the ark of the covenant, and from above its solid gold cover Jehovah himself spoke (Exodus 25:17-22; Hebrews 9:5). John now sees the reality: “A throne was in its position in heaven, and there is one seated upon the throne”—a dazzling preview of the heavens wherein anointed Christians have an incorruptible inheritance reserved (Revelation 4:2; 1 Peter 1:3-5; Philippians 3:20).',
+      scriptures: ['Revelation 4:2', 'Exodus 25:17-22', 'Hebrews 9:5', '1 Peter 1:3-5']
+    },
+    {
+      id: 'god-re14-appear', topic: 'god', src: 're-14',
+      stem: 'What impression of Jehovah does John give us, and why is it fitting?',
+      options: [
+        'The one seated is like a compassionate father with arms outstretched, smiling upon the poor and meek who seek refuge.',
+        'The one seated is like a great and mighty warrior king crowned with many diadems, whose eyes are flame of fire and voice thunders.',
+        'The one seated is like a devouring fire with a voice like the sound of many waters, so that none can look and live upon earth.',
+        'The one seated is like a jasper and a precious red stone with an emerald rainbow—serene, scintillating light like God as light.',
+        'The one seated is like a flowing river of crystal, from which the light of life proceeds to heal the nations daily.'
+      ],
+      answer: 3,
+      why: 'Unlike Ezekiel and Daniel, John does not describe the Holy One in detail, but his impression is: “The one seated is, in appearance, like a jasper stone and a precious red-colored stone, and round about the throne there is a rainbow like an emerald.” This agrees with James’ description of Jehovah as “the Father of the celestial lights” and with John’s words that “God is light” (Revelation 4:3; James 1:17; 1 John 1:5; Ezekiel 1:26-27).',
+      scriptures: ['Revelation 4:3', 'James 1:17', '1 John 1:5']
+    },
+    {
+      id: 'life-re14-rainbow', topic: 'life', src: 're-14',
+      stem: 'What can we learn from the fact that there is a rainbow around Jehovah’s throne?',
+      options: [
+        'It represents the rainbow cloud of glory that surrounded Israel in the wilderness and guided them to the borders of Canaan.',
+        'It indicates the many colors of the nations gathered into one organization before the throne at the system’s end.',
+        'It recalls his covenant with Noah, assuring us of peaceful relationship with God and serenity for all obedient humans.',
+        'It means that the throne of God stands above the floodwaters of judgment, through which only the 144,000 pass.',
+        'It shows that Jehovah will never again destroy the earth by water, since the rainbow proves his covenant endures.'
+      ],
+      answer: 2,
+      why: 'The Greek word for rainbow suggests a completely circular form. The rainbow first appears in Noah’s day as “a sign of the covenant between me and the earth,” promising no more deluge. To John it must have reminded him of the need for a peaceful relationship with Jehovah—and of the serenity that will extend to all obedient humans in the new earth society (Genesis 9:13, 15; Psalm 119:165; Revelation 21:1-4).',
+      scriptures: ['Genesis 9:13, 15', 'Psalm 119:165', 'Revelation 21:1-4']
+    },
+    {
+      id: 'kingdom-re14-elders', topic: 'kingdom', src: 're-14',
+      stem: 'Who are the 24 elders seated on thrones around Jehovah’s throne?',
+      options: [
+        'Anointed ones of the Christian congregation, resurrected and occupying the heavenly position, kings and priests with Christ.',
+        'The angels who stand closest to Jehovah’s presence, wearing white garments because they are without sin and have never failed him.',
+        'The twelve apostles of the Lamb together with the twelve minor prophets, each given a throne for judging Israel.',
+        'The 24 divisions of the Levitical priesthood who served in the temple, now promoted to a heavenly position.',
+        'The faithful men of old—Abel, Enoch, Noah, Abraham, Isaac, Jacob, Joseph, Moses, Samuel, David, Daniel and Elijah.'
+      ],
+      answer: 0,
+      why: 'John sees “twenty-four elders dressed in white outer garments, and upon their heads golden crowns.” They are none other than anointed ones of the Christian congregation, resurrected and in their heavenly position: they wear crowns because they gain an incorruptible crown, and Jesus made a covenant with them to sit on thrones in his Kingdom—both kings and priests (Revelation 4:4; Luke 22:28-30; Revelation 20:6; 1 Corinthians 15:53-54).',
+      scriptures: ['Revelation 4:4', 'Luke 22:28-30', 'Revelation 20:6']
+    },
+    {
+      id: 'kingdom-re14-24', topic: 'kingdom', src: 're-14',
+      stem: 'Why is it fitting that the number of elders is 24?',
+      options: [
+        'David was the 24th king of Israel, and the elders honor his house as the line of the promised Messiah.',
+        'The ancient priesthood was divided into 24 divisions serving without a break, and 24 times 6,000 is the 144,000.',
+        'Jesus spoke 24 parables during his ministry, and each elder represents one of them fulfilled in heaven.',
+        'There were 24 gates in the wall of the heavenly city, each one named after a tribe of Israel and guarded by an angel of high rank.',
+        'The Law contained 24 commandments of lasting obligation, each upheld by an elder before the throne.'
+      ],
+      answer: 1,
+      why: 'The faithful priests of ancient Israel came to be divided into 24 divisions, each assigned its own weeks so that sacred service was rendered without a break (1 Chronicles 24:5-19). It is fitting that there are 24 elders, for when completed there will be 24 divisions of 6,000 conquerors each—the 144,000 bought from mankind (Revelation 14:1-4; 1 Peter 2:9).',
+      scriptures: ['1 Chronicles 24:5-19', 'Revelation 14:1-4', '1 Peter 2:9']
+    },
+    {
+      id: 'kingdom-re14-lightnings', topic: 'kingdom', src: 're-14',
+      stem: 'What do the “lightnings and voices and thunders” proceeding from the throne represent?',
+      options: [
+        'The punishments that God will soon pour out upon the seven symbolic congregations for the failings Jesus noted.',
+        'Flashes of enlightenment and fiery judgment messages, proclamations of truth worldwide, and warnings of Jehovah’s acts.',
+        'The wars and earthquakes and famines that have plagued mankind since the first world war down to the present.',
+        'The voices of the four living creatures as they cry out in turn, each announcing a stage of the great tribulation.',
+        'The threefold powers of Jehovah—wisdom, strength and love—displayed in their fullness before creation at the Millennium’s close.'
+      ],
+      answer: 1,
+      why: 'When Jehovah came down on Mount Sinai there were “thunders and lightnings” and the sound of a horn (Exodus 19:16-19). The lightnings picture flashes of enlightenment and fiery judgment messages; the voices picture commands and proclamations sounded out worldwide (Romans 10:18); the thunders picture warnings of the great acts Jehovah will perform against his enemies (Revelation 4:5; Psalm 29:3-4).',
+      scriptures: ['Revelation 4:5', 'Exodus 19:16-19', 'Romans 10:18', 'Psalm 29:3-4']
+    },
+    {
+      id: 'jesus-re14-lamps', topic: 'jesus', src: 're-14',
+      stem: 'What is signified by the seven lamps of fire burning before the throne?',
+      options: [
+        'The seven congregations of Asia, each lamp standing for a lampstand that Christ would remove unless the people there repented.',
+        'The seven days of creation, during which Jehovah brought the visible heavens and earth into being by the power of his word.',
+        'The seven angels who stand before God’s presence, each of them bearing a bowl of the last plagues to be poured out upon the earth.',
+        'The seven spirits of God—the fullness of the enlightening force of Jehovah’s holy spirit, symbolizing divine completeness itself.',
+        'The seven thousand years of the Millennium, during which the light of truth will remove all traces of imperfect darkness.'
+      ],
+      answer: 3,
+      why: 'John tells us: “There are seven lamps of fire burning before the throne, and these mean the seven spirits of God.” The number seven symbolizes divine completeness, so the seven lamps represent the fullness of the enlightening force of the holy spirit—the light that the John class has been entrusted with passing on to the spiritually hungry (Revelation 4:5-6; Psalm 43:3).',
+      scriptures: ['Revelation 4:5-6', 'Psalm 43:3']
+    },
+    {
+      id: 'bible-re14-creatures', topic: 'bible', src: 're-14',
+      stem: 'Who do the four living creatures full of eyes represent?',
+      options: [
+        'The four archangels—Michael, Gabriel, Raphael and Uriel—appointed to watch over the four corners of the inhabited earth below.',
+        'The four seasons of the year, which the cherubs control to bring the harvest of the earth to its finish.',
+        'The four beasts of Daniel’s vision, standing at the four corners of the earth and holding back the winds of destruction.',
+        'The four Gospels, each gazing in a different direction and full of eyes searching every detail of Jesus’ life.',
+        'The many cherubs of God, high-ranking spirit creatures, shown close to the throne as the cherubs of gold on the ark.'
+      ],
+      answer: 4,
+      why: 'Ezekiel’s vision helps us identify them: he saw Jehovah enthroned on a celestial chariot accompanied by living creatures, and later called them cherubs (Ezekiel 1:5-11; Ezekiel 10:9-15). In the tabernacle, two cherubs of gold were displayed upon the ark’s cover—the symbol of Jehovah’s throne—from between which his voice issued (Exodus 25:22; Psalm 99:1).',
+      scriptures: ['Ezekiel 10:9-15', 'Exodus 25:22', 'Psalm 99:1']
+    },
+    {
+      id: 'bible-re14-qualities', topic: 'bible', src: 're-14',
+      stem: 'What godly qualities are represented by the faces of the four living creatures?',
+      options: [
+        'The man, the lion, the bull and the eagle stand for the four seasons of plenty, of harvest, of rain and of winter.',
+        'The four faces stand for the four rivers of Eden, the four corners of the earth and the four winds of heaven.',
+        'The lion, the young bull, the man and the flying eagle stand for courageous justice, energy, love and farsighted wisdom.',
+        'The faces of a king, a priest, a judge and a scribe stand for the four arrangements by which God governed his people.',
+        'The lion, the ox, the eagle and the serpent stand for royal power, endurance, far-reaching vision and their shrewdness in warfare.'
+      ],
+      answer: 2,
+      why: 'First there is the lion, symbol of courage in pursuit of justice—“courageous justice” (Proverbs 28:1). The young bull represents power, dynamic energy as supplied by Jehovah (Proverbs 14:4). The man’s face represents godlike love, man alone being created in God’s image; the flying eagle symbolizes farsighted wisdom (Revelation 4:7; Genesis 1:26-28; Job 39:29; Proverbs 2:6).',
+      scriptures: ['Revelation 4:7', 'Proverbs 28:1', 'Proverbs 14:4', 'Genesis 1:26-28']
     }
   ];
 
