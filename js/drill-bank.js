@@ -2862,6 +2862,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Righteousness” (it-2)', title: 'Righteousness',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Righteousness/',
       summary: 'Explains the Hebrew and Greek terms for righteousness as the standard of what is upright, God as that standard, the difference between goodness and righteousness, Jehovah as the Righteous One, seeking God’s righteousness, righteousness as a gift through Christ, and the benefits of righteousness.'
+    },
+    'it-judgment-day': {
+      pub: 'it', ref: '“Judgment Day” (it-2)', title: 'Judgment Day',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Judgment-Day/',
+      summary: 'Defines Judgment Day as a period when groups or individuals are called to account, surveys past and future executional judgments, shows that judgment may be condemnatory or favorable, identifies the judges, and explains the role of the resurrection, the millennium, and the scrolls.'
     }
   };
 
@@ -64287,6 +64292,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Christians need the breastplate of righteousness because “more than all else that is to be guarded” is the heart, which is treacherous; the Scriptures discipline in righteousness (Proverbs 4:23; Ephesians 6:14; Jeremiah 17:9; 2 Timothy 3:16-17).',
       scriptures: ['Proverbs 4:23', 'Ephesians 6:14', 'Jeremiah 17:9', '2 Timothy 3:16-17']
+    },
+    {
+      id: 'jd-meaning', topic: 'bible', src: 'it-judgment-day',
+      stem: 'How does the article define a “Judgment Day”?',
+      options: [
+        'A judgment that humans render over one another in the courts of their own nations.',
+        'A single calendar date on which every human who ever lived is judged at once.',
+        'A hidden time of judgment that no one can know about until after it has passed.',
+        'A period in which God no longer holds anyone accountable for the things done.',
+        'A specific day or period when groups or mankind are called to account before God.'
+      ],
+      answer: 4,
+      why: 'A Judgment Day is a specific “day,” or period, when particular groups, nations, or mankind in general are called to account by God; it may mean execution or delivery, even to everlasting life (Matthew 10:15; 2 Timothy 4:1-2).',
+      scriptures: ['Matthew 10:15', '2 Timothy 4:1-2']
+    },
+    {
+      id: 'jd-future', topic: 'bible', src: 'it-judgment-day',
+      stem: 'Who did Jesus and his apostles say would be involved in the future Judgment Day?',
+      options: [
+        'Not only the living, but also those who had died in the past, will be involved in that day.',
+        'Only the angels, who are judged separately from all mankind in a heavenly court.',
+        'Only the nations of the earth, since Israel has been set aside from divine judgment.',
+        'Only those who heard the apostles in the first century and rejected their message.',
+        'Only those who are alive when Christ comes, since the dead have no further existence at all.'
+      ],
+      answer: 0,
+      why: 'Jesus Christ and his apostles pointed to a future “Judgment Day” involving not only the living but also those who had died in the past (Matthew 11:21-24; Matthew 12:41-42; 2 Timothy 4:1-2).',
+      scriptures: ['Matthew 11:21-24', 'Matthew 12:41-42', '2 Timothy 4:1-2']
+    },
+    {
+      id: 'jd-mishpat', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What does the Hebrew word mish·patʹ convey in addition to “judgment”?',
+      options: [
+        'It means “priesthood,” since it was only the priests who could announce a judgment in Israel.',
+        'It means “prophecy,” since judgments are always announced beforehand by the prophets.',
+        'It means only “punishment,” and it is never used of a favorable decision by a judge.',
+        'It is also rendered “justice” and “what is right,” giving it a legal sense in the Scriptures.',
+        'It means “mercy,” showing that every judgment must result in a pardon for the one being judged.'
+      ],
+      answer: 3,
+      why: 'In some instances the Hebrew word rendered “judgment,” mish·patʹ, is also rendered “justice” and “what is right” (Ezra 7:10; Genesis 18:25).',
+      scriptures: ['Ezra 7:10', 'Genesis 18:25']
+    },
+    {
+      id: 'jd-notarbitrary', topic: 'god', src: 'it-judgment-day',
+      stem: 'What quality marks Jehovah’s executional judgments?',
+      options: [
+        'They are not arbitrary demonstrations of brute force, for he loves righteousness and justice.',
+        'They are always kept secret from the people who are the objects of the judgment itself.',
+        'They are always carried out without warning, so that no one can flee from the coming ruin.',
+        'They are delayed until every sinner who ever lived has had a full thousand years to mend his ways.',
+        'They are carried out by men, since God never executes judgment with his own power himself.'
+      ],
+      answer: 0,
+      why: 'Such executional judgments were not arbitrary demonstrations of brute force; Jehovah “is a lover of righteousness and justice,” so his judgments involve both qualities (Psalm 33:5).',
+      scriptures: ['Psalm 33:5']
+    },
+    {
+      id: 'jd-sodom', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What judgment did Sodom and Gomorrah experience, according to Genesis and Jude?',
+      options: [
+        'They were flooded with water and disappeared beneath the surface of the Dead Sea forever.',
+        'They were scattered by a confusion of languages and never again acted as one nation together.',
+        'They were conquered by foreign armies and carried off into exile for a period of seventy years.',
+        'They underwent the judicial punishment of everlasting fire after their sin became very heavy.',
+        'They were spared after repenting, and their land was later given to the people of Israel.'
+      ],
+      answer: 3,
+      why: 'Jehovah inspected the cities, found their sin very heavy, and brought them to ruin; Jude wrote that those cities underwent “the judicial punishment of everlasting fire” (Genesis 18:20-21; Genesis 19:14; Jude 7).',
+      scriptures: ['Genesis 18:20-21', 'Genesis 19:14', 'Jude 7']
+    },
+    {
+      id: 'jd-babylon', topic: 'bible', src: 'it-judgment-day',
+      stem: 'On what grounds did Jehovah conduct a legal case against ancient Babylon?',
+      options: [
+        'Its refusal to let the Israelites return home after the first deportation into exile in 607 B.C.E.',
+        'Its worship of the golden image set up in the plain of Dura by King Nebuchadnezzar the king.',
+        'Its cruelty to the Jews, its refusal to release them, and its crediting of Marduk with victory.',
+        'Its treatment of the prophet Daniel and his three companions in the fiery furnace that day.',
+        'Its burning of the temple at Jerusalem and its destruction of the city walls with fire.'
+      ],
+      answer: 2,
+      why: 'Because of being unnecessarily cruel to the Jews, not intending to release them after the 70-year exile, and crediting Marduk with the victory, Babylon was in line for executional judgment in 539 B.C.E. (Jeremiah 51:36; Daniel 5:1-4).',
+      scriptures: ['Jeremiah 51:36', 'Daniel 5:1-4']
+    },
+    {
+      id: 'jd-edom', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What did Jeremiah prophesy about Edom and the other surrounding nations?',
+      options: [
+        'That they would be spared if they would send gifts of grain to the exiles in Babylon.',
+        'That God would “put himself in judgment” with them, and they would face destructive judgment.',
+        'That they would never be called to account, since they had not received the Law of Moses.',
+        'That they themselves would judge Israel in place of the Medes and the Persians in the days ahead.',
+        'That they would all become part of the nation of Israel and share in its covenant blessings.'
+      ],
+      answer: 1,
+      why: 'Jeremiah prophesied that God would “put himself in judgment” with Edom among others; the nation that hated Jehovah experienced destructive judgment in “the day of Jehovah” (Jeremiah 25:17-31; Obadiah 1, 15-16).',
+      scriptures: ['Jeremiah 25:17-31', 'Obadiah 1, 15-16']
+    },
+    {
+      id: 'jd-607', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What judgment fell on Jerusalem in 607 B.C.E., and how was it described?',
+      options: [
+        '“The day of restoration” came with the return of the exiles from Babylon to Judah.',
+        '“The day of Jehovah’s fury” came with an execution of his destructive judgment upon her.',
+        '“The day of the temple” came with the rededication of the temple under Judas Maccabaeus.',
+        '“The day of peace” came with the treaty signed between Judah and the surrounding nations.',
+        '“The day of the covenant” came with the renewing of the law by King Josiah the king.'
+      ],
+      answer: 1,
+      why: 'When Judah and Jerusalem became unfaithful, Jehovah promised to “execute in the midst of her judicial decisions”; in 607 B.C.E. “the day of Jehovah’s fury” came with destructive judgment (Ezekiel 5:8; Ezekiel 7:19).',
+      scriptures: ['Ezekiel 5:8', 'Ezekiel 7:19']
+    },
+    {
+      id: 'jd-70ce', topic: 'bible', src: 'it-judgment-day',
+      stem: 'How did the “day of Jehovah” foretold by Joel come to have a fulfillment?',
+      options: [
+        'It was fulfilled when the Law was read publicly to all the people in the days of Ezra.',
+        'It was fulfilled only at the end of the Millennium, when all wickedness was removed.',
+        'It was fulfilled when Jesus was baptized in the Jordan and the heavens were opened up.',
+        'Peter explained at Pentecost that the prophecy was fulfilling, and it came in 70 C.E.',
+        'It was fulfilled when the exiled Jews returned from Babylon under Zerubbabel the leader.'
+      ],
+      answer: 3,
+      why: 'Joel prophesied an outpouring of spirit before “the great and fear-inspiring day of Jehovah”; Peter explained the fulfillment at Pentecost, and the destructive day came in 70 C.E. with the Roman armies (Joel 2:28-31; Acts 2:16-20; Luke 21:22).',
+      scriptures: ['Joel 2:28-31', 'Acts 2:16-20', 'Luke 21:22']
+    },
+    {
+      id: 'jd-babylon-great', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What future executional judgment does Revelation point to for “Babylon the Great”?',
+      options: [
+        'She will be restored and given a period of repentance before her final judgment.',
+        'She will be completely burned with fire for her fornication and her bloodguilt.',
+        'She will be divided among the nations, each receiving a portion of her riches.',
+        'She will be left standing as a monument to the nations of what happens to the proud.',
+        'She will quietly pass away with no display of power on Jehovah’s part at all.'
+      ],
+      answer: 1,
+      why: 'Revelation points to the time when “Babylon the Great” will be completely burned with fire, this judicial punishment being due for her fornication with the nations and the blood of the witnesses (Revelation 17:1-6; Revelation 18:8, 20; Revelation 19:1-2).',
+      scriptures: ['Revelation 17:1-6', 'Revelation 18:8, 20', 'Revelation 19:1-2']
+    },
+    {
+      id: 'jd-noahday', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What future judgment did Peter connect with the days of Noah?',
+      options: [
+        'A “day of judgment and of destruction of the ungodly men,” like the flood that then came.',
+        'A time when the giants of those days would be judged and restored to human perfection.',
+        'A gathering of all the animals of the earth into an ark built by the hands of the faithful.',
+        'A return of the floodwaters over the whole earth for a period of one full year in length.',
+        'A new covenant in which the rainbow would be taken away from the sign of the promise.'
+      ],
+      answer: 0,
+      why: 'Peter drew upon what occurred in Noah’s day and foretold a “day of judgment and of destruction of the ungodly men”; Revelation speaks of its execution by “The Word of God” (2 Peter 3:7; Revelation 19:11-16; Jude 14-15).',
+      scriptures: ['2 Peter 3:7', 'Revelation 19:11-16', 'Jude 14-15']
+    },
+    {
+      id: 'jd-devils', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What does the article say about the judgment awaiting the Devil and the demons?',
+      options: [
+        'It is a new trial in which they may present a defense before the heavenly court.',
+        'It is an uncertain outcome, since their fate has not yet been decided by Jehovah.',
+        'It is simply the execution of a judgment already decided upon in the first century.',
+        'It is a transfer of their power to the kings of the earth for a thousand years more.',
+        'It is a pardon, since the angels were created perfect and cannot lose that standing.'
+      ],
+      answer: 2,
+      why: 'In the first century the Devil already had judgment passed on him, and the demons knew they would be put into the abyss as will Satan; their judgment is the execution of a decision already made (1 Timothy 3:6; Revelation 20:1-3; Jude 6).',
+      scriptures: ['1 Timothy 3:6', 'Revelation 20:1-3', 'Jude 6']
+    },
+    {
+      id: 'jd-krisis', topic: 'bible', src: 'it-judgment-day',
+      stem: 'How does John 5:24, 29 use the word “judgment”?',
+      options: [
+        'It is used of an earthly trial, since the heavenly court does not judge mankind at all.',
+        'It is set in contrast with death, showing that judgment always results in resurrection life.',
+        'It is used of a blessing, so that all who come out of the tombs receive everlasting life.',
+        'It is used of a mystery, since no one can tell whether the outcome will be good or bad.',
+        'It is set in contrast with life, plainly implying a condemnatory judgment ending in death.'
+      ],
+      answer: 4,
+      why: 'In John 5:24, 29 “judgment” is set in contrast with “life” and “everlasting life,” plainly implying a condemnatory judgment that means utter loss of life (John 3:18-19; 2 Peter 2:9).',
+      scriptures: ['John 5:24, 29', 'John 3:18-19', '2 Peter 2:9']
+    },
+    {
+      id: 'jd-adverse', topic: 'bible', src: 'it-judgment-day',
+      stem: 'Does every adverse judgment lead to everlasting destruction?',
+      options: [
+        'No; but adverse judgment is always overturned later by a more favorable decision.',
+        'No; adverse judgment applies only to the angels and never to imperfect human creatures at all.',
+        'Yes; anyone who receives an adverse judgment is destroyed at once without exception.',
+        'Yes; adverse judgment always means the second death in the lake of fire for all.',
+        'No; one might be judged adversely yet, by repenting, and so not be destroyed forever.'
+      ],
+      answer: 4,
+      why: 'Not all adverse judgment leads inevitably to destruction; Paul wrote that “when we are judged, we are disciplined by Jehovah, that we may not become condemned with the world” (1 Corinthians 11:27-32).',
+      scriptures: ['1 Corinthians 11:27-32']
+    },
+    {
+      id: 'jd-2co510', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What does 2 Corinthians 5:10 indicate about the judgment before Christ’s throne?',
+      options: [
+        'Each one will get his award according to what he practiced, whether it is good or vile.',
+        'Each one will be judged by the amount of money he gave to the support of true worship.',
+        'Each one will be judged by the number of years he spent in the full-time preaching work.',
+        'Each one will be judged only by his conduct before he had ever heard the good news.',
+        'Each one will be excused if he can prove that he never heard the message of the truth.'
+      ],
+      answer: 0,
+      why: 'About those manifest before the judgment seat it says: “Each one will get his award according to the things he has practiced, whether it is good or vile,” indicating a judgment that is not necessarily condemnatory (2 Corinthians 5:10).',
+      scriptures: ['2 Corinthians 5:10']
+    },
+    {
+      id: 'jd-re2013', topic: 'kingdom', src: 'it-judgment-day',
+      stem: 'What outcome awaits those of the dead who are judged at Revelation 20:13-15?',
+      options: [
+        'All of the dead are raised to perfect human life without any judgment being passed on them.',
+        'All of the dead are destroyed, since none of them can possibly be found written in the book.',
+        'Those of the dead who were faithful are given everlasting life on the earth.',
+        'The adverse ones go into the lake of fire; the rest are found written in the book of life.',
+        'None of the dead are judged, since judgment applies only to those who are living on earth.'
+      ],
+      answer: 3,
+      why: 'Of the dead judged, those receiving an adverse judgment are hurled into “the lake of fire”; the rest come through the judgment, being “found written in the book of life” (Revelation 20:13-15).',
+      scriptures: ['Revelation 20:13-15']
+    },
+    {
+      id: 'jd-accountability', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What did pre-Christian Hebrews know about personal accountability?',
+      options: [
+        'They believed that the dead were never again called to account for anything at all.',
+        'They held that only the kings and the priests would ever be called to account by God.',
+        'They thought that judgment belonged to the angels, who would judge men in secret places.',
+        'They knew that God would hold them personally accountable for their conduct in life.',
+        'They taught that the Law cancelled all accountability for those who were born in Israel.'
+      ],
+      answer: 3,
+      why: 'Pre-Christian Hebrews were acquainted with the idea that God would hold them personally accountable; the Christian Scriptures show a future period when the living and the dead will individually be judged (Ecclesiastes 11:9; Ecclesiastes 12:14; 2 Timothy 4:1-2).',
+      scriptures: ['Ecclesiastes 11:9', 'Ecclesiastes 12:14', '2 Timothy 4:1-2']
+    },
+    {
+      id: 'jd-judge', topic: 'bible', src: 'it-judgment-day',
+      stem: 'Who is identified as the Judge of all, and how has he arranged for the judging to be done?',
+      options: [
+        'The archangel Michael is the only judge, and Jehovah takes no part in judging mankind.',
+        'Jehovah is the Judge of all, but he has deputized his Son to do the judging for him.',
+        'The resurrected patriarchs are the judges, since they lived before the Law was given.',
+        'Each man is his own judge, and God merely confirms the verdict that a man reaches.',
+        'The twelve apostles are the only judges, since Jesus delegated all judging to them.'
+      ],
+      answer: 1,
+      why: 'Jehovah is identified as “the Judge of all the earth” and “the Judge of all”; he has, though, deputized his Son to do judging for him (Genesis 18:25; Hebrews 12:23; John 5:22).',
+      scriptures: ['Genesis 18:25', 'Hebrews 12:23', 'John 5:22']
+    },
+    {
+      id: 'jd-appoint', topic: 'jesus', src: 'it-judgment-day',
+      stem: 'How does the Bible describe Jesus’ role in judging?',
+      options: [
+        'He is forbidden to judge anyone, since judging belongs to the angels in heaven.',
+        'He will judge only the twelve apostles and no other person who has ever lived.',
+        'He judges only after the Millennium has ended and all rule has been given up.',
+        'He judges the nations but has no authority over the individual persons judged.',
+        'He is “appointed,” “decreed,” and “destined” to do the judging for his Father.'
+      ],
+      answer: 4,
+      why: 'The Bible speaks of Jesus as “appointed,” “decreed,” and “destined” to do judging, which is why he is authorized to judge the living and the dead (Acts 10:42; Acts 17:31; 2 Timothy 4:1).',
+      scriptures: ['Acts 10:42', 'Acts 17:31', '2 Timothy 4:1']
+    },
+    {
+      id: 'jd-seat', topic: 'bible', src: 'it-judgment-day',
+      stem: 'How is the seeming conflict between the “judgment seat of God” and the “judgment seat of the Christ” resolved?',
+      options: [
+        'The two seats are in different places, since God judges in heaven and Christ on the earth.',
+        'The seat of God judges the angels only, while the seat of Christ judges all of mankind.',
+        'Jesus is authorized by God to judge, so both texts refer to the same adjudicated arrangement.',
+        'Paul contradicted himself and the two texts cannot be reconciled by any sound reasoning.',
+        'The seat of God refers to the past, while the seat of Christ refers only to the future judgment.'
+      ],
+      answer: 2,
+      why: 'That Jesus is authorized by God resolves the seeming contradiction between individuals standing “before the judgment seat of God” and being made manifest “before the judgment seat of the Christ” (Romans 14:10; 2 Corinthians 5:10).',
+      scriptures: ['Romans 14:10', '2 Corinthians 5:10']
+    },
+    {
+      id: 'jd-thrones', topic: 'kingdom', src: 'it-judgment-day',
+      stem: 'Who will share with Christ in the judging during the Millennium?',
+      options: [
+        'The kings of the earth who happen to survive the great tribulation, together with their armies.',
+        'The apostles on twelve thrones and the other holy ones, who will be royal judges with him.',
+        'The resurrected patriarchs alone, since they held positions of authority before the Law.',
+        'Only the angels, since no human who has died can possibly take part in judging others.',
+        'No one else, since Christ alone will judge every person without any assisting rulers.'
+      ],
+      answer: 1,
+      why: 'Jesus said the apostles would sit on twelve thrones judging; holy ones will judge the world and receive “power of judging,” so they will be royal judges with Christ (Matthew 19:28; 1 Corinthians 6:2; Revelation 20:4).',
+      scriptures: ['Matthew 19:28', '1 Corinthians 6:2', 'Revelation 20:4']
+    },
+    {
+      id: 'jd-true', topic: 'god', src: 'it-judgment-day',
+      stem: 'What assures us of the quality of the judging that will take place on Judgment Day?',
+      options: [
+        'The judges will be permitted to accept gifts to soften the verdict that they render.',
+        'The judged will be allowed to choose for themselves their own judge before the trial begins.',
+        'Jehovah’s judgments are true and righteous, so no justice is perverted or fact hidden.',
+        'Every judgment will be kept secret, so that no one can ever appeal an adverse decision.',
+        'The outcome of each case will be decided by lot, so that no human bias can enter in.'
+      ],
+      answer: 2,
+      why: 'The fine quality of the judging is assured, for Jehovah’s “judgments are true and righteous”; the judging he authorizes is also righteous and true, with no perverting of justice or hiding of facts (Revelation 19:1-2; John 5:30).',
+      scriptures: ['Revelation 19:1-2', 'John 5:30']
+    },
+    {
+      id: 'jd-queen', topic: 'bible', src: 'it-judgment-day',
+      stem: 'What did Jesus mean when he said “the queen of the south will be raised up in the judgment”?',
+      options: [
+        'It shows that only those who come from the south will take part in the resurrection.',
+        'It shows that her judgment was completed at once and no further judgment remains for her.',
+        'It shows that a resurrection of the dead is involved in the Judgment Day of the future.',
+        'It shows that she will be judged while still alive, since she never died in her own day.',
+        'It shows that the dead are not judged, since only the living stand before the throne.'
+      ],
+      answer: 2,
+      why: 'Jesus’ statement that “the queen of the south will be raised up in the judgment” makes clear that a resurrection is involved in Judgment Day (Matthew 12:41-42; Luke 11:31-32).',
+      scriptures: ['Matthew 12:41-42', 'Luke 11:31-32']
+    },
+    {
+      id: 'jd-hyperbole', topic: 'bible', src: 'it-judgment-day',
+      stem: 'How should we understand Jesus’ words that it will be more endurable for Sodom and Gomorrah on Judgment Day?',
+      options: [
+        'He meant that Sodom and Gomorrah would judge the inhabitants of those first-century cities.',
+        'He used hyperbole, since they suffered everlasting destruction, yet it points to a future judgment.',
+        'He meant that Sodom and Gomorrah will be resurrected and given a second chance to repent.',
+        'He meant that those cities were never really destroyed and continue to exist to this day.',
+        'He meant that the cities of Israel would never face any judgment whatsoever for rejecting his apostles.'
+      ],
+      answer: 1,
+      why: 'Jesus was evidently using a hyperbole, because Sodom and Gomorrah had undergone everlasting destruction, yet his statement pointed to a future judgment for some from such a first-century city (Matthew 10:15; Matthew 11:22-24; Jude 7).',
+      scriptures: ['Matthew 10:15', 'Matthew 11:22-24', 'Jude 7']
+    },
+    {
+      id: 'jd-re2012', topic: 'kingdom', src: 'it-judgment-day',
+      stem: 'What does Revelation 20:12, 13 show about those who appear for judgment?',
+      options: [
+        'Only the living appear before the throne, since the dead are not brought back for any judgment.',
+        'The dead appear, but the living are excluded from the judgment because they can repent still.',
+        'The angels alone stand before the throne, since mankind is judged in a different place entirely.',
+        'Individuals stand before the throne, and death and Hades give up the dead in them for judgment.',
+        'The scrolls are closed, so that no judgment can be passed on any of those who appear at all.'
+      ],
+      answer: 3,
+      why: 'In Revelation 20:12, 13 individuals are seen “standing before the throne”; the dead are mentioned, and death and Hades give up those dead in them, and such ones are judged (Revelation 20:12-13).',
+      scriptures: ['Revelation 20:12-13']
+    },
+    {
+      id: 'jd-lastday', topic: 'bible', src: 'it-judgment-day',
+      stem: 'With what does Christ link the judging of persons, according to John 12:48?',
+      options: [
+        'He linked it with the destruction of Jerusalem in the year 70 C.E. by the Roman armies.',
+        'He linked it with the day he was baptized and the heavens were opened above his head.',
+        'He linked it with the day of Pentecost, when the holy spirit was first poured out.',
+        'He linked it with the jubilee year, when the land and the debts of Israel were released.',
+        'He linked it with “the last day,” saying the word he spoke would judge in that day.'
+      ],
+      answer: 4,
+      why: 'In John 12:48 Christ linked the judging of persons with “the last day,” when the word he has spoken will judge the one disregarding it (John 12:48).',
+      scriptures: ['John 12:48']
+    },
+    {
+      id: 'jd-sequence', topic: 'kingdom', src: 'it-judgment-day',
+      stem: 'What sequence of events in Revelation 19 and 20 indicates the time of Judgment Day?',
+      options: [
+        'The judgment of the dead, then the war of Armageddon, then the thousand years begin at once.',
+        'The binding of Christ, then the war, then the judging of the dead, then the release of Satan.',
+        'The war, then Satan bound, then royal judges serving with Christ, then resurrection of the dead.',
+        'The loosing of Satan, then the war, then the resurrection, then the passing of the verdict.',
+        'The resurrection of the dead, then the war, then Satan loosed, then the final judgment of everyone.'
+      ],
+      answer: 2,
+      why: 'The sequence is the war in which the “King of kings” kills the kings of the earth, then Satan is bound for a thousand years, royal judges serve with Christ, and resurrection and judging of the dead are mentioned (Revelation 19:11-16; Revelation 20:1-6; Revelation 16:14).',
+      scriptures: ['Revelation 19:11-16', 'Revelation 20:1-6', 'Revelation 16:14']
+    },
+    {
+      id: 'jd-thousand', topic: 'bible', src: 'it-judgment-day',
+      stem: 'Why is it Scripturally sound to view the thousand-year reign as a “day”?',
+      options: [
+        'Because the Bible itself states that a thousand years are like one day to Jehovah.',
+        'Because the thousand years are divided into twelve parts like the days of a month.',
+        'Because the thousand years are shorter than a day in the reckoning of the angels.',
+        'Because no one will be able to count the years, since the sun will not shine at all.',
+        'Because the prophets always counted each day as a year in all of their prophecies.'
+      ],
+      answer: 0,
+      why: 'It is not impossible from a Scriptural standpoint for a thousand-year period to be viewed as a “day,” for such an equation is stated in the Bible (2 Peter 3:8; Psalm 90:4).',
+      scriptures: ['2 Peter 3:8', 'Psalm 90:4']
+    },
+    {
+      id: 'jd-scrolls', topic: 'bible', src: 'it-judgment-day',
+      stem: 'On what basis will the resurrected dead be judged during Judgment Day?',
+      options: [
+        'On the basis of the works they did in their former life, since death does not cancel out their record.',
+        'On the basis of the number of years they spent in the grave before they were resurrected.',
+        'On the basis of the faith of their parents, which is credited to them after they are resurrected.',
+        'On the basis of their knowledge of the truth alone, with no reference to their deeds at all.',
+        'Out of the things written in the scrolls according to their deeds, not their former life’s course.'
+      ],
+      answer: 4,
+      why: 'Revelation 20:12 says the resurrected dead will be “judged out of those things written in the scrolls according to their deeds”; they are not judged on former-life works, for “he who has died has been acquitted from his sin” (Revelation 20:12; Romans 6:7).',
+      scriptures: ['Revelation 20:12', 'Romans 6:7']
+    },
+    {
+      id: 'jd-note', topic: 'worship', src: 'it-judgment-day',
+      stem: 'What does Jesus say would make it hard for some to endure Judgment Day?',
+      options: [
+        'Unwillingness to take note of his powerful works and repent, or unresponsiveness to God’s message.',
+        'Having failed to keep the Law of Moses perfectly while it was still in force among men.',
+        'Dying before the end of the thousand-year reign and so never being given a chance.',
+        'Having been resurrected in a part of the earth far removed from any teachers of truth.',
+        'Having been born in a country where the good news had never yet been preached to one single person.'
+      ],
+      answer: 0,
+      why: 'Jesus said that unwillingness to take note of his powerful works and repent, or unresponsiveness to God’s message, would make it hard for some to endure Judgment Day (Matthew 10:14-15; Matthew 11:21-24).',
+      scriptures: ['Matthew 10:14-15', 'Matthew 11:21-24']
     }
   ];
 
