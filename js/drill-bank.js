@@ -2792,6 +2792,16 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Archangel” (it-1)', title: 'Archangel',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Archangel/',
       summary: 'The prefix “arch,” meaning “chief” or “principal,” implies that there is only one archangel, the chief angel, and the word is never found in the plural in the Scriptures. First Thessalonians 4:16 speaks of the preeminence of the archangel and the authority of his office in reference to the resurrected Lord Jesus Christ, who descends from heaven with a commanding call, an archangel’s voice and God’s trumpet. The only name directly associated with the word “archangel” is Michael.'
+    },
+    'it-hell': {
+      pub: 'it', ref: '“Hell” (it-1)', title: 'Hell',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Hell/',
+      summary: 'Shows that “hell” translates the Hebrew Sheol and the Greek Hades, and traces how the fiery hell of Christendom came from pagan teaching rather than the Bible.'
+    },
+    'it-grave': {
+      pub: 'it', ref: '“Grave” (it-1)', title: 'Grave',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Grave/',
+      summary: 'Explains the Hebrew and Greek words for an individual burial place, and how they differ from Sheol and Hades, the common grave of mankind.'
     }
   };
 
@@ -58925,6 +58935,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Sir Frederic Kenyon stated that the first and most important conclusion from examining the papyri is “the satisfactory one that they confirm the essential soundness of the existing texts”; no striking or fundamental variation is shown either in the Old or the New Testament (Colossians 4:16).',
       scriptures: ['Colossians 4:16']
+    },
+    {
+      id: 'hl-kjv', topic: 'bible', src: 'it-hell',
+      stem: 'Which original words does the King James Version translate by the word “hell”?',
+      options: [
+        'The Greek haiʹdes only, which is rendered “hell” in every one of its ten occurrences.',
+        'The Greek Geʹen·na, which is rendered “hell” in all twelve of its occurrences.',
+        'The Hebrew qeʹver and the Greek taʹphos, both of which mean an individual burial place.',
+        'The Hebrew sheʼohlʹ, rendered “hell” 31 times, and the Greek haiʹdes, 10 times.',
+        'The Hebrew sheʼohlʹ only, which is rendered “hell” in every one of its occurrences.'
+      ],
+      answer: 3,
+      why: '“Hell” is used in the King James Version, as well as in the Catholic Douay Version and most older translations, to translate the Hebrew sheʼohlʹ and the Greek haiʹdes; in the King James Version the word “hell” is rendered from sheʼohlʹ 31 times and from haiʹdes 10 times (Matthew 11:23).',
+      scriptures: ['Matthew 11:23']
+    },
+    {
+      id: 'hl-inconsistent', topic: 'bible', src: 'it-hell',
+      stem: 'How does the King James Version show itself inconsistent in rendering sheʼohlʹ?',
+      options: [
+        'It translates the word “hell” in the Hebrew Scriptures and “grave” in the Greek.',
+        'It renders that same word “hell” 31 times and “grave” 31 times, and “pit” 3 times.',
+        'It renders that same word “hell” 64 times and never uses “grave” or “pit” for it.',
+        'It uses “hell” for the Hebrew word and “pit” for the Greek word in every case.',
+        'It renders that same word “hell” only 14 times and transliterates it everywhere else.'
+      ],
+      answer: 1,
+      why: 'The King James Version is not consistent, since sheʼohlʹ is also translated 31 times “grave” and 3 times “pit” (Genesis 37:35).',
+      scriptures: ['Genesis 37:35']
+    },
+    {
+      id: 'hl-douay', topic: 'bible', src: 'it-hell',
+      stem: 'How does the Catholic Douay Version render the Hebrew word sheʼohlʹ?',
+      options: [
+        'As “hell” 31 times, as “grave” 31 times, and as “pit” 3 times in its text.',
+        'As “Hades” in every place, since the translators kept the Greek form of the word.',
+        'As “the grave” only, since the Latin Vulgate uses one word for every burial place.',
+        'As “hell” only 14 times, since the word is transliterated everywhere else.',
+        'As “hell” 64 times, as “pit” once, and as “death” once in its printed text.'
+      ],
+      answer: 4,
+      why: 'In the Douay Version sheʼohlʹ is rendered “hell” 64 times, “pit” once, and “death” once (Genesis 37:35).',
+      scriptures: ['Genesis 37:35']
+    },
+    {
+      id: 'hl-erv', topic: 'bible', src: 'it-hell',
+      stem: 'What did the English Revised Version of 1885 do with the word sheʼohlʹ?',
+      options: [
+        'It translated the word “Hades” throughout, following the example of the Septuagint.',
+        'It printed the word in the margin only, and “pit” in the text of the Hebrew Scriptures.',
+        'It transliterated the word in many places, though “hell” is found some 14 times there.',
+        'It removed the word from the text and used “the grave” in every place where it occurs.',
+        'It rendered the word “hell” in every one of its 65 occurrences without exception.'
+      ],
+      answer: 2,
+      why: 'In 1885, when the complete English Revised Version appeared, the original word sheʼohlʹ was in many places transliterated into the English text of the Hebrew Scriptures, though, in most occurrences, “grave” and “pit” were used, and “hell” is found some 14 times (Genesis 37:35).',
+      scriptures: ['Genesis 37:35']
+    },
+    {
+      id: 'hl-asv', topic: 'bible', src: 'it-hell',
+      stem: 'What did the American Standard Version of 1901 do with sheʼohlʹ, and why?',
+      options: [
+        'It rendered the word “hell” in all 65 of its appearances, following the British revisers there.',
+        'It transliterated the word in all 65 of its appearances, the American committee disagreeing.',
+        'It transliterated the word in the Prophets only, and used “grave” in the other books.',
+        'It used “hell” in the Hebrew Scriptures and “Hades” in the Christian Greek Scriptures.',
+        'It omitted the word from the text, since the committee could not agree on a rendering.'
+      ],
+      answer: 1,
+      why: 'Transliteration was a point on which the American committee disagreed with the British revisers, and so, when producing the American Standard Version in 1901, they transliterated sheʼohlʹ in all 65 of its appearances (Genesis 37:35).',
+      scriptures: ['Genesis 37:35']
+    },
+    {
+      id: 'hl-gehenna', topic: 'bible', src: 'it-hell',
+      stem: 'How do the Revised and American Standard versions treat haiʹdes and Gehenna?',
+      options: [
+        'Both render haiʹdes as “the unseen place,” while Gehenna is left untranslated.',
+        'Both omit haiʹdes from the text, while Gehenna is rendered “the lake of fire.”',
+        'Both translate haiʹdes as “the grave,” while Gehenna is transliterated in every place.',
+        'Both render haiʹdes as “hell” in all ten occurrences, and Gehenna as “Gehenna.”',
+        'Both transliterate haiʹdes in all ten occurrences, but Gehenna is rendered “hell.”'
+      ],
+      answer: 4,
+      why: 'Both versions transliterated haiʹdes in the Christian Greek Scriptures in all ten of its occurrences, though the Greek word Geʹen·na is rendered “hell” throughout, as is true of many other modern translations (Matthew 5:22).',
+      scriptures: ['Matthew 5:22']
+    },
+    {
+      id: 'hl-vine', topic: 'bible', src: 'it-hell',
+      stem: 'What did Vine’s Expository Dictionary say about the rendering of Hades as “hell”?',
+      options: [
+        'That it “should never be translated at all” but kept in the Greek form in every text.',
+        'That it “means the lake of fire” and so is rightly rendered “Hell” by the translators.',
+        'That it “refers to the heavens” and so the rendering “Hell” is the opposite of the truth.',
+        'That it “has been faithfully rendered ‘Hell’” in both the Old and New Testaments.',
+        'That it “has been unhappily rendered ‘Hell’” in both the Old and the New Testaments.'
+      ],
+      answer: 4,
+      why: 'Vine’s Expository Dictionary of Old and New Testament Words says: “HADES . . . It corresponds to ‘Sheol’ in the O.T. In the A.V. of the O.T. and N.T., it has been unhappily rendered ‘Hell’” (Matthew 11:23).',
+      scriptures: ['Matthew 11:23']
+    },
+    {
+      id: 'hl-collier', topic: 'bible', src: 'it-hell',
+      stem: 'What did Collier’s Encyclopedia say about “hell” as a translation of Sheol?',
+      options: [
+        'That Sheol suggested no moral distinctions, so “hell” is not a happy translation.',
+        'That Sheol meant the grave only, so “hell” should be used in the Prophets alone.',
+        'That Sheol was unknown to the Jews, so “hell” must be borrowed from the Greeks.',
+        'That Sheol was a place of fiery torment, so “hell” is the most accurate rendering.',
+        'That Sheol referred to a heavenly place, so “hell” is the opposite of the truth.'
+      ],
+      answer: 0,
+      why: 'Collier’s Encyclopedia says concerning “Hell”: “Since Sheol in Old Testament times referred simply to the abode of the dead and suggested no moral distinctions, the word ‘hell,’ as understood today, is not a happy translation” (Ecclesiastes 9:10).',
+      scriptures: ['Ecclesiastes 9:10']
+    },
+    {
+      id: 'hl-etymology', topic: 'bible', src: 'it-hell',
+      stem: 'What did the word “hell” originally mean, according to its derivation?',
+      options: [
+        'A covered over or concealed place, from a root meaning “to conceal,” not torment.',
+        'A place beneath the waters, from a root meaning “to drown,” in the northern tongue.',
+        'A place of burning, from a root meaning “to kindle,” as in the old English fires.',
+        'A prison of the spirits, from a root meaning “to bind,” in the language of the Angles.',
+        'A house of the dead, from a root meaning “to bury,” in the speech of the Saxons.'
+      ],
+      answer: 0,
+      why: 'Webster’s Third New International Dictionary says under “Hell” that the word is from helan, “to conceal”; the word “hell” thus originally conveyed no thought of heat or torment but simply of a “covered over or concealed place” (Ecclesiastes 9:10).',
+      scriptures: ['Ecclesiastes 9:10']
+    },
+    {
+      id: 'hl-helling', topic: 'bible', src: 'it-hell',
+      stem: 'What did the old English expression “helling potatoes” mean?',
+      options: [
+        'Boiling the potatoes in a great pot before they were given to the household.',
+        'Selling the potatoes at the gate of the town on the market day of each week.',
+        'Simply placing the potatoes in the ground or in a cellar, and not in the fire.',
+        'Burying the potatoes in a heap of hot stones until they were soft and sweet.',
+        'It keeps the potatoes from the fire, so that they are not roasted but simply stored.'
+      ],
+      answer: 2,
+      why: 'In the old English dialect the expression “helling potatoes” meant, not to roast them, but simply to place the potatoes in the ground or in a cellar, showing that the word conveyed no thought of heat or torment (Ecclesiastes 9:10).',
+      scriptures: ['Ecclesiastes 9:10']
+    },
+    {
+      id: 'hl-dante', topic: 'worship', src: 'it-hell',
+      stem: 'From what works does the meaning given to the word “hell” today largely come?',
+      options: [
+        'From Dante’s Divine Comedy and from Milton’s Paradise Lost, and not from the Bible.',
+        'From the writings of Josephus and of Philo, who described the Jewish beliefs of old.',
+        'From the English Revised Version of 1885 and the American Standard Version.',
+        'From the Talmud and the Mishnah, which set out the traditions of the rabbis.',
+        'From the Greek Septuagint and from the Latin Vulgate, as used by the early church.'
+      ],
+      answer: 0,
+      why: 'The meaning given today to the word “hell” is that portrayed in Dante’s Divine Comedy and Milton’s Paradise Lost, which meaning is completely foreign to the original definition of the word (Luke 16:23).',
+      scriptures: ['Luke 16:23']
+    },
+    {
+      id: 'hl-religions', topic: 'worship', src: 'it-hell',
+      stem: 'How do the religions of Asia and of Islam view hell, according to one encyclopedia?',
+      options: [
+        'Hindus and Buddhists regard it as a place of rest; Islam regards it as a place of sleep.',
+        'Hindus and Buddhists deny that it exists; Islam describes it as a place of cleansing.',
+        'Hindus and Buddhists regard it as a place of cleansing; Islam, of everlasting punishment.',
+        'All of these religions regard hell as a place of spiritual cleansing and restoration.',
+        'Hindus and Buddhists regard it as a place of everlasting punishment; Islam, of cleansing there.'
+      ],
+      answer: 2,
+      why: 'The Grolier Universal Encyclopedia says under “Hell” that Hindus and Buddhists regard hell as a place of spiritual cleansing and final restoration, while Islamic tradition considers it as a place of everlasting punishment (Luke 16:23).',
+      scriptures: ['Luke 16:23']
+    },
+    {
+      id: 'hl-babylon', topic: 'worship', src: 'it-hell',
+      stem: 'How did Babylonian and Assyrian beliefs depict the “nether world”?',
+      options: [
+        'As a place of silence, presided over by the spirits of the first kings of the earth.',
+        'As a place of rest, presided over by a kindly god who welcomed the weary dead.',
+        'As a place of waters, presided over by the gods of the rivers and of the deep.',
+        'As a place full of horrors, presided over by gods and demons of great fierceness.',
+        'As a place of fire, presided over by a single judge who weighed the hearts of men.'
+      ],
+      answer: 3,
+      why: 'Babylonian and Assyrian beliefs depicted the “nether world . . . as a place full of horrors, . . . presided over by gods and demons of great strength and fierceness” (Isaiah 14:9).',
+      scriptures: ['Isaiah 14:9']
+    },
+    {
+      id: 'hl-egypt', topic: 'worship', src: 'it-hell',
+      stem: 'What did ancient Egyptian religious texts say about the “Other World”?',
+      options: [
+        'They portrayed it as a place of rest for all, with no fire and no distinction of men.',
+        'They portrayed it as a place of darkness only, without any fire or any judgment.',
+        'They portrayed it as the realm of the sun god, where the king sailed in his barque.',
+        'They portrayed it as a place where the dead became stars in the northern sky.',
+        'They portrayed it as featuring “pits of fire” for “the damned,” though not forever.'
+      ],
+      answer: 4,
+      why: 'Although ancient Egyptian religious texts do not teach that the burning of any individual victim would go on forever, they do portray the “Other World” as featuring “pits of fire” for “the damned” (Isaiah 14:9).',
+      scriptures: ['Isaiah 14:9']
+    },
+    {
+      id: 'hl-christendom', topic: 'worship', src: 'it-hell',
+      stem: 'How long has “hellfire” been a basic teaching in Christendom?',
+      options: [
+        'From the days of the apostles, since the book of Revelation teaches it plainly.',
+        'Only since the days of the Protestant Reformation, when the creeds were written.',
+        'Only since the fourth century, when the Latin Vulgate was prepared by Jerome.',
+        'For many centuries, and it is rooted in the pagan ideas of the ancient nations.',
+        'Only since the nineteenth century, when the doctrine was revived by the churches.'
+      ],
+      answer: 3,
+      why: '“Hellfire” has been a basic teaching in Christendom for many centuries, and the idea of a “hell” of fiery torment dates back long before Dante or Milton, to the pagan religious teachings of ancient peoples (Revelation 20:10).',
+      scriptures: ['Revelation 20:10']
+    },
+    {
+      id: 'hl-americana', topic: 'bible', src: 'it-hell',
+      stem: 'What did The Encyclopedia Americana say was caused by rendering Sheol, Hades, and Gehenna by “hell”?',
+      options: [
+        'A greater reverence for the Bible, since the translators avoided the original terms.',
+        'Much confusion and misunderstanding, which transliteration has not sufficed to clear up.',
+        'A loss of the Hebrew language, since the Jews ceased to read the Scriptures aloud.',
+        'No difficulty at all, since the three words mean exactly the same thing in both tongues.',
+        'A clearer understanding of the Scriptures, since one word serves for all three of these terms.'
+      ],
+      answer: 1,
+      why: 'The Encyclopedia Americana said: “Much confusion and misunderstanding has been caused through the early translators of the Bible persistently rendering the Hebrew Sheol and the Greek Hades and Gehenna by the word hell. The simple transliteration of these words by the translators of the revised editions of the Bible has not sufficed to appreciably clear up this confusion and misconception” (Acts 2:27).',
+      scriptures: ['Acts 2:27']
+    },
+    {
+      id: 'gr-qever', topic: 'bible', src: 'it-grave',
+      stem: 'Which Hebrew word is the common term for a burial place, a grave, or a graveyard?',
+      options: [
+        'Mne·meiʹon, as in the account of the tombs that were whitewashed near Jerusalem.',
+        'Ga·dhishʹ, as in the account of Job, who was said to lie down in the tomb.',
+        'Qevu·rahʹ, as in the account of Rachel, who was buried on the way to Ephrath.',
+        'Qeʹver, as in the account of the cave of Machpelah bought for a burial place.',
+        'Sheʼohlʹ, as in the account of the patriarchs who were gathered to their people.'
+      ],
+      answer: 3,
+      why: 'The Hebrew word qeʹver is the common word used to designate a burial place, a grave, or a graveyard (Genesis 23:7-9).',
+      scriptures: ['Genesis 23:7-9']
+    },
+    {
+      id: 'gr-qevurah', topic: 'bible', src: 'it-grave',
+      stem: 'What does the related Hebrew word qevu·rahʹ refer to?',
+      options: [
+        'The cave of Machpelah only, which Abraham bought from the sons of Heth.',
+        'The pit into which the body of a criminal was thrown after his execution.',
+        'The common grave of all mankind, in which the dead are gathered together.',
+        'Either an earthen grave or a tomb excavated in rock, as at Rachel’s burial.',
+        'The heap of stones that was raised over the grave of a wicked king of Israel.'
+      ],
+      answer: 3,
+      why: 'The related word qevu·rahʹ similarly may refer to an earthen grave or to a tomb excavated in rock (Genesis 35:20; 1 Samuel 10:2).',
+      scriptures: ['Genesis 35:20', '1 Samuel 10:2']
+    },
+    {
+      id: 'gr-greek', topic: 'bible', src: 'it-grave',
+      stem: 'Which Greek word is the common word for grave, and what does its verb form mean?',
+      options: [
+        'Haiʹdes is the common word for grave, and the verb form means “hide away.”',
+        'Geʹen·na is the common word for grave, and the verb form means “cast into fire.”',
+        'Mneʹma is the common word for grave, and the verb form means “memorialize.”',
+        'Taʹphos is the common word for grave, and the verb form of it means “bury.”',
+        'Qeʹver is the common word for grave, and the verb form means “cut in the rock.”'
+      ],
+      answer: 3,
+      why: 'In Greek the common word for grave is taʹphos, and the verb form, thaʹpto, means “bury” (Matthew 28:1; Matthew 8:21, 22).',
+      scriptures: ['Matthew 28:1', 'Matthew 8:21, 22']
+    },
+    {
+      id: 'gr-mnema', topic: 'bible', src: 'it-grave',
+      stem: 'What do the Greek words mneʹma and mne·meiʹon refer to?',
+      options: [
+        'Mneʹma refers to a tomb, and mne·meiʹon refers to a memorial tomb of stone.',
+        'Both words refer to the place of burning, where the wicked are destroyed.',
+        'Mneʹma refers to a grave, and mne·meiʹon refers to a graveyard of many graves.',
+        'Mneʹma refers to a memorial tomb, and mne·meiʹon refers to a simple tomb.',
+        'Both words refer to the common grave of mankind, which is always singular.'
+      ],
+      answer: 0,
+      why: 'The word mneʹma refers to a tomb and the word mne·meiʹon refers to a memorial tomb (Luke 23:53; Luke 23:55).',
+      scriptures: ['Luke 23:53', 'Luke 23:55']
+    },
+    {
+      id: 'gr-plural', topic: 'org', src: 'it-grave',
+      stem: 'Why are the Hebrew and Greek words for “grave” often used in the plural, unlike Sheol and Hades?',
+      options: [
+        'Because they refer to individual graves, while Sheol and Hades are always singular.',
+        'Because the Greek tongue had no singular form for the word that means a tomb.',
+        'Because the Hebrews had many words for a grave and used them all in the plural.',
+        'Because the plural was used to show respect for the dead who were buried in them.',
+        'Because the Scriptures speak of the graves of the righteous only, and not of others.'
+      ],
+      answer: 0,
+      why: 'Since these Hebrew and Greek words refer to an individual burial place or grave site, they are often used in the plural as referring to many such graves; they are therefore distinct from the Hebrew sheʼohlʹ and its Greek equivalent haiʹdes, which refer to the common grave of mankind, or gravedom, and hence are always used in the singular (Matthew 27:52, 53).',
+      scriptures: ['Matthew 27:52, 53']
+    },
+    {
+      id: 'gr-translations', topic: 'bible', src: 'it-grave',
+      stem: 'Why have many modern translations abandoned the practice of the King James Version regarding sheʼohlʹ and haiʹdes?',
+      options: [
+        'Because those words mean the common grave, so the modern versions transliterate them.',
+        'Because the words occur too often to be translated into the English language at all.',
+        'Because the translators followed the Latin Vulgate, which transliterates both words there.',
+        'Because the manuscripts that they use do not contain either of the two words.',
+        'Because the modern versions wished to keep the word “hell” in the sacred text.'
+      ],
+      answer: 0,
+      why: 'Because sheʼohlʹ and haiʹdes refer to the common grave of mankind, many modern translations have not followed the practice of the King James Version, in which they are alternately rendered by the words “hell,” “grave,” and “pit,” but have instead simply transliterated them into English (Acts 2:27).',
+      scriptures: ['Acts 2:27']
+    },
+    {
+      id: 'gr-parallel', topic: 'bible', src: 'it-grave',
+      stem: 'Why are words for an individual grave used as parallel, though not equivalent, terms with Sheol?',
+      options: [
+        'Because the grave and Sheol are both to be destroyed in the lake of fire at the end.',
+        'Because the scribes who copied the text confused the two words in many passages.',
+        'Because one enters Sheol through burial in an individual grave or at a burial site.',
+        'Because the Greek translators used one word for both in the Septuagint version.',
+        'Because the Hebrew words for grave and for Sheol are spelled almost the same way.'
+      ],
+      answer: 2,
+      why: 'Since one’s entry into Sheol is represented as taking place through burial in an individual grave or at a burial site, words pertaining to such places of interment are used as parallel though not equivalent terms with Sheol (Job 17:13-16; Psalm 88:3-12).',
+      scriptures: ['Job 17:13-16', 'Psalm 88:3-12']
+    },
+    {
+      id: 'gr-throat', topic: 'living', src: 'it-grave',
+      stem: 'What does Paul compare to “an opened grave” at Romans 3:13?',
+      options: [
+        'The hand of the violent man, which is swift to shed the blood of the innocent.',
+        'The throat of wicked and deceitful men, which opens for deadly and corrupt speech.',
+        'The mouth of the false prophet, which speaks smooth words to the congregation.',
+        'The ear of the rebellious one, which refuses to hear the instruction of the wise.',
+        'The heart of the covetous man, which is never satisfied with the things that he has.'
+      ],
+      answer: 1,
+      why: 'At Romans 3:13 the apostle Paul quotes Psalm 5:9, likening the throat of wicked and deceitful men to “an opened grave”; as an opened grave is to be filled with the dead and with corruption, their throat opens for speech that is deadly and corrupt (Romans 3:13).',
+      scriptures: ['Romans 3:13']
+    },
+    {
+      id: 'gr-whitewash', topic: 'worship', src: 'it-grave',
+      stem: 'Why were graves whitewashed, and when were the tombs near Jerusalem treated?',
+      options: [
+        'So that the Romans would not disturb them; on the feast of the dedication in winter.',
+        'So that wild beasts would avoid them; at the beginning of the harvest of barley.',
+        'So that the dead might be honored; on the first day of each new month of the year.',
+        'So that the priests could locate them; on the day of atonement in the autumn.',
+        'So that none would touch them and become unclean; one month before the Passover.'
+      ],
+      answer: 4,
+      why: 'It was a custom to whitewash graves so that persons would not accidentally touch them and become unclean; the tombs near Jerusalem were whitewashed one month before Passover to prevent a person from becoming unclean at this special period of worship (Matthew 23:27, 28).',
+      scriptures: ['Matthew 23:27, 28']
+    },
+    {
+      id: 'gr-pharisees', topic: 'worship', src: 'it-grave',
+      stem: 'How did Jesus use the custom of whitewashing graves in an illustration?',
+      options: [
+        'He likened the prophets to whitewashed tombs, since they were honored after their death.',
+        'He likened the scribes and Pharisees to whitewashed tombs, fair outside but unclean within.',
+        'He likened the Gentiles to whitewashed tombs, since they did not know the Law of Moses.',
+        'He likened the disciples to whitewashed tombs, since they were clean in the eyes of men there.',
+        'He likened the priests to whitewashed tombs, since they served in the temple of God.'
+      ],
+      answer: 1,
+      why: 'Jesus used this custom as a basis for an illustration of the scribes and Pharisees as appearing righteous outwardly but inside being “full of hypocrisy and lawlessness” (Matthew 23:27, 28).',
+      scriptures: ['Matthew 23:27, 28']
+    },
+    {
+      id: 'gr-job', topic: 'living', src: 'it-grave',
+      stem: 'What attitude did Job describe in suffering people who lacked a clear hope?',
+      options: [
+        'They build fine tombs for themselves, unlike men who are content with a common grave.',
+        'They mourn without ceasing, unlike men who rejoice in the promise of the resurrection.',
+        'They seek death and exult because they find a burial place, unlike men who trust God.',
+        'They pray for the dead, unlike men who know that the dead are conscious of nothing.',
+        'They dread death and cling to life, unlike men who have no hope of a resurrection.'
+      ],
+      answer: 2,
+      why: 'Although the grave is likened to a pit from which man rightly desires to be delivered, Job draws attention to the despair of those suffering persons who, lacking a clear hope or understanding of their Creator’s purposes, seek death and “exult because they find a burial place” (Job 3:21, 22).',
+      scriptures: ['Job 3:21, 22']
+    },
+    {
+      id: 'gr-hope', topic: 'living', src: 'it-grave',
+      stem: 'What contrasts with the despair of those who merely long for a burial place?',
+      options: [
+        'The pride of men who build for themselves tombs that will be remembered for ages.',
+        'The indifference of men who have never heard of the hope that the Scriptures hold out.',
+        'The confidence of men who served God and embraced the promise of the resurrection.',
+        'The fear of men who dread the judgment that they believe awaits them after death.',
+        'The resignation of men who accept that death ends all hope for the human family.'
+      ],
+      answer: 2,
+      why: 'The attitude of those who seek death contrasts sharply with that of men who devoted their lives to their Creator’s service and confidently embraced the promise of a resurrection (Psalm 16:9-11; Acts 24:15; Philippians 1:21-26).',
+      scriptures: ['Psalm 16:9-11', 'Acts 24:15']
+    },
+    {
+      id: 'gr-defined', topic: 'bible', src: 'it-grave',
+      stem: 'What is a grave, and how were the Hebrews and other Oriental peoples often buried?',
+      options: [
+        'A place of judgment; burial was always in a tomb beneath the altar of the temple.',
+        'A place of mourning; burial was always in a cave that was sealed with a stone.',
+        'A place of interment; burial was always in a trench dug in the open field.',
+        'A place of rest; burial was always in a stone coffin that was carried to the tomb.',
+        'A place of interment; burial was often in a natural cave or a rock-cut tomb.'
+      ],
+      answer: 4,
+      why: 'A grave is a place of interment; though today the term is generally understood to apply to an excavation in the earth for use as a place of burial, a common method of burial among the Hebrews and other Oriental peoples was by use of a natural cave or a rock-cut tomb, or vault (Genesis 23:7-9).',
+      scriptures: ['Genesis 23:7-9']
+    },
+    {
+      id: 'hl-reading', topic: 'living', src: 'it-hell',
+      stem: 'What benefit does transliteration and consistent rendering give to the Bible student?',
+      options: [
+        'It hides the original words from the reader, so that he must trust the translator.',
+        'It enables an accurate comparison of the texts and a correct understanding of them.',
+        'It proves that the Hebrew and Greek tongues are superior to the English tongue.',
+        'It shows that the translators were careless in their work with the sacred text.',
+        'It makes the Bible harder to read for the people, since the words are strange to them.'
+      ],
+      answer: 1,
+      why: 'Such transliteration and consistent rendering enables the Bible student to make an accurate comparison of the texts in which these original words appear and, with open mind, thereby to arrive at a correct understanding of their true significance (Acts 17:11).',
+      scriptures: ['Acts 17:11']
     }
   ];
 
