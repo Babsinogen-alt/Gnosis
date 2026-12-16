@@ -1,6 +1,6 @@
 /* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
-  const VERSION = '2.7';
+  const VERSION = '2.8';
   const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
@@ -304,8 +304,9 @@ const App = (() => {
           </div>
           <div class="modal-results whatsnew">
             <div class="wn-item">${Icon('target')}<div><strong>Bible Drill</strong><span>Five-option questions on Bible teachings and on how Jehovah’s Witnesses are organized. Practise with instant explanations, or take a timed exam and read the explanations at the end. Every question links to the official article it was checked against.</span></div></div>
-            <div class="wn-item">${Icon('sparkles')}<div><strong>A calmer, more refined design</strong><span>Cream pages, white cards with warm hairlines, one terracotta accent, soft pastel icon tiles and photographs.</span></div></div>
-            <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman for writing, Inter for controls</strong><span>Titles and anything you write stay in Times New Roman. Buttons, labels, tabs and menus now use Inter, bundled so it works offline.</span></div></div>
+            <div class="wn-item">${Icon('sparkles')}<div><strong>A calmer, more refined design</strong><span>Warmer paper, softer edges, deeper shadows, an editorial rule beneath every page title, and quieter labels that let each page breathe.</span></div></div>
+            <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman everywhere</strong><span>Every word — titles, buttons, labels, menus, numbers and everything you type — is now set in one classic serif face. Inter is no longer used, so the whole page reads in a single voice.</span></div></div>
+            <div class="wn-item">${Icon('book')}<div><strong>Writing boxes you can read</strong><span>Notes, spiritual gems, journal entries and meeting notebooks now sit on warm paper with generous padding, 18px text and comfortable line spacing.</span></div></div>
             <div class="wn-item">${Icon('play')}<div><strong>Continue where you left off</strong><span>Home opens with a photo carousel of your current study, quick actions, and this week’s meetings counted down.</span></div></div>
             <div class="wn-item">${Icon('gem')}<div><strong>Spiritual Gems, reorganised</strong><span>The Midweek notebook is now tabbed, with week arrows, bookmarkable gems and a reflection question for each one.</span></div></div>
             <div class="wn-item">${Icon('moon')}<div><strong>Dark mode polish</strong><span>Drop-down lists, date pickers and scrollbars follow the dark theme.</span></div></div>
