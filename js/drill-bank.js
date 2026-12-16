@@ -2919,6 +2919,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 4', title: 'Jesus Comes With Encouragement',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988004',
       summary: 'Examines John’s greeting to the seven congregations, the descriptive titles of Jesus Christ, his coming with the clouds, Jehovah as the Alpha and the Omega, and the symbolic numbers used in Revelation.'
+    },
+    're-5': {
+      pub: 're', ref: 'Chapter 5', title: 'John Beholds the Glorified Jesus',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988005',
+      summary: 'Explains the first vision of Revelation, the Lord’s day beginning in 1914, and John’s description of the glorified Jesus among the golden lampstands.'
+    },
+    're-6': {
+      pub: 're', ref: 'Chapter 6', title: 'Unlocking a Sacred Secret',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988006',
+      summary: 'Discusses Jesus as the First and the Last, the sacred secret of the seven stars and lampstands, the great apostasy, and the application of the messages to the seven congregations in our day.'
+    },
+    'dp-8': {
+      pub: 'dp', ref: 'Chapter 8', title: 'Rescued From the Jaws of Lions!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999027',
+      summary: 'Tells how Darius the Mede elevated Daniel, how jealous officials plotted against him, and how Jehovah rescued Daniel from the lions’ pit, with lessons on serving God with constancy.'
     }
   };
 
@@ -66024,6 +66039,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'This is the first of three times in Revelation that Jehovah himself speaks from heaven: “I am the Alpha and the Omega . . . the Almighty”; alpha and omega are the first and last Greek letters, stressing that he alone is the Supreme Sovereign (Revelation 1:8; Revelation 21:5-8; Isaiah 46:10).',
       scriptures: ['Revelation 1:8', 'Revelation 21:5-8', 'Isaiah 46:10']
+    },
+    {
+      id: 'kingdom-re5-lordsday', topic: 'kingdom', src: 're-5',
+      stem: 'When does the Lord’s day begin, and how long does it continue?',
+      options: [
+        'It began at the creation of Adam and will end when Satan is released from the abyss at the end of the thousand years.',
+        'It covers only the seven years of the Great Tribulation and ends with the battle of Armageddon on earth.',
+        'It begins with Jesus’ crowning as heavenly King and continues until he hands the kingdom back to his God and Father.',
+        'It began with the birth of Jesus in Bethlehem and ended when he was anointed at the Jordan River in 29 C.E.',
+        'It began when John was exiled to Patmos and ended when the last of the apostles died at the close of the first century.'
+      ],
+      answer: 2,
+      why: 'Paul spoke of the Lord’s day as a time of judgment and of fulfillment of divine promises; it begins with the crowning of Jesus as heavenly King and continues, even through the restoration of Paradise, until Jesus hands over the kingdom to his God and Father (Revelation 1:10; 1 Corinthians 15:24-26; Revelation 6:1-2).',
+      scriptures: ['Revelation 1:10', '1 Corinthians 15:24-26', 'Revelation 6:1-2']
+    },
+    {
+      id: 'kingdom-re5-1914', topic: 'kingdom', src: 're-5',
+      stem: 'How does Daniel’s prophecy of the seven times help fix the year 1914 as the start of the Lord’s day?',
+      options: [
+        'The number 1914 is spelled out in the Hebrew letters of Daniel’s prophecy when they are read in reverse order.',
+        'The prophecy was fulfilled in seven stages, each lasting 273 years, the last of which ended in the year 1914.',
+        'The seven times began with Nebuchadnezzar’s dream and ended exactly 2,520 literal days later with Babylon’s fall.',
+        'The seven times counted forward from the birth of Jesus bring us to 1914 and the start of Christ’s hidden presence.',
+        'Half the period is 1,260 days, so seven times is 2,520 days or years from 607 B.C.E. to the latter part of 1914.'
+      ],
+      answer: 4,
+      why: 'Revelation shows that 3 1/2 times amount to 1,260 days, so seven times must be 2,520 days; reckoning a day for a year gives 2,520 years from the desolation completed by October 607 B.C.E., bringing the end to the latter part of 1914 (Revelation 12:6, 14; Ezekiel 4:6; Matthew 24:3-14).',
+      scriptures: ['Revelation 12:6, 14', 'Ezekiel 4:6', 'Matthew 24:3-14']
+    },
+    {
+      id: 'bible-re5-scroll', topic: 'bible', src: 're-5',
+      stem: 'What did the voice like a trumpet command John to do, and with what result?',
+      options: [
+        'To take up a sword and defend the scroll from the wild beasts that roamed the rocky island of Patmos.',
+        'To stand up and walk about the island of Patmos until an angel appeared to explain the visions he would see.',
+        'To seal up the prophecy and not write it down at all until the appointed time of the end had arrived.',
+        'To gather the elders of Ephesus and read aloud to them everything he was about to see in heaven above.',
+        'To write in a scroll and send it to the seven congregations, which were linked by excellent Roman roads.'
+      ],
+      answer: 4,
+      why: 'A strong voice like that of a trumpet said: “What you see write in a scroll and send it to the seven congregations”; these congregations existed in Asia Minor across the sea from Patmos and were easily accessible by Roman roads, much like a modern circuit (Revelation 1:10-11).',
+      scriptures: ['Revelation 1:10-11']
+    },
+    {
+      id: 'bible-re5-things', topic: 'bible', src: 're-5',
+      stem: 'What is meant by “the things that are” in the messages to the seven congregations?',
+      options: [
+        'Matters that apply only to the clergy of Christendom and not at all to the common people who attend the churches.',
+        'Things that were still hidden from John and would not be explained until the last of the apostles of his day had passed away.',
+        'Prophecies about the fall of Jerusalem in 70 C.E. and the destruction of the temple by the Roman armies.',
+        'Conditions that really existed in those congregations then, and similar ones expected among anointed Christians today.',
+        'The literal events that would occur in each of the seven cities during the remaining years of the Roman Empire.'
+      ],
+      answer: 3,
+      why: 'Most prophecies in Revelation refer to things that will take place after these, but the counsel to the seven congregations deals with things that are—situations that really existed then; since the vision has its prime application in the Lord’s day, similar conditions are to be expected among anointed Christians of our day (Revelation 1:10, 19).',
+      scriptures: ['Revelation 1:10, 19']
+    },
+    {
+      id: 'jesus-re5-vision', topic: 'jesus', src: 're-5',
+      stem: 'What thrilling assurance does John’s first vision give supporters of Jehovah’s sovereignty?',
+      options: [
+        'That Jehovah would soon restore the tree of life to the garden and end all human suffering before that generation died.',
+        'That the wild beasts of Daniel’s prophecy would be destroyed before any of John’s readers had passed from the scene.',
+        'That the temple in Jerusalem would be rebuilt and again stand as the center of pure worship for all mankind.',
+        'That the apostles themselves had been resurrected and were guiding the congregations from the spirit world unseen.',
+        'That the Messianic Seed, bruised at the heel almost 2,000 years ago, is alive in heaven to complete God’s purpose.'
+      ],
+      answer: 4,
+      why: 'John sees the radiant Lord Jesus in heavenly glory; the Messianic Seed, having endured tests and an agonizing death when his heel was bruised, is now alive in heaven, empowered to bring God’s grand purpose to its triumphant completion (Genesis 3:15; Acts 17:31).',
+      scriptures: ['Genesis 3:15', 'Acts 17:31']
+    },
+    {
+      id: 'worship-re5-priest', topic: 'worship', src: 're-5',
+      stem: 'What do the templelike setting, the long garment and the golden girdle indicate about Jesus?',
+      options: [
+        'That he has become a Levitical priest after the order of Melchizedek and must offer the sacrifices each year in heaven above.',
+        'That he serves as Jehovah’s great High Priest with judgment powers and will carry out his commission wholeheartedly.',
+        'That he has laid aside his royal office and now appears only as a humble servant before the throne of the Most High.',
+        'That the golden lampstands represent the twelve tribes of Israel restored under his protection in the last days.',
+        'That he is dressed for battle as a military commander and will soon wage war against the kings of the earth.'
+      ],
+      answer: 1,
+      why: 'The templelike setting impresses on John that Jesus is present in the role of Jehovah’s great High Priest with judgment powers; his long garment conforms to his priestly office, and the golden girdle over his heart signifies that he will wholeheartedly carry out his divine commission (Hebrews 4:14; Exodus 28:8, 30; Hebrews 8:1-2).',
+      scriptures: ['Hebrews 4:14', 'Exodus 28:8, 30', 'Hebrews 8:1-2']
+    },
+    {
+      id: 'jesus-re5-hair', topic: 'jesus', src: 're-5',
+      stem: 'What is signified by Jesus’ snow-white hair, fiery eyes and feet like glowing copper?',
+      options: [
+        'Old age and weakness, a temper quickly aroused, and feet wearied from walking the dusty roads of the earth.',
+        'The whiteness of snow on Mount Hermon, eyes like flames of fire on the altar, and feet stained with sacrificial blood.',
+        'Purity of thought, the burning anger of a jealous God, and the hardness of judgment brought against his enemies.',
+        'His authority over the seas, his search for the lost, and his journey to the nations beyond the rivers of Cush.',
+        'Wisdom due to length of life, sharpness as he tests others, and a zealous walk with a fine standing before Jehovah.'
+      ],
+      answer: 4,
+      why: 'His snow-white hair indicates wisdom due to length of life; his fiery eyes show that he is sharp, alert, as he searches and tests; his feet like fine copper glowing in a furnace remind us of how comely his feet were when he walked the earth preaching (Proverbs 16:31; Isaiah 52:7; Romans 10:15).',
+      scriptures: ['Proverbs 16:31', 'Isaiah 52:7', 'Romans 10:15']
+    },
+    {
+      id: 'jesus-re5-sword', topic: 'jesus', src: 're-5',
+      stem: 'What does the sharp, long two-edged sword protruding from Jesus’ mouth signify?',
+      options: [
+        'That the sword represents the scepter of the house of David, which he will take up when he sits on his throne in Judah.',
+        'That the word of God is a two-edged sword only for unbelievers and never cuts against those who profess his name.',
+        'That he will return to earth carrying a literal sword and personally slay his enemies in the battle of Armageddon.',
+        'That decisive utterances from his mouth result in the execution of Jehovah’s final judgments against the wicked.',
+        'That the angels will use the words he speaks as weapons when they empty the four winds upon the earth below.'
+      ],
+      answer: 3,
+      why: 'A sharp, long two-edged sword protrudes from his mouth, for Jesus is the one appointed to pronounce Jehovah’s final judgments against his enemies; decisive utterances from his mouth result in the execution of all wicked ones (Revelation 19:13, 15).',
+      scriptures: ['Revelation 19:13, 15']
+    },
+    {
+      id: 'worship-re5-awe', topic: 'worship', src: 're-5',
+      stem: 'How should we be affected when reading of John’s vision of the glorified Jesus?',
+      options: [
+        'With humble appreciation and reverential respect for his position as enthroned King, High Priest and Judge.',
+        'With fear that he will soon reject all his servants for failing to live up to the lofty standard the vision sets.',
+        'With indifference, since the vision applied only to John and carries no force for Christians living today at all.',
+        'With pride that we alone have been privileged to understand what even the apostle John could not explain to others.',
+        'With curiosity about the details of heaven, so that we may ask God for visions in our own prayers.'
+      ],
+      answer: 0,
+      why: 'Like John, we should show humble appreciation for all that the vision means and always have reverential respect for Jesus’ position as enthroned King, High Priest and Judge; the vision has been preserved to stimulate us to action (Philippians 2:5-11).',
+      scriptures: ['Philippians 2:5-11']
+    },
+    {
+      id: 'jesus-re6-firstlast', topic: 'jesus', src: 're-6',
+      stem: 'When Jesus calls himself “the First and the Last”, what is he claiming?',
+      options: [
+        'Equality with Jehovah as the Almighty, since only God can rightly say that he is the first and the last of all.',
+        'A title properly bestowed on him by God, calling attention to his unique resurrection, not equality with Jehovah.',
+        'That he was the first creature Jehovah made and will be the last one to remain when all others are destroyed.',
+        'That his teachings are the first and last word on morality and that no further guidance would ever be given.',
+        'That he held the first and last positions in the royal line of David and would have no successor on that throne at all.'
+      ],
+      answer: 1,
+      why: 'Jesus reassured John with this title; in Isaiah, Jehovah describes his own unique position as the one and only almighty God, but in Revelation Jesus is using a title properly bestowed on him by God, calling attention to his unique resurrection (Revelation 1:17-18; Isaiah 44:6; 1 Timothy 1:17).',
+      scriptures: ['Revelation 1:17-18', 'Isaiah 44:6', '1 Timothy 1:17']
+    },
+    {
+      id: 'jesus-re6-keys', topic: 'jesus', src: 're-6',
+      stem: 'In what sense was Jesus “the First and the Last”, and what do the keys of death and of Hades mean?',
+      options: [
+        'First to be born of a woman without sin and last to walk the earth in the flesh before the Millennium began.',
+        'First to preach the good news in Galilee and last to appear to his apostles before the holy spirit was poured out at Pentecost.',
+        'First of Jehovah’s creations and last to be tested, holding the keys that will lock or free all humans in Sheol.',
+        'First king of God’s Kingdom and last of the line of David, holding the key that opens the temple in the new earth.',
+        'First to be resurrected to immortal spirit life and last to be so raised by Jehovah, with authority to resurrect the dead.'
+      ],
+      answer: 4,
+      why: 'Jesus was the First human to be resurrected to immortal spirit life and the Last to be so resurrected by Jehovah personally, becoming the living one living forever; he has the keys to unlock the gates for those bound by death and Hades, gravedom (Colossians 1:18; John 11:25; Matthew 16:18).',
+      scriptures: ['Colossians 1:18', 'John 11:25', 'Matthew 16:18']
+    },
+    {
+      id: 'bible-re6-write', topic: 'bible', src: 're-6',
+      stem: 'What three groups of things does Jesus command John to write down?',
+      options: [
+        'The things he saw, the things that are, and the things that will take place after these.',
+        'The things of the past, the things of the present, and the things of the future world without end.',
+        'The things of the law, the things of the prophets, and the things of the apostles in every generation.',
+        'The things of heaven, the things of earth, and the things under the earth.',
+        'The things of Jehovah, the things of the world, and the things of the Kingdom under Christ Jesus.'
+      ],
+      answer: 0,
+      why: 'Jesus repeats his command to record the vision: “Write down the things you saw, and the things that are and the things that will take place after these”—exciting things John would make known for our instruction (Revelation 1:19).',
+      scriptures: ['Revelation 1:19']
+    },
+    {
+      id: 'org-re6-stars', topic: 'org', src: 're-6',
+      stem: 'Who are represented by the seven stars in Jesus’ right hand?',
+      options: [
+        'The seven apostles who founded the congregations in Asia Minor and directed them from their homes in Palestine.',
+        'The literal angels of each congregation, who invisibly protect the flock from Satan’s machinations day and night.',
+        'The seven golden lampstands themselves, viewed from the standpoint of the light they shed in this darkened world.',
+        'The human overseers, or elders, in the congregations, viewed as Jesus’ messengers and responsible for oversight.',
+        'The seven archangels who stand before the throne of God and deliver his decrees to the nations of the earth.'
+      ],
+      answer: 3,
+      why: 'The stars are the angels of the seven congregations; the Greek word agʹge·los means messenger as well as angel, and Jesus would hardly write to invisible spirit creatures, so the stars must be the human overseers viewed as his messengers (Revelation 1:20; Acts 20:28).',
+      scriptures: ['Revelation 1:20', 'Acts 20:28']
+    },
+    {
+      id: 'org-re6-right', topic: 'org', src: 're-6',
+      stem: 'What is indicated by the elders being in the right hand of Jesus?',
+      options: [
+        'That they have been given unlimited authority to forgive sins and to appoint or dismiss any of Jehovah’s servants.',
+        'That they will carry the scepter of the Kingdom and judge the nations from thrones set up in the city of New Jerusalem.',
+        'That they are under his control and direction as Chief Shepherd, with the local bodies as undershepherds.',
+        'That they have been taken from among men to serve as angels and to carry messages to earth.',
+        'That they alone will be granted immortality, while the other sheep must still pass through the final test on earth.'
+      ],
+      answer: 2,
+      why: 'Since Jesus is the Head of the congregation, the elders are properly said to be in his right hand, that is, under his control and direction; he is the Chief Shepherd and they are undershepherds (Colossians 1:18; 1 Peter 5:2-4).',
+      scriptures: ['Colossians 1:18', '1 Peter 5:2-4']
+    },
+    {
+      id: 'org-re6-lampstands', topic: 'org', src: 're-6',
+      stem: 'Why are the seven congregations fittingly symbolized by lampstands?',
+      options: [
+        'Because the light of each congregation was expected to burn for exactly seven years and then be replaced by another.',
+        'Because Christians must let their light shine before men, and each congregation is a dwelling place for God’s spirit.',
+        'Because lampstands were carried in procession before the ark of the covenant as the tribes marched through the wilderness.',
+        'Because the seven lampstands represent the seven world powers that shine briefly before being overtaken by darkness.',
+        'Because lampstands were lit only on the Sabbath, marking the congregations as keepers of the Mosaic law to come.'
+      ],
+      answer: 1,
+      why: 'Christians, individually or collectively, have to let their light shine before men in this bedarkened world; lampstands were also furnishings of Solomon’s temple, reminding John that each congregation of anointed ones is God’s temple, a dwelling place for God’s spirit (Matthew 5:14-16; 1 Corinthians 3:16).',
+      scriptures: ['Matthew 5:14-16', '1 Corinthians 3:16']
+    },
+    {
+      id: 'bible-re6-apostasy', topic: 'bible', src: 're-6',
+      stem: 'What happened to the Jewish system, and why was it timely for the Chief Shepherd to warn of developing trends?',
+      options: [
+        'It was never destroyed at all, since Jehovah preserved the temple arrangement until the appointed time of the end.',
+        'It was restored to favor in 1918 when the faithful slave began to be assembled once more around the Kingdom message of truth.',
+        'It was replaced by the Christian congregation at Pentecost 33 C.E. and continued without interruption to John’s day.',
+        'It received a mortal blow in 70 C.E., and an apostasy was already developing while John, the last restraint, was old.',
+        'It was destroyed in 70 C.E., but no apostasy appeared until the fourth century, when the Trinity was first proposed.'
+      ],
+      answer: 3,
+      why: 'The Jewish system received a mortal blow in 70 C.E. when the unrepentant Jews lost their national identity and the temple; Paul had foretold an apostasy, and Jesus’ messages show that in John’s old age it was already developing, John being the last restraint (2 Thessalonians 2:3-12; 2 Peter 2:1-3; 2 John 7-11).',
+      scriptures: ['2 Thessalonians 2:3-12', '2 Peter 2:1-3', '2 John 7-11']
+    },
+    {
+      id: 'kingdom-re6-1918', topic: 'kingdom', src: 're-6',
+      stem: 'According to the parable of the wheat and the weeds, what took place about three and a half years after October 1914?',
+      options: [
+        'The remaining anointed were gathered into the heavenly part of the temple to receive their heavenly reward at once.',
+        'Jehovah came to his spiritual temple for judgment with Jesus as messenger, rejecting false Christians and appointing a slave.',
+        'Satan was cast out of heaven to the earth, where he began to mislead the entire inhabited earth with great fury.',
+        'The nations gathered together at the valley of Jehoshaphat to be judged by the Son of man seated on his glorious throne above.',
+        'The seven congregations of Asia Minor were judged one by one and found faithful except for the one in Laodicea.'
+      ],
+      answer: 1,
+      why: 'When the Lord’s day dawned in October 1914 true Christians were still on earth; about three and a half years later, in 1918, Jehovah came to his spiritual temple for judgment accompanied by Jesus as his messenger of the covenant, rejecting the false Christians and appointing the faithful and discreet slave (Malachi 3:1; Matthew 13:47-50; Matthew 24:45-47).',
+      scriptures: ['Malachi 3:1', 'Matthew 13:47-50', 'Matthew 24:45-47']
+    },
+    {
+      id: 'worship-re6-testing', topic: 'worship', src: 're-6',
+      stem: 'What parallel does the chapter draw between Jesus’ ministry and the period from 1914 to 1918?',
+      options: [
+        'Three and a half years after his death, Jesus was enthroned, just as the anointed were gathered in 1917 to receive the truth.',
+        'Three and a half years after the crucifixion, the holy spirit fell at Pentecost, just as the other sheep appeared in 1919.',
+        'Three and a half years after being anointed, Jesus inspected professed Christians, just as he cleansed the temple in 33 C.E.',
+        'Three and a half years after his baptism, Jesus went into the wilderness, just as the faithful slave went into hiding in 1914.',
+        'Three and a half years after being born, Jesus began his ministry in Galilee, just as the Kingdom began its work in 1918.'
+      ],
+      answer: 2,
+      why: 'Jesus was baptized as King-Designate about October 29 C.E. and three and a half years later cleansed the temple; there is a parallel in the three-and-a-half-year period from his enthronement in October 1914 until inspection of professed Christians began in 1918, followed by release and advancement from 1919 (Matthew 21:12-13; 1 Peter 4:17; Malachi 3:1-3).',
+      scriptures: ['Matthew 21:12-13', '1 Peter 4:17', 'Malachi 3:1-3']
+    },
+    {
+      id: 'bible-re6-apply', topic: 'bible', src: 're-6',
+      stem: 'To whom do Jesus’ messages to the seven congregations apply today?',
+      options: [
+        'Only to those living in the land of Israel, since the seven cities were located in Asia Minor near the Middle East today.',
+        'Only to the anointed, since the other sheep have a different hope and are not addressed by the counsel in these messages at all.',
+        'To all of Jehovah’s servants, since the seven congregations picture anointed Christians of the Lord’s day with one standard.',
+        'To no one any longer, since the messages were fulfilled completely in the first century and are now mere history.',
+        'Only to the clergy, since they alone are appointed to read and explain the messages to the common people in the pews.'
+      ],
+      answer: 2,
+      why: 'The seven congregations picture all the congregations of anointed Christians during the Lord’s day, and they have been joined by large numbers with an earthly hope; the counsel applies with equal force to all, since there is only one standard of righteousness for Jehovah’s servants (Exodus 12:49; Colossians 3:11).',
+      scriptures: ['Exodus 12:49', 'Colossians 3:11']
+    },
+    {
+      id: 'kingdom-dp8-satraps', topic: 'kingdom', src: 'dp-8',
+      stem: 'How did Darius the Mede organize his expanded empire after Babylon’s fall?',
+      options: [
+        'He appointed 120 satraps, each governing a district, collecting taxes, and ruling as a vassal king with almost sovereign power.',
+        'He divided the realm into twelve tribes, each ruled by a prince of his own family who answered directly to the royal throne above.',
+        'He placed every city under a pair of governors, one Persian and one Mede, who had to agree on every decision taken.',
+        'He turned the government over to the priests of Marduk, who collected the tribute and offered it to the gods monthly.',
+        'He reduced the empire to the province of Babylon alone, since he distrusted the peoples beyond the Euphrates River.'
+      ],
+      answer: 0,
+      why: 'One of Darius’ first tasks was to appoint 120 satraps; each governed a major district or subdivision, collected taxes and remitted tribute, and in his province was regarded as a vassal king with all but sovereign power—his title meant “protector of the Kingdom” (Daniel 6:1).',
+      scriptures: ['Daniel 6:1']
+    },
+    {
+      id: 'bible-dp8-daniel', topic: 'bible', src: 'dp-8',
+      stem: 'How did the aged Daniel fare in the new arrangement under Darius the Mede?',
+      options: [
+        'He was made a prisoner of war and held in chains until the new king could decide whether to put him to death.',
+        'He was quietly retired to his house with a generous pension, since his forecasting gift no longer seemed useful to the king.',
+        'He was made one of three high officials over the satraps, distinguished himself, and was slated to become prime minister.',
+        'He was appointed satrap over Judah alone and forbidden to travel beyond the borders of his own native district.',
+        'He was placed in charge of the temples of Babylon, responsible for keeping the gods of the city supplied with offerings.'
+      ],
+      answer: 2,
+      why: 'Darius realized that Daniel had accurately foretold the downfall of Babylon and had decades of experience, so he made him one of three high officials overseeing the satraps; Daniel was steadily distinguishing himself, an extraordinary spirit was found in him, and the king intended to make him prime minister (Daniel 6:2-3).',
+      scriptures: ['Daniel 6:2-3']
+    },
+    {
+      id: 'kingdom-dp8-plot', topic: 'kingdom', src: 'dp-8',
+      stem: 'Why did the jealous officials conclude that they could only find a pretext against Daniel in the law of his God?',
+      options: [
+        'Because Daniel had never been absent from the king’s court during the many years of his service.',
+        'Because all the other officials were of royal blood and could not be accused of wrongdoing.',
+        'Because no negligence or corruption whatsoever could be found in the way he handled his duties.',
+        'Because Daniel’s record of service had been sealed with the king’s signet and could not be opened for review.',
+        'Because the Persian code made any official immune from accusation unless he first broke a religious law.'
+      ],
+      answer: 2,
+      why: 'The high officials and satraps tried to find some pretext against Daniel respecting the kingdom but could find no negligence or corruption in his handling of responsibilities; they reasoned: “We shall find in this Daniel no pretext at all, except we have to find it against him in the law of his God” (Daniel 6:4-5).',
+      scriptures: ['Daniel 6:4-5']
+    },
+    {
+      id: 'kingdom-dp8-decree', topic: 'kingdom', src: 'dp-8',
+      stem: 'What decree did the high officials and satraps persuade Darius to establish, and why was it really aimed at Daniel?',
+      options: [
+        'For thirty days, petitions to any god or man except the king would mean the lions’ pit—Daniel prayed three times a day.',
+        'For thirty days, every soldier in the guard had to sleep in the palace courtyard to forestall any plot against the king.',
+        'For thirty days, no one in the empire could enter a temple or synagogue, since the officials wanted to test the king’s loyalty.',
+        'For thirty days, all taxes would be doubled and paid directly to the royal court, bypassing the satraps and their collectors.',
+        'For thirty days, the people could speak only in Persian and not in the language of their fathers, to unify the realm.'
+      ],
+      answer: 0,
+      why: 'The officials proposed that whoever made a petition to any god or man for thirty days except to the king should be thrown to the lions’ pit; Darius was flattered, but their true motive was to entrap Daniel, whose custom was to pray to God three times a day before the open windows of his roof chamber (Daniel 6:6-7).',
+      scriptures: ['Daniel 6:6-7']
+    },
+    {
+      id: 'worship-dp8-prayer', topic: 'worship', src: 'dp-8',
+      stem: 'What did Daniel do as soon as he found out about the new law restricting prayer?',
+      options: [
+        'He left the palace and fled into the wilderness of Judea, where he could pray aloud without any fear of the officials.',
+        'He went to his roof chamber with windows toward Jerusalem and kept on praying regularly, though conspirators watched.',
+        'He gathered the other exiles in the synagogue and prayed there together, relying on strength in numbers for protection.',
+        'He asked the king for permission to continue his usual devotions and received it in writing under the royal seal.',
+        'He stopped praying altogether for the thirty days, judging that Jehovah would understand the situation and forgive him.'
+      ],
+      answer: 1,
+      why: 'Daniel soon became aware of the law; he entered his house and went to his roof chamber, where the windows were open toward Jerusalem, and began praying as he had been regularly doing before, while the conspirators crowded in and watched (Daniel 6:10-11).',
+      scriptures: ['Daniel 6:10-11']
+    },
+    {
+      id: 'kingdom-dp8-king', topic: 'kingdom', src: 'dp-8',
+      stem: 'How did Darius react when the officials reported Daniel’s violation of the decree?',
+      options: [
+        'He was pleased, since Daniel’s arrest gave him an opportunity to test whether the God of Daniel could truly protect his servant.',
+        'He was furious with Daniel and ordered him thrown into the pit at once, without waiting to hear any defense from the officials.',
+        'He ordered the officials themselves arrested for having tricked him into signing a law that would harm his adviser.',
+        'He immediately repealed the decree, declaring that no law of men could override the commandments of the God of the Hebrews.',
+        'He was sorely troubled and strove all day to deliver Daniel, but the law could not be annulled and Daniel was thrown in.'
+      ],
+      answer: 4,
+      why: 'Darius was sorely troubled; he spent all day striving to deliver Daniel, but his efforts proved futile. He told Daniel: “Your God whom you are serving with constancy, he himself will rescue you,” and a stone was sealed on the pit with the signet rings of the king and his grandees (Daniel 6:14-17).',
+      scriptures: ['Daniel 6:14-17']
+    },
+    {
+      id: 'bible-dp8-rescue', topic: 'bible', src: 'dp-8',
+      stem: 'What did Darius discover when he hastened to the lions’ pit at dawn the next day?',
+      options: [
+        'Nothing unusual had happened, for the lions had been fed at midnight and were too full to harm any prisoner.',
+        'Daniel was unharmed, for his God had sent an angel and shut the mouths of the lions, no hurt having been done.',
+        'Daniel had climbed out on his own and was waiting calmly at the gate, having survived by climbing the pit wall.',
+        'The stone had been rolled away and the lions lay dead at the mouth of the pit, struck down during the night.',
+        'The officials had already come during the night to gloat over their rival, only to be attacked by the lions themselves.'
+      ],
+      answer: 1,
+      why: 'Darius had lain awake all night fasting, his sleep fleeing from him; at dawn he cried out, and Daniel answered that his God had sent his angel and shut the mouth of the lions—before him innocence was found in Daniel, and he had not been hurt (Daniel 6:18-23).',
+      scriptures: ['Daniel 6:18-23']
+    },
+    {
+      id: 'kingdom-dp8-enemies', topic: 'kingdom', src: 'dp-8',
+      stem: 'What happened to Daniel’s accusers, and how does that contrast with the Mosaic law?',
+      options: [
+        'They were taken captive to Egypt and sold into slavery, a fate considered less severe than execution under Persian law.',
+        'They were exiled beyond the Euphrates, following the law of the Medes and Persians against banishment of nobles.',
+        'They were pardoned by Daniel himself, who pleaded for mercy in harmony with the law of retaliation in Israel.',
+        'They and their families were thrown to the lions, whereas Moses’ law said each one should die for his own sin alone.',
+        'They were fined half their estates and made to serve Daniel as slaves for the remainder of their natural lives.'
+      ],
+      answer: 3,
+      why: 'The king commanded that the men who had accused Daniel, with their sons and wives, be thrown into the lions’ pit. In contrast, the Law through Moses stated that fathers should not be put to death on account of children—each one for his own sin; this act was none of Daniel’s doing (Daniel 6:24; Deuteronomy 24:16).',
+      scriptures: ['Daniel 6:24', 'Deuteronomy 24:16']
+    },
+    {
+      id: 'kingdom-dp8-proclamation', topic: 'kingdom', src: 'dp-8',
+      stem: 'What proclamation did Darius issue after Daniel was rescued?',
+      options: [
+        'That in every dominion of his kingdom people are to quake and fear before the God of Daniel, whose kingdom will not be ruined.',
+        'That the lions’ pit be filled with stones and never again used for any purpose in the whole of the Babylonian province.',
+        'That all the exiles of Judah be released at once to return to their land and rebuild the temple in Jerusalem.',
+        'That Daniel should be honored as prime minister throughout the realm and that the officials’ families should pay them tribute.',
+        'That the law of the Medes and Persians was henceforth subject to repeal whenever it conflicted with the worship of any god at all.'
+      ],
+      answer: 0,
+      why: 'Darius ordered that in every dominion of his kingdom people be quaking and fearing before the God of Daniel, for he is the living God, enduring to times indefinite, whose kingdom will not be brought to ruin and whose dominion is forever—he rescues and performs signs and wonders (Daniel 6:25-27).',
+      scriptures: ['Daniel 6:25-27']
+    },
+    {
+      id: 'life-dp8-constancy', topic: 'life', src: 'dp-8',
+      stem: 'What does the expression “serving God with constancy” convey about Daniel’s integrity?',
+      options: [
+        'It means to serve only while the king who favored him lived, stopping when a new ruler took the throne.',
+        'It means to serve in the same place and the same posture each day, since God hears only repeated formulas.',
+        'It means to serve only in the hours of daylight, when the witnesses of his actions could openly observe him.',
+        'It means to move in a circle—a continuous, predictable pattern of loyalty, whatever the size of the test.',
+        'It means to serve without ever speaking to anyone else about his faith, keeping his worship strictly private.'
+      ],
+      answer: 3,
+      why: 'Darius twice commented that Daniel was serving God with constancy; the Aramaic root means to “move in a circle,” suggesting a continuous cycle—Daniel’s integrity followed a predictable pattern of loyalty, and through faith he stopped the mouths of lions (Daniel 6:16, 20; Hebrews 11:32-33; Hebrews 12:1).',
+      scriptures: ['Daniel 6:16, 20', 'Hebrews 11:32-33', 'Hebrews 12:1']
+    },
+    {
+      id: 'kingdom-re5-executioner', topic: 'kingdom', src: 're-5',
+      stem: 'For what action is Jesus now poised as enthroned King?',
+      options: [
+        'To act as Jehovah’s Chief Executioner against this wicked system and its god Satan, and to judge the living and the dead.',
+        'To restore the ark of the covenant to a renewed Most Holy and to appoint a new high priest from the sons of Aaron in Israel.',
+        'To send out a final invitation to all mankind to enter the new world before the thousand years begin to run.',
+        'To return to earth and rebuild the temple in Jerusalem before the gathering of the great crowd of other sheep.',
+        'To hand the kingdom back to Jehovah immediately, since his work of inspection of the congregations is complete.'
+      ],
+      answer: 0,
+      why: 'Jesus is now poised to go into action as enthroned King; he has been appointed as Jehovah’s Chief Executioner to carry out final judgments against this old, wicked system and its god Satan, and also to judge his anointed congregation, the great crowd of their associates, and the world (Revelation 7:4, 9; Acts 17:31).',
+      scriptures: ['Revelation 7:4, 9', 'Acts 17:31']
     }
   ];
 
