@@ -56405,6 +56405,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'During Christ’s Thousand Year Reign, others, too, as indicated at Romans 8:19-21, “will be set free from enslavement to corruption” (Revelation 20:6).',
       scriptures: ['Romans 8:19-21', 'Revelation 20:6']
+    },
+    {
+      id: 'tt-definition', topic: 'bible', src: 'it-tithe',
+      stem: 'What is a tithe, and for what purpose was it normally given?',
+      options: [
+        'A freewill gift of any size, offered whenever a man felt moved to give thanks.',
+        'A tenth part, or 10 percent, given as a tribute, especially for religious use.',
+        'A tenth part of the harvest only, given to the king and to his household officials.',
+        'A seventh part, or about 14 percent, paid to the priests at the sanctuary.',
+        'A fifth part, or 20 percent, set aside each year for the relief of the poor.'
+      ],
+      answer: 1,
+      why: 'A tithe is a tenth part, or 10 percent, given or paid as a tribute, especially for religious purposes (Genesis 14:20).',
+      scriptures: ['Genesis 14:20']
+    },
+    {
+      id: 'tt-abraham', topic: 'bible', src: 'it-tithe',
+      stem: 'When did Abraham give a tenth part of his possessions, and to whom?',
+      options: [
+        'To the king of Sodom, from the spoils that he had recovered at the valley of Siddim.',
+        'To Melchizedek, from the spoils that he recovered from Chedorlaomer and his allies.',
+        'To Abimelech of Gerar, as a payment for the well that his servants had dug there.',
+        'To the priest of On, when he journeyed down into Egypt during the famine of Canaan.',
+        'To Pharaoh of Egypt, as a tribute for the grain that he had bought during the famine.'
+      ],
+      answer: 1,
+      why: 'The first of these was on the occasion when Abraham gave Melchizedek one tenth of the spoils of his victory over Chedorlaomer and his allies (Genesis 14:18-20).',
+      scriptures: ['Genesis 14:18-20']
+    },
+    {
+      id: 'tt-heb7', topic: 'bible', src: 'it-tithe',
+      stem: 'How does Paul use Abraham’s tithe to Melchizedek in his letter to the Hebrews?',
+      options: [
+        'As an example of generosity that the Hebrew Christians ought to imitate in giving.',
+        'As proof that the tribe of Levi had no right to serve at the altar of the sanctuary.',
+        'As a type of the tithes that Christians were later commanded to bring to the congregation.',
+        'As evidence that Melchizedek was an angel who appeared to Abraham at Salem.',
+        'As proof that Christ’s priesthood is superior, Levi paying tithes in Abraham’s loins.'
+      ],
+      answer: 4,
+      why: 'Paul cites this incident as proof that Christ’s priesthood according to the manner of Melchizedek is superior to that of Levi, since Levi, being in the loins of Abraham, paid tithes, in effect, to Melchizedek (Hebrews 7:4-10).',
+      scriptures: ['Hebrews 7:4-10']
+    },
+    {
+      id: 'tt-jacob', topic: 'bible', src: 'it-tithe',
+      stem: 'What did Jacob vow concerning a tenth part?',
+      options: [
+        'At Haran he vowed that he would pay a tenth to Laban for the use of his pastures.',
+        'At Beersheba he vowed to give one tenth of his flocks to the poor of the land.',
+        'At Bethel he vowed to give one tenth of his substance to God if he returned safely.',
+        'At Shechem he vowed to build an altar and to give a tenth of his goods to the priests.',
+        'At Peniel he vowed to give one tenth of all his children to the service of Jehovah.'
+      ],
+      answer: 2,
+      why: 'The second case concerned Jacob, who vowed at Bethel to give one tenth of his substance to God (Genesis 28:20-22).',
+      scriptures: ['Genesis 28:20-22']
+    },
+    {
+      id: 'tt-voluntary', topic: 'bible', src: 'it-tithe',
+      stem: 'What do the tithes of Abraham and Jacob show about tithing among the early Hebrews?',
+      options: [
+        'They were paid only once in a lifetime, at the birth of the firstborn son of a family.',
+        'They were a custom borrowed from the nations around the patriarchs in Canaan.',
+        'They were voluntary acts, and no command bound their descendants to follow them.',
+        'They were paid to the firstborn of each family, who served as the family priest.',
+        'They were required acts that the patriarchs enforced upon all of their household.'
+      ],
+      answer: 2,
+      why: 'These two accounts are merely instances of voluntarily giving one tenth; there is no record that Abraham or Jacob commanded their descendants to follow such examples, thereby establishing a religious practice, custom, or law (Genesis 28:22).',
+      scriptures: ['Genesis 28:22']
+    },
+    {
+      id: 'tt-instituted', topic: 'bible', src: 'it-tithe',
+      stem: 'When was the tithing arrangement instituted for the nation of Israel?',
+      options: [
+        'With the inauguration of the Law covenant through Moses, and never at any time before.',
+        'With the covenant that Jehovah made with Abraham, when he entered the land of Canaan.',
+        'With the reign of King Solomon, who organized the collection of tithes for the temple.',
+        'With the setting up of the tabernacle at Sinai, when the priests were first installed there.',
+        'With the reforms of King Josiah, who restored the tithe after the days of the judges.'
+      ],
+      answer: 0,
+      why: 'It is therefore evident that the tithing arrangement was not a custom or a law among the early Hebrews; it was instituted with the inauguration of the Law covenant, not before (Leviticus 27:30).',
+      scriptures: ['Leviticus 27:30']
+    },
+    {
+      id: 'tt-two-tenths', topic: 'org', src: 'it-tithe',
+      stem: 'How much of their annual income did the tithing laws apparently require of the Israelites?',
+      options: [
+        'Apparently two tenths, except during the Sabbath years, when no tithe was paid.',
+        'Two tenths every year, including the Sabbath years, when the land lay fallow.',
+        'Three tenths in the seventh year, when the whole nation came up to Jerusalem.',
+        'A tenth in the first year, a fifth in the second, and nothing in the third year.',
+        'Exactly one tenth each year, with no additional tenth for any of the festivals.'
+      ],
+      answer: 0,
+      why: 'Jehovah gave Israel tithing laws for definite purposes, apparently involving the use of two tenths of their annual income, except during the Sabbath years, when no tithe was paid, since no income was anticipated (Leviticus 25:1-12).',
+      scriptures: ['Leviticus 25:1-12']
+    },
+    {
+      id: 'tt-sabbath-year', topic: 'living', src: 'it-tithe',
+      stem: 'Why was no tithe paid during the Sabbath years?',
+      options: [
+        'Because the Levites were supported by the king during the Sabbath years instead.',
+        'Because the land lay fallow and no income was anticipated from it that year.',
+        'Because the people were exempt from all religious duties in those years.',
+        'Because the tithe was collected twice in the sixth year to make up for the loss.',
+        'Because the priests were required to live on the tithes stored in former years.'
+      ],
+      answer: 1,
+      why: 'Apparently two tenths of the annual income were used, except during the Sabbath years, when no tithe was paid, since no income was anticipated (Leviticus 25:1-12).',
+      scriptures: ['Leviticus 25:1-12']
+    },
+    {
+      id: 'tt-firstfruits', topic: 'worship', src: 'it-tithe',
+      stem: 'How did the tithes relate to the firstfruits that Israel had to offer?',
+      options: [
+        'The tithes took the place of the firstfruits, which were no longer required.',
+        'The firstfruits were brought to Jerusalem, while the tithes stayed in the villages.',
+        'The tithes were in addition to the firstfruits that they were obliged to offer.',
+        'The firstfruits were counted as part of the first tithe given to the Levites.',
+        'The firstfruits were given only in the third year, when the tithe went to the poor.'
+      ],
+      answer: 2,
+      why: 'Such tithes were in addition to the firstfruits they were under obligation to offer to Jehovah (Exodus 23:19; Exodus 34:26).',
+      scriptures: ['Exodus 23:19', 'Exodus 34:26']
+    },
+    {
+      id: 'tt-content', topic: 'org', src: 'it-tithe',
+      stem: 'Of what did the first tithe consist?',
+      options: [
+        'One tenth of the spoil taken in war, as in the days of the conquest of the land.',
+        'One tenth of the houses and fields that were sold within the walled cities of Israel.',
+        'One tenth of the silver and gold that the people received from the sale of their goods.',
+        'One tenth of the produce of the land and fruit trees and of the increase of the herds.',
+        'One tenth of the firstborn sons, who were redeemed with money at the sanctuary.'
+      ],
+      answer: 3,
+      why: 'The first tithe, consisting of one tenth of the produce of the land and fruit trees and, evidently, of the increase of the herds and flocks, was brought to the sanctuary and given to the Levites (Leviticus 27:30-32).',
+      scriptures: ['Leviticus 27:30-32']
+    },
+    {
+      id: 'tt-brought', topic: 'org', src: 'it-tithe',
+      stem: 'Why was the first tithe given to the Levites?',
+      options: [
+        'Because they were the only tribe that had remained faithful during the wilderness march.',
+        'Because they had offered to pay the expenses of the tabernacle out of their own funds.',
+        'Because the Law required every tribe to support the tribe that supplied the judges.',
+        'Because they had been chosen to serve as priests instead of the firstborn of Israel.',
+        'Because they had no inheritance in the land but were devoted to the sanctuary service.'
+      ],
+      answer: 4,
+      why: 'The first tithe was brought to the sanctuary and given to the Levites, since they had no inheritance in the land but were devoted to the service of the sanctuary (Numbers 18:21, 24).',
+      scriptures: ['Numbers 18:21, 24']
+    },
+    {
+      id: 'tt-levites-tenth', topic: 'org', src: 'it-tithe',
+      stem: 'What did the Levites do with the tithe that they received?',
+      options: [
+        'They kept the whole of it, since the priests received a share of the sacrifices only.',
+        'They gave half of it to the poor and to the alien residents in the Levite cities.',
+        'They stored it in the temple treasury for the repair of the sanctuary buildings.',
+        'They gave a tenth of what they received to the Aaronic priesthood for their support.',
+        'They sent it each year to Jerusalem as a tax on the produce of their pasture grounds.'
+      ],
+      answer: 3,
+      why: 'The Levites, in turn, gave a tenth of what they received to the Aaronic priesthood for their support (Numbers 18:25-29).',
+      scriptures: ['Numbers 18:25-29']
+    },
+    {
+      id: 'tt-thresh', topic: 'org', src: 'it-tithe',
+      stem: 'At what stage was the produce tithed?',
+      options: [
+        'After the grain was threshed and the grapes and olives were made into wine and oil.',
+        'While the grain was still standing in the field, before it had been cut by the reapers.',
+        'After the produce had been brought to Jerusalem and stored in the temple chambers.',
+        'Only after it had been sold, so that the tithe could be paid in silver or in gold.',
+        'Whenever the owner chose, so long as the tenth part was paid within the same year.'
+      ],
+      answer: 0,
+      why: 'Evidently the grain was threshed and the fruit of the vine and of the olive tree was converted into wine and oil before tithing (Numbers 18:27, 30; Nehemiah 10:37).',
+      scriptures: ['Numbers 18:27, 30', 'Nehemiah 10:37']
+    },
+    {
+      id: 'tt-money-fifth', topic: 'living', src: 'it-tithe',
+      stem: 'What was required if an Israelite wished to give money instead of produce for his tithe?',
+      options: [
+        'He had to add a half to the valuation, since money was worth less than produce.',
+        'He could pay the value at face value, since the Law made no addition of any kind.',
+        'He had to wait until the next year and pay both tithes together in silver only.',
+        'He had to bring the money to the sanctuary and exchange it there for animals.',
+        'He had to add an additional fifth to the valuation of the produce that he owed.'
+      ],
+      answer: 4,
+      why: 'If an Israelite wished to give money instead of this produce, he could do so, provided he added an additional fifth to the valuation (Leviticus 27:31).',
+      scriptures: ['Leviticus 27:31']
+    },
+    {
+      id: 'tt-rod', topic: 'living', src: 'it-tithe',
+      stem: 'How was the tenth of the herd or flock determined?',
+      options: [
+        'Every tenth animal passing under the owner’s rod was marked, without examination.',
+        'The animals were weighed on scales, and a tenth of the total weight was paid.',
+        'The firstborn of each animal was taken, and the rest of the herd was left untithed.',
+        'The priests came to the pen and chose every tenth animal by the casting of lots.',
+        'The owner selected the best animals until a tenth of the herd had been chosen.'
+      ],
+      answer: 0,
+      why: 'As the animals came out of the pen one by one through a gate, the owner stood by the gate with a rod and marked every tenth one as the tithe, without examination or selection (Leviticus 27:32, 33).',
+      scriptures: ['Leviticus 27:32, 33']
+    },
+    {
+      id: 'tt-second-tenth', topic: 'living', src: 'it-tithe',
+      stem: 'For what was the second tenth, or additional tithe, normally set aside?',
+      options: [
+        'For the repair of the temple and the maintenance of its courts and its gates.',
+        'For the relief of the debtors who had sold themselves and their children into slavery.',
+        'For the purchase of the animals that were offered at the daily morning sacrifice.',
+        'For the family’s expenses when assembling at the national festivals, Levites sharing.',
+        'For the support of the army that defended the land against the surrounding nations.'
+      ],
+      answer: 3,
+      why: 'It seems there was an additional tithe, a second tenth, set aside each year for purposes other than the direct support of the Levitical priesthood, though the Levites shared in it; normally it was used and enjoyed in large measure by the Israelite family when assembling together at the national festivals (Deuteronomy 14:22-27).',
+      scriptures: ['Deuteronomy 14:22-27']
+    },
+    {
+      id: 'tt-distance', topic: 'living', src: 'it-tithe',
+      stem: 'What was done with the second tithe when the distance to Jerusalem was too great?',
+      options: [
+        'It was exchanged for animals, which were then driven up to the temple in Jerusalem.',
+        'It was left in the field for the poor, since the family could not enjoy it themselves.',
+        'It was given to the Levites of the nearest city, since it could not be carried so far.',
+        'It was stored in the local synagogue until the family could come up for the festival.',
+        'It was converted into money and spent in Jerusalem during the holy convention there.'
+      ],
+      answer: 4,
+      why: 'In cases where the distance to Jerusalem was too great for the convenient transport of this tithe, the produce was converted into money and this, in turn, was used in Jerusalem for the household’s sustenance and enjoyment during the holy convention there (Deuteronomy 14:22-27).',
+      scriptures: ['Deuteronomy 14:22-27']
+    },
+    {
+      id: 'tt-third-sixth', topic: 'living', src: 'it-tithe',
+      stem: 'What happened to this second tithe at the end of the third and sixth years?',
+      options: [
+        'It was burned before Jehovah, since the third year was a year of atonement.',
+        'It was set aside for the Levites, alien residents, widows, and fatherless boys.',
+        'It was given to the king to pay the wages of his officials and of his soldiers.',
+        'It was brought to the temple and offered as a peace offering for the whole nation.',
+        'It was used to buy the freedom of Hebrews who had sold themselves into slavery.'
+      ],
+      answer: 1,
+      why: 'Then, at the end of every third and sixth years of the seven-year sabbatical cycle, this tithe, instead of being used to defray expenses at the national assemblies, was set aside for the Levites, alien residents, widows, and fatherless boys in the local community (Deuteronomy 14:28, 29).',
+      scriptures: ['Deuteronomy 14:28, 29']
+    },
+    {
+      id: 'tt-floodgates', topic: 'worship', src: 'it-tithe',
+      stem: 'What did Jehovah promise Israel if his tithing laws were obeyed?',
+      options: [
+        'That he would make the temple in Jerusalem the wonder of all the earth forever.',
+        'That he would multiply their children until they were as numerous as the stars.',
+        'That he would open “the floodgates of the heavens” and prosper all of the nation.',
+        'That he would give them the lands of the surrounding nations as their inheritance.',
+        'That he would send his angel before them to drive out every enemy from the land.'
+      ],
+      answer: 2,
+      why: 'Nor should it be overlooked that God promised to prosper Israel by opening “the floodgates of the heavens” if his tithing laws were obeyed (Malachi 3:10; Deuteronomy 28:1, 2, 11-14).',
+      scriptures: ['Malachi 3:10', 'Deuteronomy 28:1, 2']
+    },
+    {
+      id: 'tt-nehemiah', topic: 'worship', src: 'it-tithe',
+      stem: 'What happened to the priesthood when the people became negligent about tithing?',
+      options: [
+        'The priests and Levites were replaced by the elders of the cities in the service of the temple.',
+        'The priests and Levites were supported by the king and served more faithfully.',
+        'The priests and Levites received the tithe of the following year, so nothing was lost.',
+        'The priests and Levites appealed to the prophets, who restored the tithe at once.',
+        'The priests and Levites had to spend their time in secular work and neglected service.'
+      ],
+      answer: 4,
+      why: 'When the people became negligent as to tithing, the priesthood suffered, for the priests and Levites were forced to spend their time in secular work and consequently neglected their ministerial services (Nehemiah 13:10).',
+      scriptures: ['Nehemiah 13:10']
+    },
+    {
+      id: 'tt-ten-tribes', topic: 'worship', src: 'it-tithe',
+      stem: 'What did the ten tribes do with the tithe after they fell away to calf worship?',
+      options: [
+        'They sent it to Jerusalem, since the temple was still recognized as God’s house.',
+        'They used it to support that false religion at Bethel and at Dan up in the north.',
+        'They abolished the tithe and ceased to support the worship of any kind in the land.',
+        'They divided it between the priests of Baal and the priests of the golden calves at Dan.',
+        'They gave it to the prophets who had been sent to warn them of the coming exile.'
+      ],
+      answer: 1,
+      why: 'Sadly, when the ten tribes fell away to calf worship, they used the tithe to support that false religion (Amos 4:4, 5).',
+      scriptures: ['Amos 4:4, 5']
+    },
+    {
+      id: 'tt-hezekiah', topic: 'worship', src: 'it-tithe',
+      stem: 'What occurred when Israel was faithful and ruled by righteous administrators?',
+      options: [
+        'The tithes were used to rebuild the walls of Jerusalem in the days of the governors.',
+        'Tithing was suspended, since the king took over the support of the temple services.',
+        'Tithing for the Levites was restored, and true to God’s promise there were no shortages.',
+        'The tithes were kept in the cities and distributed by the elders of each city.',
+        'The tithes were doubled for a time, so that the arrears of all the former years could be paid.'
+      ],
+      answer: 2,
+      why: 'On the other hand, when Israel was faithful to Jehovah and was under the rule of righteous administrators, tithing for the Levites was restored, and true to Jehovah’s promise, there were no shortages (2 Chronicles 31:4-12; Nehemiah 12:44).',
+      scriptures: ['2 Chronicles 31:4-12', 'Nehemiah 12:44']
+    },
+    {
+      id: 'tt-no-penalty', topic: 'org', src: 'it-tithe',
+      stem: 'What penalty did the Law state for a man who failed to tithe?',
+      options: [
+        'No stated penalty; Jehovah placed all under a strong moral obligation to give it.',
+        'A fine of a fifth of the amount withheld, which was payable to the Levites.',
+        'Exclusion from the sanctuary for a year, until the missing tithe had been paid.',
+        'A public scourging at the gate of the city, administered by the older men.',
+        'The loss of the family inheritance, which passed to the priests of the sanctuary forever.'
+      ],
+      answer: 0,
+      why: 'Under the Law there was no stated penalty to be applied to a person failing to tithe; Jehovah placed all under a strong moral obligation to provide the tithe (Deuteronomy 26:12-15).',
+      scriptures: ['Deuteronomy 26:12-15']
+    },
+    {
+      id: 'tt-stolen', topic: 'worship', src: 'it-tithe',
+      stem: 'How did Jehovah view anything that was wrongfully withheld from the tithe?',
+      options: [
+        'As something stolen from God himself, as the prophet Malachi later declared.',
+        'As a sin that was atoned for automatically on the yearly Day of Atonement.',
+        'As an unavoidable loss, since many families were too poor to pay what they owed.',
+        'As a debt owed to the Levites, which could be paid at any time without interest.',
+        'As a matter for the elders of the city, who settled it among the families concerned.'
+      ],
+      answer: 0,
+      why: 'Anything wrongfully withheld was viewed as something stolen from God (Malachi 3:7-9).',
+      scriptures: ['Malachi 3:7-9']
+    },
+    {
+      id: 'tt-pharisees', topic: 'jesus', src: 'it-tithe',
+      stem: 'For what did Jesus reprove the scribes and Pharisees in connection with tithing?',
+      options: [
+        'Refusing to pay the tithe of the mint, the dill, and the cumin of their gardens.',
+        'Paying the tithe to the priests instead of to the Levites who served at the altar.',
+        'Giving the whole of their tithe to the poor but neglecting the service of the temple.',
+        'Tithing mint, dill, and cumin while disregarding justice, mercy, and faithfulness.',
+        'Bringing their tithes in silver rather than in the produce of the field and vine.'
+      ],
+      answer: 3,
+      why: 'Jesus reproved them, calling attention to their being meticulous to give a tenth even of “the mint and the dill and the cumin,” something they should have done, yet at the same time disregarding “the weightier matters of the Law, namely, justice and mercy and faithfulness” (Matthew 23:23).',
+      scriptures: ['Matthew 23:23']
+    },
+    {
+      id: 'tt-pharisee-publican', topic: 'jesus', src: 'it-tithe',
+      stem: 'What contrast did Jesus draw in the parable of the Pharisee and the tax collector?',
+      options: [
+        'The rich young ruler who kept the Law against the poor widow who gave two coins.',
+        'The priest who served in the temple against the Levite who sang at the gate of it.',
+        'The generous Pharisee who gave tithes against the stingy tax collector who kept them.',
+        'The boastful, self-righteous Pharisee against the humble tax collector who begged mercy.',
+        'The learned scribe who taught the Law against the ignorant man who could not read it at all.'
+      ],
+      answer: 3,
+      why: 'By way of illustration, Jesus contrasted the Pharisee who boastfully felt self-righteous because of his own works of fasting and tithing, with the tax collector who humbled himself, confessed his sins to God, and begged for divine mercy (Luke 18:9-14).',
+      scriptures: ['Luke 18:9-14']
+    },
+    {
+      id: 'tt-christians', topic: 'living', src: 'it-tithe',
+      stem: 'Were first-century Christians ever commanded to pay tithes?',
+      options: [
+        'Yes; until the temple in Jerusalem was destroyed, and not after that event.',
+        'Yes; but only from those who had formerly been priests or Levites among the Jews.',
+        'Yes; the apostles required a tenth of all income for the support of the congregations.',
+        'No; but they were required to give a fixed amount that each congregation decided.',
+        'No; the obligation ceased when the Law covenant ended, fulfilled through Christ.'
+      ],
+      answer: 4,
+      why: 'At no time were first-century Christians commanded to pay tithes; the primary purpose of the tithing arrangement under the Law had been to support Israel’s temple and priesthood, so the obligation ceased when that Law covenant came to an end as fulfilled, through Christ’s death on the torture stake (Ephesians 2:15; Colossians 2:13, 14).',
+      scriptures: ['Ephesians 2:15', 'Colossians 2:13, 14']
+    },
+    {
+      id: 'tt-cheerful', topic: 'living', src: 'it-tithe',
+      stem: 'How were Christians encouraged to give toward the ministry and congregational needs?',
+      options: [
+        'Only from the increase of their fields, since money was not to be brought into the church.',
+        'Whatever amount the older men of the congregation decided for each family each year.',
+        'A half of their possessions at baptism, and a tenth of their income afterward.',
+        'According to what a person has, as he has resolved in his heart, a cheerful giver.',
+        'A fixed tenth of their income, following the pattern of the Law of Moses exactly.'
+      ],
+      answer: 3,
+      why: 'Instead of giving fixed, specified amounts to defray congregational expenses, they were to contribute “according to what a person has,” giving “as he has resolved in his heart, not grudgingly or under compulsion, for God loves a cheerful giver” (2 Corinthians 8:12; 2 Corinthians 9:7).',
+      scriptures: ['2 Corinthians 8:12', '2 Corinthians 9:7']
+    },
+    {
+      id: 'tt-paul-example', topic: 'org', src: 'it-tithe',
+      stem: 'What example did the apostle Paul set regarding the financial burden on the congregation?',
+      options: [
+        'He accepted a regular salary from the congregation, since a workman deserves his wages.',
+        'He worked at his trade as a tentmaker so as to avoid bringing an undue burden on them.',
+        'He asked the wealthier members to pay a tithe for the support of the poorer ones.',
+        'He appealed to the church in Jerusalem for funds to support his missionary journeys.',
+        'He required each congregation that he visited to provide him with a house and a servant.'
+      ],
+      answer: 1,
+      why: 'The apostle Paul set an example in seeking to avoid bringing an undue financial burden on the congregation, working at his trade as a tentmaker (Acts 18:3; 1 Thessalonians 2:9).',
+      scriptures: ['Acts 18:3', '1 Thessalonians 2:9']
+    },
+    {
+      id: 'tt-double-honor', topic: 'org', src: 'it-tithe',
+      stem: 'What principle did Paul quote about those who work hard in speaking and teaching?',
+      options: [
+        'That such older men be supported by the congregation only while they are traveling.',
+        'That such older men be chosen by lot, so that no one might boast of his own labors.',
+        'That such older men be reckoned worthy of double honor, since the workman deserves wages.',
+        'That such older men be exempt from all work, since they serve at the altar of God.',
+        'That such older men be given a double portion of the tithe, above all the other Levites in Israel.'
+      ],
+      answer: 2,
+      why: 'They were encouraged to follow the principle: “Let the older men who preside in a fine way be reckoned worthy of double honor, especially those who work hard in speaking and teaching” (1 Timothy 5:17, 18).',
+      scriptures: ['1 Timothy 5:17, 18']
     }
   ];
 
