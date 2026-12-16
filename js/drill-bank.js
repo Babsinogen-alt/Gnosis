@@ -61490,6 +61490,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'After these instructions were given, God outlined to Moses the procedure for installing the priesthood and then definitely made it known: “The priesthood must become theirs as a statute to time indefinite” (Exodus 29:9).',
       scriptures: ['Exodus 29:9']
+    },
+    {
+      id: 'cj-titles', topic: 'god', src: 'it-court',
+      stem: 'Which three titles of Jehovah are acknowledged in the prophecy of Isaiah?',
+      options: [
+        'Judge, Lawgiver, and Priest, the three offices that he gave to all the Levites.',
+        'Father, Judge, and King, the three titles that Israel gave to the Messiah.',
+        'Judge, Statute-Giver, and King, the three offices of his supreme sovereignty.',
+        'Judge, Prophet, and King, the three titles that were anointed with oil.',
+        'Creator, Judge, and Redeemer, the three titles used in the book of Job.'
+      ],
+      answer: 2,
+      why: 'Jehovah God as the Creator of the universe has the supreme sovereignty; as acknowledged by the ancient nation of Israel, so he is to the universe, namely, Judge, Statute-Giver, and King (Isaiah 33:22).',
+      scriptures: ['Isaiah 33:22']
+    },
+    {
+      id: 'cj-legalcases', topic: 'god', src: 'it-court',
+      stem: 'In which two kinds of legal case does Jehovah portray himself as Supreme Judge?',
+      options: [
+        'In a case against the angels, and in a case for the Gentiles against Israel.',
+        'In a case against the kings of Judah, and in a case against the priests.',
+        'In a case concerning the Sabbath, and in a case concerning the tithes.',
+        'In a case against the nations only, and never in a case against his people.',
+        'In a case against Israel, and in a case for his people against the nations.'
+      ],
+      answer: 4,
+      why: 'Jehovah portrays himself as Supreme Judge in a legal case against Israel, and also in a legal case in behalf of his people against the nations (Micah 6:2; Isaiah 34:8).',
+      scriptures: ['Micah 6:2', 'Isaiah 34:8']
+    },
+    {
+      id: 'cj-noah', topic: 'bible', src: 'it-court',
+      stem: 'What position did Noah hold after the Flood, and what did he receive from God?',
+      options: [
+        'He emerged as the oldest of the prophets, and he received the spirit of wisdom.',
+        'He emerged as the judge of the nations, and he received the sword of justice.',
+        'He emerged as the high priest, and he received the garments of that office there.',
+        'He emerged as the first king, and he received a crown from the hand of God.',
+        'He emerged as the family head, and he received basic laws besides the covenant.'
+      ],
+      answer: 4,
+      why: 'After the Flood, Noah emerged as the family head or patriarch, and God made a covenant with him and his sons as representatives of the human race; Noah also received basic laws in addition to what God had stated previously (Genesis 9:3-6; Genesis 9:12-16).',
+      scriptures: ['Genesis 9:3-6', 'Genesis 9:12-16']
+    },
+    {
+      id: 'cj-household', topic: 'bible', src: 'it-court',
+      stem: 'Over whom did the family head act as judge in patriarchal society?',
+      options: [
+        'Over his family, including the slaves and all those of his household of old.',
+        'Over the aliens who lived among his people, and not over his own children.',
+        'Over the whole tribe, since the tribes were ruled by their family heads.',
+        'Over his own children only, since the slaves had their own judges of old there.',
+        'Over the city in which he lived, since the older men chose him as judge.'
+      ],
+      answer: 0,
+      why: 'The family head was judge of the family, which included the slaves and all those living under the household of the family head, just as Jehovah God is the great family Head and Judge (Genesis 38:24).',
+      scriptures: ['Genesis 38:24']
+    },
+    {
+      id: 'cj-laban', topic: 'bible', src: 'it-court',
+      stem: 'What judgment did Jacob pronounce when Laban accused someone in his camp of stealing the teraphim?',
+      options: [
+        '“Whoever it is with whom you may find your gods, let him not live,” said Jacob.',
+        '“Whoever it is with whom you may find your gods, let him restore fourfold.”',
+        '“Whoever it is with whom you may find your gods, let him be judged by God.”',
+        '“Whoever it is with whom you may find your gods, let him be put outside the camp.”',
+        '“Whoever it is with whom you may find your gods, let him be my servant.”'
+      ],
+      answer: 0,
+      why: 'Jacob acted as judge for those in his household when Laban brought accusations that his teraphim had been stolen by someone in Jacob’s camp, saying: “Whoever it is with whom you may find your gods, let him not live”; however, Jacob did not know that Rachel had taken them, and Laban did not find them, so Rachel was not accused (Genesis 31:32).',
+      scriptures: ['Genesis 31:32']
+    },
+    {
+      id: 'cj-joseph', topic: 'bible', src: 'it-court',
+      stem: 'How did Jacob act as judge when he was shown Joseph’s blood-soaked garment?',
+      options: [
+        'He called for the elders of the city, and they judged the matter with him.',
+        'He sent men to search the field at once, and they found the body of his son there.',
+        'He said nothing at all, since a father could not judge in the case of his son.',
+        'He examined the evidence and made a judicial decision, “Joseph is surely torn!”',
+        'He tore his garments and said, “My son is surely alive in a far country.”'
+      ],
+      answer: 3,
+      why: 'When Joseph’s brothers had sold him into Egypt and presented Joseph’s blood-soaked garment to make it appear that he had been killed by a wild beast, Jacob sat in judgment, examined the evidence, and made a judicial decision: “Joseph is surely torn to pieces!” (Genesis 37:33).',
+      scriptures: ['Genesis 37:33']
+    },
+    {
+      id: 'cj-tamar', topic: 'bible', src: 'it-court',
+      stem: 'How did Judah’s judgment in the case of Tamar end?',
+      options: [
+        'He first sentenced her to death, but then said that she was more righteous than he.',
+        'He first sentenced her to death, and the sentence was carried out that same day.',
+        'He first sentenced her to be sold as a slave, and then he set her free again.',
+        'He refused to judge the case at all, since it belonged to the elders of the city there.',
+        'He first acquitted her, but then he learned of her sin and had her stoned.'
+      ],
+      answer: 0,
+      why: 'Judah sat in judgment when he found that Tamar was pregnant, sentencing her to be put to death; but when he found that she had maneuvered him into performing that which he legally should have caused his son Shelah to perform, he pronounced Tamar more righteous than himself (Genesis 38:24-26).',
+      scriptures: ['Genesis 38:24-26']
+    },
+    {
+      id: 'cj-divinejudgments', topic: 'god', src: 'it-court',
+      stem: 'Which cases does the article list as examples of Jehovah himself sitting in judgment?',
+      options: [
+        'Sodom and Gomorrah, Egypt, the Amalekites, Jericho, and the Philistines.',
+        'Adam and Eve, Cain, the Flood generation, Babel, Sodom and Gomorrah, Abimelech.',
+        'Adam and Eve, Abel, Seth, Enoch, Noah, and the sons of Noah after the Flood.',
+        'Cain, Lamech, the giants of the earth, the builders of Babel, and Laban.',
+        'Cain, Nimrod, Pharaoh of Egypt, Korah, Achan, and the sons of Eli the priest there.'
+      ],
+      answer: 1,
+      why: 'Jehovah himself sat in judgment in the cases of Adam and Eve, of Cain, of humankind at the time of the Flood, of the builders of the Tower of Babel, of Sodom and Gomorrah, and of Abimelech (Genesis 3:8-24; Genesis 4:9-15; Genesis 11:1-9; Genesis 20:3-7).',
+      scriptures: ['Genesis 3:8-24', 'Genesis 4:9-15', 'Genesis 11:1-9']
+    },
+    {
+      id: 'cj-chiefs', topic: 'org', src: 'it-court',
+      stem: 'What does the record indicate about the appointment of the chiefs of thousands, hundreds, fifties, and tens?',
+      options: [
+        'The chiefs were appointed for life, and their sons inherited the office from them.',
+        'Only the chiefs of thousands could judge, and the others merely carried messages.',
+        'There was one specially appointed judge for every seven or eight able-bodied men there.',
+        'The chiefs judged only the aliens, while the Israelites went directly to Moses.',
+        'The nation was organized with chiefs authorized to handle smaller cases as needed.'
+      ],
+      answer: 4,
+      why: 'It does not appear that this meant that there was one specially appointed judge for every seven or eight able-bodied males; rather, the nation was organized with chiefs authorized to handle smaller cases whenever necessary (Exodus 18:13-26).',
+      scriptures: ['Exodus 18:13-26']
+    },
+    {
+      id: 'cj-appeal', topic: 'org', src: 'it-court',
+      stem: 'What provision was there for appeal from the lower courts to the higher courts in Israel?',
+      options: [
+        'There was an appeal to the elders of the city, and from them to the priests.',
+        'There were no regular provisions, but the hard cases could be referred upward there.',
+        'There was an appeal only where the amount in dispute was over fifty shekels.',
+        'There was an appeal to the king only, and not to any other court in the land.',
+        'There was a regular appeal each year, held at the sanctuary at the three festivals there.'
+      ],
+      answer: 1,
+      why: 'There were no regular provisions for appeal from the lower courts to the higher, but if the chiefs of tens could not decide a case they could refer it to the chiefs of fifties, and so on, or directly to the sanctuary or to Moses (Exodus 18:26; Deuteronomy 1:17).',
+      scriptures: ['Exodus 18:26', 'Deuteronomy 1:17']
+    },
+    {
+      id: 'cj-whojudges', topic: 'org', src: 'it-court',
+      stem: 'Who generally served as judges in the cities of Israel?',
+      options: [
+        'The captains of the army only, since they judged the people in the field.',
+        'The priests of the sanctuary only, since they alone knew the Law of Moses.',
+        'The prophets of Jehovah only, since they were given the spirit of wisdom.',
+        'The sons of the king only, since they were trained to judge the people.',
+        'Family heads or heads of tribes, older men of the city where they judged.'
+      ],
+      answer: 4,
+      why: 'They were generally family heads or heads of tribes, older men of the city in which they acted as judges, and the Levites, who were set aside by Jehovah as special instructors in the Law, served prominently also as judges (Deuteronomy 1:15).',
+      scriptures: ['Deuteronomy 1:15']
+    },
+    {
+      id: 'cj-bribes', topic: 'living', src: 'it-court',
+      stem: 'What do the Proverbs say about a bribe in connection with judgment?',
+      options: [
+        'That a bribe is acceptable only in a case between two aliens in the land.',
+        'That a bribe is lawful if it is given to the sanctuary and not to the judge.',
+        'That a bribe is like a charm in the eyes of its owner and prospers his cause.',
+        'That a bribe is an abomination to Jehovah and brings a curse upon the judge there.',
+        'That a bribe is to be returned double to the man who offered it to a judge.'
+      ],
+      answer: 2,
+      why: 'Many are the admonitions against the perversion of judgment, taking of bribes, or partiality, and the Proverbs say that a bribe is like a charm in the eyes of its owner and prospers his cause (Proverbs 17:23).',
+      scriptures: ['Proverbs 17:23']
+    },
+    {
+      id: 'cj-represent', topic: 'worship', src: 'it-court',
+      stem: 'Since the judges judged according to Jehovah’s law, what was said of standing before them?',
+      options: [
+        'It was considered as standing before the king who had appointed them there.',
+        'It was considered as standing before Jehovah, whom those judges represented.',
+        'It was considered as standing before the high priest at the sanctuary of God.',
+        'It was considered as standing before the assembly of the people of God there.',
+        'It was considered as standing before the elders of the whole nation of Israel.'
+      ],
+      answer: 1,
+      why: 'Since the judges were to be upright men, judging according to Jehovah’s law, they represented Jehovah; therefore, standing before the judges was considered as standing before Jehovah (Deuteronomy 1:17; 2 Chronicles 19:6).',
+      scriptures: ['Deuteronomy 1:17', '2 Chronicles 19:6']
+    },
+    {
+      id: 'cj-assembly', topic: 'bible', src: 'it-court',
+      stem: 'To whom does the Bible refer when it speaks of taking cases before the “assembly” or “congregation”?',
+      options: [
+        'To the whole of the people, assembled at the gate of the city to hear it.',
+        'To the elders of the sanctuary, who alone could judge in such matters.',
+        'To the men of war, who assembled whenever a case was brought before them.',
+        'To the representative members of it, that is, the judges of the people.',
+        'To the heads of the families, who were numbered in the assembly of Israel.'
+      ],
+      answer: 3,
+      why: 'The term “assembly” or “congregation” in most cases means the general assembly of the people, but in speaking of taking cases for judgment before the assembly or congregation the Bible refers to the representative members thereof, the judges, as at Numbers 35:12, 24, 25 and Matthew 18:17 (Matthew 18:17).',
+      scriptures: ['Matthew 18:17']
+    },
+    {
+      id: 'cj-samuel', topic: 'org', src: 'it-court',
+      stem: 'In which circuit of cities did Samuel judge Israel?',
+      options: [
+        'Gilgal, Jericho, and Ai, as well as Bethlehem, where his own house was there.',
+        'Bethel, Gilgal, and Mizpah, as well as at Ramah, where his own house was located.',
+        'Shiloh, Nob, and Gibeon, as well as Bethlehem, where his family lived there also.',
+        'Mizpah, Ramah, and Gilgal only, since he never judged in the north at all.',
+        'Bethel, Hebron, and Beersheba, as well as Gibeah, where his house was there indeed.'
+      ],
+      answer: 1,
+      why: 'Samuel traveled in a circuit of Bethel, Gilgal, and Mizpah and “judged Israel at all these places,” as well as at Ramah, where his house was located (1 Samuel 7:16-17).',
+      scriptures: ['1 Samuel 7:16-17']
+    },
+    {
+      id: 'cj-rods', topic: 'bible', src: 'it-court',
+      stem: 'How was a man beaten when he was sentenced to receive a beating with rods?',
+      options: [
+        'He was taken outside the city and beaten by the officers of the court there also.',
+        'He was beaten by the priests in the courtyard of the sanctuary of God there.',
+        'He was laid prostrate before the judge and beaten there in his presence of all.',
+        'He was beaten by his accuser, in the presence of two witnesses only there.',
+        'He was bound to a post at the gate and beaten before all the people there.'
+      ],
+      answer: 2,
+      why: 'If a man was sentenced to receive a beating with rods, he was to be laid prostrate before the judge and beaten in his presence (Deuteronomy 25:2).',
+      scriptures: ['Deuteronomy 25:2']
+    },
+    {
+      id: 'cj-custody', topic: 'bible', src: 'it-court',
+      stem: 'When was an accused person held in custody under the Law?',
+      options: [
+        'Whenever the accused was a stranger and had no one to stand surety for him.',
+        'Whenever the offence was punishable by death, until the witnesses appeared.',
+        'Only when the matter was difficult and the judgment had to come from Jehovah.',
+        'Whenever the judges wished it, since the Law left this matter to their choice.',
+        'Whenever the case could not be decided within the space of a single day.'
+      ],
+      answer: 2,
+      why: 'Justice was administered speedily; the only instances where a person was held for a time was when a matter was difficult and the judgment had to be received from Jehovah, and then the accused was held in custody until the decision was received (Leviticus 24:12; Numbers 15:34).',
+      scriptures: ['Leviticus 24:12', 'Numbers 15:34']
+    },
+    {
+      id: 'cj-kinglaw', topic: 'org', src: 'it-court',
+      stem: 'What did the Law require of a king of Israel so that he would be qualified to judge difficult cases?',
+      options: [
+        'He had to be anointed by the high priest and to offer the sacrifice each year.',
+        'He had to learn the judgments of Egypt, where the wisdom of the world was.',
+        'He had to consult the prophets of Jehovah before he judged any hard case.',
+        'He had to be chosen from among the Levites, who were the instructors in Law.',
+        'He had to write out a copy of the Law and read in it daily upon his throne.'
+      ],
+      answer: 4,
+      why: 'The Law, at Deuteronomy 17:18, 19, required the king, upon taking his throne, to write out for himself a copy of the Law and to read in it daily, so that he would be properly qualified to judge difficult cases (Deuteronomy 17:18-19).',
+      scriptures: ['Deuteronomy 17:18-19']
+    },
+    {
+      id: 'cj-solomon', topic: 'org', src: 'it-court',
+      stem: 'Which case brought King Solomon widespread fame as a judge?',
+      options: [
+        'The case of the prophets of Baal who were put to death on Mount Carmel.',
+        'The case of the servant who had fled from his master and sought refuge.',
+        'The maternity case of the two prostitutes, which he settled with wisdom.',
+        'The case of the men who had stolen from the treasury of the temple of God.',
+        'The case of the two women who claimed the same field before the elders.'
+      ],
+      answer: 2,
+      why: 'King Solomon was renowned for his wisdom in judging, and a case that brought him widespread fame was the maternity case of two prostitutes (1 Kings 3:16-28).',
+      scriptures: ['1 Kings 3:16-28']
+    },
+    {
+      id: 'cj-sanhedrin', topic: 'org', src: 'it-court',
+      stem: 'What was the Sanhedrin, and how many members made up the Great Sanhedrin?',
+      options: [
+        'It was the assembly of the people, with a hundred and twenty members there.',
+        'It was the council of the elders, with seventy-two chosen by lot there.',
+        'It was the council of the synagogue, with seventy members in each city there.',
+        'It was the Jewish high court in Jerusalem, with seventy-one members in it.',
+        'It was the court of the temple, with twenty-three members under the priests there.'
+      ],
+      answer: 3,
+      why: 'The Sanhedrin was the Jewish high court; it was located in Jerusalem, and seventy-one members constituted this high court called the Great Sanhedrin (Matthew 26:59).',
+      scriptures: ['Matthew 26:59']
+    },
+    {
+      id: 'cj-witnesses', topic: 'god', src: 'it-court',
+      stem: 'In the case involving a challenge of his Godship by the worshipers of false gods, whom does Jehovah call on?',
+      options: [
+        'He calls on the mountains and the hills, to witness against his own people.',
+        'He calls on his people as witnesses, to testify in that legal case for him.',
+        'He calls on the angels of heaven, to bear record of the truth of his word there.',
+        'He calls on the nations of the earth, to judge between him and the idols.',
+        'He calls on the false gods themselves, to prove their godship if they can.'
+      ],
+      answer: 1,
+      why: 'Jehovah calls on his people as witnesses in a case involving a challenge of his Godship by the worshipers of false gods (Isaiah 43:9-12).',
+      scriptures: ['Isaiah 43:9-12']
+    },
+    {
+      id: 'cj-aliens', topic: 'living', src: 'it-court',
+      stem: 'What was required of the alien residents in Israel, though their rights were to be regarded?',
+      options: [
+        'They were required to bring an offering each year to the sanctuary of God.',
+        'They were required to appear each year at the festival of the Passover.',
+        'They were required to serve in the army of Israel whenever the nation fought.',
+        'They were required to respect the law of the land in which they were living.',
+        'They were required to marry only among the families of the tribe of Levi.'
+      ],
+      answer: 3,
+      why: 'The rights of the alien resident were to be regarded, and they were not to be treated unjustly, for Jehovah was their fatherly Judge and Protector; accordingly, the alien residents were required to respect the law of the land (Leviticus 18:26).',
+      scriptures: ['Leviticus 18:26']
+    },
+    {
+      id: 'cj-disregard', topic: 'living', src: 'it-court',
+      stem: 'What was one of the causes for God’s adverse judgment of the nation of Israel?',
+      options: [
+        'The priests wore garments other than those that Moses had appointed for them.',
+        'The kings made a covenant with the kings of Egypt against the will of God.',
+        'The princes and the judges of Israel disregarded his statutes and counsels.',
+        'The Levites failed to carry the ark upon the shoulders, as the Law required.',
+        'The people brought too many offerings to the temple on the days of the feasts.'
+      ],
+      answer: 2,
+      why: 'These statutes and counsels from Jehovah came to be disregarded by the princes and judges in Israel, such disregard being one of the causes for God’s adverse judgment of the nation (Isaiah 1:23; Ezekiel 22:12).',
+      scriptures: ['Isaiah 1:23', 'Ezekiel 22:12']
+    },
+    {
+      id: 'cj-nathan', topic: 'bible', src: 'it-court',
+      stem: 'How did the prophet Nathan bring David to sit in judgment in his own case?',
+      options: [
+        'He laid the matter of the census before David and asked him for a decision.',
+        'He told David of the adultery of his son Amnon with his daughter Tamar.',
+        'He presented the case of the two prostitutes, and David judged it with wisdom.',
+        'He brought the elders of Israel to David, and they judged the case together.',
+        'He maneuvered David into judging in his own case in the matter of Uriah.'
+      ],
+      answer: 4,
+      why: 'David was maneuvered by the prophet Nathan into sitting in judgment in his own case in the matter of Bath-sheba and Uriah the Hittite (2 Samuel 12:1-6).',
+      scriptures: ['2 Samuel 12:1-6']
+    },
+    {
+      id: 'cj-tekoite', topic: 'bible', src: 'it-court',
+      stem: 'Whom did Joab send to present a case to David in behalf of Absalom?',
+      options: [
+        'He sent a wise woman of Tekoa, who presented the whole of the case to the king there.',
+        'He sent a prophet of Gibeon, who spoke to the king in the name of Jehovah his God there.',
+        'He sent the high priest of Jerusalem, who pleaded for the king’s son there.',
+        'He sent the husband of Bath-sheba, whose case the king had heard before there.',
+        'He sent the elders of the city of Hebron, where Absalom had been born there.'
+      ],
+      answer: 0,
+      why: 'Joab shrewdly sent a Tekoite woman to present a case to David in behalf of Absalom (2 Samuel 14:1-21).',
+      scriptures: ['2 Samuel 14:1-21']
+    },
+    {
+      id: 'cj-levites6000', topic: 'org', src: 'it-court',
+      stem: 'What did David do before his death to strengthen the judging of Israel?',
+      options: [
+        'He commanded that every case be brought to the king alone in Jerusalem.',
+        'He appointed six thousand qualified Levites as officers and as judges in Israel.',
+        'He set the high priest above the elders, so that he judged all the cases in the land.',
+        'He built the temple for Jehovah, so that the hard cases might be heard there.',
+        'He appointed one thousand priests to serve in the Most Holy by courses.'
+      ],
+      answer: 1,
+      why: 'Before his death David appointed 6,000 qualified Levites to act as officers and judges in Israel (1 Chronicles 23:4).',
+      scriptures: ['1 Chronicles 23:4']
+    },
+    {
+      id: 'cj-jehoshaphat', topic: 'org', src: 'it-court',
+      stem: 'What did King Jehoshaphat do in connection with the judicial arrangement of Judah?',
+      options: [
+        'He appointed the strangers of the land to judge in the cities of Judah.',
+        'He removed the Levites from the courts, since they were not of the judges there.',
+        'He abolished the courts at the gates and set the priests in their place.',
+        'He conducted a religious reform and strengthened the judicial arrangement.',
+        'He took away the cities of refuge, and he built courts in the temple only.'
+      ],
+      answer: 3,
+      why: 'Jehoshaphat conducted a religious reform in Judah and strengthened the judicial arrangement (2 Chronicles 19:5-11).',
+      scriptures: ['2 Chronicles 19:5-11']
+    },
+    {
+      id: 'cj-paul', topic: 'bible', src: 'it-court',
+      stem: 'What shows that the judges were to be treated with respect, in their position representing Jehovah?',
+      options: [
+        'Jesus cursed the Sanhedrin, and his disciples turned away from every court.',
+        'Stephen said that there was no need to respect any court in the land at all.',
+        'The apostles appealed to Rome, since the courts of Israel had lost all honor.',
+        'Paul excused himself when he had spoken against the high priest, citing the Law.',
+        'Peter refused to answer the council, since its judges had condemned the Lord there.'
+      ],
+      answer: 3,
+      why: 'The judges were to be treated with respect, inasmuch as they stood in a position representing Jehovah, as Paul showed when he said, “I did not know, brothers, that he is high priest. For it is written, ‘You must not curse a ruler of your people’” (Acts 23:3-5; Exodus 22:28).',
+      scriptures: ['Acts 23:3-5', 'Exodus 22:28']
+    },
+    {
+      id: 'cj-kingscases', topic: 'org', src: 'it-court',
+      stem: 'After the kingdom was established in Israel, where were cases of the most difficult nature taken?',
+      options: [
+        'Either to the king or to the sanctuary, where the judges were appointed.',
+        'Only to the elders of the city, since the king had no interest in such cases.',
+        'Only to the captains of the army, since they judged the people in his name.',
+        'Only to the Sanhedrin in Jerusalem, which sat from the days of Solomon.',
+        'Only to the prophets, since they alone were inspired to give judgment.'
+      ],
+      answer: 0,
+      why: 'After the kingdom was established in Israel the cases of the most difficult nature were taken either to the king or to the sanctuary (2 Chronicles 19:8-10).',
+      scriptures: ['2 Chronicles 19:8-10']
+    },
+    {
+      id: 'cj-gateplaza', topic: 'bible', src: 'it-court',
+      stem: 'What is meant by the “gate” where the local court was situated?',
+      options: [
+        'The open space inside the city near the gate, where the Law was read aloud there.',
+        'The wooden doors of the city gate, where the elders stood to meet the strangers there.',
+        'The walled garden beside the gate, which belonged to the eldest of the city there.',
+        'The street leading to the gate, which belonged to the whole of the city there.',
+        'The tower above the gate, where the watchmen kept the night watch daily.'
+      ],
+      answer: 0,
+      why: 'By “gate” is meant the open space inside the city near the gate; the gates were places where the Law was read to the congregated people and where ordinances were proclaimed (Nehemiah 8:1-3).',
+      scriptures: ['Nehemiah 8:1-3']
     }
   ];
 
