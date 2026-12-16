@@ -3064,6 +3064,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 27', title: 'God’s Kingdom Is Born!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988027',
       summary: 'Interprets the great sign of Revelation chapter 12: the woman Jerusalem above giving birth to the Kingdom in 1914, Michael hurling Satan down, the 1919 spiritual nation, and the flood of persecution that the earth has helped to swallow up.'
+    },
+    're-28': {
+      pub: 're', ref: 'Chapter 28', title: 'Contending With Two Ferocious Beasts',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988028',
+      summary: 'Identifies the seven-headed wild beast of Daniel and Revelation as the political system under Satan, the two-horned beast as the Anglo-American power, the image of the wild beast as the League of Nations and the United Nations, and the mark 666 as the name of the worldly political system.'
+    },
+    're-29': {
+      pub: 're', ref: 'Chapter 29', title: 'Singing the Triumphal New Song',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988029',
+      summary: 'Shows the Lamb standing on Mount Zion with the 144,000, explains the new song that only the anointed can master, the great crowd’s response since 1935, the three firstfruits and their festival correspondencies, and the angel declaring everlasting good news in midheaven.'
+    },
+    're-30': {
+      pub: 're', ref: 'Chapter 30', title: '“Babylon the Great Has Fallen!”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988030',
+      summary: 'Proclaims the fall of Babylon the Great in 1919, reviews her wine of fornication and the wheat and the weeds, the third angel’s warning of God’s wrath, the harvest of the earth from 1919, and the treading of the vine of the earth in God’s winepress.'
     }
   };
 
@@ -70369,6 +70384,426 @@ const DrillBank = (() => {
       answer: 2,
       why: '“The earth”—elements within Satan’s own system of things—began to swallow up the river or flood (Revelation 12:16). During the 1940s the Witnesses gained a series of favorable decisions in the United States Supreme Court and from ruling powers in other lands that upheld freedom of worship, and the Allied nations swallowed up the Nazi-Fascist juggernaut. Persecutions did not stop altogether—the dragon wages war with the remaining ones of her seed—but in many lands the authorities relax their pressure from time to time, and the earth continues to swallow up the river of persecution. Their integrity answers Satan’s reproachful challenge (Proverbs 27:11). (Revelation 12:16, 17)',
       scriptures: ['Revelation 12:16, 17', 'Proverbs 27:11']
+    },
+    {
+      id: 'bible-re28-daniel', topic: 'bible', src: 're-28',
+      stem: 'What did the four huge beasts coming out of the sea represent in Daniel’s vision?',
+      options: [
+        'Four winds of the heavens stirring up the great sea to trouble the waters of the deep',
+        'Four horsemen of the Apocalypse bringing war, famine, death, and pestilence upon the earth',
+        'Four kings that will stand up from the earth, political powers that oppose God’s people',
+        'Four living creatures full of eyes that never stop crying, holy, holy, holy is Jehovah God',
+        'Four world empires of gold, silver, copper, and iron mixed with clay in Nebuchadnezzar’s dream'
+      ],
+      answer: 2,
+      why: 'Before the fall of Babylon in 539 BCE, the Jewish prophet Daniel saw visions involving ferocious beasts: a lion, a bear, a leopard, and a fourth beast fearsome and unusually strong with ten horns (Daniel 7:2-8). He informs us: “These huge beasts…are four kings that will stand up from the earth” (Daniel 7:17). Yes, those beasts represent “kings,” or political powers of the earth—the same sort of power that John later saw rising out of the sea.',
+      scriptures: ['Daniel 7:2-8', 'Daniel 7:17']
+    },
+    {
+      id: 'bible-re28-heads', topic: 'bible', src: 're-28',
+      stem: 'What do the seven heads of the wild beast of Revelation stand for?',
+      options: [
+        'Seven lamps of fire before the throne, which mean the seven spirits of God sent into the earth',
+        'Six major world powers up to John’s day plus a seventh prophesied to appear later',
+        'Seven congregations of Asia that Jesus addressed in Revelation chapters 2 and 3',
+        'Seven kings of the Ammonites who ruled in succession over the land beyond the Jordan River',
+        'Seven angels who stand before God and receive the seven trumpets to blow upon the earth'
+      ],
+      answer: 1,
+      why: 'The seven heads of this wild beast stand for six major world powers featured in Bible history up to John’s day—Egypt, Assyria, Babylon, Medo-Persia, Greece, and Rome—and a seventh world power prophesied to appear later (Revelation 17:9, 10). Each in its turn took the lead in oppressing God’s people: Rome killed the Son of God in 33 CE and executed Jehovah’s judgment on the Jewish system in 70 CE. By the Lord’s day the huge British Empire along with the powerful United States proved to be the seventh head. (Matthew 24:15, 16)',
+      scriptures: ['Revelation 17:9, 10', 'Matthew 24:15, 16']
+    },
+    {
+      id: 'kingdom-re28-sea', topic: 'kingdom', src: 're-28',
+      stem: 'What does the sea out of which the wild beast ascends signify, and when did it begin to emerge?',
+      options: [
+        'The abyss of inactivity from which the demon locusts swarmed forth to torment unbelieving men',
+        'The great sea of the Mediterranean, from which the nations of the coastlands would rise up in battle against each other',
+        'The turbulent masses of mankind, first manifesting itself in the days of Nimrod about the 21st century BCE',
+        'The symbolic waters upon which the great harlot sits, drunk with the blood of the holy ones',
+        'The river Euphrates, beyond which the four angels were bound until the appointed hour arrived'
+      ],
+      answer: 2,
+      why: 'The wild beast comes out of “the sea,” which is a fitting symbol of the turbulent masses from which human government springs (Isaiah 17:12, 13). This wild beast began to emerge out of the sea of turbulent humanity away back in the days of Nimrod, about the 21st century BCE, when a post-Flood system of things opposed to Jehovah first manifested itself (Genesis 10:8-12; 11:1-9). Only during the Lord’s day has the last one of its seven heads fully manifested itself. (Genesis 11:1-9)',
+      scriptures: ['Isaiah 17:12, 13', 'Genesis 10:8-12', 'Genesis 11:1-9']
+    },
+    {
+      id: 'life-re28-stroke', topic: 'life', src: 're-28',
+      stem: 'What was the death stroke that assailed one head of the wild beast early in the Lord’s day?',
+      options: [
+        'The first world war, which devastated and drained Satan’s political wild beast from 1914 onward',
+        'The excommunication of the king of England that divided the religious power of Europe in two',
+        'The battle of Caesar against the senators who stabbed Julius in the forum of ancient Rome',
+        'The defeat of the ten-horned king who spoke great things against the Most High and was overthrown',
+        'The blow struck by Cyrus the great when he captured the proud city of Babylon in 539 BCE'
+      ],
+      answer: 0,
+      why: 'John reports: “One of its heads as though slaughtered to death, but its death-stroke got healed” (Revelation 13:3). The sword stroke, a symbol of warfare, was administered early in the Lord’s day and must relate to the first world war, which devastated and drained Satan’s political wild beast (Revelation 6:4, 8; 13:14). For the dominant seventh head that war was a major disaster: at the Battle of the Somme in 1916 there were more than 1,000,000 casualties, and the huge British Empire staggered under the blow and never fully recovered.',
+      scriptures: ['Revelation 13:3', 'Revelation 6:4, 8']
+    },
+    {
+      id: 'life-re28-42months', topic: 'life', src: 're-28',
+      stem: 'How was the authority to act 42 months, waging war with the holy ones, fulfilled?',
+      options: [
+        'From 33 to 37 CE, when the Sanhedrin haled the apostles before the courts of the temple precinct',
+        'Throughout the great tribulation, when the wild beast is given authority over every tribe and people',
+        'During the 1,260 days when the two witnesses prophesied in sackcloth before the peoples and nations',
+        'From 607 to 537 BCE, when Jerusalem lay desolate and the faithful few were taken into exile',
+        'From the end of 1914 into 1918, climaxing in June 1918 when Watch Tower officers were imprisoned'
+      ],
+      answer: 4,
+      why: 'The 42 months appear to be the same as the three and a half years during which the holy ones are harassed by a horn in Daniel’s prophecy (Daniel 7:23-25). Thus, from the end of 1914 on into 1918, citizens of the warring nations were pressured to worship the wild beast and to indulge in the religion of nationalism (Acts 5:29). Their trials came to a climax in June 1918, when they were “conquered”: prominent officers of the Watch Tower Society were wrongly imprisoned and the organized preaching was greatly hindered (Revelation 13:5-8).',
+      scriptures: ['Daniel 7:23-25', 'Acts 5:29', 'Revelation 13:5-8']
+    },
+    {
+      id: 'worship-re28-worship', topic: 'worship', src: 're-28',
+      stem: 'In what sense do people “worship the wild beast” today?',
+      options: [
+        'By rendering sacred service to the image of the wild beast in a temple built in Jerusalem',
+        'By receiving the mark of the beast in the forehead at the hands of the clergy at baptism',
+        'By putting love of country ahead of love of God, nationalism being in effect a religion',
+        'By bowing down before statues of beasts carved in stone at the gates of ancient cities',
+        'By offering sacrifices of bulls and goats upon the altars of the high places in the hills'
+      ],
+      answer: 2,
+      why: 'Worship in the sense of putting love of country ahead of love of God. As good citizens, true Christians respect the rulers and emblems of their country, obey the laws, and contribute to their community (Romans 13:1-7; 1 Peter 2:13-17). They cannot, however, give blind devotion to one country as against all others—“our country, right or wrong” is not a Christian teaching. Commentators have noted that nationalism, in effect, is a religion: people who are nationalistic really worship that portion of the wild beast represented by the country in which they live (Revelation 13:4).',
+      scriptures: ['Revelation 13:4', 'Romans 13:1-7', '1 Peter 2:13-17']
+    },
+    {
+      id: 'org-re28-twohorn', topic: 'org', src: 're-28',
+      stem: 'What does the two-horned wild beast ascending out of the earth represent?',
+      options: [
+        'The king of the south who pushes against the king of the north with his cavalry and chariots',
+        'The composite image of Nebuchadnezzar’s dream, with its feet of iron and clay divided in rule',
+        'The false prophet who performs great signs in the sight of the people of the earth itself',
+        'The small horn that rises up among the ten and speaks words against the Most High for a time',
+        'The Anglo-American World Power, lamblike in appearance but speaking as a dragon when opposed'
+      ],
+      answer: 4,
+      why: 'What can it be? The Anglo-American World Power—the same as the seventh head of the first wild beast but in a special role, isolated in the vision as a separate wild beast (Revelation 13:11-13). Its two horns “like a lamb” suggest that it makes itself out to be mild and inoffensive, with an enlightened form of government to which all the world should turn. But it speaks “as a dragon” in that it uses pressure and threats and even outright violence wherever its version of rulership is not accepted.',
+      scriptures: ['Revelation 13:11-13']
+    },
+    {
+      id: 'kingdom-re28-image', topic: 'kingdom', src: 're-28',
+      stem: 'What is the image of the wild beast that breathes and causes to be killed those who will not worship it?',
+      options: [
+        'The League of Nations and later the United Nations, promoting worship of the political system',
+        'The great sign of the woman clothed with the sun who cries out in her agony to give birth',
+        'The scarlet-colored wild beast with seven heads that carries the harlot upon its many waters',
+        'The golden image six cubits broad that Nebuchadnezzar set up on the plain of Dura for all to bow to',
+        'The temple of Jehovah with its altar and those worshiping there measured with a reed like a rod'
+      ],
+      answer: 0,
+      why: 'The purpose of the image is to promote the worship of the seven-headed wild beast and thus perpetuate its existence. It is constructed after the wild beast revives from its sword stroke, that is, after the end of the first world war, and the two-horned beast breathes life into it (Revelation 13:14, 15). The outworking of history identifies this image as the organization proposed and supported by Britain and the United States, known initially as the League of Nations and later manifested as the United Nations. It is no lifeless statue such as Nebuchadnezzar erected (Daniel 3:1).',
+      scriptures: ['Revelation 13:14, 15', 'Daniel 3:1']
+    },
+    {
+      id: 'bible-re28-666', topic: 'bible', src: 're-28',
+      stem: 'What does the number of the wild beast, six hundred and sixty-six, indicate?',
+      options: [
+        'The days of the great tribulation cut short in answer to the prayers of the holy ones',
+        'The generations from Abraham to Christ, numbered faithfully in the genealogies of the Gospels',
+        'A man’s number—six falling short of seven, a triple six representing gross imperfection',
+        'The number of new moon festivals kept by Israel in one year, each counted as a sabbath of rest',
+        'The count of mighty men of valor that David mustered for service in the days of his reign'
+      ],
+      answer: 2,
+      why: 'The wild beast has a name, and this name is a number: 666. Six, as a number, is associated with Jehovah’s enemies—the giant of the Rephaim whose fingers and toes were in sixes (1 Chronicles 20:6), and Nebuchadnezzar’s golden image six cubits broad (Daniel 3:1-23). The number six falls short of seven, which stands for completeness from God’s standpoint. Therefore a triple six represents gross imperfection, and John says it “is a man’s number,” confirming that the wild beast is earthly, symbolizing human government (Revelation 13:16-18).',
+      scriptures: ['1 Chronicles 20:6', 'Daniel 3:1-23', 'Revelation 13:16-18']
+    },
+    {
+      id: 'life-re28-mark', topic: 'life', src: 're-28',
+      stem: 'What problems have those who refuse to accept the mark of the wild beast faced?',
+      options: [
+        'The drought that came upon the land because they had followed other gods and provoked Jehovah',
+        'The closing of the temple gates and the removal of their names from the register of the priests',
+        'The burden of carrying the bones of Joseph out of Egypt into the promised land of Canaan',
+        'Court battles, mobbings, concentration camps, and imprisonments for refusing to compromise neutrality',
+        'The loss of their inheritance in the land when the year of jubilee failed to restore the fields of their fathers'
+      ],
+      answer: 3,
+      why: 'Those who refuse the mark of the wild beast have had constant problems. Starting in the 1930s they fought many court battles and endured violent mobbings; in totalitarian countries they were thrown into concentration camps where many died; since the second world war countless young men have suffered lengthy imprisonments for refusing to compromise their Christian neutrality. In other lands Christians are literally unable to buy or sell or own property because in good conscience they refuse to buy a political party card (John 17:16; Micah 4:3, 5). It is a standing demonstration that more than six million of the great crowd are keeping integrity despite these pressures (Revelation 7:9).',
+      scriptures: ['John 17:16', 'Micah 4:3, 5', 'Revelation 7:9']
+    },
+    {
+      id: 'jesus-re29-lamb', topic: 'jesus', src: 're-29',
+      stem: 'Who is the Lamb standing upon the Mount Zion with the hundred and forty-four thousand?',
+      options: [
+        'The great crowd who wash their robes and make them white in the blood of the Lamb before God',
+        'The angel of the waters who pours out his bowl upon the rivers and the springs of water in judgment',
+        'The faithful and discreet slave, appointed over all the master’s belongings in the year 1919',
+        'The one like a son of man seated upon the white cloud with a sharp sickle in his hand to reap',
+        'Jesus Christ, the same Michael who cleansed the heavens by casting out the Devil and his demons'
+      ],
+      answer: 4,
+      why: 'As we have seen, this Lamb is the same as the Michael who cleansed the heavens by casting out the Devil and his demons (Revelation 14:1; 12:7, 9). He is the Michael whom Daniel describes as “standing in behalf of the sons of [God’s] people” as he prepares to stand up in executing Jehovah’s righteous judgments (Daniel 12:1). Since 1914 this self-sacrificing Lamb of God has been standing on Mount Zion as the Messianic King, with the hundred and forty-four thousand bearing his name and his Father’s name. (Revelation 12:7, 9)',
+      scriptures: ['Revelation 14:1', 'Daniel 12:1', 'Revelation 12:7, 9']
+    },
+    {
+      id: 'kingdom-re29-zion', topic: 'kingdom', src: 're-29',
+      stem: 'What is “the Mount Zion” upon which the Lamb and the 144,000 are standing?',
+      options: [
+        'The temple courtyard where the anointed priests offered the continual sacrifices day by day',
+        'The geographical location of earthly Jerusalem where the kings in David’s line used to reign',
+        'The camp of the Israelites encircled by the twelve tribes in the wilderness',
+        'The exalted position of Jesus and his joint heirs, heavenly Jerusalem, which is the Kingdom',
+        'The rock of Horeb from which Moses struck water for the thirsty people of Israel in the desert'
+      ],
+      answer: 3,
+      why: 'Jehovah foretold: “I, even I, have installed my king upon Zion, my holy mountain” (Psalm 2:6; 110:2). This no longer refers to the earthly Mount Zion of geographical Jerusalem. Jesus, after his death and resurrection in 33 CE, was installed as a foundation cornerstone on the heavenly Mount Zion, where Jehovah determined to place the “city of the living God, heavenly Jerusalem” (Hebrews 12:22, 28). Hence “the Mount Zion” here represents the exalted position of Jesus and his joint heirs, who make up heavenly Jerusalem, which is the Kingdom (Ephesians 3:6).',
+      scriptures: ['Psalm 2:6', 'Hebrews 12:22, 28', 'Ephesians 3:6']
+    },
+    {
+      id: 'worship-re29-names', topic: 'worship', src: 're-29',
+      stem: 'What is signified by the name of God and of the Lamb on the foreheads of the 144,000?',
+      options: [
+        'They have received the seal of the living God before the plagues harm those dwelling on the land',
+        'They wear the name of the wild beast instead of the number six hundred and sixty-six on the hand',
+        'They are marked for preservation when the four angels are about to harm the earth and the sea and the trees',
+        'They make known that they are Jehovah’s witnesses and that they acknowledge being owned by Christ',
+        'They are registered as citizens of the earthly city of Jehovah that will come down out of heaven'
+      ],
+      answer: 3,
+      why: 'In having the name of Jesus’ Father symbolically written on their foreheads, these sealed ones make known to all that they are Jehovah’s witnesses, His slaves (Revelation 3:12). Their having Jesus’ name also displayed on their foreheads indicates that they acknowledge being owned by him. He is their betrothed “husband,” and they are his prospective “bride,” a new creation serving God with heavenly life in view (Ephesians 5:22-24; 2 Corinthians 5:17). In contrast, the worshippers of the wild beast are marked with the symbolic number 666 (Revelation 13:15-18).',
+      scriptures: ['Revelation 3:12', 'Ephesians 5:22-24', 'Revelation 13:15-18']
+    },
+    {
+      id: 'bible-re29-newsong', topic: 'bible', src: 're-29',
+      stem: 'What is the “new song” that the hundred and forty-four thousand sing before the throne?',
+      options: [
+        'The cry of the four living creatures that never stop saying, holy, holy, holy is Jehovah God Almighty',
+        'Praise to Jehovah publicizing his Kingdom purposes through the Israel of God, with new understanding',
+        'A song of Moses and the Lamb that all the survivors of the great tribulation sing with palms in hand',
+        'The voice of many waters like the voice of great thunder pealing forth from the crystal sea itself',
+        'The morning stars that sang together when the foundations of the earth were laid by the Creator'
+      ],
+      answer: 1,
+      why: 'The song has to do with Jehovah’s Kingdom purposes and his wonderful provision, through Jesus Christ, for making spiritual Israel “a kingdom and priests to our God”—a song of praise publicizing the new things he is accomplishing (Revelation 5:9, 10; Galatians 6:16). The psalmist’s words “Sing to Jehovah a new song” were written centuries ago, but in our day they have been sung with new understanding: in 1914 the Messianic Kingdom was born, and in 1919 Jehovah’s people began to announce “the word of the kingdom” with renewed zeal (Psalm 149:1, 2; Revelation 12:10; Matthew 13:19).',
+      scriptures: ['Revelation 5:9, 10', 'Psalm 149:1, 2', 'Revelation 12:10']
+    },
+    {
+      id: 'life-re29-only', topic: 'life', src: 're-29',
+      stem: 'Why is it that only the 144,000 are able to learn the new song?',
+      options: [
+        'Because it concerns their unique experiences as adopted sons bought from the earth to rule with Christ',
+        'Because only they can hear the harpists harping with their harps before the glassy sea like crystal',
+        'Because the song was composed by the four living creatures in the day that Jehovah created the earth',
+        'Because they alone have been given the scroll sealed with seven seals and the voice of thunder',
+        'Because the great crowd prefer to sing the songs of Zion in the land of their earthly pilgrimage instead'
+      ],
+      answer: 0,
+      why: 'It has to do with their experiences as chosen heirs of God’s Kingdom. They alone are adopted as sons of God and anointed with holy spirit. They alone are bought from the earth to become part of that heavenly Kingdom, and they alone “will be priests…and will rule as kings” with Jesus Christ for a thousand years (Revelation 14:3; 20:6; Colossians 1:13). These unique experiences and prospects give them a singular appreciation of the Kingdom and enable them to sing about it in a way that no one else can. (Revelation 20:6)',
+      scriptures: ['Revelation 14:3', 'Revelation 20:6', 'Colossians 1:13']
+    },
+    {
+      id: 'life-re29-greatcrowd', topic: 'life', src: 're-29',
+      stem: 'How have the great crowd responded to the singing of the anointed ones?',
+      options: [
+        'Since the days of Isaiah they have sung the songs of the temple as the appointed singers of Judah',
+        'Since 1935 they have heard the triumphant song and joined in publicizing God’s Kingdom as other sheep',
+        'Since 1914 they have been sealed in the forehead before the four winds harm the earth and the sea',
+        'Since Pentecost 33 they have stood with the twelve apostles speaking in tongues in the upper room itself',
+        'Since the gathering at Cedar Point they have formed the choir that sings at every convention hall'
+      ],
+      answer: 1,
+      why: 'Since 1935 a growing great crowd of other sheep has heard their triumphant song and been moved to join with them in publicizing God’s Kingdom (John 10:16; Revelation 7:9). True, these newcomers cannot learn to sing exactly the same new song that the future rulers of God’s Kingdom sing. But they too sound a melodious chorus of praise to Jehovah, fulfilling the psalmist’s exhortation: “Sing to Jehovah a new song…Say among the nations: ‘Jehovah himself has become king’” (Psalm 96:1-3, 10).',
+      scriptures: ['John 10:16', 'Revelation 7:9', 'Psalm 96:1-3, 10']
+    },
+    {
+      id: 'org-re29-elders', topic: 'org', src: 're-29',
+      stem: 'Why are the anointed overcomers referred to as the 24 elders as well as the 144,000?',
+      options: [
+        'Because the number twenty-four was required to fill the divisions of the singers in Solomon’s temple',
+        'Because the twenty-four represent the tribes of Israel and the hundred and forty-four thousand do not',
+        'Because two separate classes of Christians will rule, one from heaven and one from the earth itself',
+        'Because the elders are angels and the hundred and forty-four thousand are only men from mankind',
+        'Revelation views this one group from two standpoints—heavenly kings installed and individuals sealed'
+      ],
+      answer: 4,
+      why: 'It is because Revelation views this one group from two different standpoints (Revelation 4:4, 10; 11:16-18). The 24 elders are always shown in their ultimate position around Jehovah’s throne, installed as kings and priests in the heavens; they symbolize the entire group of 144,000 in their heavenly position. Revelation chapter 7, however, focuses on the 144,000 as brought forth from humankind, stressing Jehovah’s purpose to seal the complete number of individual spiritual Israelites and to grant salvation to an unnumbered great crowd. (Revelation 11:16-18)',
+      scriptures: ['Revelation 4:4, 10', 'Revelation 11:16-18']
+    },
+    {
+      id: 'bible-re29-virgins', topic: 'bible', src: 're-29',
+      stem: 'In what sense are the 144,000 spoken of as “virgins”?',
+      options: [
+        'Purity of ritual observance, as the daughters of Zelophehad were required to marry within the tribe',
+        'A vow of celibacy patterned after the requirements of the Nazirite servants of Jehovah of old',
+        'Spiritual virginity—they have avoided adultery with worldly politics and with false religion',
+        'Freedom from idolatry alone, as Israel was to keep herself from the Baals in the day of the judges',
+        'Literal unmarried status, since marriage would disqualify one from being numbered with them'
+      ],
+      answer: 2,
+      why: 'The fact that the 144,000 “are virgins” does not mean that members of this class are necessarily unmarried in the flesh—Paul wrote that marriage is preferable under certain circumstances (1 Corinthians 7:1, 2, 36, 37). What characterizes this class is a spiritual virginity. They have avoided spiritual adultery with worldly politics and with false religion (James 4:4; Revelation 17:5). As the betrothed bride of Christ, they have kept themselves pure, without blemish in among a crooked and twisted generation (Philippians 2:15).',
+      scriptures: ['1 Corinthians 7:1, 2, 36, 37', 'James 4:4', 'Philippians 2:15']
+    },
+    {
+      id: 'org-re29-firstfruits', topic: 'org', src: 're-29',
+      stem: 'What correspondencies exist between the three firstfruits and the festivals under the Mosaic Law?',
+      options: [
+        'Jesus, the 144,000, and the great crowd answer to the barley sheaf, Pentecost, and Booths',
+        'The seven sabbaths, the day of atonement, and the year of jubilee with its release of property',
+        'The two loaves waved before Jehovah, the first ripe fruits, and the heave offering of the dough',
+        'The red heifer, the ashes of purification, and the living waters of the pool of Siloam itself',
+        'The passover lamb, the wave offering, and the thanksgiving of the first ripe fruits'
+      ],
+      answer: 0,
+      why: 'On Nisan 16, during the Festival of Unfermented Cakes, a sheaf of the barley firstfruits was offered—and Nisan 16 was the day Jesus was resurrected (Leviticus 23:6-14). On the 50th day the festival of the harvest of first ripe fruits came to be called Pentecost, and it was at Pentecost 33 CE that the first members of the 144,000 were anointed with holy spirit (Exodus 23:16; Leviticus 23:15, 16). Finally, at the Festival of Booths in the seventh month, with its palm branches, the great crowd give thanks before the throne (Leviticus 23:33-43; Revelation 7:9).',
+      scriptures: ['Leviticus 23:6-14', 'Leviticus 23:15, 16', 'Leviticus 23:33-43']
+    },
+    {
+      id: 'kingdom-re29-midheaven', topic: 'kingdom', src: 're-29',
+      stem: 'What does the angel flying in midheaven declare in a loud voice?',
+      options: [
+        'The kingdom of the world has become the kingdom of our Lord and of his Christ forever',
+        'Everlasting good news—fear God and give him glory, for the hour of judgment by him has arrived',
+        'Happy are the dead who die in union with the Lord from this time onward, says the spirit',
+        'Woe, woe, woe to those dwelling on the earth because of the remaining trumpets of the seven angels',
+        'She has fallen, Babylon the Great has fallen, she who made all the nations drink of her wine'
+      ],
+      answer: 1,
+      why: 'John saw “another angel flying in midheaven, and he had everlasting good news to declare as glad tidings to those who dwell on the earth,” saying in a loud voice: “Fear God and give him glory, because the hour of the judgment by him has arrived, and so worship the One who made the heaven and the earth and sea and fountains of waters” (Revelation 14:6, 7). Flying where the birds fly, his voice can be heard around the globe—an announcement of far greater range than any television news flash (Matthew 24:14).',
+      scriptures: ['Revelation 14:6, 7', 'Matthew 24:14']
+    },
+    {
+      id: 'bible-re30-fallen', topic: 'bible', src: 're-30',
+      stem: 'What does the second angel announce, and who is Babylon the Great?',
+      options: [
+        'The mother of the harlots, who sits upon a scarlet-colored wild beast with seven heads',
+        'The great city where their Lord was impaled, spiritually called Sodom and Egypt indeed',
+        'The confusion of tongues that Jehovah brought upon the builders of the tower at Babel',
+        'The great harlot seated upon many waters, drunk with the blood of the holy ones',
+        'She has fallen—the entire world empire of false religion, Satan’s counterfeit system'
+      ],
+      answer: 4,
+      why: 'A second angel followed, saying: “She has fallen! Babylon the Great has fallen, she who made all the nations drink of the wine of the anger of her fornication” (Revelation 14:8). Who is she? She is a global empire, she is religious, and she is Satan’s counterfeit system that he uses in fighting against the seed of God’s woman (Revelation 12:17). Babylon the Great is the entire world empire of false religion—all religions that preserve the religious teachings and practices of ancient Babylon and that manifest her spirit.',
+      scriptures: ['Revelation 14:8', 'Revelation 12:17']
+    },
+    {
+      id: 'kingdom-re30-1919', topic: 'kingdom', src: 're-30',
+      stem: 'How can it be said that Babylon the Great has fallen in our time?',
+      options: [
+        'The drowning of her priests in the sea when the waters of the river overcame the chariots of Egypt',
+        'The conversion of the Roman emperor ended the pagan rites that had been practiced in the city itself',
+        'The 1919 restoration of spiritual Israel ended her captive hold on God’s people, as 539 BCE freed the Jews',
+        'The destruction of her temple by the armies of Cyrus the Great released the Jewish captives to return home again',
+        'The closing of her shrines during the great tribulation leaves her desolate without a standing stone'
+      ],
+      answer: 2,
+      why: 'What resulted after 539 BCE when ancient Babylon fell? Israel was freed to return to its homeland and restore true worship there (Isaiah 21:9; Jeremiah 51:7, 8). So the restoration of spiritual Israel in 1919 to a radiant spiritual prosperity stands as evidence that Babylon the Great fell in that year—no longer does she have power of restraint over God’s people. Like locusts, Christ’s anointed brothers swarmed out of the abyss, and the Master appointed the faithful and discreet slave over all his belongings on earth (Revelation 11:11, 12; Matthew 24:45-47).',
+      scriptures: ['Isaiah 21:9', 'Jeremiah 51:7, 8', 'Revelation 11:11, 12']
+    },
+    {
+      id: 'org-re30-christendom', topic: 'org', src: 're-30',
+      stem: 'What is the most prominent segment of Babylon the Great, and when did it emerge?',
+      options: [
+        'Apostate Christendom, which emerged as a powerful lawless organization in the fourth century',
+        'The order of the Nazirites who let their hair grow long as a sign of their vow to Jehovah God',
+        'The priestly caste of Levi, which served at the tabernacle and later in the temple at Jerusalem',
+        'The synagogue system that grew up in the cities of the dispersion after the exile to Babylon',
+        'The college of the prophets Samuel set up at Ramah to train the sons of the prophets'
+      ],
+      answer: 0,
+      why: 'It was at Babylon, more than 4,000 years ago, that Jehovah confused the tongues of the would-be builders of the Tower of Babel, and the language groups carried their apostate beliefs to the ends of the earth (Genesis 11:1-9). Babylon the Great is the religious part of Satan’s organization (John 8:43-47). Her most prominent segment today is apostate Christendom, which emerged as a powerful, lawless organization in the fourth century after Christ, with creeds and formalisms derived, not from the Bible, but largely from Babylonish religion (2 Thessalonians 2:3-12).',
+      scriptures: ['Genesis 11:1-9', '2 Thessalonians 2:3-12']
+    },
+    {
+      id: 'life-re30-wine', topic: 'life', src: 're-30',
+      stem: 'How has Babylon the Great made all the nations drink of the wine of her fornication?',
+      options: [
+        'By turning the rivers into blood so that the people had no water to drink for seven days and nights',
+        'By seducing political rulers into alliances and religiously sanctioning wars for commercial ends',
+        'By carrying away the vessels of Jehovah’s house and using them to drink wine before her gods',
+        'By mixing the waters of the sacred pool with the blood of the sacrifices offered at the altar',
+        'By forcing her captives to drink from the golden cup that she fills with her abominable things'
+      ],
+      answer: 1,
+      why: 'The expression relates to conquest: Jehovah told Jeremiah to make all the nations drink the cup of his rage (Jeremiah 25:15, 16), and Babylon itself later fell because its king exalted himself against Jehovah (Daniel 5:23). Babylon the Great has also made conquests, but for the most part more subtle: she has enticed political rulers into alliances, schemed political and economic oppression, fomented religious wars and crusades as well as national wars for purely commercial reasons, and sanctified these wars by saying they are God’s will. Her share in the Spanish Civil War of 1936-39, in which at least 600,000 were killed, is a classic example.',
+      scriptures: ['Jeremiah 25:15, 16', 'Daniel 5:23']
+    },
+    {
+      id: 'bible-re30-weeds', topic: 'bible', src: 're-30',
+      stem: 'What did Jesus’ parable of the wheat and the weeds indicate?',
+      options: [
+        'That the sower would return only at midnight when the door was shut and the virgins were sleeping',
+        'That the leaven hidden in the three measures of fine meal would work until the whole lump was thoroughly leavened',
+        'That the mustard seed would become the greatest of plants and the birds of heaven would nest in it',
+        'The sons of the kingdom and the sons of the wicked one grow together until the conclusion of the system',
+        'That the field must be weeded regularly so that the fine seed can produce a hundredfold in harvest'
+      ],
+      answer: 3,
+      why: 'Jesus explained his parable: “The sower of the fine seed is the Son of man; the field is the world; as for the fine seed, these are the sons of the kingdom; but the weeds are the sons of the wicked one, and the enemy that sowed them is the Devil” (Matthew 13:24-30, 36-43). The wheat and the weeds would be allowed to grow together until “the conclusion of the system of things,” when the angels would “collect out” the symbolic weeds. What the apostles warned about happened: while men slept, Babylonish apostasy sprouted right inside the congregation (Acts 20:31).',
+      scriptures: ['Matthew 13:24-30, 36-43', 'Acts 20:31']
+    },
+    {
+      id: 'worship-re30-third', topic: 'worship', src: 're-30',
+      stem: 'What does the third angel announce to those who worship the wild beast and its image?',
+      options: [
+        'They will wash their robes and make them white in the blood of the Lamb before the throne of God',
+        'They will drink of the wine of the anger of God poured out undiluted into the cup of his wrath',
+        'They will be gathered out of the kingdom and cast into the furnace of fire where there is weeping',
+        'They will rest from their labors because the things they did during life went right with them',
+        'They will receive the seal of the living God before the four angels harm the earth and the sea'
+      ],
+      answer: 1,
+      why: 'The third angel says in a loud voice: “If anyone worships the wild beast and its image, and receives a mark on his forehead or upon his hand, he will also drink of the wine of the anger of God that is poured out undiluted into the cup of his wrath” (Revelation 14:9, 10a). When Jehovah forced Jerusalem to drink “his cup of rage” in 607 BCE the city experienced despoiling and breakdown, hunger and sword (Isaiah 51:17, 19). Similarly, idolizers of earth’s political powers will be forced to drink Jehovah’s cup of wrath—they will be utterly destroyed (Jeremiah 25:17, 32, 33).',
+      scriptures: ['Revelation 14:9, 10a', 'Isaiah 51:17, 19', 'Jeremiah 25:17, 32, 33']
+    },
+    {
+      id: 'life-re30-sulfur', topic: 'life', src: 're-30',
+      stem: 'What do “fire and sulphur” mean in the torment of the worshippers of the wild beast?',
+      options: [
+        'The fiery test of faith through which the holy ones must pass before they can receive the crown of life',
+        'A literal hellfire in which the wicked are tormented forever without ever being consumed by it',
+        'The lightning that flashes from the throne of God when he executes judgment upon the nations',
+        'The burning of the bodies of the sacrifice upon the altar in the sight of all the congregation',
+        'Complete destruction, as Edom vanished from the scene leaving smoke as evidence of conflagration'
+      ],
+      answer: 4,
+      why: 'Back in the days of Isaiah, Jehovah warned Edom: “Her dust into sulphur…to time indefinite its smoke will keep ascending” (Isaiah 34:9, 10). Was Edom hurled into some mythical hellfire to burn forever? Of course not. The nation completely disappeared from the world scene as if she had been totally consumed with fire and sulfur; the final result was not everlasting torment but emptiness, wasteness, nothing (Isaiah 34:11, 12). When a house burns down, smoke keeps coming from the ashes after the flames die down, giving evidence of a destructive conflagration—so “the smoke of their torment ascends forever and ever” (Revelation 14:10, 11).',
+      scriptures: ['Isaiah 34:9, 10', 'Isaiah 34:11, 12', 'Revelation 14:10, 11']
+    },
+    {
+      id: 'kingdom-re30-harvest', topic: 'kingdom', src: 're-30',
+      stem: 'What is the harvest of the earth that the one like a son of man reaps with a sharp sickle?',
+      options: [
+        'The angels collecting the symbolic weeds of the field and binding them in bundles to be burned',
+        'The great crowd who come out of the great tribulation and serve God day and night in his temple',
+        'The two witnesses who prophesied for 1,260 days and then rose to heaven in the sight of their foes',
+        'Jesus gathering the 144,000 from 1919 and then the great crowd, whose number passed six million',
+        'The four angels loosed from the river Euphrates to kill a third of the men on the earth itself'
+      ],
+      answer: 3,
+      why: 'The one seated on the white cloud with a golden crown is clearly Jesus, the Messianic King (Daniel 7:13, 14). The word to begin reaping comes from the temple sanctuary by means of an angel, and Jesus obeys: first, from 1919 on, he has his angels complete the harvesting of the 144,000 (Matthew 13:39, 43); next, the ingathering of the great crowd of other sheep takes place—between 1931 and 1935 a goodly number began to appear, and by 2005 their number had exceeded the six million mark (John 10:16; Revelation 7:9).',
+      scriptures: ['Daniel 7:13, 14', 'Matthew 13:39, 43', 'Revelation 7:9']
+    },
+    {
+      id: 'kingdom-re30-vine', topic: 'kingdom', src: 're-30',
+      stem: 'What is “the vine of the earth” that is gathered and thrown into the great winepress?',
+      options: [
+        'Satan’s corrupt visible system of government, cut down and hurled into God’s winepress of anger',
+        'The congregation of Ephesus that lost its first love and had its lampstand removed from its place',
+        'The Jewish nation that Jehovah planted as his choice vine and that he will yet restore in the land',
+        'The root of Jesse that stands as a signal for the peoples and to whom the nations will resort',
+        'The true Christian vine that has produced abundant fruit to Jehovah’s praise through the centuries'
+      ],
+      answer: 0,
+      why: 'In the Hebrew Scriptures the Jewish nation was Jehovah’s vine, and Jesus Christ and those who will serve with him are spoken of as a vine (Isaiah 5:7; John 15:1-8). But “the vine of the earth” must be, not this genuine vine, but Satan’s imitation of it—his corrupt visible system of government over mankind, with its various clusters of demonic fruitage produced over the centuries (Deuteronomy 32:32-35). The angel thrust his sickle in, gathered the vine, and hurled it into the great winepress of the anger of God; the vine will be stamped out and will never grow again (Revelation 14:17-20).',
+      scriptures: ['Isaiah 5:7', 'Deuteronomy 32:32-35', 'Revelation 14:17-20']
+    },
+    {
+      id: 'life-re30-blood', topic: 'life', src: 're-30',
+      stem: 'What does the river of blood from the winepress, 1,600 furlongs in length, signify?',
+      options: [
+        'The distance from Babylon to Jerusalem along the highway that the returning exiles would travel',
+        'The measure of the camp of the saints that is drawn up in order around the city that God has prepared for those who love him',
+        'The number of the sealed ones multiplied by the twelve tribes of the spiritual Israelites on earth',
+        'Four times four times ten times ten—evidence of destruction involving all the earth, complete and irreversible',
+        'The literal depth of the blood of the sacrifice that will flow in the valley of Jehoshaphat itself'
+      ],
+      answer: 3,
+      why: 'This vivid vision has a parallel in the crushing of the kingdoms of the earth by the Kingdom stone of Daniel’s prophecy (Daniel 2:34, 44). The river of blood is very deep, up to the bridles of the horses, and extends for a distance of 1,600 furlongs—about 180 miles. That huge figure, produced by multiplying the square of four by the square of ten (4 x 4 x 10 x 10), emphatically conveys the message that evidence of the destruction will involve all the earth (Revelation 14:20; Isaiah 66:15, 16). The destruction will be complete and irreversible; never again will Satan’s vine of the earth take root (Psalm 83:17, 18).',
+      scriptures: ['Revelation 14:20', 'Isaiah 66:15, 16', 'Psalm 83:17, 18']
     }
   ];
 
