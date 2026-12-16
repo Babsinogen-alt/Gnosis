@@ -55985,6 +55985,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'The account reads: “Jehovah began to throw Sisera and all his war chariots and all the camp into confusion by the edge of the sword before Barak,” when he attacked the camp (Judges 4:15).',
       scriptures: ['Judges 4:15']
+    },
+    {
+      id: 'jb-sixth-blessing', topic: 'living', src: 'it-jubilee',
+      stem: 'What was Jehovah’s special blessing on the sixth year of each seven-year cycle?',
+      options: [
+        'A year without any need to work the land, since the grain grew of itself.',
+        'A crop yield sufficient to furnish food through the Sabbath year that followed.',
+        'A double portion of rain, so that the land could be sown twice in that year.',
+        'A harvest that could be sold to the surrounding nations for a very great profit.',
+        'A promise that no wild beast would come near the fields during that year.'
+      ],
+      answer: 1,
+      why: 'Jehovah’s special blessing on the sixth year resulted in a crop yield sufficient to furnish food through the Sabbath year (Leviticus 25:20-22).',
+      scriptures: ['Leviticus 25:20-22']
+    },
+    {
+      id: 'jb-48th', topic: 'living', src: 'it-jubilee',
+      stem: 'How long did the produce of the 48th year of a Jubilee cycle have to last?',
+      options: [
+        'Until the Festival of Booths of the following year, when the storehouses were filled.',
+        'For three full years after the Jubilee, until the land had been sown again twice.',
+        'Only until the middle of the Jubilee year, when the new grain had ripened again.',
+        'Through the Sabbath year, the Jubilee that followed, and until the next harvest.',
+        'For the Sabbath year only, since the Jubilee year was supplied by a miracle.'
+      ],
+      answer: 3,
+      why: 'The produce of the 48th year of each 50-year cycle would be the primary source of food for that year and for a little over two years following, until the harvest of the 51st, or the year after the Jubilee (Leviticus 25:20-22).',
+      scriptures: ['Leviticus 25:20-22']
+    },
+    {
+      id: 'jb-sabbath-rules', topic: 'living', src: 'it-jubilee',
+      stem: 'What was forbidden during the Sabbath year in Israel?',
+      options: [
+        'Building a new house, and marrying a wife from another tribe of Israel.',
+        'Bringing any offering to the sanctuary, since the altar had to lie unused.',
+        'Traveling more than a Sabbath day’s journey from the city of one’s dwelling.',
+        'Lending money to a poor brother, since all debts were cancelled that year.',
+        'Sowing and pruning, and reaping grain that had grown from spilled kernels.'
+      ],
+      answer: 4,
+      why: 'In the seventh year no sowing or pruning could be done; even the growth from kernels of grain spilled during the harvest of the previous year could not be reaped, and grapes were not to be gathered from the unpruned vines (Leviticus 25:2-7).',
+      scriptures: ['Leviticus 25:2-7']
+    },
+    {
+      id: 'jb-sabbath-eaters', topic: 'living', src: 'it-jubilee',
+      stem: 'Who was allowed to eat the grain and fruit that grew of itself in the Sabbath year?',
+      options: [
+        'The poor of the cities only, since the owner had to buy grain in the market.',
+        'The priests and the Levites only, since the land was resting to Jehovah.',
+        'The owner, his slaves, his hired laborers, alien residents, and the poor.',
+        'No one at all, since all the growth of that year had to be left standing in the fields.',
+        'The owner and his household only, since the crop belonged to the landowner.'
+      ],
+      answer: 2,
+      why: 'Grain and fruit that grew of itself would be available to the owner, his slaves, hired laborers, alien residents, and the poor; domestic animals and wild beasts also were allowed to eat of it (Leviticus 25:2-7).',
+      scriptures: ['Leviticus 25:2-7']
+    },
+    {
+      id: 'jb-49', topic: 'bible', src: 'it-jubilee',
+      stem: 'How many years were counted in order to arrive at a Jubilee year?',
+      options: [
+        'Seven periods of six years, that is, 42 years, and then the 43rd was Jubilee.',
+        'Five periods of ten years, that is, 50 years, so that every 50th year was Jubilee.',
+        'Six periods of seven years, that is, 42 years, and then the 43rd was Jubilee.',
+        'Seven periods of seven years, that is, 49 years, and then the 50th was Jubilee.',
+        'Ten periods of seven years, that is, 70 years, and then the 71st was Jubilee.'
+      ],
+      answer: 3,
+      why: 'Seven of these seven-year periods (7 × 7 = 49) were to be counted, and the following year, the 50th, was to be a Jubilee year (Leviticus 25:8-12).',
+      scriptures: ['Leviticus 25:8-12']
+    },
+    {
+      id: 'jb-year-of-festival', topic: 'living', src: 'it-jubilee',
+      stem: 'How is the Jubilee year described in the article?',
+      options: [
+        'A year of war, in which the nation recovered the lands that it had lost.',
+        'In a sense an entire year of festival, a year of liberty and thanksgiving.',
+        'A year of tribute, in which every family paid a tenth to the sanctuary.',
+        'A year of mourning, in which the people fasted for their sins against God.',
+        'A year of silence, in which no music at all was heard in the land of Israel.'
+      ],
+      answer: 1,
+      why: 'The Jubilee was in a sense an entire year of festival, a year of liberty; the keeping of it would demonstrate Israel’s faith in their God Jehovah and would be a time of thanksgiving and happiness in his provisions (Leviticus 25:10).',
+      scriptures: ['Leviticus 25:10']
+    },
+    {
+      id: 'jb-horn-type', topic: 'life', src: 'it-jubilee',
+      stem: 'What kind of horn was sounded to proclaim liberty in the Jubilee year?',
+      options: [
+        'The horn of a wild ox, which only the high priest was allowed to blow.',
+        'The shoh·pharʹ, or sho·pharʹ, a curved horn that was taken from an animal.',
+        'The trumpet of hammered gold that stood on the table of the showbread.',
+        'The silver trumpet with a straight tube, which the priests blew in pairs together.',
+        'The rams’ horn that was overlaid with silver and kept in the Most Holy.'
+      ],
+      answer: 1,
+      why: 'It was on the tenth day of the seventh month, on the Day of Atonement, that the horn (shoh·pharʹ, or sho·pharʹ, a curved, animal horn) was sounded, proclaiming liberty throughout the land (Leviticus 25:9, 10).',
+      scriptures: ['Leviticus 25:9, 10']
+    },
+    {
+      id: 'jb-slaves-7', topic: 'life', src: 'it-jubilee',
+      stem: 'How did the Jubilee differ from the normal release of Hebrew slaves?',
+      options: [
+        'It brought release even to those slaves who had not yet served for six years.',
+        'It required the slave to pay back the whole of his debt before he was freed.',
+        'It released only those slaves who had served for more than twelve years.',
+        'It gave the slave a choice between his freedom and service for another six years.',
+        'It freed the slaves of the priests only, and no others in the land of Israel.'
+      ],
+      answer: 0,
+      why: 'Such release normally would not come until the seventh year of servitude, but the Jubilee provided liberty even for those who had not yet served for six years (Exodus 21:2).',
+      scriptures: ['Exodus 21:2']
+    },
+    {
+      id: 'jb-why-sold', topic: 'life', src: 'it-jubilee',
+      stem: 'Why had many Hebrew slaves sold themselves into servitude?',
+      options: [
+        'Because they wished to learn a trade from a master in another tribe of Israel.',
+        'Because they had been taken captive in the wars with the surrounding nations.',
+        'Because the Law required every man to serve in the temple for one year.',
+        'Because their families had been sold by the kings of Israel for tribute.',
+        'Because of debt, which they could not pay and which pressed them very hard.'
+      ],
+      answer: 4,
+      why: 'The Jubilee meant freedom for the Hebrew slaves, many of whom had sold themselves because of debt (Leviticus 25:39-41).',
+      scriptures: ['Leviticus 25:39-41']
+    },
+    {
+      id: 'jb-no-poverty', topic: 'living', src: 'it-jubilee',
+      stem: 'What did Jehovah say would be true among the Israelites if they kept his laws?',
+      options: [
+        '“Your sons will be many,” since the nation would grow from generation to generation.',
+        '“No enemy will stand before you,” since Jehovah would fight for the nation.',
+        '“No one should come to be poor among you,” since he would bless the nation.',
+        '“The land will flow with milk and honey,” as it did in the days of Egypt.',
+        '“Every man will sit under his own vine,” since the land would be at peace.'
+      ],
+      answer: 2,
+      why: 'If the nation kept God’s laws, then, as he said, “No one should come to be poor among you” (Leviticus 25:8-10, 13; Deuteronomy 15:4, 5).',
+      scriptures: ['Deuteronomy 15:4, 5']
+    },
+    {
+      id: 'jb-aliens', topic: 'living', src: 'it-jubilee',
+      stem: 'Whose land was it really, and how did Jehovah describe the Israelites?',
+      options: [
+        'The land belonged to the tribes, and the Israelites were its rightful owners.',
+        'The land was a gift to Abraham only, and the Israelites held it from him.',
+        'The land was Jehovah’s, and the Israelites were alien residents and settlers.',
+        'The land was the priests’ inheritance, and the people were their servants.',
+        'The land belonged to the king, and the Israelites were only his tenants at will.'
+      ],
+      answer: 2,
+      why: 'After all, the land was really Jehovah’s, and the Israelites themselves were alien residents and settlers from Jehovah’s standpoint (Leviticus 25:23, 24).',
+      scriptures: ['Leviticus 25:23, 24']
+    },
+    {
+      id: 'jb-perpetuity', topic: 'living', src: 'it-jubilee',
+      stem: 'What did the Jubilee law mean for the sale of hereditary land?',
+      options: [
+        'The land could be sold only to the priests, who held it for the sanctuary.',
+        'The land could be sold to anyone, since the Jubilee applied only to slaves.',
+        'The land could be sold in perpetuity, but only to a member of the same tribe.',
+        'The land could be sold for three generations and then was returned to the tribe.',
+        'None of the land could be sold in perpetuity, since it returned at Jubilee.'
+      ],
+      answer: 4,
+      why: 'By reason of the Jubilee law, none of the land could be sold in perpetuity (Leviticus 25:15, 16; Leviticus 25:23-28).',
+      scriptures: ['Leviticus 25:15, 16', 'Leviticus 25:23-28']
+    },
+    {
+      id: 'jb-unwalled', topic: 'living', src: 'it-jubilee',
+      stem: 'How did the Jubilee law treat houses in walled cities as compared with unwalled settlements?',
+      options: [
+        'Unwalled settlements counted as open country, but walled-city houses did not return.',
+        'Both walled and unwalled houses returned to their owners at the Jubilee year.',
+        'All houses returned only if the owner had sold them because of poverty and debt.',
+        'Neither the walled nor the unwalled houses ever returned, since the law concerned land only.',
+        'Walled-city houses returned, but houses in unwalled settlements were kept by buyers.'
+      ],
+      answer: 0,
+      why: 'This applied to houses in unwalled settlements, which were counted as the open country, but houses in walled cities were not included in property returned at Jubilee (Leviticus 25:29-34).',
+      scriptures: ['Leviticus 25:29-34']
+    },
+    {
+      id: 'jb-levite-houses', topic: 'living', src: 'it-jubilee',
+      stem: 'What special rule applied to the property of the Levites at the Jubilee?',
+      options: [
+        'Their pasture ground was sold each Jubilee to the highest bidder among the tribes.',
+        'Their houses and pasture grounds were given to the high priest when he died.',
+        'Their houses were kept by the buyers, since the Levites had no inheritance in the land.',
+        'Their property was exempt from the Jubilee, since it belonged to the sanctuary.',
+        'Their houses were returned, and the pasture ground of their cities could not be sold.'
+      ],
+      answer: 4,
+      why: 'Exceptions to this were the houses of the Levites, whose only possessions were the houses and the pasture grounds around the Levite cities; these had their houses returned at Jubilee, and the pasture ground of Levite cities could not be sold (Leviticus 25:29-34).',
+      scriptures: ['Leviticus 25:29-34']
+    },
+    {
+      id: 'jb-theocratic', topic: 'org', src: 'it-jubilee',
+      stem: 'What did the Jubilee arrangement do for the nation when it was properly observed?',
+      options: [
+        'It gave the nation a standing army that could defend it against its enemies.',
+        'It freed all the nation from the obligation to keep paying the tithes to the Levites.',
+        'It restored the nation to the full theocratic state that God had purposed at first.',
+        'It divided the land afresh among the tribes by lot every fiftieth year.',
+        'It made the high priest the ruler of the whole nation in place of the king.'
+      ],
+      answer: 2,
+      why: 'When the Jubilee arrangement was properly observed, the nation was restored in the Jubilee year to the full and proper theocratic state that God purposed and established at the beginning; government was on a sound basis (Leviticus 25:10).',
+      scriptures: ['Leviticus 25:10']
+    },
+    {
+      id: 'jb-two-classes', topic: 'org', src: 'it-jubilee',
+      stem: 'From what sad state did the Jubilee law preserve the nation?',
+      options: [
+        'From the constant division of the land into smaller and smaller plots for each family.',
+        'From having virtually only two classes, the extremely rich and the extremely poor.',
+        'From having too many priests, who had to be supported by the other tribes.',
+        'From the influence of the surrounding nations and their forms of worship.',
+        'From the burden of a standing army that would have to be paid in peacetime.'
+      ],
+      answer: 1,
+      why: 'The Jubilee law, when obeyed, preserved the nation from gravitating to the sad state that we observe today in many lands, where there are virtually only two classes, the extremely rich and the extremely poor (Leviticus 25:10).',
+      scriptures: ['Leviticus 25:10']
+    },
+    {
+      id: 'jb-debt', topic: 'org', src: 'it-jubilee',
+      stem: 'What did the Jubilee bring about in the national economy?',
+      options: [
+        'A stable standard of land values and no great internal debt with its false prosperity.',
+        'A rapid growth in trade with the surrounding nations and a large merchant class.',
+        'A system of banking that lent money to the poor at interest for the very first time in the land.',
+        'A fixed price for grain that was set by the priests at the beginning of each year.',
+        'A yearly redistribution of the herds and flocks among all the families of Israel.'
+      ],
+      answer: 0,
+      why: 'The Jubilee brought about a stable standard of land values and also prevented a great internal debt and its resultant false prosperity that brings inflation, deflation, and business depression (Leviticus 25:10).',
+      scriptures: ['Leviticus 25:10']
+    },
+    {
+      id: 'jb-law-read', topic: 'org', src: 'it-jubilee',
+      stem: 'When was the Law read to the people, and particularly at which festival?',
+      options: [
+        'At the coronation of each king, when the priests read it before the assembled tribes.',
+        'At every new moon, and particularly at the feast of the blowing of the trumpets.',
+        'On the Day of Atonement each year, when the high priest read it in the courtyard.',
+        'On Sabbath years, and particularly during the Festival of Booths, or Ingathering.',
+        'On Jubilee years only, and particularly during the Festival of Unleavened Bread.'
+      ],
+      answer: 3,
+      why: 'The Law was read to the people on Sabbath years, particularly during the Festival of Booths, or Ingathering (Deuteronomy 31:10-12).',
+      scriptures: ['Deuteronomy 31:10-12']
+    },
+    {
+      id: 'jb-warning', topic: 'org', src: 'it-jubilee',
+      stem: 'What did Jehovah warn the Israelites would happen if they repeatedly ignored his laws?',
+      options: [
+        'That the Jubilee would be extended to seventy years of continuous rest.',
+        'That the nations would be blessed in their place and would inherit the land.',
+        'That they would suffer tragedy, as the record in Leviticus chapter 26 shows.',
+        'That the twelve tribes would be merged into a single tribe under one ruler.',
+        'That the priests would be removed and the sanctuary would be closed to them all.'
+      ],
+      answer: 2,
+      why: 'Jehovah warned the Israelites that they would suffer tragedy if they were disobedient and repeatedly ignored his laws, which included those pertaining to the Sabbath and Jubilee years (Leviticus 26:27-45).',
+      scriptures: ['Leviticus 26:27-45']
+    },
+    {
+      id: 'jb-first-jubilee', topic: 'bible', src: 'it-jubilee',
+      stem: 'When did Israel’s first Jubilee year begin?',
+      options: [
+        'In Tishri of 1424 B.C.E., counting from the entry into the Promised Land.',
+        'In Nisan of 1034 B.C.E., counting from the building of Solomon’s temple.',
+        'In Tishri of 1473 B.C.E., in the very same year that the land was entered.',
+        'In Nisan of 1513 B.C.E., counting from the Exodus out of the land of Egypt.',
+        'In Tishri of 607 B.C.E., counting from the fall of the city of Jerusalem.'
+      ],
+      answer: 0,
+      why: 'Starting the count of years with the entry of the Israelites into the Promised Land, their first Jubilee year began in Tishri of 1424 B.C.E. (Leviticus 25:2-4, 8-10).',
+      scriptures: ['Leviticus 25:2-4, 8-10']
+    },
+    {
+      id: 'jb-entry', topic: 'bible', src: 'it-jubilee',
+      stem: 'With what event did the counting of the Jubilee cycles begin?',
+      options: [
+        'With their entry into the Promised Land in the year 1473 B.C.E. in the spring.',
+        'With the setting up of the tabernacle at Sinai in the first month of the year.',
+        'With the crossing of the Red Sea, when the army of the Egyptians was destroyed there.',
+        'With the giving of the Law at Mount Sinai in the third month after the great Exodus.',
+        'With the anointing of Joshua as the successor of Moses on the plains of Moab.'
+      ],
+      answer: 0,
+      why: 'Starting the count of years with the entry of the Israelites into the Promised Land in 1473 B.C.E., their first Jubilee year began in Tishri of 1424 B.C.E. (Leviticus 25:2-4).',
+      scriptures: ['Leviticus 25:2-4']
+    },
+    {
+      id: 'jb-seventeen', topic: 'bible', src: 'it-jubilee',
+      stem: 'How many Jubilees were the Israelites obligated to celebrate before the fall of Jerusalem?',
+      options: [
+        'Twelve Jubilees, one for each of the tribes that received an inheritance there.',
+        'Fifty Jubilees, one for each of the years of the nation’s history in the land.',
+        'Seventeen Jubilees, between 1473 B.C.E. and the fall of the city in 607 B.C.E.',
+        'Seven Jubilees, between the entry into the land and the reign of King David.',
+        'Seventy Jubilees, corresponding to the seventy years of the Babylonian exile.'
+      ],
+      answer: 2,
+      why: 'Between the time of entering the Promised Land in 1473 B.C.E. and the fall of Jerusalem in 607 B.C.E., the Israelites were obligated to celebrate 17 Jubilees (2 Chronicles 36:20, 21).',
+      scriptures: ['2 Chronicles 36:20, 21']
+    },
+    {
+      id: 'jb-failure', topic: 'bible', src: 'it-jubilee',
+      stem: 'What did Israel’s failure to observe the Jubilee bring upon the nation?',
+      options: [
+        'A revival of true worship under the judges, who restored the Jubilee each year.',
+        'Reproach on God before the nations and the loss of the blessings he arranged.',
+        'A longer period of peace, since the surrounding nations respected their honesty.',
+        'The return of the ten tribes to the land before the reign of King Hezekiah.',
+        'The postponement of the exile until the days of the prophet Malachi the last.'
+      ],
+      answer: 1,
+      why: 'Their failure brought reproach on God before the nations of the world and hindered them from realizing the excellence of his theocratic government (2 Chronicles 36:20, 21).',
+      scriptures: ['2 Chronicles 36:20, 21']
+    },
+    {
+      id: 'jb-release-captives', topic: 'jesus', src: 'it-jubilee',
+      stem: 'What did Jesus say he came to preach, which alludes to the Jubilee?',
+      options: [
+        '“Good news to the poor,” as he said to the disciples after his resurrection.',
+        '“A year of goodwill,” as he spoke to the great crowds on the mountain in Galilee.',
+        '“The acceptable year,” as he proclaimed it in the synagogue of Capernaum.',
+        '“A release to the captives,” as he read from the scroll of Isaiah at Nazareth.',
+        '“Liberty to the oppressed,” as he taught in the temple during the festival.'
+      ],
+      answer: 3,
+      why: 'There are allusions to the Jubilee arrangement in the Christian Greek Scriptures; Jesus Christ said he came to “preach a release to the captives” (Luke 4:16-18).',
+      scriptures: ['Luke 4:16-18']
+    },
+    {
+      id: 'jb-son-free', topic: 'jesus', src: 'it-jubilee',
+      stem: 'What did Jesus say about liberation from bondage to sin?',
+      options: [
+        '“Whoever commits sin is a slave,” as he said to the Pharisees in the temple.',
+        '“My yoke is kind and my load is light,” as he said to the weary and burdened.',
+        '“The truth will set you free,” as he said to those who had believed him.',
+        '“If you keep my word, you will never see death,” as he told his disciples.',
+        '“If the Son sets you free, you will be actually free,” as he told the Jews.'
+      ],
+      answer: 4,
+      why: 'He later said with regard to liberation from bondage to sin: “If the Son sets you free, you will be actually free” (John 8:36).',
+      scriptures: ['John 8:36']
+    },
+    {
+      id: 'jb-law-spirit', topic: 'jesus', src: 'it-jubilee',
+      stem: 'What did Paul write about the law of the spirit that gives life?',
+      options: [
+        'That it has made them heirs of the land that was promised to their fathers.',
+        'That it has sealed them for the day of release from all their afflictions.',
+        'That it has freed them from the obligation to keep the Law of Moses entirely.',
+        'That it has set them free from the law of sin and of death in Christ Jesus.',
+        'That it has given them the authority to judge the twelve tribes of Israel.'
+      ],
+      answer: 3,
+      why: 'Because spirit-anointed Christians were declared righteous for life and were begotten as sons of God beginning with Pentecost of 33 C.E., Paul could write: “The law of that spirit which gives life in union with Christ Jesus has set you free from the law of sin and of death” (Romans 8:2).',
+      scriptures: ['Romans 8:2']
+    },
+    {
+      id: 'jb-creation', topic: 'kingdom', src: 'it-jubilee',
+      stem: 'What does Romans 8:19-21 say will happen to the creation?',
+      options: [
+        'It will be handed over to the angels, who will rule it for a thousand years.',
+        'It will be judged according to its works and rewarded with everlasting life.',
+        'It will be restored to the state that it had before the flood in the days of Noah.',
+        'It “will be set free from enslavement to corruption,” gaining glorious freedom.',
+        'It will be destroyed by fire and replaced by a new heavens and a new earth.'
+      ],
+      answer: 3,
+      why: 'During Christ’s Thousand Year Reign, others, too, as indicated at Romans 8:19-21, “will be set free from enslavement to corruption” and will “have the glorious freedom of the children of God.”',
+      scriptures: ['Romans 8:19-21']
+    },
+    {
+      id: 'jb-glory', topic: 'kingdom', src: 'it-jubilee',
+      stem: 'When will obedient ones receive “the glorious freedom of the children of God”?',
+      options: [
+        'After proving their loyalty to Jehovah under test, they will receive it.',
+        'At the beginning of the Thousand Year Reign, before any test has come.',
+        'When they die, since the freedom is enjoyed only in the heavenly life.',
+        'At the end of the thousand years, when death is finally destroyed forever.',
+        'At the moment of their baptism, when their sins are forgiven entirely.'
+      ],
+      answer: 0,
+      why: 'They “will be set free from enslavement to corruption” and, after proving their loyalty to Jehovah under test, will “have the glorious freedom of the children of God” (Romans 8:19-21).',
+      scriptures: ['Romans 8:19-21']
+    },
+    {
+      id: 'jb-earth-custody', topic: 'kingdom', src: 'it-jubilee',
+      stem: 'What will be returned to true worshipers in the fulfillment of the Jubilee?',
+      options: [
+        'The custody of the tree of life, which will bear twelve crops of fruit each year.',
+        'The custody of the earth itself, to be cared for in harmony with God’s purpose.',
+        'The custody of the temple in Jerusalem, which will be rebuilt in the last days.',
+        'The custody of the Law, which will be taught to all the nations of the earth.',
+        'The custody of the gates of the city, which will never be shut by night.'
+      ],
+      answer: 1,
+      why: 'The custody of the earth itself will be returned to true worshipers, to be cared for in harmony with Jehovah’s original purpose for mankind (Revelation 21:4; Genesis 1:28; Isaiah 65:21-25).',
+      scriptures: ['Revelation 21:4', 'Genesis 1:28', 'Isaiah 65:21-25']
+    },
+    {
+      id: 'jb-thousand', topic: 'kingdom', src: 'it-jubilee',
+      stem: 'When will others besides the spirit-anointed be set free from enslavement to corruption?',
+      options: [
+        'At Pentecost of 33 C.E., when the spirit was poured out on the 120 disciples.',
+        'At the end of the thousand years, after Satan is released for a little while.',
+        'During the great tribulation, when the nations are judged at Har–Magedon.',
+        'When the new covenant was inaugurated, on the night of the Lord’s Evening Meal there.',
+        'During Christ’s Thousand Year Reign, when sin and death are brought to nothing.'
+      ],
+      answer: 4,
+      why: 'During Christ’s Thousand Year Reign, others, too, as indicated at Romans 8:19-21, “will be set free from enslavement to corruption” (Revelation 20:6).',
+      scriptures: ['Romans 8:19-21', 'Revelation 20:6']
     }
   ];
 
