@@ -2817,6 +2817,16 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Offerings” (it-2)', title: 'Offerings',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Offerings/',
       summary: 'Surveys the offerings of the patriarchs and of the Law, with the burnt, communion (peace), and sin offerings, their occasions and procedure, and their fulfillment in Christ.'
+    },
+    'it-holy-place': {
+      pub: 'it', ref: '“Holy Place” (it-1)', title: 'Holy Place',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Holy-Place/',
+      summary: 'Explains the several senses of “holy place” in the Scriptures, the cleanness required of those who entered it, and the symbolic significance of the Holy Place for Christian underpriests.'
+    },
+    'it-most-holy': {
+      pub: 'it', ref: '“Most Holy” (it-2)', title: 'Most Holy',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Most-Holy/',
+      summary: 'Describes the innermost compartment of the tabernacle and temple, its dimensions, the high priest’s entries on Atonement Day, the missing Ark in later temples, and its symbolic meaning.'
     }
   };
 
@@ -60630,6 +60640,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Various animal sacrifices, from bull to pigeon, were used, according to the position and circumstances of the one or ones whose sin was being atoned for (Leviticus 4:3; Leviticus 4:13; Leviticus 4:22; Leviticus 4:27).',
       scriptures: ['Leviticus 4:3', 'Leviticus 4:13']
+    },
+    {
+      id: 'hp-senses', topic: 'bible', src: 'it-holy-place',
+      stem: 'In how many ways is the expression “holy place” applied in the Scriptures?',
+      options: [
+        'In four ways, and the application intended in each case is determined by the context.',
+        'In three ways, and it never refers to the camp or to the city of Jerusalem at all.',
+        'In one way only, since the term is used of the temple and of nothing else at all.',
+        'In two ways only, since it always means the innermost room of the sanctuary of Jehovah God.',
+        'In five ways, including the land of Egypt and the wilderness of Sinai in the account.'
+      ],
+      answer: 0,
+      why: 'A term applied in several ways in the Scriptures: in general, it could be applied to the camp of Israel, to Jerusalem and the holy places within it; specifically it was used of the entire tent of meeting and later the temple, of the Most Holy, and of the first interior room; in each appearance of the expression “holy place,” the application intended can be determined from the context (Exodus 26:33).',
+      scriptures: ['Exodus 26:33']
+    },
+    {
+      id: 'hp-camp', topic: 'bible', src: 'it-holy-place',
+      stem: 'Why could the camp of Israel, and later the land, be called a holy place?',
+      options: [
+        'Because no uncircumcised person was ever allowed to enter into it at any time in Israel.',
+        'Because the ground of the camp had been sprinkled with the blood of the covenant.',
+        'Because God’s sanctuary was there, his name was placed there, and his people were holy.',
+        'Because the camp was laid out in a perfect square, with the ark in the very centre.',
+        'Because the tribes were numbered according to their tribes and their families.'
+      ],
+      answer: 2,
+      why: 'The camp of Israel was a holy place, and later the land of Israel and the city of Jerusalem in particular; God’s sanctuary was located there, his name was placed there, and his people were counted holy (Deuteronomy 23:14; Ezekiel 21:2).',
+      scriptures: ['Deuteronomy 23:14']
+    },
+    {
+      id: 'hp-defile', topic: 'worship', src: 'it-holy-place',
+      stem: 'What defiled God’s sanctuary that was located in the midst of his people?',
+      options: [
+        'The marriage of an Israelite to a woman of the land that had been conquered.',
+        'The offering of a sacrifice to a false god, or the carrying on of unclean practices.',
+        'The bringing of an offering of grain instead of an animal from the flock or from the herd.',
+        'The setting up of the camps of the tribes in the order that Moses had appointed.',
+        'The building of houses of stone instead of tents for the families of the people.'
+      ],
+      answer: 1,
+      why: 'The entire camp, and later the entire land that God gave to his people, was to be kept holy; hence, anyone offering up a sacrifice to a false god or carrying on any unclean practices defiled God’s sanctuary, which was located in their midst (Leviticus 20:3).',
+      scriptures: ['Leviticus 20:3']
+    },
+    {
+      id: 'hp-city', topic: 'bible', src: 'it-holy-place',
+      stem: 'What did Jesus mean by the “holy place” in his prophecy about the end of the Jewish system?',
+      options: [
+        'He referred to Jerusalem, as the parallel account shows by “Jerusalem surrounded.”',
+        'He referred to the camp of the Roman army, which was holy ground in the eyes of God.',
+        'He referred to the synagogue, where the scribes would read the Law to the people.',
+        'He referred to the mountain of the temple, which the disciples were to flee from.',
+        'He referred to the Most Holy, which the Romans would enter and pollute in their rage.'
+      ],
+      answer: 0,
+      why: 'The land of Israel and the city of Jerusalem in particular were a holy place, as the comparison of Matthew 24:15 with Luke 21:20 shows, where the “holy place” is explained as “Jerusalem surrounded by encamped armies” (Luke 21:20).',
+      scriptures: ['Matthew 24:15', 'Luke 21:20']
+    },
+    {
+      id: 'hp-tent', topic: 'worship', src: 'it-holy-place',
+      stem: 'What was included in the holy place that was the tent of meeting, and later the temple?',
+      options: [
+        'The inner rooms only, since the courtyard was counted as part of the camp.',
+        'The chambers of the priests only, since the courts were open to all the people.',
+        'The inner rooms only, since the courtyard was counted as part of the camp of Israel.',
+        'The altar of sacrifice only, since the rest of the tent was for the priests alone.',
+        'The entire arrangement, including the courtyard and the temple courts of God.'
+      ],
+      answer: 4,
+      why: 'The entire arrangement, including the courtyard of the tabernacle and the temple courts, was a holy place; the primary items located in the courtyard were the altar of sacrifice and the copper basin, and these were holy objects (Exodus 38:24; 2 Chronicles 29:5; Acts 21:28).',
+      scriptures: ['Exodus 38:24', '2 Chronicles 29:5']
+    },
+    {
+      id: 'hp-clean', topic: 'worship', src: 'it-holy-place',
+      stem: 'Who could enter the courtyard of the tabernacle?',
+      options: [
+        'Any person at all, since the courtyard was not counted as a holy place of God.',
+        'Only the priests and the Levites, since the people brought their gifts to the gate.',
+        'Only the men of Israel, since the women remained outside the curtain always.',
+        'All persons of the camp, since the courtyard was the place of the assembly.',
+        'Only those persons who were ceremonially clean could enter it at any time at all.'
+      ],
+      answer: 4,
+      why: 'Only those persons ceremonially clean could enter into the tabernacle courtyard at any time; likewise, no one could go into the temple courts in an unclean state, and a woman in the unclean state could not touch any holy thing or come into the holy place (Leviticus 12:2-4).',
+      scriptures: ['Leviticus 12:2-4']
+    },
+    {
+      id: 'hp-leper', topic: 'worship', src: 'it-holy-place',
+      stem: 'How far could a person healed of leprosy bring his offering for cleansing?',
+      options: [
+        'Only as far as the gate of the courtyard, and no further into the holy place.',
+        'To the copper basin, where he would wash before entering into the courtyard.',
+        'Into the Holy Place itself, where the priest would present it before Jehovah God.',
+        'Into the Most Holy, since the cleansing required the blood of atonement.',
+        'To the altar of incense, where the priest would wave the offering before God.'
+      ],
+      answer: 0,
+      why: 'Those presenting offerings for cleansing from leprosy brought their sacrifice only as far as the gate of the courtyard (Leviticus 14:11).',
+      scriptures: ['Leviticus 14:11']
+    },
+    {
+      id: 'hp-communion', topic: 'worship', src: 'it-holy-place',
+      stem: 'What was the penalty for an unclean person who partook of a communion sacrifice?',
+      options: [
+        'He was to die, since no unclean person could partake of it at the sanctuary.',
+        'He was to be beaten with stripes, according to the judgment of the elders.',
+        'He was to bring a sin offering and a guilt offering to the priest at once.',
+        'He was to pay a fine of silver to the sanctuary, according to his ability.',
+        'He was to be shut out of the camp for seven days and then to be cleansed of it.'
+      ],
+      answer: 0,
+      why: 'No unclean person could partake of a communion sacrifice at the tabernacle or the temple, on pain of death (Leviticus 7:20-21).',
+      scriptures: ['Leviticus 7:20-21']
+    },
+    {
+      id: 'hp-insidecurtain', topic: 'bible', src: 'it-holy-place',
+      stem: 'How does Leviticus 16:2 describe the Most Holy?',
+      options: [
+        'As “the holy place of the assembly,” where the people gathered for the festivals.',
+        'As “the holy place before the altar,” where the priests served each day.',
+        'As “the holy place of the courtyard,” where the laver of water was standing.',
+        'As “the holy place of the cherubs,” which was open to the eyes of all the people.',
+        'As “the holy place inside the curtain,” the innermost compartment of the tent.'
+      ],
+      answer: 4,
+      why: 'At Leviticus 16:2 the Most Holy is called “the holy place (Heb., haq·qoʹdhesh, “holy”) inside the curtain” (Leviticus 16:2).',
+      scriptures: ['Leviticus 16:2']
+    },
+    {
+      id: 'hp-madebyhands', topic: 'jesus', src: 'it-holy-place',
+      stem: 'What did Paul say about the holy place that Jesus entered?',
+      options: [
+        'He entered into a holy place that the angels had prepared for him in the heavens.',
+        'He did not enter into a holy place made with hands, but into heaven itself above us.',
+        'He entered into the Most Holy of the tabernacle, which was still standing in his day.',
+        'He entered into the holy place made with hands, that is, the temple in Jerusalem.',
+        'He entered into the holy place of the congregation, which is the church on earth there.'
+      ],
+      answer: 1,
+      why: 'Paul apparently had the innermost compartment in mind when he spoke of Jesus’ entry into heaven, saying that he did not enter into a “holy place (Gr., haʹgi·a, “holies”) made with hands” (Hebrews 9:24).',
+      scriptures: ['Hebrews 9:24']
+    },
+    {
+      id: 'hp-holies', topic: 'bible', src: 'it-holy-place',
+      stem: 'What does the expression “the holies” mean at Hebrews 10:19?',
+      options: [
+        'It is a plural denoting excellence, rendered “the holy place” or “the holiest.”',
+        'It is a plural denoting many rooms, since the temple had many chambers in it.',
+        'It is a plural denoting the sacrifices, since many victims were offered each day.',
+        'It is a plural denoting many priests, since they served together in the temple.',
+        'It is a plural denoting the feasts, since the holy days were many in the year.'
+      ],
+      answer: 0,
+      why: 'At Hebrews 10:19 Paul speaks of “the holy place” (NW), “the holiest” (KJ), literally, the holies, or the holy places, the plural denoting excellence (Hebrews 10:19).',
+      scriptures: ['Hebrews 10:19']
+    },
+    {
+      id: 'hp-arkonly', topic: 'worship', src: 'it-holy-place',
+      stem: 'What did the Most Holy of the tabernacle contain?',
+      options: [
+        'The ark of the covenant, the golden lampstand, and the table of showbread also there.',
+        'Only the golden ark of the covenant, surmounted by two golden cherubs with wings.',
+        'The ark of the covenant and the pot of manna that was kept before Jehovah God.',
+        'The golden altar of incense, the ark of the covenant, and the copper basin there.',
+        'The two tablets of the Law only, which were kept in a chest of acacia wood.'
+      ],
+      answer: 1,
+      why: 'The Most Holy of the tabernacle contained only the golden ark of the covenant, surmounted by two golden cherubs with wings extended (Exodus 25:10-22; Exodus 26:33).',
+      scriptures: ['Exodus 25:10-22']
+    },
+    {
+      id: 'hp-laterark', topic: 'org', src: 'it-holy-place',
+      stem: 'What was missing from the Most Holy after the Babylonian exile?',
+      options: [
+        'The golden cherubs were missing, though the Ark itself had been preserved by God.',
+        'The curtain was missing, so that the Holy Place stood open before the people.',
+        'The altar of incense was missing, since it had been carried off to Babylon.',
+        'The sacred Ark was missing, and it was not in the second temple of Zerubbabel.',
+        'The lampstand was missing, since the light of the sanctuary had gone out.'
+      ],
+      answer: 3,
+      why: 'Following the Babylonian exile, however, the sacred Ark was missing from the Most Holy (Ezra 1:7-11).',
+      scriptures: ['Ezra 1:7-11']
+    },
+    {
+      id: 'hp-twothirds', topic: 'bible', src: 'it-holy-place',
+      stem: 'What was the size of the first, larger compartment, the Holy Place?',
+      options: [
+        'It was one half of the total length, since the Most Holy was equal to it in size there.',
+        'It was one third of the total length, and the Most Holy took up the other part.',
+        'It was two thirds of the total length of the structure of the tabernacle or temple.',
+        'It was the same size as the Most Holy, since both of them were perfect cubes.',
+        'It was three quarters of the total length, and the Most Holy was a narrow room.'
+      ],
+      answer: 2,
+      why: 'The first, larger compartment, the Holy Place, or the Holy, was distinguished from the innermost compartment, the Most Holy, and was two thirds the total length of the structure (1 Kings 6:16-17).',
+      scriptures: ['1 Kings 6:16-17']
+    },
+    {
+      id: 'hp-furniture', topic: 'worship', src: 'it-holy-place',
+      stem: 'Where were the three furnishings placed inside the Holy Place of the tabernacle?',
+      options: [
+        'The lampstand at the west end, the incense altar in the centre, the table east.',
+        'The lampstand on the east side, the incense altar on the north, the table west.',
+        'The lampstand on the south side, the incense altar at the west, the table north.',
+        'The lampstand on the north side, the incense altar at the east, and the table south.',
+        'The lampstand in the centre, the incense altar on the south, the table on north.'
+      ],
+      answer: 2,
+      why: 'Inside the Holy Place of the tabernacle were located the golden lampstand on the S side of the room, the golden altar of incense at the W end in front of the curtain to the Most Holy, and the table of showbread on the N side (Exodus 26:35; Hebrews 9:2-3).',
+      scriptures: ['Exodus 26:35', 'Hebrews 9:2-3']
+    },
+    {
+      id: 'hp-templefurniture', topic: 'worship', src: 'it-holy-place',
+      stem: 'Which furnishings stood in the Holy Place of Solomon’s temple?',
+      options: [
+        'The table of showbread only, since the lamps and the incense were in the Most Holy.',
+        'The copper altar, the molten sea, and the ten carriages that carried the basins.',
+        'The golden altar, one table of showbread, and one lampstand with seven branches on it.',
+        'The ark of the covenant, the two golden cherubs, and the golden censer of incense.',
+        'The golden altar, the ten tables of showbread, and ten lampstands, five on a side.'
+      ],
+      answer: 4,
+      why: 'In the temple’s Holy Place were the golden altar, the ten tables of showbread, and ten lampstands, the lampstands and tables being placed five on the right and five on the left (2 Chronicles 4:7-8).',
+      scriptures: ['2 Chronicles 4:7-8']
+    },
+    {
+      id: 'hp-underpriests', topic: 'org', src: 'it-holy-place',
+      stem: 'To what is the Christian congregation likened, since the place where God dwells is a sanctuary?',
+      options: [
+        'To a flock of sheep, which the Shepherd leads to green pastures and waters.',
+        'To a house of stone, which the builders have raised upon the foundation of law.',
+        'To a field of wheat, which the reapers gather into the barns of the Master.',
+        'To a holy place, the temple of God, in which his spirit dwells among them all.',
+        'To a kingdom of priests, who rule over the nations from the city of Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Inasmuch as the place where God dwells is a sanctuary, a holy place, the Christian congregation is also likened to a holy place, the temple of God (1 Corinthians 3:17; Ephesians 2:21-22).',
+      scriptures: ['1 Corinthians 3:17', 'Ephesians 2:21-22']
+    },
+    {
+      id: 'mh-holyofholies', topic: 'bible', src: 'it-most-holy',
+      stem: 'By what other name is the Most Holy known?',
+      options: [
+        'It is also called the Treasury, being the place where the gold was stored up.',
+        'It is also called the Oracle, being the place where the priests gave the answers.',
+        'It is also called the Holy of Holies, being the innermost room of the sanctuary.',
+        'It is also called the Courtyard, being the place where the altar stood in the open.',
+        'It is also called the Holy Place, being the first room of the tabernacle of God.'
+      ],
+      answer: 2,
+      why: 'The Most Holy is the innermost room of the tabernacle and, later, of the temple; it is also called the Holy of Holies (Exodus 26:33; 1 Kings 6:16).',
+      scriptures: ['Exodus 26:33', '1 Kings 6:16']
+    },
+    {
+      id: 'mh-dimensions', topic: 'bible', src: 'it-most-holy',
+      stem: 'How did the Most Holy of Solomon’s temple compare with that of the tabernacle?',
+      options: [
+        'Its dimensions were twice those of the tabernacle, so it was four times as large.',
+        'Its dimensions were the same as those of the tabernacle, being a cube of ten cubits.',
+        'Its dimensions were half those of the tabernacle, since the temple was smaller there.',
+        'Its dimensions were twice those of the tabernacle, so it was eight times as large.',
+        'Its dimensions were three times those of the tabernacle, being a cube of thirty cubits.'
+      ],
+      answer: 3,
+      why: 'The Most Holy of the tabernacle was apparently cubical, each of its three dimensions being ten cubits; the dimensions of the Most Holy in the temple built by Solomon were twice those of the tabernacle, so that it was eight times as large in volume (1 Kings 6:20; 2 Chronicles 3:8).',
+      scriptures: ['1 Kings 6:20', '2 Chronicles 3:8']
+    },
+    {
+      id: 'mh-entry', topic: 'worship', src: 'it-most-holy',
+      stem: 'When did the high priest enter the Most Holy, and who else could go beyond the curtain?',
+      options: [
+        'He entered each Sabbath day, and the priests on duty could pass beyond with him there.',
+        'He entered only on the annual Day of Atonement, and no other person could pass.',
+        'He entered at every festival, and any ceremonially clean man could pass through.',
+        'He entered once in his lifetime only, and the Levites could pass beyond it.',
+        'He entered each new moon, and the elders of Israel could pass beyond the curtain.'
+      ],
+      answer: 1,
+      why: 'The high priest entered the Most Holy only on the annual Day of Atonement; at no time could any other person go beyond the curtain that hung between this room and the Holy Place (Leviticus 16:2).',
+      scriptures: ['Leviticus 16:2']
+    },
+    {
+      id: 'mh-threeentries', topic: 'worship', src: 'it-most-holy',
+      stem: 'How many times did the high priest enter the Most Holy on Atonement Day, and with what?',
+      options: [
+        'Three times: with the blood of the bull, the blood of the goat, and the atonement.',
+        'Three times: with the censer of incense, then the bull’s blood, then the goat’s.',
+        'Two times: with the blood of the bull first, and then with the blood of the goat.',
+        'One time only: with the blood of the bull and of the goat mingled in one basin.',
+        'Four times: with the incense, the bull’s blood, the goat’s blood, and the lots.'
+      ],
+      answer: 1,
+      why: 'The Scriptures outline three entries of the high priest into the Most Holy on Atonement Day: first with the golden censer of perfumed incense, fired by coals from off the altar; a second time with the blood of the bull, the sin offering for the priestly tribe; and finally with the blood of the goat, the sin offering for the people (Leviticus 16:11-15; Hebrews 9:6-7).',
+      scriptures: ['Leviticus 16:11-15', 'Hebrews 9:6-7']
+    },
+    {
+      id: 'mh-sprinkle', topic: 'worship', src: 'it-most-holy',
+      stem: 'Where did the high priest sprinkle the blood of the animals in the Most Holy?',
+      options: [
+        'Upon the horns of the altar of burnt offering that stood in the courtyard.',
+        'Upon the mercy seat itself, over which the cloud of Jehovah was resting.',
+        'On the ground before the golden ark, whose cover bore two golden cherubs.',
+        'Upon the curtain that hung before the Most Holy, and upon the golden altar.',
+        'Upon the heads of the people who waited in the courtyard of the tabernacle.'
+      ],
+      answer: 2,
+      why: 'He sprinkled the blood of the animals on the ground before the golden ark of the covenant, on the cover of which were golden cherubs and above which cover Jehovah’s presence was symbolized by a cloud (Exodus 25:17-22; Leviticus 16:14-15).',
+      scriptures: ['Exodus 25:17-22', 'Leviticus 16:14-15']
+    },
+    {
+      id: 'mh-light', topic: 'worship', src: 'it-most-holy',
+      stem: 'What provided light in the Most Holy of the tabernacle?',
+      options: [
+        'The cloud of Jehovah’s presence evidently shone as a bright light, its sole light.',
+        'The golden lampstand with its seven lamps, which stood before the curtain there.',
+        'The light that came through the entrance of the tent during the hours of the day.',
+        'The precious stones of the breastpiece of the high priest, which shone in the dark.',
+        'The fire of the altar of incense, which burned continually in that compartment.'
+      ],
+      answer: 0,
+      why: 'The cloud evidently shone as a bright light, being the sole light for this compartment of the tabernacle, which had no lampstand in it (Leviticus 16:2).',
+      scriptures: ['Leviticus 16:2']
+    },
+    {
+      id: 'mh-cloud-pillar', topic: 'bible', src: 'it-most-holy',
+      stem: 'What was visible above the Most Holy while the tabernacle was in the wilderness?',
+      options: [
+        'A cloud that rested upon the tent by night only, and departed in the morning.',
+        'A rainbow by day and a bright star by night, seen by the elders of the people.',
+        'A cloud by day and a pillar of fire by night, seen by the whole camp of Israel.',
+        'A pillar of cloud by night and a pillar of fire by day, seen by the priests only.',
+        'A flame that burned upon the altar by day, and a smoke that rose by night.'
+      ],
+      answer: 2,
+      why: 'While the tabernacle was in the wilderness, above the Most Holy resided a cloud by day and a pillar of fire by night, visible to the entire camp of Israel (Exodus 40:38; Numbers 9:15).',
+      scriptures: ['Exodus 40:38', 'Numbers 9:15']
+    },
+    {
+      id: 'mh-noark', topic: 'org', src: 'it-most-holy',
+      stem: 'What happened to the ark of the covenant, and what of the later temples?',
+      options: [
+        'It was taken by the Romans, and it was later returned to the temple of Herod.',
+        'Just when it disappeared is unknown, and later temples had no Ark in the Most Holy.',
+        'It was hidden by Jeremiah in a cave, and it was restored by Zerubbabel the governor.',
+        'It was burned with the temple, and a copy of it was placed in the second temple.',
+        'It was carried off by the Babylonians, and the later temples had a new Ark made.'
+      ],
+      answer: 1,
+      why: 'Just when and under what circumstances the ark of the covenant disappeared is not known; apparently the Babylonians did not capture it when they destroyed the temple in 607 B.C.E., and in the second temple, built by Zerubbabel, and in the temple of Herod, there was no Ark in the Most Holy (2 Kings 25:13-17; Ezra 1:7-11).',
+      scriptures: ['2 Kings 25:13-17', 'Ezra 1:7-11']
+    },
+    {
+      id: 'mh-curtain', topic: 'jesus', src: 'it-most-holy',
+      stem: 'What did God do to the curtain of the temple at the time of Jesus’ death, and what did it show?',
+      options: [
+        'He caused it to be lifted up, showing that the ark had been taken into the heavens.',
+        'He caused it to be torn from the bottom upward, showing the anger of the people.',
+        'He caused it to be drawn aside, showing that the way into the Most Holy was open.',
+        'He caused it to be ripped in two, showing that the priests’ sacrifices were of no value.',
+        'He caused it to be burned with fire, showing that the temple was soon to be destroyed there.'
+      ],
+      answer: 3,
+      why: 'At the time of Jesus’ death God expressed his anger by causing the thick, heavy curtain that separated the Most Holy from the Holy Place to be ripped in two from top to bottom, so that the priests could see that this compartment contained no Ark representing God’s presence with them; this confirmed that the atonement sacrifices offered by the Jewish high priest were now no longer of value (Matthew 27:51).',
+      scriptures: ['Matthew 27:51']
+    },
+    {
+      id: 'mh-throne', topic: 'bible', src: 'it-most-holy',
+      stem: 'What did the cover of the ark, surmounted by two golden cherubs, represent?',
+      options: [
+        'The mercy of God, so that the Most Holy pictured the forgiveness of the sins of men.',
+        'The judgment of God, so that the Most Holy pictured the day of reckoning for sin.',
+        'The Law of God, so that the Most Holy pictured the obedience that he requires of us.',
+        'The covenant of God, so that the Most Holy pictured the agreement with Abraham.',
+        'God’s throne, so that the Most Holy pictured the dwelling place of Jehovah, heaven.'
+      ],
+      answer: 4,
+      why: 'The cover of the ark, surmounted by two golden cherubs, represented God’s throne; therefore the Most Holy was used, figuratively, to represent the dwelling place of Jehovah God, heaven itself (Exodus 25:17-22).',
+      scriptures: ['Exodus 25:17-22']
+    },
+    {
+      id: 'mh-hebrews', topic: 'jesus', src: 'it-most-holy',
+      stem: 'How does the letter to the Hebrews interpret the entry of the high priest into the Most Holy?',
+      options: [
+        'As a proof that the temple of Herod was greater than the tabernacle of Moses.',
+        'As a warning that no man may enter into the presence of Jehovah God at any time at all.',
+        'As an instruction for the Christian priests to build a Most Holy of their own.',
+        'As a comparison with Christ’s entry into the heavens themselves, once for all time.',
+        'As a promise that the Most Holy would be restored in the days of the Messiah.'
+      ],
+      answer: 3,
+      why: 'The inspired letter to the Hebrews compares the entry of Israel’s high priest into the Most Holy one day a year, on the Day of Atonement, with the entry of the great High Priest Jesus Christ into what the Most Holy symbolized, once for all time with his sacrifice for sins (Hebrews 9:7-12).',
+      scriptures: ['Hebrews 9:7-12']
+    },
+    {
+      id: 'mh-melchizedek', topic: 'jesus', src: 'it-most-holy',
+      stem: 'How did Jesus fulfill what the high priest of Aaron’s line could do only typically?',
+      options: [
+        'As the great Judge according to the manner of Samuel, he judged the nations.',
+        'As the great High Priest according to the manner of Aaron, he entered the temple there.',
+        'As the great Prophet according to the manner of Moses, he taught the people.',
+        'As the great High Priest according to the manner of Melchizedek, he entered heaven.',
+        'As the great King according to the manner of David, he reigned in Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Jesus Christ as the great High Priest according to the manner of Melchizedek fulfilled what Israel’s high priest of the line of Aaron could do only typically when entering into the earthly Most Holy (Hebrews 9:24).',
+      scriptures: ['Hebrews 9:24']
+    },
+    {
+      id: 'mh-anchor', topic: 'living', src: 'it-most-holy',
+      stem: 'What does the hope of Christ’s spiritual brothers do, according to Hebrews?',
+      options: [
+        'It is a lamp for the feet, shining brightly, leading along the narrow way.',
+        'It is a shield for the warrior, strong and broad, guarding in the day of battle.',
+        'It is a seal upon the heart, deep and lasting, keeping the love of the covenant.',
+        'It is a crown for the faithful, bright and fair, awaiting them in the heavens.',
+        'It is an anchor for the soul, both sure and firm, entering within the curtain.'
+      ],
+      answer: 4,
+      why: 'The spiritual brothers of Christ, joint heirs with him, are strengthened by the words of the same letter to the Hebrews, that “we who have fled to the refuge may have strong encouragement to lay hold on the hope set before us. This hope we have as an anchor for the soul, both sure and firm, and it enters in within the curtain” (Hebrews 6:18-19).',
+      scriptures: ['Hebrews 6:18-19']
     }
   ];
 
