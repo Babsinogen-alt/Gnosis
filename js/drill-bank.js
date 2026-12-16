@@ -3079,6 +3079,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 30', title: '“Babylon the Great Has Fallen!”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988030',
       summary: 'Proclaims the fall of Babylon the Great in 1919, reviews her wine of fornication and the wheat and the weeds, the third angel’s warning of God’s wrath, the harvest of the earth from 1919, and the treading of the vine of the earth in God’s winepress.'
+    },
+    're-31': {
+      pub: 're', ref: 'Chapter 31', title: 'Jehovah’s Works​—Great and Wonderful',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988031',
+      summary: 'Examines the third great sign of seven angels with seven plagues, the glassy sea mingled with fire, the song of Moses and of the Lamb, the emergence of the seven angels from the sanctuary, and the command to pour out the bowls of God’s anger.'
+    },
+    're-32': {
+      pub: 're', ref: 'Chapter 32', title: 'God’s Anger Brought to a Finish',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988032',
+      summary: 'Traces the seven bowls of God’s anger—the ulcer upon the mark’s receivers, the sea as blood, the rivers of guidance, the scorching sun of rulership, the darkened throne of the wild beast, the dried-up Euphrates, and the final bowl poured out upon the air.'
+    },
+    're-33': {
+      pub: 're', ref: 'Chapter 33', title: 'Judging the Infamous Harlot',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988033',
+      summary: 'Identifies the great harlot as the world empire of false religion, reviews her modern-day harlotry from the Nazi concordat to her support of the League of Nations and the United Nations, and describes her riding the scarlet-colored wild beast.'
     }
   };
 
@@ -70804,6 +70819,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'This vivid vision has a parallel in the crushing of the kingdoms of the earth by the Kingdom stone of Daniel’s prophecy (Daniel 2:34, 44). The river of blood is very deep, up to the bridles of the horses, and extends for a distance of 1,600 furlongs—about 180 miles. That huge figure, produced by multiplying the square of four by the square of ten (4 x 4 x 10 x 10), emphatically conveys the message that evidence of the destruction will involve all the earth (Revelation 14:20; Isaiah 66:15, 16). The destruction will be complete and irreversible; never again will Satan’s vine of the earth take root (Psalm 83:17, 18).',
       scriptures: ['Revelation 14:20', 'Isaiah 66:15, 16', 'Psalm 83:17, 18']
+    },
+    {
+      id: 'bible-re31-sign', topic: 'bible', src: 're-31',
+      stem: 'What third great sign does John see in heaven after the woman and the dragon?',
+      options: [
+        'The temple of God in heaven was opened and the ark of his covenant was seen within it',
+        'A great sign in heaven: a woman arrayed with the sun who cries out in her agony to give birth',
+        'A mighty angel coming down from heaven, robed in a cloud, with his right foot on the sea',
+        'Seven angels with seven plagues—the last ones that finish bringing God’s anger to an end',
+        'A great crowd out of all nations standing before the throne with palm branches in their hands'
+      ],
+      answer: 3,
+      why: 'John reports: “And I saw in heaven another sign, great and wonderful, seven angels with seven plagues. These are the last ones, because by means of them the anger of God is brought to a finish” (Revelation 15:1). Like the seven trumpet blasts, they are scathing judgment pronouncements publicizing Jehovah’s view of various features of this world, and the pouring out of them points to the execution of those judgments (Isaiah 13:9-13; Revelation 6:16, 17). Before describing them, John shows some humans who will not be adversely affected: those who refused the mark of the wild beast (Revelation 13:15-17).',
+      scriptures: ['Revelation 15:1', 'Isaiah 13:9-13', 'Revelation 13:15-17']
+    },
+    {
+      id: 'worship-re31-sea', topic: 'worship', src: 're-31',
+      stem: 'What is pictured by the glassy sea mingled with fire before the throne?',
+      options: [
+        'The reservoir of living waters from which the thirsty inhabitants of the new earth will drink forever',
+        'The lake of fire and sulfur into which death and Hades are hurled after the thousand years end',
+        'God’s Word cleansing the priestly congregation, who are tested and purged amid fiery judgments',
+        'The crystal sea before the throne where the four living creatures stand full of eyes within',
+        'The turbulent masses of rebellious humanity from which the political wild beast ascended in days of old'
+      ],
+      answer: 2,
+      why: 'The “glassy sea” is the same one John saw earlier before the throne of God (Revelation 4:6), and it is similar to “the molten sea” of Solomon’s temple, where the priests obtained water to cleanse themselves (1 Kings 7:23). It is thus a fine representation of “the bath of water,” that is, God’s Word, by which Jesus cleanses the priestly congregation of anointed Christians (Ephesians 5:25, 26; Hebrews 10:22). It is “mingled with fire,” indicating that these anointed ones are tested and purged as they obey the high standard set for them, and reminding us that God’s Word contains expressions of fiery judgments (Deuteronomy 9:3; Zephaniah 3:8).',
+      scriptures: ['Revelation 4:6', 'Ephesians 5:25, 26', 'Deuteronomy 9:3']
+    },
+    {
+      id: 'life-re31-singers', topic: 'life', src: 're-31',
+      stem: 'Who are the singers standing by the glassy sea with harps of God?',
+      options: [
+        'The great crowd who come out of the great tribulation and wash their robes in the Lamb’s blood',
+        'Those among the 144,000 living on earth in the last days, victorious over the wild beast and its image',
+        'The apostles who sat on twelve thrones judging the twelve tribes of Israel in the regeneration',
+        'The angels who stand before God and are given the seven trumpets to blow upon the earth itself',
+        'The four living creatures standing around the throne who never stop crying, holy, holy, holy is Jehovah God the Almighty'
+      ],
+      answer: 1,
+      why: 'The singers are a priestly class, for the molten sea in Solomon’s temple was for the use of the priests, and they have “harps of God,” associating them with the 24 elders and the 144,000 (Revelation 5:8; 14:2). John sees them “come off victorious from the wild beast and from its image and from the number of its name” (Revelation 15:2), so they must be those from among the 144,000 who live on earth during the last days. As a group they do come off victorious: for almost 90 years since 1919 they have refused to accept the mark of the wild beast or look to its image as man’s only hope for peace (Revelation 14:11-13).',
+      scriptures: ['Revelation 5:8', 'Revelation 15:2', 'Revelation 14:11-13']
+    },
+    {
+      id: 'bible-re31-song', topic: 'bible', src: 're-31',
+      stem: 'What song do the victors sing, and what are its words?',
+      options: [
+        'A new song that no one was able to master but the hundred and forty-four thousand bought from the earth',
+        'The song of Moses and the Lamb: Salvation belongs to our God who is seated upon the throne forever and ever',
+        'The song of Moses and the Lamb: Great and wonderful are your works; all nations will worship before you',
+        'The song of the great crowd: All that we have done we have done because of your holy name, our God',
+        'The song of the Lamb: Worthy is the Lamb who was slaughtered to receive the power and the riches'
+      ],
+      answer: 2,
+      why: 'John reports: “They are singing the song of Moses the slave of God and the song of the Lamb, saying: ‘Great and wonderful are your works, Jehovah God, the Almighty. Righteous and true are your ways, King of eternity. Who will not really fear you, Jehovah, and glorify your name, because you alone are loyal? For all the nations will come and worship before you, because your righteous decrees have been made manifest’” (Revelation 15:3, 4). How fitting that singers involved in proclaiming the seven last plagues should sing “to the King of eternity” (1 Timothy 1:17).',
+      scriptures: ['Revelation 15:3, 4', '1 Timothy 1:17']
+    },
+    {
+      id: 'jesus-re31-moses', topic: 'jesus', src: 're-31',
+      stem: 'Why is the victors’ song called not only the song of Moses but also the song of the Lamb?',
+      options: [
+        'Moses wrote of the seed in his law, but Jesus fulfilled the law and wrote the seven letters of Revelation',
+        'Moses struck the rock for water, but Jesus is the fountain of life from which living waters will flow to all who are thirsty',
+        'Moses fasted forty days, but Jesus fasted forty days in the wilderness before he began his ministry',
+        'Moses led Israel through the sea, but Jesus will lead the great crowd through the final great tribulation',
+        'Moses was God’s slave, but Jesus is the Greater Moses who made God’s name manifest and sings God’s praises'
+      ],
+      answer: 4,
+      why: 'Moses was Jehovah’s prophet to Israel, but Moses himself prophesied that Jehovah would raise up a prophet like him (Deuteronomy 18:15-19). This One proved to be the Lamb, Jesus Christ. Whereas Moses was “the slave of God,” Jesus was God’s Son, in effect the Greater Moses (Acts 3:22, 23; Hebrews 3:5, 6). Like Moses, Jesus publicly sang God’s praises (Matthew 26:30), and just as Moses came to appreciate God’s name and extol it, so Jesus made God’s name manifest (John 17:6).',
+      scriptures: ['Deuteronomy 18:15-19', 'Acts 3:22, 23', 'Hebrews 3:5, 6']
+    },
+    {
+      id: 'kingdom-re31-glad', topic: 'kingdom', src: 're-31',
+      stem: 'How does the last verse of Moses’ second song reach down to the great crowd of today?',
+      options: [
+        'By the promise that Jehovah will make wars cease to the ends of the earth and will break the bow',
+        'By the prophecy that many peoples will say, Come and let us go up to the mountain of Jehovah our God',
+        'By the decree that the nation and kingdom that will not serve him he will destroy utterly, says Jehovah',
+        'By the assurance that the meek will inherit the earth and dwell forever upon it in undisturbed peace',
+        'By the call Be glad, you nations, with his people, for Jehovah will avenge the blood of his servants'
+      ],
+      answer: 4,
+      why: 'In another song, composed as Israel prepared for the conquest of Canaan, the aged Moses declared: “I shall declare the name of Jehovah. Do you attribute greatness to our God!” The last verse reached right down to the great crowd of today: “Be glad, you nations, with his people”—because Jehovah “will avenge the blood of his servants, and he will pay back vengeance to his adversaries” (Deuteronomy 32:3, 43). The apostle Paul quotes these words, and John sees the great crowd of Revelation 7:9 who share in the jubilation (Romans 15:10-13).',
+      scriptures: ['Deuteronomy 32:3, 43', 'Romans 15:10-13', 'Revelation 7:9']
+    },
+    {
+      id: 'org-re31-linen', topic: 'org', src: 're-31',
+      stem: 'What do the clean bright linen and the golden girdles of the seven angels indicate?',
+      options: [
+        'They are prepared for battle, for they ride white horses and execute the word of the King of kings',
+        'They are messengers of good news, for their robe is white like the fine linen of the righteous ones',
+        'They are spiritually clean and holy, girded with a precious divine commission of service to perform',
+        'They are servants of the temple, for they wear the garments of the Levites who ministered of old',
+        'They are dressed for mourning, for they must soon lament the destruction of the great city itself, Babylon'
+      ],
+      answer: 2,
+      why: 'The angels are clothed with clean, bright linen, showing that they are spiritually clean and holy, righteous in Jehovah’s sight. They wear golden girdles—girdles are usually used when a person girds himself for a task to be accomplished (Leviticus 8:7, 13; John 13:4, 5). In the ancient tabernacle, gold represented divine, heavenly things (Hebrews 9:4, 11, 12), so these angels have a precious, divine commission of service. One of the four living creatures—doubtless the lionlike one, symbolizing boldness—hands them the actual bowls (Revelation 15:6; 4:7).',
+      scriptures: ['Revelation 15:6', 'Leviticus 8:7, 13', 'Hebrews 9:4, 11, 12']
+    },
+    {
+      id: 'kingdom-re31-command', topic: 'kingdom', src: 're-31',
+      stem: 'Who issues the command “Go and pour out the seven bowls,” and when must it have been given?',
+      options: [
+        'The lamblike two-horned beast, when it gives breath to the image of the wild beast in the earth',
+        'Michael the archangel, when he casts the dragon down to the earth with all of his fallen angels',
+        'The four angels bound at the Euphrates, when they are untied for the hour and day and month and year, to kill a third of men',
+        'The great crowd who cry out with one loud voice before the throne of God and of the Lamb forever',
+        'Jehovah himself from the sanctuary, shortly after coming to his spiritual temple for judgment in 1918'
+      ],
+      answer: 4,
+      why: 'The awesome command thunders forth: “And I heard a loud voice out of the sanctuary say to the seven angels: ‘Go and pour out the seven bowls of the anger of God into the earth’” (Revelation 16:1). Who issues it? It must be Jehovah himself, since the radiance of his glory and power prevented anyone else from entering the sanctuary filled with smoke (Revelation 15:8). Jehovah came to his spiritual temple for judgment in 1918 (Malachi 3:1-5), so it must have been shortly after that date that he gave the command—and the judgments started to be proclaimed with intensity in 1922.',
+      scriptures: ['Revelation 16:1', 'Revelation 15:8', 'Malachi 3:1-5']
+    },
+    {
+      id: 'life-re31-agency', topic: 'life', src: 're-31',
+      stem: 'Through what agency do the angels pour out the symbolic bowls of God’s anger?',
+      options: [
+        'The remnant of Israel who blow the trumpets from the corners of the earth in the great day of Jehovah the Almighty',
+        'The four living creatures around the throne, who never cease to say, holy, holy, holy is Jehovah God',
+        'The two witnesses who prophesy in sackcloth and shut up heaven so that no rain falls on the earth',
+        'The congregation of anointed Christians on earth, who proclaim the bowls’ contents while preaching the Kingdom',
+        'The angel flying in midheaven who declares the everlasting good news to every nation and tribe'
+      ],
+      answer: 3,
+      why: 'The angels pour out the bowls through the agency of the congregation of anointed Christians on earth—the ones singing the song of Moses and the song of the Lamb (Revelation 15:3, 4). While proclaiming the Kingdom as good news, the John class have boldly revealed the contents of these bowls of anger (Matthew 24:14; Revelation 14: 6, 7). Thus their twofold message has been peaceful in proclaiming liberty to mankind but warlike in warning of “the day of vengeance on the part of our God” (Isaiah 61:1, 2).',
+      scriptures: ['Revelation 15:3, 4', 'Matthew 24:14', 'Isaiah 61:1, 2']
+    },
+    {
+      id: 'bible-re31-trumpets', topic: 'bible', src: 're-31',
+      stem: 'How do the first four bowls differ from the first four trumpet blasts?',
+      options: [
+        'The trumpets came from the four winds of the earth, but the bowls come out of the temple sanctuary',
+        'The trumpets brought only symbolic plagues, whereas the bowls bring literal plagues upon mankind',
+        'The trumpets afflicted a third, whereas an entirety is afflicted by the pouring out of the bowls',
+        'The trumpets sounded once each, whereas the bowls pour out on the same target repeatedly',
+        'The trumpets were blown by angels, whereas the bowls are poured out by the four living creatures'
+      ],
+      answer: 2,
+      why: 'The targets of the first four bowls correspond to those of the first four trumpet blasts—the earth, the sea, the rivers and fountains of water, and the heavenly sources of light (Revelation 8:1-12). But the trumpet blasts announced plagues on “a third,” whereas an entirety is afflicted by the pouring out of the bowls of God’s anger. Thus, while Christendom, as “a third,” has received first attention during the Lord’s day, not one part of Satan’s system has been exempted from being plagued by Jehovah’s vexatious judgment messages.',
+      scriptures: ['Revelation 8:1-12']
+    },
+    {
+      id: 'life-re32-first', topic: 'life', src: 're-32',
+      stem: 'What comes upon the men who have the mark of the wild beast when the first bowl is poured out?',
+      options: [
+        'A violent hailstorm with every stone about the weight of a talent descending out of heaven',
+        'A drying up of all their waters, so that they find no life-giving sources of refreshment at all',
+        'A great darkness that falls upon them, and they begin to gnaw their tongues because of their pain',
+        'A hurtful and malignant ulcer, for since 1922 they are marked as having rejected the living God',
+        'A scorching heat from the sun that causes them to blaspheme the name of the one having authority'
+      ],
+      answer: 3,
+      why: 'The first angel “poured out his bowl into the earth. And a hurtful and malignant ulcer came to be upon the men that had the mark of the wild beast and that were worshiping its image” (Revelation 16:2). Jehovah regards those who accept the mark as being stricken with such an ulcer—since 1922 they have been marked in public as having rejected the living God, and their political schemes have no success (compare Exodus 9:10, 11). There is no neutral ground between being a part of the world’s system of things and serving Jehovah on the side of his Christ (Luke 11:23; James 4:4).',
+      scriptures: ['Revelation 16:2', 'Exodus 9:10, 11', 'Luke 11:23']
+    },
+    {
+      id: 'kingdom-re32-earth', topic: 'kingdom', src: 're-32',
+      stem: 'What is symbolized by “the earth” into which the first bowl of God’s anger is poured?',
+      options: [
+        'The cultivated field where the sower sowed fine seed and an enemy came and oversowed weeds',
+        'The literal planet on which men dwell, which will be made new after it is burned up with fire by the word of God',
+        'The courtyard outside the temple sanctuary that is given to the nations to trample underfoot',
+        'The land of promise that Jehovah swore to give to Abraham and to his seed after him forever',
+        'The stable-looking political system that Satan began to build in Nimrod’s time over 4,000 years ago'
+      ],
+      answer: 4,
+      why: 'As in the case of the first trumpet blast, “the earth” here symbolizes the stable-looking political system that Satan began to build here on earth back in Nimrod’s time, over 4,000 years ago (Revelation 16:2; Revelation 8:7). In these last days many governments have demanded what amounts to worship from their subjects, insisting that the State must be exalted above God (2 Timothy 3:1). Since 1914 nations have conscripted their youth for total warfare, and they have produced as a substitute for God’s Kingdom the image of the beast—the League of Nations and its successor, the United Nations.',
+      scriptures: ['Revelation 16:2', 'Revelation 8:7', '2 Timothy 3:1']
+    },
+    {
+      id: 'life-re32-sea', topic: 'life', src: 're-32',
+      stem: 'What is pictured by the sea that becomes blood as of a dead man at the second bowl?',
+      options: [
+        'The glassy sea before the throne of God that is mingled with fire for the testing of the priests',
+        'The woman arrayed with the sun who cried out in her agony to give birth to the male child',
+        'The waters of the river Euphrates that are dried up to prepare the way for the kings of the east',
+        'The seething rebellious mass of humanity alienated from Jehovah, dead in his eyes through guilt',
+        'The many peoples and crowds and nations and tongues over whom Babylon the Great has dominated'
+      ],
+      answer: 3,
+      why: 'The second bowl is directed against “the sea”—the seething, rebellious mass of humanity alienated from Jehovah (Revelation 16:3; Isaiah 57:20, 21; compare Revelation 8:8, 9). In Jehovah’s eyes this “sea” is like blood, unfit for creatures to live in—that is why Christians must be no part of the world (John 17:14). All of mankind who inhabit this sea are dead in Jehovah’s eyes: by reason of community responsibility, mankind is guilty of gross shedding of innocent blood, and when Jehovah’s day of anger arrives they will literally die at the hands of his executional forces (Revelation 19:17, 18).',
+      scriptures: ['Revelation 16:3', 'Isaiah 57:20, 21', 'Revelation 19:17, 18']
+    },
+    {
+      id: 'bible-re32-rivers', topic: 'bible', src: 're-32',
+      stem: 'What do “the rivers and the fountains of the waters” picture when the third bowl is poured out?',
+      options: [
+        'The water of the rock that followed the Israelites through the wilderness of their wandering years',
+        'The streams of living water that flow out from the throne of God and of the Lamb into the new world forever',
+        'The four rivers issuing out of Eden to water the garden where the man was placed to cultivate it',
+        'The pools of Siloam and Bethesda where the sick were healed by the word of the great physician',
+        'The world’s political, economic, scientific, educational, and religious philosophies instead of Jehovah'
+      ],
+      answer: 4,
+      why: 'These “rivers and the fountains of the waters” picture the so-called fresh sources of guidance and wisdom accepted by this world—the political, economic, scientific, educational, social, and religious philosophies that guide human actions and decisions (Revelation 16:4). Rather than look to Jehovah, the Fountain of life, for life-giving truth, men have “hewn out for themselves broken cisterns” and drunk deeply of “the wisdom of this world [that] is foolishness with God” (Jeremiah 2:13; 1 Corinthians 1:19; 3:19; Psalm 36:9).',
+      scriptures: ['Revelation 16:4', 'Jeremiah 2:13', 'Psalm 36:9']
+    },
+    {
+      id: 'org-re32-bloodguilt', topic: 'org', src: 're-32',
+      stem: 'In what ways has mankind incurred bloodguilt in harmony with the third bowl’s judgment?',
+      options: [
+        'Through the burning of incense at high places instead of at the altar before the tent of meeting',
+        'Through the shedding of the blood of the sacrifices in the courts of the temple on the sabbath',
+        'Through wars taking over a hundred million lives and misuse of blood violating Jehovah’s laws',
+        'Through the sale of wheat during famine at prices the poor could not possibly afford to pay',
+        'Through the levying of tribute upon the poor and the seizure of their vineyards and their houses'
+      ],
+      answer: 2,
+      why: 'Such tainted “waters” have led men to become bloodguilty—for example, in encouraging them to shed blood on a monumental scale in wars, which in the last century took more than a hundred million lives, including the blood of God’s own witnesses (Isaiah 59:7; Jeremiah 2:34). Mankind has also incurred bloodguilt by its misuse of huge quantities of blood for transfusions, in violation of Jehovah’s righteous laws (Genesis 9:3-5; Leviticus 17:14; Acts 15:28, 29), reaping sorrow by the proliferation of AIDS, hepatitis, and other diseases. Full retribution will come when transgressors are trampled in “the great winepress of the anger of God” (Revelation 14:19, 20).',
+      scriptures: ['Genesis 9:3-5', 'Acts 15:28, 29', 'Revelation 14:19, 20']
+    },
+    {
+      id: 'life-re32-sun', topic: 'life', src: 're-32',
+      stem: 'What is this world’s “sun” that is granted to scorch the men with fire at the fourth bowl?',
+      options: [
+        'The false prophets who perform great signs in the sight of the people and lead them astray',
+        'Unrighteous rulers whose systems have scorched mankind, from the dictators to nuclear-armed superpowers',
+        'The four angels of destruction who are loosed upon the earth to harm the sea and the trees and rivers',
+        'The great crowd who shine as brightly as the sun in the kingdom of their heavenly Father forever',
+        'Jesus Christ, the sun of righteousness, who rises with healing in his wings for those who fear Jehovah and walk uprightly'
+      ],
+      answer: 1,
+      why: 'Mankind has its own “sun,” its own rulers who try to shine in opposition to God’s Kingdom (Revelation 16:8, 9). The fourth trumpet proclaimed that Christendom’s “sun, moon, and stars” are sources of darkness, not light (Revelation 8:12), and the fourth bowl shows the world’s “sun” getting unbearably hot. After the first world war the League of Nations failed, and other experimental rulerships were tried—Fascism, Nazism, Communism. Dictators became responsible for the deaths of tens of millions, and international conflicts scorched countries from Vietnam to Lebanon, while superpower nuclear weapons are capable of incinerating all mankind. Jehovah’s Witnesses have consistently taught that the only solution is God’s Kingdom (Psalm 83:4, 17, 18; Matthew 6:9, 10).',
+      scriptures: ['Revelation 16:8, 9', 'Revelation 8:12', 'Matthew 6:9, 10']
+    },
+    {
+      id: 'worship-re32-throne', topic: 'worship', src: 're-32',
+      stem: 'What does the fifth bowl poured out upon the throne of the wild beast reveal?',
+      options: [
+        'The source of the beast’s royal authority—Satan, the god of this system, whose kingdom is exposed as darkened',
+        'The throne of the dragon in the abyss where the demon hordes are confined until the thousand years end',
+        'The throne of David in Jerusalem upon which the kings of the line of Solomon sat to judge the people',
+        'The throne of the great white one upon which the dead are judged according to their deeds in the flesh',
+        'The throne of Jehovah in the midst of the four living creatures, where the elders sit crowned with gold around the throne'
+      ],
+      answer: 0,
+      why: '“The wild beast” is Satan’s governmental system, and “the throne of the wild beast” is the foundation, or source, of that royal authority—the Bible says “the dragon gave to the beast its power and its throne and great authority” (Revelation 16:10a; 13:1, 2; 1 John 5:19). When Satan tempted Jesus he offered all the kingdoms of the world on condition of an act of worship (Luke 4:5-7), so whether the nations know it or not, they serve him (2 Corinthians 4:3, 4). The fifth bowl brings intensified public announcement of the darkness of the beast’s kingdom: “Its kingdom became darkened, and they began to gnaw their tongues for their pain” (Revelation 16:10b, 11).',
+      scriptures: ['Revelation 16:10a', '1 John 5:19', '2 Corinthians 4:3, 4']
+    },
+    {
+      id: 'kingdom-re32-frogs', topic: 'kingdom', src: 're-32',
+      stem: 'What are the three unclean inspired expressions that look like frogs coming out of the mouths?',
+      options: [
+        'Satanic propaganda from dragon, wild beast, and false prophet, gathering rulers to the war of God’s great day',
+        'The threefold cry of, holy, holy, holy, that the four living creatures say around the throne without rest',
+        'The three witness classes of Moses, Elijah, and John who proclaim Jehovah’s judgments upon the nations in sackcloth',
+        'The three parts into which the great city is split when the great earthquake shakes the nations themselves',
+        'The three woes—locusts, cavalry, and the Kingdom—that torment the inhabitants of the earth for five months'
+      ],
+      answer: 0,
+      why: 'John saw “three unclean inspired expressions that looked like frogs come out of the mouth of the dragon and out of the mouth of the wild beast and out of the mouth of the false prophet”—expressions inspired by demons that “go forth to the kings of the entire inhabited earth, to gather them together to the war of the great day of God the Almighty” (Revelation 16:13, 14). In Moses’ day Jehovah brought a loathsome plague of frogs on Egypt so that “the land began to stink” (Exodus 8:5-15). The false prophet is the two-horned wild beast that performed signs before the seven-headed beast (Revelation 13:11-14; 19:20).',
+      scriptures: ['Revelation 16:13, 14', 'Exodus 8:5-15', 'Revelation 13:11-14']
+    },
+    {
+      id: 'bible-re32-armageddon', topic: 'bible', src: 're-32',
+      stem: 'What does the name Har–Magedon, or Armageddon, represent?',
+      options: [
+        'The low plain of Jehoshaphat, where Jehovah will assemble all the nations to be judged for their deeds in that day',
+        'Not a literal place but the world situation of all nations gathered in opposition to Jehovah, global in extent',
+        'The soil of Israel, where the armies of Gog of Magog will be destroyed in the final great conflict',
+        'The mountain of the house of Jehovah that is firmly established above the top of all the mountains',
+        'The ancient city of Megiddo in the valley of Jezreel, where many decisive battles were fought of old'
+      ],
+      answer: 1,
+      why: 'The demon-inspired expressions “gathered them together to the place that is called in Hebrew Har–Magedon” (Revelation 16:16). The name means “Mountain of Megiddo,” but rather than being a literal place it represents the world situation into which all nations are gathered in opposition to Jehovah God and where he will finally destroy them—this is global in extent (Jeremiah 25:31-33; Daniel 2:44). It is similar to “the great winepress of the anger of God” and “the low plain of the decision,” where the nations are gathered for execution (Revelation 14:19; Joel 3:12, 14).',
+      scriptures: ['Revelation 16:16', 'Jeremiah 25:31-33', 'Daniel 2:44']
+    },
+    {
+      id: 'kingdom-re32-seventh', topic: 'kingdom', src: 're-32',
+      stem: 'What does the seventh bowl poured out upon the air express, and what proclamation follows?',
+      options: [
+        'The wrath of the five angels who were given authority to harm the earth with fire and hail and smoke',
+        'The wrath of the nations that became angry as the kingdom of the world changed hands forever more',
+        'The wrath of the four angels who were released to kill a third of the men dwelling on the earth itself',
+        'God’s wrath against Satan’s satanic thinking, followed by the cry It has come to pass from the throne',
+        'The wrath of the great crowd who cry out for justice because of the blood of the holy ones spilled'
+      ],
+      answer: 3,
+      why: 'The seventh angel “poured out his bowl upon the air. At this a loud voice issued out of the sanctuary from the throne, saying: ‘It has come to pass!’” (Revelation 16:17). “The air” is not the literal air but the satanic “air” Paul discussed when he called Satan “the ruler of the authority of the air” (Ephesians 2:2)—the general mental inclination that characterizes the whole wicked system. In pouring out his bowl upon the air, the seventh angel expresses God’s wrath against Satan, his organization, and everything that motivates mankind to support him. Then lightnings, voices, thunders, a great earthquake, and a great hail follow (Revelation 16:18-21).',
+      scriptures: ['Revelation 16:17', 'Ephesians 2:2', 'Revelation 16:18-21']
+    },
+    {
+      id: 'bible-re33-harlot', topic: 'bible', src: 're-33',
+      stem: 'Who is “the great harlot who sits on many waters” whom one of the seven angels shows John?',
+      options: [
+        'The great crowd who sit upon the thrones and judge the twelve tribes of Israel in the last days',
+        'The entire world empire of false religion, a worldwide religious entity misleading all the nations',
+        'Ancient Babylon the Great, whose king exalted himself against Jehovah and was cast down from his throne',
+        'The symbolic woman arrayed with the sun who gives birth to the male child caught away to God’s throne',
+        'The religious part of Satan’s organization centered in one great church of the western lands'
+      ],
+      answer: 1,
+      why: 'One of the seven angels that had the seven bowls says: “Come, I will show you the judgment upon the great harlot who sits on many waters, with whom the kings of the earth committed fornication” (Revelation 17:1, 2). She cannot be a political power, for “the kings of the earth” mourn her passing—and she is not big business, for the merchants mourn her too (Revelation 18:9, 10; 15, 16). But ‘by her spiritistic practice all the nations were misled’ (Revelation 18:23), making clear that the great harlot must be a worldwide religious entity—the entire world empire of false religion.',
+      scriptures: ['Revelation 17:1, 2', 'Revelation 18:9, 10', 'Revelation 18:23']
+    },
+    {
+      id: 'bible-re33-doctrines', topic: 'bible', src: 're-33',
+      stem: 'What evidence shows that the great harlot’s origin lies in the mysteries of ancient Babylon?',
+      options: [
+        'Beliefs in the immortal soul, a hell of torment, and a trinity are common in Oriental religions and Christendom',
+        'Her temples were built with the same cubit and measure as the tabernacle that Moses set up in the wilderness of Sinai',
+        'Her calendar kept the same sabbath years and jubilee releases that Jehovah gave to the sons of Israel',
+        'Her sacrifices were offered upon an altar of uncut stones exactly like the altar of burnt offering itself',
+        'Her priests wore garments patterned after the fine linen of the holy garments of Aaron and his sons'
+      ],
+      answer: 0,
+      why: 'She must be even larger than the Roman Catholic Church or all of Christendom if she is to mislead all the nations—she is, in fact, the entire world empire of false religion (Revelation 17:5). Her origin in the mysteries of Babylon is shown in that many Babylonish doctrines and practices are common to religions around the earth: belief in the inherent immortality of the human soul, in a hell of torment, and in a trinity of gods is to be found in most Oriental religions as well as in the sects of Christendom. False religion, spawned more than 4,000 years ago in ancient Babylon, has become the modern monstrosity called Babylon the Great.',
+      scriptures: ['Revelation 17:5']
+    },
+    {
+      id: 'org-re33-fornication', topic: 'org', src: 're-33',
+      stem: 'In what outstanding way has Babylon the Great committed fornication with the kings of the earth?',
+      options: [
+        'By doing whatever she deems expedient to gain influence and power over the ruling kings of the earth',
+        'By building her temples upon the high places that the kings of Israel had erected to the Baals of old',
+        'By refusing to render unto Caesar the things that are Caesar’s and to God the things that are God’s',
+        'By mixing the holy things of the altar with the common fire that the strange incense had kindled there',
+        'By calling down fire from heaven to consume the armies that came against the city of Jerusalem itself'
+      ],
+      answer: 0,
+      why: 'In the Hebrew Scriptures, Israel was said to prostitute herself when she got involved with false worship and when, instead of trusting in Jehovah, she made alliances with the nations (Jeremiah 3:6, 8, 9; Ezekiel 16:28-30). Babylon the Great also commits fornication: outstandingly, she has done whatever she deems expedient in order to gain influence and power over the ruling kings of the earth (1 Timothy 4:1; Revelation 17:2). Today, religious leaders frequently campaign for high government office and share in government—even holding cabinet posts—whereas Jesus said of his disciples: “They are no part of the world, just as I am no part of the world” (John 17:16; compare John 6:15; Matthew 4:8-10).',
+      scriptures: ['Jeremiah 3:6, 8, 9', '1 Timothy 4:1', 'John 17:16']
+    },
+    {
+      id: 'life-re33-concordat', topic: 'life', src: 're-33',
+      stem: 'How did the Vatican’s concordat with Nazi Germany, signed in July 1933, serve the great harlot’s fornication?',
+      options: [
+        'It gave Hitler his first moral support from the outer world and sanctioned his one-party total state',
+        'It secured the return of the papal states that had been annexed by Italy during the great war',
+        'It transferred the appointment of every village schoolmaster to the bishop of the local diocese',
+        'It required all citizens to attend mass on Sundays under penalty of fine and imprisonment therefor by civil decree',
+        'It placed the German clergy under the direct command of the general staff of the armed forces'
+      ],
+      answer: 0,
+      why: 'On July 20, 1933, Cardinal Pacelli signed a concordat in Rome between the Vatican and Nazi Germany, with von Papen signing as Hitler’s representative (Revelation 17:2). The concordat required the Vatican to withdraw its support from Germany’s Catholic Center Party, sanctioning Hitler’s one-party “total state.” Tibor Koeves wrote in Satan in Top Hat: “The Concordat was a great victory for Hitler. It gave him the first moral support he had received from the outer world, and this from the most exalted source.” By the end of 1933 Vatican support had become a major factor in Hitler’s push for world domination. Such Catholic diplomacy illustrates the kind of harlotry religion has engaged in for 4,000 years.',
+      scriptures: ['Revelation 17:2']
+    },
+    {
+      id: 'kingdom-re33-ride', topic: 'kingdom', src: 're-33',
+      stem: 'What amazing sight does John see when the angel carries him into the wilderness?',
+      options: [
+        'The four angels of destruction holding back the four winds of the earth until the slaves are sealed',
+        'A woman sitting upon a scarlet-colored wild beast, full of blasphemous names, with seven heads and ten horns',
+        'The two witnesses lying dead on the broad way of the great city for three and a half days unburied',
+        'A great crowd standing before the throne of God with palm branches and crying out with one loud voice forever',
+        'The lamb standing upon Mount Zion with the hundred and forty-four thousand around him in glory'
+      ],
+      answer: 1,
+      why: 'John relates: “He carried me away in the power of the spirit into a wilderness. And I caught sight of a woman sitting upon a scarlet-colored wild beast that was full of blasphemous names and that had seven heads and ten horns” (Revelation 17:3). It is fitting that John should be carried to a wilderness, for an earlier doom against ancient Babylon was pronounced “against the wilderness of the sea” (Isaiah 21:1, 9)—she too must become desolate (Revelation 18:19, 22, 23). This scarlet beast differs from the beast of Revelation 13:1: it is scarlet, has no diadems, and is full of blasphemous names. It is the image to the wild beast—the League of Nations brought to life in 1920, later resurrected as the United Nations (Revelation 13:14, 15).',
+      scriptures: ['Revelation 17:3', 'Isaiah 21:1, 9', 'Revelation 13:14, 15']
+    },
+    {
+      id: 'kingdom-re33-bells', topic: 'kingdom', src: 're-33',
+      stem: 'What evidence shows that Christendom’s clergy openly supported the League of Nations?',
+      options: [
+        'The archbishops of Canterbury blessed the coronation of the kings who sat upon the throne of David',
+        'The bishops of Fulda recommended a war prayer for the armed forces at the beginning of each service',
+        'The popes of Rome consecrated the cathedrals built in the cities of the nations of Europe in due time',
+        'Church bells rang in Geneva for its first assembly and 14,450 clergymen petitioned the Senate to ratify it',
+        'Cardinal Innitzer ordered all Austrian churches to fly the swastika flag in honor of the new chancellor on his birthday'
+      ],
+      answer: 3,
+      why: 'As early as December 18, 1918, a religious body declared that such a League “is rather the political expression of the Kingdom of God on earth.” On January 2, 1919, a headline read “Pope Pleads for Adoption of Wilson’s League of Nations.” On October 16, 1919, a petition signed by 14,450 clergymen was presented to the U.S. Senate urging ratification of the treaty embodying the league covenant (Revelation 17:2). And a dispatch from Switzerland dated November 15, 1920, announced the opening of the first assembly of the League of Nations “by the ringing of all the church bells in Geneva.”',
+      scriptures: ['Revelation 17:2']
+    },
+    {
+      id: 'jesus-re33-league', topic: 'jesus', src: 're-33',
+      stem: 'Why was it blasphemous for the clergy to hail the League of Nations as the Kingdom of God on earth?',
+      options: [
+        'Man-made organs are no part of God’s Kingdom; Jehovah’s heavenly Kingdom under Christ alone brings peace',
+        'Because the League refused to acknowledge that Jehovah alone is the God of heaven and earth above',
+        'Because the Kingdom of God was to be given to the people of the holy one of the highest ones forever and ever',
+        'Because the League had already been condemned by the four angels bound at the river Euphrates',
+        'Because the League failed to admit the nations of the east as members of its assembly in Geneva'
+      ],
+      answer: 0,
+      why: 'The dismal failure of the League of Nations should have signaled to the clergy that such man-made organs are no part of a Kingdom of God on earth. What blasphemy to make such a claim! It makes it seem as though God was a party to the colossal botch that the League turned out to be. As for God, “perfect is his activity” (Deuteronomy 32:4). Jehovah’s heavenly Kingdom under Christ—and not a combine of squabbling politicians, many of them atheists—is the means by which he will bring in peace and have his will done on earth as in heaven (Matthew 6:10). At Cedar Point on September 7, 1919, J. F. Rutherford declared that the Lord’s displeasure is certain to come upon the League the clergy had endorsed.',
+      scriptures: ['Deuteronomy 32:4', 'Matthew 6:10']
+    },
+    {
+      id: 'bible-re33-name', topic: 'bible', src: 're-33',
+      stem: 'What is written upon the forehead of the harlot, and what does the name signify?',
+      options: [
+        'Mystery, the great Babylon the Great, mother of the harlots who sit upon the many waters of the peoples in all the earth',
+        'Holiness to Jehovah, written by the hand of the high priest upon the mitre of fine linen of his office',
+        'Babylon the Great, mother of the harlots and of the disgusting things—all false religion and its offspring',
+        'A name of blasphemy upon the forehead of the beast that was and is not and is about to ascend from the pit',
+        'Jezebel, the woman who calls herself a prophetess and teaches my slaves to commit fornication of old'
+      ],
+      answer: 2,
+      why: 'The woman “was arrayed in purple and scarlet, and was adorned with gold and precious stone and pearls… And upon her forehead was written a name, a mystery: ‘Babylon the Great, the mother of the harlots and of the disgusting things of the earth’” (Revelation 17:4, 5). The name is all of false religion: she is “the mother of the harlots” because all the individual false religions, including the many sects in Christendom, are like her daughters, imitating her spiritual harlotry. She is also the mother of “disgusting things,” having given birth to idolatry, spiritism, fortune-telling, astrology, and other obscene practices.',
+      scriptures: ['Revelation 17:4, 5']
+    },
+    {
+      id: 'life-re33-bloodguilt', topic: 'life', src: 're-33',
+      stem: 'What evidence is there that Babylon the Great is drunk with the blood of the holy ones?',
+      options: [
+        'She cast the prophets into cisterns of water where they languished for days without bread or anything else to eat',
+        'Clergy marched with armies in wars costing a hundred million lives, and temple warriors shed blood in Japan',
+        'She drowned the babies of Israel in the Nile while their mothers watched from among the bulrushes',
+        'Her priests offered up children in the fire of the valley of Hinnom to the god called Molech of old',
+        'She burned the city and the temple with fire and carried the vessels of gold into the house of her god'
+      ],
+      answer: 1,
+      why: 'Over the centuries, the world empire of false religion has shed oceans of blood. In medieval Japan, warrior-monks invoking “the holy name of Buddha” battled until the streets ran red with blood. In the 20th century, the clergy of Christendom marched with the armies of their respective countries, which slaughtered one another with the loss of at least a hundred million lives (Revelation 17:4-6). Jehovah detests “hands that are shedding innocent blood” (Proverbs 6:16, 17), and John earlier heard the cry from the altar: “Until when…are you refraining from judging and avenging our blood?” (Revelation 6:10).',
+      scriptures: ['Revelation 17:4-6', 'Proverbs 6:16, 17', 'Revelation 6:10']
+    },
+    {
+      id: 'worship-re33-drunk', topic: 'worship', src: 're-33',
+      stem: 'What does Babylon the Great offer from the golden cup she holds in her hand?',
+      options: [
+        'New wine of the kingdom, the many fruits of the spirit poured out upon all flesh in the last days',
+        'The blood of bulls and of goats offered yearly on the great day of atonement for the sins of the people of Israel',
+        'Pure water of life from Jehovah, the Fountain of living waters, to refresh all who dwell on the earth',
+        'Bitter gall of disappointment, the dregs of the cup of Jehovah’s anger pressed out upon the nations',
+        'Lies of her fornication and filthy practices, plus the blood of the holy ones, leaving her victims stumbling'
+      ],
+      answer: 4,
+      why: 'The harlot’s cup contains the contents of the cup she holds in her hand: lies of her fornication and filthy practices. She is drunk from the blood of the holy ones too, all of which makes her inebriated, weak, unable to guide her victims, and they stumble toward their destruction (Revelation 17:4; Jeremiah 51:7; Revelation 18:23). As Jeremiah foretold, “Babylon has been a cup in the hand of Jehovah, making all the nations drink” (Jeremiah 51:7). Matthew applied Isaiah’s words about her lying conduct, warning against the hypocrisy of painting the outside of the cup and the dish while the inside is full of extortion and excessiveness (Matthew 23:25, 26). Jehovah’s servants must therefore keep free from her contamination (Revelation 18:4).',
+      scriptures: ['Revelation 17:4', 'Jeremiah 51:7', 'Revelation 18:4']
     }
   ];
 
