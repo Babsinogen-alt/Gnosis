@@ -54725,6 +54725,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Peter, being a spirit-begotten son of God with the hope of heavenly life in association with Christ Jesus, spoke of his fleshly body as a “tabernacle,” a dwelling place that was only temporary, since he knew his death was near (2 Peter 1:13-15).',
       scriptures: ['2 Peter 1:13-15']
+    },
+    {
+      id: 'ak-dimensions', topic: 'worship', src: 'it-ark',
+      stem: 'What were the measurements of the chest of the covenant?',
+      options: [
+        'Three and a half cubits long, one and a half cubits wide, and one and a half high.',
+        'Two and a half cubits long, two and a half cubits wide, and two and a half high.',
+        'One and a half cubits long, one cubit wide, and one cubit high, as the pattern showed.',
+        'Three cubits long, two cubits wide, and two cubits high, as the pattern showed Moses.',
+        'Two and a half cubits long, one and a half cubits wide, and one and a half in height.'
+      ],
+      answer: 4,
+      why: 'The chest itself measured 2.5 cubits long, 1.5 cubits wide, and 1.5 cubits high (c. 111 × 67 × 67 cm; 44 × 26 × 26 in.) (Exodus 25:10).',
+      scriptures: ['Exodus 25:10']
+    },
+    {
+      id: 'ak-first-pattern', topic: 'worship', src: 'it-ark',
+      stem: 'What was the first thing Jehovah gave Moses when he instructed him to build the tabernacle?',
+      options: [
+        'The pattern and design of the courtyard hangings and of its copper pillars and gates.',
+        'The pattern and design of the golden lampstand that was to burn continually.',
+        'The pattern and design of the Ark, the central and paramount object of all of it.',
+        'The pattern and design of the altar of burnt offering that stood in the courtyard.',
+        'The pattern and design of the tabernacle coverings and all of their many cloths.'
+      ],
+      answer: 2,
+      why: 'The first thing Jehovah gave Moses, when instructing him to build the tabernacle, was the pattern and design of the Ark, for indeed it was the central and paramount object of the tabernacle and the whole camp of Israel (Exodus 25:9, 10).',
+      scriptures: ['Exodus 25:9, 10']
+    },
+    {
+      id: 'ak-cover-solid', topic: 'worship', src: 'it-ark',
+      stem: 'What material was the cover of the Ark made of, and how large was it?',
+      options: [
+        'Acacia wood overlaid with gold, and slightly smaller than the chest below.',
+        'Solid gold, and it extended a handbreadth beyond the chest on every side.',
+        'Solid gold, not wood overlaid, and the full length and breadth of the chest.',
+        'Solid silver, not wood overlaid, and the full length and breadth of the chest.',
+        'Hammered copper overlaid with gold, and half the length of the chest below.'
+      ],
+      answer: 2,
+      why: 'The second section of the Ark, its cover, was made of solid gold, not just wood overlaid with gold, and was the full length and breadth of the chest (Exodus 25:17).',
+      scriptures: ['Exodus 25:17']
+    },
+    {
+      id: 'ak-cherub-pose', topic: 'worship', src: 'it-ark',
+      stem: 'How were the two golden cherubs on the cover of the Ark positioned?',
+      options: [
+        'One at each end facing outward, with heads raised and wings folded at their sides.',
+        'One above the other at the front end, with their wings touching over the cover of it.',
+        'Both at the centre facing the same way, with wings spread wide toward the two ends.',
+        'One at each end facing each other, with heads bowed and wings overspreading the Ark.',
+        'One at each side facing the entrance, with their wings pointing down toward the floor.'
+      ],
+      answer: 3,
+      why: 'Mounted on this cover were two golden cherubs of hammered workmanship, one at each end of the cover facing each other, with heads bowed and wings extending upward and overspreading the Ark (Exodus 25:18-22).',
+      scriptures: ['Exodus 25:18-22']
+    },
+    {
+      id: 'ak-poles', topic: 'org', src: 'it-ark',
+      stem: 'How were the carrying poles of the Ark made and fitted?',
+      options: [
+        'Of cedar wood covered with silver, through two silver rings on each side of the chest.',
+        'Of acacia wood covered with gold, through two gold rings on each side of the chest.',
+        'Of solid gold, through four gold rings set along the front edge of the cover only.',
+        'Of acacia wood covered with copper, through rings of copper on the corners of it.',
+        'Of olive wood covered with gold, through one ring on each of the four feet of it.'
+      ],
+      answer: 1,
+      why: 'Long poles were provided for carrying the Ark; they were also made of acacia wood covered with gold and were inserted through two rings of gold on each side of the chest (Exodus 25:12-16).',
+      scriptures: ['Exodus 25:12-16']
+    },
+    {
+      id: 'ak-poles-stay', topic: 'org', src: 'it-ark',
+      stem: 'Why were the poles not to be removed from the rings of the Ark?',
+      options: [
+        'So that the Ark could be lifted quickly whenever the camp had to be moved.',
+        'So that there was never a necessity for the bearers of the Ark to touch it.',
+        'So that no stranger could come near and look upon the cover of the ark itself.',
+        'So that the high priest could tell from a distance in which direction it faced.',
+        'So that the gold of the rings would not wear away the acacia wood of the chest.'
+      ],
+      answer: 1,
+      why: 'These poles were not to be removed from their rings; hence there was never a necessity for bearers of the Ark to touch it (Exodus 25:15; Numbers 4:15).',
+      scriptures: ['Exodus 25:15', 'Numbers 4:15']
+    },
+    {
+      id: 'ak-feet', topic: 'worship', src: 'it-ark',
+      stem: 'What is said about the feet of the Ark of the covenant?',
+      options: [
+        'The chest had no feet at all, and it was carried and set down directly on the floor.',
+        'There were four feet of solid gold, each one a cubit high, as the Law states plainly.',
+        'There were four feet, “walking feet, feet bent as if for walking,” of unknown height.',
+        'There were two feet at the front only, and the rear of the chest rested on the ground.',
+        'There were four feet shaped like the paws of a lion, each half a cubit in height.'
+      ],
+      answer: 2,
+      why: 'There were four feet, “walking feet, feet bent as if for walking,” located at the corners to raise the Ark off the floor, but how high is not disclosed (Exodus 25:12).',
+      scriptures: ['Exodus 25:12']
+    },
+    {
+      id: 'ak-bezalel', topic: 'worship', src: 'it-ark',
+      stem: 'Who constructed the Ark, and from what were the materials drawn?',
+      options: [
+        'Moses and Aaron, from materials that the priests had purchased while in Egypt.',
+        'Eleazar and Ithamar, from materials taken as spoil from the Midianites.',
+        'Oholiab alone, from materials that Moses had received on the mountain.',
+        'Joshua and Caleb, from materials gathered by the tribes in the wilderness.',
+        'Bezalel and the wisehearted ones, from materials contributed by the people.'
+      ],
+      answer: 4,
+      why: 'Bezalel and the wisehearted ones assisting him followed the plans explicitly, constructing the Ark from the materials contributed by the people (Exodus 37:1-9).',
+      scriptures: ['Exodus 37:1-9']
+    },
+    {
+      id: 'ak-temporary-ark', topic: 'bible', src: 'it-ark',
+      stem: 'What was the temporary ark made of acacia wood used for?',
+      options: [
+        'It carried the bones of Joseph up from Egypt to the land that had been promised.',
+        'It held the manna that was kept before Jehovah for the generations to come.',
+        'It housed the tablets of the Law during the few months before the Ark was made.',
+        'It served as the seat of judgment for Moses during the journey in the wilderness.',
+        'It was the chest into which the people put their contributions of gold and silver.'
+      ],
+      answer: 2,
+      why: 'Deuteronomy 10:1-5 indicates that a temporary ark made of acacia wood housed the tablets during only the few months’ interval from the time Moses received them in the mountain until they were transferred to the Ark made by Bezalel.',
+      scriptures: ['Deuteronomy 10:1-5']
+    },
+    {
+      id: 'ak-anointed', topic: 'worship', src: 'it-ark',
+      stem: 'What was done with the Ark at the inauguration of the tabernacle?',
+      options: [
+        'Moses anointed it, along with all the other furnishings of the tent, with oil.',
+        'Moses sprinkled it with the blood of a bull and of a goat seven times.',
+        'The priests carried it seven times around the courtyard before setting it down.',
+        'The people passed before it one by one and placed a gift upon its cover.',
+        'It was left outside the tent for seven days before it was taken inside.'
+      ],
+      answer: 0,
+      why: 'Moses inserted the poles in the rings of the Ark, laid the cover on, brought it into the tent, and put up the screen; then, as part of the inauguration ceremony, Moses anointed the Ark and all other furnishings with oil (Exodus 40:9, 20, 21).',
+      scriptures: ['Exodus 40:9, 20, 21']
+    },
+    {
+      id: 'ak-covered-screen', topic: 'org', src: 'it-ark',
+      stem: 'How was the Ark covered when the camp of Israel moved?',
+      options: [
+        'With the goat’s hair cloths, which were wrapped around it and tied with its own carrying poles.',
+        'With the ephod of the high priest, which was laid over the cover of the ark.',
+        'With a veil of purple wool, which the high priest alone was allowed to remove.',
+        'With the dividing screen, sealskins, and blue cloth, so the people would not look on it.',
+        'With the linen covering of the tabernacle, folded double over the top of the chest.'
+      ],
+      answer: 3,
+      why: 'When the priests disassembled the tabernacle to move camp, the same dividing screen, together with additional sealskins and blue cloth, was used to cover the Ark to prevent the people from looking upon it ‘for the least moment of time, lest they die’ (Numbers 4:5, 6, 19, 20).',
+      scriptures: ['Numbers 4:5, 6, 19, 20']
+    },
+    {
+      id: 'ak-book-of-law', topic: 'bible', src: 'it-ark',
+      stem: 'Where was the copy of the book of the Law kept that Moses gave to the Levitical priests?',
+      options: [
+        'At the side of the ark of the covenant, as a witness against the people.',
+        'Inside the ark of the covenant, beside the two tablets of the testimony.',
+        'With the golden jar of manna, which was placed before Jehovah in the tent.',
+        'In the hands of the high priest, who read it aloud to the people each year.',
+        'In the courtyard of the tabernacle, in a chest kept by the gate of it.'
+      ],
+      answer: 0,
+      why: 'Just before Moses died, he gave a copy of the “book of the law” to the Levitical priests with instructions that it should be kept, not within, but “at the side of the ark of the covenant of Jehovah your God, . . . as a witness there against you” (Deuteronomy 31:24-26).',
+      scriptures: ['Deuteronomy 31:24-26']
+    },
+    {
+      id: 'ak-present', topic: 'bible', src: 'it-ark',
+      stem: 'What did Jehovah promise about speaking with Moses from the Ark?',
+      options: [
+        '“I will speak to you in a dream at night, and you will tell the people.”',
+        '“I will answer you from the mountain, as I did when you came up to Sinai.”',
+        '“I will present myself to you there and speak with you from above the cover.”',
+        '“I will put my words in the mouth of the priest, and he will tell them to you.”',
+        '“I will send my angel before you, and he will speak to you from the tent.”'
+      ],
+      answer: 2,
+      why: 'Jehovah promised: “I will present myself to you there and speak with you from above the cover, from between the two cherubs that are upon the ark of the testimony” (Exodus 25:22).',
+      scriptures: ['Exodus 25:22']
+    },
+    {
+      id: 'ak-chariot', topic: 'spirit', src: 'it-ark',
+      stem: 'What did the cherubs on the cover of the Ark represent, according to First Chronicles?',
+      options: [
+        'The four living creatures that Ezekiel saw beside the river of Chebar.',
+        'The angels who ascended and descended on the ladder that Jacob saw in a dream.',
+        '“The representation of the chariot” of Jehovah, upon which he is said to sit.',
+        'The guardians of the garden of Eden, who kept the way to the tree of life.',
+        'The seraphs who stand above the throne of Jehovah with six wings each.'
+      ],
+      answer: 2,
+      why: 'Samuel wrote that Jehovah “is sitting upon the cherubs,” hence the cherubs served as “the representation of the chariot” of Jehovah (1 Chronicles 28:18).',
+      scriptures: ['1 Chronicles 28:18']
+    },
+    {
+      id: 'ak-moses-voice', topic: 'bible', src: 'it-ark',
+      stem: 'What did Moses hear when he went into the tent of meeting to speak with Jehovah?',
+      options: [
+        'The sound of trumpets that grew louder as he drew near to the Most Holy place.',
+        'The voice conversing with him from above the cover, from between the two cherubs.',
+        'The sound of a still, quiet voice that came from the altar of the incense.',
+        'The voice of the angel who had guided Israel out of the land of Egypt.',
+        'The voice speaking to him from the doorway of the tent, where the pillar of cloud stood.'
+      ],
+      answer: 1,
+      why: '“Whenever Moses went into the tent of meeting to speak with [Jehovah], then he would hear the voice conversing with him from above the cover that was upon the ark of the testimony, from between the two cherubs” (Numbers 7:89).',
+      scriptures: ['Numbers 7:89']
+    },
+    {
+      id: 'ak-high-priest-only', topic: 'worship', src: 'it-ark',
+      stem: 'Who entered the Most Holy and saw the Ark, and how often?',
+      options: [
+        'The high priest and his sons, each morning and evening, at the daily sacrifice.',
+        'Only the high priest, one day a year, and then for the Atonement Day ceremony.',
+        'Only the high priest, on each Sabbath day, to burn incense before the cover.',
+        'The high priest and the elders, three times a year, at the three festivals.',
+        'Any of the priests, whenever they were chosen by lot to enter the tent.'
+      ],
+      answer: 1,
+      why: 'Only the high priest actually entered the Most Holy and saw the Ark, one day a year, not to communicate with Jehovah, but in carrying out the Atonement Day ceremony (Leviticus 16:2, 3, 13, 15, 17; Hebrews 9:7).',
+      scriptures: ['Leviticus 16:2, 3', 'Hebrews 9:7']
+    },
+    {
+      id: 'ak-jordan', topic: 'bible', src: 'it-ark',
+      stem: 'What happened when the priests carrying the Ark stepped into the waters of the Jordan?',
+      options: [
+        'Jehovah stopped the flow of the river, allowing all the people to pass over it.',
+        'The river divided only after the ark had been set down in the middle of it.',
+        'The priests carried the Ark across in a boat, and the people followed on foot.',
+        'The waters rose higher, and the people had to wait seven days on the bank.',
+        'A path of dry ground appeared only after the priests had stood in it a whole day.'
+      ],
+      answer: 0,
+      why: 'At the crossing of the Jordan, when the priests carrying the Ark stepped into the river’s water, Jehovah stopped its flow, allowing them to pass (Joshua 3:1-4:18).',
+      scriptures: ['Joshua 3:1-4:18']
+    },
+    {
+      id: 'ak-jericho', topic: 'bible', src: 'it-ark',
+      stem: 'What was the order of the march around Jericho?',
+      options: [
+        'Seven priests blowing horns, then the war-equipped forces, then the Ark, then the rear guard.',
+        'The war-equipped forces, then seven priests blowing horns, then the Ark, then the rear guard.',
+        'The Ark, then the rear guard, then the war-equipped forces, then the seven priests.',
+        'The Ark first of all, then the war-equipped forces, then the seven priests blowing horns of rams.',
+        'The war-equipped forces, then the Ark, then the seven priests blowing horns behind it.'
+      ],
+      answer: 1,
+      why: 'In the line of march around Jericho, the war-equipped forces were followed by seven priests blowing horns, then the Ark, and behind was the rear guard (Joshua 6:3-13).',
+      scriptures: ['Joshua 6:3-13']
+    },
+    {
+      id: 'ak-ai', topic: 'bible', src: 'it-ark',
+      stem: 'What does the defeat at Ai show about the Ark of the covenant?',
+      options: [
+        'It had been carried by the wrong tribe, and so the blessing of Jehovah was withheld.',
+        'It had lost its power because the people had stopped bringing their offerings to it.',
+        'It was not permitted to be taken into battle until the priests had anointed it once again.',
+        'It was too heavy to be carried up the hill, so the soldiers fought without it there.',
+        'Its presence alone did not guarantee success, since Jehovah required faithful obedience.'
+      ],
+      answer: 4,
+      why: 'The Ark was not a magic charm; its presence alone did not guarantee success, and hence the Israelites under the leadership of Joshua suffered defeat at Ai because of unfaithfulness, despite the presence of the Ark in their camp (Joshua 7:1-6).',
+      scriptures: ['Joshua 7:1-6']
+    },
+    {
+      id: 'ak-dagon', topic: 'bible', src: 'it-ark',
+      stem: 'What happened when the Philistines set the captured Ark beside the image of Dagon?',
+      options: [
+        'Dagon fell and was carried away by the priests, who hid it in the city of Gath.',
+        'Dagon’s image was shattered into a thousand pieces the moment the Ark entered his temple.',
+        'Dagon’s head was turned toward the Ark, and his priests fled from Ashdod that night.',
+        'Dagon fell on his face, and later his head and the palms of both hands were cut off.',
+        'Dagon remained standing, but the temple was filled with a thick darkness for days.'
+      ],
+      answer: 3,
+      why: 'That night, Dagon fell on his face; the next night he again toppled before the ark of Jehovah and his head and the palms of both of his hands were cut off (1 Samuel 5:1-5).',
+      scriptures: ['1 Samuel 5:1-5']
+    },
+    {
+      id: 'ak-eli', topic: 'bible', src: 'it-ark',
+      stem: 'What happened to High Priest Eli when he heard that the Philistines had captured the Ark?',
+      options: [
+        'He anointed his son Phinehas to serve in place of the ark that had been taken.',
+        'He lost his balance, fell over backward from his seat, and broke his neck.',
+        'He went up to Shiloh and inquired of Jehovah before the empty Most Holy.',
+        'He sent messengers to the Philistines to demand that the Ark be returned at once.',
+        'He tore his garments, put ashes on his head, and fasted for seven days.'
+      ],
+      answer: 1,
+      why: 'High Priest Eli was so shocked to hear that the Philistines had captured the Ark that he lost his balance and fell over backward, breaking his neck (1 Samuel 4:18).',
+      scriptures: ['1 Samuel 4:18']
+    },
+    {
+      id: 'ak-beth-shemesh', topic: 'bible', src: 'it-ark',
+      stem: 'Why did Jehovah strike down many of the men of Beth-shemesh after the Ark returned?',
+      options: [
+        'Because they had looked upon the ark of Jehovah, in direct violation of his command.',
+        'Because they had failed to send the Ark on to Kiriath-jearim on the very first day.',
+        'Because they had set the Ark on a large stone in the field of Joshua instead of a tent.',
+        'Because they had kept the golden mice and the golden images of the piles for themselves.',
+        'Because they had offered the two cows that had drawn the cart as a burnt offering.'
+      ],
+      answer: 0,
+      why: 'The return of the Ark was an occasion for great rejoicing and offering of sacrifices, yet Jehovah “struck down the people with a great slaughter” because they had looked upon the ark of Jehovah in violation of his command (1 Samuel 6:19; Numbers 4:20).',
+      scriptures: ['1 Samuel 6:19', 'Numbers 4:20']
+    },
+    {
+      id: 'ak-locations', topic: 'org', src: 'it-ark',
+      stem: 'Where did the Ark rest after its return from the Philistines, and for how long?',
+      options: [
+        'At Shiloh, then at Bethel for about 20 years until the days of Samuel.',
+        'At Mizpah, then at Gibeah for about 40 years, until the days of King Saul.',
+        'At Gilgal, then at Nob for about 30 years until the days of King David.',
+        'At Beth-shemesh first of all, then at Kiriath-jearim for about 70 years.',
+        'At Bethlehem, then at Hebron for about 7 years before it was taken to Zion.'
+      ],
+      answer: 3,
+      why: 'Upon its return to Israelite territory it rested successively at Beth-shemesh and Kiriath-jearim, at this latter place for about 70 years (1 Samuel 6:11-14; 1 Samuel 7:1, 2).',
+      scriptures: ['1 Samuel 6:11-14', '1 Samuel 7:1, 2']
+    },
+    {
+      id: 'ak-wagon', topic: 'org', src: 'it-ark',
+      stem: 'What went wrong the first time David tried to bring the Ark up to Jerusalem?',
+      options: [
+        'He had it set down in the house of Obed-edom, where it stayed for 20 years.',
+        'He had it taken to Gibeon instead of Zion, where the tabernacle was still standing.',
+        'He had it carried by the priests without a covering, and two of them were struck down.',
+        'He had it carried into battle ahead of the army, and the Philistines captured it again.',
+        'He had it placed on a wagon, and Uzzah was struck down for taking hold of it.'
+      ],
+      answer: 4,
+      why: 'Instead of having the Ark carried by the poles on the shoulders of the Kohathite Levites as instructed, David let it be placed on a wagon; the bulls caused a near upset, and Uzzah was struck down because he reached out to grab hold of the Ark (2 Samuel 6:2-11).',
+      scriptures: ['2 Samuel 6:2-11']
+    },
+    {
+      id: 'ak-temple-ark', topic: 'worship', src: 'it-ark',
+      stem: 'What became of the Ark at the dedication of Solomon’s temple?',
+      options: [
+        'It was replaced by a new ark of gold, and the old one was buried on Moriah.',
+        'It was placed in the Holy beside the golden altar of incense and the table.',
+        'It was stored in a chamber of the temple, since the Most Holy had no ark.',
+        'It was placed in the Most Holy, under the wings of two very large cherubs.',
+        'It was carried in procession around the courtyard and then returned to Zion.'
+      ],
+      answer: 3,
+      why: 'On the occasion of the dedication of the temple, the Ark was moved from the tent on Zion into the Most Holy of the temple up on Mount Moriah, where it was placed under the overshadowing wings of two large cherubs (1 Kings 8:1-11).',
+      scriptures: ['1 Kings 8:1-11']
+    },
+    {
+      id: 'ak-josiah', topic: 'org', src: 'it-ark',
+      stem: 'What command did King Josiah give concerning the Ark of the covenant?',
+      options: [
+        'That it be returned to the temple, in the year 642 B.C.E., as the record shows.',
+        'That it be taken to Babylon as a pledge of the submission of the whole nation there.',
+        'That it be hidden in a cave near Mount Nebo until the Messiah should come.',
+        'That it be carried out to the valley of the Kidron and burned there with fire.',
+        'That it be covered with a new veil of blue thread and of purple wool at once.'
+      ],
+      answer: 0,
+      why: 'The only post-Solomonic historical reference to the ark of the covenant, nearly 900 years after it was made, is at 2 Chronicles 35:3 where King Josiah, in 642 B.C.E., commanded that it be returned to the temple.',
+      scriptures: ['2 Chronicles 35:3']
+    },
+    {
+      id: 'ak-babylon', topic: 'org', src: 'it-ark',
+      stem: 'What do the Scriptures say about the Ark and the Babylonian exile?',
+      options: [
+        'There is no mention of its being taken to Babylon or of a replacement being made.',
+        'It was hidden by Jeremiah in a cave, where it will be found in the last days.',
+        'It was left in the temple and destroyed when the temple was burned to the ground.',
+        'It was carried off with the temple vessels and later restored by Cyrus the Persian.',
+        'It was melted down by Nebuchadnezzar and made into an image for his god.'
+      ],
+      answer: 0,
+      why: 'There is no mention of the Ark’s being taken to Babylon, and it is not enumerated among the temple articles carried off; likewise, there is no mention of its being returned and placed in Zerubbabel’s rebuilt temple, neither was a replacement made for it (2 Kings 25:13-17; Ezra 1:7-11).',
+      scriptures: ['2 Kings 25:13-17', 'Ezra 1:7-11']
+    },
+    {
+      id: 'ak-jeremiah', topic: 'kingdom', src: 'it-ark',
+      stem: 'What did Jeremiah foretell about the ark of the covenant?',
+      options: [
+        'That the nations would come to see it and would learn the law of Jehovah from it.',
+        'That it would be taken up into heaven and shown to John in the temple sanctuary.',
+        'That a new ark would be made of gold and set in the midst of Jerusalem forever.',
+        'That it would be carried up to the temple of Jehovah in the last days with great rejoicing.',
+        'That it would be no more, but that it would not be missed by Jehovah’s worshipers.'
+      ],
+      answer: 4,
+      why: 'Jeremiah foretold a time when the ark of the covenant would be no more, but that it would not be missed and Jehovah’s worshipers would experience no hardship because of not having it; instead ‘Jerusalem itself will be called the throne of Jehovah’ (Jeremiah 3:16, 17).',
+      scriptures: ['Jeremiah 3:16, 17']
+    },
+    {
+      id: 'ak-revelation', topic: 'kingdom', src: 'it-ark',
+      stem: 'What did the apostle John see in vision concerning the ark of the covenant?',
+      options: [
+        'The ark of the covenant being opened, and the seven bowls poured out of it.',
+        'The ark of the covenant being carried by angels into the New Jerusalem.',
+        'The ark of the covenant being set before the great white throne of judgment.',
+        'The ark of the covenant being given to the Lamb, who opened it there in the temple.',
+        '“The ark of his covenant was seen in his temple sanctuary” in heaven above.'
+      ],
+      answer: 4,
+      why: 'In the symbolic book of Revelation, John says that “the ark of his covenant was seen in his temple sanctuary” in heaven; this ark has to do with the new covenant of God with men, and its appearing indicated that Jehovah was again ruling by means of his Anointed One (Revelation 11:15, 19).',
+      scriptures: ['Revelation 11:15, 19']
+    },
+    {
+      id: 'ak-moses-praise', topic: 'bible', src: 'it-ark',
+      stem: 'What did Moses proclaim when the Ark set out and when it came to rest?',
+      options: [
+        'Words of blessing over the tribes, one blessing for each of the twelve.',
+        'Words of warning to the people, lest they should look upon the ark and die.',
+        'Words of confession for the sins that the people had committed on the way.',
+        'Words of praise to Jehovah, since the Ark was associated with his presence.',
+        'Words of command to the Levites, who were to cover the ark before the march.'
+      ],
+      answer: 3,
+      why: 'The fact that the Ark was associated with the presence of Jehovah demanded that due respect and high regard be given the Ark; hence, when the Ark set out on the move and when it came to rest, Moses proclaimed words of praise to Jehovah (Numbers 10:35, 36).',
+      scriptures: ['Numbers 10:35, 36']
     }
   ];
 
