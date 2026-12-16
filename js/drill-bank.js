@@ -2949,6 +2949,16 @@ const DrillBank = (() => {
       pub: 'dp', ref: 'Chapter 9', title: 'Who Will Rule the World?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999028',
       summary: 'Explains Daniel’s dream of the four beasts, the small horn of the Anglo-American world power, the harassment of the holy ones, the heavenly court, and the everlasting rulership given to the Son of man and the holy ones.'
+    },
+    're-9': {
+      pub: 're', ref: 'Chapter 9', title: 'Holding Fast to Jesus’ Name',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988009',
+      summary: 'Examines Jesus’ message to the congregation in Pergamum: holding fast to his name amid the throne of Satan, the censure of Balaam’s teaching, the rejection of sectarianism, and the promises of hidden manna and a white pebble.'
+    },
+    're-10': {
+      pub: 're', ref: 'Chapter 10', title: 'Abhorring the “Deep Things of Satan”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988010',
+      summary: 'Considers Jesus’ longest message, to the congregation in Thyatira—its commendation, the toleration of the Jezebel influence, the deep things of Satan to be abhorred, and the authority promised to the conquerors.'
     }
   };
 
@@ -66894,6 +66904,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The one coming, invisible to human eyes and gaining access to Jehovah, was the resurrected, glorified Jesus Christ. When the appointed times of the nations ended in 1914, he as David’s royal heir received Kingdom rule—an indefinitely lasting rulership that will not pass away (Daniel 7:13-14; 2 Samuel 7:11-16; Luke 22:28-30).',
       scriptures: ['Daniel 7:13-14', '2 Samuel 7:11-16', 'Luke 22:28-30']
+    },
+    {
+      id: 'kingdom-re9-throne', topic: 'kingdom', src: 're-9',
+      stem: 'Why did Jesus say to the Christians in Pergamum, “I know where you are dwelling, that is, where the throne of Satan is”?',
+      options: [
+        'Satan had been thrown down to Pergamum from heaven and personally dwelt in the shrine of the healing god Aesculapius.',
+        'The great altar of Pergamum was shaped like a throne, and the people bowed down to it each year in honor of the king of the abyss.',
+        'The city was a center of idolatry and emperor worship, showing that Satan’s permitted world rulership was firmly asserted there.',
+        'The Roman governor had set up his official throne there, and from that seat he ordered the execution of all Christians found.',
+        'The congregation met in a cave beneath the temple of Zeus, where the priests of the city kept a statue of the Devil himself.'
+      ],
+      answer: 2,
+      why: 'Pergamum was renowned for its temple of Zeus, a shrine to Aesculapius, and emperor worship; the Hebrew word for Satan means “Resister,” and his “throne” represents his world rulership as divinely permitted for a season (Revelation 2:13; Job 1:6).',
+      scriptures: ['Revelation 2:13', 'Job 1:6']
+    },
+    {
+      id: 'jesus-re9-sword', topic: 'jesus', src: 're-9',
+      stem: 'How does Jesus establish his identity in his message to Pergamum, and what does the two-edged sword signify?',
+      options: [
+        'As the one who has the sharp, long two-edged sword—Judge and Executioner who strikes down persecutors and witnesses speedily.',
+        'As the Lamb who was slain, whose blood alone can atone for sins and who will never again use force against any of mankind.',
+        'As the root and offspring of David, who will take up the literal sword of his house and rule the nations from Jerusalem forever.',
+        'As the Chief Agent of life, who lays down his sword of iron in the millennium and teaches the nations the ways of peace.',
+        'As the great shepherd of the sheep, who carries a crook instead of a sword and leads his flock into green pastures only.'
+      ],
+      answer: 0,
+      why: 'Jesus repeats the description of him at Revelation 1:16: as Judge and Executioner he will strike down those who persecute his disciples, and Jehovah, acting through this messenger of the covenant, will become a speedy witness against all who practice wrongdoing (Revelation 2:12; Malachi 3:1, 5; Hebrews 13:1-3).',
+      scriptures: ['Revelation 2:12', 'Malachi 3:1, 5', 'Hebrews 13:1-3']
+    },
+    {
+      id: 'worship-re9-antipas', topic: 'worship', src: 're-9',
+      stem: 'What did Jesus commend the Christians in Pergamum for, even in the days of Antipas?',
+      options: [
+        'That they had sent Antipas safely to another province so that he might continue the preaching work from a place of exile.',
+        'That they had fled the city in an orderly way and left behind no written record that could be used against their brothers.',
+        'That they had destroyed the altar of Zeus and cast down the image of the emperor before the eyes of the Roman legate himself.',
+        'That they had rebuilt their meeting place after the earthquake and had welcomed back every one of their scattered members.',
+        'That they kept on holding fast his name and did not deny their faith even in the days when Antipas was killed beside them.'
+      ],
+      answer: 4,
+      why: 'Jesus said: “You keep on holding fast my name, and you did not deny your faith in me even in the days of Antipas, my witness, the faithful one, who was killed by your side.” Faced with Pliny’s procedure—released only if they cursed Christ—they did not deny their faith (Revelation 2:13; Revelation 2:14).',
+      scriptures: ['Revelation 2:13', 'Revelation 2:14']
+    },
+    {
+      id: 'kingdom-re9-nationalism', topic: 'kingdom', src: 're-9',
+      stem: 'What modern-day counterpart of the cult of emperor worship has caused severe tests for Christians in our time?',
+      options: [
+        'The celebration of national holidays in Christendom, which obliges Christians to take part or be accused of disloyalty.',
+        'The wave of nationalism sweeping the earth, to which Christians must not bow, as Watchtower neutrality articles have shown.',
+        'The requirement of military service in every land, which no Christian can avoid whatever his conscience tells him.',
+        'The oath of allegiance taken by immigrants at the courts of many nations, forcing them to renounce their faith in God’s Kingdom.',
+        'The revived cult of emperor worship in modern Japan, where the emperor is again worshiped as a descendant of the sun goddess.'
+      ],
+      answer: 1,
+      why: 'The cult of emperor worship has a modern-day counterpart in the wave of nationalism sweeping the earth; articles on neutrality in The Watchtower of 1939, 1979 and 1986 clearly stated the Bible’s teaching, providing guidelines for Christians who walk in the name of Jehovah (Daniel 11:40; Acts 5:29; Micah 4:1, 5).',
+      scriptures: ['Daniel 11:40', 'Acts 5:29', 'Micah 4:1, 5']
+    },
+    {
+      id: 'life-re9-india', topic: 'life', src: 're-9',
+      stem: 'How did three young Witnesses in Kerala, India, face the issue of nationalistic worship in 1985?',
+      options: [
+        'They memorized the anthem in secret so that they could recite it at home while declining it publicly before their classmates.',
+        'They declined to sing the national anthem, were expelled from school, but won their case before the Supreme Court of India.',
+        'They refused to salute the flag and were jailed for a year until an international campaign secured their release.',
+        'They sang the anthem with their eyes closed in private prayer, and their school permitted them to continue their studies.',
+        'They transferred to a missionary school, where the children were excused from patriotic exercises by a special court order.'
+      ],
+      answer: 1,
+      why: 'Three young children declined to sing the national anthem, standing respectfully while others sang; they were expelled, but their father appealed to the Supreme Court of India, where two judges decided in favor of the children, upholding tolerance (Hebrews 10:39-11:1; Matthew 10:28-31).',
+      scriptures: ['Hebrews 10:39-11:1', 'Matthew 10:28-31']
+    },
+    {
+      id: 'kingdom-re9-balaam', topic: 'kingdom', src: 're-9',
+      stem: 'What censure did Jesus give the Christians in Pergamum regarding the teaching of Balaam?',
+      options: [
+        'That they had hired out their meeting place to the priests of Asclepius for the yearly festival in honor of the god of healing.',
+        'That they had adopted the astrologers of the city as teachers and were following the signs of the zodiac in their daily affairs.',
+        'That they had rebuilt the altar of Baal and were sacrificing to it in the lower part of the city before the eyes of all.',
+        'That they had those holding fast the teaching of Balaam, who taught Balak to put a stumbling block before the sons of Israel.',
+        'That they had refused to expel those who sold indulgences, so that the poor among them had been deprived of their inheritance.'
+      ],
+      answer: 3,
+      why: 'Jesus said: “You have there those holding fast the teaching of Balaam, who went teaching Balak to put a stumbling block before the sons of Israel, to eat things sacrificed to idols and to commit fornication”—Balaam suggested Moab’s women seduce Israel into Baal worship, and 24,000 died (Revelation 2:14; Numbers 25:1-3; Numbers 31:16).',
+      scriptures: ['Revelation 2:14', 'Numbers 25:1-3', 'Numbers 31:16']
+    },
+    {
+      id: 'worship-re9-guard', topic: 'worship', src: 're-9',
+      stem: 'Against what must Christians be on guard in view of the example of Pergamum?',
+      options: [
+        'Turning the undeserved kindness of God into an excuse for loose conduct, as if zeal under persecution licensed misconduct.',
+        'Associating too closely with the anointed, since the great crowd must keep to its own company and not fellowship with the remnant.',
+        'Reading the Watchtower in advance of the study, which leads a person to form private opinions that differ from the elders’ own.',
+        'Asking too many questions about prophecy, which distracts the mind from the simple duties of preaching from house to house weekly.',
+        'Attending too many meetings, so that family obligations and duties toward unbelieving relatives are sadly neglected.'
+      ],
+      answer: 0,
+      why: 'Christians must guard against turning the undeserved kindness of our God into an excuse for loose conduct; they must hate what is bad and pummel their bodies. Offenders disfellowshipped over the years, mostly for sexual immorality, have numbered into the tens of thousands (Jude 4; 1 Corinthians 9:27; Romans 11:20).',
+      scriptures: ['Jude 4', '1 Corinthians 9:27', 'Romans 11:20']
+    },
+    {
+      id: 'org-re9-sectarian', topic: 'org', src: 're-9',
+      stem: 'What words of reproof did Jesus next give the Christians in Pergamum, and why did they need them?',
+      options: [
+        'That they had appointed new men as teachers without waiting for the laying on of hands by the governing body in Jerusalem.',
+        'That they too had those holding fast the teaching of the sect of Nicolaus, so firmness was needed to preserve the unity.',
+        'That they had refused to listen to the counsel of the apostle John when he visited them on the island of Patmos years before.',
+        'That they had gone back to keeping the Sabbath of the Mosaic law in addition to meeting on the Lord’s day each week for study.',
+        'That they had sold their property and distributed the proceeds without the guidance of the congregation’s overseers.'
+      ],
+      answer: 1,
+      why: 'Jesus reproved them: “You also have those holding fast the teaching of the sect of Nicolaus likewise.” Ephesus hated its deeds, but Pergamum needed counsel on keeping the congregation free from sectarianism; apostates cause divisions contrary to the teaching (Revelation 2:15-16; Titus 1:9; Romans 16:17-18).',
+      scriptures: ['Revelation 2:15-16', 'Titus 1:9', 'Romans 16:17-18']
+    },
+    {
+      id: 'jesus-re9-manna', topic: 'jesus', src: 're-9',
+      stem: 'What reward does the promise of “the hidden manna” signify for anointed Christians who conquer?',
+      options: [
+        'The right to eat again of the fruit of the tree of life in Eden, from which Adam and Eve were driven out.',
+        'A permanent place in the earthly temple courtyard, where they will eat the sacred showbread as priests forever.',
+        'Their entering heaven itself and putting on incorruption and immortality, like the manna hidden in the Most Holy.',
+        'A share in the never-ending feast of the nations, where resurrected worthies will serve bread and wine to all.',
+        'A plentiful supply of spiritual food during the great tribulation, so none of God’s people will die of hunger then.'
+      ],
+      answer: 2,
+      why: 'Jehovah commanded Moses to keep some of the manna in a golden jar inside the ark as a memorial; hidden in the Most Holy, it symbolizes that the conquerors enter heaven itself and put on incorruption and immortality at their resurrection (Revelation 2:17; Exodus 16:33; Hebrews 9:24; 1 Corinthians 15:53-57).',
+      scriptures: ['Revelation 2:17', 'Exodus 16:33', 'Hebrews 9:24', '1 Corinthians 15:53-57']
+    },
+    {
+      id: 'jesus-re9-pebble', topic: 'jesus', src: 're-9',
+      stem: 'What is signified by the white pebble given to anointed Christians who conquer?',
+      options: [
+        'Their release from prison in the last days, since the white pebble was the token that Roman judges gave to set prisoners free.',
+        'Their right to sit on a throne in the temple in Jerusalem and to judge the twelve tribes of Israel from that elevated position.',
+        'Their inheritance of a plot of land in the Promised Land, where each one will build a house and plant a vineyard of his own.',
+        'Their pardon for sins committed after baptism, granted by Jesus once they have finished the course of faithful endurance on earth.',
+        'Their acquittal as innocent and clean, and their admission as guests to the honored place at the marriage of the Lamb in heaven.'
+      ],
+      answer: 4,
+      why: 'In Roman courts a white pebble meant acquittal, so Jesus adjudges them innocent, pure and clean; pebbles were also used as tickets to important events, so the pebble may indicate admission to the marriage of the Lamb—only 144,000 such pebbles are provided (Revelation 19:7-9; Revelation 7:9, 14; Psalm 45:16).',
+      scriptures: ['Revelation 19:7-9', 'Revelation 7:9, 14', 'Psalm 45:16']
+    },
+    {
+      id: 'bible-re10-lydia', topic: 'bible', src: 're-10',
+      stem: 'What is recorded earlier about a Thyatiran who became a Christian?',
+      options: [
+        'A centurion named Cornelius sent for Peter and was baptized with his whole household before any preacher had come.',
+        'A jailer named Philippian was baptized at midnight after an earthquake and washed the wounds of Paul and Silas.',
+        'Lydia, a seller of purple, and her household accepted Paul’s message and showed him hospitality—first Thyatiran on record.',
+        'A silversmith named Demetrius made idols for his trade and later burned them in front of the whole congregation.',
+        'A tax collector named Zacchaeus climbed a sycamore tree to see Jesus and afterwards gave half of his possessions to the poor.'
+      ],
+      answer: 2,
+      why: 'When Paul was preaching in Macedonia he met a Thyatiran woman named Lydia, a seller of purple; she and all her household gladly accepted the message and showed extraordinary hospitality, making her the first Thyatiran on record to accept Christianity (Acts 16:14-15).',
+      scriptures: ['Acts 16:14-15']
+    },
+    {
+      id: 'jesus-re10-son', topic: 'jesus', src: 're-10',
+      stem: 'What is significant about Jesus using the title “Son of God” in his message to Thyatira?',
+      options: [
+        'It proves that Jesus had ceased to be the King of God’s Kingdom and now held only the subordinate office of a high priest.',
+        'It identifies him with the archangel Michael, who was also called the Son of God in Daniel’s vision.',
+        'It announces that he had taken the place of the twelve apostles and would now serve as the only teacher of the whole congregation.',
+        'It is the only time the expression appears in Revelation, likely reminding them of his intimacy with Jehovah and his judgment.',
+        'It signals that Thyatira would be the last congregation to receive counsel from him before the century ended.'
+      ],
+      answer: 3,
+      why: 'This is the only time “Son of God” appears in Revelation; the title likely reminds the Thyatiran Christians of Jesus’ intimacy with Jehovah. His eyes like a fiery flame warn that his judgment will blaze against anything defiling, while his copperlike feet emphasize his shining example of faithfulness (Revelation 2:18; 1 Peter 2:21).',
+      scriptures: ['Revelation 2:18', '1 Peter 2:21']
+    },
+    {
+      id: 'worship-re10-commend', topic: 'worship', src: 're-10',
+      stem: 'For what did Jesus commend the Christians in Thyatira, and how is that congregation typical of Jehovah’s Witnesses today?',
+      options: [
+        'Their deeds, love, faith, ministry and endurance, with deeds of late more than formerly—typical of today’s congregations.',
+        'Their knowledge of secret doctrines, which they learned from the scrolls of purple that Lydia imported from the east.',
+        'Their number, since the congregation had grown to be the largest in Asia and filled the largest hall in the city.',
+        'Their many hours spent in the temple court, offering sacrifices of praise before the whole city each day.',
+        'Their wealth, since they had sold their houses and lands and laid the proceeds at the feet of the elders for the poor ones.'
+      ],
+      answer: 0,
+      why: 'Jesus said: “I know your deeds, and your love and faith and ministry and endurance, and that your deeds of late are more than those formerly.” Unlike the Ephesians they had not lost their first love—how typical of the congregations of Jehovah’s Witnesses, where zeal in the ministry permeates the organization (Revelation 2:19; Matthew 24:14).',
+      scriptures: ['Revelation 2:19', 'Matthew 24:14']
+    },
+    {
+      id: 'bible-re10-jezebel', topic: 'bible', src: 're-10',
+      stem: 'What problem did Jesus note in the congregation at Thyatira, and who was the original Jezebel?',
+      options: [
+        'They tolerated a woman calling herself a prophetess who misled slaves into fornication—Ahab’s Baal-worshipping wife.',
+        'They had begun to keep the Jewish festivals again in imitation of the temple arrangement that had been destroyed in the year 70.',
+        'They had built an altar to Diana in the marketplace, like the idolaters of Ephesus who had rioted against the apostle Paul.',
+        'They had accepted money from the guilds of dyeing and smithing, which had been offered as a bribe to stop their preaching work.',
+        'They had forbidden the sisters to speak in the meetings, contrary to the example of Miriam and Deborah.'
+      ],
+      answer: 0,
+      why: 'Jesus held it against them that they tolerated that woman Jezebel, who calls herself a prophetess and teaches fornication and eating things sacrificed to idols. The original Jezebel was the Baal-worshipping wife of Ahab, executed by Jehu; she had no claim to being a prophetess like Miriam or Deborah (Revelation 2:20; 1 Kings 16:31; 2 Kings 9:1-7; Exodus 15:20-21).',
+      scriptures: ['Revelation 2:20', '1 Kings 16:31', '2 Kings 9:1-7', 'Exodus 15:20-21']
+    },
+    {
+      id: 'life-re10-women', topic: 'life', src: 're-10',
+      stem: 'Why do Jesus’ words about Jezebel not reflect unfavorably on faithful women in the congregation?',
+      options: [
+        'Because the congregation in Thyatira had no women members at all, since only men shared in the preaching work then.',
+        'Because a great part of the witness work is done by faithful sisters; it arises only when women seduce men or defy headship.',
+        'Because women are expressly forbidden to teach, so any woman who speaks shows a Jezebel spirit from the very start.',
+        'Because Jezebel’s name appears only once in Revelation and so applies to one woman and to no one else anywhere.',
+        'Because Jesus’ words were directed only to the elders, who alone were responsible for tolerating her and not the ordinary members.'
+      ],
+      answer: 1,
+      why: 'A great part of the witness work is accomplished by faithful sisters—the women telling the good news are a large army—and the mild, respectful conduct of wives is of great value to God. It is only when women step out of line by seducing men or challenging headship that a Jezebel influence arises (Psalm 68:11; 1 Peter 3:1-4; 1 Corinthians 11:3).',
+      scriptures: ['Psalm 68:11', '1 Peter 3:1-4', '1 Corinthians 11:3']
+    },
+    {
+      id: 'kingdom-re10-judgment', topic: 'kingdom', src: 're-10',
+      stem: 'What judgment did Jesus pronounce on “that woman Jezebel” and her children?',
+      options: [
+        'That he would cause her to fall sick for seven days as a warning, after which she would be restored to the flock.',
+        'That he would strip her of every privilege in the congregation and forbid her from teaching any Bible study.',
+        'That he would hand her over to the elders for public reproof and then dismiss her from the congregation for good.',
+        'That he would give her time to repent, then throw her into a sickbed and kill her children with deadly plague.',
+        'That he would reveal her secret deeds to the whole city by a public sign before the day of judgment arrives at last.'
+      ],
+      answer: 3,
+      why: 'Jesus allowed Jezebel and her children time to repent, but they persist in immoral ways; those who violate Bible principles on headship and morality are spiritually in a dangerously sick condition, and let no one think he can fool God by an outward show of zealous service (Revelation 2:21-23; James 5:14-15).',
+      scriptures: ['Revelation 2:21-23', 'James 5:14-15']
+    },
+    {
+      id: 'bible-re10-holdfast', topic: 'bible', src: 're-10',
+      stem: 'What did Jesus say to the faithful ones in Thyatira who had not gotten to know the “deep things of Satan”?',
+      options: [
+        'He would forgive Jezebel if the whole congregation would fast for forty days and nights together in the upper room of the city.',
+        'He would soon remove them from Thyatira to Pergamum, where they would enjoy peace and freedom from the Jews.',
+        'He would send them a new apostle from among their own number to teach them the things that had been hidden from the foundation.',
+        'He was putting no other burden on them—just the same, hold fast what you have until he comes, as Acts 15 shows.',
+        'He would give them authority over the nations if they would abandon the congregation and set up a separate group of their own.'
+      ],
+      answer: 3,
+      why: 'Jesus said: “I am not putting upon you any other burden. Just the same, hold fast what you have until I come.” This reminds us of the decree of the Christian governing body: adding no further burden except to abstain from things sacrificed to idols, blood, things strangled and fornication (Revelation 2:24-25; Acts 15:28-29).',
+      scriptures: ['Revelation 2:24-25', 'Acts 15:28-29']
+    },
+    {
+      id: 'kingdom-re10-deep', topic: 'kingdom', src: 're-10',
+      stem: 'What are the “deep things of Satan” today, and how do they contrast with the deep things of God?',
+      options: [
+        'The mystical doctrines of the Eastern monks, who meditate on strange sounds and visions in order to reach a higher state of being.',
+        'The ritual teachings of the Catholic priesthood, kept in Latin so the common people cannot examine them.',
+        'The political schemes of the United Nations, written in code and decoded only by anointed discerners of our day.',
+        'Complicated speculations, philosophies, spiritism and evolution flatter the intellect; God’s deep things are heartwarming.',
+        'The secret books of the Gnostics, which were hidden in the desert caves and revealed only to a select few.'
+      ],
+      answer: 3,
+      why: 'Satan’s deep things today include complicated speculations and philosophies that flatter the intellect, spiritism and evolution; Paul quotes the Creator as saying he will destroy the wisdom of the wise, while the deep things of God are simple, lucid and heartwarming (1 Corinthians 1:19; 1 Corinthians 2:10; 1 John 2:17).',
+      scriptures: ['1 Corinthians 1:19', '1 Corinthians 2:10', '1 John 2:17']
+    },
+    {
+      id: 'jesus-re10-authority', topic: 'jesus', src: 're-10',
+      stem: 'What does Jesus promise the conqueror who observes his deeds down to the end?',
+      options: [
+        'Ten cities to govern as a reward for being faithful over a few things, according to the parable of the minas.',
+        'Authority over the nations, shepherding them with an iron rod—the same authority he received from his Father.',
+        'The key of the house of David, so that he may open a door in heaven and lead the great crowd into New Jerusalem.',
+        'A thousand years of rulership from the throne of David in Jerusalem, after which he hands the kingdom back to God.',
+        'A crown of life and a white robe, so he may sit with the elders and offer incense before the throne.'
+      ],
+      answer: 1,
+      why: 'Jesus said: “To him that conquers and observes my deeds down to the end I will give authority over the nations, and he shall shepherd the people with an iron rod . . . the same as I have received from my Father”—a sharing with Jesus in wielding the rod of destruction at Armageddon (Revelation 2:26-27; Psalm 2:8-9; Revelation 19:11-15).',
+      scriptures: ['Revelation 2:26-27', 'Psalm 2:8-9', 'Revelation 19:11-15']
+    },
+    {
+      id: 'jesus-re10-star', topic: 'jesus', src: 're-10',
+      stem: 'Who is “the morning star” that Jesus will give to those who conquer?',
+      options: [
+        'The angel that John saw standing at the altar in vision, who will be given to each conqueror as a personal guardian and helper.',
+        'The wisdom of Solomon, which will be imparted to each one of them so they may judge the nations with insight.',
+        'The prophetic hope of David’s throne, which will be given to the conquerors in the form of a literal crown of gold in heaven.',
+        'The star that appeared over Bethlehem, which will be restored to the sky as a sign to all mankind of the coming new world order.',
+        'Jesus himself, who is the bright morning star; he gives himself to them in the closest, most intimate relationship.'
+      ],
+      answer: 4,
+      why: 'Jesus adds: “I will give him the morning star,” and he himself explains: “I am the root and the offspring of David, and the bright morning star,” fulfilling Balaam’s prophecy. Evidently he gives himself to them, taking them into the closest, most intimate relationship (Revelation 2:28; Revelation 22:16; Numbers 24:17; John 14:2-3).',
+      scriptures: ['Revelation 2:28', 'Revelation 22:16', 'Numbers 24:17', 'John 14:2-3']
+    },
+    {
+      id: 'bible-dp10-vision', topic: 'bible', src: 'dp-10',
+      stem: 'When did Daniel receive the vision of the ram and the he-goat, and why is it important to us?',
+      options: [
+        'In the last year of Nebuchadnezzar’s reign, and it explained the meaning of the tree dream that had frightened the king so much.',
+        'In the seventieth year of the exile, and it announced the return of the Jewish captives under the decree of King Cyrus of Persia.',
+        'In the third year of Belshazzar’s kingship, and Gabriel said it was for the time of the end, revealing restored worship.',
+        'In the fourth year of King Jehoiakim, and it warned of the coming destruction of Jerusalem and its temple.',
+        'In the first year of Darius the Mede, and it foretold the fall of Babylon within that very year by the hand of Cyrus the Great.'
+      ],
+      answer: 2,
+      why: 'During the third year of the kingship of Belshazzar, 57 years after the temple’s destruction, Jehovah sent Daniel a vision revealing certain details of the restoration of true worship; Gabriel told him it was for the appointed time of the end (Daniel 8:1; Daniel 8:17-19).',
+      scriptures: ['Daniel 8:1', 'Daniel 8:17-19']
+    },
+    {
+      id: 'kingdom-dp10-medpers', topic: 'kingdom', src: 'dp-10',
+      stem: 'What did the ram standing before the watercourse with two horns symbolize, and which horn was taller?',
+      options: [
+        'The rulers of Assyria and Babylon; the taller horn that came up afterward pictures Babylon, which conquered Assyria first.',
+        'The emperors of Rome and Greece; the taller horn that came up afterward pictures Greece, which rose after Rome.',
+        'The kings of Media and Persia; the taller horn that came up afterward pictures the Persians, who gained ascendancy.',
+        'The pharaohs of Egypt and Ethiopia; the taller horn that came up afterward pictures Ethiopia, which ruled Egypt.',
+        'The kings of Israel and Judah; the taller horn that came up afterward pictures Judah, whose kings reigned longer.'
+      ],
+      answer: 2,
+      why: 'Gabriel stated: “The ram that you saw possessing the two horns stands for the kings of Media and Persia.” The taller horn that came up later pictures the Persians, for Cyrus defeated Median King Astyages in 550 B.C.E. and united the two peoples (Daniel 8:3; Daniel 8:20).',
+      scriptures: ['Daniel 8:3', 'Daniel 8:20']
+    },
+    {
+      id: 'kingdom-dp10-norival', topic: 'kingdom', src: 'dp-10',
+      stem: 'How was it that “no wild beasts kept standing before” the ram?',
+      options: [
+        'The other beasts had been blinded by the light that shone from the ram’s horns as it marched in procession before the watercourse.',
+        'The ram had eaten all the other beasts during the famine in the third year of King Belshazzar’s reign.',
+        'The vision took place in the river Ulai, where no animals lived, so the ram was by itself with none to challenge.',
+        'The ram had been given the wings of an eagle, so it could pounce on its prey before any other beast could react.',
+        'Babylon had fallen to Cyrus in 539 B.C.E., and for almost 50 years no government could stand against Medo-Persia.'
+      ],
+      answer: 4,
+      why: 'The Babylonian lion-beast proved unable to stand before the ram; Babylon fell to Cyrus in 539 B.C.E., and for almost 50 years thereafter no political governments could stand up against the Medo-Persian Empire as it made thrusts to the west, north and south (Daniel 8:4; Daniel 7:4, 17; Isaiah 46:11).',
+      scriptures: ['Daniel 8:4', 'Daniel 7:4, 17', 'Isaiah 46:11']
+    },
+    {
+      id: 'kingdom-dp10-hegoat', topic: 'kingdom', src: 'dp-10',
+      stem: 'What did the hairy he-goat with a conspicuous horn between its eyes represent?',
+      options: [
+        'The king of Greece—Alexander the Great, first king—who rushed from the west and struck down the ram, ending Medo-Persian rule.',
+        'The king of the Medes, who came from the mountains of the east and trampled the Persians underfoot in a night raid.',
+        'The king of the Arabs, who came out of the desert with his cavalry and overran the whole of the eastern provinces of the empire.',
+        'The king of the Huns, who swept down from the steppes with his horsemen and destroyed the remnant of the Roman legions in Europe.',
+        'The king of the Israelites, who came from the west after his exile and reclaimed the Promised Land from the hands of its invaders.'
+      ],
+      answer: 0,
+      why: 'Gabriel explained: “The hairy he-goat stands for the king of Greece; and as for the great horn that was between its eyes, it stands for the first king.” Alexander became king in 336 B.C.E., moved from the west in 334 B.C.E., and ended Medo-Persian dominion, making Greece the fifth world power (Daniel 8:5-7; Daniel 8:21).',
+      scriptures: ['Daniel 8:5-7', 'Daniel 8:21']
+    },
+    {
+      id: 'kingdom-dp10-fourhorn', topic: 'kingdom', src: 'dp-10',
+      stem: 'How was the “great horn” of the goat broken, and what came up in its place?',
+      options: [
+        'Alexander broke it himself in a fit of madness, and four bodyguards seized the throne and divided the whole realm between them.',
+        'The horn was shattered in battle against the Romans, and four surviving senators took over the government itself.',
+        'It withered away through old age, and four of the king’s sons each took a portion of the empire and ruled it.',
+        'At the height of his career Alexander died at only 32, and four kingdoms from his nation stood up, not with his power.',
+        'It was struck by lightning at the funeral pyre of the king, and four priests declared themselves rulers over the tribes.'
+      ],
+      answer: 3,
+      why: 'As soon as the goat became mighty the great horn was broken, and four came up conspicuously toward the four winds. Gabriel said: “There are four kingdoms from his nation that will stand up, but not with his power”—Alexander died at 32 and his empire was divided among four generals (Daniel 8:8; Daniel 8:22).',
+      scriptures: ['Daniel 8:8', 'Daniel 8:22']
+    },
+    {
+      id: 'kingdom-dp10-smallhorn', topic: 'kingdom', src: 'dp-10',
+      stem: 'How did the small horn grow out of the four horns, and why was Rome not the small horn itself?',
+      options: [
+        'It grew from the horn of Macedonia itself and continued as the Greek nation until it was restored as a kingdom in modern times.',
+        'It grew from the northern horn of Thrace, which was absorbed by the Goths and later became the kingdom of the Huns in Europe.',
+        'It grew from the southern horn of Egypt, which was absorbed by Rome and then passed to the Arab conquerors in time.',
+        'It grew from the eastern horn of Syria, absorbed by the Parthians and later the seat of the Greek Orthodox Church.',
+        'It grew from the western horn of Macedonia and Greece, absorbed by Lysimachus and then conquered by Rome, which did not last.'
+      ],
+      answer: 4,
+      why: 'The small horn was an offshoot of the western horn—Cassander’s kingdom of Macedonia and Greece, absorbed by Lysimachus and then conquered by Rome. Rome became the sixth world power but was not the small horn, for it did not continue till the appointed time of the end (Daniel 8:9; Daniel 8:19).',
+      scriptures: ['Daniel 8:9', 'Daniel 8:19']
+    },
+    {
+      id: 'kingdom-dp10-anglo', topic: 'kingdom', src: 'dp-10',
+      stem: 'What is the small horn that became “a king fierce in countenance” in the time of the end?',
+      options: [
+        'The Anglo-American World Power—Britain, the seventh world power, joined by the United States into a dominant dual world power.',
+        'The modern state of Israel, which was established in 1948 and has since become the dominant military power of the Middle East.',
+        'The United Nations organization, which was founded after the second world war and has since dominated the affairs of all nations.',
+        'The Russian Empire, which stretched across two continents and has since become the largest nation on earth in surface area alone.',
+        'The Roman Catholic Church, which grew into a mighty political force after the fall of the Roman Empire and rules still.'
+      ],
+      answer: 0,
+      why: 'By 1763 the British Empire had defeated Spain and France and became the seventh world power; even after the 13 colonies broke away in 1776 it embraced a quarter of the earth’s surface and population. With the United States it formed the Anglo-American dual world power—economically and militarily a king fierce in countenance (Daniel 8:23-24).',
+      scriptures: ['Daniel 8:23-24']
+    },
+    {
+      id: 'kingdom-dp10-army', topic: 'kingdom', src: 'dp-10',
+      stem: 'Who are “the army of the heavens” and “the stars” that the small horn tries to bring down?',
+      options: [
+        'The clergy of Christendom, who occupy the high places of religion and who will be cast down when the Kingdom takes control.',
+        'The people made up of the holy ones—spirit-anointed Christians, the remnant on earth of the 144,000 who reign with the Lamb.',
+        'The apostles of the first century, who were scattered among the nations and put to death by the rulers of the Roman Empire.',
+        'The literal armies of the Anglo-American powers, which were defeated in battle and driven from the lands they had once conquered.',
+        'The angels of God who stand guard over the nations and who are given into the hand of the horn for a limited period of time.'
+      ],
+      answer: 1,
+      why: 'According to the angelic explanation, “the army of the heavens” and “the stars” are “the people made up of the holy ones”—spirit-anointed Christians, sanctified through the new covenant and assigned as heirs with Christ, the remnant of the 144,000 who will reign with the Lamb (Daniel 8:10, 24; Hebrews 10:10; Revelation 14:1-5).',
+      scriptures: ['Daniel 8:10, 24', 'Hebrews 10:10', 'Revelation 14:1-5']
+    },
+    {
+      id: 'god-dp10-prince', topic: 'god', src: 'dp-10',
+      stem: 'Who is “the Prince of princes” against whom the small horn stands up?',
+      options: [
+        'Jesus Christ, who was given authority as Prince of the kings of the earth and will take up his throne in Jerusalem in the end.',
+        'The resurrected anointed ones, who as a class of kings and priests will stand up against the political nations in the great day.',
+        'Jehovah God, the Chief Prince over all princes, whom even a king as fierce as the Anglo-American power cannot stand against.',
+        'Michael the archangel, who is the prince of the people of Israel and who will soon cast the small horn down to the pit of Sheol.',
+        'Darius the Mede, who is called the prince of the satraps and who will return to crush the small horn in the end.'
+      ],
+      answer: 2,
+      why: 'The title “the Prince of princes” applies exclusively to Jehovah God. The Hebrew word sar, “prince,” is related to a verb meaning “exercise dominion”; Daniel mentions angelic princes such as Michael, but God is the Chief Prince of all such princes (Daniel 8:25; Daniel 10:13, 21; Psalm 83:18).',
+      scriptures: ['Daniel 8:25', 'Daniel 10:13, 21', 'Psalm 83:18']
+    },
+    {
+      id: 'kingdom-dp10-2300', topic: 'kingdom', src: 'dp-10',
+      stem: 'How long is the prophetic period of 2,300 evenings and mornings, and when did it end?',
+      options: [
+        'Two thousand three hundred years; it began with the desolation of Jerusalem in 607 B.C.E. and ended with the exiles’ return.',
+        'Two thousand three hundred weeks; it began with the anointing of Jesus at the Jordan and ended with Jerusalem’s fall.',
+        'Two thousand three hundred literal days; it began when the second world war broke out in 1939 and ended in 1945.',
+        'Two thousand three hundred sabbatic years; it began with the crossing of the Jordan and ended with the temple’s cleansing.',
+        'Six years, four months and 20 days; counted from June 1938 it ended in October 1944, when theocratic order was restored.'
+      ],
+      answer: 4,
+      why: 'The 2,300 days are a prophetic period using a 360-day year, amounting to 6 years, 4 months and 20 days. Counting from June 1 or 15, 1938, when part 1 of the “Organization” series appeared in The Watchtower, brings us to October 8 or 22, 1944, when the holy place was brought into its right condition (Daniel 8:13-14; Revelation 11:2-3).',
+      scriptures: ['Daniel 8:13-14', 'Revelation 11:2-3']
     }
   ];
 
