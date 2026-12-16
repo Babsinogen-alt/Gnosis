@@ -2934,6 +2934,21 @@ const DrillBank = (() => {
       pub: 'dp', ref: 'Chapter 8', title: 'Rescued From the Jaws of Lions!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999027',
       summary: 'Tells how Darius the Mede elevated Daniel, how jealous officials plotted against him, and how Jehovah rescued Daniel from the lions’ pit, with lessons on serving God with constancy.'
+    },
+    're-7': {
+      pub: 're', ref: 'Chapter 7', title: 'Rekindle That First Love!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988007',
+      summary: 'Considers Jesus’ message to the congregation in Ephesus: its commendation, its loss of first love, the call to repent and do the former deeds, and the blessing promised to the conquerors.'
+    },
+    're-8': {
+      pub: 're', ref: 'Chapter 8', title: 'Striving to Be Conquerors',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988008',
+      summary: 'Examines Jesus’ encouraging message to the congregation in Smyrna—its tribulation and poverty, the symbolic ten days of testing, and the fulfillment of these words upon Jehovah’s people during the Lord’s day.'
+    },
+    'dp-9': {
+      pub: 'dp', ref: 'Chapter 9', title: 'Who Will Rule the World?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999028',
+      summary: 'Explains Daniel’s dream of the four beasts, the small horn of the Anglo-American world power, the harassment of the holy ones, the heavenly court, and the everlasting rulership given to the Son of man and the holy ones.'
     }
   };
 
@@ -66459,6 +66474,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Jesus is now poised to go into action as enthroned King; he has been appointed as Jehovah’s Chief Executioner to carry out final judgments against this old, wicked system and its god Satan, and also to judge his anointed congregation, the great crowd of their associates, and the world (Revelation 7:4, 9; Acts 17:31).',
       scriptures: ['Revelation 7:4, 9', 'Acts 17:31']
+    },
+    {
+      id: 'worship-re7-chief', topic: 'worship', src: 're-7',
+      stem: 'Why does Jesus open his message to Ephesus by describing the one who holds the seven stars and walks among the lampstands?',
+      options: [
+        'To indicate that the messages he was about to send would be read only once and then hidden away in the temple archive forever.',
+        'To show that he has retired from care of the flock and now only watches from a distance over the seven congregations of Asia.',
+        'To prove that he had appointed a new high priest to take the place of the one who had served at Jerusalem before its destruction.',
+        'To warn them that the seven stars would soon be extinguished unless the congregation at once restored the lampstand of Ephesus.',
+        'To remind the overseers that all elders are under his oversight and that he is the Chief Shepherd inspecting the congregations.'
+      ],
+      answer: 4,
+      why: 'Jesus draws attention to a feature denoting his authoritative position: all elders are under his own protective oversight and he is inspecting all the congregations, continuing to shepherd the flock and adjust arrangements so the light can shine more brightly (Revelation 2:1; Matthew 11:28-30; 1 Peter 5:2-4).',
+      scriptures: ['Revelation 2:1', 'Matthew 11:28-30', '1 Peter 5:2-4']
+    },
+    {
+      id: 'bible-re7-commend', topic: 'bible', src: 're-7',
+      stem: 'For what fine things did Jesus commend the Ephesian congregation?',
+      options: [
+        'Their strict observance of the Sabbath and their refusal to eat any food that had been offered to the idols of the city.',
+        'Their deeds, labor and endurance, their testing of false apostles, and that they had not grown weary for his name’s sake.',
+        'Their large numbers and their rich assembly hall, which had become the best-known place of Christian meeting in all Asia.',
+        'Their many miracles of healing and their success in converting the priests of the goddess Diana to the true worship of God.',
+        'Their generosity in sending contributions to the poor in Jerusalem and their zeal in rebuilding the temple on Mount Zion.'
+      ],
+      answer: 1,
+      why: 'Jesus said: “I know your deeds, and your labor and endurance, and that you cannot bear bad men, and that you put those to the test who say they are apostles, but they are not, and you found them liars”—evidently obeying Paul’s counsel to keep awake against oppressive wolves (Revelation 2:2-3; Acts 20:29-31).',
+      scriptures: ['Revelation 2:2-3', 'Acts 20:29-31']
+    },
+    {
+      id: 'kingdom-re7-falseap', topic: 'kingdom', src: 're-7',
+      stem: 'How have “false apostles” sought to deceive faithful ones during the Lord’s day?',
+      options: [
+        'By restoring the name Jehovah to every manuscript of the Bible and insisting that only those who use it are God’s people.',
+        'By speaking twisted things to draw disciples after themselves, denying organization and Kingdom power in 1914.',
+        'By claiming that the Kingdom was established in heaven in 33 C.E. and that the anointed went to heaven at Pentecost that year.',
+        'By publishing new translations that omit the hellfire, purgatory and Trinity doctrines from the churches of Christendom.',
+        'By gathering crowds to perform healings and exorcisms in the public squares of the cities.'
+      ],
+      answer: 1,
+      why: 'False apostles speak twisted things to draw away disciples after themselves; they see good in conflicting sectarian religions, claim God has no organization, and deny that Jesus received Kingdom power in 1914, fulfilling the prophecy about ridiculers (2 Corinthians 11:13; Acts 20:30; 2 Peter 3:3-4).',
+      scriptures: ['2 Corinthians 11:13', 'Acts 20:30', '2 Peter 3:3-4']
+    },
+    {
+      id: 'life-re7-firstlove', topic: 'life', src: 're-7',
+      stem: 'What serious problem did Jesus single out in the congregation at Ephesus?',
+      options: [
+        'That they had left the love they had at first, though Paul had urged them to go on walking in love as beloved children.',
+        'That they had appointed a woman as an overseer, in direct violation of the pattern set by the apostle Paul himself.',
+        'That they had stopped preaching the good news and had turned entirely to feeding the poor of the city instead.',
+        'That they had begun to eat meat sacrificed to idols, contrary to the counsel that the apostle John had given them.',
+        'That they had sold the scrolls of prophecy and used the money to repair the roads of the city rather than the synagogue.'
+      ],
+      answer: 0,
+      why: 'Jesus said: “I hold this against you, that you have left the love you had at first.” They should not have failed, for Paul had urged them to become imitators of God as beloved children and to go on walking in love, and Jesus’ words to love God with one’s whole being should have been indelible on their hearts (Revelation 2:4; Ephesians 5:1-2; Mark 12:29-31).',
+      scriptures: ['Revelation 2:4', 'Ephesians 5:1-2', 'Mark 12:29-31']
+    },
+    {
+      id: 'life-re7-guard', topic: 'life', src: 're-7',
+      stem: 'How can a Christian lose his first love for Jehovah, and what should he do about it?',
+      options: [
+        'By moving to a new city, because the change of surroundings always causes a Christian’s love for God to grow cold.',
+        'By associating with unbelieving relatives, since only those who meet together regularly can keep their love for God alive.',
+        'By growing older, since Scripture shows that love for God naturally fades with age and cannot be rekindled after middle life.',
+        'By letting work, money or pleasure become the big thing; he should seek God’s kingdom first and store up treasures in heaven.',
+        'By reading too many books about Bible prophecy, which leads a person away from the simple message of God’s great love for men.'
+      ],
+      answer: 3,
+      why: 'Attachment to secular work, the desire to make a lot of money, or the pursuit of pleasure can make one fleshly minded rather than spiritually minded; love for God should impel us to correct such tendencies and to keep on seeking first God’s kingdom and his righteousness (Romans 8:5-8; 1 Timothy 6:9-10; Matthew 6:31-33).',
+      scriptures: ['Romans 8:5-8', '1 Timothy 6:9-10', 'Matthew 6:31-33']
+    },
+    {
+      id: 'worship-re7-former', topic: 'worship', src: 're-7',
+      stem: 'What did Jesus counsel the Ephesians to do about the love they had lost?',
+      options: [
+        'Gather all their belongings together and sell them, giving the proceeds to the poor as a sign of their repentance before God.',
+        'Remember from what they had fallen, repent and do the former deeds, or he would remove their lampstand from its place.',
+        'Stop associating with any unbeliever at all, so that their love would be preserved by complete separation from worldly people.',
+        'Leave Ephesus at once and move to a city where persecution was less severe so they could worship.',
+        'Fast for forty days and nights without food or water, as Elijah did, until Jehovah restored the love he had taken from them.'
+      ],
+      answer: 1,
+      why: 'Jesus said: “Remember from what you have fallen, and repent and do the former deeds. If you do not, I am coming to you, and I will remove your lampstand from its place, unless you repent”—they would lose their privilege of beaming forth the truth (Revelation 2:5).',
+      scriptures: ['Revelation 2:5']
+    },
+    {
+      id: 'kingdom-re7-nicolaus', topic: 'kingdom', src: 're-7',
+      stem: 'What encouraging word did Jesus have for the Ephesians, and how did later congregations fail to heed it?',
+      options: [
+        'That they alone had kept the seven lampstands burning; later congregations extinguished their lamps and met only in secret.',
+        'That they hated the deeds of the sect of Nicolaus; later congregations drifted into quarreling sects and Babylonish doctrines.',
+        'That they had not accepted the gifts of the false apostles; later congregations took up collections for the clergy alone in need.',
+        'That they had refused to bow to the imperial image; later congregations willingly crowned emperors as gods over Christendom.',
+        'That they had kept the name of Jehovah prominent in their meetings; later congregations abandoned his name for the title Lord.'
+      ],
+      answer: 1,
+      why: 'Jesus said they hated the deeds of the sect of Nicolaus, which he also hates. As the years went by many congregations failed to heed this: lack of love resulted in drift into spiritual darkness, quarreling sects, removal of God’s name from manuscripts, and Babylonish doctrines (Revelation 2:6; 1 Corinthians 4:8).',
+      scriptures: ['Revelation 2:6', '1 Corinthians 4:8']
+    },
+    {
+      id: 'org-re7-1922', topic: 'org', src: 're-7',
+      stem: 'What did the John class do from 1919 onward to show that their love for Jehovah had been fanned into a flame?',
+      options: [
+        'They moved forward preaching the Kingdom, answered the 1922 call to advertise the King, and took the name Jehovah’s Witnesses.',
+        'They gathered at Jerusalem to await the end of the appointed times of the nations and the visible return of Christ Jesus.',
+        'They entered the political arena and elected representatives to the parliaments of the nations to secure full freedom of worship.',
+        'They stopped using the name Christian altogether and called themselves only by the title Bible Students until the year 1940.',
+        'They rebuilt the temple in Jerusalem with their own hands, in fulfilment of the prophecy of Ezekiel regarding that new temple.'
+      ],
+      answer: 0,
+      why: 'From 1919 they moved forward in the Kingdom preaching; at the 1922 Cedar Point convention the call went out to “advertise, advertise, advertise, the King and his kingdom,” and in 1931 at Columbus they rejoiced to embrace the name Jehovah’s Witnesses from Isaiah’s prophecy (Isaiah 43:10-12; Psalm 106:47-48).',
+      scriptures: ['Isaiah 43:10-12', 'Psalm 106:47-48']
+    },
+    {
+      id: 'jesus-re7-tree', topic: 'jesus', src: 're-7',
+      stem: 'To what “paradise of God” would the Ephesian conquerors eat of the tree of life?',
+      options: [
+        'The city of Jerusalem as it will appear after it is rebuilt and made the capital of the earth under the reign of Christ Jesus.',
+        'The restored paradise on earth, where all obedient mankind will eat of the literal tree of life planted in the garden of Eden.',
+        'The heavenly gardenlike realm inherited by the resurrected anointed, who are bought to rule with the Lamb on heavenly Mount Zion.',
+        'The courtyard of Solomon’s temple, where the priests ate the sacred showbread as a token of their fellowship with Jehovah himself.',
+        'The heavenly temple arrangement itself, where the angels alone partake of the symbolic fruits presented before the throne of God.'
+      ],
+      answer: 2,
+      why: 'Anointed Christians have no prospect of an earthly paradise, since the 144,000 are bought from among mankind to rule with the Lamb as spirit sons; the reference must be to the heavenly gardenlike realm inherited by these conquerors, in the very presence of Jehovah (Revelation 2:7; Ephesians 1:5-12; Revelation 14:1, 4).',
+      scriptures: ['Revelation 2:7', 'Ephesians 1:5-12', 'Revelation 14:1, 4']
+    },
+    {
+      id: 'kingdom-re7-greatcrowd', topic: 'kingdom', src: 're-7',
+      stem: 'Why is Jesus’ encouragement to conquer also of vital interest to the great crowd today?',
+      options: [
+        'Because their share in the Kingdom depends on their supporting the anointed with material goods during the time of testing.',
+        'Because they must conquer before 1914 or lose their place among the faithful ones who will be gathered to heaven at the end.',
+        'Because their hope is an earthly paradise where they will drink from a river of water of life and find healing from its trees.',
+        'Because they will accompany the anointed to heavenly Mount Zion and there share in the eating of the tree of life there with them.',
+        'Because only the great crowd will remain on earth during the thousand years while the anointed rule from positions in heaven.'
+      ],
+      answer: 2,
+      why: 'The loyal earthly supporters of the 144,000 are also conquering, but their hope rests on entering an earthly paradise, where they will drink from a river of water of life and find healing from the leaves of the trees planted alongside it (Revelation 7:9; Revelation 22:1-2; 1 John 2:13-14).',
+      scriptures: ['Revelation 7:9', 'Revelation 22:1-2']
+    },
+    {
+      id: 'jesus-re8-firstlast', topic: 'jesus', src: 're-8',
+      stem: 'By calling himself “the First and the Last, who became dead and came to life again,” what did Jesus remind the Christians in Smyrna?',
+      options: [
+        'That he had been the first king of God’s Kingdom and would be the last ruler to sit upon the throne of David in Jerusalem.',
+        'That he had been the first to preach the good news in Galilee and would be the last one to appear to apostles on earth in person.',
+        'That he was the first high priest to offer a sacrifice in the temple and would offer the last one at the end of the world.',
+        'That he was the first integrity keeper Jehovah directly raised to immortal spirit life and the last so raised by God himself.',
+        'That he was the first man created by Jehovah and would be the last one to die before the thousand years began to run.'
+      ],
+      answer: 3,
+      why: 'Jesus reminds them that he was the first integrity keeper that Jehovah directly resurrected to immortal spirit life and the last to be so raised; he himself will resurrect all other anointed Christians, so he is well qualified to counsel his brothers who hope to share immortal heavenly life (Revelation 2:8).',
+      scriptures: ['Revelation 2:8']
+    },
+    {
+      id: 'worship-re8-rich', topic: 'worship', src: 're-8',
+      stem: 'Why did Jesus say the materially poor Christians in Smyrna were “rich”?',
+      options: [
+        'They were descended from wealthy families of Israel who had escaped the destruction of Jerusalem with their possessions intact.',
+        'They were rich in good works, since they had fed the hungry and clothed the naked throughout the city of Smyrna for years.',
+        'They had inherited great wealth from their families but had given it all away to the apostles for the preaching of the good news.',
+        'Their main concern was spiritual things and they had stored up treasures in heaven, so the Chief Shepherd viewed them as rich.',
+        'They owned many scrolls of the sacred writings, which were more valuable in that day than silver or gold could ever be.'
+      ],
+      answer: 3,
+      why: 'They had suffered much tribulation and were materially poor, likely because of their faithfulness; but their main concern was with spiritual things and they had stored up treasures in heaven as Jesus advised, so the Chief Shepherd views them as being rich (Revelation 2:9; Hebrews 10:34; James 2:5).',
+      scriptures: ['Revelation 2:9', 'Hebrews 10:34', 'James 2:5']
+    },
+    {
+      id: 'kingdom-re8-tendays', topic: 'kingdom', src: 're-8',
+      stem: 'What trials did Jesus foretell for the Christians in Smyrna, and what did “ten days” signify?',
+      options: [
+        'Ten months of heavy taxation, so that their poverty would grow worse before Jehovah finally delivered them from the city.',
+        'Ten years of banishment from the synagogue, after which they would be free to return and worship openly.',
+        'A period of forty days during which the Devil would test them in the wilderness, as he had tested Jesus long before them.',
+        'Seven years of famine followed by three years of exile, the whole period being measured according to the law of the king.',
+        'Imprisonment and tribulation for ten days, ten symbolizing earthly completeness of their testing in the flesh.'
+      ],
+      answer: 4,
+      why: 'The Devil would keep on throwing some of them into prison for a full test, with tribulation for ten days; ten is a number that symbolizes earthly completeness or entirety, and Jesus used the plural form of “you” so that his words embrace the congregation as a whole (Revelation 2:10).',
+      scriptures: ['Revelation 2:10']
+    },
+    {
+      id: 'jesus-re8-seconddeath', topic: 'jesus', src: 're-8',
+      stem: 'What assurance did Jesus conclude his message to Smyrna with?',
+      options: [
+        'That the angels would encamp round about them and deliver them from every snare of the Devil in the time of the end.',
+        'That the dead would rise from their graves and stand before his throne to be judged according to their deeds in the flesh.',
+        'That he who conquers will by no means be harmed by the second death, since conquerors receive immortal heavenly life.',
+        'That the tree of life would be granted to them in the paradise of God as a reward for having remained faithful to the end.',
+        'That the congregation would soon be delivered from all persecution and would enjoy peace in the city for many years to come.'
+      ],
+      answer: 2,
+      why: 'Jesus concluded: “He that conquers will by no means be harmed by the second death.” The conquerors are assured of immortal heavenly life that cannot be touched by death—a prize Paul counted worth the sacrifice of everything else (Revelation 2:11; 1 Corinthians 15:53-54; Philippians 3:8).',
+      scriptures: ['Revelation 2:11', '1 Corinthians 15:53-54', 'Philippians 3:8']
+    },
+    {
+      id: 'kingdom-re8-1918', topic: 'kingdom', src: 're-8',
+      stem: 'How was the congregation “fully put to the test” in 1918, like the Christians in Smyrna?',
+      options: [
+        'The books of the Bible were banned in every country, and the faithful ones had to memorize whole chapters to keep the truth alive.',
+        'The entire congregation was driven into the wilderness of the Rocky Mountains and hid from the authorities for a whole year.',
+        'Every Kingdom Hall was closed by government order, and no public meeting was held again until the year 1919 was well advanced.',
+        'Joseph F. Rutherford and seven associates were sentenced to prison on June 22, 1918, and the convictions were later reversed.',
+        'The Governing Body was forced to flee from Brooklyn and to conduct its meetings secretly from a small printing plant in Ohio.'
+      ],
+      answer: 3,
+      why: 'The wave of persecution climaxed when the new president of the Watch Tower Society and seven associates were sent to prison on June 22, 1918, most with 20-year sentences; they were released on bail nine months later, and on May 14, 1919 the appeal court reversed the erroneous convictions, 130 errors having been shown (Mark 13:9-10; Revelation 1:10).',
+      scriptures: ['Mark 13:9-10', 'Revelation 1:10']
+    },
+    {
+      id: 'worship-re8-nazi', topic: 'worship', src: 're-8',
+      stem: 'How were Jehovah’s Witnesses treated in Nazi Germany, and how did the clergy react?',
+      options: [
+        'They were offered special tax exemptions if they swore an oath of loyalty to the state, which many of them accepted.',
+        'Preaching was banned, thousands were confined in camps, many died, and some 200 who refused to fight were executed.',
+        'They were forced to serve in the army like other citizens, and their literature was rewritten to support the state’s war effort.',
+        'They were deported to neutral countries where they continued preaching without hindrance from the Nazis.',
+        'They were welcomed at first but later expelled when Hitler allied with the Vatican and the churches demanded removal.'
+      ],
+      answer: 1,
+      why: 'During Nazi rule Hitler completely banned the preaching work; for years thousands were cruelly confined in concentration camps and prisons, many died, and some 200 young men who refused to fight were executed, while a Catholic priest publicly applauded the suppression of Jehovah’s Witnesses (Revelation 12:17).',
+      scriptures: ['Revelation 12:17']
+    },
+    {
+      id: 'bible-re8-caesar', topic: 'bible', src: 're-8',
+      stem: 'Which prophecy of Jesus concerning the sign of his presence has been fulfilled upon Jehovah’s Witnesses during the Lord’s day?',
+      options: [
+        'That people would deliver them up to tribulation and kill them and would be objects of hatred by all the nations for his name.',
+        'That they would see the abomination that causes desolation standing in the holy place and have to flee to the mountains.',
+        'That they would be seated on twelve thrones judging the twelve tribes of Israel after the Son of man takes his throne in glory.',
+        'That the good news of the Kingdom would be preached in all the inhabited earth as a witness, and then the end would come.',
+        'That false prophets would arise and mislead many, so that the love of the greater number would cool off in the last days.'
+      ],
+      answer: 0,
+      why: 'No other group has been so conscientious in obeying the command to pay back Caesar’s things to Caesar, yet no other has had members imprisoned in so many lands; Jesus’ words—“people will deliver you up to tribulation and will kill you, and you will be objects of hatred by all the nations on account of my name”—have been fulfilled upon them (Luke 20:25; Romans 13:1, 7; Matthew 24:9).',
+      scriptures: ['Luke 20:25', 'Romans 13:1, 7', 'Matthew 24:9']
+    },
+    {
+      id: 'bible-dp9-vision', topic: 'bible', src: 'dp-9',
+      stem: 'When and where did Daniel receive the dream and visions of the four beasts, and what did he do about them?',
+      options: [
+        'In the seventh year of Darius, in the lions’ pit; he sang praises to Jehovah for delivering him and revealing the future to him.',
+        'In the final year of Nebuchadnezzar’s reign, on the plain of Dura; he at once told the king what the beasts would come to mean.',
+        'In the twelfth year of Artaxerxes, in Susa; he called the elders together and explained the matter to them.',
+        'In the third year of Cyrus, on the roof of his house; he wrote the vision down and sent it to all the congregations of the exiles.',
+        'In the first year of Belshazzar, in his 70’s; distressed, he asked an angel for information and kept the matter in his heart.'
+      ],
+      answer: 4,
+      why: 'Daniel’s prophecy takes us back to the first year of Babylonian King Belshazzar, when the faithful prophet in his 70’s beheld a dream and visions of his head upon his bed; his spirit was distressed, so he sought from an angel reliable information and the very interpretation, and he kept the matter in his heart (Daniel 7:1; Daniel 7:15-28; Daniel 7:28).',
+      scriptures: ['Daniel 7:1', 'Daniel 7:15-28', 'Daniel 7:28']
+    },
+    {
+      id: 'kingdom-dp9-sea', topic: 'kingdom', src: 'dp-9',
+      stem: 'What was symbolized by the windswept sea out of which the four huge beasts came?',
+      options: [
+        'The deep waters of the Mediterranean Sea, over which the four world powers would each in turn establish naval dominance.',
+        'The grave, or Sheol, from which the rulers of the four empires would be raised up to answer before the heavenly court.',
+        'The vast body of mankind alienated from God, corresponding to the peoples, crowds, nations and tongues of Revelation’s vision.',
+        'The accumulation of false religious teachings that would confuse mankind until the arrival of the Son of man in his Kingdom above.',
+        'The chaos of the nations after the destruction of Jerusalem, when the law ceased to be read in the synagogues of Judah.'
+      ],
+      answer: 2,
+      why: 'Years later John saw a seven-headed wild beast come out of the sea, and that sea represented peoples and crowds and nations and tongues—the vast body of mankind estranged from God (Revelation 13:1-2; Revelation 17:15; Isaiah 57:20).',
+      scriptures: ['Revelation 13:1-2', 'Revelation 17:15', 'Isaiah 57:20']
+    },
+    {
+      id: 'kingdom-dp9-fourkings', topic: 'kingdom', src: 'dp-9',
+      stem: 'What do the four beasts picture, and how do they correspond to Nebuchadnezzar’s dream image?',
+      options: [
+        'Four stages of the Christian congregation: apostolic, apostate, reformation and the restored congregation of the last days.',
+        'Four covenants—the law, the prophets, the gospel and the new covenant—each one superseding the one that came before it.',
+        'Four world powers: Babylon as the gold head, Medo-Persia as the silver, Greece as the copper, and Rome as the iron legs.',
+        'Four seasons of Nebuchadnezzar’s madness, during which the tree of his rulership was cut down and later restored again.',
+        'Four archangels who stand guard over the four corners of the earth until the gathering of the great crowd at the end.'
+      ],
+      answer: 2,
+      why: 'The angel identified the four beasts as four kings standing up from the earth, so they signify world powers; expositors commonly link this dream-vision with Nebuchadnezzar’s image—the Babylonian Empire, Medo-Persia, Greece and the Roman Empire (Daniel 7:17; Daniel 2:32-33).',
+      scriptures: ['Daniel 7:17', 'Daniel 2:32-33']
+    },
+    {
+      id: 'kingdom-dp9-lion', topic: 'kingdom', src: 'dp-9',
+      stem: 'What did the first beast—a lion with eagle wings—represent, and what happened to it?',
+      options: [
+        'Rome, which seized its prey with iron claws and then lost its heart when the last emperor was driven from the city in 476.',
+        'The Anglo-American world power, which rose from the sea as a winged lion and now rules as king among the beasts of the earth.',
+        'Babylon, which devoured nations like a lion and sped in conquest, but lost its supremacy near the end of Belshazzar’s rule.',
+        'Greece under Alexander, which pounced on its prey with the speed of an eagle before dividing into four separate kingdoms.',
+        'Medo-Persia, which conquered swiftly like a flying lion but later grew slow and weak under the later Persian kings of that line.'
+      ],
+      answer: 2,
+      why: 'The first beast, like a lion with the wings of an eagle, pictured the Babylonian World Power (607-539 B.C.E.), the head of gold; its wings were plucked out near the end of Belshazzar’s rule, when it lost its speed of conquest and lionlike supremacy (Daniel 7:4; Jeremiah 4:5-7; Jeremiah 50:17).',
+      scriptures: ['Daniel 7:4', 'Jeremiah 4:5-7', 'Jeremiah 50:17']
+    },
+    {
+      id: 'kingdom-dp9-bear', topic: 'kingdom', src: 'dp-9',
+      stem: 'What line of rulers did the “bear” symbolize, and what did its three ribs denote?',
+      options: [
+        'The line of Jewish kings from David to Zedekiah; the ribs denote the three sieges of Jerusalem before its fall.',
+        'Greece under Alexander; the ribs denote the three continents he conquered—Europe, Asia and Africa—before his death.',
+        'The papacy in the Middle Ages; the ribs denote its three capitals—Rome, Constantinople and Ravenna—in its struggle for rule.',
+        'Medo-Persia; the ribs denote its conquests to the north, west and south—Babylon, Asia Minor and Thrace, and Egypt.',
+        'Rome at the height of its power; the ribs denote the three provinces of Britain, Gaul and Egypt held by the legions.'
+      ],
+      answer: 3,
+      why: 'The bear was the same as the silver breasts and arms of the image—the Medo-Persian line from Darius the Mede and Cyrus to Darius III. Raised up on one side, perhaps to attack, and with three ribs, it pushed its conquests north to Babylon, west through Asia Minor, and south to Egypt (Daniel 7:5).',
+      scriptures: ['Daniel 7:5']
+    },
+    {
+      id: 'kingdom-dp9-leopard', topic: 'kingdom', src: 'dp-9',
+      stem: 'What did the four-winged, four-headed leopard symbolize, and how did it become four-headed?',
+      options: [
+        'Greece under Alexander, swift in conquest; after he died in 323 B.C.E., four of his generals divided his domain among themselves.',
+        'Medo-Persia in its decline, four wings for its four satrapies and four heads for the four kings who reigned after king Darius III.',
+        'Rome and its legions, four wings for four pretorian cohorts and four heads for the four emperors who ruled together at once.',
+        'The Jewish nation in the first century, four wings for its four sects and four heads for the four high priests of the year.',
+        'The British Empire, four wings for its four dominions and four heads for the four parliaments that governed its colonies.'
+      ],
+      answer: 0,
+      why: 'Like the copper belly and thighs of the image, this leopard symbolized the Macedonian or Grecian line starting with Alexander, who moved with the agility and speed of a leopard; after his death four of his generals—Seleucus, Ptolemy, Lysimachus and Cassander—became his successors (Daniel 7:6; Daniel 11:3-4).',
+      scriptures: ['Daniel 7:6', 'Daniel 11:3-4']
+    },
+    {
+      id: 'kingdom-dp9-rome', topic: 'kingdom', src: 'dp-9',
+      stem: 'What did the fourth beast with teeth of iron and ten horns represent?',
+      options: [
+        'The Anglo-American world power, which crushes the nations with iron weapons and rules with ten states of the U.N.',
+        'The Assyrian Empire, which devoured the ten tribes of Israel and was in turn destroyed by the Medes and the Babylonians together.',
+        'The Grecian Empire of Alexander, which crushed the Persians and then broke into the four Hellenistic kingdoms of his generals.',
+        'The Holy Roman Empire of the Middle Ages, which crushed all opposition and ruled with ten electors chosen by the German princes.',
+        'The Roman Empire, which became the next world power by 30 B.C.E., crushed everything in its path, then broke into kingdoms.'
+      ],
+      answer: 4,
+      why: 'The fearsome beast began as the political and military power of Rome, which by 30 B.C.E. had emerged as the next world power, subjugating everything by force; the ten horns represent all the kingdoms that resulted from Rome’s dissolution, since ten denotes completeness (Daniel 7:7; Daniel 7:23; Deuteronomy 4:13).',
+      scriptures: ['Daniel 7:7', 'Daniel 7:23', 'Deuteronomy 4:13']
+    },
+    {
+      id: 'kingdom-dp9-britain', topic: 'kingdom', src: 'dp-9',
+      stem: 'How did Britain come to be the symbolic small horn that humiliated three kings?',
+      options: [
+        'It defeated Spain in 1763, prevailed over France, and crushed the Dutch in 1588, becoming the greatest industrial power.',
+        'It defeated Spain in 1588, prevailed over the Dutch, and crushed France, becoming the greatest colonial power on earth.',
+        'It defeated France in 1588, prevailed over Spain, and crushed Britain in 1763, becoming the greatest farming power.',
+        'It defeated France in 1588, prevailed over Spain, and crushed the Dutch in 1763, becoming the greatest commercial power in Europe.',
+        'It defeated the Dutch in 1588, prevailed over France, and crushed Spain in 1763, becoming the greatest naval power of the age.'
+      ],
+      answer: 1,
+      why: 'Britain was once an insignificant kingdom, the small horn; but it humiliated three kings—Spain when the Armada failed in 1588, the Netherlands in the contest for merchant marine and colonies, and France through the Treaty of Paris in 1763 and victory over Napoleon in 1815—then emerged as the world’s greatest colonial and commercial power (Daniel 7:24).',
+      scriptures: ['Daniel 7:24']
+    },
+    {
+      id: 'jesus-dp9-anglo', topic: 'jesus', src: 'dp-9',
+      stem: 'In its latest development, what constitutes the symbolic small horn having “eyes like the eyes of a man” and a mouth speaking grandiose things?',
+      options: [
+        'The Jewish religious system of the first century, with the Sanhedrin as the seeing eye and the high priest as its mouth.',
+        'The political state of Israel, with its intelligence service as the seeing eye and its prime minister as the mouth.',
+        'The Roman Catholic hierarchy, with its cardinals as the seeing eye and the pope as the mouth of all Christendom today.',
+        'The Anglo-American dual world power, observant and astute as the eyes, and speaking as the mouthpiece or false prophet.',
+        'The United Nations organization, with its Security Council as the seeing eye and its secretary-general as the mouth.'
+      ],
+      answer: 3,
+      why: 'There was more to the small horn than the British Empire: the United States eventually became Britain’s ally and emerged from World War II as the earth’s dominant nation. This Anglo-American dual world power is observant and astute—the horn having eyes—and speaks grandiose things as the “false prophet” (Daniel 7:8; Revelation 19:20).',
+      scriptures: ['Daniel 7:8', 'Revelation 19:20']
+    },
+    {
+      id: 'kingdom-dp9-holyones', topic: 'kingdom', src: 'dp-9',
+      stem: 'Who are “the holy ones” harassed by the symbolic small horn, and how did he try “to change times and law”?',
+      options: [
+        'Jesus’ spirit-anointed followers, whom he opposed in their worldwide preaching work in disregard of his requirement.',
+        'The clergy of Christendom, who were harassed by the horn for their refusal to support the political nations in their wars.',
+        'The apostles of the first century, who were killed by the Roman power before the last of them died in the city of Ephesus.',
+        'The angels who minister to Jehovah in his heavenly court and who were given into the hand of the horn for a season.',
+        'The literal people of Israel, who were scattered among the nations and forbidden to practice the law of Moses in any land.'
+      ],
+      answer: 0,
+      why: 'The holy ones are Jesus’ spirit-anointed followers on earth. For years before World War I the remnant warned that 1914 would see the end of the appointed times of the nations; the Anglo-American power persisted in harassing them and opposed their carrying out Jehovah’s requirement that the good news be preached worldwide (Romans 1:7; Luke 21:24; Matthew 24:14).',
+      scriptures: ['Romans 1:7', 'Luke 21:24', 'Matthew 24:14']
+    },
+    {
+      id: 'kingdom-dp9-3half', topic: 'kingdom', src: 'dp-9',
+      stem: 'How long is “a time, and times and half a time”, and when did the period begin and end?',
+      options: [
+        'Three and a half years—from December 1914, when the anointed preached in sackcloth, to June 1918, when the work was suppressed.',
+        'Three and a half days—from the crucifixion of Jesus until his resurrection, when he was declared Son of God with power over death.',
+        'Three and a half weeks—from the opening of the visions in the first year of Belshazzar until Babylon fell in 539 B.C.E.',
+        'Three and a half months—from the outbreak of World War I in August 1914 until the appointed times of the nations ended.',
+        'Three and a half decades—from the founding of the Watch Tower Society in 1879 until the name Jehovah’s Witnesses was taken.'
+      ],
+      answer: 0,
+      why: 'Bible expositors agree the expression denotes three and a half times—three and a half years, since Nebuchadnezzar’s seven times were seven years; it equals the 42 months or 1,260 days of Revelation 11. It began in December 1914 with preaching in sackcloth and ended in June 1918 when Rutherford and his associates were imprisoned (Daniel 4:16, 25; Revelation 11:7; Revelation 11:11-13).',
+      scriptures: ['Daniel 4:16, 25', 'Revelation 11:7', 'Revelation 11:11-13']
+    },
+    {
+      id: 'god-dp9-ancient', topic: 'god', src: 'dp-9',
+      stem: 'Who is the “Ancient of Days”, and what did the books that were opened in the heavenly Court represent?',
+      options: [
+        'Michael the archangel, who keeps the records of Jehovah’s people and reads out their names when the heavenly court convenes.',
+        'The great crowd of anointed ones, who review the course of the nations before handing their judgment over to the Son of man.',
+        'The congregation of Ephesus, whose written account of the visions was opened and read to all the congregations of Asia Minor.',
+        'Jesus Christ, who sits as judge and opens the books of human deeds to determine who among mankind is worthy of everlasting life.',
+        'Jehovah God, who knows all human history as if written in a book and can judge the beasts from firsthand observation of them.'
+      ],
+      answer: 4,
+      why: 'The Ancient of Days is none other than Jehovah God, whose existence extends into the infinite past; as the heavenly Court takes its seat, books are opened, for he has observed all four symbolic beasts and can pass judgment upon them according to firsthand knowledge (Psalm 90:2; Daniel 7:9-10).',
+      scriptures: ['Psalm 90:2', 'Daniel 7:9-10']
+    },
+    {
+      id: 'jesus-dp9-sonofman', topic: 'jesus', src: 'dp-9',
+      stem: 'Who is “someone like a son of man” coming with the clouds, and what was established in 1914 C.E.?',
+      options: [
+        'The great crowd of other sheep, who will come with Christ in glory to judge the nations and separate them as a shepherd.',
+        'The archangel Gabriel, who was given rulership over the nations to punish them for refusing to listen to the good news.',
+        'The faithful and discreet slave class, appointed over all the belongings of the Master and given the key of the kingdom.',
+        'The Ancient of Days himself, who came with the clouds to inspect the worship of mankind and to reward his faithful ones on earth.',
+        'The resurrected, glorified Jesus Christ, who gained access to Jehovah and received Kingdom rule when the appointed times ended.'
+      ],
+      answer: 4,
+      why: 'The one coming, invisible to human eyes and gaining access to Jehovah, was the resurrected, glorified Jesus Christ. When the appointed times of the nations ended in 1914, he as David’s royal heir received Kingdom rule—an indefinitely lasting rulership that will not pass away (Daniel 7:13-14; 2 Samuel 7:11-16; Luke 22:28-30).',
+      scriptures: ['Daniel 7:13-14', '2 Samuel 7:11-16', 'Luke 22:28-30']
     }
   ];
 
