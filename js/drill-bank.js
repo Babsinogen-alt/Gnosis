@@ -2812,6 +2812,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Temple” (it-2)', title: 'Temple',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Temple/',
       summary: 'Traces the meaning of the word “temple,” the building and inauguration of Solomon’s temple, its measurements and furnishings, and the later history of that house of Jehovah.'
+    },
+    'it-offerings': {
+      pub: 'it', ref: '“Offerings” (it-2)', title: 'Offerings',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Offerings/',
+      summary: 'Surveys the offerings of the patriarchs and of the Law, with the burnt, communion (peace), and sin offerings, their occasions and procedure, and their fulfillment in Christ.'
     }
   };
 
@@ -60205,6 +60210,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Ahaz’ son Hezekiah (745-717 B.C.E.) did what he could to undo the bad works of his father; at the very beginning of his reign, he reopened the temple and had it cleaned up (2 Chronicles 29:3, 15, 16).',
       scriptures: ['2 Chronicles 29:3']
+    },
+    {
+      id: 'of-cainabel', topic: 'bible', src: 'it-offerings',
+      stem: 'What did Cain and Abel present in the first recorded instance of offerings?',
+      options: [
+        'Cain presented a young lamb, and Abel presented a measure of fine wheat flour.',
+        'Cain presented an offering of incense, and Abel an offering of olive oil.',
+        'Cain presented some fruits of the ground, and Abel the firstlings of his flock.',
+        'Cain presented a turtle dove, and Abel presented a young pigeon from the nest.',
+        'Cain presented the firstlings of his flock, and Abel some fruits of the ground of the field.'
+      ],
+      answer: 2,
+      why: 'In the first recorded instance, Adam’s oldest son Cain presented some fruits of the ground, and Adam’s younger son Abel, the firstlings of his flock (Genesis 4:1-4).',
+      scriptures: ['Genesis 4:1-4']
+    },
+    {
+      id: 'of-abelfaith', topic: 'bible', src: 'it-offerings',
+      stem: 'On what basis did God approve the offering of Abel rather than that of Cain?',
+      options: [
+        'On the basis of the place where the offering was made, near the garden of Eden.',
+        'On the basis of the quantity of the offering, since Abel brought many firstlings.',
+        'On the basis of the greater value of the animal that Abel had brought to God.',
+        'On the basis of Abel’s faith, built on an evident demonstration of God’s word.',
+        'On the basis of the age of Abel, since the firstborn son was the favoured one.'
+      ],
+      answer: 3,
+      why: 'Evidently the attitudes and motives of the two brothers were different, for God approved Abel’s offering but looked with disfavor on Cain’s; Abel must have had faith in God’s promise of liberation through the promised Seed, and it was on the basis of Abel’s faith that God approved his gifts (Hebrews 11:4).',
+      scriptures: ['Hebrews 11:4']
+    },
+    {
+      id: 'of-noah', topic: 'bible', src: 'it-offerings',
+      stem: 'What kind of sacrifice did Noah offer on coming out of the ark, and what followed it?',
+      options: [
+        'A sin offering for the uncleanness of the ark, after which came the covenant of peace.',
+        'A guilt offering for the sins of his family, after which came the blessing of Shem.',
+        'A thanksgiving sacrifice that was “restful,” after which came the rainbow covenant.',
+        'A communion offering of the firstfruits, after which came the promise of the harvest.',
+        'A burnt offering of seven clean animals, after which came the command about blood.'
+      ],
+      answer: 2,
+      why: 'The family head Noah, on coming out of the ark, offered a thanksgiving sacrifice to Jehovah that was “restful” (soothing, tranquilizing), after which Jehovah made the “rainbow” covenant with Noah and his offspring (Genesis 8:18-22; Genesis 9:8-16).',
+      scriptures: ['Genesis 8:18-22', 'Genesis 9:8-16']
+    },
+    {
+      id: 'of-job', topic: 'bible', src: 'it-offerings',
+      stem: 'What did Job do as the family head in behalf of his family?',
+      options: [
+        'He took his family up to the tabernacle, where the priests offered for them.',
+        'He acted as a priest for his family, sacrificing burnt offerings for them.',
+        'He sent gifts of cattle to the poor, since offerings were not yet permitted.',
+        'He prayed each morning at the door of his tent, without any sacrifice at all.',
+        'He anointed his sons with oil, and they were accounted clean before God.'
+      ],
+      answer: 1,
+      why: 'Job, as family head, acted as priest for his family, sacrificing burnt offerings to God in their behalf (Job 1:5).',
+      scriptures: ['Job 1:5']
+    },
+    {
+      id: 'of-abraham', topic: 'bible', src: 'it-offerings',
+      stem: 'What was the most notable and significant of the ancient sacrifices, and what did it foreshadow?',
+      options: [
+        'Abraham’s attempt to offer Isaac, which foreshadowed the offering of God’s own Son.',
+        'Job’s burnt offering for his children, which foreshadowed the ransom for mankind.',
+        'Noah’s sacrifice after the flood, which foreshadowed the covenant of the rainbow.',
+        'Melchizedek’s offering of bread and wine, which foreshadowed the Memorial supper there.',
+        'Jacob’s sacrifice at Bethel, which foreshadowed the building of the temple of God.'
+      ],
+      answer: 0,
+      why: 'The most notable and significant of ancient sacrifices was Abraham’s attempt to offer up Isaac, at Jehovah’s direction; Jehovah, after observing Abraham’s faith and obedience, kindly provided a ram as substitute, and this act of Abraham foreshadowed Jehovah’s offering of his own only-begotten Son, Jesus Christ (Genesis 22:1-14; Hebrews 11:17-19).',
+      scriptures: ['Genesis 22:1-14', 'Hebrews 11:17-19']
+    },
+    {
+      id: 'of-law-point', topic: 'bible', src: 'it-offerings',
+      stem: 'To what did all the sacrifices commanded under the Law covenant point forward?',
+      options: [
+        'To the gathering of all nations to the mountain of Jehovah in the last days.',
+        'To the rebuilding of the temple after the return from Babylon to Jerusalem.',
+        'To the restoration of the garden of Eden over the whole earth in the future.',
+        'To Jesus Christ and to his sacrifice, and to the benefits that flow from it.',
+        'To the resurrection of the dead at the end of the thousand-year reign of peace.'
+      ],
+      answer: 3,
+      why: 'The sacrifices commanded under the Law covenant all pointed forward to Jesus Christ and his sacrifice or to benefits that flow from that sacrifice (Hebrews 8:3-5; Hebrews 9:9; Hebrews 10:5-10).',
+      scriptures: ['Hebrews 8:3-5', 'Hebrews 9:9', 'Hebrews 10:5-10']
+    },
+    {
+      id: 'of-unblemished', topic: 'bible', src: 'it-offerings',
+      stem: 'Why did the Law require that animal sacrifices be sound and unblemished specimens?',
+      options: [
+        'Because the nations round about offered only the best of their own flocks.',
+        'Because Jesus Christ was a perfect man, and these offerings pictured him.',
+        'Because the animals were to be eaten by the priests, who might fall sick.',
+        'Because blemished animals were of less value, and the sanctuary was costly.',
+        'Because a blemished animal could not be led to the altar without help.'
+      ],
+      answer: 1,
+      why: 'As Jesus Christ was a perfect man, so all animal sacrifices were to be sound, unblemished specimens (Leviticus 1:3, 10; Leviticus 3:1).',
+      scriptures: ['Leviticus 1:3', 'Leviticus 3:1']
+    },
+    {
+      id: 'of-alien', topic: 'bible', src: 'it-offerings',
+      stem: 'Who was included in presenting the various offerings under the Law?',
+      options: [
+        'Only the native-born Israelite male, since the altar was for the sons of Jacob.',
+        'Only those who had completed the full period of the Nazirite vow of separation.',
+        'Only the heads of the households, since they represented all of their families.',
+        'Only the priests and their families, since they alone were the holy ones of Israel and Judah.',
+        'Both the Israelite and the alien resident who worshiped Jehovah as their God there.'
+      ],
+      answer: 4,
+      why: 'Both the Israelite and the alien resident who worshiped Jehovah were included in presenting the various offerings (Numbers 15:26; Numbers 15:29).',
+      scriptures: ['Numbers 15:26', 'Numbers 15:29']
+    },
+    {
+      id: 'of-whole', topic: 'worship', src: 'it-offerings',
+      stem: 'How were burnt offerings presented to God, and what did this picture?',
+      options: [
+        'By pouring out the blood only, since the flesh was taken out of the camp and burned.',
+        'By waving the breast before the altar, since the rest was given to the worshiper.',
+        'By burning the fat only, since the flesh of the victim was given to the family of the priest.',
+        'In part only, since the offerer and the priest shared in the meat of the victim.',
+        'In their entirety, no part being kept by the worshiper, as Jesus gave himself wholly.'
+      ],
+      answer: 4,
+      why: 'Burnt offerings were presented in their entirety to God; no part of the animal being retained by the worshiper, and as a “burnt offering” Jesus Christ gave himself wholly, fully (Leviticus 1:9).',
+      scriptures: ['Leviticus 1:9']
+    },
+    {
+      id: 'of-burnt-purpose', topic: 'worship', src: 'it-offerings',
+      stem: 'What did a burnt offering constitute in relation to a sin offering?',
+      options: [
+        'A memorial of the covenant, offered instead of the sin offering on the Sabbath.',
+        'A thanksgiving for sins forgiven, offered after the sin offering had been eaten.',
+        'A substitute for the sin offering, whenever the offerer was too poor to bring one at all.',
+        'A dedication of the firstborn, offered before the sin offering could be brought.',
+        'An appeal to Jehovah to accept, or a signifying of acceptance of, a sin offering.'
+      ],
+      answer: 4,
+      why: 'Burnt offerings constituted an appeal to Jehovah to accept, or to signify acceptance of, the sin offering that sometimes accompanied them (Leviticus 1:4).',
+      scriptures: ['Leviticus 1:4']
+    },
+    {
+      id: 'of-burnt-daily', topic: 'worship', src: 'it-offerings',
+      stem: 'At which regular times were burnt offerings presented?',
+      options: [
+        'Every morning only, on the Sabbath day, and on the first day of each year there.',
+        'Every morning and evening, and on the Sabbath day, but at no other times.',
+        'Every morning and evening, every Sabbath day, and the first day of each month.',
+        'Every noon and midnight, on the Sabbath day, and at the new moon festival.',
+        'Every evening only, at the new moon, and at the beginning of each festival.'
+      ],
+      answer: 2,
+      why: 'Burnt offerings were offered at regular times: every morning and evening, every Sabbath day, and the first day of the month (Exodus 29:38-42; Numbers 28:9-10).',
+      scriptures: ['Exodus 29:38-42', 'Numbers 28:9-10']
+    },
+    {
+      id: 'of-burnt-festivals', topic: 'worship', src: 'it-offerings',
+      stem: 'Which festivals were marked by burnt offerings, according to the Law?',
+      options: [
+        'The new moon festivals only, since they began each month of the sacred year of Israel.',
+        'The Jubilee year only, since all the other festivals had their own offerings.',
+        'The Festival of Booths only, since it was the greatest festival of the year.',
+        'Passover and the seven days of Unfermented Cakes, Atonement Day, and Pentecost.',
+        'The Festival of Weeks and the Festival of Ingathering, but not the Passover.'
+      ],
+      answer: 3,
+      why: 'Burnt offerings were also offered at the Passover and the seven days of the Festival of Unfermented Cakes, on the Day of Atonement, at Pentecost, and on each day of the Festival of Booths (Leviticus 23:6-8; Numbers 28:16-19; Numbers 29:12-39).',
+      scriptures: ['Leviticus 23:6-8', 'Numbers 28:16-19', 'Numbers 29:12-39']
+    },
+    {
+      id: 'of-burnt-other', topic: 'worship', src: 'it-offerings',
+      stem: 'Which other occasions called for burnt offerings under the Law?',
+      options: [
+        'The dedication of a house only, and the planting of a vineyard in the land.',
+        'The reading of the Law only, and the gathering of the people at the temple.',
+        'The marriage of a priest only, and the birth of a firstborn son in Israel.',
+        'The consecration of the priesthood, the installation of the Levites, and the vows.',
+        'The coronation of a king only, and the beginning of a war against the nations round about.'
+      ],
+      answer: 3,
+      why: 'Other occasions for burnt offerings included the consecration of the priesthood, the installation of the Levites, the making of covenants, vows, and purifications (Leviticus 8:18-21; Numbers 8:6; Numbers 8:11-12).',
+      scriptures: ['Leviticus 8:18-21', 'Numbers 8:6', 'Numbers 8:11-12']
+    },
+    {
+      id: 'of-animals', topic: 'bible', src: 'it-offerings',
+      stem: 'Which animals could be offered as burnt offerings?',
+      options: [
+        'A bull, a ram, a male goat, or a lamb, but never any bird at all in the Law of God there.',
+        'A bull, a sheep, a goat, or a calf, according to the wealth of the man who offered it.',
+        'A bull, a ram, a male goat, a turtledove, or a young pigeon, as the means allowed there.',
+        'A lamb, a goat, a turtledove, or a young pigeon, but never a bull of the herd at all.',
+        'A ram, a goat, a goose, or a pigeon, according to the customs of the land round about.'
+      ],
+      answer: 2,
+      why: 'The animals offered as burnt offerings were a bull, a ram, a male goat, a turtledove, or a young pigeon (Leviticus 1:3, 5, 10; Leviticus 1:14).',
+      scriptures: ['Leviticus 1:3', 'Leviticus 1:14']
+    },
+    {
+      id: 'of-hand', topic: 'worship', src: 'it-offerings',
+      stem: 'Why did the offerer lay his hand on the head of the animal brought for a burnt offering?',
+      options: [
+        'To acknowledge the offering as his own, and as being for him, in his behalf.',
+        'To claim the skin of the animal, which was afterwards given to the offerer.',
+        'To give the animal a share in the sins of the priest who would offer it.',
+        'To set the animal apart for the use of the sanctuary as a gift for ever.',
+        'To show that the animal was without blemish, and so fit for the altar of Jehovah God.'
+      ],
+      answer: 0,
+      why: 'If it was an animal, the offerer laid his hand on the animal’s head, acknowledging the offering as his offering, and for him, in his behalf (Leviticus 1:4).',
+      scriptures: ['Leviticus 1:4']
+    },
+    {
+      id: 'of-blood-sprinkle', topic: 'worship', src: 'it-offerings',
+      stem: 'What was done with the blood of an animal offered as a burnt offering?',
+      options: [
+        'The blood was poured out upon the ground at the base of the altar of Jehovah there.',
+        'The animal was slaughtered and its blood was sprinkled round about upon the altar.',
+        'The blood was given to the offerer, who took it home for his own family.',
+        'The blood was carried into the Most Holy and sprinkled upon the mercy seat.',
+        'The blood was mixed with oil and poured upon the head of the high priest.'
+      ],
+      answer: 1,
+      why: 'The animal was slaughtered, and the blood was sprinkled round about upon the altar of burnt offering (Leviticus 1:5, 11).',
+      scriptures: ['Leviticus 1:5']
+    },
+    {
+      id: 'of-skin', topic: 'worship', src: 'it-offerings',
+      stem: 'Who received the skin of the animal offered as a burnt offering?',
+      options: [
+        'The skin was hung upon the door of the sanctuary as a memorial of the gift.',
+        'The skin was given to the poor of the city, as a gift from the sanctuary.',
+        'The skin was burned upon the altar with the rest of the parts of the animal.',
+        'The offerer received the skin of the animal, since he had brought it to the altar of Jehovah there.',
+        'The officiating priest received the skin of the animal that had been offered on the altar.'
+      ],
+      answer: 4,
+      why: 'The head and other body parts were all put on the altar, while the officiating priest received the skin (Leviticus 7:8).',
+      scriptures: ['Leviticus 7:8']
+    },
+    {
+      id: 'of-bird', topic: 'worship', src: 'it-offerings',
+      stem: 'How was a bird offered as a burnt offering?',
+      options: [
+        'Its feathers were plucked, and the bird was set free to fly away with the sin.',
+        'Its head was wrung off outside the camp, and the body was buried in a clean place.',
+        'Its crop and feathers were removed, and its head and body were burned on the altar.',
+        'Its wings were cut off, and the bird was burned upon the altar with all its feathers.',
+        'Its blood was poured upon the altar, and the whole bird was given to the priest.'
+      ],
+      answer: 2,
+      why: 'If it was a bird, the crop and feathers were removed, and the head and body were burned on the altar (Leviticus 1:14-17).',
+      scriptures: ['Leviticus 1:14-17']
+    },
+    {
+      id: 'of-communion', topic: 'worship', src: 'it-offerings',
+      stem: 'What did an acceptable communion offering, or peace offering, denote?',
+      options: [
+        'Peace with Jehovah, the priests and worshiper sharing as if at a meal with him.',
+        'The cleansing of a person who had been healed of the dread disease of leprosy.',
+        'The forgiveness of a sin that had been committed in ignorance by the offerer.',
+        'The dedication of the firstborn of the flock to the service of the sanctuary there.',
+        'The setting apart of a Nazirite for the days of his vow of separation to God.'
+      ],
+      answer: 0,
+      why: 'Communion offerings acceptable to Jehovah denoted peace with him; the priests, the worshipers, and Jehovah were as if together at the meal, signifying peaceful relationships (Leviticus 3:1).',
+      scriptures: ['Leviticus 3:1']
+    },
+    {
+      id: 'of-communion-blood', topic: 'worship', src: 'it-offerings',
+      stem: 'What did Jehovah receive in a communion offering, and what was given to him as his?',
+      options: [
+        'The whole animal, since no part of it was kept by those who had brought it.',
+        'The pleasing smoke of the burning fat, and the blood, which represents the life.',
+        'The breast of the animal, and the right leg, which was set aside for the altar.',
+        'The skin of the animal, and the horns, which were hung upon the horns of the altar.',
+        'The firstlings of the flock only, since the rest belonged to the worshiper.'
+      ],
+      answer: 1,
+      why: 'Jehovah, in effect, received the pleasing smoke of the burning fat, and the blood, representing the life, was given to God as his (Leviticus 3:3-5).',
+      scriptures: ['Leviticus 3:3-5']
+    },
+    {
+      id: 'of-communion-parts', topic: 'worship', src: 'it-offerings',
+      stem: 'Which portions of a communion offering went to the priests?',
+      options: [
+        'The right leg went to the priests, and the breast to the officiating priest.',
+        'The breast went to the priests, and the right leg to the officiating priest.',
+        'The fat and the kidneys went to the priests, and the flesh to the worshipers.',
+        'The whole of the animal went to the priests, and the worshiper ate nothing.',
+        'The head and the shanks went to the priests, and the rest to the altar.'
+      ],
+      answer: 1,
+      why: 'The fat (including the fat tail of the sheep) was put upon the altar of burnt offering, the breast went to the priests, and the right leg went to the officiating priest (Exodus 29:26, 28; Leviticus 7:28-36).',
+      scriptures: ['Exodus 29:26', 'Leviticus 7:28-36']
+    },
+    {
+      id: 'of-communion-unclean', topic: 'worship', src: 'it-offerings',
+      stem: 'What happened to a person who partook of a communion offering while unclean or after the prescribed time?',
+      options: [
+        'He was to be cut off from his people, since he had desecrated the sacred meal.',
+        'He was to give the portion that he had eaten to the priests as a guilt offering.',
+        'He was to be shut out of the camp for seven days, as if he had touched a corpse.',
+        'He was to bring a sin offering and then to eat again of the flesh of the victim.',
+        'He was to wash his garments and to wait until the evening of the same day.'
+      ],
+      answer: 0,
+      why: 'The person partaking while in a state of uncleanness or who ate the flesh after it had been kept beyond the prescribed time was to be cut off from his people; he defiled or desecrated the meal, showing disrespect for sacred things (Leviticus 7:16-21; Leviticus 19:5-8).',
+      scriptures: ['Leviticus 7:16-21', 'Leviticus 19:5-8']
+    },
+    {
+      id: 'of-memorial', topic: 'jesus', src: 'it-offerings',
+      stem: 'How is the Lord’s Evening Meal related to the communion offerings?',
+      options: [
+        'It is a thanksgiving offering of leavened bread, since it is a joyful feast.',
+        'It replaces the burnt offering, since Jesus gave himself wholly upon the altar of God.',
+        'It is a guilt offering, since it makes amends for the sins of the congregation.',
+        'It is a communion meal, in which sharers partake of emblems of Jesus’ body and blood.',
+        'It is a sin offering, since it atones for the sins of all who partake of it.'
+      ],
+      answer: 3,
+      why: 'The Lord’s Evening Meal (Memorial or Last Supper) is a communion meal; those in “the new covenant by virtue of Jesus’ blood” share with one another in faith, partaking of the emblems representing Jesus’ body and blood (1 Corinthians 10:16).',
+      scriptures: ['1 Corinthians 10:16']
+    },
+    {
+      id: 'of-examine', topic: 'jesus', src: 'it-offerings',
+      stem: 'In line with the cleanness required of sharers in a communion meal, what did Paul say?',
+      options: [
+        'A Christian should confess his sins to the elders before partaking of them.',
+        'A Christian should wash the feet of the brethren before partaking of them.',
+        'A Christian should examine himself before partaking of the Memorial emblems.',
+        'A Christian should be baptized again before partaking of the Memorial emblems.',
+        'A Christian should fast for a day before partaking of the Memorial emblems.'
+      ],
+      answer: 2,
+      why: 'In line with the requirement of cleanness for sharers in a communion meal, Paul warns that the Christian should examine himself before the Memorial meal, since to treat the occasion or the emblems of wine and unleavened bread lightly or with contempt would be desecration of sacred things, meriting adverse judgment (1 Corinthians 11:25; 1 Corinthians 11:27-29).',
+      scriptures: ['1 Corinthians 11:25', '1 Corinthians 11:27-29']
+    },
+    {
+      id: 'of-thanksgiving', topic: 'worship', src: 'it-offerings',
+      stem: 'What was distinctive about the thanksgiving offering, a type of communion offering?',
+      options: [
+        'The flesh was given entirely to the priests, and the worshiper ate only bread.',
+        'Leavened bread was put upon the altar, since the offering was one of praise.',
+        'Only unleavened bread was eaten, and the flesh might be kept until the second day.',
+        'Flesh and both leavened and unleavened bread were eaten, and the flesh that day.',
+        'No bread at all was eaten, since the whole offering was burned upon the altar.'
+      ],
+      answer: 3,
+      why: 'In the thanksgiving offering, which was a communion offering praising God for his provisions and loving-kindnesses, flesh and both leavened and unleavened bread were eaten, though no leavened bread was at any time put upon the altar as being offered to God, and the flesh had to be enjoyed that day, not the next (Leviticus 7:11-15).',
+      scriptures: ['Leviticus 7:11-15']
+    },
+    {
+      id: 'of-communion-animals', topic: 'worship', src: 'it-offerings',
+      stem: 'Which animals could be used for a communion offering, and which could not?',
+      options: [
+        'Birds only, since the flesh of the larger animals was reserved for the altar.',
+        'Male or female cattle, sheep, or goats, but no birds, since they were too small.',
+        'Male animals only, of the cattle or of the flock, and never any female at all.',
+        'Cattle or sheep only, since goats were reserved for the sin offering of the Law there.',
+        'Any clean animal at all, including the deer and the gazelle of the field.'
+      ],
+      answer: 1,
+      why: 'For communion offerings male or female cattle, sheep, or goats were used, but no birds, since they were not deemed sufficient to constitute a sacrificial meal (Leviticus 3:1; Leviticus 3:6; Leviticus 3:12).',
+      scriptures: ['Leviticus 3:1', 'Leviticus 3:6', 'Leviticus 3:12']
+    },
+    {
+      id: 'of-communion-types', topic: 'worship', src: 'it-offerings',
+      stem: 'What were the types of communion offerings under the Law?',
+      options: [
+        'The thanksgiving or praise offering, the vow offering, and the voluntary offering.',
+        'The morning offering, the evening offering, and the offering of the Sabbath day there.',
+        'The wave offering, the heave offering, and the drink offering of the Law of Moses.',
+        'The firstfruits offering, the tithe offering, and the offering of the firstborn.',
+        'The burnt offering, the sin offering, and the guilt offering of the sanctuary.'
+      ],
+      answer: 0,
+      why: 'The types of communion offerings were the thanksgiving or praise offering, the vow offering, and the voluntary offering (Leviticus 7:11-16).',
+      scriptures: ['Leviticus 7:11-16']
+    },
+    {
+      id: 'of-communion-occasions', topic: 'worship', src: 'it-offerings',
+      stem: 'Which occasions called for communion offerings?',
+      options: [
+        'The consecration of the priests only, and the installation of the Levites.',
+        'The burial of the dead only, and the mourning of the family for seven days.',
+        'The reading of the Law only, and the blessing of the people at the festivals.',
+        'The cleansing of lepers only, and the dedication of the houses of the people.',
+        'The making of covenants, festal seasons, and the commencement of the months.'
+      ],
+      answer: 4,
+      why: 'Communion offerings were offered on occasions such as the making of covenants, the celebration of festal seasons, and the commencement of months, and on other occasions (Numbers 10:10; Leviticus 23:15-19).',
+      scriptures: ['Numbers 10:10', 'Leviticus 23:15-19']
+    },
+    {
+      id: 'of-sin', topic: 'bible', src: 'it-offerings',
+      stem: 'For what kind of sin were the sin offerings of the Law provided?',
+      options: [
+        'For unintentional sin, committed because of the weakness of the imperfect flesh.',
+        'For sins of ignorance only, and not for any sin that was known to the sinner.',
+        'For sins committed openly and proudly, “with uplifted hand,” against Jehovah God.',
+        'For the sin of a whole nation, and not for the sin of any single individual.',
+        'For the sin of the high priest only, and not for the sins of the common people.'
+      ],
+      answer: 0,
+      why: 'The sin offerings were all for unintentional sin, committed because of weakness of the imperfect flesh, not “with uplifted hand,” that is, not openly, proudly, purposely (Numbers 15:30-31).',
+      scriptures: ['Numbers 15:30-31']
+    },
+    {
+      id: 'of-sin-animals', topic: 'bible', src: 'it-offerings',
+      stem: 'How was the animal for a sin offering determined?',
+      options: [
+        'By the casting of lots over the animals that the offerer had brought with him.',
+        'Always a bull, whatever the position or the circumstances of the one sinning.',
+        'By the choice of the high priest, who alone judged in all such matters of Law.',
+        'Always a pigeon, so that even the poorest in Israel might bring an offering to God there.',
+        'Various animals from a bull to a pigeon, according to the position of the sinner.'
+      ],
+      answer: 4,
+      why: 'Various animal sacrifices, from bull to pigeon, were used, according to the position and circumstances of the one or ones whose sin was being atoned for (Leviticus 4:3; Leviticus 4:13; Leviticus 4:22; Leviticus 4:27).',
+      scriptures: ['Leviticus 4:3', 'Leviticus 4:13']
     }
   ];
 
