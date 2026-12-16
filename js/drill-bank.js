@@ -57245,6 +57245,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Circumcision of the heart was a divine requirement of even the Israelites who were already circumcised in the flesh; Jeremiah reminded that wayward nation in his day of the same thing (Jeremiah 4:4).',
       scriptures: ['Jeremiah 4:4']
+    },
+    {
+      id: 'nz-name', topic: 'bible', src: 'it-nazirite',
+      stem: 'What does the name “Nazirite” mean?',
+      options: [
+        '“One Who Prophesies,” because every Nazirite was raised up to speak for Jehovah.',
+        '“One Who Serves,” because he lived at the sanctuary for the days of his vow.',
+        '“One Who Mourns,” because the Nazirite was not to touch any dead body.',
+        '“One Who Fasts,” because he abstained from wine and from all grape products.',
+        '“One Singled Out; Dedicated One; Separated One,” as the name itself indicates.'
+      ],
+      answer: 4,
+      why: 'The name Nazirite means “One Singled Out; Dedicated One; Separated One” (Numbers 6:2).',
+      scriptures: ['Numbers 6:2']
+    },
+    {
+      id: 'nz-women', topic: 'org', src: 'it-nazirite',
+      stem: 'Who could take the special vow of a Nazirite, and who could cancel it?',
+      options: [
+        'Either men or women could vow, and no one at all had authority to cancel it later on.',
+        'Either men or women could vow, but a father or husband could cancel the vow he heard.',
+        'Only priests could vow, and the high priest could cancel it if the man became defiled.',
+        'Only men could vow, and the older men of the city could cancel a vow that was rash.',
+        'Only the firstborn son of a family could vow, and his mother could cancel it in his youth.'
+      ],
+      answer: 1,
+      why: 'Either men or women could take a special vow to Jehovah to live as Nazirites for a period of time; however, if a daughter’s father or a wife’s husband heard the vow and did not approve, he could cancel it (Numbers 30:1-8).',
+      scriptures: ['Numbers 30:1-8']
+    },
+    {
+      id: 'nz-grape', topic: 'bible', src: 'it-nazirite',
+      stem: 'How far did the Nazirite’s abstinence from the grapevine extend?',
+      options: [
+        'No wine or vinegar, though fresh juice and dried raisins were allowed each day.',
+        'No grapes for the first year of the vow, and afterward all things were permitted.',
+        'No drink of any kind made from the vine, but the fruit itself might be eaten freely.',
+        'No wine only, while fresh grapes and raisins might be eaten without any restriction.',
+        'No grape product at all — unripe, ripe, or dried — and no juice of it in any state.'
+      ],
+      answer: 4,
+      why: 'They were to drink no intoxicating beverage; neither were they to eat any product of the grapevine, whether unripe, ripe, or dried, nor drink any of its juice, whether in the fresh, fermented, or vinegar state (Numbers 6:1-7).',
+      scriptures: ['Numbers 6:1-7']
+    },
+    {
+      id: 'nz-dead', topic: 'worship', src: 'it-nazirite',
+      stem: 'Whose dead body was a Nazirite forbidden to touch?',
+      options: [
+        'Any dead body except that of his father, for whom he had to mourn as a son.',
+        'Any dead body at all, even that of his own father, mother, brother, or sister.',
+        'No body at all during the vow, though after it ended he might bury his own kin.',
+        'Only the body of a stranger or of an unclean animal, not that of his own family.',
+        'Only the body of one who had died of disease, and not that of a slain enemy.'
+      ],
+      answer: 1,
+      why: 'They were not to touch a dead body, even that of the closest relative — father, mother, brother, or sister (Numbers 6:1-7).',
+      scriptures: ['Numbers 6:1-7']
+    },
+    {
+      id: 'nz-motive', topic: 'worship', src: 'it-nazirite',
+      stem: 'For what purpose did a man take the Nazirite vow?',
+      options: [
+        'To gain a reputation for holiness among the tribes by a showy asceticism.',
+        'To secure a long life, since the Law promised length of days to every Nazirite.',
+        'To obtain the right to serve as a priest at the sanctuary after the vow ended.',
+        'To live as one dedicated to Jehovah, and not for the praise of men at all.',
+        'To win the favor of the elders, who chose the Nazirites of each city in Israel.'
+      ],
+      answer: 3,
+      why: 'The person taking this special vow was “to live as a Nazirite, that is, dedicated, separated, to Jehovah,” and not for the plaudits of men due to a showy display of fanatical asceticism (Numbers 6:2).',
+      scriptures: ['Numbers 6:2']
+    },
+    {
+      id: 'nz-holy', topic: 'worship', src: 'it-nazirite',
+      stem: 'How does the book of Numbers describe the standing of a Nazirite during his vow?',
+      options: [
+        '“All the days of his Naziriteship he is holy to Jehovah,” the Law stated of him.',
+        '“All the days of his Naziriteship he is like a priest,” the Law stated plainly.',
+        '“All the days of his Naziriteship he is a prophet,” the Law stated concerning him.',
+        '“All the days of his Naziriteship he is above the Law,” the Law stated of him.',
+        '“All the days of his Naziriteship he is separate from his family,” the Law said.'
+      ],
+      answer: 0,
+      why: 'Rather, “all the days of his Naziriteship he is holy to Jehovah” (Numbers 6:8).',
+      scriptures: ['Numbers 6:8']
+    },
+    {
+      id: 'nz-highpriest', topic: 'worship', src: 'it-nazirite',
+      stem: 'Why is the high priest compared with the Nazirite in the Scriptures?',
+      options: [
+        'Because he alone could release a Nazirite from the vow that the man had taken.',
+        'Because he too was forbidden to eat any fruit of the vine in the days of his service.',
+        'Because he lived apart from the camp of Israel for the days of his Naziriteship.',
+        'Because he also let his hair grow long as a sign of his dedication to Jehovah.',
+        'Because of his holy office he too was to touch no dead body, even of close kin.'
+      ],
+      answer: 4,
+      why: 'Like the high priest who, because of his holy office, was to touch no dead body, not even that of one of his closest relatives, so too the Nazirite (Leviticus 21:10, 11).',
+      scriptures: ['Leviticus 21:10, 11']
+    },
+    {
+      id: 'nz-priests-wine', topic: 'worship', src: 'it-nazirite',
+      stem: 'What rule about wine applied to the high priest and the underpriests?',
+      options: [
+        'They were forbidden to drink wine or intoxicating liquor while performing sacred duty.',
+        'They might drink wine, provided that they first washed their hands at the copper basin.',
+        'They were allowed wine at the sanctuary, since their service required gladness of heart.',
+        'They were forbidden to drink wine only on the yearly Day of Atonement each year.',
+        'They were forbidden wine after the age of thirty, when their service at the altar began.'
+      ],
+      answer: 0,
+      why: 'The high priest and the underpriests, because of the serious responsibility of their offices, were forbidden to drink wine or intoxicating liquor when performing their sacred duties before Jehovah (Leviticus 10:8-11).',
+      scriptures: ['Leviticus 10:8-11']
+    },
+    {
+      id: 'nz-crown', topic: 'living', src: 'it-nazirite',
+      stem: 'What purpose did the Nazirite’s long hair serve?',
+      options: [
+        'It served as a reminder of his vow to abstain from wine for the rest of his life.',
+        'It served as a crowning sign by which all could quickly recognize his Naziriteship.',
+        'It served as a covering for his head, since he was not permitted any other headdress.',
+        'It served to distinguish him from the priests, who shaved their heads completely.',
+        'It served to mark him out as a mourner among the people of Israel in his day.'
+      ],
+      answer: 1,
+      why: 'The Nazirite “should prove holy by letting the locks of the hair of his head grow,” such serving as a crowning sign by which all could quickly recognize his holy Naziriteship (Numbers 6:5).',
+      scriptures: ['Numbers 6:5']
+    },
+    {
+      id: 'nz-plate', topic: 'worship', src: 'it-nazirite',
+      stem: 'What was “the holy sign of dedication” on the high priest’s turban?',
+      options: [
+        'The blue cord that bound the turban, which was called the sign of separation.',
+        'The precious stones on the breastpiece, each engraved with the name of a tribe.',
+        'The gold plate engraved “Holiness belongs to Jehovah,” called nezer in Hebrew.',
+        'The golden bell that hung from the hem of his robe and sounded as he walked.',
+        'The fringe of the turban, which was made of fine linen and of twisted threads.'
+      ],
+      answer: 2,
+      why: 'The gold plate on the front of the turban of the high priest, engraved with the words “Holiness belongs to Jehovah,” was called “the holy sign of dedication,” nezer in Hebrew, from the same root as nazir (Exodus 39:30, 31).',
+      scriptures: ['Exodus 39:30, 31']
+    },
+    {
+      id: 'nz-womanhair', topic: 'living', src: 'it-nazirite',
+      stem: 'How does Paul use a woman’s long hair when discussing the Christian congregation?',
+      options: [
+        'It is given to her as a picture of the long hair of the Nazirites of old Israel.',
+        'It is given to her as a sign that she may teach publicly in the congregation.',
+        'It is given to her as a covering that she must wear over a veil at all times.',
+        'It is given to her instead of a headdress, a natural reminder of her position.',
+        'It is given to her so that she may be recognized as a prophetess among the flock.'
+      ],
+      answer: 3,
+      why: 'In the Christian congregation the apostle says that a woman’s long hair is given to her instead of a headdress; it is a natural reminder to her that she is in a position different from the man, and she should be mindful of her submissive position under God’s arrangement (1 Corinthians 11:2-16).',
+      scriptures: ['1 Corinthians 11:2-16']
+    },
+    {
+      id: 'nz-defile-days', topic: 'living', src: 'it-nazirite',
+      stem: 'For how long did a Nazirite become unclean if he touched a dead body?',
+      options: [
+        'For one day only, until the evening, when he washed his clothes and was clean.',
+        'For seven days, even if he touched the body inadvertently and by accident.',
+        'For a full year, since the vow was broken and had to be begun once more.',
+        'For thirty days, the shortest period that a Nazirite vow could last in Israel.',
+        'For three days, after which he shaved his head and brought two young pigeons.'
+      ],
+      answer: 1,
+      why: 'A Nazirite would become unclean for seven days if he touched a dead body, even if, because of an accident beyond his control, he inadvertently touched someone that died alongside him (Numbers 6:8-12).',
+      scriptures: ['Numbers 6:8-12']
+    },
+    {
+      id: 'nz-defile-rite', topic: 'org', src: 'it-nazirite',
+      stem: 'What did a defiled Nazirite do on the seventh day and on the day after?',
+      options: [
+        'He went up to Jerusalem, where the high priest examined him in the temple courts.',
+        'He brought his offerings at once, and on the seventh day he was declared clean.',
+        'He washed his garments only, and on the next day he resumed the days of his vow.',
+        'He shaved his head and purified himself, and the next day he came to the priest.',
+        'He remained outside the camp for thirty days before he might come to the priest.'
+      ],
+      answer: 3,
+      why: 'On the seventh day he was to shave the head and purify himself, and the next day he was to take to the priest two turtledoves, or two young pigeons (Numbers 6:8-12).',
+      scriptures: ['Numbers 6:8-12']
+    },
+    {
+      id: 'nz-defile-offering', topic: 'org', src: 'it-nazirite',
+      stem: 'What offerings did a defiled Nazirite bring to the priest?',
+      options: [
+        'A tenth of an ephah of fine flour, with a log of oil, and no animal offering at all.',
+        'A single young bull for a sin offering and a ewe lamb for a communion sacrifice.',
+        'A basket of unleavened cakes and wafers, with the grain and drink offerings for them.',
+        'Two young rams, one for a burnt offering and one for a guilt offering before Jehovah.',
+        'Two turtledoves or pigeons, one a sin offering and one a burnt sacrifice, and a ram.'
+      ],
+      answer: 4,
+      why: 'The next day he was to take to the priest two turtledoves, or two young pigeons, one serving as a sin offering, the other serving as a burnt sacrifice; he was also to present a young ram as a guilt offering (Numbers 6:8-12).',
+      scriptures: ['Numbers 6:8-12']
+    },
+    {
+      id: 'nz-restart', topic: 'living', src: 'it-nazirite',
+      stem: 'What happened to the days of the vow after a Nazirite had been defiled?',
+      options: [
+        'The days already completed were counted to him, and he simply resumed the count.',
+        'The vow was at an end, and he could take a new vow only after a year had passed.',
+        'He was permitted to add the seven unclean days to the end of the vow and finish it.',
+        'He was required to double the remaining days because he had become unclean.',
+        'He had to begin all over again counting the days of the vow as at the start.'
+      ],
+      answer: 4,
+      why: 'The one having taken the vow of Naziriteship must now begin all over again counting the days of the vow as stipulated at the start (Numbers 6:12).',
+      scriptures: ['Numbers 6:12']
+    },
+    {
+      id: 'nz-concl-animals', topic: 'worship', src: 'it-nazirite',
+      stem: 'Which animals did a Nazirite bring at the conclusion of his vow?',
+      options: [
+        'Two young rams, one for a burnt offering and one for a guilt offering at the tent.',
+        'A turtle-dove and a young pigeon, with a young ram for a guilt offering besides.',
+        'A young ram for a burnt offering, a female lamb for a sin offering, and one ram.',
+        'A young bull for a burnt offering, a female goat for a sin offering, and a lamb.',
+        'A male goat for a sin offering and a young ram for a communion sacrifice only.'
+      ],
+      answer: 2,
+      why: 'When the specified duration of the vow came to an end, the Nazirite presented himself to the priests before the tent of meeting, bringing a young ram for a burnt offering, a female lamb for a sin offering, and a ram for a communion sacrifice (Numbers 6:13-17).',
+      scriptures: ['Numbers 6:13-17']
+    },
+    {
+      id: 'nz-concl-bread', topic: 'worship', src: 'it-nazirite',
+      stem: 'What bread accompanied the sacrifices at the end of the vow?',
+      options: [
+        'A single loaf of barley bread, which the priest broke and waved before Jehovah.',
+        'A basket of leavened loaves of fine flour, together with a log of oil for each loaf.',
+        'Twelve ring-shaped cakes, one for each tribe, baked upon an iron griddle in the court.',
+        'A basket of unfermented cakes and wafers well oiled, with grain and drink offerings.',
+        'No bread at all, since the vow concerned the fruit of the vine and of the field only.'
+      ],
+      answer: 3,
+      why: 'He also was to bring a basket of unfermented, that is, unleavened, cakes and wafers that were well oiled, together with the proper grain and drink offerings (Numbers 6:13-17).',
+      scriptures: ['Numbers 6:13-17']
+    },
+    {
+      id: 'nz-concl-afford', topic: 'living', src: 'it-nazirite',
+      stem: 'Besides the prescribed sacrifices, what else did the Nazirite bring at the end of his vow?',
+      options: [
+        'A lamb for each day of the vow, offered by the priest in one long rite.',
+        'A share of his inheritance, which he gave over to the sanctuary when the vow ended.',
+        'Such other offerings to the sanctuary as he could afford to bring at that time.',
+        'A share of his inheritance, given to the sanctuary when the vow came to its end.',
+        'Nothing at all, since the prescribed sacrifices were the whole of his obligation.'
+      ],
+      answer: 2,
+      why: 'In addition to these necessary sacrifices, the Nazirite brought such other offerings to the sanctuary as he could afford (Numbers 6:21).',
+      scriptures: ['Numbers 6:21']
+    },
+    {
+      id: 'nz-concl-hair', topic: 'worship', src: 'it-nazirite',
+      stem: 'What was done with the Nazirite’s long hair when the vow ended?',
+      options: [
+        'It was cut off and placed on the fire that burned under the communion sacrifice.',
+        'It was cut off and burned at the gate of the city, where all the people could see.',
+        'It was cut off and buried outside the camp, so that it might not be defiled.',
+        'It was cut off and given to the priest, who kept it in the sanctuary treasury.',
+        'It was left to grow until the man’s death, when it was buried with him in his grave.'
+      ],
+      answer: 0,
+      why: 'Next, the Nazirite had his long hair cut off, and it was placed on the fire under the communion sacrifice (Numbers 6:18-20).',
+      scriptures: ['Numbers 6:18-20']
+    },
+    {
+      id: 'nz-concl-wave', topic: 'worship', src: 'it-nazirite',
+      stem: 'What did the officiating priest do with portions of the offerings at the end of the vow?',
+      options: [
+        'He placed them on the head of the Nazirite and blessed him at the tent.',
+        'He poured them out at the base of the altar, together with the blood of the ram.',
+        'He gave them to the Nazirite to eat at the gate of the tent of meeting that day.',
+        'He placed them in the Nazirite’s hands and waved them as a wave offering.',
+        'He burned them entirely on the altar, and the Nazirite received no share at all.'
+      ],
+      answer: 3,
+      why: 'Then portions of the offerings were placed in the Nazirite’s hands by the officiating priest and waved by the priest as a wave offering before Jehovah (Numbers 6:18-20).',
+      scriptures: ['Numbers 6:18-20']
+    },
+    {
+      id: 'nz-charity', topic: 'org', src: 'it-nazirite',
+      stem: 'What provision did the Jews in time make for poor persons who wished to take the vow?',
+      options: [
+        'Wealthy individuals could provide the necessary sacrifices as an act of charity.',
+        'The priests supplied the sacrifices from the tithes that they received.',
+        'The synagogue treasury paid the expenses, and the man repaid it over many years.',
+        'The poor brought only a handful of flour, which was accepted in place of animals.',
+        'The poor were excused from the sacrifices, since the vow was for the rich alone.'
+      ],
+      answer: 0,
+      why: 'It appears that in time the Jews made it possible for wealthy individuals to provide the necessary sacrifices, as an act of charity, for persons of little means who desired to take the Nazirite vow (Numbers 6:21).',
+      scriptures: ['Numbers 6:21']
+    },
+    {
+      id: 'nz-paul', topic: 'living', src: 'it-nazirite',
+      stem: 'How did Paul use this custom of charity when he arrived in Jerusalem?',
+      options: [
+        'He brought the four men with him to Antioch, where their vow was completed in peace.',
+        'He took care of the expenses of four men who had a vow and was cleansed with them.',
+        'He asked the congregation at Jerusalem to pay the expenses of the four men for him.',
+        'He refused to have any part in the vow, since it belonged to the Law that had ended.',
+        'He paid the vow of the four men and then shaved his own head at the temple gate.'
+      ],
+      answer: 1,
+      why: 'To allay the false rumors that Paul had been teaching Jews not to walk in the solemn customs, his Christian brothers recommended that he take the four men along, cleanse himself ceremonially with them, and take care of their expenses, that they might have their heads shaved (Acts 21:20-26).',
+      scriptures: ['Acts 21:20-26']
+    },
+    {
+      id: 'nz-duration', topic: 'living', src: 'it-nazirite',
+      stem: 'How long did a Nazirite vow last, and what did Jewish tradition say about it?',
+      options: [
+        'The Law fixed it at seven days, the same period of uncleanness for a dead body.',
+        'The Law fixed it at 30 days, though tradition allowed a man to extend it to a year.',
+        'The length was optional, though tradition said it could not be less than 30 days.',
+        'The Law fixed it at one year, and tradition required that it be doubled for a poor man.',
+        'The length was fixed by the Law, though tradition allowed a single day of it.'
+      ],
+      answer: 2,
+      why: 'As to the length of time that one might be a Nazirite, this was optional with the one making the vow; Jewish tradition, not the Bible, said it could not be less than 30 days, for it was thought that anything less than that degraded the solemnity of the vow (Numbers 6:2).',
+      scriptures: ['Numbers 6:2']
+    },
+    {
+      id: 'nz-lifetime', topic: 'bible', src: 'it-nazirite',
+      stem: 'How did lifetime Nazirites differ from those who took a vow?',
+      options: [
+        'They were appointed by the elders of their city and served for a period of twenty years.',
+        'They took a vow for life, which could never be canceled by a father or a husband.',
+        'They were appointed by Jehovah, took no vows, and were bound by no limited period of time.',
+        'They took the same vow as others, but they were required to repeat it every seventh year.',
+        'They were chosen by the priests, and their vows lasted until the priest who chose them died.'
+      ],
+      answer: 2,
+      why: 'In the case of those appointed as Nazirites by Jehovah for life, being singled out by him for special service, they took no vows and were not bound by a limited period of time (Judges 13:5).',
+      scriptures: ['Judges 13:5']
+    },
+    {
+      id: 'nz-samson-mother', topic: 'bible', src: 'it-nazirite',
+      stem: 'What was Samson’s mother commanded because her son would be a Nazirite?',
+      options: [
+        'Not to drink wine or intoxicating liquor or eat anything unclean in her pregnancy.',
+        'To let his hair grow from birth, and never to allow a razor to come upon his head.',
+        'To name the child Samson, since the angel had spoken the name beforehand.',
+        'To keep the whole Law of Moses herself, though she was not of the nation of Israel.',
+        'To bring her son to the sanctuary at Shiloh as soon as he had been weaned at home.'
+      ],
+      answer: 0,
+      why: 'Even with his mother it was not a discretionary matter; because her son would be a Nazirite, she was commanded by the angel to observe special regulations, not to drink wine or intoxicating liquor or to eat anything unclean during her pregnancy (Judges 13:2-14).',
+      scriptures: ['Judges 13:2-14']
+    },
+    {
+      id: 'nz-samson-dead', topic: 'bible', src: 'it-nazirite',
+      stem: 'What shows that Samson was not bound by every restriction laid on volunteer Nazirites?',
+      options: [
+        'He was allowed to cut his hair when he went down to Timnah to take a wife there.',
+        'He was released from the vow whenever the spirit of Jehovah came upon him mightily.',
+        'He was permitted to drink wine at his wedding feast, since his vow was for life only.',
+        'No prohibition was placed on his touching dead bodies, as when he slew Philistines.',
+        'He was allowed to eat honey from the carcass of the lion that he had killed by hand.'
+      ],
+      answer: 3,
+      why: 'Regarding Samson, the regulation was that “no razor should come upon his head”; however, no prohibition was placed on his touching dead bodies, so his killing a lion, or his slaying 30 Philistines and stripping the corpses, did not profane his Naziriteship (Judges 14:6, 19; Judges 15:14-16).',
+      scriptures: ['Judges 14:6, 19', 'Judges 15:14-16']
+    },
+    {
+      id: 'nz-samuel', topic: 'bible', src: 'it-nazirite',
+      stem: 'What vow did Hannah make concerning her yet unconceived child?',
+      options: [
+        'She vowed to give him a tenth of the family inheritance for the service of the priests.',
+        'She promised that he would serve at the sanctuary for twenty years and then return home.',
+        'She set him apart for Jehovah’s service all his days, and no razor would touch him.',
+        'She vowed that he would remain unmarried all his life and would offer the daily sacrifice.',
+        'She promised that he would be a priest after the order of Aaron at Shiloh.'
+      ],
+      answer: 2,
+      why: 'Hannah made a vow, setting apart her yet unconceived child for Jehovah’s service as a Nazirite, saying: “I will give him to Jehovah all the days of his life, and no razor will come upon his head” (1 Samuel 1:9-11; 1 Samuel 1:22, 28).',
+      scriptures: ['1 Samuel 1:9-11', '1 Samuel 1:22']
+    },
+    {
+      id: 'nz-john', topic: 'jesus', src: 'it-nazirite',
+      stem: 'What did the angel say about the drink of John the Baptizer?',
+      options: [
+        'He was to drink wine only at the feasts, as did the priests of the temple.',
+        'He was to drink no strong drink, though wine in moderation was permitted to him.',
+        'He was to drink nothing but water from the spring, as the prophets of old had done.',
+        'He was to drink no wine until he had begun his ministry in the wilderness of Judea.',
+        'He was to “drink no wine and strong drink at all,” being a Nazirite from birth.'
+      ],
+      answer: 4,
+      why: 'John the Baptizer was to “drink no wine and strong drink at all”; few other details concerning his Naziriteship are given except that he, too, by divine appointment, was to be such from the day of his birth (Luke 1:11-15).',
+      scriptures: ['Luke 1:11-15']
+    },
+    {
+      id: 'nz-amos', topic: 'bible', src: 'it-nazirite',
+      stem: 'What did Jehovah say through Amos about the Nazirites of Israel?',
+      options: [
+        '“I kept raising up some of your young men as Nazirites,” yet Israel tried to break them.',
+        '“I kept raising up some of your kings as Nazirites,” yet Israel turned to the calves.',
+        '“I kept raising up some of your prophets as Nazirites,” yet Israel slew them at the altar.',
+        '“I kept raising up some of your priests as Nazirites,” yet Israel defiled the sanctuary.',
+        '“I kept raising up some of your elders as Nazirites,” yet Israel refused to hear them.'
+      ],
+      answer: 0,
+      why: 'John the Baptizer was among those Nazirites whom Jehovah himself raised up, as he says by the mouth of his prophet Amos: “I kept raising up some of your sons as prophets and some of your young men as Nazirites”; yet wayward Israel even tried to break their integrity to Jehovah (Amos 2:11, 12).',
+      scriptures: ['Amos 2:11, 12']
+    },
+    {
+      id: 'nz-lament', topic: 'bible', src: 'it-nazirite',
+      stem: 'What happened to the unfaithful Nazirites in Jerusalem when the city fell in 607 B.C.E.?',
+      options: [
+        'They were carried off to Babylon, where they continued to serve as Nazirites.',
+        'They did not escape either, and famine turned their skin black on their bones.',
+        'They were released from the vow by the priests, and so they were treated as common men.',
+        'They fled to Egypt with the remnant of the people and took up the vow there again.',
+        'They alone were spared, since their long hair marked them as holy to Jehovah.'
+      ],
+      answer: 1,
+      why: 'When the full measure of Israel’s sins reached their limits and Jehovah removed typical Israel in 607 B.C.E., the unfaithful Nazirites within Jerusalem did not escape either; Jeremiah describes how the once healthy and strong Nazirites turned black as their skin shriveled up on their bones because of the terrible famine (Lamentations 4:7-9).',
+      scriptures: ['Lamentations 4:7-9']
     }
   ];
 
