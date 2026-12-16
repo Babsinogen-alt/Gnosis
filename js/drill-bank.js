@@ -3049,6 +3049,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 24', title: 'A Sweet-and-Bitter Message',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988024',
       summary: 'Examines the sixth vision: the strong angel with the little scroll, the seven thunders, the oath that there will be no delay, the sacred secret brought to a finish, John eating the sweet-and-bitter scroll, and the opened scroll given to the John class in 1919.'
+    },
+    're-25': {
+      pub: 're', ref: 'Chapter 25', title: 'Reviving the Two Witnesses',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988025',
+      summary: 'Explains John’s measuring of the spiritual temple, the 42-month trampling of the courtyard from December 1914 to June 1918, the two witnesses in sackcloth, their symbolic death and fiery resurrection in 1919, and the earthquake that shook Christendom.'
+    },
+    're-26': {
+      pub: 're', ref: 'Chapter 26', title: 'God’s Sacred Secret—Its Glorious Climax!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988026',
+      summary: 'Shows how the seventh trumpet announces that the kingdom of the world became the kingdom of Jehovah and his Christ in 1914, reviews the thanks of the 24 elders, the third woe against those ruining the earth, and John’s vision of the ark of the covenant in heaven.'
+    },
+    're-27': {
+      pub: 're', ref: 'Chapter 27', title: 'God’s Kingdom Is Born!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988027',
+      summary: 'Interprets the great sign of Revelation chapter 12: the woman Jerusalem above giving birth to the Kingdom in 1914, Michael hurling Satan down, the 1919 spiritual nation, and the flood of persecution that the earth has helped to swallow up.'
     }
   };
 
@@ -69934,6 +69949,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'In time the message of this scroll also became sweet to the “great crowd out of all nations and tribes and peoples and tongues” who were found sighing on account of the detestable things done in Christendom (Revelation 7:9; Ezekiel 9:4). These too vigorously proclaim the good news, using sweet, gracious words to describe Jehovah’s marvelous provision for sheeplike Christians (Psalm 37:11, 29; Colossians 4:6). But to opponents this is bad news, for the system in which they trust must go (Philippians 1:27, 28; 2 Corinthians 2:15, 16).',
       scriptures: ['Revelation 7:9', 'Ezekiel 9:4', 'Colossians 4:6']
+    },
+    {
+      id: 'bible-re25-temple', topic: 'bible', src: 're-25',
+      stem: 'What temple is John told to measure with a reed like a rod?',
+      options: [
+        'The temple of Ezekiel’s vision that the Jewish exiles were assured would yet be built in the restored land',
+        'The great spiritual temple whose High Priest is Jesus and whose Most Holy is Jehovah’s presence in heaven',
+        'The tabernacle set up by Moses in the wilderness with its Holy and Most Holy compartments',
+        'The New Jerusalem coming down out of heaven from God, adorned as a bride for her husband',
+        'The literal temple in Jerusalem that was still standing when John received his Revelation vision'
+      ],
+      answer: 1,
+      why: 'The temple John measures cannot be a literal temple in Jerusalem, since the last of these was destroyed by the Romans in 70 CE. The apostle Paul showed that another temple sanctuary had appeared that would endure right up to our day—the great spiritual temple that fulfilled the prophetic types of the tabernacle and the temples. It is “the true tent, which Jehovah put up, and not man,” its High Priest is Jesus, and its Most Holy is the location of Jehovah’s presence in heaven itself (Hebrews 8:1, 2; 9:11, 24; Revelation 11:1). (Hebrews 9:11, 24)',
+      scriptures: ['Hebrews 8:1, 2', 'Hebrews 9:11, 24', 'Revelation 11:1']
+    },
+    {
+      id: 'worship-re25-curtain', topic: 'worship', src: 're-25',
+      stem: 'What did the curtain of the tabernacle, separating the Most Holy from the Holy, picture?',
+      options: [
+        'The blood of bulls and goats, which could never take away sins and perfect the worshippers',
+        'The sin of Adam, which closed the way to the tree of life and the cherubs guarding its approach',
+        'The veil of the temple that was torn in two when the sacred secret was revealed to the apostles',
+        'The Law given through Moses, which was a guardian leading the faithful ones to the Christ',
+        'Jesus’ flesh, rent in two at his death, ending any barrier to entry into Jehovah’s presence'
+      ],
+      answer: 4,
+      why: 'The apostle Paul explains that the curtain separating the Most Holy from the Holy compartment pictures Jesus’ flesh. When Jesus sacrificed his life, this curtain was rent in two, showing that Jesus’ flesh was no longer a barrier to his entry into Jehovah’s presence in heaven. On the basis of Jesus’ sacrifice, his anointed underpriests who died faithful would, in due course, also pass into the heavens (Matthew 27:50, 51; Hebrews 9:3; 10:19, 20). (Hebrews 10:19, 20)',
+      scriptures: ['Matthew 27:50, 51', 'Hebrews 9:3', 'Hebrews 10:19, 20']
+    },
+    {
+      id: 'org-re25-holyplace', topic: 'org', src: 're-25',
+      stem: 'What does the Holy Place of the tabernacle symbolize for Christians today?',
+      options: [
+        'A holy condition enjoyed first by Christ and then by the anointed 144,000 while still on earth',
+        'The congregation of the golden lampstand that must repent or have its lampstand removed away',
+        'The great crowd who wash their robes and render sacred service to God day and night forever',
+        'The earthly condition of perfect human life restored through the ransom sacrifice of the Seed',
+        'The heavenly courtyards where the resurrected anointed serve Jehovah as kings together with the Lamb'
+      ],
+      answer: 0,
+      why: 'The Holy Place in the tabernacle symbolizes a holy condition enjoyed first by Christ and then by the anointed members of the royal priesthood of the 144,000 while they are still on earth, before entering through “the curtain.” It well represents their having been adopted as spiritual sons of God, even as God acknowledged Jesus to be his Son following Jesus’ baptism in the Jordan in 29 CE (Hebrews 6:19, 20; 1 Peter 2:9; Luke 3:22; Romans 8:15).',
+      scriptures: ['Hebrews 6:19, 20', '1 Peter 2:9', 'Luke 3:22']
+    },
+    {
+      id: 'kingdom-re25-measuring', topic: 'kingdom', src: 're-25',
+      stem: 'What is implied by John’s being told to measure the temple and those worshipping in it?',
+      options: [
+        'That the literal rebuilding of a temple in Jerusalem would soon begin in the restored land of Israel',
+        'That the nations would be given a set period to trample the holy city underfoot once again',
+        'That the anointed must carry out a detailed census of all true worshippers before the end comes',
+        'That nothing can prevent the fulfillment of Jehovah’s purposes, which are now nearing their climax',
+        'That every secret thought of men would be laid bare before the judgment seat of the Christ'
+      ],
+      answer: 3,
+      why: 'In Hebrew Scripture prophecies, measuring provided a guarantee that justice would be rendered on the basis of Jehovah’s perfect standards—whether Jerusalem’s destruction under Manasseh or its rebuilding in Jeremiah’s day (2 Kings 21:13; Jeremiah 31:39; Ezekiel 40:3, 4). So when John is commanded to measure the temple sanctuary and those worshipping in it, it is a sign that nothing can prevent the fulfillment of Jehovah’s purposes regarding the temple arrangement, and that those purposes are nearing their climax (Isaiah 2:2-4; Revelation 7:1-3; Ephesians 1:13, 14).',
+      scriptures: ['2 Kings 21:13', 'Isaiah 2:2-4', 'Revelation 7:1-3']
+    },
+    {
+      id: 'life-re25-42months', topic: 'life', src: 're-25',
+      stem: 'When were the nations given the courtyard to trample the holy city underfoot for 42 months?',
+      options: [
+        'From 1914 to 1918, when Jehovah’s neutral servants were conscripted into the national armies',
+        'From 607 BCE to 537 BCE, when Jerusalem lay desolate during the exile of the Jewish remnant',
+        'From December 1914 to June 1918, when Christendom’s clergy put nationalism ahead of divine law',
+        'From 33 to 37 CE, when the newly formed congregation faced fierce opposition from the Sanhedrin',
+        'During the 1,260 days of the great tribulation before the holy city is finally made new again'
+      ],
+      answer: 2,
+      why: 'The reference here is to the literal 42 months extending from December 1914 to June 1918, when all professing Christians were put to a severe test (Revelation 11:2). Most did not uphold Jehovah’s righteous standards: en bloc, the clergy of Christendom put nationalism ahead of obedience to divine law, preaching the young men into the trenches on both sides of a war fought mainly in Christendom. By the time judgment started with the house of God in 1918, the clergy had incurred a bloodguilt that still cries out for divine vengeance (1 Peter 4:17; Isaiah 59:1-3).',
+      scriptures: ['Revelation 11:2', '1 Peter 4:17', 'Isaiah 59:1-3']
+    },
+    {
+      id: 'bible-re25-sackcloth', topic: 'bible', src: 're-25',
+      stem: 'What did it mean for the two witnesses to prophesy for 1,260 days “dressed in sackcloth”?',
+      options: [
+        'Their mourning over the destruction of Jerusalem and the scattering of the faithful Jewish remnant',
+        'Their refusal to eat the fat things of Babylon while the people feasted on false teachings',
+        'Their fasting and prayer until Jehovah would open the eyes of the clergy to the truth',
+        'Their concealment of the Kingdom message from all but a small circle of favored disciples',
+        'Their humble endurance in announcing Jehovah’s mourning-laden judgments against the nations'
+      ],
+      answer: 4,
+      why: 'In Bible times sackcloth often symbolized mourning, and it was associated with the mournful messages of doom or grief that God’s prophets had to proclaim (Genesis 37:34; Isaiah 3:24-26; Jeremiah 48:37). The sackcloth worn by the two witnesses appears to indicate their humble endurance in announcing Jehovah’s judgments—witnesses proclaiming his day of vengeance that would bring mourning also to the nations (Deuteronomy 32:41-43). Their message for 1,260 days matched the 42 months of trampling, a period running from December 1914 to June 1918 (Revelation 11:3).',
+      scriptures: ['Deuteronomy 32:41-43', 'Isaiah 3:24-26', 'Revelation 11:3']
+    },
+    {
+      id: 'org-re25-olive', topic: 'org', src: 're-25',
+      stem: 'To what did John’s calling the two witnesses “the two olive trees and the two lampstands” refer?',
+      options: [
+        'The two witnesses Moses and Elijah, who had power to shut up heaven and to strike the earth',
+        'The two servants of Jehovah, Moses and Elijah, who appeared with Jesus at his transfiguration',
+        'Zechariah’s vision of Zerubbabel and Joshua standing alongside the Lord of the whole earth',
+        'The two faithful spies, Joshua and Caleb, who brought a good report out of the land of Canaan',
+        'The two sons of oil, Aaron and his successors, who ministered before Jehovah'
+      ],
+      answer: 2,
+      why: 'John’s words are an evident reference to the prophecy of Zechariah, who saw a seven-branched lampstand and two olive trees. The olive trees were said to picture “the two anointed ones,” that is, Governor Zerubbabel and High Priest Joshua, “standing alongside the Lord of the whole earth” (Zechariah 4:1-3, 14; Revelation 11:4). Their vision meant that Jehovah’s spirit would strengthen the people for the rebuilding work—not by a military force, nor by power, but by his spirit (Zechariah 4:6, 10).',
+      scriptures: ['Zechariah 4:1-3, 14', 'Revelation 11:4', 'Zechariah 4:6, 10']
+    },
+    {
+      id: 'kingdom-re25-fire', topic: 'kingdom', src: 're-25',
+      stem: 'What did the fire issuing from the mouths of the two witnesses and their power over the waters picture?',
+      options: [
+        'Fiery judgment messages and a spiritual drought exposed in Christendom between 1914 and 1918',
+        'The fiery hail of Armageddon and the drought that will come upon the land in the great day',
+        'The burning of the books of magic in Ephesus and the waters that the bitter tree made sweet',
+        'The tongues of fire at Pentecost and the turning of the Nile river into blood before Pharaoh',
+        'The literal destruction of the temple by Roman fire and the drying up of Jordan’s fountain waters'
+      ],
+      answer: 0,
+      why: 'The fire recalls Moses’ fiery words of judgment when his authority was challenged, and Jehovah destroyed the rebels with literal fire from heaven (Numbers 16:1-7, 28-35). The two witnesses published fiery issues like The Finished Mystery and the ten-million-run tract featuring “The Fall of Babylon,” answering the clergy who had them banned (Jeremiah 5:14). Elijah’s drought of three and a half years pictures the spiritual drought in Christendom between 1914 and 1918, as the remnant warned of fiery judgment at the coming of the great and fear-inspiring day of Jehovah (1 Kings 17:1; Malachi 4:1, 5; Amos 8:11).',
+      scriptures: ['Numbers 16:1-7, 28-35', 'Jeremiah 5:14', 'Malachi 4:1, 5']
+    },
+    {
+      id: 'kingdom-re25-1919', topic: 'kingdom', src: 're-25',
+      stem: 'When did the two witnesses stand upon their feet again, and what effect did it have?',
+      options: [
+        'In 1922, when the seven trumpets began to sound and the convention at Cedar Point opened the campaign',
+        'In 33 CE, when Jehovah poured out holy spirit and the apostles began witnessing boldly in the temple courts of Jerusalem',
+        'In 1914, when the Bible Students printed millions of copies of the seven volumes of Scripture Studies',
+        'In 1919, when Jehovah restored his “deceased” witnesses and the Cedar Point convention announced the Kingdom',
+        'In 70 CE, when the Christian remnant fled to Pella and survived the destruction of Jerusalem'
+      ],
+      answer: 3,
+      why: 'After the three and a half days, “spirit of life from God entered into them, and they stood upon their feet,” and a loud voice said, “Come on up here” (Revelation 11:11, 12). This fulfilled Ezekiel’s vision of the dry bones coming to life (Ezekiel 37:1-14). The two prophecies had their striking modern-day fulfillment in 1919, when Jehovah restored his “deceased” witnesses to vibrant life. That September at Cedar Point, J. F. Rutherford, recently released from prison, stirred conventioners with his talk “Announcing the Kingdom,” and the John class began once again to preach publicly.',
+      scriptures: ['Revelation 11:11, 12', 'Ezekiel 37:1-14']
+    },
+    {
+      id: 'life-re25-7000', topic: 'life', src: 're-25',
+      stem: 'Who are represented by “a tenth of the city” and the “seven thousand” killed by the earthquake?',
+      options: [
+        'The 7,000 Bibles printed in the first year of the Watch Tower and the tenth part of its readers',
+        'The literal number of clergy who resigned their pulpits when the public press reversed its verdict',
+        'Those who respond to the restored two witnesses and abandon the sinful great city of Christendom',
+        'The members of the Sanhedrin who believed when they saw the signs performed by the apostles',
+        'The one in ten of the great crowd who remain faithful through the final outbreak of Satanic wrath'
+      ],
+      answer: 2,
+      why: 'The expression “a tenth of the city” recalls Isaiah’s prophecy that a tenth would survive Jerusalem’s destruction as a holy seed, and the 7,000 recalls Elijah’s assurance that 7,000 had not bent down to Baal—figures Paul applied to the Jewish remnant (Isaiah 6:13; 1 Kings 19:14, 18; Romans 11:1-5). In Revelation 11:13 they are those who respond to the restored two witnesses and abandon the sinful great city—they die, as it were, to Christendom, and their names come off her membership rolls. The rest “gave glory to the God of heaven” in the sense of recognition, not conversion.',
+      scriptures: ['Isaiah 6:13', '1 Kings 19:14, 18', 'Romans 11:1-5']
+    },
+    {
+      id: 'bible-re26-1115', topic: 'bible', src: 're-26',
+      stem: 'How does John inform us that the sacred secret of God is brought to a finish?',
+      options: [
+        'The strong angel swears that there will be no delay any longer in judging the harlot-like city of Babylon',
+        'A great crowd cries out with one loud voice that salvation belongs to God and to the Lamb',
+        'Loud voices in heaven say the kingdom of the world became the kingdom of Jehovah and his Christ',
+        'The temple of God in heaven is opened and the ark of his covenant is seen within it',
+        'The seven thunders utter their voices, which John is told to seal up and not write down'
+      ],
+      answer: 2,
+      why: 'John writes: “And the seventh angel blew his trumpet. And loud voices occurred in heaven, saying: ‘The kingdom of the world did become the kingdom of our Lord and of his Christ, and he will rule as king forever and ever’” (Revelation 11:15). Those angelic hosts have reason to speak loudly, even in thunderous tones, for this historic announcement is of universal importance and of vital concern to all living creation—the sacred secret has come to its happy climax.',
+      scriptures: ['Revelation 11:15']
+    },
+    {
+      id: 'kingdom-re26-1914', topic: 'kingdom', src: 're-26',
+      stem: 'When and with what event is the sacred secret brought to a triumphant finish?',
+      options: [
+        'In 33 CE, when Jesus was resurrected and seated at the right hand of the throne of the Majesty in the heavens',
+        'In 1914, when Jehovah enthroned his Christ as associate King and Jesus took over active rulership',
+        'At Armageddon, when the last of the worldly kingdoms is crushed and replaced by God’s Kingdom',
+        'In 1919, when the restored two witnesses heard the voice say, “Come on up here” from heaven',
+        'In 1922, when the seven trumpets began to sound and the Kingdom message was set before men'
+      ],
+      answer: 1,
+      why: 'Gloriously, magnificently, it is brought to a triumphant finish in 1914 when the Lord Jehovah enthrones his Christ as associate King. Acting for his Father, Jesus Christ takes over active rulership in the midst of an enemy world of mankind. As the promised Seed, he receives Kingdom power in order to bring to nothing the Serpent and his brood and restore paradisaic peace to this earth (Genesis 3:15; Psalm 72:1, 7). As Messianic King he will vindicate his Father, “the King of eternity,” who must rule as Sovereign Lord “forever and ever” (1 Timothy 1:17).',
+      scriptures: ['Genesis 3:15', 'Psalm 72:1, 7', '1 Timothy 1:17']
+    },
+    {
+      id: 'worship-re26-permitted', topic: 'worship', src: 're-26',
+      stem: 'Why has Jehovah God, though always King, allowed other sovereignties to exist on earth?',
+      options: [
+        'So that the nations would develop the knowledge of God necessary before the end could come',
+        'So the temple arrangement could be restored in Jerusalem before the appointed times of the nations',
+        'So the faithful remnant could identify the wild beast and refuse its mark in the final days',
+        'So the promised Seed would have many years to grow before the Kingdom would be established',
+        'So the Eden issue of whether man can govern himself without God could be fully tested and fail'
+      ],
+      answer: 4,
+      why: 'Jehovah has always been King—“God is my King from long ago,” and “Jehovah himself has become king” (Psalm 74:12; 93:1, 2). In his wisdom, though, he has allowed other sovereignties so that the issue raised in Eden as to whether man can govern himself without God has been fully tested. Man-rule has failed miserably, for “to earthling man his way does not belong” (Jeremiah 10:23). Ever since the defection of our first parents the earth has been under Satan’s domination (Revelation 12:9; Luke 4:6)—but now Jehovah begins to exercise his sovereignty in a new way, through his designated Messianic Kingdom.',
+      scriptures: ['Psalm 74:12', 'Jeremiah 10:23', 'Revelation 12:9']
+    },
+    {
+      id: 'kingdom-re26-1922', topic: 'kingdom', src: 're-26',
+      stem: 'What was brought to the fore when the sounding of the trumpets got under way in 1922?',
+      options: [
+        'God’s Kingdom by Christ, launching the surge of Kingdom preaching with the call to advertise the King',
+        'The identity of the great crowd, which the speakers urged all of the anointed to make known',
+        'The end of the Gentile Times, which the convention declared had closed in the year 1914 itself',
+        'The book Deliverance, which proved that the man child government had been born in 1914',
+        'The destruction of Babylon the Great, which the clergy were challenged to justify before the whole world'
+      ],
+      answer: 0,
+      why: 'When the sounding of the seven trumpets got under way in 1922, the Bible Students’ convention at Cedar Point, Ohio, featured a talk by J. F. Rutherford based on the scripture “The kingdom of the heaven is at hand” (Matthew 4:17, King James Version). He concluded: “Go forward in the fight until every vestige of Babylon lies desolate… Behold, the King reigns! You are his publicity agents. Therefore advertise, advertise, advertise, the King and his kingdom.” God’s Kingdom by Christ Jesus was brought to the fore, setting off the great surge of Kingdom preaching (Matthew 4:17).',
+      scriptures: ['Matthew 4:17']
+    },
+    {
+      id: 'life-re26-1928', topic: 'life', src: 're-26',
+      stem: 'What marked the Bible Students’ convention in Detroit, July 30–August 6, 1928?',
+      options: [
+        'The public talk Freedom for the Peoples, broadcast in the usual dynamic style of the president',
+        'A chain of 53 radio stations, the resolution A Testimony to the Rulers of the World, and a tract run',
+        'The release of the 368-page book Deliverance, proving the birth of the Kingdom in the year 1914',
+        'The adoption of the Everlasting Good News resolution by 454,977 conventioners at 24 assemblies',
+        'A 107-station radio hook-up, the Declaration Against Satan and for Jehovah, and the book Government'
+      ],
+      answer: 4,
+      why: 'The trumpet blast of the seventh angel was reflected in highlights of the convention in Detroit, Michigan, July 30-August 6, 1928. At that time 107 broadcasting stations were tied in to what The New York Times described as “the most extensive and expensive radio hook-up in history.” The convention enthusiastically adopted a powerful “Declaration Against Satan and for Jehovah,” and the loyal subjects of God’s Kingdom received the 368-page book Government, which supplied the clearest of proofs “that God set his Anointed King upon his throne in 1914” (Revelation 11:16, 17).',
+      scriptures: ['Revelation 11:16, 17']
+    },
+    {
+      id: 'worship-re26-thanks', topic: 'worship', src: 're-26',
+      stem: 'What do the 24 elders say when they fall upon their faces and worship God?',
+      options: [
+        'Great and wonderful are your works, Jehovah God the Almighty, righteous and true are your ways',
+        'Holy, holy, holy is Jehovah God the Almighty, the One who is and who was and who is coming',
+        'We thank you, Jehovah God the Almighty, because you have taken your great power and begun ruling as king',
+        'Salvation belongs to our God, who is seated on the throne, and to the Lamb who was slaughtered',
+        'You are worthy, our Lord, to receive the glory and the honor and the power, for you created all things and they exist'
+      ],
+      answer: 2,
+      why: 'John reports: “And the twenty-four elders who were seated before God upon their thrones fell upon their faces and worshiped God, saying: ‘We thank you, Jehovah God, the Almighty, the One who is and who was, because you have taken your great power and begun ruling as king’” (Revelation 11:16, 17). The 24 elders symbolize the anointed brothers of Christ in their heavenly positions: those resurrected early in the Lord’s day represent the entire group of 144,000, while a remnant on earth got busy from 1922 onward in the work set in motion by the trumpet blasts (Revelation 1:10; 2:10). (Revelation 2:10)',
+      scriptures: ['Revelation 11:16, 17', 'Revelation 1:10', 'Revelation 2:10']
+    },
+    {
+      id: 'kingdom-re26-thirdwoe', topic: 'kingdom', src: 're-26',
+      stem: 'What is the third woe, and how does it differ from the first two woes?',
+      options: [
+        'The outpouring of Jehovah’s wrath upon the symbolic sea in the seven bowls of his anger',
+        'The wailing of the women of Jerusalem when the nations surround the city with their armies',
+        'The tormenting of Christendom’s clergy by the locust plague for five full months without any rest at all',
+        'The exposure of Christendom’s spiritual death by pronouncements made from 1922 onward',
+        'Jehovah’s Kingdom itself administering the death stroke that ousts ruinous human society at Armageddon'
+      ],
+      answer: 4,
+      why: 'The third woe is Jehovah’s means of bringing ruination to those who desecrate his “footstool,” this lovely earth (Isaiah 66:1). It is set in motion by the Messianic Kingdom—the sacred secret of God. God’s enemies were tormented by the first two woes, the locust plague and the armies of cavalry, but the third woe, which Jehovah’s Kingdom itself administers, brings more than torment: it provides the death stroke in ousting a ruinous human society and its rulers at Armageddon (Revelation 11:14; 9:3-19; Daniel 2:35, 44).',
+      scriptures: ['Revelation 11:14', 'Daniel 2:35, 44', 'Isaiah 66:1']
+    },
+    {
+      id: 'life-re26-ruining', topic: 'life', src: 're-26',
+      stem: 'How have the nations been ruining the earth, and what has Jehovah determined to do about it?',
+      options: [
+        'By mixing the holy things of the temple with the profane sacrifices offered at the high places',
+        'By incessant warfare and bad management; he will execute judgment on those responsible for its state',
+        'By multiplying horses and chariots and by trusting in the strength of fleshly military forces',
+        'By building idols of gold and silver and of wood that occupy the very places meant for the true God alone',
+        'By refusing to let his people go free and by hardening their hearts against his plagues of judgment'
+      ],
+      answer: 1,
+      why: 'Throughout history the nations have been ruining the earth by their incessant warfare and bad management. Since 1914 this ruination has escalated: greed and corruption have brought expanding deserts, polluted food sources, contaminated air and water, industrial wastes, and the threat of nuclear annihilation. Happily, Jehovah will “bring to ruin those ruining the earth”; he will execute judgment on those proud, godless humans responsible for earth’s sorry state (Revelation 11:18; Deuteronomy 32:5, 6; Psalm 14:1-3). Therefore he arranges for the third woe to bring these wrongdoers to account.',
+      scriptures: ['Revelation 11:18', 'Deuteronomy 32:5, 6', 'Psalm 14:1-3']
+    },
+    {
+      id: 'bible-re26-ark', topic: 'bible', src: 're-26',
+      stem: 'What does John next see in the temple sanctuary of God that is in heaven?',
+      options: [
+        'The golden lampstand with seven lamps and the table of the presentation of the holy bread',
+        'The four living creatures full of eyes who never stop saying holy, holy, holy is Jehovah God',
+        'The glassy sea like crystal before the throne, mingled with fire and with the elders seated',
+        'The ark of his covenant, seen where once only the high priest entered on the Day of Atonement',
+        'The great crowd with palm branches in their hands standing before the throne of God and of the Lamb'
+      ],
+      answer: 3,
+      why: 'John sees “the temple sanctuary of God that is in heaven… and the ark of his covenant” (Revelation 11:19)—the only mention of the ark of God’s covenant in Revelation. The Ark had been the visible symbol of Jehovah’s presence, kept in the Most Holy, but it disappeared when Jerusalem was desolated in 607 BCE (1 Chronicles 29:23). Now it appears in the heavenly sanctuary: once only the high priest saw the Ark, behind the screened-off curtain (Numbers 4:20; Hebrews 9:2, 3), but the symbolic ark is now visible to Jehovah’s High Priest Jesus and to his underpriests, the 144,000, including John.',
+      scriptures: ['Revelation 11:19', 'Numbers 4:20', 'Hebrews 9:2, 3']
+    },
+    {
+      id: 'org-re26-signs', topic: 'org', src: 're-26',
+      stem: 'How have the lightnings, voices, thunders, earthquake, and great hail of John’s vision occurred?',
+      options: [
+        'Since 1914, as an upheaval in religion with storm warnings, flashes of insight, and hail of judgments',
+        'Every time the great crowd gathers before the throne to render sacred service night and day',
+        'At the final day of Jehovah, when the stars fall and the heavens are rolled up like a scroll',
+        'In 33 CE, when the veil was torn and the earth quaked and tombs were opened before many',
+        'At the close of the millennium, when the four winds held back at the corners are loosed upon the earth and sea'
+      ],
+      answer: 0,
+      why: 'Since 1914 there has been a tremendous upheaval in the realm of religion. This “earthquake” has been accompanied by dedicated voices giving a clear message about God’s established Kingdom—thunderous “storm warnings” from the Bible, and, like lightning, flashes of insight as to God’s prophetic Word that have been publicized. A hard pounding “hail” of divine judgments has been unleashed against Christendom and false religion, and dedicated Christians have nearly doubled their yearly hours in the ministry, from 680,837,042 in 1986 to 1,278,235,504 in 2005 (Revelation 11:19; Luke 19:41-44; Revelation 10:7).',
+      scriptures: ['Revelation 11:19', 'Luke 19:41-44', 'Revelation 10:7']
+    },
+    {
+      id: 'bible-re27-woman', topic: 'bible', src: 're-27',
+      stem: 'Who is the woman seen in heaven, arrayed with the sun and crowned with twelve stars?',
+      options: [
+        'The faithful remnant of Israel, who would be gathered out of the nations after the appointed times',
+        'The New Jerusalem, the bride of Christ, coming down out of heaven from God as a bride adorned',
+        'The congregation of Ephesus, which Paul described as chaste as a virgin to be presented to Christ',
+        'Jehovah’s symbolic wife, “the Jerusalem above,” his universal organization of spirit creatures',
+        'The great crowd out of all nations and tribes, standing before the throne with palm branches'
+      ],
+      answer: 3,
+      why: 'The woman John sees is a symbol, and she is married to someone—her child is “caught away to God and to his throne,” so Jehovah claims the child as his own. She must therefore be Jehovah’s symbolic wife. The apostle Paul adds the final piece of information: “The Jerusalem above is free, and she is our mother” (Galatians 4:26). Jehovah had addressed this symbolic wife, saying, “All your sons will be persons taught by Jehovah” (Isaiah 54:5, 13). Crowned with twelve stars, she is an organizational arrangement in heaven—Jehovah’s universal organization of spirit creatures (Revelation 12:1).',
+      scriptures: ['Galatians 4:26', 'Isaiah 54:5, 13', 'Revelation 12:1']
+    },
+    {
+      id: 'org-re27-1925', topic: 'org', src: 're-27',
+      stem: 'When and where was the meaning of the great sign first published?',
+      options: [
+        'In the book Government released at the Detroit convention of 1928 to the delight of the crowds',
+        'In the article “The Great Multitude” that identified the earthly-hope class at the 1935 convention',
+        'In the tract Kingdom News that answered the clergy who had the powerful book The Finished Mystery banned',
+        'In the March 1, 1925 Watch Tower article “Birth of the Nation,” repeated in the 1926 book Deliverance',
+        'In the seven-volume Scripture Studies series completed by C. T. Russell before his death in 1916'
+      ],
+      answer: 3,
+      why: 'John now sees a great sign—one of outstanding interest for God’s people. The meaning of the great sign was first published in the March 1, 1925, issue of The Watch Tower in an article entitled “Birth of the Nation” and then again in 1926 in the book Deliverance (Revelation 12:1, 2). This brilliant flash of Bible understanding became a historic marker in the advancement of Jehovah’s work as John described the drama of the woman arrayed with the sun who cries out in her agony to give birth.',
+      scriptures: ['Revelation 12:1, 2']
+    },
+    {
+      id: 'jesus-re27-son', topic: 'jesus', src: 're-27',
+      stem: 'What is the birth of “a son, a male” who is to shepherd all the nations with an iron rod?',
+      options: [
+        'The birth of God’s Kingdom in 1914 as a reality, with Jesus enthroned as its ruling King',
+        'The birth of the Christian congregation at Pentecost 33 CE in the city of Jerusalem itself',
+        'The birth of Jesus from Mary’s womb in Bethlehem of Judea in the days of King Herod',
+        'The birth of the great crowd as a new organization in 1919 at the Cedar Point convention',
+        'The resurrection of Jesus to spirit life in 33 CE after he had been impaled on a torture stake'
+      ],
+      answer: 0,
+      why: 'The appointed time for the nations to rule without interruption came to an end in 1914 (Luke 21:24), and then, right on time, the woman bears her child—a son, a male, who is to shepherd all the nations with an iron rod (Revelation 12:5). Jehovah promised prophetically regarding Jesus: “You will break them with an iron scepter” (Psalm 2:9; compare Psalm 110:2). It is not Jesus’ being born of a virgin, nor his being raised again to spirit life in 33 CE: it is the birth of God’s Kingdom in 1914 as a reality, with Jesus enthroned as King (Revelation 12:10).',
+      scriptures: ['Psalm 2:9', 'Luke 21:24', 'Revelation 12:5']
+    },
+    {
+      id: 'bible-re27-dragon', topic: 'bible', src: 're-27',
+      stem: 'Who is the great fiery-colored dragon with seven heads and ten horns?',
+      options: [
+        'The composite political system of the nations that opposes God’s people in the last days',
+        'The king of the north who comes against the beautiful land with a mighty army and many ships',
+        'The fourth beast of Daniel, terrifying and exceedingly strong, with ten horns and iron teeth',
+        'Satan the Devil, the original serpent, architect of the political wild beast soon described',
+        'The great red beast that sits upon many waters, drunk with the blood of the holy ones'
+      ],
+      answer: 3,
+      why: 'This dragon is Satan, “the original serpent” (Revelation 12:9; Genesis 3:15). He is a ferocious destroyer—a seven-headed dragon that can completely swallow his prey. Those seven heads and ten horns indicate that he is the architect of the political wild beast soon to be described in Revelation chapter 13, which also has seven heads and ten horns. Since Satan has a diadem on each head, we can be sure that the world powers represented in that wild beast have been under his rulership (John 16:11), and the ten horns symbolize the completeness of the power he has exercised in this world.',
+      scriptures: ['Revelation 12:9', 'Genesis 3:15', 'John 16:11']
+    },
+    {
+      id: 'life-re27-stars', topic: 'life', src: 're-27',
+      stem: 'What is indicated by the dragon’s tail dragging a third of the stars of heaven down to the earth?',
+      options: [
+        'A third of the angelic princes of the nations were given over to the kings of the north and south',
+        'A third of the light-bearers of the congregation went out from among the anointed before the end',
+        'The stars of heaven are the angels who remain loyal and stand before the throne of the living God',
+        'The morning stars of Job chapter 38 sang together when the foundations of the earth were laid',
+        'A considerable number of angels were misled by Satan, became demons, and were cast into Tartarus'
+      ],
+      answer: 4,
+      why: 'Stars can represent angels (Job 38:7). Mention of “a third” would emphasize that a considerable number of angels have been misled by Satan, and once these came under his control there was no escape—they could not return to God’s holy organization. They became demons, dragged along, as it were, by Satan their king (Matthew 12:24). Satan also cast them down to the earth, a reference to Noah’s day, when disobedient sons of God cohabited with the daughters of men; as punishment these “angels that sinned” were thrown into the prisonlike condition called Tartarus (Genesis 6:4; 2 Peter 2:4; Jude 6).',
+      scriptures: ['Job 38:7', 'Genesis 6:4', '2 Peter 2:4']
+    },
+    {
+      id: 'jesus-re27-michael', topic: 'jesus', src: 're-27',
+      stem: 'Who is Michael the archangel who battles with the dragon and his angels?',
+      options: [
+        'Michael the great prince who stands up in behalf of the sons of Daniel’s people at the time of distress',
+        'Jesus Christ himself in his heavenly position, the chief of the angels who hurls Satan down',
+        'The angel who stands over the congregation of Philadelphia and has the key of the house of David',
+        'A mighty spirit creature of high rank who stands like a guard over the people of Jehovah',
+        'The angel of Jehovah who went before the Israelites in the wilderness to bring them to the land'
+      ],
+      answer: 1,
+      why: 'The name “Michael” means “Who Is Like God?” so Michael is interested in vindicating Jehovah’s sovereignty (Jude 9). The title “archangel” is used elsewhere in the Bible with reference to only one person: Jesus Christ, who descends “with a commanding call, with an archangel’s voice” (1 Thessalonians 4:16). The title means “chief of the angels,” so it is not surprising that Revelation speaks of “Michael and his angels,” just as Paul speaks of “the revelation of the Lord Jesus from heaven with his powerful angels” (2 Thessalonians 1:7). Michael is none other than the Lord Jesus in his heavenly position.',
+      scriptures: ['Jude 9', '1 Thessalonians 4:16', '2 Thessalonians 1:7']
+    },
+    {
+      id: 'kingdom-re27-war', topic: 'kingdom', src: 're-27',
+      stem: 'What dramatic development in heaven made it impossible for Satan to threaten the Kingdom again?',
+      options: [
+        'The two witnesses ascended into heaven in a cloud while their enemies looked on and watched',
+        'War broke out in heaven and Satan and his demons were hurled down to the earth with him',
+        'The kingdom of the world became the kingdom of Jehovah and of his Christ, who rules forever',
+        'The dragon is chained in the abyss and cannot mislead the nations for a thousand years',
+        'Satan came with his angels to make war with Michael and his angels in the great day of God'
+      ],
+      answer: 1,
+      why: 'John tells us: “And war broke out in heaven: Michael and his angels battled with the dragon… neither was a place found for them any longer in heaven. So down the great dragon was hurled, the original serpent, the one called Devil and Satan” (Revelation 12:7-9). As a dramatic development in bringing the sacred secret of God to a finish, Satan is ejected from heaven and his demons are cast down to the earth with him. The one who has misled the entire inhabited earth to the extent of becoming its god is finally restricted to the vicinity of this planet, where his rebellion first began (2 Corinthians 4:3, 4).',
+      scriptures: ['Revelation 12:7-9', '2 Corinthians 4:3, 4']
+    },
+    {
+      id: 'kingdom-re27-1919', topic: 'kingdom', src: 're-27',
+      stem: 'What did Jehovah bring forth in 1919, much as he brought Israel forth as a nation in the wilderness?',
+      options: [
+        'The Kingdom of the heavens as a new government ruled by his Anointed King from the very year 1914',
+        'The seed of the woman as a spiritual nation—the remnant brought into a glorious spiritual estate',
+        'The great crowd as a separate organization distinct from the remaining anointed remnant on earth',
+        'The New Jerusalem, adorned as a bride, coming down out of heaven from God to rule with the Lamb',
+        'The apostles as a governing body to direct the worship of God’s people in all the nations'
+      ],
+      answer: 1,
+      why: 'In the wilderness Jehovah brought forth the Israelites as a nation, providing for them spiritually and physically. Similarly, starting in 1919, Jehovah brought forth the seed of the woman as a spiritual nation—made up of the remnant of anointed witnesses on earth, brought into a glorious spiritual estate and provided with “their measure of food supplies at the proper time” (Luke 12:42; Isaiah 66:8). This is not to be confused with the Messianic Kingdom ruling from heaven since 1914. The respite lasted 1,260 days, or a time, times and half a time—three and a half years from the spring of 1919 to the autumn of 1922 of refreshing recuperation and reorganization (Revelation 12:6, 14).',
+      scriptures: ['Luke 12:42', 'Isaiah 66:8', 'Revelation 12:6, 14']
+    },
+    {
+      id: 'life-re27-flood', topic: 'life', src: 're-27',
+      stem: 'What “flood of water” did the serpent disgorge after the woman, and when did it peak?',
+      options: [
+        'Persecution by worthless men after 1922—violence, imprisonments, executions—peaking in World War II',
+        'The armies of the king of the north that swept like a flooding tempest over the beautiful land',
+        'The waters of the Euphrates that were dried up to prepare the kings of the east for their march',
+        'The tidal wave of false teachings that swept through the congregation in the second century after Christ',
+        'The wave of atheistic propaganda that engulfed the eastern lands during the great cold war years'
+      ],
+      answer: 0,
+      why: 'Ancient King David spoke of the wicked men who opposed him as “flash floods of good-for-nothing men” (Psalm 18:4, 5). What Satan unleashed after 1922 was likewise persecution by worthless men—physical violence, “framing trouble by decree,” imprisonments, and even executions (Psalm 94:20; Matthew 24:9-13). Their resolve proved to be like Job’s: “Until I expire I shall not take away my integrity from myself” (Job 27:5). This vicious flood reached a high point during World War II, when some 12,000 Witnesses were incarcerated in Nazi concentration camps and about 2,000 died.',
+      scriptures: ['Psalm 18:4, 5', 'Matthew 24:9-13', 'Job 27:5']
+    },
+    {
+      id: 'worship-re27-earth', topic: 'worship', src: 're-27',
+      stem: 'How did “the earth” come to the woman’s help and swallow up the river of persecution?',
+      options: [
+        'The great crowd emerged from the great tribulation and began to serve Jehovah in all the earth faithfully',
+        'The angel of Jehovah encamped all around those who fear him and delivered them from their foes',
+        'Developments within Satan’s system—Supreme Court decisions and Allied victories—relieved the pressure',
+        'The nations beat their swords into plowshares and did not learn war any more for a thousand years',
+        'The remnant returned to their homes after the war and rebuilt the desolated places of the earth'
+      ],
+      answer: 2,
+      why: '“The earth”—elements within Satan’s own system of things—began to swallow up the river or flood (Revelation 12:16). During the 1940s the Witnesses gained a series of favorable decisions in the United States Supreme Court and from ruling powers in other lands that upheld freedom of worship, and the Allied nations swallowed up the Nazi-Fascist juggernaut. Persecutions did not stop altogether—the dragon wages war with the remaining ones of her seed—but in many lands the authorities relax their pressure from time to time, and the earth continues to swallow up the river of persecution. Their integrity answers Satan’s reproachful challenge (Proverbs 27:11). (Revelation 12:16, 17)',
+      scriptures: ['Revelation 12:16, 17', 'Proverbs 27:11']
     }
   ];
 
