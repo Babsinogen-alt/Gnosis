@@ -56825,6 +56825,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'They were encouraged to follow the principle: “Let the older men who preside in a fine way be reckoned worthy of double honor, especially those who work hard in speaking and teaching” (1 Timothy 5:17, 18).',
       scriptures: ['1 Timothy 5:17, 18']
+    },
+    {
+      id: 'cc-definition', topic: 'bible', src: 'it-circumcision',
+      stem: 'What is circumcision, and how is the Hebrew verb for it used in the Scriptures?',
+      options: [
+        'The removal of the foreskin; the Hebrew verb is used literally and figuratively.',
+        'The anointing of the right ear, the right thumb, and the right big toe of the priests at installation.',
+        'The trimming of the beard of a Nazirite at the end of the days of his vow.',
+        'The shaving of the head at the door of the tabernacle, in both a literal and a spiritual sense.',
+        'The washing of the hands and the feet of the priests at the copper basin in the sanctuary courtyard.'
+      ],
+      answer: 0,
+      why: 'Circumcision is the removal of the prepuce, or foreskin, from the male penis; the Hebrew verb mul (circumcise) is used in a literal and a figurative sense (Genesis 17:11).',
+      scriptures: ['Genesis 17:11']
+    },
+    {
+      id: 'cc-greek', topic: 'bible', src: 'it-circumcision',
+      stem: 'What do the Greek terms for “circumcision” and “uncircumcision” literally mean?',
+      options: [
+        '“A sealing,” while “uncircumcision” refers to those who had broken the covenant of Abraham.',
+        '“A cutting around,” while “uncircumcision” translates the Hebrew word for foreskin.',
+        '“A setting apart,” while “uncircumcision” means the state of a man who had not yet married.',
+        '“A cutting off,” while “uncircumcision” means those who were born outside the household of faith.',
+        '“A cleansing,” while “uncircumcision” refers to nations that knew not the Law.'
+      ],
+      answer: 1,
+      why: 'The Greek noun peritome (circumcision) literally means “a cutting around”; “uncircumcision” is rendered from the Greek term akrobystia, which was used in the Greek Septuagint to translate the Hebrew word for “foreskin” (John 7:22; Genesis 17:11).',
+      scriptures: ['John 7:22', 'Genesis 17:11']
+    },
+    {
+      id: 'cc-household', topic: 'org', src: 'it-circumcision',
+      stem: 'Who in Abraham’s household had to be circumcised?',
+      options: [
+        'Only those who had reached the age of twenty years and were able to bear arms in the camp.',
+        'Only the men who served at the altar, since the rest of the household was not yet under the covenant.',
+        'Only the sons born to Abraham and to Sarah, and not the sons of the concubines.',
+        'Only the firstborn sons, who were regarded as the representatives of the family before Jehovah.',
+        'Every male, whether a descendant or a dependent, along with slaves later brought in.'
+      ],
+      answer: 4,
+      why: 'Every male in Abraham’s household of both his descendants and dependents was included, so Abraham, his 13-year-old son Ishmael, and all his slaves took upon themselves this “sign of the covenant”; new slaves brought in also had to be circumcised (Genesis 17:9-14; Genesis 17:23-27).',
+      scriptures: ['Genesis 17:9-14', 'Genesis 17:23-27']
+    },
+    {
+      id: 'cc-eighth-day', topic: 'org', src: 'it-circumcision',
+      stem: 'From the time of Abraham onward, when was a baby boy of the household to be circumcised?',
+      options: [
+        'On the eighth day after his birth, whether he was a slave or a free member of the family.',
+        'On the first day after his birth, so that he might be counted among the sons of the covenant.',
+        'On the day that he was weaned, usually about the third year of his life.',
+        'Whenever the head of the household next came to the sanctuary to present his offering there.',
+        'On the thirtieth day, when the mother had completed the days of her purification after childbirth.'
+      ],
+      answer: 0,
+      why: 'From then on, any male of the household, slave or free, was to be circumcised the eighth day after birth (Genesis 17:12).',
+      scriptures: ['Genesis 17:12']
+    },
+    {
+      id: 'cc-penalty', topic: 'org', src: 'it-circumcision',
+      stem: 'What was the penalty for disregarding the divine requirement of circumcision?',
+      options: [
+        'Nothing at all, since the requirement rested only upon the conscience of the householder.',
+        'Exclusion from the assembly for one year, until he had been circumcised.',
+        'A fine of silver paid to the sanctuary, together with a guilt offering for the family.',
+        'The loss of the firstborn’s birthright, which passed to the next son of the household.',
+        'Death, since the uncircumcised male had broken Jehovah’s covenant with Abraham.'
+      ],
+      answer: 4,
+      why: 'Disregard for this divine requirement was punishable by death (Genesis 17:14).',
+      scriptures: ['Genesis 17:14']
+    },
+    {
+      id: 'cc-ishmael', topic: 'bible', src: 'it-circumcision',
+      stem: 'How old were Abraham and Ishmael when they were circumcised?',
+      options: [
+        'Abraham was 86 years old, and his son Ishmael was just a few days old in the camp.',
+        'Abraham was 75 years old, and his son Ishmael was 13 years old when they left Haran.',
+        'Abraham was 99 years old, and his son Ishmael was 13 years of age at the time.',
+        'He was 99 years old, and Ishmael was 20 years old when the covenant was made.',
+        'Abraham was 100 years old, and his son Ishmael was 14 years old after Isaac’s weaning.'
+      ],
+      answer: 2,
+      why: 'Abraham, his 13-year-old son Ishmael, and all his slaves took upon themselves this “sign of the covenant” (Genesis 17:23-27).',
+      scriptures: ['Genesis 17:23-27']
+    },
+    {
+      id: 'cc-egypt', topic: 'bible', src: 'it-circumcision',
+      stem: 'What is known about the practice of circumcision in ancient Egypt?',
+      options: [
+        'It was unknown there until Joseph introduced it when he became the food administrator of Egypt.',
+        'It was introduced there by the Israelites during their four hundred years of residence in the land.',
+        'It was practiced there only by the priests of the temples, and never by the common people.',
+        'It was practiced there, as wall paintings and mummies show, but its origin there is uncertain.',
+        'It was forbidden there by the Pharaohs, who regarded the practice as a custom of the shepherds.'
+      ],
+      answer: 3,
+      why: 'Circumcision was practiced in Egypt, as is illustrated in wall paintings and observed in mummies, but it is uncertain when it was first introduced in that country and to what extent it was performed (Genesis 17:11).',
+      scriptures: ['Genesis 17:11']
+    },
+    {
+      id: 'cc-neighbors', topic: 'bible', src: 'it-circumcision',
+      stem: 'Which neighboring peoples practiced circumcision, and which notable peoples did not?',
+      options: [
+        'All of the surrounding nations did, so that Israel alone was marked off by the covenant sign.',
+        'Moabites, Ammonites, and Edomites did; Assyrians, Babylonians, Greeks, and Philistines did not.',
+        'The Philistines and the Greeks did; the Moabites, Ammonites, Assyrians, and Babylonians did not.',
+        'Only the Edomites did; the Moabites and Ammonites joined the Philistines in rejecting it.',
+        'Moabites and Ammonites did not; Assyrians, Babylonians, Greeks, and Philistines all did.'
+      ],
+      answer: 1,
+      why: 'Not only did the Egyptians practice circumcision, but the Moabites, the Ammonites, and the Edomites also did; on the other hand, the Assyrians, the Babylonians, the Greeks, and notably the Philistines did not practice circumcision (Jeremiah 9:25, 26).',
+      scriptures: ['Jeremiah 9:25, 26']
+    },
+    {
+      id: 'cc-philistines', topic: 'bible', src: 'it-circumcision',
+      stem: 'How are the Philistines particularly described in the Scriptures?',
+      options: [
+        'Derogatorily as “the uncircumcised,” and trophies of foreskins were taken in fighting them.',
+        'As giants of the land of Canaan before whom the spies of Moses felt as small as grasshoppers.',
+        'As the descendants of Abraham through Keturah, who had kept the covenant of circumcision.',
+        'As the people of the sea who taught the Israelites the art of working in iron and in bronze.',
+        'As a nation of priests who served Dagon and who required circumcision of all their warriors.'
+      ],
+      answer: 0,
+      why: 'The Philistines in particular, rather than the Canaanites in general, are derogatorily spoken of as “the uncircumcised,” and it was from fighting with them that trophies of foreskins were brought (Judges 15:18; 1 Samuel 18:25-27).',
+      scriptures: ['Judges 15:18', '1 Samuel 18:25-27']
+    },
+    {
+      id: 'cc-isaac', topic: 'bible', src: 'it-circumcision',
+      stem: 'How did Abraham deal with Isaac regarding the covenant of circumcision?',
+      options: [
+        'He waited until Isaac was thirteen years old, following the pattern set with Ishmael.',
+        'He circumcised Isaac when the boy was eight days old, just as God had commanded him.',
+        'He left the matter to Sarah, who arranged for the operation at the weaning feast.',
+        'He delayed the circumcision until Isaac was weaned, at about the age of five years.',
+        'He had Isaac circumcised at Beersheba, after the covenant had been confirmed with him.'
+      ],
+      answer: 1,
+      why: 'Abraham’s descendants through Isaac and Jacob faithfully kept the covenant of circumcision: “Abraham proceeded to circumcise Isaac his son when eight days old, just as God had commanded him” (Genesis 21:4; Acts 7:8).',
+      scriptures: ['Genesis 21:4', 'Acts 7:8']
+    },
+    {
+      id: 'cc-shechem', topic: 'bible', src: 'it-circumcision',
+      stem: 'What condition did the sons of Jacob set before the men of Shechem?',
+      options: [
+        'That Hamor give over his herds and his fields as a dowry for the daughter of Jacob.',
+        'That the town accept the covenant of Abraham and keep the Sabbath day in every week.',
+        'That the men of Shechem come up to Bethel to worship at the altar that Jacob had built.',
+        'That every male of the town be circumcised, if they wished to give Dinah to Shechem.',
+        'That Shechem pay a bride price of a hundred foreskins of the Philistines for Dinah.'
+      ],
+      answer: 3,
+      why: 'The great-grandsons of Abraham told Shechem and his fellow townsmen: “We cannot possibly give our sister to a man who has a foreskin. Only on this condition can we give consent to you, that you become like us, by every male of yours getting circumcised” (Genesis 34:13-24).',
+      scriptures: ['Genesis 34:13-24']
+    },
+    {
+      id: 'cc-moses', topic: 'bible', src: 'it-circumcision',
+      stem: 'What happened when Moses apparently neglected to circumcise his son?',
+      options: [
+        'He incurred God’s wrath until his wife Zipporah performed the circumcision for him.',
+        'He was forbidden to enter the tabernacle until the child was circumcised.',
+        'The matter was postponed until the people had crossed the Red Sea and reached Mount Sinai.',
+        'The child was accepted anyway, since Moses had been called to lead the nation of Israel.',
+        'He was rebuked by Aaron, who then circumcised the boy on the eighth day as the Law required.'
+      ],
+      answer: 0,
+      why: 'Apparently because Moses neglected to circumcise his son, he incurred God’s wrath until his wife Zipporah did it for him (Exodus 4:24-26).',
+      scriptures: ['Exodus 4:24-26']
+    },
+    {
+      id: 'cc-law', topic: 'worship', src: 'it-circumcision',
+      stem: 'How did the Law of Moses state the requirement of circumcision?',
+      options: [
+        '“In the third year of his life the father will circumcise him,” at the time of weaning.',
+        '“At the festival of the Passover the household will circumcise every male,” young and old.',
+        '“On the eighth day the flesh of his foreskin will be circumcised,” a mandatory requirement.',
+        '“At the time of his marriage the man will be circumcised,” before he takes a wife in Israel.',
+        '“On the fortieth day the child will be brought to the priest,” who performed the operation.'
+      ],
+      answer: 2,
+      why: 'Circumcision was made a mandatory requirement of the Mosaic Law: “On the eighth day after the birth of a male the flesh of his foreskin will be circumcised” (Leviticus 12:2, 3).',
+      scriptures: ['Leviticus 12:2, 3']
+    },
+    {
+      id: 'cc-sabbath', topic: 'jesus', src: 'it-circumcision',
+      stem: 'What did Jesus point out about circumcision when the eighth day fell on the Sabbath?',
+      options: [
+        'That the child was considered unclean until the Sabbath had ended and the rite was done.',
+        'That a priest had to perform it, since the Sabbath prohibited any work by the father.',
+        'That the rite was no longer required, since the Sabbath was the greater law.',
+        'That the Law was carried out anyway, since circumcision was so important to Israel.',
+        'That the operation was postponed to the next day, since the Sabbath rested from all work.'
+      ],
+      answer: 3,
+      why: 'So important was circumcision that, if the eighth day fell on the highly regarded Sabbath, circumcision was to be performed anyway; Jesus referred to this when reasoning with the Jews (John 7:22, 23).',
+      scriptures: ['John 7:22, 23']
+    },
+    {
+      id: 'cc-examples', topic: 'worship', src: 'it-circumcision',
+      stem: 'Which faithful parents are named as examples of having their children circumcised on the eighth day?',
+      options: [
+        'The parents of Moses and Aaron, and of Joshua the son of Nun, the leader of Israel.',
+        'The parents of Samuel the prophet, of David, and of Solomon the king of Israel.',
+        'The parents of Timothy, of Titus, and of Silas, who traveled with the apostle Paul.',
+        'The parents of Isaac, of Jacob, and of Joseph who served in the house of Pharaoh.',
+        'The parents of John the Baptizer, of Jesus the Messiah, and of the apostle Paul.'
+      ],
+      answer: 4,
+      why: 'Examples of parents under this Law who faithfully had their children circumcised on the eighth day include the parents of John the Baptizer, Jesus, and Paul (Luke 1:59; Luke 2:21; Philippians 3:4, 5).',
+      scriptures: ['Luke 1:59', 'Luke 2:21']
+    },
+    {
+      id: 'cc-passover', topic: 'worship', src: 'it-circumcision',
+      stem: 'What did the Law require of an alien who wished to eat the Passover?',
+      options: [
+        'He had to stand outside the door of the house while the family ate the meal inside.',
+        'He had to pay a half shekel to the sanctuary before joining in the meal.',
+        'He had to wait seven days, until the festival of unleavened bread had come to its end.',
+        'He had to stand outside the door of the house while the family ate the meal within.',
+        'He had to be circumcised first, along with every male of his household there.'
+      ],
+      answer: 4,
+      why: 'The Law also required aliens to be circumcised before they were allowed to eat the Passover (Exodus 12:43-48).',
+      scriptures: ['Exodus 12:43-48']
+    },
+    {
+      id: 'cc-vitamin-k', topic: 'living', src: 'it-circumcision',
+      stem: 'What has modern medicine learned about the eighth day as the time for circumcision?',
+      options: [
+        'Vitamin K appears only from the fifth to seventh day, and prothrombin peaks on the eighth.',
+        'The blood of a newborn is at its thickest on the third day, which makes the operation easiest.',
+        'The eighth day is the only day on which the child can be named, according to ancient custom.',
+        'The child feels no pain at all before the eighth day, so no relief from pain is needed.',
+        'The mother’s milk supplies all the clotting factors that the child needs during the first week.'
+      ],
+      answer: 0,
+      why: 'Normal amounts of vitamin K are not found in the blood until the fifth to seventh day after birth, and prothrombin is only about 30 percent of normal on the third day but on the eighth day is as much as 110 percent of normal, so following Jehovah’s instructions would help to avoid the danger of hemorrhage (Genesis 17:12).',
+      scriptures: ['Genesis 17:12']
+    },
+    {
+      id: 'cc-performer', topic: 'org', src: 'it-circumcision',
+      stem: 'Who usually performed the circumcision, and what custom developed by the first century?',
+      options: [
+        'Always a priest of the sanctuary; later the child was presented at the temple instead.',
+        'Usually a Levite who traveled from town to town; later the rite was done at the temple gate.',
+        'Usually the mother of the child; later a physician was called in from the nearest city.',
+        'Usually the head of the house; later a trained official, and the boy was named then.',
+        'Always the older men of the city; later the operation was moved into the synagogue.'
+      ],
+      answer: 3,
+      why: 'Circumcision was usually, though not always, performed by the head of the house; in later times an official designated and trained for this operation was used, and by the first century it appears to have become the custom to name the boy when he was circumcised (Luke 1:59, 60).',
+      scriptures: ['Luke 1:59, 60']
+    },
+    {
+      id: 'cc-wilderness', topic: 'org', src: 'it-circumcision',
+      stem: 'How was circumcision carried out after Israel crossed the Jordan?',
+      options: [
+        'Joshua circumcised the males with flint knives, and Jehovah kept them safe till healed.',
+        'The males were exempted, since they had already been circumcised before leaving Egypt.',
+        'The rite was left until the land had been subdued, and then it was done at Shechem.',
+        'Joshua sent the people to the priests at Shiloh, who circumcised them over weeks.',
+        'The males were circumcised with swords of iron taken from the Amorite kings of the land.'
+      ],
+      answer: 0,
+      why: 'During the 40-year wilderness wandering, circumcision of the baby boys was not performed; so after crossing the Jordan, Joshua had all those males circumcised with flint knives at Gilgal, and Jehovah protected them until they recuperated (Joshua 5:2-9).',
+      scriptures: ['Joshua 5:2-9']
+    },
+    {
+      id: 'cc-hadrian', topic: 'bible', src: 'it-circumcision',
+      stem: 'How did Jewish mothers respond when a Roman emperor forbade them to circumcise their boys?',
+      options: [
+        'They appealed to the governor of Syria, who granted them an exemption for their families.',
+        'They were willing to die rather than deny their sons the “sign of the covenant.”',
+        'They sent their sons into the wilderness, where the rite was performed in secret caves.',
+        'They had the boys circumcised by Greek physicians who were not under it.',
+        'They complied at once, since the emperor’s law took precedence over the custom of Israel.'
+      ],
+      answer: 1,
+      why: 'When Syrian King Antiochus IV (Epiphanes) proscribed circumcision, he found Jewish mothers willing to die rather than deny their sons the “sign of the covenant”; years later Roman Emperor Hadrian got the same results when forbidding the Jews to circumcise their boys (Genesis 17:11).',
+      scriptures: ['Genesis 17:11']
+    },
+    {
+      id: 'cc-athletes', topic: 'living', src: 'it-circumcision',
+      stem: 'What did some Jewish athletes do in the days of Greek influence, and how did Paul allude to it?',
+      options: [
+        'They asked the priests to declare them unclean, and Paul warned against such a custom.',
+        'They tried to become “uncircumcised,” and Paul said, “Let him not become uncircumcised.”',
+        'They had themselves circumcised again, and Paul said that this showed great devotion to God.',
+        'They covered their bodies completely, and Paul said that such modesty was commendable.',
+        'They refused to compete in the games, and Paul commended them for keeping the Law firmly.'
+      ],
+      answer: 1,
+      why: 'Some Jewish athletes who desired to participate in Hellenistic games endeavored to become “uncircumcised” by an operation aimed at restoring some semblance of a foreskin, and Paul may have alluded to such a practice when he counseled Christians: “Was any man called circumcised? Let him not become uncircumcised” (1 Corinthians 7:18).',
+      scriptures: ['1 Corinthians 7:18']
+    },
+    {
+      id: 'cc-epispamai', topic: 'bible', src: 'it-circumcision',
+      stem: 'What does the Greek verb that Paul used for “become uncircumcised” literally mean?',
+      options: [
+        '“Restore,” referring to a healing operation of the Greek physicians then.',
+        '“Cover over,” referring to the hiding of the mark from the eyes of the Greek judges.',
+        '“Draw upon,” evidently referring to drawing the prepuce forward once again.',
+        '“Cut off,” referring to the removal of the mark that had been left by the operation.',
+        '“Erase,” referring to the scraping away of the scar that circumcision had left behind.'
+      ],
+      answer: 2,
+      why: 'The Greek verb here rendered “become uncircumcised” (epispamai) literally means “draw upon,” evidently referring to drawing the prepuce forward in order to become as if uncircumcised (1 Corinthians 7:18).',
+      scriptures: ['1 Corinthians 7:18']
+    },
+    {
+      id: 'cc-timothy', topic: 'living', src: 'it-circumcision',
+      stem: 'Why did Paul circumcise Timothy shortly after the governing body issued its decree?',
+      options: [
+        'Because the congregation at Lystra had insisted on it before approving Timothy as a companion.',
+        'Not as a matter of faith, but to avoid prejudicing the Jews to whom they would preach.',
+        'Because Timothy was a Jew by birth, and the decree still applied to all Jews.',
+        'Because the decree allowed circumcision for those who wished to keep the Law in addition to faith.',
+        'Because Timothy had asked to be circumcised so that he might become an elder in the congregation.'
+      ],
+      answer: 1,
+      why: 'Paul circumcised Timothy shortly after the decree was issued, not as a matter of faith, but to avoid prejudicing Jews to whom they were going to preach (Acts 16:1-3; 1 Corinthians 9:20).',
+      scriptures: ['Acts 16:1-3', '1 Corinthians 9:20']
+    },
+    {
+      id: 'cc-philippians', topic: 'living', src: 'it-circumcision',
+      stem: 'What did Paul write to the Philippians about “the real circumcision”?',
+      options: [
+        '“We are those with the real circumcision, who keep the Law of Moses in the flesh each day.”',
+        '“We are those with the real circumcision, who were born into Israel itself.”',
+        '“We are those with the real circumcision, who have been marked in the flesh by the priests.”',
+        '“We are those with the real circumcision, who have been baptized in water by the apostles.”',
+        '“We are those with the real circumcision, who render sacred service by God’s spirit.”'
+      ],
+      answer: 4,
+      why: '“We are those with the real circumcision of the heart, who render sacred service by God’s spirit,” Paul wrote Gentile Christians at Philippi (Philippians 3:3).',
+      scriptures: ['Philippians 3:3']
+    },
+    {
+      id: 'cc-corinth', topic: 'living', src: 'it-circumcision',
+      stem: 'How did Paul sum up the matter of circumcision in his letter to the Corinthians?',
+      options: [
+        '“Circumcision saves the soul, and uncircumcision condemns it,” as the Law of Moses declares.',
+        '“Circumcision is of great value, and uncircumcision is of none,” for the covenant is eternal.',
+        '“Circumcision has passed away, and uncircumcision has now taken its place,” in the congregation.',
+        '“Circumcision was for the Jews, and uncircumcision is for the Greeks,” each in its own place.',
+        '“Circumcision does not mean a thing, and uncircumcision means not a thing,” but obedience does.'
+      ],
+      answer: 4,
+      why: 'To those in Corinth he wrote: “Circumcision does not mean a thing, and uncircumcision means not a thing, but observance of God’s commandments does” (1 Corinthians 7:19).',
+      scriptures: ['1 Corinthians 7:19']
+    },
+    {
+      id: 'cc-tree', topic: 'living', src: 'it-circumcision',
+      stem: 'How was the word “uncircumcised” used figuratively of a newly planted tree?',
+      options: [
+        'It remained “uncircumcised” for seven years, until the next Sabbath year had passed.',
+        'It was “circumcised” by the cutting of its bark, so that it might bear fruit more quickly.',
+        'It was called “uncircumcised” until it had been pruned for the first time by the owner.',
+        'It continued “uncircumcised” three years, and its fruit was not to be eaten in that time.',
+        'It was “uncircumcised” if it had been planted by a foreigner within the land of Israel.'
+      ],
+      answer: 3,
+      why: 'After planting a tree in the Promised Land, for example, it was said to “continue uncircumcised” for three years; its fruit was considered its “foreskin” and was not to be eaten (Leviticus 19:23).',
+      scriptures: ['Leviticus 19:23']
+    },
+    {
+      id: 'cc-lips', topic: 'living', src: 'it-circumcision',
+      stem: 'How did Moses use the word “uncircumcised” of himself at the burning bush?',
+      options: [
+        '“I am uncircumcised in ears, so how will I hear the voice of Jehovah at the mountain?”',
+        '“I am uncircumcised in tongue, so how will the elders believe my words?”',
+        '“I am uncircumcised in lips, so how will Pharaoh ever listen to me at all?”',
+        '“I am uncircumcised in heart, so how will I lead the people out of the land of Egypt?”',
+        '“I am uncircumcised in hands, so how will I stretch out the rod before him?”'
+      ],
+      answer: 2,
+      why: 'Moses said to Jehovah: “Look! I am uncircumcised in lips, so how will Pharaoh ever listen to me?” (Exodus 6:12, 30).',
+      scriptures: ['Exodus 6:12, 30']
+    },
+    {
+      id: 'cc-ears', topic: 'living', src: 'it-circumcision',
+      stem: 'What do the Scriptures mean when they speak of “uncircumcised” ears?',
+      options: [
+        'Ears that belong to men of the nations, who were not circumcised in the flesh.',
+        'Ears that were pierced with an awl at the doorpost of a Hebrew slave’s master.',
+        'Ears that have never heard the Law read aloud in the hearing of the whole congregation.',
+        'Ears that are not sensitive or responsive to the word of Jehovah and to his counsel.',
+        'Ears that have been stopped up with wax, so that no sound can enter them at all.'
+      ],
+      answer: 3,
+      why: 'Similarly, ears that are not sensitive or responsive are spoken of as “uncircumcised” (Jeremiah 6:10; Acts 7:51).',
+      scriptures: ['Jeremiah 6:10', 'Acts 7:51']
+    },
+    {
+      id: 'cc-deut', topic: 'worship', src: 'it-circumcision',
+      stem: 'What did Moses say about circumcision of the heart?',
+      options: [
+        '“You must circumcise the hands of your judges, so that they may deal justly with all.”',
+        '“You must circumcise the ears of your sons and teach them the words of this Law daily.”',
+        '“You must circumcise the foreskin of your hearts and not harden your necks any longer.”',
+        '“You must circumcise the lips of your elders, so that they may speak with wisdom.”',
+        '“You must circumcise the eyes of the people, so that they may see the works of Jehovah.”'
+      ],
+      answer: 2,
+      why: 'Moses told Israel: “You must circumcise the foreskin of your hearts and not harden your necks any longer”; and, “Jehovah your God will have to circumcise your heart and the heart of your offspring, that you may love Jehovah your God with all your heart and all your soul” (Deuteronomy 10:16; Deuteronomy 30:6).',
+      scriptures: ['Deuteronomy 10:16', 'Deuteronomy 30:6']
+    },
+    {
+      id: 'cc-jeremiah', topic: 'worship', src: 'it-circumcision',
+      stem: 'What reminder did Jeremiah give the wayward nation about circumcision?',
+      options: [
+        'That they should teach the nations round about them to keep the sign of the covenant.',
+        'That they should circumcise their sons on the eighth day, exactly as the Law commanded.',
+        'That they should circumcise their hearts to Jehovah and remove the foreskins of their hearts.',
+        'That they should return to Gilgal, where Joshua had circumcised the whole nation before.',
+        'That they should restore the covenant of circumcision that had been broken in the wilderness years.'
+      ],
+      answer: 2,
+      why: 'Circumcision of the heart was a divine requirement of even the Israelites who were already circumcised in the flesh; Jeremiah reminded that wayward nation in his day of the same thing (Jeremiah 4:4).',
+      scriptures: ['Jeremiah 4:4']
     }
   ];
 
