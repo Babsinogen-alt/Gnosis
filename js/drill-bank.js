@@ -54305,6 +54305,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'At Pentecost, as the great High Priest, Jesus could present to his Father Jehovah additional sons, his footstep followers, who were taken from sinful mankind and who accepted his sacrifice (Hebrews 9:24).',
       scriptures: ['Hebrews 9:24']
+    },
+    {
+      id: 'tb-linen-cloths', topic: 'bible', src: 'it-tabernacle',
+      stem: 'How was the linen covering of the tabernacle put together?',
+      options: [
+        'Twelve cloths in three sections of four, sewn together with cords of scarlet thread.',
+        'Eight cloths in a single section, fastened to the frames with clasps of beaten gold.',
+        'Five cloths in one section, joined end to end by clasps of silver and hooks of copper.',
+        'Ten cloths in two sections of five each, joined by loops of blue thread over gold hooks.',
+        'Ten cloths in two sections of five each, joined by rings of silver to the panel frames below.'
+      ],
+      answer: 3,
+      why: 'The covering was in two large sections of five cloths each, the sections being joined by loops of blue thread that fastened over gold hooks (Exodus 26:1-6).',
+      scriptures: ['Exodus 26:1-6']
+    },
+    {
+      id: 'tb-linen-short', topic: 'bible', src: 'it-tabernacle',
+      stem: 'Why did the linen covering of the tabernacle not reach the ground on the sides?',
+      options: [
+        'The covering was deliberately left open at the bottom so that the priests could see out.',
+        'Each cloth was only 28 cubits long, at least a cubit short of the ground on each side.',
+        'The covering was cut short so that the rain would not collect in the folds of the linen.',
+        'Each cloth was only 20 cubits long, far too short to cover the sides of the structure at all.',
+        'The frames were taller than the cloths, so the base of the walls was left bare.'
+      ],
+      answer: 1,
+      why: 'Each cloth was only 28 cubits (12.5 m; 40.8 ft) long, which would be at least one cubit (44.5 cm; 17.5 in.) short of reaching the ground on each side of the structure (Exodus 26:1-6).',
+      scriptures: ['Exodus 26:1-6']
+    },
+    {
+      id: 'tb-goathair', topic: 'worship', src: 'it-tabernacle',
+      stem: 'How was the goat’s hair cover of the tabernacle made?',
+      options: [
+        'In three sections of four cloths each, every cloth measuring 28 cubits in length.',
+        'In two sections, one of six cloths and one of five, each of them 30 cubits long.',
+        'In four sections of three cloths each, every cloth measuring 30 cubits in length.',
+        'In a single piece, woven without any seam at all, measuring 40 cubits from end to end.',
+        'In two sections of five cloths each, every cloth measuring 28 cubits in length.'
+      ],
+      answer: 1,
+      why: 'On top of the linen covering went a goat’s hair cover, made in two sections, one of six cloths and one of five, each of the 11 cloths being 30 cubits (13.4 m; 43.7 ft) long (Exodus 26:7-14).',
+      scriptures: ['Exodus 26:7-14']
+    },
+    {
+      id: 'tb-cubit', topic: 'bible', src: 'it-tabernacle',
+      stem: 'On what cubit were the measurements of the Tabernacle article based, and what else is noted?',
+      options: [
+        'A cubit of 61 cm, though a shorter Babylonian cubit of about 50 cm might have been used.',
+        'A cubit of 39.5 cm, though a longer royal cubit of about 47 cm may have been used.',
+        'A cubit of 44.5 cm only, since the long cubit was not known in Israel at that time.',
+        'A cubit of 44.5 cm, though the long cubit of about 51.8 cm may have been used there.',
+        'A cubit of 51.8 cm, though the short cubit of about 44.5 cm may have been used.'
+      ],
+      answer: 3,
+      why: 'The calculations in this article are based on a cubit of 44.5 cm (17.5 in.); however, the long cubit of about 51.8 cm (20.4 in.) may have been used (2 Chronicles 3:3; Ezekiel 40:5).',
+      scriptures: ['2 Chronicles 3:3', 'Ezekiel 40:5']
+    },
+    {
+      id: 'tb-dimensions', topic: 'bible', src: 'it-tabernacle',
+      stem: 'What were the dimensions of the tabernacle itself?',
+      options: [
+        '30 cubits long and 10 cubits high, and evidently 10 cubits wide, inside the tent itself.',
+        '40 cubits long and 15 cubits high and 10 cubits wide, measuring the inside of it.',
+        '20 cubits long and 10 cubits high and 10 cubits wide, measuring the outside surface.',
+        '30 cubits long and 15 cubits high and 20 cubits wide, measuring the inside of it.',
+        '50 cubits long and 20 cubits high and 20 cubits wide, measuring the outside surface of it.'
+      ],
+      answer: 0,
+      why: 'The Bible describes the tabernacle, evidently inside measurements, as being 30 cubits (13.4 m; 43.7 ft) long and 10 cubits (4.5 m; 14.6 ft) in height, and it was also evidently 10 cubits in width (Exodus 26:16-18, 22-24).',
+      scriptures: ['Exodus 26:16-18']
+    },
+    {
+      id: 'tb-mostholy-cube', topic: 'worship', src: 'it-tabernacle',
+      stem: 'What shape was the Most Holy compartment, and how did the temple’s Most Holy compare?',
+      options: [
+        'A cube 10 cubits on a side, and the Most Holy of the temple was a cube of 30 cubits.',
+        'A rectangle twice as long as it was wide, as was the Most Holy of the temple built later.',
+        'A cube 20 cubits on a side, while the Most Holy of the temple was only 10 cubits each way.',
+        'A rectangle 20 cubits long and 10 wide, while the Most Holy of the temple was a cube.',
+        'A cube 10 cubits on a side, while the Most Holy of the temple was 20 cubits each way.'
+      ],
+      answer: 4,
+      why: 'The Most Holy compartment was apparently a cube 10 cubits on a side, even as the Most Holy of Solomon’s temple built later was cubical, each dimension being 20 cubits (8.9 m; 29.2 ft) (1 Kings 6:20).',
+      scriptures: ['1 Kings 6:20']
+    },
+    {
+      id: 'tb-frames', topic: 'bible', src: 'it-tabernacle',
+      stem: 'What were the walls of the tabernacle made of, and what form did they take?',
+      options: [
+        'Olive wood overlaid with gold, evidently in solid boards joined by tenons and pegs.',
+        'Acacia wood overlaid with gold, evidently in the form of panel frames, not solid boards.',
+        'Acacia wood painted with red ochre, evidently in frames of carved and polished stone slabs.',
+        'Cedar wood overlaid with silver, evidently in solid boards rather than panel frames.',
+        'Acacia wood overlaid with gold, evidently in panels of woven reeds covered with linen.'
+      ],
+      answer: 1,
+      why: 'The walls were of acacia wood, gold overlaid, evidently in the form of panel frames, similar to window frames, instead of solid boards (Exodus 26:15-18).',
+      scriptures: ['Exodus 26:15-18']
+    },
+    {
+      id: 'tb-frames-count', topic: 'bible', src: 'it-tabernacle',
+      stem: 'How many panel frames were there on the sides and at the rear of the tabernacle?',
+      options: [
+        'Twenty on the north side and twenty on the south, and six with four posts at the rear.',
+        'Twelve on the north side and twelve on the south, and six with two corner posts at the very rear.',
+        'Twenty on the north side and twenty on the south, and six with two corner posts at the rear.',
+        'Twenty on the north side and twenty on the south, and eight with two posts at the rear.',
+        'Fifteen on the north side and fifteen on the south, and eight with four posts at the rear.'
+      ],
+      answer: 2,
+      why: 'There were 20 panel frames on the N side and 20 on the S side; on the rear or W end there were six panel frames and, at the back corners, two frames called “corner posts” (Exodus 26:18, 20, 22-24).',
+      scriptures: ['Exodus 26:18, 20, 22-24']
+    },
+    {
+      id: 'tb-frame-size', topic: 'bible', src: 'it-tabernacle',
+      stem: 'What was the size of each panel frame of the tabernacle?',
+      options: [
+        '15 cubits high and 1.5 cubits wide, with a depth that the Bible does not specify.',
+        '10 cubits high and 3 cubits wide, with a depth that the Bible does not specify anywhere.',
+        '10 cubits high and 1 cubit wide, with a depth of half a cubit stated in the Bible.',
+        '5 cubits high and 1.5 cubits wide, with a depth of one cubit that the Bible states.',
+        '10 cubits high and 1.5 cubits wide, with a depth that the Bible does not give at all.'
+      ],
+      answer: 4,
+      why: 'Each frame was 10 cubits (4.5 m; 14.6 ft) high and one and one half cubits (67 cm; 26 in.) wide and of unspecified depth (Exodus 26:16).',
+      scriptures: ['Exodus 26:16']
+    },
+    {
+      id: 'tb-rashi', topic: 'bible', src: 'it-tabernacle',
+      stem: 'How did the Jewish scholar Rashi explain the width of the tabernacle’s interior?',
+      options: [
+        'The two corner posts showed their full width inside, making the breadth eleven cubits across.',
+        'The two corner posts were placed outside the wall, adding a full cubit to each side.',
+        'The two corner posts showed only half a cubit each inside the tent, making the breadth ten.',
+        'The rear wall had eight frames of one and a half cubits, making twelve cubits inside.',
+        'The rear wall had six frames only, which made the interior nine cubits across inside.'
+      ],
+      answer: 2,
+      why: 'Rashi, commenting on Exodus 26:23, noted that the entire width of the two corner posts did not show in the interior, but only half a cubit on the one side and half a cubit on the other could be seen, thus making up the breadth to ten cubits (Exodus 26:23).',
+      scriptures: ['Exodus 26:23']
+    },
+    {
+      id: 'tb-bars', topic: 'bible', src: 'it-tabernacle',
+      stem: 'How were the bars that tied the panel frames of the tabernacle together arranged?',
+      options: [
+        'In four rows, with one bar in each row, each bar fastened with rings made of silver.',
+        'In a single row of five long bars, each one passing through rings on the outside of the frames.',
+        'In two rows, with three bars in each, all of them running from one end to the other.',
+        'In three rows, with two bars in the top and bottom rows and a centre bar from end to end.',
+        'In three rows, with one bar in each row, all of them running the whole length of it.'
+      ],
+      answer: 3,
+      why: 'Three rows of bars were passed through the rings to tie the structure together; evidently the top and bottom rows consisted of two bars each, for only the bar at the centre is described as “running through from end to end” (Exodus 26:26-29).',
+      scriptures: ['Exodus 26:26-29']
+    },
+    {
+      id: 'tb-pedestals', topic: 'worship', src: 'it-tabernacle',
+      stem: 'What formed the foundation of the tabernacle’s panel frames?',
+      options: [
+        'Fifty silver pedestals, each weighing a talent, with one under every second frame.',
+        'A hundred copper pedestals, each weighing a talent, with two under every frame.',
+        'A hundred silver pedestals, each weighing a talent, with two under every frame.',
+        'A hundred silver pedestals, each weighing half a talent, with one under each frame.',
+        'Ninety-six gold pedestals, each weighing a talent, with two under every frame.'
+      ],
+      answer: 2,
+      why: 'The foundation for the entire structure consisted of 100 pedestals that had sockets to receive tenons on the bottom of the 48 panel frames, two pedestals to a panel frame; these pedestals were all of silver, each weighing a talent (c. 34 kg; 92 lb t) (Exodus 38:27).',
+      scriptures: ['Exodus 38:27']
+    },
+    {
+      id: 'tb-pedestal-copper', topic: 'worship', src: 'it-tabernacle',
+      stem: 'How many copper pedestals were there, and what did they support?',
+      options: [
+        'Five, for the pillars that held the curtain between the Holy and the Most Holy.',
+        'Four, for the pillars that supported the curtain before the Most Holy place.',
+        'Twenty, for the pillars of the courtyard, ten on each side of the entranceway.',
+        'Ten, for the pillars of the courtyard that surrounded the whole of the structure.',
+        'Five, for the pillars at the entrance of the tabernacle, where the screen hung.'
+      ],
+      answer: 4,
+      why: 'Additionally, there were five copper pedestals for the pillars at the entrance of the tabernacle, where the screen hung (Exodus 26:37).',
+      scriptures: ['Exodus 26:37']
+    },
+    {
+      id: 'tb-pillars', topic: 'worship', src: 'it-tabernacle',
+      stem: 'How many pillars stood at the entrance and before the Most Holy?',
+      options: [
+        'Five overlaid with gold at the front entrance and four before the Most Holy.',
+        'Ten overlaid with gold at the front entrance and four before the Most Holy.',
+        'Four overlaid with gold at the front entrance and five before the Most Holy.',
+        'Five overlaid with silver at the front entrance and four before the Most Holy.',
+        'Five overlaid with gold at the front entrance and two before the Most Holy.'
+      ],
+      answer: 0,
+      why: 'Five pillars overlaid with gold were at the front, or entrance, and four such pillars supported the curtain dividing the Holy from the Most Holy (Exodus 26:32, 37).',
+      scriptures: ['Exodus 26:32, 37']
+    },
+    {
+      id: 'tb-courtyard', topic: 'worship', src: 'it-tabernacle',
+      stem: 'What were the dimensions of the courtyard around the tabernacle?',
+      options: [
+        '100 by 50 cubits, with a fence-like curtain five cubits high all around it.',
+        '200 by 100 cubits, with a fence-like curtain five cubits high all around it.',
+        '50 by 25 cubits, with a fence-like curtain ten cubits high all around it.',
+        '100 by 50 cubits, with a wall of stone five cubits high all around the court.',
+        '100 by 50 cubits, with a fence-like curtain ten cubits high all around it.'
+      ],
+      answer: 0,
+      why: 'The courtyard surrounding the tabernacle was 100 by 50 cubits (44.5 by 22.2 m; 146 by 73 ft), and the fencelike curtain around it was 5 cubits (2.2 m; 7.3 ft) high (Exodus 38:9-20).',
+      scriptures: ['Exodus 38:9-20']
+    },
+    {
+      id: 'tb-court-pillars', topic: 'worship', src: 'it-tabernacle',
+      stem: 'How many pillars supported the hangings of the courtyard?',
+      options: [
+        'Fifteen for each side and five for each end, all of them made of copper.',
+        'Ten for each side and twenty for each end of the courtyard, overlaid with silver.',
+        'Twenty for each side and ten for each end, all of them made of solid copper.',
+        'Twenty for each side and twenty for each end, all of them made of copper.',
+        'Twenty for each side and ten for each end, all of them overlaid with gold.'
+      ],
+      answer: 2,
+      why: 'Twenty pillars of copper were the supports for each side, and ten for each end of the area of the courtyard (Exodus 38:9-20).',
+      scriptures: ['Exodus 38:9-20']
+    },
+    {
+      id: 'tb-screen', topic: 'worship', src: 'it-tabernacle',
+      stem: 'What was the screen at the entranceway of the courtyard like?',
+      options: [
+        'Of linen and colored material, 10 cubits across, at the eastern entranceway.',
+        'Of linen and colored material, 20 cubits across, at the eastern entrance of the court.',
+        'Of linen and colored material, 30 cubits across, at the eastern entrance.',
+        'Of fine gold beaten into plates, 20 cubits across, at the eastern entrance.',
+        'Of ram skins dyed red, 20 cubits across, at the southern entrance of the court of the tent.'
+      ],
+      answer: 1,
+      why: 'The screen to the entranceway on the E was made of linen and colored material and was 20 cubits (8.9 m; 29 ft) across (Exodus 38:9-20).',
+      scriptures: ['Exodus 38:9-20']
+    },
+    {
+      id: 'tb-cost', topic: 'org', src: 'it-tabernacle',
+      stem: 'What is the estimated value of the gold and silver used for the tabernacle?',
+      options: [
+        'In the neighborhood of $1,200,000, with the whole cost possibly over $1,300,000.',
+        'In the neighborhood of $12,000,000, with the whole cost possibly over $13,000,000.',
+        'In the neighborhood of $12,000, with the whole cost possibly over $13,000 in all.',
+        'In the neighborhood of $2,000,000, with the whole cost possibly over $3,000,000.',
+        'In the neighborhood of $120,000,000, with the whole cost possibly over $130,000,000.'
+      ],
+      answer: 1,
+      why: 'The value of the gold and silver used for the tabernacle would be in the neighborhood of $12,000,000, and the cost of the entire tabernacle possibly more than $13,000,000, judged at present-day values (Exodus 38:24-29).',
+      scriptures: ['Exodus 38:24-29']
+    },
+    {
+      id: 'tb-chambers', topic: 'org', src: 'it-tabernacle',
+      stem: 'What additions appear to have been made to the courtyard of the tabernacle in time?',
+      options: [
+        'A stone wall around the courtyard, and a gatehouse for the guards of the Levites.',
+        'Storerooms for the tithes, and a treasury for the contributions of all of the people.',
+        'A tower for the watchmen, and quarters for the families of the Kohathite priests.',
+        'A second altar of incense, and a bronze sea for the washing of the priests there.',
+        'Chambers for the priests, and booths where families could eat communion offerings.'
+      ],
+      answer: 4,
+      why: 'It appears that in time chambers were built for the use of the priests in the courtyard of the tabernacle, probably at the sides of the structure, and booths may have been erected there so that some of those making communion offerings, along with their families, could eat the sacrifices (1 Samuel 3:3).',
+      scriptures: ['1 Samuel 3:3']
+    },
+    {
+      id: 'tb-camp-levites', topic: 'org', src: 'it-tabernacle',
+      stem: 'Where were the families of the tribe of Levi encamped around the tabernacle?',
+      options: [
+        'Aaron on the east, Kohath on the west side, Gershon on the south, and Merari on the north.',
+        'Aaron on the east side, Kohath on the south side, Gershon on the west, and Merari on the north.',
+        'Aaron on the north, Kohath on the west, Gershon on the south, Merari on the east side of the camp.',
+        'Aaron on the south, Kohath on the east, Gershon on the north, and Merari on the west side.',
+        'Aaron on the west, Kohath on the north side, Gershon on the east, and Merari on the south side.'
+      ],
+      answer: 1,
+      why: 'Nearest the tabernacle were encamped the families of the tribe of Levi; on the E was the priestly family of Aaron, on the S the Kohathites, on the W the Gershonites, and on the N the Merarites (Numbers 3:23, 29, 35, 38).',
+      scriptures: ['Numbers 3:23, 29, 35, 38']
+    },
+    {
+      id: 'tb-camp-tribes', topic: 'org', src: 'it-tabernacle',
+      stem: 'Which tribes were encamped on the east side of the camp, farthest from the tabernacle?',
+      options: [
+        'Reuben, Simeon, and Gad, with their banners, on the eastern side of the camp of Israel.',
+        'Ephraim, Manasseh, and Benjamin, with their banners, on the east side.',
+        'Levi, Ephraim, and Judah, with their banners, on the east side of the camp.',
+        'Judah, Issachar, and Zebulun, with their banners, on the east side of the camp.',
+        'Dan, Asher, and Naphtali, with their banners, on the east side of the camp.'
+      ],
+      answer: 3,
+      why: 'Farther away were the other 12 tribes: Judah, Issachar, and Zebulun on the E; Reuben, Simeon, and Gad on the S; Ephraim, Manasseh, and Benjamin on the W; and Dan, Asher, and Naphtali on the N (Numbers 2:1-31).',
+      scriptures: ['Numbers 2:1-31']
+    },
+    {
+      id: 'tb-cloud', topic: 'worship', src: 'it-tabernacle',
+      stem: 'How could the tabernacle be located from any part of Israel’s camp?',
+      options: [
+        'By the cloud by day and the fire by night over the Most Holy where the ark was.',
+        'By the pillar of smoke that rose from the altar of burnt offering each morning.',
+        'By the flag of the tribe of Levi that flew above the courtyard of the tent.',
+        'By the light that shone from the lampstand through the entrance of the tent.',
+        'By the sound of the trumpets that the priests blew at the three annual festivals.'
+      ],
+      answer: 0,
+      why: 'From any part of the camp the tabernacle could always be easily located, because of the cloud by day and the fire by night, which stood over the Most Holy where the ark of the covenant was situated (Exodus 40:36-38).',
+      scriptures: ['Exodus 40:36-38']
+    },
+    {
+      id: 'tb-kohathites', topic: 'org', src: 'it-tabernacle',
+      stem: 'How did the Kohathites carry the ark, the table, the lampstand, and the altars?',
+      options: [
+        'On two wagons drawn by oxen, after the priests had wrapped them in the cloth coverings.',
+        'On poles placed in the rings and carried by the Gershonites and the Merarites.',
+        'On their shoulders, riding in turn on the wagons that carried the panel frames.',
+        'On their shoulders, walking, after the priests had covered all the holy utensils.',
+        'On four wagons, the heaviest of them being taken apart for the journey itself.'
+      ],
+      answer: 3,
+      why: 'In moving the tabernacle, the priests covered the utensils of the holy place, and then the Kohathites carried the covered ark of the covenant, table of showbread, lampstand, and altars; they transported these things on their shoulders, walking (Numbers 4:4-15; Numbers 7:9).',
+      scriptures: ['Numbers 4:4-15', 'Numbers 7:9']
+    },
+    {
+      id: 'tb-gershonites', topic: 'org', src: 'it-tabernacle',
+      stem: 'What did the Gershonites transport when the camp of Israel moved?',
+      options: [
+        'The table of showbread and the lampstand, together with the golden altar of incense.',
+        'The altar of burnt offering and the laver, together with the copper utensils of the court.',
+        'The tent cloths and coverings, the courtyard hangings, screens, and cords, on two wagons.',
+        'The ark of the covenant and the golden furniture of the Holy, on their own shoulders.',
+        'The panel frames, the pillars, the socket pedestals, and the tent pins, on four wagons.'
+      ],
+      answer: 2,
+      why: 'The Gershonites, having two wagons, transported the tent cloths, the tabernacle coverings, courtyard hangings, screens, related tent cords, and certain service utensils (Numbers 4:24-26; Numbers 7:7).',
+      scriptures: ['Numbers 4:24-26', 'Numbers 7:7']
+    },
+    {
+      id: 'tb-merarites', topic: 'org', src: 'it-tabernacle',
+      stem: 'What did the Merarites take care of when the tabernacle was moved?',
+      options: [
+        'The holy furniture of the Holy and of the Most Holy, carried on their own shoulders.',
+        'The coverings of the tent, the courtyard hangings, and the ropes, on two wagons.',
+        'The very heavy items, including the frames, pillars, pedestals, and pins, on four wagons.',
+        'The lighter items, including the screens, the cords, and the utensils, on two wagons.',
+        'The ark of the covenant alone, which they carried with the poles resting on their own shoulders.'
+      ],
+      answer: 2,
+      why: 'The Merarites, with four wagons, took care of the very heavy items, including the panel frames and the pillars, socket pedestals and related tent pins, and cords (Numbers 4:29-32; Numbers 7:8).',
+      scriptures: ['Numbers 4:29-32', 'Numbers 7:8']
+    },
+    {
+      id: 'tb-gilgal', topic: 'org', src: 'it-tabernacle',
+      stem: 'Where was the tabernacle set up after Israel crossed the Jordan River?',
+      options: [
+        'At Gilgal, and later at Nob, where it remained until the days of King David.',
+        'At Bethel, and later at Gilgal, where it remained for many years during the period of the judges.',
+        'At Nob, and later at Gibeon, where it remained until the temple was built.',
+        'At Shiloh first, and later at Gilgal during the time of dividing the land of Canaan.',
+        'At Gilgal first, and later at Shiloh during the time of dividing the land of Canaan.'
+      ],
+      answer: 4,
+      why: 'After Israel crossed the Jordan River to the Promised Land, the tabernacle was set up at Gilgal (Joshua 4:19); it was relocated at Shiloh during the time of dividing the land (Joshua 18:1).',
+      scriptures: ['Joshua 4:19', 'Joshua 18:1']
+    },
+    {
+      id: 'tb-gibeon', topic: 'org', src: 'it-tabernacle',
+      stem: 'What was the tabernacle at Gibeon called before Solomon built the temple?',
+      options: [
+        '“The great high place,” where sacrifices were still being offered to Jehovah.',
+        '“The house of Jehovah,” where the ark of the covenant was kept in those days of old.',
+        '“The holy mountain,” where the priests offered the daily morning sacrifice.',
+        '“The sanctuary of the wilderness,” where the Levites kept the holy utensils.',
+        '“The tent of the testimony,” where the people came up to enquire of God.'
+      ],
+      answer: 0,
+      why: 'Until the temple was built by Solomon, sacrifices were still offered at the tabernacle in Gibeon, it being called “the great high place” (1 Kings 3:4); afterward Solomon had the tabernacle brought up to Jerusalem (1 Kings 8:4).',
+      scriptures: ['1 Kings 3:4', '1 Kings 8:4']
+    },
+    {
+      id: 'tb-true-tent', topic: 'bible', src: 'it-tabernacle',
+      stem: 'How does the apostle Paul describe the tabernacle in his letter to the Hebrews?',
+      options: [
+        'He speaks of Jesus as the servant of the tent that the high priest had dedicated.',
+        'He speaks of Jesus as the keeper of the tent that the angels had made in the heavens.',
+        'He speaks of Jesus as a priest of the earthly tent, which Moses pitched in the wilderness.',
+        'He speaks of Jesus as a public servant of the true tent, which Jehovah put up, not man.',
+        'He speaks of Jesus as the builder of a tent that the Israelites would raise up again.'
+      ],
+      answer: 3,
+      why: 'In a context discussing the pattern made by the tabernacle and the services carried on therein, Paul speaks of Jesus Christ as “a public servant of the holy place and of the true tent, which Jehovah put up, and not man” (Hebrews 8:2).',
+      scriptures: ['Hebrews 8:2']
+    },
+    {
+      id: 'tb-greater-tent', topic: 'bible', src: 'it-tabernacle',
+      stem: 'What kind of tent does Paul say Christ entered as a high priest of good things?',
+      options: [
+        'The greater and more perfect tent not made with hands, that is, not of this creation.',
+        'The tent of meeting that was set up in the courtyard of the temple in Jerusalem.',
+        'The earthly tent that the priests of Israel served until the temple had been built.',
+        'The greater and more glorious tent that Moses made in the wilderness near Mount Sinai.',
+        'The tent that the angels pitched over the ark of the covenant in the highest heavens.'
+      ],
+      answer: 0,
+      why: 'Paul says: “Christ came as a high priest of the good things that have come to pass, through the greater and more perfect tent not made with hands, that is, not of this creation” (Hebrews 9:11).',
+      scriptures: ['Hebrews 9:11']
+    },
+    {
+      id: 'tb-peter', topic: 'bible', src: 'it-tabernacle',
+      stem: 'How did the apostle Peter use the word “tabernacle” in his second letter?',
+      options: [
+        'He called the body of Jesus a tabernacle, the dwelling place of the Word of God.',
+        'He called the heavenly Jerusalem a tabernacle, the city that God has prepared for his people.',
+        'He called the congregation a tabernacle, a dwelling place in which God’s spirit lives.',
+        'He called the kingdom of God a tabernacle, the tent that will cover all the nations.',
+        'He called his fleshly body a tabernacle, a temporary dwelling, since his death was near.'
+      ],
+      answer: 4,
+      why: 'Peter, being a spirit-begotten son of God with the hope of heavenly life in association with Christ Jesus, spoke of his fleshly body as a “tabernacle,” a dwelling place that was only temporary, since he knew his death was near (2 Peter 1:13-15).',
+      scriptures: ['2 Peter 1:13-15']
     }
   ];
 
