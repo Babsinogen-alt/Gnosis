@@ -51785,6 +51785,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The original-language terms, the Hebrew neʹphesh and the Greek psy·kheʹ, as used in the Scriptures show “soul” to be a person, an animal, or the life that a person or an animal enjoys. In direct contrast with the Greek teaching of the soul as immaterial, intangible, invisible and immortal, the Scriptures show that both words, as used of earthly creatures, refer to that which is material, tangible, visible and mortal, as Genesis 2:7 shows.',
       scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'ba-greek-verb', topic: 'bible', src: 'it-baptism',
+      stem: 'From what Greek verb is baʹpti·sma derived, and what does the word mean?',
+      options: [
+        'From a verb meaning “pour,” so that baptism is a pouring of water on the head.',
+        'From baʹpto, meaning “dip,” so that baptism is a complete immersion in water.',
+        'From a verb meaning “sprinkle,” so that baptism is a light sprinkling of water.',
+        'From a verb meaning “anoint,” so that baptism is a rubbing with olive oil on the head.',
+        'From a verb meaning “wash,” so that baptism is a ceremonial bath in a pool.'
+      ],
+      answer: 1,
+      why: 'The Greek baʹpti·sma refers to the process of immersion, including submersion and emergence, and is derived from the verb baʹpto, meaning “dip” (John 13:26). In the Bible, “to baptize” is the same as “to immerse,” as The Holy Bible, An Improved Edition shows by rendering Romans 6:3, 4 with “baptized (immersed).” The Greek Septuagint uses a form of the same word for “dip” at Exodus 12:22 and Leviticus 4:6.',
+      scriptures: ['John 13:26', 'Romans 6:3, 4', 'Exodus 12:22', 'Leviticus 4:6']
+    },
+    {
+      id: 'ba-buried', topic: 'worship', src: 'it-baptism',
+      stem: 'What does the act of immersion itself picture?',
+      options: [
+        'A person sprinkled with water as an outward sign of the covenant with God Almighty.',
+        'A person temporarily “buried” out of sight and then lifted out of the water again.',
+        'A person passing under the shepherd’s rod, as a sheep is counted and examined.',
+        'A person anointed with oil to show that God has chosen him for a work.',
+        'A person washed completely clean of every trace of sin by the water itself.'
+      ],
+      answer: 1,
+      why: 'When one is immersed in water, one is temporarily “buried” out of sight and then lifted out. The apostle Paul builds on that picture when he says that Christians were “buried with him through our baptism into his death,” in order that they might walk in a newness of life (Romans 6:4).',
+      scriptures: ['Romans 6:4']
+    },
+    {
+      id: 'ba-john-first', topic: 'bible', src: 'it-baptism',
+      stem: 'Who was the first human authorized by God to perform water baptism?',
+      options: [
+        'Apollos, the zealous Alexandrian who taught accurately about Jesus and the Way.',
+        'Philip, the evangelist, who baptized the Ethiopian eunuch on the Gaza road.',
+        'Barnabas, the Levite, who baptized the first Gentile believers in Antioch.',
+        'John, the son of Zechariah and Elizabeth, who preached in the wilderness.',
+        'Peter, the apostle, who baptized the household of Cornelius at Caesarea.'
+      ],
+      answer: 3,
+      why: 'The first human authorized by God to perform water baptism was John the son of Zechariah and Elizabeth (Luke 1:5-7, 57). The very fact that he was known as “John the Baptist” or “the baptizer” implies that baptism came to the people’s attention especially through him (Matthew 3:1; Mark 1:4). His ministry was foretold by the angel Gabriel (Luke 1:13-17).',
+      scriptures: ['Luke 1:5-7', 'Matthew 3:1', 'Mark 1:4', 'Luke 1:13-17']
+    },
+    {
+      id: 'ba-john-symbol', topic: 'worship', src: 'it-baptism',
+      stem: 'What did John’s baptism in water accomplish for those who submitted to it?',
+      options: [
+        'It gave the one baptized a place in the kingdom of the heavens at once.',
+        'It replaced circumcision as the sign of membership in the Jewish nation.',
+        'It washed away the sins of everyone who was immersed in the Jordan River.',
+        'It brought a person into the covenant of the Law as a natural member of Israel.',
+        'It was a public symbol of their repentance, which led to forgiveness of sins.'
+      ],
+      answer: 4,
+      why: 'Luke 3:3 describes John as preaching “baptism in symbol of repentance for forgiveness of sins.” Various translations render the verse “baptism conditioned on repentance,” “baptism in token of repentance,” and “Turn away from your sins and be baptized.” These make plain that the baptism did not wash away sins, but the repentance did, and baptism was its symbol. The Law was to lead the people to Christ (Galatians 3:24).',
+      scriptures: ['Luke 3:3', 'Galatians 3:24']
+    },
+    {
+      id: 'ba-john-not-essene', topic: 'bible', src: 'it-baptism',
+      stem: 'Was John’s baptism borrowed from the Essenes or the Pharisees, as some claim?',
+      options: [
+        'Yes, for the Pharisees required immersion of every new proselyte they gained.',
+        'No, for John baptized because God himself had sent him to do so, not those sects.',
+        'Yes, for Jewish tradition records that John was trained by the Essenes.',
+        'Yes, for the Essenes practiced daily ablutions that closely resembled baptism in water.',
+        'No, for the Law itself commanded immersion at the sanctuary each year.'
+      ],
+      answer: 1,
+      why: 'There are no grounds for the assertion that John’s baptism was borrowed from the Essenes or the Pharisees. Both sects had many requirements for ablutions, but Jesus showed such to be mere commandments of men who overstepped the commandments of God (Mark 7:1-9). John baptized in water because, as he said, he was sent by God to baptize in water (John 1:33), and his commission was to baptize members of the Jewish congregation.',
+      scriptures: ['Mark 7:1-9', 'John 1:33']
+    },
+    {
+      id: 'ba-naaman', topic: 'bible', src: 'it-baptism',
+      stem: 'Which Old Testament case comes closest to a dipping of the whole body under water?',
+      options: [
+        'The priests, who washed at the basin of the tabernacle every single morning.',
+        'The people of Samaria, who washed in the Jordan at the prophet Elijah’s command.',
+        'The Israelites, who passed through the Red Sea with towering walls of water on each side.',
+        'Naaman the leper, who plunged into the Jordan seven times and was cured of his leprosy.',
+        'The high priest, who bathed his whole body on the Day of Atonement each year.'
+      ],
+      answer: 3,
+      why: 'In only one instance is there anything approaching a dipping of the body completely under water. That is the case of Naaman the leper, who plunged into the Jordan seven times (2 Kings 5:14). Yet it did not bring him into any special relationship with God, but merely cured him of leprosy. Scripturally, proselytes were circumcised, not baptized (Exodus 12:43-49).',
+      scriptures: ['2 Kings 5:14', 'Exodus 12:43-49']
+    },
+    {
+      id: 'ba-jesus-sinless', topic: 'jesus', src: 'it-baptism',
+      stem: 'Why could Jesus’ water baptism not symbolize repentance as John’s baptism did?',
+      options: [
+        'Because he was baptized twice, once in the Jordan and once at Cana of Galilee.',
+        'Because he had committed no sin, yet he had to do all that is righteous.',
+        'Because John refused to immerse him and only poured water on his head.',
+        'Because he was baptized by his own disciples in the name of the Father.',
+        'Because he was baptized as a child and later confirmed by the priests.'
+      ],
+      answer: 1,
+      why: 'Jesus “committed no sin, nor was deception found in his mouth” (1 Peter 2:22), so he could not submit to an act symbolizing repentance. Undoubtedly it was for this reason that John objected to baptizing him. But Jesus said: “Let it be, this time, for in that way it is suitable for us to carry out all that is righteous” (Matthew 3:13-15).',
+      scriptures: ['1 Peter 2:22', 'Matthew 3:13-15']
+    },
+    {
+      id: 'ba-jesus-praying', topic: 'jesus', src: 'it-baptism',
+      stem: 'What was Jesus doing at the moment he was baptized in the Jordan?',
+      options: [
+        'He was praying, as the Gospel of Luke alone records of that great occasion.',
+        'He was confessing the sins of the nation on behalf of all of the people there.',
+        'He was singing a psalm with the crowd that had gathered at the riverbank.',
+        'He was fasting forty days in the wilderness just before his immersion.',
+        'He was being anointed with oil by John before entering the water of the Jordan.'
+      ],
+      answer: 0,
+      why: 'Luke states that Jesus was praying at the time of his baptism, and that the heaven was opened and the holy spirit came down upon him in bodily form like a dove (Luke 3:21). The other Gospel accounts tell of the heavens being opened and of the voice from heaven, but only Luke records that Jesus was praying.',
+      scriptures: ['Luke 3:21']
+    },
+    {
+      id: 'ba-heb10-body', topic: 'jesus', src: 'it-baptism',
+      stem: 'According to Hebrews 10:5-9, what did Jesus say when he presented himself for baptism?',
+      options: [
+        'That God had prepared a body for him and he had come to do the will of God.',
+        'That he had come to be made a priest after the order of Aaron the first.',
+        'That the Law had been fulfilled in him and could now be set aside for ever.',
+        'That the kingdom of the heavens had drawn near and men should now repent.',
+        'That he would rebuild the temple in three days if men tore it down to rubble.'
+      ],
+      answer: 0,
+      why: 'Quoting Psalm 40:6-8 (LXX), Hebrews 10:5-9 has Jesus saying: “Sacrifice and offering you did not want, but you prepared a body for me. . . . Look! I am come . . . to do your will, O God.” He was presenting himself to his Father to do His will with reference to the offering of his own “prepared” body. The Father’s will also involved activity in connection with the Kingdom (Luke 4:43).',
+      scriptures: ['Hebrews 10:5-9', 'Psalm 40:6-8', 'Luke 4:43']
+    },
+    {
+      id: 'ba-john-decrease', topic: 'bible', src: 'it-baptism',
+      stem: 'How did John the Baptizer describe the change his ministry would undergo?',
+      options: [
+        'He said that he would be crowned king when the Messiah appeared in glory.',
+        'He said his ministry would continue beside the Messiah’s for ever and ever.',
+        'He said that his disciples would be the rulers in the coming kingdom of God.',
+        'He said that he would be taken to heaven without ever tasting death at all.',
+        'He said the Messiah’s ministry must increase, while his own must decrease.'
+      ],
+      answer: 4,
+      why: 'According to John 3:26-30, John explained that he was the friend of the bridegroom, who rejoices greatly at hearing the bridegroom’s voice, and he concluded: “That one must go on increasing, but I must go on decreasing.” John knew that his works were merely a preparing of the way before God’s Son and Messiah.',
+      scriptures: ['John 3:26-30']
+    },
+    {
+      id: 'ba-mt28-command', topic: 'worship', src: 'it-baptism',
+      stem: 'In whose name did Jesus command his followers to baptize?',
+      options: [
+        'In the name of Jesus Christ alone, as Peter did at Pentecost there in Jerusalem.',
+        'In the name of the twelve apostles and of the congregations they founded.',
+        'In the name of the Father, of the Son, of the spirit and of the church.',
+        'In the name of Jehovah alone, since he alone is the only true God of all.',
+        'Baptizing them in the name of the Father and of the Son and of the holy spirit.'
+      ],
+      answer: 4,
+      why: 'John’s baptism was due to be replaced by the baptism commanded by Jesus: “Make disciples of people of all the nations, baptizing them in the name of the Father and of the Son and of the holy spirit” (Matthew 28:19). This was the only water baptism having God’s approval from Pentecost, 33 C.E., forward.',
+      scriptures: ['Matthew 28:19']
+    },
+    {
+      id: 'ba-apollos', topic: 'bible', src: 'it-baptism',
+      stem: 'What happened when Apollos and the Ephesians disciples knew only John’s baptism?',
+      options: [
+        'They were rebaptized by John himself, who was still living at that time.',
+        'They were accepted just as they were, since either baptism was equally valid.',
+        'They were corrected and then baptized correctly in the name of Jesus Christ.',
+        'They were told to wait until Paul could visit them personally at Ephesus.',
+        'They were excluded from the congregation until they had fasted and prayed.'
+      ],
+      answer: 2,
+      why: 'Some years after 33 C.E., Apollos was teaching correctly about Jesus but had an understanding of only John’s baptism, and on this matter he had to be corrected (Acts 18:24-26). The men whom Paul met at Ephesus had undergone John’s baptism, evidently after its valid performance had ended. They were then baptized correctly in the name of Jesus and received holy spirit (Acts 19:1-7).',
+      scriptures: ['Acts 18:24-26', 'Acts 19:1-7']
+    },
+    {
+      id: 'ba-pentecost-3000', topic: 'bible', src: 'it-baptism',
+      stem: 'How many people were baptized after Peter’s speech at Pentecost 33 C.E.?',
+      options: [
+        'About 144,000, the number sealed for heavenly life in the book of Revelation.',
+        'About 3,000, who embraced his word heartily and were baptized that same day.',
+        'About 5,000, the number of men who later believed in the city of Jerusalem.',
+        'About 120, the number gathered in the upper room in Jerusalem at Pentecost.',
+        'About 500, the number who saw the risen Jesus on one occasion in Galilee.'
+      ],
+      answer: 1,
+      why: 'At Pentecost, 33 C.E., the Jews and proselytes assembled already had a knowledge of the Hebrew Scriptures and heard Peter speak about Jesus the Messiah, with the result that 3,000 “embraced his word heartily” and “were baptized” (Acts 2:41). The account adds that they continued devoting themselves to the teaching of the apostles.',
+      scriptures: ['Acts 2:41']
+    },
+    {
+      id: 'ba-peter-repent', topic: 'worship', src: 'it-baptism',
+      stem: 'At Pentecost, what did Peter tell the Jews to do to have their sins forgiven?',
+      options: [
+        'Be baptized as John did, and then wait patiently for the Messiah to appear.',
+        'Fast for forty days, and then be immersed in the pool of Siloam nearby.',
+        'Repent and be baptized in the name of Jesus Christ, and receive the spirit.',
+        'Offer the sacrifices required by the Law, and wash at the temple courts in Jerusalem.',
+        'Confess their sins to the apostles and give their goods to the poor ones.'
+      ],
+      answer: 2,
+      why: 'Peter answered: “Repent, and let each one of you be baptized in the name of Jesus Christ for forgiveness of your sins, and you will receive the free gift of the holy spirit” (Acts 2:37, 38). He did not say that baptism itself washed away sins. Peter knew that “the blood of Jesus . . . cleanses us from all sin” (1 John 1:7).',
+      scriptures: ['Acts 2:37, 38', '1 John 1:7']
+    },
+    {
+      id: 'ba-cornelius', topic: 'worship', src: 'it-baptism',
+      stem: 'What showed Peter that Gentiles could now be accepted for water baptism?',
+      options: [
+        'God poured out holy spirit on Cornelius and his household before baptism.',
+        'An angel told Peter in a vision that every Gentile should be immersed at once.',
+        'The congregation at Jerusalem voted to admit uncircumcised Gentile men.',
+        'Cornelius was circumcised first, which proved that his faith was genuine.',
+        'A Roman army officer had been baptized by Philip in Samaria years before.'
+      ],
+      answer: 0,
+      why: 'About 36 C.E. God directed Peter to go to the home of the Gentile Cornelius, and by pouring out His holy spirit on Cornelius and his household, God showed Peter that Gentiles could now be accepted for water baptism (Acts 10:34, 35; Acts 10:44-48). After 36 C.E., all, Jews and Gentiles, have had the same standing in God’s eyes (Romans 11:30-32).',
+      scriptures: ['Acts 10:34, 35', 'Acts 10:44-48', 'Romans 11:30-32']
+    },
+    {
+      id: 'ba-1pe3-21', topic: 'worship', src: 'it-baptism',
+      stem: 'Peter compared baptism to Noah’s ark. What kind of baptism did he say saves us?',
+      options: [
+        'One that is the request made to God for a good conscience, not a washing.',
+        'One that is performed in behalf of ancestors who died without being baptized.',
+        'One that is repeated each year, as the Day of Atonement was under the Law.',
+        'One that removes the filth of the flesh through the water of immersion.',
+        'One that is administered only to those who have already died as martyrs.'
+      ],
+      answer: 0,
+      why: 'Peter wrote: “That which corresponds to this is also now saving you, namely, baptism, (not the putting away of the filth of the flesh, but the request made to God for a good conscience,) through the resurrection of Jesus Christ” (1 Peter 3:20, 21). The ark was tangible evidence that Noah had dedicated himself to do God’s will and had then faithfully done the work assigned.',
+      scriptures: ['1 Peter 3:20, 21']
+    },
+    {
+      id: 'ba-no-infant', topic: 'worship', src: 'it-baptism',
+      stem: 'Why do the Scriptures rule out the baptism of infants?',
+      options: [
+        'Because John refused to baptize anyone younger than thirty years of age.',
+        'Because infants were dedicated at the temple and were never baptized there at all.',
+        'Because the Law forbade the immersion of any child under twelve years old.',
+        'Because baptism was commanded only for men who were able to bear arms.',
+        'Because hearing, embracing the word and repenting must all precede baptism.'
+      ],
+      answer: 4,
+      why: '‘Hearing the word,’ ‘embracing the word heartily,’ and ‘repenting’ precede water baptism (Acts 2:38; Acts 2:41). Since baptism requires the individual to make a solemn decision, it is apparent that one must at least be of age to hear, to believe, and to make this decision.',
+      scriptures: ['Acts 2:38', 'Acts 2:41']
+    },
+    {
+      id: 'ba-households', topic: 'bible', src: 'it-baptism',
+      stem: 'How do the baptisms of whole “households” fit the Bible’s requirement of belief?',
+      options: [
+        'In each case the slaves of the house were baptized instead of the children.',
+        'In each case the household head made a vow for everyone born in the house.',
+        'In each case the family members heard, believed and glorified God first.',
+        'In each case the little infants present were sprinkled along with the adults.',
+        'In each case the household was baptized as a unit without any teaching.'
+      ],
+      answer: 2,
+      why: 'The Philippian jailer had to “believe on the Lord Jesus,” and this implies that the others in his family also had to believe in order to be baptized; afterward he rejoiced greatly with his household, having believed (Acts 16:31-34). At Samaria the Scriptural record specifies that the ones baptized were, not infants, but “men and women” (Acts 8:12).',
+      scriptures: ['Acts 16:31-34', 'Acts 8:12']
+    },
+    {
+      id: 'ba-1co7-14', topic: 'bible', src: 'it-baptism',
+      stem: 'Paul said children are “holy” because of a believing parent. Why does this argue against infant baptism?',
+      options: [
+        'Because baptism can only be administered by an elder of the congregation.',
+        'Because the faithful example of the parent is what makes the child holy before God.',
+        'Because the child will be baptized again later when he grows old enough.',
+        'Because the child is covered by the parent’s merit and therefore needs no baptism.',
+        'Because the child remains sinful until he personally repents and is immersed.'
+      ],
+      answer: 3,
+      why: 'The statement that children were “holy” by reason of a believing parent is no proof that infants were baptized; rather, it implies the opposite. Minor children too young to make such a decision would come under a form of merit because of the believing parent, not because of any sacramental baptism. If infants could properly be baptized, they would not need that merit extended to them (1 Corinthians 7:14).',
+      scriptures: ['1 Corinthians 7:14']
+    },
+    {
+      id: 'ba-neander', topic: 'bible', src: 'it-baptism',
+      stem: 'What did the historian Augustus Neander say about infant baptism among first-century Christians?',
+      options: [
+        'That the apostles themselves baptized the children of whole households.',
+        'That it was introduced by the apostle John near the end of his long life.',
+        'That the practice was universal from the day of Pentecost onward in the church.',
+        'That the practice was unknown in that period and left behind no early trace.',
+        'That it was commanded by Jesus himself in his Sermon on the Mount of Olives.'
+      ],
+      answer: 3,
+      why: 'Neander wrote: “The practice of infant baptism was unknown at this period. . . . That not till so late a period as . . . Irenaeus, a trace of infant baptism appears, and that it first became recognised as an apostolic tradition in the course of the third century, is evidence rather against than for the admission of its apostolic origin.” Jesus blessed young children but did not baptize them (Matthew 19:13-15).',
+      scriptures: ['Matthew 19:13-15']
+    },
+    {
+      id: 'ba-immersion', topic: 'bible', src: 'it-baptism',
+      stem: 'How do the Bible examples show that baptism means complete immersion?',
+      options: [
+        'The Jordan was shallow enough for a man to stand in it and be sprinkled.',
+        'Baptism took place in the temple courtyard at the great basin of bronze.',
+        'Jesus came “up out of the water,” and the eunuch went down into the water.',
+        'John poured water from a shell over the head of each person he baptized there.',
+        'The apostles washed the feet of the newly baptized after the ceremony.'
+      ],
+      answer: 2,
+      why: 'Jesus was baptized in a sizable river, the Jordan, and after being baptized he came “up out of the water” (Mark 1:10; Matthew 3:16). The Ethiopian eunuch asked to be baptized when they came to “a body of water,” and they both went down into the water and came up out of it (Acts 8:36-40). These instances imply a large body of water, not an ankle-deep pool.',
+      scriptures: ['Mark 1:10', 'Matthew 3:16', 'Acts 8:36-40']
+    },
+    {
+      id: 'ba-salim', topic: 'bible', src: 'it-baptism',
+      stem: 'Why did John choose a place near Salim in the Jordan Valley to baptize?',
+      options: [
+        'Because the pool there was fed by a spring that never ran dry, even in summer.',
+        'Because it was the very site where Elijah had been taken up to heaven.',
+        'Because there was a great quantity of water there, as John 3:23 states.',
+        'Because it was close to Jerusalem, so that crowds could walk there easily.',
+        'Because the Pharisees had authorized baptisms only at that one place alone.'
+      ],
+      answer: 2,
+      why: 'John selected a location in the Jordan Valley near Salim to baptize “because there was a great quantity of water there” (John 3:23). That detail implies, not a small ankle-deep pool, but a large body of water into and out of which people would have to walk.',
+      scriptures: ['John 3:23']
+    },
+    {
+      id: 'ba-eunuch', topic: 'bible', src: 'it-baptism',
+      stem: 'What did the Ethiopian eunuch do when he and Philip came to “a body of water”?',
+      options: [
+        'He sent for a priest from Gaza to come and perform the immersion for him.',
+        'He asked Philip to pour water over his head beside the desert road to Gaza.',
+        'He decided to wait until he reached Jerusalem to be immersed in water.',
+        'He asked Philip to baptize all the members of his traveling caravan first.',
+        'He asked to be baptized, and both men went down into the water together.'
+      ],
+      answer: 4,
+      why: 'The Ethiopian eunuch, a devout Jewish proselyte who had knowledge of Jehovah and the Hebrew Scriptures, heard the explanation of the fulfillment of those scriptures in Christ, accepted it, and then wanted to be baptized. He and Philip both went down into the water, and afterward they came up out of the water (Acts 8:36-40).',
+      scriptures: ['Acts 8:36-40']
+    },
+    {
+      id: 'ba-burial-symbol', topic: 'worship', src: 'it-baptism',
+      stem: 'What does the symbol of baptism as a burial prove about the manner of baptism?',
+      options: [
+        'That the one baptized is laid out on a bier before the whole congregation.',
+        'That the one baptized is anointed with oil, as a body is at a funeral.',
+        'That the one baptized is covered with a white cloth before the immersion.',
+        'That the one baptized is first mourned for by his relatives and close friends.',
+        'That the one baptized is fully submerged, as a body is covered in burial.'
+      ],
+      answer: 4,
+      why: 'The fact that baptism was also used to symbolize a burial indicates complete submersion (Romans 6:4-6; Colossians 2:12). The person goes down into the water as into a grave and is raised up out of it, picturing the death of the old course and a resurrection to a new life with Christ.',
+      scriptures: ['Romans 6:4-6', 'Colossians 2:12']
+    },
+    {
+      id: 'ba-nce-immersion', topic: 'bible', src: 'it-baptism',
+      stem: 'What does The New Catholic Encyclopedia say about baptism in the early church?',
+      options: [
+        'That it was evident that baptism in the early church was done by immersion.',
+        'That the early church used sprinkling for the sick and immersion for others.',
+        'That the early church always poured water three times over the head of each one.',
+        'That the mode of baptism was left to the personal choice of each congregation.',
+        'That the early church baptized only adults who had finished a long course.'
+      ],
+      answer: 0,
+      why: 'Historical sources show that the early Christians baptized by immersion. The New Catholic Encyclopedia (1967, Vol. II, p. 56) states: “It is evident that Baptism in the early Church was by immersion.” Larousse du XXe Siècle (Paris, 1928) adds: “The first Christians received baptism by immersion everywhere where water was found.” This agrees with Romans 6:4, where baptism is likened to a burial.',
+      scriptures: ['Romans 6:4']
+    },
+    {
+      id: 'ba-jesus-death-baptism', topic: 'jesus', src: 'it-baptism',
+      stem: 'What did Jesus mean when he spoke of a baptism that he was still to undergo?',
+      options: [
+        'His being plunged into death on the torture stake and raised the third day.',
+        'The washing of his disciples’ feet at the Passover supper in the upper room.',
+        'The baptism with holy spirit that he received at Pentecost in the year 33 C.E.',
+        'His second immersion in the Jordan at the close of his earthly ministry.',
+        'The baptism with fire that he would pour out on the wicked at the end.'
+      ],
+      answer: 0,
+      why: 'Jesus knew that his “prepared body” must be put to death, so he likened his experience to a baptism into death (Luke 12:50). He explained to his disciples that he was already undergoing this baptism during his ministry (Mark 10:38, 39). He was baptized fully into death when impaled on Nisan 14, 33 C.E., and his resurrection on the third day completed it (Matthew 16:21).',
+      scriptures: ['Luke 12:50', 'Mark 10:38, 39', 'Matthew 16:21']
+    },
+    {
+      id: 'ba-hyper', topic: 'bible', src: 'it-baptism',
+      stem: 'At 1 Corinthians 15:29, how is the Greek preposition hy·perʹ with the genitive best understood?',
+      options: [
+        'As meaning “instead of,” so that one living person may be baptized for another.',
+        'As meaning “before,” so that baptism must come before a person’s death.',
+        'As meaning “after,” so that baptism follows the death of a dear relative.',
+        'As meaning “for the purpose of,” which fits the context of the resurrection.',
+        'As meaning “against,” so that baptism is a protest against death itself.'
+      ],
+      answer: 3,
+      why: 'Liddell and Scott’s Greek-English Lexicon includes “for,” “on behalf of,” and “for the sake of” among its definitions of hy·perʹ with the genitive (1968, p. 1857). Already in 1728 Jacob Elsner noted cases where this construction has final meaning, that is, a meaning expressive of purpose. The context discusses belief in the death and resurrection of Jesus (1 Corinthians 15:3, 4). The verse under discussion is 1 Corinthians 15:29.',
+      scriptures: ['1 Corinthians 15:29']
+    },
+    {
+      id: 'ba-sealed', topic: 'life', src: 'it-baptism',
+      stem: 'How many are finally “sealed,” and what is the seal they receive?',
+      options: [
+        'The great crowd, sealed with a mark on the forehead for their preservation.',
+        'All faithful Christians, sealed at baptism for life on a paradise earth.',
+        'The 144,000, sealed with holy spirit as a token of a heavenly inheritance.',
+        'The 24 elders, sealed as priests to serve in the heavenly temple of God.',
+        'The 12 tribes of Israel, sealed by circumcision under the Law of Moses.'
+      ],
+      answer: 2,
+      why: 'Revelation 7:4-8 mentions a definite number of persons finally “sealed,” namely, 144,000. Even before such final approval, God’s holy spirit serves as a seal that gives those sealed a token in advance of their inheritance, a heavenly one (Ephesians 1:13, 14). Those having such a hope are told that God has set the members in the body of Christ just as he pleased.',
+      scriptures: ['Revelation 7:4-8', 'Ephesians 1:13, 14']
+    },
+    {
+      id: 'ba-other-sheep', topic: 'worship', src: 'it-baptism',
+      stem: 'What did Jesus say about his “other sheep,” who are not of the “little flock”?',
+      options: [
+        'That they would be sealed with the very same seal as the 144,000 kings.',
+        'That they would be exempt from baptism, since they are not of the anointed.',
+        'That they would be baptized only after the resurrection begins on earth.',
+        'That they too must listen to his voice and be baptized in water as well.',
+        'That they would be baptized with holy spirit at the great tribulation.'
+      ],
+      answer: 3,
+      why: 'Jesus said: “I have other sheep, which are not of this fold; those also I must bring, and they will listen to my voice” (John 10:16). These are not of the “little flock” (Luke 12:32), but they too must approach Jehovah through Jesus Christ and be baptized in water. The great crowd of Revelation 7:9, 14 have washed their robes in the blood of the Lamb.',
+      scriptures: ['John 10:16', 'Luke 12:32', 'Revelation 7:9, 14']
+    },
+    {
+      id: 'ba-fire', topic: 'bible', src: 'it-baptism',
+      stem: 'What does John’s promise that the coming One would baptize “with fire” mean?',
+      options: [
+        'The fire of the altar that consumes the sacrifices offered to God there.',
+        'A fiery destruction of the wicked, as chaff is burned with unquenchable fire.',
+        'The refining fire of persecution that purifies the whole congregation.',
+        'The burning zeal of the holy spirit that burns in the heart of every believer.',
+        'The tongues of fire that sat on the disciples at Pentecost in the year 33 C.E.'
+      ],
+      answer: 1,
+      why: 'John said of the coming One: “That one will baptize you people with holy spirit and with fire” (Matthew 3:11, 12). The baptism with fire is not the same as baptism with holy spirit, nor the tongues of fire at Pentecost, for the disciples there were not immersed in fire (Acts 2:3). Fire stands for destruction, as when it rained on Sodom (Luke 17:29, 30).',
+      scriptures: ['Matthew 3:11, 12', 'Acts 2:3', 'Luke 17:29, 30']
     }
   ];
 
