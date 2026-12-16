@@ -2959,6 +2959,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 10', title: 'Abhorring the “Deep Things of Satan”',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988010',
       summary: 'Considers Jesus’ longest message, to the congregation in Thyatira—its commendation, the toleration of the Jezebel influence, the deep things of Satan to be abhorred, and the authority promised to the conquerors.'
+    },
+    'dp-11': {
+      pub: 'dp', ref: 'Chapter 11', title: 'The Time of Messiah’s Coming Revealed',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999030',
+      summary: 'Explains Daniel’s petition over Jerusalem’s seventy-year desolation, Gabriel’s arrival, the “seventy weeks” from 455 B.C.E. to 36 C.E., the appearance and death of Messiah the Leader, and the end of the Law covenant.'
+    },
+    're-11': {
+      pub: 're', ref: 'Chapter 11', title: 'Is Your Name in the Book of Life?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988011',
+      summary: 'Examines Jesus’ message to the congregation in Sardis—its spiritual death and counsel to wake up, the few names who did not defile their garments, and the hope of those whose names remain in the book of life.'
+    },
+    're-12': {
+      pub: 're', ref: 'Chapter 12', title: '“Keep On Holding Fast What You Have”',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988012',
+      summary: 'Considers Jesus’ message to the congregation in Philadelphia: the key of David, the opened door, the hour of test, the faithful and discreet slave appointed in 1919, and the blessings promised to the conquerors.'
     }
   };
 
@@ -67324,6 +67339,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The 2,300 days are a prophetic period using a 360-day year, amounting to 6 years, 4 months and 20 days. Counting from June 1 or 15, 1938, when part 1 of the “Organization” series appeared in The Watchtower, brings us to October 8 or 22, 1944, when the holy place was brought into its right condition (Daniel 8:13-14; Revelation 11:2-3).',
       scriptures: ['Daniel 8:13-14', 'Revelation 11:2-3']
+    },
+    {
+      id: 'bible-dp11-seventy', topic: 'bible', src: 'dp-11',
+      stem: 'To what prophecy did Daniel give his attention in the first year of Darius the Mede?',
+      options: [
+        'Isaiah’s prophecy of the fall of Babylon and of Cyrus by name, which Daniel read while still a young man in Jerusalem.',
+        'Jeremiah’s record of how long the holy city would remain desolate—seventy years—which Daniel discerned by the books.',
+        'Daniel’s own earlier vision of the four beasts, which he now set out to copy again for the benefit of his companions.',
+        'Moses’ law of the kings, which required that the king read it daily and write himself a copy of it in a book.',
+        'Ezekiel’s vision of the valley of dry bones, which Daniel studied while serving in the court of the Persian king.'
+      ],
+      answer: 1,
+      why: 'Daniel wrote: “In the first year of Darius the son of Ahasuerus of the seed of the Medes . . . I myself, Daniel, discerned by the books the number of the years concerning which the word of Jehovah had occurred to Jeremiah the prophet, for fulfilling the devastations of Jerusalem, namely, seventy years” (Daniel 9:1, 2; Jeremiah 25:11).',
+      scriptures: ['Daniel 9:1, 2', 'Jeremiah 25:11']
+    },
+    {
+      id: 'kingdom-dp11-petition', topic: 'kingdom', src: 'dp-11',
+      stem: 'How did Daniel approach Jehovah when the seventy-year desolation was about to end?',
+      options: [
+        'He wrote a letter to the elders still in Jerusalem, instructing them to rebuild the temple before his own return there.',
+        'He offered a bull and seven rams upon an altar that he built for the occasion outside the gate of Shushan the castle.',
+        'He set his face to Jehovah with prayer, entreaties, fasting, sackcloth and ashes, and confession of his people’s sins.',
+        'He assembled the faithful Jews in Babylon for a public reading of the law and then dismissed them to their homes.',
+        'He fasted for three days and three nights without speaking a word to any man, as he had done in the time of Nebuchadnezzar.'
+      ],
+      answer: 2,
+      why: 'Daniel tells us: “I proceeded to set my face to Jehovah the true God, in order to seek him with prayer and with entreaties, with fasting and sackcloth and ashes. And I began to pray to Jehovah my God and to make confession.” A proper heart condition was needed to experience God’s merciful deliverance (Daniel 9:3-4; Leviticus 26:31-46; 1 Kings 8:46-53).',
+      scriptures: ['Daniel 9:3-4', 'Leviticus 26:31-46', '1 Kings 8:46-53']
+    },
+    {
+      id: 'kingdom-dp11-cyrus', topic: 'kingdom', src: 'dp-11',
+      stem: 'Why could Daniel feel confident that the Jews would soon be restored to their homeland?',
+      options: [
+        'Darius the Mede had already signed a decree granting every captive people the right to return to its own land.',
+        'Jeremiah had promised that the desolation would last only one year longer, and Daniel had counted the years carefully.',
+        'A man named Cyrus was already ruling as king of Persia, and Isaiah had prophesied that he would release the Jews.',
+        'The handwriting on the wall had foretold that the Medes and the Persians would show mercy to the Jewish captives.',
+        'Nebuchadnezzar had repented in his old age and had ordered that the Jews be sent home before his death occurred.'
+      ],
+      answer: 2,
+      why: 'Jeremiah’s prophecy indicated that the Jews would soon be restored, and Daniel knew that Cyrus was already king of Persia; Isaiah had prophesied that Cyrus would be instrumental in releasing the Jews to rebuild Jerusalem and the temple, though Daniel had no idea how it would come about (Jeremiah 25:12; Jeremiah 29:10; Isaiah 44:28-45:3).',
+      scriptures: ['Jeremiah 25:12', 'Isaiah 44:28-45:3']
+    },
+    {
+      id: 'god-dp11-appeal', topic: 'god', src: 'dp-11',
+      stem: 'On what does Daniel base his appeal to Jehovah on behalf of his sinful people?',
+      options: [
+        'On the superiority of the law of Moses over the codes of the nations that had surrounded the Israelite kingdom.',
+        'On the promises of the false prophets who had assured the people that the exile would be short and painless.',
+        'On the greatness of the city of Jerusalem itself, which had been the most magnificent capital of the whole ancient world.',
+        'On Jehovah’s own glory and honor—that pardoning them would fulfill his promise and would sanctify his holy name.',
+        'On the many years of faithful service that the priests had rendered at the temple before it was destroyed.'
+      ],
+      answer: 3,
+      why: 'Daniel does not justify his people’s actions but bases his appeal on Jehovah’s glory: “According to all your acts of righteousness, please, may your anger and your rage turn back from your city Jerusalem, your holy mountain; for, because of our sins . . . Jerusalem and your people are an object of reproach.” Of the 19 times “Jehovah” occurs in Daniel, 18 are in this prayer (Daniel 9:16-19).',
+      scriptures: ['Daniel 9:16-19']
+    },
+    {
+      id: 'bible-dp11-gabriel', topic: 'bible', src: 'dp-11',
+      stem: 'Why does Daniel speak of Gabriel as “the man Gabriel,” and when did he appear?',
+      options: [
+        'He appeared as an old man seated in a chariot of fire, as Elijah had done when taken away from Elisha years before.',
+        'He was one of the two angels who had earlier stood at the entrance of the furnace of burning fire to preserve the faithful three.',
+        'He came near in humanlike form at the time of the evening gift offering, while Daniel was yet praying, and spoke as one man.',
+        'He took the form of a scribe and carried writing materials, since the message he brought had to be recorded on a papyrus scroll.',
+        'He was a native of the city of Shushan who had served in the court of Darius and who now brought the king’s reply to Daniel.'
+      ],
+      answer: 2,
+      why: 'While Daniel was yet praying, Gabriel appeared and said he had come because Daniel was “someone very desirable.” Daniel spoke of him as “the man Gabriel” because, as in his earlier vision, the angel came near in humanlike form and spoke to him as one man does to another (Daniel 9:20-23; Daniel 8:15-17; Psalm 65:2).',
+      scriptures: ['Daniel 9:20-23', 'Daniel 8:15-17', 'Psalm 65:2']
+    },
+    {
+      id: 'bible-dp11-weeks', topic: 'bible', src: 'dp-11',
+      stem: 'How long are the “seventy weeks,” and how do we know that they are not weeks of seven days?',
+      options: [
+        'Seventy weeks of sabbatic years—3,430 years—since each week stands for a jubilee cycle of the Mosaic law.',
+        'An unnumbered period that is to be counted from the destruction of the temple in 70 C.E. down to our own day.',
+        'Exactly 490 days, since Gabriel mentioned no years, and the Jews rebuilt the temple in less than a year and a half of time.',
+        'Seventy weeks of years—490 years—since the rebuilding took longer than 490 days and translations read “weeks of years.”',
+        'Seventy weeks of months—about four years—since the prophecy concerns only the restoration of worship at the altar.'
+      ],
+      answer: 3,
+      why: 'Gabriel said: “There are seventy weeks that have been determined upon your people.” Since he does not mention days, these are weeks of years—the rebuilding took far longer than 490 days, and renderings such as “seventy weeks of years” appear in Tanakh, An American Translation, Moffatt and Rotherham (Daniel 9:24-25).',
+      scriptures: ['Daniel 9:24-25']
+    },
+    {
+      id: 'kingdom-dp11-begin', topic: 'kingdom', src: 'dp-11',
+      stem: 'When did the “seventy weeks” begin, and what event marked the starting point?',
+      options: [
+        'In 537 B.C.E., when Cyrus issued his decree restoring the Jews to their homeland for the rebuilding of the temple.',
+        'In 455 B.C.E., when Nehemiah arrived in Jerusalem and began his work of restoring the city and its broken-down wall.',
+        'In 607 B.C.E., when Jerusalem and its temple were destroyed and the seventy years of desolation then began to be counted.',
+        'In 465 B.C.E., when Artaxerxes began his reign and at once permitted Ezra to beautify the house of Jehovah.',
+        'In 33 C.E., when Christ died and the Law covenant was removed by the sacrifice of the perfect man Jesus Christ.'
+      ],
+      answer: 1,
+      why: 'Permission to restore came in Artaxerxes’ 20th year, but the “word to restore and to rebuild Jerusalem” took effect when Nehemiah arrived and began his work, most likely at the end of that year, in 455 B.C.E. The 490 years would then end in the latter part of 36 C.E. (Nehemiah 2:4-8; Daniel 9:25).',
+      scriptures: ['Nehemiah 2:4-8', 'Daniel 9:25']
+    },
+    {
+      id: 'jesus-dp11-messiah', topic: 'jesus', src: 'dp-11',
+      stem: 'In what year was “Messiah the Leader” due to appear, and what happened at that time?',
+      options: [
+        '36 C.E., when Peter preached to Cornelius and the good news began to be declared among the nations of the earth.',
+        '29 C.E., when Jesus was baptized and anointed with holy spirit, in the fifteenth year of Tiberius Caesar’s reign.',
+        '70 C.E., when the Romans under Titus desolated the city and the temple as Daniel’s prophecy had also foretold.',
+        '33 C.E., when Jesus died on the torture stake and thereby made atonement for the sins of the whole world of mankind.',
+        '1914 C.E., when the Messianic Kingdom was established and Jesus was enthroned as King in the heavens above.'
+      ],
+      answer: 1,
+      why: 'Counting 483 years (49 plus 434) from 455 B.C.E. brings us to 29 C.E.; Luke reports the fifteenth year of Tiberius Caesar, when John was preaching and “the people were in expectation” of the Messiah. At his baptism Jesus became the Anointed One—Messiah—exactly on time, at the end of 69 weeks (Luke 3:1-3, 15; John 1:32-34; John 1:41).',
+      scriptures: ['Luke 3:1-3, 15', 'John 1:32-34', 'John 1:41']
+    },
+    {
+      id: 'jesus-dp11-cutoff', topic: 'jesus', src: 'dp-11',
+      stem: 'When was Messiah “cut off,” and what did his death and resurrection accomplish?',
+      options: [
+        'In 36 C.E., at the close of the seventy weeks, when the first Gentile believers were anointed with God’s holy spirit.',
+        'In 70 C.E., when the Romans destroyed the city, so that the sacrifice and gift offering then ceased completely at once.',
+        'In 29 C.E., at the start of his ministry, when Jesus first announced that the Kingdom of God had drawn near to them.',
+        'Early in 33 C.E., ending the Law covenant and opening the way for repentant wrongdoers to receive everlasting life.',
+        'In 66 C.E., when Roman standards entered the temple precincts and brought about the final desolation of Jerusalem.'
+      ],
+      answer: 3,
+      why: 'Jesus’ public ministry began in late 29 C.E. and lasted three and a half years; early in 33 C.E. he was “cut off,” at the half of the week, and the resurrected Jesus presented the value of his life, ending the Law covenant’s condemnation and making reconciliation possible (Daniel 9:26-27; Hebrews 10:12, 14; Isaiah 53:8).',
+      scriptures: ['Daniel 9:26-27', 'Hebrews 10:12, 14', 'Isaiah 53:8']
+    },
+    {
+      id: 'kingdom-dp11-weekend', topic: 'kingdom', src: 'dp-11',
+      stem: 'What took place at the end of the seventieth week, in 36 C.E., and how had the covenant been kept “for the many”?',
+      options: [
+        'Peter preached to Cornelius and his household, and from that day the good news began to be declared among the nations.',
+        'The last of the Jewish kings died without an heir, ending the line of David and the house in Judah.',
+        'The temple was cleansed of its money changers by Jesus’ followers, restoring the true worship of Jehovah once more.',
+        'Stephen was stoned outside the city and the faithful Jews scattered from Jerusalem into Judea and Samaria and even beyond.',
+        'The apostle Paul was converted on the road to Damascus and began his tireless witnessing to the Gentiles in Asia.'
+      ],
+      answer: 0,
+      why: 'Although the Law covenant was removed by Christ’s death in 33 C.E., the Abrahamic covenant was kept in force for the many for one week. At the end of the seventieth week, in 36 C.E., Peter preached to Cornelius, and from that day on the good news began to be declared among the nations (Acts 10:1-48; Galatians 3:8-9, 14).',
+      scriptures: ['Acts 10:1-48', 'Galatians 3:8-9, 14']
+    },
+    {
+      id: 'bible-re11-sardis', topic: 'bible', src: 're-11',
+      stem: 'What was the spiritual condition of the congregation in Sardis, and how does Jesus begin his message?',
+      options: [
+        'With the announcement that its lampstand would be removed unless it repented and did the deeds that it did at first.',
+        'For the first time without a word of commendation, saying: “You have the name that you are alive, but you are dead.”',
+        'With a warning that it had little power and that it must buy from Jesus gold refined by fire and white garments.',
+        'With a promise that he would give it the key of David, so that it could open doors that no one would be able to shut.',
+        'With warm praise for its deeds of love and faith, since the congregation had remained faithful through years of testing.'
+      ],
+      answer: 1,
+      why: 'Sardis, some 30 miles south of Akhisar, was the proud capital of ancient Lydia and seat of wealthy King Croesus, but by John’s day it had fallen on hard times; likewise the congregation there had become spiritually impoverished. For the first time Jesus begins without commendation: “I know your deeds, that you have the name that you are alive, but you are dead” (Revelation 3:1).',
+      scriptures: ['Revelation 3:1']
+    },
+    {
+      id: 'bible-re11-sevenspirits', topic: 'bible', src: 're-11',
+      stem: 'What do “the seven spirits” and “the seven stars” that Jesus has signify?',
+      options: [
+        'The spirits are seven gifts of wisdom, the spirits of kings and judges, and the stars are the seven lampstands of prophecy.',
+        'The spirits are the seven thunders that uttered their voices in vision, and the stars are the seven bowls of God’s wrath.',
+        'The spirits are the sevenfold qualities of the Messiah, and the stars are the seven scrolls that were given to the apostle John.',
+        'The spirits represent Jehovah’s holy spirit in its fullness, whose penetrating vision can uncover any situation in the flock.',
+        'The spirits are seven created angels who stand before Jehovah’s throne, and the stars are the seven congregations of Asia Minor.'
+      ],
+      answer: 3,
+      why: 'The seven spirits represent Jehovah’s holy spirit flowing in its fullness—John also calls them “seven eyes,” indicating the penetrating vision that God’s spirit bestows on Jesus, so that he can uncover and handle any situation (Revelation 5:6; Matthew 10:26; 1 Corinthians 4:5). He holds the elders, the seven stars, in his right hand, so they had better know the appearance of the flock (Proverbs 27:23).',
+      scriptures: ['Revelation 5:6', 'Matthew 10:26', '1 Corinthians 4:5', 'Proverbs 27:23']
+    },
+    {
+      id: 'kingdom-re11-thief', topic: 'kingdom', src: 're-11',
+      stem: 'How did Jesus come “as a thief” in 1918, and what situation did he find among his professed followers?',
+      options: [
+        'As King to destroy the nations, coming with his angels in glory to reward each one according to his works done in secret.',
+        'As the bridegroom to claim his bride, arriving at midnight when those watching had gone into the marketplaces to sleep.',
+        'As the great judge to divide the sheep from the goats, so that all the nations were gathered before his throne at once.',
+        'As messenger of the covenant to judge, finding Christendom spiritually dead and true Christians drowsy with elders imprisoned.',
+        'As a thief in the night to remove the anointed from the earth, taking those with oil in their lamps while the foolish ones slept.'
+      ],
+      answer: 3,
+      why: 'Soon after 1914 Malachi’s prophecy was fulfilled—“Suddenly there will come to His temple the true Lord,” the messenger of the covenant (Malachi 3:1; Revelation 1:10). In 1918 Christendom was dead spiritually, some prominent elders were put in prison, and when the spirit awakened Christians the next year, not all were ready—some were like the foolish virgins (Matthew 25:1-13; 1 Peter 4:17).',
+      scriptures: ['Malachi 3:1', 'Revelation 1:10', 'Matthew 25:1-13', '1 Peter 4:17']
+    },
+    {
+      id: 'life-re11-awake', topic: 'life', src: 're-11',
+      stem: 'Why do Christians today need to keep awake?',
+      options: [
+        'Because the preaching work will soon be banned in every land, and only those who rise early will be able to share in it.',
+        'Because the great crowd will be gathered first, and anyone who sleeps through the gathering will be left in darkness still.',
+        'Nobody knows the day or the hour, and when Jehovah’s day comes as a thief in the night, each one must be found wide awake.',
+        'Because the end of the thousand years will come suddenly, and those who are asleep will miss the final test of fidelity.',
+        'Because the governing body announces the convention program each year, and latecomers are not permitted to enter the gates.'
+      ],
+      answer: 2,
+      why: 'In his great prophecy Jesus said: “Concerning that day or the hour nobody knows . . . Keep looking, keep awake.” Up to this very hour, whether of the anointed or of the great crowd, each one must fight against drifting into spiritual sleep so as to receive a favorable judgment (Mark 13:32-33; 1 Thessalonians 5:2-3; Luke 21:34-36).',
+      scriptures: ['Mark 13:32-33', '1 Thessalonians 5:2-3', 'Luke 21:34-36']
+    },
+    {
+      id: 'worship-re11-johnclass', topic: 'worship', src: 're-11',
+      stem: 'How has the John class today stimulated God’s people to keep spiritually awake?',
+      options: [
+        'By organizing the worldwide preaching work into circuits and districts so that every congregation receives a periodic visit.',
+        'By arranging special gatherings worldwide and for over a century using the Watchtower to announce Jehovah’s name and purpose.',
+        'By appointing a faithful and discreet slave over all his belongings and providing spiritual food at the proper time through it.',
+        'By training elders in the Theocratic Ministry School to handle the flock with care and to give timely counsel to the sheep.',
+        'By establishing the Watchtower Bible School of Gilead to train missionaries for service in the most difficult parts of the earth.'
+      ],
+      answer: 1,
+      why: 'Special gatherings are arranged throughout the earth several times each year—in one recent year, 2,981 district conventions with 10,953,744 in attendance and 122,701 baptized. For more than a hundred years the John class has used the Watchtower to arouse Jehovah’s Witnesses to renewed zeal, as with “Blessed Are the Fearless” in 1919, in line with the counsel to keep on the watch (Luke 21:34-36).',
+      scriptures: ['Luke 21:34-36']
+    },
+    {
+      id: 'worship-re11-selfexam', topic: 'worship', src: 're-11',
+      stem: 'What vital practice does the example of Sardis call for in the congregations today?',
+      options: [
+        'Continued self-examination—asking whether our deeds are fully performed and probing our innermost selves in integrity.',
+        'Frequent public confession by all members, so that the elders may assign a suitable measure of discipline to each one in turn.',
+        'Quarterly reviews of the accounts, so that every contribution received is fully documented and every expense is justified.',
+        'Annual elections of new overseers, so that no servant can grow accustomed to his own position of duty.',
+        'Daily memorization of the texts for every Watchtower study, so that no one is heard fumbling when called upon to read them aloud.'
+      ],
+      answer: 0,
+      why: 'As in Sardis, continued self-examination is vital: “Are our deeds fully performed before our God?” Without judging others, each one must personally cultivate the spirit of self-sacrifice; The Watchtower has encouraged this with articles such as “Keep Proving What You Yourselves Are” and “Living No Longer for Ourselves,” to walk humbly and prayerfully in integrity (Psalm 26:1-3; Psalm 139:23-24).',
+      scriptures: ['Psalm 26:1-3', 'Psalm 139:23-24']
+    },
+    {
+      id: 'jesus-re11-fewnames', topic: 'jesus', src: 're-11',
+      stem: 'What encouraging feature did Jesus note in Sardis, and what does he promise the conqueror?',
+      options: [
+        'A few names did not defile their garments; conquerors walk in white and their names are not blotted out of the book of life.',
+        'A few elders kept the flock awake; conquerors will sit with Jesus on his throne and judge the twelve tribes of Israel.',
+        'A few remained faithful in a little power; conquerors will be given authority over the nations and will shepherd them with iron.',
+        'A few kept their lamp burning with oil; conquerors will enter through the gates into the city and eat from the tree of life.',
+        'A few poor ones remained rich in faith; conquerors will receive a crown of life and will not be harmed by the second death.'
+      ],
+      answer: 0,
+      why: 'Jesus said: “You do have a few names in Sardis that did not defile their outer garments, and they shall walk with me in white ones, because they are worthy.” He that conquers is arrayed in white outer garments, and “I will by no means blot out his name from the book of life, but I will make acknowledgment of his name before my Father and before his angels” (Revelation 3:4-5; Proverbs 22:1).',
+      scriptures: ['Revelation 3:4-5', 'Proverbs 22:1']
+    },
+    {
+      id: 'bible-re11-greatapostasy', topic: 'bible', src: 're-11',
+      stem: 'Who were the faithful “few names” that remained throughout the great apostasy?',
+      options: [
+        'The monks of the eastern monasteries, who copied the original scriptures and kept them free from the changes of later scribes.',
+        'A few individuals who tried against great odds to do Jehovah’s will, righteous like wheat hidden right amid sectarian weeds.',
+        'The seven congregations of Asia, which all remained faithful and whose lampstands were never removed by the glorified Christ.',
+        'The college of cardinals in Rome, who preserved the true worship in secret until the Reformation restored it to the people.',
+        'The faithful of the nation of Israel, who never left the covenant and who rebuilt the temple after their return from exile.'
+      ],
+      answer: 1,
+      why: 'Those “outer garments” refer to a person’s righteous identity as a Christian. When professed Christians were absorbed into Babylon the Great during the long centuries of the great apostasy, there must always have been a few individuals who tried, against great odds, to do Jehovah’s will—righteous like wheat hidden amid sectarian weeds (Revelation 17:3-6; Matthew 13:24-29; Matthew 13:40-43).',
+      scriptures: ['Revelation 17:3-6', 'Matthew 13:24-29', 'Matthew 13:40-43']
+    },
+    {
+      id: 'kingdom-re11-bookoflife', topic: 'kingdom', src: 're-11',
+      stem: 'What is “the book of life,” and how will members of the great crowd keep their names in it forever?',
+      options: [
+        'A scroll in the Most Holy of the heavenly temple, written in with the names of those who share in the Memorial each year only.',
+        'The registry of the 144,000 alone, from which no name can ever be removed once it has been written in by Jesus Christ himself.',
+        'The record of Jehovah’s servants in line for everlasting life; the great crowd will keep their names faithful to the end.',
+        'A list kept by the angels of all who attend district conventions, from which absent names are blotted out.',
+        'The genealogical record of the tribe of Judah, which will be opened again when the resurrected ones receive their inheritance.'
+      ],
+      answer: 2,
+      why: 'The book, or scroll, of life refers to the record of Jehovah’s servants who come in line to receive everlasting life; Revelation specifically mentions the names of anointed Christians, but names can be “blotted out” (Exodus 32:32, 33; Malachi 3:16). The great crowd, also written there, will come out of the great tribulation alive and, exercising faith throughout the Millennium, be rewarded with life everlasting in Paradise (Revelation 7:14; Daniel 12:1).',
+      scriptures: ['Exodus 32:32, 33', 'Malachi 3:16', 'Revelation 7:14', 'Daniel 12:1']
+    },
+    {
+      id: 'jesus-re11-white', topic: 'jesus', src: 're-11',
+      stem: 'What blessing is in store for anointed Christians who do not defile their outer garments?',
+      options: [
+        'After the Kingdom’s establishment in 1914 they are resurrected to spirit life and arrayed in white garments of righteousness.',
+        'They will receive a white stone with a new name written on it and enter as guests to the marriage of the Lamb in heaven above.',
+        'They will be given the key of David and serve as pillars in the temple of God, never going out from it anymore at all.',
+        'They will be seated on twelve thrones to judge the twelve tribes of Israel during the thousand-year reign of Christ Jesus.',
+        'They will stand before the throne and cry out with a loud voice, serving God day and night in his sacred temple in heaven.'
+      ],
+      answer: 0,
+      why: 'Those in Sardis who are faithful to the end attain a wonderful hope: after the establishment of Jesus’ Messianic Kingdom in 1914, they are resurrected to spirit life and as conquerors are arrayed with white outer garments in symbol of their flawless, untainted righteousness, having walked the cramped road that leads to life (Matthew 7:14; Revelation 6:9-11).',
+      scriptures: ['Matthew 7:14', 'Revelation 6:9-11']
+    },
+    {
+      id: 'bible-re12-philadelphia', topic: 'bible', src: 're-12',
+      stem: 'To which congregation was Jesus’ sixth message directed, and what does the city’s name mean?',
+      options: [
+        'Smyrna, meaning “Bitter,” a city that suffered a great earthquake and was afterward rebuilt with the help of Rome itself.',
+        'Ephesus, meaning “Desired One,” the leading city of the province of Asia and the first congregation to receive such a message.',
+        'Pergamum, meaning “Thoroughly Fortified,” a city set on a steep hill about 15 miles inland from the sea and its harbor.',
+        'Philadelphia, meaning “Brotherly Affection,” a fairly prosperous city about 30 miles southeast of Sardis at modern Alasehir.',
+        'Thyatira, meaning “Sacrifice of Incense,” a commercial center famous for its dyeing works and its many trade guilds.'
+      ],
+      answer: 3,
+      why: 'Jesus presents his sixth message to the congregation in Philadelphia, for that name means “Brotherly Affection”—a quality no doubt on Jesus’ mind as John recalled Peter’s warm affection for his Lord (John 21:15-17). Located about 30 miles southeast of Sardis, at the site of modern Alasehir, the city was fairly prosperous, and so was its congregation.',
+      scriptures: ['John 21:15-17']
+    },
+    {
+      id: 'jesus-re12-key', topic: 'jesus', src: 're-12',
+      stem: 'With what covenant was “the key of David” associated, and what had happened to that kingship?',
+      options: [
+        'The covenant with Abraham for a seed as numerous as the stars; the key represents the birthright that passed to Ephraim first.',
+        'The covenant at Mount Sinai with all of Israel; the kingship was given to Saul and afterward taken from his family for good.',
+        'The covenant with the Levites for the priesthood; the key was lost when Nebuchadnezzar carried the temple vessels away to Babylon.',
+        'The covenant of the new world, made with the anointed in 1914; the key opens the way into the heavenly city of New Jerusalem.',
+        'Jehovah’s covenant with David for an everlasting kingdom; the house ruled from 1070 to 607 B.C.E., then the scepter ceased to be.'
+      ],
+      answer: 4,
+      why: 'It was with King David that Jehovah made a covenant for an everlasting kingdom (Psalm 89:1-4, 34-37). David’s house ruled from Jehovah’s throne in Jerusalem from 1070 to 607 B.C.E., but judgment was executed upon that kingdom for wickedness, and Jehovah said through Ezekiel: “A ruin, a ruin, a ruin I shall make it . . . until he comes who has the legal right” (Revelation 3:7; Ezekiel 21:27).',
+      scriptures: ['Revelation 3:7', 'Psalm 89:1-4, 34-37', 'Ezekiel 21:27']
+    },
+    {
+      id: 'jesus-re12-rightful', topic: 'jesus', src: 're-12',
+      stem: 'When and how did the one with “the legal right” to David’s throne appear?',
+      options: [
+        'About 600 years later, when Mary became pregnant by holy spirit and Jesus, named by Gabriel, was born to rule as king forever.',
+        'In 1914 C.E., when the archangel Michael stood up and the kingdom of the world was given to the holy ones of the Supreme One.',
+        'In 29 C.E., when Jesus chose twelve apostles and gave them authority to sit on twelve thrones judging the tribes of Israel.',
+        'In 607 B.C.E., when the last king of the line of David died and the scepter passed silently to the priestly house of Zadok.',
+        'In 33 C.E., when Jesus’ ransom sacrifice was accepted and the Law covenant was replaced by the arrangement of a new priesthood.'
+      ],
+      answer: 0,
+      why: 'About 600 years later the Jewish maiden Mary became pregnant by holy spirit; Gabriel informed her that her son Jesus would “have the throne of David his father, and he will rule as king over the house of Jacob forever.” Jesus proved qualified—baptized in 29 C.E., humble to death, resurrected and exalted to God’s right hand, where he inherited the rights of the Davidic kingdom (Luke 1:31-33; Philippians 2:8-9; Psalm 110:1-2).',
+      scriptures: ['Luke 1:31-33', 'Philippians 2:8-9', 'Psalm 110:1-2']
+    },
+    {
+      id: 'kingdom-re12-opendoor', topic: 'kingdom', src: 're-12',
+      stem: 'What encouragement does Jesus give the congregation in Philadelphia regarding the “opened door”?',
+      options: [
+        'They should not be proud of the open door, since many who enter by it will find the way narrow and be cast out.',
+        'They must buy from him gold refined by fire and white garments, so that the opened door may be used to enter the wedding feast.',
+        'The door will remain open only until the end of the present system of things, when it will be shut to all without exception.',
+        'Only the anointed may enter the opened door, and all others must wait outside until the thousand years are ended completely.',
+        'They have a little power and kept his word; the opened door is an opportunity for ministerial service they should use fully.'
+      ],
+      answer: 4,
+      why: 'Jesus said: “I have set before you an opened door, which no one can shut—that you have a little power, and you kept my word and did not prove false to my name.” The door is doubtless an opportunity for ministerial service; Jesus encourages them to take full advantage of it, since they have enough power, with help from God’s spirit, to continue (Revelation 3:8; 2 Corinthians 12:10; Zechariah 4:6).',
+      scriptures: ['Revelation 3:8', '2 Corinthians 12:10', 'Zechariah 4:6']
+    },
+    {
+      id: 'kingdom-re12-synagogue', topic: 'kingdom', src: 're-12',
+      stem: 'What fruitage does Jesus promise regarding “the synagogue of Satan,” and who are the true Jews now?',
+      options: [
+        'All of them will be destroyed at Armageddon, since no fleshly Jew can ever come into a favored relationship with Jehovah God.',
+        'They will be resurrected and judged individually, and those found righteous will be appointed as princes in the coming new world.',
+        'They will rebuild the temple in Jerusalem and restore the sacrifices, so that the prophecies to Israel may be fulfilled.',
+        'They will be gathered into a great crowd and bow down to the anointed, but only after the millennium has ended for all mankind.',
+        'Some will do obeisance and become Christians; since Pentecost 33 C.E. the true Israel of God is the Christian congregation.'
+      ],
+      answer: 4,
+      why: 'Jesus promises that some from the “synagogue of Satan” will “come and do obeisance before your feet”—likely in the manner Paul described, actually repenting and becoming Christians. Since fleshly Israel was cast off after rejecting the Messiah, at Pentecost 33 C.E. Jehovah chose instead the true Israel of God, the Christian congregation, whose members are spiritual Jews with circumcised hearts (Revelation 3:9; 1 Corinthians 14:24-25; Galatians 6:16; Romans 2:28-29).',
+      scriptures: ['Revelation 3:9', '1 Corinthians 14:24-25', 'Galatians 6:16', 'Romans 2:28-29']
+    },
+    {
+      id: 'worship-re12-bowdown', topic: 'worship', src: 're-12',
+      stem: 'How have Isaiah 49:23 and Zechariah 8:23 found a significant fulfillment in modern times?',
+      options: [
+        'Ten men of every language have taken hold of the skirt of each pioneer, going with him from house to house in the field service.',
+        'The kings of the earth have become caretakers for the witnesses, protecting them in every land during the great tribulation now.',
+        'The princesses of the earth have become nursing women for the orphans of the Witnesses, caring for them after the tribulation.',
+        'The nations have brought their gold and silver into the storehouses of God’s people for the global preaching work.',
+        'Huge numbers from Christendom entered Kingdom service and bow down to Jesus’ anointed brothers, with whom they are united.'
+      ],
+      answer: 4,
+      why: 'As a result of the preaching of the John class, huge numbers have entered through the opened door into Kingdom service; most come out of Christendom and, as a great crowd, wash their robes by exercising faith in Jesus’ blood. They come to Jesus’ anointed brothers and “bow down” to them spiritually, because ‘they have heard that God is with them’ (Zechariah 8:23; Matthew 25:34-40; Revelation 7:9, 10, 14).',
+      scriptures: ['Zechariah 8:23', 'Matthew 25:34-40', 'Revelation 7:9, 10, 14']
+    },
+    {
+      id: 'kingdom-re12-houroftest', topic: 'kingdom', src: 're-12',
+      stem: 'What is “the hour of test, which is to come upon the whole inhabited earth”?',
+      options: [
+        'The period of the first world war, which began the time of the end and ended with the signing of the armistice in the year 1918.',
+        'The thousand-year reign of Christ, during which all mankind will be tested after being resurrected and taught God’s ways.',
+        'A short but intense period of sifting in the Lord’s day, from 1918 on, deciding whether one is for God’s Kingdom or not.',
+        'Each annual observance of the Memorial of Christ’s death, when all who partake are sifted as to their motives.',
+        'A literal hour at the outbreak of the great tribulation, when every person living will be forced to declare his allegiance.'
+      ],
+      answer: 2,
+      why: 'Jesus said: “I will keep you from the hour of test, which is to come upon the whole inhabited earth.” Those in Asia faced Roman persecution, but the major fulfillment is the hour of sifting that arrived during the Lord’s day, climaxing from 1918 onward—an “hour” that is not over yet, during which Christians must keep the word of Jesus’ endurance and hold fast their crown (Revelation 3:10-11; James 1:12; Luke 21:34-36).',
+      scriptures: ['Revelation 3:10-11', 'James 1:12', 'Luke 21:34-36']
+    },
+    {
+      id: 'org-re12-faithfulslave', topic: 'org', src: 're-12',
+      stem: 'What appointment did Jesus make in 1919, and how did the appointee become like Hezekiah’s faithful steward?',
+      options: [
+        'He chose seven men full of wisdom and holy spirit to distribute the food and to care for the daily distribution to the widows.',
+        'He set a king over his people once more, giving him the key of David so that he might rule from the throne in earthly Jerusalem.',
+        'He installed a high priest after the order of Melchizedek, who would offer the sacrifice once for all time.',
+        'He appointed a governing body of twelve apostles to preside over the congregations and settle every disputed matter.',
+        'He recognized the small band of anointed Christians as his faithful and discreet slave, entrusted with the Kingdom’s interests.'
+      ],
+      answer: 4,
+      why: 'In 1919 Jesus recognized the small band of genuine anointed Christians as his “faithful and discreet slave” (Matthew 24:45-47). Like the faithful steward Eliakim in Hezekiah’s day, they had “the key of the house of David” put upon their shoulder—entrusted with the earthly interests of the Messianic Kingdom—and Jehovah boosted their little power into dynamic energy for a global witness (Isaiah 22:20-22; Isaiah 40:29).',
+      scriptures: ['Matthew 24:45-47', 'Isaiah 22:20-22', 'Isaiah 40:29']
+    },
+    {
+      id: 'jesus-re12-pillar', topic: 'jesus', src: 're-12',
+      stem: 'What is represented by the promise that the conqueror will be “a pillar in the temple of my God”?',
+      options: [
+        'His membership in the great crowd, which will serve Jehovah day and night in the heavenly temple as the angels do constantly.',
+        'His authority to teach in the earthly temple courtyard, where he will offer sacrifices of praise before the millions of mankind.',
+        'His restoration to earthly life in the Paradise of Eden, where he will serve as one of the priests who minister before God.',
+        'His inheritance of a throne in the city of David, from which he will judge the nations during the thousand-year reign of Christ.',
+        'His permanent place in the heavenly templelike arrangement, where he enters the holy of holies as an immovable support forever.'
+      ],
+      answer: 4,
+      why: 'At Jesus’ baptism a great spiritual templelike arrangement came into existence, with its holy of holies in heaven, where Jesus appeared before God as High Priest with one sacrifice for sins. Anointed Christians serve as underpriests on earth, but once they have conquered they enter that heavenly holy of holies and become immovable supports, like pillars—there is no danger that they will “go out from it anymore” (Revelation 3:12; Hebrews 9:24; 1 Peter 2:9; Revelation 20:6).',
+      scriptures: ['Revelation 3:12', 'Hebrews 9:24', '1 Peter 2:9', 'Revelation 20:6']
+    },
+    {
+      id: 'god-re12-names', topic: 'god', src: 're-12',
+      stem: 'What results from the writing of Jehovah’s name and the name of the new Jerusalem on Christian conquerors?',
+      options: [
+        'It shows that Jehovah and Jesus are two separate persons, and that the anointed are his witnesses, citizens of his Kingdom.',
+        'It proves that the Trinity is one God in three persons, since the Father, the Son and the holy spirit are all named upon them.',
+        'It marks them as future inhabitants of earthly Jerusalem, where they will dwell in houses they themselves will build.',
+        'It identifies them as members of the great crowd, who will serve as priests in the temple courtyard throughout the thousand years.',
+        'It seals them as the only ones who may enter the heavenly city, while all others must remain outside its gates for ever so long.'
+      ],
+      answer: 0,
+      why: 'Jesus says: “I will write upon him the name of my God and the name of the city of my God, the new Jerusalem which descends out of heaven.” This shows clearly that Jehovah and Jesus are two separate persons, not parts of a Trinity (John 14:28; 20:17). All creation comes to see that these anointed ones belong to Jehovah—they are his witnesses, citizens of the heavenly Jerusalem (Revelation 3:12; Philippians 3:20; Hebrews 12:22).',
+      scriptures: ['Revelation 3:12', 'John 14:28', 'Philippians 3:20', 'Hebrews 12:22']
     }
   ];
 
