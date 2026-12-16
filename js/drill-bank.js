@@ -2904,6 +2904,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 3', title: 'Things That Must Shortly Take Place',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988003',
       summary: 'Introduces Revelation as a message from God through Jesus Christ to his slaves, explains the channel of communication from John to the faithful and discreet slave, and shows how to escape God’s judgment on this world.'
+    },
+    'dp-6': {
+      pub: 'dp', ref: 'Chapter 6', title: 'Unraveling the Mystery of the Great Tree',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999025',
+      summary: 'Explains Nebuchadnezzar’s dream of the great tree, his seven times of madness, his restoration and acknowledgment of the Most High, and the major fulfillment of the prophetic seven times ending in 1914.'
+    },
+    'dp-7': {
+      pub: 'dp', ref: 'Chapter 7', title: 'Four Words That Changed the World',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999026',
+      summary: 'Tells of Belshazzar’s feast, the handwriting on the wall, Daniel’s interpretation of Mene, Tekel and Parsin, the fall of Babylon to the Medes and Persians in 539 B.C.E., and the lesson for God’s people today.'
+    },
+    're-4': {
+      pub: 're', ref: 'Chapter 4', title: 'Jesus Comes With Encouragement',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988004',
+      summary: 'Examines John’s greeting to the seven congregations, the descriptive titles of Jesus Christ, his coming with the clouds, Jehovah as the Alpha and the Omega, and the symbolic numbers used in Revelation.'
     }
   };
 
@@ -65589,6 +65604,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The visions of Revelation are not in chronological order, and many echo earlier prophecies; Daniel described four fearsome beasts as ruling powers, so we are helped to see that Revelation’s beasts represent political entities (Daniel 7:1-8, 17; Revelation 13:2, 11-13; Revelation 17:3).',
       scriptures: ['Daniel 7:1-8, 17', 'Revelation 13:2, 11-13', 'Revelation 17:3']
+    },
+    {
+      id: 'kingdom-dp6-report', topic: 'kingdom', src: 'dp-6',
+      stem: 'What did Nebuchadnezzar declare in the remarkable report he sent throughout his realm?',
+      options: [
+        'That Babylon would stand forever because the gods of the city had protected it from all enemies, within and without.',
+        'That the wise men of Babylon had failed him and would henceforth be put to death in his realm.',
+        'That he himself had become the greatest king ever to rule and that none could equal his majesty.',
+        'That Daniel’s God was mighty but only over the land of Judah and not over all the earth itself.',
+        'That the Most High’s kingdom is a kingdom to time indefinite and his rulership is for all generations.'
+      ],
+      answer: 4,
+      why: 'After his recovery Nebuchadnezzar sent throughout all the earth a report of the signs and wonders the Most High God had performed with him, declaring that his kingdom is a kingdom to time indefinite (Daniel 4:1-3; Daniel 2:44).',
+      scriptures: ['Daniel 4:1-3', 'Daniel 2:44']
+    },
+    {
+      id: 'spirit-dp6-watcher', topic: 'spirit', src: 'dp-6',
+      stem: 'Who was the “watcher” that came down from the heavens in Nebuchadnezzar’s dream?',
+      options: [
+        'A Babylonian priest whom the king appointed to watch over the temples of the gods.',
+        'A righteous angel representing God, called “a holy one” in the account of the dream.',
+        'The archangel Michael, who had been appointed to guard the city of Babylon day and night.',
+        'A demon who had been given permission to torment the king for his sins against the idols.',
+        'Daniel himself, who was symbolically shown coming down from heaven to announce the decree.'
+      ],
+      answer: 1,
+      why: 'The watcher was called “a holy one,” meaning a righteous angel representing God; the Babylonians had their own religious concepts of spirit creatures, but this one came from the heavens themselves (Psalm 103:20-21).',
+      scriptures: ['Psalm 103:20-21']
+    },
+    {
+      id: 'kingdom-dp6-seven', topic: 'kingdom', src: 'dp-6',
+      stem: 'To what intent did the watchers decree that seven times pass over the tree’s rootstock?',
+      options: [
+        'That the beasts of the field might have a place of shade until the end of the present system of things.',
+        'That people living may know that the Most High is Ruler in the kingdom of mankind and gives it as he wills.',
+        'That the tree might grow again and bear more fruit than it had borne in all the years before it was cut down.',
+        'That the nations might learn that the gods of Babylon were powerless to protect their own temples.',
+        'That the king might recover his health and rule again for a long time over the Babylonian realm.'
+      ],
+      answer: 1,
+      why: 'By the decree of watchers, seven times were to pass over with the heart of a beast given to the tree, to the intent that people living may know that the Most High is Ruler in the kingdom of mankind and that to the one whom he wants he gives it, even the lowliest one of mankind (Daniel 4:16-17).',
+      scriptures: ['Daniel 4:16-17']
+    },
+    {
+      id: 'kingdom-dp6-tree', topic: 'kingdom', src: 'dp-6',
+      stem: 'What did Daniel say the immense tree of the dream represented?',
+      options: [
+        'The wise men of Babylon, whose learning had reached to the heavens and covered the whole earth as well in those days.',
+        'The Babylonian priesthood, which had become strong and would continue serving the gods of the city.',
+        'The temple of Jehovah in Jerusalem, which had grown great but would soon be cut down by the Babylonians.',
+        'Nebuchadnezzar grown great, and on a grander scale the universal sovereignty of Jehovah toward the earth.',
+        'The nation of Israel itself, which had spread its branches over many lands before the exile began.'
+      ],
+      answer: 3,
+      why: 'Daniel told the king “it is you, O king,” because he had grown great and strong; but rulership to the extremity of the earth represents Jehovah’s universal sovereignty, for in the Scriptures trees can symbolize individuals, rulers and kingdoms (Daniel 4:18-22; Daniel 4:17; Psalm 1:3).',
+      scriptures: ['Daniel 4:18-22', 'Daniel 4:17', 'Psalm 1:3']
+    },
+    {
+      id: 'worship-dp6-urge', topic: 'worship', src: 'dp-6',
+      stem: 'What counsel did Daniel courageously give Nebuchadnezzar in view of the foretold calamity?',
+      options: [
+        'To remove his sins by righteousness and his iniquity by showing mercy to the poor ones.',
+        'To appoint Daniel as the sole ruler of Babylon in his place while he went into hiding.',
+        'To build a greater image than the one on the plain of Dura in honor of the Most High.',
+        'To release all the Jewish exiles at once and send them back to their own land with gifts.',
+        'To destroy the temple of Marduk so that no one would credit the gods with his victories.'
+      ],
+      answer: 0,
+      why: 'Daniel urged the king to remove his own sins by righteousness and his iniquity by showing mercy to the poor ones, that there might occur a lengthening of his prosperity; Jehovah also spared Nineveh when it repented (Daniel 4:27; Jonah 3:4, 10; Luke 11:32).',
+      scriptures: ['Daniel 4:27', 'Jonah 3:4, 10', 'Luke 11:32']
+    },
+    {
+      id: 'kingdom-dp6-boast', topic: 'kingdom', src: 'dp-6',
+      stem: 'What did Nebuchadnezzar boast while walking about on the palace roof twelve months later?',
+      options: [
+        'That he would now set up a golden image of himself in every province of his vast domain.',
+        'That no enemy had ever been able to take the impregnable walls of Babylon by storm in a hundred years.',
+        'That he had spared Jeremiah the prophet and given him a house in the court of the prison.',
+        'That Babylon the Great was built by himself with the strength of his might and for his majesty.',
+        'That the Median wife he had married had brought him the hanging gardens as a gift of love.'
+      ],
+      answer: 3,
+      why: 'Walking on the palace roof he boasted: “Is not this Babylon the Great, that I myself have built for the royal house with the strength of my might and for the dignity of my majesty?”; Nimrod had founded Babylon, but Nebuchadnezzar gave it splendor (Daniel 4:28-30; Genesis 10:8-10).',
+      scriptures: ['Daniel 4:28-30', 'Genesis 10:8-10']
+    },
+    {
+      id: 'kingdom-dp6-humiliation', topic: 'kingdom', src: 'dp-6',
+      stem: 'How was proud Nebuchadnezzar humiliated while the word was yet in his mouth?',
+      options: [
+        'The people of Babylon revolted and drove him from the throne without any intervention from God.',
+        'A voice from heaven announced the kingdom’s loss; he was driven from men, ate like bulls, and grew wild.',
+        'He was blinded by his own son so that he could no longer see the kingdom he had built so well.',
+        'His court officials poisoned him at the feast, and he lay ill for seven days before recovering.',
+        'He was seized by the Medes and taken in chains to the city of Ecbatana to end his days in prison far from Babylon.'
+      ],
+      answer: 1,
+      why: 'While the word was yet in the king’s mouth a voice fell from the heavens: the kingdom had gone away from him, and with the beasts of the field his dwelling would be, eating like bulls until seven times passed over him (Daniel 4:31-33).',
+      scriptures: ['Daniel 4:31-33']
+    },
+    {
+      id: 'worship-dp6-restoration', topic: 'worship', src: 'dp-6',
+      stem: 'What did Nebuchadnezzar acknowledge after Jehovah restored his sanity?',
+      options: [
+        'That the Most High’s rulership is to time indefinite and that he humbles those who walk in pride.',
+        'That he had been wrong to bring the sacred vessels into the feast and would restore them at once.',
+        'That Daniel’s God was mighty but that the gods of Babylon still held power over the other nations.',
+        'That he would now worship Jehovah alone and destroy all the images set up in the plain of Dura.',
+        'That his madness had been caused by the priests of Marduk and that they should be punished.'
+      ],
+      answer: 0,
+      why: 'At the end of the days he lifted his eyes to the heavens and blessed the Most High, acknowledging that his rulership is to time indefinite; he praised the King of heaven, whose works are truth and ways justice, though this did not make him a worshiper of Jehovah (Daniel 4:34-37).',
+      scriptures: ['Daniel 4:34-37']
+    },
+    {
+      id: 'kingdom-dp6-seventimes', topic: 'kingdom', src: 'dp-6',
+      stem: 'How long were the prophetic “seven times,” and when did they begin and end?',
+      options: [
+        '1,914 years, beginning with the return of the exiles under Zerubbabel in 537 B.C.E.',
+        '2,520 literal days, beginning with Nebuchadnezzar’s dream and ending with the fall of Babylon.',
+        'Seven literal years, covering only the period of Nebuchadnezzar’s madness as world ruler.',
+        'Seven thousand years, beginning with the creation of Adam and ending with the Millennium’s start.',
+        '2,520 years, from the desolation of Jerusalem in 607 B.C.E. to October 4/5, 1914 C.E.'
+      ],
+      answer: 4,
+      why: 'Applying the Scriptural rule “a day for a year” to the 2,520 days gives 2,520 years; they began with Jerusalem’s desolation in 607 B.C.E. and ended by Tishri 15, October 4/5, 1914 C.E., when the appointed times of the nations were fulfilled (Ezekiel 4:6; Luke 21:24; 2 Kings 25:8-9).',
+      scriptures: ['Ezekiel 4:6', 'Luke 21:24', '2 Kings 25:8-9']
+    },
+    {
+      id: 'jesus-dp6-lowliest', topic: 'jesus', src: 'dp-6',
+      stem: 'Who is “the lowliest one of mankind” to whom Jehovah gave rulership in 1914?',
+      options: [
+        'Jesus Christ, who was considered so base by his foes that they had him impaled on a stake.',
+        'Moses, who was the humblest man on earth and led the nation of Israel out of Egyptian bondage.',
+        'David, the shepherd boy whom Jehovah anointed as king while still a humble youth.',
+        'John the Baptist, who was the least in the Kingdom of heaven and yet baptized the Son of God.',
+        'Adam, the first man, who was created from the dust of the ground and made caretaker of Eden.'
+      ],
+      answer: 0,
+      why: 'In that year the appointed times of the nations were fulfilled, and God gave rulership to the lowliest one of mankind—Jesus Christ—loosening the bands around the rootstock so that a royal sprout could grow (Daniel 4:17; Isaiah 11:1-2; Job 14:7-9).',
+      scriptures: ['Daniel 4:17', 'Isaiah 11:1-2', 'Job 14:7-9']
+    },
+    {
+      id: 'worship-dp7-vessels', topic: 'worship', src: 'dp-7',
+      stem: 'What gross insult did Belshazzar commit with the sacred vessels of Jehovah’s temple?',
+      options: [
+        'He gave them as a dowry to his daughter when she married a prince of the Median kingdom, to honor her.',
+        'He sent them back to Jerusalem with a message mocking the God of Israel for his inability to save.',
+        'He brought them into his feast and drank from them while praising the gods of gold, silver and stone.',
+        'He buried them beneath the foundation of the new temple he was building for the gods of Babylon.',
+        'He melted them down and cast an image of the moon-god Sin from the silver of the temple utensils.'
+      ],
+      answer: 2,
+      why: 'Excessive drinking led the king to order the sacred vessels of Jehovah’s temple brought into the feast; the king and his grandees drank from them and praised the gods of gold, silver, copper, iron, wood and stone, exalting false gods above Jehovah (Daniel 5:2-4; Isaiah 52:11; Proverbs 20:1).',
+      scriptures: ['Daniel 5:2-4', 'Isaiah 52:11', 'Proverbs 20:1']
+    },
+    {
+      id: 'bible-dp7-handwriting', topic: 'bible', src: 'dp-7',
+      stem: 'How was Belshazzar’s feast interrupted on the night of October 5/6, 539 B.C.E.?',
+      options: [
+        'The fingers of a man’s hand appeared and wrote in front of the lampstand on the plaster of the wall.',
+        'Daniel entered the hall uninvited and began to prophesy the downfall of the Babylonian realm.',
+        'A messenger rushed in to report that the armies of Cyrus had already breached the city walls.',
+        'The lights went out and a great earthquake shook the palace, burying the hall in darkness and deep dust.',
+        'The idol of gold that the king had set up suddenly fell to the floor in front of all the guests.'
+      ],
+      answer: 0,
+      why: 'At that moment the fingers of a man’s hand came forth and were writing in front of the lampstand upon the plaster of the wall of the king’s palace, so ominous that people still speak of the handwriting on the wall (Daniel 5:5).',
+      scriptures: ['Daniel 5:5']
+    },
+    {
+      id: 'bible-dp7-terror', topic: 'bible', src: 'dp-7',
+      stem: 'How did Belshazzar react to the handwriting, and how did that fear differ from godly fear?',
+      options: [
+        'He laughed at the sight and ordered the hand to be cut off and thrown out of the palace at once.',
+        'He called for Daniel immediately, before even the wise men had a chance to try to read the writing.',
+        'He remained calm and summoned the queen at once to explain the meaning of the strange writing.',
+        'His complexion changed, his hips wobbled and his knees knocked—morbid terror, not the reverence that is wisdom.',
+        'He fell down and worshipped the hand, offering it the crown and the royal scepter of his kingdom to keep it all.'
+      ],
+      answer: 3,
+      why: 'His very complexion changed, his hip joints were loosened and his knees were knocking; this was morbid terror, not godly fear, which is the beginning of wisdom—true indeed are the words, your eyes are against the haughty ones (Daniel 5:6; Proverbs 9:10; 2 Samuel 22:1, 28).',
+      scriptures: ['Daniel 5:6', 'Proverbs 9:10', '2 Samuel 22:1, 28']
+    },
+    {
+      id: 'kingdom-dp7-offer', topic: 'kingdom', src: 'dp-7',
+      stem: 'What reward did Belshazzar promise anyone who could read and interpret the writing?',
+      options: [
+        'Purple clothing, a necklace of gold, and the third place in the kingdom, ruling only under two kings.',
+        'All the gold in the treasure house of Marduk and the office of chief priest over the gods of Babylon.',
+        'Ten thousand talents of silver and the position of chief of the magicians over all the wise men in the realm.',
+        'The hand of his eldest daughter in marriage and a province of the realm to govern for all his days.',
+        'The life of Daniel and his three companions, who had been condemned earlier in the very same feast.'
+      ],
+      answer: 0,
+      why: 'Belshazzar declared that whoever would read the writing and show its interpretation would be clothed in purple, receive a necklace of gold, and rule as the third one in the kingdom—preceded only by Nabonidus and Belshazzar himself (Daniel 5:7).',
+      scriptures: ['Daniel 5:7']
+    },
+    {
+      id: 'bible-dp7-wisemen', topic: 'bible', src: 'dp-7',
+      stem: 'How did Babylon’s wise men fare when challenged to read the writing on the wall?',
+      options: [
+        'They read the letters at once but could not agree on a single meaning that would satisfy the king.',
+        'They asked for three days to consult their omen encyclopedias and then returned with a full answer.',
+        'They were not competent enough to read the writing itself or to make known its interpretation to the king.',
+        'They declared it to be the writing of the gods and demanded that the king build them a new and grander temple.',
+        'They succeeded in reading it but refused to tell the king, fearing the message it contained for him.'
+      ],
+      answer: 2,
+      why: 'The wise men filed into the great hall, yet they were not competent enough to read the writing itself or to make known the interpretation; they were exposed as charlatans and even the grandees were perplexed (Daniel 5:8-9).',
+      scriptures: ['Daniel 5:8-9']
+    },
+    {
+      id: 'bible-dp7-queen', topic: 'bible', src: 'dp-7',
+      stem: 'Why did the queen suggest that Daniel be called to read the writing?',
+      options: [
+        'She remembered him as a man with extraordinary spirit, knowledge and insight since her father’s day.',
+        'She knew that only a Jew could read the ancient Hebrew letters that the writing on the wall used.',
+        'She had been told by the priests of Sin that only Daniel could avert the doom threatening the whole realm.',
+        'She wanted him punished for refusing to bow down to the image on the plain of Dura long ago.',
+        'She had heard that Daniel had once interpreted a dream for her grandfather Nebuchadnezzar the king.'
+      ],
+      answer: 0,
+      why: 'The queen—evidently the queen mother—remembered Daniel as a man with an extraordinary spirit and knowledge and insight, appointed over the wise men decades earlier; he was likely in his 90s and still faithful, known even by his Hebrew name (Daniel 1:7; Daniel 5:10-12).',
+      scriptures: ['Daniel 1:7', 'Daniel 5:10-12']
+    },
+    {
+      id: 'bible-dp7-refuse', topic: 'bible', src: 'dp-7',
+      stem: 'How did Daniel respond to Belshazzar’s flattering offer of gifts and promotion?',
+      options: [
+        'He accepted the offer at once and only then began to read the strange words written on the wall.',
+        'He asked for three days of prayer before answering, saying that only Jehovah could give the true meaning.',
+        'He refused to speak until the queen had left the hall, since she had been the one to summon him.',
+        'He kept his gifts for himself, then reminded the king of Nebuchadnezzar’s lesson about the Most High.',
+        'He demanded that the king first release every Jewish exile from Babylon before he would say a word.'
+      ],
+      answer: 3,
+      why: 'Daniel said: “Let your gifts prove to be to you yourself, and your presents do you give to others”; he then reminded Belshazzar how the Most High had humiliated proud Nebuchadnezzar until he learned that the Most High is Ruler in the kingdom of mankind (Daniel 5:17-21).',
+      scriptures: ['Daniel 5:17-21']
+    },
+    {
+      id: 'bible-dp7-mene', topic: 'bible', src: 'dp-7',
+      stem: 'What was Daniel’s interpretation of the word “MEʹNE” written on the wall?',
+      options: [
+        'Your kingdom has been divided and given over to the Medes and the Persians in this very night.',
+        'The gods of Babylon have measured the king’s reign and found it pleasing to continue it yet longer.',
+        'You have been weighed in the balances and have been found wanting in all your ways before God.',
+        'A mina of gold has been counted out to pay the ransom for the captives of Israel this day.',
+        'God has numbered the days of the kingdom and has finished it—written twice for two kingships.'
+      ],
+      answer: 4,
+      why: 'Under holy spirit Daniel explained: “MEʹNE, God has numbered the days of your kingdom and has finished it”; written twice, it announced the end of both Belshazzar’s and Nabonidus’s kingships, with 68 of the 70 foretold exile years already passed (Daniel 5:26; Jeremiah 29:10).',
+      scriptures: ['Daniel 5:26', 'Jeremiah 29:10']
+    },
+    {
+      id: 'bible-dp7-tikel', topic: 'bible', src: 'dp-7',
+      stem: 'What did Daniel say about Belshazzar when interpreting the word “TEʹKEL”?',
+      options: [
+        'He had been weighed together with the gods of Babylon and found heavier than all of them together.',
+        'He had been weighed in the balances and had been found deficient before the Sovereign of the universe.',
+        'He had been found equal to Darius the Mede, who would soon rule in his place over the realm.',
+        'He had been measured against his grandfather Nebuchadnezzar and had been found the better king.',
+        'He had been counted as a shekel of silver, the price for which his enemies would sell his kingdom soon.'
+      ],
+      answer: 1,
+      why: 'Daniel said: “TEʹKEL, you have been weighed in the balances and have been found deficient”; to Jehovah entire nations are as insignificant as the film of dust on a pair of scales, so what could one arrogant king amount to? (Daniel 5:27; Isaiah 40:15).',
+      scriptures: ['Daniel 5:27', 'Isaiah 40:15']
+    },
+    {
+      id: 'bible-dp7-parsin', topic: 'bible', src: 'dp-7',
+      stem: 'How was the word “PARʹSIN” a threefold play on words, and what did it mean?',
+      options: [
+        'It meant night, darkness and ruin—the doom that would overtake the city before morning.',
+        'It meant a wall, a gate and a moor—the defenses that the invaders would cross without any resistance.',
+        'It meant a throne, a scepter and a crown—the royal honors that would pass to another dynasty at once.',
+        'It meant a prince, a priest and a prophet—one from each of the three nations that would conquer Babylon.',
+        'It meant half shekels, divisions and Persians—the kingdom divided to the Medes and the Persians.'
+      ],
+      answer: 4,
+      why: 'Daniel read the word in the singular form, PEʹRES: literally “half shekels,” but the letters also allow “divisions” and “Persians”—so he foretold “your kingdom has been divided and given to the Medes and the Persians” (Daniel 5:28).',
+      scriptures: ['Daniel 5:28']
+    },
+    {
+      id: 'kingdom-dp7-fall', topic: 'kingdom', src: 'dp-7',
+      stem: 'How did Babylon fall on that very night, and what had Isaiah foretold about it?',
+      options: [
+        'The priests of Marduk opened the gates in exchange for a promise that their temples would be spared.',
+        'Nabonidus returned with a great army and drove the Persians back across the river at the last moment.',
+        'The Medes scaled the walls in secret while the city slept and put every inhabitant to the sword at dawn.',
+        'A great flood from the Euphrates washed away the city walls and drowned the revelers in the banquet hall as the armies marched in.',
+        'Cyrus diverted the Euphrates and entered through open doors; Belshazzar died and Darius the Mede received the kingdom.'
+      ],
+      answer: 4,
+      why: 'Isaiah had foretold “Go up, O Elam! Lay siege, O Media!” and that Cyrus’s obstacles would be smoothed and Babylon’s waters dried up; the armies diverted the Euphrates, entered through open doors, Belshazzar was killed, and Darius the Mede received the kingdom (Isaiah 21:1-2; Jeremiah 51:30; Daniel 5:30-31).',
+      scriptures: ['Isaiah 21:1-2', 'Jeremiah 51:30', 'Daniel 5:30-31']
+    },
+    {
+      id: 'worship-dp7-modern', topic: 'worship', src: 'dp-7',
+      stem: 'How does the fall of ancient Babylon pictures the experience of God’s people in our day?',
+      options: [
+        'As the United Nations will someday ban all false religion and protect the preaching of the truth.',
+        'As “Babylon the Great” fell in 1919, freeing God’s people and beginning her public exposure as a fraud.',
+        'As the fall was only pictorial and will have no effect at all on the world empire of false religion.',
+        'As God’s people were restored to Jerusalem in 537 B.C.E. and rebuilt the house of Jehovah under Zerubbabel.',
+        'As the clergy of Christendom will one day welcome Jehovah’s Witnesses into their grand cathedrals.'
+      ],
+      answer: 1,
+      why: 'Ancient Babylon is a fitting symbol of the world empire of false religion; the faithful remnant were exiled in Babylon the Great when the preaching work was shut down in 1918, and she fell in 1919 when God’s people were freed with divine approval (Revelation 17:5; Revelation 18:4).',
+      scriptures: ['Revelation 17:5', 'Revelation 18:4']
+    },
+    {
+      id: 'kingdom-dp7-urgency', topic: 'kingdom', src: 'dp-7',
+      stem: 'What vital truth central to Daniel’s book does the account of the handwriting press upon us?',
+      options: [
+        'The kingdoms of this world will be restored to their former glory before the end comes upon them.',
+        'The gods of the nations are powerless and will each one be destroyed at the great day of Jehovah.',
+        'The people of God must always flee to a place in the mountains when the sign of the times appears.',
+        'The wise men of this world will never be able to understand the prophecies of the Bible.',
+        'Jehovah is the Universal Sovereign who alone has the right to set up a ruler over mankind.'
+      ],
+      answer: 4,
+      why: 'Daniel never lost sight of the truth that Jehovah is the Universal Sovereign who alone sets up a ruler over mankind; anything opposing his purposes will be removed, and the world’s opposition to the King shows that he will soon wipe out all opposers (Daniel 4:17; Habakkuk 2:3; Psalm 2:1-11; 2 Peter 3:3-7).',
+      scriptures: ['Daniel 4:17', 'Habakkuk 2:3', 'Psalm 2:1-11', '2 Peter 3:3-7']
+    },
+    {
+      id: 'worship-re4-greeting', topic: 'worship', src: 're-4',
+      stem: 'From whom does John wish undeserved kindness and peace to flow in his greeting?',
+      options: [
+        'From the twelve apostles who had gathered in Jerusalem to direct the congregations of Asia.',
+        'From the angel that John saw standing at the right side of the altar in the temple court.',
+        'From the elders who sit on thrones before the throne of God and who have the golden bowls of incense.',
+        'From ‘The One who is and who was and who is coming’, from the seven spirits, and from Jesus Christ.',
+        'From the kings and the priests of the nations who would one day bow before the throne of God.'
+      ],
+      answer: 3,
+      why: 'John writes: “May you have undeserved kindness and peace from ‘The One who is and who was and who is coming,’ and from the seven spirits that are before his throne, and from Jesus Christ” (Revelation 1:4-5).',
+      scriptures: ['Revelation 1:4-5']
+    },
+    {
+      id: 'bible-re4-seven', topic: 'bible', src: 're-4',
+      stem: 'What does the number “seven” signify as John addresses the seven congregations?',
+      options: [
+        'The seven world powers that would rise and fall before the Kingdom of God would be established.',
+        'Imperfection, showing that even God’s congregations in Asia were flawed and unfaithful to him.',
+        'Completeness, especially in connection with the things of God and his anointed congregation.',
+        'The number of angels who stand before the throne of God and deliver the messages to men.',
+        'A short period of seven years during which the messages to the congregations would apply only.'
+      ],
+      answer: 2,
+      why: 'The number seven is often repeated in Revelation and signifies completeness, especially in connection with the things of God and his anointed congregation; what is said to the seven congregations of anointed ones applies to all of God’s people today (Revelation 1:10).',
+      scriptures: ['Revelation 1:10']
+    },
+    {
+      id: 'jesus-re4-titles', topic: 'jesus', src: 're-4',
+      stem: 'How does John describe Jesus Christ, and why are these terms appropriate?',
+      options: [
+        'As ‘the Root of David’, ‘The Bright Morning Star’, and ‘The Lion of the tribe of Judah’ on the throne.',
+        'As ‘the Faithful Witness’, ‘The firstborn from the dead’, and ‘The Ruler of the kings of the earth’.',
+        'As ‘The Lamb that was slain’, ‘The Chief Agent of life’, and ‘The High Priest forever in the manner of Melchizedek’.',
+        'As ‘The Ancient of Days’, ‘The Son of man’, and ‘The Faithful and discreet slave’ over his household.',
+        'As ‘The Word of God’, ‘The King of kings’, and ‘The Lord of lords’ riding on a white horse.'
+      ],
+      answer: 1,
+      why: 'John describes him as ‘the Faithful Witness’, ‘The firstborn from the dead’, and ‘The Ruler of the kings of the earth’: like the moon he is the greatest Witness to Jehovah’s Godship, the first raised to immortal spirit life, and exalted above all earthly kings (Revelation 1:5; Psalm 89:37; Colossians 1:18).',
+      scriptures: ['Revelation 1:5', 'Psalm 89:37', 'Colossians 1:18']
+    },
+    {
+      id: 'kingdom-re4-priests', topic: 'kingdom', src: 're-4',
+      stem: 'Who benefit from Jesus’ gift of his perfect human life, and what special blessing have the anointed shared?',
+      options: [
+        'Only those who died before Jesus came to earth, since they were not able to hear the good news while alive.',
+        'The nations of the earth will share equally with the anointed in ruling with them from the heavenly city of New Jerusalem.',
+        'All who exercise faith may gain life, while anointed Christians are begotten to rule as kings and priests with him.',
+        'Only the twelve apostles share in the blessing, since they alone sat with Jesus at the last evening meal.',
+        'All of mankind without exception will be restored, but none will ever rule with Christ in his heavenly Kingdom.'
+      ],
+      answer: 2,
+      why: 'Jesus gave his perfect human life so that those exercising faith may be restored to perfect life; his sacrifice also opened the way for the little flock to be begotten by God’s spirit, with the expectation of serving as kings and priests with him (Revelation 1:5-6; John 3:16; Revelation 20:6).',
+      scriptures: ['Revelation 1:5-6', 'John 3:16', 'Revelation 20:6']
+    },
+    {
+      id: 'jesus-re4-clouds', topic: 'jesus', src: 're-4',
+      stem: 'What does John announce about Jesus’ “coming with the clouds”?',
+      options: [
+        'He will send his angels to gather the chosen ones before any tribe on earth takes note of his coming.',
+        'He will descend to the earth in person and reign for a thousand years as an earthly king in Judah.',
+        'He will come as a thief in the night so that no one at all will be aware of his presence among men.',
+        'Every eye will see him, including those who pierced him, and every tribe will beat itself in grief.',
+        'He will return visibly to Jerusalem and sit on a literal throne in the rebuilt temple of Jehovah there.'
+      ],
+      answer: 3,
+      why: 'John announced: “Look! He is coming with the clouds, and every eye will see him, and those who pierced him”; Jesus ‘comes’ by turning his attention to executing Jehovah’s judgments on the nations (Revelation 1:7; Matthew 24:3, 30; Revelation 19:11-21).',
+      scriptures: ['Revelation 1:7', 'Matthew 24:3, 30', 'Revelation 19:11-21']
+    },
+    {
+      id: 'bible-re4-see', topic: 'bible', src: 're-4',
+      stem: 'In what sense will “every eye see” Jesus, who dwells in unapproachable light?',
+      options: [
+        'They will see him in dreams and visions, as the prophets of old were given visions of the Son of man.',
+        'They will see him with physical eyes, since he will return to earth in a body of flesh and bones again.',
+        'They will discern him, just as we discern God’s invisible qualities, as he executes judgment like a flaming fire.',
+        'Only the faithful will see him, while the disobedient will be struck blind before he makes his appearance.',
+        'They will see a great sign in the sky that represents him, though they will never behold the person himself at all.'
+      ],
+      answer: 2,
+      why: 'Paul said Jesus now dwells in unapproachable light and that not one of men has seen or can see him, so John means “see” in the sense of discern; he will be revealed like a flaming fire bringing vengeance on those who do not obey the good news (1 Timothy 6:16; Romans 1:20; 2 Thessalonians 1:6-8).',
+      scriptures: ['1 Timothy 6:16', 'Romans 1:20', '2 Thessalonians 1:6-8']
+    },
+    {
+      id: 'god-re4-alpha', topic: 'god', src: 're-4',
+      stem: 'When Jehovah calls himself “the Alpha and the Omega” and “the Almighty”, what does he stress?',
+      options: [
+        'That the Greek alphabet was given by him so that the apostles could write the books of the New Testament.',
+        'That he was the first being created and will be the last one to be destroyed at the end of the thousand years yet to come.',
+        'That before him there was no almighty God and there will be none after him, and he will conclude the issue of Godship.',
+        'That he has many names, since alpha and omega are only two of the letters used to spell out his name.',
+        'That his power is limited to the beginning and the end of matters but not to the events in between.'
+      ],
+      answer: 2,
+      why: 'This is the first of three times in Revelation that Jehovah himself speaks from heaven: “I am the Alpha and the Omega . . . the Almighty”; alpha and omega are the first and last Greek letters, stressing that he alone is the Supreme Sovereign (Revelation 1:8; Revelation 21:5-8; Isaiah 46:10).',
+      scriptures: ['Revelation 1:8', 'Revelation 21:5-8', 'Isaiah 46:10']
     }
   ];
 
