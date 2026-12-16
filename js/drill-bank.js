@@ -72949,6 +72949,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'False religion is any religion that teaches worship against God’s Word; the Bible calls all of it “Babylon the Great” (Revelation 17:5). Its teachings started in Babylon after the Flood — the Trinity contradicts John 17:3, and the immortal soul and hell are untrue. God has foretold that soon all false religion will be destroyed (Revelation 18:8), so leaving her is urgent before it is too late (Revelation 18:4).',
       scriptures: ['Revelation 17:5', 'John 17:3', 'Revelation 18:8', 'Revelation 18:4']
+    },
+    {
+      id: 'life-fg11-guidance', topic: 'life', src: 'fg-11',
+      stem: 'Why do we need guidance according to the lesson’s comparison?',
+      options: [
+        'Like a worker needs a contract, believers need written rules for every situation they may ever face in advance',
+        'Like a patient needs a doctor, God leaves healing entirely to science and stays out of daily decisions',
+        'Like a soldier needs orders, Christians must wait for a new revelation before acting on anything at all',
+        'Like a traveler needs a map, Jehovah expects us to find our own way without consulting his Word',
+        'Like a small child needs parents, humans were never meant to be independent of God, so we need his guidance'
+      ],
+      answer: 4,
+      why: 'Our Creator is wiser than we are and, as a loving Father, cares for us; he did not intend for us to be independent of him (Jeremiah 10:23). Just as a small child needs the guidance of parents, we all need God’s guidance (Isaiah 48:17, 18).',
+      scriptures: ['Jeremiah 10:23', 'Isaiah 48:17, 18']
+    },
+    {
+      id: 'bible-fg11-principles', topic: 'bible', src: 'fg-11',
+      stem: 'How does a Bible principle differ from one of God’s laws?',
+      options: [
+        'A principle changes with culture, while a law from God stays exactly as written in every detail',
+        'A principle is a fundamental truth we apply with thinking ability, while a law targets a specific circumstance',
+        'A principle is optional advice, while a law must be followed even when it conflicts with love of neighbor',
+        'A principle concerns worship only, while a law covers every private choice a person could ever make',
+        'A principle applies only to Jews, while a law given through Jesus binds all nations without exception in every age'
+      ],
+      answer: 1,
+      why: 'Bible principles are fundamental truths, while laws may be for specific circumstances (Deuteronomy 22:8). We must use thinking ability to understand how a principle applies in a particular situation (Proverbs 2:10-12) — for example, that life is a gift from God leads us to take safety precautions (Acts 17:28).',
+      scriptures: ['Deuteronomy 22:8', 'Proverbs 2:10-12', 'Acts 17:28']
+    },
+    {
+      id: 'worship-fg11-first', topic: 'worship', src: 'fg-11',
+      stem: 'What is the first principle of prime importance Jesus spoke of?',
+      options: [
+        'To know God, love him, and serve him faithfully — considered in all our decisions for friendship with God and life',
+        'To speak in tongues at every meeting, since that evidence marks those who have found the true path',
+        'To keep the Sabbath without fail, since that command reveals the entire purpose of human existence on earth from birth',
+        'To avoid all contact with unbelievers, because separation alone proves a person truly loves his Creator',
+        'To fast twice a week and give a tithe of everything, as the surest way to win God’s lasting friendship'
+      ],
+      answer: 0,
+      why: 'Jesus spoke of two principles of prime importance. The first reveals the very purpose of human life — to know God, to love him, and to serve him faithfully — and should be considered in all our decisions (Proverbs 3:6; Matthew 22:36-38). Those who take it to heart gain friendship with God, true happiness, and everlasting life.',
+      scriptures: ['Matthew 22:36-38', 'Proverbs 3:6']
+    },
+    {
+      id: 'life-fg11-marriage', topic: 'life', src: 'fg-11',
+      stem: 'What guiding principle does God’s Word give to protect families?',
+      options: [
+        'Marriage should be permanent — and families are united by love as they apply that principle together',
+        'Children should leave home at adulthood and send support, for Genesis 2:24 ends family obligations',
+        'Families should live apart until the world ends, since close ties only weaken a person’s faithfulness',
+        'Extended relatives should govern household affairs, as the family unit was never meant to be private',
+        'Parents should decide alone without consulting their spouse about any matter concerning the children'
+      ],
+      answer: 0,
+      why: 'Bible principles teach families how to be united by love (Colossians 3:12-14). God’s Word also protects families by teaching another guiding principle — that marriage should be permanent (Genesis 2:24).',
+      scriptures: ['Colossians 3:12-14', 'Genesis 2:24']
+    },
+    {
+      id: 'living-fg11-honesty', topic: 'living', src: 'fg-11',
+      stem: 'How can Bible principles protect our material and emotional welfare?',
+      options: [
+        'Material welfare is unimportant, so Christians should refuse any wage and rely on donations from others',
+        'God promises instant wealth to all who keep his laws, so faithful workers never face financial hardship at all without exception',
+        'The Bible advises job-hopping until the highest salary is reached, since gain is the main goal of work',
+        'Emotional welfare comes from ignoring problems, because Proverbs warns against any expression of feeling',
+        'Employers prefer workers who live by honesty and diligence, and Scripture teaches contentment with necessities'
+      ],
+      answer: 4,
+      why: 'Employers often prefer workers who live by the Bible principles of honesty and diligence (Proverbs 10:4, 26; Hebrews 13:18). God’s Word teaches us to be content with the things that are necessary and to value friendship with God above material things (Matthew 6:24, 25; Matthew 6:33; 1 Timothy 6:8-10).',
+      scriptures: ['Proverbs 10:4, 26', 'Hebrews 13:18', 'Matthew 6:33', '1 Timothy 6:8-10']
+    },
+    {
+      id: 'living-fg11-content', topic: 'living', src: 'fg-11',
+      stem: 'What does the lesson say about the proper attitude toward material things?',
+      options: [
+        'Seek the highest income possible, since prosperity is the visible proof of Jehovah’s approval of your faith',
+        'Value friendship with God above material things and be content with what is necessary, not what is luxurious',
+        'Give up all possessions to prove faith, following the example Jesus gave to every disciple without exception for all time',
+        'Treat money as neutral, since 1 Timothy 6:10 commends the love of money as the start of all blessing',
+        'Worry about tomorrow’s needs daily, because Jesus taught that planning ahead shows responsible stewardship'
+      ],
+      answer: 1,
+      why: 'God’s Word teaches us to be content with the things that are necessary and to value friendship with God above material things (Matthew 6:24, 25, 33; 1 Timothy 6:8-10). We respond appreciatively to Jehovah’s guidance rather than chasing riches.',
+      scriptures: ['Matthew 6:24, 25, 33', '1 Timothy 6:8-10']
+    },
+    {
+      id: 'life-fg11-health', topic: 'life', src: 'fg-11',
+      stem: 'How do Bible principles protect our health according to the lesson?',
+      options: [
+        'By promising immunity from every illness, so the faithful need never take any precaution at all',
+        'By prescribing a strict diet from Leviticus that all Christians must follow exactly as written today',
+        'By upholding God’s law against drunkenness and teaching us to guard not only our actions but our thoughts',
+        'By banning all medicine, because sickness is Jehovah’s punishment and healing would defy his will',
+        'By requiring faith healing only, since Proverbs forbids trusting any physician with a believer’s body for the sick'
+      ],
+      answer: 2,
+      why: 'Applying Bible principles can protect our health (Proverbs 14:30; 22:24, 25). Adhering to God’s law against drunkenness protects us from deadly diseases and accidents (Proverbs 23:20); Jehovah permits alcoholic beverages only in moderation (Psalm 104:15; 1 Corinthians 6:10). Godly principles also teach us to guard our thoughts (Psalm 119:97-100).',
+      scriptures: ['Proverbs 23:20', 'Psalm 104:15', '1 Corinthians 6:10', 'Psalm 119:97-100']
+    },
+    {
+      id: 'god-fg11-honor', topic: 'god', src: 'fg-11',
+      stem: 'For what ultimate reason do true Christians respect God’s standards?',
+      options: [
+        'To prove superiority over others, as the enlightened ones who alone possess real wisdom in the world',
+        'To avoid punishment only, because fear of men is the strongest motive for keeping any divine law',
+        'To gain political influence, so that lawmakers adopt the same standards for the whole nation',
+        'To earn public praise, since Jesus taught that good works must be seen by men to be counted worthy before men',
+        'To honor Jehovah, not merely to benefit themselves, letting their light shine so others see their good works'
+      ],
+      answer: 4,
+      why: 'Yet, true Christians do not respect God’s standards merely to benefit themselves. They do so to honor Jehovah — letting their light shine before men so that others may glorify their Father (Matthew 5:14-16).',
+      scriptures: ['Matthew 5:14-16']
+    },
+    {
+      id: 'worship-fg12-only', topic: 'worship', src: 'fg-12',
+      stem: 'How should we pray according to the lesson?',
+      options: [
+        'Only to our Creator, Jehovah, and in the name of Jesus, since he died for our sins and is the way to God',
+        'To Jehovah without Jesus’ name, as Matthew 6:9 proves that his name was never part of true prayer',
+        'To any being that answers, because Revelation shows that all sincere prayers reach heaven eventually without fail',
+        'Silently and never aloud, because God turned his back on every spoken prayer recorded in Scripture',
+        'Only through the saints, since John 14:6 was meant for the apostles and not for ordinary believers'
+      ],
+      answer: 0,
+      why: 'Prayer is part of our worship, so we should pray only to our Creator, Jehovah (Matthew 4:10; Matthew 6:9). Also, since we are imperfect, we should pray in the name of Jesus because he died for our sins (John 14:6).',
+      scriptures: ['Matthew 4:10', 'Matthew 6:9', 'John 14:6']
+    },
+    {
+      id: 'worship-fg12-heart', topic: 'worship', src: 'fg-12',
+      stem: 'What kind of prayers does Jehovah want from us?',
+      options: [
+        'Prayers written by the clergy, which must be read aloud exactly as printed in the worship service',
+        'Same words every day, so that Jehovah hears a familiar pattern and responds with his blessing',
+        'Long prayers with many words, since Jesus said the one who prays the most is heard the soonest by Jehovah himself',
+        'Public prayers only, because silent devotion is never acceptable to the heavenly Father at all',
+        'Prayers from the heart, not memorized or written words repeated by rote without real feeling behind them'
+      ],
+      answer: 4,
+      why: 'Jehovah does not want us to repeat memorized or written prayers. He wants us to pray from our heart (Matthew 6:7; Philippians 4:6, 7). Our Creator can hear even silent prayers (1 Samuel 1:12, 13).',
+      scriptures: ['Matthew 6:7', 'Philippians 4:6, 7', '1 Samuel 1:12, 13']
+    },
+    {
+      id: 'living-fg12-occasion', topic: 'living', src: 'fg-12',
+      stem: 'When does the lesson encourage us to pray?',
+      options: [
+        'Only at the two weekly meetings, since private prayer lacks the power of the congregation’s agreement among believers',
+        'Only when fasting, as Psalm 55:22 requires an empty stomach for Jehovah to hear any request at all',
+        'On every occasion — beginning and end of the day, at mealtimes, and whenever we face problems in life',
+        'Only in times of crisis, because routine prayer is unnecessary when life is going smoothly for you',
+        'Once a year on the anniversary of one’s baptism, as a formal renewal of the dedication made then'
+      ],
+      answer: 2,
+      why: 'He invites us to pray on every occasion, such as at the beginning and the end of the day, at mealtimes, and when we face problems (Psalm 55:22; Matthew 15:36).',
+      scriptures: ['Psalm 55:22', 'Matthew 15:36']
+    },
+    {
+      id: 'org-fg12-meetings', topic: 'org', src: 'fg-12',
+      stem: 'Why do Christians need to meet together according to the lesson?',
+      options: [
+        'Meetings replace personal Bible reading, because private study cannot lead anyone to draw close to God',
+        'Jesus commanded one annual convention only, and local meetings were arranged by men after the Bible closed',
+        'The congregation must vote on every decision, so attendance is how members exercise their authority',
+        'We live among people who lack faith and ridicule God’s promise, so we need the encouraging association of believers',
+        'Meetings are required to count hours for the annual report, since only gathered field service is recorded each single week'
+      ],
+      answer: 3,
+      why: 'Drawing close to God is not easy because we live among people who lack faith in God and ridicule his promise of peace on earth (2 Timothy 3:1, 4; 2 Peter 3:3, 13). So we need the encouraging association of fellow believers, and they need us (Hebrews 10:24, 25).',
+      scriptures: ['2 Timothy 3:1, 4', '2 Peter 3:3, 13', 'Hebrews 10:24, 25']
+    },
+    {
+      id: 'living-fg12-benefit', topic: 'living', src: 'fg-12',
+      stem: 'How do meetings of Jehovah’s Witnesses help someone draw close to God?',
+      options: [
+        'They offer social contact only, with no spiritual benefit beyond making new friends in the neighborhood',
+        'They provide fine opportunities to benefit from the faith of others, since believers encourage one another mutually',
+        'They shorten the path to everlasting life, so those who attend need not apply what they hear during the week',
+        'They replace meditation entirely, because personal study is discouraged for those who want progress toward spiritual maturity',
+        'They guarantee instant faith, as hearing the same remarks each week removes all need for thinking'
+      ],
+      answer: 1,
+      why: 'Associating with people who love God helps us to draw close to God. The meetings of Jehovah’s Witnesses provide fine opportunities to benefit from the faith of others (Romans 1:11, 12).',
+      scriptures: ['Romans 1:11, 12']
+    },
+    {
+      id: 'bible-fg12-meditate', topic: 'bible', src: 'fg-12',
+      stem: 'What activity does the lesson recommend for drawing close to Jehovah?',
+      options: [
+        'Meditating prayerfully on what we learn from his Word — his activities, advice, and promises — to build appreciation',
+        'Listening to music only, as Joshua 1:8 was later revised to remove the requirement of reading at all',
+        'Memorizing whole chapters weekly, since quantity of recitation is what proves the heart is truly devoted in devotion to God',
+        'Studying with a critical eye to find faults in the text that scholars have overlooked for centuries',
+        'Reading only the psalms, because other books are meant for the clergy and not for ordinary believers'
+      ],
+      answer: 0,
+      why: 'You can draw close to Jehovah by meditating on what you have learned from his Word. Contemplate his activities, his advice, and his promises. Prayerful meditation builds appreciation in our heart for God’s love and wisdom (Joshua 1:8; Psalm 1:1-3).',
+      scriptures: ['Joshua 1:8', 'Psalm 1:1-3']
+    },
+    {
+      id: 'bible-fg12-faith', topic: 'bible', src: 'fg-12',
+      stem: 'How should we keep our faith alive according to the lesson?',
+      options: [
+        'Base it on feelings alone, so that proof from Scripture is unnecessary for anyone who is sincere',
+        'Leave it untouched once formed, because Hebrews 11:1 says faith requires no further support after conversion whatsoever',
+        'Replace it with certainty, as doubt is always a sin and never a stage in genuine spiritual growth',
+        'Feed it constantly by reviewing the basis for our beliefs, since faith is like a living thing that needs nourishment',
+        'Borrow it from the congregation, since one believer’s conviction can carry an unbeliever over the threshold'
+      ],
+      answer: 3,
+      why: 'You can be close to God only if you trust in him, if you have faith in him. But faith is like a living thing that needs feeding — you must constantly feed your faith by reviewing the basis for your beliefs (Matthew 4:4; Hebrews 11:1, 6).',
+      scriptures: ['Matthew 4:4', 'Hebrews 11:1, 6']
+    },
+    {
+      id: 'god-fg12-care', topic: 'god', src: 'fg-12',
+      stem: 'What benefit does drawing close to God bring according to the lesson?',
+      options: [
+        'He reveals hidden treasure, since Psalm 91 promises material riches to all who make him their refuge',
+        'He grants healing on demand, so medicine and doctors become unnecessary for those who pray sincerely',
+        'He removes every hardship at once, so loyal ones face no trials after they begin drawing close to him in this present system',
+        'Jehovah cares for those who love him, protecting them from what threatens their faith and teaching the best way of life',
+        'He guarantees long life in this system, because everlasting life applies only to life in the present world'
+      ],
+      answer: 3,
+      why: 'Jehovah cares for those who love him. He can protect them from anything that could jeopardize their faith and their hope of everlasting life (Psalm 91:1, 2, 7-10). He warns us against ways of life that threaten our health and happiness and teaches us the best way of life (Psalm 73:27, 28; James 4:4, 8).',
+      scriptures: ['Psalm 91:1, 2, 7-10', 'Psalm 73:27, 28', 'James 4:4, 8']
+    },
+    {
+      id: 'worship-fg13-sincere', topic: 'worship', src: 'fg-13',
+      stem: 'What good news does the lesson give about sincere people in false religions?',
+      options: [
+        'All religions are good in God’s eyes, since sincerity alone cancels every false teaching they hold',
+        'There are sincere people in all religions, and God sees those people and cares about them sincerely',
+        'None are sincere, because 2 Corinthians 4:4 shows that everyone in them is blindly under Satan’s control',
+        'Only converts from Judaism are counted sincere, as Matthew 24:4 was fulfilled in Jerusalem alone',
+        'Sincere ones are already saved without any change, so leaving their religion would accomplish nothing'
+      ],
+      answer: 1,
+      why: 'There are sincere people in all religions. It is good news that God sees those people and cares about them. But sadly, religion has been used for evil ends (2 Corinthians 4:3, 4; 2 Corinthians 11:13-15).',
+      scriptures: ['2 Corinthians 4:3, 4', '2 Corinthians 11:13-15']
+    },
+    {
+      id: 'worship-fg13-false', topic: 'worship', src: 'fg-13',
+      stem: 'How does the lesson distinguish true religion from false religion?',
+      options: [
+        'True religion is Eastern, while false religion is Western, because geography decides whose worship God accepts',
+        'True religion teaches in Latin, while false religion uses common languages, which the prophets never approved',
+        'True religion is older, while false religion is new, since only ancient systems can possibly be acceptable in God’s own eyes alone',
+        'True religion glorifies God; false religion displeases him by teaching ideas not in the Bible, including about God and the dead',
+        'True religion has clergy, while false religion relies on volunteers for all of its public work and teaching'
+      ],
+      answer: 3,
+      why: 'Whereas true religion glorifies God, false religion displeases him. It teaches ideas that are not in the Bible, including false teachings about God and about the dead. But Jehovah wants people to know the truth about him (Ezekiel 18:4; 1 Timothy 2:3-5).',
+      scriptures: ['Ezekiel 18:4', '1 Timothy 2:3-5']
+    },
+    {
+      id: 'kingdom-fg13-babylon', topic: 'kingdom', src: 'fg-13',
+      stem: 'What does God’s Word call all false religion, and where did it begin?',
+      options: [
+        '“Jerusalem the Great,” beginning when the temple was built and the priests took up their duties there',
+        '“Rome the Great,” beginning when the apostle Peter first preached in the city of Rome to the Jews',
+        '“Babylon the Great,” beginning in the ancient city of Babylon itself after the Flood of Noah’s day',
+        '“Egypt the Great,” beginning when Pharaoh refused to let Jehovah’s people leave the land of Goshen',
+        '“Nineveh the Great,” beginning when Jonah preached there and the whole city repented in sackcloth'
+      ],
+      answer: 2,
+      why: 'God’s Word refers to all false religion as “Babylon the Great.” Babylon was the ancient city where false religion began after the Flood of Noah’s day (Revelation 17:1, 2, 5). God is not deceived by religions that claim to love him but are really in love with Satan’s world (James 4:4).',
+      scriptures: ['Revelation 17:1, 2, 5', 'James 4:4']
+    },
+    {
+      id: 'kingdom-fg13-end', topic: 'kingdom', src: 'fg-13',
+      stem: 'What does the lesson say is coming for religion that deceives and oppresses mankind?',
+      options: [
+        'A period of greater honor, since Revelation 18:8 commends her power before judging her unworthy',
+        'A sudden end brought by God, after which false religion will never again mislead or divide mankind',
+        'An invitation to join the true religion, so that all false worshippers are absorbed without repenting',
+        'A slow reformation over centuries, as Jehovah gradually corrects each group’s teachings one by one',
+        'Nothing at all, because James 4:4 shows that God tolerates every system until the final tribulation ends'
+      ],
+      answer: 1,
+      why: 'Soon, God will bring a sudden end to religion that deceives and oppresses mankind (Revelation 18:8). The coming judgment of false religion is good news — never again will it mislead and divide mankind (Revelation 18:20, 21).',
+      scriptures: ['Revelation 18:8', 'Revelation 18:20, 21']
+    },
+    {
+      id: 'life-fg13-leave', topic: 'life', src: 'fg-13',
+      stem: 'What should sincere people do according to the lesson?',
+      options: [
+        'Leave false religion behind and put Jehovah first, as first-century ones did when they responded to the good news',
+        'Stay and reform it from within, since Revelation 18:4 was written for elders, not for ordinary members of any congregation',
+        'Wait for an angel to lead them out physically, since human effort is never enough to escape false worship',
+        'Join no religion at all, as Micah 4:2 shows that God accepts only those who remain unaffiliated and alone',
+        'Hide their beliefs until the end, because public confession would bring needless trouble upon the family'
+      ],
+      answer: 0,
+      why: 'Jehovah urges those who love what is true and good to leave false religion behind (Revelation 18:4). In the first century, sincere people responded with joy, learning a happier way of life with a purpose and a hope, putting Jehovah first (1 Thessalonians 1:8, 9; 1 Thessalonians 2:13).',
+      scriptures: ['Revelation 18:4', '1 Thessalonians 1:8, 9', '1 Thessalonians 2:13']
+    },
+    {
+      id: 'org-fg13-family', topic: 'org', src: 'fg-13',
+      stem: 'What does Jehovah offer those who turn away from false religion?',
+      options: [
+        'A restored earthly empire in Israel, as the first reward for leaving the corrupted religious systems',
+        'A higher social rank in the community, since Mark 10:29, 30 promises earthly position and influence',
+        'Secret knowledge reserved for the initiated, which 2 Corinthians 6:18 says must never be shared with others',
+        'His friendship, a new and loving family of fellow worshippers, and the hope of everlasting life to come',
+        'Freedom from all testing, because 2 Corinthians 6:17 guarantees an easy life free from hardship'
+      ],
+      answer: 3,
+      why: 'Jehovah welcomes into his family of worshippers those who turn away from false religion. If you accept his warm invitation, you will receive his friendship, a new and loving family of fellow worshippers, and everlasting life (Mark 10:29, 30; 2 Corinthians 6:17, 18).',
+      scriptures: ['Mark 10:29, 30', '2 Corinthians 6:17, 18']
+    },
+    {
+      id: 'kingdom-fg13-joy', topic: 'kingdom', src: 'fg-13',
+      stem: 'How will God bring joy to every land according to the lesson?',
+      options: [
+        'By judging false religion, bringing worldwide relief and uniting everyone living in worship of the only true God',
+        'By ending all worship entirely, since Revelation 21:4 shows that prayer itself belongs to the old world only',
+        'By rebuilding Babylon as a museum of religion, honoring the roots of every faith found in the city there',
+        'By letting each nation keep its own religion, so that many roads to God continue side by side forever without end',
+        'By sending new apostles to correct each system, so every religion can be reformed and kept in place'
+      ],
+      answer: 0,
+      why: 'The coming judgment of false religion is good news. It will bring worldwide relief from oppression. Never again will false religion mislead and divide mankind. Everyone living will be united in the worship of the only true God (Revelation 18:20, 21; Revelation 21:3, 4).',
+      scriptures: ['Revelation 18:20, 21', 'Revelation 21:3, 4']
+    },
+    {
+      id: 'org-fg14-israel', topic: 'org', src: 'fg-14',
+      stem: 'What role did God give to ancient Israel as an organization?',
+      options: [
+        'He handed it political rule over every land, with David’s throne continuing secretly to this day',
+        'He assigned it only ceremonial duties, since Isaiah 43:10 shows its witness carried no real message',
+        'He gave it no purpose at all beyond preserving the genealogy of the promised seed for the Messiah',
+        'He made it the custodian of true worship and his word, so people of all nations could benefit from it',
+        'He made it a temporary example of failure, so no nation would ever again seek to follow his laws alone'
+      ],
+      answer: 3,
+      why: 'God organized descendants of Abraham into a nation with a body of laws, called it “Israel,” and made it the custodian of true worship and of his word (Psalm 147:19, 20). So people of all nations could benefit from Israel (Genesis 22:18), and God chose the Israelites to be his witnesses (Isaiah 43:10, 12).',
+      scriptures: ['Psalm 147:19, 20', 'Genesis 22:18', 'Isaiah 43:10, 12']
+    },
+    {
+      id: 'worship-fg14-jesus-org', topic: 'worship', src: 'fg-14',
+      stem: 'What organization work did Jesus give to his followers?',
+      options: [
+        'To elect political rulers, so that governments would enforce God’s laws on all their citizens without exception',
+        'To withdraw from the world until the end, since Matthew 28:19 was fulfilled in Jerusalem alone in 33 C.E.',
+        'To preach and make disciples in all nations, a campaign reaching its climax in the conclusion of the system',
+        'To build temples of stone in every land, since true worship has always required a fixed sacred building',
+        'To keep the Mosaic law exactly as given, because Matthew 10:7 abolished only the sacrificial provisions'
+      ],
+      answer: 2,
+      why: 'Jesus organized his followers to preach and make disciples in all nations (Matthew 10:7, 11; Matthew 24:14; Matthew 28:19, 20). This work is reaching its climax now, in the conclusion of the present system of things (Matthew 24:3-14).',
+      scriptures: ['Matthew 10:7, 11', 'Matthew 28:19, 20', 'Matthew 24:14']
+    },
+    {
+      id: 'kingdom-fg14-climax', topic: 'kingdom', src: 'fg-14',
+      stem: 'What has Jehovah done for the first time in history through the organized work?',
+      options: [
+        'Restored the nation of Israel to his favor, ending the congregation’s role as his visible people on earth',
+        'Permitted false religion to continue until the millennium, so that all may hear its message once more',
+        'Chosen a new holy spirit to replace the one poured out at Pentecost in the year 33 C.E.',
+        'Abolished the need for a congregation, since each believer now serves as a congregation of one alone',
+        'United millions from all nations in true worship as the Kingdom-preaching work reaches its climax'
+      ],
+      answer: 4,
+      why: 'For the first time in history, Jehovah has united millions from all nations in true worship (Revelation 7:9, 10). True Christians are organized to encourage and help one another, enjoying the same program of Bible instruction at their meetings (Hebrews 10:24, 25).',
+      scriptures: ['Revelation 7:9, 10', 'Hebrews 10:24, 25']
+    },
+    {
+      id: 'org-fg14-name', topic: 'org', src: 'fg-14',
+      stem: 'How did the modern-day organization of Jehovah’s Witnesses begin?',
+      options: [
+        'Jesus chose the name in 33 C.E., and his apostles used it until it was lost during the second century',
+        'A council of bishops voted the name Jehovah’s Witnesses in 1879 to distinguish them from every other religious group on earth',
+        'Bible students began rediscovering Bible truths in the 1870’s, launched Kingdom preaching, and adopted the name in 1931',
+        'Charles Russell renamed an existing church in 1886, keeping its clergy, creed, and calendar unchanged',
+        'The organization formed only after 1914, since no true worship could exist before the appointed times began'
+      ],
+      answer: 2,
+      why: 'In the 1870’s a small group of Bible students began rediscovering long-lost Bible truths. They knew Jesus had organized the congregation to preach, so they began an international Kingdom-preaching campaign. In 1931 they adopted the name Jehovah’s Witnesses (Acts 1:8; Acts 5:42).',
+      scriptures: ['Acts 1:8', 'Acts 5:42']
+    },
+    {
+      id: 'org-fg14-gb', topic: 'org', src: 'fg-14',
+      stem: 'How does the governing arrangement today compare with the first century?',
+      options: [
+        'It differs entirely, since first-century congregations had no direction and simply did what each one decided for itself',
+        'Like the central body that recognized Jesus as Head then, a Governing Body of elders directs the worldwide work now',
+        'It applies only to branch offices, leaving each local congregation free to set its own doctrine separately',
+        'It is superior, because the present arrangement receives new light that overrides what the apostles wrote',
+        'It replaces Jesus as Head, as Matthew 18:20 says two gathered in his name have full authority on earth'
+      ],
+      answer: 1,
+      why: 'In the first century, congregations benefited from a central governing body that recognized Jesus as the Head (Acts 16:4, 5). Similarly today, a Governing Body of experienced elders oversees branch offices and provides Scriptural direction for over 100,000 congregations, while elders care for God’s flock in each one (1 Peter 5:2, 3).',
+      scriptures: ['Acts 16:4, 5', '1 Peter 5:2, 3']
+    },
+    {
+      id: 'living-fg14-house', topic: 'living', src: 'fg-14',
+      stem: 'How do Jehovah’s Witnesses carry out their preaching work?',
+      options: [
+        'Through online channels alone, as personal contact was abandoned once the message spread to the cities',
+        'By sending letters only, because going from house to house was a custom Jesus never actually approved',
+        'Only through public rallies, since Acts 20:20 shows that house-to-house work ended with Paul’s ministry alone',
+        'Through paid advertising, as the most effective method for reaching sincere ones in the conclusion',
+        'Like the apostles, they preach from house to house and offer to study the Bible with sincere lovers of truth'
+      ],
+      answer: 4,
+      why: 'Jehovah’s Witnesses are organized to preach the good news and make disciples. Like the apostles, they preach from house to house (Acts 20:20) and offer to study the Bible with sincere lovers of truth.',
+      scriptures: ['Acts 20:20']
+    },
+    {
+      id: 'living-fg14-family', topic: 'living', src: 'fg-14',
+      stem: 'What kind of organization are Jehovah’s Witnesses beyond the work itself?',
+      options: [
+        'A business corporation, since Psalm 33:12 shows Jehovah blesses only organizations run for profit',
+        'A military arrangement, because making disciples requires ranks, uniforms, and commanded obedience to officers at all times',
+        'A family with a loving Father and brothers and sisters who care for one another — the happiest family on earth',
+        'A political party, as Acts 20:35 was Paul’s instruction to campaign for righteous rulers in every land',
+        'A loose fellowship with no duties, so each member decides alone whether to support the worldwide program'
+      ],
+      answer: 2,
+      why: 'Jehovah’s Witnesses are not just an organization. They are a family with a loving Father — brothers and sisters who care for one another (2 Thessalonians 1:3). Since Jehovah’s people are organized to please God and to help others, they form the happiest family on earth (Psalm 33:12; Acts 20:35).',
+      scriptures: ['2 Thessalonians 1:3', 'Psalm 33:12', 'Acts 20:35']
     }
   ];
 
