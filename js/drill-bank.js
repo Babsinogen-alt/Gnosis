@@ -50945,6 +50945,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Insight on the Scriptures reasons that if the designation “archangel” applied, not to Jesus Christ, but to other angels, then the reference to “an archangel’s voice” at 1 Thessalonians 4:16 would not be appropriate, for in that case it would be describing a voice of lesser authority than that of the Son of God. That text depicts him as descending from heaven with “a commanding call,” in harmony with the authority he has as King of kings, at Revelation 17:14.',
       scriptures: ['1 Thessalonians 4:16', 'Revelation 17:14']
+    },
+    {
+      id: 'it-geh-location', topic: 'life', src: 'it-gehenna',
+      stem: 'Where was the Valley of Hinnom, which the Greeks called Gehenna?',
+      options: [
+        'A broad plain north of Jerusalem, where the Assyrian army once camped.',
+        'A valley in the hill country of Ephraim, near the town of Shechem there.',
+        'A ravine east of the Dead Sea, near the caves where David hid from Saul.',
+        'A shallow basin west of Bethlehem, where the shepherds watched their flocks by night.',
+        'A deep, narrow valley south and south-west of ancient Jerusalem, now Wadi er-Rababi.'
+      ],
+      answer: 4,
+      why: 'Insight on the Scriptures describes the deep, narrow Valley of Hinnom as lying to the south and south-west of ancient Jerusalem, and it is the modern-day Wadi er-Rababi, or Ge Ben Hinnom. It is mentioned in the boundaries of Judah at Joshua 15:8 and Joshua 18:16, and Jeremiah 19:2, 6 speaks of it as the place where God would bring disaster.',
+      scriptures: ['Joshua 15:8', 'Joshua 18:16', 'Jeremiah 19:2, 6']
+    },
+    {
+      id: 'it-geh-ahaz', topic: 'life', src: 'it-gehenna',
+      stem: 'What shameful worship took place in the Valley of Hinnom under Ahaz and Manasseh?',
+      options: [
+        'Human sacrifices were burned in fire to Baal, a practice Jehovah abhorred.',
+        'Golden calves were set up there, and the people bowed down before them.',
+        'The ark of the covenant was kept there while the temple was being repaired.',
+        'Incense was offered there to the queen of the heavens by the women of Judah.',
+        'The Passover was moved there, and the lambs were slaughtered in the streets.'
+      ],
+      answer: 0,
+      why: 'Judean kings Ahaz and Manasseh engaged in idolatrous worship in the Valley of Hinnom, which included the making of human sacrifices by fire to Baal, as 2 Chronicles 28:1, 3 and 2 Chronicles 33:1, 6 show. Jehovah said of such worship that it was “a thing that I had not commanded and that had not come up into my heart,” according to Jeremiah 7:31 and Jeremiah 32:35.',
+      scriptures: ['2 Chronicles 28:1, 3', '2 Chronicles 33:1, 6', 'Jeremiah 7:31', 'Jeremiah 32:35']
+    },
+    {
+      id: 'it-geh-josiah', topic: 'life', src: 'it-gehenna',
+      stem: 'What did faithful King Josiah do about the idolatrous worship in the Valley of Hinnom?',
+      options: [
+        'He polluted the place of worship there, particularly the section called Topheth.',
+        'He left it untouched, since the prophets had said the valley would be blessed.',
+        'He built a high place there and appointed priests to offer incense to Jehovah God.',
+        'He moved the idolatrous altar into the temple and made it a place of prayer.',
+        'He sold the valley to the priests and used the money to repair the temple.'
+      ],
+      answer: 0,
+      why: 'Later, to prevent such activities there in the future, faithful King Josiah had the place of idolatrous worship polluted, particularly the section called Topheth, as 2 Kings 23:10 records: he also made Topheth unfit for anyone to make his son or daughter pass through the fire to Molech. This shows how thoroughly Jehovah detested the sacrifices offered in that valley.',
+      scriptures: ['2 Kings 23:10']
+    },
+    {
+      id: 'it-geh-jeremiah', topic: 'life', src: 'it-gehenna',
+      stem: 'What did Jehovah prophetically decree about the future of the Valley of Hinnom?',
+      options: [
+        'That it would be given to the Levites as a possession for ever and ever.',
+        'That it would be filled with water and become a pool for the whole city of Jerusalem.',
+        'That it would be the site of the new temple after the exile had ended.',
+        'That it would become a garden of delight for the faithful remnant of Israel.',
+        'That it would become a place for the mass disposal of dead bodies of the people.'
+      ],
+      answer: 4,
+      why: 'God prophetically decreed that the Valley of Hinnom would serve as a place for mass disposal of dead bodies rather than for the torture of live victims, as Jeremiah 7:32, 33 and Jeremiah 19:2, 6, 7, 10, 11 show. This is one reason why Gehenna could not be a symbol of everlasting torment, since the valley was associated with dead bodies and not with the torture of the living.',
+      scriptures: ['Jeremiah 7:32, 33', 'Jeremiah 19:2, 6, 7']
+    },
+    {
+      id: 'it-geh-carcasses', topic: 'life', src: 'it-gehenna',
+      stem: 'Which prophecy speaks of “the low plain of the carcasses and of the fatty ashes”?',
+      options: [
+        'Jeremiah 31:40, which is generally accepted as referring to the Valley of Hinnom itself.',
+        'Joel 3:2, where the valley of Jehoshaphat is named for the judgment of God.',
+        'Zechariah 14:4, where the Mount of Olives is split by a great valley eastward and westward.',
+        'Ezekiel 39:11, where the valley of Hamon-gog is named after the slain.',
+        'Isaiah 30:33, where Topheth is prepared with fire and much wood for the king.'
+      ],
+      answer: 0,
+      why: 'At Jeremiah 31:40 the reference to “the low plain of the carcasses and of the fatty ashes” is generally accepted as designating the Valley of Hinnom, and a gate known as “the Gate of the Ash-heaps” evidently opened out onto the eastern extremity of the valley at its juncture with the ravine of the Kidron, as Nehemiah 3:13, 14 shows.',
+      scriptures: ['Jeremiah 31:40', 'Nehemiah 3:13, 14']
+    },
+    {
+      id: 'it-geh-kimhi', topic: 'life', src: 'it-gehenna',
+      stem: 'How did the Jewish commentator David Kimhi describe Gehinnom?',
+      options: [
+        'As a marketplace where the pilgrims bought their offerings at the festivals in Jerusalem.',
+        'As a deep well where the kings of Judah were buried with their fathers.',
+        'As a holy place where the ashes of the altar were kept in jars of clay.',
+        'As a loathsome place where unclean things and carcasses were thrown and burned.',
+        'As a place of prayer where the faithful went to mourn for Jerusalem and its temple.'
+      ],
+      answer: 3,
+      why: 'David Kimhi, commenting on Psalm 27:13, said that Gehinnom “is a place in the land adjoining Jerusalem, and it is a loathsome place, and they throw there unclean things and carcasses. Also there was a continual fire there to burn the unclean things and the bones of the carcasses. Hence, the judgment of the wicked ones is called parabolically Gehinnom.”',
+      scriptures: ['Psalm 27:13']
+    },
+    {
+      id: 'it-geh-translations', topic: 'life', src: 'it-gehenna',
+      stem: 'How do modern translations handle the Greek word geʹen·na?',
+      options: [
+        'All of them render it “hell,” since no other word conveys its meaning.',
+        'Many transliterate it as “Gehenna,” though some render it “hell” or “rubbish heap.”',
+        'Many render it “the grave,” since the valley was used for the burial of the dead.',
+        'All of them render it “the lake of fire,” following the book of Revelation and its visions.',
+        'Many render it “paradise,” since the valley was once a pleasant garden.'
+      ],
+      answer: 1,
+      why: 'Insight on the Scriptures notes that whereas many translators take the liberty to render geʹen·na by the word “hell,” a number of modern translations transliterate the word from the Greek, as at Matthew 5:22, and at Matthew 5:30 the renderings include “rubbish heap.” The name is the Greek form of Geh Hin·nomʹ, “Valley of Hinnom,” and appears 12 times in the Christian Greek Scriptures.',
+      scriptures: ['Matthew 5:22', 'Matthew 5:30']
+    },
+    {
+      id: 'it-geh-destroy', topic: 'life', src: 'it-gehenna',
+      stem: 'What did Jesus say happens to a person destroyed in Gehenna?',
+      options: [
+        'The body dies, but the soul lives on in a dark and silent region beneath the earth.',
+        'Both soul and body are destroyed, so that there is no resurrection to life at all.',
+        'The soul is tormented for ever, while the body returns to the dust of the ground.',
+        'The person is punished for a thousand years and then released from the fire.',
+        'The person sleeps until the judgment day, when he is restored to life again.'
+      ],
+      answer: 1,
+      why: 'Jesus used Gehenna as representative of utter destruction resulting from adverse judgment by God, hence with no resurrection to life as a soul being possible, as Matthew 10:28 and Luke 12:4, 5 show, where he said to fear the One who can destroy both soul and body in Gehenna. The scribes and Pharisees as a wicked class were denounced as “subjects for Gehenna,” at Matthew 23:13-15, 33.',
+      scriptures: ['Matthew 10:28', 'Luke 12:4, 5', 'Matthew 23:13-15, 33']
+    },
+    {
+      id: 'it-geh-isaiah', topic: 'life', src: 'it-gehenna',
+      stem: 'Which prophecy did Jesus apparently allude to when he spoke of Gehenna’s maggot and fire?',
+      options: [
+        'Isaiah 28:15, which speaks of a covenant with death and a pact with Sheol.',
+        'Isaiah 66:24, which speaks of the carcasses of the men transgressing against God.',
+        'Isaiah 34:10, which says that the smoke of Edom will ascend for ever and ever.',
+        'Isaiah 30:33, which speaks of a Topheth prepared long ago for the king of Assyria.',
+        'Isaiah 5:14, which says that Sheol has enlarged its throat without limit.'
+      ],
+      answer: 1,
+      why: 'Jesus apparently alluded to Isaiah 66:24 in describing Gehenna as a place “where their maggot does not die and the fire is not put out,” as Mark 9:47, 48 records. That the symbolic picture is not one of torture but of complete destruction is evident from the fact that the Isaiah text dealt, not with persons who were alive, but with “the carcasses of the men that were transgressing” against God.',
+      scriptures: ['Isaiah 66:24', 'Mark 9:47, 48']
+    },
+    {
+      id: 'it-geh-writers', topic: 'life', src: 'it-gehenna',
+      stem: 'Which Bible writers use the word Gehenna?',
+      options: [
+        'All four Gospel writers and also the apostle Peter in his inspired letters.',
+        'Only Luke, who wrote both a Gospel and the book of Acts for Theophilus.',
+        'Only Matthew and John, the two apostles who wrote Gospels for the congregation.',
+        'Only Paul, who used it in his letters to the Romans and the Galatians there.',
+        'Matthew, Mark, Luke and the disciple James, and no other Bible writer at all.'
+      ],
+      answer: 4,
+      why: 'Jesus Christ associated fire with Gehenna, as Matthew 5:22, Matthew 18:9 and Mark 9:47, 48 show, and the disciple James is the only Biblical writer besides Matthew, Mark and Luke to use the word, at James 3:6. John does not use the word in his Gospel, and Paul does not use it in his letters.',
+      scriptures: ['Matthew 5:22', 'Matthew 18:9', 'Mark 9:47, 48', 'James 3:6']
+    },
+    {
+      id: 'it-had-translations', topic: 'life', src: 'it-hades',
+      stem: 'How have English translations rendered the Greek word haiʹdes?',
+      options: [
+        'Nearly all versions render it “purgatory,” following the Latin Vulgate.',
+        'Nearly all versions render it “the lake of fire,” following Revelation.',
+        'The King James Version says “hell,” while many modern versions say “Hades.”',
+        'Nearly all versions render it “the grave,” and none of them uses the word Hades.',
+        'The King James Version says “Hades,” while modern versions say “hell.”'
+      ],
+      answer: 2,
+      why: 'The King James Version translates haiʹdes as “hell” in these texts, but the Revised Standard Version renders it “Hades,” with the exception of Matthew 16:18, where “powers of death” is used though the footnote reads “gates of Hades.” Insight on the Scriptures notes that “Hades” rather than “hell” is used in many modern translations.',
+      scriptures: ['Matthew 16:18']
+    },
+    {
+      id: 'it-had-septuagint73', topic: 'life', src: 'it-hades',
+      stem: 'How often does the Septuagint use the word Hades, and for what Hebrew word?',
+      options: [
+        'Ninety times, and seventy of those times for the Hebrew word for death.',
+        'Forty times, and each time for the Hebrew word that means destruction.',
+        'Seventy-three times, and sixty of those times for the Hebrew word sheʼohlʹ.',
+        'Twelve times, and each time for the Hebrew word for the pit or for the grave.',
+        'Ten times only, since the Septuagint avoids the word for the underworld.'
+      ],
+      answer: 2,
+      why: 'The Greek Septuagint translation of the Hebrew Scriptures, from Genesis to Malachi, uses the word “Hades” 73 times, employing it 60 times to translate the Hebrew word sheʼohlʹ, commonly rendered “Sheol.” Luke, the divinely inspired writer of Acts, definitely showed Hades to be the Greek equivalent of Sheol when he translated Peter’s quotation from Psalm 16:10 at Acts 2:27.',
+      scriptures: ['Psalm 16:10', 'Acts 2:27']
+    },
+    {
+      id: 'it-had-death', topic: 'life', src: 'it-hades',
+      stem: 'With what is Hades connected in all but two of its occurrences?',
+      options: [
+        'With death, either in the verse itself or in the immediate context around it.',
+        'With fire, either in the verse itself or in the immediate context of the verse.',
+        'With the temple, either in the verse itself or in the immediate context of it.',
+        'With the sea, either in the verse itself or in the immediate context of it.',
+        'With the throne of God, either in the verse itself or in the immediate context.'
+      ],
+      answer: 0,
+      why: 'In all but two cases in which the word Hades is used in the Christian Greek Scriptures it is related to death, either in the verse itself or in the immediate context. Insight on the Scriptures explains that Hades does not refer to a single grave, tomb or memorial tomb, but to the common grave of mankind, where the dead and buried ones are unseen, as at Revelation 20:13, 14.',
+      scriptures: ['Revelation 20:13, 14']
+    },
+    {
+      id: 'it-had-capernaum', topic: 'life', src: 'it-hades',
+      stem: 'How did Jesus use Hades when chiding Capernaum?',
+      options: [
+        'To represent the height of glory to which the city had been raised up.',
+        'To represent the grave where the men of Capernaum would be buried together.',
+        'To represent the sea into which the city would sink because of its stubborn unbelief and pride.',
+        'To represent the depth of debasement to which Capernaum would come down in God’s eyes.',
+        'To represent the fire that would consume the city on the day of judgment.'
+      ],
+      answer: 3,
+      why: 'In its first occurrence, at Matthew 11:23, Jesus Christ, in chiding Capernaum for its disbelief, uses Hades to represent the depth of debasement to which Capernaum would come down, in contrast with the height of heaven to which she had been exalted by reason of his ministry there, and a corresponding text is found at Luke 10:15. A similar use of Sheol appears at Job 11:7, 8.',
+      scriptures: ['Matthew 11:23', 'Luke 10:15', 'Job 11:7, 8']
+    },
+    {
+      id: 'it-had-joseph', topic: 'life', src: 'it-hades',
+      stem: 'When did Jesus enter within “the gates of Hades”?',
+      options: [
+        'When he fasted forty days in the wilderness and was hungry at the end of them.',
+        'When he was arrested in Gethsemane and bound by the temple guard that night.',
+        'When he was buried by Joseph of Arimathea, since Hades means the common grave of mankind.',
+        'When he was baptised in the Jordan and went down under the water of the river.',
+        'When he descended into the fiery region to preach to the spirits in prison there during those days.'
+      ],
+      answer: 2,
+      why: 'Since Hades refers to the common grave of mankind, Jesus entered within “the gates of Hades” when buried by Joseph of Arimathea. On Pentecost of 33 C.E., Peter said of Christ: “Neither was he forsaken in Hades nor did his flesh see corruption. This Jesus God resurrected,” as Acts 2:25-27, 29-32 records, quoting Psalm 16:10.',
+      scriptures: ['Acts 2:25-27, 29-32', 'Psalm 16:10']
+    },
+    {
+      id: 'it-had-keys', topic: 'life', src: 'it-hades',
+      stem: 'What did the resurrected Jesus say about the keys of death and Hades?',
+      options: [
+        'That the keys would be given to the faithful at the end of the thousand years of his reign.',
+        'That he is the living one who became dead and now holds those keys of death and Hades.',
+        'That no keys were needed, since the gates of Hades had already fallen down.',
+        'That the keys had been given to Peter, who would open the gates of Hades.',
+        'That the keys had been thrown into the lake of fire and destroyed for ever.'
+      ],
+      answer: 1,
+      why: 'At Revelation 1:17, 18 the resurrected Jesus says: “I am the First and the Last, and the living one; and I became dead, but, look! I am living for ever and ever, and I have the keys of death and of Hades.” Through the power of the resurrection given him, as John 5:21-30 shows, Jesus is the Holder of “the keys of death and of Hades.”',
+      scriptures: ['Revelation 1:17, 18', 'John 5:21-30']
+    },
+    {
+      id: 'it-had-david', topic: 'life', src: 'it-hades',
+      stem: 'What did Peter say about the gates of Hades in relation to David?',
+      options: [
+        'That David had been raised from Hades when Jesus himself was resurrected.',
+        'That the gates of Hades were still holding David within their domain then.',
+        'That David had ascended into the heavens and was seated beside the throne of God.',
+        'That David’s tomb had never been found, since he was taken up alive into heaven.',
+        'That David’s flesh saw corruption because he was not the Holy One of God.'
+      ],
+      answer: 1,
+      why: 'Whereas “the gates of Hades” were still holding David within their domain in Peter’s day, as Acts 2:29 shows, they had swung open for Christ Jesus when his Father resurrected him out of Hades, as Psalm 16:10 had foretold. Insight on the Scriptures says Jesus’ promise of victory over Hades means that its gates will open to release the dead by means of a resurrection.',
+      scriptures: ['Acts 2:29', 'Psalm 16:10']
+    },
+    {
+      id: 'it-had-palehorse', topic: 'life', src: 'it-hades',
+      stem: 'How is Hades pictured at Revelation 6:8?',
+      options: [
+        'As closely following after the rider of the pale horse, personalized Death.',
+        'As sitting on a white horse and riding out to conquer with a bow and a crown.',
+        'As rising out of the sea with seven heads and ten horns and ten diadems.',
+        'As standing beside the altar and crying out for the blood of the martyrs.',
+        'As holding back the four winds until the servants of God are sealed in their foreheads.'
+      ],
+      answer: 0,
+      why: 'At Revelation 6:8 Hades is figuratively pictured as closely following after the rider of the pale horse, personalized Death, to receive the victims of the death-dealing agencies of war, famine, plagues and wild beasts. The account says that authority was given them over a fourth of the earth to kill with a long sword and with food shortage and with deadly plague and by the wild beasts of the earth.',
+      scriptures: ['Revelation 6:8']
+    },
+    {
+      id: 'it-had-sea', topic: 'life', src: 'it-hades',
+      stem: 'Why is the sea mentioned alongside Hades at Revelation 20:13, 14?',
+      options: [
+        'To show that the sea is cast into the lake of fire together with Hades.',
+        'To show that those lost at sea had no hope of a resurrection at all in the end.',
+        'To stress that every kind of dead one is included, whether buried in earth or sea.',
+        'To show that Hades is only a symbol of the sea, and not the earthen grave.',
+        'To show that the sea will be destroyed first and Hades after the thousand years have ended.'
+      ],
+      answer: 2,
+      why: 'The sea, which at times serves as a watery grave for some, is mentioned in addition to Hades, the common earthen grave, for the purpose of stressing the inclusiveness of all such dead ones when Revelation 20:13, 14 says that the sea, death and Hades are to give up or be emptied of the dead in them. Thereafter, death and Hades, but not the sea, are cast into “the lake of fire,” “the second death.”',
+      scriptures: ['Revelation 20:13, 14']
+    },
+    {
+      id: 'it-sho-individual', topic: 'life', src: 'it-sheol',
+      stem: 'How does Sheol differ from the Hebrew words for an individual grave or tomb?',
+      options: [
+        'It means the common grave of mankind, not one burial place, grave or tomb.',
+        'It means the tomb of a king, cut into rock and sealed with a great stone at the door.',
+        'It means the place where the bones of the dead are gathered after a year.',
+        'It means the memorial tomb where the name of the dead one is inscribed.',
+        'It means a single burial plot that a family buys and uses for generations.'
+      ],
+      answer: 0,
+      why: 'Sheol means the common grave of mankind, gravedom, and is not an individual burial place or grave, for which Hebrew uses qeʹver, as at Judges 16:31, and qevu·rahʹ, as at Genesis 35:20, nor an individual tomb, for which it uses ga·dhishʹ, as at Job 21:32. It therefore stands for the whole realm of the dead rather than any one burial spot.',
+      scriptures: ['Judges 16:31', 'Genesis 35:20', 'Job 21:32']
+    },
+    {
+      id: 'it-sho-insatiable', topic: 'life', src: 'it-sheol',
+      stem: 'How did Samuel Pike explain the name Sheol in his Hebrew lexicon?',
+      options: [
+        'As the deep waters under the earth, from which the springs of the deep rise.',
+        'As the place of fire beneath the earth, prepared for the wicked and the fallen angels.',
+        'As the shadowy region where the dead sleep until the sounding of the trumpet.',
+        'As the common receptacle of the dead, so called from the insatiable grave of all.',
+        'As the paradise where the righteous dead await the coming of the Messiah.'
+      ],
+      answer: 3,
+      why: 'Regarding Sheol, in A Compendious Hebrew Lexicon Samuel Pike stated that it is “the common receptacle or region of the dead; so called from the insatiability of the grave, which is as it were always asking or craving more.” The Hebrew word sheʼohlʹ is apparently derived from the verb sha·ʼalʹ, meaning “ask; request,” as Proverbs 30:15, 16 illustrates.',
+      scriptures: ['Proverbs 30:15, 16']
+    },
+    {
+      id: 'it-sho-65', topic: 'life', src: 'it-sheol',
+      stem: 'How many times does sheʼohlʹ occur in the Masoretic text, and how did the King James Version render it?',
+      options: [
+        'Twelve times: six as “hell,” four as “grave” and two as “pit” in that much older version.',
+        'One hundred times: 50 as “hell” and 50 as “grave,” with no use of “pit” there.',
+        'Ten times: eight as “hell” and two as “grave,” with no use of “pit” at all.',
+        'Sixty-five times: 31 as “hell,” 31 as “grave” and 3 as “pit” in the King James Version.',
+        'Seventy-three times: 60 as “hell,” 10 as “grave” and 3 as “pit” in all.'
+      ],
+      answer: 3,
+      why: 'The Hebrew word sheʼohlʹ occurs 65 times in the Masoretic text, and in the King James Version it is translated 31 times as “hell,” 31 times as “grave” and 3 times as “pit.” The Catholic Douay Version rendered the word 63 times as “hell,” once as “pit” and once as “death,” as Insight on the Scriptures notes, and the word stands in the text at Psalm 16:10.',
+      scriptures: ['Psalm 16:10']
+    },
+    {
+      id: 'it-sho-douay', topic: 'life', src: 'it-sheol',
+      stem: 'How did ancient Greek versions render sheʼohlʹ at Isaiah 7:11?',
+      options: [
+        'As “Gehenna,” in the ancient Greek versions of Aquila, Symmachus and Theodotion.',
+        'As “Tartarus,” in those ancient Greek versions of Aquila, Symmachus and Theodotion the proselyte.',
+        'As “death,” in those ancient Greek versions of Aquila, Symmachus and Theodotion.',
+        'As “the pit,” in the ancient Greek versions of Aquila, Symmachus and Theodotion.',
+        'As “Hades,” in those ancient Greek versions of Aquila, Symmachus and Theodotion, each one.'
+      ],
+      answer: 4,
+      why: 'At Isaiah 7:11 the Hebrew text originally read sheʼohlʹ, and it was rendered as “Hades” in the ancient Greek versions of Aquila, Symmachus and Theodotion, and as “hell” in the Douay Version, as the footnote in the New World Translation points out. This shows how early translators understood the word to mean the realm of the dead.',
+      scriptures: ['Isaiah 7:11']
+    },
+    {
+      id: 'it-sho-collier', topic: 'life', src: 'it-sheol',
+      stem: 'Why did Collier’s Encyclopedia say that “hell” is not a happy translation of Sheol?',
+      options: [
+        'Because Sheol was a place of purification from which the dead could later escape after a time.',
+        'Because Sheol simply meant the abode of the dead and suggested no moral distinctions.',
+        'Because Sheol referred only to the graves of the wicked and not of the good.',
+        'Because Sheol was a word that could not be pronounced by the common people.',
+        'Because Sheol was the name of a pagan goddess worshipped in ancient Canaan.'
+      ],
+      answer: 1,
+      why: 'Collier’s Encyclopedia comments on the use of the word “hell” in Bible translation: “Since Sheol in Old Testament times referred simply to the abode of the dead and suggested no moral distinctions, the word ‘hell,’ as understood today, is not a happy translation.” This is why more recent versions transliterate the word into English as “Sheol,” as Insight on the Scriptures notes; the word stands in the text at Psalm 16:10, where modern translations read “Sheol.”',
+      scriptures: ['Psalm 16:10']
+    },
+    {
+      id: 'it-sho-britannica', topic: 'life', src: 'it-sheol',
+      stem: 'How did the Encyclopædia Britannica describe the state of those in Sheol?',
+      options: [
+        'A state of growing awareness, in which the dead learn the secrets of the universe.',
+        'A state of wandering, where the dead appear to the living in dreams and visions.',
+        'A state of neither pain nor pleasure, where good and bad alike slept together.',
+        'A state of blissful rest, where the righteous await the coming of the Messiah.',
+        'A state of burning torment, where the wicked await the day of judgment.'
+      ],
+      answer: 2,
+      why: 'The Encyclopædia Britannica noted that Sheol was located somewhere “under” the earth and that the state of the dead was one of neither pain nor pleasure: “Neither reward for the righteous nor punishment for the wicked was associated with Sheol. The good and the bad alike, tyrants and saints, kings and orphans, Israelites and gentiles—all slept together without awareness of one another.” This agrees with Ecclesiastes 9:4-6, 10.',
+      scriptures: ['Ecclesiastes 9:4-6, 10']
+    },
+    {
+      id: 'it-sho-front', topic: 'life', src: 'it-sheol',
+      stem: 'Why cannot Sheol simply mean a condition of being separated from God?',
+      options: [
+        'Because the Scriptures say that God never visits Sheol or looks into it.',
+        'Because the Scriptures say that Sheol is a place of fire and of torment.',
+        'Because the Scriptures say that Sheol will exist for all eternity to come.',
+        'Because the Scriptures say that only the wicked go down into Sheol when they die.',
+        'Because the Scriptures say that Sheol is in front of him and that he is there.'
+      ],
+      answer: 4,
+      why: 'It cannot be said that Sheol simply represents a condition of being separated from God, since the Scriptures render such a teaching untenable by showing that Sheol is “in front of” him, and that God is in effect “there,” as Proverbs 15:11, Psalm 139:7, 8 and Amos 9:1, 2 show. For this reason Job prayed that he might go to Sheol and later be remembered by Jehovah, at Job 14:12-15.',
+      scriptures: ['Proverbs 15:11', 'Psalm 139:7, 8', 'Amos 9:1, 2', 'Job 14:12-15']
+    },
+    {
+      id: 'it-sho-job', topic: 'life', src: 'it-sheol',
+      stem: 'What did Job pray for when he longed to be relieved of his suffering?',
+      options: [
+        'That he might be taken up to heaven without seeing death, like Enoch of old was taken.',
+        'That the boils on his body might be healed by the waters of the Jordan.',
+        'That he might see the judgment of God fall upon his three companions at last.',
+        'That he might go to Sheol and later be remembered and called out by Jehovah.',
+        'That his children might be raised before the end of his days on earth.'
+      ],
+      answer: 3,
+      why: 'Longing to be relieved of his suffering, Job prayed that he might go to Sheol and later be remembered by Jehovah and be called out from Sheol, as Job 14:12-15 records: “If a man dies, can he live again? All the days of my compulsory service I shall wait, until my relief comes. You will call, and I myself shall answer you.”',
+      scriptures: ['Job 14:12-15']
+    },
+    {
+      id: 'it-sho-darkness', topic: 'life', src: 'it-sheol',
+      stem: 'How do the Scriptures describe Sheol, and who was apparently the first to go there?',
+      options: [
+        'As “the land of waters” and a place of forgetfulness; Noah was apparently the first.',
+        'As “the land of rest” and a place of peace; Enoch was apparently the first.',
+        'As “the land of light” and a place of singing; Adam was apparently the first.',
+        'As “the land of fire” and a place of weeping; Cain was apparently the first.',
+        'As “the land of darkness” and a place of silence; Abel was apparently the first.'
+      ],
+      answer: 4,
+      why: 'Sheol is spoken of as “the land of darkness,” at Job 10:21, and a place of silence, at Psalm 115:17, and throughout the inspired Scriptures it is continually associated with death and not life, as 1 Samuel 2:6 and Psalm 49:7-10 show. Abel apparently was the first one to go to Sheol, and since then countless millions of human dead have joined him in the dust of the ground.',
+      scriptures: ['Job 10:21', 'Psalm 115:17', '1 Samuel 2:6', 'Psalm 49:7-10']
+    },
+    {
+      id: 'it-sho-peter', topic: 'life', src: 'it-sheol',
+      stem: 'What did Luke’s use of haiʹdes in quoting Peter at Pentecost prove?',
+      options: [
+        'That Hades was a Greek myth with no counterpart in the Hebrew Scriptures.',
+        'That Peter spoke Greek rather than Hebrew on the day of Pentecost that year.',
+        'That Sheol had ceased to be used by the time the Christian congregation began.',
+        'That Sheol and Hades refer to the same thing, mankind’s common grave and resting place.',
+        'That Sheol and Hades are two different places, one for the good and one for the wicked dead.'
+      ],
+      answer: 3,
+      why: 'On the day of Pentecost 33 C.E., the apostle Peter quoted from Psalm 16:10 and applied it to Christ Jesus, and Luke, in quoting Peter’s words, used the Greek word haiʹdes, thereby showing that Sheol and Hades refer to the same thing, mankind’s common grave, as Acts 2:25-27, 29-32 records. During the Thousand Year Reign, Sheol or Hades is emptied and destroyed through a resurrection, at Revelation 20:13, 14.',
+      scriptures: ['Psalm 16:10', 'Acts 2:25-27, 29-32', 'Revelation 20:13, 14']
+    },
+    {
+      id: 'it-sho-pit', topic: 'life', src: 'it-sheol',
+      stem: 'What did Jonah mean by crying out “out of the belly of Sheol”?',
+      options: [
+        'That he had actually died inside the fish and been brought back to life again.',
+        'That the fish had carried him down to the bottom of the sea of the dead.',
+        'That he compared the inside of the fish to Sheol, for he was as good as dead.',
+        'That he was speaking from the grave of his ancestors in the land of Israel.',
+        'That the sailors had thrown him into the sea, which he then called Sheol.'
+      ],
+      answer: 2,
+      why: 'Jonah said, “Out of the belly of Sheol I cried for help,” at Jonah 2:1, 2, and he was comparing the inside of the fish to Sheol, for he was as good as dead inside it, but Jehovah brought up his life from the pit, or Sheol, by preserving him alive and having him disgorged, as Jonah 2:6 and Psalm 30:3 show.',
+      scriptures: ['Jonah 2:1, 2', 'Jonah 2:6', 'Psalm 30:3']
     }
   ];
 
