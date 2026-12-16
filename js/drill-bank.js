@@ -2827,6 +2827,16 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Most Holy” (it-2)', title: 'Most Holy',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Most-Holy/',
       summary: 'Describes the innermost compartment of the tabernacle and temple, its dimensions, the high priest’s entries on Atonement Day, the missing Ark in later temples, and its symbolic meaning.'
+    },
+    'it-installation': {
+      pub: 'it', ref: '“Installation” (it-1)', title: 'Installation',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Installation/',
+      summary: 'Describes the seven-day induction of the Aaronic priesthood into office, the bull and the two rams, the waving of the parts, and the eighth-day service.'
+    },
+    'it-high-priest': {
+      pub: 'it', ref: '“High Priest” (it-1)', title: 'High Priest',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/High-Priest/',
+      summary: 'Explains the titles, appointment, qualifications, and lifetime tenure of Israel’s high priest, and his installation in office.'
     }
   };
 
@@ -61060,6 +61070,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'The spiritual brothers of Christ, joint heirs with him, are strengthened by the words of the same letter to the Hebrews, that “we who have fled to the refuge may have strong encouragement to lay hold on the hope set before us. This hope we have as an anchor for the soul, both sure and firm, and it enters in within the curtain” (Hebrews 6:18-19).',
       scriptures: ['Hebrews 6:18-19']
+    },
+    {
+      id: 'in-word', topic: 'bible', src: 'it-installation',
+      stem: 'What does the Hebrew word for “installation,” mil·lu·ʼimʹ, literally mean?',
+      options: [
+        '“A laying on,” that is, a placing of the hands upon the head of a victim.',
+        '“A clothing,” that is, a putting on of the garments of the holy office.',
+        '“A setting apart,” that is, a separating of a man from his own family.',
+        '“A washing,” that is, a cleansing of the hands and of the feet in the water there.',
+        '“A filling,” that is, a filling of the hand with power, or an empowering.'
+      ],
+      answer: 4,
+      why: 'The Hebrew word for “installation” (mil·lu·ʼimʹ) literally means “a filling,” that is, a filling of the hand with power, an empowering (Exodus 29:22).',
+      scriptures: ['Exodus 29:22']
+    },
+    {
+      id: 'in-family', topic: 'worship', src: 'it-installation',
+      stem: 'From which family and tribe were Aaron and his sons taken for the priesthood?',
+      options: [
+        'From the Kohathite family of the tribe of Levi, just as Jehovah had directed.',
+        'From the tribe of Judah, since the kings of Israel came out of that tribe.',
+        'From the family of Merari, the third of the families of the sons of Levi.',
+        'From the tribe of Ephraim, since Joshua the son of Nun was of that tribe.',
+        'From the Gershonite family of the tribe of Levi, the eldest of all its houses there.'
+      ],
+      answer: 0,
+      why: 'Aaron and his sons were taken from the Kohathite family of the tribe of Levi to serve as the priesthood for Israel (Exodus 6:16-20; Exodus 28:1).',
+      scriptures: ['Exodus 6:16-20', 'Exodus 28:1']
+    },
+    {
+      id: 'in-days', topic: 'worship', src: 'it-installation',
+      stem: 'How long did the installation of the priesthood occupy, and when did it fall?',
+      options: [
+        'Fourteen days, apparently falling on Nisan 1 to 14 of the year 1512 B.C.E.',
+        'Three days, apparently falling on Ziv 1 to 3 in the year 1034 B.C.E. of old.',
+        'Seven days, apparently falling on Nisan 1 to 7 of the year 1512 B.C.E. there.',
+        'Seven days, apparently falling on Ethanim 1 to 7 of the year 1026 B.C.E. there.',
+        'Forty days, apparently falling on Nisan 1 to 40 of the year 1512 B.C.E.'
+      ],
+      answer: 2,
+      why: 'The installation of the priesthood occupied seven days, apparently falling on Nisan 1-7, 1512 B.C.E., while Israel was encamped at the foot of Mount Sinai in the Arabian Peninsula (Exodus 40:2; Exodus 40:12; Exodus 40:17).',
+      scriptures: ['Exodus 40:2', 'Exodus 40:12', 'Exodus 40:17']
+    },
+    {
+      id: 'in-tabernacle', topic: 'worship', src: 'it-installation',
+      stem: 'Who was commanded to perform the ceremony of sanctifying and installing the priests?',
+      options: [
+        'Aaron himself, since he was to become the high priest of all the people.',
+        'Joshua, the son of Nun, who was the leader of the armies of the people.',
+        'Eleazar, the son of Aaron, since he would succeed his father in the office.',
+        'Moses, the brother of Aaron, as mediator of the Law covenant of Jehovah.',
+        'Jethro, the priest of Midian, who had counseled Moses in the wilderness.'
+      ],
+      answer: 3,
+      why: 'The priestly family had been chosen by Jehovah, and now Moses, the brother of Aaron, as mediator of the Law covenant, was commanded to perform the ceremony of their sanctification and installation (Leviticus 8:1-5).',
+      scriptures: ['Leviticus 8:1-5']
+    },
+    {
+      id: 'in-items', topic: 'worship', src: 'it-installation',
+      stem: 'Which sacrificial items did Moses assemble on the first day of the installation?',
+      options: [
+        'The two bulls, the two rams, the goats, the cakes of leavened bread and the oil.',
+        'The bull, the ram, the goat, the turtledoves, the oil, and the priestly garments.',
+        'The bull, the two rams, the basket of the unfermented cakes, the oil, garments.',
+        'The bull, the two rams, the basket of unfermented cakes, the salt and wine.',
+        'The bull, the two rams, the basket of leavened cakes, the wine and the garments.'
+      ],
+      answer: 2,
+      why: 'On this first day, with Jehovah’s presence represented by the pillar of cloud above the tabernacle, Moses assembled all the sacrificial items: the bull, the two rams, the basket of unfermented cakes, the anointing oil, and the priestly garments (Leviticus 8:1-5).',
+      scriptures: ['Leviticus 8:1-5']
+    },
+    {
+      id: 'in-congregation', topic: 'worship', src: 'it-installation',
+      stem: 'What was probably done so that the congregation could observe the ceremony in the courtyard?',
+      options: [
+        'The curtain to the Most Holy was drawn aside, so that all might see the ark of God.',
+        'The priests were brought outside the camp, so that all the people might see.',
+        'The people were taken up to the mountain, so that they might look down on it.',
+        'The walls of the courtyard were taken down, so that nothing blocked the view.',
+        'The gateway screen, twenty cubits wide, was probably removed for the occasion.'
+      ],
+      answer: 4,
+      why: 'He called the congregation of Israel, which likely meant the older men as representatives, to gather at the entrance of the tent of meeting; since they evidently could observe what took place in the courtyard, the gateway screen, 20 cubits (8.9 m; 29 ft) wide, was probably removed (Leviticus 8:1-5; Exodus 27:16).',
+      scriptures: ['Leviticus 8:1-5', 'Exodus 27:16']
+    },
+    {
+      id: 'in-wash', topic: 'worship', src: 'it-installation',
+      stem: 'What did Moses do for Aaron and his sons at the copper basin, and then for Aaron?',
+      options: [
+        'He shaved their heads, and then put upon Aaron the golden plate of dedication.',
+        'He laid his hands upon them, and then put upon Aaron the breastpiece of judgment.',
+        'He sprinkled them with blood, and then put upon Aaron the ephod of the high priest.',
+        'He washed them, and then put upon Aaron the glorious garments of the high priest.',
+        'He anointed them, and then put upon Aaron the turban of the high priest of God.'
+      ],
+      answer: 3,
+      why: 'Moses washed Aaron and Aaron’s sons Nadab, Abihu, Eleazar, and Ithamar (or, he commanded them to wash themselves) at the copper basin in the courtyard and put upon Aaron the glorious garments of the high priest (Leviticus 8:6-9).',
+      scriptures: ['Leviticus 8:6-9']
+    },
+    {
+      id: 'in-anointfurniture', topic: 'worship', src: 'it-installation',
+      stem: 'What did Moses anoint before anointing Aaron himself?',
+      options: [
+        'The tabernacle, all its furnishings and utensils, and the altar of burnt offering.',
+        'The copper basin only, since the priests would wash in it before their service.',
+        'The garments of Aaron only, since they represented the qualities of his office.',
+        'The ark of the covenant only, since it was the throne of Jehovah in the midst of Israel.',
+        'The curtain of the Most Holy only, since it separated the holy from the holiest.'
+      ],
+      answer: 0,
+      why: 'Moses then anointed the tabernacle, all its furnishings and utensils, and the altar of burnt offering, as well as the basin and the utensils used in connection with them, sanctifying them for the exclusive use and service of God; finally Moses anointed Aaron by pouring the oil upon his head (Leviticus 8:10-12).',
+      scriptures: ['Leviticus 8:10-12']
+    },
+    {
+      id: 'in-bull', topic: 'worship', src: 'it-installation',
+      stem: 'What did Moses do with the blood of the bull of the sin offering?',
+      options: [
+        'He put some of it on the horns of the altar and poured the rest out at its base.',
+        'He put it upon the right earlobe, the right thumb, and the right big toe of Aaron.',
+        'He carried it into the Most Holy and sprinkled it upon the mercy seat of God.',
+        'He sprinkled it upon Aaron and upon his sons and upon all of their garments.',
+        'He poured it all out at the base of the altar, without putting any on the horns.'
+      ],
+      answer: 0,
+      why: 'After slaughtering the bull, Moses put some of the blood on the horns of the altar and poured the rest out at the base of the altar, thus symbolizing cleansing from the defilement brought because of the sinful nature of the priests who officiated at the altar (Leviticus 8:13-17).',
+      scriptures: ['Leviticus 8:13-17']
+    },
+    {
+      id: 'in-horns', topic: 'worship', src: 'it-installation',
+      stem: 'What did the putting of the blood on the horns of the altar evidently signify?',
+      options: [
+        'That the blood belonged to the priest, who had offered up the sacrifice of God.',
+        'That the power of the sacrificial arrangement lay in the shed blood of the victim.',
+        'That the altar itself was unclean, and needed to be cleansed day after day by blood.',
+        'That the priests were guilty of the sin of the man who had brought the victim.',
+        'That the horns of the altar were the place where the prayers were offered up.'
+      ],
+      answer: 1,
+      why: 'The blood being put on the horns of the altar evidently signified that the power of the sacrificial arrangement lay in the shed blood of the sacrifice (Hebrews 9:22).',
+      scriptures: ['Hebrews 9:22']
+    },
+    {
+      id: 'in-notmostholy', topic: 'worship', src: 'it-installation',
+      stem: 'Why was the bull’s blood not taken into the Most Holy on the day of installation?',
+      options: [
+        'Because the priests were unclean, and could not enter into the Most Holy yet.',
+        'Because the Most Holy was not yet furnished with the ark and its golden cover there.',
+        'Because it was ordination day for the priesthood, not the national atonement day.',
+        'Because the blood of a bull could never be taken into the Most Holy at all there.',
+        'Because Moses was not a priest, and so could not enter into the Most Holy place.'
+      ],
+      answer: 2,
+      why: 'Notice, however, that this being ‘ordination day’ for the priesthood and not the national atonement day for sins, the bull’s blood was not taken into the Most Holy (Leviticus 8:14-17).',
+      scriptures: ['Leviticus 8:14-17']
+    },
+    {
+      id: 'in-fatparts', topic: 'worship', src: 'it-installation',
+      stem: 'Which parts of the bull of the sin offering were placed on the altar?',
+      options: [
+        'The whole of the animal, since no part of a sin offering was ever kept back.',
+        'The head, the shanks, and the breast, together with the right leg of the bull.',
+        'The fat upon the intestines, the appendage of the liver, and the two kidneys.',
+        'The skin and the dung, since these were burned upon the altar before Jehovah.',
+        'The blood only, since the flesh of the bull was given to the priests to eat.'
+      ],
+      answer: 2,
+      why: 'As with other sin offerings, the fat upon the intestines, the appendage of the liver, and the two kidneys with their fat were placed on the altar, while the rest of the bull, with its skin and dung, was taken outside the camp to be burned (Leviticus 8:16-17).',
+      scriptures: ['Leviticus 8:16-17']
+    },
+    {
+      id: 'in-burntram', topic: 'worship', src: 'it-installation',
+      stem: 'What did the offering of the ram of the burnt offering completely signify?',
+      options: [
+        'That the Levites were to serve in the courtyard, and not in the Holy Place.',
+        'That the tabernacle was to be replaced by the temple in the days of Solomon.',
+        'That the priests were to be fed from the altar for the rest of their lives there.',
+        'That the people were cleansed from the sin of the golden calf at that time.',
+        'That the priests were completely sanctified to Jehovah’s holy priestly service.'
+      ],
+      answer: 4,
+      why: 'As this ram of the burnt offering was offered up completely, nothing being retained for consumption by any human, so these priests were completely sanctified to Jehovah’s holy, priestly service (Leviticus 8:18-21).',
+      scriptures: ['Leviticus 8:18-21']
+    },
+    {
+      id: 'in-earthumb', topic: 'worship', src: 'it-installation',
+      stem: 'How was the blood of the ram of the installation used differently?',
+      options: [
+        'Some was put upon the horns of the altar, and the rest was poured out at its base.',
+        'Some was sprinkled seven times before the curtain of the Most Holy of God.',
+        'Some was put on the right earlobe, right thumb, and right big toe of the priests.',
+        'Some was put upon the palms of their hands, and the rest upon their garments.',
+        'Some was poured upon the head of Aaron, and the rest upon the heads of his sons.'
+      ],
+      answer: 2,
+      why: 'Some of the blood of the ram of the installation was put on the right earlobe, right thumb, and right big toe of Aaron and his sons, so that the faculties represented by these body members were to be used fully in connection with the sacrificial feature of their ministry (Leviticus 8:22-24).',
+      scriptures: ['Leviticus 8:22-24']
+    },
+    {
+      id: 'in-wave', topic: 'worship', src: 'it-installation',
+      stem: 'What was placed on the palms of Aaron and his sons and waved before Jehovah?',
+      options: [
+        'The kidneys and the liver only, since these were the best parts of the animal.',
+        'The fat of the ram, with one of each of the three kinds of unfermented cakes.',
+        'The whole of the ram, since none of it was to be eaten by those who offered it.',
+        'The right leg of the ram only, since it was the portion of the officiating priest.',
+        'The breast of the ram, with two of the cakes that remained in the basket.'
+      ],
+      answer: 1,
+      why: 'The fat around the ram’s organs was placed, along with one of each of the three kinds of unfermented cakes taken from the basket, on the right leg of the ram, and all of this was put on the palms of Aaron and his sons and waved before Jehovah by Moses (Leviticus 8:25-28).',
+      scriptures: ['Leviticus 8:25-28']
+    },
+    {
+      id: 'in-filled', topic: 'worship', src: 'it-installation',
+      stem: 'What did the waving of the parts on the priests’ palms signify?',
+      options: [
+        'That their hands were clean, since they had washed them at the copper basin.',
+        'That their hands were lifted up in prayer for the sins of the whole nation.',
+        'That their hands were laid upon the victim, as they had done at the altar.',
+        'That their hands were “filled with power,” equipped and empowered for duty.',
+        'That their hands were empty, since they had given all that they had to God.'
+      ],
+      answer: 3,
+      why: 'This signified that their hands were ‘filled with power,’ that is, filled with sacrificial gifts and fully equipped and empowered for sacrificial duty (Leviticus 8:27).',
+      scriptures: ['Leviticus 8:27']
+    },
+    {
+      id: 'in-eat', topic: 'worship', src: 'it-installation',
+      stem: 'What was done with the flesh of the installation ram that had not been burned?',
+      options: [
+        'It was boiled at the tent entrance and eaten with the cakes; leftovers burned.',
+        'It was buried outside the camp, since no one was allowed to eat of it at all.',
+        'It was eaten by the priests at their own houses, together with all of their families.',
+        'It was given to the congregation, since they had come to see the ceremony.',
+        'It was kept until the next day, and then it was eaten by the priests of God.'
+      ],
+      answer: 0,
+      why: 'At the entrance of the tent of meeting, Aaron and his sons were to boil the portion of the ram’s flesh that had not been burned on the altar or given to Moses; they would eat it, along with the cakes remaining in the basket, but any of this food left over was to be burned the next morning (Leviticus 8:31-32).',
+      scriptures: ['Leviticus 8:31-32']
+    },
+    {
+      id: 'in-sevendays', topic: 'worship', src: 'it-installation',
+      stem: 'What were the newly ordained priests required to do during the seven days?',
+      options: [
+        'They had to remain within the Most Holy, hidden behind the curtain of the tent.',
+        'They had to sit at the gate of the camp, judging the cases of the people.',
+        'They had to man posts of duty at the tent entrance, keeping Jehovah’s watch.',
+        'They had to journey to Mount Sinai, to receive the Law from the hand of God.',
+        'They had to fast from all food, until the eighth day of their installation.'
+      ],
+      answer: 2,
+      why: 'During the entire seven days, day and night, the newly ordained priests had to man posts of duty at the entrance of the tent of meeting, keeping “the obligatory watch of Jehovah,” that they might not die (Leviticus 8:33-36).',
+      scriptures: ['Leviticus 8:33-36']
+    },
+    {
+      id: 'in-eighthday', topic: 'worship', src: 'it-installation',
+      stem: 'What happened on the eighth day, when the priests were fully installed?',
+      options: [
+        'They were numbered with the Levites, and they began to serve from that day.',
+        'They officiated for the first time without Moses, and fire from Jehovah fell.',
+        'They were given the cities of refuge, and they began to judge in the land.',
+        'They were anointed a second time, and the oil ran down upon their garments.',
+        'They entered the Most Holy for the first time, and the cloud of God filled the tent.'
+      ],
+      answer: 1,
+      why: 'On the eighth day, fully equipped and installed in office, the priesthood officiated (without Moses’ assistance) for the first time, performing an atonement service for the nation; at the conclusion Jehovah manifested his approval by sending miraculous fire that devoured the remainder of the sacrifice on the altar (Leviticus 9:23-24).',
+      scriptures: ['Leviticus 9:23-24']
+    },
+    {
+      id: 'hpr-role', topic: 'org', src: 'it-high-priest',
+      stem: 'What was the principal role of Israel’s high priest?',
+      options: [
+        'He anointed the kings of Judah, and he advised them in all of their affairs.',
+        'He read the Law to the people each year, and he kept the treasury of the temple.',
+        'He judged all of the cases of the people, and he led the armies into battle.',
+        'He offered the daily sacrifices only, since the others served at the festivals.',
+        'He represented the people before God and supervised all of the other priests.'
+      ],
+      answer: 4,
+      why: 'The high priest was the principal one who represented the people before God, and he was also charged with supervision of all the other priests (Leviticus 21:10).',
+      scriptures: ['Leviticus 21:10']
+    },
+    {
+      id: 'hpr-titles', topic: 'bible', src: 'it-high-priest',
+      stem: 'Which terms does the Bible use to designate the high priest?',
+      options: [
+        '“The chief Levite,” “the priest of the covenant,” and “the keeper of the ark.”',
+        '“The father of the priests,” “the son of Aaron,” and “the servant of the tent of God.”',
+        '“The holy priest,” “the priest of the sanctuary,” and “the prince of Judah.”',
+        '“The high [great] priest,” “the priest, the anointed one,” and “the head” of all.',
+        '“The great prophet,” “the anointed of Jehovah,” and “the judge of Israel.”'
+      ],
+      answer: 3,
+      why: 'The Bible uses various terms to designate the high priest, namely, “the high [literally, great] priest,” “the priest, the anointed one,” “the chief [or, high; literally, head] priest,” “the head,” or simply, “the priest” (Numbers 35:25; Leviticus 4:3; 2 Chronicles 24:6).',
+      scriptures: ['Numbers 35:25', 'Leviticus 4:3', '2 Chronicles 24:6']
+    },
+    {
+      id: 'hpr-chiefpriests', topic: 'bible', src: 'it-high-priest',
+      stem: 'Whom did the expression “chief priests” evidently denote in the Christian Greek Scriptures?',
+      options: [
+        'The elders of the synagogue, who taught the people in the days of Jesus.',
+        'The members of the Sanhedrin, who judged in the matters of the Law of Moses.',
+        'The heads of the twelve tribes of Israel, who ruled over the whole nation.',
+        'The principal men of the priesthood, including any ex-high priests deposed.',
+        'The captains of the temple guard, who kept watch over the house of God.'
+      ],
+      answer: 3,
+      why: 'In the Christian Greek Scriptures, “chief priests” is evidently used to denote the principal men of the priesthood; this included any ex-high priests who had been deposed and possibly the adult men of the high priests’ families and the heads of the 24 priestly divisions (Matthew 2:4).',
+      scriptures: ['Matthew 2:4']
+    },
+    {
+      id: 'hpr-appointment', topic: 'bible', src: 'it-high-priest',
+      stem: 'From whom did Aaron, Israel’s first high priest, receive his appointment?',
+      options: [
+        'From Moses, who anointed him before all the congregation of Israel there.',
+        'From God himself, for no man takes this honour of his own accord at any time.',
+        'From the assembly of the people, who cast lots over the sons of Aaron the priest.',
+        'From the elders of Israel, who chose him out of all the sons of Levi there.',
+        'From the priests, who selected him from among the sons of Kohath there.'
+      ],
+      answer: 1,
+      why: 'The appointment of Aaron, Israel’s first high priest, was from God (Hebrews 5:4).',
+      scriptures: ['Hebrews 5:4']
+    },
+    {
+      id: 'hpr-succession', topic: 'org', src: 'it-high-priest',
+      stem: 'How did the high priesthood pass down in Israel?',
+      options: [
+        'By the choice of the reigning king, who appointed whomever he pleased.',
+        'From father to the most able of his sons, as the elders of Israel might decide.',
+        'By the casting of lots among the sons of Aaron at the sanctuary of God.',
+        'From father to oldest son, unless that son died or was disqualified for it.',
+        'By seniority among all the priests, the eldest serving in that office.'
+      ],
+      answer: 3,
+      why: 'The high priesthood of Israel was inaugurated in Aaron and passed down from father to oldest son, unless that son died or was disqualified, as in the case of Aaron’s two oldest sons, who sinned against Jehovah and died (Leviticus 10:1-2).',
+      scriptures: ['Leviticus 10:1-2']
+    },
+    {
+      id: 'hpr-solomon', topic: 'org', src: 'it-high-priest',
+      stem: 'What did King Solomon do concerning the high priesthood?',
+      options: [
+        'He appointed two high priests, that one might serve in each half of the year.',
+        'He moved the high priesthood from the line of Aaron to the tribe of Judah.',
+        'He abolished the office of high priest, and he himself offered up the sacrifices of God.',
+        'He set the high priest above himself, so that the king might be blessed by him.',
+        'He deposed a high priest in fulfillment of prophecy and put another in his place.'
+      ],
+      answer: 4,
+      why: 'King Solomon deposed a high priest in fulfillment of divine prophecy and put another qualified man of the line of Aaron in his place (1 Kings 2:26-27; 1 Kings 2:35).',
+      scriptures: ['1 Kings 2:26-27', '1 Kings 2:35']
+    },
+    {
+      id: 'hpr-marriage', topic: 'worship', src: 'it-high-priest',
+      stem: 'Whom was the high priest permitted to marry?',
+      options: [
+        'None other than a virgin of Israel, and he was not to marry a widow at all.',
+        'A widow of a priest, or a virgin of Israel, but never a divorced woman.',
+        'A woman of the tribe of Levi, whether a widow or a virgin of that tribe.',
+        'Any woman of Israel, provided that she was ceremonially clean at the time.',
+        'A daughter of Aaron only, so that the priesthood might remain within the line.'
+      ],
+      answer: 0,
+      why: 'Additional restrictions were placed on the high priest: he was to marry none other than a virgin of Israel; he was not to marry a widow (Leviticus 21:13-15).',
+      scriptures: ['Leviticus 21:13-15']
+    },
+    {
+      id: 'hpr-dead', topic: 'worship', src: 'it-high-priest',
+      stem: 'What restriction was placed on the high priest concerning the dead?',
+      options: [
+        'He could touch the dead only after he had washed in the water of the basin.',
+        'He could not touch any human corpse, even that of his father or his mother.',
+        'He could bury his own family, but not any person of the other tribes there.',
+        'He could touch the body of a priest, but not that of any of the people.',
+        'He could touch the body of his father, but not that of any other person at all.'
+      ],
+      answer: 1,
+      why: 'He was not allowed to defile himself for the dead, that is, he could not touch any human corpse, even that of his father or his mother, because that would make him unclean; he was neither to let his hair go ungroomed nor tear his garments for the dead (Leviticus 21:10-12).',
+      scriptures: ['Leviticus 21:10-12']
+    },
+    {
+      id: 'hpr-tenure', topic: 'org', src: 'it-high-priest',
+      stem: 'How long did the high priest serve in his office?',
+      options: [
+        'Until the death of the king, since the king appointed the high priest.',
+        'For his lifetime, since no retirement is mentioned for the priests of God.',
+        'Until he reached the age of fifty, as was the rule for all of the Levites.',
+        'Until he reached the age of sixty, when another would be appointed in his place.',
+        'For twenty years only, after which another of the sons of Aaron served.'
+      ],
+      answer: 1,
+      why: 'While the Bible gives a retirement age of 50 years for Levites, it does not mention any retirement for priests, and its record indicates that the high priest’s appointment was for his lifetime (Numbers 8:24-25).',
+      scriptures: ['Numbers 8:24-25']
+    },
+    {
+      id: 'hpr-refuge', topic: 'org', src: 'it-high-priest',
+      stem: 'How did the provision of the cities of refuge take note of the high priest’s lifetime tenure?',
+      options: [
+        'The cities of refuge were given to the high priest, to be his own possession.',
+        'The manslayer was set free each year when the high priest entered the Most Holy.',
+        'The unintentional manslayer had to serve the high priest for the rest of his natural life.',
+        'The high priest had to judge the case of every manslayer in the land of Israel.',
+        'The unintentional manslayer had to remain in the city until the high priest died.'
+      ],
+      answer: 4,
+      why: 'The provision of the cities of refuge takes note of the lifetime tenure of the high priest, in requiring that the unintentional manslayer remain in the city until the death of the high priest (Numbers 35:25).',
+      scriptures: ['Numbers 35:25']
+    },
+    {
+      id: 'hpr-statute', topic: 'worship', src: 'it-high-priest',
+      stem: 'What did Jehovah say about the priesthood after outlining the procedure for installation?',
+      options: [
+        '“The priesthood must become theirs as a statute to time indefinite” for ever.',
+        '“The priesthood must be held by the tribe of Levi for ever and evermore.”',
+        '“The priesthood must be given to the firstborn of every house in Israel.”',
+        '“The priesthood must remain in the family of Aaron for a thousand years of time.”',
+        '“The priesthood must be renewed in each generation by the anointing oil.”'
+      ],
+      answer: 0,
+      why: 'After these instructions were given, God outlined to Moses the procedure for installing the priesthood and then definitely made it known: “The priesthood must become theirs as a statute to time indefinite” (Exodus 29:9).',
+      scriptures: ['Exodus 29:9']
     }
   ];
 
