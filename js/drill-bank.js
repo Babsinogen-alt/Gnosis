@@ -51365,6 +51365,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Jonah said, “Out of the belly of Sheol I cried for help,” at Jonah 2:1, 2, and he was comparing the inside of the fish to Sheol, for he was as good as dead inside it, but Jehovah brought up his life from the pit, or Sheol, by preserving him alive and having him disgorged, as Jonah 2:6 and Psalm 30:3 show.',
       scriptures: ['Jonah 2:1, 2', 'Jonah 2:6', 'Psalm 30:3']
+    },
+    {
+      id: 'it-sou-briggs', topic: 'life', src: 'it-soul',
+      stem: 'What did Professor C. A. Briggs observe about the English word “soul”?',
+      options: [
+        'That it describes only the soul of man, since animals are said to have no soul.',
+        'That in English usage it conveys a very different meaning from the Hebrew neʹphesh.',
+        'That it is the exact equivalent of the Hebrew word neʹphesh in every passage of Scripture.',
+        'That it came into English directly from the Greek word psy·kheʹ and kept its sense.',
+        'That it should never be used in translation, since the word has no meaning at all.'
+      ],
+      answer: 1,
+      why: 'Back in 1897, in the Journal of Biblical Literature, Professor C. A. Briggs, as a result of detailed analysis of the use of neʹphesh, observed: “Soul in English usage at the present time conveys usually a very different meaning from neʹphesh in Hebrew, and it is easy for the incautious reader to misinterpret.” The contrast appears at Genesis 2:7, where the man became a living soul.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'it-sou-plato', topic: 'life', src: 'it-soul',
+      stem: 'Whose teaching lies behind the popular idea that the soul is invisible and immortal?',
+      options: [
+        'That of the apostle Paul, who wrote of the soul in his letter to the Romans.',
+        'That of Moses, who recorded the creation of man in the book of Genesis.',
+        'That of the Greek philosopher Plato, who quotes Socrates in the Phaedo.',
+        'That of the Jewish historian Josephus, who wrote for the Roman emperors.',
+        'That of the prophet Ezekiel, who spoke of the soul that sins and dies.'
+      ],
+      answer: 2,
+      why: 'The meanings popularly attached to the English word “soul” stem primarily, not from the Hebrew or Christian Greek Scriptures, but from ancient Greek philosophy, actually pagan religious thought. Greek philosopher Plato, for example, quotes Socrates as saying in the Phaedo that the soul “if it departs pure . . . goes away into that which is like itself, into the invisible, divine, immortal, and wise.” The Scriptures, by contrast, show at Genesis 2:7 that the man became a living soul.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'it-sou-catholic-extent', topic: 'life', src: 'it-soul',
+      stem: 'According to The New Catholic Encyclopedia, what does the Hebrew neʹphesh signify besides life?',
+      options: [
+        'Its union with the body, which it leaves only at the resurrection of the dead.',
+        'Its rank among the angels, from which it is said to have fallen before the creation.',
+        'Its guilt or innocence, which is decided at the hour of death by the angels.',
+        'Its vital manifestations, such as breathing, blood and desire for what is good.',
+        'Its eternal destiny, whether in heaven or in a place of torment after death.'
+      ],
+      answer: 3,
+      why: 'The New Catholic Encyclopedia says that neʹphesh “is a term of far greater extension than our ‘soul,’ signifying life (Exodus 21:23; Deuteronomy 19:21) and its various vital manifestations: breathing (Genesis 35:18), blood (Genesis 9:4 and Deuteronomy 12:23) and desire (2 Samuel 3:21; Proverbs 23:2). The soul in the Old Testament means not a part of man, but the whole man—man as a living being.”',
+      scriptures: ['Exodus 21:23', 'Deuteronomy 19:21', 'Genesis 35:18', 'Genesis 9:4']
+    },
+    {
+      id: 'it-sou-nab', topic: 'life', src: 'it-soul',
+      stem: 'How does The New American Bible explain the phrase “to save one’s soul” at Mark 8:35?',
+      options: [
+        'As saving the whole person, who is living, desiring, loving and willing before God.',
+        'As saving the breath, which returns to God who gave it at the moment of death.',
+        'As saving a spiritual part of man, as opposed to his physical body of flesh.',
+        'As saving the memory of the person, which lives on in his descendants for many generations.',
+        'As saving the name of the person, written in the book of life in heaven.'
+      ],
+      answer: 0,
+      why: 'The New American Bible says that “to ‘save one’s soul’ (Mark 8:35) does not mean to save some ‘spiritual’ part of man, as opposed to his ‘body’ (in the Platonic sense) but the whole person with emphasis on the fact that the person is living, desiring, loving and willing, etc., in addition to being concrete and physical.”',
+      scriptures: ['Mark 8:35']
+    },
+    {
+      id: 'it-sou-koehler', topic: 'life', src: 'it-soul',
+      stem: 'How does Koehler and Baumgartner’s lexicon define neʹphesh?',
+      options: [
+        'The spark of divinity in every man, which returns to God at the moment of death.',
+        'The rational faculty of man, which distinguishes him from the animals and from the angels.',
+        'The conscience of man, which accuses or excuses him in the sight of God.',
+        'The shadowy double of the body, which survives death and haunts the living.',
+        'The breathing substance that makes man and animal living beings, seated in the blood.'
+      ],
+      answer: 4,
+      why: 'Koehler and Baumgartner’s Lexicon in Veteris Testamenti Libros defines neʹphesh as “the breathing substance, making man and animal living beings . . . the soul (strictly distinct from the Greek notion of soul) the seat of which is the blood . . . soul = living being, individual, person,” with the references Genesis 1:20, Genesis 9:4 and Leviticus 17:11.',
+      scriptures: ['Genesis 1:20', 'Genesis 9:4', 'Leviticus 17:11']
+    },
+    {
+      id: 'it-sou-butterfly', topic: 'life', src: 'it-soul',
+      stem: 'Why did Greek writers apply the word psy·kheʹ to a butterfly or moth?',
+      options: [
+        'Because the word originally meant any winged creature that flies by day.',
+        'Because the soul was thought to leave the body at death, as the insect leaves its case.',
+        'Because the insect was offered in sacrifice to the gods of the household each spring at the festival.',
+        'Because the butterfly was sacred to the goddess of the underworld in Greece.',
+        'Because the soul was thought to be reborn in the form of an insect after death.'
+      ],
+      answer: 1,
+      why: 'Evidently because some of the pagan philosophers taught that the soul emerged from the body at death, the term psy·kheʹ was also applied to the “butterfly or moth,” which creatures go through a metamorphosis, changing from caterpillar to winged creature, as Liddell and Scott’s Greek-English Lexicon shows. This illustrates how far the Greek use of the word travelled from the Bible’s meaning, which Genesis 2:7 states so simply.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'it-sou-count', topic: 'life', src: 'it-soul',
+      stem: 'How many times do neʹphesh and psy·kheʹ occur in the Scriptures?',
+      options: [
+        'Neʹphesh 400 times and psy·kheʹ 456 times, making 856 occurrences in all.',
+        'Neʹphesh 856 times in the Hebrew Scriptures, with no Greek equivalent at all.',
+        'Psy·kheʹ 856 times in the Christian Greek Scriptures, with no Hebrew equivalent.',
+        'Neʹphesh 102 times in the Masoretic text and psy·kheʹ 754 times, 856 in all.',
+        'Neʹphesh 754 times in the Masoretic text and psy·kheʹ 102 times, 856 in all.'
+      ],
+      answer: 4,
+      why: 'Neʹphesh occurs 754 times in the Masoretic text of the Hebrew Scriptures, while psy·kheʹ appears by itself 102 times in the Westcott and Hort text of the Christian Greek Scriptures, giving a total of 856 occurrences, as the appendix to the New World Translation shows. This frequency of occurrence makes possible a clear concept of the sense that these terms conveyed to the inspired writers of Genesis 2:7 and the rest.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'it-sou-first', topic: 'life', src: 'it-soul',
+      stem: 'Where do the first occurrences of neʹphesh appear, and to what are they applied?',
+      options: [
+        'At Genesis 2:7, to Adam, when God blew the breath of life into his nostrils.',
+        'At Genesis 4:10, to the blood of Abel, which cried out from the ground.',
+        'At Genesis 9:4, to the flesh of animals, which Israel was not to eat with its blood.',
+        'At Leviticus 17:11, to the blood on the altar, which makes atonement for sin.',
+        'At Genesis 1:20-23, to the sea creatures and the winged flying creatures.'
+      ],
+      answer: 4,
+      why: 'The initial occurrences of neʹphesh are found at Genesis 1:20-23, where God said, “Let the waters swarm forth a swarm of living souls,” and he created every living soul that moves about, and every winged flying creature. Similarly on the sixth creative day neʹphesh is applied to the domestic animal, the moving animal and the wild beast of the earth as “living souls,” at Genesis 1:24.',
+      scriptures: ['Genesis 1:20-23', 'Genesis 1:24']
+    },
+    {
+      id: 'it-sou-animals', topic: 'life', src: 'it-soul',
+      stem: 'What shows that the Greek psy·kheʹ is also applied to animals?',
+      options: [
+        'James 3:7 uses it of the beasts and the birds and the creeping things of the earth.',
+        'Revelation 8:9 and Revelation 16:3 use it of the creatures that are in the sea.',
+        'Genesis 9:10 uses it of the cattle that went into the ark with Noah and his sons.',
+        'Luke 12:24 uses it of the ravens, which God goes on feeding day by day.',
+        'Matthew 6:25 uses it of the birds of heaven that do not sow or reap or gather into storehouses.'
+      ],
+      answer: 1,
+      why: 'Notably, the Christian Greek Scriptures coincide in applying the Greek psy·kheʹ to animals, as at Revelation 8:9 and Revelation 16:3, where it is used of creatures in the sea. Other examples of animals being designated neʹphesh are found at Genesis 2:19, Genesis 9:10-16, Leviticus 11:10, 46 and Ezekiel 47:9.',
+      scriptures: ['Revelation 8:9', 'Revelation 16:3', 'Genesis 2:19', 'Leviticus 11:10, 46']
+    },
+    {
+      id: 'it-sou-adam', topic: 'life', src: 'it-soul',
+      stem: 'How does the creation of Adam show that a man is a soul rather than having one?',
+      options: [
+        'God formed him from the dust and he “came to be a living soul,” the same phrase used of animals.',
+        'God gave him a soul that was made in the image of the angels and cannot die.',
+        'God breathed into him a soul that had existed in heaven before the creation of the earth and its creatures.',
+        'God placed an immortal soul within his body, which departed when he sinned in Eden.',
+        'God formed his soul first and then clothed it with a body taken from the ground.'
+      ],
+      answer: 0,
+      why: 'Precisely the same Hebrew phrase used of the animal creation, neʹphesh chai·yahʹ, or living soul, is applied to Adam, when after God formed man out of dust from the ground and blew into his nostrils the breath of life, “the man came to be a living soul,” at Genesis 2:7. Man was distinct from the animals, not because he was a soul and they were not, but because he alone was created “in God’s image,” at Genesis 1:26, 27.',
+      scriptures: ['Genesis 2:7', 'Genesis 1:26, 27']
+    },
+    {
+      id: 'it-sou-image', topic: 'life', src: 'it-soul',
+      stem: 'What made man distinct from the animals, since both are called living souls?',
+      options: [
+        'Man alone was given the breath of life, which the animals did not receive.',
+        'Man alone was given a soul, while the animals were given only a life-force that perishes.',
+        'Man alone was made immortal, while the animals were made subject to death.',
+        'Man alone was given dominion over the angels, who serve him in the earth.',
+        'Man alone was created in God’s image, with moral qualities and superior wisdom.'
+      ],
+      answer: 4,
+      why: 'The record shows that man was distinct from the animal creation because man alone was created “in God’s image,” at Genesis 1:26, 27. He was created with moral qualities like those of God, with power and wisdom far superior to the animals, and hence he could have in subjection all the lower forms of creature life, as Genesis 1:26, 28 shows.',
+      scriptures: ['Genesis 1:26, 27', 'Genesis 1:26, 28']
+    },
+    {
+      id: 'it-sou-eternal', topic: 'life', src: 'it-soul',
+      stem: 'What prospect did Adam have that is never stated of the animals?',
+      options: [
+        'The prospect of becoming a god, knowing good and bad for himself alone.',
+        'The prospect of eternal life in the garden, which he lost through disobedience.',
+        'The prospect of living on after death as a disembodied spirit in Sheol.',
+        'The prospect of ruling over the angels in the heavenly kingdom of God.',
+        'The prospect of returning to the garden after a time of punishment had passed and been forgotten.'
+      ],
+      answer: 1,
+      why: 'Adam had, but lost, the prospect of eternal life; this is never stated with regard to the creatures lower than man, as Genesis 2:15-17 and Genesis 3:22-24 show. Man’s organism was more complex and more versatile than that of the animals, as the comparison with 1 Corinthians 15:39 indicates.',
+      scriptures: ['Genesis 2:15-17', 'Genesis 3:22-24', '1 Corinthians 15:39']
+    },
+    {
+      id: 'it-sou-breath', topic: 'life', src: 'it-soul',
+      stem: 'What does Genesis 7:21-23 show about the breath of life in the animals?',
+      options: [
+        'That it was preserved in the ark by a special miracle of Jehovah during the Flood.',
+        'That it ceased at the Flood and was never given to animals again after it.',
+        'That it too came from the Creator, since all flesh outside the ark died in the waters.',
+        'That it was the same as the soul, which survived the waters of the Deluge.',
+        'That it differed from man’s breath, which alone came directly from the mouth of God at creation.'
+      ],
+      answer: 2,
+      why: 'Genesis 7:21-23, in describing the Flood’s destruction of “all flesh” outside the ark, lists the animal creatures along with mankind and says: “Everything in which the breath of the force of life was active in its nostrils, namely, all that were on the dry ground, died.” Obviously the breath of life of the animal creatures also originally came from the Creator, Jehovah God.',
+      scriptures: ['Genesis 7:21-23']
+    },
+    {
+      id: 'it-sou-one-spirit', topic: 'life', src: 'it-soul',
+      stem: 'What does Ecclesiastes 3:19-21 say about the spirit of man and of beast?',
+      options: [
+        'That the beast has no spirit at all, since it was not made in God’s image.',
+        'That the spirit of man ascends upward while the spirit of the beast descends to the earth beneath.',
+        'That the spirit of man is immortal, while the spirit of the beast perishes.',
+        'That they all have but one spirit, so that man has no advantage over the beast.',
+        'That the spirit of man returns to God, while the beast’s returns to the dust.'
+      ],
+      answer: 3,
+      why: 'The “spirit,” Hebrew ruʹach, or life-force, of man is not distinct from the life-force in animals, as is shown by Ecclesiastes 3:19-21, which states that “they all have but one spirit.” The breath of the force of life at Genesis 7:22 indicates that it is by breathing air that the life-force, or spirit, in all creatures, man and animals, is sustained.',
+      scriptures: ['Ecclesiastes 3:19-21', 'Genesis 7:22']
+    },
+    {
+      id: 'it-sou-paul-quote', topic: 'life', src: 'it-soul',
+      stem: 'How did Paul show that Christian teaching agreed with the Hebrew Scriptures about the soul?',
+      options: [
+        'He quoted David, saying that the soul shall not be left in Sheol nor see corruption.',
+        'He quoted Genesis 2:7, saying that the first man Adam became a living soul of dust.',
+        'He quoted Plato, saying that the soul is invisible and immortal by its very nature.',
+        'He quoted the Pharisees, saying that souls live on after the body dies and is buried.',
+        'He quoted Isaiah, saying that the soul is the breath that God gives to every man.'
+      ],
+      answer: 1,
+      why: 'The apostle Paul shows that the Christian teaching did not differ from the earlier Hebrew teaching, for he quotes Genesis 2:7 in saying: “It is even so written: ‘The first man Adam became a living soul.’ . . . The first man is out of the earth and made of dust,” at 1 Corinthians 15:45-47.',
+      scriptures: ['Genesis 2:7', '1 Corinthians 15:45-47']
+    },
+    {
+      id: 'it-sou-functions', topic: 'life', src: 'it-soul',
+      stem: 'What ordinary physical things are attributed to the soul in the Hebrew Scriptures?',
+      options: [
+        'Eating, being hungry, fasting, working and touching unclean things such as a corpse.',
+        'Speaking in tongues, prophesying and healing the sick by the laying on of hands.',
+        'Ascending to heaven, descending to Sheol and returning to the body again.',
+        'Seeing visions, dreaming dreams and interpreting them for kings and rulers of the earth.',
+        'Living apart from the body, watching over the living and praying for them.'
+      ],
+      answer: 0,
+      why: 'Since neʹphesh refers to the creature itself, the normal physical functions of fleshly creatures are attributed to it. Neʹphesh is spoken of as eating flesh, fat or blood at Leviticus 7:18, 20, 25, 27; being hungry for food at Deuteronomy 12:15, 20, 21; fasting at Psalm 35:13; touching unclean things such as a dead body at Leviticus 5:2; and doing work at Leviticus 23:30.',
+      scriptures: ['Leviticus 7:18, 20', 'Deuteronomy 12:15, 20, 21', 'Psalm 35:13', 'Leviticus 5:2', 'Leviticus 23:30']
+    },
+    {
+      id: 'it-sou-pronoun', topic: 'life', src: 'it-soul',
+      stem: 'Why do the Scriptures often speak of “my soul” or “his soul”?',
+      options: [
+        'Because each person has a soul that is separate from himself and can be addressed in prayer.',
+        'Because the soul is a possession that may be bought, sold or pledged as a surety.',
+        'Because the soul belongs to the family, and not to the individual alone.',
+        'Because the word can mean one’s own self, and is often rendered by a pronoun.',
+        'Because the soul is the highest part of man, which speaks to God in prayer.'
+      ],
+      answer: 3,
+      why: 'In many texts reference is made to “my soul,” “his soul,” “your soul,” and so forth, because neʹphesh and psy·kheʹ can mean one’s own self as a soul, so that the sense can often be expressed in English by personal pronouns. Thus Koehler and Baumgartner show that “my neʹphesh” means “I” at Genesis 27:4, 25, and “your neʹphesh” means “you” at Genesis 27:19, 31.',
+      scriptures: ['Genesis 27:4, 25', 'Genesis 27:19, 31']
+    },
+    {
+      id: 'it-sou-rachel', topic: 'life', src: 'it-soul',
+      stem: 'What happened to Rachel’s neʹphesh when she gave birth to Benjamin?',
+      options: [
+        'Her soul was transferred to the child, who lived because his mother died.',
+        'Her soul left her body for a moment and then returned when the child had been born.',
+        'Her soul was preserved by God and taken to the tomb of the patriarchs.',
+        'Her soul went out from her and she died, ceasing to be a living creature.',
+        'Her soul remained in her body, though she was too weak to speak at all.'
+      ],
+      answer: 3,
+      why: 'When Rachel was giving birth to Benjamin, her neʹphesh, or life as a creature, went out from her and she died, as Genesis 35:16-19 records, and she ceased to be a living creature. Similarly, when Elijah performed a miracle regarding the dead son of the widow of Zarephath, the child’s neʹphesh came back into him and he came to life, at 1 Kings 17:17-23.',
+      scriptures: ['Genesis 35:16-19', '1 Kings 17:17-23']
+    },
+    {
+      id: 'it-sou-elijah', topic: 'life', src: 'it-soul',
+      stem: 'What happened when Elijah prayed over the dead son of the widow of Zarephath?',
+      options: [
+        'The child’s soul was called down from heaven and entered his body once more.',
+        'The child remained dead until the resurrection on the last day of the world.',
+        'The child’s spirit appeared to Elijah and told him what he should do next.',
+        'The child was taken up to heaven without being restored to his mother again at all in that day.',
+        'The child’s soul came back into him, and he came to life again as a living creature.'
+      ],
+      answer: 4,
+      why: 'When the prophet Elijah performed a miracle regarding the dead son of the widow of Zarephath, the child’s neʹphesh, or life as a creature, came back into him and “he came to life,” was again a living creature, as 1 Kings 17:17-23 records. This shows that the soul is the life of the creature and not a separate immortal part.',
+      scriptures: ['1 Kings 17:17-23']
+    },
+    {
+      id: 'it-sou-blood', topic: 'life', src: 'it-soul',
+      stem: 'Why do the Scriptures speak of the soul as being “in the blood”?',
+      options: [
+        'Because the blood is the only part of the body that does not die with it.',
+        'Because the blood carries the soul from the altar back to the person who had sinned.',
+        'Because the creature’s life is inseparably connected with and dependent on blood.',
+        'Because the soul was created from the blood at the moment of conception.',
+        'Because the blood is the soul itself, which leaves the body when it is shed.'
+      ],
+      answer: 2,
+      why: 'Because the creature’s life is so inseparably connected with and dependent on blood, the Scriptures speak of the neʹphesh as being “in the blood,” as Genesis 9:4 and Leviticus 17:11, 14 show, and Deuteronomy 12:23 says that the blood is the soul. This is not meant literally, inasmuch as the Scriptures also speak of the “blood of your souls” at Genesis 9:5, and cannot be applied only to the blood itself.',
+      scriptures: ['Genesis 9:4', 'Leviticus 17:11, 14', 'Deuteronomy 12:23', 'Genesis 9:5']
+    },
+    {
+      id: 'it-sou-vegetation', topic: 'life', src: 'it-soul',
+      stem: 'Why is neʹphesh never used of vegetation?',
+      options: [
+        'Because vegetation is bloodless, while the soul is inseparably connected with blood.',
+        'Because vegetation has no life of any kind, being only lifeless matter and dust.',
+        'Because vegetation belongs to the angels, who care for the plants of earth.',
+        'Because vegetation was created before the word neʹphesh came into use among men.',
+        'Because vegetation was cursed at the Flood and lost its living soul in the waters of the Flood.'
+      ],
+      answer: 0,
+      why: 'Neʹphesh is not used with reference to the creation of vegetable life on the third creative day or thereafter, as Genesis 1:11-13 shows, since vegetation is bloodless. The soul, by contrast, is the life of creatures whose life is in the blood, as Leviticus 17:11 indicates.',
+      scriptures: ['Genesis 1:11-13', 'Leviticus 17:11']
+    },
+    {
+      id: 'it-sou-mt10', topic: 'life', src: 'it-soul',
+      stem: 'What does Matthew 10:28 show about the nature of the soul?',
+      options: [
+        'That the soul survives the death of the body and lives on in Gehenna for ever.',
+        'That the soul can be killed by men, who have power over both body and soul.',
+        'That God can destroy both soul and body in Gehenna, so the soul is not immortal.',
+        'That the soul cannot be destroyed by anyone, since it is a spark of the divine nature.',
+        'That the soul is the same as the body, and both are raised on the last day.'
+      ],
+      answer: 2,
+      why: 'Matthew 10:28 states that God “can destroy both soul and body in Gehenna,” which shows that psy·kheʹ does not refer to something immortal or indestructible. There is, in fact, not one case in the entire Scriptures in which the words neʹphesh or psy·kheʹ are modified by terms such as immortal, indestructible, imperishable or deathless.',
+      scriptures: ['Matthew 10:28']
+    },
+    {
+      id: 'it-sou-mortal', topic: 'life', src: 'it-soul',
+      stem: 'How do the Scriptures describe the soul with regard to death?',
+      options: [
+        'As passing at death into another body, whether of man or of beast, and living again.',
+        'As immortal and unable to die, though the body may return to the dust.',
+        'As being weighed at death and sent either to heaven or to a place of fire.',
+        'As sleeping in the body until the resurrection, when it awakes to judgment.',
+        'As mortal and subject to death, dying, being cut off or going down to Sheol.'
+      ],
+      answer: 4,
+      why: 'There are scores of texts in the Hebrew and Greek Scriptures that speak of the neʹphesh or psy·kheʹ as mortal and subject to death, as Genesis 19:19, 20 and Ezekiel 18:4, 20 show, as dying, being cut off or destroyed, at Joshua 10:28-39 and Acts 3:23, and as going down into the pit or into Sheol, at Job 33:22 and Psalm 89:48.',
+      scriptures: ['Genesis 19:19, 20', 'Ezekiel 18:4, 20', 'Joshua 10:28-39', 'Acts 3:23', 'Job 33:22', 'Psalm 89:48']
+    },
+    {
+      id: 'it-sou-dead-soul', topic: 'life', src: 'it-soul',
+      stem: 'What does the expression “dead soul” mean in the Hebrew Scriptures?',
+      options: [
+        'Simply a dead person, as the expression is used at Leviticus 19:28 and Numbers 5:2.',
+        'A soul that is asleep and will awake at the sounding of the trumpet of God at the last day.',
+        'A soul that has lost its reward but still lives on in the grave and waits.',
+        'A soul that has never known God and is dead in its trespasses and sins.',
+        'A soul that has been judged and condemned to the lake of fire for ever.'
+      ],
+      answer: 0,
+      why: 'The expression “deceased or dead soul” appears a number of times, meaning simply “a dead person,” as at Leviticus 19:28, Leviticus 21:1, 11, Leviticus 22:4, Numbers 5:2 and Numbers 6:6, and Haggai 2:13. This again shows that the soul is the person himself, who can die, and not a separate part that survives death.',
+      scriptures: ['Leviticus 19:28', 'Leviticus 21:1, 11', 'Numbers 5:2', 'Haggai 2:13']
+    },
+    {
+      id: 'it-sou-desire', topic: 'life', src: 'it-soul',
+      stem: 'How is neʹphesh used to express a person’s desire?',
+      options: [
+        'Of the angels, it says that their soul is aflame with zeal for the truth of God.',
+        'Of the dead, it says that their soul remembers the days of their youth.',
+        'Of the righteous, it says that their soul is at rest in the hand of God.',
+        'Of those dealing treacherously, it says that “their very soul is violence.”',
+        'Of the nations, it says that their soul is written in the book of life.'
+      ],
+      answer: 3,
+      why: 'At times the word neʹphesh is used to express the desire of the individual, one that fills him and then occupies him in achieving its goal. Proverbs 13:2, for example, says of those dealing treacherously that “their very soul is violence,” that is, that they are all out for violence, in effect become violence personified. Israel’s false shepherds are called “dogs strong in soul,” who have known no satisfaction, at Isaiah 56:11, 12.',
+      scriptures: ['Proverbs 13:2', 'Isaiah 56:11, 12']
+    },
+    {
+      id: 'it-sou-life', topic: 'life', src: 'it-soul',
+      stem: 'What does psy·kheʹ mean when it is used of “life as a creature”?',
+      options: [
+        'The immortal principle of movement that the Greek philosophers described in their writings.',
+        'The invisible part of man that thinks and wills within the body of flesh.',
+        'The life that a person or an animal enjoys as a living creature, not an abstract force.',
+        'The life of the world to come, which the faithful will enjoy in heaven.',
+        'The breath that returns to God at death, separate from the body of flesh.'
+      ],
+      answer: 2,
+      why: 'Both neʹphesh and psy·kheʹ are also used to mean life, not merely as an abstract force or principle, but life as a creature, human or animal. Examples of the Greek psy·kheʹ used this way are found at Matthew 6:25, Matthew 10:39, Matthew 16:25, 26, Luke 12:20, John 10:11, 15 and John 13:37, 38.',
+      scriptures: ['Matthew 6:25', 'Matthew 10:39', 'Matthew 16:25, 26', 'John 10:11, 15']
+    },
+    {
+      id: 'it-sou-lose', topic: 'life', src: 'it-soul',
+      stem: 'What did Jesus mean when he said that whoever loses his soul for his sake will save it?',
+      options: [
+        'That whoever gives up his life as a creature for the good news will regain it.',
+        'That whoever suffers the loss of his soul in death will live on as a spirit.',
+        'That whoever gives up his immortal soul will receive a greater soul in heaven above.',
+        'That whoever loses his soul must buy it back with the blood of an animal.',
+        'That whoever denies the existence of the soul will be saved at the last day.'
+      ],
+      answer: 0,
+      why: 'Since God’s servants have the hope of a resurrection in the event of death, they have the hope of living again as “souls,” or living creatures, and for that reason Jesus could say that “whoever loses his soul for the sake of me and the good news will save it,” at Mark 8:35-37. He also said, “He that is fond of his soul destroys it, but he that hates his soul in this world will safeguard it for everlasting life,” at John 12:25.',
+      scriptures: ['Mark 8:35-37', 'John 12:25']
+    },
+    {
+      id: 'it-sou-not-kill', topic: 'life', src: 'it-soul',
+      stem: 'Why did Jesus say that men cannot kill the soul, though they can kill the body?',
+      options: [
+        'Because the soul is kept in heaven until the resurrection of the body.',
+        'Because the person lives in God’s purpose, and God can restore him to life.',
+        'Because the soul is immortal and leaves the body at the moment of death.',
+        'Because the soul belongs to God and is never subject to death at all, even in Gehenna.',
+        'Because the soul passes at death into the body of another creature, man or beast.'
+      ],
+      answer: 1,
+      why: 'While men can kill the body, they cannot kill the person for all time, inasmuch as he lives in God’s purpose, as Luke 20:37, 38 shows, and God can and will restore such a faithful one to life as a creature by means of a resurrection. For God’s servants the loss of their soul, or life as a creature, is only temporary and not permanent, as Revelation 12:11 indicates.',
+      scriptures: ['Luke 20:37, 38', 'Revelation 12:11']
+    },
+    {
+      id: 'it-sou-plato-parts', topic: 'life', src: 'it-soul',
+      stem: 'How did Plato himself speak inconsistently about the soul?',
+      options: [
+        'Sometimes of a single soul, and sometimes of seven souls in one single body.',
+        'Sometimes of the soul as male, and sometimes as female in the same person.',
+        'Sometimes of three parts, one immortal and two mortal, and sometimes of two souls.',
+        'Sometimes of the soul as mortal, and sometimes as having no existence at all in the body.',
+        'Sometimes of the soul as created, and sometimes as existing from eternity.'
+      ],
+      answer: 2,
+      why: 'Of Plato it is stated in The Evangelical Quarterly of 1931: “While he sometimes speaks of one of the three parts of the soul, the ‘intelligible,’ as necessarily immortal, while the other two parts are mortal, he also speaks as if there were two souls in one body, one immortal and divine, the other mortal.” In view of such inconsistency in non-Biblical writings, the Scriptures must be allowed to speak for themselves, as when Genesis 2:7 says that the man came to be a living soul.',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'it-sou-plain', topic: 'life', src: 'it-soul',
+      stem: 'What does the plain sense of neʹphesh and psy·kheʹ mean for the doctrine of the soul?',
+      options: [
+        'That “soul” means an invisible part of man that survives the death of the body and lives on.',
+        'That “soul” means the conscience, which judges a man’s deeds after death.',
+        'That “soul” means the immortal spirit that returns to God at death and lives for ever.',
+        'That “soul” means a person, an animal, or the life that a person or animal enjoys.',
+        'That “soul” means the breath of God, which is breathed into man at birth.'
+      ],
+      answer: 3,
+      why: 'The original-language terms, the Hebrew neʹphesh and the Greek psy·kheʹ, as used in the Scriptures show “soul” to be a person, an animal, or the life that a person or an animal enjoys. In direct contrast with the Greek teaching of the soul as immaterial, intangible, invisible and immortal, the Scriptures show that both words, as used of earthly creatures, refer to that which is material, tangible, visible and mortal, as Genesis 2:7 shows.',
+      scriptures: ['Genesis 2:7']
     }
   ];
 
