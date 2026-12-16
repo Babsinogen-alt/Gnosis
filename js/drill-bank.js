@@ -2857,6 +2857,11 @@ const DrillBank = (() => {
       pub: 'it', ref: '“Declare Righteous” (it-1)', title: 'Declare Righteous',
       url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Declare-Righteous/',
       summary: 'Explains the Hebrew and Greek terms for declaring righteous or justifying, how men of faith were counted righteous before Christ, Christ’s one act of justification, the standing of Christians and the great crowd, and how God remains righteous when declaring others righteous.'
+    },
+    'it-righteousness': {
+      pub: 'it', ref: '“Righteousness” (it-2)', title: 'Righteousness',
+      url: 'https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Righteousness/',
+      summary: 'Explains the Hebrew and Greek terms for righteousness as the standard of what is upright, God as that standard, the difference between goodness and righteousness, Jehovah as the Righteous One, seeking God’s righteousness, righteousness as a gift through Christ, and the benefits of righteousness.'
     }
   };
 
@@ -63862,6 +63867,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Paul stated that he was not concerned with the judgment of men who sat as a “human tribunal,” nor did he rely on his own judgment, but he looked to Jehovah as his Examiner and let God’s Word examine him (2 Corinthians 11:12-13; 1 Corinthians 4:1-4; Hebrews 4:12).',
       scriptures: ['2 Corinthians 11:12-13', '1 Corinthians 4:1-4', 'Hebrews 4:12']
+    },
+    {
+      id: 'ri-meaning', topic: 'bible', src: 'it-righteousness',
+      stem: 'What thought do the Hebrew and Greek words for “righteousness” carry?',
+      options: [
+        'The thought of “wealth,” indicating the possessions accumulated by a just man in life.',
+        'The thought of “mercy,” indicating compassion shown to those who have fallen short.',
+        'The thought of “victory,” indicating success in battle over the enemies of God’s people.',
+        'The thought of “strength,” indicating physical power used to defend those who are weak.',
+        'The thought of “rectitude” or “uprightness,” indicating a standard of what is upright.'
+      ],
+      answer: 4,
+      why: 'The Hebrew tseʹdheq and tsedha·qahʹ as well as the Greek di·kai·o·syʹne have the thought of “rectitude,” “uprightness,” indicating a standard or norm determining what is upright (Psalm 72:2; Psalm 96:13).',
+      scriptures: ['Psalm 72:2', 'Psalm 96:13']
+    },
+    {
+      id: 'ri-legal', topic: 'bible', src: 'it-righteousness',
+      stem: 'Why does “righteousness” often have a legal flavor in the Scriptures?',
+      options: [
+        'It is frequently used with a judge or with judgment, so the terms are at times rendered “justice.”',
+        'It describes the penalty imposed on a thief who was unable to restore what he had stolen.',
+        'It is used only of the Levitical priests who judged cases at the gate of the ancient city.',
+        'It refers to the written Law, which had to be copied out by hand for each tribe of Israel.',
+        'It applies only to the kings of Israel, who served as judges of the people there in the royal capital city.'
+      ],
+      answer: 0,
+      why: '“Righteousness” is frequently used in connection with a judge, or with judgment, giving the term a somewhat legal flavor, hence the original-language terms are at times translated “justice” (Psalm 35:24; Isaiah 11:4; Revelation 19:11).',
+      scriptures: ['Psalm 35:24', 'Isaiah 11:4', 'Revelation 19:11']
+    },
+    {
+      id: 'ri-scales', topic: 'bible', src: 'it-righteousness',
+      stem: 'How is tseʹdheq used in the Mosaic Law concerning business transactions?',
+      options: [
+        'It is used to forbid the moving of boundary markers between the adjoining fields of neighbors.',
+        'It is used four times to demand accurate scales, accurate weights, an accurate ephah and hin.',
+        'It is used to condemn the use of foreign coins in the markets of the cities of Israel.',
+        'It is used to command that grain be sold only by measure and never by weight at all.',
+        'It is used to require that every debt be cancelled in the seventh year for the poor.'
+      ],
+      answer: 1,
+      why: 'In the Mosaic Law, at Leviticus 19:36, tseʹdheq is used four times in connection with business transactions: “You should prove to have accurate scales, accurate weights, an accurate ephah and an accurate hin” (Leviticus 19:36).',
+      scriptures: ['Leviticus 19:36']
+    },
+    {
+      id: 'ri-standard', topic: 'god', src: 'it-righteousness',
+      stem: 'According to the lexical authority quoted, what is God’s relationship to righteousness?',
+      options: [
+        'He is a judge who applies only the standards of righteousness that each individual nation makes.',
+        'He is a partner who shares the standard of righteousness with the other creatures.',
+        'He is the objective standard that determines righteous meaning and keeps it unchanging.',
+        'He is a student who continues to learn new standards of righteousness as time passes.',
+        'He is a witness who observes the standard of righteousness that men have established.'
+      ],
+      answer: 2,
+      why: 'Kenneth S. Wuest says that God is the objective standard which determines the meaning of “righteous” and keeps it constant, since he is the unchanging One (Romans 3:21; Romans 1:17; Ephesians 4:24).',
+      scriptures: ['Romans 3:21', 'Romans 1:17', 'Ephesians 4:24']
+    },
+    {
+      id: 'ri-zechariah', topic: 'bible', src: 'it-righteousness',
+      stem: 'Why were the priest Zechariah and his wife Elizabeth said to be righteous before God?',
+      options: [
+        'Because of the great wealth they had set aside for the support of the temple in Jerusalem.',
+        'Because of their descent from the line of Aaron, which made them righteous by birth itself.',
+        'Because of the many children they had raised in the fear of Jehovah throughout their lives.',
+        'Because of walking blamelessly in accord with all the commandments and legal requirements.',
+        'Because of their long years of service as high priest and daughter of a priest in Judah.'
+      ],
+      answer: 3,
+      why: 'Luke shows that they both were righteous before God because of walking blamelessly in accord with all the commandments and legal requirements of Jehovah (Luke 1:6).',
+      scriptures: ['Luke 1:6']
+    },
+    {
+      id: 'ri-conformity', topic: 'worship', src: 'it-righteousness',
+      stem: 'How is righteousness measured, and why can God’s standard remain firm?',
+      options: [
+        'By the amount of money a person has donated to the advancement of true worship on earth.',
+        'By conformity to God’s will; his specific commands vary, but his standards ever remain constant.',
+        'By the strictness with which a person applies the Law of Moses in his own daily personal life at all.',
+        'By the opinion of the majority of the elders who know a person in the local congregation.',
+        'By the number of years a person has served God in the full-time preaching work in the field.'
+      ],
+      answer: 1,
+      why: 'Righteousness is measured by conformity to God’s will and his commands; his commands may vary, but his personal standards and what he is remain ever constant, “rocklike” in firmness (Deuteronomy 32:4; Job 34:10; Psalm 92:15).',
+      scriptures: ['Deuteronomy 32:4', 'Job 34:10', 'Psalm 92:15']
+    },
+    {
+      id: 'ri-goodvsright', topic: 'bible', src: 'it-righteousness',
+      stem: 'How does Paul distinguish a “righteous” man from a “good” man at Romans 5:7, 8?',
+      options: [
+        'The righteous man gives much in sacrifice; the good man gives nothing but his daily prayers.',
+        'The righteous man is perfect in every way; the good man is still imperfect before God in conduct.',
+        'The righteous man fears God; the good man fears men more than he fears the Almighty God.',
+        'The righteous man preaches publicly; the good man teaches only in the quiet privacy of his own home there.',
+        'The righteous man fulfills his obligations with integrity; the good man goes beyond justice for others.'
+      ],
+      answer: 4,
+      why: 'Paul implies a superiority in “the good” man: a righteous one fulfills his proper obligations with integrity, while the good one is benevolent and beneficent, going beyond what justice requires (Romans 5:7-8; Luke 6:35-36).',
+      scriptures: ['Romans 5:7-8', 'Luke 6:35-36']
+    },
+    {
+      id: 'ri-goodman', topic: 'bible', src: 'it-righteousness',
+      stem: 'What distinguishes the person noteworthy for goodness, according to the Greek term?',
+      options: [
+        'He is long-lived, having been granted many years in which to perfect his own conduct.',
+        'He is wealthy, able to provide large offerings at the temple for the use of the priests.',
+        'He is fearless, never retreating from any danger that might threaten his own life in the least.',
+        'He is one who is benevolent and beneficent, motivated by wholesome consideration for others.',
+        'He is knowledgeable, able to quote the Law and the Prophets from memory with ease.'
+      ],
+      answer: 3,
+      why: 'The Greek term shows that the person distinguished by goodness is one who is benevolent, disposed to bring benefit to others, and beneficent, actively expressing such goodness beyond justice (Matthew 12:35; Acts 14:17; Romans 12:20-21).',
+      scriptures: ['Matthew 12:35', 'Acts 14:17', 'Romans 12:20-21']
+    },
+    {
+      id: 'ri-contrasts', topic: 'bible', src: 'it-righteousness',
+      stem: 'With what is “righteous” contrasted in the Scriptures, and what is “good” contrasted with?',
+      options: [
+        'The righteous is contrasted with the foreigner, while the good is contrasted with the stranger.',
+        'The righteous is contrasted with the young, while the good is contrasted with the aged men of Israel.',
+        'The righteous is contrasted with the sinner, while the good is contrasted with the vile or wicked.',
+        'The righteous is contrasted with the poor, while the good is contrasted with the merchant class.',
+        'The righteous is contrasted with the priest, while the good is contrasted with the king in office.'
+      ],
+      answer: 2,
+      why: 'That which is “good” is contrasted with the “vile,” “wicked,” “evil,” and “bad,” while the “righteous” one is contrasted with the “sinner,” the unrighteous person (Mark 2:17; Luke 15:7; John 5:29).',
+      scriptures: ['Mark 2:17', 'Luke 15:7', 'John 5:29']
+    },
+    {
+      id: 'ri-joseph', topic: 'bible', src: 'it-righteousness',
+      stem: 'What is said of Joseph of Arimathea, and how should such terms be understood?',
+      options: [
+        'He was known as both “good and righteous,” terms used in a relative sense of imperfect humans.',
+        'He was known as the only man who had kept the whole Law without ever transgressing it once.',
+        'He was known as a secret disciple who never once expressed any faith in Jesus before Pilate.',
+        'He was known as a Pharisee who had taught the common people the finer points of the Law itself.',
+        'He was known as a tax collector who had abandoned his dishonest trade to follow the Christ.'
+      ],
+      answer: 0,
+      why: 'Joseph of Arimathea was known as being both “good and righteous,” these terms always being used in a relative sense when applied to imperfect humans (Luke 23:50; Matthew 19:16-17).',
+      scriptures: ['Luke 23:50', 'Matthew 19:16-17']
+    },
+    {
+      id: 'ri-law712', topic: 'bible', src: 'it-righteousness',
+      stem: 'How does Paul describe the commandments of God’s law to Israel?',
+      options: [
+        'They were holy, being from God, and righteous, being perfect in justice, and beneficial in every respect.',
+        'They were optional, offered as a choice to those who preferred to live under their own laws and customs alone.',
+        'They were harsh, designed to make the people miserable so that they would seek a savior.',
+        'They were temporary, intended only for the people who lived in the land of Canaan itself.',
+        'They were hidden, meant to be understood only by the priests and the Levites in Israel.'
+      ],
+      answer: 0,
+      why: 'The commandments of God’s law to Israel were “holy” (being from God), “righteous” (being perfect in justice), and “good” (being beneficial in every respect for those observing them) (Romans 7:12; Ephesians 5:9).',
+      scriptures: ['Romans 7:12', 'Ephesians 5:9']
+    },
+    {
+      id: 'ri-jehovah', topic: 'god', src: 'it-righteousness',
+      stem: 'What is Jehovah called, and where does all righteousness of his creatures come from?',
+      options: [
+        'He is called “the teacher of nations,” and all righteousness is learned from the laws of mankind.',
+        'He is called “the helper of the poor,” and all righteousness is shown in works of charity alone.',
+        'He is called “the abiding place of righteousness,” and all righteousness stems from relationship with him.',
+        'He is called “the God of war,” and all righteousness is achieved only through victory in battle for his people.',
+        'He is called “the keeper of secrets,” and all righteousness is hidden from the eyes of men.'
+      ],
+      answer: 2,
+      why: 'Jehovah himself is called “the abiding place of righteousness”; he is the Righteous One, and all righteousness on the part of his creatures comes from their relationship with him (Jeremiah 50:7).',
+      scriptures: ['Jeremiah 50:7']
+    },
+    {
+      id: 'ri-throne', topic: 'god', src: 'it-righteousness',
+      stem: 'What is written about the established place of Jehovah’s throne?',
+      options: [
+        '“Faithfulness and peace are the established place of your throne,” says King Solomon.',
+        '“Loving-kindness and mercy are the established place of your throne,” says the psalmist.',
+        '“Power and might are the established place of your throne,” says the prophet Isaiah.',
+        '“Righteousness and judgment are the established place of your throne,” says the psalmist.',
+        '“Glory and splendor are the established place of your throne,” says the angel who spoke to Daniel.'
+      ],
+      answer: 3,
+      why: 'Of Jehovah it is written: “Righteousness and judgment are the established place of your throne”; he abides by his own standard without deviation, so his creatures can have the utmost confidence (Psalm 89:14).',
+      scriptures: ['Psalm 89:14']
+    },
+    {
+      id: 'ri-aspects', topic: 'god', src: 'it-righteousness',
+      stem: 'In which areas does the article say the rightness of God’s ways is seen?',
+      options: [
+        'As Sovereign, in executing judgment, punishing his people, and vindicating himself and them.',
+        'Only in the granting of long life to those who served him faithfully in the land of Canaan.',
+        'Only in the choosing of the tribe of Levi to serve at the tabernacle and later at the temple.',
+        'Only in the creation of the heavens and the earth at the beginning of the system of things.',
+        'Only in the raising up of prophets to the nation of Israel during the period of the kings.'
+      ],
+      answer: 0,
+      why: 'The words for righteousness appear frequently with reference to the rightness of God’s ways: as Sovereign, in administering justice, in punishing his professed people, and in vindicating himself and his people (Psalm 9:8; Isaiah 10:22; Micah 7:9).',
+      scriptures: ['Psalm 9:8', 'Isaiah 10:22', 'Micah 7:9']
+    },
+    {
+      id: 'ri-vindication', topic: 'bible', src: 'it-righteousness',
+      stem: 'How does Jehovah vindicate himself in judgment, according to David and Paul?',
+      options: [
+        'He hands all judgment over to humans, so that he takes no part in the judging of mankind.',
+        'He refuses to answer any accusation, since no one can bring a case against the Almighty One.',
+        'He remains silent until all nations have finished carrying out their own systems of justice.',
+        'He is shown to be justified when he speaks and judges, so that his righteousness stands revealed.',
+        'He pardons every accusation without a hearing, since mercy alone governs all of his judging always.'
+      ],
+      answer: 3,
+      why: 'In vindication of himself in judgment, it is written that Jehovah may be “justified when you speak” and “clear when you judge”; Paul applies these words to God (Psalm 51:4; Romans 3:4-5).',
+      scriptures: ['Psalm 51:4', 'Romans 3:4-5']
+    },
+    {
+      id: 'ri-mercy', topic: 'god', src: 'it-righteousness',
+      stem: 'How can Jehovah exercise mercy toward sinners and still remain righteous?',
+      options: [
+        'By lowering his perfect standard so that the sinful state of mankind no longer matters.',
+        'By providing his Son as a covering for sins, he made a just basis on which to pardon them.',
+        'By ignoring the sin entirely, since his mercy is greater than his standard of justice is.',
+        'By transferring the guilt of the world to the angels, who bear the blame in mankind’s place.',
+        'By declaring that the Law had been cancelled, so that no sin could be charged against anyone.'
+      ],
+      answer: 1,
+      why: 'No sin can be condoned by Jehovah; yet through undeserved kindness he provided his Son as a propitiation, so that he can righteously exercise mercy toward sinners who accept it (Psalm 5:4; Habakkuk 1:13; Romans 3:21-26).',
+      scriptures: ['Psalm 5:4', 'Habakkuk 1:13', 'Romans 3:21-26']
+    },
+    {
+      id: 'ri-mt633', topic: 'worship', src: 'it-righteousness',
+      stem: 'What does it mean to seek first “God’s righteousness” along with his Kingdom?',
+      options: [
+        'To withdraw from all contact with unbelievers, so that one’s heart is never tested at all.',
+        'To conform to God’s standard of right conduct and to keep making one’s mind over accordingly.',
+        'To study the Law of Moses until every detail of its statutes has been memorized perfectly.',
+        'To perform many deeds of self-denial in order to earn the favor of God by one’s own merit.',
+        'To correct the errors of others publicly, so that they too may be seen as righteous before men.'
+      ],
+      answer: 1,
+      why: 'A person must conform to God’s will, to his standard of right and wrong, and continually make his mind over, putting on the new personality created in true righteousness (Matthew 6:33; Romans 12:2; Ephesians 4:23-24).',
+      scriptures: ['Matthew 6:33', 'Romans 12:2', 'Ephesians 4:23-24']
+    },
+    {
+      id: 'ri-mt520', topic: 'bible', src: 'it-righteousness',
+      stem: 'What did Jesus say about the righteousness required to enter the kingdom of the heavens?',
+      options: [
+        'It must abound more than that of the scribes and Pharisees, or one will not enter at all.',
+        'It must be shown by living apart from other people in the wilderness regions far away from men.',
+        'It must equal that of the high priest, who alone could enter the Most Holy once a year.',
+        'It must be earned only by those who had never once transgressed any point of the Law.',
+        'It must be less than that of the scribes, since they carried burdens too heavy to bear.'
+      ],
+      answer: 0,
+      why: 'Jesus said: “If your righteousness does not abound more than that of the scribes and Pharisees, you will by no means enter into the kingdom of the heavens” (Matthew 5:17-20).',
+      scriptures: ['Matthew 5:17-20']
+    },
+    {
+      id: 'ri-tradition', topic: 'bible', src: 'it-righteousness',
+      stem: 'Why could the scribes and Pharisees not enter the Kingdom by their form of righteousness?',
+      options: [
+        'They had been born outside the covenant nation and so had no standing with Jehovah at all.',
+        'They had been disqualified because they had once been members of a rival sect living in Judea.',
+        'They had made God’s word invalid by their tradition and rejected Christ, the way to real righteousness.',
+        'They had never studied the writings of the prophets, though they claimed to uphold the Law.',
+        'They had refused to offer the required sacrifices at the temple in Jerusalem on the festivals held there.'
+      ],
+      answer: 2,
+      why: 'These men had a form of righteousness in their obedience to certain requirements and their traditions, but they had made the word of God invalid and rejected Christ, the way to real righteousness (Matthew 15:3-9; Romans 10:4).',
+      scriptures: ['Matthew 15:3-9', 'Romans 10:4']
+    },
+    {
+      id: 'ri-jews', topic: 'bible', src: 'it-righteousness',
+      stem: 'What mistake did the Jews make in their pursuit of righteousness?',
+      options: [
+        'They refused to accept the righteousness offered to the Gentile nations through Jesus Christ.',
+        'They insisted that righteousness could come only by the keeping of the Law of Moses alone.',
+        'They abandoned all pursuit of righteousness and followed after the ways of the surrounding nations.',
+        'They sought to establish their own righteousness and did not subject themselves to God’s righteousness.',
+        'They delayed seeking righteousness until the coming of the Messiah in the last days of their nation’s history.'
+      ],
+      answer: 3,
+      why: 'The Jews thought they would receive God’s Kingdom by seeking to establish their own righteousness, but they did not subject themselves to the righteousness of God (Romans 10:1-3).',
+      scriptures: ['Romans 10:1-3']
+    },
+    {
+      id: 'ri-notworks', topic: 'bible', src: 'it-righteousness',
+      stem: 'How did the men whom God called “righteous” come to be so?',
+      options: [
+        'By perfect obedience to every detail of the Mosaic Law throughout the whole course of life.',
+        'By offering greater sacrifices than their neighbors at the festivals held in Jerusalem.',
+        'By performing many public acts of charity in order to be seen by men as upright persons.',
+        'By strict self-denial, afflicting their bodies so that they might merit God’s approval in full measure.',
+        'By exercising faith in God and backing it up with works in harmony with his righteous standard.'
+      ],
+      answer: 4,
+      why: 'Imperfect men could never attain true righteousness by works of the Law or self-righteousness; those God called righteous exercised faith and did not trust in their own works, backing faith by works (Romans 3:10; Genesis 15:6; James 2:18-24).',
+      scriptures: ['Romans 3:10', 'Genesis 15:6', 'James 2:18-24']
+    },
+    {
+      id: 'ri-lawtutor', topic: 'bible', src: 'it-righteousness',
+      stem: 'What purpose did the Law serve, and what could it not do?',
+      options: [
+        'It conferred heavenly life on those who remained faithful to its requirements until death.',
+        'It justified everyone who kept it perfectly, so that no further provision was ever needed.',
+        'It made transgressions manifest and led to Christ, but could not bring complete righteousness.',
+        'It replaced faith as the only means by which a person could ever come to be approved by God himself.',
+        'It removed sin entirely from those who offered its sacrifices, so that none remained guilty.'
+      ],
+      answer: 2,
+      why: 'The Law was holy, righteous, and good; it served God’s purpose in making transgressions manifest and being a tutor to lead to Christ, but it could not bring real, complete righteousness (Galatians 3:19-24; Hebrews 10:1; Hebrews 7:18-28).',
+      scriptures: ['Galatians 3:19-24', 'Hebrews 10:1', 'Hebrews 7:18-28']
+    },
+    {
+      id: 'ri-gift', topic: 'bible', src: 'it-righteousness',
+      stem: 'How is righteousness received by those who accept God’s provision of his Son?',
+      options: [
+        'As a loan, to be returned by good works after a person has been granted everlasting life.',
+        'As a reward, given only at the end of the thousand-year reign when the final test of loyalty is over at last.',
+        'As an inheritance, handed down from faithful parents to their children across the generations.',
+        'As wages, paid out in full to those who have rendered the greatest possible service to God.',
+        'As a gift, not something earned, Christ becoming to them righteousness, sanctification, and release.'
+      ],
+      answer: 4,
+      why: 'Those accepting Christ were declared righteous, not as something earned, but as a gift; Christ became to them “righteousness and sanctification and release by ransom,” so that Jehovah gets the credit (1 Corinthians 1:30-31; Romans 5:17).',
+      scriptures: ['1 Corinthians 1:30-31', 'Romans 5:17']
+    },
+    {
+      id: 'ri-benefits', topic: 'bible', src: 'it-righteousness',
+      stem: 'How does God care for the righteous, according to David and Solomon?',
+      options: [
+        'He hides them from all persecution, so that no enemy can ever cause them any suffering at all.',
+        'He loves them and cares for them, so that the righteous one’s soul is never caused to go hungry.',
+        'He leaves them to provide for themselves, since material needs are no concern of his at all ever.',
+        'He grants them riches in abundance, so that they may live in luxury all their days on earth.',
+        'He tests them with poverty, so that their faith may be proven genuine before all the nations.'
+      ],
+      answer: 1,
+      why: 'God loves the righteous and cares for them: David wrote of never seeing the righteous left entirely begging, and Solomon wrote that Jehovah will not cause the soul of the righteous one to go hungry (Psalm 37:25; Proverbs 10:3).',
+      scriptures: ['Psalm 37:25', 'Proverbs 10:3']
+    },
+    {
+      id: 'ri-judge', topic: 'kingdom', src: 'it-righteousness',
+      stem: 'Who will judge the inhabited earth, and on what basis?',
+      options: [
+        'The anointed kings and priests will judge it according to the Law given through Moses.',
+        'The nations themselves will judge one another by the customs that they had practiced in life.',
+        'Each person will judge himself by comparing his own works with those of his neighbors.',
+        'The archangel Michael will judge it by the standard of angelic law from heaven above.',
+        'God will judge it in righteousness by means of Jesus Christ, the man he appointed for this.'
+      ],
+      answer: 4,
+      why: 'God is to judge the inhabited earth in righteousness by Jesus Christ, the man he appointed, whom he resurrected from the dead (Acts 17:31).',
+      scriptures: ['Acts 17:31']
+    },
+    {
+      id: 'ri-newearth', topic: 'kingdom', src: 'it-righteousness',
+      stem: 'What does Peter say about the righteous condition of the new creation?',
+      options: [
+        'The new earth will have no inhabitants at all, since all who live will be in the heavens.',
+        'The heavens will be renewed in place, while the earth remains exactly as it is forever.',
+        'God will destroy the earth completely and create a new heaven with no earth beneath it.',
+        'God’s promise is new heavens and a new earth in which righteousness is to dwell forever.',
+        'Righteousness will dwell only in the heavens, while the earth is given over to mankind.'
+      ],
+      answer: 3,
+      why: 'God’s promise is new heavens and a new earth in which righteousness is to dwell, in contrast to the present wicked system of things (2 Peter 3:13).',
+      scriptures: ['2 Peter 3:13']
+    },
+    {
+      id: 'ri-ransom', topic: 'bible', src: 'it-righteousness',
+      stem: 'How will the wicked relate to the righteous in the fulfillment of God’s purpose?',
+      options: [
+        'They will be cleared out as “a ransom” for the righteous, and their wealth will then go to them.',
+        'They will inherit a portion of the earth, since all humans share equally in God’s promises.',
+        'They will be preserved forever as a contrast, so that the righteous may always see the difference.',
+        'They will be given a second chance to become righteous before the final judgment is pronounced.',
+        'They will serve the righteous as slaves for a thousand years before being destroyed completely.'
+      ],
+      answer: 0,
+      why: 'The wicked are to be cleared out of the earth as “a ransom” for the righteous, and the wealth of the sinner is treasured up for the righteous one (Proverbs 21:18; Proverbs 13:22).',
+      scriptures: ['Proverbs 21:18', 'Proverbs 13:22']
+    },
+    {
+      id: 'ri-memory', topic: 'bible', src: 'it-righteousness',
+      stem: 'What assurance is given to the person who perseveres in righteousness?',
+      options: [
+        'His children will all be born perfect and will never know any suffering during their lives.',
+        'His days will be lengthened to a thousand years, so that he may finish every good work begun.',
+        'His prayers will be answered instantly, whatever he asks, so long as he remains righteous.',
+        'His name will be blotted out of the book of life if he ever stumbles even once in his walk.',
+        'His remembrance is due for a blessing to time indefinite, while the name of the wicked rots.'
+      ],
+      answer: 4,
+      why: 'The one who perseveres in righteousness is assured of God’s goodwill and the approval of righthearted men: “the remembrance of the righteous one is due for a blessing,” but the name of the wicked rots (Proverbs 10:7; Psalm 112:6).',
+      scriptures: ['Proverbs 10:7', 'Psalm 112:6']
+    },
+    {
+      id: 'ri-reproof', topic: 'worship', src: 'it-righteousness',
+      stem: 'How did David view reproof that came to him through righteous men?',
+      options: [
+        'As a warning from Jehovah that his kingship would soon be taken away from his house.',
+        'As a loving-kindness, like oil upon the head that his own head would not want to refuse.',
+        'As an insult, since no man had the right to correct one whom Jehovah had anointed as king.',
+        'As a reason to withdraw from the congregation and to cease listening to any counsel at all.',
+        'As a cause for sorrow, since reproof always indicated that a person had lost God’s favor.'
+      ],
+      answer: 1,
+      why: 'It is the course of wisdom to respect those Jehovah counts righteous and to follow their counsel; David said a righteous one’s strike would be a loving-kindness and his reproof oil upon the head (Psalm 141:5).',
+      scriptures: ['Psalm 141:5']
+    },
+    {
+      id: 'ri-heart', topic: 'worship', src: 'it-righteousness',
+      stem: 'Why do Christians need “the breastplate of righteousness”?',
+      options: [
+        'To protect the body from physical harm during the preaching work in dangerous territories.',
+        'To prepare them for battle against human armies in the coming destruction of this system.',
+        'To guard the heart, the source of life, for the fallen heart is treacherous and needs discipline.',
+        'To show others that they are better than those who do not have on the complete armor of God.',
+        'To remind them that they must forgive every wrong instantly, whatever the wrong may involve in all cases.'
+      ],
+      answer: 2,
+      why: 'Christians need the breastplate of righteousness because “more than all else that is to be guarded” is the heart, which is treacherous; the Scriptures discipline in righteousness (Proverbs 4:23; Ephesians 6:14; Jeremiah 17:9; 2 Timothy 3:16-17).',
+      scriptures: ['Proverbs 4:23', 'Ephesians 6:14', 'Jeremiah 17:9', '2 Timothy 3:16-17']
     }
   ];
 
