@@ -3248,6 +3248,21 @@ const DrillBank = (() => {
       pub: 'bhs', ref: 'Chapter 19', title: 'Stay Close to Jehovah',
       url: 'https://www.jw.org/en/library/books/bible-study/personal-relationship-with-god/',
       summary: 'The final chapter shows how to stay close to Jehovah by responding to his love, continuing to draw closer through Bible study and prayer, sharing in the preaching work, and working at getting a firm hold on the real life.'
+    },
+    'dp-15': {
+      pub: 'dp', ref: 'Chapter 15', title: 'The Rival Kings Enter the 20th Century',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999035',
+      summary: 'Carries the struggle between the king of the north and the king of the south into modern times: the German Empire and Britain at the century’s turn, the two world wars, Hitler’s attack on the holy covenant, and the League of Nations replaced by the United Nations as the disgusting thing.'
+    },
+    'dp-16': {
+      pub: 'dp', ref: 'Chapter 16', title: 'The Contending Kings Near Their End',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999036',
+      summary: 'Carries the rivalry of the two kings through the Cold War: the Communist bloc headed by the Soviet Union against the Anglo-American World Power, the refining of God’s people, the pushing of NATO, and the final campaign of the king of the north before Armageddon.'
+    },
+    'dp-17': {
+      pub: 'dp', ref: 'Chapter 17', title: 'Identifying True Worshipers in the Time of the End',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999037',
+      summary: 'Uses the prophecy of Daniel chapter 12 to identify Jehovah’s anointed ones in the time of the end: Michael standing since 1914, the resurrection hope of Daniel 12:2, the ones having insight shining like the stars, and the prophetic periods of 1,260, 1,290 and 1,335 days.'
     }
   };
 
@@ -78533,6 +78548,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Paul told a crowd in Asia Minor: “In the past generations the Creator permitted all the nations to go on in their ways, although, indeed, he did not leave himself without witness in that he did good, giving you rains from heaven and fruitful seasons, filling your hearts to the full with food and good cheer.” — Acts 14:16, 17',
       scriptures: ['Acts 14:16']
+    },
+    {
+      id: 'kingdom-dp15-kings1900', topic: 'kingdom', src: 'dp-15',
+      stem: 'Which two powers held the roles of the king of the north and the king of the south as the 19th century closed?',
+      options: [
+        'The United States and Japan divided the two positions between them after their victory over Spain',
+        'The Russian Empire was the king of the north, and France under its new republic was the king of the south at that time',
+        'The Austro-Hungarian Empire held the north, and the Ottoman Empire still held the south of the prophecy',
+        'The German Empire was the king of the north, while Britain stood in the position of the king of the south',
+        'The British Empire occupied both positions, since no other power on earth could challenge its mighty navy'
+      ],
+      answer: 3,
+      why: 'As the 19th century neared its end, the German Empire was “the king of the north” and Britain stood in the position of “the king of the south.” Their hearts were inclined to doing what is bad, and at one table a lie was what they kept speaking. — Daniel 11:14, 15, 27',
+      scriptures: ['Daniel 11:14, 15, 27']
+    },
+    {
+      id: 'worship-dp15-constant', topic: 'worship', src: 'dp-15',
+      stem: 'How did the king of the north profane the sanctuary and remove the constant feature in modern times?',
+      options: [
+        'By tearing down every church building in the lands under his control so that none of the people could praise God publicly',
+        'By silencing the great crowd first and then turning against the anointed ones who remained faithful',
+        'By banning the reading of the Bible and forcing every citizen to worship the state religion of the empire',
+        'By relentlessly persecuting the anointed remnant until the public sacrifice of praise was halted in his lands',
+        'By appointing his own priests to replace the anointed ones and offering sacrifices at a rebuilt temple'
+      ],
+      answer: 3,
+      why: 'Jehovah’s temple is a spiritual one, with a courtyard on earth in which the anointed serve. From the 1930’s onward the great crowd worshiped in association with the anointed remnant, yet in lands under his control the king of the north relentlessly persecuted them so severely that the constant feature — the public sacrifice of praise — was removed. — Hebrews 13:15',
+      scriptures: ['Hebrews 13:15']
+    },
+    {
+      id: 'bible-dp15-onetable', topic: 'bible', src: 'dp-15',
+      stem: 'What did the prophecy mean by the two kings sitting “at one table” and speaking a lie there?',
+      options: [
+        'The kings of the north and the south actually made a peace treaty that held firmly until the appointed end',
+        'Jehovah’s people sat at the table with the rulers and exposed their schemes to the whole world in that day',
+        'The two kings met secretly in a back room to divide the territory of Egypt and Arabia between them at a single banquet',
+        'The German king invited the British king to his coronation, where both swore friendship before the crowds',
+        'Both kings gave the appearance of favoring peace through the court at The Hague while their hearts stayed bent on bad'
+      ],
+      answer: 4,
+      why: 'Czar Nicholas II called a peace conference at The Hague in 1898, and another followed in 1907. By joining the Permanent Court of Arbitration, the German Reich and Great Britain gave the appearance that they favored peace, but they sat at one table speaking a lie, and nothing succeeded because the end was yet for the time appointed. — Daniel 11:27',
+      scriptures: ['Daniel 11:27']
+    },
+    {
+      id: 'kingdom-dp15-naval', topic: 'kingdom', src: 'dp-15',
+      stem: 'How did the rivalry between the two kings play out in the years before the first world war?',
+      options: [
+        'France and Russia joined the Triple Alliance while Germany and Austria-Hungary aligned themselves firmly with Britain',
+        'Both kings disarmed by agreement and spent their wealth on schools, hospitals and roads for their peoples',
+        'Britain dissolved its parliament and Germany installed a military dictator to prepare for the coming clash',
+        'The two kings fought a short border war in 1905 that ended with a treaty dividing Africa between them',
+        'Germany built a navy second only to Britain’s in barely a decade, and Britain answered with the Triple Entente'
+      ],
+      answer: 4,
+      why: 'Wanting to challenge British supremacy at sea, Wilhelm II built a powerful navy that grew from negligible to second only to Britain’s in little more than a decade. Britain expanded its own naval program and negotiated the entente cordiale with France and a similar agreement with Russia, forming the Triple Entente, so Europe was divided into two military camps. — Daniel 11:28',
+      scriptures: ['Daniel 11:28']
+    },
+    {
+      id: 'kingdom-dp15-1914', topic: 'kingdom', src: 'dp-15',
+      stem: 'What great event did Jehovah’s people see fulfilled in 1914, even as the kings of the earth went to war?',
+      options: [
+        'The temple in Jerusalem was rebuilt and the priesthood was restored to its former arrangement once more in that year',
+        'The seventh world power was identified at last, and the Anglo-American pair took its place on the scene',
+        'Satan was thrown out of heaven down to the earth, and the angels began to wail for the mankind there',
+        'The preaching of the good news was completed in all the earth, as Jesus had foretold would one day happen',
+        'God’s Kingdom was established in the heavens under Jesus Christ, ending the appointed times of the nations'
+      ],
+      answer: 4,
+      why: 'Jehovah’s people had long declared that the appointed times of the nations would end in 1914. In that year God’s Kingdom in the hands of King David’s Heir, Jesus Christ, was established in the heavens, even as the assassination of Archduke Francis Ferdinand that summer touched off the first world war. — Luke 21:24',
+      scriptures: ['Luke 21:24']
+    },
+    {
+      id: 'bible-dp15-ww1', topic: 'bible', src: 'dp-15',
+      stem: 'How did the first world war begin, and how was it “at the time appointed” for the two kings?',
+      options: [
+        'Germany invaded Belgium without warning, and Britain entered the war only after carefully weighing its own interests',
+        'A dispute over colonies in Africa flared into fighting when both kings refused to attend The Hague conference',
+        'Russia marched on Germany at the request of France, and the war soon spread from the east to the west',
+        'An assassination in Sarajevo led Austria-Hungary to attack Serbia, and the alliance system drew all the powers in',
+        'The king of the south attacked the king of the north first, and the north replied with a swift counteroffensive'
+      ],
+      answer: 3,
+      why: 'God’s time appointed to end Gentile domination came in 1914 when he set up the heavenly Kingdom. On June 28 of that year Archduke Francis Ferdinand and his wife were assassinated at Sarajevo; Austria-Hungary declared war on Serbia on July 28, and alliance obligations drew Russia, France, Germany and Britain into the conflict. — Daniel 11:29',
+      scriptures: ['Daniel 11:29']
+    },
+    {
+      id: 'bible-dp15-kittim', topic: 'bible', src: 'dp-15',
+      stem: 'What were “the ships of Kittim” that came against the king of the north in the first world war?',
+      options: [
+        'They were the war galleys of Cyprus that the king of the south rowed against the northern shore himself',
+        'They were the submarine wolf packs that cut the supply lines of the king of the north under the sea',
+        'They were the ships of the western coastlands, chiefly the British Navy lying off the coast of Europe',
+        'They were the transport fleets of the United States that carried soldiers across the Atlantic Ocean',
+        'They were the merchant convoys of France that kept the southern armies fed through the hard winters'
+      ],
+      answer: 2,
+      why: 'In Daniel’s time Kittim was Cyprus, which Britain annexed early in the war, but the name was extended to the seafaring West in general. During the first world war the ships of Kittim proved to be mainly the ships of Britain, lying off the western coast of Europe, later augmented by American warships. — Daniel 11:30',
+      scriptures: ['Daniel 11:30']
+    },
+    {
+      id: 'kingdom-dp15-dejected', topic: 'kingdom', src: 'dp-15',
+      stem: 'When and why did the king of the north become “dejected” in the conflict that began in 1914?',
+      options: [
+        'In April 1917 he was forced to surrender his navy when the American fleet entered the war at last',
+        'In June 1915 he lost Egypt and gave up control of the canal, withdrawing his forces from the ancient land of the south forever',
+        'In December 1945 he was dethroned at the end of the second world war and exiled away to South America',
+        'In July 1914 he lost his first assault against the south and then sued for peace at The Hague',
+        'In November 1918 he conceded defeat at last; Wilhelm II fled into exile in the Netherlands, and Germany became a republic'
+      ],
+      answer: 4,
+      why: 'The angel foretold that the king of the north would come against the south but not prove to be at the last the same as at the first. Under assault by the Anglo-American World Power he became dejected and conceded defeat in November 1918; Wilhelm II fled into exile in the Netherlands, and Germany became a republic. — Daniel 11:29, 30',
+      scriptures: ['Daniel 11:29, 30']
+    },
+    {
+      id: 'org-dp15-arms', topic: 'org', src: 'dp-15',
+      stem: 'What did the foretold “arms” proceeding from the king of the north lead to, and how did it end?',
+      options: [
+        'A cold war of espionage began in 1948 and ended with the building of a wall right through the city of Berlin',
+        'A campaign against the holy covenant began in 1933 and ended with a concordat signed with the pope in Rome',
+        'World War II began with the invasion of Poland in 1939 and ended with Germany’s surrender in May 1945',
+        'A race for the atom bomb began in 1939 and ended with its use against two cities in the distant east',
+        'World War I began with the invasion of Belgium in 1914 and ended with the abdication of the kaiser and a republic'
+      ],
+      answer: 2,
+      why: 'There will be arms that will stand up, proceeding from him — the military forces that the king of the north used against the king of the south. On September 1, 1939 the Nazi arms invaded Poland, and after Hitler’s suicide Germany surrendered to the Allies on May 7, 1945. — Daniel 11:31',
+      scriptures: ['Daniel 11:31']
+    },
+    {
+      id: 'kingdom-dp15-un', topic: 'kingdom', src: 'dp-15',
+      stem: 'How was “the disgusting thing” that is causing desolation put in place in modern times?',
+      options: [
+        'The International Court at The Hague replaced the League in 1920 and has stood without interruption since',
+        'The Vatican City State was recognized in 1929 as the religious counterweight to the League of Nations',
+        'The military alliance of NATO was blessed by the powers in 1949 as the only hope for peace on earth',
+        'The League went into the abyss in the war, and the United Nations rose with fifty nations on October 24, 1945',
+        'The United Nations was dissolved at the outbreak of war, and the League rose again in 1945 with the backing of the powers'
+      ],
+      answer: 3,
+      why: 'Apparently it is a disgusting counterfeit of God’s Kingdom: the League of Nations, the scarlet-colored wild beast that went into the abyss when the second world war erupted. The wild beast was to ascend out of the abyss, and it did when the United Nations, with fifty member nations, was established on October 24, 1945. — Revelation 17:8',
+      scriptures: ['Revelation 17:8']
+    },
+    {
+      id: 'bible-dp16-coldwar', topic: 'bible', src: 'dp-16',
+      stem: 'After the second world war, which powers took the positions of the king of the north and the king of the south?',
+      options: [
+        'The British Empire kept both positions, since no rival power survived the war in any condition to challenge',
+        'The Communist bloc headed by the Soviet Union stood as the king of the north against the Anglo-American alliance',
+        'China took the position of the king of the north, and the Soviet Union became the king of the south instead',
+        'The United Nations assumed the role of the king of the north against every nation of the south in the world',
+        'Germany remained the king of the north while Japan and the United States shared the position of the south between them'
+      ],
+      answer: 1,
+      why: 'After the second world war Germany stood divided: West Germany became an ally of the king of the south, while the Communist bloc of nations headed by the Soviet Union stood up as the king of the north in strong opposition to the Anglo-American alliance, and their rivalry became a Cold War that lasted from 1948 to 1989. — Daniel 11:32',
+      scriptures: ['Daniel 11:32']
+    },
+    {
+      id: 'bible-dp16-wicked', topic: 'bible', src: 'dp-16',
+      stem: 'Who were “those who are acting wickedly against the covenant” in the fulfillment during the Cold War?',
+      options: [
+        'The leaders of Christendom, who claim a covenant with God but by their actions profane the name of Christianity',
+        'The kings of the nations who spoke smooth words to God’s people and lured them away from the truth',
+        'The communist rulers who passed laws banning worship and forcing the closure of every church in the east',
+        'The spies who infiltrated the congregations and reported every single private meeting of God’s people to the state',
+        'The anointed ones who gave up their faith during the persecution and left the organization of Jehovah'
+      ],
+      answer: 0,
+      why: 'The angel said that the king would lead those acting wickedly against the covenant into apostasy by means of smooth words. They can only be the leaders of Christendom, who claim to be Christian but whose actions profane the very name of Christianity; after the war they tried to maintain friendship with the atheistic power that was now the king of the north. — Daniel 11:32',
+      scriptures: ['Daniel 11:32']
+    },
+    {
+      id: 'bible-dp16-knowinggod', topic: 'bible', src: 'dp-16',
+      stem: 'How did “the people who are knowing their God” respond while living under the rulership of the king of the north?',
+      options: [
+        'They refused to obey any human ruler and fled in great numbers to other lands where freedom of worship still remained for them',
+        'They stayed in subjection to the superior authorities yet gave God’s things to God, so their integrity was challenged',
+        'They proclaimed neutrality by refusing to vote or to pay taxes to the governments of that time',
+        'They went into hiding for decades and stopped all public preaching until the Cold War had ended at last',
+        'They joined the ruling party in order to keep their peace and to protect their families from all harm'
+      ],
+      answer: 1,
+      why: 'Although properly in subjection to the superior authorities, Christians under the rulership of the king of the north were not a part of this world. Careful to pay back Caesar’s things to Caesar, they also gave God’s things to God, and because of this their integrity was challenged. — Romans 13:1; Daniel 11:32, 33',
+      scriptures: ['Romans 13:1', 'Daniel 11:32, 33']
+    },
+    {
+      id: 'org-dp16-prevailed', topic: 'org', src: 'dp-16',
+      stem: 'In what way did the people having insight both stumble and prevail during those difficult decades?',
+      options: [
+        'They stumbled into deep doubt and prevailed by convincing their persecutors to release them all at once',
+        'They stumbled over the division of the congregations and prevailed by uniting once more in the year 1945',
+        'They stumbled by losing all their property and prevailed by receiving it back with interest after the war was over',
+        'Some were killed or imprisoned, but the vast majority of them remained faithful and kept on preaching anyway',
+        'They stumbled by abandoning the preaching work and prevailed by returning to it again in the year 1919'
+      ],
+      answer: 3,
+      why: 'True Christians both stumbled and prevailed. They stumbled in that they suffered intense persecution, some even being killed; but they prevailed in that the vast majority remained faithful and never stopped preaching, even in prison or concentration camps. In so doing they imparted understanding to the many, and the number of Jehovah’s Witnesses increased. — Revelation 7:9-14',
+      scriptures: ['Revelation 7:9-14']
+    },
+    {
+      id: 'org-dp16-littlehelp', topic: 'org', src: 'dp-16',
+      stem: 'What “little help” did anointed Christians living under the king of the north receive from time to time?',
+      options: [
+        'A steady stream of food parcels arrived all the way from the king of the south to keep the brothers from starving',
+        'Angels intervened directly to stop every arrest and to open the prison doors for all of the faithful ones',
+        'Relief periods brought legal recognition as the Cold War wound down, and the swelling great crowd aided them',
+        'The governments of the east granted them full freedom of worship in the year 1948 without any pressure',
+        'The anointed were moved to a special land of safety where no persecution could ever possibly reach them'
+      ],
+      answer: 2,
+      why: 'When God’s people are made to stumble they will be helped with a little help. Those persecuted by the successor king experienced relief from time to time: as the Cold War wound down many leaders came to recognize that faithful Christians are no threat and granted them legal recognition, and the swelling numbers of the great crowd helped them. — Daniel 11:34',
+      scriptures: ['Daniel 11:34']
+    },
+    {
+      id: 'org-dp16-smoothness', topic: 'org', src: 'dp-16',
+      stem: 'How did some persons join themselves to God’s people “by means of smoothness,” and why were they dangerous?',
+      options: [
+        'They contributed large sums of money to the congregation and so gained influence over every one of its decisions',
+        'Some with bad motives crept in as spies for the authorities, even being appointed to high positions of service',
+        'They studied for years without dedication and kept the whole congregation waiting for their baptism',
+        'They pretended to be anointed and pushed for a seat on the governing body before anyone at all knew them',
+        'They flattered the brothers with fine gifts so that they could borrow money and never repay their loans'
+      ],
+      answer: 1,
+      why: 'Many will certainly join themselves to them by means of smoothness. Not all who professed an interest had good motives: some were not willing to make a dedication, while others who seemed to accept the good news were really spies for the authorities — avowed Communists who crept into the Lord’s organization and had even been appointed to high positions of service. — Daniel 11:34',
+      scriptures: ['Daniel 11:34']
+    },
+    {
+      id: 'kingdom-dp16-fortresses', topic: 'kingdom', src: 'dp-16',
+      stem: 'To which “god” did the king of the north give glory in fulfillment of the prophecy of Daniel 11:38?',
+      options: [
+        'The god of his fathers, the Trinitarian divinity of Christendom, which he rejected in favor of proud atheism',
+        'The god of fortresses — modern scientific militarism, served with enormous wealth sacrificed on its altar',
+        'The queen of heaven, whose worship he quietly restored among the peoples of all the lands he conquered',
+        'The gods of the ancient nations, whose idols he restored to their temples as a sign of his own piety',
+        'The god of peace, whose name he invoked whenever he signed an agreement with the king of the south'
+      ],
+      answer: 1,
+      why: 'Fulfilling these prophetic words, the king of the north rejected the God of his fathers, and the Communist bloc promoted outright atheism. He placed his trust in modern scientific militarism, the god of fortresses, seeking salvation through this god and sacrificing enormous wealth on its altar. — Daniel 11:36-38',
+      scriptures: ['Daniel 11:36-38']
+    },
+    {
+      id: 'kingdom-dp16-nato', topic: 'kingdom', src: 'dp-16',
+      stem: 'How did the king of the south engage the king of the north “in a pushing” during the time of the end?',
+      options: [
+        'With a trade agreement that made the rival king entirely dependent on southern oil for all his industries',
+        'With nuclear weapons aimed at him and NATO, the prime instrument for containing the Soviet Union for forty years',
+        'With a surprise attack across the border in the winter of 1941 that drove the rival king all the way back to his own capital',
+        'With a naval blockade of Egypt that cut off the canal and starved the rival king into making peace at last',
+        'With a religious crusade that converted the peoples of the northern lands over to the faith of the south'
+      ],
+      answer: 1,
+      why: 'After his victory in the second world war the king of the south targeted fearsome nuclear weapons on his rival and organized against him a powerful military alliance, the North Atlantic Treaty Organization, which was the prime instrument for the containment of the USSR and whose mission lasted for forty years. — Daniel 11:40',
+      scriptures: ['Daniel 11:40']
+    },
+    {
+      id: 'kingdom-dp16-egypt', topic: 'kingdom', src: 'dp-16',
+      stem: 'In what sense did even “Egypt” not escape the effects of the expansionist policies of the king of the north?',
+      options: [
+        'The armies of the north occupied Egypt outright and governed it as a province of his own empire for many long years',
+        'The gold and silver treasures of Egypt were carried off to the north and were never ever returned again',
+        'Even the king of the south felt the rivalry — defeated in Vietnam and forced to pour huge sums into armaments',
+        'The Libyans and the Ethiopians invaded Egypt at the steps of the north and divided its lands between them',
+        'The Suez Canal was closed by the north in 1967 and remained closed until the south reopened it by force'
+      ],
+      answer: 2,
+      why: 'Even the king of the south, “Egypt,” did not escape the effects of the expansionist policies of the king of the north: the king of the south suffered a notable defeat in Vietnam. Because of fear of his rival he devoted huge sums to maintaining a formidable army, navy and air force, so the north ruled over the disposition of his wealth. — Daniel 11:42, 43',
+      scriptures: ['Daniel 11:42, 43']
+    },
+    {
+      id: 'kingdom-dp16-final', topic: 'kingdom', src: 'dp-16',
+      stem: 'Where will the king of the north plant his palatial tents in his final campaign, and how will it end for him?',
+      options: [
+        'On the plain of Megiddo beside the mountain of Zion, where the king of the south will surely and suddenly meet his end',
+        'Around the great city of Babylon the Great, which he will completely burn with fire before he turns south',
+        'Beyond the river Euphrates at the rising of the sun, where the kings from the east will come against him',
+        'At the borders of Edom and Moab, where he will stop at last because those nations escape out of his hand',
+        'Between the grand sea and the holy mountain of Decoration, where he comes all the way to his end with no helper'
+      ],
+      answer: 4,
+      why: 'Reports that will disturb him will come out of the sunrising and out of the north, and he will go forth in a great rage to annihilate many. He will plant his palatial tents between the grand sea and the holy mountain of Decoration — the spiritual estate of Jehovah’s anointed servants — and he will have to come all the way to his end, and there will be no helper for him. — Daniel 11:44, 45',
+      scriptures: ['Daniel 11:44, 45']
+    },
+    {
+      id: 'bible-dp17-holyones', topic: 'bible', src: 'dp-17',
+      stem: 'According to Daniel’s prophecy, what extraordinary experiences were to befall a small, defenseless group in our day?',
+      options: [
+        'They would be carried off to heaven in full view of all mankind before the great tribulation even began',
+        'They would grow into a mighty army that would defeat the king of the south in the final campaign',
+        'They would be attacked by a mighty world power, survive intact, and be given everlasting kingship with Christ',
+        'They would remain hidden in the wilderness until the end, unseen by the nations or by their persecutors',
+        'They would conquer every nation on earth and rule from Jerusalem for a thousand years without any opposition at all'
+      ],
+      answer: 2,
+      why: 'A tiny, defenseless group come under vicious attack by a mighty world power, yet they survive intact and even experience a renewal, because Jehovah values them. The prophecy calls them the holy ones of the Supreme One and reveals that these individuals will ultimately be corulers in the Messianic Kingdom. — Daniel 7:13, 14, 18',
+      scriptures: ['Daniel 7:13, 14, 18']
+    },
+    {
+      id: 'org-dp17-associate', topic: 'org', src: 'dp-17',
+      stem: 'What wise course does the chapter recommend for the expanding great crowd during these turbulent times?',
+      options: [
+        'To move to lands where persecution is mild and there to carry on their worship without any hindrance',
+        'To petition the governments for recognition as the only true religion before the end comes upon them',
+        'To wait quietly at home until Jehovah removes the anointed ones and then to take up the preaching work',
+        'To form their own separate organization so that their work would not be hindered in any way whatsoever by the anointed remnant',
+        'To associate as closely as possible with the anointed holy ones by supporting them wholeheartedly in their work'
+      ],
+      answer: 4,
+      why: 'Jehovah is very protective of his faithful anointed ones, and it would be wise for the expanding great crowd to associate as closely as possible with these holy ones. Jesus Christ recommended that sheeplike people do exactly that — associate with his anointed spiritual brothers by supporting them in their work. — Zechariah 8:23',
+      scriptures: ['Zechariah 8:23']
+    },
+    {
+      id: 'spirit-dp17-michael', topic: 'spirit', src: 'dp-17',
+      stem: 'What two things does Daniel 12:1 foretell regarding Michael, and how does the prophecy distinguish them?',
+      options: [
+        'That he is standing over a period of time, and that he will stand up as an event during that period',
+        'That he was cast out of heaven in 1914, and that he will return down to the earth at Armageddon',
+        'That he will seal up the book of Daniel forever, and that he will explain all its visions in the last days',
+        'That he will fight the king of the north, and that he will rebuild the temple in Jerusalem once more',
+        'That he is the name of an angel only, and that he will never take up royal power in the heavens'
+      ],
+      answer: 0,
+      why: 'The verse foretells two distinct things regarding Michael: one, that he is standing, suggesting a state of affairs that extends over a period of time; two, that he will stand up, suggesting an event during that period. In Daniel the standing of a monarch often refers to his taking up royal power, and Michael is the name given to Jesus in his role as a heavenly Ruler. — Daniel 12:1',
+      scriptures: ['Daniel 12:1']
+    },
+    {
+      id: 'jesus-dp17-standup', topic: 'jesus', src: 'dp-17',
+      stem: 'What event does the prophecy of Daniel 12:1 point to when it says that Michael will stand up?',
+      options: [
+        'Jesus rising up to take special action as Chief Executioner to end this wicked system during the great tribulation',
+        'Michael taking his position as king in heaven in the year 1914 to begin ruling together with the anointed as joint heirs',
+        'Jesus rising from the grave in the first century to begin his ministry as the promised Messiah of Israel',
+        'The archangel coming out of the temple to restore true worship in Jerusalem before the end comes upon us',
+        'Michael taking the throne of David on earth and judging all the nations from Jerusalem in peace at last'
+      ],
+      answer: 0,
+      why: 'When, though, does Michael stand up? When he rises up to take special action, and this Jesus will do in the future. Revelation describes him as the mighty Messianic King riding at the head of an angelic army, and as Jehovah’s Chief Executioner he will bring an end to the entire wicked system during the foretold great tribulation. — Revelation 19:11-16',
+      scriptures: ['Revelation 19:11-16']
+    },
+    {
+      id: 'god-dp17-book', topic: 'god', src: 'dp-17',
+      stem: 'What is the book referred to at Daniel 12:1, and why is it vital for a person to be found written in it?',
+      options: [
+        'It is the list of the anointed remnant, and only those with the heavenly hope can ever appear in its pages',
+        'It is the Bible as a whole, and a person must read it through before the great tribulation begins',
+        'It is Jehovah’s remembrance of those who do his will, and those written in it enjoy divine protection',
+        'It is the scroll that Jesus opened in heaven, and no one on earth can ever enter into it at all',
+        'It is the record of human deeds kept by the angels, and it is opened up at the final judgment day'
+      ],
+      answer: 2,
+      why: 'During that time your people will escape, every one who is found written down in the book. In essence the book represents Jehovah God’s remembrance of those who do his will. Those written in this book of life are the most secure people in the world, for they enjoy divine protection — even if death overtake them, he will remember them and resurrect them during the Thousand Year Reign. — Malachi 3:16',
+      scriptures: ['Malachi 3:16']
+    },
+    {
+      id: 'bible-dp17-dan12', topic: 'bible', src: 'dp-17',
+      stem: 'How is the resurrection foretold at Daniel 12:2 understood in the light of the adjustment published in 2022?',
+      options: [
+        'As a symbolic resurrection of the anointed remnant that took place already in the year 1919 when they returned to life',
+        'As the literal resurrection of the dead in the coming new world, to life or to reproach according to their course',
+        'As the hope of everlasting life that anointed Christians enjoy while they are still alive on this earth',
+        'As a general picture of the hope that all mankind has cherished ever since the days of the first man Adam',
+        'As the raising of the two witnesses of Revelation, who would prophesy again for a short period of time'
+      ],
+      answer: 1,
+      why: 'The understanding of this verse was adjusted in the September 2022 study edition of the Watchtower: Daniel 12:2 is not a symbolic resurrection of God’s servants during the last days. It refers instead to the literal resurrection of the dead that takes place in the coming new world — some to indefinitely lasting life, others to reproaches and abhorrence. — Daniel 12:2',
+      scriptures: ['Daniel 12:2']
+    },
+    {
+      id: 'bible-dp17-insight', topic: 'bible', src: 'dp-17',
+      stem: 'In what sense do the ones having insight “shine like the brightness of the expanse” in the time of the end?',
+      options: [
+        'By preaching such truths as that Michael became King in 1914 and by carefully maintaining Christian conduct',
+        'By performing visible miracles of healing in the sight of all the nations before the end finally comes upon them',
+        'By carrying the scrolls of Daniel through the streets and calling on all to read the prophecy aloud',
+        'By remaining alive on this earth without death and shining with a glory that all men can perceive',
+        'By building great houses of worship that stand as beacons of truth in this bedarkened world today'
+      ],
+      answer: 0,
+      why: 'Who but the faithful anointed remnant had the insight to discern that Michael, the Great Prince, began standing as King in 1914? By preaching such truths — as well as by maintaining Christian conduct — they have been shining as illuminators in this spiritually bedarkened world, and Jesus prophesied that the righteous ones will shine as brightly as the sun in the kingdom of their Father. — Daniel 12:3',
+      scriptures: ['Daniel 12:3']
+    },
+    {
+      id: 'org-dp17-many', topic: 'org', src: 'dp-17',
+      stem: 'How have the anointed been “bringing the many to righteousness” during the time of the end?',
+      options: [
+        'By gathering the remaining number of the 144,000 and then the great crowd who came to have a clean standing',
+        'By rebuilding the temple in Jerusalem and restoring all the sacred sacrifices of the Law covenant there',
+        'By judging all the nations from heaven and separating the sheep from the goats on the final day of judgment itself',
+        'By healing every sick person on earth during the thousand years before the final test comes upon mankind',
+        'By writing new psalms and hymns that the whole congregation would sing at the meetings each week'
+      ],
+      answer: 0,
+      why: 'The anointed remnant set about gathering the remaining number of the 144,000 joint heirs of Christ, and when that work was completed — evidently by the mid-1930’s — they began gathering the great crowd of other sheep. In the fullest sense the anointed will share in bringing the many to righteousness during Christ’s Thousand Year Reign, when the full benefits of the ransom are applied. — Revelation 7:9',
+      scriptures: ['Revelation 7:9']
+    },
+    {
+      id: 'bible-dp17-sealed', topic: 'bible', src: 'dp-17',
+      stem: 'In what sense were the words of Daniel’s book sealed, and what has happened since “the time of the end” began?',
+      options: [
+        'They were secret to human understanding, but now many rove about in them and true knowledge has become abundant',
+        'They were hidden in a closed scroll until the year 1914, when an angel gave the key to the anointed remnant',
+        'They were written only in the Hebrew tongue, and they became readable when translators rendered them faithfully into Greek',
+        'They were thought lost for many centuries, until the dead sea scrolls were found in a cave near Qumran',
+        'They were kept locked away by the bishops of Christendom, who would reveal them only at the end of the age'
+      ],
+      answer: 0,
+      why: 'As for you, O Daniel, make secret the words and seal up the book, until the time of the end. Many will rove about, and the true knowledge will become abundant. Daniel himself later wrote that he heard but could not understand, so in that sense his book remained sealed for centuries — but today faithful ones have been blessed with insight to unlock its mysteries. — Daniel 12:4',
+      scriptures: ['Daniel 12:4']
+    },
+    {
+      id: 'kingdom-dp17-periods', topic: 'kingdom', src: 'dp-17',
+      stem: 'What sequence of prophetic periods does the chart of Daniel’s prophecy place in the time of the end?',
+      options: [
+        'One thousand two hundred and sixty days counted from the fall of Jerusalem in the year 587 B.C.E.',
+        'The seven times from 607 B.C.E. down to 1914, followed by seventy weeks ending in the year 36 C.E.',
+        'The 2,300 evenings and mornings from 1938 to 1944, followed by the forty-two months of great tribulation',
+        'The 1,260 days to June 1918, then the 1,290 days to September 1922, and then the 1,335 days to May 1926',
+        'The seventy years of desolation, then the four hundred and ninety years down to the coming of the promised Messiah'
+      ],
+      answer: 3,
+      why: 'The chart places the three and a half times — the 1,260 days — from December 1914 to June 1918, when the anointed were harassed; the 1,290 days from January 1919 to September 1922, when they awakened and progressed spiritually; and the 1,335 days from September 1922 to May 1926, when they attained a happy state. — Daniel 12:11; Daniel 12:12',
+      scriptures: ['Daniel 12:11', 'Daniel 12:12']
     }
   ];
 
