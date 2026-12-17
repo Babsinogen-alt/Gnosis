@@ -3243,6 +3243,11 @@ const DrillBank = (() => {
       pub: 'bhs', ref: 'Chapter 18', title: 'Should I Dedicate My Life to God and Be Baptized?',
       url: 'https://www.jw.org/en/library/books/bible-study/what-is-baptism/',
       summary: 'Shows the steps leading to baptism: gaining knowledge and faith, telling others, repenting and turning around, making a personal dedication, and making a public declaration of your faith.'
+    },
+    'bhs-19': {
+      pub: 'bhs', ref: 'Chapter 19', title: 'Stay Close to Jehovah',
+      url: 'https://www.jw.org/en/library/books/bible-study/personal-relationship-with-god/',
+      summary: 'The final chapter shows how to stay close to Jehovah by responding to his love, continuing to draw closer through Bible study and prayer, sharing in the preaching work, and working at getting a firm hold on the real life.'
     }
   };
 
@@ -77268,6 +77273,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Let the coordinator know that you have dedicated yourself to Jehovah and want to be baptized. Some elders will review basic Bible teachings with you. At the assembly, the speaker will ask those who are ready two simple questions. By answering those questions, you make a “public declaration” of your faith. — Romans 10:10',
       scriptures: ['Romans 10:10']
+    },
+    {
+      id: 'living-bhs19-refuge', topic: 'living', src: 'bhs-19',
+      stem: 'According to the psalmist quoted in this chapter, where can we find protection today?',
+      options: [
+        'In the truth itself — anyone who holds firmly to Bible doctrines is safe',
+        'In Jehovah — the psalmist said: “You are my refuge and my stronghold, my God in whom I trust,” and he gives relief now and a',
+        'In the new world — protection begins only after Armageddon, so until then every person must simply endure whatever trials come',
+        'In the congregation — as long as a person stays close to the brothers and attends every meeting',
+        'In prayer alone — Jehovah protects whoever prays to him daily, so that nothing bad can happen to a person who keeps in touch with'
+      ],
+      answer: 1,
+      why: 'World conditions are getting worse, and you may wonder, “Where can I find protection?” The psalmist wrote: “I will say to Jehovah: ‘You are my refuge and my stronghold, my God in whom I trust.’” Jehovah can give us relief from our problems now, and he gives us a wonderful hope for the future. — Psalm 91:2',
+      scriptures: ['Psalm 91:2']
+    },
+    {
+      id: 'god-bhs19-love', topic: 'god', src: 'bhs-19',
+      stem: 'How has Jehovah shown his love for us?',
+      options: [
+        'He has guided the nations throughout history, raising up one ruler after another to keep order so that',
+        'He preserved a small group of faithful men in every century, so that the light of truth was never completely lost anywhere in the',
+        'He gave us the sun and the rain without asking anything in return, which is why all people everywhere have always been able to',
+        'He created us in his own image with a conscience, so that every person on earth instinctively knows right from wrong without ever',
+        'He gave us a beautiful earth with plants, animals, food and clean water, taught us his name through the Bible'
+      ],
+      answer: 4,
+      why: 'Think of all that Jehovah has done for us. He has given us a beautiful earth, delicious food and clean water. Through the Bible he has taught us his name and his wonderful qualities. Above all, he showed his love when he sent his beloved Son to give his life for us. — John 3:16',
+      scriptures: ['John 3:16']
+    },
+    {
+      id: 'worship-bhs19-thankful', topic: 'worship', src: 'bhs-19',
+      stem: 'What example did Jesus give about being thankful?',
+      options: [
+        'He healed a man who came back to thank him and told him to go in peace',
+        'He healed ten lepers and all of them returned to thank him, which means Jehovah expects gratitude from everyone he has ever',
+        'He thanked his Father before raising Lazarus, showing that even a miracle should be acknowledged with prayer before it is',
+        'He healed ten lepers, but only one came back to thank him — Jehovah wants us to be like that one man and always be thankful',
+        'He gave thanks at the Last Supper, teaching that every meal we eat should begin with an expression of gratitude to the one who'
+      ],
+      answer: 3,
+      why: 'How should you respond to Jehovah’s love? Show him that you are thankful for all that he has done for you. Many today are ungrateful. On one occasion, Jesus healed ten lepers, but only one thanked him. We want to be like that man who thanked Jesus. — Luke 17:17',
+      scriptures: ['Luke 17:17']
+    },
+    {
+      id: 'worship-bhs19-heart', topic: 'worship', src: 'bhs-19',
+      stem: 'What did Jesus say about how deeply we should love Jehovah?',
+      options: [
+        'To love him more than anyone else in our family, since he must always come first even when that means disappointing the people',
+        'To love him with all the strength we have, which means working as hard as we can in the ministry so that no time is ever wasted on',
+        'To love him more than life itself, so that we would rather die than deny',
+        'To love him enough to forgive anyone who wrongs us, because Jehovah forgives all who ask him and expects us to show the same mercy',
+        'To love him with our whole heart, whole soul and whole mind — and if we do'
+      ],
+      answer: 4,
+      why: 'Jesus told his disciples that they must love Jehovah with their whole heart, their whole soul, and their whole mind. Is it enough just to say that we love Jehovah? No. If we love him with our whole heart, we will show our love by our actions. “If we love God, we will obey his commandments.” — 1 John 5:3',
+      scriptures: ['1 John 5:3']
+    },
+    {
+      id: 'living-bhs19-fire', topic: 'living', src: 'bhs-19',
+      stem: 'What does the illustration of a fire teach us about friendship with Jehovah?',
+      options: [
+        'Just as a fire must be kept small to be safe, your love for Jehovah must be controlled so that it never becomes an obsession in',
+        'Just as a fire gives warmth to anyone near it, your example warms the hearts of your family so that they soon follow you into the',
+        'Just as a fire needs fuel to keep burning, you need to continue learning about Jehovah to keep your friendship with him strong',
+        'Just as a fire needs air as well as fuel, your friendship with God needs both Bible study and prayer',
+        'Just as a fire must be put out before it spreads, your enthusiasm must be cooled by the elders before it leads you into rash'
+      ],
+      answer: 2,
+      why: 'How did you become Jehovah’s friend? Through your study of the Bible you came to know Jehovah and developed a friendship with him. This friendship is like a fire that you want to keep burning. Just as a fire needs fuel to burn, you need to continue learning about Jehovah to keep your friendship strong. — Proverbs 2:1-5',
+      scriptures: ['Proverbs 2:1']
+    },
+    {
+      id: 'bible-bhs19-cold', topic: 'bible', src: 'bhs-19',
+      stem: 'What danger could happen to our love for God, and what keeps it alive?',
+      options: [
+        'It could be measured by Jehovah, who watches how strongly we feel and adjusts his blessings to match the amount of love we show',
+        'It could grow cold — so we must keep learning about Jehovah and Jesus and apply what we learn',
+        'It could be taken away by Satan, who can remove our feelings for God at any time unless an angel comes to guard our heart against',
+        'It could be replaced by knowledge, since the more we learn the less we feel',
+        'It could fade with age, which is why older ones are encouraged to step down and let the younger ones carry on the work before'
+      ],
+      answer: 1,
+      why: 'You do not want your love for Jehovah to grow cold. Once you become a friend of God, you need to work hard to keep your friendship strong. You must continue to learn about him and Jesus and to think about what you are learning and how you can apply it. Ask yourself: “What does this teach me about Jehovah God?” — 1 Timothy 4:15',
+      scriptures: ['1 Timothy 4:15']
+    },
+    {
+      id: 'living-bhs19-prayer', topic: 'living', src: 'bhs-19',
+      stem: 'How does prayer help keep our love for Jehovah strong?',
+      options: [
+        'Prayer protects us from temptation, so that the more we pray the fewer trials we face',
+        'Prayer is how we report our activities to Jehovah, and he keeps a record of our service so that he can reward us in proportion to',
+        'Each prayer is stored in heaven, so that Jehovah looks back on them in times of trouble and blesses us for the many words we have',
+        'Talking to him regularly in prayer, from the heart and not repeating words from memory',
+        'Prayer gives us strength to endure, so that anyone who prays often never feels the strain of the problems he faces and therefore'
+      ],
+      answer: 3,
+      why: 'When we talk to Jehovah regularly in prayer, it keeps our love for him strong. “Pray constantly.” We should always speak to him from our heart and should not repeat our prayers from memory, but really mean what we say. If we continue to study the Bible and pray from our heart, we will keep our love strong. — 1 Thessalonians 5:17',
+      scriptures: ['1 Thessalonians 5:17']
+    },
+    {
+      id: 'worship-bhs19-preaching', topic: 'worship', src: 'bhs-19',
+      stem: 'Why is the preaching work described as urgent and precious?',
+      options: [
+        'It is the only work Jehovah accepts, so that anyone who does not share in it shows by his silence that he does not really love God',
+        'Paul called it a treasure, and we must be at it urgently because the great day of Jehovah is near and people need to be warned',
+        'It was given only to the apostles, and it became urgent again in the last days when Jehovah restored the organization to carry it',
+        'It protects us from the world, because a person who is busy in the ministry has no time left to fall in with bad associations and',
+        'It gives us our only hope of salvation, since Jehovah counts the number of hours we preach and decides at the judgment'
+      ],
+      answer: 1,
+      why: 'The apostle Paul called the preaching work a “treasure.” It is the most important work you can do, and Jehovah values what you do for him. The work is urgent: “Preach the word, be at it urgently.” “The great day of Jehovah is near!” People need to be warned so that they can choose to serve Jehovah. — 2 Timothy 4:2',
+      scriptures: ['2 Timothy 4:2']
+    },
+    {
+      id: 'living-bhs19-meetings', topic: 'living', src: 'bhs-19',
+      stem: 'Why should we worship Jehovah along with other true Christians?',
+      options: [
+        'It fulfills the command to assemble on the Sabbath, which Jehovah transferred from the seventh day to the first day when Jesus',
+        'The brothers keep us accountable, because a person who stops attending',
+        'It is where we receive our spiritual food, since the Bible can only be understood when an overseer explains it to the congregation',
+        'The meetings give us an opportunity to encourage and strengthen one another',
+        'Jehovah only hears the prayers of those who meet together, since a person who worships alone has cut himself off from the flock he'
+      ],
+      answer: 3,
+      why: 'Jehovah wants us to worship him along with other true Christians: “Let us consider one another so as to incite to love and fine works, not forsaking our meeting together... but encouraging one another, and all the more so as you see the day drawing near.” We should do our best to be at all the meetings. — Hebrews 10:24, 25',
+      scriptures: ['Hebrews 10:24']
+    },
+    {
+      id: 'kingdom-bhs19-reallife', topic: 'kingdom', src: 'bhs-19',
+      stem: 'What is “the real life” mentioned in the chapter, and how do we get a firm hold on it?',
+      options: [
+        'The opportunity to build a family and a home in this system, since Jehovah blesses those who serve him now with a comfortable and',
+        'A long life now in this system, if we serve Jehovah faithfully, so that he rewards his friends',
+        'The life of the faithful in heaven with Jesus, since the real life can only be enjoyed by those who are anointed and called to',
+        'Everlasting life in perfect health, peace and happiness in a paradise — we must work at good now',
+        'A life free from any need to make decisions, because in the future Jehovah will choose everything for us so that we can never make'
+      ],
+      answer: 3,
+      why: 'In the future we will live forever in perfect health, peace, and happiness in a beautiful paradise. That is what the Bible calls “the real life.” We must “work at good” and get a firm hold on it. However, we can never earn eternal life; it is a free gift, an example of Jehovah’s “undeserved kindness.” — Romans 5:15',
+      scriptures: ['Romans 5:15']
+    },
+    {
+      id: 'worship-it-refuge-pollute', topic: 'worship', src: 'it-refuge',
+      stem: 'Why was the shedding of human blood such a serious matter under the Law?',
+      options: [
+        'It brought a curse on the whole nation, so that every harvest failed for seven years after a murder until the elders had offered a',
+        'It angered Jehovah more than any other sin, so that he required a sacrifice every day until the blood spilled on the ground had',
+        'It made the land unfit for worship, so that the tabernacle had to be moved to a clean site whenever a murder took place anywhere',
+        'It polluted the land where Israel lived, where Jehovah was residing, and it could be atoned for only by the blood of the one who',
+        'It counted as a sin against the high priest alone, since the blood of a victim was charged to the one who held the office of'
+      ],
+      answer: 3,
+      why: 'Jehovah’s law on the sanctity of blood was very explicit. The shedding of human blood polluted the land in which the sons of Israel lived, in the midst of which Jehovah was residing, and it could be atoned for only by the blood of the one shedding it. “Life for life” had to be satisfied. — Numbers 35:33, 34',
+      scriptures: ['Numbers 35:33']
+    },
+    {
+      id: 'living-it-refuge-axhead', topic: 'living', src: 'it-refuge',
+      stem: 'What illustration does the article give of an unintentional killing?',
+      options: [
+        'A soldier whose arrow strayed during battle and struck an innocent bystander — even he could be pursued by the relative of the one',
+        'A man chopping wood whose axhead flew off and killed his brother — such an unfortunate one needed protection from the avenger of',
+        'A farmer whose ox gored a neighbor’s servant to death — the animal had never harmed anyone before',
+        'A builder whose scaffold collapsed and crushed a worker below — the owner had done nothing wrong',
+        'A priest whose lamp spilled oil and started a fire that consumed a home — he was safe from revenge only if he could prove he had'
+      ],
+      answer: 1,
+      why: 'But what about the unintentional manslayer, the one who killed his brother when the axhead accidentally flew off while he was chopping wood? For such unfortunate ones Jehovah lovingly provided cities of refuge, six in number, where the accidental shedder of blood could find protection from the avenger. — Deuteronomy 19:4, 5',
+      scriptures: ['Deuteronomy 19:4']
+    },
+    {
+      id: 'living-it-refuge-avenger', topic: 'living', src: 'it-refuge',
+      stem: 'What did the law of “life for life” require in the case of a murderer?',
+      options: [
+        'That the murderer be put to death without fail by the avenger of blood, so the blood of his victim was fully avenged',
+        'That the murderer be exiled for a period of years, after which he could return home if the family of his victim agreed to accept',
+        'That the murderer serve the family of his victim as a slave until the debt of blood had been worked off',
+        'That the murderer pay a fine to the family of his victim, since money could satisfy the claim of blood when the killing had been',
+        'That the murderer be handed over to the foreign nations living near Israel'
+      ],
+      answer: 0,
+      why: 'In the case of a murderer, the blood of his victim was avenged and the law of “life for life” was satisfied when the murderer was put to death “without fail” by the avenger of blood. No ransom was accepted to alter these terms for one who had killed deliberately. — Numbers 35:21',
+      scriptures: ['Numbers 35:21']
+    },
+    {
+      id: 'worship-it-refuge-altar', topic: 'worship', src: 'it-refuge',
+      stem: 'What does the case of Joab illustrate about the cities of refuge?',
+      options: [
+        'The altar was torn down after Joab’s death, since Jehovah did not want anyone to remember the sin he had committed there in front',
+        'The altar was the safest place of all, since Joab clung to it for days and the avenger of blood could not touch him as long as he',
+        'Even Jehovah’s sacred altar provided no protection for murderers — Joab was struck down at the altar because he had killed in',
+        'The altar marked the boundary of the city of refuge, so that anyone who reached it had completed the journey and was safe from the',
+        'The altar could be used only by the Levites, so that Joab’s case shows that ordinary Israelites had no right to claim'
+      ],
+      answer: 2,
+      why: 'Even Jehovah’s sacred altar provided no protection for murderers, as was illustrated in the case of Joab. He fled and clung to the horns of the altar, but King Solomon sent men to strike him down there, because he had murdered in cold blood. — 1 Kings 2:28-34',
+      scriptures: ['1 Kings 2:28']
+    },
+    {
+      id: 'bible-it-refuge-ransom', topic: 'bible', src: 'it-refuge',
+      stem: 'Why could no ransom be accepted for one who had committed murder?',
+      options: [
+        'The land had been defiled beyond repair, so that only the death of the killer could restore it and any ransom would have left the',
+        'The avenger of blood had already been promised the revenge, so that accepting a ransom afterwards would have broken the',
+        'Ransoms were reserved only for the firstborn sons of Israel, so that the money given for a murderer would have been counted as an',
+        'The judges of the city were forbidden to accept gifts, since Jehovah knew that bribes would corrupt their verdicts and let wealthy',
+        'The law required the life of the one shedding blood, so that no amount of money could buy off the avenger of blood or change the'
+      ],
+      answer: 4,
+      why: 'His safety could be guaranteed only if he remained in the city the rest of his life or until the death of the high priest. “No ransom could be accepted to alter these terms,” for the one who had shed blood intentionally had to answer with his own life. — Numbers 35:32',
+      scriptures: ['Numbers 35:32']
+    },
+    {
+      id: 'it-arc-dispute', topic: 'spirit', src: 'it-archangel',
+      stem: 'What dispute did the archangel Michael have, according to the book of Jude?',
+      options: [
+        'He disputed with the false prophet over the key of the abyss, because the prophet had taken it during his ministry and the',
+        'He disputed with the Devil over the crown of David, since Satan claimed the throne for himself after the king had sinned in the',
+        'He disputed about the body of Moses, which shows that even an archangel would not bring a judgment of his own against a rival but',
+        'He disputed with the other angels about who should carry the message to Mary',
+        'He disputed with Jesus about the timing of the end, since the archangel wanted the day of Jehovah to come at once and Jesus had to'
+      ],
+      answer: 2,
+      why: 'The only name directly associated with the word “archangel” is Michael. The book of Jude tells us that Michael had a dispute about the body of Moses, yet he did not dare to bring an abusive judgment, but said: “May Jehovah rebuke you!” He left the matter in Jehovah’s hands. — Jude 9',
+      scriptures: ['Jude 9']
+    },
+    {
+      id: 'it-arc-trumpet', topic: 'jesus', src: 'it-archangel',
+      stem: 'How does1 Thessalonians 4:16 describe the return of the Lord Jesus Christ?',
+      options: [
+        'He will descend from heaven with a commanding call, with an archangel’s voice and with God’s trumpet',
+        'He will appear as a great light in the sky with the sound of many waters',
+        'He will come silently in the night with the holy ones, and the living will not see him at all',
+        'He will stand on the Mount of Olives with a mighty shout, and the earth will split apart beneath his feet as he begins to judge',
+        'He will ride a white horse with the armies of heaven, and the first thing he will do is call the dead out of the grave before he'
+      ],
+      answer: 0,
+      why: 'First Thessalonians4:16 speaks of the preeminence of the archangel and the authority of his office in reference to the resurrected Lord Jesus Christ: “The Lord himself will descend from heaven with a commanding call, with an archangel’s voice and with God’s trumpet, and those who are dead in union with Christ will rise first.” — 1 Thessalonians 4:16',
+      scriptures: ['1 Thessalonians 4:16']
+    },
+    {
+      id: 'bible-it-priest-terms', topic: 'bible', src: 'it-priest',
+      stem: 'What are the basic Hebrew and Greek words translated “priest” in the Bible?',
+      options: [
+        'The Hebrew term is ko·henʹ and the Greek is hi·e·reusʹ, and both were used of men who officially represented God to the people',
+        'The Hebrew term is me·laʹk and the Greek is agʹge·los, and both mean messenger',
+        'The Hebrew term is sa·d Dakʹ and the Greek is di·kaʹi·os, and both describe a righteous man',
+        'The Hebrew term is na·viʹ and the Greek is pro·pheʹtes, and both mean one who speaks for God',
+        'The Hebrew term is Leviʹ and the Greek is ar·chie·reusʹ, and both refer only to the sons of Aaron who served at the altar under'
+      ],
+      answer: 0,
+      why: 'Among true worshipers of Jehovah, priests officially represented God to the people they served, instructing them about God and his laws. In turn, they represented the people before God, offering sacrifices as well as interceding for them. The Hebrew term translated “priest” is ko·henʹ; the Greek, hi·e·reusʹ. — Hebrews 5:1',
+      scriptures: ['Hebrews 5:1']
+    },
+    {
+      id: 'living-it-priest-job', topic: 'living', src: 'it-priest',
+      stem: 'How did Job, a non-Israelite, act in a priestly way for his family?',
+      options: [
+        'He built an altar on a hill outside his home and burned incense each morning before his sons went out to work in the fields of his',
+        'He judged any quarrels among his children and declared them righteous, because in those days the family head also settled disputes',
+        'He fasted for seven days whenever his children gathered, so that Jehovah would forgive them in advance for any sin they might be',
+        'He blessed the name of Jehovah in place of his children, since he was the oldest living relative and they had no one else to',
+        'He regularly offered sacrifices to Jehovah in behalf of his children, saying: “Maybe my sons have sinned and have cursed God in'
+      ],
+      answer: 4,
+      why: 'Job, a non-Israelite but likely a distant relative of Abraham, regularly offered sacrifices to Jehovah in behalf of his children, saying: “Maybe my sons have sinned and have cursed God in their heart.” In early times the family head served as priest for his family. — Job 1:4, 5',
+      scriptures: ['Job 1:4']
+    },
+    {
+      id: 'living-it-priest-jethro', topic: 'living', src: 'it-priest',
+      stem: 'What title did Jethro, the father-in-law of Moses, carry in the Bible?',
+      options: [
+        'He is called the “sultan of Midian,” a foreign title translated into Hebrew',
+        'He is called the “prince of Midian,” a title of rulership that shows he governed the nation as its king and also served as its',
+        'He is called the “prophet of Midian,” because he was the one who told Moses that Jehovah had come to rescue his people from the',
+        'He is called the “elder of Midian,” a title of age and wisdom, which is why he was able to give Moses such sound advice about',
+        'He is called a “priest of Midian,” one of the early family heads who served as a priest before the Levitical priesthood was'
+      ],
+      answer: 4,
+      why: 'Jethro, the family head and the father-in-law of Moses, is called a “priest of Midian.” In patriarchal times the family head served as priest for his family, and that arrangement continued until the Levitical priesthood was established by God. — Exodus 3:1',
+      scriptures: ['Exodus 3:1']
+    },
+    {
+      id: 'worship-it-priest-sinai', topic: 'worship', src: 'it-priest',
+      stem: 'What did Jehovah command at Mount Sinai even before the Levitical priesthood was established?',
+      options: [
+        'He commanded that the altar be built of unworked stone, since the priesthood was soon to be organized and no carved stone would be',
+        'He commanded: “Let the priests also who regularly come near to Jehovah sanctify themselves,” which shows family heads were',
+        'He commanded the people to stay back from the camp, because the priesthood had not yet been given and no one was yet qualified to',
+        'He commanded that every firstborn male be washed with water and dedicated',
+        'He commanded that only Aaron and his sons might touch the mountain, since he had already chosen them in advance to serve as the'
+      ],
+      answer: 1,
+      why: 'Family heads acted as priests among the offspring of Jacob until the Levitical priesthood was established by God. When Jehovah led the people to Mount Sinai he commanded: “Let the priests also who regularly come near to Jehovah sanctify themselves, that Jehovah may not break out upon them.” That was before the Levitical priesthood was established. — Exodus 19:22',
+      scriptures: ['Exodus 19:22']
+    },
+    {
+      id: 'org-it-priest-shekels', topic: 'org', src: 'it-priest',
+      stem: 'How did Jehovah solve the problem of the extra firstborn sons of Israel?',
+      options: [
+        'There were273 firstborn who had died in the tenth plague, so their families were required to offer a sacrifice of atonement for',
+        'There were273 tribes too many for the arrangement to work, so Jehovah combined two of them into one and used the land of the extra',
+        'There were273 shekels missing from the sanctuary treasuries, so each family was asked to make up the amount so that the altar',
+        'There were273 more Levite males than firstborn sons, so the extra Levites were sent home to help their families',
+        'There were273 more firstborn non-Levites than Levite males, so he required a ransom of five shekels for each one'
+      ],
+      answer: 4,
+      why: 'In a census there proved to be273 more firstborn non-Levite sons from a month old and upward than there were Levite males, so God required a ransom price of five shekels for each of the273, the money being turned over to Aaron and his sons. — Numbers 3:46, 47',
+      scriptures: ['Numbers 3:46']
+    },
+    {
+      id: 'god-it-priest-appointment', topic: 'god', src: 'it-priest',
+      stem: 'How does the Bible say a man comes to hold the office of priest?',
+      options: [
+        'He must first serve as a Levite for twenty years, since Jehovah requires a period of faithful service in a lower office before a',
+        'He must complete a course of training at the temple, after which the high',
+        'He must be chosen by the people from among his own tribe, since the congregation has always had the right to decide who will',
+        'The appointment must come from God — a man does not take the honor upon himself',
+        'He must be born into a certain family line, because the office of priest passes automatically from father to son with no need for'
+      ],
+      answer: 3,
+      why: 'The appointment of a priest must come from God; a man does not take the office of his own accord. Accordingly, Jehovah himself appointed Aaron and his house to the priesthood “to time indefinite.” No one may claim the sacred office for himself. — Hebrews 5:4',
+      scriptures: ['Hebrews 5:4']
+    },
+    {
+      id: 'bible-it-priest-opportunity', topic: 'bible', src: 'it-priest',
+      stem: 'What happened to Israel’s exclusive opportunity to supply “a kingdom of priests and a holy nation”?',
+      options: [
+        'It ceased to be exclusively theirs because of the nation’s rejection of God’s Son',
+        'It was transferred to the tribe of Judah when the kingdom passed to David',
+        'It was set aside during the exile in Babylon, since Jehovah was angry with his people and would not allow any priest to represent',
+        'It was fulfilled in the sons of Aaron alone, who alone had the right to serve at the altar',
+        'It was fulfilled completely when the Levitical priesthood was organized at Mount Sinai'
+      ],
+      answer: 0,
+      why: 'For a long time Israel had the exclusive opportunity to supply the members of “a kingdom of priests and a holy nation.” But that opportunity ceased to be exclusively theirs because of the national rejection of God’s Son. “The kingdom of God will be taken away from you and given to a nation producing its fruits.” — Matthew 21:43',
+      scriptures: ['Matthew 21:43']
+    },
+    {
+      id: 'org-it-priest-kingdom', topic: 'org', src: 'it-priest',
+      stem: 'How were the kingship and the priesthood arranged in Israel after David became king?',
+      options: [
+        'The kingship ran in David’s line while the priesthood stayed separate in Aaron’s line',
+        'The kings were forbidden to enter the tabernacle at all, since Jehovah had cursed the line of David and would not allow any of his',
+        'The priesthood was divided in two, with one line serving the king and the other serving the people',
+        'The kings took over the duties of the priests as well, so that David himself burned sacrifices on the altar and later kings',
+        'The priesthood was transferred to the tribe of Judah along with the kingship'
+      ],
+      answer: 0,
+      why: 'Jehovah directed that the kingship be vested in the line of David, and the kings were said to sit on “Jehovah’s throne.” But the priesthood was still kept separate, in the line of Aaron. Therefore to that nation alone belonged both the kingdom and the priesthood of Jehovah God. — Romans 9:3, 4',
+      scriptures: ['Romans 9:3']
+    },
+    {
+      id: 'it-per-arbiter', topic: 'bible', src: 'it-perfection',
+      stem: 'Who is the final Arbiter or Standard-Setter of perfection?',
+      options: [
+        'The individual himself, because each person must decide in his own conscience whether what he has done is complete and worthy of',
+        'The angels in heaven, since they observe the work of humans from above and report to Jehovah whether it has reached the',
+        'God the Creator, in accord with his own righteous purposes — the very meaning of perfection requires someone to decide when',
+        'The one for whom the thing is made, since perfection is always judged by the user of an object and never by the one who produced',
+        'The congregation of God’s people, because the brothers determine together what meets the standard of excellence that Jehovah has'
+      ],
+      answer: 2,
+      why: 'Perfection of any other person or thing is relative, not absolute. A thing is “perfect” according to the purpose for which it is appointed. The very meaning of perfection requires that there be someone who decides when “completion” has been reached and what the standards of excellence are. Ultimately, God the Creator is the final Arbiter, the Standard-Setter. — Romans 12:2',
+      scriptures: ['Romans 12:2']
+    },
+    {
+      id: 'it-lake-deaththrown', topic: 'bible', src: 'it-lake',
+      stem: 'What is hurled into the lake of fire that shows the symbol cannot be literal?',
+      options: [
+        'Death itself is hurled into it, and death obviously cannot be literally burned',
+        'The mountain of Jehovah, which is hurled down as a symbol of the pride of',
+        'The water of the seas, which is thrown in to show that the old arrangement of things has passed away and a completely new creation',
+        'The crown of the high priest, which is cast in as a sign that the priesthood has ended forever and can never again offer',
+        'The scroll of Jehovah’s wrath, which is made of paper and would simply turn to ash if it were cast into a real lake of burning'
+      ],
+      answer: 0,
+      why: 'The symbolic quality of the lake of fire is evident from its context. Death is said to be hurled into this lake of fire. Death obviously cannot be literally burned. The lake of fire represents “the second death.” — Revelation 20:14',
+      scriptures: ['Revelation 20:14']
+    },
+    {
+      id: 'it-lake-spirit', topic: 'spirit', src: 'it-lake',
+      stem: 'Why does the article say the Devil cannot be hurt by literal fire?',
+      options: [
+        'Because he lives in the heavens and the lake of fire is on the earth, so that the distance between them keeps the fire from ever',
+        'Because Jehovah placed a shield of protection around him that even the flames of the lake cannot pass through until the day when',
+        'Because he is an invisible spirit creature, and being spirit he cannot be harmed by physical fire any more than he could be by',
+        'Because he has already been burned once in the fire that fell from heaven',
+        'Because he was created before the elements of fire were made, so that the flames have no power over a being that existed before'
+      ],
+      answer: 2,
+      why: 'Moreover, the Devil, an invisible spirit creature, is thrown into the lake. Being spirit, he cannot be hurt by literal fire. The fire of the lake must therefore stand for something else — the second death from which there is no awakening. — Revelation 20:10',
+      scriptures: ['Revelation 20:10']
+    },
+    {
+      id: 'it-lake-seconddeath', topic: 'bible', src: 'it-lake',
+      stem: 'What kind of death does the lake of fire represent?',
+      options: [
+        'A temporary death of the nations, after which the peoples who were destroyed at Armageddon will be raised again to face judgment',
+        'The death of the old covenant, which passed away when Jesus died, so that the lake pictures the end of the Law and the priesthood',
+        'The second death — a death without reversal, from which the record nowhere speaks of anyone being given back life',
+        'A spiritual death of the soul, in which the wicked lose their relationship with God but go on living in pain for ever as a warning',
+        'The first death of Adam, which every human inherits and which is reversed at the resurrection'
+      ],
+      answer: 2,
+      why: 'Since the lake represents “the second death,” it cannot be the death man inherited from Adam, nor does it refer to Hades. It must be symbolic of a death without reversal, for the record nowhere speaks of the “lake” as giving up those in it, as Adamic death and Hades do. — Revelation 20:13',
+      scriptures: ['Revelation 20:13']
+    },
+    {
+      id: 'it-lake-norelease', topic: 'living', src: 'it-lake',
+      stem: 'How does Revelation 20:13 help us understand the lake of fire?',
+      options: [
+        'Hades gives up its dead to life, so that the verse proves the lake only affects the righteous',
+        'Hades gives up its dead, but the lake never gives up those in it — so those hurled into the lake face a destruction from which',
+        'Hades and the lake are the same thing, since the verse mentions them together',
+        'Hades gives up its dead to be judged, and then the lake receives them, so that the verse shows the order in which the wicked pass',
+        'Hades gives up its dead in fire, so that the verse describes the grave as a place of flames where the wicked are already suffering'
+      ],
+      answer: 1,
+      why: 'Revelation 20:13 shows that Hades gives up those in it, but the record nowhere speaks of the “lake” as giving up those in it. Those not found written in the book of life are hurled into the lake of fire, meaning eternal destruction, or the second death. — Revelation 20:15',
+      scriptures: ['Revelation 20:15']
     }
   ];
 
