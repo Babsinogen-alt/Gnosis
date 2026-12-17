@@ -3263,6 +3263,21 @@ const DrillBank = (() => {
       pub: 'dp', ref: 'Chapter 17', title: 'Identifying True Worshipers in the Time of the End',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999037',
       summary: 'Uses the prophecy of Daniel chapter 12 to identify Jehovah’s anointed ones in the time of the end: Michael standing since 1914, the resurrection hope of Daniel 12:2, the ones having insight shining like the stars, and the prophetic periods of 1,260, 1,290 and 1,335 days.'
+    },
+    'dp-18': {
+      pub: 'dp', ref: 'Chapter 18', title: 'Jehovah Promises Daniel a Wonderful Reward',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101999038',
+      summary: 'Explains Jehovah’s final promise to Daniel — “go toward the end,” “you will rest,” “you will stand up for your lot” — and draws lessons on endurance as a diligent student of God’s Word, as a teacher of the truth, and as one who persevered in prayer.'
+    },
+    're-40': {
+      pub: 're', ref: 'Chapter 40', title: 'Crushing the Serpent’s Head',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988040',
+      summary: 'Vision 14 on Revelation 20:1-10: the crushing of the Serpent’s head, the abyssing of Satan and his demons for a thousand years, the thrones of the holy ones, the first resurrection, the final test of Gog and Magog, and the lake of fire.'
+    },
+    're-41': {
+      pub: 're', ref: 'Chapter 41', title: 'God’s Day of Judgment—Its Joyful Outcome!',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988041',
+      summary: 'Vision 15 on Revelation 20:11-15: the great white throne of God’s judgment, the resurrection of the righteous and the unrighteous, the scroll of life and the other scrolls opened during the thousand years, and the end of death and Hades.'
     }
   };
 
@@ -78968,6 +78983,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The chart places the three and a half times — the 1,260 days — from December 1914 to June 1918, when the anointed were harassed; the 1,290 days from January 1919 to September 1922, when they awakened and progressed spiritually; and the 1,335 days from September 1922 to May 1926, when they attained a happy state. — Daniel 12:11; Daniel 12:12',
       scriptures: ['Daniel 12:11', 'Daniel 12:12']
+    },
+    {
+      id: 'living-dp18-race', topic: 'living', src: 'dp-18',
+      stem: 'With what analogy does the chapter open to describe a life of faithfulness in Jehovah’s service?',
+      options: [
+        'As a journey along a narrow road that only a few wise ones will find and walk to the very end of it',
+        'As a building that each Christian must construct upon the firm foundation of apostolic teaching always',
+        'As a race run with endurance to the finish line, as the apostle Paul urged his fellow Christians to do',
+        'As a harvest that Jehovah gathers into his storehouse when the workers he approved have done their work',
+        'As a battle against the world, the flesh and the devil that every soldier of Christ must fight without fail'
+      ],
+      answer: 2,
+      why: 'The apostle Paul wrote that because we have so great a cloud of witnesses surrounding us, we should run with endurance the race that is set before us, looking intently at the Chief Agent and Perfecter of our faith, Jesus, who for the joy that was set before him endured a torture stake. — Hebrews 12:1, 2',
+      scriptures: ['Hebrews 12:1']
+    },
+    {
+      id: 'bible-dp18-threepromise', topic: 'bible', src: 'dp-18',
+      stem: 'What three distinct things did Jehovah’s angel tell Daniel in the final verse of his book?',
+      options: [
+        'That he should seal up the prophecy, that he would see the Messiah come, and that he would judge the nations at the last',
+        'That he should leave Babylon for Jerusalem, that he would rule as king, and that he would write many scrolls',
+        'That he should go toward the end of his days, that he would rest, and that he would stand up again at a future time',
+        'That he should prepare the remnant for exile, that he would sleep with his fathers, and that he would rise last',
+        'That he should remain in Babylon until the end, that he would receive a rich reward, and that he would teach'
+      ],
+      answer: 2,
+      why: 'The book of Daniel closes with one of the most beautiful promises God has ever made to a human: As for you yourself, go toward the end, and you will rest, but you will stand up for your lot at the end of the days. Each part of that promise is examined in this chapter. — Daniel 12:13',
+      scriptures: ['Daniel 12:13']
+    },
+    {
+      id: 'living-dp18-goend', topic: 'living', src: 'dp-18',
+      stem: 'What did the angel mean by telling Daniel to “go toward the end,” and what challenge did that present?',
+      options: [
+        'It meant the end of Daniel’s own life, since he was almost a hundred years old, and he had to endure until death',
+        'It meant the end of the writing of prophecy, and Daniel had to finish the seventh and final division of his book',
+        'It meant the end of the temple arrangement, and Daniel had to instruct the priests in the restored worship',
+        'It meant the end of the Babylonian exile, and Daniel had to lead the whole remnant back to the land of Judah for good',
+        'It meant the end of the nations of the Gentiles, and Daniel had to announce the year of their appointed times'
+      ],
+      answer: 0,
+      why: 'Since Daniel was almost 100 years old, the words apparently referred to the end of his own life, which likely was quite near; the angel was urging him to endure faithfully until death. He had lived to see Babylon overthrown and a remnant return to Judah, yet there is no record that he joined that trek. — Daniel 12:13',
+      scriptures: ['Daniel 12:13']
+    },
+    {
+      id: 'bible-dp18-student', topic: 'bible', src: 'dp-18',
+      stem: 'What shows that Daniel was a diligent student of God’s Word even before his final vision?',
+      options: [
+        'He quoted from the songs of David at every one of his three daily prayers before the window in his house',
+        'He discerned by the books the number of years of the seventy-year desolation that Jeremiah had foretold',
+        'He wrote out copies of the Law for the people to read whenever they gathered together at the gates',
+        'He remembered the words of Moses concerning the blessings and the maledictions in full detail always',
+        'He instructed the wise men of Babylon in all the learning of the Chaldeans before the king examined them'
+      ],
+      answer: 1,
+      why: 'Otherwise how would he have known of Jehovah’s promise to Jeremiah that the exile would be 70 years in duration? Daniel himself wrote that he discerned by the books the number of the years, so he must have sought out the writings of Moses, David, Solomon, Isaiah, Jeremiah and Ezekiel — whatever was available to him. — Daniel 9:2',
+      scriptures: ['Daniel 9:2']
+    },
+    {
+      id: 'worship-dp18-prayer', topic: 'worship', src: 'dp-18',
+      stem: 'Which examples does the chapter give of Daniel’s perseverance in the matter of prayer?',
+      options: [
+        'He taught his companions a short prayer that they repeated three times a day facing toward Jerusalem',
+        'He wrote psalms for the congregation to sing whenever the people gathered for the day of atonement',
+        'He offered a sacrifice of praise every morning at the temple altar before the priests had kindled the fire',
+        'He prayed daily even when a decree banned it for thirty days, and an angel came while he was yet praying',
+        'He fasted for twenty-one days before every petition and would not eat until he received an answer back'
+      ],
+      answer: 3,
+      why: 'Even when Darius decreed that he alone be petitioned for 30 days, Daniel did not let that stop him from praying to Jehovah, braving a pit full of lions rather than relinquish the privilege of prayer. On another occasion Daniel’s heart was burdened with grief over Israel’s course, and Jehovah sent an angel in response while Daniel was yet praying. — Daniel 6:10',
+      scriptures: ['Daniel 6:10']
+    },
+    {
+      id: 'org-dp18-teacher', topic: 'org', src: 'dp-18',
+      stem: 'What was unique about Daniel’s work as a teacher and witness of Jehovah?',
+      options: [
+        'He served as the official teacher of the college of the scribes in Babylon for the whole length of his life',
+        'More than any other prophet, he had the work of witnessing to Gentile dignitaries, whom he treated respectfully',
+        'He was the only prophet who was permitted to teach the kings of the nations without first being called upon by any of them',
+        'He kept the teaching work secret from his own people so that no enemy could ever make use of the message',
+        'He wrote his prophecies in the language of the nations so that all the peoples on earth could read them well'
+      ],
+      answer: 1,
+      why: 'Daniel did all he could to live up to the commission of Isaiah’s prophecy that says, You are my witnesses, is the utterance of Jehovah. More than any other prophet he had the work of witnessing to Gentile dignitaries; he spoke to them respectfully and skillfully, and Jehovah enabled him to explain secrets that mystified kings and wise men. — Isaiah 43:10',
+      scriptures: ['Isaiah 43:10']
+    },
+    {
+      id: 'life-dp18-rest', topic: 'life', src: 'dp-18',
+      stem: 'What did the angel’s words “you will rest” mean, and why held that prospect no terrors for Daniel?',
+      options: [
+        'They meant death, and Daniel knew that the dead are conscious of nothing at all, with no torment after death',
+        'They meant a long sleep in the grave before the resurrection, and Daniel looked forward to waking up again in due time',
+        'They meant rest from his prophetic duties, and Daniel knew that another writer would finish the book for him',
+        'They meant that he would stop prophesying at once, and Daniel knew that Gabriel would reveal the rest alone',
+        'They meant peace in Babylon to the end of his days, and Daniel trusted that Jehovah would shield him there'
+      ],
+      answer: 0,
+      why: 'The angel next assured Daniel, You will rest. Death has been the inescapable end for all humans, and the Bible aptly calls death an enemy. For Daniel the prospect meant none of the terrors that the Babylonians imagined, for God’s Word says that as for the dead, they are conscious of nothing at all. — Ecclesiastes 9:5',
+      scriptures: ['Ecclesiastes 9:5']
+    },
+    {
+      id: 'life-dp18-name', topic: 'life', src: 'dp-18',
+      stem: 'How can “the day of one’s being born” be inferior to “the day of death,” as Ecclesiastes expresses it?',
+      options: [
+        'Because at life’s end a good name stands for a whole record of personality, qualities and fine works done',
+        'Because the day of birth brings pain to the mother, whereas the day of death brings joy to the survivors',
+        'Because at birth a person knows nothing, while at death he has at last acquired a measure of true wisdom',
+        'Because the day of death is when Jehovah opens the book of life and reads out the names of the righteous before him',
+        'Because a person is born in sin and only in dying can he be set free from the burden of inherited error'
+      ],
+      answer: 0,
+      why: 'God’s Word says that a name is better than good oil, and the day of death than the day of one’s being born. The key is in the name: at birth there is no reputation and no record of fine works, but at life’s end the name signifies all these things, and the Septuagint calls it a good name. — Ecclesiastes 7:1',
+      scriptures: ['Ecclesiastes 7:1']
+    },
+    {
+      id: 'bible-dp18-standup', topic: 'bible', src: 'dp-18',
+      stem: 'What did the angel mean by assuring Daniel, “you will stand up for your lot at the end of the days”?',
+      options: [
+        'It was a promise of resurrection, for the Hebrew word used for standing here refers to revival after death',
+        'It meant that Daniel’s name would be exalted among the peoples and that kings would seek out his counsel',
+        'It was a promise that Daniel would stand beside the Son of man when he received his heavenly Kingdom',
+        'It meant that Daniel’s writings would stand up and be read aloud in the synagogues for centuries to come without fail',
+        'It meant that Daniel would rise to be a prince in the restored nation of Judah after the exile had ended'
+      ],
+      answer: 0,
+      why: 'Since the rest he had just referred to was death, the promise that Daniel would stand up at some later time could mean only one thing — resurrection. In fact, some scholars have asserted that Daniel chapter 12 contains the first explicit reference to resurrection to be found in the Hebrew Scriptures. — Daniel 12:13',
+      scriptures: ['Daniel 12:13']
+    },
+    {
+      id: 'kingdom-dp18-lot', topic: 'kingdom', src: 'dp-18',
+      stem: 'What is indicated by the word “lot” in the promise that Daniel would stand up for his lot?',
+      options: [
+        'It means the share of reward that Daniel will receive in heaven as one of the co-rulers with Jesus Christ',
+        'It describes the portion of suffering that Daniel must yet bear before his final reward will be given to him',
+        'It is the word used for a plot of land, suggesting the earthly portion that Daniel will receive in Paradise',
+        'It refers to the sacred lots that the priest cast before Jehovah to discern his will in every hard question',
+        'It points to the lot of the tribes of Israel, for Daniel will be made a chief over one of the twelve tribes'
+      ],
+      answer: 2,
+      why: 'The Hebrew word here translated lot is the same as that used for literal plots of land, and Daniel may have been familiar with Ezekiel’s prophecy on the apportioning of the restored land of Israel, which in its Paradise fulfillment suggests a rich inheritance for faithful ones. — Ezekiel 47:13',
+      scriptures: ['Ezekiel 47:13']
+    },
+    {
+      id: 'bible-re40-firstprophecy', topic: 'bible', src: 're-40',
+      stem: 'How does the fulfillment of the first Bible prophecy reach its climax in the events of this vision?',
+      options: [
+        'The Serpent is shown mercy at the end and is restored to his former position as a guardian cherub of the garden once more',
+        'The woman’s seed surrenders to the Serpent so that peace may be restored among all of the living nations',
+        'The woman herself battles the Serpent in person and drives him away from the garden of Paradise again',
+        'The Seed of the woman crushes the Serpent’s head as Satan and his whole wicked system are destroyed at last',
+        'The seed of the Serpent repents and joins the woman’s seed in worship before the thousand years begin'
+      ],
+      answer: 3,
+      why: 'The fulfillment of that first Bible prophecy comes to its climax in these verses. The Seed of God’s woman triumphs over the earthly seed of the Serpent, and that seed is no more; when Satan is hurled into the lake of fire he becomes as dead as a snake the head of which has been ground under an iron heel. — Genesis 3:15',
+      scriptures: ['Genesis 3:15']
+    },
+    {
+      id: 'bible-re40-crushed', topic: 'bible', src: 're-40',
+      stem: 'According to Paul’s words at Romans 16:20, how thoroughly will Satan be crushed under the feet of God’s people?',
+      options: [
+        'Slowly, for the crushing proceeds over the whole thousand years until the Devil has learned his lesson',
+        'Gently, for the prophecy foretells only a symbolic bruising of the heel that soon heals without a scar',
+        'Publicly, for Satan will be brought before the throne of God and judged in the sight of all mankind first',
+        'Completely, for the Greek word means to bruise into a jellylike state and to destroy utterly by crushing',
+        'Temporarily, for after a little while the Devil will be released and given yet another opportunity to change'
+      ],
+      answer: 3,
+      why: 'Paul wrote that the God who gives peace will crush Satan under the feet of the Christians shortly. The Greek word syn·triʹbo means to bruise into a jellylike state, to trample down, to destroy utterly by crushing, so this is far more than a superficial bruising — Satan is to be crushed. — Romans 16:20',
+      scriptures: ['Romans 16:20']
+    },
+    {
+      id: 'spirit-re40-keyangel', topic: 'spirit', src: 're-40',
+      stem: 'Who is the angel that comes down out of heaven with the key of the abyss and a great chain?',
+      options: [
+        'The glorified Jesus Christ, Jehovah’s Chief Vindicator and the archangel who cast Satan out of heaven',
+        'One of the seven plagues angels, who is entrusted with the final single act of binding the Devil at last',
+        'Gabriel, who has long been the special messenger of Jehovah to his people in their most hour of need',
+        'The mighty angel that showed John the great city, who is given authority to lock up the abyss for a time',
+        'Michael the great prince, acting apart from Jesus and serving as a secondary officer under his command'
+      ],
+      answer: 0,
+      why: 'This angel must have tremendous power to dispose of Jehovah’s archenemy, and he has the key of the abyss and a great chain. Earlier the king over the locusts was called the angel of the abyss, so we again observe Jehovah’s Chief Vindicator, the glorified Jesus Christ, in action. — Revelation 9:11',
+      scriptures: ['Revelation 9:11']
+    },
+    {
+      id: 'kingdom-re40-abyss', topic: 'kingdom', src: 're-40',
+      stem: 'Why is the Devil hurled into the abyss and the abyss sealed over him?',
+      options: [
+        'That he might be destroyed at once together with his demons before the Kingdom begins its righteous earthly work',
+        'That he might watch the judgment of the nations and be made to confess the error of his own rebellion',
+        'That he might rest from his activities so that mankind can rebuild in peace without any opposition at all',
+        'That he might be punished for a little while before he is finally brought before the great white throne',
+        'That he might not mislead the nations anymore until the thousand years of Christ’s righteous reign have ended'
+      ],
+      answer: 4,
+      why: 'John tells us that the angel seized the dragon, the original serpent, who is the Devil and Satan, and bound him for a thousand years, hurling him into the abyss and sealing it over him, that he might not mislead the nations anymore until the thousand years were ended. After these things he must be let loose for a little while. — Revelation 20:3',
+      scriptures: ['Revelation 20:3']
+    },
+    {
+      id: 'spirit-re40-demons', topic: 'spirit', src: 're-40',
+      stem: 'What will happen to the demons when Satan is abyssed at the start of the Thousand Year Reign?',
+      options: [
+        'They will be hurled into the abyss together with him, for they have long been reserved together for judgment',
+        'They will be scattered to the four winds of the earth and left without any ruler to direct their course',
+        'They will be granted a measure of freedom so that they may test the faith of mankind during the reign',
+        'They will be transformed into human beings so that they may answer for the hurt they caused in the past',
+        'They will be confined to the dry places of the earth until the final test at the very end of the thousand years'
+      ],
+      answer: 0,
+      why: 'The demons too have been reserved for judgment, and in view of their longtime collaboration with Satan the same judgment should be meted out to them. On one occasion when Jesus confronted them they kept entreating him not to order them to go away into the abyss, and when Satan is abyssed his angels will surely go with him. — Luke 8:31',
+      scriptures: ['Luke 8:31']
+    },
+    {
+      id: 'bible-re40-lakefire', topic: 'bible', src: 're-40',
+      stem: 'Why can the lake of fire and sulfur not be a literal place of torment for all eternity?',
+      options: [
+        'Because the fire is fueled by the light of Jehovah, which warms the righteous and troubles only the wicked ones',
+        'Because death and Hades are cast into it and cannot feel pain, and the Bible teaches that the dead feel nothing',
+        'Because only living creatures of flesh and blood could burn there, and symbols cannot possibly suffer any torment at all',
+        'Because it is located in the depths of the earth, where the soil quenches the flames before they can burn long',
+        'Because the wild beast and the false prophet were destroyed at Armageddon and never entered into it at all'
+      ],
+      answer: 1,
+      why: 'If Satan were to suffer excruciating torture there for all eternity, Jehovah would have to preserve him alive, yet life is a gift and death is the punishment for sin. Moreover, death itself, along with Hades, is cast into this same lake, and surely death and Hades cannot suffer pain; the Bible itself explains that it means the second death. — Revelation 20:14',
+      scriptures: ['Revelation 20:14']
+    },
+    {
+      id: 'kingdom-re40-thrones', topic: 'kingdom', src: 're-40',
+      stem: 'Who are those who sat down on thrones and were given the power of judging for a thousand years?',
+      options: [
+        'The great crowd who survive the great tribulation, for they alone will judge the resurrected ones on earth',
+        'The holy ones who rule in the Kingdom with the Son of man, including the twelve apostles and other faithful conquerors',
+        'The kings of the earth who proved faithful to Jehovah and who are restored to their thrones in the re-creation at the last',
+        'The twenty-four elders alone, who alone were found worthy to sit in the presence of Jehovah at his throne',
+        'The angels of the nations, who are appointed to judge each tribe of mankind according to its own works'
+      ],
+      answer: 1,
+      why: 'They are the holy ones that Daniel described as ruling in the Kingdom with the One like a son of man, and they are the same as the twenty-four elders in Jehovah’s presence. Jesus promised the twelve apostles that they would sit upon twelve thrones judging the twelve tribes of Israel, and the group also includes Paul and other conquerors. — Matthew 19:28',
+      scriptures: ['Matthew 19:28']
+    },
+    {
+      id: 'kingdom-re40-firstfruits', topic: 'kingdom', src: 're-40',
+      stem: 'How is it that all of the 144,000 may be spoken of as having been executed with the ax?',
+      options: [
+        'Only those who were literally beheaded in Rome may use the expression, and the rest await a different end',
+        'It refers to the anointed who died before the cross was abolished, since after that time no ax was ever employed again',
+        'It means that all of them must die by the sword at Armageddon to wash their robes in the blood of the Lamb',
+        'The expression embraces every anointed Christian, whose death is sacrificial and who is dead in the world’s eyes',
+        'It describes the great crowd who die faithfully after the anointed have already been sealed for heaven'
+      ],
+      answer: 3,
+      why: 'Likely relatively few of them were literally executed with the ax, but the expression doubtless embraces all those anointed Christians who endure martyrdom in one way or another. The death of all of them is in a sense sacrificial, and none of them were part of the world, so they have in effect become dead in its eyes. — Revelation 14:4',
+      scriptures: ['Revelation 14:4']
+    },
+    {
+      id: 'kingdom-re40-literal', topic: 'kingdom', src: 're-40',
+      stem: 'How do we know that the thousand years of Christ’s reign are a literal period of time?',
+      options: [
+        'The apostle Paul calculated the length of the reign from the seventy weeks and confirmed the number himself',
+        'The prophecy of the seven times shows that each day of the judgment equals a year, and one thousand days result',
+        'The term appears three times as the thousand years, and one day with Jehovah is a thousand years, so the day lasts that long',
+        'The number thousand is used throughout Revelation to mean an exact count, and it is never used as a symbol of an indefinite period',
+        'Daniel was given the exact number of years from the vision of the ram until the end of the reign of the saints'
+      ],
+      answer: 2,
+      why: 'Here the thousand is literal, since it appears three times in Revelation as the thousand years. Paul called this time of judgment a day in which God purposes to judge the inhabited earth in righteousness, and Peter tells us that one day with Jehovah is as a thousand years, so this Day of Judgment is a literal thousand years. — Revelation 20:5',
+      scriptures: ['Revelation 20:5']
+    },
+    {
+      id: 'bible-re40-finaltest', topic: 'bible', src: 're-40',
+      stem: 'Who are Gog and Magog that Satan misleads to gather for the war at the end of the thousand years?',
+      options: [
+        'The demons who are released from the abyss and given command of the armies of the nations at the end',
+        'The kings of the north and the south who renew their ancient rivalry in the last days before Armageddon',
+        'Nations of rebels at the four corners of the earth who side with Satan against the camp of the holy ones',
+        'The two witnesses of Revelation who turn aside and join the attacking forces from the north one final time',
+        'The remnant of the great crowd who are swayed by the Devil’s arguments after the thousand years are over'
+      ],
+      answer: 2,
+      why: 'As soon as the thousand years have been ended, Satan is let loose out of his prison and goes out to mislead those nations in the four corners of the earth, Gog and Magog, to gather them together for the war, and they advanced over the breadth of the earth and encircled the camp of the holy ones and the beloved city. — Revelation 20:8',
+      scriptures: ['Revelation 20:8']
+    },
+    {
+      id: 'bible-re41-throne', topic: 'bible', src: 're-41',
+      stem: 'What is the great white throne that John sees in his vision, and what do its qualities indicate?',
+      options: [
+        'The throne of the glorified Christ in the midst of which the twenty-four elders sit day and night before him always',
+        'The throne of the wild beast that is given authority for forty-two months to wage war against the saints',
+        'The throne of Satan that is overthrown at Armageddon and cast down into the depths of the abyss itself',
+        'The throne of David in Jerusalem on which the promised King will sit to judge his people in person there',
+        'The judgment seat of God the Judge of all, great in his grandeur and white in his flawless righteousness'
+      ],
+      answer: 4,
+      why: 'The great white throne can be none other than the judgment seat of God the Judge of all, and now he will judge mankind as to who will benefit from Jesus’ ransom sacrifice. The throne is great, emphasizing Jehovah’s grandeur as Sovereign Lord, and it is white, calling attention to his flawless righteousness. — Hebrews 12:23',
+      scriptures: ['Hebrews 12:23']
+    },
+    {
+      id: 'jesus-re41-delegated', topic: 'jesus', src: 're-41',
+      stem: 'On whom has Jehovah delegated the work of judging mankind on Judgment Day, and with whom will he act?',
+      options: [
+        'He has appointed the two witnesses of Revelation to judge the nations during the thousand-year reign',
+        'He has entrusted the judging to the archangel Michael, who alone will weigh every deed in the scales of justice for all to see',
+        'He has given it to the holy spirit, which will search the hearts of men and render the verdict without appeal',
+        'He has reserved the judging for himself alone, since no creature in heaven or on earth may judge for him',
+        'He has committed all the judging to the Son, who acts with his 144,000 associates who received power of judging'
+      ],
+      answer: 4,
+      why: 'The Father judges no one at all, but he has committed all the judging to the Son. With Jesus are his 144,000 associates, to whom the power of judging was given for a thousand years; even so, it is Jehovah’s standards that decide what will happen to each individual during Judgment Day. — John 5:22',
+      scriptures: ['John 5:22']
+    },
+    {
+      id: 'kingdom-re41-fledaway', topic: 'kingdom', src: 're-41',
+      stem: 'What is meant by the vision’s words that “the earth and the heaven fled away” from before the throne?',
+      options: [
+        'The symbolic sea of mankind is dried up so that only the chosen ones may stand before the throne of God',
+        'The literal planet Earth and the physical sky above it are dissolved with fire so that a new creation can begin in their place',
+        'The angels flee from the presence of Jehovah because of the dread of the judgment that he is about to render',
+        'The temple arrangement in heaven is dismantled and its records are carried away to be stored up forevermore',
+        'The human ruling powers and the organized system under them are removed in judgment to make way for a new order'
+      ],
+      answer: 4,
+      why: 'This is the same heaven that departed as a scroll at the opening of the sixth seal — the human ruling powers that are stored up for fire and are being reserved to the day of judgment. The earth is the organized system of things that exists under this rulership, and the destruction of the wild beast and the kings of the earth marks the fleeing away of this heaven and earth. — 2 Peter 3:7',
+      scriptures: ['2 Peter 3:7']
+    },
+    {
+      id: 'org-re41-whotojudge', topic: 'org', src: 're-41',
+      stem: 'Who are the ones left to be judged after the old earth and the old heaven have fled away?',
+      options: [
+        'The wicked spirits in heavenly places, who are brought forth to be judged for their full share in the great rebellion against God',
+        'Not the anointed, who are already judged and sealed, but the great crowd and the children who must progress to perfection',
+        'The nations who survived Armageddon without taking any side at all in the conflict of the last days of old',
+        'The anointed remnant of the 144,000, for they must yet answer for the works they did while still in the flesh',
+        'The kings of the earth who are resurrected to answer for the oppression that they practiced while they reigned'
+      ],
+      answer: 1,
+      why: 'Not the anointed remnant of the 144,000, for these have already been judged and sealed. However, the millions of the great crowd stand conspicuously before the throne, and their judging must continue through the thousand years; children who survive the tribulation and any born during the Millennium similarly need to be judged. — Revelation 7:2',
+      scriptures: ['Revelation 7:2']
+    },
+    {
+      id: 'life-re41-deadsmall', topic: 'life', src: 're-41',
+      stem: 'Who make up “the dead, the great and the small” who stand before the throne with the scrolls opened?',
+      options: [
+        'The kings and the mighty ones of the earth who are raised first so that they may answer for their misdeeds',
+        'Those who died in the sea during the flood of Noah and all who were executed for bearing witness of Jehovah',
+        'Only the faithful ones of old and the modern other sheep who died in the truth before the great tribulation came upon the earth',
+        'The great crowd who died at Armageddon and the little flock who laid down their lives in the final conflict',
+        'All of mankind who have lived and died during the past six thousand years, prominent and less prominent alike'
+      ],
+      answer: 4,
+      why: 'John observes a throng far more numerous than the surviving great crowd, numbering into the thousands of millions: the dead, the great and the small, standing before the throne. The expression embraces the prominent as well as the less prominent ones of humans that have lived and died on this earth during the past six thousand years. — Revelation 20:12',
+      scriptures: ['Revelation 20:12']
+    },
+    {
+      id: 'bible-re41-noraised', topic: 'bible', src: 're-41',
+      stem: 'For whom will there be no resurrection when the sea, death and Hades give up those dead in them?',
+      options: [
+        'For all who never heard the good news, since they had no opportunity and so could not be judged fairly at all',
+        'For anyone who ever sinned after baptism, since the sacrifice of Christ does not cover any of their former transgressions',
+        'For the faithful ones of old, who were already declared righteous and so need no resurrection in the last days',
+        'For the unrepentant Pharisees, the man of lawlessness, anointed ones who fell away and the goatlike ones at the end',
+        'For the great crowd who survive the tribulation, because they proved faithful and will not die at any time'
+      ],
+      answer: 3,
+      why: 'There are an unknown number who will not be resurrected, among them the unrepentant scribes and Pharisees who rejected Jesus, the religious man of lawlessness, and anointed Christians who have fallen away; the goatlike people at the world’s end go into the everlasting fire prepared for the Devil and his angels. — Matthew 25:41',
+      scriptures: ['Matthew 25:41']
+    },
+    {
+      id: 'life-re41-righteous', topic: 'life', src: 're-41',
+      stem: 'Who make up “the righteous” who share in the resurrection referred to by the apostle Paul in Acts 24:15?',
+      options: [
+        'The great crowd who survive the great tribulation, for they alone are counted righteous because of the Lamb',
+        'The children who die before the age of accountability and so are spared the testing that comes upon others',
+        'Only the anointed brothers of Jesus, for they alone were declared righteous on the basis of their faith in him and his sacrifice',
+        'Faithful men and women of old such as Abraham and Rahab, plus the righteous other sheep who died faithful in modern times',
+        'Every person who ever did a good deed, no matter what he believed or whether he served Jehovah at all'
+      ],
+      answer: 3,
+      why: 'Paul said that there is going to be a resurrection of both the righteous and the unrighteous. Regarding the earthly resurrection, the righteous will include faithful men and women of old — Abraham, Rahab and many others — who were declared righteous as to friendship with God, and those righteous other sheep who died faithful to Jehovah in modern times. — Acts 24:15',
+      scriptures: ['Acts 24:15']
+    },
+    {
+      id: 'god-re41-scroll', topic: 'god', src: 're-41',
+      stem: 'What is the scroll of life, and why will it be opened during the Thousand Year Reign?',
+      options: [
+        'It is the certificate of the ransom that Jesus will present to his Father at the end of the thousand years still',
+        'It is Jehovah’s record of those in line for everlasting life, opened so that names of others may be written in it',
+        'It is the Bible itself, opened anew so that mankind may read the prophecies with the insight given in the new world',
+        'It is the list of the names of the great crowd who survive the tribulation and who must be confirmed at last',
+        'It is the register of the angelic sons of God who remain faithful and who will not lose their positions in heaven'
+      ],
+      answer: 1,
+      why: 'The scroll of life is a record of those in line to receive everlasting life from Jehovah, and the names of the anointed brothers of Jesus, of the great crowd and of faithful men of old such as Moses have been recorded in it. As yet none of the unrighteous resurrected ones have their names there, so the scroll will be opened to permit the writing of others. — Revelation 20:15',
+      scriptures: ['Revelation 20:15']
+    },
+    {
+      id: 'living-re41-education', topic: 'living', src: 're-41',
+      stem: 'What extensive work will be needed during the resurrection, and how may the resurrection likely proceed?',
+      options: [
+        'A great gathering at the temple in Jerusalem, where the resurrected ones will be taught face to face for a year',
+        'A search for the scrolls themselves, which must be found and gathered up before teaching may begin again',
+        'A vast campaign of theocratic education, as the living welcome and instruct former family members and acquaintances',
+        'A program of rebuilding the cities of the earth, since all the works of man’s hands will have been laid completely in ruins',
+        'A period of silent contemplation in which each one must examine his own life before he may speak to others'
+      ],
+      answer: 2,
+      why: 'What an extensive campaign of theocratic education will be needed! Countless millions of studies, based on the Bible and the new scrolls, will no doubt be conducted, and likely the resurrection will proceed in such a way that those who are alive may have the joy of welcoming and instructing former family members and acquaintances. — Isaiah 54:13',
+      scriptures: ['Isaiah 54:13']
+    },
+    {
+      id: 'kingdom-re41-enddeath', topic: 'kingdom', src: 're-41',
+      stem: 'How do death and Hades come to their end, and what does Jesus do at the completion of his thousand-year rule?',
+      options: [
+        'They are given over to the fire of the sun, and Jesus appoints the great crowd to rule in his place on the earth forever',
+        'They are cast into the abyss together with the Devil, and Jesus remains on the throne of David forever still',
+        'They are swallowed up in the grave that closes over them, and Jesus returns to heaven to rest from his labors',
+        'They are dissolved by the light of Jehovah’s presence, and Jesus takes up his abode with mankind on the earth',
+        'They are hurled into the lake of fire, and Jesus hands over a perfected human family to his God and Father at last'
+      ],
+      answer: 4,
+      why: 'By the end of the millennial Judgment Day, death and Hades are completely removed and hurled into the lake of fire, which means the second death. Then the program Paul described comes to completion: Jesus must rule until God has put all enemies under his feet, and he hands over the kingdom to his God and Father. — 1 Corinthians 15:26',
+      scriptures: ['1 Corinthians 15:26']
     }
   ];
 
