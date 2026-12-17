@@ -80678,6 +80678,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Another way to take a stand for true worship is to speak to others about what you have learned—many people are sighing and groaning over the wickedness taking place in the world, so why not speak to them about your Bible-based hope for the future? As you associate with true Christians and speak to others about the marvelous Bible truths you have learned, any desire for the customs of false worship will gradually disappear, and you will receive many blessings. — Malachi 3:10',
       scriptures: ['Malachi 3:10']
+    },
+    {
+      id: 'kingdom-bh8-petitions', topic: 'kingdom', src: 'bh-8',
+      stem: 'What three petitions did Jesus teach his disciples to pray for in the model prayer?',
+      options: [
+        '“Father, if it is possible, let this cup pass away from me. Yet, not as I will, but as you will take place”',
+        '“Let your name be sanctified. Let your Kingdom come. Let your will take place, as in heaven',
+        '“May your kingdom come. May your will be done. And may your name be magnified in all the earth forever”',
+        '“Holy, holy, holy is Jehovah of armies. The whole earth is filled with his glory. Let your Kingdom come”',
+        '“Give us today our bread for this day. And forgive us our debts. And do not subject us to'
+      ],
+      answer: 1,
+      why: 'Jesus instructed his hearers: “You must pray, then, this way: ‘Our Father in the heavens, let your name be sanctified. Let your Kingdom come. Let your will take place, as in heaven, also on earth’” (Matthew 6:9-13); a consideration of these first three petitions helps you to learn more about what the Bible really teaches about God’s name, his Kingdom and his purpose. — Matthew 6:9',
+      scriptures: ['Matthew 6:9']
+    },
+    {
+      id: 'kingdom-bh8-corulers', topic: 'kingdom', src: 'bh-8',
+      stem: 'Who will rule with Jesus in God’s Kingdom, and when did God start choosing them?',
+      options: [
+        'The great crowd of other sheep, who will be given eternal life on earth and serve God under the rule of his King',
+        'The anointed remnant in the last days, who will be taken to heaven the moment the great tribulation begins',
+        'The 144,000, bought from mankind as firstfruits, who are raised to heavenly life and rule as kings over the',
+        'The patriarchs and prophets of old, who will be raised to the earth and judge the twelve tribes of Israel',
+        'The faithful angels who stood loyally with Jehovah when the wicked angels rebelled against his rightful rule'
+      ],
+      answer: 2,
+      why: 'Jesus will not rule alone—he will have corulers: “If we go on enduring, we will also rule together as kings” (2 Timothy 2:12); John saw “the Lamb standing on Mount Zion, and with him 144,000 who have his name and the name of his Father written on their foreheads”—“bought from among mankind as firstfruits to God and to the Lamb” (Revelation 14:1, 4), who “are to rule as kings over the earth” with him (Revelation 5:10). — Revelation 14:1',
+      scriptures: ['Revelation 14:1']
+    },
+    {
+      id: 'kingdom-bh8-loving', topic: 'kingdom', src: 'bh-8',
+      stem: 'Why is it a loving arrangement for Jesus and the 144,000 to rule over mankind?',
+      options: [
+        'They will remember what life was like in this system, so they will never demand more than we can give',
+        'They have suffered and been tested as humans, so they understand the problems that humans face',
+        'They have already received their reward, so they will rule without any personal ambition or selfish motive',
+        'They were chosen before they were born, so their judgment of mankind will always be completely impartial',
+        'They have never been imperfect, so they will rule with a perfection that humans can never'
+      ],
+      answer: 1,
+      why: 'To arrange for Jesus and the 144,000 to rule mankind is very loving, for Jesus knows what it is like to be a human and to suffer—“we have one who has been tested in all respects as we have, but without sin” (Hebrews 4:15)—and his corulers too have suffered, endured and coped with imperfection and sickness as humans, so surely they will understand the problems that humans face. — Hebrews 4:15',
+      scriptures: ['Hebrews 4:15']
+    },
+    {
+      id: 'kingdom-bh8-armageddon', topic: 'kingdom', src: 'bh-8',
+      stem: 'What problems does the war of Armageddon remove so that God’s will can be done on earth?',
+      options: [
+        'It removes Satan and his demons from the earth, and it gathers all the kings of the earth to one final battlefield',
+        'It breaks up the power of false religion, and it gathers all true worshippers into one united worldwide family',
+        'It ends all sickness and old age, and it turns the whole earth into a paradise in a single day of judgment',
+        'It destroys the wicked and the corrupt human governments, while the ransom frees faithful humans from sin and',
+        'It removes the memory of the past wicked system, so that no one will remember the suffering of the present world'
+      ],
+      answer: 3,
+      why: 'What prevents God’s will right now? We are sinful and get sick and die—Jesus died so we might have everlasting life (John 3:16); many do wicked things and will be destroyed at Armageddon (Psalm 37:10); and governments do not encourage people to do God’s will, for “man has dominated man to his harm” (Ecclesiastes 8:9). — Psalm 37:10',
+      scriptures: ['Psalm 37:10']
+    },
+    {
+      id: 'kingdom-bh8-after', topic: 'kingdom', src: 'bh-8',
+      stem: 'What will God’s Kingdom do for mankind after Armageddon?',
+      options: [
+        'It will rebuild the cities of the nations, so that people may live in comfort while they await the final test',
+        'It will gather all of God’s people to Jerusalem, rebuild the temple and restore worship exactly as it was before',
+        'It will hand the earth over to mankind, allowing perfect humans to govern themselves without any further guidance',
+        'It will reward each person according to his deeds, giving everlasting life to those who have done good',
+        'It will remove Satan and his demons, apply the ransom, make the earth a paradise and sanctify Jehovah’s name'
+      ],
+      answer: 4,
+      why: 'After Armageddon mankind will be under one government—God’s Kingdom—which will remove Satan and his demons (Revelation 20:1-3), apply the power of Jesus’ sacrifice so faithful humans no longer get sick and die (Revelation 22:1-3), make the earth a paradise, and eventually cause everyone alive to honor Jehovah’s name. — Revelation 22:3',
+      scriptures: ['Revelation 20:1']
+    },
+    {
+      id: 'kingdom-bh9-future', topic: 'kingdom', src: 'bh-9',
+      stem: 'Where can we learn about the future, according to chapter 9?',
+      options: [
+        'From the Bible, which long ago foretold not only the bad things happening in our day but also the wonderful things to come',
+        'From prayer and the gift of the spirit, which gives true worshippers a inner conviction about what the future holds',
+        'From the words of the faithful and discreet slave, who receives new light as world events unfold in fulfillment of prophecy',
+        'From the signs of the times, which Jesus said would enable his followers to know the end even before it is announced',
+        'From the study of history, which shows that the same cycles of war and peace will repeat themselves in the future'
+      ],
+      answer: 0,
+      why: 'Jehovah knows what the future holds (Isaiah 46:10), and long ago his Word, the Bible, foretold not only the bad things happening in our day but also the wonderful things that will occur in the near future—what he foretold is now taking place, and this proves that we are living in the conclusion of the system of things. — Isaiah 46:10',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'kingdom-bh9-woe', topic: 'kingdom', src: 'bh-9',
+      stem: 'According to Revelation 12:12, what was to be the result of the war in heaven, and how long will it last?',
+      options: [
+        'The demons would be confined to the bottomless pit, where they would be unable to mislead anyone for a thousand years',
+        'The nations would be gathered for the great day of Jehovah, when all human governments would be destroyed at once',
+        'The earth would be struck with a great earthquake, and a hail of fiery hail would fall on the kingdom of',
+        'The Devil would come down to the earth having great anger, knowing that he has a short period of time left',
+        'Heaven would be opened, and the righteous dead would be judged before the throne of the one sitting on the white horse'
+      ],
+      answer: 3,
+      why: 'Satan and his demons lost the war and were cast out of heaven to the earth—“Woe for the earth . . . because the Devil has come down to you, having great anger, knowing that he has a short period of time” (Revelation 12:7, 9, 12); this period is what the Bible calls “the last days” (2 Timothy 3:1), and it will be relatively brief. — Revelation 12:12',
+      scriptures: ['Revelation 12:12']
+    },
+    {
+      id: 'kingdom-bh9-preaching', topic: 'kingdom', src: 'bh-9',
+      stem: 'How widespread is the preaching of the Kingdom good news today, and what impresses you about its fulfillment?',
+      options: [
+        'It is preached in over 230 lands and in hundreds of languages by millions of Jehovah’s Witnesses',
+        'It is done mainly through the work of Bible scholars at their universities, who publish their findings for all to read',
+        'It is broadcast only by radio and television, since house-to-house preaching has been banned in most lands of the world',
+        'It is limited to the land of Israel, where the good news is being preached to the Jewish people',
+        'It is carried on in every country on earth by a small band of anointed Christians who meet in secret to avoid persecution'
+      ],
+      answer: 0,
+      why: '“This good news of the Kingdom will be preached in all the inhabited earth” (Matthew 24:14)—throughout the earth it is being preached in over 230 lands and in hundreds of languages by millions of Jehovah’s Witnesses from “all nations and tribes and peoples and tongues” (Revelation 7:9), an impressive fulfillment, especially since Jesus foretold that true Christians would be “hated by all people” (Luke 21:17). — Matthew 24:14',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'kingdom-bh9-noah', topic: 'kingdom', src: 'bh-9',
+      stem: 'Why will the destruction of the wicked catch most people by surprise, and what warning did Jesus give?',
+      options: [
+        'The wicked will be secretly taken away in the night, so that even their own families will not know what has happened to them',
+        'The wicked will have been warned so often that they will simply stop listening, and the end will overtake them unawares',
+        'Most will ignore the evidence and carry on with normal life, like those who took no note until the Flood swept the wicked',
+        'The end will come on a day that no one can know, so that even the faithful will be unsure of when the judgment falls',
+        'The sign will be hidden from the world, so that only Jehovah’s anointed servants will be able to see it approaching'
+      ],
+      answer: 2,
+      why: 'Jesus foretold that most people would ignore the evidence, and the destruction will come suddenly: “As the days of Noah were, so the presence of the Son of man will be . . . they took no note until the Flood came and swept them all away” (Matthew 24:37-39); like a thief in the night it will catch most people by surprise (1 Thessalonians 5:2), so he warned: “Keep awake, then, all the time.” — Matthew 24:39',
+      scriptures: ['Matthew 24:39']
+    },
+    {
+      id: 'kingdom-bh9-end', topic: 'kingdom', src: 'bh-9',
+      stem: 'What will “the end” mean for those who oppose Jehovah, and for those who submit to his Kingdom?',
+      options: [
+        'Opponents will be destroyed by Jesus and powerful angels, while the submissive will receive blessings under Kingdom rule',
+        'Opponents will be held in a prison of darkness until the final test, while the submissive will already have everlasting life',
+        'Opponents will simply be forgotten, while the submissive will be resurrected to life in the earthly paradise of God',
+        'Opponents will be given one more chance to change, while the submissive will be judged by their works at the great white throne',
+        'Opponents will be placed in a burning hell for a thousand years, while the submissive will be taken up to heaven with Christ'
+      ],
+      answer: 0,
+      why: 'After the good news is preached to Jehovah’s satisfaction, “the end” is certain to come—the time when God will get rid of wickedness on earth: to destroy all who willfully oppose him, Jehovah will use Jesus and powerful angels (2 Thessalonians 1:6-9), Satan and his demons will no longer mislead the nations, and after that God’s Kingdom will shower blessings on all who submit to its righteous rulership (Revelation 20:1-3; 21:3-5). — 2 Thessalonians 1:8',
+      scriptures: ['2 Thessalonians 1:8']
+    },
+    {
+      id: 'worship-bh17-privilege', topic: 'worship', src: 'bh-17',
+      stem: 'Why is approaching God in prayer such a great privilege, according to chapter 17?',
+      options: [
+        'Prayer is the only way that imperfect humans can communicate with a God who is too holy to be approached',
+        'Angels carry our prayers to the throne of God in golden bowls, where they are remembered until the day of judgment',
+        'The Holy Spirit helps us to pray, taking our groanings and turning them into words acceptable to our heavenly Father',
+        'Jehovah is near to all who call on him in truth, even though the nations of mankind are like a tiny drop of water',
+        'Jesus opened the way for us to pray in heaven itself, where the angels join in with our expressions of praise'
+      ],
+      answer: 3,
+      why: 'To Jehovah the nations of mankind are like a tiny drop of water from a bucket (Isaiah 40:15), yet the Bible says: “Jehovah is near to all those calling on him, to all who call on him in truth. He satisfies the desire of those fear him; he hears their cry for help” (Psalm 145:18, 19)—just think of what that means, for the almighty Creator is near to us and will hear us if we call on him in truth. — Psalm 145:18',
+      scriptures: ['Psalm 145:18']
+    },
+    {
+      id: 'worship-bh17-through', topic: 'worship', src: 'bh-17',
+      stem: 'To whom should we pray, and through whom, and why?',
+      options: [
+        'To Jehovah through the angels, who stand ready to carry our petitions before the throne of the Most High God',
+        'Only to Jehovah God, but through his Son Jesus Christ, whose position as High Priest and Judge we must acknowledge',
+        'To Jehovah in heaven, through the holy spirit, which intercedes for us with groanings too deep for words to express',
+        'To our heavenly Father in the name of any faithful servant of God who has gone before us and now rests with him',
+        'To God the Father directly, for Jesus said that whatever we ask the Father in his name he will give to us always'
+      ],
+      answer: 1,
+      why: 'Jesus taught his followers to pray to “our Father in the heavens” (Matthew 6:9), so our prayers must be directed only to Jehovah God; yet Jehovah requires that we acknowledge the position of his only-begotten Son, who is the appointed High Priest and Judge (John 5:22; Hebrews 6:20), and Jesus said: “I am the way and the truth and the life. No one comes to the Father except through me.” — John 14:6',
+      scriptures: ['John 14:6']
+    },
+    {
+      id: 'worship-bh17-first', topic: 'worship', src: 'bh-17',
+      stem: 'How may we give matters concerning our heavenly Father first importance in our prayers?',
+      options: [
+        'By praying only on our knees in a quiet room, so that nothing can distract us from the importance of our words',
+        'By following the order of the model prayer—praising God’s name, his Kingdom and his will before personal concerns',
+        'By praying aloud with our family each morning, so that everyone can hear how much we appreciate our Creator',
+        'By praying for at least an hour each day, so that our petitions to God are longer than our requests for ourselves',
+        'By using the exact words that Jesus used, since he said that this is the only prayer acceptable to our heavenly Father'
+      ],
+      answer: 1,
+      why: 'Matters relating to Jehovah God should be given first importance in our prayers—heartfelt praise and thanks for all his goodness (1 Chronicles 29:10-13); in the model prayer (Matthew 6:9-13) Jesus taught us to pray that God’s name be sanctified, that his Kingdom come and his will be done, and only after covering these important matters did he give attention to personal concerns. — Matthew 6:9',
+      scriptures: ['Matthew 6:9']
+    },
+    {
+      id: 'worship-bh17-continually', topic: 'worship', src: 'bh-17',
+      stem: 'What does the Bible mean by “pray continually,” and what does it say about the length of our prayers?',
+      options: [
+        'It means to pray without stopping during every waking hour, and each prayer should be at least as long as the model prayer',
+        'It means to pray at every meal and at every meeting, using only the prayers that are printed in our published books',
+        'It means to pray regularly and often, and the length may vary from a brief prayer before a meal to a long prayer from the',
+        'It means to pray whenever you feel the need, since Jehovah prefers brief prayers that get straight to the point',
+        'It means to keep a running conversation with Jehovah in your mind at all times, without ever speaking a word aloud'
+      ],
+      answer: 2,
+      why: 'The Bible encourages us to “pray continually,” “persevere in prayer” and “pray constantly” (Matthew 26:41; Romans 12:12; 1 Thessalonians 5:17)—this does not mean praying every moment, but praying regularly; and the Scriptures place no limit on how long prayers may be, for they may range from a brief prayer before a meal to a long private prayer, what is important being that we pray from our heart. — 1 Thessalonians 5:17',
+      scriptures: ['1 Thessalonians 5:17']
+    },
+    {
+      id: 'worship-bh18-ethiopian', topic: 'worship', src: 'bh-18',
+      stem: 'What moves a person to think seriously about getting baptized, as the Ethiopian court official did?',
+      options: [
+        'Learning that Jehovah’s people were gathering in one place, he traveled there to join them in their worship',
+        'Seeing the miracles performed by the apostles, he was convinced that their message came from God himself above',
+        'Hearing that baptism would wash away all his sins, he hurried to the nearest body of water to be immersed at once',
+        'Having proved from the Scriptures that Jesus is the promised Messiah, he took action and asked to be baptized at',
+        'Being told that the end of the world was near, he wanted to be saved before the coming judgment of the great day'
+      ],
+      answer: 3,
+      why: '“Look! Here is water; what prevents me from getting baptized?” was asked by an Ethiopian court official whom Philip had proved to be the promised Messiah from the Scriptures (Acts 8:26-36); touched to the heart by what he had learned, the man took action and showed that he wanted to be baptized—so should we think seriously about baptism once we have studied the Bible’s promises. — Acts 8:36',
+      scriptures: ['Acts 8:36']
+    },
+    {
+      id: 'worship-bh18-faith', topic: 'worship', src: 'bh-18',
+      stem: 'What effect should a study of the Bible have on you before you qualify for baptism?',
+      options: [
+        'It should remove all doubt about the identity of the governing body, so that you never question its direction again',
+        'It should give you a complete memory of every chapter, so that you can answer any question an elder may ask you',
+        'It should qualify you to conduct Bible studies with others, once you have memorized the basic doctrines of the truth',
+        'It should make you willing to leave your home and travel to a land where the preaching work is more urgent and needed',
+        'It should fill you with faith that it is the inspired Word of God and move you to share what you have learned with'
+      ],
+      answer: 4,
+      why: 'Knowledge alone is not enough, for “without faith it is impossible to please God well” (Hebrews 11:6)—when some in Corinth heard the message “they began to believe and be baptized” (Acts 18:8), and a study of the Bible should fill you with faith in God’s promises and the saving power of Jesus’ sacrifice; as faith grows, you will find it hard to keep what you learned to yourself (2 Corinthians 4:13). — Hebrews 11:6',
+      scriptures: ['Hebrews 11:6']
+    },
+    {
+      id: 'worship-bh18-fear', topic: 'worship', src: 'bh-18',
+      stem: 'Why do you not need to fear making a dedication to God?',
+      options: [
+        'The elders will guide you step by step, so that you can never go wrong as long as you follow their advice without question',
+        'Jehovah knows your limitations and never expects you to do more than you are able; he wants you to succeed and will help you',
+        'You will receive the gift of the holy spirit at once, which will keep you from ever falling into serious sin again',
+        'You may repent and be forgiven later if you fail, since Jehovah does not hold a dedicated Christian to account for his mistakes',
+        'Dedication is only a private promise between you and God, so no one will ever know if you are unable to live up to it'
+      ],
+      answer: 1,
+      why: 'You do not have to be perfect to make a dedication—Jehovah knows your limitations and never expects you to do more than you are able to do (Psalm 103:14), he wants you to succeed and will support and help you (Isaiah 41:10); if you trust in Jehovah with all your heart “he will make your paths straight” (Proverbs 3:5, 6), and his commandments are not burdensome (1 John 5:3). — Isaiah 41:10',
+      scriptures: ['Isaiah 41:10']
+    },
+    {
+      id: 'worship-bh18-name', topic: 'worship', src: 'bh-18',
+      stem: 'What does it mean to be baptized “in the name of the Father and of the Son and of the holy spirit”?',
+      options: [
+        'It means that the candidate is being set apart for a special work, like the priests of old who were anointed for service',
+        'It means promising to obey all three in equal measure, since the Father, the Son and the spirit are one and the same God',
+        'It means that the waters of baptism are blessed by the spirit, so that the candidate is born again as a new creature',
+        'It means that the one baptizing speaks those words as a formula, without which the baptism would not be valid at',
+        'It means recognizing the authority of Jehovah and Jesus Christ and the function and activity of God’s holy spirit'
+      ],
+      answer: 4,
+      why: 'Jesus said his disciples would be baptized “in the name of the Father and of the Son and of the holy spirit” (Matthew 28:19)—this means that a baptism candidate recognizes the authority of Jehovah God (Psalm 83:18) and of Jesus Christ (Matthew 28:18), and also the function and activity of God’s holy spirit, or active force (Galatians 5:22, 23; 2 Peter 1:21). — Matthew 28:19',
+      scriptures: ['Matthew 28:19']
+    },
+    {
+      id: 'living-bh19-expressed', topic: 'living', src: 'bh-19',
+      stem: 'What are some of the ways that Jehovah has expressed his love for us?',
+      options: [
+        'He gave every human a conscience and the freedom to choose, so that we might prove our love for him of our own accord',
+        'He recorded the acts of his faithful servants in the Bible, so that we might learn from their examples of endurance',
+        'He sent prophets to warn his people in every generation, so that none need perish without a second chance',
+        'He gave us the earth, his Word and his Son, and he established the Kingdom and the gift of prayer for our benefit',
+        'He preserved a righteous line of worshippers through the flood and the exile, so that his purpose would never fail'
+      ],
+      answer: 3,
+      why: 'As Creator, Jehovah has given us the earth as our delightful home, filled with food, water, resources and beautiful scenery (Genesis 1:31); as Author of the Bible he revealed his name and qualities; he sent his own beloved Son to die for us (John 3:16); he established the Messianic Kingdom to end suffering; and he has given us guidance and the gift of prayer—just a few of the ways he has shown love. — John 3:16',
+      scriptures: ['John 3:16']
+    },
+    {
+      id: 'living-bh19-seed', topic: 'living', src: 'bh-19',
+      stem: 'According to the illustration of the apple seed, what is real love for God?',
+      options: [
+        'The reward that Jehovah gives to those who keep his commandments, so that obedience always comes before love',
+        'A mystery known only to those who have been born again, who alone can love God with their whole heart and mind',
+        'A gift that Jehovah plants in the heart of each person, which needs only watering by prayer to bring forth fruit',
+        'A feeling that begins in the heart and grows naturally, without any need for effort or change in our daily course',
+        'Much more than a feeling—it must be expressed in actions, observing his commandments, which are not burdensome'
+      ],
+      answer: 4,
+      why: 'Although the feeling of love for Jehovah is essential, it is just the beginning—an apple seed is essential to a fruit-bearing tree, yet you would hardly be content with merely the seed (Matthew 7:16-20); the Bible says: “This is what the love of God means, that we observe his commandments; and yet his commandments are not burdensome” (1 John 5:3), so to be genuine, love for God must bear fine fruit and be expressed in actions. — 1 John 5:3',
+      scriptures: ['1 John 5:3']
+    },
+    {
+      id: 'living-bh19-fuel', topic: 'living', src: 'bh-19',
+      stem: 'Why is it important to continue learning about Jehovah, according to the illustration of the fire?',
+      options: [
+        'As wood fuels a fire, so the knowledge of God keeps our love for Jehovah strong, and the process should never stop',
+        'As a fire needs air to keep burning, so our love needs the encouragement of others at the Christian meetings',
+        'As a fire must be guarded from the wind, so our love must be protected from the wrong association of unbelievers',
+        'As a fire gives light to those around it, so our love shines most brightly when we are speaking to others about God',
+        'As a fire dies down when the wood is gone, so our love cools when we stop praying for the gifts of the spirit'
+      ],
+      answer: 0,
+      why: 'Learning about Jehovah is a vital step in drawing closer to him, a process that should never stop—if you were warming yourself by a fire on a cold night you would keep adding fuel to keep it burning bright, and so “the knowledge of God” keeps our love for Jehovah strong (Proverbs 2:1-5); the two disciples said: “Were not our hearts burning within us as he was speaking to us on the road?” — Proverbs 2:5',
+      scriptures: ['Proverbs 2:5']
+    },
+    {
+      id: 'living-bh19-praywarm', topic: 'living', src: 'bh-19',
+      stem: 'How can prayer help us to keep our love for Jehovah burning brightly?',
+      options: [
+        'By praying at every opportunity throughout the day, so that our thoughts never stray',
+        'By praying with our family each day, since the voice of others strengthens our own prayers and keeps us faithful',
+        'By speaking to him openly, honestly and from the heart as a child to a beloved father',
+        'By keeping a written list of our requests, so that we can see how Jehovah has answered them and thank him in detail',
+        'By praying in the name of Jesus only, since he is the one mediator between God and men and all prayers must go through him'
+      ],
+      answer: 2,
+      why: 'Another way to keep your love for Jehovah burning brightly is to pray regularly (1 Thessalonians 5:17)—just as human relationships thrive on regular, open communication, so our relationship with Jehovah stays warm and alive when we pray to him; we must never let prayers become mechanical, but speak as a child to a beloved father, with respect, yet openly, honestly and from the heart (Psalm 62:8). — Psalm 62:8',
+      scriptures: ['Psalm 62:8']
+    },
+    {
+      id: 'god-cl2-invitation', topic: 'god', src: 'cl-ch02',
+      stem: 'What invitation does Jehovah extend to us, and what promise is connected with it?',
+      options: [
+        'He invites us to attend his worship at the place he chooses, and he promises to bless us with peace like a river',
+        'He invites us to test him by returning our tithe, and he promises to open the floodgates of heaven with a blessing',
+        'He invites us to forsake the world and follow his Son, and he promises a hundredfold more in this system of things',
+        'He invites us to draw near to him, and if we do, he will draw close to us, entering into close friendship with us',
+        'He invites us to call on him in times of distress, and he promises to answer every prayer that we offer to him in faith'
+      ],
+      answer: 3,
+      why: 'Jehovah invites us to draw near to him, ready and willing to receive us into his favor as friends, and at the same time he promises that if we take steps to draw close to him he will take corresponding action and draw close to us—“Draw close to God, and he will draw close to you” (James 4:8); thus we may enter into “close friendship with Jehovah” (Psalm 25:14), which conveys confidential talk with a special friend. — James 4:8',
+      scriptures: ['James 4:8']
+    },
+    {
+      id: 'god-cl2-way', topic: 'god', src: 'cl-ch02',
+      stem: 'What did Jehovah do to make it possible for sinners to be close to him?',
+      options: [
+        'He destroyed the system of the old law by nailing it to the stake, so that no barrier would stand between God and man',
+        'He sent his holy spirit to dwell in the hearts of his servants, so that they might call him Abba, Father, with confidence',
+        'He arranged for Jesus to give his life as a ransom, so that our faith in that sacrifice makes friendship with God',
+        'He chose a people for his name out of every nation, so that they might show his qualities to all the families of the earth',
+        'He made a new covenant with the house of Israel, writing his law on their hearts so that they might know him'
+      ],
+      answer: 2,
+      why: 'Left on our own, we as sinners could never be close to God (Psalm 5:4), but “God recommends his own love to us in that, while we were yet sinners, Christ died for us” (Romans 5:8)—Jehovah arranged for Jesus “to give his life as a ransom in exchange for many” (Matthew 20:28), and our faith in that ransom sacrifice makes it possible to be close to God, since God “first loved us” (1 John 4:19). — Romans 5:8',
+      scriptures: ['Romans 5:8']
+    },
+    {
+      id: 'god-cl2-jesusreveal', topic: 'god', src: 'cl-ch02',
+      stem: 'In what two ways did Jesus reveal his Father to us, according to chapter 2?',
+      options: [
+        'By his teachings, which portray Jehovah as a loving Father, and by his example',
+        'By his suffering, which proved the cost of sin, and by his resurrection',
+        'By his miracles, which displayed the power of God, and by his prophecies, which uncovered the secrets of the future',
+        'By his judgment of the hypocrites, which exposed false worship, and by his mercy toward sinners, which showed God’s patience',
+        'By his prayers, which taught us how to approach the Father, and by his anger, which showed God’s hatred of sin'
+      ],
+      answer: 0,
+      why: 'First, Jesus’ teachings help us know his Father—he pictured Jehovah as a forgiving father who runs to embrace his returning prodigal son (Luke 15:11-24) and as one who draws righthearted people because he loves them as individuals (John 6:44); second, Jesus’ example shows what Jehovah is like, for he so perfectly reflected his Father that he could say: “Whoever has seen me has seen the Father also.” — John 14:9',
+      scriptures: ['John 14:9']
+    },
+    {
+      id: 'god-cl2-meditate', topic: 'god', src: 'cl-ch02',
+      stem: 'How does meditation help us draw ever closer to God?',
+      options: [
+        'It gives us dreams and visions in the night, by which Jehovah reveals his will to those who meditate on',
+        'What we reflect on filters into our heart, affects our thinking, stirs our feelings and moves us to action',
+        'It prepares us for the great tribulation, so that we will not be shaken when the test of faithfulness begins in earnest',
+        'It fills our minds with the thoughts of Jehovah, so that we can read the hearts of others and give them the right word',
+        'It helps us to memorize the Scriptures, so that we can quote them accurately when we conduct a Bible study with others'
+      ],
+      answer: 1,
+      why: 'The Bible associates meditation with the heart (Psalm 19:14): when we reflect appreciatively on what we learn about God, the information filters into our figurative heart, where it affects our thinking, stirs our feelings, and ultimately moves us to action—our love for God deepens, and that love moves us to want to please him as our dearest Friend (1 John 5:3). — Psalm 19:14',
+      scriptures: ['Psalm 19:14']
+    },
+    {
+      id: 'god-cl6-sequence', topic: 'god', src: 'cl-ch06',
+      stem: 'Describe how Jehovah delivered Israel at the Red Sea.',
+      options: [
+        'Moses struck the rock for water, the sea rose in a great wave, Israel waded through the mud, and the Egyptians turned back',
+        'Jehovah sent a thick fog over the Egyptians, Israel walked around them in the dark, and the sea swallowed the pursuers at dawn',
+        'The kings of Canaan opened the gates of the city, Israel crossed the river on dry',
+        'A pillar of fire went behind Israel, the sea closed over the Egyptians, and the Israelites marched around the sea seven times',
+        'The pillar of cloud blocked the enemy, a strong wind split the sea, Israel crossed'
+      ],
+      answer: 4,
+      why: 'The pillar of cloud moved to Israel’s rear, blocking the Egyptian line of attack (Exodus 14:19, 20); driven by a strong wind, the sea split apart and the waters congealed as walls, opening a path for the nation (Exodus 14:21); the Egyptians charged into the seabed but their chariot wheels fell off; once Israel was safe, Jehovah commanded Moses to stretch out his hand, the walls collapsed, and Pharaoh’s forces were buried (Exodus 14:24-28). — Exodus 14:21',
+      scriptures: ['Exodus 14:21']
+    },
+    {
+      id: 'god-cl6-divine', topic: 'god', src: 'cl-ch06',
+      stem: 'How does Jehovah’s way of waging war differ from human warfare?',
+      options: [
+        'He always warns his enemies first, giving them many years to repent before he finally acts against them in battle',
+        'He chooses his battles from a distance, using natural disasters so that no one can see his hand in the matter',
+        'He is never driven by blind emotion, acts only in justice, and uses destructive power sparingly and as a last resort',
+        'He never pursues a fleeing enemy, but lets them go in peace, since his kingdom does not depend on conquest',
+        'He fights only at night, so that the innocent may sleep in peace, and he never touches the lives of helpless children'
+      ],
+      answer: 2,
+      why: 'Human war invariably involves greed and selfishness, but Jehovah is not driven by blind emotion—“The Rock, perfect is his activity, for all his ways are justice. A God of faithfulness who is never unjust” (Deuteronomy 32:4); he never acts without reason, using his destructive power sparingly and as a last resort, for he has said: “Do I take any pleasure at all in the death of a wicked person? . . . Do I not prefer that he turn away from his ways and keep living?” — Ezekiel 18:23',
+      scriptures: ['Ezekiel 18:23']
+    },
+    {
+      id: 'god-cl6-flood', topic: 'god', src: 'cl-ch06',
+      stem: 'Why did Jehovah bring the global flood and later decree the removal of the Amorites?',
+      options: [
+        'To rid the earth of those bent on violence and immorality, and because their error had to reach its full measure first',
+        'To punish the giants who had corrupted the earth, since their very presence made it impossible for the righteous to live',
+        'To cleanse the land of idolatry, so that his people could inherit it and use it for the worship of Jehovah alone',
+        'To teach future generations a lesson about obedience, using the past as a warning of what he will do at the end',
+        'To hide the ark of the covenant from the enemy, so that his people might one day recover it and restore true worship'
+      ],
+      answer: 0,
+      why: 'The earth “had become ruined . . . filled with violence” (Genesis 6:11, 12), and Jehovah felt obliged to bring a global deluge to rid the earth of those bent on violence and immorality; similarly, the Amorites were to be evicted from Canaan only after “the error of the Amorites” had “reached its full measure” (Genesis 15:16)—yet rightly disposed ones such as Rahab and the Gibeonites were spared. — Genesis 6:11',
+      scriptures: ['Genesis 6:11']
+    },
+    {
+      id: 'god-cl6-sanctify', topic: 'god', src: 'cl-ch06',
+      stem: 'Why was Jehovah obliged to sanctify his name, and how did he clear it of reproach?',
+      options: [
+        'The wicked had prospered while the righteous suffered, so he raised up judges to avenge his name among the nations',
+        'His people had gone after other gods, so he punished them before their neighbors, showing that he alone is God',
+        'His law had been lost, so he restored it to the temple, so that all might know the statutes he had given to Israel',
+        'The nations had forgotten him, so he sent his Son to the earth to make his name known to all the families of the earth',
+        'The rebellion in Eden profaned his name, so he delivered Israel from Egypt and later restored the Jews from Babylon'
+      ],
+      answer: 4,
+      why: 'Because Jehovah is holy, his name is holy (Leviticus 22:32); the rebellion in Eden profaned God’s name, calling into question his reputation and way of ruling, and he could never condone such slander (Isaiah 48:11); by delivering Israel and establishing them as a nation he cleared his name of reproach (Daniel 9:15), and he did so again when he rescued the Jews from captivity in Babylon. — Isaiah 48:11',
+      scriptures: ['Isaiah 48:11']
     }
   ];
 
