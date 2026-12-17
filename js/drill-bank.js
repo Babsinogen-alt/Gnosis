@@ -3228,6 +3228,21 @@ const DrillBank = (() => {
       pub: 'bhs', ref: 'Chapter 14', title: 'Your Family Can Be Happy',
       url: 'https://www.jw.org/en/library/books/bible-study/how-to-have-a-happy-family/',
       summary: 'Sets out what God expects from husbands, wives, parents and children, and shows how following Bible principles in every role leads to a happy family life.'
+    },
+    'bhs-16': {
+      pub: 'bhs', ref: 'Chapter 16', title: 'Choose to Worship God',
+      url: 'https://www.jw.org/en/library/books/bible-study/choose-to-worship-god/',
+      summary: 'Helps you see why Jehovah wants you to leave false religion and its customs behind — images, ancestor worship, Christmas, birthdays and holidays — and to practice true worship instead.'
+    },
+    'bhs-17': {
+      pub: 'bhs', ref: 'Chapter 17', title: 'The Privilege of Prayer',
+      url: 'https://www.jw.org/en/library/books/bible-study/how-to-pray-to-god/',
+      summary: 'Explains why prayer is such a special gift, what we must do to be heard by God, answers common questions about how, when and what to pray, and how Jehovah answers prayers.'
+    },
+    'bhs-18': {
+      pub: 'bhs', ref: 'Chapter 18', title: 'Should I Dedicate My Life to God and Be Baptized?',
+      url: 'https://www.jw.org/en/library/books/bible-study/what-is-baptism/',
+      summary: 'Shows the steps leading to baptism: gaining knowledge and faith, telling others, repenting and turning around, making a personal dedication, and making a public declaration of your faith.'
     }
   };
 
@@ -76833,6 +76848,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Jesus always obeyed his Father, even when it was not easy. Jehovah also expects children to obey their parents. Children, even if it is hard, remember that when you are obedient, Jehovah and your parents are pleased with you. “The one who listens to a reproof acquires discernment.” — Proverbs 1:8',
       scriptures: ['Proverbs 1:8']
+    },
+    {
+      id: 'worship-bhs16-babylon', topic: 'worship', src: 'bhs-16',
+      stem: 'What choice does this chapter put before each of us?',
+      options: [
+        'Whether to keep the customs we grew up with or to give them up, since Jehovah no longer cares how his people choose to worship him',
+        'Whether to worship God the way he wants us to or the way we always have — Jehovah commands us to get out of false religion',
+        'Whether to study the Bible alone or with the congregation, since either path will lead a person to the truth in the end just the',
+        'Whether to wait for the new world or act now, since Jehovah accepts those who act now and simply waits for the rest to',
+        'Whether to worship at home or at the meeting, because Jehovah is pleased with both and it makes no difference to him which we pick'
+      ],
+      answer: 1,
+      why: 'Jehovah commands us to get out of false religion, “Babylon the Great.” What will you do? Each of us has a choice to make: ‘Do I want to worship God in the way that he wants me to, or do I want to worship him the way I always have?’ “Get out from among them, and be separate.” — 2 Corinthians 6:17',
+      scriptures: ['2 Corinthians 6:17']
+    },
+    {
+      id: 'bible-bhs16-images', topic: 'bible', src: 'bhs-16',
+      stem: 'What does the Bible say about using images to worship God?',
+      options: [
+        'He does not care either way, since the command about images applied only to Israel and was done away with when Jesus came to earth',
+        'He allows them as long as they are used respectfully, since many of his servants have used images for centuries without any',
+        'He does not want us to use them — his Word tells us to keep away from them because they cannot see, hear or walk',
+        'He forbids only images of other gods, since a statue made to honor Jehovah himself can actually help a person',
+        'He prefers images of himself, since people need something visible to look at when they pray or they soon forget who they are'
+      ],
+      answer: 2,
+      why: 'Some people have used images or shrines in their home to worship God for many years. But Jehovah teaches us how to worship him, and the Bible clearly tells us that Jehovah does not want us to use images in our worship. “You must not make for yourself a carved image.” — Exodus 20:4',
+      scriptures: ['Exodus 20:4']
+    },
+    {
+      id: 'spirit-bhs16-ancestors', topic: 'spirit', src: 'bhs-16',
+      stem: 'Why should we not try to communicate with dead ancestors?',
+      options: [
+        'Because the dead are being punished for their sins, so that trying to contact them means taking part in the punishment they',
+        'Because the dead are not conscious of anything, so any message that seems to come from a dead relative would actually be from the',
+        'Because the dead are at rest in a distant place, so that they cannot hear us no matter how hard we try to reach out across the gap',
+        'Because it hurts Jehovah’s feelings when we honor someone above him, so that he withdraws his spirit from anyone who tries to do',
+        'Because Jehovah has not given us permission to speak with them yet, so that we must wait until the resurrection before we meet'
+      ],
+      answer: 1,
+      why: 'Those who have died cannot help us or hurt us. They are not living somewhere else. It is dangerous to try to communicate with them, because any message that appears to come from a dead relative would in fact be from the demons. That is why Jehovah commanded his people not to talk with the dead. — Deuteronomy 18:10-12',
+      scriptures: ['Deuteronomy 18:10']
+    },
+    {
+      id: 'bible-bhs16-christmas', topic: 'bible', src: 'bhs-16',
+      stem: 'Why was December25 chosen as the day to celebrate Jesus’ birth?',
+      options: [
+        'The shepherds saw the star on that night and told the priests, who counted the days and arrived at the twenty-fifth of December',
+        'Roman pagans celebrated the birthday of the sun on that date, and church leaders adopted it to draw more pagans into their',
+        'It was the date of the census that brought Mary to Bethlehem, so that the writers of the Gospels fixed the birthday in',
+        'It was chosen by Jesus’ apostles, who knew the exact date from their own records and passed it on to all of the congregations',
+        'It marks the day when the angel first appeared to Mary to tell her that she would give birth to the promised Son of God in due'
+      ],
+      answer: 1,
+      why: 'One encyclopedia explains that Roman pagans celebrated the birthday of the sun on December25. Church leaders wanted more pagans to become Christians, so even though Jesus was not born on December25, they decided to celebrate his birth on that date. Jesus’ disciples did not celebrate Christmas. — Luke 2:8-12',
+      scriptures: ['Luke 2:8']
+    },
+    {
+      id: 'living-bhs16-birthdays', topic: 'living', src: 'bhs-16',
+      stem: 'What do we learn from the birthday celebrations mentioned in the Bible?',
+      options: [
+        'They were held only by kings, so that ordinary people never celebrated birthdays and only rulers were allowed to mark the day of',
+        'They were times when gifts were given to the poor, which is why Jehovah wants us to remember the needy on our own birthdays',
+        'They were all held by people who did not worship Jehovah, and such celebrations were used to honor false gods rather than the',
+        'They were joyful occasions that Jehovah approved of, since he even blessed the birthday of the patriarchs in the land of Canaan',
+        'They were family gatherings that Jesus attended, since he wanted to show that ordinary celebrations are a natural part of a happy'
+      ],
+      answer: 2,
+      why: 'The only birthday celebrations mentioned in the Bible were held by those who did not worship Jehovah. Birthday celebrations were used to honor false gods. That is why the early Christians “considered the celebration of anyone’s birth to be a pagan custom.” — Genesis 40:20',
+      scriptures: ['Genesis 40:20']
+    },
+    {
+      id: 'worship-bhs16-holidays', topic: 'worship', src: 'bhs-16',
+      stem: 'What would make a holiday unacceptable to Jehovah?',
+      options: [
+        'If too many people enjoy it, because Jehovah is pleased only with celebrations that are unpopular and that set his people apart',
+        'If it comes from false worship or exalts humans or national symbols — Jehovah does not approve of such celebrations',
+        'If children take part in it, because Jehovah wants only adults to celebrate anything and views the joy of children',
+        'If it falls on a weekday instead of a weekend, since Jehovah wants his people to rest from work when they celebrate anything at',
+        'If it costs too much money, since Jehovah hates it when his people spend more on a celebration than they give to support the'
+      ],
+      answer: 1,
+      why: 'Many people feel that where a holiday comes from doesn’t really matter, but Jehovah doesn’t feel that way. He does not approve of holidays that come from false worship or that exalt humans or national symbols. The Israelites copied a pagan celebration and Jehovah punished them. We should “touch nothing unclean!” — Isaiah 52:11',
+      scriptures: ['Isaiah 52:11']
+    },
+    {
+      id: 'living-bhs16-kind', topic: 'living', src: 'bhs-16',
+      stem: 'How should you respond when someone wishes you a happy holiday or gives you a gift?',
+      options: [
+        'Use common sense and be kind, tactful and respectful — you may simply say thank you or explain your position',
+        'Accept it only if it is not connected with the holiday itself, because Jehovah judges the object alone and never the occasion',
+        'Say nothing at all and walk away, because any response shows that you are thinking about the holiday instead of keeping your mind',
+        'Explain at once that the holiday is pagan and that the person should stop celebrating it',
+        'Refuse it firmly every time, since accepting any part of a holiday celebration shows that you approve of it and makes Jehovah'
+      ],
+      answer: 0,
+      why: 'It is important to use common sense in each situation. The Bible says: “Let your words always be gracious, seasoned with salt.” If someone gives you a gift, you can decide whether to accept it, but whatever decision you make, be sure to keep a good conscience. — Colossians 4:6',
+      scriptures: ['Colossians 4:6']
+    },
+    {
+      id: 'living-bhs16-family', topic: 'living', src: 'bhs-16',
+      stem: 'What should you do if your family wants to celebrate holidays?',
+      options: [
+        'Join them quietly for the sake of peace, because Jehovah cares more about family harmony than he does about which holidays we keep',
+        'Convince them one by one with long discussions at every gathering, since your',
+        'Invite them to your meetings instead, since whoever accepts your invitation will give up the holiday and anyone who refuses is',
+        'Don’t fight with them — respect their choices as you want them to respect yours',
+        'Leave home at once, since staying would mean sharing in their celebrations and Jehovah wants you to be separate from unbelieving'
+      ],
+      answer: 3,
+      why: 'You don’t have to fight with them. Remember, they have the right to decide what they want to do. Be kind and respect their choices just as you want them to respect yours. Before you decide what to do, pray to Jehovah for help to make the right decision. — Matthew 7:12',
+      scriptures: ['Matthew 7:12']
+    },
+    {
+      id: 'worship-bhs16-meetings', topic: 'worship', src: 'bhs-16',
+      stem: 'Why should we attend Christian meetings regularly?',
+      options: [
+        'They are a test of loyalty, and Jehovah measures each one of us by how many meetings we attend during the course of each passing',
+        'They replace private Bible study, so that once a person begins attending he no longer needs to read the Bible on his own during',
+        'They are required for salvation, since Jehovah counts only those who sit in the Kingdom Hall on the day of judgment as his',
+        'They are where the announcements are made, so that anyone who misses them soon falls behind and loses track of what the',
+        'They are a very important part of true worship — when we meet together we can encourage one another and Jehovah wants us there'
+      ],
+      answer: 4,
+      why: 'To please Jehovah, we need to practice true worship. One way is by regularly attending Christian meetings. The meetings are a very important part of true worship. We can encourage one another when we meet together. “Let us consider one another so as to incite to love and fine works.” — Hebrews 10:24',
+      scriptures: ['Hebrews 10:24']
+    },
+    {
+      id: 'living-bhs16-telling', topic: 'living', src: 'bhs-16',
+      stem: 'What happens as you attend meetings and tell others about Bible truth?',
+      options: [
+        'You qualify for more privileges in the congregation, since Jehovah blesses only those who are busy in the ministry work each and',
+        'You slowly forget the truths you learned before, since the mind can only hold so',
+        'You attract the attention of worldly people who then try to stop you, since Jehovah allows persecution as the only proof that we',
+        'You lose the desire to be part of false religion and its customs, you become happy',
+        'You grow proud of your knowledge, so that you begin to look down on the people who still celebrate the holidays you now keep away'
+      ],
+      answer: 3,
+      why: 'As you attend Christian meetings and tell others about Bible truth, you will discover that you no longer feel the desire to be part of false religion and its customs. You can be sure that you will be happy and that Jehovah will greatly bless your efforts as you choose to worship him in the right way. — Malachi 3:10',
+      scriptures: ['Malachi 3:10']
+    },
+    {
+      id: 'worship-bhs17-privilege', topic: 'worship', src: 'bhs-17',
+      stem: 'Why is prayer described as a special gift from Jehovah?',
+      options: [
+        'It is the only way we can speak to him, since Jehovah has stopped listening to the prayers of imperfect people until after',
+        'He gave it only to a special few who were chosen before they were born',
+        'The almighty Creator wants to be close to us and to listen to our prayers',
+        'It guarantees that whatever we ask for will be given at once, so that prayer is really a tool for getting Jehovah to do what we',
+        'It replaces the sacrifices that were offered at the temple, so that prayer is the new form of worship that Jehovah requires of his'
+      ],
+      answer: 2,
+      why: 'Even though we are so small compared to the universe, “Jehovah is near to all those calling on him, to all who call on him in truth. He satisfies the desire of those who fear him; he hears their cry for help, and he rescues them.” What an amazing privilege we have! — Psalm 145:18, 19',
+      scriptures: ['Psalm 145:18']
+    },
+    {
+      id: 'god-bhs17-invite', topic: 'god', src: 'bhs-17',
+      stem: 'What kind invitation does Jehovah extend to us in prayer?',
+      options: [
+        'The Ruler of the universe is deeply interested in you and wants you to tell him how you feel and about your problems',
+        'He invites you to come before him only when you have something important to ask',
+        'He invites you to pray at the temple, because Jehovah’s hearing has always been limited to the place where his name resides on the',
+        'He invites you to confess your sins to a priest first, since Jehovah only listens to prayers that have already been reviewed and',
+        'He invites the whole congregation to pray together in one voice, because Jehovah prefers the prayers of a group over the prayer of'
+      ],
+      answer: 0,
+      why: 'Jehovah wants you to pray, or talk, to him. Think about that kind invitation: “Do not be anxious over anything, but in everything by prayer and supplication along with thanksgiving, let your petitions be made known to God.” The Ruler of the universe is deeply interested in you. — Philippians 4:6',
+      scriptures: ['Philippians 4:6']
+    },
+    {
+      id: 'living-bhs17-friendship', topic: 'living', src: 'bhs-17',
+      stem: 'How does regular prayer strengthen your friendship with Jehovah?',
+      options: [
+        'Each prayer is recorded in a book of remembrance, so that Jehovah counts the entries and blesses the person who has the largest',
+        'It keeps us from sinning, since a person who prays morning and night is too busy talking to God to have any time left for doing',
+        'Prayer reminds Jehovah of the promises he made, so that he feels obligated to keep them and therefore draws closer to the',
+        'Just as friends who talk often grow closer, sharing even your deepest feelings with Jehovah in prayer makes your friendship',
+        'It teaches us to speak like Jehovah, so that our own thoughts slowly become identical with his and we never disagree with him on'
+      ],
+      answer: 3,
+      why: 'Prayer helps us to have a close friendship with Jehovah. When friends regularly talk to each other about their thoughts, concerns, and feelings, their friendship grows stronger. You can share even your deepest feelings with him by talking to him regularly. “Draw close to God, and he will draw close to you.” — James 4:8',
+      scriptures: ['James 4:8']
+    },
+    {
+      id: 'worship-bhs17-faith', topic: 'worship', src: 'bhs-17',
+      stem: 'Why is faith so important for our prayers to be heard?',
+      options: [
+        'Faith replaces obedience, since Jehovah accepts those who believe strongly even if their way of life does not match up with what',
+        'Faith proves that we belong to the right religion, and Jehovah only hears the prayers of people who are already members of his',
+        'Without faith it is impossible to please God — whoever approaches God must believe that he is and that he rewards those',
+        'Faith gives our prayers power, so that the more faith we have the faster Jehovah answers and the less effort we need',
+        'Faith is the price of admission, so that Jehovah turns a deaf ear to anyone who has not yet reached a sufficient measure of faith'
+      ],
+      answer: 2,
+      why: 'If we want Jehovah to listen to our prayers, we must have faith in him. “Without faith it is impossible to please God well, for whoever approaches God must believe that he is and that he becomes the rewarder of those earnestly seeking him.” We prove our faith clearly by obeying Jehovah every day. — Hebrews 11:6',
+      scriptures: ['Hebrews 11:6']
+    },
+    {
+      id: 'worship-bhs17-humble', topic: 'worship', src: 'bhs-17',
+      stem: 'How should we feel and act as we pray to Jehovah?',
+      options: [
+        'Be silent and brief, because Jehovah prefers short prayers and thinks that anyone who prays long has not learned to control his',
+        'Be bold and confident, since Jehovah wants us to tell him exactly what we think and never to hold back out of fear or',
+        'Be tearful and loud, so that Jehovah can tell how sincere we are by the strength of our voice and the amount of feeling that we',
+        'Be formal and use special words, since Jehovah is far above us and casual language shows a lack of respect for the one we are',
+        'Be humble and respectful and sincere — pray from your heart rather than repeating the same words over and over to impress'
+      ],
+      answer: 4,
+      why: 'We should be humble and respectful as we pray. If we were to speak to a king or a president, we would do so in a respectful way. Jehovah is Almighty God, so we should show even more respect. We should also be sincere and pray from our heart, not just repeating the same words over and over. — Matthew 6:7',
+      scriptures: ['Matthew 6:7']
+    },
+    {
+      id: 'living-bhs17-work', topic: 'living', src: 'bhs-17',
+      stem: 'What else must we do when we pray about something?',
+      options: [
+        'Tell someone else what we prayed for, so that he can remind us later whether Jehovah has',
+        'Do everything we can to work at what we are praying for — if we pray for daily needs we must work',
+        'Wait patiently for Jehovah to act without lifting a finger, since taking matters into our own hands shows that we do not really',
+        'Give something to the poor first, since Jehovah refuses to listen to a prayer from anyone who keeps his own money and possessions',
+        'Pray again the next day about the same thing, because Jehovah counts how many times we ask and answers only after we have asked'
+      ],
+      answer: 1,
+      why: 'When we pray about something, we must do everything we can to work at what we are praying for. If we pray for our daily needs, we cannot be lazy and expect Jehovah to give us everything. If we pray for help to stop doing something wrong, we must avoid any situation that could tempt us. — 2 Thessalonians 3:10',
+      scriptures: ['2 Thessalonians 3:10']
+    },
+    {
+      id: 'bible-bhs17-to-whom', topic: 'bible', src: 'bhs-17',
+      stem: 'To whom should we pray, and how does John14:6 affect our prayers?',
+      options: [
+        'To anyone we choose, because Jehovah does not care whom we address as long as our words are honest and we really mean what we are',
+        'Only to Jesus himself, since he is the one who died for us and now stands between us and his Father to carry every message that we',
+        'To Jehovah alone without any other, since Jesus told us to pray to him directly and never mentioned anything about needing',
+        'Only to Jehovah through Jesus — we pray to our Father in the heavens, showing respect for the special assignment Jehovah has',
+        'To the angels first, who then pass our words along to Jehovah after they have checked to make sure that our request is proper and'
+      ],
+      answer: 3,
+      why: 'Jesus taught his followers to pray to “our Father in the heavens.” He also said: “I am the way and the truth and the life. No one comes to the Father except through me.” So we should pray only to Jehovah through Jesus. Jehovah has appointed Jesus as High Priest and Judge. — John 14:6',
+      scriptures: ['John 14:6']
+    },
+    {
+      id: 'worship-bhs17-position', topic: 'worship', src: 'bhs-17',
+      stem: 'Do we need to be in a special position when we pray?',
+      options: [
+        'Yes — we must be alone in a quiet room, since Jehovah refuses to hear prayers that are said where other people might overhear us',
+        'Yes — we must kneel with our head bowed to the ground, since that is the position that Jehovah himself has always required',
+        'No — Jehovah does not ask us to kneel, sit or stand; what matters most is not our position but that we talk to him with the',
+        'Yes — we must stand with our eyes raised to heaven, since Jesus taught that only by looking up can a person show that he expects',
+        'Yes — we must bow down before a cross or an altar, because Jehovah hears only prayers that are offered in a place where a symbol'
+      ],
+      answer: 2,
+      why: 'Do we need to be in a special position? No, Jehovah doesn’t ask us to kneel, sit, or stand when we pray. We can talk to Jehovah in any respectful position. What is most important to Jehovah is, not our position when we pray, but that we talk to him with the right attitude. We can pray out loud or silently, anytime. — Mark 11:25',
+      scriptures: ['Mark 11:25']
+    },
+    {
+      id: 'living-bhs17-answers', topic: 'living', src: 'bhs-17',
+      stem: 'How does Jehovah answer our prayers?',
+      options: [
+        'By changing the heart of the person we prayed for, since Jehovah never answers a prayer directly but only moves others to do what',
+        'Only through dreams and visions, since Jehovah stopped speaking through ordinary means long ago and now reveals his will only in',
+        'By sending a sign from heaven each time, so that everyone who prays can look up and see a miracle that proves his answer has',
+        'In many different ways — through angels and his servants on earth, through his holy spirit and the Bible',
+        'In one single way — he speaks to us in a small still voice inside our heart'
+      ],
+      answer: 3,
+      why: 'Jehovah hears and answers the sincere prayers of millions, and he does so in many different ways. He uses angels and his servants on earth, his holy spirit, and the Bible. Sometimes he answers in a way we may not expect — instead of removing the problem, he may give us the strength to endure it. — Psalm 65:2',
+      scriptures: ['Psalm 65:2']
+    },
+    {
+      id: 'kingdom-bhs17-model', topic: 'kingdom', src: 'bhs-17',
+      stem: 'According to the model prayer, what should come first in our prayers?',
+      options: [
+        'God’s name, his Kingdom and his will — only after praying for those very important things did Jesus say to pray for our personal',
+        'Prayers for the government, since Jehovah wants us to ask him to guide the rulers of this world so that they can keep order among',
+        'Requests for our enemies, since Jesus said that Jehovah loves most the person who prays for those who have wronged him rather than',
+        'Thanksgiving for our food, because Jesus taught that a prayer without thanks for what we have eaten is not acceptable to him at',
+        'Confession of our sins, since Jehovah cannot hear anything else from us until we have first cleaned the slate and asked him to'
+      ],
+      answer: 0,
+      why: 'Jesus taught his disciples how to pray. He said that they should first pray for God’s name to be sanctified. Then Jesus showed that we should pray for God’s Kingdom to come and for Jehovah’s will to be done all over the earth. It was only after praying for those very important things that Jesus said that we should pray for our personal needs. — Matthew 6:9-13',
+      scriptures: ['Matthew 6:9']
+    },
+    {
+      id: 'living-bhs18-ethiopian', topic: 'living', src: 'bhs-18',
+      stem: 'Why did the Ethiopian man want to get baptized?',
+      options: [
+        'He had dreamed about water and a voice told him in the night to find a man on the road and ask him to wash him clean of all of his',
+        'He had heard about the preaching work for years and wanted to be part of it before he grew too old to travel the long road back to',
+        'He had been told by the priests of his own temple that a great teacher would one day appear',
+        'He wanted to show his gratitude to Jehovah for healing him of a sickness that the doctors of his own land had been unable to treat',
+        'Philip proved to him that Jesus was the Messiah, and he was so moved by what he learned that he asked right away what was'
+      ],
+      answer: 4,
+      why: 'Sometime after Jesus was resurrected, Philip preached to an Ethiopian man and proved to him that Jesus was the Messiah. The man was so moved by what he learned that he immediately said: “Look! Here is water; what prevents me from getting baptized?” — Acts 8:36',
+      scriptures: ['Acts 8:36']
+    },
+    {
+      id: 'bible-bhs18-command', topic: 'bible', src: 'bhs-18',
+      stem: 'What did Jesus command his followers about baptism?',
+      options: [
+        'To make disciples of people of all the nations and baptize them — and he set the example himself by being completely immersed',
+        'To baptize them with fire instead of water, since he wanted the fire of his spirit to fall upon each one as a sign that he had',
+        'To wait until each person had grown old enough to decide for himself, because Jesus never approved of baptizing anyone who was',
+        'To baptize only those who had first proven their faith by performing miracles in his name',
+        'To baptize them in secret, so that no one would ever know who had become his follower and the persecutors could never find out'
+      ],
+      answer: 0,
+      why: 'The Bible clearly teaches that if you want to serve Jehovah, you should get baptized. Jesus told his followers: “Make disciples of people of all the nations, baptizing them.” Jesus also set the example by getting baptized himself. He was completely immersed in water, not just sprinkled. — Matthew 28:19',
+      scriptures: ['Matthew 28:19']
+    },
+    {
+      id: 'living-bhs18-shows', topic: 'living', src: 'bhs-18',
+      stem: 'What does your baptism show others?',
+      options: [
+        'That you now belong to the congregation, which means that the elders are responsible for all of your decisions from that day',
+        'That you will never sin again, since the strength of the commitment made at baptism keeps a person from ever falling back into his',
+        'That you have become perfect in God’s eyes, since baptism washes away every trace of sin and leaves a person spotless before',
+        'That you really want to be God’s friend and to serve him — it is an outward sign of the decision you have made in your heart to',
+        'That you have received the holy spirit, because Jehovah pours out his spirit on everyone who goes under the water in the name of'
+      ],
+      answer: 3,
+      why: 'When you get baptized, it shows others that you really want to be God’s friend and to serve him. You may wonder, “What do I need to do to get baptized?” There are important steps to take before that day comes. — Psalm 40:7, 8',
+      scriptures: ['Psalm 40:7']
+    },
+    {
+      id: 'bible-bhs18-knowledge', topic: 'bible', src: 'bhs-18',
+      stem: 'How much do you need to know before you can get baptized?',
+      options: [
+        'You must have memorized every doctrine of the truth, since baptism is only for those who can answer any question the elders put to',
+        'You must understand the deepest prophecies, because baptism is meant only for those who can explain the meaning of',
+        'You must know and accept at least the basic teachings of the Bible — Jehovah does not expect you to know everything',
+        'You must have read the entire Bible through at least once, because Jehovah wants a person to have seen every book before he makes',
+        'You must know the names of all the books of the Bible in order, since a servant of God should be able to find any passage quickly'
+      ],
+      answer: 2,
+      why: 'Jehovah does not expect you to know everything in the Bible before you get baptized. He didn’t expect the Ethiopian man to know everything either. We will continue learning about God forever. But to get baptized, you need to know and accept at least the basic teachings of the Bible. — Hebrews 5:12',
+      scriptures: ['Hebrews 5:12']
+    },
+    {
+      id: 'living-bhs18-faith', topic: 'living', src: 'bhs-18',
+      stem: 'Why is faith necessary before baptism?',
+      options: [
+        'Faith replaces repentance, since Jehovah accepts those who believe strongly even if they have not yet changed the wrong things in',
+        'Faith is what makes baptism valid, so that the water itself has no effect at all unless the person being dipped truly believes',
+        'Faith is a gift for the elders, who share it with the newly baptized person so that he can believe enough to survive in this',
+        'Faith is given only at baptism, so that a person cannot possibly believe before the day when he goes down into the water and comes',
+        'Without faith it is impossible to please God — your study of the Bible must have built faith in God’s promises and in the power'
+      ],
+      answer: 4,
+      why: 'The Bible says: “Without faith it is impossible to please God.” So you need to have faith before you can get baptized. Some in Corinth heard what Jesus’ followers taught and “began to believe and be baptized.” Your study has helped you have faith in God’s promises and in the power of Jesus’ sacrifice. — Acts 18:8',
+      scriptures: ['Acts 18:8']
+    },
+    {
+      id: 'worship-bhs18-tell', topic: 'worship', src: 'bhs-18',
+      stem: 'What should you do when you feel ready to preach with the congregation?',
+      options: [
+        'Talk to the Witness teaching you the Bible — if you are ready and living by Bible standards',
+        'Start going door to door on your own at once, because the best way to learn the ministry',
+        'Complete a written course on evangelism before you may share in the preaching work alongside the other members of the congregation',
+        'Wait until the elders invite you, since it is never proper for a student to ask for a share in the ministry and they will know',
+        'Write a letter to the branch office first, which will then send your name to the local congregation so that the brothers there can'
+      ],
+      answer: 0,
+      why: 'Eventually, you will be able to begin preaching with the congregation. When you feel ready, talk to the Witness who is teaching you the Bible. If you are ready and living according to Bible standards, together you will meet with two elders. They will see if you understand and believe basic Bible teachings. — Acts 20:28',
+      scriptures: ['Acts 20:28']
+    },
+    {
+      id: 'worship-bhs18-repent', topic: 'worship', src: 'bhs-18',
+      stem: 'What does it mean to repent and “turn around”?',
+      options: [
+        'To stop doing wrong immediately, because Jehovah does not care how we feel about it as long as the bad actions themselves come to',
+        'To feel sorry for a while and then wait for Jehovah to change our heart for us',
+        'To confess every sin you have ever committed in detail to the elders, since Jehovah forgives only what has first been spoken out',
+        'To make up for the harm you caused by doing extra good deeds, so that the good balance outweighs the bad one when Jehovah weighs',
+        'To feel very sorry for the wrong we have done and then reject that former conduct and start doing what is right instead — both'
+      ],
+      answer: 4,
+      why: 'Peter said: “Repent, therefore, and turn around so as to get your sins blotted out.” What does it mean to repent? It means to feel very sorry for any wrong that we have done. Is it enough just to feel sorry? No. You also need to “turn around” — reject any former wrong conduct and start doing what is right. — Acts 3:19',
+      scriptures: ['Acts 3:19']
+    },
+    {
+      id: 'worship-bhs18-dedicate', topic: 'worship', src: 'bhs-18',
+      stem: 'How do you dedicate yourself to God?',
+      options: [
+        'By waiting for a special feeling from Jehovah that tells you the time is right',
+        'By giving a set amount of money to the congregation each month, since Jehovah measures dedication by the support a person gives to',
+        'By going to the elders and telling them that you have decided to serve God',
+        'By signing a card at the Kingdom Hall that the elders then keep on file as a record of the promise you have made to serve Jehovah',
+        'By saying a prayer in which you promise to worship only him and to make his will the most important thing in your life above your'
+      ],
+      answer: 4,
+      why: 'Another important step before getting baptized is to dedicate yourself to Jehovah. When you dedicate yourself, you say a prayer in which you promise to worship only him and to make his will the most important thing in your life. “You must serve Jehovah your God.” — Deuteronomy 6:15',
+      scriptures: ['Deuteronomy 6:15']
+    },
+    {
+      id: 'god-bhs18-fear', topic: 'god', src: 'bhs-18',
+      stem: 'Why should you not be afraid to dedicate yourself to Jehovah?',
+      options: [
+        'You don’t have to be perfect — Jehovah never expects us to do more than we can',
+        'He has already seen your whole life in advance and knows that you will keep',
+        'He will remove the desire to fail from your heart at once, since his spirit changes everyone who dedicates himself so that he',
+        'You can always take the promise back if you fail, since Jehovah allows a person to cancel his dedication and start again from the',
+        'Jehovah judges effort rather than results, so that anyone who tries his best to keep the promise is accepted no matter how often'
+      ],
+      answer: 0,
+      why: 'You don’t have to be perfect to dedicate yourself to Jehovah. He never expects us to do more than we can do. He will help you to do what is right. “Trust in Jehovah with all your heart, and he will make your paths straight.” Love for Jehovah will help you overcome any fear of disappointing him. — Proverbs 3:5, 6',
+      scriptures: ['Proverbs 3:5']
+    },
+    {
+      id: 'living-bhs18-declaration', topic: 'living', src: 'bhs-18',
+      stem: 'How do you make a “public declaration” of your faith?',
+      options: [
+        'You preach publicly for a full year before the brothers will consider you ready to declare your faith in front of others at the',
+        'You tell the coordinator you want to be baptized, elders review basic teachings with you',
+        'You sign a declaration form that is read aloud at the meeting, so that everyone present can see your name and know that you have',
+        'You are introduced to the congregation by the presiding overseer, who asks you to stand while he announces that you are now one of',
+        'You give a talk in front of the congregation explaining why you decided to serve'
+      ],
+      answer: 1,
+      why: 'Let the coordinator know that you have dedicated yourself to Jehovah and want to be baptized. Some elders will review basic Bible teachings with you. At the assembly, the speaker will ask those who are ready two simple questions. By answering those questions, you make a “public declaration” of your faith. — Romans 10:10',
+      scriptures: ['Romans 10:10']
     }
   ];
 
