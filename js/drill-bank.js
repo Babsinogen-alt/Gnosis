@@ -77693,6 +77693,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Revelation 20:13 shows that Hades gives up those in it, but the record nowhere speaks of the “lake” as giving up those in it. Those not found written in the book of life are hurled into the lake of fire, meaning eternal destruction, or the second death. — Revelation 20:15',
       scriptures: ['Revelation 20:15']
+    },
+    {
+      id: 'org-it-incense-materials', topic: 'org', src: 'it-incense',
+      stem: 'Where did the costly materials for the sacred incense come from?',
+      options: [
+        'They were brought as tribute by the nations living around Israel, who sent their finest gums and balsams to win the friendship of',
+        'They were gathered from the garden of Eden itself, which had been preserved and carefully guarded until the day when the',
+        'Jehovah provided them by miracle, since they grew only in distant lands and no caravan could safely carry such valuable perfumes',
+        'The congregation contributed them, along with the gold, silver, copper, yarn and skins used for the tabernacle and its vessels',
+        'The spoils of Egypt supplied them, because the Israelites had taken gold and silver from their former masters along with spices'
+      ],
+      answer: 3,
+      why: 'The sacred incense prescribed for use in the wilderness tabernacle was made of costly materials that the congregation contributed. In giving the divine formula for this fourfold mixture, Jehovah told Moses to take perfumes — stacte, onycha, galbanum and pure frankincense, the same portion of each. — Exodus 35:4, 5, 27-29',
+      scriptures: ['Exodus 35:4']
+    },
+    {
+      id: 'worship-it-incense-dayatonement', topic: 'worship', src: 'it-incense',
+      stem: 'What special use was made of the incense on the Day of Atonement?',
+      options: [
+        'The incense was poured into the lampstand so that its oil would give off a holy scent in the Holy all year round',
+        'The incense was mixed with the blood of the goat and sprinkled on the people so that they might smell its fragrance and know that',
+        'Coals from the altar were carried in a censer with two handfuls of incense into the Most Holy',
+        'Twelve baskets of incense were burned at the twelve gates of the camp, one for each tribe',
+        'A single large candle of incense was lit in the courtyard so that its smoke would cover the people while the high priest offered'
+      ],
+      answer: 2,
+      why: 'Once a year on the Day of Atonement, coals from the altar of incense were taken in a censer, or fire holder, together with two handfuls of incense, into the Most Holy. There the incense was made to smoke before the mercy seat of the ark of the testimony. — Leviticus 16:12, 13',
+      scriptures: ['Leviticus 16:12']
+    },
+    {
+      id: 'living-it-incense-who-served', topic: 'living', src: 'it-incense',
+      stem: 'Who was allowed to burn the incense on the altar?',
+      options: [
+        'Only the high priest could ever touch the incense, because the mixture was so holy that any other priest who burned it would be',
+        'It was done only by the Levites who were not priests, since Jehovah wanted to give the non-Aaronic tribes a share in the worship',
+        'Every priest in Israel had to take his turn in order, month by month, so that the duty fell equally on all the families of the',
+        'It was not restricted to the high priest alone — Aaron began it, but his son Eleazar had oversight of it',
+        'Only the oldest son of each priestly family could serve, as a training post'
+      ],
+      answer: 3,
+      why: 'High Priest Aaron initially offered the incense upon the altar. His son Eleazar was given oversight of the incense and other tabernacle items. It appears that the burning of incense, except on the Day of Atonement, was not restricted to the high priest, as underpriest Zechariah is mentioned as handling this service. — Luke 1:8-11',
+      scriptures: ['Luke 1:8']
+    },
+    {
+      id: 'living-it-incense-korah', topic: 'living', src: 'it-incense',
+      stem: 'What happened when Korah and his companions attempted to burn incense?',
+      options: [
+        'The incense turned to snakes in their hands and bit them, and all who were bitten died',
+        'Their fire burst out and consumed the twenty-five elders who had gathered to watch',
+        'A plague broke out among the families of Korah, but Moses interceded and only two hundred and fifty of the men who had offered',
+        'Jehovah accepted their offering and gave a sign from heaven, but Korah was later put to death for a different sin that he',
+        'As a test they were told to burn incense at the tabernacle entrance, and the group perished while in the act'
+      ],
+      answer: 4,
+      why: 'Later, Korah and250 others, all Levites but not of the priestly line, rebelled against the Aaronic priesthood. As a test they were instructed to take fire holders and burn incense at the tabernacle entrance. The group perished while in the act, their fire holders in hand. — Numbers 16:6, 7, 35-40',
+      scriptures: ['Numbers 16:6']
+    },
+    {
+      id: 'bible-it-incense-neglect', topic: 'bible', src: 'it-incense',
+      stem: 'How did the nation of Israel eventually misuse the holy incense?',
+      options: [
+        'They refused to offer it at all, preferring plain burnt offerings, because they felt the smell of the incense was unpleasant and',
+        'They became so negligent that they closed the temple and burned incense on other altars, and worse, they burned it to other gods',
+        'They mixed it with common herbs so that it would last longer, and Jehovah punished them with a plague of locusts that destroyed',
+        'They sold it in the markets for profit, using the money to enrich the priests',
+        'They offered it only on the Sabbath and not on other days, which caused a dispute among the priests that finally had to be settled'
+      ],
+      answer: 1,
+      why: 'As time went on, the nation of Israel became so negligent in the prescribed worship of Jehovah that they closed the temple and burned incense on other altars. Worse than that, they burned incense to other gods before whom they prostituted themselves, and in other ways they desecrated the holy incense. — Ezekiel 8:10, 11',
+      scriptures: ['Ezekiel 8:10']
+    },
+    {
+      id: 'bible-it-incense-rabbis', topic: 'bible', src: 'it-incense',
+      stem: 'What change did the rabbinic Jews later make to the temple incense?',
+      options: [
+        'They reduced it to a single ingredient, frankincense alone, because they felt the fourfold mixture of the Law was too costly for',
+        'They burned it continuously day and night instead of only morning and evening',
+        'They added other ingredients, Josephus saying it was made of thirteen sweet-smelling spices, among them amber, cassia, cinnamon',
+        'They doubled the amount of each ingredient so that the smoke would rise higher and be seen from farther away',
+        'They stopped making it altogether when the Romans took control of the temple'
+      ],
+      answer: 2,
+      why: 'At a later time the rabbinic Jews added other ingredients to the temple incense, Josephus saying it was made of thirteen sweet-smelling spices. According to Maimonides, some of these extra items included amber, cassia, cinnamon, myrrh, saffron, and spikenard. The original four ingredients of the sacred mixture are set out at Leviticus 16:13. — The Jewish War, V, 218',
+      scriptures: ['Leviticus 16:13']
+    },
+    {
+      id: 'worship-it-incense-false', topic: 'worship', src: 'it-incense',
+      stem: 'Why could incense not make the prayers of false worshipers acceptable to God?',
+      options: [
+        'Because the incense had to be offered by a priest of the Aaronic line, and false worshipers had no such priest to burn it for them',
+        'Because the incense could only cover sins committed in ignorance, while those who knowingly turned to other gods had already',
+        'Because Jehovah had declared the temple itself profaned by their hands',
+        'Because Jehovah does not hear the prayers of those who practice badness',
+        'Because Jehovah required the incense to be offered at a fixed hour each day'
+      ],
+      answer: 3,
+      why: 'Incense, of course, could not make the prayers of false worshipers acceptable to God. It was pleasing to Jehovah only when offered by those who loved him and obeyed him, for he says: “I have not listened to a multitude of your gifts.” — Proverbs 28:9',
+      scriptures: ['Proverbs 28:9']
+    },
+    {
+      id: 'bible-it-incense-bowls', topic: 'bible', src: 'it-incense',
+      stem: 'How does the book of Revelation use the incense of the heavenly temple?',
+      options: [
+        'The living creatures have golden bowls full of incense, which means the prayers of the holy ones',
+        'The twenty-four elders burn incense night and day before the throne, and the smoke never ceases',
+        'The incense is used to purify the scrolls before they are opened, so that the judgments written in them become pure and acceptable',
+        'The golden altar is kept burning by the anointed ones themselves, who pour the incense upon it each time they offer a prayer in',
+        'The incense rises from the hands of the angels at every hour of the day'
+      ],
+      answer: 0,
+      why: 'The highly symbolic book of Revelation describes those around God’s heavenly throne as having “golden bowls that were full of incense, and the incense means the prayers of the holy ones.” “A large quantity of incense was given him to offer it with the prayers of all the holy ones upon the golden altar that was before the throne.” — Revelation 5:8; 8:3, 4',
+      scriptures: ['Revelation 5:8']
+    },
+    {
+      id: 'living-it-marriage-rib', topic: 'living', src: 'it-marriage',
+      stem: 'How did Jehovah form the woman, and what did that make her to the man?',
+      options: [
+        'He fashioned her while the man was already awake and watching, so that he could approve of her at once and',
+        'He formed her from the dust of the ground as he had formed the man, so that both came from the same source and had an equal share',
+        'He created her out of a shadow of the man, so that she was always meant to stay behind him and follow his lead wherever he went in',
+        'He took a portion of the man’s spirit and breathed it into her, so that the woman was the first to receive the gift of the spirit',
+        'He used the man’s rib as a base, which made the woman man’s closest fleshly relative on earth — his own flesh'
+      ],
+      answer: 4,
+      why: 'Jehovah created woman as a mate for man by using the man’s rib as a base, thereby making woman man’s closest fleshly relative on earth, his own flesh. As Jesus pointed out, it was not Adam but God who said: “A man will leave his father and his mother and he must stick to his wife and they must become one flesh.” — Genesis 2:21, 24',
+      scriptures: ['Genesis 2:21']
+    },
+    {
+      id: 'god-it-marriage-purpose', topic: 'god', src: 'it-marriage',
+      stem: 'What were the purposes Jehovah had in mind when he established marriage?',
+      options: [
+        'To provide a companion for the woman only, so that she would not be left alone in the camp while her husband went out to fight the',
+        'To form a permanent bond of union between man and woman so they might be mutually helpful',
+        'To set up the first family of worshipers, from whom all the nations of the earth would spring',
+        'To make certain that every child born into the world would be raised by both a mother and a father',
+        'To give man someone to care for his garden while he rested on the Sabbath day'
+      ],
+      answer: 1,
+      why: 'Marriage was designed to form a permanent bond of union between man and woman, that they might be mutually helpful to each other. Living together in love and confidence, they could enjoy great happiness. Its basic purpose was the reproducing of the members of the human family, to bring into existence more creatures of the human kind. — Genesis 1:27, 28',
+      scriptures: ['Genesis 1:27']
+    },
+    {
+      id: 'living-it-marriage-bachelor', topic: 'living', src: 'it-marriage',
+      stem: 'What does the article note about the condition of never marrying in the Hebrew Scriptures?',
+      options: [
+        'Such a man was required to serve at the tabernacle for a period of years',
+        'The Hebrew Scriptures always call an unmarried man “barren,” a word that was later used only of women',
+        'There is no word for bachelor in the Hebrew Scriptures, since marriage was the normal way of life and having children was',
+        'A man who had never married was called a “stranger in the land,” since he had no household of his own and therefore no share in',
+        'Every unmarried man was counted as a stranger and an alien resident, and he had to be adopted by a family before he could own land'
+      ],
+      answer: 2,
+      why: 'Marriage was the normal way of life among the Hebrews. There is no word for bachelor in the Hebrew Scriptures. The basic purpose of marriage being to have children, the statement of blessing by Rebekah’s family is understandable: “May you become thousands times ten thousand.” — Genesis 24:60',
+      scriptures: ['Genesis 24:60']
+    },
+    {
+      id: 'worship-it-marriage-kin', topic: 'worship', src: 'it-marriage',
+      stem: 'Where was a man generally expected to look for a wife in ancient Israel?',
+      options: [
+        'Within the circle of his own relations or tribe — Laban said it was better to give his daughter to Jacob than to another man',
+        'From the nation of Egypt, since the Israelites had lived there for generations and many families still had relatives among',
+        'In a neighboring nation that was at peace with Israel, since such marriages helped to keep the peace and were encouraged by the',
+        'Among the daughters of the priests, because the families of the priests were held in such honor that every Israelite hoped to be',
+        'In any tribe but his own, so that the different branches of the family would not grow too close together and lose the vigor that'
+      ],
+      answer: 0,
+      why: 'It seems to have been generally customary for a man to look for a wife within the circle of his own relations or tribe. This principle is indicated by Laban’s statement to Jacob: “It is better for me to give my daughter to you than for me to give her to another man.” Especially was this observed among the worshipers of Jehovah, as exemplified by Abraham when he sent to his relatives to get a wife for his son Isaac. — Genesis 24:3, 4',
+      scriptures: ['Genesis 24:3']
+    },
+    {
+      id: 'living-it-marriage-engaged', topic: 'living', src: 'it-marriage',
+      stem: 'How binding was an engagement in ancient Israel?',
+      options: [
+        'The parties were considered bound in marriage as soon as the arrangements were made — Lot’s daughters had “sons-in-law who were',
+        'An engagement could be broken at any time with no penalty, as long as the bride-price had not yet been paid to the father of the',
+        'It required a public ceremony before the whole assembly of the tribe before it took effect',
+        'It bound only the woman, so that the man could change his mind and take another wife',
+        'The couple was allowed to live together as husband and wife before the wedding'
+      ],
+      answer: 0,
+      why: 'However, as soon as marriage arrangements had been made and the parties were engaged, they were considered bound in marriage. Lot’s daughters were still in his house, but the men engaged to them were termed Lot’s “sons-in-law who were to take his daughters.” Samson’s betrothed was spoken of as his wife. — Genesis 19:14; Judges 14:20',
+      scriptures: ['Judges 14:20']
+    },
+    {
+      id: 'org-it-marriage-records', topic: 'org', src: 'it-marriage',
+      stem: 'Why are the genealogies of Jesus Christ so accurate?',
+      options: [
+        'Because Mary herself wrote an account of the events of her son’s birth',
+        'Because Jehovah himself inspired the scribes to write down every name in the line of the promised Seed',
+        'Because the family of Jesus was of the royal line of David, and the kings of Judah kept their own family trees on tablets of stone',
+        'Because under the Law marriages and the births resulting from them were recorded in the official records of the community',
+        'Because the priests kept a separate register of every firstborn son in Israel, and Jesus was a firstborn'
+      ],
+      answer: 3,
+      why: 'Marriages were registered. Under the Law marriages, as well as births resulting from the union, were recorded in the official records of the community. For this reason we have an accurate genealogy of Jesus Christ. — Matthew 1:1-16; Luke 3:23-38',
+      scriptures: ['Matthew 1:1']
+    },
+    {
+      id: 'worship-it-marriage-veil', topic: 'worship', src: 'it-marriage',
+      stem: 'What did the bride’s head covering on her wedding day symbolize?',
+      options: [
+        'The mourning of her parents, who covered their daughter’s head as a sign of their grief at losing her to the household of a man',
+        'The wealth of her family, because only brides of rich parents could afford a garment fine enough to cover the head',
+        'The purity of the bride, since the light garment that covered her from head to foot showed that she was spotless and had kept',
+        'The subjection of the bride to the bridegroom — to his authority — which is why Rebekah put on a head covering when she',
+        'The protection of the bride from the eyes of other men, since it was believed that a bride who was seen before the ceremony would'
+      ],
+      answer: 3,
+      why: 'The bride covered herself with a light garment, a form of veil, that extended from head to foot. Rebekah put on a head covering when she approached to meet Isaac. This symbolized the subjection of the bride to the bridegroom — to his authority. — Genesis 24:65; 1 Corinthians 11:10',
+      scriptures: ['Genesis 24:65']
+    },
+    {
+      id: 'living-it-marriage-friend', topic: 'living', src: 'it-marriage',
+      stem: 'What role did “the friend of the bridegroom” play in an ancient wedding?',
+      options: [
+        'He stood at the door of the wedding feast and turned away anyone whose invitation had been lost',
+        'He spoke the vows in the name of the bridegroom, because the man himself was often away at war and could not be present to give',
+        'He tested the bride by asking her riddles at the feast, and if she could not answer them',
+        'He carried the bride on his shoulders from her father’s house to that of the bridegroom',
+        'He had a large share in the arrangements, was looked upon as bringing the bride and groom together'
+      ],
+      answer: 4,
+      why: 'The friend of the bridegroom had a large share in the arrangements and was looked upon as bringing together the bride and groom. He rejoiced in hearing the voice of the groom conversing with the bride and could feel happy that his duties had been blessed with a successful conclusion. — John 3:29',
+      scriptures: ['John 3:29']
+    },
+    {
+      id: 'god-it-blood-property', topic: 'god', src: 'it-blood',
+      stem: 'Why does the Bible say that to take a life is to take Jehovah’s property?',
+      options: [
+        'Every living thing was created with a purpose in God’s design, and to end it early is to destroy a work of his hands that he',
+        'The life of every creature was bought with the life of Adam, who gave it for all his offspring',
+        'All life was promised to the angels as their inheritance, and to take a life is to steal from the household of the heavenly sons',
+        'Jehovah placed a part of his own spirit in every living thing at creation',
+        'With Jehovah is the source of life, and all souls belong to him, so no man has the right to take life except when God permits'
+      ],
+      answer: 4,
+      why: 'With Jehovah is the source of life. “All the souls — to me they belong,” says Jehovah. Therefore, to take life is to take Jehovah’s property. No man has the right to take life except when God permits and in the way that he instructs. — Ezekiel 18:4; Psalm 36:9',
+      scriptures: ['Ezekiel 18:4']
+    },
+    {
+      id: 'living-it-blood-cain', topic: 'living', src: 'it-blood',
+      stem: 'What did Jehovah say to Cain after he had murdered his brother Abel?',
+      options: [
+        '“Your sin is ever before me, and its stain can only be washed away by the blood of the one you have killed,” and Cain fell dead at',
+        '“The voice of your brother’s blood is in the earth, and it has cried out to me because you have broken my covenant,” and Cain was',
+        '“I will set a sign upon you so that anyone finding you may kill you without guilt,” but Cain pleaded for his life and Jehovah',
+        '“Your brother’s blood is crying out to me from the ground,” which shows that even a life taken in secret cannot be hidden from',
+        '“What have you done? You have become accursed from the ground, and it will never again give you its power,” and the soil withered'
+      ],
+      answer: 3,
+      why: 'Man was entitled to enjoy the life that God granted him, and anyone who deprived him of that life would be answerable to God. This was shown when God said to the murderer Cain: “Your brother’s blood is crying out to me from the ground.” — Genesis 4:10',
+      scriptures: ['Genesis 4:10']
+    },
+    {
+      id: 'org-it-blood-capital', topic: 'org', src: 'it-blood',
+      stem: 'What does the article say about the death penalty for murder in ancient Israel?',
+      options: [
+        'The murderer had to pay a ransom in silver to the family of his victim',
+        'The Bible authorized capital punishment for murder through duly constituted authority',
+        'The murderer was put to death only if three witnesses could be produced against him',
+        'The murderer was handed over to the family of the victim, who could decide whether to put him to death or to keep him as a slave',
+        'The murderer was banished to a city of refuge for the rest of his life'
+      ],
+      answer: 1,
+      why: 'Because of God’s view of the value of life, the blood of a murdered person is said to defile the earth. On this basis the Bible authorizes capital punishment for murder, through duly constituted authority. In ancient Israel no ransom could be taken to deliver the deliberate murderer from the death penalty. — Numbers 35:19-21, 31',
+      scriptures: ['Numbers 35:19']
+    },
+    {
+      id: 'bible-it-blood-abel', topic: 'bible', src: 'it-blood',
+      stem: 'How does the blood of Christ compare with the blood of Abel?',
+      options: [
+        'The blood of Christ is silent, because the perfect sacrifice needs no voice to plead its case',
+        'The blood of Christ cries out for better things, calling for mercy, while the blood of Abel and of',
+        'The blood of Christ cries out for vengeance, since he was killed unjustly',
+        'Both cry out for the same thing, which is the punishment of the guilty',
+        'The blood of Christ cries out for a greater sacrifice, since even his death was not enough to cover sin'
+      ],
+      answer: 1,
+      why: 'For these reasons the blood of Christ cries out for better things than the blood of righteous Abel did. Only the blood of the perfect sacrifice of the Son of God can call for mercy, while the blood of Abel as well as the blood of martyred followers of Christ cries out for vengeance. — Hebrews 12:24',
+      scriptures: ['Hebrews 12:24']
+    },
+    {
+      id: 'worship-it-blood-altar', topic: 'worship', src: 'it-blood',
+      stem: 'What did pouring blood at the base of the altar and putting it on its horns illustrate?',
+      options: [
+        'The horns represented the power of the animal that had been slain, so that by putting its blood there the priest transferred the',
+        'The blood at the base was a sign of the curse that the sacrifice was meant to remove',
+        'The atonement arrangement had its basis, or foundation, in blood, and the power of the sacrificial arrangement',
+        'The blood had to be offered from every side, so that the four horns of the altar stood for the four corners of the earth',
+        'The blood of the victim was to be kept from the hands of the priest, so that it was poured out at the foot of the altar where no'
+      ],
+      answer: 2,
+      why: 'The legal power that blood has in God’s sight as accepted by him for atonement purposes was illustrated by the pouring of blood at the base, or foundation, of the altar and the putting of it on the horns of the altar. The atonement arrangement had its basis in blood. — Leviticus 9:9; Hebrews 9:22',
+      scriptures: ['Leviticus 9:9']
+    },
+    {
+      id: 'living-it-blood-law', topic: 'living', src: 'it-blood',
+      stem: 'By what means was the Law covenant validated?',
+      options: [
+        'By the blood of the firstborn of Israel, who were all dedicated to Jehovah at their birth and whose lives were given over to him',
+        'By the blood of the high priest, who cut his own hand upon the stones of the covenant and poured it out before the people',
+        'By the blood of animals, since the covenant was ratified with sacrificial blood upon the altar',
+        'By the blood of the bulls and goats that were slain at the foot of Mount Sinai',
+        'By the blood of the king, who had to anoint the pillars of the temple with it at the coronation'
+      ],
+      answer: 2,
+      why: 'The Law covenant, which had a typical sin-removing feature, was validated by the blood of animals. The numerous blood sacrifices, particularly those offered on the Day of Atonement, were for typical sin atonement, pointing to the real sin removal by the sacrifice of Christ. — Exodus 24:5-8; Leviticus 16:15-18',
+      scriptures: ['Exodus 24:5']
+    },
+    {
+      id: 'bible-it-blood-passover', topic: 'bible', src: 'it-blood',
+      stem: 'What protection did the Passover blood provide for the Israelite homes in Egypt?',
+      options: [
+        'The blood served as a signal for the Israelites to come out, and as soon as the first light appeared',
+        'The blood on the upper part of the doorway and on the doorposts protected the firstborn inside from death at the hand of',
+        'The blood marked the homes of those who had been counted worthy to leave Egypt',
+        'The blood drove the evil spirits out of the houses, so that the firstborn slept in peace through the night and did not wake',
+        'The blood kept the angel from entering the house at all, since he could not pass through a doorway that had been smeared'
+      ],
+      answer: 1,
+      why: 'At the time of the first Passover, in Egypt, the blood on the upper part of the doorway and on the doorposts of the Israelite homes protected the firstborn inside from death at the hand of God’s angel. The Lamb of God, Jesus Christ, was prefigured by the Passover lamb. — Exodus 12:7, 22, 23',
+      scriptures: ['Exodus 12:7']
+    },
+    {
+      id: 'bible-it-blood-standard', topic: 'bible', src: 'it-blood',
+      stem: 'Who was bound by the prohibition against eating blood, and were all held equally to account?',
+      options: [
+        'Only those who offered sacrifices were bound, because the law concerned the altar',
+        'Only the Israelites were bound by it, since the command was given again at Mount Sinai with penalties attached',
+        'Only men were bound by it, while women and children were free to eat blood',
+        'All who live today are bound equally, since the command to Noah was never repeated under the Law',
+        'All mankind has been bound since the Flood, because all living today are descendants of Noah'
+      ],
+      answer: 4,
+      why: 'God set out a regulation that applied, not merely to Noah and his immediate family, but to all mankind from that time on, because all those living since the Flood are descendants of Noah’s family. People of all nations were bound by the requirement at Genesis 9:3, 4, but those under the Law were held to a higher standard. — Leviticus 17:3, 4',
+      scriptures: ['Genesis 9:3']
+    },
+    {
+      id: 'bible-it-covenant-greek', topic: 'bible', src: 'it-covenant',
+      stem: 'How should the Greek word di·a·theʹke be understood in the Christian Greek Scriptures?',
+      options: [
+        'It means covenant rather than will or testament, since the Septuagint used it for the Hebrew berithʹ',
+        'It means a contract that must be signed by both parties, which is why the writer of Hebrews speaks of its death only when one of',
+        'It means will only when it refers to a man’s last testament, but covenant whenever it is used of',
+        'It means a solemn promise made on oath, and it is interchangeable with the Greek horkʹos in every place where it occurs',
+        'It means an agreement between equals, which is why the apostles never used it for the covenants Jehovah made with men'
+      ],
+      answer: 0,
+      why: 'In some translations the word di·a·theʹke is variously rendered “covenant,” “will,” “testament.” However, the Septuagint rendered berithʹ — which never means will or testament, but always covenant or agreement — by di·a·theʹke consistently throughout the Old Testament. The New Testament writers adopted that word to convey the same idea. — Hebrews 9:16, 17',
+      scriptures: ['Hebrews 9:16']
+    },
+    {
+      id: 'living-it-covenant-types', topic: 'living', src: 'it-covenant',
+      stem: 'What two kinds of covenants does the article describe?',
+      options: [
+        'Unilateral covenants, where the party on one side alone is responsible to carry out the terms, and bilateral covenants',
+        'Covenants of men, made in the presence of witnesses, and covenants of angels',
+        'Covenants of the mouth, spoken aloud before the people, and covenants of the hand, written on tablets of stone and kept in the ark',
+        'Covenants of blood, ratified by the death of a victim, and covenants of salt',
+        'Covenants for a term of years, which ended at a fixed time, and covenants for life'
+      ],
+      answer: 0,
+      why: 'Covenants always involved two or more parties. They could be unilateral, where the party on one side was solely responsible to carry out the terms, or bilateral, where parties on both sides had terms to carry out. Besides the covenants in which God is a party, the Bible records covenants between men, and between tribes, nations, or groups of persons. — Ezekiel 17:11-20',
+      scriptures: ['Ezekiel 17:11']
+    },
+    {
+      id: 'worship-it-covenant-breach', topic: 'worship', src: 'it-covenant',
+      stem: 'How did Jehovah view the breaking of a covenant?',
+      options: [
+        'It was counted as a fault only when it was done before witnesses, but a covenant broken in secret was no sin at all',
+        'It was a grievous sin — the Scriptures list those who break covenants among the ones who are worthy of death',
+        'It was forgiven if the one who broke it offered a sacrifice of atonement at the tabernacle',
+        'It was allowed when circumstances had changed, since Jehovah himself made allowances for the weakness of men and never held them',
+        'It was a matter for the courts of men alone, so that the injured party could sue for damages in the presence of the elders and'
+      ],
+      answer: 1,
+      why: 'To break a covenant was a grievous sin. The apostle Paul listed those who break covenants among persons “having no natural affection, unable to make peace, merciless.” Such ones deserve the judgment of God. — Romans 1:31, 32',
+      scriptures: ['Romans 1:31']
+    },
+    {
+      id: 'bible-it-covenant-figurative', topic: 'bible', src: 'it-covenant',
+      stem: 'In what unusual ways does the Bible apply the word “covenant”?',
+      options: [
+        'It is applied to sure ordinances like the showbread, to God’s creation such as the succession of day and night',
+        'It is applied only to agreements between God and men, since the term never refers to any arrangement made by humans alone',
+        'It is applied to the laws of nature, such as the turning of the seasons and the flowing of the rivers',
+        'It is applied to the promises Jehovah made to the faithful men of old, and to nothing else',
+        'It is applied to the stones of the temple, which Jehovah covenanted with his people to remain standing until the end of all things'
+      ],
+      answer: 0,
+      why: 'The term “covenant” is applied to a sure ordinance, such as that concerning the showbread, or to God’s creation governed by his laws, as the unchangeable succession of day and night; it is also used figuratively, as in the expression “covenant with Death.” The marriage compact is called a covenant. — Malachi 2:14',
+      scriptures: ['Malachi 2:14']
+    },
+    {
+      id: 'living-it-covenant-promise', topic: 'living', src: 'it-covenant',
+      stem: 'What assurance does the article give about any promise made by Jehovah?',
+      options: [
+        'It is stronger than a covenant, because he is not bound by terms as men are',
+        'It is a covenant only when he makes it with a man, and when he speaks to the whole nation his words are counted as law and not as',
+        'It can never be altered once given, which is why Jehovah has never withdrawn a promise he made',
+        'It becomes a covenant only when he swears it by his own name upon an altar',
+        'In effect, any promise made by Jehovah is a covenant — it is certain to be carried out and can be relied on with confidence for'
+      ],
+      answer: 4,
+      why: 'In effect, any promise made by Jehovah is a covenant; it is certain to be carried out; it can be relied on with confidence for its fulfillment. A covenant is in force as long as the terms of it are operative and the obligation to perform rests on one or both parties. — Hebrews 6:18',
+      scriptures: ['Hebrews 6:18']
+    },
+    {
+      id: 'bible-it-covenant-ratify', topic: 'bible', src: 'it-covenant',
+      stem: 'Besides killing and dividing animals, what other ways were used to ratify a covenant?',
+      options: [
+        'A feast was prepared for the whole community, and everyone who ate at the table was counted as a party to the covenant and bound',
+        'The youngest son of each family was given to the other party to be raised in his household',
+        'God was invoked as a witness, an oath was sworn, and a sign or witness was arranged, such as a gift, a pillar, a heap of stones',
+        'The parties each poured a vessel of water on the ground, so that as the water mixed they became one people',
+        'The parties exchanged rings before the elders of the city, and the agreement was written on a scroll that was placed in the ark of'
+      ],
+      answer: 2,
+      why: 'God was often invoked as a witness. An oath was sworn. Men at times arranged a sign or witness, such as a gift, a pillar or heap of stones, or the naming of a place. Jehovah used a rainbow in one instance. — Genesis 31:50; Genesis 9:12-16',
+      scriptures: ['Genesis 9:12']
     }
   ];
 
