@@ -81098,6 +81098,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Because Jehovah is holy, his name is holy (Leviticus 22:32); the rebellion in Eden profaned God’s name, calling into question his reputation and way of ruling, and he could never condone such slander (Isaiah 48:11); by delivering Israel and establishing them as a nation he cleared his name of reproach (Daniel 9:15), and he did so again when he rescued the Jews from captivity in Babylon. — Isaiah 48:11',
       scriptures: ['Isaiah 48:11']
+    },
+    {
+      id: 'org-kr17-jesustrain', topic: 'org', src: 'kr-ch17',
+      stem: 'When and where was Jesus taught by his Father?',
+      options: [
+        'Soon after he was created, alongside his Father in heaven, where he spent countless ages with the “Grand',
+        'At the age of thirty, at the Jordan, when the holy spirit descended on him in the form of a dove at his',
+        'On the Mount of Transfiguration, where Moses and Elijah appeared to discuss his coming departure from the earth',
+        'In the synagogue of Nazareth, where he read from the scroll of Isaiah and began to explain the meaning of the text',
+        'During his forty days in the wilderness, where he was tested by the Devil and taught directly by the angels of God'
+      ],
+      answer: 0,
+      why: 'Jesus said: “Just as the Father taught me, I speak these things” (John 8:28); his training evidently began soon after he—God’s firstborn Son—was created (Colossians 1:15), and alongside his Father in the heavens the Son spent countless ages listening to and observing the “Grand Instructor” (Isaiah 30:20), receiving a matchless education in his Father’s qualities, works and purposes. — Isaiah 30:20',
+      scriptures: ['Isaiah 30:20']
+    },
+    {
+      id: 'org-kr17-apostles', topic: 'org', src: 'kr-ch17',
+      stem: 'What training did Jesus give his apostles before sending them out to preach?',
+      options: [
+        'Instruction on where to preach, what message to share, how to approach householders',
+        'A detailed calendar of the last days, so that they would know the day and the hour of the coming of the Son of man',
+        'The power to perform miracles, so that the people would believe their message when they spoke of the Kingdom of God',
+        'The gift of tongues, so that they could speak to every nation in its own language',
+        'A course of study in the Law and the prophets, so that they could prove from Scripture that Jesus was the promised Messiah'
+      ],
+      answer: 0,
+      why: 'According to Matthew chapter 10, Jesus gave his apostles specific ministerial instruction: where to preach (verses 5, 6), what message to share (verse 7), the need to put their trust in Jehovah (verses 9, 10), how to approach householders (verses 11-13), how to handle rejection (verses 14, 15), and how to respond when persecuted (verses 16-23)—this clear training equipped them to spearhead the preaching work in the first century. — Matthew 10:5',
+      scriptures: ['Matthew 10:5']
+    },
+    {
+      id: 'org-kr17-tms', topic: 'org', src: 'kr-ch17',
+      stem: 'What was the main purpose of the Theocratic Ministry School when it began in 1943?',
+      options: [
+        'To prepare qualified men to serve as elders and ministerial servants in the newly established congregations',
+        'To educate the Bethel family in the printing and distribution of the literature that would be used in the field ministry',
+        'To teach the brothers how to conduct public talks at conventions, with a view to improving the quality of our programs',
+        'To train God’s people to use their gift of speech to praise Jehovah in the ministry, not merely to give meeting talks',
+        'To train pioneers to defend their faith under interrogation, in harmony with the prophetic words of Jesus in Matthew 10'
+      ],
+      answer: 3,
+      why: 'The Theocratic Ministry School began to be conducted in 1943—was its objective just to train students to give effective talks at congregation meetings? No: “The main purpose of the school was to train God’s people to use their gift of speech to praise Jehovah in the ministry” (Psalm 150:6); it equipped all enrolled brothers and sisters to be more effective Kingdom ministers, and now such training is provided by means of the midweek meeting. — Psalm 150:6',
+      scriptures: ['Psalm 150:6']
+    },
+    {
+      id: 'org-kr17-kms', topic: 'org', src: 'kr-ch17',
+      stem: 'When did the Kingdom Ministry School begin, and who benefits from it today?',
+      options: [
+        'It began after the war in 1919, and its graduates were sent out to reorganize the congregations of Jehovah’s people',
+        'It began in 1943 at the same time as the Theocratic Ministry School, and only the Bethel family was invited to attend',
+        'It began in 1970, when the school was translated into the major languages of the world for the first time ever',
+        'It began on March 9, 1959, and all of God’s people benefit as elders and ministerial servants become a source of',
+        'It began in 1959 for traveling overseers alone, and later it was opened only to the members of the Branch Committee'
+      ],
+      answer: 3,
+      why: 'The first class of the Kingdom Ministry School began on March 9, 1959, at South Lansing, New York, with traveling overseers and congregation servants invited to a month-long course; all of God’s people benefit from it—when elders and ministerial servants apply what they have learned, they, like Jesus, are a source of refreshment to their fellow believers (1 Thessalonians 5:11), a real blessing to their congregations. — 1 Thessalonians 5:11',
+      scriptures: ['1 Thessalonians 5:11']
+    },
+    {
+      id: 'god-cl2-closefriend', topic: 'god', src: 'cl-ch02',
+      stem: 'How would you describe a close friend, and how does Jehovah prove to be such a friend?',
+      options: [
+        'One who accompanies you to every social gathering and defends your reputation whenever you are criticized',
+        'One who lends you money when you are in need and expects nothing in return for the kindness that he shows',
+        'One who shares your secrets with others so that they too may come to know you as well as he himself does',
+        'One who always tells you what you want to hear and never disagrees with the course that you have chosen in life',
+        'One who cares about you, has proved loyal, heightens your joys and lightens your sorrows—he fully understands'
+      ],
+      answer: 4,
+      why: 'Do you have a close friend in whom you can confide? Such a friend cares about you, has proved loyal, heightens your joys, lightens your sorrows, and understands you even when no one else does; when you draw close to God you come to have a special Friend who truly values you, deeply cares about you and fully understands you (Psalm 103:14; 1 Peter 5:7), for he is loyal to those who are loyal to him (Psalm 18:25). — 1 Peter 5:7',
+      scriptures: ['Psalm 18:25']
+    },
+    {
+      id: 'god-cl2-revealed', topic: 'god', src: 'cl-ch02',
+      stem: 'How do we know that Jehovah is not a hidden, unknowable God?',
+      options: [
+        'He has preserved his written Word through every generation, so that no ruler has ever been able to destroy it entirely',
+        'He sent his Son to explain everything about him, so that no one after the first century can claim to be ignorant of God',
+        'He appeared in person to the patriarchs of old and spoke to them face to face without the veil of an angelic messenger',
+        'He wrote his law on the hearts of all mankind, so that even those without the Scriptures know his righteous',
+        'He revealed himself through his creative works and his written Word, and what he reveals is available to all'
+      ],
+      answer: 4,
+      why: 'Far from concealing himself, Jehovah wants us to know him—he has said: “I have not spoken in secret” (Isaiah 45:19), and what he reveals is available to all, even those considered lowly by the world’s standards (Matthew 11:25); his creative works make known aspects of his personality—power, wisdom, love (Romans 1:20)—and he provided a written revelation of himself in his Word, the Bible. — Isaiah 45:19',
+      scriptures: ['Isaiah 45:19']
+    },
+    {
+      id: 'god-cl2-shepherd', topic: 'god', src: 'cl-ch02',
+      stem: 'What mental picture does Isaiah 40:11 create, and how does it affect you?',
+      options: [
+        'A judge who counts every sheep that enters the fold, assuring us that Jehovah records each of our good deeds in his book',
+        'A king who sits enthroned above his pasture, assuring us that Jehovah rules his people from a distance in majesty',
+        'A shepherd who gathers the lambs with his arm and carries them in his bosom—assuring us that Jehovah cherishes and',
+        'A warrior who defends his flock with a sword, assuring us that Jehovah will destroy all our enemies before they approach',
+        'A farmer who marks his sheep with a brand, assuring us that Jehovah will never allow his people to be forgotten'
+      ],
+      answer: 2,
+      why: 'Isaiah 40:11 says: “Like a shepherd he will care for his flock. With his arm he will gather together the lambs, and in his bosom he will carry them”—the shepherd’s arm denotes God’s ability to protect and support even the more vulnerable ones, and carrying the lamb in the folds of his upper garment assures us that Jehovah cherishes and tenderly cares for us, so that we feel safe in his strong arms. — Isaiah 40:11',
+      scriptures: ['Isaiah 40:11']
+    },
+    {
+      id: 'god-cl2-search', topic: 'god', src: 'cl-ch02',
+      stem: 'What is involved in searching for Jehovah, according to chapter 2?',
+      options: [
+        'Coming to know his qualities and ways as revealed in the Bible, while he may be found—he does not force us to seek',
+        'Studying the languages of the Bible, so that we may read his Word in the original tongues without any translation',
+        'Leaving the world behind and moving to a land where his name is known, so that we may serve him without interference',
+        'Attending every meeting of the congregation, since he may be found only in the midst of his gathered people',
+        'Fasting and praying for many hours each day, until he responds to us by means of a dream or a vision in the night'
+      ],
+      answer: 0,
+      why: 'By revealing himself so clearly in his Word, Jehovah leaves no doubt that he wants us to be close to him, yet he does not force us to seek an approved relationship with him—it is up to us to search for Jehovah “while he may be found” (Isaiah 55:6), and searching for Jehovah involves coming to know his qualities and ways as revealed in the Bible, which the study aid is designed to help us do. — Isaiah 55:6',
+      scriptures: ['Isaiah 55:6']
+    },
+    {
+      id: 'god-cl6-lot', topic: 'god', src: 'cl-ch06',
+      stem: 'How does Jehovah’s defense of his name benefit his people, as the case of Lot shows?',
+      options: [
+        'By sending angels to fight his battles he ensures that his people never suffer harm at the hands of their enemies',
+        'By sending plagues upon their enemies he weakens them until they are no longer able to threaten his faithful ones',
+        'By making a covenant with their leaders he promises that no weapon formed against them will ever succeed against them',
+        'By acting in accord with his holiness and love of justice he protects his people—Abraham defeated superior forces to',
+        'By confusing the language of their pursuers he creates opportunities for his people to escape in the confusion of the day'
+      ],
+      answer: 3,
+      why: 'Jehovah’s interest in defending his name does not mean that he is cold and self-centered, for by acting in accord with his holiness and love of justice he protects his people: consider Genesis chapter 14—four invading kings kidnapped Lot, and with God’s help Abraham executed a stunning defeat of vastly superior forces, an account likely the first entry in “the book of the Wars of Jehovah” (Numbers 21:14). — Genesis 14:16',
+      scriptures: ['Genesis 14:16']
+    },
+    {
+      id: 'god-cl6-future', topic: 'god', src: 'cl-ch06',
+      stem: 'When will Jehovah once again become “a powerful warrior,” and why?',
+      options: [
+        'When the dead are judged at the great white throne, so that he may vindicate his righteousness before all',
+        'When the enmity of Genesis 3:15 reaches its climax—to sanctify his name and protect his people at Armageddon',
+        'When the thousand years end, so that he may put down the final rebellion of Gog and Magog and make all things new',
+        'When the great crowd passes through the final test, so that he may defend them against the last assault of the Devil',
+        'When the nations gather against Jerusalem, so that he may save his people and establish his kingdom on earth at once'
+      ],
+      answer: 1,
+      why: 'Jehovah has not changed, nor has his purpose to make this planet a peaceful paradise (Genesis 1:27, 28); the enmity described at Genesis 3:15 is expected to reach a dramatic and violent turning point in the near future, and to sanctify his name and protect his people Jehovah will once again become “a powerful warrior” (Zechariah 14:3; Revelation 16:14, 16). — Revelation 16:16',
+      scriptures: ['Zechariah 14:3']
+    },
+    {
+      id: 'god-cl1-ibecome', topic: 'god', src: 'cl-ch1',
+      stem: 'What did Jehovah mean when he said “I Will Become What I Choose to Become” to Moses?',
+      options: [
+        'He would become a visible king over Israel one day, when the nation would finally accept him as their sole ruler',
+        'He promised to become like a father to Moses, guiding him step by step through the mission that lay',
+        'He would choose to become whatever was needed to fulfill his promises, so that no obstacle could stop him',
+        'He was affirming that he has always existed and will never cease to exist, as the words “I am that I am” suggest',
+        'He was warning Moses that he would become the enemy of any nation that refused to let his people go free at once'
+      ],
+      answer: 2,
+      why: 'Many translations read “I am that I am,” but careful renderings show that God was not merely affirming his own existence—Jehovah was teaching Moses that he would “choose to become” whatever was needed to fulfill his promises: no matter what obstacle loomed, Jehovah would become whatever was needed to deliver Israel from slavery and bring them into the Promised Land (Psalm 9:10). — Exodus 3:14',
+      scriptures: ['Exodus 3:14']
+    },
+    {
+      id: 'god-cl1-titles', topic: 'god', src: 'cl-ch1',
+      stem: 'What reprehensible thing has been done with God’s personal name, and why does it matter?',
+      options: [
+        'It has been mispronounced for centuries, so that no one today can call on him with the accent that he himself requires',
+        'It has been removed from countless translations and replaced with titles like “Lord,” though he is a real Person who',
+        'It has been confused with the name of his Son, so that many pray to the wrong one and fail to be heard by him',
+        'It has been hidden from the common people, since only the clergy were permitted to know the name of the true God',
+        'It has been used as a magic word by those who do not understand its meaning, bringing reproach upon his holy name'
+      ],
+      answer: 1,
+      why: 'God’s personal name has been removed from countless Bible translations and replaced with titles such as “Lord” and “God”—one of the saddest and most reprehensible things done in the name of religion; after all, the first thing you do when you meet someone is ask his name, and it is similar with getting to know God: he is not a nameless, distant entity, for although invisible he is a real Person and he has a name—Jehovah. — Psalm 9:10',
+      scriptures: ['Psalm 9:10']
+    },
+    {
+      id: 'god-cl1-happy', topic: 'god', src: 'cl-ch1',
+      stem: 'How does the Bible show that Jehovah is “a God with personality” rather than an impersonal force?',
+      options: [
+        'He speaks in a loud voice from heaven, so that all who hear him know that he is a Person who commands respect',
+        'He tests the hearts of his servants by means of difficult trials, so that he may learn whether they love him truly',
+        'He rests on the seventh day, proving that he experiences weariness just as his human creatures do at times',
+        'He walks in the garden in the evening, showing that he takes pleasure in observing the things that he has made',
+        'He is called “the happy God,” is saddened when his creatures rebel, and rejoices when we wisely do his will'
+      ],
+      answer: 4,
+      why: 'The Bible does not portray our heavenly Father as cold, aloof or distant—it calls him “the happy God” (1 Timothy 1:11); he has feelings both strong and tender: when his intelligent creatures violated his guidelines “his heart was saddened” (Genesis 6:6), but when we act wisely according to his Word we make his “heart rejoice” (Proverbs 27:11). — 1 Timothy 1:11',
+      scriptures: ['1 Timothy 1:11']
+    },
+    {
+      id: 'living-cl7-shepherd', topic: 'living', src: 'cl-ch07',
+      stem: 'How does the Bible illustrate Jehovah’s heartfelt desire to protect and care for his sheep?',
+      options: [
+        'By comparing himself to a tree of mighty roots, under whose branches his people may always find shade and shelter',
+        'By comparing himself to a lighthouse on a rocky shore, guiding his people safely past the dangers of the open sea',
+        'By comparing himself to a fortress wall that surrounds his people, so that no enemy can ever breach the defenses he has built',
+        'By comparing himself to a shepherd who guards a newborn lamb far from the fold and carries it home in the folds of his',
+        'By comparing himself to a watchman on the city wall, who sounds the alarm whenever an enemy approaches the gate'
+      ],
+      answer: 3,
+      why: 'Few animals are as helpless as domestic sheep, and the shepherd had to be courageous against lions, wolves, bears and thieves (1 Samuel 17:34, 35); but there were times calling for tenderness—when a sheep gave birth far from the fold the shepherd guarded her and then carried the defenseless lamb home, a tender picture of Jehovah’s willingness to shield us (Isaiah 40:11; Ezekiel 34:11-16). — Isaiah 40:11',
+      scriptures: ['Isaiah 40:11']
+    },
+    {
+      id: 'living-cl7-nomiracle', topic: 'living', src: 'cl-ch07',
+      stem: 'What does the promise of divine protection NOT mean?',
+      options: [
+        'It does not mean that we will never suffer persecution, since Jesus promised that his followers would be hated by all',
+        'It does not mean that he will protect us from every sickness, for the faithful too fall ill and eventually die',
+        'It does not mean that we can take reckless risks, since testing God is expressly forbidden in the Scriptures',
+        'It does not mean Jehovah is obligated to work miracles for us or guarantee a problem-free life in this old system',
+        'It does not mean that he will shield us from the consequences of our own wrong decisions, which we must face'
+      ],
+      answer: 3,
+      why: 'The promise does not mean Jehovah is obligated to work miracles in our behalf—he does not guarantee a problem-free life, for many faithful servants face poverty, war, sickness and death, and Jesus stressed the need for endurance to the end (Matthew 24:9, 13); if Jehovah miraculously delivered everyone, Satan would taunt him and call into question the genuineness of our devotion (Job 1:9, 10). — Job 1:9',
+      scriptures: ['Job 1:9']
+    },
+    {
+      id: 'living-cl7-spiritpower', topic: 'living', src: 'cl-ch07',
+      stem: 'How can Jehovah’s holy spirit make us equal to any trial we may face?',
+      options: [
+        'By granting us wisdom through prayer and “power beyond what is normal” to endure until he removes all painful',
+        'By sending an angel to speak to us in the night, assuring us that help is on the way from an unexpected direction',
+        'By moving the circumstances in our favor, so that the outcome is always successful for those who pray in faith',
+        'By giving us a vision of the coming new world, which strengthens us to hold on until the appointed relief arrives',
+        'By removing the trial from us entirely, so that we never have to face more than we can comfortably bear'
+      ],
+      answer: 0,
+      why: 'When life’s pressures seem overwhelming, pouring out our heart to the “Hearer of prayer” brings relief (Psalm 65:2; Philippians 4:6, 7); he may not remove our trials, but he can grant wisdom to deal with them (James 1:5, 6), and Jehovah gives holy spirit to those asking him (Luke 11:13)—that spirit can infuse us with “power beyond what is normal” to endure until he removes all painful problems in the new world (2 Corinthians 4:7). — 2 Corinthians 4:7',
+      scriptures: ['2 Corinthians 4:7']
+    },
+    {
+      id: 'jesus-cl23-centurion', topic: 'jesus', src: 'cl-ch23',
+      stem: 'How did a Roman soldier come to see that Jesus was no ordinary man, and what did he conclude?',
+      options: [
+        'Hearing Jesus forgive his executioners from the stake, he declared that this man must be the King of the Jews indeed',
+        'Witnessing that Jesus entrusted his mother to his disciple, he marveled that',
+        'Seeing that the veil of the temple was torn in two at the moment of death, he confessed that God was surely with him',
+        'Noticing that the sacred tombs were opened and the dead were raised, he fell down and worshipped him as the Son of God',
+        'Astounded by the darkness before the death and the violent earthquake after it'
+      ],
+      answer: 4,
+      why: 'The Roman centurion who supervised Jesus’ execution was astonished both by the darkness that preceded his death and by the violent earthquake that followed it—“Certainly this was God’s Son,” he said (Matthew 27:54); clearly Jesus was no ordinary man, and that soldier had helped to execute the only-begotten Son of the Most High God. — Matthew 27:54',
+      scriptures: ['Matthew 27:54']
+    },
+    {
+      id: 'jesus-cl23-masterworker', topic: 'jesus', src: 'cl-ch23',
+      stem: 'How was Jehovah’s Son occupied during his prehuman existence, and what bond did this create?',
+      options: [
+        'He served as his Father’s “master worker,” bringing all other things into existence with him—uniting them by the strongest bond',
+        'He studied the records of the faithful ones who would live in the future, so that he could judge them with perfect knowledge',
+        'He waited in silence beside his Father, since no conversation was possible until the first creatures were brought into being',
+        'He created the angels and gave each one his name and his place in the heavenly organization under Jehovah’s command',
+        'He prepared the blueprint for the earth and its inhabitants, while the angels carried out the work of filling the garden with life'
+      ],
+      answer: 0,
+      why: 'The Son happily served as his Father’s “master worker” (Proverbs 8:30), and “apart from him not even one thing came into existence” (John 1:3)—Jehovah and his Son worked together to bring all other things into being, experiencing thrilling, happy times; since love “is a perfect bond of union” (Colossians 3:14), who can fathom the power of a bond that has existed over such an immense span of time? — Proverbs 8:30',
+      scriptures: ['Proverbs 8:30']
+    },
+    {
+      id: 'jesus-cl23-mansymbol', topic: 'jesus', src: 'cl-ch23',
+      stem: 'Of all the creatures on earth, why is man a fitting symbol of Jehovah’s attribute of love?',
+      options: [
+        'Man alone has the power of speech, by which he can express the affection that God himself experiences so deeply',
+        'Man alone was made in God’s image with a conscience, so that he can distinguish right from wrong as God does',
+        'Only men and women can choose to love and thus imitate their heavenly Father, whose dominant quality love is',
+        'Man alone can create beauty in art and music, mirroring the creativity that God displays in all his works',
+        'Man alone was given dominion over the animals, reflecting the care that God exercises over all his creatures'
+      ],
+      answer: 2,
+      why: 'At creation Jehovah said: “Let us make man in our image, according to our likeness” (Genesis 1:26)—of all the creatures on earth, only men and women can choose to love and thus imitate their heavenly Father; Jehovah used various creatures to symbolize his cardinal attributes (Ezekiel 1:10), yet he chose his highest earthly creation, man, as the symbol of his dominant quality, love, and “we love, because he first loved us” (1 John 4:19). — Genesis 1:26',
+      scriptures: ['Genesis 1:26']
+    },
+    {
+      id: 'jesus-cl23-eden', topic: 'jesus', src: 'cl-ch23',
+      stem: 'How did Jehovah respond to the rebellion in Eden, and what did that prove about his love?',
+      options: [
+        'In anger he drove the rebels from his memory, yet he preserved the record of their names for the day of judgment to come',
+        'Immediately he purposed loving provisions to redeem rightly disposed offspring—his loyal love endured and he first took',
+        'He withdrew his spirit from all mankind, leaving them to their own devices until the coming of the Messiah to restore them',
+        'He destroyed the garden and everything in it, so that no one might ever again enjoy the pleasures that he had provided',
+        'He changed his plan for the earth, deciding instead to take the faithful to heaven where no rebellion could ever occur'
+      ],
+      answer: 1,
+      why: 'How painful the rebellion must have been for Jehovah—but did it embitter his loving heart? No: “His loyal love endures forever” (Psalm 136:1), so he immediately purposed loving provisions to redeem any rightly disposed offspring of Adam and Eve, including the costly ransom sacrifice of his Son (1 John 4:10); from the beginning Jehovah has taken the initiative in showing love to mankind—he first loved us. — 1 John 4:10',
+      scriptures: ['1 John 4:10']
+    },
+    {
+      id: 'life-cl24-tears', topic: 'life', src: 'cl-ch24',
+      stem: 'How does Jehovah view our endurance and the tears we shed while serving him?',
+      options: [
+        'He sends them as a test to others, so that our tears may strengthen the faith of our brothers in the congregation',
+        'He treasures them all—David asked him to record our tears, and each loyal day furnishes a reply to Satan’s',
+        'He stores them until the day of judgment, when they will be poured out upon those who caused us to suffer',
+        'He counts them as proof of our faith, so that the more we weep in his service the greater our reward will be',
+        'He wipes them away and forgets them, since sorrow belongs to the past system and has no place in his memory'
+      ],
+      answer: 1,
+      why: 'Jehovah also values our endurance (Matthew 24:13)—each day we remain loyal helps furnish a reply to Satan’s taunts (Proverbs 27:11), and endurance amid health problems, financial woes and postponed expectations is all the more precious: David asked Jehovah to store up his tears in a “skin bottle,” adding confidently: “Are they not recorded in your book?” (Psalm 56:8)—Jehovah treasures up all the tears and suffering we endure. — Psalm 56:8',
+      scriptures: ['Psalm 56:8']
+    },
+    {
+      id: 'kingdom-cl12-aware', topic: 'kingdom', src: 'cl-ch12',
+      stem: 'Why can it be said that Jehovah is more aware of injustice than we are?',
+      options: [
+        'He hears every cry of the oppressed the moment it is uttered, while our perception depends on what the news reports to us',
+        'He sees it on a global scale and discerns the debased thinking behind unjust acts',
+        'He has angels stationed in every land to report to him at once whenever an',
+        'He remembers every injustice ever committed and will replay them all at the judgment, so that nothing is ever forgotten',
+        'He feels the pain of every victim as if it were his own, while we grow calloused to suffering that does not touch us directly'
+      ],
+      answer: 1,
+      why: 'Jehovah is not oblivious to injustice—he sees what is going on: regarding Noah’s day, “Jehovah saw that man’s wickedness was great on the earth and that every inclination of the thoughts of his heart was only bad all the time” (Genesis 6:5); our perception is based on a few incidents, but Jehovah is aware of injustice on a global scale and discerns the inclinations of the heart behind unjust acts (Jeremiah 17:10). — Jeremiah 17:10',
+      scriptures: ['Jeremiah 17:10']
+    },
+    {
+      id: 'kingdom-cl12-care', topic: 'kingdom', src: 'cl-ch12',
+      stem: 'How does the Bible show that Jehovah cares for those who have been treated unjustly?',
+      options: [
+        'He averts his face from the oppressors, so that they receive no blessing in anything that they undertake in life',
+        'He sends prophets to denounce their wrongdoings, until the oppressors themselves are destroyed by their own schemes',
+        'He measures out their punishment in exact proportion to the suffering they caused, so that justice is perfectly balanced',
+        'He was distressed over the groaning of his oppressed people and detests lying tongues and hands that shed innocent',
+        'He blinds the nations to the plight of his people, so that their persecution of the righteous simply passes unnoticed'
+      ],
+      answer: 3,
+      why: 'When his people were cruelly treated by enemy nations, Jehovah was distressed “over their groaning caused by those who oppressed them” (Judges 2:18); though he has seen injustice for some 6,000 years he has not wavered in his hatred of it—“a lying tongue,” “hands that shed innocent blood” and “a false witness who lies with every breath” are detestable to him (Proverbs 6:16-19). — Proverbs 6:16',
+      scriptures: ['Proverbs 6:16']
+    },
+    {
+      id: 'kingdom-cl12-waiting', topic: 'kingdom', src: 'cl-ch12',
+      stem: 'What can we do when we have perplexing questions about Jehovah’s past or future judgments?',
+      options: [
+        'Display a waiting attitude for the God of our salvation, trusting that “vengeance is his” and that he will always do',
+        'Wait for a dream or a vision in the night, by which Jehovah will reveal his reasoning to those who seek him earnestly',
+        'Stop asking questions altogether, since the Scriptures warn that those who pry into God’s secrets will be struck dead',
+        'Consult the faithful and discreet slave, who alone can explain the meaning of every judgment recorded in the Bible',
+        'Study the writings of the Bible scholars, who have researched the accounts and can fill in the missing details for us'
+      ],
+      answer: 0,
+      why: 'The Bible does not address every question regarding Jehovah’s actions in the past, but when we are puzzled we can display the loyalty of Micah: “I will show a waiting attitude for the God of my salvation” (Micah 7:7); we can be confident Jehovah will do what is right—“Vengeance is mine; I will repay” (Romans 12:19)—and echo Paul: “Is there injustice with God? Certainly not!” — Romans 9:14',
+      scriptures: ['Romans 12:19']
+    },
+    {
+      id: 'bible-cl13-holiness', topic: 'bible', src: 'cl-ch13',
+      stem: 'How did the Mosaic Law uphold Jehovah’s standard of holiness?',
+      options: [
+        'By restricting the priesthood to a single tribe, so that no one outside the family of Aaron could ever approach the altar',
+        'By requiring a weekly offering from every household, so that the people were constantly reminded of their need of forgiveness',
+        'By forbidding all contact with the dead, so that the people would never seek to communicate with those who had passed away',
+        'By demanding the execution of anyone who violated the sabbath, so that',
+        'By distinguishing clean from unclean through some 70 kinds of uncleanness'
+      ],
+      answer: 4,
+      why: 'The words “holy” and “holiness” occur over 280 times in the Mosaic Law, which helped God’s people distinguish clean from unclean—citing about 70 different things that could render an Israelite unclean, touching physical hygiene, diet and waste disposal, with remarkable health benefits; but the higher purpose was keeping the people in Jehovah’s favor, separate from the sinful practices of the debased nations around them. — Leviticus 11:44',
+      scriptures: ['Leviticus 11:44']
+    },
+    {
+      id: 'bible-cl13-witnesses', topic: 'bible', src: 'cl-ch13',
+      stem: 'What safeguards did the Mosaic Law include against the perversion of justice?',
+      options: [
+        'All penalties were fixed in advance by the Law itself, leaving the judges no discretion in sentencing the guilty one',
+        'The accused was permitted to choose his own judge, so that he might be certain of a hearing from a sympathetic official',
+        'Every case was to be judged by the high priest himself, so that no local prejudice could influence the outcome at all',
+        'The verdict had to be approved by the king before it could be carried out, so that mercy might be shown at the last hour',
+        'At least two witnesses were required, perjury was punished severely, and corruption and bribery were strictly forbidden'
+      ],
+      answer: 4,
+      why: 'The Law included safeguards against the perversion of justice: at least two witnesses were required to establish an accusation, the penalty for perjury was severe (Deuteronomy 19:15, 18, 19), corruption and bribery were strictly forbidden (Exodus 23:8), and even in business practices God’s people had to uphold Jehovah’s lofty standard of justice (Leviticus 19:35, 36). — Deuteronomy 19:15',
+      scriptures: ['Deuteronomy 19:15']
+    },
+    {
+      id: 'bible-cl13-love', topic: 'bible', src: 'cl-ch13',
+      stem: 'In what ways did the Mosaic Law encourage love, and toward whom?',
+      options: [
+        'It commanded weekly feasts at which rich and poor ate together, breaking down the divisions of class and station among them',
+        'It forbade the people to harvest the edges of their fields, leaving gleanings for the poor to gather in for their own support',
+        'It made love the second-greatest commandment, extending it to fellow Israelites, foreign residents, the poor',
+        'It required the people to forgive one another seven times seventy, so that no quarrel could ever break up',
+        'It ordered that the stranger within the gate be treated as a native, sharing equally in the festivals of the congregation'
+      ],
+      answer: 2,
+      why: 'The Mosaic Law promoted love above all else—the word for “love” occurs over 20 times in Deuteronomy alone, and “You must love your fellow man as yourself” was the second-greatest commandment (Leviticus 19:18; Matthew 22:37-40); such love was to be shown to one another, to foreign residents, to the poor and afflicted, and even to beasts of burden with kindness and consideration. — Leviticus 19:18',
+      scriptures: ['Leviticus 19:18']
+    },
+    {
+      id: 'jesus-cl15-exploit', topic: 'jesus', src: 'cl-ch15',
+      stem: 'What greedy exploitation was taking place at Jehovah’s house, and what did Jesus do about it?',
+      options: [
+        'The temple officials kept the best of every offering for themselves and sold the remainder to the highest bidder',
+        'Money changers charged fees and merchants demanded exorbitant prices—Jesus drove them out and overturned their tables',
+        'The priests sold blessed water at high prices and taxed the poor for every offering that they brought to the temple',
+        'Merchants sold animals only on the sabbath, when the people had no other place to buy what they needed for worship',
+        'Scribes charged the widows a fee for every prayer that they dictated, until nothing was left of the gifts for the poor'
+      ],
+      answer: 1,
+      why: 'Only one type of coin could pay the temple tax, so money changers charged a fee for each transaction; visitors’ offerings might be rejected as unfit while temple-bought ones were sure to be accepted, and merchants at times charged exorbitant prices—worse than commercialism, it was robbery (John 2:14); Jesus could not tolerate it—he made a whip of ropes, drove out the herds and overturned the tables (John 2:15, 16). — John 2:16',
+      scriptures: ['John 2:16']
+    },
+    {
+      id: 'jesus-cl15-oral', topic: 'jesus', src: 'cl-ch15',
+      stem: 'In what ways did the oral traditions of the Jewish leaders obscure divine justice?',
+      options: [
+        'They forbade the people to read the Scriptures in their own homes, so that only the leaders could interpret God’s will',
+        'They added holy days of their own to the sabbath cycles, so that the people could never rest from their labor at',
+        'They promoted contempt for non-Jews and demeaned women, and buried God’s Law under man-made rules like 39 Sabbath',
+        'They required offerings to be brought only to Jerusalem, burdening the poor who lived far from the temple in the land',
+        'They taxed the tenth of the harvest twice over, leaving the farming families with too little to feed their households'
+      ],
+      answer: 2,
+      why: 'Some fanatical leaders encouraged holding all non-Jews in contempt, and oral rules demeaned women—wives were to walk behind their husbands, and women were not allowed to offer testimony; the leaders also buried God’s Law under man-made rules, labeling as work 39 different Sabbath activities so that questions like killing a flea or plucking grain became matters of rigid regulation (Mark 7:13). — Mark 7:13',
+      scriptures: ['Mark 7:13']
+    },
+    {
+      id: 'jesus-cl15-sabbathcures', topic: 'jesus', src: 'cl-ch15',
+      stem: 'Why did Jesus perform miraculous cures on the Sabbath, and what did they foreshadow?',
+      options: [
+        'To fulfill the prophecy of Isaiah, who foretold that the Messiah would open the eyes of the blind on',
+        'To prove that the Pharisees had misunderstood the Law, since healing was always permitted on the sabbath for the priests',
+        'To stress that he is Lord of the Sabbath—and to preview the earthwide healing of his Thousand Year Reign',
+        'To demonstrate that the Law of Moses was no longer in force, since his miracles marked the beginning of a new arrangement',
+        'To draw the crowds so that he could teach them the good news of the Kingdom in the presence of their religious leaders'
+      ],
+      answer: 2,
+      why: 'Jesus taught that the Messiah is “Lord of the Sabbath” and therefore entitled to cure people on the Sabbath (Matthew 12:8), openly performing miraculous cures on the sabbath (Luke 6:7-10); such cures were a preview of the healing he will perform earthwide during his Thousand Year Reign—the Millennium will itself be the ultimate Sabbath, when faithful mankind rests from the burdens of sin and death. — Matthew 12:8',
+      scriptures: ['Matthew 12:8']
     }
   ];
 
