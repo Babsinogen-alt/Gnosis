@@ -3183,6 +3183,21 @@ const DrillBank = (() => {
       pub: 'sh', ref: 'Chapter 14, pp. 329-343', title: 'Modern Disbelief—Should the Search Continue?',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101990046',
       summary: 'Traces how modern disbelief arose from the Reformation, science and the churches’ compromises, then examines the evidence from creation and the Bible for continuing the search for God.'
+    },
+    'bhs-1': {
+      pub: 'bhs', ref: 'Chapter 1', title: 'Who Is God?',
+      url: 'https://www.jw.org/en/library/books/bible-study/who-is-god/',
+      summary: 'Opens the book by answering whether God cares or is cruel, why he has not stopped suffering, what his name and titles mean, and how a person can become his friend.'
+    },
+    'bhs-2': {
+      pub: 'bhs', ref: 'Chapter 2', title: 'The Bible—A Book From God',
+      url: 'https://www.jw.org/en/library/books/bible-study/the-bible-a-book-from-god/',
+      summary: 'Shows why the Bible can be trusted — its wide circulation, divine authorship, harmony, scientific and historical accuracy, honest writers, good advice, and fulfilled prophecy.'
+    },
+    'bhs-4': {
+      pub: 'bhs', ref: 'Chapter 4', title: 'Who Is Jesus Christ?',
+      url: 'https://www.jw.org/en/library/books/bible-study/who-is-jesus-christ/',
+      summary: 'Establishes that Jesus is the promised Messiah by prophecy and by the sign at his baptism, explains where he came from, what he was like, and how he obeyed his Father.'
     }
   };
 
@@ -75528,6 +75543,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Until36 C.E. the Christian message was directed solely to Jews, to Gentiles who had become circumcised Jewish proselytes, and to Samaritans. The Italian Cornelius was not a Jewish proselyte, but an uncircumcised Gentile. When once the door was opened to the Gentiles, active Christian missionary work expanded. “God is not partial.” — Acts 10:34',
       scriptures: ['Acts 10:34']
+    },
+    {
+      id: 'god-bhs1-noevil', topic: 'god', src: 'bhs-1',
+      stem: 'How does the chapter answer the charge that God is cruel or to blame for bad things?',
+      options: [
+        'The Bible shows that God cannot see what is happening below, so bad things occur without his knowledge or his permission',
+        'The Bible teaches that God is never the source of evil — he has not stopped bad things, but he never makes them happen',
+        'The Bible explains God tries people with evil to make them stronger, so suffering is really a test from him alone',
+        'The Bible answers that God once used evil as a tool, but he stopped doing so when Jesus sacrificed his life for mankind',
+        'The Bible says that God sends both good and bad things, since only he can be the cause of everything that happens on earth'
+      ],
+      answer: 1,
+      why: 'Religious leaders sometimes make people believe that God is cruel. When something terrible happens, they say that it’s God’s will. But the Bible teaches that God is never the source of evil. James 1:13 tells us that God does not test anyone with evil things. “With evil things God cannot be tried, nor does he himself try anyone.” — Job 34:12',
+      scriptures: ['Job 34:12']
+    },
+    {
+      id: 'living-bhs1-father', topic: 'living', src: 'bhs-1',
+      stem: 'What example does the chapter use to show why it would be unfair to blame God for human problems?',
+      options: [
+        'A young man who rebels against a loving father and leaves home — God did not stop humans when they chose to do what is bad',
+        'A gardener whose plants wither in a drought, since God controls the weather and sends rain only where he wishes it',
+        'A doctor who cannot cure every patient, since God works only through men of science to heal the sick on this earth',
+        'A king who taxes his people too heavily, since God allows rulers to take what they want from those under their power',
+        'A teacher whose pupils fail their exams, since God gives every student the same chance but some of them simply will not apply'
+      ],
+      answer: 0,
+      why: 'Imagine a young man who lives at home with his parents. His father loves him very much and has taught him how to make good decisions. Then the young man rebels against his father and leaves home. Would you blame the father? Of course not! Like that father, God didn’t stop humans when they chose to rebel and do what is bad. “All have sinned and fall short of the glory of God.” — Romans 3:23',
+      scriptures: ['Romans 3:23']
+    },
+    {
+      id: 'god-bhs1-repair', topic: 'god', src: 'bhs-1',
+      stem: 'Why can we trust that God will repair all the damage done by bad people?',
+      options: [
+        'He has gathered all his power in one place, so that when the appointed time comes he will act at last without delay',
+        'He has already destroyed the worst of the evil ones, so that only a little trouble remains for him to clear away now',
+        'He is holy — everything he does is pure and good — so he can and will remove all evil forever from the earth',
+        'He has asked the angels to finish the work of cleansing the earth, since mankind proved unworthy of the assignment',
+        'He has promised to try again with a second family of humans after this one has failed the test of obedience'
+      ],
+      answer: 2,
+      why: 'God is holy. Everything he does is pure, clean, and good. Humans are not like that. Even the most honest ruler does not have the power to repair all the damage that bad people do. No one has as much power as God has. He can and will repair all the damage. He will remove all evil forever. “Jehovah is close to the brokenhearted.” — Psalm 34:18',
+      scriptures: ['Psalm 34:18']
+    },
+    {
+      id: 'worship-bhs1-saddened', topic: 'worship', src: 'bhs-1',
+      stem: 'How does the chapter show that God feels deeply about the suffering in the world?',
+      options: [
+        'He has sent message after message through the prophets, asking mankind to stop the suffering that he himself caused',
+        'He wept alongside Jesus at the tomb of Lazarus, which proves that he cries with everyone who loses a loved one in death',
+        'He has hidden his face from the earth in grief, so that no one can any longer see the signs of his loving-kindness',
+        'He has stored up every tear in a bottle, so that he can pour them out again at the resurrection of the dead ones',
+        'His heart was saddened when he saw the world filled with badness, and he has not changed since those days long ago'
+      ],
+      answer: 4,
+      why: 'The Bible says that “his heart was saddened” when he saw the world filled with badness in the past. God has not changed. The Bible says that God really cares about you. “Cast all your anxiety on him, because he cares for you.” “He will take delight in you.” — Malachi 3:6',
+      scriptures: ['Malachi 3:6']
+    },
+    {
+      id: 'living-bhs1-image', topic: 'living', src: 'bhs-1',
+      stem: 'What does being created in God’s image mean for how we react when innocent people suffer?',
+      options: [
+        'We have the same good qualities he has, so if we feel bad seeing suffering, God must feel even worse when he sees it',
+        'We can feel his emotions in our own hearts, so our grief at injustice is really his grief flowing through us',
+        'We carry his memory of perfection, so that deep within us we know how the world should be and long to see it restored',
+        'We share his love of beauty, so that our delight in creation is a small copy of the delight he takes in his own works',
+        'We were given his power of judgment, so that our conscience can decide right and wrong exactly as he himself decides'
+      ],
+      answer: 0,
+      why: 'The Bible also says that God created us in his image. This means that God made us with the same good qualities that he has. So if you feel bad when you see innocent people suffer, God must feel even worse when he sees it! “God is love.” “Love one another, just as he loved us.” — 1 John 4:11',
+      scriptures: ['1 John 4:11']
+    },
+    {
+      id: 'god-bhs1-love', topic: 'god', src: 'bhs-1',
+      stem: 'What does the chapter conclude about God’s power and his love in relation to suffering?',
+      options: [
+        'Because he loves us and has the power, he will remove all suffering and injustice — every promise he made will come true',
+        'Because he loves us, he lets suffering continue as a school, since only those who endure it can ever enter his Kingdom',
+        'Because he loves us, he has changed the rules, so that suffering now purifies the soul instead of punishing wrongdoing',
+        'Because he loves us, he has already removed the worst suffering, leaving only the trials that strengthen our faith today',
+        'Because he loves us but lacks the power, he mourns with us now and will act only once mankind has solved its own problems'
+      ],
+      answer: 0,
+      why: 'The Bible teaches us that “God is love.” Everything God does is motivated by love. If you had the power, would you remove all the suffering and injustice in the world? Of course you would, because you love people. What about God? He has the power, and because he loves us, he will remove all suffering and injustice. — 1 John 4:8',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'bible-bhs1-name', topic: 'bible', src: 'bhs-1',
+      stem: 'What does the chapter say about the words “God” and “Lord” compared with Jehovah?',
+      options: [
+        'They are names that only the angels may use, while humans on earth must always address the Creator as Almighty God',
+        'They were used before Jehovah revealed himself, and he replaced them with his own name at Mount Sinai',
+        'They are the true names of God in the original languages, while “Jehovah” is only an English form made up by translators',
+        'They are names that God himself prefers to his own name, so that his people should call him by these titles instead now',
+        'They are titles, not names — like “king” or “president” — while Jehovah is the name God told us to use in worship'
+      ],
+      answer: 4,
+      why: 'Does God have a name? Many religions say his name is God or Lord, but these are not names. They are just titles, like “king” or “president.” God has told us that his name is Jehovah. Psalm 83:18 says: “May people know that you, whose name is Jehovah, you alone are the Most High.” “That men may know that you, whose name alone is Jehovah.”',
+      scriptures: ['Psalm 83:18']
+    },
+    {
+      id: 'god-bhs1-titles', topic: 'god', src: 'bhs-1',
+      stem: 'According to the chapter, what do the titles “the Almighty” and “King of eternity” mean?',
+      options: [
+        'He controls every living creature on earth, and he rules as king only over those who have dedicated themselves to him',
+        'He is the source of all life, and he will be king forever over a new heavens and new earth he creates',
+        'He is more powerful than anyone else in the universe, and he has always existed from eternity to eternity itself',
+        'He cannot be challenged in any matter, and he became king of the universe when Jesus was installed as his Master',
+        'He is invisible to human eyes, and he will rule as king for a thousand years then hand the throne back to his Son'
+      ],
+      answer: 2,
+      why: 'What does the title “the Almighty” mean? It means that Jehovah is more powerful than anyone else in the universe. And the title “King of eternity” means that he has always existed. Psalm 90:2 explains that he is from eternity to eternity. “From time indefinite to time indefinite, you are.”',
+      scriptures: ['Psalm 90:2']
+    },
+    {
+      id: 'worship-bhs1-friend', topic: 'worship', src: 'bhs-1',
+      stem: 'How can a person draw close to a God he cannot see?',
+      options: [
+        'By attending the temple that God has built in heaven, where his spirit shows himself to all who enter there in faith',
+        'By obeying every rule of religion perfectly, so that God will reward the faithful with a sign of his personal approval',
+        'By looking for him in visions and dreams, since only a supernatural experience can bridge the gap between God and man',
+        'By reading about him in the Bible until you come to know him as a real Person, and you will love him more and more',
+        'By waiting silently in the darkness until he speaks, since God answers only those who make no request'
+      ],
+      answer: 3,
+      why: 'How can you feel close to God if you cannot see him? When you read about Jehovah in the Bible, you get to know him as a real Person. As you learn more about Jehovah, you will love him more and more and you will feel closer to him. “Draw close to God, and he will draw close to you.” — James 4:8',
+      scriptures: ['James 4:8']
+    },
+    {
+      id: 'living-bhs1-questions', topic: 'living', src: 'bhs-1',
+      stem: 'What advice does the chapter give to readers who have important questions about life?',
+      options: [
+        'Keep on asking, seeking and knocking — the answers are not too hard and will give a happier life now and hope for the future',
+        'Write your questions down and forget them, because dwelling on what you cannot solve only brings needless anxiety and grief',
+        'Ask only the priests and teachers, since the deeper questions of life are far beyond the ability of ordinary people to grasp',
+        'Wait until the end of the world, when God will answer every question directly in person to all who have ever wondered aloud',
+        'Stop asking altogether and accept that some questions have no answer, since doubt itself is a sign of a mature and honest faith'
+      ],
+      answer: 0,
+      why: 'Jesus said: “Keep on asking, and it will be given you; keep on seeking, and you will find; keep on knocking, and it will be opened to you.” Don’t give up until you find answers that you can trust. If you keep on seeking, you will find the answers in the Bible. What you learn will give you a happier life right now. — Proverbs 2:1-5',
+      scriptures: ['Proverbs 2:1-5']
+    },
+    {
+      id: 'bible-bhs2-languages', topic: 'bible', src: 'bhs-2',
+      stem: 'What does the chapter say about how widely the Bible is available?',
+      options: [
+        'It has been printed in more languages than any other book, but most copies remain locked away in churches and libraries still',
+        'It is available in a single edition that all nations share, so that every reader sees exactly the same words in his own tongue',
+        'It exists in only the original Hebrew and Greek, so that only scholars can read it in the languages God himself inspired',
+        'It has been translated into about2,600 languages, billions of copies are printed, and each week over a million people get one',
+        'It has been translated into every language on earth, and each household receives a free copy from the local congregation each year'
+      ],
+      answer: 3,
+      why: 'The Bible has been translated into about2,600 languages, and billions of copies have been printed. More than90 percent of the people in the world can read the Bible in their own language. And each week, more than a million people get a Bible! Yes, there is no other book like the Bible. “From the rising of the sun to its setting my name will be great.” — Malachi 1:11',
+      scriptures: ['Malachi 1:11']
+    },
+    {
+      id: 'bible-bhs2-secretary', topic: 'bible', src: 'bhs-2',
+      stem: 'Which illustration does the chapter use to explain how the Bible is inspired of God?',
+      options: [
+        'A general draws up a battle plan — the officers carry it out, yet every move was decided by the one in command alone',
+        'A painter commissions a portrait — the brush does the work, yet the likeness belongs to the one who sat for the picture',
+        'A businessman dictates a letter to his secretary — the secretary wrote it, but the Author is the businessman, not the scribe',
+        'A king seals a decree with his own ring — the scribes copied it out, but every single word carries the force of the king himself',
+        'A composer writes a symphony for an orchestra — each musician plays his part, but the music is the composer’s own design'
+      ],
+      answer: 2,
+      why: 'The Bible answers: “Men spoke from God as they were moved by holy spirit.” This is similar to a businessman telling his secretary to write a letter. Who is the author of the letter? It is the businessman, not the secretary. In the same way, the Author of the Bible is God, not the men he used to write it. — 2 Peter 1:21',
+      scriptures: ['2 Peter 1:21']
+    },
+    {
+      id: 'bible-bhs2-harmony', topic: 'bible', src: 'bhs-2',
+      stem: 'Why can we say that the Bible is harmonious?',
+      options: [
+        'It took over1,600 years and many kinds of writers, yet all parts agree — it never says one thing here and the opposite there',
+        'Its writers all lived in the same city and the same century, so that they could check one another’s work before it was copied',
+        'Its copies have been compared for centuries, and every difference in the manuscripts has been corrected in the text for us',
+        'It follows one storyline from beginning to end, with no other books or writings mixed in to confuse the reader along the way',
+        'It was written by a single scribe who kept every detail straight, so that no contradiction could ever have entered the record'
+      ],
+      answer: 0,
+      why: 'It took more than1,600 years to write the Bible. Its writers lived at different times. Some were well-educated and others were not — farmers, fishermen, shepherds, prophets, judges, and kings. Even though there were different writers, all parts of the Bible agree. “The scripture cannot be broken.” — John 10:35',
+      scriptures: ['John 10:35']
+    },
+    {
+      id: 'bible-bhs2-science', topic: 'bible', src: 'bhs-2',
+      stem: 'Which examples does the chapter give to show the Bible’s scientific accuracy?',
+      options: [
+        'The number of stars in the sky, the distance of the sun from the earth, and the order in which the seas were formed long ago',
+        'Leviticus’ disease rules written before bacteria were known, the earth hanging on nothing, and the earth round, not flat',
+        'The shape of the continents, the depth of the ocean floor, and the path of the winds around the spinning globe of the earth',
+        'The age of the human body, the cause of fevers in the sick, and the way food becomes strength inside our stomachs',
+        'The weight of the earth, the speed of light through the sky, and the way the seasons change according to the orbit of our world'
+      ],
+      answer: 1,
+      why: 'The book of Leviticus contains God’s instructions on ways the Israelites could stop disease from spreading. This was written long before people knew how bacteria and viruses cause disease. The Bible also correctly teaches that the earth hangs on nothing. When most people believed that the earth was flat, the Bible said that it was round. — Isaiah 40:22',
+      scriptures: ['Isaiah 40:22']
+    },
+    {
+      id: 'bible-bhs2-honesty', topic: 'bible', src: 'bhs-2',
+      stem: 'What honesty of the Bible writers helps us to trust the record?',
+      options: [
+        'They included every detail they saw, no matter how small, so that nothing that happened was ever left out of the history',
+        'They never changed a word of what they wrote, even when the king himself commanded them to alter the message for his own advantage',
+        'They refused to write anything about the kings they served, since all rulers are flawed and unworthy of a place in the record',
+        'They signed each book with their names, so that later readers could hold each writer to the exact words he had recorded',
+        'They wrote about their own nation’s defeats and even about their own mistakes, such as the serious error Moses made in Numbers'
+      ],
+      answer: 4,
+      why: 'Many history books are not completely accurate because the writers were not honest. They did not always write about the times their nation was defeated in battle. Instead, Bible writers were honest even when Israel was defeated. They also wrote about their own mistakes. In the book of Numbers, Moses tells us that he made a serious mistake and that God had to discipline him. — Numbers 20:12',
+      scriptures: ['Numbers 20:12']
+    },
+    {
+      id: 'living-bhs2-advice', topic: 'living', src: 'bhs-2',
+      stem: 'Why is the Bible’s advice still helpful for us today?',
+      options: [
+        'It contains only rules that never change, so that nothing in it can ever become outdated as the years go rolling on',
+        'It was written for our time alone, so that every word applies directly to the circumstances we happen to face right now',
+        'It was translated afresh for each generation, so that the advice keeps pace with the changing world around us all',
+        'Jehovah knows how we are made, so his principles for family, work and peace work no matter who we are or where we live',
+        'It depends on miracles that still happen, so that its words are confirmed again to each reader who studies it in faith'
+      ],
+      answer: 3,
+      why: 'The Bible is “inspired of God and beneficial for teaching, for reproving, for setting things straight.” Jehovah knows how we are made, so he understands how we think and feel. Bible principles can always help us, no matter who we are, where we live, or what problems we have. — Isaiah 48:17',
+      scriptures: ['Isaiah 48:17']
+    },
+    {
+      id: 'bible-bhs2-babylon', topic: 'bible', src: 'bhs-2',
+      stem: 'How did Isaiah’s prophecy about Babylon come true in every detail?',
+      options: [
+        'A plague swept through the defenders, the people opened the gates for help, and the foe walked right in and quietly took the city',
+        'The Medes built a wall around the city and starved it into surrender after a siege that lasted for seven long and weary years',
+        'Nebuchadnezzar’s own generals turned against him, opened the gates at midnight, and burned the city to the ground in one night',
+        'Cyrus diverted the river, the gates were left open, the city fell without a battle, and today only ruins remain south of Baghdad',
+        'An earthquake split the walls, the river flooded the streets, and the attackers crossed into the city on the day after the quake'
+      ],
+      answer: 3,
+      why: 'Isaiah prophesied that Babylon would be destroyed, describing exactly how the city would be defeated — the river dried up and the gates left open. He even prophesied that a man named Cyrus would defeat Babylon. On the night of the attack, Cyrus’s army dug a channel to lower the river, and the gates were left open. “She will never be inhabited.” — Isaiah 13:20',
+      scriptures: ['Isaiah 13:20']
+    },
+    {
+      id: 'bible-bhs2-promise', topic: 'bible', src: 'bhs-2',
+      stem: 'Why can we trust what the Bible says about the future?',
+      options: [
+        'Because so many prophecies have already come true, we can be sure Jehovah will keep his promise to make the earth a paradise',
+        'Because the angels guard the Bible from change, so that what was written long ago still stands exactly as it was first given',
+        'Because the Bible has never been wrong once, and a record without a single mistake must be right about everything it says',
+        'Because God has sworn by his own existence that he will act, and an oath like that can never be taken back or set aside',
+        'Because the faithful and discreet slave has studied every promise, and their conclusions have always turned out to be correct'
+      ],
+      answer: 0,
+      why: 'The fact that so many Bible prophecies have already come true means that we can trust what the Bible says about the future. We can be sure that Jehovah will keep his promise to make the earth a paradise. We have the hope of “everlasting life that God, who cannot lie, promised long ago.” — Titus 1:2',
+      scriptures: ['Titus 1:2']
+    },
+    {
+      id: 'living-bhs2-alive', topic: 'living', src: 'bhs-2',
+      stem: 'What does Paul mean when he says “the word of God is alive and exerts power”?',
+      options: [
+        'It speaks in a voice that only the heart can hear, so that the faithful receive private counsel when they open the book',
+        'It protects you from harm like a shield of light, so that nothing that befalls you can ever truly injure your inner person',
+        'It reads your mind as you read it, so that different verses seem to stand out for different people at different moments',
+        'It grows in meaning the longer you carry it, so that a verse learned in childhood keeps giving new fruit in old age',
+        'It can change your life — it helps you know who you really are and understand your deepest thoughts and feelings deeply'
+      ],
+      answer: 4,
+      why: 'The apostle Paul wrote: “The word of God is alive and exerts power.” The Bible can change your life. It can help you to know who you really are. It can help you to understand your deepest thoughts and feelings. “The word of God is alive and exerts power, and is sharper than any two-edged sword.” — Hebrews 4:12',
+      scriptures: ['Hebrews 4:12']
+    },
+    {
+      id: 'god-bhs2-purpose', topic: 'god', src: 'bhs-2',
+      stem: 'What does studying the Bible help a person discover about God?',
+      options: [
+        'That he has already finished his work of creation, so that nothing remains for him to do except to watch us as we live',
+        'That he speaks only in parables, so that the real meaning stays hidden from all but a few chosen readers of the book',
+        'That he wants you to be his friend, and that he has a stated purpose for humans that he will certainly carry out on earth',
+        'That he favors certain nations above others, so that your own country’s history is the key to reading the whole Bible',
+        'That he is distant and unknowable, so that the more you study the less you can ever hope to understand about his many ways'
+      ],
+      answer: 2,
+      why: 'As you study the Bible, you will discover that God wants you to be his friend. The more you learn about him, the closer your friendship with him will become. You will understand God’s purpose for humans. “Jehovah has made everything for its own purpose.” — Proverbs 16:4',
+      scriptures: ['Proverbs 16:4']
+    },
+    {
+      id: 'jesus-bhs4-messiah', topic: 'jesus', src: 'bhs-4',
+      stem: 'What do the titles “Messiah” and “Christ” mean?',
+      options: [
+        'They mean “prophet” in Hebrew and “teacher” in Greek, since the promised one would explain God’s will to all the nations',
+        'They mean “king” in Hebrew and “priest” in Greek, since the promised one would hold both offices over God’s people forever',
+        'They mean “miracle worker” in Hebrew and “savior” in Greek, showing that the promised one would perform signs and save sinners',
+        'They mean “anointed” in Hebrew and “faithful” in Greek, showing that the promised one would be loyal in every trial he faced',
+        'They mean the same thing — from Hebrew and Greek — that God would choose the promised one and give him a special position'
+      ],
+      answer: 4,
+      why: 'The word “Messiah” comes from the Hebrew language, and the word “Christ” comes from the Greek. Both of these titles mean that God would choose the promised Messiah and give him a special position. The Messiah will make all of God’s promises come true. “The anointed of Jehovah.” — Psalm 2:2',
+      scriptures: ['Psalm 2:2']
+    },
+    {
+      id: 'jesus-bhs4-sign', topic: 'jesus', src: 'bhs-4',
+      stem: 'What sign at Jesus’ baptism identified him as the Messiah?',
+      options: [
+        'The water of the Jordan turned to wine at his touch and the people fell down, declaring that he must be the Son of God',
+        'A scroll from heaven was placed in his hand and he read aloud the words of the prophet that had long foretold his coming',
+        'The temple veil was rent in two and a great crowd of angels sang, so that all who stood nearby knew who he had to be',
+        'A crown of light appeared above his head and the heavens opened, showing the glory of the one whom God had chosen',
+        'God’s spirit descended like a dove and a voice from heaven said: “This is my Son, the beloved, whom I have approved”'
+      ],
+      answer: 4,
+      why: 'When Jesus went to John to get baptized in the Jordan River in the year29 C.E., John saw that sign: the heavens were opened up, God’s spirit descended like a dove, and a voice from the heavens said: “This is my Son, the beloved, whom I have approved.” On that day, Jesus became the Messiah. — Matthew 3:17',
+      scriptures: ['Matthew 3:17']
+    },
+    {
+      id: 'jesus-bhs4-prophecy', topic: 'jesus', src: 'bhs-4',
+      stem: 'Which two prophecies does the chapter give as proof that Jesus is the Messiah?',
+      options: [
+        'Elijah foretold that he would raise the dead, and Elisha foretold that he would feed a multitude with a few small loaves',
+        'Micah foretold his birth in Bethlehem700 years earlier, and Daniel foretold that the Messiah would appear in the year29 C.E.',
+        'Zechariah foretold that he would ride on a colt, and Malachi foretold that he would come suddenly to his temple again',
+        'Joel foretold that he would pour out spirit in the last days, and Habakkuk foretold that he would be a light to the nations',
+        'Isaiah foretold that he would be born of a virgin, and Jeremiah foretold that he would come from the little village of Nazareth'
+      ],
+      answer: 1,
+      why: 'First,700 years before Jesus was born, Micah prophesied that the Messiah would be born in the small town of Bethlehem. And that’s where Jesus was born! Second, Daniel prophesied that the Messiah would appear in the year29 C.E. These are just two of the many prophecies that clearly prove that Jesus is the promised Messiah. — Micah 5:2',
+      scriptures: ['Micah 5:2']
+    },
+    {
+      id: 'jesus-bhs4-origin', topic: 'jesus', src: 'bhs-4',
+      stem: 'What does the Bible teach about where Jesus came from?',
+      options: [
+        'He came into existence in Bethlehem on the night he was born, with no earlier life and no existence before his birth at all',
+        'He has always existed with Jehovah, sharing eternity with him, so that neither of them can ever remember a time apart',
+        'He lived in heaven for a long time before coming to earth — he is the firstborn of all creation and the only-begotten Son',
+        'He rose from the dead as a spirit creature and appeared to the patriarchs long before he was finally born as a man on earth',
+        'He was sent from a distant star system to teach mankind, since only an extraterrestrial being could perform his miracles'
+      ],
+      answer: 2,
+      why: 'The Bible teaches that Jesus lived in heaven for a long time before he came to earth. Micah said that the Messiah was “from ancient times.” Because God created him before everything and everyone else, Jesus is called “the firstborn of all creation.” He is also the only one Jehovah created directly, which is why he is called the “only-begotten Son.” — Colossians 1:15',
+      scriptures: ['Colossians 1:15']
+    },
+    {
+      id: 'jesus-bhs4-notgod', topic: 'jesus', src: 'bhs-4',
+      stem: 'How does the chapter show that Jesus and God are not the same person?',
+      options: [
+        'Jesus refused the title of God and called himself merely a teacher, while Jehovah alone has the name that means “I am”',
+        'Jesus changed his form from time to time, while Jehovah has always been invisible and has never taken on a body of any sort',
+        'Jesus was created and had a beginning, while Jehovah had no beginning — and the Father is greater than the Son, always',
+        'Jesus was born as a man and later died, while Jehovah has never died and never could, being the source of life itself',
+        'Jesus prayed to himself for strength, since the one we call Jehovah is simply the higher nature of the single divine being'
+      ],
+      answer: 2,
+      why: 'The Bible says that Jesus was created, which means that Jesus had a beginning. But Jehovah, who created all things, had no beginning. As God’s Son, Jesus never thought of trying to be God. The Father is greater than the Son. Only Jehovah is “God Almighty.” “The Father is greater than I am.” — John 14:28',
+      scriptures: ['John 14:28']
+    },
+    {
+      id: 'jesus-bhs4-image', topic: 'jesus', src: 'bhs-4',
+      stem: 'Why is Jesus called “the image of the invisible God”?',
+      options: [
+        'He reflects the light of his Father’s glory, so that all creation sees in him the brightness of the divine presence itself',
+        'He and his Father worked closely together for billions of years, and he imitated his Father’s qualities so perfectly',
+        'He carries the name of his Father on his forehead, so that whoever sees him sees the very signature of the Almighty',
+        'He was given a body identical to the one Jehovah once had, so that men who saw him saw the Father’s own face at last',
+        'He appeared to the patriarchs in the form of a man, so that they could see the shape that Jehovah himself would have taken'
+      ],
+      answer: 1,
+      why: 'Jehovah and his Son, Jesus, worked closely together for billions of years before the heavens and the earth were created. They must have loved each other very much! Jesus imitated his Father’s qualities so well that the Bible calls him “the image of the invisible God.” “Whoever has seen me has seen the Father also.” — John 14:9',
+      scriptures: ['John 14:9']
+    },
+    {
+      id: 'jesus-bhs4-mary', topic: 'jesus', src: 'bhs-4',
+      stem: 'How could Jehovah’s precious Son be born as a human?',
+      options: [
+        'The Son simply changed his form in the womb of Mary, so that he grew there as a man while keeping his spirit nature still',
+        'Jehovah miraculously transferred his Son’s life from heaven to the womb of the virgin Mary, so he needed no human father',
+        'The Son chose his own parents and guided the natural course of conception, so that no miracle beyond ordinary birth was needed',
+        'Jehovah created a new body for his Son inside Mary, so that the baby was fully human and had no connection to heaven at all',
+        'An angel placed a seed of life in Mary’s womb, so that the child was born of her alone and never knew a father on earth'
+      ],
+      answer: 1,
+      why: 'Jehovah’s precious Son was willing to leave heaven and be born on earth as a human. Jehovah miraculously transferred his Son’s life from heaven to the womb of a virgin named Mary. In this way, Jesus did not need to have a human father. So Mary gave birth to a perfect son, and she called him Jesus. — Luke 1:35',
+      scriptures: ['Luke 1:35']
+    },
+    {
+      id: 'kingdom-bhs4-kingdom', topic: 'kingdom', src: 'bhs-4',
+      stem: 'What is the Kingdom that Jesus taught, and where did his teachings come from?',
+      options: [
+        'The promise of peace in the heart of each believer, and Jesus found his teachings in the wisdom of the sages of his day',
+        'The new arrangement of Christian worship that replaced the temple, and Jesus received it from the angels who served him then',
+        'The government of faithful men that Jesus would set up in Jerusalem, and he learned it from the scrolls he read in the synagogue',
+        'God’s government that will rule the entire earth from heaven and bless those who obey God — every teaching came from Jehovah',
+        'The congregation of anointed ones that rules from heaven over the nations, and Jesus learned its truths from the Law and prophets'
+      ],
+      answer: 3,
+      why: 'One of the most important things that he taught was “the good news of the Kingdom.” What is this Kingdom? It is God’s government that will rule over the entire earth from heaven and bring blessings to people who obey God. Everything Jesus taught came from Jehovah: “What I teach is not mine, but belongs to him who sent me.” — John 7:16',
+      scriptures: ['John 7:16']
+    },
+    {
+      id: 'worship-bhs4-humble', topic: 'worship', src: 'bhs-4',
+      stem: 'Which qualities of Jesus does the chapter highlight as an example for us?',
+      options: [
+        'He healed only those who believed, ignored the poor, and left the crowds when they would not immediately do as he said',
+        'He demanded strict obedience, punished every wrong at once, and drove out the money changers with a whip of knotted cords',
+        'He was always serious, never laughed, spoke only in riddles, and kept himself apart from those who were unclean and unworthy',
+        'He loved people, was kind and fair, hated corruption, respected women, and humbly washed his apostles’ feet as a servant would',
+        'He fasted daily, owned nothing, traveled alone, and taught only in the temple where the priests could hear and record his words'
+      ],
+      answer: 3,
+      why: 'Jesus was a man who loved people and cared for them. He was kind and easy to talk to. Even children liked to be with him. He was always fair. He hated corruption and injustice. He always treated women with respect and dignity. He was also truly humble — he washed the feet of his apostles. “I set the pattern for you.” — John 13:15',
+      scriptures: ['John 13:15']
+    },
+    {
+      id: 'jesus-bhs4-obedient', topic: 'jesus', src: 'bhs-4',
+      stem: 'How is Jesus the best example of obedience to God?',
+      options: [
+        'He never asked a single question of his Father, since true obedience means accepting every command without any inquiry at all',
+        'He did not sin when Satan tempted him, kept doing God’s work even when his family doubted, and never tried to harm his enemies',
+        'He performed every miracle without delay, so that obedience is best shown by perfect speed in carrying out what is commanded',
+        'He chose only disciples who already obeyed the Law, since a teacher is judged by the company that he keeps before all men',
+        'He left the earth at the first sign of danger, so that obedience requires the wise to withdraw when opposition grows too fierce'
+      ],
+      answer: 1,
+      why: 'Jesus is the best example of obedience to God. No matter what happened or what his enemies did to him, he was faithful to his Father. Jesus did not sin when Satan tried to tempt him. Some of his own family didn’t believe he was the Messiah and said he was “out of his mind,” but Jesus kept doing God’s work. “He committed no sin.” — 1 Peter 2:22',
+      scriptures: ['1 Peter 2:22']
     }
   ];
 
