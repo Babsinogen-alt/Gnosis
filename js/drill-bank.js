@@ -80258,6 +80258,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'The Devil tempted Jesus (Matthew 4:1-10) and we can be sure that he will also tempt young ones to do what is wrong; Satan uses peer pressure, which can be hard to resist, so children must not keep company with wrongdoers (1 Corinthians 15:33)—Dinah kept company with those who did not worship Jehovah and it led to a lot of trouble (Genesis 34:1, 2), and sexual immorality could hurt the whole family (Proverbs 17:21, 25). — 1 Corinthians 15:33',
       scriptures: ['Matthew 4:1-10']
+    },
+    {
+      id: 'life-bh6-religions', topic: 'life', src: 'bh-6',
+      stem: 'What basic idea do many religions share concerning death, and why does chapter 6 say it cannot be true?',
+      options: [
+        'That the dead are conscious in another realm where they receive the reward for the way that they lived on earth',
+        'That everyone has an immortal soul that is judged at death and sent to heaven or to a',
+        'That the dead live on as spirits who watch over their families and can help them if they are honoured properly',
+        'That some part of us survives the body, yet our senses and thoughts are linked to the brain',
+        'That the soul leaves the body at death and travels to a distant place where it waits for the resurrection day'
+      ],
+      answer: 3,
+      why: 'Religious teachings all share one basic idea—that some part of us survives the death of the physical body with the ability to see, hear and think; yet our senses and thoughts are all linked to the workings of our brain, and at death the brain stops working, so our memories, feelings and senses do not survive the destruction of our brain. — Ecclesiastes 9:5',
+      scriptures: ['Ecclesiastes 9:5']
+    },
+    {
+      id: 'life-bh6-solomon', topic: 'life', src: 'bh-6',
+      stem: 'What does Solomon write about the dead, and how does the psalmist agree with him?',
+      options: [
+        'The dead are conscious in the grave and suffer for their sins until the appointed time of their',
+        'The dead know nothing at all, cannot love or hate, have no work or planning or wisdom in the Grave',
+        'The dead return in dreams to give counsel to their relatives, for the spirit within them never truly passes away',
+        'The dead remember the living and can hear their prayers, so that we may speak to them and ask them to intercede',
+        'The dead praise Jehovah day and night from their place of rest and wait in hope for the day of their resurrection'
+      ],
+      answer: 1,
+      why: 'Solomon wrote: “The dead know nothing at all,” that they can neither love nor hate, and that “there is no work nor planning nor knowledge nor wisdom in the Grave” (Ecclesiastes 9:5, 6, 10); Psalm 146:4 says that when a man dies “his thoughts perish.” The life we enjoy is like the flame of a candle—when it is put out it does not go anywhere, it is simply gone. — Psalm 146:4',
+      scriptures: ['Ecclesiastes 9:5']
+    },
+    {
+      id: 'life-bh6-purpose', topic: 'life', src: 'bh-6',
+      stem: 'How do we know that it was not God’s original purpose for people to die?',
+      options: [
+        'He made humans to live forever on earth, blessed them with perfect health',
+        'He created them with bodies that could not grow old, and they only began to decay after they disobeyed him',
+        'He gave them the hope of going to heaven, where death and mourning would',
+        'He planted two trees in the garden that would have given them endless life if they had chosen to eat from them',
+        'He told them that they would not die until they had filled the earth with children and finished their work'
+      ],
+      answer: 0,
+      why: 'It was not God’s original purpose for people to die: Jehovah made man to live forever on earth, placed the first human couple in a delightful paradise, blessed them with perfect health and wanted only good for them; concerning humans the Bible says that he “has even put eternity in their heart,” so God created us with the desire to live forever, and he has opened the way for that desire to be fulfilled. — Ecclesiastes 3:11',
+      scriptures: ['Ecclesiastes 3:11']
+    },
+    {
+      id: 'life-bh6-restriction', topic: 'life', src: 'bh-6',
+      stem: 'What restriction did Jehovah place upon Adam, and why was that command not difficult to obey?',
+      options: [
+        'He required them to bring a weekly offering to the place of worship, which they were to do without fail each time',
+        'He forbade eating from one tree, while many other trees could be eaten from',
+        'He commanded them to rest from their work on one day each week, while all the other days they could do as they wished',
+        'He asked them to name all the animals before they could eat of the tree',
+        'He told them not to leave the garden until their children had grown up and could take up the work of cultivating it'
+      ],
+      answer: 1,
+      why: 'Jehovah told Adam: “From every tree of the garden you may eat to satisfaction. But as for the tree of the knowledge of good and bad, you must not eat from it, for in the day you eat from it you will certainly die” (Genesis 2:16, 17); this command was not difficult to obey, for there were many other trees, but it gave them a special opportunity to show gratitude to the One who had given them everything and to show that they respected the authority of their heavenly Father. — Genesis 2:9',
+      scriptures: ['Genesis 2:16, 17']
+    },
+    {
+      id: 'life-bh6-lie', topic: 'life', src: 'bh-6',
+      stem: 'What lie did Satan tell Eve about the forbidden fruit, and how serious was the first couple’s disobedience?',
+      options: [
+        'He said the fruit would make them wise, and they ate it in ignorance because they did not understand the real danger',
+        'He said they would not die but would be like God, and they deliberately broke a simple command',
+        'He said they would never grow old, and they ate it because they wished to keep their youth',
+        'He said the tree would give them power over the animals, and they ate it hoping to rule the creatures of the garden',
+        'He said Jehovah had forbidden it out of jealousy, and they ate it because they wanted to be happier than their Creator'
+      ],
+      answer: 1,
+      why: 'Satan said: “You certainly will not die. God knows that in the very day you eat from it your eyes will be opened and you will be like God, knowing good and bad” (Genesis 3:4, 5); Eve believed him and ate, and Adam too ate—“they knew that they were doing exactly what God had told them not to do,” deliberately disobeying a simple and reasonable command and showing contempt for their heavenly Father and his authority. — Genesis 3:4',
+      scriptures: ['Genesis 3:4']
+    },
+    {
+      id: 'life-bh7-enemy', topic: 'life', src: 'bh-7',
+      stem: 'How does chapter 7 describe death, and what hope does Jehovah hold out against it?',
+      options: [
+        'Death is a mystery that even Jehovah does not fully understand, and he will solve it at the end of the thousand years',
+        'Death is a punishment for sin that only the anointed can escape, and Jehovah will not apply it to the great crowd',
+        'Death is an enemy that none of us can outrun, but Jehovah promises to bring it to nothing and to make the dead live',
+        'Death is a friend that calls us to our rest, and Jehovah will one day open the memorial tombs so that we may answer',
+        'Death is a doorway to another life, and Jehovah will judge each one and send the faithful to their heavenly reward'
+      ],
+      answer: 2,
+      why: 'The Bible calls death an enemy that none of us can outrun or fight off, but Jehovah is far more powerful than death, the loving Rescuer who has already shown that he can defeat this enemy and promises to destroy it once and for all—“the last enemy, death, is to be brought to nothing” (1 Corinthians 15:26); and Jehovah promises that the dead will live again (Isaiah 26:19), the hope of the resurrection. — 1 Corinthians 15:26',
+      scriptures: ['1 Corinthians 15:26']
+    },
+    {
+      id: 'life-bh7-grief', topic: 'life', src: 'bh-7',
+      stem: 'Why is Jesus’ grief over the death of Lazarus encouraging to us?',
+      options: [
+        'It shows that Jesus had no hope of the resurrection, so he honestly expressed the sorrow that we also',
+        'It reveals that Jesus did not yet know his Father’s purpose, since he was still learning as he walked the earth',
+        'It proves that Jesus was fully human and shared in our weaknesses, which is why he can be a merciful priest',
+        'It teaches us that Jesus and Jehovah hate death, and that Jehovah is able to fight and overcome that enemy',
+        'It demonstrates that death was an unsolvable problem even for God, until Jesus offered his own life in ransom'
+      ],
+      answer: 3,
+      why: 'Jesus joined Lazarus’ relatives and friends as they grieved, was deeply moved, “groaned within himself and became troubled,” and “gave way to tears” (John 11:33, 35)—even though he knew that something wonderful was about to happen; in a way, Jesus’ grief is encouraging, for it teaches us that Jesus and his Father, Jehovah, hate death, but that Jehovah God is able to fight and overcome that enemy. — John 11:35',
+      scriptures: ['John 11:35']
+    },
+    {
+      id: 'life-bh7-eyewitness', topic: 'life', src: 'bh-7',
+      stem: 'Why can we be sure that the resurrection of Lazarus really happened?',
+      options: [
+        'He wrote a letter to the congregation describing heaven, and that letter was preserved and read at the meetings always',
+        'The tomb was empty and the grave clothes were folded, and the disciples saw them and believed what they had been told',
+        'He was raised before a crowd of eyewitnesses, and even his enemies did not deny the miracle but plotted to kill him',
+        'He appeared to his sisters after he was raised, and they told the good news to the congregation in Jerusalem at',
+        'He was seen by more than five hundred brothers at one time, and their testimony was recorded in the inspired Scriptures'
+      ],
+      answer: 2,
+      why: 'Jesus raised Lazarus in front of a crowd of eyewitnesses, and even the religious leaders who hated him did not deny the miracle—“What are we to do, for this man performs many signs?” (John 11:47); many people went to see the resurrected man and put faith in Jesus, and this evidence was so powerful that some of the hardhearted leaders planned to kill both Jesus and Lazarus (John 11:53; 12:9-11). — John 11:47',
+      scriptures: ['John 11:47']
+    },
+    {
+      id: 'life-bh7-notpartial', topic: 'life', src: 'bh-7',
+      stem: 'What benefits do we gain from reading the Bible’s nine resurrection accounts?',
+      options: [
+        'They prove that everyone who dies is immediately resurrected, so that no one ever spends a long time',
+        'They reveal that the dead are raised in the same bodies they had, so that their families can recognise them at once',
+        'They confirm that only the anointed are resurrected, since the accounts all involve servants of God from before Jesus',
+        'They show that the resurrected go at once to be judged, so that we need not fear death but should be ready always',
+        'They teach that God is not partial, since the resurrected ones include young and old, male and female'
+      ],
+      answer: 4,
+      why: 'The resurrection of Lazarus is just one of nine miracles of this kind recorded in God’s Word; to read and study these accounts is a delight, for they teach us that God is not partial—the resurrected ones include young and old, male and female, Israelite and non-Israelite—and what joy is described in them, as when the parents of a young girl raised by Jesus “were beside themselves with great ecstasy” (Mark 5:42). — Mark 5:42',
+      scriptures: ['Mark 5:42']
+    },
+    {
+      id: 'life-bh7-unrighteous', topic: 'life', src: 'bh-7',
+      stem: 'Who are “the unrighteous” who will be resurrected, and what opportunity will they be given?',
+      options: [
+        'Those who died as infants, who will be raised as adults and judged on the basis of what they would have done',
+        'Those who died without baptism, who will be raised to a second chance to accept the truth before the final test',
+        'Those who never knew Jehovah, who will be resurrected and given a thousand years to learn about him and serve',
+        'Those who sinned in ignorance, who will be judged by their deeds and shown mercy because they meant no harm',
+        'Those who never heard the good news, who will be taught it by the resurrected ones during the earthly paradise'
+      ],
+      answer: 2,
+      why: 'All the people who did not serve or obey Jehovah because they never knew about him—these billions of “unrighteous” ones will not be forgotten: they too will be resurrected and given time to learn about the true God and to serve him, and during a period of a thousand years the dead will be resurrected and given an opportunity to join faithful humans on earth in serving Jehovah, a period the Bible calls Judgment Day. — Acts 24:15',
+      scriptures: ['Acts 24:15']
+    },
+    {
+      id: 'spirit-bh10-job38', topic: 'spirit', src: 'bh-10',
+      stem: 'What does the book of Job tell us about the angels before the earth was founded?',
+      options: [
+        'They existed long before humans, had feelings, and joyfully cried out together as one united family serving',
+        'They were arranged in groups of twelve, each with a ruler, and they reported to Jehovah on the conduct of mankind',
+        'They were created to guard the garden of Eden, and they took up their posts as soon as Adam was placed in',
+        'They were created to care for the animals, and they rejoiced when Jehovah formed each living creature from the dust',
+        'They had not yet been given names, and they received them only after the first human couple had named the animals'
+      ],
+      answer: 0,
+      why: 'When the earth was founded “all the sons of God began shouting in applause” (Job 38:4-7), so angels existed long before humans were created, even before the earth; this passage also shows that angels have feelings, for they “joyfully cried out together,” and “all the sons of God” rejoiced together, at that time all being part of a united family serving Jehovah God. — Job 38:7',
+      scriptures: ['Job 38:7']
+    },
+    {
+      id: 'spirit-bh10-spiritism', topic: 'spirit', src: 'bh-10',
+      stem: 'What is spiritism, and how does chapter 10 illustrate what it does for the demons?',
+      options: [
+        'It is the practice of magic and sorcery, and it works for the demons by giving people a false sense of their own power',
+        'It is the belief in an immortal soul, and it works for the demons by turning people away from the hope of the resurrection',
+        'It is the worship of the dead, and it works for the demons by making people fear those who have already passed away',
+        'It is the study of dreams and omens, and it works for the demons by keeping people busy with empty speculations',
+        'It is involvement with the demons directly or through a medium, and it works for them like bait works for a fisherman'
+      ],
+      answer: 4,
+      why: 'The practice of spiritism is involvement with the demons, both in a direct way and through a human medium, and the Bible condemns it and warns us to keep free from everything connected with it (Galatians 5:19-21); spiritism does for the demons what bait does for fishermen, for they use different forms of it to bring all sorts of people under their influence. — Galatians 5:19',
+      scriptures: ['Galatians 5:19']
+    },
+    {
+      id: 'spirit-bh10-nofear', topic: 'spirit', src: 'bh-10',
+      stem: 'Why need we not live in fear of wicked spirits, according to chapter 10?',
+      options: [
+        'They cannot harm anyone who has been baptized, for the blood of Jesus covers such ones from every attack of the enemy',
+        'They were destroyed at the time of the flood, and the ones we meet today are only visions produced by our own',
+        'They have no interest in the faithful, since their chief concern is to mislead those who have never studied the Bible',
+        'They avoid those who pray, for the sound of prayer frightens them and makes them flee to the dry places of the earth',
+        'Their power is limited, they face final judgment, and Jehovah’s powerful angels protect those who oppose the Devil'
+      ],
+      answer: 4,
+      why: 'Wicked spirits are dangerous, but we need not live in fear of them if we oppose the Devil and draw close to God by doing his will (James 4:7, 8); their power is limited—they were punished in Noah’s day and face their final judgment in the future (Jude 6)—and we have the protection of Jehovah’s powerful angels (2 Kings 6:15-17), who are deeply interested in seeing us succeed. — James 4:7',
+      scriptures: ['James 4:7']
+    },
+    {
+      id: 'spirit-bh10-faith', topic: 'spirit', src: 'bh-10',
+      stem: 'How can we strengthen our faith so as to resist wicked spirit forces?',
+      options: [
+        'By praying more often and for longer periods, since Jehovah gives strength to those who call on him in their distress',
+        'By enduring hardships patiently, since trials burn away doubt and leave behind a faith that is pure and strong',
+        'By gathering with the congregation more frequently, since the encouragement of others strengthens our trust in God',
+        'By reading and studying the Bible daily, since accurate knowledge of God’s Word is the firm foundation of a strong',
+        'By meditating on the resurrection hope, since that hope shields us from the fear that the demons try to stir up'
+      ],
+      answer: 3,
+      why: 'Paul told the Ephesians to “take up the large shield of faith, with which you will be able to extinguish all the wicked one’s burning arrows” (Ephesians 6:16); to strengthen that faith we must study the Bible—for the firmness of our faith depends greatly on the strength of its base, which is accurate knowledge of God’s Word, and if we read and study the Bible daily our faith will become strong. — Ephesians 6:16',
+      scriptures: ['Ephesians 6:16']
+    },
+    {
+      id: 'living-bh12-strengthen', topic: 'living', src: 'bh-12',
+      stem: 'How does Jehovah show his strength in behalf of those whose heart is complete toward him?',
+      options: [
+        'He sends them angels to fight their battles and gives them victory over every enemy that stands against them',
+        'He gives them insight and instruction with his eye upon them, carries their load, and keeps them from ever being shaken',
+        'He removes them from the earth at once when their trial becomes too great, so that they do not have to suffer any longer',
+        'He gives them the power to perform signs and wonders, so that all may see that he is with them in a special way',
+        'He opens before them doors of prosperity, so that their faithfulness is rewarded with riches in this system of things'
+      ],
+      answer: 1,
+      why: 'Jehovah is looking for opportunities “to show his strength in behalf of those whose heart is complete toward him” (2 Chronicles 16:9); he says: “I will give you insight and instruct you in the way you should go. I will give you advice with my eye upon you” (Psalm 32:8), he carries our load (Psalm 55:22), and the one who keeps Jehovah before him constantly will never be shaken (Psalm 16:8; 63:8). — Psalm 32:8',
+      scriptures: ['2 Chronicles 16:9']
+    },
+    {
+      id: 'living-bh12-jobtrials', topic: 'living', src: 'bh-12',
+      stem: 'What trials befell Job, and how did he react to them?',
+      options: [
+        'He was cast out of the city and forced to sit on the ash heap, and he blamed Jehovah for allowing him to suffer so',
+        'He lost his property and his health, and he cursed God and demanded an explanation for the suffering he endured',
+        'His wife and friends turned against him, and he answered them with anger because they refused',
+        'He lost his standing in the congregation and was disfellowshipped, yet he kept on praying to Jehovah each day still',
+        'His animals and servants were lost and his ten children died, yet he did not sin or accuse God'
+      ],
+      answer: 4,
+      why: 'Satan tested Job in a number of ways: some animals were stolen and others killed, most of his servants were slaughtered, and his ten children died in a storm—yet “Job did not sin or accuse God of doing anything wrong” (Job 1:22); when Satan then struck him with a painful disease, even this did not cause him to lose faith, for he said: “Until I die, I will not renounce my integrity.” — Job 1:22',
+      scriptures: ['Job 1:22']
+    },
+    {
+      id: 'living-bh12-test', topic: 'living', src: 'bh-12',
+      stem: 'Why did Jehovah allow Satan to test Job?',
+      options: [
+        'Because the issue involved Job’s motive, so that his love for God—or lack of it—would be clearly shown to all',
+        'Because Job had unknowingly sinned, and the suffering was needed to purify him before Jehovah could bless him again',
+        'Because Satan demanded a fair hearing, and Jehovah never refuses a challenge that is put to him by any of his creatures',
+        'Because the angels needed an example of human suffering, so that they could understand what the faithful go through',
+        'Because Job had grown too proud of his prosperity, and only by losing everything could he be humbled and'
+      ],
+      answer: 0,
+      why: 'Satan argued that Job served God just for what he got in return and charged that if tested he would turn against God; since the issue involved Job’s motive, Jehovah allowed Satan to test him, and in this way Job’s love for God—or lack of it—would be clearly shown. — Job 1:8',
+      scriptures: ['Job 1:8']
+    },
+    {
+      id: 'living-bh12-newpersonality', topic: 'living', src: 'bh-12',
+      stem: 'What does living in a way that pleases God involve, according to chapter 12?',
+      options: [
+        'Attending all the meetings of the congregation and taking part in the public preaching work as often as possible every week',
+        'Stripping off the old personality, clothing yourself with the new one, and finding that keeping God’s commandments brings',
+        'Fasting regularly and praying in secret, since Jehovah hears the prayers of those who deny themselves for his sake',
+        'Separating yourself from unbelieving relatives and friends so that their influence cannot turn you away from the truth',
+        'Offering sacrifices of praise and thanksgiving, since the fruit of your lips is what Jehovah requires of his servants now'
+      ],
+      answer: 1,
+      why: 'Effort is required to live in a way that pleases Jehovah—the Bible likens changing your life to stripping off your old personality and clothing yourself with a new one (Colossians 3:9, 10)—but regarding Jehovah’s commandments the psalmist wrote: “In keeping them, there is a large reward” (Psalm 19:11), so by living to please God you give an answer to Satan’s challenge and make Jehovah’s heart rejoice. — Colossians 3:9',
+      scriptures: ['Colossians 3:9']
+    },
+    {
+      id: 'living-bh13-abortion', topic: 'living', src: 'bh-13',
+      stem: 'How does chapter 13 show that abortion is wrong?',
+      options: [
+        'The Mosaic Law treated the death of an unborn child as serious, showing that even such a life is precious to Jehovah',
+        'The psalmist wrote that children are a gift from Jehovah, and no gift that he gives may be thrown away by anyone',
+        'The apostle Paul taught that the unborn are known to Jehovah before they are formed, so he already calls them by name',
+        'The Ten Commandments forbid the taking of any life, and an unborn child is a living soul made in the image of God',
+        'Jesus said that whoever harms a little one would be better off with a millstone around his neck in the sea'
+      ],
+      answer: 0,
+      why: 'According to the Mosaic Law, causing the death of a baby in its mother’s womb was wrong—yes, even such a life is precious to Jehovah, for the law stated that if men fought and hurt a pregnant woman so that her child was born prematurely, the one responsible would give compensation as the judges decided, and if harm followed, he would give soul for soul (Exodus 21:22, 23); children are Jehovah’s gift (Psalm 127:3). — Exodus 21:22',
+      scriptures: ['Exodus 21:22']
+    },
+    {
+      id: 'living-bh13-hatred', topic: 'living', src: 'bh-13',
+      stem: 'Why should we root out any hatred for our fellow man?',
+      options: [
+        'Because everyone who hates his brother is a murderer in God’s eyes, and hatred is the root cause of most violence',
+        'Because Jehovah will not resurrect anyone who has hated a brother, but will leave such ones in the grave forever',
+        'Because the demons can use hatred to gain a foothold in the heart and eventually lead a person to open sinfulness',
+        'Because hatred ages the body and shortens our life, which is a gift that we are obligated to care for and preserve',
+        'Because Jehovah refuses to listen to the prayers of those who hate their brothers, whatever else they may do in life'
+      ],
+      answer: 0,
+      why: 'The Bible says: “Everyone who hates his brother is a murderer, and you know that no murderer has everlasting life remaining in him” (1 John 3:15); if we want everlasting life we need to root out of our heart any hatred for our fellow man, because hatred is the root cause of most violence (1 John 3:11, 12), and it is vital that we learn to love one another. — 1 John 3:15',
+      scriptures: ['1 John 3:15']
+    },
+    {
+      id: 'living-bh13-safety', topic: 'living', src: 'bh-13',
+      stem: 'Why should we keep in mind the need to be safety conscious?',
+      options: [
+        'Because our brothers depend on us for spiritual support, and a needless injury would deprive the congregation of our help',
+        'Because respect for life means avoiding risks for pleasure, such as reckless driving',
+        'Because Jehovah’s Law demanded that all risks be removed from the camp of Israel before the Sabbath could be kept holy',
+        'Because Jehovah punishes those who take risks with a shortened life, so that others may see the result of their foolishness',
+        'Because the demons target those who are careless, and an accident gives them an'
+      ],
+      answer: 1,
+      why: 'If we have respect for life we will keep in mind the need to be safety conscious—we will not be careless or take risks just for pleasure or excitement, we will avoid reckless driving and violent or dangerous sports (Psalm 11:5); in harmony with the Law about building a parapet for a flat roof (Deuteronomy 22:8), we will keep stairs and other hazards in good condition and make sure that our car is safe to drive. — Deuteronomy 22:8',
+      scriptures: ['Deuteronomy 22:8']
+    },
+    {
+      id: 'living-bh13-abstain', topic: 'living', src: 'bh-13',
+      stem: 'What command about blood was given by holy spirit in the first century, and how seriously should we take it?',
+      options: [
+        'To pour out the blood of every animal we eat, since Christians are still under the Law given through Moses',
+        'To offer the blood of Christ in the weekly memorial meal, since it is the only blood that brings forgiveness of sins',
+        'To keep abstaining from blood, which is as important in God’s eyes as avoiding idolatry and sexual immorality',
+        'To abstain from blood only in the case of food, while the medical use of blood remains a matter for each one’s conscience',
+        'To keep free from bloodguilt by reporting every crime to the authorities, so that we may be clean before Jehovah'
+      ],
+      answer: 2,
+      why: 'The apostles and the older men in Jerusalem concluded: “The holy spirit and we ourselves have favored adding no further burden to you except these necessary things: to keep abstaining from things sacrificed to idols, from blood, from what is strangled, and from sexual immorality” (Acts 15:28, 29); so we must keep abstaining from blood, and in God’s eyes our doing that is as important as avoiding idolatry and sexual immorality. — Acts 15:29',
+      scriptures: ['Acts 15:28']
+    },
+    {
+      id: 'worship-bh15-counterfeit', topic: 'worship', src: 'bh-15',
+      stem: 'According to the illustration in chapter 15, how can you learn to recognize false religion?',
+      options: [
+        'By studying the history of every religion from its founding, since the origin of a church reveals its true character',
+        'By listing the errors of every church and checking each one against the Scriptures whenever a new teaching is presented',
+        'By studying what the Bible really teaches about true worship, rather than comparing the teachings of all the many',
+        'By examining the conduct of the members of each religion, since the fruit of a group shows whether it pleases',
+        'By praying for holy spirit to reveal the truth to you, since Jehovah guides the sincere heart into all truth by himself'
+      ],
+      answer: 2,
+      why: 'You do not have to study and compare the teachings of all the many religions—you need only learn what the Bible really teaches about true worship; as with counterfeit money, your time is better spent studying the real thing, for after you know what real money looks like you can recognize a counterfeit, and when we learn how to identify the true religion we can recognize those religions that are false. — 2 Timothy 3:16',
+      scriptures: ['2 Timothy 3:16']
+    },
+    {
+      id: 'worship-bh15-lordlord', topic: 'worship', src: 'bh-15',
+      stem: 'According to Jesus, what must we do if we want to have God’s approval?',
+      options: [
+        'Believe that Jesus is Lord and confess it with our lips, for with the heart one believes and with the mouth makes declaration',
+        'Gather with a congregation that carries on the true worship, since no one can serve God acceptably alone in this system',
+        'Be baptized in water in the name of the Father, the Son and the holy spirit, and receive the gift of the spirit from God',
+        'Do the will of the Father who is in the heavens, for not everyone saying “Lord, Lord” will enter the Kingdom of the heavens',
+        'Keep the Law of Moses in all its details, since the one who does the Law will be declared righteous before Jehovah'
+      ],
+      answer: 3,
+      why: 'Many people believe that all religions are pleasing to God, but the Bible does not teach that, and it is not enough just to claim to be a Christian: Jesus said, “Not everyone saying to me, ‘Lord, Lord,’ will enter into the Kingdom of the heavens, but only the one doing the will of my Father who is in the heavens,” calling those who do not do God’s will “workers of lawlessness.” — Matthew 7:21',
+      scriptures: ['Matthew 7:21']
+    },
+    {
+      id: 'worship-bh15-jehovah', topic: 'worship', src: 'bh-15',
+      stem: 'What is involved in worshipping Jehovah, according to chapter 15?',
+      options: [
+        'Praying to him in the name of Jesus, since he has appointed his Son as the only mediator between God and men',
+        'Observing his sabbath, since the day of rest is a sign between Jehovah and his people throughout their generations',
+        'Offering him the sacrifice of our lips, since he desires truthful lips and the fruit of our hands offered willingly',
+        'Gathering with his people to praise him, since Jehovah is looking for those who will worship him in spirit and truth',
+        'Serving him alone and making his name known, for he alone is the Most High and true worshippers teach others about'
+      ],
+      answer: 4,
+      why: 'Jesus declared: “It is Jehovah your God you must worship, and it is to him alone you must render sacred service” (Matthew 4:10), so God’s servants worship no one other than Jehovah, and this worship includes letting people know the name of the true God—“You, whose name is Jehovah, you alone are the Most High over all the earth” (Psalm 83:18); true worshippers today teach others about God’s name, his purposes and his qualities. — Psalm 83:18',
+      scriptures: ['Matthew 4:10']
+    },
+    {
+      id: 'worship-bh15-witnesses', topic: 'worship', src: 'bh-15',
+      stem: 'Which religious group meets all the requirements for true worship set out in chapter 15?',
+      options: [
+        'Any group that bases its teachings on the Bible and preaches the good news of the Kingdom in all the inhabited earth',
+        'The remnant of anointed Christians alone, since only they have been given the heavenly hope and the spirit of adoption',
+        'The congregation that has the most members worldwide, since the size of a group shows Jehovah’s blessing upon it',
+        'Those who worship in spirit and truth wherever they meet, since Jehovah is not looking for buildings but for hearts',
+        'The facts clearly show that it is Jehovah’s Witnesses, who meet every one of the six identifying features of true'
+      ],
+      answer: 4,
+      why: 'Ask yourself: what religious group bases all its teachings on the Bible and makes known Jehovah’s name, practices godly love, exercises faith in Jesus, is no part of the world, and proclaims that God’s Kingdom is the only real hope for mankind? The facts clearly show that it is Jehovah’s Witnesses, in harmony with Jehovah’s words: “You are my witnesses” (Isaiah 43:10-12). — Isaiah 43:10',
+      scriptures: ['Isaiah 43:10']
+    },
+    {
+      id: 'worship-bh16-traces', topic: 'worship', src: 'bh-16',
+      stem: 'After separating from false religion, what serious question should you still ask yourself?',
+      options: [
+        'Am I sure that I have been forgiven of all the sins that I committed while I was still a member of that religion',
+        'Do I understand every doctrine of the truth well enough to defend it when someone questions me about my new beliefs',
+        'How can I avoid being influenced by my unbelieving relatives, who will try to draw me back to the old association',
+        'Have any traces of false worship remained in me, for separating from the old religion is only the beginning of the',
+        'What should I do with the money I used to contribute to my former church, since it was given in ignorance of the truth'
+      ],
+      answer: 3,
+      why: 'The Bible teaches that false worship is contaminated with unclean teachings and practices, which is why it is important to get out of “Babylon the Great” (2 Corinthians 6:17; Revelation 18:2, 4); but more is involved than just separating yourself or resigning from a false religion—afterward you must ask yourself: “Do any traces of false worship remain in me?” — Revelation 18:4',
+      scriptures: ['Revelation 18:4']
+    },
+    {
+      id: 'worship-bh16-christmas', topic: 'worship', src: 'bh-16',
+      stem: 'Why did Jesus’ first-century followers not celebrate Christmas?',
+      options: [
+        'The date of December 25 was chosen only later, and the early Christians refused to have anything to do with the calendar of Rome',
+        'Jesus commanded his disciples to remember him, not to celebrate his birth',
+        'The early Christians were too poor to give gifts, and the custom of exchanging presents began only in the Middle Ages later',
+        'There is no evidence they did, since for two centuries after Christ’s birth no one knew exactly when he was born',
+        'The shepherds and magi were not present at the same time, and the celebration would have required customs forbidden by the Law'
+      ],
+      answer: 3,
+      why: 'There is no evidence that the first-century disciples observed Christmas—the book Sacred Origins of Profound Things states: “For two centuries after Christ’s birth, no one knew, and few people cared, exactly when he was born”; and even if they had known the date they would not have celebrated it, for the early Christians considered the celebration of anyone’s birth a pagan custom, the only birthday observances in the Bible being those of two rulers who did not worship Jehovah (Genesis 40:20; Mark 6:21). — Mark 6:21',
+      scriptures: ['Mark 6:21']
+    },
+    {
+      id: 'worship-bh16-dec25', topic: 'worship', src: 'bh-16',
+      stem: 'How did December 25 come to be regarded as the day to celebrate Jesus’ birth?',
+      options: [
+        'Religious leaders adopted the pagan Roman festival of the birthday of the unconquered sun and tried to make it seem',
+        'The date was calculated from the time of Zacharias’ service in the temple, and it coincidentally fell in the winter months',
+        'The Council of Nicaea settled the matter by vote, since no one could agree on the date from the biblical accounts',
+        'The shepherds remembered the night of Jesus’ birth and passed the date down to their descendants in the land of Judah',
+        'Emperor Constantine chose it to unify the empire under one holy day, since all the provinces already kept that date'
+      ],
+      answer: 0,
+      why: 'It was not until several hundred years after Jesus lived that people began to commemorate his birth on December 25, and that was not the date of his birth; some who later claimed to be Christian likely “wished the date to coincide with the pagan Roman festival marking the ‘birthday of the unconquered sun,’” and the Saturnalia, a festival honoring the Roman god of agriculture held on December 17-24, also played a part in the choice. — Isaiah 52:11',
+      scriptures: ['Isaiah 52:11']
+    },
+    {
+      id: 'worship-bh16-speak', topic: 'worship', src: 'bh-16',
+      stem: 'How can taking a stand for true worship be strengthened, according to the end of chapter 16?',
+      options: [
+        'By keeping a written record of the truths you have learned, so that you can review them',
+        'By studying the prophecies about Babylon the Great, so that you can prove to others that her downfall is near at hand',
+        'By speaking to others the sighing and groaning over wickedness, sharing your Bible-based hope',
+        'By avoiding all contact with people who still practise false worship, so that their influence cannot weaken your stand',
+        'By fasting and praying for Jehovah to remove every desire for the customs of the old system from your heart completely'
+      ],
+      answer: 2,
+      why: 'Another way to take a stand for true worship is to speak to others about what you have learned—many people are sighing and groaning over the wickedness taking place in the world, so why not speak to them about your Bible-based hope for the future? As you associate with true Christians and speak to others about the marvelous Bible truths you have learned, any desire for the customs of false worship will gradually disappear, and you will receive many blessings. — Malachi 3:10',
+      scriptures: ['Malachi 3:10']
     }
   ];
 
