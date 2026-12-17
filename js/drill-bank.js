@@ -3198,6 +3198,21 @@ const DrillBank = (() => {
       pub: 'bhs', ref: 'Chapter 4', title: 'Who Is Jesus Christ?',
       url: 'https://www.jw.org/en/library/books/bible-study/who-is-jesus-christ/',
       summary: 'Establishes that Jesus is the promised Messiah by prophecy and by the sign at his baptism, explains where he came from, what he was like, and how he obeyed his Father.'
+    },
+    'bhs-3': {
+      pub: 'bhs', ref: 'Chapter 3', title: 'What Is God’s Purpose for Humans?',
+      url: 'https://www.jw.org/en/library/books/bible-study/gods-promises-for-humans/',
+      summary: 'Explains God’s original purpose for humans, how an angel became Satan, why humans die, who really rules the world, and how God’s Kingdom will restore a paradise with everlasting life.'
+    },
+    'bhs-5': {
+      pub: 'bhs', ref: 'Chapter 5', title: 'The Ransom—God’s Greatest Gift',
+      url: 'https://www.jw.org/en/library/books/bible-study/meaning-jesus-ransom-sacrifice/',
+      summary: 'Defines the ransom, shows why only a perfect human life could pay it, how Jehovah provided Jesus as the corresponding ransom, and how one benefits now and in the future by accepting it.'
+    },
+    'bhs-8': {
+      pub: 'bhs', ref: 'Chapter 8', title: 'What Is God’s Kingdom?',
+      url: 'https://www.jw.org/en/library/books/bible-study/what-is-gods-kingdom/',
+      summary: 'Answers what God’s Kingdom is, who rules with Jesus and when he began to rule, and what the Kingdom will do to sanctify God’s name and make the earth a paradise.'
     }
   };
 
@@ -75963,6 +75978,426 @@ const DrillBank = (() => {
       answer: 1,
       why: 'Jesus is the best example of obedience to God. No matter what happened or what his enemies did to him, he was faithful to his Father. Jesus did not sin when Satan tried to tempt him. Some of his own family didn’t believe he was the Messiah and said he was “out of his mind,” but Jesus kept doing God’s work. “He committed no sin.” — 1 Peter 2:22',
       scriptures: ['1 Peter 2:22']
+    },
+    {
+      id: 'god-bhs3-purpose', topic: 'god', src: 'bhs-3',
+      stem: 'What was God’s purpose for the first humans?',
+      options: [
+        'To test their obedience for a thousand years, and then judge them and grant perfect life if they passed',
+        'To fill the heavens with more spirit creatures, since the earth was only a training ground for their future assignments',
+        'To work for six days and rest on the seventh, so that the pattern of their week would mirror the days of creation itself',
+        'To live in a beautiful garden, have children, make the whole earth a paradise, and take care of the animals there',
+        'To live in the garden of Eden alone forever, since any children would have distracted them from worship of their God'
+      ],
+      answer: 3,
+      why: 'God has a wonderful purpose for humans. He created the first man and woman, Adam and Eve, to live in a beautiful garden. His purpose was for them to have children, to make the whole earth a paradise, and to take care of the animals. “Be fruitful and fill the earth.” — Genesis 1:28',
+      scriptures: ['Genesis 1:28']
+    },
+    {
+      id: 'kingdom-bhs3-paradise', topic: 'kingdom', src: 'bhs-3',
+      stem: 'How do we know that God will carry out his purpose for the earth?',
+      options: [
+        'He swore an oath by his own existence that the earth would never be destroyed by water again, so its future is unbreakable',
+        'He has never changed his purpose once, so that whatever he planned in the beginning must still stand unchanged today',
+        'He has already begun the work in a hidden way, so that the paradise is being built slowly in the hearts of his people now',
+        'He placed the stars as a promise, so that every night the heavens remind us that his word will surely come to pass',
+        'He says: “I have purposed it, and I will also carry it out” — he did not create it for nothing, and nothing will stop him'
+      ],
+      answer: 4,
+      why: 'Jehovah tells us: “I have purposed it, and I will also carry it out.” Yes, he will do what he has purposed, and nothing will stop him. He “did not create it simply for nothing.” The Bible says: “The righteous will possess the earth, and they will live forever on it.” — Psalm 37:29',
+      scriptures: ['Psalm 37:29']
+    },
+    {
+      id: 'spirit-bhs3-thief', topic: 'spirit', src: 'bhs-3',
+      stem: 'How did an angel become Satan the Devil?',
+      options: [
+        'He was given power over the animals by Jehovah, and he used it to deceive the woman with clever words of flattery first',
+        'He ate from the tree of knowledge himself, and because he sinned he was changed into a serpent to crawl on the ground',
+        'He kept thinking about wanting what belongs to Jehovah until his wrong desire became stronger and he misled Eve',
+        'He was created wicked from the beginning, so that he only waited for the right moment to challenge Jehovah before his fellows',
+        'He was thrown out of heaven over a minor disagreement, and his anger at it turned him into an enemy of God'
+      ],
+      answer: 2,
+      why: 'Did God create Satan the Devil? No! An angel who had been in heaven when God prepared the earth changed and became the Devil. How does an honest person change and become a thief? He desires something that doesn’t belong to him. He keeps thinking about it, and his wrong desire becomes stronger. That angel wanted people to worship him, so he lied to Eve. — Genesis 3:1-5',
+      scriptures: ['Genesis 3:1-5']
+    },
+    {
+      id: 'living-bhs3-dent', topic: 'living', src: 'bhs-3',
+      stem: 'What does the example of the dented bread pan illustrate?',
+      options: [
+        'Just as the bread fills the pan, so life fills the body, and when the body fails the life within it simply vanishes away',
+        'Just as the pan shapes the bread, so our surroundings shape our personality, and nothing can ever change what we have become',
+        'Just as the bread rises with the pan, so children rise to the level of their parents and can never rise any higher than that',
+        'Just as the pan must be greased, so the soul needs religion to keep it from sticking to the troubles of this system',
+        'Just as the bread takes the dent of the pan, Adam’s children inherited his sin — so we grow old and die because of it'
+      ],
+      answer: 4,
+      why: 'Imagine baking a loaf of bread in a pan that has a dent. The bread will have the same dent as the pan. When Adam disobeyed God, Adam became a sinner. Because we are Adam’s children, all of us are sinners, or have the same “dent” as he did. And because we are all sinners, we grow old and die. “Sin entered into the world and death through sin.” — Romans 5:12',
+      scriptures: ['Romans 5:12']
+    },
+    {
+      id: 'god-bhs3-whywait', topic: 'god', src: 'bhs-3',
+      stem: 'Why didn’t Jehovah kill the rebels immediately and end the rebellion?',
+      options: [
+        'He was showing mercy, hoping the rebels would repent if he simply gave them more time to think it over',
+        'Killing them would not have proven that Satan is a liar — letting humans rule themselves would make the truth clear',
+        'He was not yet ready to act, since the time for judgment comes only when the full number of the faithful has been gathered in',
+        'He wanted the other angels to see the rebels suffer first, so that no one would ever dare to question his authority again',
+        'He had promised Adam that he would not interfere with free will, so that any punishment had to wait until the tree bore fruit'
+      ],
+      answer: 1,
+      why: 'Jehovah could have killed the rebels and ended the rebellion. But would that have proved that Satan is a liar? No, it wouldn’t. Thus, Jehovah didn’t kill the rebels immediately. Instead, he allowed time for humans to rule themselves. This would make it clear that Satan is a liar and that Jehovah knows what is best for humans. — Proverbs 27:11',
+      scriptures: ['Proverbs 27:11']
+    },
+    {
+      id: 'worship-bhs3-choice', topic: 'worship', src: 'bhs-3',
+      stem: 'What important choice does each of us have today?',
+      options: [
+        'To obey Jehovah as our Ruler and help prove Satan a liar, or to choose Satan as our ruler — our life depends on that choice',
+        'To wait for the new world or act now, since the Bible teaches that the last will be first and the first will be last there',
+        'To dedicate ourselves before baptism or after it, since God accepts either order as long as the heart is sincere at the end',
+        'To attend the meetings faithfully or not, since the congregation is the only safe place when the great tribulation breaks out',
+        'To study alone or with the congregation, since both paths lead to life and only the speed of progress between them differs'
+      ],
+      answer: 0,
+      why: 'Today, each of us has a similar choice to make, and our life depends on that choice. We can choose to obey Jehovah as our Ruler and help prove that Satan is a liar. Or we can choose Satan as our ruler. “Choose for yourselves today whom you will serve.” — Joshua 24:15',
+      scriptures: ['Joshua 24:15']
+    },
+    {
+      id: 'kingdom-bhs3-offer', topic: 'kingdom', src: 'bhs-3',
+      stem: 'What do we learn from Satan’s offer to Jesus in the temptation?',
+      options: [
+        'That Satan had once owned the kingdoms and lost them to Jesus, so the offer was really a trick to make Jesus take them back',
+        'That Jesus refused them proves that earthly rule is worthless, so that no Christian should ever take part in any government',
+        'That the kingdoms were neutral, so whoever worshipped Satan first would gain control at the last battle',
+        'That the kingdoms were neutral, so that whoever worshipped Satan first would gain control of them at the last day of battle',
+        'If all the kingdoms did not belong to Satan, he could not have offered them — so all governments belong to him'
+      ],
+      answer: 4,
+      why: 'Satan showed Jesus all the kingdoms of the world and their glory, promising: “All these things I will give you if you fall down and do an act of worship to me.” Ask yourself, ‘If those kingdoms didn’t belong to Satan, could he have offered them to Jesus?’ No. All governments belong to Satan. “The whole world is lying in the power of the wicked one.” — 1 John 5:19',
+      scriptures: ['1 John 5:19']
+    },
+    {
+      id: 'bible-bhs3-newworld', topic: 'bible', src: 'bhs-3',
+      stem: 'Why does mankind need a new world?',
+      options: [
+        'Science has already solved every problem, so only a change of government is needed to bring the whole earth under new rule',
+        'The population has grown too large, so that a new world with fewer people is needed to keep the balance of nature in check',
+        'The dead must be given another chance, so that a new world is needed in which the resurrection can be carried out in peace',
+        'Humans cannot get rid of war, corruption and violence however hard they try — God will destroy this wicked world at Armageddon',
+        'The earth itself is wearing out, so that a brand-new planet must be created to replace this one before life can be perfect here'
+      ],
+      answer: 3,
+      why: 'This world is becoming more and more dangerous. We see wars, corruption, hypocrisy, and violence all around us. Humans cannot get rid of all these problems, no matter how hard they try. But God will soon destroy this wicked world during his war of Armageddon, and he will replace it with a righteous new world. — Revelation 16:16',
+      scriptures: ['Revelation 16:16']
+    },
+    {
+      id: 'living-bhs3-peace', topic: 'living', src: 'bhs-3',
+      stem: 'Which of these does the chapter promise for life in God’s new world?',
+      options: [
+        'Wickedness, war and crime gone, plenty of food, houses and gardens, peace with animals, and no one who is sick at all',
+        'Perfect bodies for all, a temple on every continent, and a festival where the congregation eats together always',
+        'All religions united under one flag, so that every worshiper of God prays together in harmony at the same hour each day',
+        'Long life without end, but no children, since the earth will already be full of people when the new world begins at last',
+        'Perfect bodies for all, a temple on every continent, and a weekly festival where the whole congregation eats together always'
+      ],
+      answer: 0,
+      why: 'Wickedness, war, crime, and violence will be gone. There will be plenty of food. The whole earth will become a paradise. There will be peace between humans and animals. No one will be sick. “No one will say: ‘I am sick.’” — Isaiah 33:24',
+      scriptures: ['Isaiah 33:24']
+    },
+    {
+      id: 'bible-bhs3-newearth', topic: 'bible', src: 'bhs-3',
+      stem: 'What does the Bible mean by “the new earth”?',
+      options: [
+        'It means a new arrangement of worship, so that the old calendar and its festivals are replaced by a simpler system forever',
+        'It means the heavenly condition of the anointed, who become a new creation and dwell in righteousness in the heavens above',
+        'It means a rebuilt planet with a new axis and sky, so that the climate is perfect everywhere and the seasons never change',
+        'It means the restored nation of Israel, since that land alone was ever promised to be God’s own inheritance',
+        'Sometimes “earth” means the people on it — so the righteous new earth refers to all who obey God and are blessed by him'
+      ],
+      answer: 4,
+      why: 'The Bible promises: “There are new heavens and a new earth that we are awaiting,” and “in these righteousness is to dwell.” Sometimes when the Bible talks about “the earth,” it’s talking about the people who live on the earth. So the righteous “new earth” refers to all the people who obey God and are blessed by him. — Genesis 11:1',
+      scriptures: ['Genesis 11:1']
+    },
+    {
+      id: 'jesus-bhs5-gift', topic: 'jesus', src: 'bhs-5',
+      stem: 'Why is the ransom God’s greatest gift to humans?',
+      options: [
+        'It opens the way to heaven for all mankind, so that every person who ever lives will be raised to rule with Christ on high',
+        'Jehovah sent his Son, Jesus Christ, so that we can live forever — and by it he proved that he really loves us deeply',
+        'It was bought with the blood of millions of angels, so that its value exceeds anything else that has ever been given to men',
+        'It cancels all punishment at once, so no one who ever lived will face a consequence for anything he has ever done',
+        'It cancels all punishment at once, so that no one who ever lived will ever again face a consequence for anything he has done'
+      ],
+      answer: 1,
+      why: 'Of all the gifts that God has given us, there is one gift that we need more than anything else. It is God’s greatest gift to humans. Jehovah sent his Son, Jesus Christ, so that we can live forever. By sending Jesus to the earth as a ransom, Jehovah has proved that he really loves us. “God loved the world so much that he gave his only-begotten Son.” — John 3:16',
+      scriptures: ['John 3:16']
+    },
+    {
+      id: 'living-bhs5-image', topic: 'living', src: 'bhs-5',
+      stem: 'What does it mean that Adam was created “in God’s image”?',
+      options: [
+        'Adam could see into the spirit world, so that he talked with angels as easily as he talked with his wife in the garden there',
+        'Jehovah gave him qualities like his own — love, wisdom, justice and power — and free will, so he could choose right or wrong',
+        'Adam’s face looked like Jehovah’s face, so the first man could recognize his Creator if he ever appeared before him',
+        'Adam was smaller in size than his Creator but perfectly proportioned, so that he mirrored the shape of God in every limb he had',
+        'Adam never aged at all, so that his image of God showed itself in a body that stayed the same from the first day to the last'
+      ],
+      answer: 1,
+      why: 'Adam was created “in God’s image.” Jehovah gave him qualities like His own, including love, wisdom, justice, and power. He gave Adam free will. Adam was not a robot. God created him so that he could choose to do right or wrong. If Adam had chosen to obey God, he could have lived forever in Paradise. — Genesis 1:27',
+      scriptures: ['Genesis 1:27']
+    },
+    {
+      id: 'god-bhs5-lost', topic: 'god', src: 'bhs-5',
+      stem: 'What did Adam lose when he disobeyed God, and how does it affect us?',
+      options: [
+        'Only his home in the garden, since perfect life was taken back by Jehovah as a warning to the rest of his family',
+        'His free will, which was taken from him so that he could never again choose to do anything against the will of his God',
+        'His position as keeper of the garden, which was given to the angels instead, who now care for the earth in his place',
+        'His friendship with Jehovah, perfect life and Paradise home — sin entered the world, so death spread to his children',
+        'His name in the book of life, so that he will never be resurrected, while his children may still be raised if they obey'
+      ],
+      answer: 3,
+      why: 'When he disobeyed God and was sentenced to death, Adam paid a very high price. He lost his special friendship with Jehovah, his perfect life, and his Paradise home. Because of what Adam did, “sin entered into the world and death through sin, and so death spread to all men because they had all sinned.” — Romans 5:12',
+      scriptures: ['Romans 5:12']
+    },
+    {
+      id: 'bible-bhs5-twothings', topic: 'bible', src: 'bhs-5',
+      stem: 'What two things are basically involved in the idea of a ransom?',
+      options: [
+        'A promise of future freedom, and a debt of gratitude owed to the one who makes the promise of freedom possible for all',
+        'The price paid to release someone or buy something back, and the price that covers or pays the cost of something',
+        'A payment of money to the kidnapper, and a safe return of the one who was taken, with no further danger to anyone involved',
+        'A written contract signed by two witnesses, and an oath sworn before the judge that both sides will honor it',
+        'A sacrifice of an animal at the temple, and a blessing pronounced by the priest upon the one who offers up the gift'
+      ],
+      answer: 1,
+      why: 'What is a ransom? The idea of a ransom basically involves two things. First, a ransom is the price paid to release someone or to buy something back. Second, a ransom is the price that covers, or pays, the cost of something. No human could pay for the enormous damage that Adam did. — Psalm 49:7, 8',
+      scriptures: ['Psalm 49:7']
+    },
+    {
+      id: 'jesus-bhs5-corresponding', topic: 'jesus', src: 'bhs-5',
+      stem: 'Why must the ransom be another perfect human life?',
+      options: [
+        'The Law required a firstborn without defect, so the sacrifice had to match the perfection of the life taken',
+        'All of us are imperfect, so the ransom had to have the same value as the life that Adam lost — a corresponding ransom',
+        'An angel could not pay, because angels were not in the covenant, so only a man from Adam’s line could ever pay the price',
+        'A perfect human life lasts forever, so that its value never fades and can cover the sins of countless millions without end',
+        'Only a perfect life can be offered to Jehovah, since anything less would not balance the scales of justice in his sight'
+      ],
+      answer: 1,
+      why: 'None of us could ever pay the ransom for the perfect life that Adam lost. Why not? Because all of us are imperfect. The ransom that had to be paid was another perfect human life. That is why it is called “a corresponding ransom.” The ransom had to have the same value as the life that Adam lost. — 1 Timothy 2:6',
+      scriptures: ['1 Timothy 2:6']
+    },
+    {
+      id: 'jesus-bhs5-firstcreation', topic: 'jesus', src: 'bhs-5',
+      stem: 'How did Jehovah provide the ransom?',
+      options: [
+        'He created a new man from the dust of the earth, one who had no part in Adam’s sin and could therefore die for all mankind',
+        'He restored Adam briefly to perfect life, and Adam then offered himself again as a sacrifice to cancel the sin of his seed',
+        'He sent his most precious Son, his very first creation, who left heaven and was born as a perfect human without any sin',
+        'He allowed the angels to take human form for a time, so that one of them could lay down a perfect life on behalf of men',
+        'He allowed the angels to take human form for a time, so one of them could lay down a perfect life for men'
+      ],
+      answer: 2,
+      why: 'How did Jehovah provide the ransom? Jehovah sent his most precious Son to the earth. This Son, Jesus, was his very first creation. Jesus was willing to leave his Father and his home in heaven. Jehovah transferred Jesus from heaven to earth, and Jesus was born as a perfect human, without sin. — Luke 1:35',
+      scriptures: ['Luke 1:35']
+    },
+    {
+      id: 'jesus-bhs5-oneman', topic: 'jesus', src: 'bhs-5',
+      stem: 'How could one man be the ransom for all humans?',
+      options: [
+        'Adam lost perfect life for all — Jesus, who never sinned, gave his perfect life to remove death for all of Adam’s children',
+        'The value of his life was multiplied by his resurrection, so that a single payment could be drawn on by every person ever born',
+        'He took the place of Adam as the head of the family, so that whatever happened to him happened to all under his new rule',
+        'He paid in advance for everyone, so that the dead are released from the grave the moment the ransom was presented above',
+        'Jesus lived many times over, so that each life he lived covered a different century of humans who had died in Adam’s sin'
+      ],
+      answer: 0,
+      why: 'The first man, Adam, lost perfect life for all humans when he disobeyed Jehovah. Could another man remove death for all of Adam’s children? Yes. Jesus, who never sinned, gave his perfect life as the ransom. His perfect life could be used to remove death for all of Adam’s children. — 1 Corinthians 15:22',
+      scriptures: ['1 Corinthians 15:22']
+    },
+    {
+      id: 'worship-bhs5-proved', topic: 'worship', src: 'bhs-5',
+      stem: 'Why did Jesus have to suffer so much before he died?',
+      options: [
+        'His body had to be broken like the unleavened bread, so that the perfect life within it could be poured out as a drink offering',
+        'The Law demanded that the high priest suffer with the people, so Jesus as the great priest had to bear their sins himself',
+        'Only through suffering could he learn obedience, since perfection of character is impossible for any son of God without trials',
+        'Satan claimed no human would stay loyal if severely tested — Jesus proved a perfect man can be loyal even in suffering',
+        'He had to fill up what was lacking in his perfection, so his sacrifice would be complete in the eyes of the Father'
+      ],
+      answer: 3,
+      why: 'Why did Jesus have to suffer so much? Because Satan claimed that no human would be loyal to God if he was severely tested. Jesus proved that a perfect man can be loyal to God even if he suffers to the extreme. Imagine how proud Jehovah was of Jesus! “Let us have reason for boasting in the confidence we have.” — Hebrews 3:19',
+      scriptures: ['Hebrews 3:19']
+    },
+    {
+      id: 'living-bhs5-benefit', topic: 'living', src: 'bhs-5',
+      stem: 'Which blessings does the chapter say we already benefit from because of the ransom?',
+      options: [
+        'We are welcomed into the congregation with no further requirements, since the ransom makes every Christian perfect at once',
+        'We are excused from every mistake, since forgiveness covers all past, present and future errors without any repentance',
+        'We are given immortal spirits at once, so that even now our inner person can never die no matter what happens to the flesh',
+        'Our sins are forgiven when we are sorry and ask, we can have a good conscience, and we can be at peace with God right now',
+        'We are healed of every sickness at once, since the ransom cancels the inherited flaw that causes all disease in our bodies'
+      ],
+      answer: 3,
+      why: 'Our sins are forgiven. We should be truly sorry for what we have done wrong and humbly ask Jehovah to forgive us. We can have a good conscience. Jehovah wants us to talk to him about any of our problems and weaknesses. As a result, we can be at peace with God. — 1 John 1:9',
+      scriptures: ['1 John 1:9']
+    },
+    {
+      id: 'worship-bhs5-memorial', topic: 'worship', src: 'bhs-5',
+      stem: 'Why should we attend the Memorial of Christ’s death each year?',
+      options: [
+        'Jesus taught us to remember him — attending shows that we remember the ransom and the love Jehovah and Jesus have for us',
+        'It gives the anointed a chance to partake of the heavenly bread, while the other sheep look on in gratitude for their hope',
+        'It fulfills the command to celebrate the Passover forever, which Jesus transferred to a new observance on that final night',
+        'It is the only worship act God requires of everyone, since all other acts of worship are optional for Christians',
+        'It marks the anniversary of the founding of the Christian congregation, which began on that evening in the upper room then'
+      ],
+      answer: 0,
+      why: 'The evening before Jesus died, he taught us that we should have a memorial of his death. We do this each year, and it is called the Memorial. Jesus wants us to remember that he gave his perfect life as a ransom for us. He said: “Keep doing this in remembrance of me.” “Let us keep the festival, not with old leaven.” — 1 Corinthians 5:8',
+      scriptures: ['1 Corinthians 5:8']
+    },
+    {
+      id: 'kingdom-bhs8-prayer', topic: 'kingdom', src: 'bhs-8',
+      stem: 'What three things did Jesus teach us to pray for?',
+      options: [
+        'That the dead be raised, that justice roll on like waters, and that the meek inherit the earth just as the Law promised',
+        'That God’s name be sanctified, that his Kingdom come, and that his will take place on earth as it is in heaven',
+        'That the end come quickly, that the elect be gathered, and that the temple in heaven be opened to the view of mankind',
+        'That peace reign among men, that nations beat swords into plows, and no one learn war anymore in that day',
+        'That our daily bread be given, that our sins be forgiven, and that we be delivered from the wicked one in the last day'
+      ],
+      answer: 1,
+      why: 'Jesus said: “You must pray, then, this way: ‘Our Father in the heavens, let your name be sanctified. Let your Kingdom come. Let your will take place, as in heaven, also on earth.’” Why did Jesus teach us to pray for those three things? “Let your Kingdom come.” — Matthew 6:10',
+      scriptures: ['Matthew 6:10']
+    },
+    {
+      id: 'kingdom-bhs8-government', topic: 'kingdom', src: 'bhs-8',
+      stem: 'What is God’s Kingdom, and where does it rule from?',
+      options: [
+        'The congregation of believers on earth, which is called a kingdom because it replaces all other governments among mankind',
+        'The restored nation of Israel, which will sit as a kingdom of priests over all the nations of the earth',
+        'A government of perfect men on a renewed earth, with Jesus as its adviser, ruling from a temple built in Jerusalem first',
+        'A spiritual condition in the heart of each believer, so that the kingdom is wherever a Christian happens to live and worship',
+        'A heavenly government set up by Jehovah with Jesus as its King — it will rule over the earth from heaven itself'
+      ],
+      answer: 4,
+      why: 'Jehovah set up a heavenly government and chose Jesus to be its King. The Bible calls this government God’s Kingdom. God’s government will rule over the earth from heaven. That’s why the Bible calls God’s Kingdom a “heavenly Kingdom.” “The kingdom of the world has become the kingdom of our Lord.” — Revelation 11:15',
+      scriptures: ['Revelation 11:15']
+    },
+    {
+      id: 'jesus-bhs8-immortality', topic: 'jesus', src: 'bhs-8',
+      stem: 'What makes Jesus greater than any human king?',
+      options: [
+        'He can read the hearts of each subject, so that no rebel can ever hide a conspiracy from his piercing eyes',
+        'He was born in Bethlehem, the city of David, so that his claim to the throne is stronger than any rival claimant could ever have',
+        'He owns all the cattle on a thousand hills, so that he can supply every need of his subjects without ever taxing anyone at all',
+        'He was taught by Jehovah himself in person, so that his wisdom surpasses that of every human ruler who ever sat on a throne',
+        'He is “the one alone having immortality” — human rulers all die, but Jesus will never die, so his good lasts forever'
+      ],
+      answer: 4,
+      why: 'The Bible says that Jesus is greater than any human king because he is “the one alone having immortality.” All human rulers eventually die, but Jesus will never die. All the good that Jesus will do for us will last forever. “The King of those who rule as kings.” — 1 Timothy 6:16',
+      scriptures: ['1 Timothy 6:16']
+    },
+    {
+      id: 'jesus-bhs8-fair', topic: 'jesus', src: 'bhs-8',
+      stem: 'According to Isaiah’s prophecy, how will Jesus judge as King?',
+      options: [
+        'With speed — deciding every case in a single day, so no one waits long for the justice he seeks from his King',
+        'With silence — letting actions speak for themselves, so that the record of each one’s works condemns or justifies him alone',
+        'With signs — confirming his verdicts by miracles, so that all can see at once who is righteous and who is a liar before him',
+        'With fairness — not by what appears to his eyes or according to what his ears hear — and he will judge the lowly fairly',
+        'With strictness — measuring every deed by the letter of the Law and showing no mercy to anyone who has slipped up even once'
+      ],
+      answer: 3,
+      why: 'Bible prophecy says that Jesus will be a fair and compassionate King: “The spirit of Jehovah will settle upon him... He will not judge by what appears to his eyes, nor reprove simply according to what his ears hear. He will judge the lowly with fairness.” — Isaiah 11:4',
+      scriptures: ['Isaiah 11:4']
+    },
+    {
+      id: 'org-bhs8-rulewith', topic: 'org', src: 'bhs-8',
+      stem: 'How do we know that Jesus will not rule alone?',
+      options: [
+        'Every angel in heaven shares the rule, so that the government is a council of spirit creatures who were there from the start',
+        'The faithful of old are raised as a council of elders, who advise the King on every matter before his throne',
+        'God selected some humans to rule with him — Paul told Timothy that if we endure we will also rule together as kings',
+        'The archangel Michael is his deputy, and together they govern the congregation from the temple in heaven before the throne',
+        'The twelve apostles sit on twelve thrones judging the twelve tribes, so that the government already has its judges in place'
+      ],
+      answer: 2,
+      why: 'God has selected some humans to rule with Jesus in the heavenly government. The apostle Paul told Timothy: “If we go on enduring, we will also rule together as kings.” How many will rule as kings with Jesus? “These were bought from among mankind.” — Revelation 14:4',
+      scriptures: ['Revelation 14:4']
+    },
+    {
+      id: 'org-bhs8-144', topic: 'org', src: 'bhs-8',
+      stem: 'Who are the144,000 that John saw in his vision?',
+      options: [
+        'The sons of Adam who were never sinners, since they died before reaching an age of accountability and therefore kept innocent',
+        'The resurrected patriarchs of old, who are gathered to the heavenly city to serve as princes under the hand of the great King',
+        'Faithful Christians chosen to rule as kings over the earth with Jesus — they have his Father’s name written on them',
+        'The resurrected patriarchs of old, gathered to the heavenly city to serve as princes under the great King',
+        'The angels who remained loyal through the great test, who are given thrones around the glassy sea to sing the songs of praise'
+      ],
+      answer: 2,
+      why: 'John saw Jesus as King in heaven with144,000 other kings. They “have his name and the name of his Father written on their foreheads.” “These are the ones who keep following the Lamb no matter where he goes. These were bought from among mankind.” They are chosen “to rule as kings over the earth.” — Revelation 5:10',
+      scriptures: ['Revelation 5:10']
+    },
+    {
+      id: 'spirit-bhs8-war', topic: 'spirit', src: 'bhs-8',
+      stem: 'What two important events happened when Jesus became King?',
+      options: [
+        'God’s Kingdom began to rule with Jesus as King, and Satan was thrown out of heaven down to the earth itself',
+        'The great crowd was sealed, and the four horsemen were unleashed to ride across the whole earth in judgment of mankind',
+        'The trumpets began to sound, and the bowls of wrath were poured out upon the earth to finish the anger of the Almighty',
+        'The two witnesses were killed, and the wild beast made war with them and conquered them for three days',
+        'The seven seals were opened, and the temple in heaven was filled with smoke, so that no one could enter it for a time'
+      ],
+      answer: 0,
+      why: 'The Bible explains that soon after Jesus was made King of God’s Kingdom, he would go to war against Satan. Verse10 of Revelation12 describes two very important events. God’s Kingdom begins to rule with Jesus Christ as King, and Satan is thrown out of heaven down to the earth. “Be glad, you heavens and you who reside in them!” — Revelation 12:12',
+      scriptures: ['Revelation 12:12']
+    },
+    {
+      id: 'kingdom-bhs8-daniel', topic: 'kingdom', src: 'bhs-8',
+      stem: 'What does the prophecy at Daniel2:44 tell us about God’s Kingdom?',
+      options: [
+        'It would begin while other governments still exist, last forever, and fight and win to stand alone as the only government',
+        'It would be a spiritual kingdom that never touches politics, so that its only battle is the fight of faith in the hearts of men',
+        'It would be set up after every other government had already fallen, so that it would reign over a world without any rivals at all',
+        'It would be handed down from father to son like the kingdoms of men, so that its king would never be chosen by vote of the people',
+        'It would begin in heaven only after the earth had been cleansed, so no war would be needed to take over rulership'
+      ],
+      answer: 0,
+      why: 'The prophecy says: “In the days of those kings the God of heaven will set up a kingdom that will never be destroyed... It will crush and put an end to all these kingdoms, and it alone will stand forever.” It would begin ruling while other governments still exist, and there would be war between it and them. — Daniel 2:44',
+      scriptures: ['Daniel 2:44']
+    },
+    {
+      id: 'living-bhs8-reasons', topic: 'living', src: 'bhs-8',
+      stem: 'What three reasons does the chapter give for why we need God’s Kingdom?',
+      options: [
+        'We need protection from demons, we need the temple rebuilt in Jerusalem, and we need the priesthood restored among mankind again',
+        'We need the Law written on our hearts, we need the Sabbath restored, and we need the festivals again kept as they were at first',
+        'We are sinners who get sick and die, we are surrounded by wicked people, and human governments have been weak, cruel or corrupt',
+        'We need our prayers answered, we need the dead restored, and we need a teacher who can explain every mystery of the heavens',
+        'We need peace among nations, we need an end to poverty and hunger, and we need a ruler who can heal the planet’s damaged skies'
+      ],
+      answer: 2,
+      why: 'There are at least three reasons. First, we are sinners, so we get sick and die — but under God’s Kingdom, we will live forever. Second, we are surrounded by wicked people, and God will remove them. Third, human governments have been weak, cruel, or corrupt. “Man has dominated man to his harm.” — Ecclesiastes 8:9',
+      scriptures: ['Ecclesiastes 8:9']
+    },
+    {
+      id: 'god-bhs8-1914', topic: 'god', src: 'bhs-8',
+      stem: 'When did Jesus begin to rule as King, and how do we know?',
+      options: [
+        'In1879 — when the preaching work began, since the King must be on his throne before any witness could ever bear witness',
+        'In33 C.E. — immediately after his resurrection, when Jehovah installed him at his right hand in the sight of all the angels',
+        'In1914 — sincere Christians understood the year beforehand, and world events since then have proved that they were correct',
+        'In1967 — when the great tribulation began, since the King only starts to rule once the nations gather against his people for war',
+        'At the end of the thousand years — when he hands the kingdom back to his Father, having first rule over men for a thousand years'
+      ],
+      answer: 2,
+      why: 'For many years before1914, a group of sincere Christians understood that it would be an important year in Bible prophecy. World events since1914 have proved that they were correct. Jesus began to rule as King in that year. “Jehovah says to my Lord: ‘Sit at my right hand until I place your enemies as a stool for your feet.’” — Hebrews 1:13',
+      scriptures: ['Hebrews 1:13']
     }
   ];
 
