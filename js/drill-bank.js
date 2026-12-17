@@ -78113,6 +78113,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'God was often invoked as a witness. An oath was sworn. Men at times arranged a sign or witness, such as a gift, a pillar or heap of stones, or the naming of a place. Jehovah used a rainbow in one instance. — Genesis 31:50; Genesis 9:12-16',
       scriptures: ['Genesis 9:12']
+    },
+    {
+      id: 'org-it-cherub-rank', topic: 'org', src: 'it-cherub',
+      stem: 'How are cherubs classified among the angelic creatures?',
+      options: [
+        'They are earthly guardians given charge over mankind since the day when Adam and Eve were driven out of the garden of Eden in the',
+        'They are the highest order of angels, above the seraphs, and they alone are permitted to stand in the immediate presence of the',
+        'They are a symbol of the law of God rather than living beings, since the word always refers to the carved figures that decorated',
+        'They are a class of spirit creatures whose only duty is to guard the entrances of the places where Jehovah chooses to',
+        'They are angelic creatures of high rank having special duties, distinguished from the order of seraphs that stand about the'
+      ],
+      answer: 4,
+      why: 'The cherub (cherʹub) is an angelic creature of high rank having special duties, distinguished from the order of seraphs. The first of the92 times they are mentioned in the Bible is at Genesis3:24, where they were posted to guard the way to the tree of life. — Genesis 3:24',
+      scriptures: ['Genesis 3:24']
+    },
+    {
+      id: 'bible-it-cherub-eden-count', topic: 'bible', src: 'it-cherub',
+      stem: 'How many cherubs were stationed at the entrance of Eden?',
+      options: [
+        'A countless host was posted there, as many as the stars of heaven, so that the whole encircling garden was under the watchful eyes',
+        'Four were posted there, one at each corner of the garden, so that no one could approach the tree of life from any direction',
+        'The number is not important, since only one cherub was needed to do the work of guarding',
+        'The Bible does not disclose whether more than two were posted there — it only tells us that after driving Adam and Eve out',
+        'Exactly two were posted there, one on each side of the way to the tree of life'
+      ],
+      answer: 3,
+      why: 'After God’s driving Adam and Eve out of Eden, cherubs (Heb., keru·vimʹ) were posted at the E entrance with a flaming blade of a sword “to guard the way to the tree of life.” Whether more than two were stationed there is not disclosed. — Genesis 3:24',
+      scriptures: ['Genesis 3:24']
+    },
+    {
+      id: 'bible-it-cherub-paul', topic: 'bible', src: 'it-cherub',
+      stem: 'How did the apostle Paul describe the cherubs of the tabernacle?',
+      options: [
+        'As “glorious cherubs overshadowing the propitiatory cover,” showing that they were figures of real angelic creatures associated',
+        'As “keepers of the law,” because the tablets of the covenant rested beneath them in the ark',
+        'As “ministers of judgment,” since their faces were always turned downward toward any who approached the ark',
+        'As “witnesses of the covenant,” because the cherubs stood as silent reminders to Israel of the promises that Jehovah had made to',
+        'As “guardians of the sacred fire,” a phrase that points to the flaming sword at Eden rather than to the hammered gold figures that'
+      ],
+      answer: 0,
+      why: 'The apostle Paul describes them as “glorious cherubs overshadowing the propitiatory cover.” These cherubs were associated with the presence of Jehovah: “I will speak with you from above the cover, from between the two cherubs that are upon the ark of the testimony.” — Hebrews 9:5; Exodus 25:22',
+      scriptures: ['Hebrews 9:5']
+    },
+    {
+      id: 'living-it-cherub-chariot', topic: 'living', src: 'it-cherub',
+      stem: 'What did the cherubs represent in the symbolism of Jehovah’s worship?',
+      options: [
+        'They represented the two tablets of the covenant, since their wings were spread over the cover where the Law rested',
+        'They served as the representation of the chariot of Jehovah upon which he rode',
+        'They stood for the two parts of the sacred name of God, the merciful and the',
+        'They typified the faithfulness of the Levitical priests, who guarded the sacred things of the tabernacle day by day and never',
+        'They illustrated the sun and the moon that Jehovah set in the heavens to rule the day and the night'
+      ],
+      answer: 1,
+      why: 'In symbol, the cherubs served as “the representation of the chariot” of Jehovah upon which he rode, and the wings of the cherubs offered both guarding protection and swiftness in travel. So David described the speed with which Jehovah came to his aid, like one who “came riding upon a cherub and came flying.” — 1 Chronicles 28:18; Psalm 18:10',
+      scriptures: ['1 Chronicles 28:18']
+    },
+    {
+      id: 'org-it-cherub-carvings', topic: 'org', src: 'it-cherub',
+      stem: 'Besides the two great cherubs of the Most Holy, where else did cherub figures appear in the temples?',
+      options: [
+        'They were carved on the twelve loaves of showbread that stood before Jehovah in the Holy',
+        'Engraved carvings of cherubs overlaid with gold decorated the walls and doors of Solomon’s temple',
+        'They were placed above the four corners of the altar of burnt offering, facing outward',
+        'They appeared only on the veil that divided the Holy from the Most Holy',
+        'They were painted on the garments of the high priest, one on each shoulder and one on the breastpiece'
+      ],
+      answer: 1,
+      why: 'Engraved carvings of cherubs, overlaid with gold, decorated the walls and doors of Solomon’s temple. Likewise the sides of the copper water carriages were ornamented with cherubs. In a similar manner, carved cherubs ornamented the walls and doors of the temple that Ezekiel envisioned. — 1 Kings 6:29, 35; Ezekiel 41:17-20',
+      scriptures: ['1 Kings 6:29']
+    },
+    {
+      id: 'bible-it-cherub-ezekiel', topic: 'bible', src: 'it-cherub',
+      stem: 'How did Ezekiel identify the strange “living creatures” of his visions?',
+      options: [
+        'After describing them as “living creatures” with faces and wings, he later calls them cherubs',
+        'He shows that they were the elders who sat around the throne of God, since he counts them in the same number and describes them as',
+        'He names them the “living spirits of the whirlwind,” because they moved so swiftly with the wheels of the chariot that they seemed',
+        'He identifies them as the four cherubs that guarded the four corners of the earth',
+        'He calls them seraphs in his later chapters, which shows that the creatures of his vision belonged to the same order that Isaiah'
+      ],
+      answer: 0,
+      why: 'Ezekiel relates a number of visions in which symbolic cherubs of unusual description were seen. After speaking of them as “living creatures,” he later identifies them as “cherubs.” In these pictorial visions the cherubs are intimately associated with the glorious personage of Jehovah and constantly attendant upon him. — Ezekiel 1:5-28; 10:1-22',
+      scriptures: ['Ezekiel 1:5-28']
+    },
+    {
+      id: 'worship-it-cherub-city', topic: 'worship', src: 'it-cherub',
+      stem: 'What does the article say about a city named Cherub?',
+      options: [
+        'It was the city where the ark of the covenant rested for twenty years in the house of',
+        'It was a city of the Levites in the territory of Benjamin, where the sons of Aaron kept a storehouse of the holy incense that was',
+        'It was a fortress built by Solomon on the edge of the wilderness to guard the southern approach to Jerusalem',
+        'It was a city in Babylonia from which certain exiles returned to Jerusalem in537 B.C.E.',
+        'It was the name of the region where the cherubs were believed to dwell in the visions of the prophets'
+      ],
+      answer: 3,
+      why: 'A second meaning of the word is a city in Babylonia from which certain exiles returned to Jerusalem in537 B.C.E. They were unable to trace their genealogy and therefore could not prove whether they were Israelites. — Ezra 2:59; Nehemiah 7:61',
+      scriptures: ['Ezra 2:59']
+    },
+    {
+      id: 'bible-it-cherub-tyre', topic: 'bible', src: 'it-cherub',
+      stem: 'What judgment did Ezekiel pronounce on the king of Tyre in his dirge?',
+      options: [
+        'He called him a mighty warrior who had exalted himself above the stars of God',
+        'He called him a thief who had robbed the temple of Jehovah of its sacred vessels',
+        'He called him a serpent of the sea who had attacked the people of Jehovah',
+        'He called him a false prophet who had deceived the nations with lying signs and wonders',
+        'He called him a glorious covering cherub who had once been in Eden, the garden of God'
+      ],
+      answer: 4,
+      why: 'Ezekiel was told to “lift up a dirge concerning the king of Tyre,” in which he calls the king a glorious covering cherub that was once “in Eden, the garden of God,” but who was stripped of his beauty. Jehovah said: “I shall put you as profane out of the mountain of God, and I shall destroy you, O cherub that is covering.” — Ezekiel 28:12, 16, 18',
+      scriptures: ['Ezekiel 28:12']
+    },
+    {
+      id: 'bible-it-seraphs-snakes', topic: 'bible', src: 'it-seraphs',
+      stem: 'Where else does the Hebrew root behind “seraphs” appear in the Bible?',
+      options: [
+        'It occurs only of the angels themselves, since the root was set apart for their order alone and was never used of any creature',
+        'It occurs of the sun in the poetic books, where the psalmists compared its heat to the burning ones that serve in the heavens',
+        'It occurs of the fire on the altar of burnt offering, where the priests had to keep the flame burning day and night',
+        'It occurs of earthly creatures in the plural and singular, meaning “poisonous” or “fiery snake,” as when the fiery seraphs',
+        'It occurs of the lamps of the golden lampstand in the tabernacle, since each flame was said to burn like a fiery one'
+      ],
+      answer: 3,
+      why: 'The Hebrew word sera·phimʹ is a plural noun derived from the verb sa·raphʹ, meaning “burn,” so it literally means “burning ones.” Elsewhere the noun occurs in singular or plural and refers to earthly creatures, the meaning being variously “poisonous,” “fiery,” and “fiery snake.” — Numbers 21:6, 8',
+      scriptures: ['Numbers 21:6']
+    },
+    {
+      id: 'living-it-seraphs-number', topic: 'living', src: 'it-seraphs',
+      stem: 'How many seraphs are there around Jehovah’s throne?',
+      options: [
+        'There are twenty-four of them, matching the elders who sit on thrones around the throne of God',
+        'Their number is the same as the number of cherubs mentioned in the Bible, ninety-two in all',
+        'Exactly six were seen, one for each wing of the creatures themselves, and they stood in a circle around the throne so that each',
+        'There are seven, the full number of perfection, since the article notes that the seraphs form the complete circle of attendants',
+        'The number is not mentioned in the vision — Isaiah tells only that each one had six wings and that they were calling to one'
+      ],
+      answer: 4,
+      why: 'The number of seraphs is not mentioned, but they were calling to one another, evidently meaning that some were on each side of the throne and were declaring Jehovah’s holiness and glory in antiphonal song, one repeating after the other. — Isaiah 6:2, 3',
+      scriptures: ['Isaiah 6:2']
+    },
+    {
+      id: 'worship-it-seraphs-antiphonal', topic: 'worship', src: 'it-seraphs',
+      stem: 'What does “calling to one another” suggest about how the seraphs sang?',
+      options: [
+        'That they sang in unison without any answering part, since the holiness of Jehovah is such that no variation could be permitted in',
+        'That some stood on each side of the throne and sang in antiphonal song, one group repeating after the other',
+        'That each seraph sang a verse of his own composition, and the others listened in silence until he had finished',
+        'That they sang only once in their existence, at the moment of their creation',
+        'That they sang to Isaiah alone, since the prophet was the only one who could hear them in the temple'
+      ],
+      answer: 1,
+      why: 'They were calling to one another, evidently meaning that some were on each side of the throne and were declaring Jehovah’s holiness in antiphonal song, one repeating after the other or responding with a part of the declaration. Compare the reading of the Law and the people’s answering. — Deuteronomy 27:11-26',
+      scriptures: ['Deuteronomy 27:11-26']
+    },
+    {
+      id: 'living-it-seraphs-hover', topic: 'living', src: 'it-seraphs',
+      stem: 'How may the “standing” of the seraphs above Jehovah be understood?',
+      options: [
+        'That they lay flat upon their faces upon the floor of the temple, since no one may look upon Jehovah and live',
+        'That they sat upon the very rim of the throne itself, resting upon the',
+        'That they were suspended in the air above the throne by their wings alone, never touching the floor at any time',
+        'That they stood firmly upon the floor of the Holy compartment with both feet planted',
+        'That they may have been hovering by means of one of their sets of wings'
+      ],
+      answer: 4,
+      why: 'The word rendered “standing” may be understood as “hovering,” just as the cloud was “standing” or hovering by the entrance of the tent of meeting in the wilderness years, so the seraphs may have hovered above Jehovah by means of one of their sets of wings. — Deuteronomy 31:15; Isaiah 6:2',
+      scriptures: ['Deuteronomy 31:15', 'Isaiah 6:2']
+    },
+    {
+      id: 'bible-it-seraphs-robe', topic: 'bible', src: 'it-seraphs',
+      stem: 'Where exactly did the seraphs position themselves in relation to Jehovah?',
+      options: [
+        'Behind the throne, out of sight of the face of Jehovah, so that they could only hear his voice and never look upon his glory',
+        'Directly above his crown, since the seraphs were the highest of the angels and their place was over the head of the One who sits',
+        'Not towering above his head, but hovering above the robe with which the hall was filled, as Professor Delitzsch comments',
+        'At the four corners of the throne itself, each one gripping a corner with two of his wings',
+        'Below the throne, upon the floor of the temple, since the vision shows them standing upon the ground and using one set of wings to'
+      ],
+      answer: 2,
+      why: 'No description is given of the Divine Person. However, the skirts of his majestic garment are said to have filled the temple, leaving no place for anyone to stand. Professor Delitzsch comments: “The seraphim would not indeed tower above the head of Him that sat upon the throne, but they hovered above the robe.” — Isaiah 6:1, 2',
+      scriptures: ['Isaiah 6:1']
+    },
+    {
+      id: 'god-it-seraphs-nopicture', topic: 'god', src: 'it-seraphs',
+      stem: 'Does Isaiah’s account describe what Jehovah looked like?',
+      options: [
+        'No description of the Divine Person is given — only that the skirts of his majestic garment filled the temple',
+        'Yes, it describes a man of great height whose head reached to the ceiling of the temple',
+        'Yes, it describes him as an aged man seated upon a golden throne with a crown upon his head and a scepter in his hand',
+        'Yes, it says that he was like a great fire burning upon the altar, and that the seraphs drew near to him with fear and trembling',
+        'Yes, it says that a great light shone from his face and that no one could look upon him because of the brightness of his glory'
+      ],
+      answer: 0,
+      why: 'No description is given of the Divine Person. However, the skirts of his majestic garment are said to have filled the temple, leaving no place for anyone to stand. His throne did not rest upon the ground but, besides being “lofty,” was “lifted up.” — Isaiah 6:1',
+      scriptures: ['Isaiah 6:1']
+    },
+    {
+      id: 'worship-it-seraphs-universe', topic: 'worship', src: 'it-seraphs',
+      stem: 'What work does the cry of the seraphs indicate they carry out?',
+      options: [
+        'That they guard the books of judgment that stand before the throne of God',
+        'That they see to it that Jehovah’s holiness is declared and his glory acknowledged in all parts of the universe',
+        'That they offer the sacrifices of the people upon the golden altar before the throne',
+        'That they carry messages from Jehovah to the nations of mankind, since their cry of holiness is the signal for the prophets to',
+        'That they train the newly created angels in the ways of worship, for their antiphonal song is the lesson that all the sons of God'
+      ],
+      answer: 1,
+      why: 'The cry of the seraphs concerning God’s holiness shows that they have to do with seeing that his holiness is declared and that his glory is acknowledged in all parts of the universe, including the earth. — Isaiah 6:3',
+      scriptures: ['Isaiah 6:3']
+    },
+    {
+      id: 'living-it-seraphs-cleansing', topic: 'living', src: 'it-seraphs',
+      stem: 'What may the seraphs’ work of cleansing away sin among God’s people involve?',
+      options: [
+        'It means that the seraphs sprinkle the water of purification upon the people of God at each new moon, as the priests did in Israel',
+        'It involves the daily washing of the consciences of the angels themselves',
+        'It may be associated with cleansing away sin from among God’s people, such cleansing being based on the sacrifice of Jesus Christ',
+        'It describes the work of teaching the young ones in the congregation to keep themselves clean in their daily lives',
+        'It refers only to the burning away of the dross of the nations at the final judgment'
+      ],
+      answer: 2,
+      why: 'One of the seraphs touched Isaiah’s lips to cleanse away his sin and his error by means of a glowing coal from off the altar. This may indicate that their work is in some way associated with cleansing away sin from among God’s people, such cleansing being based on the sacrifice of Jesus Christ on God’s altar. — Isaiah 6:6, 7',
+      scriptures: ['Isaiah 6:6']
+    },
+    {
+      id: 'living-it-covenant-customs', topic: 'living', src: 'it-covenant',
+      stem: 'What customs sometimes accompanied the making of a covenant in ancient times?',
+      options: [
+        'Both parties fasted for seven days and offered a whole burnt offering upon the altar',
+        'Both parties ate of the same loaf and drank from the same cup before the witnesses, as the nations around them did',
+        'Festivities were held, a communion meal might be eaten as with the Law covenant',
+        'The parties exchanged signet rings and sealed tablets before the priests',
+        'A stone was set up as a witness between them, and each party walked around it seven times while calling upon his gods to mark the'
+      ],
+      answer: 2,
+      why: 'At times festivities accompanied the making of alliances. A communion meal might be participated in, as in conjunction with the making of the Law covenant. The superior party might present to the other some article of his dress or arms. The covenanters uttered the strongest curses on the party who should later violate the covenant. — 1 Samuel 18:3, 4',
+      scriptures: ['1 Samuel 18:3']
+    },
+    {
+      id: 'org-it-covenant-written', topic: 'org', src: 'it-covenant',
+      stem: 'How were covenants sometimes put in writing in Bible times?',
+      options: [
+        'They were written in the dust of the temple floor with a rod, and they remained there until the next rain washed them away',
+        'The Ten Commandments were written on stone by God’s finger, Jeremiah wrote a deed, affixed a seal, and took witnesses',
+        'They were written on skins of lambs and kept in the breastpiece of the high priest',
+        'The terms were always carved into the walls of the tabernacle, so that every Israelite who entered the courtyard could read them',
+        'They were recorded on scrolls of papyrus and placed in the public square of each city, where a herald read them every Sabbath'
+      ],
+      answer: 1,
+      why: 'The Ten Commandments were written on stone by “God’s finger.” Jeremiah wrote a deed, affixed a seal, and took witnesses. Clay tablets of ancient peoples have been found, setting forth the terms of contracts. Often these were sealed within clay envelopes. — Exodus 31:18; Jeremiah 32:9-15',
+      scriptures: ['Jeremiah 32:9-15']
+    },
+    {
+      id: 'bible-it-lake-basanos', topic: 'bible', src: 'it-lake',
+      stem: 'What does the Greek word ba·saʹnos, used for “torment,” mean in the Septuagint?',
+      options: [
+        'It means a prison cell of the dead, since the word was used of the underground rooms where the captives of war were kept until the',
+        'It means a bitter frost that numbs the body, since the ancients used the word of the cold that grips a man in the depths of winter',
+        'It means a weighing of the soul upon scales, since the word was used of the testing of metals in a balance',
+        'It means punishment by death, as when Ezekiel was told that the righteous man cannot be saved in his day of unfaithfulness',
+        'It means a slow burning by fire, since the root of the word describes the heat that rises from a furnace'
+      ],
+      answer: 3,
+      why: 'In the Septuagint the word ba·saʹnos means “punishment by death,” as illustrated at Ezekiel 3:20. The torment of the lake of fire is therefore the second death, the destruction from which there is no awakening for those who are found written in the scroll of death and cast into it at the last day before Jehovah. — Revelation 20:15',
+      scriptures: ['Revelation 20:15']
+    },
+    {
+      id: 'kingdom-it-lake-order', topic: 'kingdom', src: 'it-lake',
+      stem: 'In what order does the book of Revelation show beings being hurled into the lake of fire?',
+      options: [
+        'The beast and the false prophet were hurled in first, at the end of Christ’s thousand-year reign the Devil joins them',
+        'All of them were hurled in together at the same moment, at the close of the great day of Jehovah, so that the beast',
+        'First death and Hades were hurled in, since they must give up all of their dead before the judgment can begin',
+        'First the Devil was hurled in at the end of the thousand years, then the beast and the false prophet were added after the',
+        'The order is not revealed in the book of Revelation, which speaks of the lake only as a single destination for all who are'
+      ],
+      answer: 0,
+      why: 'Revelation gives the sequence in order: the beast and the false prophet are hurled into the lake of fire at the close of the great day of Jehovah at Armageddon and remain there through the thousand years, the Devil is cast in after the thousand years are ended, and last of all death and Hades and anyone not found written in the book of life are hurled in after the dead are judged before the great white throne. — Revelation 19:20; Revelation 20:10; Revelation 20:15',
+      scriptures: ['Revelation 19:20', 'Revelation 20:10', 'Revelation 20:15']
+    },
+    {
+      id: 'living-fg12-repent', topic: 'living', src: 'fg-12',
+      stem: 'What does the lesson say about the prayers of those who have sinned badly?',
+      options: [
+        'The lesson does not say that gross sinners can be heard at all, since it names only the hindered prayers of the husband and the',
+        'Only the prayers of the young are heard by Jehovah, since the old have had their day of repentance and the door of mercy has',
+        'No prayer can undo a life of gross sin, and such a person must first make amends to those he has wronged before Jehovah will even',
+        'Jehovah will accept the prayers of even gross sinners if they repent, though he refuses the prayers of those who persist in',
+        'Gross sinners may pray, but their prayers are heard only if they are offered through the intercession of the anointed ones'
+      ],
+      answer: 3,
+      why: 'Prayer is a privilege. Nevertheless, God will accept the prayers of even gross sinners if they repent. The Israelites persisted in badness and God refused to hear their prayers, but Jehovah says: “Let the wicked man leave his way, and let the unrighteous man his thoughts; let him return to Jehovah, that he may have mercy.” — Isaiah 55:7',
+      scriptures: ['Isaiah 55:7']
+    },
+    {
+      id: 'bible-fg13-falseteaching', topic: 'bible', src: 'fg-13',
+      stem: 'What makes false religion displeasing to God, according to the lesson?',
+      options: [
+        'It teaches ideas that are not in the Bible, including false teachings about God and about the dead',
+        'It asks for money from its members, which Jehovah hates, since his worship is to be offered',
+        'It holds its services in buildings that Jehovah never approved, since the true worship of God is to be offered in the open air',
+        'It keeps its members from reading the Bible for themselves, since its priests have hidden the sacred book from the people for',
+        'It observes days of worship that Jehovah never commanded, which is the one mark by which the people of God are known in every age'
+      ],
+      answer: 0,
+      why: 'Whereas true religion glorifies God, false religion displeases him. It teaches ideas that are not in the Bible, including false teachings about God and about the dead. But Jehovah wants people to know the truth about him. — Ezekiel 18:4; 1 Timothy 2:3-5',
+      scriptures: ['Ezekiel 18:4']
+    },
+    {
+      id: 'worship-fg13-firstcentury', topic: 'worship', src: 'fg-13',
+      stem: 'What example did sincere people of the first century set for us?',
+      options: [
+        'They turned away from the synagogue and met in homes without any arrangement of overseers or elders at all',
+        'They fasted twice in the week and gave a tenth of all that they possessed to the temple, and Jehovah prospered them in return',
+        'When they heard the good news from the apostles they responded with joy, learned a new and happier way of life',
+        'They waited in the upper room for the promise of the Father before they began to preach',
+        'They sold all that they had and gave it to the poor, so that none of them had anything of his own'
+      ],
+      answer: 2,
+      why: 'In the first century, when sincere people heard the good news from the apostles, they responded with joy. They learned a new way of life from Jehovah, a happier way of life with a purpose and a hope. They responded to the good news by putting Jehovah first in their lives. — 1 Thessalonians 1:8, 9',
+      scriptures: ['1 Thessalonians 1:8']
+    },
+    {
+      id: 'kingdom-fg13-evilends', topic: 'kingdom', src: 'fg-13',
+      stem: 'For what evils does the lesson say religion has been used?',
+      options: [
+        'For the collection of taxes from the poor and the rich alike, since the priests of the nations have always claimed a share of the',
+        'For the training of armies and the blessing of the weapons of war, since the kings',
+        'For the keeping of the people in ignorance, since the teachers of religion have hidden the knowledge of reading and writing from',
+        'For the making of images that are bowed down to by the people, since every false religion has set up carved figures before the',
+        'For terrorism, genocide, war, and child abuse, which saddens sincere believers in God'
+      ],
+      answer: 4,
+      why: 'Religion has been used for evil ends. According to news reports, some religions are even involved in terrorism, genocide, war, and child abuse. How this saddens sincere believers in God! God’s Word refers to all false religion as “Babylon the Great.” — Matthew 24:3-5, 11, 12',
+      scriptures: ['Matthew 24:3-5']
+    },
+    {
+      id: 'kingdom-fg14-replaced', topic: 'kingdom', src: 'fg-14',
+      stem: 'What happened to Israel’s role as Jehovah’s people?',
+      options: [
+        'Israel retained its role until the day when the Romans destroyed the temple in Jerusalem',
+        'Israel’s role was suspended only for a time, until the number of the nations had been reached',
+        'In time Israel lost God’s favor, and Jehovah replaced that nation with the Christian congregation',
+        'Israel never lost its role, since the promises to the nation are without revocation',
+        'Israel’s role was transferred to the Gentiles at the moment when Jesus told the Pharisees that the kingdom of God would be taken'
+      ],
+      answer: 2,
+      why: 'In time, Israel lost God’s favor, and Jehovah replaced that nation with the Christian congregation. Now, in place of the Israelites, true Christians serve as Jehovah’s witnesses. — Matthew 21:43; Acts 15:14, 17',
+      scriptures: ['Acts 15:14']
+    },
+    {
+      id: 'org-fg14-governingbody', topic: 'org', src: 'fg-14',
+      stem: 'What does the lesson say about the Governing Body today?',
+      options: [
+        'It is made up of the elders of the largest congregation alone, since size has always been the measure of authority among the',
+        'It is a group of anointed Christians who meet in one place only and never travel',
+        'It is an arrangement that exists only in the lands where Jehovah’s Witnesses are free to meet',
+        'It is the same body that has existed since the apostles fell asleep in',
+        'It is a body of experienced elders who oversee branch offices that translate'
+      ],
+      answer: 4,
+      why: 'Similarly today, Jehovah’s Witnesses worldwide benefit from a Governing Body of experienced elders. It oversees branch offices that translate, print, and distribute Bible-study material in over600 languages. Thus the Governing Body can provide Scriptural encouragement and direction for over100,000 congregations worldwide. In each congregation, qualified men serve as elders, or overseers. — 1 Peter 5:2, 3',
+      scriptures: ['1 Peter 5:2']
+    },
+    {
+      id: 'god-ct-handy-agnostic', topic: 'god', src: 'ct-handiwork',
+      stem: 'How does the book say Thomas H. Huxley’s term “agnostic” misapplies Paul’s phrase?',
+      options: [
+        'Huxley coined the word from the Greek for “without knowledge,” and he applied it to men who deny that any cause at all lies behind',
+        'Huxley held that the ultimate cause and the essential nature of things are unknown or unknowable',
+        'Huxley applied the term to those who say they do not know whether God exists',
+        'Huxley meant that no one can know God at all, since the mind of man is too small to grasp the divine',
+        'Huxley took the word from the inscription on the Athenian altar and applied it to scientists who refuse to draw conclusions from'
+      ],
+      answer: 1,
+      why: 'Huxley applied the word to those who hold that “the ultimate cause (God) and the essential nature of things are unknown or unknowable.” But is the Creator really unknowable? That is a misapplication of Paul’s phrase. Paul was simply saying that He was unknown to those Athenians. Paul urged them to seek to know the Creator, for “he is not far off from each one of us.” — Acts 17:27',
+      scriptures: ['Acts 17:27']
+    },
+    {
+      id: 'bible-ct-handy-greeks', topic: 'bible', src: 'ct-handiwork',
+      stem: 'What views of the Epicureans and Stoics does the book describe?',
+      options: [
+        'The Epicureans believed that the gods made the world but take no interest in the affairs of men',
+        'The Epicureans denied the existence of any gods at all and held that the universe arose by chance from the collision of atoms in',
+        'The Epicureans held that the gods were too remote to do good or harm and that man is a product of nature through spontaneous',
+        'The Epicureans taught that the soul dies with the body and that man should therefore seek pleasure above all else in this short',
+        'The Epicureans held that man should withdraw from public life and live quietly with his friends'
+      ],
+      answer: 2,
+      why: 'The philosopher Epicurus is said to have believed that “gods are too remote to do you any more harm than good,” and that man is a product of nature, probably through spontaneous generation. Alongside the Epicureans were the Greek Stoics, who gave nature the position of God, supposing that impersonal energy from humans is reabsorbed into the ocean of energy making up God. — Acts 17:18',
+      scriptures: ['Acts 17:18']
+    },
+    {
+      id: 'bible-ct-handy-temples', topic: 'bible', src: 'ct-handiwork',
+      stem: 'What did Paul tell the Athenians about where God dwells?',
+      options: [
+        'That the God who made the world and all things in it, being Lord of heaven and earth',
+        'That Jehovah has chosen to dwell only in the temple that Solomon built in Jerusalem',
+        'That Jehovah dwells in the heaven of heavens, which are too great for him to dwell in with men',
+        'That the true God dwells in the hearts of those who love him and not in any building made with hands',
+        'That God dwells above the circle of the earth and looks down upon the works of men'
+      ],
+      answer: 0,
+      why: 'Paul said: “The God that made the world and all the things in it, being as he is, Lord of heaven and earth, does not dwell in handmade temples, neither is he attended to by human hands as if he needed anything, because he himself gives to all persons life and breath and all things. And he made out of one man every nation of men.” — Acts 17:24-26',
+      scriptures: ['Acts 17:24']
+    },
+    {
+      id: 'god-ct-handy-rains', topic: 'god', src: 'ct-handiwork',
+      stem: 'What example did Paul give in Asia Minor of the Creator bearing witness to himself?',
+      options: [
+        'That he allowed his son to die for the sins of the world while we were yet sinners',
+        'That he sent the prophets to every nation to warn the people of the day of judgment',
+        'That he set the stars in the heavens as signs of the seasons, and that the wise men of the nations have always read their course',
+        'That in past generations he permitted all the nations to go in their ways, yet he did not leave himself without witness',
+        'That he gave man a conscience within him that marks the difference between right and wrong'
+      ],
+      answer: 3,
+      why: 'Paul told a crowd in Asia Minor: “In the past generations the Creator permitted all the nations to go on in their ways, although, indeed, he did not leave himself without witness in that he did good, giving you rains from heaven and fruitful seasons, filling your hearts to the full with food and good cheer.” — Acts 14:16, 17',
+      scriptures: ['Acts 14:16']
     }
   ];
 
