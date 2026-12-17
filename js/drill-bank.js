@@ -3213,6 +3213,21 @@ const DrillBank = (() => {
       pub: 'bhs', ref: 'Chapter 8', title: 'What Is God’s Kingdom?',
       url: 'https://www.jw.org/en/library/books/bible-study/what-is-gods-kingdom/',
       summary: 'Answers what God’s Kingdom is, who rules with Jesus and when he began to rule, and what the Kingdom will do to sanctify God’s name and make the earth a paradise.'
+    },
+    'bhs-9': {
+      pub: 'bhs', ref: 'Chapter 9', title: 'Is the End of the World Near?',
+      url: 'https://www.jw.org/en/library/books/bible-study/end-of-the-world/',
+      summary: 'Shows from the Bible that we are living in the last days, explains the war in heaven, the signs Jesus foretold, the global preaching work, and what each person must do before the end comes.'
+    },
+    'bhs-12': {
+      pub: 'bhs', ref: 'Chapter 12', title: 'How Can You Become God’s Friend?',
+      url: 'https://www.jw.org/en/library/books/bible-study/friend-of-god/',
+      summary: 'Explains how Abraham, David and Daniel became Jehovah’s friends, how Jehovah protects his friends, how Satan accuses people today, and how you can obey Jehovah out of love and become his friend.'
+    },
+    'bhs-14': {
+      pub: 'bhs', ref: 'Chapter 14', title: 'Your Family Can Be Happy',
+      url: 'https://www.jw.org/en/library/books/bible-study/how-to-have-a-happy-family/',
+      summary: 'Sets out what God expects from husbands, wives, parents and children, and shows how following Bible principles in every role leads to a happy family life.'
     }
   };
 
@@ -76398,6 +76413,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'For many years before1914, a group of sincere Christians understood that it would be an important year in Bible prophecy. World events since1914 have proved that they were correct. Jesus began to rule as King in that year. “Jehovah says to my Lord: ‘Sit at my right hand until I place your enemies as a stool for your feet.’” — Hebrews 1:13',
       scriptures: ['Hebrews 1:13']
+    },
+    {
+      id: 'god-bhs9-future', topic: 'god', src: 'bhs-9',
+      stem: 'Where can we learn what the future holds?',
+      options: [
+        'In the words of the faithful — the older ones in the congregation can sense where things are going as the years go by',
+        'In the sky — the arrangement of the stars and planets has always let observers read what is coming next for us',
+        'Through dreams and visions — God still speaks to special people in dreams, so that they can warn everyone what is coming',
+        'Only the Bible — Jehovah can tell what will happen and he tells us about our future and the future of the earth',
+        'In the events of history — if you study the past long enough, you can see the patterns that decide what the future will be'
+      ],
+      answer: 3,
+      why: 'Is there a way to know what will happen in the future? Yes. Although humans cannot predict what will happen, Jehovah God can. He tells us in the Bible about our future and the earth’s future. “I am God, and there is no one like me. I tell from the beginning the final outcome.” — Isaiah 46:10',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'bible-bhs9-meaning', topic: 'bible', src: 'bhs-9',
+      stem: 'What does the Bible mean by “the end of the world”?',
+      options: [
+        'The end of Satan’s rule over the earth, which ended long ago when Jesus was given the throne in heaven itself above',
+        'The end of religion as a whole, so that no form of worship will be left anywhere when the final day of reckoning arrives',
+        'The end of wickedness, not the end of planet Earth — God’s Kingdom will rule the earth and replace this wicked system',
+        'The end of the human race, because only the angels will remain when God finally brings this system of things to its close',
+        'The complete destruction of the planet itself, since the earth must be melted with fire before it can be made new again'
+      ],
+      answer: 2,
+      why: 'When we read in the Bible about the end of the world, it means, not the end of planet Earth, but the end of wickedness. Jesus taught people that the Kingdom of God would rule over the earth. His disciples wanted to know when God’s Kingdom would come, and they asked Jesus for “the sign of your presence and of the conclusion of the system of things.” — Matthew 24:3',
+      scriptures: ['Matthew 24:3']
+    },
+    {
+      id: 'spirit-bhs9-war', topic: 'spirit', src: 'bhs-9',
+      stem: 'What happened in heaven soon after Jesus became King?',
+      options: [
+        'The dead were judged — the resurrection of the righteous began at once, so that the friends of God could be with their King',
+        'A council was held — all the angels gathered to swear loyalty to the new King before he took up his rule over the earth below',
+        'War broke out — Michael, meaning Jesus, and his angels battled with the dragon, Satan, and they were thrown down',
+        'Peace was made — Satan agreed to stop challenging Jehovah, so he was allowed to stay in heaven as a servant',
+        'A throne was built — Jehovah built a new throne for his Son, and all the angels filed past to do an act of worship before him'
+      ],
+      answer: 2,
+      why: 'Soon after Jesus became King in1914, war broke out in heaven: “Michael and his angels battled with the dragon, and the dragon and its angels battled.” Satan and his demons lost the war and were thrown down to the earth. It would be a time of trouble for mankind, because the Devil is very angry, “knowing that he has a short period of time.” — Revelation 12:12',
+      scriptures: ['Revelation 12:12']
+    },
+    {
+      id: 'living-bhs9-signs', topic: 'living', src: 'bhs-9',
+      stem: 'Which signs does the chapter give as evidence that we are in the last days?',
+      options: [
+        'The rise and fall of great empires, one after another, until no power on earth is left strong enough to rule over mankind',
+        'Wars, food shortages, great earthquakes and pestilences — what Jesus said would mark the conclusion of the system of things',
+        'A gradual improvement in human nature, so that people grow kinder year by year until the whole earth is ready for God’s rule',
+        'A long period of peace, then a single great war, and finally a slow decline in morals as people forget the God of their fathers',
+        'The return of the Jews to their land and the rebuilding of a temple there, which must happen before the end can ever come'
+      ],
+      answer: 1,
+      why: 'Jesus said: “Nation will rise against nation and kingdom against kingdom,” “There will be food shortages,” “There will be great earthquakes,” and there would be “pestilences.” More people have been killed in wars in our time than at any other time in history, and millions still die of hunger and disease. What Jesus said would happen is happening right now. — Matthew 24:7',
+      scriptures: ['Matthew 24:7']
+    },
+    {
+      id: 'living-bhs9-attitudes', topic: 'living', src: 'bhs-9',
+      stem: 'According to2 Timothy3:1-5, how would people behave in the last days?',
+      options: [
+        'Selfish, loving money, disobedient, disloyal, violent, loving pleasures more than God, and only pretending to love him',
+        'Humble, generous, peaceful, obedient to parents, loyal to families, and eager to attend meetings without fail',
+        'Faithful in small things, content with little, loyal in marriage, mild-tempered with children, and respectful toward the aged',
+        'Afraid of the future, gathering food for hard times, hiding their faith at work, and praying only when trouble comes upon them',
+        'Curious about the truth, willing to change their ways, patient with their neighbors, and ready to forgive anyone who wrongs them'
+      ],
+      answer: 0,
+      why: 'The apostle Paul described how many people would behave during the last days. He said people would be selfish, love money, disobey their parents, not be loyal, lack affection for their family, have no self-control, be violent and aggressive, love pleasures more than God, and pretend to love God but refuse to obey him. — 2 Timothy 3:2-5',
+      scriptures: ['2 Timothy 3:2']
+    },
+    {
+      id: 'worship-bhs9-preaching', topic: 'worship', src: 'bhs-9',
+      stem: 'What global work proves that we are living in the last days?',
+      options: [
+        'The gathering of the nations to a single place of worship, where all who love God will one day meet together in peace and harmony',
+        'The building of new Kingdom Halls in every country, so that no one on earth is ever more than a short walk from a place of worship',
+        'The work of translating the sacred writings into the languages of the tribes, so that no people is ever left without a written law',
+        'The building of new Kingdom Halls in every country, so that no one is ever more than a short walk from a place of worship',
+        'The preaching of the good news of the Kingdom in all the inhabited earth, done free by Jehovah’s Witnesses in over230 lands'
+      ],
+      answer: 4,
+      why: 'Jesus said: “This good news of the Kingdom will be preached in all the inhabited earth.” The good news is being preached in over230 lands and in more than700 languages. Jehovah’s Witnesses from “all nations and tribes” do this free of charge, and nothing can stop the preaching work. — Matthew 24:14',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'bible-bhs9-understanding', topic: 'bible', src: 'bhs-9',
+      stem: 'What does the prophecy at Daniel12:4 mean for our day?',
+      options: [
+        'The true knowledge would become abundant — God has helped his people understand the Bible more clearly than ever since1914',
+        'The dead were judged — the resurrection of the righteous began at once, so the friends of God could be with their King',
+        'A council was held — all the angels gathered to swear loyalty to the new King before he took up his rule over the earth',
+        'A throne was built — Jehovah set up a throne for his Son, and all the angels gladly filed past to do an act of worship before him',
+        'Understanding would decrease, so only the simplest teachings would remain clear to people in the end times'
+      ],
+      answer: 0,
+      why: 'The prophet Daniel wrote about the last days. He said: “The true knowledge will become abundant.” God would give his people the ability to understand the Bible more clearly than ever before. Jehovah has done this especially since1914. He has taught us the importance of his name, his purpose, the ransom, and the truth about death and the resurrection. — Daniel 12:4',
+      scriptures: ['Daniel 12:4']
+    },
+    {
+      id: 'kingdom-bhs9-end', topic: 'kingdom', src: 'bhs-9',
+      stem: 'What will “the end” be when it comes?',
+      options: [
+        'A thousand-year test — every person will be resurrected and given one final chance to obey, after which the wicked will be removed',
+        'A thousand-year test — every person will be resurrected and given one chance to obey, after which the wicked will be removed',
+        'The destruction of the earth — fire will consume the planet, and a brand-new earth will be created in its place for the righteous',
+        'The end of preaching — the message will stop being preached, and everyone will be judged on what he knows by then',
+        'Armageddon — God will remove all wickedness, using Jesus and his angels to destroy all who refuse to obey God and his Son'
+      ],
+      answer: 4,
+      why: 'Soon Jehovah will stop the preaching of the good news and “the end” will come. What is the end? It is Armageddon, when God will remove all wickedness. Jehovah will use Jesus and his powerful angels to destroy anyone who refuses to obey Him and his Son. After that, Satan and his demons will not mislead people. — Revelation 20:3',
+      scriptures: ['Revelation 20:3']
+    },
+    {
+      id: 'god-bhs9-noah', topic: 'god', src: 'bhs-9',
+      stem: 'Why will most people be surprised when the end comes?',
+      options: [
+        'It will come quietly, so only those who pray daily will notice the change and be ready for what is about to happen',
+        'It will come after a long warning period, so those who ignored the signs will have no excuse when the final day arrives at last',
+        'It will come in the middle of a great celebration, so that everyone will be off guard and no one will think to prepare himself',
+        'It will come as a thief in the night — like in Noah’s day, people will be busy and take no note until it is too late',
+        'It will come on a day of worship, so that the faithful will already be gathered together and will see it happen from the meeting'
+      ],
+      answer: 3,
+      why: 'The apostle Paul explained that the destruction of the wicked will come when most people don’t expect it, “as a thief in the night.” Jesus prophesied that many would choose to ignore the evidence, just as people did in Noah’s day: “They took no note until the Flood came and swept them all away.” — Matthew 24:39',
+      scriptures: ['Matthew 24:39']
+    },
+    {
+      id: 'worship-bhs9-awake', topic: 'worship', src: 'bhs-9',
+      stem: 'What warning did Jesus give us about the end?',
+      options: [
+        'To sell everything we own and move to the country, since the cities will be the first places destroyed when the end comes upon us',
+        'To keep our expectations low, since the end will come gradually over many years and no one can say it arrived all at once',
+        'Not to become distracted with overeating, heavy drinking and anxieties of life — to keep awake and pray to stand before him',
+        'To stop working at our jobs and spend all our time in the ministry, since the time left to preach is shorter than most think',
+        'To avoid all contact with people who are not witnesses, so that we are never led astray by their example in these last days'
+      ],
+      answer: 2,
+      why: 'Jesus warned that we should not become distracted “with overeating and heavy drinking and anxieties of life.” He said the end will come suddenly, “as a snare.” Then he added: “Keep awake, then, all the time making supplication that you may succeed in escaping all these things.” Only those approved by Jehovah will survive and live forever. — Luke 21:34-36',
+      scriptures: ['Luke 21:34']
+    },
+    {
+      id: 'god-bhs12-friends', topic: 'god', src: 'bhs-12',
+      stem: 'How did Abraham, David and Daniel become Jehovah’s friends?',
+      options: [
+        'They humbly obeyed him — Jehovah becomes the friend of those who listen to his voice and do what he asks them to do',
+        'They were born into a faithful family, so that they grew up knowing Jehovah and never once turned away from his service',
+        'They lived long before the Law was given, so that Jehovah dealt kindly with them simply because they lived in a simpler age',
+        'They performed great miracles in his name, so Jehovah marked them as his friends for what they had done for him',
+        'They offered the best sacrifices at the altar, so that Jehovah was pleased with the aroma and chose them as his close companions'
+      ],
+      answer: 0,
+      why: 'How did Abraham, David and Daniel become Jehovah’s friends? Jehovah said to Abraham: “You have listened to my voice.” Jehovah becomes a friend of those who humbly obey him. So you too need to obey Jehovah if you really want to become his friend. “Abraham was one of Jehovah’s friends.” — James 2:23',
+      scriptures: ['James 2:23']
+    },
+    {
+      id: 'worship-bhs12-protect', topic: 'worship', src: 'bhs-12',
+      stem: 'How does Jehovah protect his friends?',
+      options: [
+        'He gives them visions in the night, so that they always know beforehand what is going to happen the next day and can prepare',
+        'He looks for ways to show his strength in their behalf, gives them insight, and lets them roll their anxiety onto him',
+        'He removes every problem from their path at once, so nothing difficult ever touches the life of his friend',
+        'He sends an angel to stand guard over their house, so that no harm can enter the door where one of his friends is living',
+        'He changes the hearts of their enemies, so that anyone who hates them soon comes around and becomes their dearest friend too'
+      ],
+      answer: 1,
+      why: 'The Bible says that Jehovah is looking for ways “to show his strength in behalf of those whose heart is complete toward him.” He promises his friends: “I will give you insight and instruct you in the way you should go.” The psalmist wrote: “Because he is at my right hand, I will never be shaken.” — Psalm 32:8',
+      scriptures: ['Psalm 32:8']
+    },
+    {
+      id: 'spirit-bhs12-accuse', topic: 'spirit', src: 'bhs-12',
+      stem: 'What did Satan claim about humans?',
+      options: [
+        'That they would rather be ruled by a man than by God, since a human ruler understands their needs in a way that God never could',
+        'That they need a temple and a priest to approach God, since ordinary people are too unclean ever to come near to him directly',
+        'That they are too weak to obey God, so that Jehovah should never expect more than the little that they can manage to do for him',
+        'That they serve God only for what they can get from him, and that he can turn anyone at all against God when he really tries to',
+        'That they should be allowed to decide for themselves what is right and wrong, since conscience alone is enough to guide a person'
+      ],
+      answer: 3,
+      why: 'Satan challenged Jehovah and accused him of being a liar. The Bible book of Job teaches us that Satan also accuses humans who want to be friends of God. Satan claims that they serve God because of what they can get from Him, not because they love Him. Satan even claims that he can turn anyone against God. — Job 1:11',
+      scriptures: ['Job 1:11']
+    },
+    {
+      id: 'spirit-bhs12-job', topic: 'spirit', src: 'bhs-12',
+      stem: 'What did Satan say about Job to Jehovah?',
+      options: [
+        'That Job had no real faith, because he had never been tested, so his goodness was only the easy goodness of a man at ease',
+        'That Job only served God because of a hedge of blessings around him — take away what he has and he will curse you to your face',
+        'That Job was waiting for a reward, and he would stop serving Jehovah if his reward stopped coming each day',
+        'That Job was waiting for a reward, and he would stop serving Jehovah the moment his reward stopped coming each day',
+        'That Job was the most selfish man on earth, since he never once shared his wealth with the poor or offered anything at the altar'
+      ],
+      answer: 1,
+      why: 'Satan claimed that Job served God for selfish reasons. Satan said to Jehovah: “Have you not put up a protective hedge around him and his house and everything he has? You have blessed the work of his hands... But, for a change, stretch out your hand and strike everything he has, and he will surely curse you to your very face.” — Job 1:10, 11',
+      scriptures: ['Job 1:10']
+    },
+    {
+      id: 'living-bhs12-integrity', topic: 'living', src: 'bhs-12',
+      stem: 'How did Job prove that Satan was a liar?',
+      options: [
+        'He climbed the mountain and spoke with Jehovah face to face, so he could ask God directly why all these things had happened',
+        'He refused any help from his wife and children, choosing to suffer alone so that no one else would have to share in his troubles',
+        'He prayed every day for his former friends, so Jehovah saw his kindness and rewarded him with twice as much as he had',
+        'He offered a great sacrifice for his friends, which Jehovah accepted as proof his faith was genuine all along',
+        'He stayed loyal even when he lost everything and was sick — not knowing the accusation, he did not sin or blame God'
+      ],
+      answer: 4,
+      why: 'Job didn’t know anything about Satan’s accusations or why he was suffering. He thought that Jehovah was the cause of his troubles. But even so, Job stayed loyal to Jehovah. “In all of this, Job did not sin or accuse God of doing anything wrong.” Now there was no doubt — Job was not selfish; he loved God. Satan’s accusations were all lies! — Job 1:22',
+      scriptures: ['Job 1:22']
+    },
+    {
+      id: 'worship-bhs12-liar', topic: 'worship', src: 'bhs-12',
+      stem: 'How does Satan accuse you today?',
+      options: [
+        'He makes you afraid to read the Bible, since every page you read will only make you feel more guilty than you already feel today',
+        'He whispers the end will never come, so you can put off making changes and enjoy the pleasures of this world a while longer',
+        'He tells you your sins are too great for God to forgive, so you might as well stop trying to serve Jehovah at all now',
+        'He claims you serve Jehovah only for what you can get, just as he said of Job: “A man will give everything he has for his life”',
+        'He suggests you are better than others, so you look down on your brothers and quietly stop praying for forgiveness yourself'
+      ],
+      answer: 3,
+      why: 'Today, Satan accuses us of serving Jehovah for what we can get from Him. At Job2:4, Satan claimed: “A man will give everything that he has for his life.” So Satan accuses all men and women of being selfish, not just Job. “Be wise, my son, and make my heart rejoice, so that I can make a reply to him who taunts me.” — Proverbs 27:11',
+      scriptures: ['Proverbs 27:11']
+    },
+    {
+      id: 'spirit-bhs12-methods', topic: 'spirit', src: 'bhs-12',
+      stem: 'What methods does Satan use to try to stop people serving Jehovah?',
+      options: [
+        'He attacks like a roaring lion, disguises as an angel of light, and makes people think they are never good enough to serve God',
+        'He sends storms and floods against them, so that the friends of God lose their homes and have no strength left to keep serving him',
+        'He takes away their memory of the truth, so that after a few years they cannot even remember the things they learned when studying',
+        'He binds them with sickness, so that they are too weak to attend the meetings or to share in the ministry work of the congregation',
+        'He works through the government, so that a law will one day be passed that forbids anyone at all from worshiping the true God'
+      ],
+      answer: 0,
+      why: 'Satan uses many different methods to try to stop us from being God’s friend. He attacks “like a roaring lion, seeking to devour someone.” He also disguises himself “as an angel of light,” so he may try to trick us into disobeying Jehovah. Another method is to make us think that we are never good enough to serve God. — 1 Peter 5:8',
+      scriptures: ['1 Peter 5:8']
+    },
+    {
+      id: 'living-bhs12-obey', topic: 'living', src: 'bhs-12',
+      stem: 'Why do we obey Jehovah?',
+      options: [
+        'Because we fear the consequences — disobedience brings punishment, so it is safer to keep the rules than to risk losing his favor',
+        'Because we hope for a reward — the better we obey now, the greater our share will be when the Kingdom blesses all mankind at last',
+        'Because the elders expect it — the congregation watches us all, and those who obey are trusted with responsibility',
+        'Because we love him — as our love grows we want to do everything he asks, and his commandments are not burdensome for us',
+        'Because we have to — obedience is the price we pay for protection, and Jehovah helps only those who do exactly as he tells them'
+      ],
+      answer: 3,
+      why: 'What will help us to be obedient? The Bible says: “You must love Jehovah your God with all your heart and all your soul and all your strength.” We obey Jehovah because we love him. “This is what the love of God means, that we observe his commandments; and yet his commandments are not burdensome.” — 1 John 5:3',
+      scriptures: ['1 John 5:3']
+    },
+    {
+      id: 'god-bhs12-possible', topic: 'god', src: 'bhs-12',
+      stem: 'How do we know that Jehovah never asks us to do the impossible?',
+      options: [
+        'He gives extra years of life to those who struggle, so with more time even the weakest person can finally get things right',
+        'He accepts small steps of progress, so even if a person fails, the effort is counted as full obedience in God’s eyes',
+        'He works only through those who are already strong, so that his commands are never given to anyone who might possibly fail at them',
+        'He never tests anyone beyond what he knows he can handle, so every command he gives is easy for that person to obey',
+        'He knows our strengths and weaknesses, and he promises a way out of every temptation plus power beyond what is normal to bear'
+      ],
+      answer: 4,
+      why: 'Jehovah never asks us to do anything that we cannot do. As a real Friend, he knows us better than we know ourselves. “God is faithful, and he will not let you be tempted beyond what you can bear, but along with the temptation he will also make the way out.” He gives us “the power beyond what is normal” to endure. — 1 Corinthians 10:13',
+      scriptures: ['1 Corinthians 10:13']
+    },
+    {
+      id: 'bible-bhs12-newpersonality', topic: 'bible', src: 'bhs-12',
+      stem: 'What change does Jehovah ask of us if we want to be his friend?',
+      options: [
+        'To leave our families and go where the preaching work is needed most, since Jehovah’s friends have always been willing to move',
+        'To keep a careful record of every good deed we do, so that we can show Jehovah at the end how much we have really done for him',
+        'To strip off the old personality and clothe ourselves with the new one — showing the qualities God loves, we prove Satan a liar',
+        'To stop making any mistakes at all, since a friend of God must be perfect in every way before Jehovah will ever draw close to him',
+        'To give up all our possessions and live simply, so that nothing we own can ever come between us and our friendship with our God'
+      ],
+      answer: 2,
+      why: 'The changes you may need to make can be compared to taking off old clothes and putting on new ones. The Bible says that you need to “strip off the old personality” and clothe yourself with “the new personality.” God’s friends love what he loves and show “love, joy, peace, patience, kindness, goodness, faith, mildness, self-control.” — Colossians 3:10',
+      scriptures: ['Colossians 3:10']
+    },
+    {
+      id: 'living-bhs14-first', topic: 'living', src: 'bhs-14',
+      stem: 'What does the account of the first marriage show us about Jehovah’s view of family?',
+      options: [
+        'He made marriage a duty no one could avoid, so every person must marry to fulfill his purpose for the earth',
+        'He approved only one marriage arrangement for all time, so that no couple may ever change the way they arrange their home life',
+        'He created the woman to serve the man, so that her whole purpose in life is to take care of her husband and his household needs',
+        'He gave the husband authority over life and death in his home, so that no outsider may ever interfere with his family decisions',
+        'He performed the first marriage and brought the woman to Adam, which shows that he wants married people to be happy together'
+      ],
+      answer: 4,
+      why: 'Jehovah God performed the first marriage. The Bible tells us that he made the first woman and “brought her to the man.” Adam was so happy that he said: “This is at last bone of my bones and flesh of my flesh.” This tells us that Jehovah wants married people to be happy. — Genesis 2:23',
+      scriptures: ['Genesis 2:23']
+    },
+    {
+      id: 'living-bhs14-husband', topic: 'living', src: 'bhs-14',
+      stem: 'How should a husband treat his wife?',
+      options: [
+        'As the head of the house — his word is final in every matter, and she is to obey him without ever offering her opinion',
+        'With love and respect — he will always treat her lovingly, protect her, look after her, and do nothing that would ever harm her',
+        'As an equal partner — they must decide everything together by mutual agreement, since neither may ever take the lead in the family',
+        'As his greatest helper — she must manage the home so he is free to spend all his time on the work of the congregation',
+        'As a student — he must instruct her in the truth regularly, since a wife cannot understand the Bible without her husband’s help'
+      ],
+      answer: 1,
+      why: 'The Bible says that a good husband should treat his wife with love and respect. “Husbands, continue loving your wives in the same manner as Christ also loved the congregation.” A husband will always treat his wife in a loving way. He will also protect her, look after her, and do nothing that would harm her. — Ephesians 5:25',
+      scriptures: ['Ephesians 5:25']
+    },
+    {
+      id: 'worship-bhs14-forgive', topic: 'worship', src: 'bhs-14',
+      stem: 'Why should a husband and wife forgive each other?',
+      options: [
+        'If you want God to forgive you, you must forgive your wife — when both forgive, it helps them have a happy marriage',
+        'Because a marriage cannot survive one serious mistake, so forgiveness is the only way to keep the family together at all',
+        'Because anger between a couple closes the door to heaven, so Jehovah will not listen to prayers of a home divided by resentment',
+        'Because Jehovah forgives all who ask, so that husbands and wives must mirror his mercy in order to be accepted as his servants too',
+        'Because children learn by example — parents who forgive raise children who will forgive brothers and sisters'
+      ],
+      answer: 0,
+      why: 'What should a husband do when his wife makes mistakes? Husbands are told: “Keep on loving your wives and do not be bitterly angry with them.” Husbands, remember that you too make mistakes. And if you want God to forgive you, you must forgive your wife. When a husband and wife are both willing to forgive, it will help them to have a happy marriage. — Colossians 3:19',
+      scriptures: ['Colossians 3:19']
+    },
+    {
+      id: 'god-bhs14-honor', topic: 'god', src: 'bhs-14',
+      stem: 'Why is it important for a husband to honor his wife?',
+      options: [
+        'Because a husband who honors his wife gains influence over his household, so his children will listen when he speaks to them',
+        'Because Jehovah created woman as the weaker vessel, and he will judge a man harshly for how he treats the one dependent on him',
+        'Because marriage is a covenant before Jehovah, and he punishes any husband who breaks the terms of the agreement made at the altar',
+        'Because a wife who is honored raises children who respect their father, so the whole family stays united in worship',
+        'If he does not treat her well, Jehovah may refuse to listen to his prayers — God values those who love him, not their gender'
+      ],
+      answer: 4,
+      why: 'Jehovah expects a husband to honor his wife. A husband should think carefully about his wife’s needs. If a husband does not treat his wife well, Jehovah may refuse to listen to his prayers. What makes people valuable to Jehovah is that they love him. He does not prefer men over women. — 1 Peter 3:7',
+      scriptures: ['1 Peter 3:7']
+    },
+    {
+      id: 'bible-bhs14-oneflesh', topic: 'bible', src: 'bhs-14',
+      stem: 'What does it mean for a husband and wife to be “one flesh”?',
+      options: [
+        'They must agree on every opinion, so that any difference of thought shows that the two have not yet become truly one in marriage',
+        'They are loyal to each other and would never be unfaithful — they care for each other’s needs and cherish one another',
+        'They answer for each other’s sins, so that whatever one of them does wrong is counted against the other before the throne of God',
+        'They can no longer live apart, so separation for any reason is a sin against the very nature of the marriage bond',
+        'They must agree on every opinion, so any difference of thought shows they have not yet become truly one in marriage'
+      ],
+      answer: 1,
+      why: 'Jesus explained that a husband and wife “are no longer two, but one flesh.” They are loyal to each other and would never be unfaithful to each other. Husbands and wives should unselfishly care for each other’s needs. A husband should love and cherish his wife. — Matthew 19:6',
+      scriptures: ['Matthew 19:6']
+    },
+    {
+      id: 'living-bhs14-head', topic: 'living', src: 'bhs-14',
+      stem: 'Why does a family need a family head?',
+      options: [
+        'Someone to guide the family so they work well together — the headship arrangement comes from God and brings order to the home',
+        'Someone to represent the family to the neighbors, so that the household has one voice when dealings with outsiders are needed',
+        'Someone to choose the school and friends of the children, since these decisions are too important for children to make alone',
+        'Someone to settle every quarrel between the children, so the parents never have to get involved in the fights the children have',
+        'Someone to manage the money, so that the family never spends more than it earns and always has enough saved for hard times ahead'
+      ],
+      answer: 0,
+      why: 'Every family needs a head, someone to guide the family so that they work well together. The Bible says: “The head of every man is the Christ; in turn, the head of a woman is the man; in turn, the head of the Christ is God.” Jehovah’s arrangement of headship keeps the family working together in peace. — 1 Corinthians 11:3',
+      scriptures: ['1 Corinthians 11:3']
+    },
+    {
+      id: 'living-bhs14-respect', topic: 'living', src: 'bhs-14',
+      stem: 'How should a wife show deep respect for her husband in her conduct?',
+      options: [
+        'By keeping a quiet tongue at all times, since silence is the highest form of respect a wife can show to the head of her household',
+        'By asking the elders for advice whenever her husband makes a mistake, so the congregation can correct him in her place as needed',
+        'By never disagreeing with him in public, since a wife who corrects her husband embarrasses him and weakens his authority',
+        'By supporting his decisions and cooperating willingly, and an unbelieving husband may be won without a word by her conduct',
+        'By working outside the home to supply what the family needs, since a husband cannot always provide for the household alone'
+      ],
+      answer: 3,
+      why: 'Every husband makes mistakes. But when a wife supports her husband’s decisions and cooperates with him willingly, the whole family benefits. “You wives, be in subjection to your husbands, so that if any are not obedient to the word, they may be won without a word through the conduct of their wives.” — 1 Peter 3:1-2',
+      scriptures: ['1 Peter 3:1']
+    },
+    {
+      id: 'bible-bhs14-divorce', topic: 'bible', src: 'bhs-14',
+      stem: 'What does the Bible say about separation and divorce?',
+      options: [
+        'Divorce is never wrong as long as both agree to it, since Jehovah allows a marriage to end when both want it to end',
+        'Divorce is forgiven after a year of repentance, so a couple may remarry once they have proved they have changed their ways',
+        'A husband should not leave his wife, and the only valid reason for divorce is sexual immorality — a serious decision otherwise',
+        'A wife may leave a husband who is not a believer, since she is no longer bound to him once he refuses to accept the truth himself',
+        'A couple may separate whenever they no longer get along, since the Bible allows divorce when two people simply grow apart in life'
+      ],
+      answer: 2,
+      why: 'The Bible says that “a wife should not separate from her husband” and that “a husband should not leave his wife.” There are extreme circumstances when couples may separate, but this is a serious decision. The only valid reason for divorce is if a husband or a wife has sex with someone other than his or her mate. — Matthew 19:9',
+      scriptures: ['Matthew 19:9']
+    },
+    {
+      id: 'worship-bhs14-teach', topic: 'worship', src: 'bhs-14',
+      stem: 'What do children need more than anything else from their parents?',
+      options: [
+        'A good school and a good teacher, since education opens doors that nothing else can open for a child in this present system',
+        'Parents who spend time with them and teach them about Jehovah — correction should never be cruel, harsh, or given in anger',
+        'A father who provides well for them, so that they never lack food or clothing and can grow up without any worry about their needs',
+        'Rules that are the same for everyone, so no child ever feels the standards are applied differently to him',
+        'A mother who keeps the home clean and orderly, so that the children grow up in surroundings that are pleasant and free of clutter'
+      ],
+      answer: 1,
+      why: 'Parents, spend as much time as possible with your children. More than anything else, they need you to teach them about Jehovah. Children need training, but correction should never be cruel or harsh. Never discipline your children when you are angry. Teach your children to understand why they need to be obedient. — Ephesians 6:4',
+      scriptures: ['Ephesians 6:4']
+    },
+    {
+      id: 'living-bhs14-obey', topic: 'living', src: 'bhs-14',
+      stem: 'Why should children obey their parents?',
+      options: [
+        'Because Jehovah punishes disobedient children more quickly than adults, since he expects more from the young',
+        'Because obedience trains children for the future, so those who obey at home will one day be given responsibilities in the Kingdom',
+        'Jesus always obeyed his Father, even when it was hard — children who obey please Jehovah and their parents and avoid trouble',
+        'Because parents know best in every case, so a child who questions their direction is questioning Jehovah’s own wisdom',
+        'Because the law of the land requires it, and Jehovah expects his people to keep every law the government enacts'
+      ],
+      answer: 2,
+      why: 'Jesus always obeyed his Father, even when it was not easy. Jehovah also expects children to obey their parents. Children, even if it is hard, remember that when you are obedient, Jehovah and your parents are pleased with you. “The one who listens to a reproof acquires discernment.” — Proverbs 1:8',
+      scriptures: ['Proverbs 1:8']
     }
   ];
 
