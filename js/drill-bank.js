@@ -82358,6 +82358,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Some may feel they could never live up to Jehovah’s standards, but he is large-hearted — he accepts everyone who truly loves him and does his best to please him (Psalm 147:11; Acts 10:34, 35).',
       scriptures: ['Psalm 147:11']
+    },
+    {
+      id: 'bible-lff12-alive', topic: 'bible', src: 'lff-12',
+      stem: 'What does Hebrews 4:12 say about the word of God, and why does that matter for a student?',
+      options: [
+        'It is alive and exerts power, so studying lets its power have a positive effect on your',
+        'It is ancient and unchangeable, so nothing written in it can ever apply to people',
+        'It is hidden from most people, so only a special few can ever understand what it teaches',
+        'It is mainly a book of history, so it matters only to those who study the past with care',
+        'It is too difficult for anyone to grasp without years of training in the original languages'
+      ],
+      answer: 0,
+      why: 'Hebrews 4:12 — the word of God is alive and exerts power; when you study the Bible you allow its power to have a positive effect on your life (Hebrews 4:12).',
+      scriptures: ['Hebrews 4:12']
+    },
+    {
+      id: 'bible-lff12-buytruth', topic: 'bible', src: 'lff-12',
+      stem: 'What does the proverb “buy truth and never sell it” teach about Bible truth?',
+      options: [
+        'Truth should be kept private and never shared with anyone else outside of your own household',
+        'Truth is only worth seeking in youth, since older people can no longer learn anything new',
+        'Truth costs money, so only those who can afford the books will ever come to know it',
+        'Truth can be traded away for other ideas whenever a smarter person presents a new argument',
+        'Truth is like a precious treasure, so we work hard to keep studying even when we face'
+      ],
+      answer: 4,
+      why: 'Proverbs 23:23 — the truths in the Bible are like precious treasures, so we work hard to keep studying, even when we face obstacles (Proverbs 23:23; 2:4, 5).',
+      scriptures: ['Proverbs 23:23']
+    },
+    {
+      id: 'bible-lff12-desirepower', topic: 'bible', src: 'lff-12',
+      stem: 'What can Jehovah give you to help you keep studying the Bible, according to Philippians 2:13?',
+      options: [
+        'Both the desire and the power to act, so he provides motivation and strength for obstacles',
+        'A longer life than everyone else, so you would have extra years to finish your own',
+        'A perfect memory, so you would never forget anything that you read in the Scriptures at all',
+        'The ability to read minds, so you could understand what every other reader thinks about it',
+        'Riches beyond measure, so you could buy every book ever written about the sacred Scriptures'
+      ],
+      answer: 0,
+      why: 'Philippians 2:13 — as your almighty Creator and Friend, Jehovah can give you both the desire and the power to act, so he provides motivation and strength to overcome obstacles (Philippians 2:13).',
+      scriptures: ['Philippians 2:13']
+    },
+    {
+      id: 'bible-lff12-pray', topic: 'bible', src: 'lff-12',
+      stem: 'How often does the Bible counsel us to ask Jehovah to help us keep studying?',
+      options: [
+        'Never, because Bible study must be done entirely on your own without any help from God',
+        'Only once a year at the Memorial, since that is the most important occasion for prayer',
+        'Only in the morning, since evening prayers are not heard by Jehovah in the same',
+        'Regularly, without ceasing, because we need his help to continue studying his Word',
+        'Only when everything else has failed and no human advice could possibly help you first'
+      ],
+      answer: 3,
+      why: 'Regularly ask Jehovah in prayer to help you continue studying the Bible — the counsel is to pray without ceasing (1 Thessalonians 5:17).',
+      scriptures: ['1 Thessalonians 5:17']
+    },
+    {
+      id: 'bible-lff12-spiritualneed', topic: 'bible', src: 'lff-12',
+      stem: 'What spiritual need does making the Bible study a priority satisfy?',
+      options: [
+        'Our need to earn a living, since the Bible contains advice about every',
+        'Our need to win debates, since knowing the Scriptures proves that we are always right',
+        'Our need for entertainment, since Bible stories are more exciting than any other tales',
+        'Our need to know and worship God, which is the very reason that he created us',
+        'Our need to travel the world, since the Scriptures mention many faraway countries for us'
+      ],
+      answer: 3,
+      why: 'Studying the Bible satisfies our spiritual need — our need to know and worship God — when we make it a priority (Matthew 5:3).',
+      scriptures: ['Matthew 5:3']
+    },
+    {
+      id: 'bible-lff12-earnestly', topic: 'bible', src: 'lff-12',
+      stem: 'What does Hebrews 11:6 promise to those who are earnestly seeking Jehovah?',
+      options: [
+        'That they will understand every prophecy in the Bible without needing to study it further',
+        'That he is the rewarder of such ones, so he notices and blesses your efforts to know him',
+        'That they will never face another trial for as long as they live on this troubled earth',
+        'That they will be taken to heaven the moment that they begin sincerely seeking after him',
+        'That they will be given perfect health so that sickness can never slow their study down'
+      ],
+      answer: 1,
+      why: 'Hebrews 11:6 — Jehovah is the rewarder of those earnestly seeking him, so he sees your efforts to study and please him (Hebrews 11:6).',
+      scriptures: ['Hebrews 11:6']
+    },
+    {
+      id: 'worship-lff13-lie', topic: 'worship', src: 'lff-13',
+      stem: 'How has false religion “exchanged the truth of God for the lie”?',
+      options: [
+        'By teaching that the Bible is inspired while also saying that parts of it are simply not true',
+        'By failing to teach God’s name and by claiming that terrible things are God’s will when they',
+        'By banning all religious meetings so that no one could ever gather together to worship God',
+        'By translating the Bible into only one language so that nobody else could ever read it at all',
+        'By insisting that only clergy may read the Scriptures and explain them to the common people'
+      ],
+      answer: 1,
+      why: 'Romans 1:25 — false religion has exchanged the truth of God for the lie, such as hiding God’s name and blaming him for terrible things (Romans 1:25; James 1:13).',
+      scriptures: ['Romans 1:25']
+    },
+    {
+      id: 'worship-lff13-name', topic: 'worship', src: 'lff-13',
+      stem: 'What does the Bible say about God’s name that most religions have failed to teach?',
+      options: [
+        'That only the priests of the chosen nation were ever allowed to know his personal name',
+        'That God’s name must never be spoken aloud by anyone outside of the temple courts',
+        'That his name is too sacred to write down and therefore must be left out of every copy',
+        'That God’s name must be used, since everyone who calls out on his name will be saved',
+        'That God’s name was changed to Lord when the Scriptures were first translated long ago'
+      ],
+      answer: 3,
+      why: 'Romans 10:13, 14 — the Bible says God’s name must be used, yet most religions have not taught their followers God’s name (Romans 10:13, 14).',
+      scriptures: ['Romans 10:13, 14']
+    },
+    {
+      id: 'worship-lff13-neversource', topic: 'worship', src: 'lff-13',
+      stem: 'According to James 1:13, what is Jehovah never the source of?',
+      options: [
+        'Goodness, since only humans can decide what is right and wrong in their own eyes',
+        'Knowledge, since people must figure out the truth entirely on their own efforts',
+        'Discipline, since correcting others is always wrong no matter what the situation is',
+        'Evil, so religious leaders lie when they say that terrible things are God’s will',
+        'Promises, since every promise in the Bible must first be confirmed by human leaders'
+      ],
+      answer: 3,
+      why: 'James 1:13 — God is never the source of evil, so it is a lie when religious leaders say that something terrible happening is God’s will (James 1:13).',
+      scriptures: ['James 1:13']
+    },
+    {
+      id: 'worship-lff13-lavish', topic: 'worship', src: 'lff-13',
+      stem: 'What actions prove that false religion does not even know God, let alone represent him?',
+      options: [
+        'Reading from an older translation of the Scriptures instead of a newly published version',
+        'Meddling in politics, supporting wars, causing deaths, and leaders living lavishly off',
+        'Holding their meetings in a rented hall instead of owning a building of their very',
+        'Meeting only once a week instead of twice a week in their places of worship around the world',
+        'Choosing elders by vote rather than by the direction of a traveling overseer in the circuit'
+      ],
+      answer: 1,
+      why: 'For centuries false religions meddled in politics, supported wars, and caused deaths; some leaders enjoyed lavish lifestyles and demanded money — they do not know God (1 John 4:8).',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'worship-lff13-war', topic: 'worship', src: 'lff-13',
+      stem: 'What position did many churches take during World War II, and how must Jehovah feel about it?',
+      options: [
+        'They remained completely neutral and refused to take any side in the conflict at all',
+        'They preached only against the losing side and blessed the armies of the winning side',
+        'They supported the war effort, which fails to reflect God’s love for all people',
+        'They declared that the war was Jehovah’s way of punishing the nations for their sins',
+        'They closed their doors until the war had ended and then reopened them in'
+      ],
+      answer: 2,
+      why: 'The video shows the churches’ role in World War II — Jehovah must feel pain when religions get involved in war, since true disciples would be no part of the world (John 13:34, 35).',
+      scriptures: ['John 13:34, 35']
+    },
+    {
+      id: 'worship-lff13-freedom', topic: 'worship', src: 'lff-13',
+      stem: 'What does God want to do for individuals who have been misled by false religion?',
+      options: [
+        'Leave them to figure out the truth on their own with no help or direction from anyone',
+        'Punish them along with the religious leaders for ever having trusted the wrong clergy',
+        'Free them, by means of his warning to get out of her, his people, before it is too late',
+        'Move them to a country where false religion has never had any influence at all on people',
+        'Take them to heaven immediately so that they never again live among unbelievers on earth'
+      ],
+      answer: 2,
+      why: 'Revelation 18:4 — God wants to free people from false religion; he lovingly tells his people to get out of her before her plagues come upon her (Revelation 18:4).',
+      scriptures: ['Revelation 18:4']
+    },
+    {
+      id: 'worship-lff14-exclusive', topic: 'worship', src: 'lff-14',
+      stem: 'What does Jehovah deserve as our Creator, and what does that mean for our worship?',
+      options: [
+        'Public praise from the pulpit, since only ordained ministers can truly worship him rightly',
+        'A temple built of stone, since he has always desired a house in which to dwell among us',
+        'One day of rest each week and nothing more, since he asks nothing else of his people',
+        'A tithe of everything we earn, since he created us and expects a share of our income',
+        'Our exclusive devotion — we must love him and worship only him, without any idol or image'
+      ],
+      answer: 4,
+      why: 'Revelation 4:11 — as our Creator, Jehovah deserves our exclusive devotion; we must love him and worship only him, without the use of any idol, image, or icon (Revelation 4:11; Isaiah 42:8).',
+      scriptures: ['Revelation 4:11']
+    },
+    {
+      id: 'worship-lff14-traditions', topic: 'worship', src: 'lff-14',
+      stem: 'How does Jehovah feel about those who replace the truth in his Word with human teachings?',
+      options: [
+        'He approves of them, since traditions help people feel closer to their ancestors of old',
+        'He punishes them at once in this system of things so that everyone can see the results',
+        'He is not pleased with them, because they disregard the commandment of God for traditions',
+        'He prefers their traditions, since the Bible was written for a culture long since past',
+        'He does not mind at all, as long as their intentions are good and their hearts are sincere'
+      ],
+      answer: 2,
+      why: 'Jehovah is not pleased with those who disregard the commandment of God — he is delighted when we stick to the Bible and follow its advice (Mark 7:9; John 17:17).',
+      scriptures: ['Mark 7:9']
+    },
+    {
+      id: 'worship-lff14-meetingswhy', topic: 'worship', src: 'lff-14',
+      stem: 'Why does Jehovah ask us to attend the congregation meetings?',
+      options: [
+        'Because he loves us and he knows that the meetings will help us to enjoy life forever',
+        'Because attendance numbers decide how much funding the congregation receives each year',
+        'Because missing a meeting is a sin that can never be forgiven by Jehovah in this system',
+        'Because only at meetings can we receive the forgiveness of sins from the congregation',
+        'Because the meetings replace the need for personal study of the Scriptures at home'
+      ],
+      answer: 0,
+      why: 'Jehovah asks us to attend meetings because he loves us and knows they will help us to enjoy life forever — when we meet together for encouragement, we benefit (Psalm 111:1, 2).',
+      scriptures: ['Psalm 111:1, 2']
+    },
+    {
+      id: 'worship-lff14-liberates', topic: 'worship', src: 'lff-14',
+      stem: 'What does worshipping only Jehovah do for us, according to the video “Liberated by Truth”?',
+      options: [
+        'It frees us from false ideas, because Jehovah shows that he loves us when we worship only',
+        'It removes all anxiety from our lives so that we never again face a single problem',
+        'It protects us from ever making a mistake in anything that we say or do from then on',
+        'It guarantees that our prayers will be answered exactly the way that we ask them each time',
+        'It makes us richer in a material way, since he blesses his faithful people with possessions'
+      ],
+      answer: 0,
+      why: 'Worshipping Jehovah acceptably liberates us from false ideas — Psalm 91:14 shows he promises to protect those who love him by worshipping only him (Psalm 91:14).',
+      scriptures: ['Psalm 91:14']
+    },
+    {
+      id: 'worship-lff14-comment', topic: 'worship', src: 'lff-14',
+      stem: 'In what two ways do we praise Jehovah and build each other up at the congregation meetings?',
+      options: [
+        'By reciting the creed together and by lighting candles at the start of every meeting',
+        'By reading the Scriptures aloud and by staying completely silent for the whole hour',
+        'By singing praises to God together and by giving good comments during the meetings',
+        'By collecting tithes and by passing the collection plates down every row of seats',
+        'By greeting one another at the door and by sharing meals in the Kingdom Hall kitchen'
+      ],
+      answer: 2,
+      why: 'We praise Jehovah and build each other up by singing and giving comments at congregation meetings (Psalm 22:22; 104:33).',
+      scriptures: ['Psalm 22:22']
+    },
+    {
+      id: 'worship-lff14-share', topic: 'worship', src: 'lff-14',
+      stem: 'What does Jehovah appreciate when we share with others what we have learned from the Bible?',
+      options: [
+        'He wants only the elders to share what they learn with the rest of the',
+        'He prefers that we keep everything we learn strictly to ourselves at all times forever',
+        'He is pleased only when we share in writing letters and never when we speak in person',
+        'He is pleased when we tell someone else about the truths we have found in his Word',
+        'He expects us to charge a fee for teaching others so the congregation can be supported'
+      ],
+      answer: 3,
+      why: 'There are many ways to share Bible truths with others, and Jehovah is pleased when we share what we have learned (Psalm 9:1; 34:1).',
+      scriptures: ['Psalm 9:1']
+    },
+    {
+      id: 'jesus-lff16-3half', topic: 'jesus', src: 'lff-16',
+      stem: 'How long did Jesus tirelessly share the Kingdom message while he was on earth?',
+      options: [
+        'For thirty years, beginning as soon as he could speak his very first words as a child',
+        'For exactly one year, since his ministry began only in the final year of his life',
+        'For only forty days, beginning right after he was baptized in the Jordan',
+        'For twelve years, starting when he was a young boy teaching in the temple courts',
+        'For three and a half years, right up until the time of his faithful death'
+      ],
+      answer: 4,
+      why: 'Jesus tirelessly shared the positive Kingdom message for three and a half years (Matthew 9:35; Luke 4:43).',
+      scriptures: ['Matthew 9:35']
+    },
+    {
+      id: 'jesus-lff16-weather', topic: 'jesus', src: 'lff-16',
+      stem: 'What could Jesus do with the power that Jehovah gave him during his ministry?',
+      options: [
+        'Control the weather, feed thousands, heal the sick, and even bring the dead back to',
+        'Change his own appearance so that no one could ever recognize who he truly was on',
+        'Read the thoughts of every person he met and know instantly what they were thinking then',
+        'Live without food or water for years at a time while he was wandering in the wilderness',
+        'Walk through walls and travel instantly to any country without ever using a ship or road'
+      ],
+      answer: 0,
+      why: 'With God’s power, Jesus controlled the weather, fed thousands, healed the sick, and brought the dead back to life — mighty works that God did through him (Matthew 8:23-27).',
+      scriptures: ['Matthew 8:23-27']
+    },
+    {
+      id: 'jesus-lff16-miles', topic: 'jesus', src: 'lff-16',
+      stem: 'What effort did Jesus make to find people to hear the good news?',
+      options: [
+        'He sent letters ahead of him to announce his arrival in each town many months in advance',
+        'He walked hundreds of miles on dusty roads to share the good news with as many as possible',
+        'He stayed only in the cities and waited for the people to come to him where he was living',
+        'He relied on messengers to carry his message so that he never had to travel very far at all',
+        'He taught only those who already believed in him and ignored everyone else around him'
+      ],
+      answer: 1,
+      why: 'Jesus walked hundreds of miles on dusty roads, sharing the good news with as many people as possible (Luke 8:1).',
+      scriptures: ['Luke 8:1']
+    },
+    {
+      id: 'jesus-lff16-sermon', topic: 'jesus', src: 'lff-16',
+      stem: 'Which practical teachings from the Sermon on the Mount does Enjoy Life Forever! highlight?',
+      options: [
+        'Letting your light shine, praying in secret, and storing up treasures in heaven rather than on earth',
+        'Entering through the narrow gate, watching out for false prophets, and doing God’s will in everything',
+        'Building a house on rock, loving your enemies, and giving to those who ask you for something',
+        'Avoiding judging others, seeking first the Kingdom, and being merciful toward all people you meet',
+        'Forgiving others, not being anxious about tomorrow, and treating others as you would want to be'
+      ],
+      answer: 4,
+      why: 'Jesus taught practical lessons in the Sermon on the Mount — forgive others, do not be anxious about tomorrow, and the golden rule (Matthew 6:14, 34; 7:12).',
+      scriptures: ['Matthew 6:14, 34']
+    },
+    {
+      id: 'jesus-lff16-isaiah61', topic: 'jesus', src: 'lff-16',
+      stem: 'How did Jesus fulfill the prophecy of Isaiah 61:1, 2 about the Messiah?',
+      options: [
+        'By building a temple in Jerusalem that would stand forever as a house of worship for all',
+        'By sharing the good news, since God foretold that the Messiah would declare it to the',
+        'By restoring the nation of Israel to its land before the end of the system of things came',
+        'By writing a new law that would replace everything contained in the Mosaic Law',
+        'By appointing kings and judges to rule over the nations from his throne in heaven itself'
+      ],
+      answer: 1,
+      why: 'God foretold that the Messiah would share good news — Jesus fulfilled Isaiah 61:1, 2 by declaring the good news of the Kingdom during his ministry (Isaiah 61:1, 2).',
+      scriptures: ['Isaiah 61:1, 2']
+    },
+    {
+      id: 'jesus-lff16-acts22', topic: 'jesus', src: 'lff-16',
+      stem: 'By what power did Jesus perform the “powerful works and wonders and signs” mentioned in Acts 2:22?',
+      options: [
+        'His own divine power, since he was the Almighty God hiding in human form among us',
+        'God’s power, since Jehovah empowered Jesus to do all of those mighty works on earth',
+        'The power of the Mosaic Law, which granted miracles to anyone who obeyed it perfectly',
+        'The faith of the crowds, since their belief alone made the miracles possible for everyone',
+        'The help of the archangel Michael, who performed the miracles in Jesus’ behalf each time'
+      ],
+      answer: 1,
+      why: 'Acts 2:22 — powerful works, wonders, and signs that God did through Jesus; Jehovah empowered him to perform many miracles (Acts 2:22; John 5:36).',
+      scriptures: ['Acts 2:22']
+    },
+    {
+      id: 'jesus-lff17-billions', topic: 'jesus', src: 'lff-17',
+      stem: 'How has Jesus come to think, feel, and act just like his Father, Jehovah?',
+      options: [
+        'He copied the personality of the archangels who served closest to Jehovah’s throne in heaven',
+        'He studied the same books of Scripture that the scribes and Pharisees studied on earth',
+        'He watched his loving Father in heaven for billions of years and learned from him there',
+        'He spent thirty years as a man on earth learning from his parents in the town of Nazareth',
+        'He was created with perfect feelings built in, so he never needed to learn anything at all'
+      ],
+      answer: 2,
+      why: 'In heaven Jesus watched his loving Father and learned from him for billions of years — as a result he thinks, feels, and acts just like him (John 5:19).',
+      scriptures: ['John 5:19']
+    },
+    {
+      id: 'jesus-lff17-seen', topic: 'jesus', src: 'lff-17',
+      stem: 'What did Jesus say about what a person sees when he sees him?',
+      options: [
+        'Whoever has seen him has seen the Father also, since Jesus reflects the Father perfectly',
+        'That he looks nothing like his Father, since God has no form that anyone could ever see',
+        'That only his closest apostles ever saw him clearly, and the rest must simply take faith',
+        'That no one has ever seen the Father, so seeing Jesus is the same as seeing no one at all',
+        'That seeing him is seeing an ordinary man with no connection at all to the heavenly Father'
+      ],
+      answer: 0,
+      why: 'Jesus said, Whoever has seen me has seen the Father also — he reflects his Father’s personality so perfectly (John 14:9).',
+      scriptures: ['John 14:9']
+    },
+    {
+      id: 'jesus-lff17-obeydifficult', topic: 'jesus', src: 'lff-17',
+      stem: 'How did Jesus show his love for Jehovah even when obedience was difficult?',
+      options: [
+        'He waited for signs from heaven before he would agree to do anything his Father asked of him',
+        'He only obeyed in public where everyone could watch him and learn from his',
+        'He kept doing just as the Father commanded him, even when it was hard to obey',
+        'He asked his followers to make his decisions for him whenever he felt unsure of what to do',
+        'He avoided anyone who might tempt him to disobey by staying in the temple all of the time'
+      ],
+      answer: 2,
+      why: 'Jesus said he was doing just as the Father had commanded him — he showed love for Jehovah by obeying even when it was difficult (John 14:31; 14:23).',
+      scriptures: ['John 14:31']
+    },
+    {
+      id: 'jesus-lff17-tired', topic: 'jesus', src: 'lff-17',
+      stem: 'What did Jesus do to show concern for others even when he himself was tired?',
+      options: [
+        'He performed one quick miracle and then left the area before anyone else could ask for help',
+        'He withdrew from the crowd and rested until he had fully recovered his own strength again',
+        'He asked the people to come back the next day when he would feel better able to teach them',
+        'He sent his disciples to do the work while he waited for them to return to him once',
+        'He put the needs of other people ahead of his own and used his time and energy to help'
+      ],
+      answer: 4,
+      why: 'Even when he was tired, Jesus put the needs of other people ahead of his own and used his time and energy to help them (Mark 6:30-44).',
+      scriptures: ['Mark 6:30-44']
+    },
+    {
+      id: 'jesus-lff17-motivation', topic: 'jesus', src: 'lff-17',
+      stem: 'What motivated Jesus to help the crowds who came to him, as shown in Mark 6:34?',
+      options: [
+        'He wanted the praise of the people so that they would follow him wherever he decided to go',
+        'He hoped they would give him money and food to support him during his traveling ministry',
+        'He was commanded by the religious leaders to keep the crowds calm and quiet at all times',
+        'He was fulfilling a bargain that he had made with his Father before he came to the',
+        'He felt pity for them, because they were like sheep without a shepherd to care for them'
+      ],
+      answer: 4,
+      why: 'In Mark 6:34 Jesus felt pity for the crowds, because they were like sheep without a shepherd — his compassion moved him to teach them (Mark 6:34).',
+      scriptures: ['Mark 6:34']
+    },
+    {
+      id: 'jesus-lff17-prayname', topic: 'jesus', src: 'lff-17',
+      stem: 'Why do we pray to Jehovah in Jesus’ name, according to the Bible?',
+      options: [
+        'Because the angels only carry prayers to Jehovah when Jesus’ name is spoken out loud',
+        'Because praying in any other name would cancel out the prayer before it is',
+        'Because Jehovah refuses to listen to any prayer that does not begin with Jesus’ name',
+        'Because we recognize what Jesus has done to help us become Jehovah’s friends',
+        'Because Jesus sits beside Jehovah and personally repeats every word of our prayer for us'
+      ],
+      answer: 3,
+      why: 'The Bible teaches us to pray to Jehovah in Jesus’ name — when we do, we show that we recognize what Jesus has done to help us become Jehovah’s friends (John 16:23, 24).',
+      scriptures: ['John 16:23, 24']
     }
   ];
 
