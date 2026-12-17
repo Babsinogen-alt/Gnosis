@@ -81518,6 +81518,426 @@ const DrillBank = (() => {
       answer: 2,
       why: 'Jesus taught that the Messiah is “Lord of the Sabbath” and therefore entitled to cure people on the Sabbath (Matthew 12:8), openly performing miraculous cures on the sabbath (Luke 6:7-10); such cures were a preview of the healing he will perform earthwide during his Thousand Year Reign—the Millennium will itself be the ultimate Sabbath, when faithful mankind rests from the burdens of sin and death. — Matthew 12:8',
       scriptures: ['Matthew 12:8']
+    },
+    {
+      id: 'kingdom-kr1-album', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'Why does the book compare the four Gospels to a family photo album?',
+      options: [
+        'Because photographs of Jesus’ early teachings were preserved alongside the written accounts back then',
+        'Because Jehovah guided the writers to record only what helps us understand Jesus’ ministry and what',
+        'Because the Gospels were arranged in the order the events happened, like the pages of a family album',
+        'Because the four Gospel writers were relatives of Jesus who appear in his family tree in the Gospels',
+        'Because Jesus’ followers gathered the accounts into one volume before any of his apostles had died'
+      ],
+      answer: 1,
+      why: 'The four Gospels are like a chosen family photo album — Jehovah did not inspire the writers to record everything, only what serves his purpose (John 20:30; 21:25; 2 Tim 3:16, 17).',
+      scriptures: ['John 20:30; 21:25']
+    },
+    {
+      id: 'kingdom-kr1-weeds', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'According to the parable of the wheat and the weeds, when would God’s Kingdom be established?',
+      options: [
+        'In the first century C.E., soon after Jesus ascended back to heaven to sit at his Father’s right hand',
+        'Immediately after the death of the apostles, when the last of that generation had passed from the earth',
+        'At Pentecost 33 C.E., when the holy spirit was poured out upon the waiting disciples in Jerusalem',
+        'Only after the growing season ended — the harvest season began in the year 1914 for God’s people',
+        'When the last of the original disciples had finished preaching throughout the inhabited earth'
+      ],
+      answer: 3,
+      why: 'Wheat and weeds would grow together until the harvest, a conclusion of a system of things — so the Kingdom was not established in the first century (Matthew 13:24-30, 36-43).',
+      scriptures: ['Matthew 13:24-30']
+    },
+    {
+      id: 'kingdom-kr1-minas', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'In the parable of the minas, what did the “distant land” represent, and what did Jesus do there?',
+      options: [
+        'Heaven, where Jesus received power as King and waits at God’s right hand until the appointed time',
+        'Galilee, where Jesus gathered his closest followers and taught them privately about the Kingdom',
+        'The earth, where Jesus preached for three and a half years before handing his work to his disciples',
+        'Jerusalem, where Jesus was installed as King right after his triumphal entry into the city',
+        'Rome, where Jesus received authority to rule from the emperor of the Roman Empire in that day'
+      ],
+      answer: 0,
+      why: 'Jesus compared himself to a nobleman who had to travel to a distant land — heaven — to secure kingly power; he would not be installed immediately (Luke 19:11-13; Psalm 110:1, 2; Heb 10:12, 13).',
+      scriptures: ['Psalm 110:1, 2']
+    },
+    {
+      id: 'kingdom-kr1-generation', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'Whom did Jesus have in mind when he spoke of “this generation” that would not pass away?',
+      options: [
+        'His anointed followers — two overlapping groups, the first seeing the sign’s beginning in the year 1914',
+        'All humans who would be living when the righteous new world replaces this wicked system of things soon',
+        'The generation that was alive during Jesus’ ministry on earth in the first century C.E. only back then',
+        'The apostles alone, since Jesus told only them privately what the sign of his presence would look like',
+        'Unbelievers who would be alive on earth when the great tribulation begins in the coming system of things'
+      ],
+      answer: 0,
+      why: 'Jesus spoke to anointed followers, not unbelievers; two overlapping groups of anointed ones form one generation, and some of the second group will still be alive when the tribulation begins (Matthew 24:32-34).',
+      scriptures: ['Matthew 24:32-34']
+    },
+    {
+      id: 'kingdom-kr1-presence', topic: 'kingdom', src: 'kr-ch01',
+      stem: 'What did the start of Jesus’ presence coincide with, and what would mark its culmination?',
+      options: [
+        'The establishment of the Kingdom; its culmination would come with the Kingdom’s full action on',
+        'The birth of Mary in Bethlehem; its culmination would come with Jesus’ baptism in the Jordan',
+        'The destruction of Jerusalem in 70 C.E.; its culmination would come at the outpouring of holy spirit',
+        'The casting of Satan out of heaven; its culmination would come with the final judgment of all humans',
+        'The ministry of John the Baptist; its culmination would come with Jesus’ resurrection from the dead'
+      ],
+      answer: 0,
+      why: 'Jesus detailed global events identifying his presence — the start coincided with the Kingdom’s establishment in 1914, and the culmination comes with the Kingdom’s coming (Matthew 24:3; Mark 13:4).',
+      scriptures: ['Matthew 24:3']
+    },
+    {
+      id: 'org-kr2-fourways', topic: 'org', src: 'kr-ch02',
+      stem: 'What four ways did the foretold “messenger” prepare God’s people before 1914?',
+      options: [
+        'Worshipping in truth, getting out of Babylon, gathering for worship, and zealous preaching of the good news',
+        'Writing creeds, holding ecumenical councils, baptizing infants, and venerating the saints of old times',
+        'Sending missionaries to foreign lands, building hospitals, and translating scripture into tribal languages',
+        'Studying Greek, translating the Bible, printing hymnbooks, and founding universities across Europe back then',
+        'Building churches, ordaining clergy, collecting tithes, and observing the holidays of Christendom’s calendar'
+      ],
+      answer: 0,
+      why: 'Russell and his associates acted as the foretold messenger in four ways: teaching truth, separating from false religion, meeting together, and preaching (Revelation 18:4; Hebrews 10:24, 25).',
+      scriptures: ['Revelation 18:4']
+    },
+    {
+      id: 'bible-kr2-immortality', topic: 'bible', src: 'kr-ch02',
+      stem: 'Which teaching did Henry Grew, George Stetson, and George Storrs expose as a satanic lie in the 1800s?',
+      options: [
+        'The resurrection hope, which they taught would never be fulfilled for anyone who had ever',
+        'The ransom sacrifice of Christ, which they believed was a false hope invented by the clergy long ago',
+        'The Trinity doctrine, which they first learned about from the church creeds of Christendom’s councils',
+        'The doctrine of the immortality of the soul, which had no support at all in God’s written Word',
+        'The hellfire doctrine, which they had studied carefully before they ever heard of the soul’s immortality'
+      ],
+      answer: 3,
+      why: 'Those sincere students of the Bible saw that the immortality-of-the-soul teaching had no support in God’s Word, and related lies — all going to heaven, eternal hellfire — were exposed too (Genesis 2:17).',
+      scriptures: ['Genesis 2:17']
+    },
+    {
+      id: 'bible-kr2-1914early', topic: 'bible', src: 'kr-ch02',
+      stem: 'As early as which decade did the Watch Tower point to 1914 as the year the seven times would end?',
+      options: [
+        'The 1910s, when the great war itself made the year 1914 obvious to everyone who was watching the events',
+        'The 1900s, when Brother Russell published the final volume of his scriptural studies about the seven times',
+        'The 1890s, when the Bible Students held their first public conventions to announce the marked year clearly',
+        'The 1880s, when the printed magazines began to discuss the end of the Gentile Times in detail for readers',
+        'The 1870s, when faithful anointed writers first saw the connection in Daniel’s prophecy about the nations'
+      ],
+      answer: 4,
+      why: 'As early as the 1870s, anointed writers saw Daniel’s seven times pointing to 1914, though they did not yet grasp its full significance (Daniel 4:25; Luke 21:24).',
+      scriptures: ['Daniel 4:25']
+    },
+    {
+      id: 'org-kr2-getout', topic: 'org', src: 'kr-ch02',
+      stem: 'Why was it necessary for honesthearted ones to “get out of her” — Babylon the Great?',
+      options: [
+        'So they could build new meeting places of their own in the villages where they happened to live',
+        'So they could avoid paying taxes to the governments that supported the churches of Christendom',
+        'So they could keep their names quietly on the church rolls while disagreeing with its teachings',
+        'So Christ would have a body of prepared servants, free to worship Jehovah with spirit and truth',
+        'So they could travel freely to Jerusalem without being hindered by the religious leaders of the day'
+      ],
+      answer: 3,
+      why: 'Only Christians free from Babylon’s grip can worship with spirit and truth — regular warnings ensured a prepared body of anointed servants (John 4:24; Revelation 18:4).',
+      scriptures: ['Revelation 18:4']
+    },
+    {
+      id: 'org-kr2-1918test', topic: 'org', src: 'kr-ch02',
+      stem: 'What daunting test arose in 1918, and how did Christendom’s clergy respond to the news?',
+      options: [
+        'Rutherford and seven other brothers were jailed; the clergy rejoiced, thinking the Bible Students',
+        'A great earthquake destroyed the convention grounds; the clergy said Jehovah had rejected his people',
+        'The preaching work stopped completely; the clergy declared that the movement had failed for good',
+        'The Brooklyn headquarters burned down; the clergy praised God for judging the Bible Students severely',
+        'The Watch Tower was banned worldwide; the clergy applauded the governments for silencing the group'
+      ],
+      answer: 0,
+      why: 'Brother Rutherford and seven responsible brothers were sentenced in the Atlanta penitentiary; Christendom’s clergy assumed the work was dead — how wrong they were (Revelation 11:3, 7-10).',
+      scriptures: ['Revelation 11:3, 7-10']
+    },
+    {
+      id: 'bible-kr3-train', topic: 'bible', src: 'kr-ch03',
+      stem: 'What illustration does the text use for Jehovah’s purpose, and why does it not fit?',
+      options: [
+        'A ship sailing to a harbor — because the captain has charted the only possible route through the sea',
+        'A clock ticking toward a set time — because the hour is fixed and no event can delay it from striking',
+        'A seed growing into a tree — because development follows an unchangeable pattern every single time',
+        'A river flowing steadily to the sea — because nothing can ever divert its course from the goal',
+        'A train on a fixed track that can be derailed by the actions of others — but purpose is not like'
+      ],
+      answer: 4,
+      why: 'Jehovah’s purpose is not like a train bound to one track — if a challenge blocks one track, he uses another; no force in the universe can prevent its fulfillment (Isaiah 55:11; Exodus 3:14, 15).',
+      scriptures: ['Isaiah 55:11']
+    },
+    {
+      id: 'bible-kr3-abrahamhuman', topic: 'bible', src: 'kr-ch03',
+      stem: 'What vital fact about the promised offspring did Jehovah first reveal to Abraham?',
+      options: [
+        'That the offspring would come from the tribe of Benjamin, like the apostle Paul who was to come',
+        'That the offspring would build a temple for Jehovah’s name in Jerusalem during his lifetime on earth',
+        'That the offspring would be human — a fact disclosed when Jehovah spoke to Abraham through an angel',
+        'That the offspring would first come as a great prophet before he would ever rule as a mighty King',
+        'That the offspring would be born in the city of Bethlehem in the land of Judea at the right time'
+      ],
+      answer: 2,
+      why: 'Speaking to his friend Abraham through an angel, Jehovah revealed for the first time that the offspring would be human — later revelations answered how he would crush the serpent (Genesis 22:15-17; Jas 2:23).',
+      scriptures: ['Genesis 22:15-17']
+    },
+    {
+      id: 'bible-kr3-davidcovenant', topic: 'bible', src: 'kr-ch03',
+      stem: 'Why did Jehovah choose to make a covenant with King David and promise a lasting kingdom?',
+      options: [
+        'Because David was a man agreeable to his heart who showed reverential fear of God throughout his life',
+        'Because David defeated Goliath in single combat and saved the nation from the Philistine army',
+        'Because David built the first temple for Jehovah even though the job was given to Solomon his son',
+        'Because David brought the ark of the covenant up to Jerusalem and restored true worship for the nation',
+        'Because David asked for wisdom instead of riches and ruled more justly than any king before him'
+      ],
+      answer: 0,
+      why: 'Jehovah described David as a man agreeable to his heart — because he had reverential fear of God, one of his descendants would rule forever (1 Samuel 13:14; 2 Samuel 7:8, 12-16; Acts 13:22).',
+      scriptures: ['1 Samuel 13:14']
+    },
+    {
+      id: 'bible-kr3-seal', topic: 'bible', src: 'kr-ch03',
+      stem: 'What was Daniel told to do with the vision of the Kingdom’s establishment, and why?',
+      options: [
+        'Publish it in the public squares of Babylon so that everyone in the empire could read the message',
+        'Destroy the vision at once so that no one would be misled by what he had seen in the night visions',
+        'Translate it into the Greek language so that the scholars of the world could study it very carefully',
+        'Seal up the prophecy until the appointed time, when true knowledge would become abundant for God’s',
+        'Hide the scroll in a cave until the right servant would come along and discover it in a later age'
+      ],
+      answer: 3,
+      why: 'It was not yet Jehovah’s time for his servants to understand fully — Daniel was told to seal the vision until true knowledge would become abundant (Daniel 12:4).',
+      scriptures: ['Daniel 12:4']
+    },
+    {
+      id: 'bible-kr3-twogroups', topic: 'bible', src: 'kr-ch03',
+      stem: 'What two groups of Jesus’ followers did disciples not properly understand until well after 1914?',
+      options: [
+        'The apostles and the prophets, who were given different assignments in the first century congregation',
+        'The little flock of corulers with Christ and the other sheep who would never rule from heaven',
+        'The angels and the archangels, who serve in different heavens according to the apostle Paul’s words',
+        'The teachers and the pupils, who were expected to grow in knowledge together in the',
+        'The priests and the Levites, who held different offices in the temple worship of ancient Israel back then'
+      ],
+      answer: 1,
+      why: 'Jesus taught there would be other sheep besides the little flock of corulers — followers did not properly understand the two groups until after the Kingdom was established (John 10:16; Luke 12:32).',
+      scriptures: ['John 10:16']
+    },
+    {
+      id: 'org-kr4-7000', topic: 'org', src: 'kr-ch04',
+      stem: 'How many times does the New World Translation use God’s personal name, Jehovah?',
+      options: [
+        'About 700 times, appearing mostly in the poetic books of the Hebrew Scriptures for special emphasis',
+        'More than 7,000 times, restoring the name to its rightful place throughout the sacred Scriptures',
+        'It omits the name entirely, following the tradition of other translations that use only titles instead',
+        'About 4,500 times, appearing mostly in the books written by Moses and the later kings of Israel',
+        'Exactly 1,000 times, carefully limited to the passages where the name occurs in the oldest manuscripts'
+      ],
+      answer: 1,
+      why: 'One outstanding feature of the New World Translation is the frequent use of God’s personal name, Jehovah — more than 7,000 times (Exodus 3:15).',
+      scriptures: ['Exodus 3:15']
+    },
+    {
+      id: 'org-kr4-imbalance', topic: 'org', src: 'kr-ch04',
+      stem: 'What imbalance existed in the first year of the Watch Tower’s publication?',
+      options: [
+        'It mentioned Jehovah ten times more often than Jesus, giving overbalanced attention to the Father alone',
+        'It mentioned Jesus only once and Jehovah only once, saving all other space for general news articles',
+        'It mentioned the name Jesus ten times more often than the name Jehovah in its printed pages that year',
+        'It never mentioned either name, since the editors avoided personal names to please all of Christendom',
+        'It used God’s name only in the masthead of the magazine and nowhere else in the entire first volume'
+      ],
+      answer: 2,
+      why: 'Early Bible Students gave overbalanced importance to Jesus — in the first year, Jesus was mentioned ten times more than Jehovah; from 1919 onward appreciation for Jehovah grew (Deuteronomy 32:3; Psalm 34:3).',
+      scriptures: ['Deuteronomy 32:3']
+    },
+    {
+      id: 'org-kr4-isaiah43', topic: 'org', src: 'kr-ch04',
+      stem: 'How did the contents of our publications change soon after 1919?',
+      options: [
+        'They stopped discussing Bible prophecy entirely and focused only on health and family topics for readers',
+        'They were printed exclusively in Greek so that the scholars could check every word against the originals',
+        'They examined Isaiah’s prophecy — “You are my witnesses” — stressing the work assigned to God’s people',
+        'They focused on archaeology, reporting new discoveries in the lands of the Bible for interested readers',
+        'They discussed only the parables of Jesus and left all of the Hebrew Scriptures completely untouched'
+      ],
+      answer: 2,
+      why: 'Soon after 1919, publications paid attention to “You are my witnesses” — from 1925 to 1931 alone, Isaiah 43 was considered in 57 Watch Tower issues (Isaiah 43:10-12; 1 Timothy 3:10).',
+      scriptures: ['Isaiah 43:10-12']
+    },
+    {
+      id: 'org-kr4-columbus', topic: 'org', src: 'kr-ch04',
+      stem: 'What resolution did Brother Rutherford present at the convention in Columbus, Ohio, in July 1931?',
+      options: [
+        'We hereby establish the Watchtower Bible and Tract Society as the legal name of the organization now',
+        'We adopt the New World Translation as our official Bible for use in all of our meetings from now',
+        'We pledge to send a pioneer into every territory of the earth before the end of the present system comes',
+        'We desire to be known as and called by the name, to wit, Jehovah’s witnesses, based on Isaiah 43:10',
+        'We resolve to build a new world headquarters in Brooklyn to replace the offices we have occupied there'
+      ],
+      answer: 3,
+      why: 'On Sunday, July 26, 1931, Brother Rutherford presented the resolution — a Scriptural name based on Isaiah 43:10; the audience responded with tremendous applause (Isaiah 43:10).',
+      scriptures: ['Isaiah 43:10']
+    },
+    {
+      id: 'org-kr4-card', topic: 'org', src: 'kr-ch04',
+      stem: 'What message did Witnesses hand householders on a card after the 1931 convention?',
+      options: [
+        'The end of the world is very near — you had better prepare yourself for it without any further delay',
+        'One of JEHOVAH’S witnesses preaching the Kingdom of JEHOVAH our God, printed clearly for all to read',
+        'We offer a free home Bible study course that you can begin at once in the comfort of your own house',
+        'Read the Bible every single day and you will surely find the happiness that you have been searching for',
+        'Visit your local Kingdom Hall this Sunday morning and bring all of your family members along with you'
+      ],
+      answer: 1,
+      why: 'After the Columbus convention, some introduced themselves by handing out a card with that message — proud to bear God’s name and proclaim its significance far and wide (Isaiah 12:4).',
+      scriptures: ['Isaiah 12:4']
+    },
+    {
+      id: 'org-kr6-confidence', topic: 'org', src: 'kr-ch06',
+      stem: 'Where did Jesus get the confidence that he would have willing supporters in the last days?',
+      options: [
+        'From the predictions of the nations, which always foretold a faithful group in the time of the end',
+        'From the written prophecies of the pagan nations, which he studied while he was a man on the earth',
+        'From his Father — in his prehuman existence he observed Jehovah’s confidence in his worshippers',
+        'From the promises of the scribes and Pharisees, who spoke often about the coming of the',
+        'From his disciples’ pledges of loyalty, which they gave to him before he died on the torture stake'
+      ],
+      answer: 2,
+      why: 'Jesus learned it from his Father — in his prehuman existence he observed firsthand Jehovah’s confidence in the willing spirit of his worshippers (John 12:45; 14:9).',
+      scriptures: ['John 12:45']
+    },
+    {
+      id: 'org-kr6-goldenage', topic: 'org', src: 'kr-ch06',
+      stem: 'What magazine did Brother Rutherford announce at the 1919 Cedar Point convention, and how did people respond?',
+      options: [
+        'The Ministry Bulletin — distributed to all of the pioneers who had volunteered for full-time service then',
+        'The Watch Tower — every delegate in the audience subscribed to it before the convention closed that day',
+        'The Golden Age, now called Awake! — six thousand people arose as one to share in distributing it',
+        'The Bulletin — printed at once for the congregations to use as their meeting workbook in the months ahead',
+        'Consolation — handed out freely at the gates of the convention grounds to everyone who came to'
+      ],
+      answer: 2,
+      why: 'In his talk “Address to Co-laborers,” Brother Rutherford announced the new magazine for directing people to the Kingdom; the report said six thousand arose as one (Matthew 24:14).',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'bible-kr6-1920message', topic: 'bible', src: 'kr-ch06',
+      stem: 'What did the Watch Tower of July 1, 1920, say the Kingdom message concerns, and when it must be delivered?',
+      options: [
+        'The final test after the Millennium — when Satan is released briefly to deceive the nations one last',
+        'The resurrection of the dead during the Thousand Year Reign — when paradise conditions are fully restored here',
+        'The end of the old order and the establishment of Messiah’s kingdom — between World War I and the great',
+        'The return of the nation of Israel to the land of Palestine — before the year 1935 for the great multitude class',
+        'The end of all false religion at the battle of Armageddon — when Jehovah’s enemies are destroyed from the earth'
+      ],
+      answer: 2,
+      why: 'The Watch Tower of July 1, 1920, in “Gospel of the Kingdom,” stated that the message concerns the end of the old order and the establishment of Messiah’s kingdom, delivered between the world war and the great tribulation (Matthew 24:14).',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'org-kr6-elders1927', topic: 'org', src: 'kr-ch06',
+      stem: 'How did the Watch Tower of November 1, 1927, respond to elders who refused to share in the ministry?',
+      options: [
+        'They should be moved to a different congregation where their views would not cause any trouble for others',
+        'They should be immediately disfellowshipped from the congregation without any kind of a hearing at',
+        'They should be praised for their wisdom in choosing their own methods of serving Jehovah in their own way',
+        'They should be given a full year to reform their ways before any removal from their position would come',
+        'The faithful should mark and avoid them, and no longer entrust such men with the office of eldership'
+      ],
+      answer: 4,
+      why: 'The Watch Tower of November 1, 1927, scoffed at elders who refused to encourage the brethren or share in the service — the time had come for the faithful to mark and avoid them (Romans 16:17).',
+      scriptures: ['Romans 16:17']
+    },
+    {
+      id: 'kingdom-kr6-treasure', topic: 'kingdom', src: 'kr-ch06',
+      stem: 'How does Jesus’ illustration of the hidden treasure show how followers respond to seeking first the Kingdom?',
+      options: [
+        'The laborer hides the treasure and tells no one, keeping his discovery a complete secret from his neighbors',
+        'The laborer sells the field and keeps the treasure for himself, gaining riches without any further',
+        'The laborer trades the treasure for land elsewhere, seeking a better deal in another district of the country',
+        'The laborer loans the treasure to the temple, so that the priests can display it for all the people to see',
+        'The laborer sells everything and buys the field — we joyfully make sacrifices to keep Kingdom interests'
+      ],
+      answer: 4,
+      why: 'Because of his joy he sells everything and buys the field — when we find Kingdom truth and recognize its value, we make whatever sacrifices are needed to keep it first in life (Matthew 13:44).',
+      scriptures: ['Matthew 13:44']
+    },
+    {
+      id: 'org-kr7-2000papers', topic: 'org', src: 'kr-ch07',
+      stem: 'How many newspapers published Russell’s sermons by 1914, and in how many languages?',
+      options: [
+        'More than 10,000 newspapers worldwide in every known language on the face of the entire earth at that time',
+        'Some 50 newspapers in three languages, printed in the countries of Europe where the work had',
+        'Exactly 100 newspapers in English only, published in the leading cities of the United States back then',
+        'About 400 newspapers in two languages, printed only in the cities where the Bible Students lived then',
+        'Over 2,000 newspapers in four languages, carrying his articles to readers across the whole world'
+      ],
+      answer: 4,
+      why: 'After the 1909 move to Brooklyn some 400 papers carried the lectures; by 1914, over 2,000 newspapers in four languages published Russell’s sermons (Proverbs 15:22).',
+      scriptures: ['Proverbs 15:22']
+    },
+    {
+      id: 'org-kr7-eaton', topic: 'org', src: 'kr-ch07',
+      stem: 'What 1903 event led to Russell’s sermons being published in a leading newspaper?',
+      options: [
+        'Russell bought a newspaper with his own money so that he could spread the truth to the public',
+        'Dr. E. L. Eaton challenged Russell to Bible debates, and the Pittsburgh Gazette published them',
+        'A printer in Brooklyn donated free space in his paper for the sermons to be printed every week',
+        'The governor of Pennsylvania ordered the sermons printed in every newspaper of the commonwealth',
+        'The mayor of Pittsburgh asked Russell to write a weekly column for the city’s leading newspaper'
+      ],
+      answer: 1,
+      why: 'Eaton’s challenge led to debates published in the Pittsburgh Gazette — so popular that the paper offered to publish Russell’s lectures every single week (Proverbs 15:22).',
+      scriptures: ['Proverbs 15:22']
+    },
+    {
+      id: 'org-kr7-eureka', topic: 'org', src: 'kr-ch07',
+      stem: 'What was the “Eureka Drama” that was shown in smaller towns?',
+      options: [
+        'A radio program that was broadcast on the station network during the 1920s for remote',
+        'A simplified version of the Photo-Drama without motion pictures — cheaper to produce and easier',
+        'A traveling exhibit of hand-colored glass slides that toured the smaller villages without any help',
+        'A newspaper cartoon series that retold the Bible stories for children and their families to enjoy',
+        'A book of Bible studies prepared for young people who wanted to learn the truth in their own homes'
+      ],
+      answer: 1,
+      why: 'The simplified version did not include the motion pictures — cheaper to produce and easier to transport for use in smaller towns (Proverbs 21:5).',
+      scriptures: ['Proverbs 21:5']
+    },
+    {
+      id: 'org-kr7-wbbr', topic: 'org', src: 'kr-ch07',
+      stem: 'When did WBBR — Jehovah’s people’s own radio station — first broadcast?',
+      options: [
+        'On April 16, 1922, when Brother Rutherford spoke from the Metropolitan Opera House in',
+        'On December 1, 1924, when The Watch Tower first announced the station to all of the faithful readers',
+        'On the day the great convention was held, when the talk was heard halfway around the globe by radio',
+        'On February 24, 1924, from the station that was built on Staten Island in New York for the work',
+        'In January 1931, when the radio work was organized as one of the great branches of the organization'
+      ],
+      answer: 3,
+      why: 'The station was built on Staten Island, New York, and registered as WBBR; the initial broadcast aired on February 24, 1924 (Psalm 127:1).',
+      scriptures: ['Psalm 127:1']
+    },
+    {
+      id: 'living-kr7-individuals', topic: 'living', src: 'kr-ch07',
+      stem: 'Why were the mass-media methods never meant to replace the door-to-door ministry?',
+      options: [
+        'Because the great tribulation would soon end the work before the methods could ever prove effective',
+        'Because newspapers were far too expensive to maintain after the First World War had ended in victory',
+        'Because radio waves could not carry the message into the remote villages where people lived in poverty',
+        'Because governments banned all public preaching and forced the work to stay completely out of',
+        'Because Jesus focused on helping individuals and trained his disciples to do exactly the same work'
+      ],
+      answer: 4,
+      why: 'Jesus did more than preach to crowds — he focused on helping individuals and trained disciples with a message to deliver (Luke 10:1, 8-11; Luke 19:1-5; Acts 5:42).',
+      scriptures: ['Luke 10:1, 8-11']
     }
   ];
 
