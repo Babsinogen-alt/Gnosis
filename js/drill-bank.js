@@ -3278,6 +3278,21 @@ const DrillBank = (() => {
       pub: 're', ref: 'Chapter 41', title: 'God’s Day of Judgment—Its Joyful Outcome!',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988041',
       summary: 'Vision 15 on Revelation 20:11-15: the great white throne of God’s judgment, the resurrection of the righteous and the unrighteous, the scroll of life and the other scrolls opened during the thousand years, and the end of death and Hades.'
+    },
+    're-42': {
+      pub: 're', ref: 'Chapter 42', title: 'A New Heaven and a New Earth',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988042',
+      summary: 'Vision continues at the beginning of the Thousand Year Reign (Revelation 21:1-8). The former heaven and former earth = Satan’s organized system with its governmental structure influenced by Satan and his demons; the turbulent sea of wicked, rebellious mankind ceases to exist. Isaiah’s new heavens and new earth (Isaiah 65:17; 66:22) was initially fulfilled in 537 B.C.E. (a cleansed society under a new governmental system), with a further application (2 Peter 3:13) fulfilled during the Lord’s day. New Jerusalem is the bride of Christ, made up of anointed Christians raised to be kings and priests with the glorified Jesus (Revelation 3:12; 20:6); she and her Bridegroom make up the government of the new system of things, which is the new heaven, and she ‘comes down’ directing attention to the earth. “The tent of God is with mankind” echoes Leviticus 26:11, 12. Jehovah resides during the Millennial Reign in a temporary arrangement represented by his royal Son Jesus; after the thousand years he resides with his peoples in a permanent and direct way (John 4:23, 24). He will wipe out every tear (Revelation 7:9, 17; Isaiah 25:8; 65:19); the great crowd first enjoys the blessings, eventually all resurrected ones who exercise faith. Isaiah 35:5, 6 and 65:21, 22 describe the spiritual and physical paradise (blind eyes opened, deaf ears unstopped, houses built and vineyards planted, not uprooted). “I am making all things new... Alpha and the Omega” (21:5, 6a) = Jehovah’s guarantee of title deed (Revelation 1:8; Isaiah 44:6). “Water” of life free to the thirsting (21:6b; John 4:14; Isaiah 55:1) = provision through Christ restoring mankind to perfection. Conquerors inherit (21:7): first applies to anointed disciples; the great crowd must conquer until they come out of the great tribulation and enter their earthly inheritance (Matthew 25:34), passing the end-test as “holy ones” (Revelation 20:9). Cowards, faithless, filthy, murderers, fornicators, spiritists, idolaters, liars = lake of fire = second death (21:8); Christendom goes down with Babylon the Great; persistent wrongdoers in the new world are destroyed without resurrection (Isaiah 65:20). Outstanding conquerors: the Lamb and his bride of 144,000.'
+    },
+    're-43': {
+      pub: 're', ref: 'Chapter 43', title: 'The Resplendent City',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988043',
+      summary: 'Vision 16 (Revelation 21:9–22:5) — description of New Jerusalem, fulfilled after the great tribulation and the abyssing of Satan. One of the seven angels who had the seven bowls of the last plagues shows John “the bride, the Lamb’s wife” from a great and lofty mountain: the holy city coming down out of heaven from God having the glory of God (contrast: the same angelic group showed Babylon the Great in a wilderness). The magnificent spiritual city is composed of 144,000 loyal integrity keepers reflecting Jehovah’s glory — the grand Revelation climax. Radiance like a jasper stone shining crystal-clear; great and lofty wall with twelve gates (twelve angels, names of the twelve tribes, three to a direction) and twelve foundation stones with the names of the twelve apostles — spiritual Israel, not the fleshly nation (Ephesians 2:20). The wall shows spiritual security (Revelation 21:27); angels are posted at the entrances like cherubs before Eden’s Paradise (Genesis 3:24), guarding the congregation (Matthew 13:41). Measured with a golden reed: foursquare, 12,000 furlongs with length, breadth and height equal, wall 144 cubits “according to a man’s measure, at the same time an angel’s” — showing Jehovah’s unchangeable purposes (cf. Revelation 11:1). The 144-cubit wall = the 144,000 adopted sons; the figure 12 in organizational settings = a superbly designed organizational arrangement — New Jerusalem with King Jesus Christ is Jehovah’s Kingdom organization; the perfect cube recalls the Most Holy (1 Kings 6:19, 20), a city without irregularities. Materials: jasper wall, pure gold like clear glass, twelve precious foundation stones (first jasper, twelfth amethyst), twelve pearl gates, streets of pure gold — celestial materials; Jehovah the Master Refiner refines the members like gold and silver (Malachi 3:3, 4); the twelve gems recall the high priest’s ephod (Exodus 28:15-21) = the priestly function of New Jerusalem with Jesus the great High Priest as its lamp (Revelation 20:6; 21:23; Hebrews 8:1); pearl gates recall the Kingdom pearl illustration (Matthew 13:45, 46). No temple: “Jehovah God the Almighty is its temple, also the Lamb is” (21:22) — the ancient temple was a pattern, the spiritual temple reality has existed since Jesus was anointed High Priest in 29 C.E.; all its members are priests and the sacrifice was offered once for all time (Hebrews 9:27, 28). No sun or moon: the glory of God lighted it up, its lamp was the Lamb (Isaiah 60:1, 19, 20; Galatians 4:26). The nations walk by its light (21:24-26); the great crowd is foremost among them, joined by millions resurrected from the nations. The “kings of the earth” who bring their glory = the 144,000 bought out of every tribe to rule as kings with the Lamb (Revelation 5:9, 10; 22:5), not literal kings. Nothing unclean enters; only those written in the Lamb’s scroll of life (21:27; 13:8). The river of water of life, clear as crystal, flows from the throne of God and of the Lamb down the middle of the broad way (22:1); it flows after the Lord’s day began in 1914 (11:15; 12:10), a measure is available already (John 4:10-14; Revelation 22:17), and it pictures God’s provision through Christ restoring mankind (Ezekiel 47:1-12), based on the ransom (John 3:16), including God’s Word (Ephesians 5:26); through the broad way = spiritual Israel, Abraham’s seed blessing all nations (Genesis 22: 17, 18). Trees of life on both sides producing twelve crops of fruit monthly, leaves for the curing of the nations (22:2b) — far superior to any medicine, raising believing mankind to spiritual and bodily perfection; they may include the 144,000 “big trees of righteousness” (Isaiah 61:1-3) dispensing ransom provisions. No more curse: tested in the fire of trials, they put on incorruption and immortality (1 Corinthians 15: 53, 57); the throne of God and of the Lamb is in the city; they see his face with his name on their foreheads as slaves of God (Matthew 5:8); night will be no more — Jehovah sheds light (Micah 3:6; Romans 13:11, 12); “they will rule as kings forever and ever” (22:5).'
+    },
+    're-44': {
+      pub: 're', ref: 'Chapter 44', title: 'Revelation and You',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101988044',
+      summary: 'Final chapter (Revelation 22:6-21) and its practical application. The angel: “These words are faithful and true... Look! I am coming quickly. Happy is anyone observing the words of the prophecy of this scroll” — the coming is Jesus “as a thief” to destroy Jehovah’s enemies and usher in the climax (Revelation 16:15, 16). John falls to worship the angel and is warned twice: “Be careful!... All I am is a fellow slave... Worship God” (22:8, 9; compare 19:10) — worship God alone (Matthew 4:10), do not corrupt pure worship (Isaiah 42:5, 8). “Do not seal up the words... the appointed time is near; let the unrighteous do unrighteousness still... the holy one be made holy still” (22:10, 11) — the anointed remnant obeyed: the first issue of Zion’s Watch Tower (July 1879) commented on numerous verses of Revelation. Meek ones: “Seek Jehovah... seek righteousness, seek meekness” (Zephaniah 2:3); test oneself in the faith (2 Corinthians 13:5); reward follows the course one stays with (Psalm 19:9-11). Jehovah’s last address (22:12-15): “I am coming quickly, and the reward I give is with me, to render to each one as his work is. I am the Alpha and the Omega... Happy are those who wash their robes” — authority to go to the trees of life and entrance into the city by its gates; outside are dogs, spiritists, fornicators, murderers, idolaters, everyone liking and carrying on a lie. Christendom’s clergy acted like “speechless dogs” (Isaiah 56: 10-12) carrying on lying doctrines — no share in New Jerusalem. Only anointed Christians who wash their robes go to the trees of life = title to immortal life in their heavenly position (Genesis 3: 22-24; Revelation 2: 7; 3: 4, 5), entering by resurrection with the twelve angels letting them in; the great crowd washed their robes in the blood of the Lamb (7: 14) and keep clean by avoiding the vices and heeding the seven messages. Jesus: “I, Jesus, sent my angel to bear witness... for the congregations. I am the root and the offspring of David, and the bright morning star” (22: 16) — primarily for the congregation of anointed Christians, through whom the great crowd gains understanding; as root he becomes David’s Eternal Father (Isaiah 9: 6), as the morning star the daystar rising (2 Peter 1: 19; Numbers 24: 17). “The spirit and the bride keep on saying: ‘Come!’” (22: 17) — an open invitation, the ransom benefits not limited to the 144,000; since the early 1930s the great crowd has responded and gathers others (over 6,000,000 in 235 lands sharing with fewer than 9,000 anointed at the time of writing). Jesus’ warning: adding to the words brings the plagues; taking away takes his portion from the trees of life and the holy city (22: 18, 19) — the John class must not hide or add but preach openly from the housetops (Matthew 10: 27). “He that bears witness... Yes; I am coming quickly” (22: 20a) — the fifth time; the coming = judgment on the great harlot, the political kings and all opposers (11: 15; 16: 14, 16; 17: 1, 12-14). Keep close in mind the presence of the day of Jehovah (2 Peter 3: 12); worldly things pass away (21: 1; 1 John 2: 15- 17). Appreciation for Jehovah’s holiness: take seriously the counsel to the seven congregations (2: 1–3: 22), “become holy in all your conduct” (1 Peter 1: 15, 16). Proclaim urgently “the year of goodwill... the day of vengeance” (Isaiah 35: 4; 61: 2), “the appointed time is near” (1: 3). Closing words: “Amen! Come, Lord Jesus... May the undeserved kindness of the Lord Jesus Christ be with the holy ones” (22: 20b, 21).'
     }
   };
 
@@ -79403,6 +79418,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'By the end of the millennial Judgment Day, death and Hades are completely removed and hurled into the lake of fire, which means the second death. Then the program Paul described comes to completion: Jesus must rule until God has put all enemies under his feet, and he hands over the kingdom to his God and Father. — 1 Corinthians 15:26',
       scriptures: ['1 Corinthians 15:26']
+    },
+    {
+      id: 'kingdom-re42-formersystem', topic: 'kingdom', src: 're-42',
+      stem: 'In Revelation 21:1 John sees “a new heaven and a new earth.” According to Revelation—Its Grand Climax At Hand! what do the former heaven, the former earth, and the sea represent?',
+      options: [
+        'The former heaven and the former earth are Satan’s organized system of things with its governmental',
+        'The former heaven is the religious system of Christendom, the former earth is Satan’s world of commerce',
+        'The former heaven is the literal sky above the old system, the former earth is the physical planet',
+        'The former heaven and the former earth are the old imperfect human family with its governments',
+        'The former heaven and the former earth are the political rulers of Satan’s world with their organizations'
+      ],
+      answer: 0,
+      why: 'The former heaven and the former earth that pass away at the start of the Thousand Year Reign are Satan’s organized system of things, with its governmental structure influenced by Satan and his demons, and the turbulent sea of wicked, rebellious mankind ceases to exist; in their place come a new earthly society under a new government, God’s Kingdom — Revelation 21:1',
+      scriptures: ['Revelation 21:1']
+    },
+    {
+      id: 'bible-re42-isaiah537', topic: 'bible', src: 're-42',
+      stem: 'According to the book, how was Isaiah’s prophecy about new heavens and a new earth fulfilled in 537 B.C.E., and how do we know of its further application?',
+      options: [
+        'Ezekiel’s temple vision was fulfilled in 537 B.C.E. when the exiles formed a cleansed people as a new earth under a new temple as',
+        'Jeremiah’s promise of return was fulfilled in 537 B.C.E. when the temple was rebuilt',
+        'Cyrus released the exiles in 537 B.C.E. and they built a new city as a new earth under Persian rule as new heavens',
+        'The Jews rebuilt Jerusalem’s walls in 537 B.C.E. and formed a cleansed congregation as a new earth under the Law covenant as new',
+        'Faithful Jews returned to Jerusalem in 537 B.C.E. and formed a cleansed society as a new earth under a new governmental system'
+      ],
+      answer: 4,
+      why: 'Isaiah’s prophecy of new heavens and a new earth (Isaiah 65:17; 66:22) was initially fulfilled when the faithful Jews returned to Jerusalem in 537 B.C.E. after their 70-year exile, forming a cleansed society, a new earth, under a new governmental system, the new heavens, and Peter pointed to a further application (2 Peter 3:13) fulfilled during the Lord’s day',
+      scriptures: ['Isaiah 65:17']
+    },
+    {
+      id: 'kingdom-re42-bridegov', topic: 'kingdom', src: 're-42',
+      stem: 'According to Revelation—Its Grand Climax At Hand! what is New Jerusalem, and in what sense is she the new heaven?',
+      options: [
+        'She is the bride of Christ made up of anointed Christians raised to be kings and priests with the glorified Jesus',
+        'She is the capital city of earthly Jerusalem rebuilt in perfection, and she is called the new heaven because she replaces the',
+        'She is the faithful congregation of great crowd members, and she is called the new heaven because she directs all earthly worship',
+        'She is the heavenly temple arrangement of resurrected anointed ones, and she is called the new heaven because she replaces the',
+        'She is the assembly of angelic rulers who served mankind before the fall'
+      ],
+      answer: 0,
+      why: 'New Jerusalem is the bride of Christ, made up of the anointed Christians who remain faithful to death and are raised to become kings and priests with the glorified Jesus (Revelation 3:12; 20:6); just as earthly Jerusalem was the seat of government in Israel, she and her Bridegroom make up the government of the new system of things, and that is the new heaven',
+      scriptures: ['Revelation 3:12']
+    },
+    {
+      id: 'living-re42-tent', topic: 'living', src: 're-42',
+      stem: 'In Revelation 21:3 a voice from the throne says, “the tent of God is with mankind.” According to the book, to what promise of Jehovah does this announcement correspond?',
+      options: [
+        'His promise to David that he would establish his throne and his kingdom forever',
+        'His promise to put his tabernacle in the midst of Israel under the Law covenant and walk among them as their God',
+        'His promise to Abraham that his offspring would become as the stars of heaven and take possession of the gates of their enemies',
+        'His promise to the Israelites through Ezekiel that he would make an everlasting covenant of peace with them and set his sanctuary',
+        'His promise to Moses at Sinai that he would dwell in the midst of Israel and lead them into a land flowing with milk and honey as'
+      ],
+      answer: 1,
+      why: 'When Jehovah made the Law covenant with the new nation of Israel he promised to put his tabernacle in their midst and walk among them as their God, and now he makes a similar promise to faithful humans, who will become a very special people to him during the thousand-year Judgment Day — Revelation 21:3; Leviticus 26:11, 12',
+      scriptures: ['Revelation 21:3']
+    },
+    {
+      id: 'god-re42-reside', topic: 'god', src: 're-42',
+      stem: 'According to Revelation—Its Grand Climax At Hand! how will God “reside” with mankind during the Millennial Reign, and how will that arrangement change afterward?',
+      options: [
+        'During the reign he resides through the resurrected anointed ruling as priests',
+        'During the reign he resides in a temporary arrangement represented by his royal Son Jesus Christ',
+        'During the reign he resides only with the little flock on earth, and after the thousand years he resides with all obedient mankind',
+        'During the reign he resides by means of his spirit operating in the hearts of his people',
+        'During the reign he resides in a heavenly temple over mankind, and after the thousand years he comes to reside in a physical'
+      ],
+      answer: 1,
+      why: 'During the Millennial Reign Jehovah resides among mankind in a temporary arrangement, being represented by his royal Son Jesus Christ, but at the end of the Thousand Year Reign when Jesus hands the Kingdom over to his Father no royal representative or intercessor is needed and Jehovah resides spiritually with his peoples in a permanent and direct way — Revelation 21:3; John 4:23, 24',
+      scriptures: ['Revelation 21:3']
+    },
+    {
+      id: 'life-re42-tears', topic: 'life', src: 're-42',
+      stem: 'In Revelation 21:4 John is told that God “will wipe out every tear from their eyes, and death will be no more.” According to the book, who first enjoys these blessings, and what comes eventually?',
+      options: [
+        'Adam and Eve first enjoy them at their resurrection early in the reign',
+        'The faithful women of old first enjoy them at their resurrection, and eventually all of pre-Christian mankind joins them once the',
+        'The little flock first enjoys them upon entering New Jerusalem, and eventually the other sheep join them after they have passed',
+        'The great crowd first enjoys them under the shepherding of the Lamb, and eventually all who are resurrected and exercise faith in',
+        'The anointed first enjoys them at their resurrection to heavenly life, and eventually the great crowd joins them once the thousand'
+      ],
+      answer: 3,
+      why: 'Revelation 21:4 promises that God will wipe out every tear and that death will be no more, and the book explains that the great crowd first enjoys these blessings under the shepherding of the Lamb (Revelation 7:9, 17), and eventually all who are resurrected and exercise faith in Jehovah’s provisions join them in enjoying a paradise that is both spiritual and physical — Isaiah 25:8; 65:19',
+      scriptures: ['Revelation 21:4']
+    },
+    {
+      id: 'life-re42-isaiarelief', topic: 'life', src: 're-42',
+      stem: 'According to Revelation—Its Grand Climax At Hand! how does Isaiah describe the paradise that is both spiritual and physical?',
+      options: [
+        'The wolf will dwell with the lamb, the leopard will lie down with the kid',
+        'The wilderness will rejoice and blossom as the rose, the parched ground will become a pool',
+        'They will raise the degraded dwelling places and build the desolated places of old',
+        'The sun will no more prove to be a light by day, Jehovah will become an indefinitely lasting light',
+        'The eyes of the blind ones will be opened, the ears of the deaf ones unstopped'
+      ],
+      answer: 4,
+      why: 'Isaiah foretold that at that time the eyes of the blind ones will be opened, the ears of the deaf ones unstopped, the lame one will climb up as a stag, and the speechless one will cry out in gladness (Isaiah 35:5, 6), and that they will certainly build houses and have occupancy and plant vineyards and eat their fruitage, so they will not be uprooted from the earth (Isaiah 65:21, 22) — Revelation—Its Grand Climax At Hand!',
+      scriptures: ['Isaiah 35:5']
+    },
+    {
+      id: 'bible-re42-alpha', topic: 'bible', src: 're-42',
+      stem: 'In Revelation 21:5, 6a the One seated on the throne says, “I am making all things new” and identifies himself as the Alpha and the Omega. According to the book, why is this guarantee trustworthy?',
+      options: [
+        'Because the holy spirit has made known to the faithful that the appointed times of the nations are over',
+        'Because Jesus the King of God’s Kingdom has received authority from his Father and will not rest until every one of his promises',
+        'Because Jehovah signs for faithful mankind a guarantee or title deed to the blessings, speaking as though already fulfilled',
+        'Because the four living creatures and the 24 elders have testified to the words of the prophecy',
+        'Because the ransom sacrifice has already been offered and accepted, removing every legal obstacle'
+      ],
+      answer: 2,
+      why: 'The One seated on the throne says, “I am making all things new,” and that he is the Alpha and the Omega, the beginning and the end (Revelation 21:5, 6a); the book explains that Jehovah is signing a guarantee or title deed for these future blessings, speaking as though they were already fulfilled, and as the Almighty he can inspire prophecies and fulfill them in every detail — Revelation 1:8; Isaiah 44:6',
+      scriptures: ['Revelation 21:5']
+    },
+    {
+      id: 'bible-re42-waterfree', topic: 'bible', src: 're-42',
+      stem: 'In Revelation 21:6b Jehovah promises “from the fountain of the water of life free” to anyone thirsting. According to the book, what does this “water” stand for?',
+      options: [
+        'The holy spirit poured out on the day of Pentecost, which became a river of living water flowing out from the glorified Christ to',
+        'The truth of the Scriptures that cleanses and sustains the worshiper, so that anyone who drinks of it will never thirst again for',
+        'The ransom sacrifice of Jesus Christ, which is offered without price to all',
+        'Everlasting life in the earthly paradise, which Jehovah gives freely to all who pass the final test after the thousand years of',
+        'Jehovah’s provision through Christ for restoring mankind to perfection of life'
+      ],
+      answer: 4,
+      why: 'Jehovah declares, “To anyone thirsting I will give from the fountain of the water of life free” (Revelation 21:6b); to quench that thirst a person must be conscious of his spiritual need and accept the water Jehovah provides (Isaiah 55:1; Matthew 5:3), and Jesus said the fountain of the water of life flows from God through Christ as his provision for restoring mankind to perfection of life — John 4:14',
+      scriptures: ['Revelation 21:6']
+    },
+    {
+      id: 'kingdom-re42-conquer', topic: 'kingdom', src: 're-42',
+      stem: 'In Revelation 21:7 Jehovah promises an inheritance to “anyone conquering.” According to Revelation—Its Grand Climax At Hand! to whom do these words first apply, and how do the great crowd fulfill them?',
+      options: [
+        'They apply to the anointed who must conquer Babylon the Great before the great tribulation',
+        'They apply to the little flock who must conquer their fleshly imperfections in this system of things',
+        'They apply to the resurrected worthy ones of old who must conquer the final test',
+        'They apply to all who hope for life on earth who must conquer doubt in this system of things',
+        'They apply in the first place to anointed disciples who must conquer as Jesus conquered'
+      ],
+      answer: 4,
+      why: 'Jehovah promises, “Anyone conquering will inherit these things, and I shall be his God and he will be my son” (Revelation 21:7); these words apply in the first place to anointed disciples who conquer as Jesus conquered, and the great crowd must also conquer by loyally serving God until they come out of the great tribulation, entering their earthly inheritance (Matthew 25:34), and those who pass the test at the end of the thousand years are called holy ones (Revelation 20:9)',
+      scriptures: ['Revelation 21:7']
+    },
+    {
+      id: 'bible-re43-angelbride', topic: 'bible', src: 're-43',
+      stem: 'According to Revelation—Its Grand Climax At Hand! who shows John the bride, the Lamb’s wife, and where does he take him?',
+      options: [
+        'One of the 24 elders, who invites John to sit with him on a throne near the temple so that he may observe the bride descending',
+        'One of the seven angels who had the seven bowls of the last plagues, who carries John away in the power of the spirit to a great',
+        'Michael the archangel, who escorts John into the wilderness to show him Babylon the Great before taking him on to the mountain to',
+        'The Lamb himself, who leads John through the pearl gates into the midst of New Jerusalem so that he may see the bride in all of',
+        'One of the four living creatures, who takes John by the hair and carries him up to the fourth heaven to see the holy city coming'
+      ],
+      answer: 1,
+      why: 'One of the seven angels who had the seven bowls full of the seven last plagues spoke to John, saying, “Come here, I will show you the bride, the Lamb’s wife,” and carried him away in the power of the spirit to a great and lofty mountain where he saw the holy city Jerusalem coming down out of heaven from God and having the glory of God — Revelation 21:9, 10; Revelation—Its Grand Climax At Hand!',
+      scriptures: ['Revelation 21:9']
+    },
+    {
+      id: 'kingdom-re43-144composition', topic: 'kingdom', src: 're-43',
+      stem: 'What is New Jerusalem made up of, according to Revelation—Its Grand Climax At Hand!?',
+      options: [
+        'The resurrected anointed of all ages together with the great crowd who have washed their robes in the blood of the',
+        'The 144,000 together with the 12 apostles and the faithful prophets of old who were raised to rule in the heavenly government over',
+        'The angelic sons of God who remained loyal to Jehovah, appointed to serve as the princely rulers of the new system of things over',
+        'The 144,000 loyal integrity keepers, a spiritual city resplendent in holiness and reflecting the very glory of Jehovah',
+        'All of the righteous dead of every age, from Abel onward, who are resurrected to heavenly life to serve with Jesus Christ in his'
+      ],
+      answer: 3,
+      why: 'The book explains that the magnificent spiritual city is composed of 144,000 loyal integrity keepers, resplendent in its holiness and reflecting the very glory of Jehovah, and this is the grand Revelation climax — Revelation 21:2, 10; Revelation—Its Grand Climax At Hand!',
+      scriptures: ['Revelation 21:2']
+    },
+    {
+      id: 'bible-re43-gates', topic: 'bible', src: 're-43',
+      stem: 'How does John describe the beauty of New Jerusalem in Revelation 21:11b-14?',
+      options: [
+        'Its radiance is like the sun shining in its strength, with a great and deep moat',
+        'Its radiance is like a jasper stone shining crystal-clear, with a great and lofty',
+        'Its radiance is like refined gold tried in the fire, with a great and broad street',
+        'Its radiance is like a burning lamp set on a stand, with a great and high mountain',
+        'Its radiance is like a rainbow shining in the clouds, with a great and wide river'
+      ],
+      answer: 1,
+      why: 'John describes the city’s radiance like a most precious stone, as a jasper stone shining crystal-clear, a great and lofty wall with twelve gates, at the gates twelve angels and names inscribed of the twelve tribes of the sons of Israel, three gates on each of the four directions, and twelve foundation stones bearing the twelve names of the twelve apostles of the Lamb — Revelation 21:11-14',
+      scriptures: ['Revelation 21:11-14']
+    },
+    {
+      id: 'bible-re43-spiritualisrael', topic: 'bible', src: 're-43',
+      stem: 'According to Revelation—Its Grand Climax At Hand! what indicates that New Jerusalem is not the fleshly nation of Israel?',
+      options: [
+        'Her foundation stones bear the names of the twelve apostles of the Lamb, showing she is the spiritual Israel',
+        'Her measurements are those of a perfect cube like the Most Holy, showing that she is a heavenly arrangement with no connection at',
+        'Her gates bear the names of the twelve tribes that were scattered among the nations',
+        'Her walls are built on the rock of Jesus Christ, showing that she is the congregation built on the apostles without reference to',
+        'Her radiance shines with the glory of Jehovah himself, showing that she is the heavenly congregation anointed by holy spirit'
+      ],
+      answer: 0,
+      why: 'The twelve gates bear the names of the twelve tribes, and the city is made up of the 144,000 who were sealed out of every tribe of the sons of Israel (Revelation 7:4-8), while the foundation stones bear the names of the twelve apostles of the Lamb; therefore New Jerusalem is not the fleshly nation of Israel founded on the twelve sons of Jacob but the spiritual Israel founded on the apostles and prophets — Ephesians 2:20',
+      scriptures: ['Revelation 7:4-8']
+    },
+    {
+      id: 'living-re43-wall', topic: 'living', src: 're-43',
+      stem: 'According to Revelation—Its Grand Climax At Hand! what is denoted by New Jerusalem’s “great and lofty wall” and by the angels posted at each entrance?',
+      options: [
+        'The wall shows that she is a fortress of truth that never changes, and the angels serve as scribes who record the names of those',
+        'The wall shows that she is defended against the attacks of Gog and Magog at the final test',
+        'The wall shows that she is spiritually secure, with no enemy of righteousness able to gain entrance',
+        'The wall shows that she is set apart from mankind by a vast distance, and the angels serve as guides who lead the resurrected ones',
+        'The wall shows that she is separated from the old system of things forever'
+      ],
+      answer: 2,
+      why: 'The great and lofty wall shows that New Jerusalem is spiritually secure, for no enemy of righteousness and no unclean or dishonest person can gain entrance (Revelation 21:27); after Adam’s expulsion cherubs were posted in front of the original Paradise to keep out unclean humans (Genesis 3:24), and similarly angels are posted at each entrance of the holy city, and throughout the last days angels have guarded the congregation of anointed Christians from Babylonish contamination — Matthew 13:41',
+      scriptures: ['Revelation 21:27']
+    },
+    {
+      id: 'kingdom-re43-measure', topic: 'kingdom', src: 're-43',
+      stem: 'How does John describe the measuring of New Jerusalem, and what does this measuring indicate?',
+      options: [
+        'An angel measures with a silver cord a city shaped like a pyramid, ten thousand furlongs at its base with a single pinnacle',
+        'An angel measures with a brass rule a city shaped like a cross, five thousand furlongs each way with a central court',
+        'An angel measures with a golden cup a city shaped like a rectangle, six thousand furlongs in length with',
+        'An angel measures with a golden reed a city that lies foursquare, twelve thousand furlongs with equal length',
+        'An angel measures with a linen rod a city shaped like a circle, eight thousand furlongs in circumference with a central tower'
+      ],
+      answer: 3,
+      why: 'The one speaking held a golden reed to measure the city, its gates and its wall; the city lies foursquare with its length as great as its breadth, twelve thousand furlongs, its length and breadth and height equal, and its wall one hundred and forty-four cubits, according to a man’s measure, at the same time an angel’s; the measuring shows how unchangeable Jehovah’s purposes are toward this glorious city, as the measuring of the temple sanctuary guaranteed the fulfillment of his purposes — Revelation 11:1',
+      scriptures: ['Revelation 11:1']
+    },
+    {
+      id: 'kingdom-re43-symbolism', topic: 'kingdom', src: 're-43',
+      stem: 'What do the symbolic measurements of New Jerusalem denote according to Revelation—Its Grand Climax At Hand!?',
+      options: [
+        'The hundred and forty-four-cubit walls denote the completeness of the priestly class',
+        'The hundred and forty-four-cubit walls denote the height of the wall of protection around the camp of the holy ones',
+        'The hundred and forty-four-cubit walls denote the 144,000 adopted sons of God',
+        'The hundred and forty-four-cubit walls denote the completeness of Jehovah’s judgments against his enemies',
+        'The hundred and forty-four-cubit walls denote the measure of faith required'
+      ],
+      answer: 2,
+      why: 'The one hundred and forty-four-cubit-high walls remind us that the city is made up of 144,000 spiritually adopted sons of God, and the figure twelve in the twelve-thousand-furlong measurement is used figuratively in organizational settings in Bible prophecy, so New Jerusalem is a superbly designed organizational arrangement for accomplishing God’s eternal purpose, and together with King Jesus Christ she is Jehovah’s Kingdom organization; the perfect cube recalls the Most Holy of Solomon’s temple — 1 Kings 6:19, 20',
+      scriptures: ['1 Kings 6:19']
+    },
+    {
+      id: 'living-re43-notemple', topic: 'living', src: 're-43',
+      stem: 'According to Revelation—Its Grand Climax At Hand! why does New Jerusalem not need a literal temple?',
+      options: [
+        'Because Jehovah God the Almighty is its temple and the Lamb is also, and the spiritual temple reality has existed since Jesus',
+        'Because the ark of the covenant has been brought into the city from the earthly temple pattern',
+        'Because the city itself is one vast altar on which the sacrifices of praise are offered continually by the 144,000 who serve day',
+        'Because the great crowd offers their own sacrifices of faithfulness from within the city',
+        'Because the Lamb himself walks in the midst of the city as its living temple'
+      ],
+      answer: 0,
+      why: 'John says, “I did not see a temple in it, for Jehovah God the Almighty is its temple, also the Lamb is” (Revelation 21:22); the ancient Jewish temple was only a pattern, and the reality, the great spiritual temple, has existed since Jehovah anointed Jesus as High Priest in 29 C.E. (Matthew 3:16, 17; Hebrews 9:11, 12), all who are part of New Jerusalem are priests (Revelation 20:6), and Jesus’ perfect human life has been offered once for all time (Hebrews 9:27, 28)',
+      scriptures: ['Revelation 21:22']
+    },
+    {
+      id: 'kingdom-re43-river', topic: 'kingdom', src: 're-43',
+      stem: 'According to Revelation—Its Grand Climax At Hand! when does the “river of water of life” flow, and how do we know?',
+      options: [
+        'It flows from the beginning of the thousand years when Jesus takes up his rule',
+        'It flows after the Lord’s day began in 1914, since it flows out from the throne of God and of the Lamb',
+        'It flows at the moment of Armageddon when the ransom is applied to mankind',
+        'It flows during the final test at the end of the thousand years, since the throne of God and of the Lamb is then visible to all of',
+        'It flows ever since Jesus was anointed in 29 C.E., since the throne of God and of the Lamb was established then and the water has'
+      ],
+      answer: 1,
+      why: 'John is shown a river of water of life, clear as crystal, flowing out from the throne of God and of the Lamb down the middle of the city’s broad way (Revelation 22:1); since it flows from that throne it could only be after the Lord’s day began in 1914, the time of the seventh trumpet’s announcement (Revelation 11:15; 12:10), and water from it will continue to be available right up to the end of this system and on into the new world — Revelation 21:2',
+      scriptures: ['Revelation 22:1']
+    },
+    {
+      id: 'life-re43-leaves', topic: 'life', src: 're-43',
+      stem: 'What does John see on both sides of the river of water of life, and what do the leaves of the trees accomplish?',
+      options: [
+        'Fig trees and olive trees for the peaceful enjoyment of mankind, whose leaves are spread out as a remedy for the sick ones who are',
+        'Cedars of Lebanon and oaks of the wilderness for the rebuilding of the earth',
+        'Trees of life producing twelve crops of fruit each month, whose leaves are for the curing of the nations',
+        'Trees planted along the banks bearing fruit for the anointed to eat, whose leaves are used as a medicine for the great crowd who',
+        'Vineyards of choice grapes for the inhabitants of the city, whose leaves are gathered by the priests to be burned on the altar as'
+      ],
+      answer: 2,
+      why: 'On both sides of the river of water of life there are trees of life producing twelve crops of fruit, yielding their fruits each month, and the leaves of the trees are for the curing of the nations (Revelation 22:2b); far superior to any medicine, herbal or otherwise, the soothing application of those symbolic leaves will raise believing mankind to spiritual and bodily perfection — Revelation—Its Grand Climax At Hand!',
+      scriptures: ['Revelation 22:2']
+    },
+    {
+      id: 'bible-re44-comingquickly', topic: 'bible', src: 're-44',
+      stem: 'In Revelation 22:6, 7 the angel says, “I am coming quickly.” According to Revelation—Its Grand Climax At Hand! what does this “coming” mean?',
+      options: [
+        'It is Jesus coming at the end of the thousand years to release Satan from the abyss for the final test and to hand the Kingdom',
+        'It is Jesus coming in glory with his anointed corulers to take up his throne over mankind and to begin the',
+        'It is Jesus coming as a thief to destroy Jehovah’s enemies and usher in the grand and happy climax of Revelation',
+        'It is Jehovah coming in the great day of his anger to execute judgment against Babylon the Great and to destroy all of the nations',
+        'It is Jesus coming to the temple of Jehovah to inspect the faithful slave and to reward each of his servants according to the work'
+      ],
+      answer: 2,
+      why: 'The angel tells John that the words are faithful and true and that he is coming quickly, and the book explains that this must be Jesus’ coming as a thief to destroy Jehovah’s enemies and usher in the grand and happy climax of Revelation (Revelation 16:15, 16); happy is anyone observing the words of the prophecy of this scroll, so we should conform our lives to them',
+      scriptures: ['Revelation 16:15']
+    },
+    {
+      id: 'living-re44-worshipgod', topic: 'living', src: 're-44',
+      stem: 'According to Revelation—Its Grand Climax At Hand! what do the angel’s words “Be careful!” and “Worship God” in Revelation 22:8, 9 teach us?',
+      options: [
+        'That the visions themselves are sacred and must not be questioned, for anyone who studies them with a pure heart will be granted',
+        'That worship must be offered at the feet of the heavenly arrangement, for the feet represent the last members of Christ who are on',
+        'That we must worship God alone and must not corrupt pure worship with the worship of anyone or anything else',
+        'That John himself was worthy of worship as the faithful witness who received the visions',
+        'That the angels are superior to mankind and deserve honor, for they serve as the messengers of Jehovah who carry out his judgments'
+      ],
+      answer: 2,
+      why: 'John fell down to worship before the feet of the angel that had been showing him the things, but the angel told him, “Be careful! Do not do that! All I am is a fellow slave of you and of your brothers who are prophets... Worship God” (Revelation 22:8, 9); this twice-stated warning shows that we must worship God alone and must not corrupt pure worship with the worship of anyone or anything else — Matthew 4:10',
+      scriptures: ['Revelation 22:8']
+    },
+    {
+      id: 'living-re44-notseal', topic: 'living', src: 're-44',
+      stem: 'What does the angel tell John about the words of the prophecy in Revelation 22:10, and how has the anointed remnant obeyed?',
+      options: [
+        'He tells him the words must be translated into every language of mankind',
+        'He tells him to proclaim the words openly to every nation, and the remnant has obeyed by carrying the message of Revelation to all',
+        'He tells him the words are for the congregation alone and not for the public',
+        'He tells him not to seal up the words, for the appointed time is near, and the remnant has obeyed by publishing comments on',
+        'He tells him to write the words in a book and preserve them until the time of the end'
+      ],
+      answer: 3,
+      why: 'The angel tells John, “Do not seal up the words of the prophecy of this scroll, for the appointed time is near” (Revelation 22:10), and the anointed remnant today have obeyed these words, not sealing them up: the very first issue of Zion’s Watch Tower and Herald of Christ’s Presence of July 1879 set out comments on numerous verses of Revelation, and other enlightening books have been published over the years — Revelation—Its Grand Climax At Hand!',
+      scriptures: ['Revelation 22:10']
+    },
+    {
+      id: 'life-re44-course', topic: 'life', src: 're-44',
+      stem: 'According to Revelation—Its Grand Climax At Hand! what should the response of meek and righteous ones be to the counsel in Revelation?',
+      options: [
+        'They should seek Jehovah, righteousness and meekness, testing themselves in the faith and continuing in righteousness and',
+        'They should cry out to Jehovah for vengeance against their enemies, for the day of his anger is near and he will soon execute',
+        'They should withdraw from the world and wait in silence for Jehovah’s day',
+        'They should keep the Sabbath day holy and rest from all of their labors',
+        'They should work out their own salvation with fear and trembling, for it is Jehovah who will reward each one according to the'
+      ],
+      answer: 0,
+      why: 'If people ignore the warnings, let them do so, but meek persons should heed the prophet’s words: “Seek Jehovah... seek righteousness, seek meekness. Probably you may be concealed in the day of Jehovah’s anger” (Zephaniah 2:3); those dedicated to Jehovah should let the righteous one do righteousness still and the holy one be made holy still, testing whether they are in the faith (2 Corinthians 13:5), for based on the course chosen and stayed with one receives the reward — Psalm 19:9-11',
+      scriptures: ['Zephaniah 2:3']
+    },
+    {
+      id: 'god-re44-lastaddress', topic: 'god', src: 're-44',
+      stem: 'What does Jehovah say as he addresses readers of Revelation for the last time in the prophecy?',
+      options: [
+        'That his holy name will be sanctified among all the nations when he executes his judgments',
+        'That he is the Maker of heaven and earth and there is no one beside him, that he has formed the new world for his own people',
+        'That he will not prove to be partial in his judgment, for he will render to each one according to all of his ways',
+        'That he is coming quickly and the reward he gives is with him to render to each one as his work is',
+        'That he has heard the cries of his people and will set them free from the hand of their oppressors'
+      ],
+      answer: 3,
+      why: 'Jehovah, the King of eternity, addresses readers of Revelation for the last time: “I am coming quickly, and the reward I give is with me, to render to each one as his work is. I am the Alpha and the Omega... Happy are those who wash their robes, that the authority to go to the trees of life may be theirs and that they may gain entrance into the city by its gates. Outside are the dogs and those who practice spiritism and the fornicators and the murderers and the idolaters and everyone liking and carrying on a lie” — Revelation 22:12-15',
+      scriptures: ['Revelation 22:12-15']
+    },
+    {
+      id: 'kingdom-re44-clergydogs', topic: 'kingdom', src: 're-44',
+      stem: 'According to Revelation—Its Grand Climax At Hand! why will the clergy of Christendom have no share in New Jerusalem?',
+      options: [
+        'Because they have acted like speechless dogs, winking at the vices Jehovah describes and carrying on lying doctrines while',
+        'Because they have added to the words of the prophecy of this scroll and have claimed revelations that Jehovah never gave',
+        'Because they have built their churches on the blood of the saints and have persecuted Jehovah’s witnesses throughout the ages',
+        'Because they have trusted in the political governments of this system of things to bring about peace and have relied on the arm of',
+        'Because they have refused to accept the heavenly hope that is offered to them and have clung instead to their hope of an earthly'
+      ],
+      answer: 0,
+      why: 'Outside the city are the dogs and those who practice spiritism, fornicators, murderers, idolaters and everyone liking and carrying on a lie (Revelation 22:15); the clergy of Christendom have acted like speechless dogs, winking at the vices Jehovah describes (Isaiah 56:10-12), and they have liked and carried on lying doctrines and dogmas, ignoring Jesus’ counsel to the seven congregations, so they have no share in New Jerusalem',
+      scriptures: ['Revelation 22:15']
+    },
+    {
+      id: 'kingdom-re44-washrobes', topic: 'kingdom', src: 're-44',
+      stem: 'According to Revelation—Its Grand Climax At Hand! who “go to the trees of life,” and how have the great crowd washed their robes?',
+      options: [
+        'The resurrected anointed who died in faithfulness go to the trees of life at their resurrection',
+        'Only those who have conquered the mark of the wild beast go to the trees of life',
+        'Those who wash their robes in the waters of baptism go to the trees of life when they die',
+        'All of the righteous ones who pass the final test go to the trees of life for everlasting life on earth',
+        'Only anointed Christians who wash their robes receive the title to immortal life in their heavenly'
+      ],
+      answer: 4,
+      why: 'Only those anointed Christians who truly wash their robes so as to be clean in Jehovah’s eyes are privileged to go to the trees of life, receiving the right and title to immortal life in their heavenly position (Revelation 2:7; 3:4, 5), and after their death as humans they gain entrance into New Jerusalem by resurrection, the twelve angels letting them in; the great crowd on earth have also washed their robes and made them white in the blood of the Lamb and maintain their clean standing by avoiding the warned-against vices and heeding the seven messages — Revelation 7:14',
+      scriptures: ['Revelation 2:7']
+    },
+    {
+      id: 'jesus-re44-morningstar', topic: 'jesus', src: 're-44',
+      stem: 'In Revelation 22:16 Jesus calls himself “the root and the offspring of David” and “the bright morning star.” According to the book, what do these titles mean?',
+      options: [
+        'As offspring he fulfills the covenant Jehovah made with David forever, as root he is the origin of David’s line from before its',
+        'As offspring he descended from David according to the flesh and is qualified to be King',
+        'As offspring he was born in the house of David in Bethlehem, as root he strengthens the house of David in its final days',
+        'As offspring he inherits the throne of David in the re-created earth, as root he restores the kingdom of David that was taken from',
+        'As offspring he serves as the greatest of David’s descendants in faithfulness'
+      ],
+      answer: 1,
+      why: 'Jesus says, “I am the root and the offspring of David, and the bright morning star” (Revelation 22:16); he descended from David according to the flesh and is qualified to be King of Jehovah’s Kingdom, and he will also become David’s Eternal Father and thus his root (Isaiah 9:6; 11:1, 10), while as the bright morning star he is the daystar that rises, causing the day to dawn (2 Peter 1:19), foretold in Moses’ day (Numbers 24:17)',
+      scriptures: ['Revelation 22:16']
+    },
+    {
+      id: 'living-re44-comeinvitation', topic: 'living', src: 're-44',
+      stem: 'What open invitation does John present in Revelation 22:17, and who may respond to it?',
+      options: [
+        'The bride says “Come!” and the great crowd may come into the city to see the glory of Jehovah',
+        'The four living creatures and the 24 elders say “Come!” and all who have washed their robes may enter the city',
+        'The holy spirit says “Come!” and all who are in the earth may drink of the waters of salvation',
+        'Jesus himself says “Come!” and all of the sheep of his flock may come to',
+        'The spirit and the bride say “Come!” and anyone hearing, anyone thirsting'
+      ],
+      answer: 4,
+      why: 'John exclaims, “The spirit and the bride keep on saying: ‘Come!’ And let anyone hearing say: ‘Come!’ And let anyone thirsting come; let anyone that wishes take life’s water free” (Revelation 22:17); the benefits of Jesus’ ransom sacrifice are not limited to the 144,000, for this is an open invitation sounded through the bride class, and anyone thirsting for righteousness is invited to come and receive of Jehovah’s bounty — Matthew 5:3, 6',
+      scriptures: ['Revelation 22:17']
+    },
+    {
+      id: 'bible-re44-addition', topic: 'bible', src: 're-44',
+      stem: 'What warning does Jesus issue about the words of the prophecy of this scroll in Revelation 22:18, 19?',
+      options: [
+        'That anyone proclaiming the words in a false tongue will be silenced by the angels',
+        'That anyone changing a word of the prophecy will answer to Jehovah for his deeds',
+        'That anyone teaching a false interpretation will be cast into the lake of fire',
+        'That anyone making an addition to these things will have the plagues added to him',
+        'That anyone adding to the words will be excluded from the kingdom of God'
+      ],
+      answer: 3,
+      why: 'Jesus bears witness to everyone that hears the words of the prophecy: if anyone makes an addition to these things, God will add to him the plagues written in the scroll, and if anyone takes anything away from the words of the scroll of this prophecy, God will take his portion away from the trees of life and out of the holy city (Revelation 22:18, 19); the John class must not hide the prophecy or add to it but preach it openly from the housetops — Matthew 10:27',
+      scriptures: ['Revelation 22:18']
     }
   ];
 
