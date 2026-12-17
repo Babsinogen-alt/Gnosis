@@ -156,7 +156,7 @@ const DrillBank = (() => {
       short: 'Creator',
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/Is-There-a-Creator-Who-Cares-About-You/',
-      about: 'A book of 14 chapters that weighs the evidence for a Creator in the universe and in living things, and what the Bible says about him and his care for us.'
+      about: 'A book of 11 chapters and two appendices that weighs the evidence for a Creator in the universe and in living things, and what the Bible says about him and his care for us.'
     },
     cl: {
       title: 'Draw Close to Jehovah',
@@ -171,6 +171,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/Revelation-Its-Grand-Climax-at-Hand/',
       about: 'A chapter-by-chapter study of the Bible book of Revelation that explains its signs and symbols and shows how they point to the grand climax of God’s purpose.'
+    },
+    ce: {
+      title: 'Life—How Did It Get Here? By Evolution or by Creation?',
+      short: 'Life',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/life-how-did-it-get-here-by-evolution-or-by-creation/',
+      about: 'A 20-chapter book that sets the theory of evolution beside the Bible’s creation account, examining how life, humans, and the brain came to be, and what the answer means for the future.'
     }
   };
 
@@ -3139,6 +3146,21 @@ const DrillBank = (() => {
       pub: 'bhs', ref: 'Chapter 11', title: 'Why So Much Suffering?',
       url: 'https://www.jw.org/en/library/books/bible-study/why-does-god-allow-suffering/',
       summary: 'Answers why God allows suffering — Satan’s challenge, human self-rule under sin — shows that Jehovah never causes bad things, and sets out the best use of the gift of free will.'
+    },
+    'ce-1': {
+      pub: 'ce', ref: 'Chapter 1, pp. 6-13', title: 'Life—How Did It Start?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101985011',
+      summary: 'Opens the book with the questions of how life and humankind began, contrasts the evolutionary and creation viewpoints, and clarifies what evolution and creation mean in the book.'
+    },
+    'ce-4': {
+      pub: 'ce', ref: 'Chapter 4, pp. 38-53', title: 'Could Life Originate by Chance?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101985014',
+      summary: 'Examines the odds against life arising spontaneously — Miller’s experiment, the organic soup, the genetic code, and photosynthesis — and asks whether the theory meets the scientific method.'
+    },
+    'ce-14': {
+      pub: 'ce', ref: 'Chapter 14, pp. 168-178', title: 'The Human Miracle',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101985024',
+      summary: 'Describes the wonders of the human brain — its filtering, growth, wiring, cortex, and language capacity — and argues that man’s mental qualities point to a Creator rather than evolution.'
     }
   };
 
@@ -73804,6 +73826,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Why has Jehovah allowed suffering to continue for so long? It has taken time to prove that Satan’s rule has failed. Humans have tried every kind of government, without success. Even though they have made advances in science and technology, there is more injustice, poverty, crime, and war than ever before — we cannot successfully rule ourselves without God (Jeremiah 10:23).',
       scriptures: ['Jeremiah 10:23']
+    },
+    {
+      id: 'life-ce1-matters', topic: 'life', src: 'ce-1',
+      stem: 'Why does the chapter say the question of how we got here matters to everyone?',
+      options: [
+        'Because governments consult their religious leaders about creation before writing any laws that affect their citizens in the land',
+        'Because scientists cannot publish any research at all until the origin of life has been settled beyond all dispute',
+        'Because only those who know how life began can properly celebrate the anniversaries of their own birthdays each year',
+        'Because it decides which school a child should attend for the best scientific education that money can provide today',
+        'Because our viewpoint on life’s origin shapes our attitude toward life and the future, and it affects the future of history'
+      ],
+      answer: 4,
+      why: 'On the contrary, it could change a great deal — how long you live, the way you live, the conditions under which you live. Our entire attitude toward life and the future is influenced by our viewpoint on the origin of life, and how life came to be here will affect the future course of history and our place in it. The Bible invites us to consider the end from the beginning, as Jehovah himself declares at Isaiah 46:10.',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'life-ce1-doomsday', topic: 'life', src: 'ce-1',
+      stem: 'According to the chapter, what do many who accept the theory of evolution expect for the future?',
+      options: [
+        'Ever-longer lifespans for all, since medical advances will soon overcome death itself and end the grave for everyone',
+        'A gradual golden age of peace and plenty as science solves every single problem that now causes suffering among all mankind',
+        'A gentle blending of evolution and creation, so that both explanations will soon be taught as equally true together',
+        'Intense competition with strife, hatred, wars and death, with some expecting self-destruction and others a dying sun',
+        'A return to simpler living, because technological growth alone will remove the weapons that now threaten mankind'
+      ],
+      answer: 3,
+      why: 'In the view of many who accept the theory of evolution, life will always be made up of intense competition, with strife, hatred, wars and death. Some feel man may destroy himself with nuclear weapons; others theorize that the sun will expand into a red giant, boiling the oceans and evaporating the atmosphere. Yet God’s Word points to a sure future: “The righteous will possess the earth, and they will live forever on it.” — Psalm 37:29',
+      scriptures: ['Psalm 37:29']
+    },
+    {
+      id: 'bible-ce1-days', topic: 'bible', src: 'ce-1',
+      stem: 'What do the “scientific creationists” claim, and what question does the chapter raise about it?',
+      options: [
+        'That evolution is true but guided, so that Genesis and Darwin describe the same process in different words for us',
+        'That the creation account is only a parable, meant to teach spiritual lessons and not to describe literal history at all',
+        'That the six days of Genesis were six thousand years each, which proves the Bible agrees with modern geology on age',
+        'That fossils are simply God’s tests of faith, buried to challenge those who would rather trust the word of science than Scripture',
+        'That earth is only6,000 years old and each Genesis day was24 hours — does that accurately represent what the Bible says?'
+      ],
+      answer: 4,
+      why: 'Recoiling from these conclusions are the “scientific creationists.” But their interpretation of the Genesis creation account has led them to claim that the earth is only6,000 years old and that the six “days” of Genesis were each only24 hours long. But does such an idea accurately represent what the Bible is saying? Was there a reasonable alternative? Jesus himself pointed back to the creation account when he said: “Have you not read that the Creator from the beginning made them male and female?” — Matthew 19:4',
+      scriptures: ['Matthew 19:4']
+    },
+    {
+      id: 'bible-ce1-darwin', topic: 'bible', src: 'ce-1',
+      stem: 'What did Charles Darwin write that shows he knew his theory left origins open?',
+      options: [
+        'In his conclusion he wrote of life “originally breathed by the Creator into a few forms or into one,” leaving origins open',
+        'In his private letters he admitted that no fossil had ever been found linking one kind of creature to another kind',
+        'In the second edition he added a chapter praising Moses as the earliest and most reliable of all the naturalists',
+        'In his introduction he warned that Genesis must be read first, since no scientist could ever improve on its creation account',
+        'In his final years he renounced evolution entirely and asked that his works be withdrawn from every single library'
+      ],
+      answer: 0,
+      why: 'Even evolution’s best-known advocate, Charles Darwin, indicated an awareness of his theory’s limitations. In his conclusion to The Origin of Species, he wrote of the grandeur of the “view of life, with its several powers, having been originally breathed by the Creator into a few forms or into one,” making it evident that the subject of origins was open to further examination. In contrast, Genesis 1:27 states plainly: “God proceeded to create the man in his image.”',
+      scriptures: ['Genesis 1:27']
+    },
+    {
+      id: 'god-ce1-evolution', topic: 'god', src: 'ce-1',
+      stem: 'How does the book define the term evolution as it uses it?',
+      options: [
+        'The study of how species adapt their colors to their surroundings in order to hide from predators in the wild',
+        'The gradual improvement of every living body through use, so that each generation is born stronger than the one before',
+        'The general progress of human societies from simple customs to complex civilizations over thousands of recorded years of history',
+        'The belief that one kind of creature can be transformed into another kind within a single lifetime by sheer effort',
+        'Organic evolution — that the first living organism developed from nonliving matter and changed into all forms without direction'
+      ],
+      answer: 4,
+      why: 'Evolution, as used in this book, refers to organic evolution — the theory that the first living organism developed from nonliving matter. Then, as it reproduced, it is said to have changed into different kinds of living things, producing ultimately all forms of life that have ever existed on earth, including humans, all without intelligent direction or supernatural intervention. Genesis 1:24 records the opposite pattern: “God proceeded to make the wild animals of the field” — each after its kind.',
+      scriptures: ['Genesis 1:24']
+    },
+    {
+      id: 'god-ce1-creation', topic: 'god', src: 'ce-1',
+      stem: 'What does the book mean by creation?',
+      options: [
+        'That God created only the first cell, after which every other creature then made itself through natural pressure',
+        'That living things can only be explained by an Almighty God who designed and made the universe and its kinds of life',
+        'That everything in nature arranges itself into orderly systems without any need for a maker to direct the process of forming it',
+        'That living things are eternal, having always existed in some form, so that neither beginning nor maker is required at all',
+        'That the earth was fashioned from chaos in six ages of unknown length, with no design intended by the one who shaped it'
+      ],
+      answer: 1,
+      why: 'Creation, on the other hand, is the conclusion that the appearing of living things can only be explained by the existence of an Almighty God who designed and made the universe and all the basic kinds of life upon the earth. Isaiah 45:18 agrees: “God created the earth... he did not create it simply for nothing, he created it to be inhabited.”',
+      scriptures: ['Isaiah 45:18']
+    },
+    {
+      id: 'living-ce1-science', topic: 'living', src: 'ce-1',
+      stem: 'What clarification does the chapter make about science before discussing origins?',
+      options: [
+        'Scientific achievement must be set aside entirely, since only the Scriptures can answer any question about the world around us',
+        'Scientific achievement is not at issue — the skills that advanced medicine, electronics, and space travel all deserve respect',
+        'Science has reached its limit and will make no further progress until the true worship of Jehovah is first restored to earth',
+        'Science is the enemy of faith, so the chapter advises readers to leave every laboratory and return to simple Bible reading',
+        'Scientific study is acceptable only when it confirms the Genesis account, and other results should simply be discarded'
+      ],
+      answer: 1,
+      why: 'Before proceeding further, a clarification may be helpful: Scientific achievement is not at issue here. Every informed person is aware of the amazing accomplishments of scientists — improved ways of treating illnesses, the computer age, sending men to the moon. It is only right to respect the skills that have added so greatly to our knowledge of the world around us. Scripture places knowledge where it belongs: “The fear of Jehovah is the beginning of knowledge.” — Proverbs 1:7',
+      scriptures: ['Proverbs 1:7']
+    },
+    {
+      id: 'living-ce1-aim', topic: 'living', src: 'ce-1',
+      stem: 'What is the aim of the book according to its opening chapter?',
+      options: [
+        'To convince readers to abandon scientific study altogether and to rely only on personal feelings about the world they see',
+        'To defend the scientific creationists in every claim they make about the age of the earth and the length of Genesis days',
+        'To prove conclusively within its pages that every teaching of evolutionary science is false in each and every particular detail',
+        'To examine the questions about origins with an open mind, since the information could prove more valuable than you yet realize',
+        'To gather the opinions of as many theologians as possible so that readers may choose whichever answer they find attractive'
+      ],
+      answer: 3,
+      why: 'It is the aim of this book to examine such questions and related issues. The publishers hope that you will consider its contents with an open mind. Why is this so important? Because this information could prove to be of greater value to you than you may yet realize. The psalmist’s plea suits an open mind: “Open my eyes that I may contemplate wonderful things out of your law.” — Psalm 119:18',
+      scriptures: ['Psalm 119:18']
+    },
+    {
+      id: 'kingdom-ce1-future', topic: 'kingdom', src: 'ce-1',
+      stem: 'What does the chapter list among the vital questions a Creator raises for us?',
+      options: [
+        'If there is a Creator, does he reveal what the future will hold, along with why he permits suffering and disease among us?',
+        'If there is a Creator, how soon the angelic heavens will open, measured by the very date of the last of the last days?',
+        'If there is a Creator, whether the dead can be contacted for advice, since spirits would know his will for each of us',
+        'If there is a Creator, which of the world’s religions he approves, so that readers may join it without any further delay?',
+        'If there is a Creator, whether he will first restore the temple in Jerusalem before the final end of this wicked system comes?'
+      ],
+      answer: 0,
+      why: 'What about other questions that trouble so many: If there is an all-powerful Creator, why is there so much war, famine and disease that send millions to an early grave? Why would he permit so much suffering? Also, if there is a Creator, does he reveal what the future will hold? To such questions the Bible answers: “Declaring the end from the beginning, saying, ‘My advice will stand.’” — Isaiah 46:10',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'worship-ce1-suffering', topic: 'worship', src: 'ce-1',
+      stem: 'Which troubling question does the chapter say weighs on those who might accept a Creator?',
+      options: [
+        'Why the true God would allow his name to go untold among the nations for thousands of years before the end came',
+        'Why prayer is answered for some and not for others, since the faithful all approach him in the same manner daily',
+        'Why Jehovah chose a small nation to carry his name when larger nations already had temples to their own gods',
+        'Why the Bible contains laws about food and clothing that no longer apply to Christians living in the time of the end',
+        'Why an all-powerful Creator would permit so much war, famine and disease that send millions to an early grave'
+      ],
+      answer: 4,
+      why: 'Those who accept evolution contend that creation is not scientific. But in fairness, it could also be asked: Is evolution itself truly scientific? And what about other questions that trouble so many: If there is an all-powerful Creator, why is there so much war, famine and disease that send millions to an early grave? Why would he permit so much suffering? Romans 5:12 explains the source of such misery: “Through one man sin entered into the world and death through sin.”',
+      scriptures: ['Romans 5:12']
+    },
+    {
+      id: 'life-ce4-pasteur', topic: 'life', src: 'ce-4',
+      stem: 'What did Louis Pasteur prove in the19th century, and what do evolutionists still assume?',
+      options: [
+        'That spontaneous generation happens only in sealed flasks, which is why laboratories keep their vessels locked from then on',
+        'That the first cell could form only under sunlight, which is why evolutionists place the origin of life in shallow seas',
+        'That decay is caused by tiny organisms, so that life can never again arise from anything that has once been alive',
+        'Life comes only from previous life — yet they assume microscopic life long ago arose spontaneously from nonliving matter',
+        'That sterile broth never breeds microbes unless dust enters it, proving that all life today comes from unseen germs alone'
+      ],
+      answer: 3,
+      why: 'By the19th century Louis Pasteur and other scientists had seemingly dealt spontaneous generation a deathblow, having proved by experiments that life comes only from previous life. Nevertheless, out of necessity, evolutionary theory assumes that long ago microscopic life must somehow have arisen spontaneously from nonliving matter. Life from life is also the Bible’s rule: “What has been born from the flesh is flesh.” — John 3:6',
+      scriptures: ['John 3:6']
+    },
+    {
+      id: 'life-ce4-miller', topic: 'life', src: 'ce-4',
+      stem: 'How did Stanley Miller’s famous1953 experiment fall short of the goal?',
+      options: [
+        'It produced all20 amino acids but none of the nucleotides needed to carry a genetic code inside a living cell at all',
+        'It succeeded only in German, since later repetitions in other languages failed to produce any usable compounds at all',
+        'It required such extreme heat that no atmosphere could have survived it, so the results cannot apply to the early earth',
+        'It produced only4 of the20 amino acids needed for life, and30 years later all20 were still not made under plausible conditions',
+        'It used ingredients already known to be living, which means the experiment never at all tested how life could begin from nonlife'
+      ],
+      answer: 3,
+      why: 'In1953 Stanley Miller passed an electric spark through an “atmosphere” of hydrogen, methane, ammonia and water vapor. This produced some of the many amino acids that exist and that are the building blocks of proteins. However, he got just4 of the20 amino acids needed for life to exist. More than30 years later, scientists were still unable experimentally to produce all the20 necessary amino acids under conditions that could be considered plausible. Genesis 2:7 records how the first man actually came to be: “God blew into his nostrils the breath of life.”',
+      scriptures: ['Genesis 2:7']
+    },
+    {
+      id: 'life-ce4-dilemma', topic: 'life', src: 'ce-4',
+      stem: 'What dilemma faces evolutionary theory regarding earth’s primitive atmosphere?',
+      options: [
+        'With oxygen no stars could form to warm the planet, and without it the sun would shine too brightly for life to survive',
+        'With oxygen the first amino acid would never start, without it they would be wiped out by cosmic rays — and it is all guesswork',
+        'With oxygen protein could never dissolve in water, and without it the first cells would surely have lacked any protective covering',
+        'With oxygen the seas would freeze solid at night, and without it daylight would scorch every living thing that had formed',
+        'With oxygen the oceans would boil away, and without it no lightning could ever spark the reactions the theory requires for life'
+      ],
+      answer: 1,
+      why: 'Miller assumed that earth’s primitive atmosphere was similar to the one in his experimental flask — a reducing atmosphere with no free oxygen. Yet other evolutionists theorize that oxygen was present. The dilemma this creates is expressed by Hitching: “With oxygen in the air, the first amino acid would never have got started; without oxygen, it would have been wiped out by cosmic rays.” Any attempt to establish the nature of earth’s primitive atmosphere can only be based on guesswork. By contrast, Jehovah “did not create the earth simply for nothing, he created it to be inhabited.” — Isaiah 45:18',
+      scriptures: ['Isaiah 45:18']
+    },
+    {
+      id: 'life-ce4-hands', topic: 'life', src: 'ce-4',
+      stem: 'What problem do the shapes of life’s amino acids create for the organic soup theory?',
+      options: [
+        'All20 used in life’s proteins are right-handed, though a random soup would likely produce half of each shape in the mix',
+        'They must be heated first, since cold molecules will never join together into the proteins that every single living thing requires',
+        'They lose their shape in water, so the proteins formed in the oceans would have been useless for building any living cell',
+        'All20 used in life’s proteins are left-handed, though a random soup would likely produce half right-handed and half left-handed',
+        'They come in three shapes, so the odds of assembling only the needed kind in a soup are far worse than theory assumes'
+      ],
+      answer: 3,
+      why: 'There are over100 amino acids, but only20 are needed for life’s proteins, and they come in two shapes — “right-handed” and “left-handed.” Should they be formed at random, it is most likely that half would be right-handed and half left-handed. Yet, of the20 amino acids used in producing life’s proteins, all are left-handed! J. D. Bernal concluded: “We may never be able to explain it.” Genesis 1:31 says of God’s finished work: “God saw everything that he had made and, look! it was very good.”',
+      scriptures: ['Genesis 1:31']
+    },
+    {
+      id: 'life-ce4-fossils', topic: 'life', src: 'ce-4',
+      stem: 'With what question does the chapter close, and where does it point for the answer?',
+      options: [
+        'How long did the organic soup last? The next chapter dates the oceans by the salt content found in old sediments',
+        'Could the first cell breathe? The next chapter examines the earliest fossils of lungfish in the ancient rock layers',
+        'Even assuming a first cell arose, did it evolve into all creatures? Fossils supply the answer in the next chapter',
+        'If life began by chance, how soon did it spread to the land? The next chapter traces the migration of the first plants',
+        'Where did the first cell obtain its energy? The next chapter looks at the earliest known sources of stored sunlight'
+      ],
+      answer: 2,
+      why: 'Yet, even assuming that a first living cell did somehow spontaneously arise, is there evidence that it evolved into all the creatures that have ever lived on the earth? Fossils supply the answer, and the next chapter considers what the fossil record really says. The fossil record testifies to its Maker: “His invisible qualities are clearly seen from the world’s creation onward.” — Romans 1:20',
+      scriptures: ['Romans 1:20']
+    },
+    {
+      id: 'god-ce4-odds', topic: 'god', src: 'ce-4',
+      stem: 'What odds does the chapter give for life’s proteins and enzymes forming by chance?',
+      options: [
+        'One chance in10 with113 zeros for a simple protein, and1 in10 with40,000 zeros for the enzymes a cell needs to live',
+        'Even odds for a simple protein, since mathematicians accept any chance greater than one in ten thousand as possible',
+        'One chance in10 with50 zeros for a simple protein, and one in a million for each of the2,000 needed enzymes at all',
+        'No chance at all for proteins, but excellent odds for enzymes, which scientists say form readily in a warm organic soup',
+        'One chance in a million for a simple protein, and one in a billion for the enzymes that keep a living cell at work'
+      ],
+      answer: 0,
+      why: 'What is the chance of even a simple protein molecule forming at random in an organic soup? Evolutionists acknowledge it to be only one in10^113 — yet any event with one chance in just10^50 is dismissed by mathematicians as never happening. And for the2,000 enzymes a cell needs: one chance in10^40,000 — “an outrageously small probability,” Hoyle asserts, that “wipes the idea entirely out of court.” Jehovah asked Job: “Where were you when I laid the foundation of the earth?” — Job 38:4',
+      scriptures: ['Job 38:4']
+    },
+    {
+      id: 'god-ce4-chicken', topic: 'god', src: 'ce-4',
+      stem: 'What “chicken-and-egg” problem faces the origin of the genetic code?',
+      options: [
+        'Proteins depend on DNA for formation, yet DNA cannot form without pre-existing protein — so both must have appeared together',
+        'The membrane must surround the code, but the code must exist before the membrane can know what to let in or out at all',
+        'DNA carries the instructions for making proteins, but proteins must already exist before any DNA can be read or copied at all',
+        'Cells need energy to copy DNA, yet the energy factories of the cell cannot be built without the DNA already in place first',
+        'Ribosomes assemble the proteins, yet ribosomes themselves must be assembled by proteins made on other ribosomes somewhere'
+      ],
+      answer: 0,
+      why: 'Hitching says: “Proteins depend on DNA for their formation. But DNA cannot form without pre-existing protein.” Dickerson raises the paradox: “Which came first,” the protein or the DNA? He asserts: “The answer must be, ‘They developed in parallel.’” A science writer sums it up: “The origin of the genetic code poses a massive chicken-and-egg problem that remains, at present, completely scrambled.” Colossians 1:17 confirms the priority of the Maker: “He is before all other things, and by means of him all other things were made to exist.”',
+      scriptures: ['Colossians 1:17']
+    },
+    {
+      id: 'god-ce4-intelligence', topic: 'god', src: 'ce-4',
+      stem: 'What contradictory position do Hoyle and Wickramasinghe reach about the origin of life?',
+      options: [
+        'A creator must have been involved, yet they insist it was an alien visitor from another galaxy and not the God of the Bible',
+        'Chance must have been involved, yet they concede the numbers are so large that no honest scientist can defend the position at all',
+        'Intelligence must have been involved, yet they refuse a personal Creator — their reasons are psychological, not scientific',
+        'Design must have been involved, yet they claim the designer died long ago and left the universe to run entirely on its own',
+        'Purpose must have been involved, yet they conclude that the purpose was unknowable and therefore not worth investigating'
+      ],
+      answer: 2,
+      why: 'After acknowledging that intelligence must somehow have been involved in bringing life into existence, the authors continue: “Indeed, such a theory is so obvious that one wonders why it is not widely accepted as being self-evident. The reasons are psychological rather than scientific.” In their thinking, intelligence is mandatory, but a Creator is unacceptable. Do you find that contradictory? Genesis 1:1 opens the Bible with the answer: “In the beginning God created the heavens and the earth.”',
+      scriptures: ['Genesis 1:1']
+    },
+    {
+      id: 'god-ce4-method', topic: 'god', src: 'ce-4',
+      stem: 'How does spontaneous generation measure up against the scientific method?',
+      options: [
+        'It needs no test at all, since mathematicians accept the odds as sufficient proof that the process simply had to occur',
+        'It fails only one test, because scientists cannot watch the past, though every other requirement of the method has been met',
+        'It meets the method fully when the experiment is run at the temperature of the early oceans for the length of a day',
+        'It cannot be observed, verified, repeated, or confirmed by fulfilled predictions — fitting science fiction better than fact',
+        'It passes every test, since the theory predicts that life will again appear in sterile flasks whenever the conditions are right'
+      ],
+      answer: 3,
+      why: 'In an attempt to apply the scientific method, it has not been possible to observe the spontaneous generation of life. No theory concerning it has been verified by observation. Laboratory experiments have failed to repeat it. Predictions based on the theory have not been fulfilled. Based on the evidence, the spontaneous generation of life theory appears better to fit the realm of science fiction than scientific fact. The Bible calls creation the observed evidence: “His invisible qualities... are clearly seen... so that they are... understood by what is made.” — Romans 1:20',
+      scriptures: ['Romans 1:20']
+    },
+    {
+      id: 'living-ce4-cell', topic: 'living', src: 'ce-4',
+      stem: 'What illustrations does the chapter’s box use to show the complexity of a living cell?',
+      options: [
+        'A cell is as complex as a modern city hall, with records filed in libraries and messages sent by postal workers within it',
+        'DNA instructions would fill a thousand600-page books, and each cell functions like a walled city of plants and factories',
+        'The cell is like a farm, with fields for food, barns for storage, and fences that keep out every unwanted creature',
+        'A cell works like a clock, with gears of protein and springs of sugar winding down as the body grows older in time',
+        'Each cell contains a tiny brain that directs its work, much like the government of a small nation directs its people'
+      ],
+      answer: 1,
+      why: 'The instructions within the DNA of the cell, “if written out, would fill a thousand600-page books,” explains National Geographic. Newsweek compares each cell to a walled city: “Power plants generate the cell’s energy. Factories produce proteins. Complex transportation systems guide specific chemicals from point to point. Sentries at the barricades control the export and import markets.” As David said, “I will praise you, because in a fear-inspiring way I am wonderfully made.” — Psalm 139:14',
+      scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'god-ce14-image', topic: 'god', src: 'ce-14',
+      stem: 'What conclusion does the chapter draw about the mental qualities of man?',
+      options: [
+        'They were borrowed from the angels, who taught the first humans to think before their own powers were taken away',
+        'They show that humans are merely clever animals, with bigger brains that give no evidence of any designer at work',
+        'They mirror those of a Supreme Intellect, harmonizing with Genesis 1:27, “God proceeded to create the man in his image”',
+        'They reflect the power of natural selection alone, which shaped every thought as surely as it shaped the human hand',
+        'They prove that man evolved from apes, since only apes show the same range of emotions that humans display so very often'
+      ],
+      answer: 2,
+      why: 'No animal brain ever conceived such things, much less is able to do them. Nor does any evolutionary theory provide an explanation. Is it not evident that man’s intellectual qualities mirror those of a Supreme Intellect? This harmonizes with Genesis 1:27, which states: “God proceeded to create the man in his image.” The animals were not created in God’s image.',
+      scriptures: ['Genesis 1:27']
+    },
+    {
+      id: 'god-ce14-forever', topic: 'god', src: 'ce-14',
+      stem: 'Why does the chapter say it is more logical to conclude man was designed to live forever?',
+      options: [
+        'Only creatures designed to live forever would develop the instinct to preserve food for winters that never seem to come to an end',
+        'Evolution would not build a brain with excess capacity never used — endless learning fits a creature designed for endless life',
+        'Because the Bible promises everlasting life, and the brain alone of all organs is large enough to store every memory forever',
+        'Because man alone buries his dead, showing from the first that he expects to meet them again beyond the reach of death',
+        'Since the brain triples in size in infancy, it must be growing toward a perfection that only time without end could complete'
+      ],
+      answer: 1,
+      why: 'The Encyclopædia Britannica states that man’s brain “is endowed with considerably more potential than is realizable in the course of one person’s lifetime.” Why would evolution produce such an excess? Since the evolutionary process would not produce and pass on such excessive never-to-be-used brain capacity, is it not more reasonable to conclude that man, with the capacity for endless learning, was designed to live forever? Ecclesiastes 3:11 points to that design: “He has even put eternity in their heart.”',
+      scriptures: ['Ecclesiastes 3:11']
+    },
+    {
+      id: 'bible-ce14-psalm', topic: 'bible', src: 'ce-14',
+      stem: 'What did King David say about his formation that matches the modern discovery of the genetic code?',
+      options: [
+        'My bones were not hidden from you, for Jehovah watches over the graves of his people until the resurrection',
+        'In your book all its parts were down in writing — recorded nearly3,000 years before science discovered the genetic code',
+        'I was woven in the lowest parts of the earth, meaning that every bone was shaped from clay dug up by the hands of angels',
+        'Your eyes saw the embryo of me, which shows that Jehovah counts the days of the unborn until their time of birth arrives',
+        'I shall laud you because I am wonderfully made, which means that praise is the only proper response to any created thing'
+      ],
+      answer: 1,
+      why: 'David said: “I shall laud you because in a fear-inspiring way I am wonderfully made. Your eyes saw even the embryo of me, and in your book all its parts were down in writing” (Psalm 139:14-16). The fertilized egg contains all the parts of the emerging human body “down in writing” in the genetic code, with internal timetables — recorded in the Bible nearly3,000 years before modern science discovered the genetic code!',
+      scriptures: ['Psalm 139:14-16']
+    },
+    {
+      id: 'bible-ce14-use', topic: 'bible', src: 'ce-14',
+      stem: 'How does the chapter use Hebrews 5:14 to explain what research shows about learning?',
+      options: [
+        'Those who use their powers will be rewarded with eternal youth, since a sharp mind is the first blessing of the coming paradise',
+        'Training requires repetition, so the verse proves that daily recitation of Scripture is the only reliable way to learn at all',
+        'The brain, like a muscle, is strengthened by use, weakened by disuse, so trained perceptive powers grow sharper with practice',
+        'Mature people alone can understand deep things, so younger ones should wait until age has fully prepared them for harder studies',
+        'Perceptive powers are a gift of the holy spirit, which is why only those anointed by God can ever hope to grasp the truth'
+      ],
+      answer: 2,
+      why: 'Experimental evidence suggests that as we learn, especially in early life, better connections are formed. The Bible comments that deeper matters are more easily understood by mature people “who through use have their perceptive powers trained” (Hebrews 5:14). Research has revealed that unused mental powers fade away. Thus the brain, like a muscle, is strengthened by use, weakened by disuse.',
+      scriptures: ['Hebrews 5:14']
+    },
+    {
+      id: 'life-ce14-filter', topic: 'life', src: 'ce-14',
+      stem: 'How does the brain avoid being buried by the100 million bits of information arriving each second?',
+      options: [
+        'The skull filters out the signals that matter least, allowing only the strongest impressions to reach the thinking part within',
+        'The cerebrum stores every single message in order, so that nothing is lost and the mind can recall any detail whenever it has to',
+        'The brain enlarges itself to fit each new load, growing new tissue whenever the flow of information becomes too great',
+        'The nervous system shuts down completely several times a day, so that the backlog of messages can be cleared away in sleep',
+        'The reticular formation sifts the flood so only a few hundred messages a second reach the conscious mind, aided by brain waves'
+      ],
+      answer: 4,
+      why: 'Every second some100 million bits of information pour into the brain from the various senses. First, in the brain stem there is a network of nerves the size of your little finger — the reticular formation — which sifts out the trivial and selects the essential, permitting only a few hundred at most to enter the conscious mind each second. Brain waves sweeping8 to12 times per second help the brain scan itself and focus on the essentials. The psalmist knew the Craftsmanship: “You formed me together in the womb... you wove me together.” — Psalm 139:13',
+      scriptures: ['Psalm 139:13']
+    },
+    {
+      id: 'life-ce14-growth', topic: 'life', src: 'ce-14',
+      stem: 'What facts about the developing brain show a gulf between humans and animals?',
+      options: [
+        'The brain of a human infant is smaller than that of an ape at birth, yet it doubles in size within the first month of life alone',
+        'Neurons multiply only until the age of five, so a child past that age can never learn anything truly new for the future',
+        'Brain cells form three weeks after conception, the infant’s brain triples in its first year, and100 billion neurons pack it',
+        'The brain grows most rapidly before birth, after which no new connections are ever formed in a human being at any age',
+        'Human babies are born with fully formed brains, while animal brains keep growing for years after their own birth as well'
+      ],
+      answer: 2,
+      why: 'The wonder begins in the womb. Three weeks after conception brain cells start forming, growing in spurts at times up to250,000 cells a minute. “The brain of the human infant, unlike that of any other animal, triples in size during its first year.” In time, about100 billion nerve cells, called neurons, are packed into a human brain, although it makes up only2 percent of the body’s weight. Jeremiah 1:5 shows the timing of God’s knowledge: “Before I formed you in the womb I knew you.”',
+      scriptures: ['Jeremiah 1:5']
+    },
+    {
+      id: 'life-ce14-cortex', topic: 'life', src: 'ce-14',
+      stem: 'What sets the human cerebral cortex apart from that of any animal?',
+      options: [
+        'It alone has a second layer of tissue that lets humans plan ahead while animals can only react to what happens to them',
+        'It contains twice as many neurons as any animal cortex, even though it occupies a smaller share of the total body weight as well',
+        'It is thicker than any animal cortex, which is why humans alone can remember events from the very first year of life',
+        'It is the only cortex that never sleeps, so thoughts continue even while the body lies resting at night',
+        'It is far bigger, with a much larger uncommitted area free for the higher mental processes that separate people from animals'
+      ],
+      answer: 4,
+      why: 'It is the cerebral cortex of the brain that sets man far apart from any animal. If laid out, the cortex would measure about two and a half square feet, with some ten thousand miles of connecting fibers per cubic inch. The human cortex not only is far bigger than that of any animal, but it also has a much larger uncommitted area, free for the higher mental processes that separate people from animals. “We are not just smarter apes.” Genesis 1:26 gives the reason: “Let us make man in our image, according to our likeness.”',
+      scriptures: ['Genesis 1:26']
+    },
+    {
+      id: 'living-ce14-program', topic: 'living', src: 'ce-14',
+      stem: 'How does the chapter contrast human programming with that of animals?',
+      options: [
+        'We have free will to program our intellects as we choose from our knowledge, values, opportunities and goals — animals do not',
+        'Our programming comes from Jehovah directly in dreams, while animals rely on instinct that their Creator built into them',
+        'We program ourselves only in childhood, after which the intellect becomes fixed, while animals keep learning all their lives',
+        'Our brains are programmed before birth with every skill we will ever need, while animals must learn all of theirs through practice',
+        'We must have our intellects programmed by others, since self-education is impossible for humans but easy for clever animals'
+      ],
+      answer: 0,
+      why: 'The Universe Within notes that the most intelligent animal “never develops a mind like that of a human being. For it lacks what we have: preprogramming of our neural equipment that enables us to form concepts out of what we see, language out of what we hear, and thoughts out of our experiences.” Unlike animals, we have the free will to program our intellects as we choose, based on our own knowledge, values, opportunities and goals. Scripture likewise tells us to program the heart: “These words that I am commanding you today must be in your heart.” — Deuteronomy 6:6',
+      scriptures: ['Deuteronomy 6:6']
+    },
+    {
+      id: 'living-ce14-language', topic: 'living', src: 'ce-14',
+      stem: 'What does the chapter say about the human capacity for language?',
+      options: [
+        'Speech evolved from the grunts of apes, as studies of the most ancient languages clearly show in their simple grammar',
+        'The brain stores language in one fixed region, which is why every human learns to speak in exactly the same pattern',
+        'The brain is genetically programmed for language, yet no language is hardwired — chimps lack even rudimentary human language',
+        'Only humans speak, because the voice box of every animal is built only for calls rather than for the forming of real sentences',
+        'Language was taught by angels to the first humans, who then passed it on to their children by patient instruction alone'
+      ],
+      answer: 2,
+      why: 'Specialists agree that “the human brain is genetically programmed for language development,” and that speech “can be explained only on the basis of an innate language-processing capacity within our brain.” A specific language is not hardwired, but we are preprogrammed with the capacity for learning languages. A linguist said that chimpanzee experiments with sign language “actually prove that chimps are incapable of even the most rudimentary forms of human language.” The gift of speech awaits purification: “Then I will change the language of the peoples to a pure language.” — Zephaniah 3:9',
+      scriptures: ['Zephaniah 3:9']
+    },
+    {
+      id: 'life-ce14-altruism', topic: 'life', src: 'ce-14',
+      stem: 'Why does genuine altruism create a problem for evolutionary theory?',
+      options: [
+        'Anything evolved by natural selection should be selfish, yet humans alone show disinterested, unselfish giving at real cost',
+        'Unselfish acts weaken the body’s strength, so natural selection should have eliminated every trace of them long ago from man',
+        'True altruism is learned from watching others, yet no animal can watch another perform an act of kindness and copy it',
+        'Altruism requires foresight, and evolution holds that only humans can plan ahead while animals act purely on present instinct',
+        'Altruism appears only in civilized nations, which shows that culture alone produces it and not the inherited human brain'
+      ],
+      answer: 0,
+      why: 'The human capacity for altruism — unselfish giving — creates another problem for evolution. As one evolutionist noted: “Anything that has evolved by natural selection should be selfish.” Another scientist added: “Altruism is built into us.” Only in humans is it practiced with an awareness of the cost, or sacrifice, that may be involved. True love was modeled by Jesus, “who surrendered his life for us.” — 1 John 3:16',
+      scriptures: ['1 John 3:16']
     }
   ];
 
