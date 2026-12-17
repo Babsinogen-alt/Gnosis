@@ -75108,6 +75108,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'Hindu sages had devised “the law of Karma” as they groped to explain human suffering. But our Creator does not promote or agree with teachings of Karma, rebirth cycles, or an immortal soul that may suffer in a later existence. The Creator warned Adam: “In the day you... you will positively die.” “Through one man sin entered into the world and death through sin.” — Romans 5:12',
       scriptures: ['Romans 5:12']
+    },
+    {
+      id: 'kingdom-dp1-moon', topic: 'kingdom', src: 'dp-1',
+      stem: 'What contrast does the chapter draw about humanity’s achievements?',
+      options: [
+        'Man has mapped every ocean floor completely, yet he still cannot find a drop of fresh water in the deep sea',
+        'Man has walked on the moon, yet in many places he cannot stroll the streets of his own planet without fear of harm',
+        'Man has split the atom to make the sun shine for all, yet he still cannot grow a single ear of wheat in any laboratory at all',
+        'Man has cured every disease that once killed mankind, yet he still cannot make old bodies young and strong again',
+        'Man has built cities on the moon already, yet he still cannot stop the deserts of earth from creeping closer daily'
+      ],
+      answer: 1,
+      why: 'Consider this: Man has walked on the moon, but in many places he cannot stroll on the streets of his own planet without fear. He can furnish a home with all sorts of modern conveniences, but he cannot stem the tide of broken families. “Man has dominated man to his injury.” — Ecclesiastes 8:9',
+      scriptures: ['Ecclesiastes 8:9']
+    },
+    {
+      id: 'god-dp1-bucket', topic: 'god', src: 'dp-1',
+      stem: 'How does the chapter describe human governments in relation to Jehovah’s purpose?',
+      options: [
+        'They are beneath his notice entirely, so that he takes no interest at all in whether their policies are just or cruel',
+        'They are the instruments he uses always, since Jehovah never acts apart from the governments that men have organized',
+        'They are all equally his, so that every president and king rules only because God has personally chosen him for office',
+        'To him the nations are as a drop from a bucket — he needs no permission of human governments to accomplish his purpose',
+        'They are temporary obstacles that he will never remove, since human rule must run its full course before he acts at all'
+      ],
+      answer: 3,
+      why: 'Jehovah does not need the permission of human governments to accomplish his purpose, for to him “the nations are as a drop from a bucket; and as the film of dust on the scales they have been accounted.” Jehovah is Sovereign Ruler of the universe, with authority far above that of human governments. “I am Jehovah, and there is no one else.” — Isaiah 45:5',
+      scriptures: ['Isaiah 45:5']
+    },
+    {
+      id: 'bible-dp1-threads', topic: 'bible', src: 'dp-1',
+      stem: 'What two threads does the book of Daniel contain, and what does each do for the reader?',
+      options: [
+        'A symbolic thread of dreams and images, and a personal thread of daily devotions for the private life of each believer',
+        'A legal thread that records the laws of the nations, and a poetic thread that sings Jehovah’s praises in every single generation',
+        'A narrative thread that shows Jehovah blesses integrity keepers, and a prophetic thread that shows he knows history in advance',
+        'A historical thread about Israel’s kings, and a medical thread that explains how the healings of the prophets were done',
+        'A missionary thread calling all nations to worship, and a financial thread describing how the temple was to be supported'
+      ],
+      answer: 2,
+      why: 'The unique book of Daniel contains two very different threads—one is narrative, the other is prophetic. The narrative portions show us that Jehovah God will bless and care for those who keep their integrity. The prophetic portions build faith by showing that Jehovah knows the course of history centuries—even millenniums—in advance. “This is what I have said, and I will also carry it out.” — Isaiah 46:11',
+      scriptures: ['Isaiah 46:11']
+    },
+    {
+      id: 'living-dp1-training', topic: 'living', src: 'dp-1',
+      stem: 'How did Daniel and his companions fare when the king examined them after their training?',
+      options: [
+        'They were appointed teachers in the schools of Babylon, charged with instructing all the youth in the wisdom of the Chaldeans',
+        'They were chosen as personal advisers to the king, outranking even the wise men of Babylon in every matter of state',
+        'They were found to be ten times better than all the magic-practicing priests and conjurers in the king’s whole royal realm',
+        'They were sent home in disgrace, since none of them could interpret the king’s dream as he demanded of his servants',
+        'They were given command of the king’s guard, because their loyalty had been proved in the furnace of affliction first'
+      ],
+      answer: 2,
+      why: 'During their three years of training, they were blessed by God with “knowledge and insight in all writing and wisdom.” Later when the king made an examination of these four young men, he found them to be “ten times better than all the magic-practicing priests and the conjurers that were in all his royal realm.” “The fear of Jehovah is the beginning of wisdom.” — Proverbs 9:10',
+      scriptures: ['Proverbs 9:10']
+    },
+    {
+      id: 'org-dp1-messenger', topic: 'org', src: 'dp-1',
+      stem: 'What special assignment did Daniel carry out during his years in Babylon?',
+      options: [
+        'He served as teacher of the Hebrew language to the children of the exiles, so that their young ones would not forget their God',
+        'He served as God’s messenger to kings Nebuchadnezzar and Belshazzar, magnifying Jehovah as Ruler in the kingdom of mankind',
+        'He served as keeper of the royal seals, responsible for stamping every decree that the king issued to all the nations round about',
+        'He served as governor of the province of Judah, collecting taxes for the king and settling disputes among the exiles',
+        'He served as interpreter of dreams only, refusing all other offices as unclean duties beneath the dignity of a prophet of God'
+      ],
+      answer: 1,
+      why: 'Throughout the many years he spent in Babylon, Daniel served as God’s messenger to such men as Kings Nebuchadnezzar and Belshazzar. Jehovah had allowed Nebuchadnezzar to destroy Jerusalem, using him as His instrument. Truly, the book of Daniel magnifies Jehovah God as the Most High and as Ruler in “the kingdom of mankind.” — Daniel 4:17',
+      scriptures: ['Daniel 4:17']
+    },
+    {
+      id: 'bible-dp2-cylinders', topic: 'bible', src: 'dp-2',
+      stem: 'What discovery ended the claim that Belshazzar was a figment of the writer’s imagination?',
+      options: [
+        'The ruins of the palace itself revealed his name carved above the doorway where the handwriting on the wall appeared',
+        'A stone tablet from Babylon named Belshazzar as crown prince and gave the exact year of his birth for all the world to verify',
+        'A cylinder of Nebuchadnezzar listed his sons in order, with Belshazzar named as the one who would rule after him next',
+        'An Assyrian chronicle recorded that Belshazzar had commanded the army in battle against the Medes and the Persians',
+        'In1854 clay cylinders from Nabonidus at Ur carried the prayer “Bel-sar-ussur, my eldest son” — the Belshazzar of Daniel'
+      ],
+      answer: 4,
+      why: 'In1854 some small clay cylinders were unearthed in the ruins of the ancient Babylonian city of Ur. These cuneiform documents from King Nabonidus included a prayer for “Bel-sar-ussur, my eldest son.” Even critics had to agree: This was the Belshazzar of the book of Daniel. “The word of Jehovah remains forever.” — 1 Peter 1:25',
+      scriptures: ['1 Peter 1:25']
+    },
+    {
+      id: 'bible-dp2-coregent', topic: 'bible', src: 'dp-2',
+      stem: 'How does Daniel5:7 itself hint that Belshazzar was reigning as a coregent with his father?',
+      options: [
+        'He offered the whole treasury of the temple to a decipherer, because the royal coffers were empty after the siege of the city',
+        'He offered to spare the lives of all the wise men if a decipherer stepped forward quickly and revealed the meaning of the words',
+        'He offered to divide the kingdom with a decipherer, showing that he held only half the power and needed a partner to rule',
+        'He offered third place in the kingdom to a decipherer, implying the first and second seats were already occupied by others',
+        'He offered his daughter in marriage to a decipherer, since a childless king had no heir to follow him on the throne of Babylon'
+      ],
+      answer: 3,
+      why: 'When terrified by the ominous handwriting on the wall, the desperate Belshazzar offers the third place in the kingdom to anyone who can decipher the words. Why third and not second? This offer implies that the first and second places were already occupied. In fact, they were—by Nabonidus and by his son, Belshazzar. “The Most High is ruling in the kingdom of mankind.” — Daniel 4:17',
+      scriptures: ['Daniel 4:17']
+    },
+    {
+      id: 'bible-dp2-jehoiakim', topic: 'bible', src: 'dp-2',
+      stem: 'How is the apparent conflict between Daniel1:1 and Jeremiah25:1 resolved?',
+      options: [
+        'Jeremiah counts the years of Jehoiakim’s son instead, since the exiles honored the reign of the boy king over his father',
+        'The two accounts refer to different sieges of Jerusalem, one in the third year and a later one in the fourth year itself',
+        'Daniel made a copying error that later scribes never corrected, while Jeremiah’s record is the one that history fully confirms',
+        'Daniel wrote in the Babylonian calendar and Jeremiah in the Egyptian calendar, and two calendars differed by almost a full year',
+        'Daniel counts Jehoiakim’s third year as vassal service to Babylon, while Jeremiah counts from when Pharaoh Necho made him king'
+      ],
+      answer: 4,
+      why: 'When first made king in628 B.C.E. by Pharaoh Necho, Jehoiakim became a mere puppet of that Egyptian ruler. To a Jew living in Babylon, Jehoiakim’s “third year” would have been the third year of that king’s vassal service to Babylon. Daniel wrote from that perspective; Jeremiah wrote from the perspective of the Jews living in Jerusalem. “The word of Jehovah will always hold true.” — Psalm 119:160',
+      scriptures: ['Psalm 119:160']
+    },
+    {
+      id: 'bible-dp2-eyewitness', topic: 'bible', src: 'dp-2',
+      stem: 'What detail about Nebuchadnezzar supports Daniel as an eyewitness rather than a later forger?',
+      options: [
+        'He never allowed his image to be made, so a forger could not have known the king’s face from any statue of the time',
+        'He changed the name of the city every year to honor a different god, a custom that only the court scribes would remember',
+        'He forbade any foreigner from entering the city, so only someone living in Babylon could know its layout and its streets',
+        'He stamped his very name on the bricks of Babylon, a boastfulness and building record only a contemporary could have known',
+        'He kept a private diary of his dreams that was copied into Daniel’s book long after archaeologists had forgotten it ever existed'
+      ],
+      answer: 3,
+      why: 'Daniel records Nebuchadnezzar’s boastful attitude about his many construction projects. Not until modern times have archaeologists confirmed that Nebuchadnezzar was indeed behind a great deal of the building done in Babylon. As to boastfulness—why, the man had his name stamped on the very bricks! “The spirit of God began to move over the surface of the waters.” — Genesis 1:2',
+      scriptures: ['Genesis 1:2']
+    },
+    {
+      id: 'org-dp2-laws', topic: 'org', src: 'dp-2',
+      stem: 'What key legal difference between Babylon and Medo-Persia does the book of Daniel make clear?',
+      options: [
+        'Babylon’s kings were bound by their gods’ laws, but the Medes and Persians let their kings make new gods freely',
+        'Both kingdoms wrote all their laws on stone tablets, but the Medes and Persians allowed no priest to alter their wording',
+        'The Babylonians punished only the guilty, whereas the Medes and Persians practiced collective punishment for whole families',
+        'Babylon permitted appeals to a higher court, while the Medes and Persians allowed no one ever to question a judge’s decision',
+        'Nebuchadnezzar could change laws on a whim, but Darius could not change even laws he himself had already enacted'
+      ],
+      answer: 4,
+      why: 'Daniel shows that Nebuchadnezzar could enact and change laws on a whim. Darius could do nothing to change “the laws of the Medes and the Persians”—even those he himself had enacted! Historian John C. Whitcomb writes: “Ancient history substantiates this difference between Babylon, where the law was subject to the king, and Medo-Persia, where the king was subject to the law.” — Daniel 6:15',
+      scriptures: ['Daniel 6:15']
+    },
+    {
+      id: 'bible-re1-unveiling', topic: 'bible', src: 're-1',
+      stem: 'What does the word “apocalypse” actually mean in Greek?',
+      options: [
+        'An unveiling or uncovering — so the last book is properly titled “A Revelation” of truths that build hope and faith',
+        'A final trumpet blast — so the last book announces the day when every grave on earth will open at the sounding cry',
+        'A veil of secrecy — so the last book keeps its meanings locked away until the appointed time of the end has fully come',
+        'A hidden mystery — so the last book can be understood only by the clergy who alone hold the keys to its meaning',
+        'An imminent cosmic cataclysm — so the last book warns of the sudden destruction that will end this world of mankind'
+      ],
+      answer: 0,
+      why: 'The Greek a·po·kaʹly·psis basically means “unveiling” or “uncovering.” Thus, the last book of the Bible is properly entitled “A Revelation.” Here we find, not a mere fatalistic message of world doom, but an uncovering of divine truths that should build in our hearts a radiant hope and an immovable faith. “Happy is he who reads... the words of this prophecy.” — Revelation 1:3',
+      scriptures: ['Revelation 1:3']
+    },
+    {
+      id: 'spirit-re1-lamp', topic: 'spirit', src: 're-1',
+      stem: 'Why does the chapter say a new book on Revelation was needed even after so many earlier publications?',
+      options: [
+        'Because the earlier books had been placed in the Vatican archives, where none of God’s people could ever read them again',
+        'Because the earlier books were only in English, and no translation had been possible in all the decades since',
+        'Because the earlier books had contained errors that only now, at the end, could be corrected by the faithful and discreet slave',
+        'To keep up-to-date with present truth, since Jehovah is continually shedding greater light on the meaning of his Word',
+        'Because the earlier books were no longer printed, so that a fresh volume was needed to replace them in every Kingdom Hall'
+      ],
+      answer: 3,
+      why: 'An even stronger reason for publishing this book is the need to keep up-to-date with present truth. Jehovah is continually shedding greater light on the meaning of his Word, and we can expect that our understanding of Revelation will be sharpened as we draw closer to the great tribulation. “You are doing well in paying attention to it as to a lamp shining in a dark place.” — 2 Peter 1:19',
+      scriptures: ['2 Peter 1:19']
+    },
+    {
+      id: 'jesus-re1-shepherd', topic: 'jesus', src: 're-1',
+      stem: 'What grand future does the chapter say awaits the survivors of Armageddon?',
+      options: [
+        'Christ Jesus will shepherd and guide a great crowd out of all nations to life everlasting in a paradise earth',
+        'They will be taken to heaven at once, to be taught the ways of Jehovah by the anointed who reign with his Son up there',
+        'They will be judged one by one and given perfect bodies only if their record of faithfulness proves to be spotless altogether',
+        'They will rebuild the ruined cities of the earth and rule as governors over the nations under the eye of the King Christ',
+        'They will sleep in death until the thousand years end, and only then rise for having faithfully survived'
+      ],
+      answer: 0,
+      why: 'A great crowd of humans, out of all nations, will survive the climax of divine judgment at Armageddon. Christ Jesus will then shepherd and guide these to life everlasting in a paradise earth. Do you not want to be one of them? Happily, Revelation shows that you may be! “He will tend them, and he will lead them to springs of waters of life.” — Revelation 7:17',
+      scriptures: ['Revelation 7:17']
+    },
+    {
+      id: 'god-re2-sanctify', topic: 'god', src: 're-2',
+      stem: 'What does Revelation show as the dramatic culmination of Jehovah’s grand purpose?',
+      options: [
+        'He will gather all mankind into one family under a single world government headed by the faithful men of old already there',
+        'He will silence every rebel by displaying each one’s full history, so all agree the sentence was just',
+        'He will sanctify his name before all creation, so that all will have to know that he is Jehovah and that he lives forever',
+        'He will end the mystery of suffering by showing that no one could have done better with the earth than he himself has done',
+        'He will reveal that humans were made to live on other planets, and that this earth was only a training ground for them first'
+      ],
+      answer: 2,
+      why: 'It is in the book of Revelation that we read of the dramatic culmination of Jehovah’s grand purpose to sanctify his name before all creation. As God declared time and time again by one of his earlier prophets: “They will have to know that I am Jehovah.” “For your own sake, O Jehovah, I will not keep silent.” — Isaiah 62:1',
+      scriptures: ['Isaiah 62:1']
+    },
+    {
+      id: 'living-re2-seeds', topic: 'living', src: 're-2',
+      stem: 'Why should we be deeply interested in the two seeds of Genesis3:15?',
+      options: [
+        'They explain why some people are born healthy and others sick, since the seed of each one passes its qualities to the children',
+        'They are related to the great issue of rightful sovereignty over this earth — a question that involves each of us personally',
+        'They mark the boundary between the wise and the foolish, so each person can tell at once which group he is in',
+        'They foretell the two harvests of the earth, the gathering of the righteous and the burning of the stubble at the end of time',
+        'They predict the two great nations that would war down the ages, so that every reader can find his own country in the prophecy'
+      ],
+      answer: 1,
+      why: 'Two seeds appear next at Genesis3:15. We should be deeply interested in these, for they are related to the great issue of rightful sovereignty over this earth. This involves each one of us, whether young or old. Which of these seeds do you favor? “Choose for yourselves today whom you will serve.” — Joshua 24:15',
+      scriptures: ['Joshua 24:15']
+    },
+    {
+      id: 'jesus-re3-subject', topic: 'jesus', src: 're-3',
+      stem: 'What does the opening verse of Revelation show about Jesus Christ?',
+      options: [
+        'That he spoke the prophecy directly to John without any angelic messenger, so that the channel was Jesus and no other',
+        'That the prophecy was really written by God himself in heaven, so that Jesus only carried the scroll down to the earth',
+        'That he handed the prophecy to the angels alone, so that no human would ever understand it before the last days arrived',
+        'That he received the message from God the Father, so that he is subject to his Father and not part of a mystic Trinity',
+        'That he had always possessed the prophecy himself, so that the Father merely gave his blessing to words he already knew'
+      ],
+      answer: 3,
+      why: 'John introduces the grand prophecy with the words: “A revelation by Jesus Christ, which God gave him, to show his slaves the things that must shortly take place.” So it was the resurrected Jesus Christ who received this weighty message from God. Far from being part of a mystic Trinity, Jesus is here shown to be subject to his Father. “My Father is greater than I am.” — John 14:28',
+      scriptures: ['John 14:28']
+    },
+    {
+      id: 'org-re3-greatcrowd', topic: 'org', src: 're-3',
+      stem: 'Who today make up the two groups that share in declaring the everlasting good news?',
+      options: [
+        'Only those baptized before the year two thousand, since the door of opportunity has closed for all who came later',
+        'All Jehovah’s people alike, without distinction, since the distinction between anointed and other sheep has now been removed',
+        'The angels themselves and the anointed together, since the great crowd is a heavenly class and not a group still on earth',
+        'A few thousand anointed slaves of God and a great crowd of millions who help them under angelic direction in the field',
+        'The governing body alone, since only they have been appointed to speak for God and all others must simply listen and obey'
+      ],
+      answer: 3,
+      why: 'John was the last surviving apostle and one of the select spirit-anointed group of “slaves” that inherit immortal life in the heavens. Today, there are just a few thousand of these remaining on earth. God has other servants, too, a great crowd of them... numbering now into the millions. Under angelic direction, these are sharing with the anointed “slaves” in declaring everlasting good news. “I have other sheep.” — John 10:16',
+      scriptures: ['John 10:16']
+    },
+    {
+      id: 'spirit-re3-visions', topic: 'spirit', src: 're-3',
+      stem: 'How are the visions of Revelation arranged, and how does Daniel help us read them?',
+      options: [
+        'They are sealed until the last days, so that Daniel alone provides the only key and Revelation itself stays locked until the end',
+        'They are not in chronological order — each has its own time period, and Daniel’s four beasts identify the political powers shown',
+        'They repeat the same single vision seven times over, each time with added detail, so that the seventh telling is the fullest one',
+        'They follow one strict timeline from chapter1 to chapter22, so that each vision must be read as happening strictly after the last',
+        'They are arranged by topic rather than time, with every vision of judgment placed before every vision of comfort and of hope'
+      ],
+      answer: 1,
+      why: 'These visions in Revelation are not presented in chronological order. Each has its own time period of fulfillment. Daniel’s prophecy described four fearsome beasts, explaining that these portrayed ruling powers on earth. Hence, we are helped to understand that the beasts of Revelation represent political entities. “The great dragon was hurled down.” — Revelation 12:9',
+      scriptures: ['Revelation 12:9']
+    },
+    {
+      id: 'god-re4-kingeternity', topic: 'god', src: 're-4',
+      stem: 'From whom do the “undeserved kindness and peace” of John’s greeting ultimately flow, and what do the seven spirits indicate?',
+      options: [
+        'From the angels who stand before the throne, since they pass on to men the kindness that they receive from the presence of God',
+        'From Jesus Christ alone, who is called the King of eternity in John’s greeting, since he is the one who grants every blessing',
+        'From Jehovah, the King of eternity — and the seven spirits indicate a fullness of operation of his holy spirit on his people',
+        'From the anointed apostles who sleep in death, since their fellowship reaches down from heaven to all the congregations now',
+        'From the seven congregations themselves, since they are the source of the peace that they are told to extend to one another'
+      ],
+      answer: 2,
+      why: 'The “One” from whom they flow is the Sovereign Lord Jehovah himself, “the King of eternity,” who lives “from time indefinite to time indefinite.” Involved here, too, are “the seven spirits,” which term indicates a fullness of operation of God’s active force, or holy spirit. “From time indefinite to time indefinite, you are.” — Psalm 90:2',
+      scriptures: ['Psalm 90:2']
+    },
+    {
+      id: 'jesus-re4-firstborn', topic: 'jesus', src: 're-4',
+      stem: 'What three titles does John use to describe Jesus Christ, and what does the second one mean?',
+      options: [
+        '“Lamb of God,” “Lion of Judah,” and “Root of David” — he will judge all mankind from David’s throne forever',
+        '“Son of Man,” “Faithful and Discreet Slave,” and “Chief Agent of Life” — he feeds the flock at the proper time',
+        '“Faithful Witness,” “Firstborn from the dead,” and “Ruler of the kings of the earth” — first raised to immortal spirit life',
+        '“Word of God,” “Rider on the White Horse,” and “Prince of Peace” — he strikes the nations with the word of his mouth',
+        '“King of kings,” “Lord of lords,” and “Bright Morning Star” — he rules all the earth from the rising of the sun until it sets'
+      ],
+      answer: 2,
+      why: 'John recognizes Jesus as “‘the Faithful Witness,’ ‘The firstborn from the dead,’ and ‘The Ruler of the kings of the earth.’” After he kept integrity down to a sacrificial death, he became the first from among mankind to be raised to immortal spirit life. “The firstborn from the dead.” — Colossians 1:18',
+      scriptures: ['Colossians 1:18']
+    },
+    {
+      id: 'worship-re4-ransom', topic: 'worship', src: 're-4',
+      stem: 'For whose benefit did Jesus give his perfect human life, and what special blessing opened up through his death?',
+      options: [
+        'For all who exercise faith, so they may be restored to perfect life — plus kingship and priesthood with him for the anointed',
+        'For the angels who stood by, since they too had suffered loss when the rebellion began and needed a ransom just as humans did',
+        'For the anointed alone, since only they are in the book of life and the great crowd must still earn reward by endurance',
+        'For all mankind without exception, so that every person who ever lived will be raised in the resurrection regardless of his course',
+        'For Adam and Eve only, so that the original sin could be canceled and their children then born again without any inherited flaw'
+      ],
+      answer: 0,
+      why: 'Jesus gave his perfect human life so that those of the world of mankind who exercise faith in him may be restored to perfect life. But Jesus’ sacrificial death opened the way for a special blessing for those who become anointed Christians. They have the expectation of being resurrected to serve as kings and priests with Jesus Christ in his Kingdom. “To him be the glory and the might forever.” — Revelation 1:6',
+      scriptures: ['Revelation 1:6']
+    },
+    {
+      id: 'spirit-re8-crown', topic: 'spirit', src: 're-8',
+      stem: 'What does “the crown of life” mean for the integrity keepers in Smyrna?',
+      options: [
+        'The crown of righteousness that all the righteous will wear in Paradise, as Paul described it in his letter to Titus long ago',
+        'A long and healthy life on earth, granted by God to those who endure tribulation without ever bending to the pressure put on them',
+        'A share in ruling with Christ over the nations, given only to those who survive the great tribulation standing',
+        'The honor of being remembered forever by God, though their names would not be written in the book of life at the last day',
+        'Immortal life in the heavens, laid up as a reward for those who prove faithful even to death in the face of persecution'
+      ],
+      answer: 4,
+      why: 'If they remain faithful to the end, there is laid up for them as a reward “the crown of life,” in their case immortal life in the heavens. The apostle Paul viewed this precious prize as worth the sacrifice of everything else, even his earthly life. “I have fought the good fight, I have finished the race.” — 2 Timothy 4:7',
+      scriptures: ['2 Timothy 4:7']
+    },
+    {
+      id: 'living-re8-izmir', topic: 'living', src: 're-8',
+      stem: 'What does the chapter note about the city of ancient Smyrna in modern times?',
+      options: [
+        'It was destroyed by an earthquake in the first century and never rebuilt, so that the congregation there simply vanished away',
+        'It is still a bustling city — Izmir — where four zealous congregations of Jehovah’s Witnesses are to be found even today',
+        'It became the capital of the province and grew so large that the congregation there eventually outnumbered all the others',
+        'It lies in complete ruins near Ephesus, with not a single worshiper of Jehovah living anywhere in the region to this day',
+        'It was renamed by the Turkish government and is now a museum city where no religious worship of any kind is permitted'
+      ],
+      answer: 1,
+      why: 'Today, ancient Ephesus lies in ruins. But the destination of Jesus’ second message is still the site of a bustling city. About35 miles north of the ruins of Ephesus is the Turkish city of Izmir, where four zealous congregations of Jehovah’s Witnesses are to be found even today. “Look! I am with you all the days.” — Matthew 28:20',
+      scriptures: ['Matthew 28:20']
+    },
+    {
+      id: 'org-re8-manton', topic: 'org', src: 're-8',
+      stem: 'What happened to Judge Manton, who had refused bail to the Watch Tower Society’s president in1918?',
+      options: [
+        'He was appointed to a higher court the next year, where he served until his death without ever facing any misconduct charge',
+        'He was removed from the bench in1919 and publicly apologized to the men he had unjustly sent to prison for years after that',
+        'In1939 he got two years’ imprisonment and a fine for bribery — after their convictions were reversed with130 errors shown',
+        'He converted to Christianity after the trial and became one of Jehovah’s Witnesses, though he held no office later',
+        'He presided over their appeal as well and upheld the original sentence, which the brothers then carried out without any complaint'
+      ],
+      answer: 2,
+      why: 'On May14,1919, the appeal court reversed their erroneous convictions; there were shown to be130 errors in the trial. Roman Catholic Judge Manton, who in1918 had refused bail to these Christians, was sentenced later, in1939, to two years’ imprisonment and a fine of $10,000 on six charges of soliciting and accepting bribes. “Judge nothing before the appointed time.” — 1 Corinthians 4:5',
+      scriptures: ['1 Corinthians 4:5']
+    },
+    {
+      id: 'bible-it-divorce-adultery', topic: 'bible', src: 'it-divorce',
+      stem: 'Why does the chapter say the “something indecent” of Deuteronomy24:1 could not have meant adultery?',
+      options: [
+        'Because Jesus later abolished the law of adultery altogether, so that no husband in Moses’ day could have used it as grounds',
+        'Because the certificate of divorce was never allowed in cases of adultery, since only the priests could judge serious matters',
+        'Because adultery was unknown among the Israelites until the exile, so that the law could not have referred to a crime unseen then',
+        'Because the expression literally means a broken promise, which points to a vow of loyalty rather than to any act of the flesh',
+        'Because God’s law decreed that those guilty of adultery be put to death, not merely divorced, so a lesser offense must be meant'
+      ],
+      answer: 4,
+      why: 'Just what “something indecent” (literally, “the nakedness of a thing”) was is not specifically stated. That it was not adultery is indicated by the fact that God’s law given to Israel decreed that those guilty of adultery be put to death, not merely be divorced. “You must love your fellow as yourself.” — Leviticus 19:18',
+      scriptures: ['Leviticus 19:18']
+    },
+    {
+      id: 'living-it-divorce-salome', topic: 'living', src: 'it-divorce',
+      stem: 'What first in recorded history illustrates that women in Israel had begun to divorce their husbands by the first century?',
+      options: [
+        'King Herod’s sister Salome sent her husband, the governor of Idumea, a bill of divorce dissolving their marriage bond',
+        'A daughter of Herod the Great divorced three husbands in turn, each time keeping the dowry that her father had paid over',
+        'A woman of Samaria is said to have left her husband to live with a Roman soldier stationed near her city at that time',
+        'The wife of a priest in Jerusalem sued for divorce and won, forcing the temple to change its rules on the matter',
+        'A widow in Caesarea refused to take back her divorced husband and appealed to the governor, who upheld her refusal firmly'
+      ],
+      answer: 0,
+      why: 'The first recorded instance of a woman in Israel trying to divorce her husband was when King Herod’s sister Salome sent her husband, the governor of Idumea, a bill of divorce dissolving their marriage. Christ’s words applied: “If ever a woman, after divorcing her husband, marries another, she commits adultery.” — Mark 10:12',
+      scriptures: ['Mark 10:12']
+    },
+    {
+      id: 'org-it-divorce-reconciliation', topic: 'org', src: 'it-divorce',
+      stem: 'How did the Mosaic procedure for a certificate of divorce protect against rash action?',
+      options: [
+        'It required a written certificate and formal steps — apparently including consultation that allowed time for reconsideration',
+        'It required the wife to leave the house for a full year first, during which the husband might change his mind entirely',
+        'It required the husband to pay her full bride price back to her father, so poverty alone could never force a hasty dismissal',
+        'It required two witnesses from the wife’s family to approve the grounds before the husband could write the certificate',
+        'It required the husband to fast forty days and offer a temple sacrifice before any dismissal of his wife could ever take effect'
+      ],
+      answer: 0,
+      why: 'In order to do so, he had to take formal steps. It was necessary to write a document, to “write out a certificate of divorce for her.” This legal step apparently involved consultation with duly authorized men, who might first endeavor to effect a reconciliation. The time involved would afford the divorcing husband opportunity to reconsider his decision. “A certificate of divorce” literally means “a book of cutting off.” — Deuteronomy 24:1',
+      scriptures: ['Deuteronomy 24:1']
+    },
+    {
+      id: 'bible-it-proselyte-pentecost', topic: 'bible', src: 'it-proselyte',
+      stem: 'Who made up the crowd that heard Peter on the day of Pentecost in33 C.E.?',
+      options: [
+        'Native-born Israelites and Romans alike, since the governor had opened the temple gates to all who wished to hear the speech',
+        'Jews and Samaritans only, since the good news had not yet been opened to any other nation in the first year of the congregation',
+        'Proselytes only, because the Jews themselves had rejected the message and left the city before Peter spoke',
+        'Jews only, since the law still barred every non-Jew from the temple courts and no Gentile could be present on that day at all',
+        'Both Jews and proselytes — for the proselytes from other lands had journeyed to Jerusalem in obedience to Jehovah’s law'
+      ],
+      answer: 4,
+      why: 'The crowd from many lands who heard Peter on the day of Pentecost33 C.E. and became Christians was made up of “both Jews and proselytes.” The proselytes from other lands had journeyed to Jerusalem in obedience to Jehovah’s law. “Repent, and let each one of you be baptized.” — Acts 2:38',
+      scriptures: ['Acts 2:38']
+    },
+    {
+      id: 'org-it-proselyte-nicolaus', topic: 'org', src: 'it-proselyte',
+      stem: 'What appointment did “Nicolaus, a proselyte of Antioch,” receive in the early Christian congregation?',
+      options: [
+        'He was appointed to special duties in connection with the distribution of food, being a man full of spirit and wisdom',
+        'He was made an overseer of the congregation in Antioch, taking the lead in teaching and guiding all who had gathered there',
+        'He was chosen to carry the letters of the apostles to the distant congregations, since he was trusted by Jews and Gentiles alike',
+        'He was sent as a missionary to the city of Rome, where he preached for many years before returning home to Antioch once more',
+        'He was made a teacher in the school of Tyre, where he trained young men in the Scriptures and in Greek'
+      ],
+      answer: 0,
+      why: 'In the early days of the Christian congregation “Nicolaus, a proselyte of Antioch,” was appointed to special duties in connection with the distribution of food, being a man “full of spirit and wisdom.” “Keep your eye on those who are causing divisions.” — Romans 16:17',
+      scriptures: ['Romans 16:17']
+    },
+    {
+      id: 'worship-it-proselyte-gentiles', topic: 'worship', src: 'it-proselyte',
+      stem: 'Until what year was the Christian message directed only to Jews, circumcised proselytes and Samaritans?',
+      options: [
+        'Until70 C.E., when the destruction of Jerusalem ended the temple worship and the message then went out to all the nations',
+        'Until36 C.E., when the door was opened to the Gentiles and active Christian missionary work expanded beyond those groups',
+        'Until the death of the apostle John, since only the living apostles could authorize the message to go beyond the original circles',
+        'Until33 C.E., when the outpouring of holy spirit at Pentecost made all nations equal in the Christian congregation',
+        'Until41 C.E., when the vision to Peter at Caesarea removed every restriction and the preaching reached the island of Cyprus first'
+      ],
+      answer: 1,
+      why: 'Until36 C.E. the Christian message was directed solely to Jews, to Gentiles who had become circumcised Jewish proselytes, and to Samaritans. The Italian Cornelius was not a Jewish proselyte, but an uncircumcised Gentile. When once the door was opened to the Gentiles, active Christian missionary work expanded. “God is not partial.” — Acts 10:34',
+      scriptures: ['Acts 10:34']
     }
   ];
 
