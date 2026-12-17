@@ -74688,6 +74688,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'When we are willing to look at the matter objectively rather than be swayed by preconceived ideas, we find that any objections can be overcome in a reasonable manner. The answers are there, if only we are willing to search for them. Jesus said, “Keep on seeking, and you will find.” — Matthew 7:7. There is every reason to continue the search for the true God.',
       scriptures: ['Matthew 7:7']
+    },
+    {
+      id: 'god-invite-questions', topic: 'god', src: 'ct-invite',
+      stem: 'Which questions does the chapter say thinking people keep asking?',
+      options: [
+        'Which religion is the true one, since a survey of faiths can now prove which one alone teaches the whole truth today',
+        'Whether life on earth began by evolution or creation, since science has now fully settled that debate for every honest person',
+        'How old the earth is, whether the fossil record is reliable, and whether the universe began with a big bang explosion',
+        'Who we are, why we are here, and where we are going — questions that persist despite all scientific and technical advances',
+        'When the end of the world will come, since the Bible alone contains a full chronology of the last days for us'
+      ],
+      answer: 3,
+      why: 'An editor of The Wall Street Journal wrote: “In the contemplation of man himself, of his dilemmas, of his place in this universe, we are little further along than when time began. We are still left with questions of who we are and why we are and where we are going.” The psalmist long ago pointed to the source of the path: “You will make known to me the path of life.” — Psalm 16:11',
+      scriptures: ['Psalm 16:11']
+    },
+    {
+      id: 'god-invite-reject', topic: 'god', src: 'ct-invite',
+      stem: 'Why do some people refuse to believe in a Creator, according to the chapter?',
+      options: [
+        'Because no one has ever seen him, and anything that cannot be photographed cannot reasonably be believed by anyone',
+        'Because the Bible contains errors, which honest investigators discovered as soon as they examined its oldest manuscripts',
+        'Because science has disproved his existence, so only the uneducated still cling to an idea that evidence has retired at last',
+        'Because suffering makes belief impossible, since no loving God would permit the tragedies that fill the newspapers daily',
+        'Admitting his authority would conflict with their freedom and the life-style they prefer to live as they are now living it'
+      ],
+      answer: 4,
+      why: 'The reason many reject the existence of a Creator is that they do not want to believe. A European industrialist said: “Even if God were to tell me personally that I had to change my life, I still would not do it. I want to live my life the way I like it.” Some feel that admitting the authority of a Creator would conflict with their freedom. “I want to be free to do what is right in my own eyes” is the spirit of Judges 21:25.',
+      scriptures: ['Judges 21:25']
+    },
+    {
+      id: 'living-invite-einstein', topic: 'living', src: 'ct-invite',
+      stem: 'What did Albert Einstein say about a person who views his life as meaningless?',
+      options: [
+        'That such a person should simply work harder, since steady labor has always lifted men out of gloomy reflections on life',
+        'That meaningless lives are the common lot of mankind, and only the great artists ever manage to rise above the feeling',
+        'That science alone can cure the feeling, because knowledge of nature replaces the old consolations of religion for good',
+        'That only old age brings the feeling, and the young should enjoy their strength before shadows fall',
+        'That such a person is not merely unhappy but hardly fit for life, showing how central meaning is to living itself'
+      ],
+      answer: 4,
+      why: 'Albert Einstein once said: “The man who regards his life as meaningless is not merely unhappy but hardly fit for life.” In line with such thinking, some seek to put meaning in their life by pursuing the arts, scientific research, or humanitarian efforts to curb suffering. Finding satisfying answers would surely make a difference. As Scripture says, “the plans of the diligent surely lead to profit.” — Proverbs 21:5',
+      scriptures: ['Proverbs 21:5']
+    },
+    {
+      id: 'living-invite-howwhy', topic: 'living', src: 'ct-invite',
+      stem: 'What gap in modern scientific explanations does the chapter highlight?',
+      options: [
+        'Theories change every decade, so no student can ever be sure that what he learned in school is still believed today',
+        'Theories may try to explain how things work, but the key questions center on why there is purpose and meaning at all',
+        'Theories describe matter only, since everything spiritual lies beyond the reach of instruments and laboratory tests entirely',
+        'Theories explain the past but not the future, so scientists cannot say what will happen to the sun or to this earth itself',
+        'Theories depend on mathematics, which ordinary people cannot follow, so they convince only those who already agree with them'
+      ],
+      answer: 1,
+      why: 'Scientific theories may try to explain how? but the key questions center on why? Darwin’s theory proposed how life-forms developed, but it did not explain how life began or what meaning it has for us. As Job asked long ago, “Why do we suffer? Why is the world so unjust? What is the purpose of pain and tragedy?” The answers await us in God’s Word: “For your own sake, O Jehovah, I will not keep silent.” — Isaiah 62:1',
+      scriptures: ['Isaiah 62:1']
+    },
+    {
+      id: 'worship-invite-buddha', topic: 'worship', src: 'ct-invite',
+      stem: 'What did Gautama the Buddha do after seeing a sick man, an old man, and a dead man?',
+      options: [
+        'He declared himself the Son of God and demanded that his disciples worship him above every other teacher of his day',
+        'He fled to the forests and never ate another meal, since only self-denial could free a person from the cycle of suffering',
+        'He gave up religion entirely and taught his followers that the gods are nothing but humans to be ignored by thinking people',
+        'He preached that all suffering is an illusion, so that a wise man should simply stop caring about anything that happens',
+        'He sought enlightenment, or meaning, in religion — but without belief in a personal God to whom he could turn for help'
+      ],
+      answer: 4,
+      why: 'Over the centuries, many have sought answers through religion. After Gautama (Buddha) was exposed to the sight of a sick man, an old man, and a dead man, he sought enlightenment, or meaning, in religion but without belief in a personal God. By contrast, the Bible directs us to “call upon me in the day of distress. I will rescue you, and you will glorify me.” — Psalm 50:15',
+      scriptures: ['Psalm 50:15']
+    },
+    {
+      id: 'worship-invite-honesty', topic: 'worship', src: 'ct-invite',
+      stem: 'What does “intellectual honesty” require of a person examining the question of a Creator?',
+      options: [
+        'A rule never to discuss one’s conclusions with believers, so that neither side is troubled by arguments or feelings',
+        'A decision to consult only qualified scientists, since questions of origins lie far outside the ability of others',
+        'A readiness to scrutinize what one believes to be true and to pay sufficient attention to other available evidence',
+        'A promise to abandon every inherited belief at once, so that only what science proves may ever be accepted as truth',
+        'A willingness to keep all options open forever, since any firm conclusion would show that the searcher is prejudiced'
+      ],
+      answer: 2,
+      why: 'The book Belief in God and Intellectual Honesty notes that one who possesses “intellectual honesty” is characterized by a “readiness to scrutinize what one believes to be true” and “to pay sufficient attention to other evidence available.” Such evidence can help us to see whether there is a Creator behind life and the universe. “Test all things; hold fast to what is fine.” — 1 Thessalonians 5:21',
+      scriptures: ['1 Thessalonians 5:21']
+    },
+    {
+      id: 'god-invite-creatorlike', topic: 'god', src: 'ct-invite',
+      stem: 'What personal question does the chapter say we should consider about the Creator?',
+      options: [
+        'Whether he prefers one nation above all others, since his dealings with Israel set the pattern for everyone else now',
+        'Whether he answers private prayers, since only public miracles could really prove that he is listening to his people',
+        'Whether he has a personality that relates to our lives, since that would shed light on how life can become meaningful',
+        'Whether he still speaks through prophets today, since ancient speech would be no help to people living in our own time',
+        'Whether he will destroy this earth at once, since the condition of the world shows that patience has worn thin with him'
+      ],
+      answer: 2,
+      why: 'If a Creator exists, what might that One be like? Would a Creator have a personality that relates to our lives? Our considering this can shed light on how our lives can become more meaningful and rewarding. Scripture answers that he is “the God who gives us all things that we need to enjoy.” Our Creator cares for us. — 1 Timothy 6:17',
+      scriptures: ['1 Timothy 6:17']
+    },
+    {
+      id: 'life-rna-first', topic: 'life', src: 'ct-rna-world',
+      stem: 'What does the “RNA world” theory propose?',
+      options: [
+        'That the first cell contained no molecules at all, since only later did chemistry give way to anything we could call life',
+        'That RNA is only a later copy of DNA and played no role whatever in the first living cells that appeared on the earth',
+        'That RNA by itself was the first spark of life, instead of DNA, RNA and proteins all having originated at the same time',
+        'That proteins came first and later invented RNA as a messenger to carry out the plans that they had already formed',
+        'That RNA and DNA arrived together from outer space, having been seeded on this planet by a passing comet long ago'
+      ],
+      answer: 2,
+      why: 'Some researchers have offered “the RNA world” theory. Instead of asserting that DNA, RNA, and proteins originated simultaneously to produce life, they say that RNA by itself was the first spark of life. It is theorized that in time, these RNA molecules learned to form cell membranes and that finally, the RNA organism gave rise to DNA. “The origin of life requires an intelligent source.” — Psalm 36:9 says the true answer: “With you is the source of life.”',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'life-rna-flaw', topic: 'life', src: 'ct-rna-world',
+      stem: 'What fatal flaw does biologist Carl Woese find in the RNA world theory?',
+      options: [
+        'It fails to explain where the energy came from to fuel the production of the very first RNA molecules themselves',
+        'It contradicts the fossil record, which shows that complex cells appeared fully formed before any simple ones at all',
+        'It ignores the cell membrane, which would have had to exist before RNA could have been protected from outside harm',
+        'It assumes that RNA can copy itself, though no researcher has ever watched a strand copy itself in any laboratory',
+        'It depends on a warm pond that no geologist now believes ever existed anywhere on the surface of this old earth'
+      ],
+      answer: 0,
+      why: 'Biologist Carl Woese holds that “the RNA world theory... is fatally flawed because it fails to explain where the energy came from to fuel the production of the first RNA molecules.” And researchers have never located a piece of RNA that can replicate itself from scratch. There is also the issue of where RNA came from in the first place. “The spirit of God began to move over the surface of the waters.” — Genesis 1:2',
+      scriptures: ['Genesis 1:2']
+    },
+    {
+      id: 'living-rna-optimism', topic: 'living', src: 'ct-rna-world',
+      stem: 'How does the chapter characterize most of what appears in textbooks about the RNA world?',
+      options: [
+        'As an open question, since no textbook yet dares to take a position while the research is still continuing in labs',
+        'As an old idea that has quietly been dropped, because ribozymes never again appeared in any later experiment at all',
+        'As settled fact, since every major biology textbook now presents the theory as the accepted answer to the origin of life',
+        'As speculative optimism — a scenario that skeptics say is far too great a leap from test-tube trickery to a living cell',
+        'As a religious theory, since only writers who believe in God would present such an unsupported story to students'
+      ],
+      answer: 3,
+      why: 'Skeptics argued that it was too great a leap from showing that two RNA molecules partook in a bit of self mutilation in a test tube, to claiming that RNA was capable of running a cell single-handed and triggering the emergence of life on Earth. Researcher Gary Olsen says that most of the theory “is speculative optimism.” Jesus warned against those who “teach commands of men.” — Matthew 15:9',
+      scriptures: ['Matthew 15:9']
+    },
+    {
+      id: 'god-rna-space', topic: 'god', src: 'ct-rna-world',
+      stem: 'What does the chapter say the theory of panspermia — life seeded from outer space — really accomplishes?',
+      options: [
+        'A great deal, since comets carry amino acids, which proves that the ingredients of life travel freely through space',
+        'Nothing, since it merely changes the location of the mystery without ever explaining what originated life itself',
+        'Very little, since it only pushes the question back one generation and still leaves an infinite chain of causes behind',
+        'Nothing at all, since no living thing could survive a journey between the stars intact',
+        'Everything, since it removes the problem from earth and places it where conditions were once ideal for all beginnings'
+      ],
+      answer: 1,
+      why: 'Another theory is that our planet was seeded with life that came from outer space. But this theory does not really address the question, What originated life? Saying that life comes from outer space, notes science writer Boyce Rensberger, “merely changes the location of the mystery.” It merely sidesteps the issue. The real issue remains: “The beginning is your creation, O Jehovah.” — Psalm 102:25',
+      scriptures: ['Psalm 102:25']
+    },
+    {
+      id: 'living-rna-leap', topic: 'living', src: 'ct-rna-world',
+      stem: 'What basic objection do the skeptics of the RNA world theory raise?',
+      options: [
+        'Every experiment that produced RNA also required enzymes, which themselves could not exist before RNA had already formed',
+        'Showing two RNA molecules snip and splice in a test tube is far from proving they could run a cell and start life on earth',
+        'The theory was invented by physicists, who understand little of the chemistry that living cells actually depend upon',
+        'No one has ever found RNA in a fossil, so the whole idea rests on guesses with nothing at all to check them against',
+        'RNA is far too fragile ever to have survived the intense radiation that bombarded the surface of the earth in its early days'
+      ],
+      answer: 1,
+      why: 'Skeptics argued that it was too great a leap from showing that two RNA molecules partook in a bit of self mutilation in a test tube, to claiming that RNA was capable of running a cell single-handed and triggering the emergence of life on Earth. Faith that rests on tested evidence is wiser: “Let the one asking keep on asking.” — Matthew 7:7',
+      scriptures: ['Matthew 7:7']
+    },
+    {
+      id: 'worship-meaning-center', topic: 'worship', src: 'ct-meaning',
+      stem: 'Who or what does the chapter identify as the true center of meaning?',
+      options: [
+        'The community of faith, since meaning grows only in fellowship with others who share the same hope and worship',
+        'The natural world, since studying creation brings a satisfaction that satisfies every deep question we can ask',
+        'The human family itself, since love of children and neighbors gives life its purpose without any reference to God',
+        'Our Grand Creator — any real meaning to our existence logically involves him and depends upon him entirely',
+        'The individual conscience, since each person must decide what gives his own life meaning'
+      ],
+      answer: 3,
+      why: 'Elihu’s words underscore that we humans are not the true center of meaning. Our Grand Creator is that center, and any real meaning to our existence logically involves him and depends upon him. To find such meaning and the deep satisfaction it brings, we need to come to know the Creator and bring our lives into harmony with his will. “The fear of Jehovah is the beginning of wisdom.” — Proverbs 9:10',
+      scriptures: ['Proverbs 9:10']
+    },
+    {
+      id: 'living-meaning-macbeth', topic: 'living', src: 'ct-meaning',
+      stem: 'How does the chapter contrast King Macbeth’s view of life with the prospect the Creator offers?',
+      options: [
+        'Macbeth feared death, while the Bible promises every person a trial before the judgment seat of Christ at the end',
+        'Macbeth celebrated life as a stage for brave deeds, while the Bible teaches that only suffering awaits the one who dares to act',
+        'Macbeth trusted in fate alone, while the Bible shows that chance rules the affairs of men and must be accepted by faith',
+        'Macbeth denied any future beyond the grave, and the Bible agrees that the dead are unconscious and simply have no hope',
+        'Macbeth called life a tale told by an idiot signifying nothing, but everlasting life gives permanent meaning and purpose'
+      ],
+      answer: 4,
+      why: 'People around the globe can relate to Macbeth’s words about life being “a walking shadow... signifying nothing.” But when they personally face a severe crisis, they still might cry out to God for help. We need to come to know the Creator and bring our lives into harmony with his will. “This means everlasting life, their taking in knowledge of you.” — John 17:3',
+      scriptures: ['John 17:3']
+    },
+    {
+      id: 'god-meaning-isaiah', topic: 'god', src: 'ct-meaning',
+      stem: 'What does Isaiah45:18 tell us about the purpose of the earth’s creation?',
+      options: [
+        'That Jehovah did not create it simply for nothing — he formed it even to be inhabited by loyal people under his rule',
+        'That the earth was created as a testing ground where humans must prove themselves worthy of everlasting life in heaven',
+        'That the earth was finished in six days exactly as written, with no room for any longer creative periods whatever',
+        'That he created it for the angels, and that humans were added later as an afterthought of the heavenly assembly',
+        'That the planet was made to be destroyed, since only the spiritual creation was ever meant to last for all eternity'
+      ],
+      answer: 0,
+      why: 'Isaiah wrote: “He the true God, the Former of the earth and the Maker of it... who did not create it simply for nothing, who formed it even to be inhabited.” Isaiah then quoted Jehovah’s words: “I am Jehovah, and there is no one else.” The earth’s creator has a purpose for its future, and “the righteous will possess the earth.” — Psalm 37:29',
+      scriptures: ['Psalm 37:29']
+    },
+    {
+      id: 'kingdom-meaning-creation', topic: 'kingdom', src: 'ct-meaning',
+      stem: 'What hope does the chapter hold out for creation itself?',
+      options: [
+        'That creation itself will be set free from enslavement to corruption and enjoy the freedom of the children of God',
+        'That creation will keep groaning until every trace of human history has been erased from the memory of the universe',
+        'That creation will continue as it is forever, since the earth is unchangeable and will never be renewed',
+        'That creation will be burned up completely, since only the souls of men and women will survive the coming fire of judgment',
+        'That creation will be transformed into a spirit realm where matter itself will no longer have any role to play at all'
+      ],
+      answer: 0,
+      why: 'Paul had valid reason to anticipate the time when “creation itself also will be set free from enslavement to corruption and have the glorious freedom of the children of God.” Those achieving that freedom will have come to enjoy real meaning in life now and will have meaning in life permanently, to God’s glory. — Revelation 4:11',
+      scriptures: ['Revelation 4:11']
+    },
+    {
+      id: 'life-teamwork-dna', topic: 'life', src: 'ct-teamwork',
+      stem: 'How does DNA serve as the master molecule of life?',
+      options: [
+        'It provides the raw energy that keeps every single chemical reaction in the cell running at the proper temperature',
+        'It forms the cell membrane that holds the cytoplasm in place and decides exactly which substances may enter or leave the cell',
+        'It repairs the broken pieces of other molecules whenever ultraviolet light damages them during the course of a day',
+        'It stores the coded instructions, a blueprint of letter sequences in genes, that tell what kind of protein should be built',
+        'It carries oxygen from the lungs to every tissue and then carries carbon dioxide back out again with each breath'
+      ],
+      answer: 3,
+      why: 'A gene holds the information needed to build a protein. The sequence of letters in the gene forms a coded message, or blueprint, that tells what kind of protein should be built. Hence, the DNA, with all its subunits, is the master molecule of life. The psalmist was right: “I will praise you because in a fear-inspiring way I am wonderfully made.” — Psalm 139:14',
+      scriptures: ['Psalm 139:14']
+    },
+    {
+      id: 'life-teamwork-three', topic: 'life', src: 'ct-teamwork',
+      stem: 'Why does the chapter say life could not have appeared by accident?',
+      options: [
+        'Without a cell wall, the first living matter would have dissolved again instantly in the waters that surrounded it',
+        'Without water, none of the chemical reactions of life could proceed, so a planet without oceans could never hold life',
+        'Without sunlight, no cell could have kept itself warm enough in the cold oceans where the first life is supposed to start',
+        'Without a complete and functioning team of DNA, RNA and protein arising together, life could not have come about at all',
+        'Without oxygen in the air, no organism larger than a bacterium could ever have survived on the surface of this planet'
+      ],
+      answer: 3,
+      why: 'The teamwork needed to produce and maintain life is awe-inspiring. A protein needs information from DNA molecules, and DNA needs several forms of specialized RNA molecules. New Scientist comments: “Take away any one of the three and life grinds to a halt.” Without a complete and functioning team, life could not have come about. “With you is the source of life.” — Psalm 36:9',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'god-teamwork-designer', topic: 'god', src: 'ct-teamwork',
+      stem: 'What alternative explanation does the chapter offer for how life on earth came about?',
+      options: [
+        'That life came from a warmer corner of the ocean where chemicals could react more freely for a longer period of time',
+        'That life was delivered to this planet by a comet that broke apart in the atmosphere and rained living matter down',
+        'That life arose once and has never changed since, so that every living thing descends from that single first organism',
+        'That life simply always existed in some form, so that the question of its beginning has no real meaning for science',
+        'That life was the careful product of a Designer with intelligence of the highest order behind the molecular teamwork'
+      ],
+      answer: 4,
+      why: 'Is it reasonable that each of those three molecular team players arose spontaneously at the same time, in the same place, and so precisely tuned that they could combine to work their wonders? There is, though, an alternative explanation: many have come to believe that life was the careful product of a Designer with intelligence of the highest order. “The heavens declare the glory of God.” — Psalm 19:1',
+      scriptures: ['Psalm 19:1']
+    },
+    {
+      id: 'life-origin-pasteur', topic: 'life', src: 'ct-origin-life',
+      stem: 'What did Louis Pasteur demonstrate with his sterilized water experiments?',
+      options: [
+        'That the sparks of his experiment produced life after all, once the right mixture of gases had been sealed in a flask',
+        'That sterilized water could be made to bubble with life if it was first boiled for exactly ninety minutes without pause',
+        'Even minute bacteria did not form in sterilized water protected from contamination — life comes only from previous life',
+        'That bacteria could arise from the air itself if the water was left uncovered for more than a whole week in warm sunshine',
+        'That maggots appeared in meat only after flies had laid their eggs on it, which settled the question of all microbes'
+      ],
+      answer: 2,
+      why: 'Pasteur demonstrated that even minute bacteria did not form in sterilized water protected from contamination. In1864 he announced: “Never will the doctrine of spontaneous generation recover from the mortal blow struck by this simple experiment.” That statement remains true. No experiment has ever produced life from nonliving matter. “The soul that is sinning — it will die.” — Ezekiel 18:4',
+      scriptures: ['Ezekiel 18:4']
+    },
+    {
+      id: 'life-origin-failure', topic: 'life', src: 'ct-origin-life',
+      stem: 'What contrast does The Mystery of Life’s Origin note after decades of prebiotic experiments?',
+      options: [
+        'Steady progress toward a living cell, so that each decade brings the scientists measurably closer to the final step itself',
+        'Failure with amino acids in winter, yet success in summer, so temperature was the missing factor',
+        'Considerable success in synthesizing amino acids, yet consistent and uniform failure to synthesize protein and DNA',
+        'Equal success with both amino acids and proteins, leaving only the question of how the first cell membrane was formed',
+        'Complete success in making protein, yet total failure to produce any amino acid under conditions resembling the early earth'
+      ],
+      answer: 2,
+      why: 'After thousands of experiments with so-called prebiotic conditions, what was the outcome? The Mystery of Life’s Origin notes: “There is an impressive contrast between the considerable success in synthesizing amino acids and the consistent failure to synthesize protein and DNA.” The latter efforts are characterized by “uniform failure.” As Isaiah 45:9 says, “What has the potter made?”',
+      scriptures: ['Isaiah 45:9']
+    },
+    {
+      id: 'god-origin-information', topic: 'god', src: 'ct-origin-life',
+      stem: 'What conclusion does geneticist Maciej Giertych reach about the information in genes?',
+      options: [
+        'It arose through natural selection over billions of years, since information always improves when copying errors accumulate',
+        'It is an illusion of our own making, since the cell simply acts according to fixed chemical laws without any message',
+        'It was carried to earth by meteorites that already contained short RNA chains capable of directing protein building',
+        'It requires an intelligence — there is no known way for that vast quantity of information to arise from chance events',
+        'It will soon be produced in the laboratory, since chemists are only months away from writing their first gene from scratch'
+      ],
+      answer: 3,
+      why: 'Professor Maciej Giertych answered: “We have become aware of the massive information contained in the genes. There is no known way to science how that information can arise spontaneously. It requires an intelligence; it cannot arise from chance events. Just mixing letters does not produce words.” The only logical explanation is that this information came from an intelligence. — Psalm 19:1',
+      scriptures: ['Psalm 19:1']
+    },
+    {
+      id: 'bible-book-isaiah', topic: 'bible', src: 'ct-bible-book',
+      stem: 'Which fulfilled prediction does the chapter use to show that Isaiah’s book is truly prophetic?',
+      options: [
+        'The temple would stand forever, built so perfectly that no earthquake could ever bring its walls down upon the priests',
+        'Cyrus would conquer Babylon and free the Jews — named in detail two centuries before Cyrus was even known as a king',
+        'The Israelites would return home within fifty years, since the exile was only ever meant as a short disciplinary measure',
+        'Babylon would rule the world for a thousand years, since its wise men read the signs correctly',
+        'Jerusalem would never fall to any conqueror, since God had promised to defend the city of David for all its generations'
+      ],
+      answer: 1,
+      why: 'The book foretold that a foreign king named Cyrus would conquer Babylon and free the Jews to return to their homeland. Isaiah describes God as “the One saying of Cyrus, ‘He is my shepherd, and all that I delight in he will completely carry out.’” In Isaiah’s day Babylon was not even a significant military power. “The One telling from the beginning the finale.” — Isaiah 46:10',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'bible-book-scroll', topic: 'bible', src: 'ct-bible-book',
+      stem: 'What did the Dead Sea Scroll of Isaiah prove about the book’s reliability?',
+      options: [
+        'That the book had been rewritten in Greek first and only later translated back into Hebrew for use in the synagogues',
+        'A copy made125 to100 B.C.E., carbon-dated to202-107 B.C.E., matches today’s Bible — long before Jesus or Babylon’s fall',
+        'That every letter of the scroll matches the modern Hebrew text exactly, with no variation whatever in any single word',
+        'That the original writer had been correct about Cyrus, which proves that all the other Bible books must also be accurate',
+        'That the scroll contained two extra chapters that the church had suppressed because they disagreed with later teaching'
+      ],
+      answer: 1,
+      why: 'In1947, a Bedouin shepherd near the Dead Sea discovered an ancient scroll of the entire book of Isaiah. Experts dated it from125 to100 B.C.E., and a carbon14 analysis in1990 gave a date of between202 and107 B.C.E. Yes, this famous scroll was already quite old when Jesus was born. “All Scripture is inspired of God.” — 2 Timothy 3:16',
+      scriptures: ['2 Timothy 3:16']
+    },
+    {
+      id: 'god-book-qualities', topic: 'god', src: 'ct-bible-book',
+      stem: 'What quality of the Creator does fulfilled prophecy reveal to us?',
+      options: [
+        'He can change the laws of nature at will, which is why miracles recorded in the Bible could happen at any time he wished',
+        'He can remember everything perfectly, so that no deed of mankind, good or bad, has ever escaped his notice down the years',
+        'He can be in many places at once, so that he heard every prayer of his people even while he remained in his holy place',
+        'He can read the hearts of every person, which is why he never needs prophets to tell him what his people are thinking',
+        'He can foresee the future and arrange events so that his will is carried out — unlike humans, who can do neither at all'
+      ],
+      answer: 4,
+      why: 'Does not his ability to look forward in time testify that he has perceptive abilities beyond what we humans have? Humans do not know what will occur in the distant future, nor can they control it. The Creator can. Isaiah describes the Creator as “the One telling from the beginning the finale... ‘My own counsel will stand.’” — Isaiah 46:10',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'god-universe-finetune', topic: 'god', src: 'ct-universe',
+      stem: 'What does the fine-tuning of the universe’s four fundamental forces suggest?',
+      options: [
+        'Forethought and intelligence — the forces are tuned so precisely that even tiny changes would make life impossible entirely',
+        'That life is far more robust than we suppose, since organisms would simply adapt to whatever values the forces happen to hold',
+        'Sheer luck on a cosmic scale, since with enough universes attempted, one of them was bound to come out fit for life',
+        'A steady process of adjustment, since the forces have been gradually settling into their present values over billions of years',
+        'That the universe has always been as it is now, since the constants of nature could never have had any other values at all'
+      ],
+      answer: 0,
+      why: 'There is an amazing degree of fine-tuning in these four fundamental forces. “All around us, we seem to see evidence that nature got it just right,” wrote Professor Paul Davies. Elements vital for our life could not exist were it not for the fine-tuning of the four forces. Jehovah asked Job: “Did you proclaim the rules that govern the heavens?” — Job 38:33',
+      scriptures: ['Job 38:33']
+    },
+    {
+      id: 'god-universe-earth', topic: 'god', src: 'ct-universe',
+      stem: 'Why is the earth’s size and distance from the sun said to be ideal for life?',
+      options: [
+        'Slightly larger it would trap hydrogen, slightly smaller lose oxygen;5% nearer a greenhouse,1% farther an ice age',
+        'Its rapid rotation mixes the air so evenly that no part of the globe can ever become too hot or too cold for human life',
+        'It sits at the centre of the solar system, far from any planet that could disturb its orbit',
+        'Its mass holds an atmosphere of exactly the right pressure, and any change at all would be corrected by its magnetic field',
+        'It is the only planet with water, so its size matters less than the distance, which keeps the seas from boiling away completely'
+      ],
+      answer: 0,
+      why: 'Our earth, though, is just the right size for our existence. If earth were slightly larger, its gravity would be stronger and hydrogen would collect. If slightly smaller, life-sustaining oxygen would escape. Professor Block notes that had the earth been only5 per cent closer to the sun, a runaway greenhouse effect would have occurred. God asked: “Who set its measurements?” — Job 38:5',
+      scriptures: ['Job 38:5']
+    },
+    {
+      id: 'living-unique-brain', topic: 'living', src: 'ct-unique',
+      stem: 'What does modern research show about the human brain’s flexibility?',
+      options: [
+        'It stops growing entirely at about age twenty, after which only memory can improve while all other abilities slowly decline',
+        'It is weakest in childhood, since the circuits of the adult brain must first be laid down by years of patient schooling',
+        'It is a constantly changing mass of cell connections affected by experience — the mentally active gain up to40% more synapses',
+        'It deteriorates steadily with age, so that by the time a person reaches seventy, half of his connections have been lost',
+        'It is fixed at conception by the genes we inherit, so that no experience or effort can ever alter its structure at all after birth'
+      ],
+      answer: 2,
+      why: 'After interviewing more than300 researchers, Ronald Kotulak concluded: “The brain is not a static organ; it is a constantly changing mass of cell connections that are deeply affected by experience.” Scientists find that the brains of people who remain mentally active have up to40 percent more connections between nerve cells. “Be transformed by making your mind over.” — Romans 12:2',
+      scriptures: ['Romans 12:2']
+    },
+    {
+      id: 'living-unique-prefrontal', topic: 'living', src: 'ct-unique',
+      stem: 'What does the prefrontal cortex contribute that sets human beings apart from other animals?',
+      options: [
+        'The sense of balance and coordination, which is why human beings alone can walk upright without ever losing their footing',
+        'Abstract ideas, judgment, persistence, planning, concern for others, and conscience — the very seat of personality itself',
+        'The speed of reflexes and the strength of the muscles, so that humans can outperform any animal in physical contests as well',
+        'The control of body temperature, which allows humans to live in climates that would quickly kill any other land animal',
+        'The processing of raw sights and sounds, which is why people remember faces and voices better than any creature on earth'
+      ],
+      answer: 1,
+      why: 'The prefrontal cortex “is most involved with elaboration of thought, intelligence, motivation, and personality. It associates experiences necessary for the production of abstract ideas, judgment, persistence, planning, concern for others, and conscience... It is the elaboration of this region that sets human beings apart from other animals.” “Put on the new personality.” — Colossians 3:10',
+      scriptures: ['Colossians 3:10']
+    },
+    {
+      id: 'worship-suffering-karma', topic: 'worship', src: 'ct-suffering',
+      stem: 'How does the chapter contrast the law of Karma with the Bible’s explanation of suffering?',
+      options: [
+        'The Bible says sin and inherited imperfection brought death and suffering — Adam’s soul died and no one is reborn to pay',
+        'The Bible teaches that suffering is sent by God to test the faithful, so that endurance in trial earns a heavenly reward',
+        'The Bible says Karma is true for unbelievers, while those who are anointed escape its cycle at the moment of baptism alone',
+        'The Bible agrees with Karma that suffering in this life pays for sins of a past life, though it adds a resurrection of hope',
+        'The Bible says all suffering is an illusion, and that enlightened ones can rise above it by meditation and self-denial'
+      ],
+      answer: 0,
+      why: 'Hindu sages had devised “the law of Karma” as they groped to explain human suffering. But our Creator does not promote or agree with teachings of Karma, rebirth cycles, or an immortal soul that may suffer in a later existence. The Creator warned Adam: “In the day you... you will positively die.” “Through one man sin entered into the world and death through sin.” — Romans 5:12',
+      scriptures: ['Romans 5:12']
     }
   ];
 
