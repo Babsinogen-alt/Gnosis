@@ -178,6 +178,13 @@ const DrillBank = (() => {
       kind: 'Book',
       url: 'https://www.jw.org/en/library/books/life-how-did-it-get-here-by-evolution-or-by-creation/',
       about: 'A 20-chapter book that sets the theory of evolution beside the Bible’s creation account, examining how life, humans, and the brain came to be, and what the answer means for the future.'
+    },
+    sh: {
+      title: 'Mankind’s Search for God',
+      short: 'Search for God',
+      kind: 'Book',
+      url: 'https://www.jw.org/en/library/books/mankinds-search-for-god/',
+      about: 'A 16-chapter survey of the world’s religions and philosophical movements that tests their claims against the Bible and follows the search through to the true God and your future.'
     }
   };
 
@@ -3161,6 +3168,21 @@ const DrillBank = (() => {
       pub: 'ce', ref: 'Chapter 14, pp. 168-178', title: 'The Human Miracle',
       url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101985024',
       summary: 'Describes the wonders of the human brain — its filtering, growth, wiring, cortex, and language capacity — and argues that man’s mental qualities point to a Creator rather than evolution.'
+    },
+    'sh-1': {
+      pub: 'sh', ref: 'Chapter 1, pp. 4-18', title: 'Why Be Interested in Other Religions?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101990033',
+      summary: 'Surveys the religious customs of many lands, explains why examining other faiths is both educational and proper, and sets out the standards by which any religion should be measured.'
+    },
+    'sh-10': {
+      pub: 'sh', ref: 'Chapter 10, pp. 235-260', title: 'Christianity—Was Jesus the Way to God?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101990042',
+      summary: 'Distinguishes Christendom from the Christianity of Jesus, weighs his credentials as the promised Messiah, and reviews the historical evidence for his death and resurrection.'
+    },
+    'sh-14': {
+      pub: 'sh', ref: 'Chapter 14, pp. 329-343', title: 'Modern Disbelief—Should the Search Continue?',
+      url: 'https://wol.jw.org/en/wol/d/r1/lp-e/1101990046',
+      summary: 'Traces how modern disbelief arose from the Reformation, science and the churches’ compromises, then examines the evidence from creation and the Bible for continuing the search for God.'
     }
   };
 
@@ -74246,6 +74268,426 @@ const DrillBank = (() => {
       answer: 0,
       why: 'The human capacity for altruism — unselfish giving — creates another problem for evolution. As one evolutionist noted: “Anything that has evolved by natural selection should be selfish.” Another scientist added: “Altruism is built into us.” Only in humans is it practiced with an awareness of the cost, or sacrifice, that may be involved. True love was modeled by Jesus, “who surrendered his life for us.” — 1 John 3:16',
       scriptures: ['1 John 3:16']
+    },
+    {
+      id: 'god-sh1-need', topic: 'god', src: 'sh-1',
+      stem: 'What does the chapter say the world’s variety of religious devotion indicates?',
+      options: [
+        'That religion is a cultural invention of early civilizations, designed mainly to explain thunder, lightning, harvests and seasons',
+        'That only the educated classes have ever felt a real need to search for the things of God in the world',
+        'That belief in God is fading at last, since science has answered every question that religion once claimed to answer for people',
+        'That every religion leads to the same goal, so the differences among them are only matters of local custom and habit',
+        'That for thousands of years mankind has had a spiritual need, turning to God or their gods for blessings and solace'
+      ],
+      answer: 4,
+      why: 'What does this great worldwide variety of religious devotion indicate? That for thousands of years mankind has had a spiritual need and yearning. Man has lived with his trials and burdens, his doubts and questions, including the enigma of death. Religious feelings have been expressed in many different ways as people have turned to God or their gods, seeking blessings and solace. Scripture calls this the setting of eternity in the heart: “He has even put eternity in their heart.” — Ecclesiastes 3:11',
+      scriptures: ['Ecclesiastes 3:11']
+    },
+    {
+      id: 'living-sh1-tolerance', topic: 'living', src: 'sh-1',
+      stem: 'Why does the chapter say it is not wrong to examine other faiths?',
+      options: [
+        'Because governments now require citizens to learn about all religions in school before they may legally choose one for themselves',
+        'Studying other religions need not imply infidelity — it enlarges faith and leads from knowledge to understanding and tolerance',
+        'Because the Bible commands Christians to attend the worship services of whatever faith happens to be nearest to their home',
+        'Because every faith holds a portion of the truth, so comparing them helps one assemble the complete picture of reality for oneself',
+        'Because hatred between faiths can only end when people stop discussing religion and keep their beliefs privately to themselves'
+      ],
+      answer: 1,
+      why: 'As Geoffrey Parrinder states: “To study different religions need not imply infidelity to one’s own faith, but rather it may be enlarged by seeing how other people have sought for reality and have been enriched by their search.” Knowledge leads to understanding, and understanding to tolerance of people with a different viewpoint. The apostle urged the same spirit: “Let your reasonableness be known to all men.” — Philippians 4:5',
+      scriptures: ['Philippians 4:5']
+    },
+    {
+      id: 'living-sh1-birth', topic: 'living', src: 'sh-1',
+      stem: 'Why is it not reasonable to assume the religion of one’s birth is approved by God?',
+      options: [
+        'Because children are too young to understand any doctrine, so their belief cannot count until they have grown up into adults',
+        'Religion is usually a family tradition fixed by birth — for most people it is the geographical accident of their birthplace',
+        'Because God approves only those who remain in the church into which they were baptized, whatever its teachings may happen to be',
+        'Because the religion of one’s birth always differs from the neighbors, causing conflict that forces a change of faith at once',
+        'Because infants cannot choose a faith, all religions require a person to be at least eighteen years of age before baptism'
+      ],
+      answer: 1,
+      why: 'True, religion is very personal — virtually from birth religious or ethical ideas are implanted in our mind by our parents and relatives. As a consequence, we usually follow the religious ideals of our parents and grandparents. An individual’s adherence to a certain faith is often determined by “the geographical accident of the locality of his birth-place.” Paul himself had followed “the religion of my fathers.” — Galatians 1:14',
+      scriptures: ['Galatians 1:14']
+    },
+    {
+      id: 'worship-sh1-fruitage', topic: 'worship', src: 'sh-1',
+      stem: 'By what standard does the chapter say a religion should finally be measured?',
+      options: [
+        'By its clergy — the learning and personal holiness of its ministers show whether the doctrines that they teach are from God',
+        'By its size — a religion with millions of followers has clearly been blessed by God over all the centuries of its steady growth',
+        'By its buildings — ornate temples and cathedrals prove that the faith which is practiced inside them has stood the test of time',
+        'By its antiquity — the older a religion is, the closer it must be to the truth that the first humans once possessed in paradise',
+        'By the conduct it produces — its teachings should make each believer kinder, more generous, honest, humble and compassionate'
+      ],
+      answer: 4,
+      why: 'The principle of cause and effect applies in every case. The teachings of a religion should influence the personality and the daily conduct of each believer. Does your religion produce a kinder person? More generous, honest, humble, tolerant, and compassionate? As the great religious teacher stated: “Every good tree produces fine fruit... By their fruits you will recognize those men.” — Matthew 7:17-20',
+      scriptures: ['Matthew 7:17-20']
+    },
+    {
+      id: 'worship-sh1-wars', topic: 'worship', src: 'sh-1',
+      stem: 'What does world history make thoughtful people wonder about religion?',
+      options: [
+        'Whether religion causes all wars, since economists say that greed alone explains every conflict on record without exception',
+        'Why clergy have always blessed both sides of every war, since their teachings clearly oppose the spirit that moves the armies',
+        'Whether holy war was ever commanded, since the Crusades alone account for centuries of bloodshed across all of Europe',
+        'Why so many have killed and been killed for religion, from the Crusades to conflicts in Ireland, the Middle East and India',
+        'Whether God has ever used one nation to punish another, since the wars of Israel are recorded in the Books of Kings and Chronicles'
+      ],
+      answer: 3,
+      why: 'Certainly world history must give us pause and make us wonder what role religion has played in the many wars that have devastated mankind and caused untold suffering. Why have so many people killed and been killed in the name of religion? The Crusades, the Inquisition, the conflicts in the Middle East and Northern Ireland, the slaughter between Iraq and Iran, the Hindu-Sikh clashes in India — all these events make thinking people raise such questions. Paul warned religious men to stop “biting and devouring one another.” — Galatians 5:15',
+      scriptures: ['Galatians 5:15']
+    },
+    {
+      id: 'worship-sh1-enough', topic: 'worship', src: 'sh-1',
+      stem: 'What challenge does the chapter’s definition of religion present to each person?',
+      options: [
+        'If religion means devotion to the creator and governor of the universe, is my religion good enough for him — and only he can say',
+        'If religion is a private matter, the Bible must never be used to prove another person’s beliefs wrong in any discussion at all',
+        'If religion is personal, no one at all may question it, so each person should simply keep whatever faith he inherited from family',
+        'If religion demands conduct, then governments alone should judge whether a worshipper’s actions meet the standard of his faith',
+        'If religion is cultural, it changes with the times, so no creed whatever can be called wrong for a later generation of people'
+      ],
+      answer: 0,
+      why: 'If religion is “the expression of man’s belief in and reverence for a superhuman power recognized as the creator and governor of the universe,” then surely the question should be, Is my religion good enough for the creator and governor of the universe? The Creator would have the right to establish what is acceptable conduct, worship, and doctrine. Micah 6:8 states his requirement: “What is Jehovah requiring of you? Only to act with justice and to love loyalty and to walk humbly with your God.”',
+      scriptures: ['Micah 6:8']
+    },
+    {
+      id: 'bible-sh1-rod', topic: 'bible', src: 'sh-1',
+      stem: 'Why should the Bible serve as the measuring rod for true worship?',
+      options: [
+        'It is the only book that has never been printed with an error, so its printers must have been guided by holy spirit throughout',
+        'It is the shortest of the holy books, so a person can finish it and know the whole will of God within a single month of reading',
+        'It contains the oldest manuscripts in the whole world, which proves that no other religion’s scriptures can possibly rival its age',
+        'It was written by kings and prophets alone, so it carries more authority than books by fishermen, tax collectors and physicians',
+        'It is the most ancient and widely translated inspired book, and it lets you prove to yourself the good and acceptable will of God'
+      ],
+      answer: 4,
+      why: 'One of the most ancient books claiming inspiration by God is the Bible. It is also the most widely circulated and translated book in all history. Its writer stated: “Quit being fashioned after this system of things, but be transformed by making your mind over, that you may prove to yourselves the good and acceptable and perfect will of God.” As 2 Timothy 3:16, 17 says, “All Scripture is inspired of God and beneficial for teaching.”',
+      scriptures: ['2 Timothy 3:16, 17']
+    },
+    {
+      id: 'bible-sh1-dates', topic: 'bible', src: 'sh-1',
+      stem: 'What do the dates of the world’s religious writings show in comparison with the Bible?',
+      options: [
+        'The Qurʼān is the oldest of them all, having been completed before the Bible was ever translated into Greek for Christian use',
+        'The Torah predates them all — Rig-Veda about900 B.C.E., the Buddhist Canon fifth century B.C.E., Qurʼān seventh century C.E.',
+        'All the sacred writings appeared within the same century, which is why their teachings agree on the state of the dead and future',
+        'The Book of Mormon is the youngest, so it is the one most likely to contain new light for the people of our own day today',
+        'The Buddhist Canon is the oldest, since the Torah was not written down until the time of the kings of Israel in Judah long after'
+      ],
+      answer: 1,
+      why: 'The oldest portion of the Bible predates all of the world’s other religious writings. The Torah, or first five books of the Bible, dates back to the 15th and 16th centuries B.C.E. By comparison, the Hindu writings of the Rig-Veda were completed about 900 B.C.E., the Buddhist “Canon of the Three Baskets” dates back to the fifth century B.C.E., and the Qurʼān is a product of the seventh century C.E. Of the Scriptures it is written: “The word of Jehovah endures forever.” — 1 Peter 1:25',
+      scriptures: ['1 Peter 1:25']
+    },
+    {
+      id: 'god-sh1-questions', topic: 'god', src: 'sh-1',
+      stem: 'Which set of questions does the chapter say a search for truth must answer?',
+      options: [
+        'Whether the Pope is infallible, whether Christmas is of pagan origin, whether the cross is an idol, and how to keep the Sabbath',
+        'Whether speaking in tongues is for today, whether miracles have ceased, whether the dead can be consulted, and how to be saved',
+        'Whether angels still communicate with men, whether hellfire is literal, whether the year of Jubilee still applies, and how to pray',
+        'Whether the soul is immortal, whether God is nameless or three, his purpose for earth, and how salvation is achieved',
+        'Whether creation belongs in the schools, whether evolution is only a theory, and whether science disproves Genesis'
+      ],
+      answer: 3,
+      why: 'What are some of the questions that require an answer? (1) Does the Bible teach that humans have an immortal soul? (2) Does it teach that the Sovereign Lord is nameless, one God, three persons, or many? (3) What was God’s original purpose in creating mankind? (4) Does the Bible teach that the earth will be destroyed? (5) How can inner peace and salvation really be achieved? Jesus gave the searching principle: “Keep on seeking, and you will find.” — Matthew 7:7',
+      scriptures: ['Matthew 7:7']
+    },
+    {
+      id: 'worship-sh1-principle', topic: 'worship', src: 'sh-1',
+      stem: 'What basic principle should guide the search for pure religion?',
+      options: [
+        'Let the clergy decide, since they alone have studied the languages of the ancient writings',
+        'Let the majority rule, since truth is whatever the largest number of sincere worshippers have agreed to believe together',
+        'Let each keep his own faith, since searching only brings doubt and division where peace once existed within the family',
+        'Let God be found true though every man be found a liar — we should reach the conclusions that God wants us to reach',
+        'Let experience decide, since a person’s feelings about a doctrine are the surest guide to whether God accepts it or not'
+      ],
+      answer: 3,
+      why: 'In our search for the “pure religion” (James 1:27), we should eventually reach the conclusions that God wants us to reach. Our basic principle will be: “Let God be found true, though every man be found a liar, even as it is written: ‘That you might be proved righteous in your words.’” — Romans 3:4',
+      scriptures: ['Romans 3:4']
+    },
+    {
+      id: 'jesus-sh10-lineage', topic: 'jesus', src: 'sh-10',
+      stem: 'What credentials did Jesus hold through his descent from Abraham, Judah and David?',
+      options: [
+        'He was of the tribe of Levi, which qualified him to serve as high priest in the temple God would build',
+        'He was the promised “seed” foretold at Genesis22:18, 49:10 and1 Chronicles17:11, traced out in Matthew’s genealogy',
+        'He was a Nazarite from birth, which qualified him to perform the miracles that the Hebrew Scriptures foretold for the Messiah',
+        'He was of royal blood through Solomon alone, which qualified him to sit on David’s throne but not to be the promised Seed',
+        'He was born of a Levitical family, which qualified him to serve as a priest in the temple at Jerusalem from his youth up'
+      ],
+      answer: 1,
+      why: 'The first verse of the Christian Greek Scriptures states: “The book of the history of Jesus Christ, son of David, son of Abraham.” The following15 verses spell out Abraham’s line of descendants down to Joseph, of whom Jesus was born. Therefore, Jesus really was a descendant of Abraham, Judah, and David and held three of the credentials of the foretold “seed.” The first promise, at Genesis 3:15, had called him the seed of the woman.',
+      scriptures: ['Genesis 3:15']
+    },
+    {
+      id: 'jesus-sh10-bethlehem', topic: 'jesus', src: 'sh-10',
+      stem: 'Why was the place of Jesus’ birth a credential of the Messiah?',
+      options: [
+        'Jerusalem had been chosen as the city of the great King, so any Messiah born elsewhere could not qualify to reign at all',
+        'Micah5:2 foretold that the ruler in Israel would come from tiny Bethlehem Ephrathah, “from early times”',
+        'Bethlehem held Solomon’s temple, so any king had to be born within its walls',
+        'Capernaum was the prophesied home of the light to the nations, so the Messiah had to be born within its own borders',
+        'Nazareth was too obscure a village to fulfill prophecy, so only Bethlehem could produce a king worthy of the throne'
+      ],
+      answer: 1,
+      why: 'Where was Jesus born? Matthew tells us that Jesus was “born in Bethlehem of Judea in the days of Herod the king.” Why was it important that Jesus be born in Bethlehem rather than in Nazareth? Because of a prophecy by the Hebrew prophet Micah: “And you, O Bethlehem Ephrathah... from you there will come out to me the one who is to become ruler in Israel, whose origin is from early times.” — Micah 5:2',
+      scriptures: ['Micah 5:2']
+    },
+    {
+      id: 'jesus-sh10-approval', topic: 'jesus', src: 'sh-10',
+      stem: 'How did God publicly approve his Son on two different occasions?',
+      options: [
+        'At his baptism and again at Pentecost a voice from heaven was heard by all the crowds that were gathered there at that temple',
+        'At his birth and again at his death a voice out of heaven declared he alone had been chosen to take away all the sins of the world',
+        'At Jesus’ baptism and again at the transfiguration a voice from heaven said, “This is my Son, the beloved, whom I have approved”',
+        'At his baptism and again at his resurrection an angel rolled the stone away and called him the Son of God before mourning women',
+        'At the Jordan and again in Galilee a voice from heaven told John the Baptist that he should stop baptizing that man at once'
+      ],
+      answer: 2,
+      why: 'How do we know that Jesus had God’s approval? When Jesus was baptized, a voice out of heaven was heard saying: “This is my Son, the beloved, whom I have approved.” The voice first sounded at his baptism. — Matthew 3:17. Later, before Peter, James, and John on the mountain, a voice out of the cloud repeated: “This is my Son, the beloved, whom I have approved; listen to him.”',
+      scriptures: ['Matthew 3:17']
+    },
+    {
+      id: 'jesus-sh10-lazarus', topic: 'jesus', src: 'sh-10',
+      stem: 'What did the raising of Lazarus prove about the state of the dead?',
+      options: [
+        'Lazarus had been in purgatory being cleansed of his sins, proving that the church can help the dead on their way to heaven',
+        'Lazarus had been awake in the tomb, which proves that the dead remember everything until the resurrection morning comes',
+        'Lazarus had been unconscious in the tomb, not in heaven or hell — the Bible says the dead are conscious of nothing at all',
+        'Lazarus had been dreaming of the judgment seat, proving that the dead face a final test before they receive their reward',
+        'Lazarus had spent four days in paradise and came back to tell of it, proving that the righteous go to a happy place at death'
+      ],
+      answer: 2,
+      why: 'Jesus compared Lazarus’ death state to sleep. In a deep sleep, we are conscious of nothing, which agrees with the Hebrew expression at Ecclesiastes 9:5: “For the living are conscious that they will die; but as for the dead, they are conscious of nothing at all.” Although Lazarus had been dead four days, Jesus said nothing about his soul being in heaven, hell, or purgatory. He had no immortal soul that could journey to such places.',
+      scriptures: ['Ecclesiastes 9:5']
+    },
+    {
+      id: 'jesus-sh10-resurrection', topic: 'jesus', src: 'sh-10',
+      stem: 'What evidence did the apostle Paul give for his faith in the resurrection?',
+      options: [
+        'Christ appeared to Cephas, the twelve, more than500 brothers, James, all the apostles — and finally to Paul himself',
+        'The empty tomb was guarded by soldiers who saw the angel roll the stone away and reported it to the high priest at once',
+        'Thomas put his finger into the wounds and declared that his Lord was risen, after which all eleven apostles saw him together',
+        'The women brought back the folded grave clothes as proof, and the beloved disciple ran to the tomb and saw them for himself',
+        'Peter found the linen wraps laid by themselves and believed at once that Jesus had risen from the dead'
+      ],
+      answer: 0,
+      why: 'Paul wrote: “I handed on to you, among the first things, that which I also received, that Christ died for our sins according to the Scriptures; and that he has been raised up the third day... Then he appeared to Cephas, then to the twelve. After that he appeared to upward of five hundred brothers at one time... After that he appeared to James, then to all the apostles.” — 1 Corinthians 15:3-7',
+      scriptures: ['1 Corinthians 15:3-7']
+    },
+    {
+      id: 'jesus-sh10-way', topic: 'jesus', src: 'sh-10',
+      stem: 'Why could Jesus say, “I am the way and the truth and the life”?',
+      options: [
+        'By manifesting his Father’s love he drew people back to Jehovah, so seeing him meant seeing the Father at work in his deeds',
+        'Because he had fulfilled every requirement of the Law, opening a new and living way into the presence of God for all mankind',
+        'Because he was the firstborn of all creation, the one whom God himself had used to make every other thing in heaven and earth',
+        'Because he had authority to forgive sins on earth, which no other man could do without a direct commission from heaven itself',
+        'Because he had conquered the Devil in the wilderness, proving that no other path to God could ever be as effective as his'
+      ],
+      answer: 0,
+      why: 'By manifesting his Father’s love in his own words and deeds, Jesus drew people closer to God. That is one reason why he could say: “I am the way and the truth and the life. No one comes to the Father except through me... He that has seen me has seen the Father also.” Jesus was leading those Jewish people back to his Father, their true God, Jehovah. — John 14:6-28',
+      scriptures: ['John 14:6-28']
+    },
+    {
+      id: 'kingdom-sh10-kingdom', topic: 'kingdom', src: 'sh-10',
+      stem: 'What message did Jesus train his disciples to preach?',
+      options: [
+        'The Kingdom of God — good news that would be preached in all the inhabited earth before the end of the system of things',
+        'The end of hellfire, since the hope Jesus offered was everlasting life in heaven for all who would exercise faith in him',
+        'The resurrection of the anointed only, since the heavenly hope belongs to the few and the earthly hope to the great crowd',
+        'The abolition of the Law, since the sacrifice of his ransom had made it unnecessary to keep the commandments any longer',
+        'The fall of Jerusalem, since the temple would soon be destroyed before the eyes of that generation living at that time'
+      ],
+      answer: 0,
+      why: 'Jesus trained his disciples so that they would know how to preach and teach during their travels. And what was their message to be? That which Jesus himself preached, the Kingdom of God, which would rule the earth in righteousness. He stated that part of the sign identifying the last days would be that “this good news of the kingdom will be preached in all the inhabited earth for a witness to all the nations; and then the end will come.” — Matthew 24:14',
+      scriptures: ['Matthew 24:14']
+    },
+    {
+      id: 'worship-sh10-name', topic: 'worship', src: 'sh-10',
+      stem: 'What place did Jesus give to his Father’s name?',
+      options: [
+        'He wrote the name in the dust of the temple floor, so that the priests would have to read it and answer for their conduct',
+        'He carved it on the cross above his head, that all passing by might know whom the Romans had fastened there to die',
+        'He commanded that his own name be spoken instead, since the Father had left all authority to the Son for the last days',
+        'He taught his disciples to pray “let your name be sanctified” and made the name known to those his Father had given him',
+        'He forbade the use of any personal name, telling the crowds to address God only as Lord or as Father in every prayer'
+      ],
+      answer: 3,
+      why: 'When teaching his disciples how to pray, Jesus said: “‘Our Father in the heavens, let your name be sanctified.’” He made the name known to those his Father gave him: “I have made your name known to the men you gave me out of the world.” As a Jew, Jesus had to be conversant with his Father’s name, Jehovah, for he knew the scripture: “‘You are my witnesses,’ is the utterance of Jehovah.” — Isaiah 43:10',
+      scriptures: ['Isaiah 43:10']
+    },
+    {
+      id: 'bible-sh10-history', topic: 'bible', src: 'sh-10',
+      stem: 'What do historians say about the charge that Jesus’ story is a myth like those of Krishna or Mithras?',
+      options: [
+        'The Nazareth inscription condemns the disciples, proving that even Rome knew that the tomb had been emptied out somehow',
+        'The Gospels are older than any biography of antiquity, which proves that no later writer could have invented them out of nothing',
+        'Roman records list Jesus among the governors of Judea, and Suetonius confirms his rulings in the history of the Caesars themselves',
+        'The apostles died for their testimony, and no man would die for what he knew to be a fiction invented by his own little group',
+        'His opponents never denied he lived, and inventing such a personality would be a miracle more incredible than the Gospels'
+      ],
+      answer: 4,
+      why: 'Historian Will Durant asked whether the founder of Christianity was “a myth comparable to the legends of Krishna, Osiris, Attis, Adonis, Dionysus, and Mithras?” He answered that in the first century, to deny that Christ had ever existed “seems never to have occurred even to the bitterest gentile or Jewish opponents.” The Roman historian Suetonius wrote of disturbances at Rome “at the instigation of Chrestus [Christ]” about the year52 C.E. — Acts 18:1, 2',
+      scriptures: ['Acts 18:1, 2']
+    },
+    {
+      id: 'living-sh10-love', topic: 'living', src: 'sh-10',
+      stem: 'What did Jesus say would identify his disciples?',
+      options: [
+        'Their love for one another — a self-sacrificing love based on principle that extends even to enemies in deed, not just in word',
+        'Their unity — speaking the same language of prayer would show the world that they were of one mind in every single matter',
+        'Their miracles — the signs that they would perform would prove to all nations that God had approved them above every other faith',
+        'Their poverty — giving up material things as he did would set them apart from the wealth of the pagan temples all around them',
+        'Their dress — plain garments without any ornaments would mark them as servants of the Most High in every land on earth'
+      ],
+      answer: 0,
+      why: 'Jesus said: “I am giving you a new commandment, that you love one another; just as I have loved you, that you also love one another. By this all will know that you are my disciples, if you have love among yourselves.” Therefore, the essence of Christianity in practice is self-sacrificing love based on principle. — John 13:34, 35',
+      scriptures: ['John 13:34, 35']
+    },
+    {
+      id: 'god-sh14-books', topic: 'god', src: 'sh-14',
+      stem: 'What two books has long been the basis for belief in God?',
+      options: [
+        'The writings of the ancient philosophers, who first taught the masses to look beyond the temples for the cause of all things',
+        'The heart of man, since conscience alone has guided nations that never received a written revelation of any kind',
+        'The “book” of creation — nature around us — and the Bible, as even a king of the11th century B.C.E. so poetically declared',
+        'The book of nature alone, since the Bible was hidden away in monasteries and unavailable to ordinary people for many centuries',
+        'The Bible alone, since creation reveals nothing about its Maker to those who have never had the Scriptures explained to them'
+      ],
+      answer: 2,
+      why: 'It has been said that there are two books that tell us about the existence of God — the “book” of creation, or nature around us, and the Bible. For example, a king of the11th century B.C.E., impressed by what he observed in the starry heavens, exclaimed poetically: “The heavens are declaring the glory of God; and of the work of his hands the expanse is telling.” — Psalm 19:1',
+      scriptures: ['Psalm 19:1']
+    },
+    {
+      id: 'god-sh14-odds', topic: 'god', src: 'sh-14',
+      stem: 'What probabilities does the chapter give against life arising by chance?',
+      options: [
+        'One chance in10 with50 zeros for a protein, which mathematicians accept as quite possible if given enough billions of years',
+        'One chance in a million for a protein, and one in a billion for an enzyme — odds that the astronomer Hoyle called small',
+        'One simple protein in10 with113 zeros, and all2,000 needed enzymes in10 with40,000 zeros — figures mathematicians dismiss',
+        'One cell in10 with100 zeros, and a whole organism in10 with200 zeros — figures that evolutionists refuse to publish at all',
+        'One chance in a thousand for a protein, which scientists say is quite possible in a warm ocean long ago in the past'
+      ],
+      answer: 2,
+      why: 'Evolutionists admit that the probability of the right atoms and molecules falling into place to form just one simple protein molecule is1 in10^113, or1 followed by113 zeros. Mathematicians dismiss as never taking place anything that has a probability of less than1 in10^50. Some2,000 different proteins are needed just for a cell, and the chance that all of them will occur at random is1 in10^40,000! The Bible explains why the evidence points the other way: “For his invisible qualities are clearly seen from the world’s creation onward.” — Romans 1:20',
+      scriptures: ['Romans 1:20']
+    },
+    {
+      id: 'god-sh14-constants', topic: 'god', src: 'sh-14',
+      stem: 'What do the fixed constants of nature suggest to the physicist quoted in the chapter?',
+      options: [
+        'That there might be only one possible universe, making our existence as conscious beings an inescapable consequence of logic',
+        'That chance alone produced the constants, since no designer would ever have chosen values so harsh to human comfort at all',
+        'That the universe must have always existed in its present form, since the constants could never have been adjusted at the start',
+        'That life is common throughout space, since the constants are the same everywhere and hold equally on every distant world',
+        'That the laws of nature are still evolving, so the constants will one day shift and make the present conditions impossible'
+      ],
+      answer: 0,
+      why: 'In the laws of nature there are certain factors whose values must be fixed precisely for the universe, as we know it, to exist. Even minute variations would drastically alter its appearance. Professor Davies concludes: “In this case it is conceivable that there might be only one possible Universe. If that is so, it is a remarkable thought that our own existence as conscious beings is an inescapable consequence of logic.” The Bible agrees: Jehovah “did not create the earth simply for nothing.” — Isaiah 45:18',
+      scriptures: ['Isaiah 45:18']
+    },
+    {
+      id: 'god-sh14-watch', topic: 'god', src: 'sh-14',
+      stem: 'How does the chapter answer those who say science has explained away the designer?',
+      options: [
+        'Watches are bought in shops while eyes grow in heads, so the comparison misleads everyone who hears it',
+        'Science has indeed explained everything, so the old argument from design has at last been retired by all honest investigators',
+        'A child learning how a watch works does not prove it was not designed — the more we know, the more evidence of a Creator',
+        'The designer long ago retired, leaving the universe to run entirely on its own on the laws he once established in the start',
+        'A watch is made of metal while living things are made of flesh, so the two can never fairly be compared in any discussion'
+      ],
+      answer: 2,
+      why: 'A child’s discovery of how a watch works does not prove that the watch was not designed and made by someone. Likewise, our understanding the marvelous ways in which things function does not prove that there is no intelligent designer behind them. On the contrary, the more we know about the world around us, the more evidence we have for the existence of an intelligent Creator, God. As the psalmist acknowledged: “All of them in wisdom you have made.” — Psalm 104:24',
+      scriptures: ['Psalm 104:24']
+    },
+    {
+      id: 'bible-sh14-authorship', topic: 'bible', src: 'sh-14',
+      stem: 'What does the Bible’s authorship suggest about its source?',
+      options: [
+        '66 books by some40 men who all lived in a single century, which explains the perfect agreement found on every page of Scripture',
+        '66 books by some40 men of varied backgrounds over16 centuries yet harmonious — it is the inspired Word of God',
+        '66 books translated from one original language, which explains why no two versions of a passage can ever really disagree together',
+        '66 books by40 men whose names are recorded, so each one can be held to account for his own errors',
+        '66 books written by kings alone, which explains why their message always favors rulers and never defends the common man at all'
+      ],
+      answer: 1,
+      why: 'The Bible is composed of66 books written by some40 writers of vastly different social, educational, and professional backgrounds. The writing was done over a period of16 centuries, from1513 B.C.E. to98 C.E. Yet, the end result is a book harmonious and coherent, outlining the logical development of a prominent theme. As the apostle Paul put it: “All Scripture is inspired of God and beneficial.” — 2 Timothy 3:16',
+      scriptures: ['2 Timothy 3:16']
+    },
+    {
+      id: 'bible-sh14-science', topic: 'bible', src: 'sh-14',
+      stem: 'Which examples does the box give of the Bible’s scientific accuracy ahead of its time?',
+      options: [
+        'The age of the sun at Genesis1:16, the law of gravity at Ecclesiastes1:5, and the tides at Job38:8-11 with exact figures',
+        'The theory of relativity at Isaiah40:22, the genome at Psalm139:16, and even evolution set out clearly at Genesis2:7',
+        'Quarantine laws in Leviticus, the rain cycle at Ecclesiastes1:7, the globe at Isaiah40:22, the heart at Proverbs4:23',
+        'The germ theory at Leviticus13:46, the water cycle at Amos9:6, and the poles of the earth at Job38:13',
+        'The circulation of the blood at John3:16, the shape of the atom at Hebrews11:1, and the speed of light at Job38:19-21'
+      ],
+      answer: 2,
+      why: 'Laws on quarantine and hygiene were given to the Israelites in the book of Leviticus when the surrounding nations knew nothing about such practices. The cycle of rain and evaporation from the ocean is described at Ecclesiastes 1:7. That the earth is spherical and suspended in space, not confirmed by science until the16th century, is stated at Isaiah40:22. More than2,200 years before William Harvey published his findings about the circulation of the blood, Proverbs4:23 pointed out the role of the human heart.',
+      scriptures: ['Ecclesiastes 1:7']
+    },
+    {
+      id: 'bible-sh14-prophecy', topic: 'bible', src: 'sh-14',
+      stem: 'What does the fulfillment of ancient prophecy show about the Bible’s source?',
+      options: [
+        'That prophecy is only ever fulfilled in a spiritual sense, so no one can ever check the details against the actual history',
+        'That Daniel’s visions concerned only the second century B.C.E., with no fulfillment in our own day',
+        'That the prophets often guessed right after events had already happened, since scribes edited their words to match the news',
+        'That the last days began in1914, since every prophecy since then has been fulfilled exactly as the Bible students taught it',
+        'Tyre, Babylon, Jerusalem and the world powers were foretold in detail, and the Bible attributes all prophecy to Jehovah'
+      ],
+      answer: 4,
+      why: 'The destruction of ancient Tyre, the fall of Babylon, the rebuilding of Jerusalem, and the rise and fall of the kings of Medo-Persia and Greece were foretold in such detail that critics charged, in vain, that they were written after the fact. Prophecies about Jesus made centuries before his birth were fulfilled in detail. Yet, the Bible attributes all the prophecies to one Source, Jehovah God. As Scripture states: “For prophecy originated not by man’s will.” — 2 Peter 1:20, 21',
+      scriptures: ['2 Peter 1:20, 21']
+    },
+    {
+      id: 'living-sh14-compromise', topic: 'living', src: 'sh-14',
+      stem: 'Why have most people who gave up the search for God done so, according to the chapter?',
+      options: [
+        'Because suffering in their family made prayer seem useless, and no religion could explain why the innocent are made to suffer',
+        'Because they carefully weighed the proofs and found the Bible untrue, since science has refuted each of its claims in turn',
+        'Because their education taught them to reject faith, and no believer has ever been able to answer their honest questions well',
+        'Because they never heard the Bible’s answer, since the churches kept the Scriptures locked in Latin',
+        'Not from examining evidence, but because Christendom failed to present the true God, offering instead an unbelievable one'
+      ],
+      answer: 4,
+      why: 'In the final analysis, most people who have given up in the search for God have not done so because they have carefully examined the evidence for themselves and found the Bible to be untrue. Rather, many of them have been turned away by Christendom’s failure to present the true God of the Bible. The French writer P. Valadier stated: “It was the Christian tradition that produced atheism as its fruit... because it presented them with an unbelievable God.” We can take comfort that “let God be found true.” — Romans 3:3, 4',
+      scriptures: ['Romans 3:3, 4']
+    },
+    {
+      id: 'living-sh14-darwin', topic: 'living', src: 'sh-14',
+      stem: 'How did Christendom react to Darwin’s Origin of Species in1859?',
+      options: [
+        'The churches denounced it at once and banned the book, so Darwin’s theory spread only among unbelievers and secret societies',
+        'The clergy ignored it completely, since natural history was thought beneath the notice of theologians',
+        'The churches welcomed it as proof of progressive revelation, teaching evolution from their own pulpits within a single generation',
+        'Clergy denounced it, then yielded to opinion and called evolution compatible with an enlightened understanding of Scripture',
+        'Pope Pius IX condemned Darwin by name, and no Catholic clergyman ever mentioned the theory again in public afterwards at all'
+      ],
+      answer: 3,
+      why: 'The severest blow to religion, no doubt, was the theory of evolution. In1859 Charles Darwin published his Origin of Species. What was the response of the churches? At first the clergy denounced the theory. But opposition soon faded. Within Darwin’s lifetime, “most thoughtful and articulate clergy had worked their way to the conclusion that evolution was wholly compatible with an enlightened understanding of scripture.” In so doing, they undermined faith in God. — 2 Timothy 4:3, 4',
+      scriptures: ['2 Timothy 4:3, 4']
+    },
+    {
+      id: 'worship-sh14-continue', topic: 'worship', src: 'sh-14',
+      stem: 'What encouragement does the chapter give to those still seeking God?',
+      options: [
+        'Isaiah said the search ends at the crossroads, where the signposts point the way to every shrine in the whole district',
+        'The psalmist said the search is vain, since no man has ever found God and the heart of man is desperately wicked alone',
+        'Moses said the search ends at the temple, since true worship has always centered on one place God chose',
+        'Jesus said, “Keep on seeking, and you will find” — the objections can be overcome reasonably, so the search must go on',
+        'Paul said the search ends at once, since God may be found by anyone who turns to the Scriptures and reads them with care'
+      ],
+      answer: 3,
+      why: 'When we are willing to look at the matter objectively rather than be swayed by preconceived ideas, we find that any objections can be overcome in a reasonable manner. The answers are there, if only we are willing to search for them. Jesus said, “Keep on seeking, and you will find.” — Matthew 7:7. There is every reason to continue the search for the true God.',
+      scriptures: ['Matthew 7:7']
     }
   ];
 
