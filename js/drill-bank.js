@@ -81938,6 +81938,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Jesus did more than preach to crowds — he focused on helping individuals and trained disciples with a message to deliver (Luke 10:1, 8-11; Luke 19:1-5; Acts 5:42).',
       scriptures: ['Luke 10:1, 8-11']
+    },
+    {
+      id: 'bible-lff1-bigq', topic: 'bible', src: 'lff-1',
+      stem: 'Which big questions does the Bible answer, according to Enjoy Life Forever! lesson 1?',
+      options: [
+        'How did life begin, why are we here, why do innocent people suffer, and what happens when a person dies',
+        'Who built the pyramids of Egypt, when did the Roman Empire fall, and how did the first sailors cross oceans',
+        'Which stocks to buy this year, where to travel for the best vacation, and how to pick a good',
+        'How to vote in every election, which laws the governments should pass, and when the next world war starts',
+        'How to cook every meal, grow a large garden, and repair anything that might ever break down in your house'
+      ],
+      answer: 0,
+      why: 'Life’s big questions — how life began, why we are here, why the innocent suffer, what happens at death — the Bible answers them, and millions have found the answers satisfying (Matthew 7:7).',
+      scriptures: ['Matthew 7:7']
+    },
+    {
+      id: 'bible-lff1-waste', topic: 'bible', src: 'lff-1',
+      stem: 'What would you say to someone who claims that studying the Bible is a waste of time?',
+      options: [
+        'The Bible is mainly a book of history, so only people who love ancient stories would ever enjoy reading it now',
+        'The Bible answers life’s big questions, gives practical advice for daily life',
+        'That studying the Bible is only useful for clergy and full-time ministers who preach to congregations each week',
+        'That person is right, because the Bible was written long ago for a culture',
+        'You should tell them that everyone must read the Bible every day or else they cannot possibly find true happiness'
+      ],
+      answer: 1,
+      why: 'The Bible answers life’s big questions, gives practical advice for daily life, and offers comfort and hope to its readers — all Scripture is beneficial (2 Timothy 3:16).',
+      scriptures: ['2 Timothy 3:16']
+    },
+    {
+      id: 'life-lff1-romans15', topic: 'life', src: 'lff-1',
+      stem: 'According to Romans 15:4, what has the Bible’s promise given everyone who reads it?',
+      options: [
+        'Perfect health and a long life free from every sickness that people now have to endure',
+        'Instant knowledge of every Bible prophecy without ever needing to study or discuss it further',
+        'Comfort and hope, because the things written long ago were written for our instruction too',
+        'Freedom from ever having to make a difficult decision again in all of our future days on earth',
+        'Wealth and material riches that would remove every money problem that we could ever face'
+      ],
+      answer: 2,
+      why: 'Romans 15:4 shows that the Bible gives us instruction that comforts us and gives us hope as we read it (Romans 15:4).',
+      scriptures: ['Romans 15:4']
+    },
+    {
+      id: 'living-lff1-ethiopian', topic: 'living', src: 'lff-1',
+      stem: 'Which Bible account shows that discussing Scripture with others can help us understand it?',
+      options: [
+        'Paul writing his letters from prison to the congregations that he had organized in various cities',
+        'Philip explaining the Scriptures to the Ethiopian man who was reading but could not understand',
+        'Daniel interpreting the handwriting on the wall during the great banquet of King Belshazzar',
+        'Jesus teaching the crowds from the boat while his apostles watched him from the shore nearby',
+        'Moses reading the Law to all of Israel at Mount Sinai before the nation entered the Promised Land'
+      ],
+      answer: 1,
+      why: 'The Ethiopian man needed help to understand the Scriptures, and Philip helped him — many today find it helpful to discuss the Bible with others (Acts 8:26-31).',
+      scriptures: ['Acts 8:26-31']
+    },
+    {
+      id: 'bible-lff1-lightguide', topic: 'bible', src: 'lff-1',
+      stem: 'For what two things does lesson 1 say the Bible can guide us, like a powerful light?',
+      options: [
+        'Winning arguments with other people and proving that our own opinions are correct',
+        'Predicting the weather each day and knowing exactly what the future holds outdoors',
+        'Making good decisions and seeing what lies ahead as we walk through life',
+        'Remembering every detail of history and reciting it perfectly whenever',
+        'Choosing the right career and finding the perfect person to marry someday soon'
+      ],
+      answer: 2,
+      why: 'The Bible is like a powerful light — we can use it to show us how to make good decisions and to help us see what lies ahead (Psalm 119:105).',
+      scriptures: ['Psalm 119:105']
+    },
+    {
+      id: 'bible-lff1-dailyscope', topic: 'bible', src: 'lff-1',
+      stem: 'What everyday matters does the Bible give good advice about, according to the first lesson?',
+      options: [
+        'Which holidays to celebrate each year and how to decorate our homes for every season',
+        'Only the most difficult questions about death and suffering that people rarely ever ask',
+        'How to win every game we play and how to become the strongest athlete in our school',
+        'Families learning to be truly happy, dealing with stress, and enjoying the work we do',
+        'How to become rich quickly and how to gain the admiration of every person around us'
+      ],
+      answer: 3,
+      why: 'The Bible gives good advice — families can learn to be truly happy, it offers advice on dealing with stress, and how to enjoy our work (2 Timothy 3:16).',
+      scriptures: ['2 Timothy 3:16']
+    },
+    {
+      id: 'bible-lff2-jeremiah', topic: 'bible', src: 'lff-2',
+      stem: 'What do Jehovah’s promises help us do right now, according to Jeremiah 29:11, 12?',
+      options: [
+        'Change the decisions that our governments make so that all wars would stop at once',
+        'Understand every Bible prophecy completely without needing to study any of it further',
+        'Cope with our present problems, keep a positive attitude, and find lasting happiness',
+        'Know the exact date of the end of the world so that we can plan our lives around it',
+        'Avoid every trial in life so that we never have to face a problem or a hardship again'
+      ],
+      answer: 2,
+      why: 'Jeremiah 29:11, 12 — the Bible’s promises give you a future and a hope, helping you cope with problems now and find lasting happiness (Jeremiah 29:11, 12).',
+      scriptures: ['Jeremiah 29:11, 12']
+    },
+    {
+      id: 'life-lff2-gone', topic: 'life', src: 'lff-2',
+      stem: 'Which problems does the Bible promise will no longer exist in the future it describes?',
+      options: [
+        'Poverty, injustice, sickness, and death, because death itself will be no more',
+        'Only the small inconveniences of daily life that people complain about from time to time',
+        'All differences of opinion, so that every human would think exactly the same way always',
+        'The changing of the seasons, since the weather would stay mild and warm every single day',
+        'The need to work at all, since everyone would simply rest for all eternity'
+      ],
+      answer: 0,
+      why: 'Revelation 21:4 — death will be no more, and the problems that make life seem hopeless today, such as poverty, injustice, sickness, and death, will no longer exist (Revelation 21:4).',
+      scriptures: ['Revelation 21:4']
+    },
+    {
+      id: 'life-lff2-paradise', topic: 'life', src: 'lff-2',
+      stem: 'What kind of life does the Bible promise humans will enjoy in the future on earth?',
+      options: [
+        'A short time of peace for a thousand years before everything returns to the way it is now',
+        'The same life we have now, only with better technology and fewer problems for everyone',
+        'A second chance to live on earth only after everyone has passed a final test of',
+        'Everlasting life in heaven as spirit creatures ruling alongside Christ Jesus in his Kingdom',
+        'Life forever in Paradise on earth, in ideal conditions that we can hardly imagine now'
+      ],
+      answer: 4,
+      why: 'The Bible promises that humans will be able to enjoy life forever in Paradise on earth, in ideal conditions (Psalm 37:29).',
+      scriptures: ['Psalm 37:29']
+    },
+    {
+      id: 'life-lff2-health', topic: 'life', src: 'lff-2',
+      stem: 'According to the promises listed in lesson 2, what will everyone enjoy in the future?',
+      options: [
+        'A government of their own choosing, since every nation would finally rule itself wisely',
+        'The ability to fly from place to place without needing any airplane or other vehicle',
+        'Perfect memory of everything they ever learned, so no one would ever forget',
+        'Endless entertainment every day, so no one would ever feel bored for a single moment',
+        'Good health and youthful energy, with no one weakening with age or having to die'
+      ],
+      answer: 4,
+      why: 'Isaiah 33:24; 35:5, 6; and Job 33:25 are listed as promises — no one will feel pain, weaken with age, get sick, or live with a disability; everyone will enjoy good health and youthful energy (Job 33:25).',
+      scriptures: ['Job 33:25']
+    },
+    {
+      id: 'life-lff2-peace', topic: 'life', src: 'lff-2',
+      stem: 'What does the lesson say everyone will experience instead of the suffering caused by war?',
+      options: [
+        'Freedom from ever having to work, since all production would be handled',
+        'The company of friends from every nation, gathered together in one single city forever',
+        'A seat in the government of the world, since everyone would help rule the earth together',
+        'Complete peace, because no one will suffer as a result of war ever again',
+        'An end to all disagreement, so no one would ever have a different opinion from another'
+      ],
+      answer: 3,
+      why: 'The promises contrast today’s world — no one will suffer as a result of war, and everyone will experience complete peace (Psalm 37:11).',
+      scriptures: ['Psalm 37:11']
+    },
+    {
+      id: 'living-lff2-courage', topic: 'living', src: 'lff-2',
+      stem: 'How can the hope the Bible gives make a difference in our life right now?',
+      options: [
+        'It prevents us from ever feeling sad again about anything that happens around us',
+        'It guarantees that our prayers will all be answered exactly the way that we ask them',
+        'It helps us battle discouragement and cope with our problems successfully today',
+        'It removes every problem immediately so that our life becomes easy from that day on',
+        'It tells us exactly when our trials will end so that we can count down the'
+      ],
+      answer: 2,
+      why: 'The Bible’s hope for the future can help us battle discouragement and cope with our problems successfully, even as Rafika did in the video (Proverbs 17:22).',
+      scriptures: ['Proverbs 17:22']
+    },
+    {
+      id: 'bible-lff5-writers', topic: 'bible', src: 'lff-5',
+      stem: 'How many writers over how long a span produced the Bible, according to lesson 5?',
+      options: [
+        'Twelve apostles over about 30 years, from 29 C.E. to about 60 C.E. in all',
+        'Three writers over 100 years, from 1870 until the publication finished later',
+        'Only Moses over 40 years, from the Exodus until the entrance into Canaan',
+        'Some 40 writers over about 1,600 years, from 1513 B.C.E. to about 98 C.E.',
+        'Seven writers over 700 years, from Isaiah until the last prophetic book written'
+      ],
+      answer: 3,
+      why: 'Some 40 writers over about 1,600 years, from 1513 B.C.E. to about 98 C.E., wrote the Bible — yet all parts of it agree (1 Thessalonians 2:13).',
+      scriptures: ['1 Thessalonians 2:13']
+    },
+    {
+      id: 'bible-lff5-spirit', topic: 'bible', src: 'lff-5',
+      stem: 'How did the writers of the Bible record God’s thoughts rather than their own?',
+      options: [
+        'They spoke from God as they were moved by holy spirit to record his thoughts',
+        'They were shown visions of the future and wrote down only what they could',
+        'They translated the words of the original Hebrew copies into Greek with great care',
+        'They copied whatever the older priests had already written in the temple archives',
+        'They voted among themselves on which ideas should be included in the sacred scroll'
+      ],
+      answer: 0,
+      why: 'The writers did not record their own thoughts — God used his holy spirit to inspire men to record his thoughts (2 Peter 1:21; 2 Timothy 3:16).',
+      scriptures: ['2 Peter 1:21']
+    },
+    {
+      id: 'bible-lff5-materials', topic: 'bible', src: 'lff-5',
+      stem: 'On what materials was the Bible written, and how did it survive despite that?',
+      options: [
+        'On clay cylinders buried in ancient cities, where they waited until archaeologists dug them up recently',
+        'On leather and papyrus that do not last long, but lovers of the Bible copied it by hand again and',
+        'On golden plates kept at the headquarters of the priesthood for all of the faithful people to',
+        'On bark from special trees found only in one country where the scribes of the nation lived together',
+        'On stone tablets that were stored safely in the temple until they were copied onto scrolls much later'
+      ],
+      answer: 1,
+      why: 'The Bible was written on leather and papyrus — men who loved it copied and recopied it by hand, and Jehovah did not let anyone stop him from communicating with us (Isaiah 40:8).',
+      scriptures: ['Isaiah 40:8']
+    },
+    {
+      id: 'bible-lff5-tyndale', topic: 'bible', src: 'lff-5',
+      stem: 'Which man does the video in lesson 5 highlight as one who risked his life for the Bible?',
+      options: [
+        'John Wycliffe, who first taught that every person should own a copy of the Scriptures',
+        'William Tyndale, who worked to translate the Bible so ordinary people could read it',
+        'Brother Russell, who printed the Bible students’ sermons in hundreds of newspapers',
+        'Charles Knorr, who oversaw the translation of the New World Translation in modern times',
+        'Martin Luther, who nailed his written arguments to the door of the church in Wittenberg'
+      ],
+      answer: 1,
+      why: 'The video “They Valued the Bible” features William Tyndale — many people risked their lives to protect and translate the Bible despite opposition and the threat of death (Psalm 119:97).',
+      scriptures: ['Psalm 119:97']
+    },
+    {
+      id: 'bible-lff5-statistics', topic: 'bible', src: 'lff-5',
+      stem: 'What does lesson 5 say about the Bible’s translation and distribution worldwide?',
+      options: [
+        'It is available in only a few languages, since translating it has always been very difficult',
+        'It was printed first on a printing press in Germany before being copied anywhere else at all',
+        'It is sold in bookstores only, since giving it away freely was never actually done before',
+        'It was distributed mainly in Europe for centuries before missionaries carried it',
+        'It is the most widely translated and distributed book in history, in over 3,000 languages'
+      ],
+      answer: 4,
+      why: 'The Bible is the most widely translated and distributed book in history — available in over 3,000 languages, with billions of copies produced (Acts 10:34, 35).',
+      scriptures: ['Acts 10:34, 35']
+    },
+    {
+      id: 'bible-lff5-expect', topic: 'bible', src: 'lff-5',
+      stem: 'If the Bible really is from God, what would we expect him to do with it throughout history?',
+      options: [
+        'Hide it from the public so that only a small group of chosen ones could ever',
+        'Change it whenever humans discovered new facts that seemed to conflict with its message',
+        'Lock it away in one safe place so that no one could ever damage or lose the original copy',
+        'Let it be forgotten after the last apostle died, since its message had served its purpose',
+        'Preserve it, since powerful men tried to destroy it yet it still reaches us today'
+      ],
+      answer: 4,
+      why: 'If the Bible is from God, we would expect him to preserve it — religious leaders tried to hide it, yet people risked their lives and it endures forever (Isaiah 40:8).',
+      scriptures: ['Isaiah 40:8']
+    },
+    {
+      id: 'creation-lff6-psalm36', topic: 'bible', src: 'lff-6',
+      stem: 'What does Psalm 36:9 tell us about Jehovah in the opening of lesson 6?',
+      options: [
+        'That life began by itself in the ocean long before Jehovah had anything to do with it',
+        'That he rests from his creative work each week in the same way that humans',
+        'That with him is the source of all life, so life in any form comes from him',
+        'That only living creatures in heaven can be called the source of life itself there',
+        'That he created the sun first and everything else in the universe after that day'
+      ],
+      answer: 2,
+      why: 'Psalm 36:9 — with Jehovah is the source of life — is posed at the start, contrasting belief in a Creator with the idea that life came by accident (Psalm 36:9).',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'creation-lff6-house', topic: 'bible', src: 'lff-6',
+      stem: 'What does Hebrews 3:4 help us see about the designs we find in the natural world?',
+      options: [
+        'That God rests from his work of creation after six days of making everything on earth',
+        'That only the houses built in Bible times were designed with real wisdom and care',
+        'That humans build houses better than anything found anywhere in the animal kingdom',
+        'That the natural world has no designer at all, since it simply happened by chance',
+        'Every house is designed by someone, so all things constructed in nature point to God'
+      ],
+      answer: 4,
+      why: 'Hebrews 3:4 — every house is constructed by someone, but the one who constructed all things is God — so designs in nature impress us with their Designer (Hebrews 3:4).',
+      scriptures: ['Hebrews 3:4']
+    },
+    {
+      id: 'creation-lff6-beginning', topic: 'bible', src: 'lff-6',
+      stem: 'What do most scientists agree on that matches the Bible’s first verse?',
+      options: [
+        'That the universe had a beginning, just as Genesis 1:1 states that God created',
+        'That the creative days of Genesis were each exactly six hours long in duration',
+        'That the earth is millions of years older than the Bible’s account would allow it',
+        'That humans evolved from an ape-like ancestor millions of years ago in Africa',
+        'That life began by a series of accidents in the warm oceans of the early planet'
+      ],
+      answer: 0,
+      why: 'Most scientists agree the universe had a beginning — Genesis 1:1 says in the beginning God created the heavens and the earth (Genesis 1:1).',
+      scriptures: ['Genesis 1:1']
+    },
+    {
+      id: 'creation-lff6-credit', topic: 'bible', src: 'lff-6',
+      stem: 'What argument from nature does the lesson use to show that life was designed?',
+      options: [
+        'The age of the mountains proves that nothing could have built them except a supernatural being',
+        'The size of the oceans shows that a designer must have measured the waters before making them',
+        'The power of the storms reveals the energy that only a creator could ever possibly control fully',
+        'Humans get credit for designs they copy from nature, so the originals deserve even more credit',
+        'The beauty of the flowers proves that the earth could never have come about by chance alone'
+      ],
+      answer: 3,
+      why: 'Humans get credit for the designs they copy from nature — so who should get credit for the originals? Every house is built by someone (Hebrews 3:4).',
+      scriptures: ['Hebrews 3:4']
+    },
+    {
+      id: 'creation-lff6-worship', topic: 'bible', src: 'lff-6',
+      stem: 'What can humans do that no animal can, because we are made in God’s image?',
+      options: [
+        'Build cities with tall buildings and bridges that span across the widest',
+        'Travel to the moon and other planets far away from the earth where we were born',
+        'Worship our Creator, and also learn languages, appreciate art, and enjoy music',
+        'Speak every language that exists on the earth without ever needing to study them',
+        'Live forever without ever growing old or getting sick at any point in our lives'
+      ],
+      answer: 2,
+      why: 'Since we are made in God’s image we can reflect his qualities, learn languages, appreciate art, enjoy music, and — unlike any animal — worship our Creator (Genesis 1:27).',
+      scriptures: ['Genesis 1:27']
+    },
+    {
+      id: 'creation-lff6-purpose', topic: 'bible', src: 'lff-6',
+      stem: 'How does the introduction of lesson 6 contrast two views of why life exists?',
+      options: [
+        'If random events made life it would be an accident, but if God created it',
+        'If chance made life there would be many kinds, but if God made life there would be only one',
+        'If God created life it would be painful, but if chance made life it would be full of joy',
+        'If life began long ago it would have no future, but if it is new it would last forever',
+        'If humans made life it would be simple, but if God made life it would be'
+      ],
+      answer: 0,
+      why: 'The introduction says some think life came from random, undirected events — then we exist only because of an accident — but if Jehovah created life, it would have a purpose (Psalm 36:9).',
+      scriptures: ['Psalm 36:9']
+    },
+    {
+      id: 'worship-lff8-throw', topic: 'worship', src: 'lff-8',
+      stem: 'What does 1 Peter 5:7 tell us to do with our anxiety, according to lesson 8?',
+      options: [
+        'Throw all your anxiety on Jehovah, because he cares for you as his friend',
+        'Keep your anxiety to yourself so that you never become a burden to anyone else',
+        'Wait patiently until the anxiety passes on its own without any help from God',
+        'Forget about your anxiety by keeping yourself constantly busy with hard',
+        'Worry more about others than about yourself so that your own problems fade away'
+      ],
+      answer: 0,
+      why: '1 Peter 5:7 — no one loves you more than Jehovah does, so we can throw all our anxiety on him, because he cares for you (1 Peter 5:7).',
+      scriptures: ['1 Peter 5:7']
+    },
+    {
+      id: 'worship-lff8-upright', topic: 'worship', src: 'lff-8',
+      stem: 'With whom does Jehovah have close friendship, even though he loves people in general?',
+      options: [
+        'With the strong, since they can protect others from harm better than anyone else can',
+        'With the upright, those who try to do what he views as good and avoid what he',
+        'With the wise, since they know more than other people about the way that he',
+        'With the rich, since they can give more money to support the work that he wants done',
+        'With the old, since they have lived longer and therefore know more about true wisdom'
+      ],
+      answer: 1,
+      why: 'Proverbs 3:32 — Jehovah loves people in general, but his close friendship is with the upright; he accepts everyone who truly loves him and does his best to please him (Proverbs 3:32).',
+      scriptures: ['Proverbs 3:32']
+    },
+    {
+      id: 'worship-lff8-abraham', topic: 'worship', src: 'lff-8',
+      stem: 'What does the account of Abraham help us see about what it means to be God’s friend?',
+      options: [
+        'It proves that God’s friends must always live in the same land where they were originally born',
+        'It means that friendship with God was only possible before the Law was given to the',
+        'It shows that only someone who is perfect can ever become a true friend of God on the earth',
+        'It gives us a glimpse of friendship with God — Abraham listened and responded when Jehovah',
+        'It shows that Abraham never made a single mistake at all after he left his country back then'
+      ],
+      answer: 3,
+      why: 'Abraham’s account gives a glimpse of what it means to be God’s friend — Jehovah asked him to leave, promised him things, and Abraham responded (Genesis 12:1-4).',
+      scriptures: ['Genesis 12:1-4']
+    },
+    {
+      id: 'worship-lff8-changes', topic: 'worship', src: 'lff-8',
+      stem: 'Why does Jehovah ask his friends to make changes in their conduct or personality?',
+      options: [
+        'Because he is never satisfied with anyone at all and always finds something wrong with even his closest friends',
+        'Because a good friend reminds us of things that protect and benefit us, and he wants us to prosper',
+        'Because changing our personality is the only way to earn enough money to support our families',
+        'Because he prefers friends who never question anything that they are told to do by others',
+        'Because he enjoys seeing people struggle with difficult tasks that they cannot really accomplish'
+      ],
+      answer: 1,
+      why: 'In order to obey Jehovah we may need to change our conduct or personality — a good friend would remind us of things that protect and benefit us, and Jehovah does the same (Isaiah 48:17, 18).',
+      scriptures: ['Isaiah 48:17, 18']
+    },
+    {
+      id: 'worship-lff8-help', topic: 'worship', src: 'lff-8',
+      stem: 'What does Jehovah promise to do for all of his friends in Isaiah 41:10, 13?',
+      options: [
+        'He will remove them from the earth before the great tribulation can ever possibly affect them',
+        'He will let them rule as kings over the nations during the Thousand Year Reign on the earth',
+        'He will answer every question they have about the Bible before they even finish asking it',
+        'He will help them — he strengthens them, grabs hold of their right hand',
+        'He will give them whatever material possessions they ask for in prayer'
+      ],
+      answer: 3,
+      why: 'Isaiah 41:10, 13 shows that Jehovah strengthens his friends, takes hold of their right hand, and tells them not to fear (Isaiah 41:10, 13).',
+      scriptures: ['Isaiah 41:10, 13']
+    },
+    {
+      id: 'worship-lff8-largehearted', topic: 'worship', src: 'lff-8',
+      stem: 'Why can people who feel they could never live up to Jehovah’s standards still be his friends?',
+      options: [
+        'He only expects perfection from those who are anointed and expects nothing from anyone else',
+        'He judges people only by their intentions and never by anything that they actually do in life',
+        'He lowers his standards for each person so that nobody ever has to change anything at',
+        'He accepts anyone who simply says the words of dedication without changing their way of life',
+        'Jehovah is large-hearted and accepts everyone who truly loves him and does his best to'
+      ],
+      answer: 4,
+      why: 'Some may feel they could never live up to Jehovah’s standards, but he is large-hearted — he accepts everyone who truly loves him and does his best to please him (Psalm 147:11; Acts 10:34, 35).',
+      scriptures: ['Psalm 147:11']
     }
   ];
 
