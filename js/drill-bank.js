@@ -79838,6 +79838,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'Jesus bears witness to everyone that hears the words of the prophecy: if anyone makes an addition to these things, God will add to him the plagues written in the scroll, and if anyone takes anything away from the words of the scroll of this prophecy, God will take his portion away from the trees of life and out of the holy city (Revelation 22:18, 19); the John class must not hide the prophecy or add to it but preach it openly from the housetops — Matthew 10:27',
       scriptures: ['Revelation 22:18']
+    },
+    {
+      id: 'bible-bh2-gift', topic: 'bible', src: 'bh-2',
+      stem: 'According to chapter 2 of What Does the Bible Really Teach? in what ways is the Bible an exciting and a heartwarming gift from God?',
+      options: [
+        'It explains how God created the universe in six days, and its account answers the questions that scientists keep asking still',
+        'It tells us the future through its prophecies, and its many promises give us the strength to face whatever comes our way',
+        'It contains the laws that God gave to Israel, and its rules show every nation how to govern itself in a righteous way',
+        'It reveals things we could never find out otherwise, and its provision proves that Jehovah wants us to get to know him well',
+        'It records the miracles of Jesus and his apostles, and its examples show us how to live a life that is pleasing to God always'
+      ],
+      answer: 3,
+      why: 'The Bible reveals things we could never find out otherwise—the creation of the starry heavens, the earth and the first man and woman—and it contains reliable principles to help us cope with life’s problems and anxieties; and the fact that Jehovah has provided such a book is proof that he wants us to get to know him well, and it can help us draw close to him. — James 1:17',
+      scriptures: ['James 1:17']
+    },
+    {
+      id: 'bible-bh2-distribution', topic: 'bible', src: 'bh-2',
+      stem: 'What impressive facts does chapter 2 give about how widely the Bible has been distributed?',
+      options: [
+        'Billions of copies have been produced in whole or in part, and it is read in more homes than any other single book still',
+        'It is the best-selling book in history, with sales that have outpaced every other publication printed by mankind ever',
+        'It has been printed in hundreds of languages for over a century, and more copies of it exist than of any other book',
+        'It has been published in about 2,600 languages, making it available to more than 90 percent of the world’s population',
+        'It is available in every country on earth, and its message has been translated into the languages of remote tribes too'
+      ],
+      answer: 3,
+      why: 'If you have a copy of the Bible you are far from alone: it has been published in about 2,600 languages, is available to more than 90 percent of the world’s population, and on the average more than a million Bibles are distributed each week, with billions of copies produced. Surely there is no other book like it. — Isaiah 55:11',
+      scriptures: ['Isaiah 55:11']
+    },
+    {
+      id: 'bible-bh2-practical', topic: 'bible', src: 'bh-2',
+      stem: 'Why is it not surprising that the Bible is a practical book, and what examples of its practical counsel does the chapter give?',
+      options: [
+        'Because Jesus taught in simple illustrations, and its stories make the hard questions of life easy for anyone to grasp',
+        'Because it contains the wisdom of the ages, and its proverbs have been tested and proved',
+        'Because its Author understands human nature, and it deals with happiness, disputes, prayer',
+        'Because Jehovah never makes mistakes, and its instructions are always up to date for every generation of mankind still',
+        'Because it was written by men of experience, and it gives advice on farming, warfare, trade and the raising of children'
+      ],
+      answer: 2,
+      why: 'Because the Bible is inspired of God it is beneficial for teaching, for reproving, for setting things straight (2 Timothy 3:16); it reflects a keen understanding of human nature, since its Author, Jehovah God, is the Creator who knows what we need in order to be happy. Jesus’ Sermon on the Mount deals with true happiness, settling disputes, prayer and the proper view of material things, while other principles cover family life, work habits and relationships. — Isaiah 48:17',
+      scriptures: ['Isaiah 48:17']
+    },
+    {
+      id: 'jesus-bh4-baptismproof', topic: 'jesus', src: 'bh-4',
+      stem: 'What proof that Jesus was the Messiah became clear at his baptism near the end of 29 C.E.?',
+      options: [
+        'God’s spirit descended like a dove and a voice from heaven called him his beloved Son, and he became the appointed Leader',
+        'An angel appeared to him in a vision and strengthened him, and from that moment he began to perform miracles on the',
+        'A great light shone from heaven and the heavens were torn open, and John the Baptizer declared that he was the Lamb of God',
+        'John’s own garment of camel’s hair caught fire, and a voice from the sky announced that the promised One had finally come',
+        'The holy spirit in the form of a flame rested upon his head and the crowd heard a voice, and they all believed his message'
+      ],
+      answer: 0,
+      why: 'Jesus went to John the Baptizer to be baptized in the Jordan River; after he came up from the water the heavens were opened and God’s spirit descended like a dove upon him, and a voice from the heavens said: “This is my Son, the beloved, whom I have approved.” At that moment, when the active force was poured out upon him, Jesus became the Messiah, the one appointed to be Leader and King. — Matthew 3:16, 17',
+      scriptures: ['Matthew 3:16, 17']
+    },
+    {
+      id: 'jesus-bh4-preexist', topic: 'jesus', src: 'bh-4',
+      stem: 'Where did Jesus come from, according to chapter 4 of What Does the Bible Really Teach?',
+      options: [
+        'He was born in Bethlehem of Judah and grew up there until the day that John the Baptizer saw him by the river Jordan',
+        'He came from the faithful ones of old, and their zeal for God made him worthy of being called the Son of the Most High',
+        'He came from the synagogue at Nazareth where he had been raised, and his family could trace their line back to David',
+        'He was taken from the nation of Israel as a special offering, and his life was dedicated to',
+        'He lived in heaven before coming to earth, as Micah foretold that his origin was from ancient times'
+      ],
+      answer: 4,
+      why: 'The Bible teaches that Jesus lived in heaven before he came to earth: Micah prophesied that the Messiah would be born in Bethlehem and that his origin was “from ancient times” (Micah 5:2), and Jesus himself said that he had come down from heaven (John 3:13; 6:38, 62; 17:4, 5), where as a spirit creature he had a special relationship with Jehovah. — John 6:62',
+      scriptures: ['Micah 5:2']
+    },
+    {
+      id: 'jesus-bh4-notequal', topic: 'jesus', src: 'bh-4',
+      stem: 'How does chapter 4 show that the firstborn Son is not equal to God?',
+      options: [
+        'The Son was taught by his Father, while Jehovah already knows all things, so they cannot be equal in wisdom or power',
+        'The Son was created and had a beginning, while Jehovah has no beginning, and the Father is greater than the Son',
+        'The Son offered his own life as a ransom, while Jehovah could never die, proving that they are of different natures',
+        'The Son was called the image of God, while Jehovah is the original, showing that only one of them can truly be called God',
+        'The Son was given authority only over the angels, while Jehovah rules over all creation in heaven and on the'
+      ],
+      answer: 1,
+      why: 'The only-begotten Son was created and obviously had a beginning, whereas Jehovah God has no beginning or end (Psalm 90:2); the Son never even considered trying to be equal to his Father, the Bible clearly teaches that the Father is greater than the Son (John 14:28; 1 Corinthians 11:3), and Jehovah alone is “God Almighty” (Genesis 17:1). — John 14:28',
+      scriptures: ['Psalm 90:2']
+    },
+    {
+      id: 'jesus-bh4-image', topic: 'jesus', src: 'bh-4',
+      stem: 'What does the Bible mean when it refers to the Son as “the image of the invisible God”?',
+      options: [
+        'He reflected his Father’s qualities and personality, having enjoyed close association with him for billions of',
+        'He bore the same name as his Father, so that whoever saw him saw the name of Jehovah written in his very',
+        'He looked exactly like Jehovah in appearance, since both of them have the same kind of glorious heavenly body always',
+        'He was the exact copy of Jehovah’s throne and crown, since he sat at the right hand of God in the heavenly temple',
+        'He represented Jehovah to the other sons of God, serving as the visible pattern that all the angels were to imitate'
+      ],
+      answer: 0,
+      why: 'Jehovah and his firstborn Son enjoyed close association for billions of years—long before the starry heavens and the earth were created—and this dear Son was just like his Father, which is why the Bible refers to the Son as “the image of the invisible God” (Colossians 1:15); even as a human son may closely resemble his father, the heavenly Son reflected his Father’s qualities and personality. — Colossians 1:15',
+      scriptures: ['Colossians 1:15']
+    },
+    {
+      id: 'jesus-bh4-faithful', topic: 'jesus', src: 'bh-4',
+      stem: 'How did Jesus set an example of loyal obedience to God, according to chapter 4?',
+      options: [
+        'He obeyed the Law perfectly throughout his life, never once failing to keep the Sabbath or the commands of Jehovah',
+        'He submitted to the rulers of his day, paying the temple tax and telling his disciples to render Caesar his things',
+        'He resisted Satan’s temptations, kept doing God’s work despite opposition, and remained faithful until his death',
+        'He prayed to his Father all night long, and he chose twelve faithful men to carry on the teaching work after',
+        'He fasted for forty days in the wilderness, and he forgave others their sins whenever they came to him in repentance'
+      ],
+      answer: 2,
+      why: 'Jesus resisted Satan’s temptations (Matthew 4:1-11), was not influenced even when his own relatives said he was out of his mind, and maintained self-control despite insults and abuse (1 Peter 2:21-23); he remained faithful until death—arrested, accused by false witnesses, convicted by corrupt judges and tortured by soldiers, he cried out “It has been accomplished!” and Jehovah resurrected him on the third day. — Philippians 2:8',
+      scriptures: ['Matthew 4:1-11']
+    },
+    {
+      id: 'jesus-bh5-whatlost', topic: 'jesus', src: 'bh-5',
+      stem: 'When Adam disobeyed God, what did he lose, and how were his offspring affected?',
+      options: [
+        'He lost his friendship with Jehovah, and his descendants were scattered across the earth without any hope of return',
+        'He lost his position as God’s earthly son, and his future children were born without any knowledge of their Creator',
+        'He lost the prospect of living forever as a human, and his family was forced to leave the paradise God had made for them',
+        'He lost perfect human life with all its blessings, and his offspring inherited sin and death in his place',
+        'He lost his home in the garden of Eden, and his children were forced to work hard for their food all'
+      ],
+      answer: 3,
+      why: 'When Adam disobeyed God and was condemned to death, his sin cost him his perfect human life with all its blessings (Genesis 3:17-19); through one man sin entered the world and death through sin, and so death spread to all men because they had all sinned (Romans 5:12), and Adam “sold” himself and his offspring into slavery to sin and death (Romans 7:14). — Romans 5:12',
+      scriptures: ['Genesis 3:17-19']
+    },
+    {
+      id: 'jesus-bh5-image', topic: 'jesus', src: 'bh-5',
+      stem: 'What does the Bible mean when it says that Adam was made “in God’s image”?',
+      options: [
+        'He was given the ability to speak the language of Jehovah, so that he could talk with his Father as a son does',
+        'He resembled Jehovah in appearance, with a face and form that looked like the One who had made him in that',
+        'He was created with a body that would never grow old or die, so that he could live forever in the garden of Eden',
+        'He was given dominion over the animals, so that he ruled over them just as Jehovah rules over all living creatures',
+        'He was created with qualities like those of God, such as love, wisdom, justice and power, and he had free will'
+      ],
+      answer: 4,
+      why: 'Being made in God’s image did not mean that Adam resembled Jehovah in appearance, since Jehovah is an invisible Spirit (John 4:24); it meant that Adam was created with qualities like those of God, including love, wisdom, justice and power, and like his Father he possessed free will, so he could make personal decisions, choosing between right and wrong. — Genesis 1:27',
+      scriptures: ['John 4:24']
+    },
+    {
+      id: 'jesus-bh5-twothings', topic: 'jesus', src: 'bh-5',
+      stem: 'What two things does a ransom basically involve, according to chapter 5 of What Does the Bible Really Teach?',
+      options: [
+        'The exchange made between two nations for the peace between them, and the treaty signed by both to end the war at last',
+        'The promise made by the captor to free the prisoner, and the pledge given by the judge to pardon the',
+        'The payment demanded by the creditor to cancel the debt, and the fine imposed by the ruler to restore the public order',
+        'The sacrifice offered by the worshiper to appease the god, and the gift brought by the subject to honor the king himself',
+        'The price paid to bring about a release or to buy something back, and the price that covers or pays the cost'
+      ],
+      answer: 4,
+      why: 'The idea of a ransom basically involves two things: first, the price paid to bring about a release or to buy something back, like the price paid for the release of a prisoner of war; second, the price that covers or pays the cost of something, like the amount that fully corresponds to the value of what was damaged in an accident. — 1 Timothy 2:6',
+      scriptures: ['1 Timothy 2:6']
+    },
+    {
+      id: 'jesus-bh5-corresponding', topic: 'jesus', src: 'bh-5',
+      stem: 'What sort of ransom was required to cover the enormous loss that Adam inflicted on all of us?',
+      options: [
+        'A great and costly sacrifice of animals, as the Law covenant later showed by its offerings of bulls and of goats',
+        'Another perfect human life, a corresponding ransom equal in value to what was lost, in harmony with perfect justice',
+        'A perfect spirit creature’s life, since only a heavenly being could pay a price high enough to cover the sin of Adam',
+        'The faithful worship of all mankind united together, since only the prayers of the whole race could cancel the debt',
+        'The continued obedience of Adam’s offspring, as they proved their faithfulness down through the generations since then'
+      ],
+      answer: 1,
+      why: 'Since a perfect human life was lost, no imperfect human life could ever buy it back (Psalm 49:7, 8); what was needed was a ransom equal in value to what was lost, in harmony with the principle of perfect justice found in God’s Word, “life will be for life” (Deuteronomy 19:21), so another perfect human life was the corresponding ransom that was required. — 1 Timothy 2:6',
+      scriptures: ['Psalm 49:7, 8']
+    },
+    {
+      id: 'jesus-bh5-integrity', topic: 'jesus', src: 'bh-5',
+      stem: 'What was proved by the suffering that Jesus endured before his death?',
+      options: [
+        'That death itself had been conquered, since Jesus rose on the third day and appeared again to his faithful disciples',
+        'That Jehovah would never forsake his loyal servants, since he sent angels to strengthen his Son in the',
+        'That the ransom price was high enough to cover the sins of all mankind, since Jesus suffered more than any human ever',
+        'That the Law covenant was at an end, since the perfect sacrifice had now been offered once for all time for mankind',
+        'That a perfect man with free will could keep perfect integrity to God no matter what the Devil did to him'
+      ],
+      answer: 4,
+      why: 'Satan has questioned whether Jehovah has any human servants who would remain faithful under trial; by enduring faithfully in spite of great suffering, Jesus gave the best possible answer to Satan’s challenge and proved that a perfect man possessing free will could keep perfect integrity to God no matter what the Devil did. Jehovah must have rejoiced greatly over the faithfulness of his dear Son. — Proverbs 27:11',
+      scriptures: ['Proverbs 27:11']
+    },
+    {
+      id: 'life-bh5-conscience', topic: 'life', src: 'bh-5',
+      stem: 'What enables us to worship God with a clean conscience, and what is the value of such a conscience?',
+      options: [
+        'The offering of the daily sacrifices, which reminded the worshippers that their sins had been atoned for once again',
+        'The promise of Judgment Day, which tells us that our hidden sins will be revealed and forgiven by the Judge himself',
+        'The help of the holy spirit, which convicts the believer of his faults and moves him to confess them right away always',
+        'The forgiveness made possible by the ransom, which gives us freeness of speech in prayer and contributes to happiness',
+        'The fellowship of the congregation, which supports the sinner and helps him to stand firm despite his past mistakes'
+      ],
+      answer: 3,
+      why: 'Through the forgiveness made possible by the ransom, Jehovah kindly enables us to worship him with a clean conscience despite our imperfection (Hebrews 9:13, 14), which makes freeness of speech with Jehovah possible so we can freely approach him in prayer (Hebrews 4:14-16); maintaining a clean conscience gives peace of mind, promotes self-respect and contributes to happiness. — Hebrews 4:16',
+      scriptures: ['Hebrews 9:13, 14']
+    },
+    {
+      id: 'god-bh11-ask', topic: 'god', src: 'bh-11',
+      stem: 'Is it wrong to ask why God allows suffering, and how does Jehovah respond to such questions?',
+      options: [
+        'No; but only the anointed may ask them, since Jehovah answers such questions directly by holy spirit in these last days',
+        'No; but we must ask in silence and alone, since Jehovah does not answer those who bring their questions before others',
+        'Yes; the Bible forbids questioning God’s ways, and those who do are reproved and cut off from the congregation now',
+        'No; faithful men like Habakkuk asked, and Jehovah included his sincere words in the Bible and helped him understand',
+        'Yes; such questions show a lack of faith, and Jehovah expects his servants to trust him without asking for any reasons'
+      ],
+      answer: 3,
+      why: 'The prophet Habakkuk asked Jehovah: “Why do you make me witness wrongdoing? And why do you tolerate oppression?” (Habakkuk 1:3); Jehovah did not scold him for asking but included his sincere words in the inspired Bible record and helped him gain greater faith, and the Bible assures us that “he cares for you” (1 Peter 5:7). — Habakkuk 1:3',
+      scriptures: ['Habakkuk 1:3']
+    },
+    {
+      id: 'god-bh11-wronganswer', topic: 'god', src: 'bh-11',
+      stem: 'What wrong answers do religions often give to explain human suffering, and what does the Bible teach?',
+      options: [
+        'They say suffering is God’s will or that he takes children to heaven, but it is unthinkable for the true God to act',
+        'They say suffering comes from karma, but the Bible teaches that each one reaps only what he has sown in this',
+        'They say suffering is the punishment for hidden sins, but the Bible shows that the innocent suffer as well as the wicked',
+        'They say suffering is the devil’s doing alone, but the Bible says Jehovah allows it to correct his wayward servants still',
+        'They say God brought suffering to test our faith, but the Bible explains that Jehovah never tests anyone with evil things'
+      ],
+      answer: 0,
+      why: 'Religious leaders often tell their flocks that suffering is God’s will and that he long ago determined everything that would ever happen, even that he brings death upon children so that he can have them in heaven with him; but as you have learned, Jehovah never causes what is bad—the Bible says: “It is unthinkable for the true God to act wickedly, for the Almighty to do wrong!” — Job 34:10',
+      scriptures: ['Job 34:10']
+    },
+    {
+      id: 'god-bh11-reasons', topic: 'god', src: 'bh-11',
+      stem: 'What three reasons does chapter 11 of What Does the Bible Really Teach? give for so much suffering in the world?',
+      options: [
+        'The demons harass the faithful, the nations forget God, and the governments cannot solve the problems that they',
+        'Human rulers are selfish, natural disasters are common, and the wicked openly persecute those who worship Jehovah still',
+        'The world lies in Satan’s power, mankind is imperfect since Eden, and “time and unexpected events” befall everyone',
+        'The angels failed in their task, mankind refused Jehovah’s rule, and the earth itself was cursed because of Adam’s sin',
+        'Satan blinds the nations, kings wage war for power, and the economic system keeps the poor in a state of misery today'
+      ],
+      answer: 2,
+      why: 'First, “the whole world is lying in the power of the wicked one” (1 John 5:19) and reflects the personality of Satan, who is misleading the entire inhabited earth (Revelation 12:9); second, mankind has been imperfect and sinful ever since the rebellion in Eden, resulting in wars and oppression (Ecclesiastes 4:1; 8:9); third, “time and unexpected events” (Ecclesiastes 9:11) mean that people may suffer by being in the wrong place at the wrong time. — Ecclesiastes 9:11',
+      scriptures: ['1 John 5:19']
+    },
+    {
+      id: 'god-bh11-sovereignty', topic: 'god', src: 'bh-11',
+      stem: 'What important question was raised when Satan led Adam and Eve into disobeying Jehovah?',
+      options: [
+        'Satan questioned Jehovah’s justice in condemning them, since he argued that they had been tricked into sinning there',
+        'Satan questioned Jehovah’s knowledge of the future, since he claimed that the rebellion had taken God by surprise',
+        'Satan questioned Jehovah’s right to rule, charging that he was a bad ruler who withheld good from his subjects',
+        'Satan questioned Jehovah’s love for them, since he said that God would not really punish those he had created himself',
+        'Satan questioned Jehovah’s power to see everything, since he claimed that God could not watch all humans at'
+      ],
+      answer: 2,
+      why: 'Satan did not call into question Jehovah’s power—even Satan knows that there is no limit to it—but he questioned Jehovah’s right to rule: by calling God a liar who withholds good from his subjects, he charged that Jehovah is a bad ruler and implied that mankind would be better off without God’s rulership, an attack on Jehovah’s sovereignty. — Genesis 3:2-5',
+      scriptures: ['Genesis 3:2-5']
+    },
+    {
+      id: 'god-bh11-illustration', topic: 'god', src: 'bh-11',
+      stem: 'How does the illustration of the teacher and the rebellious student explain why Jehovah has allowed Satan and humans to rule?',
+      options: [
+        'He has held back from acting until the last day, because his patience does not allow him to act before the set time',
+        'He has given them time to learn the lesson, because the rebels will repent in time and ask to be taken back',
+        'He has waited for the teacher to return and correct the class, since only he can remove the rebels from their midst',
+        'He has allowed the rebels to try their way so that all intelligent creatures can see for themselves that it fails',
+        'He has let them choose their own teachers, because he wants each one to find the truth in his own way and his own time'
+      ],
+      answer: 3,
+      why: 'Like the teacher who lets a rebellious student show the class how he would solve the problem, Jehovah has allowed Satan to show how he would rule mankind and has also allowed humans to govern themselves under Satan’s guidance; millions of angels were watching (Job 38:7; Daniel 7:10), so how Jehovah handled the rebellion would greatly affect all intelligent creation. — Daniel 7:10',
+      scriptures: ['Job 38:7']
+    },
+    {
+      id: 'god-bh11-solong', topic: 'god', src: 'bh-11',
+      stem: 'Why has Jehovah allowed suffering to continue for so long, according to chapter 11?',
+      options: [
+        'He has been letting the wicked grow to their full measure of sin, so that his judgment will be complete and just at last',
+        'He has been waiting for all his enemies to be gathered together, so that he can destroy them at one stroke at Armageddon',
+        'He has been giving everyone a fair chance to repent, since he does not wish any to be destroyed but to come to repentance',
+        'He has been seeking sincere worshippers, and he will not act until the last one of his servants has been found on',
+        'Time has been needed for mankind to try every form of self-rule and see that human government has been shown a failure'
+      ],
+      answer: 4,
+      why: 'Allowing time to pass has been necessary: in the thousands years of human history, mankind has been able to try every form of self-rule, or human government, and although there have been advances in science and other fields, injustice, poverty, crime and war have grown ever worse, so human rule has now been shown to be a failure. Jehovah has also not helped Satan to rule this world, for “it is impossible for God to lie” (Hebrews 6:18). — Hebrews 6:18',
+      scriptures: ['Hebrews 6:18']
+    },
+    {
+      id: 'god-bh11-undo', topic: 'god', src: 'bh-11',
+      stem: 'What will Jehovah do about all the harm that has resulted from the rule of humans and the influence of Satan?',
+      options: [
+        'He will undo the ruin with Paradise, remove sin through the ransom, reverse death by the resurrection',
+        'He will pour out his wrath on the nations at once, and the earth will then be cleansed of everyone',
+        'He will expose every hidden crime and judge each one openly, so that all can see that his ways are higher than man’s ways',
+        'He will punish all who shared in the rebellion, and then he will rebuild the earth from nothing as a new creation for his people',
+        'He will send his Son to gather the faithful to heaven, and from there they will rule over the earth for a thousand years'
+      ],
+      answer: 0,
+      why: 'Jehovah is almighty, so he can and will undo the effects of mankind’s suffering: the ruining of our planet will be undone by the turning of the earth into Paradise, the effects of sin will be removed through faith in Jesus’ ransom sacrifice, and the effects of death will be reversed by means of the resurrection, for God will use Jesus “to break up the works of the Devil” (1 John 3:8) at just the right time. — 1 John 3:8',
+      scriptures: ['1 John 3:8']
+    },
+    {
+      id: 'living-bh11-freewill', topic: 'living', src: 'bh-11',
+      stem: 'How does chapter 11 describe the gift of free will, and how should we make the best use of it?',
+      options: [
+        'It is a test that Jehovah gave us, and we should use it to show that we can obey him even when it costs us everything',
+        'It is a reward for those who obey, and we should use it to help others find the same freedom that we enjoy today still',
+        'It is a precious gift that lets us choose our course freely, and we should use it to take Jehovah’s side and prove',
+        'It is a burden that we must carry, and we should use it to choose the harder path that proves our faithfulness to God',
+        'It is a right that no one can take away, and we should use it to defend our freedom against the rulers of this'
+      ],
+      answer: 2,
+      why: 'Humans were created with free will, a precious gift—animals are driven largely by instinct (Proverbs 30:24) and robots can be programmed, but God wants us to enjoy a measure of freedom; Jehovah is not interested in service performed under compulsion (2 Corinthians 9:7), so we should put this gift to the best possible use by joining those who take an active part in proving Satan a liar and a miserable failure as a ruler. — Proverbs 27:11',
+      scriptures: ['Proverbs 30:24']
+    },
+    {
+      id: 'living-bh14-origin', topic: 'living', src: 'bh-14',
+      stem: 'According to chapter 14 of What Does the Bible Really Teach? on what does family happiness mainly depend?',
+      options: [
+        'On recognizing that the family originates with Jehovah, who knows what makes families happy',
+        'On having enough money to meet our needs, since financial pressure is the main reason that families break apart today',
+        'On keeping peace at all times, since harmony in the home matters more than being right about any disputed question',
+        'On choosing a spouse who shares our faith, since two who are not agreed cannot walk',
+        'On moving to a safer neighborhood, since the influence of the community has a greater effect on children than anything'
+      ],
+      answer: 0,
+      why: 'Family happiness depends mainly on our recognizing that the family originates with Jehovah, the one Jesus called “Our Father” (Matthew 6:9); every family on earth exists because of our heavenly Father and he certainly knows what makes families happy (Ephesians 3:14, 15), so happiness results when family members fulfill their roles in harmony with God’s counsel. — Ephesians 3:15',
+      scriptures: ['Matthew 6:9']
+    },
+    {
+      id: 'living-bh14-imitate', topic: 'living', src: 'bh-14',
+      stem: 'How can each member of the family contribute to its happiness, according to chapter 14?',
+      options: [
+        'By imitating God in showing love, learning how Jehovah acts and following the example of Jesus, who imitated his Father',
+        'By praying together every day as a family, since Jehovah hears the prayers of a household that is united before him',
+        'By putting Jehovah first in everything, since his Kingdom must be the main concern of every family in this system of things',
+        'By attending all the meetings of the congregation, since spiritual feeding keeps the family strong against this whole world',
+        'By speaking kindly to one another at all times, since gentle words turn away wrath and keep the peace in the home'
+      ],
+      answer: 0,
+      why: 'Each member of the family can help to make family life happy by imitating God in showing love (Ephesians 5:1, 2); we can learn how Jehovah acts because he sent his firstborn Son from heaven to the earth, and when on earth Jesus imitated his Heavenly Father so well that seeing and listening to Jesus was like being with Jehovah (John 14:9), so by following his example each one can help make family life happier. — Ephesians 5:2',
+      scriptures: ['Ephesians 5:1, 2']
+    },
+    {
+      id: 'living-bh14-husbandforgive', topic: 'living', src: 'bh-14',
+      stem: 'What must a husband remember so that he can love his wife as Jesus loves the congregation?',
+      options: [
+        'He must pray with her every night without fail, since a couple that prays together cannot',
+        'He must remember his own mistakes and forgive those who sin against him, including his wife',
+        'He must never correct her in front of the children, since public criticism would break down the respect she has for him',
+        'He must provide for her every need before he gives anything to others, since the wife is the crown of her husband always',
+        'He must put his wife’s wishes above his own in every decision, so that she never feels that her opinions are being ignored'
+      ],
+      answer: 1,
+      why: 'Jesus loved his congregation and gave himself up for it, sacrificing his life even though his disciples were far from perfect (John 13:1; 15:13), and husbands are told: “Keep on loving your wives and do not be bitterly angry with them” (Colossians 3:19); he should remember his own mistakes and what he must do to receive God’s forgiveness—he must forgive those who sin against him, for a successful marriage is the union of two good forgivers. — Matthew 6:14',
+      scriptures: ['John 13:1']
+    },
+    {
+      id: 'living-bh14-wifemodel', topic: 'living', src: 'bh-14',
+      stem: 'What example does Jesus provide for wives, and what attitude is a wife to have toward her husband?',
+      options: [
+        'Jesus remains silent when he is wrong, and a wife waits patiently until her husband asks for her opinion on the matter',
+        'Jesus serves his disciples as a master, and a wife supports her husband’s decisions even when they seem unwise to her',
+        'Jesus obeys the men placed over him, and a wife follows her husband’s lead in all things without offering any advice',
+        'Jesus washes the feet of all, and a wife looks for ways to serve her husband in secret',
+        'Jesus submits to God as his Head, and a wife shows a quiet and mild spirit with deep respect'
+      ],
+      answer: 4,
+      why: 'A family is an organization and needs a head, and even Jesus has one he submits to—“the head of the Christ is God,” just as “the head of a woman is the man” (1 Corinthians 11:3); in God’s view a quiet and mild spirit is of great value (1 Peter 3:4), the wife should have deep respect for her husband (Ephesians 5:33), and she should not belittle what he does or try to take over his headship. — 1 Peter 3:4',
+      scriptures: ['1 Corinthians 11:3']
+    },
+    {
+      id: 'living-bh14-parentstime', topic: 'living', src: 'bh-14',
+      stem: 'What example did Jesus set for parents in the way he treated children, and what do children need from parents?',
+      options: [
+        'He prayed for them at night, and children need parents who will bring their concerns to Jehovah in prayer before them',
+        'He took time to bless them, and children need large amounts of their parents’ time and teaching',
+        'He gave them gifts on holidays, and children need parents who show love in ways that they can see and feel every day',
+        'He taught them with parables, and children need simple lessons that they can understand and',
+        'He defended them against his own disciples, and children need parents who will always take their side in any dispute'
+      ],
+      answer: 1,
+      why: 'When others tried to prevent the little ones from approaching Jesus he said: “Let the young children come to me,” took the children into his arms and began blessing them (Mark 10:13-16); since Jesus took time for little ones, parents must do the same—they need large amounts of time to teach them, for that is what Jehovah instructs parents to do (Deuteronomy 6:4-9). — Mark 10:13-16',
+      scriptures: ['Mark 10:13-16']
+    },
+    {
+      id: 'living-bh14-discipline', topic: 'living', src: 'bh-14',
+      stem: 'According to chapter 14, how should parents correct their children?',
+      options: [
+        'By taking away all privileges until they obey, since firm punishment is the only way a child learns to respect rules now',
+        'With a rod of correction while they are young, since folly is bound up in the heart of a child but discipline drives it out',
+        'To the proper degree and never in anger, following Jesus’ example of lovingly appealing to his disciples’ imperfections',
+        'Only after a long discussion, since children who understand the reason for a rule will not need to be corrected again',
+        'In private and never in front of others, since public correction would shame the child and embitter him against his parents'
+      ],
+      answer: 2,
+      why: 'Rather than become angry with his disciples’ imperfections Jesus lovingly continued to appeal to them by word and example (Luke 22:24-27; John 13:3-8); children need discipline, but it should be given to “the proper degree,” never in anger, and not with thoughtless speech, which is like the stabs of a sword (Proverbs 12:18). — Ephesians 6:4',
+      scriptures: ['Luke 22:24-27']
+    },
+    {
+      id: 'living-bh14-children', topic: 'living', src: 'bh-14',
+      stem: 'In what ways did Jesus set a perfect example for children, according to chapter 14?',
+      options: [
+        'He kept free from the wrong crowd and remained separate, so children should not keep company with those who do not worship',
+        'He always did the things pleasing to his Father and obeyed his imperfect human parents, so children should obey theirs',
+        'He prayed in secret and fasted often, so children should develop their own private worship habits while they are young',
+        'He studied the Scriptures daily and asked questions of the teachers, so children should be eager to learn God’s Word',
+        'He worked hard in his father’s trade and honored his parents, so children should help with the work of the household too'
+      ],
+      answer: 1,
+      why: 'Jesus said: “Just as the Father taught me, I speak” and “I always do the things pleasing to him” (John 8:28, 29); the Bible tells children to obey their parents (Ephesians 6:1-3), and although Jesus was a perfect child, he obeyed his human parents, Joseph and Mary, who were imperfect (Luke 2:51, 52). — Ephesians 6:1',
+      scriptures: ['Ephesians 6:1']
+    },
+    {
+      id: 'living-bh14-peer', topic: 'living', src: 'bh-14',
+      stem: 'How does Satan tempt children, and what harm can the wrong company of children do to a family?',
+      options: [
+        'He makes them dissatisfied with what they have, and greed can turn children against their parents and their teachings',
+        'He uses peer pressure to draw them to bad company, and involvement in sexual immorality could hurt the whole family',
+        'He brings bad news into the home through the media, and fear of what is happening in the world undermines their',
+        'He tempts them to skip their study of the Word, and carelessness can soon lead a young one away from the truth forever',
+        'He whispers doubts about Jehovah into their minds, and unbelief can divide a family and stop them from meeting together'
+      ],
+      answer: 1,
+      why: 'The Devil tempted Jesus (Matthew 4:1-10) and we can be sure that he will also tempt young ones to do what is wrong; Satan uses peer pressure, which can be hard to resist, so children must not keep company with wrongdoers (1 Corinthians 15:33)—Dinah kept company with those who did not worship Jehovah and it led to a lot of trouble (Genesis 34:1, 2), and sexual immorality could hurt the whole family (Proverbs 17:21, 25). — 1 Corinthians 15:33',
+      scriptures: ['Matthew 4:1-10']
     }
   ];
 
