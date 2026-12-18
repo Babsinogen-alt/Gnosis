@@ -410,8 +410,17 @@ const App = (() => {
         const typing = !!a && (a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && !/^(checkbox|radio|button|submit|file|range|color)$/.test(a.type)) || a.isContentEditable);
         return typing || !!document.querySelector('.modal-overlay, .lock-overlay.show, #t-timer, #m-live-disp, #dr-timer');
       };
-      navigator.serviceWorker.register('./sw.js').then((reg) => {
+      navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then((reg) => {
         if (!reg) return;
+        /* Force a fresh update check on launch; an old offline app-shell cache must not linger. */
+        const checkWorkerUpdate = () => {
+          if (navigator.onLine && typeof reg.update === 'function') reg.update().catch(() => {});
+        };
+        checkWorkerUpdate();
+        window.addEventListener('online', checkWorkerUpdate);
+        document.addEventListener('visibilitychange', () => {
+          if (!document.hidden) checkWorkerUpdate();
+        });
         if (reg.waiting) showUpdate(reg);
         if (reg.addEventListener) {
           reg.addEventListener('updatefound', () => {
