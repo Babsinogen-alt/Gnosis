@@ -83198,6 +83198,426 @@ const DrillBank = (() => {
       answer: 4,
       why: 'Jehovah will end all human suffering — he will create new heavens and a new earth, and death will be no more (Isaiah 65:17; Revelation 21:3, 4).',
       scriptures: ['Isaiah 65:17']
+    },
+    {
+      id: 'bible-lff3-last-days-wars', topic: 'bible', src: 'lff-3',
+      stem: 'A student asks what Matthew 24:6, 7 says people would see during the last days. Which answer fits the lesson?',
+      options: [
+        'Jesus said the last days would be peaceful worldwide, with no wars, food shortages, or earthquakes among the predicted signs.',
+        'The main sign would be a rebuilt temple in Jerusalem, with no mention of shortages or earthquakes in Jesus’ answer.',
+        'Jesus said the last days would be peaceful, since the absence of conflict would show that God’s Kingdom had arrived.',
+        'He foretold wars, food shortages, earthquakes, and nations fighting one another as widespread conditions in the last days.',
+        'Only one worldwide plague would identify the last days; Jesus said wars and earthquakes would have ended beforehand.'
+      ],
+      answer: 3,
+      why: 'Matthew 24:6, 7 lists wars, food shortages, earthquakes, and nation against nation among the conditions Jesus foretold.',
+      scriptures: ['Matthew 24:6, 7']
+    },
+    {
+      id: 'bible-lff3-last-days-attitudes', topic: 'bible', src: 'lff-3',
+      stem: 'When reading 2 Timothy 3:1-5, what kind of attitudes does the lesson point to as evidence of the last days?',
+      options: [
+        'The passage predicts that people would lose interest in money but become increasingly concerned with serving one another.',
+        'People would become universally humble, obedient, grateful, loyal, and more devoted to God than to pleasure.',
+        'The passage says people would become kind, loyal, modest, and less interested in pleasure than in God.',
+        'People would be self-focused, disobedient, unthankful, disloyal, and lovers of pleasures rather than lovers of God.',
+        'It describes mainly natural disasters and political events, without saying anything about people’s attitudes or conduct.'
+      ],
+      answer: 3,
+      why: '2 Timothy 3:1-5 describes difficult times and lists attitudes such as self-love, disobedience, ingratitude, and love of pleasure.',
+      scriptures: ['2 Timothy 3:1-5']
+    },
+    {
+      id: 'bible-lff3-prophecy-record', topic: 'bible', src: 'lff-3',
+      stem: 'A friend says the Bible only comments on events after they happen. What feature does lesson 3 cite against that claim?',
+      options: [
+        'It contains prophecies that foretold historical events and describes world conditions that would appear much later.',
+        'It avoids describing future events, but claims that its advice alone can tell readers what will happen next.',
+        'It predicts the exact names and dates of every ruler who would govern every nation in every future century.',
+        'It says that prophecy is impossible and that its writers only recorded events they personally witnessed.',
+        'It says the Bible avoids predictions, since humans cannot know anything about events in the future or trust such promises.'
+      ],
+      answer: 0,
+      why: 'Isaiah 46:10 describes Jehovah as declaring the outcome from the beginning; fulfilled prophecies illustrate that ability.',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'bible-lff3-last-days-personal', topic: 'bible', src: 'lff-3',
+      stem: 'A learner notices selfishness and disobedience around him. How does lesson 3 connect this observation with 2 Timothy?',
+      options: [
+        'Any selfish act proves that the person has committed the unforgivable sin and that the end will arrive immediately.',
+        'Paul wrote that selfish attitudes had ended before the first century was over, not that they would persist.',
+        'The Bible says the Bible never predicted attitudes, so modern conduct cannot be compared with its descriptions.',
+        'Those traits fit the Bible’s description of the last days, but one person’s conduct alone is not the whole sign.',
+        'The passage says such conduct belonged only to the first century and would disappear before the last days began.'
+      ],
+      answer: 3,
+      why: '2 Timothy 3:1-5 describes attitudes during the last days, which readers can compare with what they observe.',
+      scriptures: ['2 Timothy 3:1-5']
+    },
+    {
+      id: 'bible-lff3-reliable-future', topic: 'bible', src: 'lff-3',
+      stem: 'Why does the lesson say fulfilled Bible prophecies can strengthen confidence in what the Bible promises for the future?',
+      options: [
+        'Fulfilled prophecy proves that no historical event can ever be understood through ordinary research or evidence.',
+        'Accurate fulfilled predictions made well before events occurred support trust in the Bible’s future promises.',
+        'Fulfilled prophecies are not evidence; only a prediction written after an event can be considered reliable.',
+        'Prophecy guarantees that every personal prediction made by a modern reader will come true in exactly the same way.',
+        'The Bible says fulfilled prophecies matter only as symbols and cannot give any reason to trust future promises.'
+      ],
+      answer: 1,
+      why: 'Isaiah 46:10 says that Jehovah declares the outcome from the beginning; accurate fulfillments support confidence in future promises.',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'bible-lff3-latter-attitudes', topic: 'bible', src: 'lff-3',
+      stem: 'Which contrast from 2 Timothy 3:1-5 is highlighted in lesson 3?',
+      options: [
+        'People would love God more than anything else, while becoming unable to enjoy ordinary pleasures or family life.',
+        'People would be recognized as faithful only by their wealth, while their motives and conduct would not matter.',
+        'The passage warns that people would love pleasures more than God, even while displaying some form of devotion.',
+        'People would reject all forms of pleasure, and this would be the sole attitude identifying the last days.',
+        'It says people would love God above all and would never pretend to be religious or devoted.'
+      ],
+      answer: 2,
+      why: '2 Timothy 3:1-5 contrasts lovers of pleasures with lovers of God and warns about an outward form of devotion.',
+      scriptures: ['2 Timothy 3:1-5']
+    },
+    {
+      id: 'bible-lff3-significance-prophecy', topic: 'bible', src: 'lff-3',
+      stem: 'What does lesson 3 encourage a learner to conclude from the Bible’s record of fulfilled prophecies?',
+      options: [
+        'It says Bible prophecies should be treated only as metaphors, not as trustworthy statements about events.',
+        'A prophecy can be trusted only if it gives a modern calendar date for every event it describes.',
+        'Only predictions about ancient cities matter; the Bible offers no meaningful information about conditions in our time.',
+        'Prophecies are mainly entertaining stories and should not affect a person’s view of the Bible or its promises.',
+        'Their accuracy is a reason to examine the Bible’s message and take seriously what it says about the future.'
+      ],
+      answer: 4,
+      why: 'Isaiah 46:10 shows Jehovah’s ability to declare what has not yet occurred; accurate prophecies support trust in the Bible.',
+      scriptures: ['Isaiah 46:10']
+    },
+    {
+      id: 'god-lff4-name-meaning', topic: 'god', src: 'lff-4',
+      stem: 'A student asks what the name Jehovah evidently means. Which explanation is given in lesson 4?',
+      options: [
+        'It means “the one who was created,” describing a powerful angel who later became the ruler of heaven.',
+        'It is a name for a human ruler, said to mean “the conqueror,” rather than the personal name God revealed to Moses in the Bible.',
+        'It is a title meaning “the oldest man,” referring to the first human who ever lived on the earth.',
+        'It is a Hebrew word for “storm,” chosen because the Bible portrays God as an impersonal force in nature.',
+        'It is translated from a Hebrew name that evidently means “He Causes to Become,” expressing his ability to fulfill his purpose.'
+      ],
+      answer: 4,
+      why: 'Exodus 3:15 records God’s name; Jehovah is translated from a Hebrew name evidently meaning “He Causes to Become.”',
+      scriptures: ['Exodus 3:15']
+    },
+    {
+      id: 'god-lff4-name-known', topic: 'god', src: 'lff-4',
+      stem: 'What evidence does lesson 4 give that Jehovah wants people to know his name?',
+      options: [
+        'He mentioned his name only once, and then instructed Bible writers to replace it with a general title.',
+        'He included his name in the Bible more than 7,000 times and told Moses that it is his name forever.',
+        'He said that personal names are unimportant and that people should address him only as “the Almighty.”',
+        'He revealed his name only to one king and asked that it never be spoken by ordinary people.',
+        'God asked Moses not to repeat his name and later removed it from the Bible’s original text.'
+      ],
+      answer: 1,
+      why: 'Exodus 3:15 says that this is God’s name forever, and the Bible includes the name Jehovah more than 7,000 times.',
+      scriptures: ['Exodus 3:15']
+    },
+    {
+      id: 'god-lff4-most-high', topic: 'god', src: 'lff-4',
+      stem: 'According to Psalm 83:18 as used in lesson 4, what does the title “Most High” emphasize about Jehovah?',
+      options: [
+        'He has supreme authority and is Most High over all the earth, above every other object of worship.',
+        'He is one among many equal gods, each ruling a separate region without authority over the others.',
+        'He lives at the highest point of a mountain and can be approached only by climbing to its summit.',
+        'He is the oldest human king, whose authority ended when the nation of Israel was conquered.',
+        'It means Jehovah occupies the highest physical location, but does not describe his authority over the earth.'
+      ],
+      answer: 0,
+      why: 'Psalm 83:18 identifies Jehovah as the Most High over all the earth, emphasizing his supreme position.',
+      scriptures: ['Psalm 83:18']
+    },
+    {
+      id: 'god-lff4-almighty', topic: 'god', src: 'lff-4',
+      stem: 'A learner asks what “the Almighty” means when applied to Jehovah. What answer reflects lesson 4?',
+      options: [
+        'Jehovah has power to do whatever he chooses, acting consistently with his purpose and qualities.',
+        'He has authority over the earth but no power over the universe or any form of life beyond it.',
+        'The title means Jehovah can do only what humans approve, not whatever he chooses in line with his purpose.',
+        'He must use power constantly and cannot choose to show patience, mercy, or restraint toward people.',
+        'He can act only through human governments, since he has no ability to accomplish things himself.'
+      ],
+      answer: 0,
+      why: 'Revelation 4:8 calls Jehovah Almighty; the title describes his power to do whatever he chooses in harmony with his purpose.',
+      scriptures: ['Revelation 4:8']
+    },
+    {
+      id: 'god-lff4-created-all', topic: 'god', src: 'lff-4',
+      stem: 'What does Revelation 4:11 contribute to lesson 4’s explanation of why Jehovah is the only true God?',
+      options: [
+        'He alone brought the universe and all life into existence, and all creation owes its existence to him.',
+        'Revelation says angels created the universe, and Jehovah later became their servant in the heavenly realm.',
+        'It teaches that angels created Jehovah and then appointed him to rule the earth for a limited period.',
+        'It says that the universe created itself and that Jehovah only gave humans advice after creation.',
+        'It describes creation as an accident and says that no one deserves recognition for bringing it about.'
+      ],
+      answer: 0,
+      why: 'Revelation 4:11 says that Jehovah created all things; this is one reason he is the only true God.',
+      scriptures: ['Revelation 4:11']
+    },
+    {
+      id: 'god-lff4-eternal', topic: 'god', src: 'lff-4',
+      stem: 'How does Psalm 90:2 distinguish Jehovah from every other being, according to lesson 4?',
+      options: [
+        'He began existing after the first humans and will stop existing when the earth is restored.',
+        'He exists only in people’s memories, so his future depends on whether humans continue to worship him.',
+        'He was created before the angels but will eventually be replaced by a more powerful ruler.',
+        'He has always existed and will exist forever; unlike every other being, he had no beginning.',
+        'Psalm 90:2 says Jehovah began existing after the universe, but will continue for only a limited time.'
+      ],
+      answer: 3,
+      why: 'Psalm 90:2 says that Jehovah is from everlasting to everlasting; he has always existed and will exist forever.',
+      scriptures: ['Psalm 90:2']
+    },
+    {
+      id: 'god-lff4-heavens-earth', topic: 'god', src: 'lff-4',
+      stem: 'What does Deuteronomy 4:39 add to the lesson’s description of Jehovah’s position?',
+      options: [
+        'He rules only in heaven, while an independent god controls the earth and all human affairs.',
+        'He belongs to the land of Israel alone and has no relationship with people in other nations.',
+        'He is one of many equal gods, each true only for the people who happen to worship that god.',
+        'It says Jehovah is God only in heaven, while an independent ruler governs the earth below and directs human life.',
+        'He is the true God in the heavens above and on the earth beneath, not a local deity limited to one place.'
+      ],
+      answer: 4,
+      why: 'Deuteronomy 4:39 calls Jehovah the true God in the heavens above and on the earth beneath.',
+      scriptures: ['Deuteronomy 4:39']
+    },
+    {
+      id: 'god-lff7-love-quality', topic: 'god', src: 'lff-7',
+      stem: 'How does 1 John 4:8 summarize Jehovah’s most outstanding quality, as lesson 7 explains?',
+      options: [
+        'God is power, so love is only a human feeling that has no place in his dealings with people.',
+        'God is love; love is not merely something he occasionally shows but a defining quality of his personality.',
+        'The Bible presents love as a weakness Jehovah avoids, preferring to remain emotionally distant from people.',
+        'God is invisible, so the Bible says nothing reliable can be known about his personality or feelings.',
+        'God is justice alone, and the Bible says that mercy and affection would weaken his authority.'
+      ],
+      answer: 1,
+      why: '1 John 4:8 calls God love; love is not merely something Jehovah occasionally shows but a defining quality.',
+      scriptures: ['1 John 4:8']
+    },
+    {
+      id: 'god-lff7-love-creation', topic: 'god', src: 'lff-7',
+      stem: 'What can a person learn about Jehovah from the enjoyable features of creation mentioned in lesson 7?',
+      options: [
+        'The variety of tastes and sounds proves that Jehovah is indifferent to whether humans suffer.',
+        'Colors, music, and food show that Jehovah gave people senses and wants them to enjoy life and its good gifts.',
+        'Creation was designed only for survival, so pleasure and beauty have no place in the Bible text’s explanation.',
+        'Beauty and pleasure are accidents; Jehovah gave humans senses only to detect dangers and avoid injury in life.',
+        'Enjoyable things are presented as distractions that people should avoid to show that they love God.'
+      ],
+      answer: 1,
+      why: 'Acts 14:17 gives evidence of God’s goodness; he gave humans senses to enjoy colors, music, and food.',
+      scriptures: ['Acts 14:17']
+    },
+    {
+      id: 'god-lff7-tender-merciful', topic: 'god', src: 'lff-7',
+      stem: 'A grieving person wonders whether Jehovah notices emotional pain. Which answer agrees with lesson 7?',
+      options: [
+        'Jehovah keeps away from the brokenhearted and offers no comfort to discouraged people facing hardship.',
+        'Jehovah is concerned only with whole nations, never with the feelings or needs of individuals.',
+        'Jehovah is tender and merciful, and he is close to the brokenhearted and saves the discouraged.',
+        'Jehovah notices only physical illness; the Bible says he remains distant from those who feel discouraged.',
+        'Jehovah expects people to hide grief, because expressing sorrow shows a lack of faith in him.'
+      ],
+      answer: 2,
+      why: 'James 5:11 describes Jehovah as tender in affection and merciful; Psalm 34:18 says he is close to the brokenhearted.',
+      scriptures: ['James 5:11', 'Psalm 34:18']
+    },
+    {
+      id: 'god-lff7-response-conduct', topic: 'god', src: 'lff-7',
+      stem: 'According to lesson 7, how is Jehovah affected by the way people choose to act?',
+      options: [
+        'He is pleased by wrongdoing whenever it is popular, but saddened whenever people obey his standards.',
+        'Wrongdoing can sadden Jehovah, but right conduct makes him happy, as Proverbs 27:11 explains.',
+        'The Bible says Jehovah is never affected by human conduct, whether people act well or do wrong.',
+        'Human conduct cannot affect him at all, because the Bible describes him as without feelings.',
+        'He rewards every action equally, since the Bible says that choices have no effect on his feelings.'
+      ],
+      answer: 1,
+      why: 'Psalm 78:40, 41 says Israel grieved Jehovah, while Proverbs 27:11 shows that right conduct can make him rejoice.',
+      scriptures: ['Psalm 78:40, 41', 'Proverbs 27:11']
+    },
+    {
+      id: 'spirit-lff7-poured-out', topic: 'spirit', src: 'lff-7',
+      stem: 'Why does lesson 7 use the expression “pour out” to help explain what holy spirit is?',
+      options: [
+        'It shows that holy spirit is an angel who leaves heaven permanently whenever a person prays.',
+        'It proves that holy spirit is a liquid substance that people can store in containers for later use.',
+        'The phrase means holy spirit is a person physically poured from a container into a worshipper, like a liquid.',
+        'It means that God gives a separate spirit person to every worshipper as an equal partner.',
+        'It supports the idea that holy spirit is God’s active force, not a person; God gives it to those who ask.'
+      ],
+      answer: 4,
+      why: 'Luke 11:13 and Acts 2:17 speak of giving or pouring out holy spirit, identifying it as God’s active force.',
+      scriptures: ['Luke 11:13', 'Acts 2:17']
+    },
+    {
+      id: 'spirit-lff7-inspired-writing', topic: 'spirit', src: 'lff-7',
+      stem: 'How did Jehovah use holy spirit in connection with the Bible, according to lesson 7?',
+      options: [
+        'He used it only to make the paper and ink last longer, without influencing what Bible writers recorded.',
+        'He used it to dictate a single language that every Bible writer copied without understanding its meaning.',
+        'The Bible writers recorded only personal opinions; holy spirit had no role in guiding their message.',
+        'He used it to guide Bible writers so they recorded his thoughts rather than merely their own ideas.',
+        'He used it to erase the Bible from human memory so that no written record of his message remained.'
+      ],
+      answer: 3,
+      why: '2 Peter 1:20, 21 says that men spoke from God as they were moved by holy spirit, guiding Bible writers.',
+      scriptures: ['2 Peter 1:20, 21']
+    },
+    {
+      id: 'god-lff7-care-egypt', topic: 'god', src: 'lff-7',
+      stem: 'When the Hebrews suffered as slaves in Egypt, what did Jehovah’s response show about him?',
+      options: [
+        'He was unaware of their hardship until Moses informed him, and then refused to help them.',
+        'He viewed their suffering as unimportant and told them that no one could ever deliver them.',
+        'He saw their affliction, heard their cries, and acted because he cared about their suffering.',
+        'He helped only those who had already escaped Egypt, not the people enduring hardship there.',
+        'Jehovah did not see or hear the Hebrews’ cries, and Moses had to persuade him to intervene on their behalf.'
+      ],
+      answer: 2,
+      why: 'Exodus 3:7, 8 says Jehovah saw the affliction of his people, heard their outcry, and came down to deliver them.',
+      scriptures: ['Exodus 3:7, 8']
+    },
+    {
+      id: 'worship-lff9-will', topic: 'worship', src: 'lff-9',
+      stem: 'A person prays for something that conflicts with God’s purpose. What condition does lesson 9 give for God to answer?',
+      options: [
+        'Our requests must be according to God’s will; he hears prayers that harmonize with what he wants.',
+        'God answers only prayers about material possessions, not spiritual matters or the needs of other people.',
+        'God promises to answer every request, even if it conflicts with his purpose or harms another person.',
+        'God answers only requests made aloud in a church building at a fixed hour each day.',
+        'God must grant every request exactly as asked, whether or not it agrees with his will or benefits anyone.'
+      ],
+      answer: 0,
+      why: '1 John 5:14 says that God hears requests made according to his will, so requests should harmonize with his purpose.',
+      scriptures: ['1 John 5:14']
+    },
+    {
+      id: 'worship-lff9-thank-others', topic: 'worship', src: 'lff-9',
+      stem: 'Beyond personal concerns, what two kinds of matters does lesson 9 encourage people to include in prayer?',
+      options: [
+        'Ask for public praise and pray only for people who have already agreed with every personal opinion.',
+        'We can thank God for blessings and ask him to help others, not limiting our prayers to personal needs.',
+        'Pray for material success alone, since the Bible says gratitude and concern for others are unnecessary.',
+        'Give thanks only when life is easy, and avoid asking God to help anyone facing a difficult situation.',
+        'A person should pray only when in trouble, since giving thanks and asking help for others are unnecessary.'
+      ],
+      answer: 1,
+      why: 'Matthew 6:9-13 provides Jesus’ model prayer; other appropriate requests include thanks to God and help for others.',
+      scriptures: ['Matthew 6:9-13']
+    },
+    {
+      id: 'worship-lff9-heart', topic: 'worship', src: 'lff-9',
+      stem: 'What does it mean to “pour out our hearts” before God, as Psalm 62:8 is used in lesson 9?',
+      options: [
+        'Use elaborate phrases to impress listeners, even if the prayer does not express a person’s real feelings.',
+        'Keep every concern secret from God, since the Bible says he does not want people to speak openly.',
+        'Use elaborate phrases to impress listeners, even if the prayer does not express a person’s real feelings or needs.',
+        'A prayer is sincere only when it uses formal, memorized wording that cannot be changed by the speaker.',
+        'Pray sincerely and openly, expressing what is truly on our hearts rather than relying on empty repetition.'
+      ],
+      answer: 4,
+      why: 'Psalm 62:8 encourages pouring out our hearts to God, meaning that prayers should be sincere and heartfelt.',
+      scriptures: ['Psalm 62:8']
+    },
+    {
+      id: 'worship-lff9-not-repetition', topic: 'worship', src: 'lff-9',
+      stem: 'How can someone avoid saying “the same things over and over again” in prayer?',
+      options: [
+        'The Bible encourages repeating a fixed prayer exactly, whether or not the words express one’s own thoughts or needs.',
+        'Never pray about the same person or concern twice, even when the situation continues to matter.',
+        'Use a longer written prayer each day and repeat it exactly so that no important words are missed.',
+        'Think about specific blessings and concerns, and speak sincerely instead of repeating words without meaning.',
+        'Pray only once in a lifetime, because any further prayer would necessarily be meaningless repetition.'
+      ],
+      answer: 3,
+      why: 'Matthew 6:7 warns against saying the same things over and over; sincere, specific prayers avoid empty repetition.',
+      scriptures: ['Matthew 6:7']
+    },
+    {
+      id: 'worship-lff9-peace', topic: 'worship', src: 'lff-9',
+      stem: 'When prayer does not immediately remove a problem, what benefit does Philippians 4:6, 7 highlight?',
+      options: [
+        'God can give peace of mind that guards the heart and mental powers even while a challenge remains.',
+        'Prayer makes people forget all responsibilities and removes the need to seek practical help from others.',
+        'Prayer guarantees that every problem will disappear before the person finishes speaking to God.',
+        'If a person prays, every difficulty must disappear immediately; peace is impossible while a problem remains.',
+        'God promises peace only after a person has solved every difficulty entirely without any assistance.'
+      ],
+      answer: 0,
+      why: 'Philippians 4:6, 7 promises the peace of God to those who pray, even though prayer may not remove a problem.',
+      scriptures: ['Philippians 4:6, 7']
+    },
+    {
+      id: 'worship-lff9-requirements', topic: 'worship', src: 'lff-9',
+      stem: 'According to the scriptures discussed in lesson 9, what helps us make sure Jehovah listens to our prayers?',
+      options: [
+        'Wait until life is perfect before praying, because Jehovah does not listen to people who need help.',
+        'Use a special body position and repeat the request loudly until God is required to answer.',
+        'Try to follow God’s standards, making our conduct consistent with the requests we bring to him.',
+        'Assume that prayer is heard regardless of conduct, since the Bible says choices never affect God’s response.',
+        'Jehovah hears every prayer regardless of conduct, so a person’s choices have no bearing on prayer.'
+      ],
+      answer: 2,
+      why: 'Micah 3:4 and 1 Peter 3:12 connect Jehovah’s response to people’s conduct and their pursuit of what is right.',
+      scriptures: ['Micah 3:4', '1 Peter 3:12']
+    },
+    {
+      id: 'worship-lff9-jesus-time', topic: 'worship', src: 'lff-9',
+      stem: 'Jesus had a demanding schedule. What did he do to make time for prayer, according to lesson 9?',
+      options: [
+        'Jesus avoided private prayer and prayed only in public, when a large group of people could listen.',
+        'He stopped praying once his public work became busy and relied only on other people’s prayers.',
+        'He deliberately went to a secluded place, sometimes early in the morning, to pray to his Father.',
+        'He postponed prayer until he had no responsibilities and no one else needed his attention.',
+        'He prayed only when crowds gathered, since the Bible says private prayer is not useful.'
+      ],
+      answer: 2,
+      why: 'Mark 1:35 describes Jesus rising early and going to a secluded place to pray; Matthew 14:23 also shows him praying alone.',
+      scriptures: ['Mark 1:35', 'Matthew 14:23']
+    },
+    {
+      id: 'worship-lff9-amen', topic: 'worship', src: 'lff-9',
+      stem: 'What does the word “amen” mean when said at the end of a prayer?',
+      options: [
+        'It means “keep silent,” instructing everyone present not to speak for the rest of the day.',
+        'It is a title for the person leading prayer and has no connection with the prayer’s meaning.',
+        'It is a title for the person leading prayer and has no meaning connected with the words that were said.',
+        'It means “grant my request immediately,” obligating God to provide whatever was asked for.',
+        'It expresses agreement with the prayer, meaning “so be it” or “surely,” as the prayer concludes.'
+      ],
+      answer: 4,
+      why: '1 Chronicles 16:36 records the use of “amen”; it means “so be it” or “surely” at the end of a prayer.',
+      scriptures: ['1 Chronicles 16:36']
+    },
+    {
+      id: 'living-lff37-needs-first', topic: 'living', src: 'lff-37',
+      stem: 'A worker worries that putting worship first will leave the family without necessities. What promise does lesson 37 cite?',
+      options: [
+        'The Bible says that asking for help is wrong and that each family must meet every need without support.',
+        'Jehovah promises that a faithful person will never need to work or make practical plans for the family.',
+        'Jehovah promises to care for the physical needs of those who put him first, as Jesus explained in Matthew 6.',
+        'Jesus taught that earning a large income should always come before worship, whatever a family’s spiritual needs.',
+        'Jesus said that worship should come after earning as much money as possible, whatever the cost to family life.'
+      ],
+      answer: 2,
+      why: 'Matthew 6:25-34 assures those who seek God’s Kingdom first that their necessary things will be provided.',
+      scriptures: ['Matthew 6:25-34']
     }
   ];
 
