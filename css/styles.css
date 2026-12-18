@@ -2828,7 +2828,7 @@ label, .field-label { display: block; margin: 0 0 8px; color: var(--ink-soft); f
 /* Writing surfaces: clear paper against the surrounding interface */
 input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]), select, textarea {
   min-height: 48px;
-  padding: 12px 16px;
+  padding: 14px 18px;
   border: 1px solid var(--line-strong);
   border-radius: 8px;
   background-color: var(--card);
