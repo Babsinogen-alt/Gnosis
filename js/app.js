@@ -35,7 +35,7 @@ const App = (() => {
   };
   /* the main colour: terracotta (default), warm gold, yellow or light green */
   const PALETTES = ['terra', 'gold', 'yellow', 'green'];
-  const THEME_COLORS = { light: '#FDFAF5', dark: '#17120E' };
+  const THEME_COLORS = { light: '#FAF9F6', dark: '#121211' };
   let deferredInstallPrompt = null;
   let hiddenAt = 0;
   let reloadOnUpdate = false;
