@@ -82778,6 +82778,426 @@ const DrillBank = (() => {
       answer: 3,
       why: 'The Bible teaches us to pray to Jehovah in Jesus’ name — when we do, we show that we recognize what Jesus has done to help us become Jehovah’s friends (John 16:23, 24).',
       scriptures: ['John 16:23, 24']
+    },
+    {
+      id: 'worship-lff18-remain', topic: 'worship', src: 'lff-18',
+      stem: 'What does Jesus’ words “If you remain in my word, you are really my disciples” require?',
+      options: [
+        'That real Christians obey his teachings and base their beliefs on the Bible itself',
+        'That a Christian never question anything that the religious leaders tell him to do',
+        'That only ordained clergy may ever read and explain the Scriptures to other people',
+        'That the rituals of men be added to the Scriptures in order to complete the truth',
+        'That a person attend a place of worship every single day of the week without ever failing',
+      ],
+      answer: 0,
+      why: 'Jesus said, If you remain in my word, you are really my disciples — so real Christians must obey his teachings and base their beliefs on the Bible, as he did (John 8:31; Luke 24:27).',
+      scriptures: ['John 8:31']
+    },
+    {
+      id: 'worship-lff18-jesusloved', topic: 'worship', src: 'lff-18',
+      stem: 'How did Jesus show that he loved his disciples, according to Enjoy Life Forever!?',
+      options: [
+        'He asked them to rule alongside him in heaven before he had even finished his ministry on earth',
+        'He spent time with them, encouraged them, helped them, and finally gave up his life for them',
+        'He taught them only in private so that no one else could ever hear the truths he shared',
+        'He gave them wealthy homes and riches so that they would never need to work again at all',
+        'He promised them that they would never face a single trial during all of their lifetimes',
+      ],
+      answer: 1,
+      why: 'Jesus showed love by spending time with his disciples, encouraging them, helping them, and even giving up his life for them — real Christians show love by their words and actions (1 John 3:16).',
+      scriptures: ['1 John 3:16']
+    },
+    {
+      id: 'worship-lff18-truthside', topic: 'worship', src: 'lff-18',
+      stem: 'According to Jesus, how can we identify Christians who are “on the side of the truth”?',
+      options: [
+        'They wear special clothing that sets them apart from everyone else in the world',
+        'They follow the customs of their land, since culture never conflicts with God’s Word at all',
+        'They listen to him, since his disciples recognize his voice and follow his teachings',
+        'They belong to the largest church in their country, since numbers prove the truth',
+        'They own a building with a tall tower, since that shows God blesses their worship',
+      ],
+      answer: 2,
+      why: 'Jesus said, Everyone who is on the side of the truth listens to me — those who value Bible truth follow him, as his disciples do (John 18:37).',
+      scriptures: ['John 18:37']
+    },
+    {
+      id: 'worship-lff18-extent', topic: 'worship', src: 'lff-18',
+      stem: 'To what extent would the preaching work be done, according to the mission Jesus gave?',
+      options: [
+        'In the synagogues only, since public preaching was forbidden by the customs of the land',
+        'To whoever happened to walk past the place where the disciples were staying at the time',
+        'Only among the nation of Israel, since the other nations were not worthy of the message',
+        'To all the nations, making disciples of people everywhere until the end comes',
+        'Only in the city of Jerusalem until the temple was destroyed by the Romans',
+      ],
+      answer: 3,
+      why: 'Jesus gave the mission to make disciples of people of all the nations — the witness would continue to the most distant part of the earth (Matthew 28:19, 20; Acts 1:8).',
+      scriptures: ['Matthew 28:19, 20']
+    },
+    {
+      id: 'worship-lff18-race', topic: 'worship', src: 'lff-18',
+      stem: 'How would real Christians treat people of another race or nation, even during wartime?',
+      options: [
+        'With indifference, since true Christians should never get involved with other people',
+        'As inferior, since God created some nations to rule and others to serve under them',
+        'As enemies, since people of other nations are always opponents of true religion',
+        'With suspicion, since only those of their own nation can be trusted as true friends',
+        'With love and impartiality, since by this all will know they are Jesus’ disciples',
+      ],
+      answer: 4,
+      why: 'Real Christians would treat people of another race or nation with love, even during wartime — by this all will know that you are my disciples, if you have love among yourselves (John 13:34, 35).',
+      scriptures: ['John 13:34, 35']
+    },
+    {
+      id: 'worship-lff18-risk', topic: 'worship', src: 'lff-18',
+      stem: 'What did Lloyd do in the video that showed he acted like a real Christian?',
+      options: [
+        'He offered to surrender his own life in place of Brother Johansson out of love',
+        'He donated a large sum of money to the branch office of the organization back then',
+        'He built a new meeting place with his own hands for the local congregation to use',
+        'He moved to a different country where the preaching work was much easier to do',
+        'He refused ever to speak to anyone who did not share his own personal beliefs',
+      ],
+      answer: 0,
+      why: 'In the video, Lloyd was moved to risk his life for Brother Johansson — real Christians show self-sacrificing love for one another (John 15:12).',
+      scriptures: ['John 15:12']
+    },
+    {
+      id: 'org-lff20-slave', topic: 'org', src: 'lff-20',
+      stem: 'Who does Jesus mean by the faithful and discreet slave in his illustration?',
+      options: [
+        'All baptized Christians equally, with no one ever taking the lead over anyone else at all',
+        'The faithful and discreet slave — a small group of mature elders also known as the Governing Body',
+        'The kings of the nations, since God used them to protect his people in every land back then',
+        'The angels in heaven, since they alone could give direct guidance to the congregations here',
+        'The priests of the temple in Jerusalem, since they alone were qualified to teach the law of Israel',
+      ],
+      answer: 1,
+      why: 'Jesus appointed the faithful and discreet slave — a small group of mature elders known as the Governing Body — to dispense spiritual food at the proper time (Matthew 24:45-47).',
+      scriptures: ['Matthew 24:45-47']
+    },
+    {
+      id: 'org-lff20-notleaders', topic: 'org', src: 'lff-20',
+      stem: 'Who do the men of the Governing Body say are the leaders of Jehovah’s organization?',
+      options: [
+        'The legal directors of the branch offices, since they handle all important affairs of the people',
+        'No one, since the organization has no direction and each person follows his own conscience',
+        'They are not the leaders — they look to Jehovah and his Word and submit to Jesus’ headship',
+        'They themselves are the leaders, since Jesus appointed them to make every decision alone',
+        'The congregations themselves, since each one decides for itself without any direction',
+      ],
+      answer: 2,
+      why: 'Like the first-century apostles and elders in Jerusalem, the Governing Body gives direction — but they are not the leaders; they look to Jehovah and his Word and submit to Jesus’ headship (Acts 15:2).',
+      scriptures: ['Acts 15:2']
+    },
+    {
+      id: 'org-lff20-unpaid', topic: 'org', src: 'lff-20',
+      stem: 'How are the elders of the congregation compensated for the work they do?',
+      options: [
+        'They are paid by the congregation from the tithes that the members contribute weekly',
+        'They receive a stipend from the government as licensed ministers of religion in the land',
+        'They are given free housing and food by the local congregation wherever they happen to live',
+        'They are not paid — they serve willingly before God, not for dishonest gain but eagerly',
+        'They receive a salary from the branch office based on the size of their congregation',
+      ],
+      answer: 3,
+      why: 'Elders are not paid for their work — they serve willingly before God, not for love of dishonest gain, but eagerly (1 Peter 5:1, 2).',
+      scriptures: ['1 Peter 5:1, 2']
+    },
+    {
+      id: 'org-lff20-circuit', topic: 'org', src: 'lff-20',
+      stem: 'What is the work of a circuit overseer among the congregations?',
+      options: [
+        'He collects the contributions of each congregation and delivers them to the branch office',
+        'He writes the talks that every elder must give at each congregation meeting every week',
+        'He preaches only at his own congregation and never visits any of the other congregations',
+        'He settles disputes between governments and the congregations in the countries he visits',
+        'He visits congregations to give guidance and encouragement and to appoint qualified men',
+      ],
+      answer: 4,
+      why: 'The Governing Body appoints some elders as circuit overseers — they visit congregations to give guidance and encouragement, and they appoint elders and ministerial servants who meet the Scriptural requirements (1 Timothy 3:1-10, 12).',
+      scriptures: ['1 Timothy 3:1-10, 12']
+    },
+    {
+      id: 'org-lff20-refreshing', topic: 'org', src: 'lff-20',
+      stem: 'According to Isaiah 32:2, what is Jehovah’s king like when he comes to his people?',
+      options: [
+        'A refreshing leader — he invites the tired to him, and elders refresh those in their care',
+        'A harsh master who expects perfection from everyone without ever offering them any help',
+        'A political president who campaigns for votes at every election to keep his position now',
+        'A distant ruler who never involves himself in the day-to-day affairs of all his people at all',
+        'A silent king who communicates only through written decrees that he sends once a year',
+      ],
+      answer: 0,
+      why: 'Jesus offers the invitation to come to him and find refreshment — Isaiah 32:2 describes a man like a hiding place from the wind, so elders endeavor to refresh others as he does (Matthew 11:28-30; Isaiah 32:2).',
+      scriptures: ['Matthew 11:28-30']
+    },
+    {
+      id: 'org-lff20-smallmatters', topic: 'org', src: 'lff-20',
+      stem: 'Why is it important to cooperate with the elders even in seemingly small matters?',
+      options: [
+        'Because the elders can read the thoughts of everyone in the congregation at all times',
+        'Because one who is faithful in little things will also be faithful in greater things',
+        'Because only small matters are truly important in the eyes of Jehovah our God above',
+        'Because Jehovah punishes in this life anyone who disagrees with a decision of the elders',
+        'Because small mistakes always lead to immediate disfellowshipping from the congregation',
+      ],
+      answer: 1,
+      why: 'Luke 16:10 — whoever is faithful in little things is also faithful in great matters, so cooperating with elders even in small matters matters to Jehovah (Luke 16:10; Hebrews 13:17).',
+      scriptures: ['Luke 16:10']
+    },
+    {
+      id: 'spirit-lff24-created', topic: 'spirit', src: 'lff-24',
+      stem: 'When did Jehovah create the angels, according to Hebrews 1:14?',
+      options: [
+        'Only in the last days, so that they could help with the final preaching work on earth',
+        'At the same time as the first humans, since they were born from the same family line',
+        'Before he made the earth — they are invisible spirits who live in heaven with him',
+        'On the fourth creative day along with the sun, the moon, and the stars',
+        'After he created Adam and Eve, so that they could guard the garden of Eden for them',
+      ],
+      answer: 2,
+      why: 'Jehovah created angels before he made the earth — like him, they are invisible spirits who live in heaven (Hebrews 1:14).',
+      scriptures: ['Hebrews 1:14']
+    },
+    {
+      id: 'spirit-lff24-sons', topic: 'spirit', src: 'lff-24',
+      stem: 'What other name does the book of Job use for the angels?',
+      options: [
+        'Saints, since they are all perfect in every way that matters before God',
+        'Watchmen, since they stand guard over the nations of the earth at all times',
+        'Servants of the Most High, since they never rest from their work day or night',
+        'Sons of God, since they are considered part of Jehovah’s family in heaven',
+        'Messengers of light, since they travel faster than anything else that God made',
+      ],
+      answer: 3,
+      why: 'Jehovah wants us to learn about his family in heaven — that family includes angels, who are called sons of God (Job 38:7).',
+      scriptures: ['Job 38:7']
+    },
+    {
+      id: 'spirit-lff24-messages', topic: 'spirit', src: 'lff-24',
+      stem: 'What did angels do in ancient times, and what do they do for Christians today?',
+      options: [
+        'They collected the prayers of the saints and carried them to Jehovah in incense holders',
+        'They performed the temple sacrifices in place of the priests who were unworthy to serve',
+        'They wrote the books of the Bible by hand and delivered each scroll to the scribes in person',
+        'They ruled the nations directly as kings and judges over all of the people on the earth',
+        'They delivered messages and rescued God’s people; now they guide us to those seeking God',
+      ],
+      answer: 4,
+      why: 'In ancient times Jehovah sent angels to deliver messages and to support and rescue his people; today, angels guide Christians to people who want to learn about God (Revelation 14:6, 7).',
+      scriptures: ['Revelation 14:6, 7']
+    },
+    {
+      id: 'spirit-lff24-warn', topic: 'spirit', src: 'lff-24',
+      stem: 'What warning does Jehovah give about spirit mediums and fortune-tellers?',
+      options: [
+        'Do not turn to them, because he gives this warning to protect us from Satan and the demons',
+        'They are harmless as long as you do not believe everything that they tell you about the future',
+        'They may be consulted once a year for advice about important decisions that you must make',
+        'They should be avoided only by the anointed, since everyone else may use them freely',
+        'They are only wrong when they predict bad things, but they can be right about good events',
+      ],
+      answer: 0,
+      why: 'Jehovah warns, Do not turn to the spirit mediums, and do not consult fortune-tellers — he gives this warning to protect us from Satan and the demons, who want to harm us (Leviticus 19:31).',
+      scriptures: ['Leviticus 19:31']
+    },
+    {
+      id: 'spirit-lff24-destroy', topic: 'spirit', src: 'lff-24',
+      stem: 'Why did the early Christians burn up their spiritistic books and items?',
+      options: [
+        'So that the congregation elders will not see it during their visits to your own family home',
+        'So you do not invite the demons into your life — real Christians have always opposed them',
+        'So that the value of the objects does not go down over time as they gather dust at home',
+        'So that your neighbors will not think that you practice magic when they see your things',
+        'So that you can replace them with newer objects that are more useful for everyday life',
+      ],
+      answer: 1,
+      why: 'Real Christians have always opposed the demons — it is important to destroy anything connected with spiritism so as not to invite the demons into our lives (Acts 19:19; 1 Corinthians 10:21).',
+      scriptures: ['Acts 19:19']
+    },
+    {
+      id: 'spirit-lff24-power', topic: 'spirit', src: 'lff-24',
+      stem: 'What does Revelation 12:7-9 describe as happening in heaven?',
+      options: [
+        'The two sides made peace and agreed to share the rule of heaven between themselves',
+        'Michael was defeated and had to wait until the end of the thousand years to win later',
+        'Michael and his angels defeated Satan and his demons, who were hurled down to the earth',
+        'Satan and his demons drove Michael and his angels out of heaven and took control of it forever',
+        'There was no war, since Satan left heaven quietly and never returned to fight at all',
+      ],
+      answer: 2,
+      why: 'Michael and his angels battled Satan and his angels — the great dragon was hurled down, and his angels were hurled down with him (Revelation 12:7-9).',
+      scriptures: ['Revelation 12:7-9']
+    },
+    {
+      id: 'kingdom-lff25-command', topic: 'kingdom', src: 'lff-25',
+      stem: 'What did God command the first humans to do in the garden of Eden?',
+      options: [
+        'Rest from all of their work on the seventh day and never do anything more',
+        'Build a great city with a tower that would reach up into the heavens for all to see',
+        'Take dominion over the heavens and rule the angels who served under Jehovah then',
+        'Be fruitful and become many, fill the earth and subdue it as its caretakers',
+        'Write down everything they learned in a book and keep it hidden from everyone else',
+      ],
+      answer: 3,
+      why: 'God blessed them and said, Be fruitful and become many, fill the earth and subdue it — Jehovah wanted them to have children and make the whole earth a paradise (Genesis 1:28).',
+      scriptures: ['Genesis 1:28']
+    },
+    {
+      id: 'kingdom-lff25-restore', topic: 'kingdom', src: 'lff-25',
+      stem: 'How does Psalm 37:29 describe Jehovah’s purpose for the earth?',
+      options: [
+        'A field of weeds that must be burned up completely before anything new can ever be planted there',
+        'A garment that is worn out beyond repair and must be thrown away by its owner at once',
+        'A garden in full bloom that needs no care at all and will always stay exactly the same',
+        'A ship that has leaked so much that it can never again float on the waters of the deep sea',
+        'A house in disrepair that can be restored — God will restore the earth for those who love him',
+      ],
+      answer: 4,
+      why: 'A house that has fallen into disrepair can be restored — likewise the earth, which humans have neglected, will be restored by God for those who love him (Psalm 37:29).',
+      scriptures: ['Psalm 37:29']
+    },
+    {
+      id: 'kingdom-lff25-conditions', topic: 'kingdom', src: 'lff-25',
+      stem: 'What kind of life does Jehovah still want obedient humans to have?',
+      options: [
+        'To live forever in perfect conditions here on earth, with no more pain or death',
+        'To serve him in a temple built by his own hand in the new system of things soon',
+        'To rule as kings in heaven alongside Christ Jesus for all eternity without end',
+        'To remember every mistake they made so that they never repeat it in the future',
+        'To be born again as spirit creatures and leave this material world far behind them',
+      ],
+      answer: 0,
+      why: 'God’s purpose has not changed — he still wants obedient humans to live forever in perfect conditions (Isaiah 46:10, 11; Revelation 21:3, 4).',
+      scriptures: ['Revelation 21:3, 4']
+    },
+    {
+      id: 'kingdom-lff25-eternity', topic: 'kingdom', src: 'lff-25',
+      stem: 'A desire to build monuments that would last forever and never crumble with the passing of the years',
+      options: [
+        'A hatred of everything that is old, so that they would always seek only what is brand new',
+        'He set eternity in their heart, yet they cannot fathom what he has done from start to finish',
+        'A desire to build monuments that would last forever and never crumble with the passing years',
+        'A fear of death that would keep them from ever taking a risk in all of their lives on earth',
+        'A desire to build monuments that would last forever and never crumble with the passing of the years',
+      ],
+      answer: 1,
+      why: 'Ecclesiastes 3:11 — he has made everything beautiful in its time, and he has set eternity in humans’ heart — yet they cannot fathom the work he has done (Ecclesiastes 3:11).',
+      scriptures: ['Ecclesiastes 3:11']
+    },
+    {
+      id: 'worship-lff25-friendship', topic: 'worship', src: 'lff-25',
+      stem: 'What kind of relationship does Jehovah want with us, and how do we show it?',
+      options: [
+        'A formal one, since he only accepts worship that follows the traditions of our forefathers',
+        'A distant one, since he prefers that we approach him only through the clergy of our land',
+        'A close friendship — to walk in all his ways, love him, and serve him with all our heart',
+        'A relationship of fear, since he is waiting to punish us for every small mistake we make',
+        'A business arrangement, since he expects a fixed payment for every blessing he gives us',
+      ],
+      answer: 2,
+      why: 'Jehovah wants a close friendship with us — to walk in all his ways, to love him, and to serve him with all our heart (Deuteronomy 10:12; Psalm 25:14).',
+      scriptures: ['Deuteronomy 10:12']
+    },
+    {
+      id: 'life-lff25-job14', topic: 'life', src: 'lff-25',
+      stem: 'How does the book of Job describe the span of human life?',
+      options: [
+        'That it is meant to be spent in constant celebration without any sorrow or pain at all',
+        'That it has no meaning at all unless a person becomes wealthy and famous among men',
+        'That it is long and easy for everyone who obeys God faithfully from a young age until death comes',
+        'That it is short and filled with trouble, which is not what Jehovah wants for us in the end',
+        'That it is exactly what God purposed, so no one should ever wish for anything different',
+      ],
+      answer: 3,
+      why: 'The Bible acknowledges that for humans life is short and filled with trouble — yet that is not really what God wants for us (Job 14:1).',
+      scriptures: ['Job 14:1']
+    },
+    {
+      id: 'bible-lff26-trees', topic: 'bible', src: 'lff-26',
+      stem: 'What did Jehovah forbid Adam and Eve to do in the garden of Eden?',
+      options: [
+        'They were forbidden to eat any animal and could survive only on the fruits and grain',
+        'They could eat whatever they wished, but they were never allowed to leave the garden',
+        'They could eat only from the tree of life and nothing else in the garden',
+        'They had to fast one day each week in order to keep their bodies in perfect condition',
+        'They could eat from every tree except one, whose fruit they were forbidden to eat',
+      ],
+      answer: 4,
+      why: 'Jehovah was very generous — he said they could eat from every tree in the garden except one (Genesis 2:15, 17).',
+      scriptures: ['Genesis 2:15, 17']
+    },
+    {
+      id: 'bible-lff26-willful', topic: 'bible', src: 'lff-26',
+      stem: 'Why was the decision of Adam and Eve so serious, given the way they had been created?',
+      options: [
+        'They were perfect, so it was natural to do right — yet they willfully disobeyed God instead',
+        'They had no memory of Jehovah’s words to them after they ate from the tree itself',
+        'They were told to choose for themselves what is good and bad without any guidance at all',
+        'They were forced by the serpent to eat the fruit against their own will and their desire',
+        'They were children who did not yet know the difference between right and wrong for themselves',
+      ],
+      answer: 0,
+      why: 'Adam and Eve were perfect — it was natural for them to do what is right, but by willfully disobeying God they sinned and rejected his rulership (Genesis 3:16-19).',
+      scriptures: ['Genesis 3:16-19']
+    },
+    {
+      id: 'bible-lff26-reasons', topic: 'bible', src: 'lff-26',
+      stem: 'What three reasons does the Bible give for why people suffer?',
+      options: [
+        'The imperfect bodies we inherit, since sickness is the only reason that anyone ever suffers',
+        'Bad decisions of their own, bad decisions of others, and being in the wrong place at the wrong time',
+        'The curse that God put on the ground when he expelled Adam and Eve from the garden',
+        'The absence of the angels, since their departure left the earth without any protection at all',
+        'Only their own sins, since everyone always suffers precisely for the wrongs that he himself has done',
+      ],
+      answer: 1,
+      why: 'We suffer for a variety of reasons — sometimes because of our own bad decisions, sometimes because of others’ bad decisions, and sometimes because we are in the wrong place at the wrong time (Ecclesiastes 9:11).',
+      scriptures: ['Ecclesiastes 9:11']
+    },
+    {
+      id: 'bible-lff26-holdback', topic: 'bible', src: 'lff-26',
+      stem: 'How did Satan imply that Jehovah was holding something good back from humans?',
+      options: [
+        'He told Eve that the fruit of the tree would give her perfect knowledge of all things at once',
+        'He said that the other animals could speak and would soon take rulership over the earth',
+        'He implied that humans would be happier without obeying God and told Eve she would not die',
+        'He claimed that Jehovah had already left the garden and would never return to check on them',
+        'He promised that the river flowing out of Eden would water the whole earth by itself',
+      ],
+      answer: 2,
+      why: 'Satan made Eve think Jehovah was wrongly withholding something good — he implied humans would be happier without obeying God and told the first lie that she would not die (Genesis 3:4, 5).',
+      scriptures: ['Genesis 3:4, 5']
+    },
+    {
+      id: 'bible-lff26-vindicate', topic: 'bible', src: 'lff-26',
+      stem: 'What will Jehovah prove when he undoes human suffering in the near future?',
+      options: [
+        'That the chosen ones were always the only ones who truly deserved to live forever on earth',
+        'That the earth was never meant for humans and will be replaced by a new planet instead',
+        'That the angels were right to stay loyal to him throughout all of the long centuries of mankind',
+        'That his rulership really is the best, by vindicating his own great name before all creation',
+        'That the dead will never again be brought back, since they had their full chance at life',
+      ],
+      answer: 3,
+      why: 'When Jehovah undoes suffering he will vindicate himself — he will prove that his rulership really is the best, a matter of the highest importance in the universe (Matthew 6:9, 10).',
+      scriptures: ['Matthew 6:9, 10']
+    },
+    {
+      id: 'bible-lff26-end', topic: 'bible', src: 'lff-26',
+      stem: 'What will Jehovah do about all the suffering that humans have experienced?',
+      options: [
+        'He will leave the world exactly as it is and only reward the faithful in the next system',
+        'He will explain to each person why he allowed the suffering before bringing relief',
+        'He will wait until every human has personally paid for his own sins before acting at all',
+        'He will destroy the earth completely and start over with a new creation from the beginning',
+        'He will undo it — the former things will pass away and death itself will be no more',
+      ],
+      answer: 4,
+      why: 'Jehovah will end all human suffering — he will create new heavens and a new earth, and death will be no more (Isaiah 65:17; Revelation 21:3, 4).',
+      scriptures: ['Isaiah 65:17']
     }
   ];
 
