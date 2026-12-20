@@ -2894,3 +2894,183 @@ input, select, textarea { max-width: 100%; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
+
+/* =======================================================================
+   Gnosis typography adaptation — shared Times/Tinos editorial scale
+   Size, weight, case, tracking and restrained italics carry the hierarchy.
+   ======================================================================= */
+:root {
+  --type-stack: "Tinos", "Times New Roman", Times, "Liberation Serif", serif;
+  --sans: var(--type-stack);
+  --mono: var(--type-stack);
+  --display: var(--type-stack);
+  --font-sans: var(--sans);
+  --font-serif: var(--display);
+  --font-mono: var(--mono);
+  --ink: #1A2744;
+  --ink-soft: #34405A;
+  --ink-faint: #59647A;
+  --accent-text: #A8473A;
+  --display-accent: #A8473A;
+}
+html[data-theme="dark"] {
+  --ink: #ECE8E1;
+  --ink-soft: #C8C2B9;
+  --ink-faint: #A9A39A;
+  --accent-text: #D99082;
+  --display-accent: #D99082;
+}
+html, body, button, input, select, textarea, table, code, pre {
+  font-family: var(--type-stack);
+}
+*, *::before, *::after { font-family: inherit; }
+button, input, select, textarea { font-family: inherit; }
+body {
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+#view { font-size: 12px; line-height: 1.55; }
+#view p, #view li, #view td, #view th, #view footer,
+.page-sub, .small, .muted, .nb-body, .scripture-quote, .blessing-text,
+.review-body p, .chart-sub, .dr-score-meta, .dr-verdict-line,
+.kpi-lbl, .kpi-note, .stat-lbl, .dr-weak-text, .bar-lbl,
+.timeline-sub, .list-sub, .helper-text {
+  font-size: 12px;
+  line-height: 1.55;
+}
+.page-title {
+  font-family: var(--display);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 33px;
+  letter-spacing: -.025em;
+  color: var(--ink);
+  padding-bottom: 12px;
+}
+.page-title::after { width: 40px; height: 1px; background: var(--accent); }
+h1, h2 { font-family: var(--display); font-weight: 700; line-height: 1.15; letter-spacing: -.025em; }
+h3, h4 { font-family: var(--display); font-weight: 700; line-height: 1.25; letter-spacing: -.015em; }
+.card h3, .chart-card h3 { font-size: 18px; font-weight: 700; line-height: 1.25; letter-spacing: -.015em; }
+.page-sub { max-width: 68ch; color: var(--ink-soft); }
+
+/* Small caps are reserved for wayfinding, not prose. */
+.nav-label, .sec-label, .qa-eyebrow, .hero-kicker, .eh-eyebrow,
+.chip, .tab-pill, .pill, #tabbar a, #tabbar button,
+.print-label, #print-root th {
+  text-transform: uppercase;
+  letter-spacing: .10em;
+  font-weight: 700;
+}
+.nav-label, .sec-label, label, .field-label, .result-kind, .bar-lbl { font-size: 10.5px; }
+label, .field-label { text-transform: none; letter-spacing: .015em; font-weight: 600; }
+.result-kind, .bar-lbl { text-transform: none; letter-spacing: .02em; font-weight: 600; }
+.nav-link { font-size: 13px; line-height: 1.35; font-weight: 600; }
+.brand-tag, .topbar-tag, .offline-badge, .offline-dot { font-size: 10.5px; letter-spacing: .10em; }
+.page-header .page-sub { font-size: 12px; }
+.sec-label, .nav-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.sec-label::after, .nav-label::after {
+  content: "";
+  display: block;
+  flex: 1 1 auto;
+  min-width: 18px;
+  height: 1px;
+  background: color-mix(in srgb, var(--accent) 34%, transparent);
+  background-image: none;
+}
+
+/* Entry controls remain generous writing canvases, with a legible 15px face. */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+select, textarea {
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+textarea, .editor textarea, .gem textarea.gem-body { font-size: 15px; line-height: 1.6; }
+input::placeholder, textarea::placeholder { font-size: 13px; color: var(--ink-faint); }
+.btn, button, .result-item { font-family: inherit; }
+.btn { font-size: 13px; line-height: 1.3; font-weight: 700; letter-spacing: .025em; }
+.btn.small { font-size: 12px; }
+.chip, .tab-pill, .pill { font-size: 11px; line-height: 1.25; letter-spacing: .10em; }
+.icon-btn, .icon-pill, .ghost-btn { font-size: 13px; }
+
+/* Result scale: 26 / 32 / 44, with aligned numerals and quiet units. */
+.stat-val { font-size: 26px; line-height: 1.15; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.kpi-val { font-size: 32px; line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.dr-score-big { display: flex; justify-content: center; align-items: baseline; gap: 7px; font-size: 44px; line-height: 1.05; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; color: var(--display-accent); }
+.dr-score-value { font: inherit; color: var(--display-accent); }
+.dr-score-unit { font-size: 13px; font-weight: 400; font-style: italic; letter-spacing: 0; color: var(--ink-faint); }
+.dr-score-pct { font-size: 18px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat-val, .kpi-val, .dr-score-big, .dr-score-pct, .dr-break-num, .tab-count,
+.bar-val, .hbar-val, .timer-inline, .dr-clock, .dr-count, .dr-score,
+input[type="number"], input[type="date"], input[type="time"], input[type="month"] {
+  font-variant-numeric: tabular-nums;
+}
+.result-kind, .accent-text, .kpi-val, .stat-val { color: var(--accent-text); }
+.dr-score-big, .dr-score-big .dr-score-value { color: var(--display-accent); }
+
+/* Roman numerals create a repeatable, editorial marker for drill setup rows. */
+.dr-setup { counter-reset: drill-step; }
+.dr-setup .dr-step { counter-increment: drill-step; }
+.dr-step-title { display: flex; align-items: baseline; gap: 10px; font-size: 13px; line-height: 1.4; font-weight: 700; color: var(--ink); }
+.dr-step-title::before {
+  content: counter(drill-step, upper-roman) ".";
+  flex: 0 0 auto;
+  color: var(--display-accent);
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+
+/* Field-service report: same measured scale in the app and on paper. */
+.stats-strip .stat-card { font-size: 12px; }
+.stats-strip .stat-val { font-size: 26px; line-height: 1.15; }
+.field-report .print-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px 18px; }
+.field-report .print-report-row { display: flex; align-items: baseline; gap: 8px; font-size: 12px; line-height: 1.55; }
+.field-report .print-report-term { white-space: nowrap; }
+.field-report .print-report-leader { flex: 1; border-bottom: 1px dotted var(--line-strong); transform: translateY(-3px); }
+.field-report .print-report-value { color: var(--display-accent); font-size: 26px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.field-report .print-total { margin-top: 12px; padding: 8px 12px; border-left: 2px solid var(--display-accent); color: var(--ink); font-size: 12px; font-style: italic; }
+.field-report .print-label { display: flex; align-items: center; gap: 10px; font-size: 11.5px; line-height: 1.35; letter-spacing: .11em; }
+.field-report .print-label::after { content: ""; flex: 1; height: 1px; background: color-mix(in srgb, var(--accent) 34%, transparent); }
+#print-root { font-family: var(--type-stack); color: var(--ink); font-size: 12px; line-height: 1.55; }
+#print-root p, #print-root td, #print-root th, #print-root .print-row { font-family: var(--type-stack); font-size: 12px; line-height: 1.55; }
+#print-root h1 { font-family: var(--display); font-size: 30px; line-height: 33px; letter-spacing: -.025em; color: var(--ink); }
+#print-root .print-sub { font-family: var(--type-stack); font-size: 12px; line-height: 1.55; font-style: italic; color: var(--ink-faint); }
+#print-root .print-label, #print-root th { font-family: var(--type-stack); font-size: 11.5px; line-height: 1.35; letter-spacing: .11em; font-weight: 700; text-transform: uppercase; }
+@media print {
+  #print-root, #print-root p, #print-root td, #print-root th, #print-root .print-row { font-family: var(--type-stack) !important; font-size: 12px !important; line-height: 1.55 !important; }
+  #print-root h1 { font-family: var(--display) !important; font-size: 30px !important; line-height: 33px !important; }
+  #print-root .print-label, #print-root th { font-size: 11.5px !important; letter-spacing: .11em !important; }
+  #print-root .print-report-row { display: flex; align-items: baseline; gap: 8px; }
+  #print-root .print-report-leader { flex: 1; border-bottom: 1px dotted #A8473A; }
+  #print-root .print-report-value { color: #A8473A !important; font-size: 26px !important; font-variant-numeric: tabular-nums; }
+  #print-root .print-total { border-left: 2px solid #A8473A; padding-left: 12px; font-style: italic; }
+}
+
+/* Italics are intentionally limited to small editorial moments. */
+.brand-tag, .empty p, .page-sub em, .print-sub, .dr-score-unit, .print-total { font-style: italic; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .001ms !important; }
+}
+
+/* Fit secondary view-specific titles into the same restrained type ladder. */
+#brand-name, .topbar-name { font-family: var(--display); font-size: 26px; line-height: 1.05; letter-spacing: -.025em; }
+.hero-display { font-family: var(--display); font-size: clamp(24px, 4vw, 30px); line-height: 1.08; letter-spacing: -.02em; }
+.qa-title, .dr-review-title, .wizard-head h2, .dialog-body h2, .modal-head h2, .lock-card h2 { font-family: var(--display); font-size: 18px; line-height: 1.25; letter-spacing: -.015em; }
+.quote-panel .qp-text, .gem .gem-body, .gem textarea.gem-body, .editor textarea, .nb-body, .blessing-text, .review-body p { font-size: 12px; line-height: 1.55; }
+.empty p { font-size: 12px; line-height: 1.55; font-style: italic; }
+.sec-label::after, .nav-label::after, .field-report .print-label::after {
+  background: rgba(116, 59, 72, .34);
+  background: color-mix(in srgb, var(--accent) 34%, transparent);
+}
+@media (max-width: 640px) {
+  .field-report .print-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
