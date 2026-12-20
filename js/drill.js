@@ -161,7 +161,7 @@ const Drill = (() => {
       <div class="card dr-setup mb">
         <h3>${icon('target')} Set up a drill</h3>
         <div class="dr-step">
-          <div class="dr-step-title" id="dr-l1">1. How do you want to work?</div>
+          <div class="dr-step-title" id="dr-l1">How do you want to work?</div>
           <div class="dr-modes" role="radiogroup" aria-labelledby="dr-l1">
             <button type="button" class="dr-mode${p.mode === 'tutor' ? ' active' : ''}" data-mode="tutor" role="radio" aria-checked="${p.mode === 'tutor'}">
               <span class="tile tile-mint" aria-hidden="true">${icon('lightbulb')}</span>
@@ -174,7 +174,7 @@ const Drill = (() => {
           </div>
         </div>
         <div class="dr-step">
-          <div class="dr-step-title" id="dr-l2">2. Which topic?</div>
+          <div class="dr-step-title" id="dr-l2">Which topic?</div>
           <div class="chips" role="radiogroup" aria-labelledby="dr-l2">
             <button type="button" class="chip${p.topic === 'all' ? ' active' : ''}" data-topic="all" role="radio" aria-checked="${p.topic === 'all'}">All topics <span class="tab-count">${matchCount('all', p.pub)}</span></button>
             ${topics.map((t) => {
@@ -184,7 +184,7 @@ const Drill = (() => {
           </div>
         </div>
         <div class="dr-step">
-          <div class="dr-step-title" id="dr-l3">3. Which publication?</div>
+          <div class="dr-step-title" id="dr-l3">Which publication?</div>
           <div class="chips" role="radiogroup" aria-labelledby="dr-l3">
             <button type="button" class="chip${p.pub === 'all' ? ' active' : ''}" data-pub="all" role="radio" aria-checked="${p.pub === 'all'}">All publications <span class="tab-count">${matchCount(p.topic, 'all')}</span></button>
             ${pubs.map((x) => {
@@ -194,14 +194,14 @@ const Drill = (() => {
           </div>
         </div>
         <div class="dr-step">
-          <div class="dr-step-title" id="dr-l4">4. How many questions?</div>
+          <div class="dr-step-title" id="dr-l4">How many questions?</div>
           <div class="chips" role="radiogroup" aria-labelledby="dr-l4">
             ${COUNT_CHOICES.map((c) => `<button type="button" class="chip${count === c ? ' active' : ''}" data-count="${c}" role="radio" aria-checked="${count === c}"${c > size ? ' disabled title="More than this choice has"' : ''}>${c ? c : 'All (' + size + ')'}</button>`).join('')}
           </div>
         </div>
         ${p.mode === 'exam' ? `
         <div class="dr-step">
-          <div class="dr-step-title" id="dr-l5">5. How much time?</div>
+          <div class="dr-step-title" id="dr-l5">How much time?</div>
           <div class="chips" role="radiogroup" aria-labelledby="dr-l5">
             ${MINUTE_CHOICES.map((m) => `<button type="button" class="chip${p.minutes === m ? ' active' : ''}" data-minutes="${m}" role="radio" aria-checked="${p.minutes === m}">${m} min</button>`).join('')}
           </div>
@@ -568,7 +568,7 @@ const Drill = (() => {
       <a class="back-link" href="#/drill">${icon('arrow-left')} Bible Drill</a>
       <div class="card dr-score-card mb">
         <div class="pill ${percent >= 80 ? 'pill-mint' : 'pill-pink'}">${icon(a.mode === 'exam' ? 'timer' : 'lightbulb')} ${modeName}</div>
-        <div class="dr-score-big">${a.score} / ${total}</div>
+        <div class="dr-score-big"><span class="dr-score-value">${a.score}</span><span class="dr-score-unit">of ${total}</span></div>
         <div class="dr-score-pct">${percent}% correct</div>
         <div class="dr-score-meta">${esc(a.label || 'All topics')} · ${duration(a.ms)}${a.mode === 'exam' && a.limitMs ? ' of ' + Math.round(a.limitMs / 60000) + ' min' : ''}${why} · ${when(a.finishedAt || a.createdAt)}</div>
         <p class="dr-verdict-line">${verdict}</p>

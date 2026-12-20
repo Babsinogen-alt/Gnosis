@@ -8,9 +8,10 @@ const Print = (() => {
   const selectedText = (view, sel) => { const el = view.querySelector(sel); return el && el.options && el.selectedIndex >= 0 ? el.options[el.selectedIndex].text : ''; };
   const join = (parts) => parts.filter(Boolean).join(' · ');
 
-  function page(title, subtitle, html) {
+  function page(title, subtitle, html, pageClass) {
     let root = document.getElementById('print-root');
     if (!root) { root = document.createElement('div'); root.id = 'print-root'; document.body.appendChild(root); }
+    root.className = pageClass || '';
     root.innerHTML = `<h1>${escHtml(title)}</h1><p class="print-sub">${escHtml(subtitle)}</p>${html}`;
     document.body.classList.add('printing');
     const done = () => { document.body.classList.remove('printing'); window.removeEventListener('afterprint', done); };
@@ -92,11 +93,11 @@ const Print = (() => {
     const role = Store.get().meta.role || 'publisher';
     page('Field Service Report — ' + ym,
       join(['Printed ' + dateLine(), role === 'publisher' ? 'Personal log' : 'Pioneer record']),
-      `<section class="print-section"><div class="print-row"><span><strong>Bible studies:</strong> ${s.studiesCount}</span><span><strong>Hours:</strong> ${s.hours}h ${s.remMinutes}m</span><span><strong>Placements:</strong> ${s.placements}</span><span><strong>Videos:</strong> ${s.videos}</span><span><strong>Return visits:</strong> ${s.returnVisits}</span></div></section>` +
+      `<section class="print-section print-report-metrics"><div class="print-row">${[['Bible studies', s.studiesCount], ['Hours', s.hours + 'h ' + s.remMinutes + 'm'], ['Placements', s.placements], ['Videos', s.videos], ['Return visits', s.returnVisits]].map(([label, value]) => `<div class="print-report-row"><span class="print-report-term">${escHtml(label)}</span><span class="print-report-leader"></span><strong class="print-report-value">${escHtml(value)}</strong></div>`).join('')}</div></section>` +
       (logs.length
         ? `<section class="print-section"><div class="print-label">Sessions</div><table><tr><th>Date</th><th>Time</th><th>Pl.</th><th>Vid.</th><th>RV</th><th>Notes</th></tr>${rows}</table></section>`
         : '<p>No sessions logged for this month.</p>') +
-      `<p class="print-total">Total: ${s.hours} hours ${s.remMinutes} minutes across ${s.logsCount} session${s.logsCount === 1 ? '' : 's'}.</p>`);
+      `<p class="print-total">Total: ${s.hours} hours ${s.remMinutes} minutes across ${s.logsCount} session${s.logsCount === 1 ? '' : 's'}.</p>`, 'field-report');
   }
 
   return { page, talk, midweek, weekend, ministryReport };
