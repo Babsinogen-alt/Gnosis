@@ -77,7 +77,7 @@ const SetupWizard = (() => {
         <div class="palette-grid">
           ${PALETTES.map((p) => `
             <button type="button" class="palette-option ${state.palette === p.id ? 'active' : ''}" data-palette="${p.id}" aria-pressed="${state.palette === p.id}">
-              <span class="palette-swatch" style="background:${p.swatch}"></span>
+              <span class="palette-swatch" data-hue="${p.id}"></span>
               <span><span class="palette-name">${p.name}</span><span class="palette-note">${p.note}</span></span>
             </button>`).join('')}
         </div>

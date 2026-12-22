@@ -35,7 +35,6 @@ const App = (() => {
   };
   /* the main colour: terracotta (default), warm gold, yellow or light green */
   const PALETTES = ['terra', 'gold', 'yellow', 'green'];
-  const THEME_COLORS = { light: '#FAF9F6', dark: '#121211' };
   let deferredInstallPrompt = null;
   let hiddenAt = 0;
   let reloadOnUpdate = false;
@@ -55,7 +54,10 @@ const App = (() => {
       if (btn) btn.innerHTML = icon;
     });
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.content = THEME_COLORS[t];
+    if (meta) {
+      const canvasColor = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+      if (canvasColor) meta.content = canvasColor;
+    }
   }
 
   function applyFontScale() {

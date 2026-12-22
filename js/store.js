@@ -28,8 +28,14 @@ function bindEditorAutosave(view, markerSelector, saveNow, afterSave) {
   });
 }
 
-/* Notebook section colours — only the app's five colours (warm gold, light green, yellow, terracotta) */
-const SECTION_COLORS = ['#C8962E', '#A8D59B', '#F2C230', '#B8542E'];
+/* Notebook colors are stored as semantic hue keys so CSS owns every display color. */
+const SECTION_COLORS = ['gold', 'green', 'yellow', 'terra'];
+const LEGACY_SECTION_COLORS = {
+  '#C8962E': 'gold', '#A8D59B': 'green', '#F2C230': 'yellow', '#B8542E': 'terra'
+};
+const sectionColorHue = (color) => SECTION_COLORS.includes(color)
+  ? color
+  : LEGACY_SECTION_COLORS[String(color || '').toUpperCase()] || '';
 
 const Store = (() => {
   const KEY = 'gnosis.db.v3';
@@ -95,10 +101,10 @@ const Store = (() => {
       habits: [],  // {id, createdAt, name, frequency, target, checks:{'YYYY-MM-DD':n}}
       notes: [],   // {id, createdAt, updatedAt, section, title, body, tags, favorite, pinned, scripture, source, evidence, application, status, audioFileId}
       sections: [  // Notebook sections — built-ins first, then your own
-        { id: 'inbox', name: 'Inbox', icon: 'inbox', color: '#C8962E', builtin: true, hint: 'Quick captures waiting to be filed into a section.' },
-        { id: 'note', name: 'Notes', icon: 'note', color: '#A8D59B', builtin: true, hint: 'Personal notes — thoughts, lists, meeting points, things to remember.' },
-        { id: 'discovery', name: 'Discoveries', icon: 'lightbulb', color: '#F2C230', builtin: true, hint: 'Something new you noticed or learned — and where it came from.' },
-        { id: 'finding', name: 'Findings', icon: 'flask', color: '#B8542E', builtin: true, hint: 'A conclusion from your research — the evidence, and how you will use it.' }
+        { id: 'inbox', name: 'Inbox', icon: 'inbox', color: 'gold', builtin: true, hint: 'Quick captures waiting to be filed into a section.' },
+        { id: 'note', name: 'Notes', icon: 'note', color: 'green', builtin: true, hint: 'Personal notes — thoughts, lists, meeting points, things to remember.' },
+        { id: 'discovery', name: 'Discoveries', icon: 'lightbulb', color: 'yellow', builtin: true, hint: 'Something new you noticed or learned — and where it came from.' },
+        { id: 'finding', name: 'Findings', icon: 'flask', color: 'terra', builtin: true, hint: 'A conclusion from your research — the evidence, and how you will use it.' }
       ],
       reminders: [], // {id, createdAt, title, notes, when:'YYYY-MM-DDTHH:mm', repeat:'none'|'daily'|'weekly'|'monthly', route, done, doneAt, notifiedAt, snoozedUntil}
       reviews: [],   // {id, createdAt, weekStart, wins, lessons, next}
@@ -205,7 +211,7 @@ const Store = (() => {
     const addCustom = (x) => {
       if (!x || !x.id || seen.has(x.id) || x.builtin) return;
       seen.add(x.id);
-      const color = SECTION_COLORS.includes(x.color) ? x.color : SECTION_COLORS[custom.length % SECTION_COLORS.length];
+      const color = SECTION_COLORS.includes(x.color) ? x.color : sectionColorHue(x.color) || SECTION_COLORS[custom.length % SECTION_COLORS.length];
       custom.push({ id: x.id, name: x.name || 'Section', icon: x.icon || 'folder', color, builtin: false, hint: x.hint || '' });
     };
     (Array.isArray(parsed.sections) ? parsed.sections : []).forEach(addCustom);
@@ -1040,6 +1046,7 @@ const Store = (() => {
     get, save, meta, list, one, insert, update, remove,
     undoLast, restoreTrash, purgeTrash, emptyTrash,
     sections, section, SECTION_COLORS,
+    sectionColorHue: (color) => sectionColorHue(color) || 'gold',
     createSnapshot, listSnapshots, restoreSnapshot, autoSnapshot, clearDeviceStores,
     colLabel: colName,
     checkHabit, habitStreak, lastNDays,
