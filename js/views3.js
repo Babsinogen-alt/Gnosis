@@ -1,12 +1,11 @@
 /* Gnosis — views: Talk & Student Assignment Prep Assistant, Global Search, Settings (PIN, Schedule, Backup) */
 
-/* Main colours offered in Settings, under Appearance (the CSS lives in the colour system at the end of styles.css).
-   The app uses only cream, warm gold, yellow, terracotta and light green; this picks which of them leads. */
+/* Saved accent choices are rendered from the theme's CSS hue tokens. */
 const PALETTES = [
-  { id: 'terra', name: 'Terracotta', note: 'Warm clay', swatch: '#8B3B1A' },
-  { id: 'gold', name: 'Warm gold', note: 'Soft honey', swatch: '#C8962E' },
-  { id: 'yellow', name: 'Yellow', note: 'Sunflower', swatch: '#F2C230' },
-  { id: 'green', name: 'Green', note: 'Fresh leaf', swatch: '#5C7A48' }
+  { id: 'terra', name: 'Terracotta', note: 'Warm clay' },
+  { id: 'gold', name: 'Warm gold', note: 'Soft honey' },
+  { id: 'yellow', name: 'Yellow', note: 'Sunflower' },
+  { id: 'green', name: 'Green', note: 'Fresh leaf' }
 ];
 
 /* ================= TALK PREP ================= */
@@ -458,7 +457,7 @@ Views.settings = function (view) {
         <div class="palette-grid">
           ${PALETTES.map((p) => `
             <button class="palette-option ${(m.palette || 'terra') === p.id ? 'active' : ''}" data-palette-opt="${p.id}" aria-pressed="${(m.palette || 'terra') === p.id}">
-              <span class="palette-swatch" style="background:${p.swatch}"></span>
+              <span class="palette-swatch" data-hue="${p.id}"></span>
               <span><span class="palette-name">${p.name}</span><span class="palette-note">${p.note}</span></span>
             </button>`).join('')}
         </div>

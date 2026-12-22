@@ -71,7 +71,7 @@ Views.notebook = function (view, params) {
     </div>
 
     <div class="tabs-bar nb-tabs mb">
-      ${sections.map((s) => `<button class="tab-pill ${!util && s.id === section.id ? 'active' : ''}" data-sec="${s.id}"><span class="nb-tab-ico" style="--sec-color:${esc(s.color || '#C8962E')}">${Icon(s.icon)}</span> ${esc(s.name)} <span class="tab-count">${countOf(s.id)}</span></button>`).join('')}
+      ${sections.map((s) => `<button class="tab-pill ${!util && s.id === section.id ? 'active' : ''}" data-sec="${s.id}"><span class="nb-tab-ico" data-hue="${Store.sectionColorHue(s.color)}">${Icon(s.icon)}</span> ${esc(s.name)} <span class="tab-count">${countOf(s.id)}</span></button>`).join('')}
       <button class="tab-pill" id="nb-add-sec">${Icon('plus')} Section</button>
     </div>
 
@@ -79,7 +79,7 @@ Views.notebook = function (view, params) {
       <div class="nb-hint-text">
         ${util
           ? `<span><strong>${NB_UTIL_LABELS[util]}</strong> — ${NB_UTIL_HINTS[util]}</span>`
-          : `<span class="nb-hint-line"><span class="nb-dot" style="background:${esc(section.color || '#C8962E')}"></span>
+          : `<span class="nb-hint-line"><span class="nb-dot" data-hue="${Store.sectionColorHue(section.color)}"></span>
              <span><strong>${esc(section.name)}</strong> — ${esc(section.hint || 'Your own section.')}</span></span>
              ${section.builtin ? '' : '<button class="btn ghost small" id="nb-rename">Rename</button><button class="btn ghost small" id="nb-del-sec">Delete</button>'}`}
       </div>
