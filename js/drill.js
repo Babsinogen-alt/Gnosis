@@ -6,7 +6,9 @@
    The questions live in js/drill-bank.js. Results are kept on this device only
    (Store: drill.attempts, drill.seen and drill.prefs). */
 const Drill = (() => {
-  const B = typeof DrillBank !== 'undefined' ? DrillBank : null;
+  let B = typeof DrillBank !== 'undefined' ? DrillBank : null;
+  let bankPromise = null;
+  let renderGeneration = 0;
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const COUNT_CHOICES = [5, 10, 20, 0];   // 0 = every question in the chosen topic and publication
   const MINUTE_CHOICES = [3, 5, 10, 15, 20];
@@ -42,6 +44,28 @@ const Drill = (() => {
   };
   const view = () => document.getElementById('view');
   const mounted = () => !!document.getElementById('dr-page');
+  function loadBank() {
+    if (B) return Promise.resolve(B);
+    if (bankPromise) return bankPromise;
+    const loading = new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = new URL('js/drill-bank.js', document.baseURI).href;
+      script.onload = () => {
+        script.remove();
+        if (typeof DrillBank !== 'undefined') {
+          B = DrillBank;
+          resolve(B);
+        } else reject(new Error('Question bank did not initialize'));
+      };
+      script.onerror = () => {
+        script.remove();
+        reject(new Error('Question bank could not be loaded'));
+      };
+      document.head.appendChild(script);
+    });
+    bankPromise = loading.catch((error) => { bankPromise = null; throw error; });
+    return bankPromise;
+  }
   const go = (hash) => {
     if (location.hash === hash || (!location.hash && hash === '#/drill')) App.route();
     else location.hash = hash;
@@ -120,7 +144,7 @@ const Drill = (() => {
       <div class="page-header">
         <div>
           <h1 class="page-title">Bible Drill</h1>
-          <p class="page-sub">Short real-life situations with five possible answers. Learn what the Bible really teaches and why — or test yourself against the clock.</p>
+          <p class="page-sub">Practice Bible questions, then see why the best answer fits and why each alternative does not — or test yourself against the clock.</p>
         </div>
       </div>
       <div class="tabs-bar" role="navigation" aria-label="Bible Drill sections">
@@ -228,7 +252,7 @@ const Drill = (() => {
 
       <div class="card dr-note">
         <strong>${icon('lightbulb')} How it works</strong>
-        <p class="small muted"><strong>Tutor</strong> — choose an answer and read why it is right or wrong straight away, with the supporting scriptures and a link to the official article it was checked against. <strong>Timed exam</strong> — answer a block of questions against the clock; you can move between questions and change an answer until you finish or the time runs out, and the explanations come at the end. Keyboard: 1–5 (or A–E) to choose, Enter for the next question. Everything stays on this device.</p>
+        <p class="small muted"><strong>Tutor</strong> — choose an answer and see the evidence for the correct choice plus a reason each alternative is not the best answer, with supporting scriptures and a link to the source article. <strong>Timed exam</strong> — answer a block of questions against the clock; you can move between questions and change an answer until you finish or the time runs out, and the explanations come at the end. Keyboard: 1–5 (or A–E) to choose, Enter for the next question. Everything stays on this device.</p>
       </div>
     </div>`;
 
@@ -422,12 +446,30 @@ const Drill = (() => {
       <div class="dr-refs">${q.scriptures.map(pill).join('')}</div>`;
   }
 
+  function optionAnalysisHtml(q, order) {
+    const displayOrder = order || q.options.map((_, i) => i);
+    const right = q.options[q.answer];
+    return `<section class="dr-option-analysis" aria-label="Explanation for each answer choice">
+      <h4>Why each choice is right or wrong</h4>
+      <p class="dr-option-summary">${pill(q.why)}</p>
+      <ol>${displayOrder.map((orig) => {
+        const correct = orig === q.answer;
+        const explanation = q.optionWhy && q.optionWhy[orig]
+          ? q.optionWhy[orig]
+          : correct
+            ? 'Correct. This choice matches the evidence above and directly answers the question.'
+            : `This choice is wrong because it claims “${q.options[orig]},” whereas the cited explanation establishes “${right}.” That is the decisive distinction needed to answer “${q.stem}” accurately.`;
+        return `<li class="${correct ? 'is-right' : 'is-wrong'}"><strong>${correct ? 'Correct answer' : 'Not correct'}:</strong> ${esc(q.options[orig])}<p>${pill(explanation)}</p></li>`;
+      }).join('')}</ol>
+    </section>`;
+  }
+
   function feedbackHtml(q, item, ans) {
     const rightPos = item.order.indexOf(q.answer);
     const ok = ans.correct;
     return `<div class="dr-feedback ${ok ? 'ok' : 'bad'}" role="status" aria-live="polite">
       <div class="dr-verdict">${icon(ok ? 'check-circle' : 'alert')} ${ok ? 'Correct' : 'Not quite — the right answer is ' + LETTERS[rightPos]}</div>
-      <p class="dr-why">${pill(q.why)}</p>
+      ${optionAnalysisHtml(q, item.order)}
       ${sourceHtml(q)}
     </div>`;
   }
@@ -624,7 +666,7 @@ const Drill = (() => {
         ? `<p class="dr-ans right">${icon('check')} ${esc(right)}</p>`
         : `${picked != null ? `<p class="dr-ans wrong">${icon('x')} You chose: ${esc(picked)}</p>` : ''}
            <p class="dr-ans right">${icon('check')} Right answer: ${esc(right)}</p>`}
-      <p class="dr-why">${pill(q.why)}</p>
+      ${optionAnalysisHtml(q)}
       ${sourceHtml(q)}
     </div>`;
   }
@@ -678,7 +720,6 @@ const Drill = (() => {
 
   /* ---------- about ---------- */
   const ABOUT_STATS = {
-    asOf: '10 December 2026',
     url: 'https://www.jw.org/en/jehovahs-witnesses/',
     items: [
       ['9,205,326', 'Jehovah’s Witnesses worldwide'],
@@ -714,7 +755,7 @@ const Drill = (() => {
         <div class="dr-stats">
           ${ABOUT_STATS.items.map((s) => `<div class="stat-card"><div class="stat-val">${s[0]}</div><div class="stat-lbl">${s[1]}</div></div>`).join('')}
         </div>
-        <p class="small muted">Figures as shown on the “About Jehovah’s Witnesses” page of jw.org on ${ABOUT_STATS.asOf}. ${ext(ABOUT_STATS.url, 'See the current figures')}.</p>
+        <p class="small muted">Figures reproduced from the “About Jehovah’s Witnesses” page; see the source for current figures. ${ext(ABOUT_STATS.url, 'Open the official page')}.</p>
       </section>
 
       <section class="card mb">
@@ -807,8 +848,21 @@ const Drill = (() => {
   });
 
   function render(view, params) {
-    if (!B || !B.QUESTIONS.length) {
-      view.innerHTML = `<div class="empty card"><div class="big">${icon('alert')}</div><p>The question bank did not load. Check that <code>js/drill-bank.js</code> is being served.</p></div>`;
+    if (!B) {
+      const generation = ++renderGeneration;
+      const requestedHash = location.hash;
+      view.innerHTML = `<div class="empty card" role="status" aria-live="polite"><div class="big">${icon('book-open')}</div><p>Loading Bible Drill questions…</p></div>`;
+      loadBank().then(() => {
+        if (generation === renderGeneration && location.hash === requestedHash) render(view, params);
+      }).catch(() => {
+        if (generation !== renderGeneration || location.hash !== requestedHash) return;
+        view.innerHTML = `<div class="empty card"><div class="big">${icon('alert')}</div><p>The Bible Drill question bank could not be loaded. Check your connection and try again.</p><button class="btn secondary" id="dr-bank-retry">Try again</button></div>`;
+        view.querySelector('#dr-bank-retry').addEventListener('click', () => render(view, params));
+      });
+      return;
+    }
+    if (!B.QUESTIONS.length) {
+      view.innerHTML = `<div class="empty card"><div class="big">${icon('alert')}</div><p>The Bible Drill question bank is empty.</p></div>`;
       return;
     }
     const tab = params[0] || '';

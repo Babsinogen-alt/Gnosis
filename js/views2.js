@@ -14,6 +14,16 @@ const FINDING_STATUS = [['exploring', 'Exploring'], ['confirmed', 'Confirmed'], 
 const nbTags = (n) => (Array.isArray(n.tags) ? n.tags.join(', ') : (n.tags || ''));
 const nbSingular = (id) => NB_SINGULAR[id] || 'entry';
 
+/* Only render user-supplied links as navigable URLs when they use a web scheme. */
+const safeExternalHref = (value) => {
+  try {
+    const url = new URL(String(value || '').trim());
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : '';
+  } catch (e) {
+    return '';
+  }
+};
+
 Views.notebook = function (view, params) {
   const sections = Store.sections();
   const isSection = (x) => sections.some((s) => s.id === x);
@@ -159,7 +169,8 @@ Views.notebook = function (view, params) {
               <span class="li-title">${esc(r.label)}</span>
               <div class="li-meta">Saved in this device’s offline audio store · tap to open it</div>
             </div>
-            <button class="btn secondary small" data-rec-play="${i}">${Icon('play')} Play offline</button>
+            <button class="btn secondary small" data-rec-play="${i}" aria-label="Play offline recording ${i + 1}">${Icon('play')} Play offline</button>
+            <button class="btn ghost small" data-rec-download="${i}" aria-label="Download audio recording ${i + 1}">${Icon('download')} Download audio</button>
             <audio data-rec-audio="${i}" controls style="width:100%;margin-top:8px;display:none;flex-basis:100%"></audio>
           </div>`).join('')}
       </div>
@@ -239,12 +250,35 @@ Views.notebook = function (view, params) {
     view.querySelectorAll('[data-rec-play]').forEach((b) => b.addEventListener('click', async (e) => {
       e.stopPropagation();
       const rec = recordings[parseInt(b.dataset.recPlay, 10)];
-      const blob = await Store.getFile(rec.fileId);
+      let blob;
+      try { blob = await Store.getFile(rec.fileId); }
+      catch (err) { toast('Could not access audio storage on this device'); return; }
       if (!blob) { toast('Audio file not found on this device'); return; }
       const a = view.querySelector(`[data-rec-audio="${b.dataset.recPlay}"]`);
       a.src = URL.createObjectURL(blob);
       a.style.display = 'block';
       a.play();
+    }));
+    view.querySelectorAll('[data-rec-download]').forEach((b) => b.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      const rec = recordings[parseInt(b.dataset.recDownload, 10)];
+      if (!rec) return;
+      let blob;
+      try { blob = await Store.getFile(rec.fileId); }
+      catch (err) { toast('Could not access audio storage on this device'); return; }
+      if (!blob) { toast('Audio file not found on this device'); return; }
+      const mime = String(blob.type || '').split(';', 1)[0].toLowerCase();
+      const ext = ({ 'audio/webm': 'webm', 'audio/mpeg': 'mp3', 'audio/mp4': 'm4a', 'audio/x-m4a': 'm4a', 'audio/ogg': 'ogg', 'audio/wav': 'wav', 'audio/x-wav': 'wav', 'audio/aac': 'aac', 'audio/flac': 'flac' })[mime] || 'audio';
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'gnosis-recording-' + (parseInt(b.dataset.recDownload, 10) + 1) + '.' + ext;
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+      toast('Audio download started');
     }));
     view.querySelectorAll('[data-rec-route]').forEach((el) => el.addEventListener('click', () => { location.hash = el.dataset.recRoute; }));
   }
@@ -806,6 +840,7 @@ Views.songEditor = function (view, song) {
   const db = Store.get();
   const playlists = db.playlists.filter((p) => p.id !== 'pl-none');
   const s = song || { title: '', songNumber: '', artist: '', kind: 'idea', idea: '', link: '', tags: '', playlist: (playlists[0] && playlists[0].id) || 'pl-fav', favorite: false, fileId: null };
+  const safeSongHref = safeExternalHref(s.link);
   let fileId = s.fileId;
   view.innerHTML = `
     <a class="back-link" href="#/songs">${Icon('arrow-left')} Song Lab</a>
@@ -840,7 +875,7 @@ Views.songEditor = function (view, song) {
       <label>Reference link (optional)</label>
       <div class="row">
         <input type="url" id="s-link" value="${esc(s.link || '')}" placeholder="https://…" style="flex:1">
-        ${s.link ? `<a class="btn secondary small" href="${esc(s.link)}" target="_blank" rel="noopener">${Icon('external')} Open</a>` : ''}
+        ${safeSongHref ? `<a class="btn secondary small" href="${esc(safeSongHref)}" target="_blank" rel="noopener noreferrer">${Icon('external')} Open</a>` : ''}
       </div>
       <div id="s-audio" class="mt"></div>
       <div class="row mt">
@@ -871,6 +906,11 @@ Views.songEditor = function (view, song) {
       fileId
     };
     if (!data.title && !data.idea && !data.link && !fileId) { toast('Add a title, lyric, link, or audio file first'); return; }
+    if (data.link && !safeExternalHref(data.link)) {
+      toast('Use a valid http or https link');
+      view.querySelector('#s-link').focus();
+      return;
+    }
     if (song) Store.update('songs', song.id, data);
     else Store.insert('songs', data);
     toast('Song saved');

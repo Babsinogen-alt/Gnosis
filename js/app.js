@@ -1,6 +1,6 @@
 /* Gnosis — router, chrome, PWA install prompt, PIN lock, reminders loop, init */
 const App = (() => {
-  const VERSION = '2.8';
+  const VERSION = '2.9';
   const AUTO_LOCK_MS = 5 * 60000;
   const view = () => document.getElementById('view');
   const TITLES = {
@@ -253,16 +253,30 @@ const App = (() => {
   function isLocked() {
     return !!(Store.get().meta.pinHash && SafeSession.get('gnosis-unlocked') !== '1');
   }
+  function setLockedInert(locked) {
+    ['app', 'tabbar', 'sidebar-backdrop', 'update-banner', 'modal-root', 'print-root'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.inert = locked;
+    });
+    const skip = document.querySelector('.skip-link');
+    if (skip) skip.inert = locked;
+  }
   function showLock() {
     const overlay = document.getElementById('lock-overlay');
     if (!overlay) return;
     overlay.classList.add('show');
+    overlay.setAttribute('aria-hidden', 'false');
+    setLockedInert(true);
     const input = document.getElementById('lock-pin');
     if (input) { input.value = ''; setTimeout(() => input.focus(), 50); }
   }
   function hideLock() {
     const overlay = document.getElementById('lock-overlay');
-    if (overlay) overlay.classList.remove('show');
+    if (overlay) {
+      overlay.classList.remove('show');
+      overlay.setAttribute('aria-hidden', 'true');
+    }
+    setLockedInert(false);
   }
   function tryUnlock() {
     const input = document.getElementById('lock-pin');
@@ -305,13 +319,11 @@ const App = (() => {
             <button class="icon-btn" id="wn-close" aria-label="Close">${Icon('x')}</button>
           </div>
           <div class="modal-results whatsnew">
-            <div class="wn-item">${Icon('target')}<div><strong>Bible Drill</strong><span>Five-option questions on Bible teachings and on how Jehovah’s Witnesses are organized. Practise with instant explanations, or take a timed exam and read the explanations at the end. Every question links to the official article it was checked against.</span></div></div>
-            <div class="wn-item">${Icon('sparkles')}<div><strong>A calmer, more refined design</strong><span>Warmer paper, softer edges, deeper shadows, an editorial rule beneath every page title, and quieter labels that let each page breathe.</span></div></div>
-            <div class="wn-item">${Icon('quote')}<div><strong>Times New Roman everywhere</strong><span>Every word — titles, buttons, labels, menus, numbers and everything you type — is now set in one classic serif face. Inter is no longer used, so the whole page reads in a single voice.</span></div></div>
-            <div class="wn-item">${Icon('book')}<div><strong>Writing boxes you can read</strong><span>Notes, spiritual gems, journal entries and meeting notebooks now sit on warm paper with generous padding, 18px text and comfortable line spacing.</span></div></div>
-            <div class="wn-item">${Icon('play')}<div><strong>Continue where you left off</strong><span>Home opens with a photo carousel of your current study, quick actions, and this week’s meetings counted down.</span></div></div>
-            <div class="wn-item">${Icon('gem')}<div><strong>Spiritual Gems, reorganised</strong><span>The Midweek notebook is now tabbed, with week arrows, bookmarkable gems and a reflection question for each one.</span></div></div>
-            <div class="wn-item">${Icon('moon')}<div><strong>Dark mode polish</strong><span>Drop-down lists, date pickers and scrollbars follow the dark theme.</span></div></div>
+            <div class="wn-item">${Icon('target')}<div><strong>Bible Drill explanations</strong><span>Practice now explains the evidence for the correct answer and why each alternative is not the best answer; the timed review uses the same explanations.</span></div></div>
+            <div class="wn-item">${Icon('sparkles')}<div><strong>Theme refinements</strong><span>Updated color tokens and theme surfaces provide a more consistent appearance across light and dark modes.</span></div></div>
+            <div class="wn-item">${Icon('lock')}<div><strong>Clearer PIN-lock behavior</strong><span>The optional PIN is a casual screen lock, not encryption. The lock now declares its dialog semantics and contains keyboard focus while active.</span></div></div>
+            <div class="wn-item">${Icon('calendar')}<div><strong>More reliable monthly reminders</strong><span>Repeating reminders keep their chosen day where possible and use the last day of shorter months when needed.</span></div></div>
+            <div class="wn-item">${Icon('shield')}<div><strong>Safer offline updates and links</strong><span>Gnosis only retires its own service-worker caches, and song reference links are limited to valid HTTP and HTTPS URLs.</span></div></div>
           </div>
           <div class="modal-foot">
             <span class="spacer"></span>
@@ -368,7 +380,32 @@ const App = (() => {
     const moreBtn = document.getElementById('more-btn');
     if (moreBtn) moreBtn.addEventListener('click', toggleSidebar);
 
+    /* Keep the optional screen lock perceivable and keyboard-contained; it is a convenience
+       barrier, not a security boundary (browser storage is not encrypted). */
     document.addEventListener('keydown', (e) => {
+      if (!isLocked()) return;
+      const overlay = document.getElementById('lock-overlay');
+      if (e.key === 'Tab') {
+        const focusable = overlay ? Array.from(overlay.querySelectorAll('input:not([disabled]), button:not([disabled])')) : [];
+        if (!focusable.length) { e.preventDefault(); return; }
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && (document.activeElement === first || !overlay.contains(document.activeElement))) {
+          e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && (document.activeElement === last || !overlay.contains(document.activeElement))) {
+          e.preventDefault(); first.focus();
+        }
+        return;
+      }
+      if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); return; }
+      const target = e.target;
+      if (overlay && overlay.contains(target) && /^(INPUT|BUTTON)$/.test(target.tagName)) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+    }, true);
+
+    document.addEventListener('keydown', (e) => {
+      if (isLocked()) return;
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         Views.openSearch();

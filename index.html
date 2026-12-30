@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gnosis — Personal Offline Life &amp; Study Lab</title>
-<meta name="description" content="Gnosis is a calm, offline-first personal life & Bible study lab for Jehovah's Witnesses: blessings journal, habits, meetings & Family Worship, field ministry & pioneer companion, notebooks, JW.org-connected events & scripture study, song lab, and talk prep — 100% private on your device.">
+<meta name="description" content="Gnosis is a calm, offline-first personal life & Bible study lab for Jehovah's Witnesses: blessings journal, habits, meetings & Family Worship, field ministry & pioneer companion, notebooks, JW.org-connected events & scripture study, song lab, and talk prep. Your data is stored in this browser.">
 <meta name="theme-color" content="#FAF8F5">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -199,12 +199,12 @@
 <div id="modal-root"></div>
 <div id="print-root" aria-hidden="true"></div>
 
-<div id="lock-overlay" class="lock-overlay" aria-hidden="true">
+<div id="lock-overlay" class="lock-overlay" role="dialog" aria-modal="true" aria-labelledby="lock-title" aria-hidden="true">
   <div class="lock-card">
     <img src="icon-192.png" alt="" width="56" height="56" class="lock-logo">
-    <h2>Gnosis is locked</h2>
-    <p class="small muted">Enter your 4-digit PIN to continue. Your prayers, blessings, and ministry notes stay private on this device.</p>
-    <input type="password" id="lock-pin" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off">
+    <h2 id="lock-title">Gnosis is locked</h2>
+    <p class="small muted">Enter your 4-digit PIN to continue. This screen lock helps prevent casual access, but does not encrypt your data or protect it from someone with browser access.</p>
+    <input type="password" id="lock-pin" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" aria-label="Four-digit PIN">
     <button class="btn" id="lock-unlock-btn" style="width:100%">Unlock</button>
     <p class="small muted">Forgot your PIN? Clear site data in your browser to reset Gnosis (export a backup first if you can).</p>
   </div>
@@ -225,7 +225,6 @@
 <script src="js/meetings.js"></script>
 <script src="js/ministry.js"></script>
 <script src="js/bible.js"></script>
-<script src="js/drill-bank.js"></script>
 <script src="js/drill.js"></script>
 <script src="js/print.js"></script>
 <script src="js/insights.js"></script>

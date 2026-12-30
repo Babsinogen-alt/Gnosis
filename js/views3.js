@@ -426,7 +426,7 @@ Views.settings = function (view) {
     <div class="page-header">
       <div>
         <h1 class="page-title">Settings &amp; Data Control</h1>
-        <p class="page-sub">Personalise Gnosis, set your congregation schedule, protect sensitive entries with a PIN, install the offline app, or export/restore backups.</p>
+        <p class="page-sub">Personalise Gnosis, set your congregation schedule, add a casual screen lock, install the offline app, or export/restore backups.</p>
       </div>
     </div>
 
@@ -506,7 +506,7 @@ Views.settings = function (view) {
 
       <div class="card form-card">
         <h3>${Icon('lock')} Privacy PIN Lock</h3>
-        <p class="small muted">Optional 4-digit local PIN to protect sensitive prayers, blessings, and return-visit notes. Stored only on this device (simple hash) — never uploaded. Gnosis locks itself after 5 minutes in the background.</p>
+        <p class="small muted">Optional 4-digit screen lock for casual privacy; it is not encryption and does not prevent access through browser tools or site data. The PIN is stored on this device, never uploaded. Gnosis locks itself after 5 minutes in the background.</p>
         ${m.pinHash ? `
           <p class="small"><span class="badge green">PIN enabled</span></p>
           <div class="row mt">
@@ -536,7 +536,7 @@ Views.settings = function (view) {
           <button class="btn secondary" id="share-backup">${Icon('share')} Share</button>
           <label class="btn secondary" for="import" style="margin:0">${Icon('upload')} Restore<input type="file" id="import" accept="application/json" style="display:none"></label>
         </div>
-        <p class="small muted mt">${Icon('lightbulb')} <strong>Keep a copy elsewhere:</strong> use <em>Share</em> to send the backup to Google Drive, email or another app, or <em>Export</em> to download it. To restore on another device, open the file with <em>Restore</em>. Gnosis never needs an account — your data stays on your device until you choose to back it up.</p>
+        <p class="small muted mt">${Icon('lightbulb')} <strong>Keep a copy elsewhere:</strong> use <em>Share</em> or <em>Export</em> to save a JSON backup, then use <em>Restore</em> on another device. JSON backups contain your Gnosis records and settings, but not audio file contents. Download recordings separately from Notebook → Recordings before moving or erasing a device. Gnosis never needs an account — your data stays on this device until you choose to back it up.</p>
         <hr>
         <h3>${Icon('refresh')} Demo &amp; Reset</h3>
         <p class="small muted">Testing the app? Load sample data at any time, or wipe local storage cleanly.</p>
@@ -559,7 +559,7 @@ Views.settings = function (view) {
 
       <div class="card span-all">
         <h3>${Icon('shield')} Privacy &amp; Architecture</h3>
-        <p class="small muted">Gnosis stores your journal, habits, notebook, reminders, events, Bible study notes, ministry logs, and talk outlines strictly inside your browser's local storage and IndexedDB. There are no accounts, no analytics, and no ads. Because nothing is uploaded, a backup you export is the only copy that survives a lost or cleared device — export one regularly.</p>
+        <p class="small muted">Gnosis stores your journal, habits, notebook, reminders, events, Bible study notes, ministry logs, talk outlines and audio files inside this browser's local storage and IndexedDB. There are no accounts, no analytics, and no ads. JSON backups cover app records and settings, but not audio file contents; download recordings separately from Notebook → Recordings. Keep both copies somewhere safe because Gnosis does not upload them for you.</p>
       </div>
     </div>`;
 
@@ -671,8 +671,8 @@ Views.settings = function (view) {
     const b = Store.get().meta.backup || {};
     const days = b.lastExportAt ? Math.floor((Date.now() - b.lastExportAt) / 864e5) : null;
     backupStatus.innerHTML = b.lastExportAt
-      ? Icon('check-circle') + ' Last backup: ' + (days === 0 ? 'today' : days === 1 ? 'yesterday' : days + ' days ago') + '.'
-      : Icon('alert') + ' <strong>No backup yet.</strong> Export one now so a lost or cleared device does not take your data with it.';
+      ? Icon('check-circle') + ' Last JSON backup: ' + (days === 0 ? 'today' : days === 1 ? 'yesterday' : days + ' days ago') + '.'
+      : Icon('alert') + ' <strong>No JSON backup yet.</strong> Export your records and settings; save audio recordings separately.';
   };
   paintBackup();
 
@@ -721,7 +721,10 @@ Views.settings = function (view) {
     const r = new FileReader();
     r.onload = () => {
       try {
-        Store.importJSON(r.result);
+        if (!Store.importJSON(r.result)) {
+          toast('Backup was invalid or could not be saved — your current workspace was kept');
+          return;
+        }
         toast('Backup restored');
         App.applyTheme();
         App.applyFontScale();
@@ -752,17 +755,20 @@ Views.settings = function (view) {
   view.querySelector('#wipe').addEventListener('click', async () => {
     const ok = await UI.confirm({
       title: 'Erase all data on this device?',
-      message: 'Every entry, habit, note, reminder and recording in Gnosis will be deleted from this browser, including Trash and snapshots. Export a backup first if you want to keep anything.',
+      message: 'Every entry, habit, note and reminder will be deleted, along with recordings, Trash and snapshots. Export a JSON backup and download any audio recordings separately before continuing.',
       confirmLabel: 'Erase everything',
       danger: true,
       typeToConfirm: 'ERASE'
     });
     if (!ok) return;
-    Store.wipe();
-    Promise.resolve().then(() => Store.clearDeviceStores()).catch(() => {});
+    if (!Store.wipe()) {
+      toast('Workspace could not be cleared — the existing workspace was kept');
+      return;
+    }
+    const attachmentsCleared = await Store.clearDeviceStores();
     Reminders.hideBanner();
     App.refreshBell();
-    toast('Workspace cleared');
+    toast(attachmentsCleared ? 'Workspace cleared' : 'Text data cleared, but audio or snapshots could not be removed');
     location.hash = '#/home';
   });
 
@@ -811,7 +817,7 @@ Views.settings = function (view) {
       const ok = await UI.confirm({ title: 'Restore this snapshot?', message: 'Your current data will be replaced by the snapshot from ' + when + '. Export a backup first if you want to keep the current state.', confirmLabel: 'Restore', danger: true });
       if (!ok) return;
       const done = await Store.restoreSnapshot(Number(b.dataset.snap));
-      if (!done) { toast('That snapshot could not be read'); return; }
+      if (!done) { toast('Snapshot could not be restored — your current workspace was kept'); return; }
       toast('Snapshot restored');
       App.applyTheme();
       App.applyFontScale();
