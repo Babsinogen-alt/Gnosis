@@ -36,7 +36,7 @@ Views.ministry = function (view, params) {
     <div class="page-header">
       <div>
         <h1 class="page-title">Field Ministry &amp; Pioneer Companion</h1>
-        <p class="page-sub">“Fully accomplish your ministry.” (2 Timothy 4:5) — Track hours, Bible studies, return visits, and quick scriptures 100% privately offline.</p>
+        <p class="page-sub">“Fully accomplish your ministry.” (2 Timothy 4:5) — Track hours, Bible studies, return visits, and quick scriptures locally, including offline.</p>
       </div>
       <div class="row">
         <a class="btn" href="#/ministry/person/new">+ Return Visit / Study</a>

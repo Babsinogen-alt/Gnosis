@@ -24,9 +24,9 @@ Gnosis is served directly through **GitHub Pages** as an installable Progressive
 - **Guided first-run setup:** A one-minute wizard sets your name, ministry role, congregation schedule, main colour, and text size. You can skip it or run it again from **Settings → Guided setup**.
 - **Instant sample workspace:** Click **Load sample workspace** on the Home dashboard (or in **Settings → Load sample data**) to explore realistic blessings, habits, meeting notebooks, ministry logs, Bible notes, convention checklists, and a talk outline.
 - **Installable on phone and desktop:** Open the link in Safari (iOS: *Share → Add to Home Screen*) or Chrome/Edge (Android/Desktop: *Install Gnosis App*) to run it full-screen, **100% offline**.
-- **Zero accounts, zero cloud lock-in:** Every note, reflection, habit check-in, ministry record, and audio file stays in your browser (`localStorage` + `IndexedDB`). Export, share, or restore a portable `.json` backup anytime.
+- **Zero accounts, zero cloud lock-in:** Notes, reflections, habits, ministry records and audio stay in your browser (`localStorage` + `IndexedDB`). JSON backups include records and settings, but not audio file contents; download audio separately from Notebook → Recordings before moving or erasing a device.
 - **Safety net:** Deleted items go to Trash for 30 days with one-tap Undo, and Gnosis keeps automatic daily snapshots on your device so an accidental change can be rolled back.
-- **Optional local PIN lock:** Protect blessings, prayers, and return-visit notes with a 4-digit PIN stored only on your device.
+- **Optional local screen lock:** A 4-digit PIN can deter casual access, but it is not encryption or a security boundary; someone with browser tools or site-data access can still read local data.
 
 ---
 
@@ -63,10 +63,10 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 ## Design
 
 - **Warm, calm surfaces** — cream cards on a soft paper background, deeper layered shadows, and an editorial rule beneath every page title.
-- **Times New Roman throughout** — titles, writing, buttons, forms, drop-downs and labels — falling back to a bundled metric-compatible serif (Tinos) on devices that do not ship it, so it works offline and looks the same everywhere. Extended letters (Yoruba, Igbo, Hausa and most European languages) and the Naira sign are bundled too.
+- **One serif type system throughout** — Times New Roman, with bundled Tinos fallbacks for devices without it, is applied to the interface and writing surfaces. The bundled Tinos files cover extended Latin characters used in Yoruba, Igbo, Hausa and many European languages.
 - **One consistent icon family** (inline SVG, `js/icons.js`) instead of platform emoji.
 - One warm palette — cream, warm gold, yellow, terracotta and light green — with a colour from the family for every part of the app, in light and dark.
-- **Writing surfaces made to be read** — every note, gem, journal entry and meeting box sits on warm paper with generous padding, 18px serif text and 1.7 line spacing; placeholders are set in italics so your own words stand apart.
+- **Writing surfaces** use the shared serif type system, with display sizing and line spacing defined by the responsive stylesheet.
 - Large-text mode, keyboard focus rings, reduced-motion support, and print stylesheets.
 - Custom dialogs instead of browser alerts, one-tap Undo after deleting, and a "What's new" note after updates.
 
@@ -78,13 +78,16 @@ Type a reference anywhere — `John 3:16`, `1 Cor 13:4-7`, `ps 23:1`, `Rev 21:3,
 Gnosis/
 ├── index.html               # App shell, grouped sidebar, mobile tab bar, PIN overlay & PWA metadata
 ├── manifest.webmanifest     # Standalone PWA manifest & app icons
-├── sw.js                    # Offline-first Service Worker asset cache (gnosis-v194) & notification clicks
+├── sw.js                    # Offline-first, scope-namespaced Service Worker cache & notification clicks
+├── .github/workflows/quality.yml # Automated JavaScript and audit smoke checks
 ├── .nojekyll                # Clean static serving on GitHub Pages
 ├── icon-192.png             # App icon (192×192)
 ├── icon-512.png             # High-res app & Apple Touch icon (512×512)
 ├── css/
 │   └── styles.css           # Design tokens, components, responsive layout, dark theme & print styles
 ├── fonts/                   # Bundled Tinos woff2 (Times New Roman fallback, Latin + extended) + SIL OFL licence
+├── tests/
+│   └── audit-smoke.js        # Dependency-free structural, recurrence, URL, lazy-load & cache smoke tests
 └── js/
     ├── store.js             # Local-first data store (gnosis.db.v3), sections, trash & snapshots, IndexedDB audio, Scripture Index & demo seeder
     ├── scripture.js         # 66-book Bible reference parser, JW Library / WOL deep links & auto-detection
@@ -120,3 +123,11 @@ python3 -m http.server 8080
 ```
 
 Then visit `http://localhost:8080` in your browser.
+
+Run the dependency-free smoke tests with Node.js:
+
+```bash
+node tests/audit-smoke.js
+```
+
+The same smoke suite and JavaScript syntax checks run in GitHub Actions on pushes and pull requests.

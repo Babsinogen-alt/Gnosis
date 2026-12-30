@@ -1,5 +1,8 @@
 /* Gnosis service worker — offline-first PWA app shell */
-const CACHE = 'gnosis-v268';
+/* Cache Storage is origin-wide, so include this service worker's scope in its cache namespace. */
+const CACHE_PREFIX = 'gnosis:' + new URL(self.registration.scope).pathname + ':';
+const CACHE = CACHE_PREFIX + 'v271';
+const LEGACY_CACHE = 'gnosis-v267';
 const ASSETS = [
   './',
   './index.html',
@@ -31,7 +34,6 @@ const ASSETS = [
   './fonts/tinos-latin-700-italic.woff2',
   './fonts/tinos-ext-400-normal.woff2',
   './fonts/tinos-ext-700-normal.woff2',
-  './fonts/inter-var.woff2',
   './assets/img/hero-reading.jpg',
   './assets/img/hero-bible.jpg',
   './assets/img/hero-notes.jpg',
@@ -79,7 +81,9 @@ self.addEventListener('notificationclick', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      /* Cache Storage is shared by every app on an origin (including sibling GitHub Pages apps).
+         Retire only caches owned by Gnosis; never clear another site's offline data. */
+      .then((keys) => Promise.all(keys.filter((k) => (k.startsWith(CACHE_PREFIX) && k !== CACHE) || k === LEGACY_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -87,18 +91,19 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   const reqUrl = new URL(e.request.url);
-  if (reqUrl.origin !== self.location.origin) return;
+  const scopePath = new URL(self.registration.scope).pathname;
+  if (reqUrl.origin !== self.location.origin || !reqUrl.pathname.startsWith(scopePath)) return;
 
+  /* Versioned app-shell assets are cache-first: do not redownload the 23 MB drill bank on every visit. */
   e.respondWith(
-    caches.match(e.request, { ignoreSearch: true }).then((cached) => {
-      const fetchPromise = fetch(e.request).then((resp) => {
-        if (resp && resp.ok) {
-          const copy = resp.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
-        }
-        return resp;
-      }).catch(() => cached);
-      return cached || fetchPromise;
-    })
+    caches.open(CACHE)
+      .then((cache) => cache.match(e.request).then((cached) => {
+        if (cached) return cached;
+        return fetch(e.request).then((resp) => {
+          if (!resp || !resp.ok) return resp;
+          return cache.put(e.request, resp.clone()).then(() => resp, () => resp);
+        });
+      }))
+      .catch(() => fetch(e.request))
   );
 });

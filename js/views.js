@@ -410,7 +410,7 @@ Views.journalEditor = function (view, entry) {
     <div class="page-header">
       <div>
         <h1 class="page-title">${entry ? 'Edit Blessing Reflection' : 'Record a Blessing'}</h1>
-        <p class="page-sub">${entry ? 'Update what you wrote — everything stays private on this device.' : 'A quiet place to remember Jehovah’s goodness and answered prayers.'}</p>
+        <p class="page-sub">${entry ? 'Update what you wrote — it is saved in this browser.' : 'A quiet place to remember Jehovah’s goodness and answered prayers.'}</p>
       </div>
     </div>
     <div class="card form-card">

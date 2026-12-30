@@ -75,7 +75,7 @@ const Store = (() => {
         theme: 'light',
         palette: 'terra', // terra | gold | yellow | green
         fontScale: 'normal', // normal | large
-        pinHash: '', // optional 4-digit local privacy lock
+        pinHash: '', // optional local screen lock only; not encryption or an access-control boundary
         createdAt: Date.now(),
         onboarded: false,
         schedule: {
@@ -106,7 +106,7 @@ const Store = (() => {
         { id: 'discovery', name: 'Discoveries', icon: 'lightbulb', color: 'yellow', builtin: true, hint: 'Something new you noticed or learned — and where it came from.' },
         { id: 'finding', name: 'Findings', icon: 'flask', color: 'terra', builtin: true, hint: 'A conclusion from your research — the evidence, and how you will use it.' }
       ],
-      reminders: [], // {id, createdAt, title, notes, when:'YYYY-MM-DDTHH:mm', repeat:'none'|'daily'|'weekly'|'monthly', route, done, doneAt, notifiedAt, snoozedUntil}
+      reminders: [], // {id, createdAt, title, notes, when:'YYYY-MM-DDTHH:mm', repeat:'none'|'daily'|'weekly'|'monthly', repeatDay, route, done, doneAt, notifiedAt, snoozedUntil}
       reviews: [],   // {id, createdAt, weekStart, wins, lessons, next}
       trash: [],     // {id, col, item, deletedAt} — deleted items stay recoverable for 30 days
       meetings: {
@@ -264,7 +264,7 @@ const Store = (() => {
       const now = Date.now();
       if (now - lastSaveWarn > 30000 && typeof toast === 'function') {
         lastSaveWarn = now;
-        toast('Could not save — this device’s storage is full. Export a backup now.');
+        toast('Could not save to this device’s storage. Check available space and export a backup if possible.');
       }
       return false;
     }
@@ -907,13 +907,26 @@ const Store = (() => {
   /* ----- Export / Import / Wipe ----- */
   function exportJSON() { return JSON.stringify(db, null, 2); }
   function importJSON(text) {
-    db = normalize(JSON.parse(text));
-    save();
+    let parsed;
+    try { parsed = JSON.parse(text); } catch (e) { return false; }
+    const knownKeys = ['meta', 'journal', 'habits', 'notes', 'sections', 'notebooks', 'reminders', 'reviews', 'trash', 'meetings', 'events', 'ministry', 'songs', 'playlists', 'talks', 'bible', 'drill', 'activity'];
+    const arrayKeys = ['journal', 'habits', 'notes', 'sections', 'notebooks', 'reminders', 'reviews', 'trash', 'events', 'songs', 'playlists', 'talks', 'activity'];
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)
+      || !knownKeys.some((key) => Object.prototype.hasOwnProperty.call(parsed, key))
+      || (parsed.meta !== undefined && (!parsed.meta || typeof parsed.meta !== 'object' || Array.isArray(parsed.meta)))
+      || arrayKeys.some((key) => parsed[key] !== undefined && !Array.isArray(parsed[key]))) return false;
+    const replacement = normalize(parsed);
+    const previous = db;
+    db = replacement;
+    if (!save()) { db = previous; return false; }
+    return true;
   }
   function wipe() {
+    const previous = db;
     db = defaults();
     db.meta.onboarded = true;
-    save();
+    if (!save()) { db = previous; return false; }
+    return true;
   }
 
   /* ----- IndexedDB for Voice Recordings & Offline Audio ----- */
@@ -995,8 +1008,12 @@ const Store = (() => {
       rq.onerror = () => res(null);
     });
     if (!snap || !snap.json) return false;
-    db = normalize(JSON.parse(snap.json));
-    save();
+    let replacement;
+    try { replacement = normalize(JSON.parse(snap.json)); }
+    catch (e) { return false; }
+    const previous = db;
+    db = replacement;
+    if (!save()) { db = previous; return false; }
     return true;
   }
   async function clearDeviceStores() {

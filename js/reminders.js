@@ -81,15 +81,29 @@ const Reminders = (() => {
   }
   const relWhen = (r) => rel(effMs(r));
 
-  function nextWhen(when, repeat) {
+  function nextWhen(when, repeat, repeatDay) {
     const d = new Date(when);
     if (isNaN(d.getTime())) return null;
     const now = Date.now();
+    if (repeat === 'monthly') {
+      const anchorDay = Math.min(31, Math.max(1, Number(repeatDay) || d.getDate()));
+      const baseMonth = d.getMonth();
+      let monthsAhead = 1;
+      let candidate;
+      do {
+        candidate = new Date(d);
+        candidate.setDate(1);
+        candidate.setMonth(baseMonth + monthsAhead);
+        const lastDay = new Date(candidate.getFullYear(), candidate.getMonth() + 1, 0).getDate();
+        candidate.setDate(Math.min(anchorDay, lastDay));
+        monthsAhead++;
+      } while (candidate.getTime() <= now && monthsAhead < 502);
+      return toLocal(candidate);
+    }
     let guard = 0;
     do {
       if (repeat === 'daily') d.setDate(d.getDate() + 1);
       else if (repeat === 'weekly') d.setDate(d.getDate() + 7);
-      else if (repeat === 'monthly') d.setMonth(d.getMonth() + 1);
       else return null;
     } while (d.getTime() <= now && ++guard < 500);
     return toLocal(d);
@@ -99,7 +113,7 @@ const Reminders = (() => {
     const r = Store.one('reminders', id);
     if (!r) return;
     if (r.repeat && r.repeat !== 'none') {
-      const nx = nextWhen(r.when, r.repeat);
+      const nx = nextWhen(r.when, r.repeat, r.repeatDay);
       Store.update('reminders', id, { when: nx, done: false, doneAt: null, notifiedAt: null, snoozedUntil: 0 });
       toast('Done — next reminder ' + (nx ? fmtWhen(nx).toLowerCase() : 'scheduled'));
     } else {
@@ -592,6 +606,7 @@ function reminderEditor(view, r, draft) {
       title,
       when: whenValue,
       repeat: view.querySelector('#r-repeat').value,
+      repeatDay: Number(view.querySelector('#r-date').value.slice(-2)) || new Date(whenValue).getDate(),
       route: view.querySelector('#r-route').value,
       notes: view.querySelector('#r-notes').value.trim()
     };
